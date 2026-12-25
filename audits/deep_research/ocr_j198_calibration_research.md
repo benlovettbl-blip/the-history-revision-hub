@@ -184,3 +184,22 @@ Depth Study sections cover *Alexander the Great, 356–323 BC* (J198/01 Section 
 3. **Mandate Start-Middle-End Passage Integration on Q3 and Q4:** Require students to annotate Passage A into three zones before writing and weave each short quotation directly with AO1 own knowledge—never splitting answers into separate "source" and "knowledge" paragraphs.
 4. **Lock Down the 120-Minute Clock (Especially Q19 vs. Q20\*):** Practise timed papers enforcing the **66-minute Period / 54-minute Depth** split and stopping Q9/14/19 strictly at **11 minutes** (~150–190 words) so Depth Study Q10/15/20\* always receives its full **24 minutes** (~300–400 words).
 5. **Run Targeted Recall and SPaG Retrieval Drills:** Eliminate Contradictory Responses on Q1 and Q6/11/16 by teaching students to stop once a verified fact is written, drill battle chronology in *Alexander* and secession chronology in *Foundations of Rome*, and run regular spelling retrieval quizzes on high-frequency Q5\* terms (*Herodotus, Cambyses, Xerxes, Egypt, Ahuramazda, Tarquinius Superbus, Decemvirate, plebeians*) to secure 4–5/5 SPaG marks.
+
+
+---
+
+## Empirical Real-Script Calibration Addendum (25 December 2026)
+
+*Methodology & Copyright Hygiene:* Official publicly accessible OCR Examiners' Reports — **June 2025 `J198/01` (*Greece and Persia*)** and **June 2024 `J198/02` (*Rome and its neighbours*)** — were inspected as qualitative and quantitative rulers (stored outside the repository; zero copyrighted student prose or live paper questions are reproduced).
+
+| Question Archetype | Marks & SPaG | Observed Official Exemplar Standard | Locked Summative `word_envelope_override` |
+|---|---|---|---|
+| **Period Q1 / Depth Q6/11/16** | 4m / 5m AO1 (0 SPaG) | Point-marked crisp verified facts; avoid Contradictory Responses | 20–45w / 25–55w *(unchanged)* |
+| **Period Q2 Outline** | 6m AO1 (0 SPaG) | Summer 2025 Exemplar 1 (full-mark 6/6): 3 developed points ≈ **~75w** | **80–120w** |
+| **Depth Q7/12/17 Learn** | 5m AO3 Limb 1 (0 SPaG) | Exact OCR 5m band split: `L1: 1`, `L2: 2–3`, `L3: 4–5` | **75–110w** |
+| **Depth Q8/13/18 Accuracy** | 5m AO3 Limb 2 (0 SPaG) | Exact OCR 5m band split: `L1: 1`, `L2: 2–3`, `L3: 4–5` | **85–125w** |
+| **Period Q3 / Depth Q9/14/19** | 10m (0 SPaG) | Summer 2025 Q3 Exemplar 2 (full mark extract) ≈ **~220w**; Q19 Exemplar 3 (full-mark L5) ≈ **~215w** | **175–230w** |
+| **Period Q4 Passage** | 15m (0 SPaG) | Summer 2024 Q4 Exemplar 1 (L5 single paragraph) ≈ **~130w** (scales to 2–3 paras) | **250–330w** |
+| **Period Q5\* / Depth Q10/15/20\*** | 20m (+5 / 0 SPaG) | Summer 2024 Q15 Exemplar 2 (Level 3) ≈ **~285w** | **360–460w** |
+
+*Critical Rule Confirmed:* Period Study Q3 (`10m`) requires `"what can we learn"` using Passage A + own knowledge (zero reliability/bias commentary); Period Study Q4 (`15m`) tests second-order concepts; Depth Study Q10/15/20\* carries 0 SPaG and 10/20 AO3 marks comparing prescribed ancient sources by name/genre/context **without** book/chapter citations (`Plutarch`, NOT `Plutarch 53`).

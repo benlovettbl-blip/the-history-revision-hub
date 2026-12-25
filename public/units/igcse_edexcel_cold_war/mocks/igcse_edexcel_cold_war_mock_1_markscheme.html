@@ -1,143 +1,534 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 1 — 4HI1/01 Opt 6 (Origins &amp; Early Cold War) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #0f766e; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #0f766e; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #0f766e; border-bottom: 1.5px solid #0f766e; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #0f766e; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #0f766e; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #0f766e; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #0f766e; background: #f1f5f9; border: 1px dashed #0f766e; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f766e; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #0f766e; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #0f766e; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #0f766e; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_cold_war">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 1 — 4HI1/01 Opt 6 (Origins &amp; Early Cold War) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)</div>
-    <h1>Mock 1 — 4HI1/01 Opt 6 (Origins &amp; Early Cold War) — Mark Scheme</h1>
-    <p>A world divided: superpower relations, 1943–72 &bull; Pearson Edexcel 4HI1/01 Opt 6 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 6 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set A: Ideology, Tehran, Marshall Plan &amp; the Division of Europe (1943–1949)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; What impression does the author give about the relationship between the Big Three at the Tehran Conference in November 1943? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The author gives the impression that Big Three unity at Tehran was real on the surface but tense underneath. Words like &quot;smiling together&quot;, &quot;warm toasts&quot;, and &quot;united by the urgent task&quot; show genuine wartime cooperation while Hitler remained unbeaten. The opening acknowledges that the leaders worked hard to appear friendly in public.</p>
-      <p>However, the phrase &quot;Behind the warm toasts&quot; shifts the tone sharply towards caution. Phrases such as &quot;quiet suspicion lingered&quot;, &quot;pressed impatiently&quot;, and &quot;worried openly&quot; reveal growing clashes over military strategy and Eastern Europe. Finishing with &quot;shared enemies rather than shared trust&quot; shows the author’s balanced yet doubtful view: the alliance held together for practical survival, not lasting friendship.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two effects of the Truman Doctrine and Marshall Plan of 1947–48 on Europe and superpower relations.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major effect was rapid economic recovery in Western Europe alongside a firm commitment to containment. President Truman pledged US support to free peoples resisting Communism, starting with $400 million for Greece and Turkey in 1947. George Marshall then offered roughly $13 billion in aid to rebuild war-damaged factories, farms, and cities. This strengthened Western European democracies and cut the appeal of local Communist parties in France and Italy.</p>
-      <p>A second effect was a much sharper division of Europe into two rival blocs. Stalin rejected Marshall Aid as dollar imperialism and banned Eastern European states such as Czechoslovakia and Poland from accepting US money. In response, he created Cominform in 1947 to tighten political control and Comecon in 1949 to bind Eastern economies together. As a result, cooperation ended completely and Europe split into hostile East and West.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘Ideological differences between the USA and the USSR were more important than the Yalta and Potsdam conferences in causing the Cold War by 1946.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>By 1946, the wartime Grand Alliance between the USA and the USSR had broken down into bitter rivalry. Although Yalta and Potsdam brought serious disputes into the open, deep ideological differences were the underlying cause that stopped the two superpowers from trusting each other once Hitler was defeated.</p>
-      <p>Ideology split Washington and Moscow long before 1945. The USA believed in capitalist free markets, private property, and multi-party democracy. The USSR followed Marxist-Leninist Communism, with a single party, state-controlled industry, and tight censorship. Both sides believed their system was morally right and feared the other wanted to spread globally. After the 1917 Russian Revolution and Western support for the Whites, Soviet leaders never stopped suspecting capitalist states wanted to destroy Communism.</p>
-      <p>However, the Yalta and Potsdam conferences turned those quiet suspicions into open arguments. At Yalta in February 1945, Stalin promised free elections in Poland, yet by Potsdam in July 1945 Soviet troops still occupied Eastern Europe and a Communist-led government ruled Warsaw. They also clashed over reparations from Germany, while Truman replaced the friendlier Roosevelt and secretly tested the atomic bomb before telling Stalin bluntly at Potsdam.</p>
-      <p>A third trigger in 1946 was the exchange of warning reports and speeches that hardened attitudes. George Kennan’s Long Telegram in February 1946 told Washington that the USSR was expansionist and had to be contained, while the Soviet Novikov Telegram pictured the USA as seeking world domination. Churchill’s Iron Curtain speech in March 1946 then publicly named the growing split across Europe.</p>
-      <p>Overall, I agree with the statement. Yalta, Potsdam, and the 1946 telegrams sparked the immediate diplomatic breakdown and set off the Cold War timeline. Yet without the deep clash between capitalist democracy and Soviet Communism, disputes over Poland or German reparations could probably have been negotiated without dividing Europe for forty years.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘The Berlin Airlift of 1948–49 was a greater success for the Western Allies than the creation of NATO in 1949.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Stalin’s Berlin Blockade of June 1948 was the first major physical crisis of the Cold War. Both the Berlin Airlift and the creation of NATO damaged Soviet prestige and strengthened Western unity, yet NATO proved more important in the long term because it locked the USA into defending Europe militarily for decades.</p>
-      <p>The Berlin Airlift was a huge immediate victory for the Western Allies. When Stalin cut off road, rail, and canal links to West Berlin after the Western zones introduced the Deutschmark, Truman refused either to abandon Berlin or to start a war by forcing a tank convoy through. Instead, US and British planes flew around 275,000 flights carrying food, coal, and medicine into West Berlin for nearly eleven months. By May 1949, Stalin admitted defeat and lifted the blockade without a single direct battle, making the West look calm, determined, and generous.</p>
-      <p>On the other hand, the creation of NATO in April 1949 had much deeper strategic consequences. Twelve nations including the USA, Britain, France, and Canada signed a permanent peacetime alliance promising that an attack on one member meant an attack on all. This overturned traditional American isolationism and guaranteed US troops and nuclear protection stayed in Europe against any future Soviet move.</p>
-      <p>A third connected outcome was the permanent division of Germany itself. Confidence from the crisis helped the Western zones unite into the Federal Republic of Germany in May 1949, followed by the Soviet-backed German Democratic Republic in October. That political split fixed the Cold War frontline firmly inside Germany.</p>
-      <p>Overall, I disagree with the statement. The Berlin Airlift won the urgent battle of 1948–49 and turned West Berlin into a symbol of Western freedom. However, NATO changed global security permanently by uniting Western Europe and the USA under a single military shield, which shaped the Cold War right through to the 1990s.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_cold_war&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 1 — 4HI1/01 Opt 6 (Origins &amp; Early Cold War) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">A world divided: superpower relations, 1943–72 &bull; Boundary: 1943–1972</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/01 Opt 6</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set A: Ideology, Tehran, Marshall Plan &amp; the Division of Europe (1943–1949)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract A <span class="ms-src-prov">&mdash; Practice extract: adapted historical overview for examination preparation.</span></div>
+          
+          <div class="ms-src-text">At Tehran, Roosevelt, Churchill, and Stalin managed to pose smiling together for photographers, united by the urgent task of defeating Hitler. Behind the warm toasts, however, quiet suspicion lingered around the table. Stalin pressed impatiently for an Allied landing in France to relieve his exhausted armies, while Churchill worried openly about Soviet troops advancing too far into Eastern Europe. Cooperation existed, yet it rested on shared enemies rather than shared trust.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="(a)" data-rubric-key="edexcel_4hi1.p1a_impression_6m">
+      <div class="q-header">
+        <h2>Question (a) — Extract Impression (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO4/AO3: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What impression does the author give about the relationship between the Big Three at the Tehran Conference in November 1943? You must use Extract A to explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Extract Impression Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statements mainly paraphrasing the extract.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains an impression backed by quotes with some comment on tone or language.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Analyses how tone, language choices, and content selection/emphasis convey an overall impression.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Overall impression: cooperation was genuine for wartime survival yet fragile, tense, and undermined by hidden mistrust.</li>
+            <li>Surface unity: 'smiling together', 'warm toasts', and 'united by the urgent task' depict deliberate public friendliness.</li>
+            <li>Sharp tonal shift: 'Behind the warm toasts, however' signals tension lying underneath the polite photographs.</li>
+            <li>Suspicious diction: 'quiet suspicion lingered', 'pressed impatiently', and 'worried openly' reveal clashing priorities over Europe.</li>
+            <li>Closing balance: 'shared enemies rather than shared trust' summarises a cautious, sceptical judgement while omitting agreed military details.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_impression_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">121 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The author gives the impression that Big Three unity at Tehran was cordial on the surface yet strained underneath by deep mistrust. Opening phrases such as 'smiling together for photographers', 'united by the urgent task', and 'warm toasts' show genuine practical cooperation while fighting a common enemy.</p>
+            <p>However, the contrast 'Behind the warm toasts, however' immediately introduces a cautious, sceptical tone. Words like 'quiet suspicion lingered', 'pressed impatiently', and 'worried openly' portray leaders pulling in opposing directions over France and Eastern Europe. Closing with the balanced verdict 'shared enemies rather than shared trust' reinforces the author's doubt about lasting friendship. Selecting personal tensions while omitting practical agreements made at Tehran leaves an impression of a temporary alliance held together by necessity.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(b)" data-rubric-key="edexcel_4hi1.p1b_effects_8m">
+      <div class="q-header">
+        <h2>Question (b) — Explain Two Effects (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two effects of the Truman Doctrine and Marshall Plan of 1947–48 on Europe and superpower relations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Effects Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comments about effects with limited historical detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes effects or explains only ONE effect clearly (single effect capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Explaining only one effect caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Effect 1: rapid Western European economic recovery and active US commitment to containment of Communism.</li>
+            <li>$400 million aid to Greece and Turkey in 1947 plus roughly $13 billion in Marshall Aid weakened local Communist parties.</li>
+            <li>Effect 2: hardened economic and political division of Europe into rival Western and Soviet blocs.</li>
+            <li>Stalin rejected Marshall Aid as dollar imperialism and barred Eastern European satellites from accepting US dollars.</li>
+            <li>Soviet counter-measures: Cominform formed in 1947 and Comecon in 1949 locked Eastern economies and politics firmly under Moscow.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_effects_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">157 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major effect of the Truman Doctrine and Marshall Plan was rapid Western European recovery backed by a permanent US policy of containment. Following Truman's March 1947 pledge to aid free peoples resisting Communism, Washington sent $400 million to Greece and Turkey before offering roughly $13 billion in Marshall Aid from 1948. Factories, railways, and farms rebuilt quickly across Western Europe. Consequently, living standards improved and voters lost appetite for domestic Communist parties in France and Italy.</p>
+            <p>A second major effect was the sharp hardening of Europe's split into two hostile blocs. Stalin dismissed Marshall Aid as American dollar imperialism designed to buy influence along Soviet borders, forbidding satellite states such as Poland and Czechoslovakia from applying. In direct response, Moscow created Cominform in 1947 to tighten political loyalty among Communist parties and Comecon in 1949 to bind Eastern European economies together. As a result, wartime cooperation ended decisively, cementing economic and ideological rivalry across the continent.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(c)" data-rubric-key="edexcel_4hi1.p1c_essay_16m">
+      <div class="q-header">
+        <h2>Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluation Essay (EITHER/OR) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes events or offers basic explanations with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘Ideological differences between the USA and the USSR were more important than the Yalta and Potsdam conferences in causing the Cold War by 1946.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Capitalism and democracy versus Communism &bull; Disagreements over Poland and Germany in 1945 <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Criterion: distinguish long-term root causes of suspicion from immediate wartime triggers exposing distrust in 1945–46.</li>
+            <li>Bullet 1: capitalist democracy and private property vs one-party Marxism-Leninism; legacy of 1917 Revolution and Western intervention.</li>
+            <li>Bullet 2: Yalta Feb 1945 promises vs Potsdam July 1945 clashes over Poland, German reparations, Truman replacing Roosevelt, and atomic bomb.</li>
+            <li>Third aspect: 1946 warning reports and speeches — Kennan's Long Telegram, Novikov Telegram, and Churchill's Iron Curtain speech.</li>
+            <li>Balanced verdict: ideology was more important overall because it turned negotiable disputes over Poland and Germany into permanent rivalry.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">359 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>By 1946, the wartime Grand Alliance between Washington and Moscow had fractured into bitter hostility. Although the Yalta and Potsdam conferences dragged concrete disputes into the open, deep ideological differences were more important overall because they poisoned mutual trust long before 1945 and made lasting compromise virtually impossible.</p>
+            <p>Ideological opposition divided the USA and USSR fundamentally. America championed capitalist free markets, private enterprise, and multi-party democracy, while the Soviet Union followed Marxist-Leninist Communism built on state ownership, one-party rule, and tight censorship. Each superpower viewed its own system as morally superior and assumed the other sought global expansion. Memories of Western intervention against the Bolsheviks after 1917 kept Soviet leaders suspicious, whereas Americans distrusted Stalin's totalitarian dictatorship and brutal purges.</p>
+            <p>Even so, the Yalta and Potsdam conferences converted abstract suspicion into sharp diplomatic confrontation. At Yalta in February 1945, Stalin promised free elections in liberated Poland and agreed roughly on dividing Germany. By Potsdam in July 1945, however, Red Army troops remained across Eastern Europe installing Communist governments, and fierce clashes erupted over German reparations. Crucially, the more blunt Harry Truman replaced Franklin Roosevelt and told Stalin vaguely about a powerful new atomic bomb, convincing Moscow that Washington meant to intimidate it.</p>
+            <p>A third factor hardening the Cold War during 1946 was the clash of official intelligence telegrams and dramatic public speeches. In February 1946, American diplomat George Kennan sent the Long Telegram warning Washington that the USSR was inherently expansionist and had to be firmly contained. In reply, the Soviet Novikov Telegram depicted America as aggressively chasing global dominance after winning the war. Winston Churchill's March 1946 Iron Curtain speech in Fulton then publicly framed Europe as already split behind Soviet control, pushing both governments further towards rigid, hostile defensive stances.</p>
+            <p>Overall, I agree with the statement. Yalta, Potsdam, and the 1946 telegrams provided the immediate triggers and timetable for diplomatic breakdown once Hitler fell. Yet without the deep ideological gulf between capitalist democracy and Soviet Communism, leaders could likely have negotiated practical deals over Poland, borders, and German industry. Ideology ensured every disagreement felt like a threat to survival, laying the real foundation of the Cold War.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘The Berlin Airlift of 1948–49 was a greater success for the Western Allies than the creation of NATO in 1949.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Allied airlift flights supplying West Berlin &bull; Formation of NATO and West Germany in 1949 <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Criterion: compare short-term symbolic crisis victory in 1948–49 against lasting strategic security architecture over subsequent decades.</li>
+            <li>Bullet 1: Stalin's June 1948 blockade cut land links; 275,000+ Allied flights delivered food, coal, and medicine until Stalin lifted blockade May 1949.</li>
+            <li>Bullet 2: NATO signed April 1949 by twelve nations committing to collective defence, overturning US isolationism permanently.</li>
+            <li>Third aspect: permanent political split of Germany — West Germany formed May 1949 followed by East Germany October 1949.</li>
+            <li>Balanced verdict: NATO was the greater long-term success, while the Berlin Airlift secured the decisive immediate triumph.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">351 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Stalin's Berlin Blockade of June 1948 triggered the first direct standoff of the Cold War. Both the Berlin Airlift and the creation of NATO strengthened Western unity while embarrassing Moscow, yet NATO proved the greater long-term success because it locked American military protection permanently into Western Europe.</p>
+            <p>The Berlin Airlift delivered an extraordinary immediate triumph for the Western Allies. After Britain, France, and the USA united their zones and introduced the Deutschmark, Stalin severed road, rail, and canal routes into West Berlin. Refusing either to surrender Berlin or risk war with armed convoys, Truman and Attlee mounted a massive airlift lasting nearly eleven months. Roughly 275,000 flights supplied over two million tonnes of food, coal, and medicine. By May 1949, Stalin admitted defeat and reopened land routes without a single shot fired, boosting Western prestige worldwide.</p>
+            <p>On the other hand, creating NATO in April 1949 achieved far deeper strategic security. Twelve Western nations including the USA, Britain, France, and Canada signed a permanent peacetime alliance pledging that an attack on one meant an attack on all. That commitment reversed decades of traditional American isolationism and guaranteed US troops, bases, and nuclear deterrence in Europe against any future Soviet advance.</p>
+            <p>A third significant outcome was the formal political division of Germany itself, turning temporary occupation zones into rival Cold War states. Confidence gained from the successful airlift helped the Western Allies unite Bizonia and the French zone into the democratic Federal Republic of Germany in May 1949, complete with its own constitution and booming free-market economy. Stalin retaliated swiftly by establishing the Communist German Democratic Republic in October 1949. That permanent split turned West Berlin into a prosperous Western showcase while fixing the armed Cold War frontier directly across central Europe for the next forty years.</p>
+            <p>Overall, I disagree with the statement. The Berlin Airlift won the urgent crisis of 1948–49 brilliantly, turning West Berlin into a potent symbol of Western resolve and forcing Stalin to back down. Nevertheless, NATO proved a greater lasting achievement because it reshaped global defence permanently, binding Western Europe and the USA together for decades beyond 1949.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

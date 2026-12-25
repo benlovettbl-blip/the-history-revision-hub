@@ -1,0 +1,210 @@
+{
+  "unit_id": "cie_usa",
+  "board": "cie_0470",
+  "option_code": "0470/0977",
+  "unit_title": "The United States, 1919–41",
+  "spec_boundary": "1919–41",
+  "mocks": [
+    {
+      "id": "cie_usa_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — Paper 1 Sec B (Focuses 1–2): Prohibition, Speakeasies & Organised Crime",
+      "paper_html": "public/units/cie_usa/mocks/cie_usa_mock_1_paper.html",
+      "ms_html": "public/units/cie_usa/mocks/cie_usa_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_usa/cie_usa_mock_1_markscheme.pdf",
+      "total_marks": 20,
+      "spag_marks": 0,
+      "time_label": "40 minutes",
+      "marking_overview": "Total is 20 marks (0 SPaG marks on Cambridge IGCSE History). Part (a) is point-marked for factual recall (AO1). Part (b) requires two distinct explained causes linking directly to the prompt (AO1 + AO2). Part (c) requires balanced explanation of both sides and a supported judgement evaluating 'how far' (AO1 + AO2).",
+      "sections": [
+        {
+          "heading": "Question 1 (Focus 2): Prohibition, Speakeasies & Organised Crime (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1(a)",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe the activities of Al Capone and organised gangs in Chicago during the 1920s.",
+              "indicative_content": [
+                "Built a Chicago criminal empire earning roughly $60 million a year from illegal brewing and alcohol distribution.",
+                "Ran speakeasies, illegal distilleries, gambling dens, and protection rackets across the city during Prohibition.",
+                "Bribed Chicago police officers, judges, and local politicians such as Mayor Thompson’s machine to evade raids.",
+                "Fought rival Irish and Italian gangs for bootlegging territory, killing hundreds of rivals across the decade.",
+                "Climaxed in the St Valentine’s Day Massacre of February 1929, when seven rival gang members were shot dead."
+              ],
+              "wagoll_paragraphs": [
+                "In Chicago, Al Capone built a criminal empire earning roughly $60 million a year from illegal breweries, speakeasies, gambling dens, and protection rackets. He systematically bribed city officials, police officers, and judges so his operations stayed shielded from raids and prosecution. Meanwhile, rival Italian and Irish gangs fought brutally for street territory and bootlegging profits. This gang warfare peaked in the St Valentine’s Day Massacre of February 1929, when gunmen disguised as police shot dead seven unarmed members of Bugs Moran’s gang."
+              ]
+            },
+            {
+              "q_id": "1(b)",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why was Prohibition introduced across the United States in January 1920?",
+              "indicative_content": [
+                "Temperance groups such as the Anti-Saloon League and Women’s Christian Temperance Union campaigned relentlessly for decades.",
+                "Dry campaigners blamed alcohol for poverty, domestic violence, workplace accidents, crime, and broken family homes.",
+                "Rural and Protestant voters strongly supported moral reform and held growing political influence inside Congress.",
+                "First World War anti-German sentiment turned many citizens against major American breweries run by German-American families.",
+                "Wartime grain shortages made brewing beer appear wasteful and unpatriotic, accelerating the Eighteenth Amendment and Volstead Act."
+              ],
+              "wagoll_paragraphs": [
+                "First, powerful religious temperance groups such as the Anti-Saloon League and the Women’s Christian Temperance Union campaigned relentlessly against alcohol for decades. They blamed heavy drinking for poverty, domestic violence, workplace accidents, crime, and broken homes. By appealing to rural, Protestant voters who distrusted urban saloons, these organisations persuaded many politicians that banning alcohol would protect families and create a healthier, more moral nation.",
+                "Second, the First World War gave the dry movement a decisive patriotic push. Anti-German feeling turned public opinion sharply against major brewing companies owned by German-American families, while using valuable grain to make beer seemed wasteful and unpatriotic during wartime food shortages. With public pressure peaking, Congress passed the Eighteenth Amendment in 1919 and enforced the Volstead Act nationwide from January 1920."
+              ]
+            },
+            {
+              "q_id": "1(c)",
+              "q_label": "Question 1(c) — How Far Do You Agree? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘Widespread public demand for alcohol was more important than gangster violence in causing Prohibition to fail.’ How far do you agree?",
+              "indicative_content": [
+                "Public demand: millions refused to stop drinking, patronising over 30,000 speakeasies operating in New York City by 1929.",
+                "Public demand: bootleggers smuggled Canadian whisky across 18,000 miles of border while others brewed dangerous homemade moonshine.",
+                "Enforcement collapse: only 1,500 to 3,000 poorly paid Prohibition agents could never police resistant cities or long frontiers.",
+                "Gangster violence: Al Capone’s profits financed widespread bribery of police, mayors, and judges, intimidating juries into silence.",
+                "Gangster violence: shocks like the 1929 St Valentine’s Day Massacre convinced former dry supporters Prohibition bred worse crime.",
+                "Weighed judgement: public demand was primary because it created the black-market profits sustaining gangster power and corruption."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, widespread public demand made Prohibition practically impossible to enforce once the Volstead Act took effect. Millions of otherwise law-abiding Americans simply refused to give up alcohol and willingly broke the law to obtain it. Customers flocked to hidden speakeasies behind locked doors, with over 30,000 operating in New York City alone by 1929. Others bought smuggled whisky from Canadian bootleggers or distilled dangerous moonshine at home. Because so many ordinary citizens rejected the ban, the tiny force of 1,500 to 3,000 poorly paid Prohibition agents had no realistic chance of policing 18,000 miles of border or raiding thousands of urban bars effectively.",
+                "On the other hand, gangster violence and corruption turned an unpopular law into a national scandal that wrecked public support for the dry experiment. Enormous illegal liquor profits let bosses like Al Capone bribe police officers, city mayors, and judges while threatening jurors into silence, undermining respect for American justice. Brutal street shootings, peaking in the 1929 St Valentine’s Day Massacre, horrified voters and persuaded former supporters that Prohibition bred far more violent crime than it prevented. Combined with the Great Depression, when President Roosevelt argued legal alcohol would restore jobs and tax revenue, repeal became politically irresistible in 1933.",
+                "Overall, I largely agree with the statement. Although gangster violence shocked the public into demanding repeal, widespread public demand was the more important root cause because it created the massive black-market profits that funded bribery, defeated law enforcement, and kept organised gangs alive throughout the decade."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cie_usa_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — Paper 1 Sec B (Focuses 3–4): Human Impact of the Great Depression & Dust Bowl",
+      "paper_html": "public/units/cie_usa/mocks/cie_usa_mock_2_paper.html",
+      "ms_html": "public/units/cie_usa/mocks/cie_usa_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_usa/cie_usa_mock_2_markscheme.pdf",
+      "total_marks": 20,
+      "spag_marks": 0,
+      "time_label": "40 minutes",
+      "marking_overview": "Total is 20 marks (0 SPaG marks on Cambridge IGCSE History). Part (a) is point-marked for factual recall (AO1). Part (b) requires two distinct explained causes linking directly to the prompt (AO1 + AO2). Part (c) requires balanced explanation of both sides and a supported judgement evaluating 'how far' (AO1 + AO2).",
+      "sections": [
+        {
+          "heading": "Question 1 (Focus 3): Human Impact of the Great Depression & Dust Bowl (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1(a)",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe what life was like in the Hoovervilles built during the early 1930s.",
+              "indicative_content": [
+                "Shanty towns of scrap wood, corrugated tin, and cardboard built by families evicted from mortgaged homes.",
+                "Mockingly named after President Herbert Hoover, whom jobless citizens blamed for refusing direct federal welfare relief.",
+                "Cramped shelters appeared on city waste ground and public parks, offering little protection from winter frost or rain.",
+                "Lacked clean running water, drains, or proper sanitation, causing rapid disease and harsh everyday living conditions.",
+                "Residents queued in freezing charity breadlines and soup kitchens or scavenged scraps just to feed their families."
+              ],
+              "wagoll_paragraphs": [
+                "Hoovervilles were makeshift shanty towns built by families who lost mortgaged homes during the Great Depression. Mockingly named after President Hoover, these cramped camps appeared on city waste ground and parks using scrap wood, corrugated tin, and cardboard that barely blocked winter rain or frost. Residents lacked running water, heating, or proper sanitation, causing illness to spread easily. With minimal federal welfare available, families queued in freezing charity breadlines and soup kitchens or scavenged scraps simply to survive."
+              ]
+            },
+            {
+              "q_id": "1(b)",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did so many farming families leave the Great Plains for California during the 1930s?",
+              "indicative_content": [
+                "Intensive deep ploughing during the 1920s stripped wild prairie grasses whose roots anchored the fertile topsoil.",
+                "Severe drought from 1931 turned dry fields into black blizzards that killed livestock, buried equipment, and ruined harvests.",
+                "Collapsed crop revenues prevented indebted farmers paying mortgages, triggering thousands of bank foreclosures and evictions.",
+                "Printed flyers and rumours advertised plentiful, sunlit fruit-picking jobs in California, creating a strong pull factor.",
+                "Desperate migrant families drove west along Route 66 hoping for steady wages, though many met overcrowded camps and hostility."
+              ],
+              "wagoll_paragraphs": [
+                "First, environmental disaster and farm debt pushed families off their land. Years of deep ploughing during the 1920s had destroyed native prairie grasses that anchored the topsoil. When severe drought struck Oklahoma, Kansas, and Texas from 1931, fierce winds whipped dry earth into blinding black blizzards that ruined harvests year after year, killed livestock, and buried farm machinery. Unable to sell crops or pay mortgages, thousands of ruined farmers watched banks seize their homes, leaving them no livelihood if they stayed on the Plains.",
+                "Second, the promise of work pulled desperate migrants westwards toward California. Printed handbills and word-of-mouth stories advertised abundant, year-round fruit-picking jobs in warm valleys untouched by dust storms. Packed onto battered trucks along Route 66, roughly 2.5 million people left the Great Plains during the decade, with hundreds of thousands heading to California only to encounter overcrowded tent camps, low wages, and fierce local hostility."
+              ]
+            },
+            {
+              "q_id": "1(c)",
+              "q_label": "Question 1(c) — How Far Do You Agree? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘The collapse of the banks caused greater long-term suffering than the Dust Bowl during the Great Depression.’ How far do you agree?",
+              "indicative_content": [
+                "Bank collapses: over 5,000 banks failed between 1929 and 1933 with no federal deposit insurance, erasing family savings overnight.",
+                "Bank collapses: lost confidence dried up credit and consumer spending, closing shops and pushing car output down almost three-quarters.",
+                "National scale: over 12 million workers were jobless by early 1933, creating breadlines, Hoovervilles, and two million homeless hobos.",
+                "Dust Bowl impact: blinding storms ruined fertile farmland across Oklahoma, Kansas, and Texas from 1931, wrecking livelihoods permanently.",
+                "Displacement: roughly 2.5 million people abandoned the Plains along Route 66 into harsh California camps photographed by Dorothea Lange.",
+                "Weighed judgement: bank failures inflicted wider national damage, whereas the Dust Bowl permanently uprooted a specific farming region."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, the collapse of the banking system inflicted severe, long-term suffering across every region and social class in the United States. Between 1929 and 1933, more than 5,000 banks closed their doors. Without federal deposit insurance, cautious pensioners, shopkeepers, and working families lost their lifetime savings overnight. Panic stopped ordinary Americans from spending money, cutting off credit to businesses and forcing factories and stores to shut down. Industrial output fell steeply, with car production dropping by nearly three-quarters. By early 1933, over 12 million workers were unemployed, swelling charity breadlines, spreading Hoovervilles, and forcing roughly two million homeless people onto freight trains in search of work.",
+                "On the other hand, the Dust Bowl caused catastrophic and often permanent ruin across the southern Great Plains. From 1931, years of blinding dust storms destroyed fertile farmland across Oklahoma, Kansas, and Texas, choking lungs with dust pneumonia and ruining harvests repeatedly. Unlike an urban factory worker who might recover a shift once businesses reopened, evicted tenant farmers and smallholders lost their land and family heritage for good. Around 2.5 million residents abandoned the Plains states during the decade, with hundreds of thousands migrating along Route 66 to overcrowded California labour camps where photographers like Dorothea Lange recorded intense poverty, hunger, and local hostility.",
+                "Overall, I largely agree with the statement. The Dust Bowl devastated a vast agricultural region and scarred migrant families permanently, yet the bank collapses caused wider long-term suffering because they shattered public trust, wiped out national savings, and kept millions unemployed across both cities and farms until the late 1930s."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cie_usa_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — Paper 4 Alternative to Coursework: The New Deal, 1933–41",
+      "paper_html": "public/units/cie_usa/mocks/cie_usa_mock_3_paper.html",
+      "ms_html": "public/units/cie_usa/mocks/cie_usa_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_usa/cie_usa_mock_3_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Cambridge IGCSE History Paper 4). Part (a) assesses a tightly focused, logically sequenced factual account (AO1, 15m). Part (b) assesses multi-facet evaluation with a substantiated overall judgement (AO2, 25m; single-facet responses cap at Level 3, max 15/25).",
+      "sections": [
+        {
+          "heading": "Paper 4 Alternative to Coursework — The United States, 1919–41 (40 Marks)",
+          "questions": [
+            {
+              "q_id": "1(a)",
+              "q_label": "Part (a) — Write an Account (AO1, 15 Marks)",
+              "rubric_key": "cie_0470.p4a_account_15m",
+              "stem": "Write an account of how Franklin D. Roosevelt’s First and Second New Deals tackled unemployment, poverty and economic collapse between 1933 and 1938.",
+              "indicative_content": [
+                "March 1933 Hundred Days: four-day bank holiday, Emergency Banking Act, and radio Fireside Chats halted panic withdrawals and restored confidence.",
+                "First New Deal relief agencies: Civilian Conservation Corps employed young men outdoors; Federal Emergency Relief Administration funded state aid.",
+                "Recovery bodies: Agricultural Adjustment Act paid farmers to cut surpluses; National Recovery Administration set fair wages and codes.",
+                "Regional development: Tennessee Valley Authority constructed hydroelectric dams, stopped flooding, and electrified impoverished southern communities.",
+                "Second New Deal 1935: Works Progress Administration hired millions on public works; Wagner Act protected trade unions and collective bargaining.",
+                "Social Security Act 1935 introduced federal pensions and unemployment insurance before the 1937–38 Roosevelt Recession followed spending cuts."
+              ],
+              "wagoll_paragraphs": [
+                "When Franklin D. Roosevelt took office in March 1933, nearly thirteen million Americans were out of work and thousands of banks had collapsed. During his famous Hundred Days, Roosevelt acted immediately to halt economic panic. He declared a brief national bank holiday and passed the Emergency Banking Act so inspectors could close failing banks and reopen sound ones with government backing. Using plain-spoken radio Fireside Chats, he reassured anxious savers, stopping panic runs and bringing cash back into circulation.",
+                "Next, the First New Deal launched alphabet agencies targeted at urgent relief and economic recovery. The Civilian Conservation Corps put young unemployed men to work planting trees, building trails, and controlling erosion for thirty dollars a month, sending most wages home to struggling families. Alongside it, the Federal Emergency Relief Administration granted emergency cash to state soup kitchens and clothing drives. To tackle rural poverty and collapsing prices, the Agricultural Adjustment Act paid farmers to destroy surplus crops and livestock, while the National Recovery Administration encouraged firms to set fairer wages and shorter hours. Meanwhile, the Tennessee Valley Authority constructed hydroelectric dams that checked flooding, generated cheap electricity, and brought thousands of jobs to deeply impoverished southern states.",
+                "Facing sharp pressure from critics such as Huey Long who argued recovery remained too slow, Roosevelt introduced a Second New Deal in 1935 centred on lasting social reform. The Works Progress Administration spent billions hiring millions of builders, teachers, artists, and writers to construct schools, roads, hospitals, and airports. The Wagner Act guaranteed workers the legal right to join independent trade unions and bargain collectively, while the Social Security Act created America’s first federal old-age pensions and unemployment insurance. Although Roosevelt’s decision to cut federal spending in 1937 sparked the sharp Roosevelt Recession and pushed joblessness back upward, New Deal laws had permanently expanded federal responsibility for welfare and economic stability by 1938."
+              ]
+            },
+            {
+              "q_id": "1(b)",
+              "q_label": "Part (b) — Discuss Extent / Impact (AO2, 25 Marks)",
+              "rubric_key": "cie_0470.p4b_discuss_25m",
+              "stem": "Discuss the extent to which the New Deal was a success for American society between 1933 and 1941.",
+              "indicative_content": [
+                "Economic relief and stability: ended the 1933 bank panic, introduced deposit insurance, and prevented mass starvation across hard-hit cities.",
+                "Infrastructure and lasting reforms: TVA dams, WPA schools and roads, Social Security pensions, and Wagner Act union rights transformed working-class life.",
+                "Failure to end Depression: joblessness stayed around nine million in 1939 after the 1937 recession; full employment waited for WWII defence spending in 1941.",
+                "Unequal impact on Black Americans: AAA payments let southern landlords evict sharecroppers; Social Security excluded farm labourers and domestic staff.",
+                "Mixed gains for women and Native Americans: Eleanor Roosevelt championed reforms, yet women faced lower wages while the 1934 Indian Reorganization Act left deep poverty.",
+                "Constitutional and political limits: conservative Supreme Court justices invalidated the NRA and AAA, blocking deeper federal intervention."
+              ],
+              "wagoll_paragraphs": [
+                "The New Deal achieved substantial successes in restoring public confidence, relieving desperate hardship, and reshaping the role of American government between 1933 and 1941. Above all, Roosevelt ended the immediate banking collapse in 1933 and prevented mass starvation through federal relief agencies such as FERA, the CCC, and the WPA. Crucially, these schemes preserved dignity by providing paid labour instead of pure charity while building thousands of roads, bridges, schools, post offices, and Tennessee Valley hydroelectric dams that modernised neglected rural regions. Equally important for ordinary families were the permanent reforms of the Second New Deal. The Social Security Act established federal pensions and unemployment insurance for the first time, while the Wagner Act empowered industrial trade unions to win safer conditions and stronger wages. By showing democracy could respond decisively to crisis, Roosevelt preserved faith in constitutional government during a decade when dictatorships rose across Europe.",
+                "However, the New Deal fell clearly short of ending the Great Depression itself or solving unemployment. Although jobless totals fell from almost thirteen million in March 1933, roughly eight to nine million workers still lacked jobs when Roosevelt cut government spending in 1937 to balance the budget. The resulting Roosevelt Recession pushed unemployment above ten million once again. Full economic recovery only arrived after 1940 and 1941, when vast wartime defence contracts and Lend-Lease orders forced factories across the United States to hire at full capacity.",
+                "Furthermore, the benefits of the New Deal were distributed sharply unequally across American society. White male industrial workers made the strongest gains through union protection and WPA building projects. By contrast, southern Black sharecroppers frequently suffered under the Agricultural Adjustment Act because white landlords pocketed federal subsidies for cutting acreage and evicted tenant families. Similarly, early Social Security pensions and minimum-wage laws excluded farm labourers and domestic servants, leaving large numbers of African Americans and women outside the new welfare safety net. Although the 1934 Indian Reorganization Act ended forced land division for Native Americans and Eleanor Roosevelt pressed for fairer treatment, deep racial discrimination and segregated CCC camps persisted throughout the era.",
+                "Political and legal obstacles also restricted how far reform could travel. Conservative judges on the Supreme Court declared key First New Deal agencies, including the National Recovery Administration and the original Agricultural Adjustment Act, unconstitutional, limiting federal control over industry and wages while business leaders rallied fiercely against Roosevelt.",
+                "Overall, the New Deal was a major partial success rather than a complete triumph for American society. It rescued the banking system, protected democratic stability, and left lasting social welfare and labour reforms, yet continuing unemployment and deep racial and gender exclusions prevented it from delivering full prosperity for all Americans by 1941."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

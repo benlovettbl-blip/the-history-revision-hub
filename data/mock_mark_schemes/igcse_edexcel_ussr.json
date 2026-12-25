@@ -1,0 +1,345 @@
+{
+  "unit_id": "igcse_edexcel_ussr",
+  "board": "edexcel_4hi1",
+  "option_code": "4HI1/01 Opt 5",
+  "unit_title": "Dictatorship and conflict in the USSR, 1924–53",
+  "spec_boundary": "1924–1953",
+  "mocks": [
+    {
+      "id": "igcse_edexcel_ussr_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — 4HI1/01 Opt 5 (Power Struggle & Industrialisation)",
+      "paper_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_1_paper.html",
+      "ms_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_ussr/igcse_edexcel_ussr_mock_1_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set A: Lenin’s Legacy, Leadership Struggle & Five-Year Plans (1924–1941)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "While rivals like Trotsky delivered thrilling speeches to packed halls, Stalin worked patiently behind closed office doors. As General Secretary, he quietly hired loyal clerks, checked party files, and moved his supporters into key local committees. Whenever an opponent pushed too hard, Stalin simply shifted position to outmanoeuvre them before the next vote. By 1929, his dramatic rivals stood isolated and powerless while the quiet bureaucrat held the party firmly in his hands."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about Joseph Stalin’s methods during the leadership struggle of 1924–29? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: Stalin was patient, methodical, and calculating, defeating flashier rivals through quiet party organisation.",
+                "Opening contrast: Trotsky's 'thrilling speeches' juxtaposed with Stalin working 'patiently behind closed office doors' sets style against substance.",
+                "Organisational verbs: 'quietly hired', 'checked', and 'moved his supporters' portray careful bureaucratic control.",
+                "Slightly sly diction: 'simply shifted position to outmanoeuvre' hints at flexible opportunism rather than fixed principle.",
+                "Selection choice: highlighting 'quiet bureaucrat' winning completely omits ideological arguments to emphasise organisational skill."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives the impression that Stalin was calm, methodical, and quietly calculating compared with more theatrical rivals. Opening with the contrast between Trotsky's 'thrilling speeches to packed halls' and Stalin working 'patiently behind closed office doors' presents victory as a triumph of steady organisation over public showmanship. Practical verbs like 'hired', 'checked', and 'moved' build a picture of deliberate planning inside local committees.",
+                "At the same time, phrases such as 'simply shifted position' and 'outmanoeuvre' add a slightly sly, opportunistic tone, implying Stalin valued winning votes above rigid loyalty. Finishing with 'dramatic rivals stood isolated and powerless' while 'the quiet bureaucrat held the party firmly' underlines total success. Focusing strictly on office tactics while omitting wider policy debates leaves an impression of Stalin as a shrewd backstage organiser."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of Lenin’s Testament on the Communist Party leadership struggle after January 1924.",
+              "indicative_content": [
+                "Effect 1: suppressing the Testament allowed Stalin to survive as General Secretary despite Lenin urging his dismissal.",
+                "Because the document also criticised Trotsky, Zinoviev, and Kamenev, rivals voted against publishing it in May 1924.",
+                "Effect 2: keeping the warning secret weakened Stalin's opponents and strengthened Stalin's patronage over future Congress votes.",
+                "Zinoviev and Kamenev feared Trotsky's popularity more than Stalin, giving Stalin time to pack committees with loyalists.",
+                "Causal consequence: by the time rivals later challenged Stalin, he controlled the voting machine to defeat them."
+              ],
+              "wagoll_paragraphs": [
+                "One crucial effect of Lenin's Testament was that Stalin avoided immediate dismissal from his post as General Secretary. Written shortly before Lenin died in January 1924, the Testament warned that Stalin held excessive power and recommended removing him. However, Lenin also criticised Trotsky's arrogance and reminded colleagues that Zinoviev and Kamenev had opposed the October 1917 uprising. Fearing embarrassment and worrying more about Trotsky taking power, Zinoviev and Kamenev persuaded the Thirteenth Party Congress in May 1924 to keep the document secret, saving Stalin's career.",
+                "A second major effect was that secrecy tipped the entire power struggle steadily in Stalin's favour. Because rank-and-file members never read Lenin's warning openly, Stalin retained full control of party appointments and promotions throughout 1924 and beyond. He continued recruiting loyal supporters to key committees while pointing quietly to Lenin's criticisms of Trotsky. Consequently, when Zinoviev and Kamenev eventually realised Stalin's real danger and turned against him, he already commanded packed Congress majorities strong enough to outvote and isolate them."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Leon Trotsky’s own mistakes were the main reason Stalin defeated his rivals by 1929.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Trotsky’s missed funeral and arrogance",
+                    "Stalin’s role as General Secretary"
+                  ],
+                  "indicative_content": [
+                    "Criterion: compare rivals' self-inflicted errors against Stalin's structural control of appointments and strategic policy shifts.",
+                    "Bullet 1: Trotsky missed Lenin's Jan 1924 funeral, appeared arrogant, joined Bolsheviks only in 1917, and sparked fears of military rule.",
+                    "Bullet 2: as General Secretary from 1922, Stalin appointed regional secretaries, steered the Lenin Enrolment, and packed voting Congresses.",
+                    "Third aspect: Stalin's ideological appeal via Socialism in One Country and ruthless shifting alliances with Zinoviev, Kamenev, then Bukharin.",
+                    "Balanced verdict: disagree — Trotsky's mistakes helped, yet Stalin's party patronage and popular policy choices proved decisive."
+                  ],
+                  "wagoll_paragraphs": [
+                    "When Lenin died in January 1924, Leon Trotsky appeared the natural heir after leading the Red Army to Civil War victory. Yet within five years Stalin outlasted every rival. Trotsky's personal and political mistakes certainly opened doors for his enemies, but Stalin's command of the party machine mattered far more in guaranteeing total victory.",
+                    "Trotsky committed several damaging errors that isolated him early. Famously, he missed Lenin's January 1924 funeral after accepting the wrong date from Stalin, enabling Stalin to act as chief mourner and present himself as Lenin's loyal pupil. Furthermore, Trotsky often came across as impatient and arrogant towards party colleagues, failed to speak up when Lenin's Testament was suppressed, and remained distrusted as an ex-Menshevik who had joined the Bolsheviks only in 1917. Many feared the brilliant Red Army commander might seize military dictatorship like Napoleon.",
+                    "However, Stalin's institutional grip as General Secretary from 1922 handed him a decisive practical advantage. He appointed local and regional party secretaries, monitored personal files, and shaped who attended voting Party Congresses. During the Lenin Enrolment, thousands of new working-class members entered the party, largely grateful to Stalin's Secretariat for status and promotion. Whenever opponents attacked Stalin's policies, packed delegate majorities reliably voted them down and silenced debate.",
+                    "A third vital factor was Stalin's ideological flexibility and cunning alliance-building throughout the 1920s. Whereas Trotsky preached risky Permanent Revolution encouraging foreign upheavals, Stalin backed Socialism in One Country, appealing strongly to exhausted Russians desperate for domestic recovery, security, and national pride. Tactically, Stalin never stuck to rigid friendships: he first teamed up with Zinoviev and Kamenev inside the Triumvirate to crush Trotsky, then joined Bukharin to defeat the Left Opposition, before reversing economic policy suddenly to back collectivisation and remove Bukharin's Right Opposition between 1928 and 1929.",
+                    "Overall, I disagree with the statement. Trotsky's blunders and rivals' habit of underestimating Stalin clearly smoothed his path, exposed divisions among Old Bolsheviks, and accelerated Trotsky's eventual exile in 1929. Yet even if Trotsky had behaved tactfully throughout 1924, Stalin's tight control over patronage, voting lists, shifting alliances, and a reassuring message matching Russia's mood remained the strongest reason he defeated every opponent decisively by 1929."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘Stalin’s Five-Year Plans between 1928 and 1941 transformed the USSR into a modern industrial power despite terrible human cost.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Targets set by Gosplan for heavy industry",
+                    "Living conditions and forced labour"
+                  ],
+                  "indicative_content": [
+                    "Criterion: balance verifiable heavy-industrial output and wartime survival against inefficiency, shortages, and immense human suffering.",
+                    "Bullet 1: Gosplan quotas built Magnitogorsk, Dnieper Dam, Moscow Metro; sharp rises in coal, steel, oil, electricity, tanks, and Urals plants.",
+                    "Bullet 2: overcrowded barracks, rationing, internal passports 1932, absent consumer goods, and lethal Gulag labour on projects like White Sea Canal.",
+                    "Third aspect: systemic waste, forged figures, faulty goods caused by punishing managers harshly for missed quotas.",
+                    "Balanced verdict: strongly agree — waste and cruelty were colossal, yet output enabled Soviet industrial survival against Nazi Germany."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Launching the Five-Year Plans in 1928, Stalin vowed to turn a largely peasant economy into a modern industrial superpower within a decade. Measured by heavy-industry output and survival in war, the transformation was staggering, yet it was achieved through severe waste, scarcity, and immense human suffering.",
+                    "Gosplan's relentless drive for heavy industry reshaped the Soviet landscape dramatically. Coal, steel, oil, and electricity output expanded sharply across brand-new industrial hubs such as Magnitogorsk, the Dnieper Dam, and the Moscow Metro. Tractor plants doubled as tank factories, aircraft production climbed steeply, and newly built industrial centres east of the Ural Mountains later sat safely out of German bomber range. By 1941, the USSR stood far stronger industrially than in 1928, giving the Red Army the material backbone needed to outproduce Nazi Germany.",
+                    "At the same time, Gosplan's rigid targets bred widespread chaos, exhaustion, and poor product quality. Terrified of arrest for missing unrealistic quotas, factory managers routinely forged production statistics, bribed inspectors, or churned out defective boots, brittle steel, and broken machinery simply to hit tonnage goals on paper. Meanwhile, consumer goods such as clothing, shoes, furniture, and soap stayed painfully scarce across cities because Stalin poured almost every rouble relentlessly into heavy plant and military defence rather than ordinary household comfort.",
+                    "Worst of all was the crushing human toll borne by ordinary workers and prisoners. Rapid urban migration crammed families into freezing wooden barracks with weak sanitation, food rationing, and strict discipline enforced through internal passports from 1932 and harsh penalties for lateness, alongside propaganda pressuring workers to match Alexei Stakhanov's staged records. Below them lay the brutal Gulag system, where millions of prisoners and peasants laboured in Arctic mines and on projects such as the White Sea Canal, dying in vast numbers from cold, hunger, and beatings.",
+                    "Overall, I strongly agree with the statement. The Five-Year Plans were chaotic, wasteful, and cruelly enforced, trapping ordinary Soviet citizens in harsh shortages and fear. Nevertheless, judged strictly against the stated judgement, Stalin transformed the USSR into a formidable heavy-industrial power whose wartime output ultimately saved the nation from Nazi conquest after 1941."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_ussr_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — 4HI1/01 Opt 5 (Terror, Culture & Society)",
+      "paper_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_2_paper.html",
+      "ms_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_ussr/igcse_edexcel_ussr_mock_2_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set B: Cult of Stalin, Education, Women & Minorities (1924–1941)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "Everywhere a Soviet citizen looked during the 1930s, Stalin stared calmly down from giant posters, factory walls, and classroom portraits. Newspapers called him the wise father of the nation and praised his genius in science, farming, and war. School textbooks carefully erased old Bolshevik heroes, turning Lenin and Stalin alone into the creators of the revolution. Even poets and composers dared write only cheerful praise, knowing a careless phrase could end a career or a life."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about the Cult of Stalin and propaganda in the USSR during the 1930s? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: the Cult of Stalin was omnipresent, exaggerated, dishonest, and enforced through fear.",
+                "Opening imagery: 'Everywhere a Soviet citizen looked', 'giant posters, factory walls, and classroom portraits' emphasise inescapable visibility.",
+                "Mocking tone: inflated labels like 'wise father of the nation' and 'genius' in every field suggest artificial flattery.",
+                "Dishonesty highlighted: 'carefully erased old Bolshevik heroes' points to deliberate distortion of history.",
+                "Dark closing shift: 'cheerful praise' paired with 'end a career or a life' shows terror drove compliance while omitting genuine admirers."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives the impression that the Cult of Stalin was inescapable, inflated, and carefully forced upon society. Opening with 'Everywhere a Soviet citizen looked' and listing 'giant posters, factory walls, and classroom portraits' conveys constant surveillance across work and school life. Repeating exaggerated claims like 'wise father of the nation' and 'genius in science, farming, and war' creates a subtly critical tone, making the adoration appear absurd and manufactured.",
+                "The second half turns sharply darker to reveal dishonesty and fear. Noting that textbooks 'carefully erased old Bolshevik heroes' exposes deliberate rewriting of memory. Ending with artists offering 'cheerful praise' because 'a careless phrase could end a career or a life' proves terror lay beneath propaganda. Omitting any genuine admiration reinforces an impression of forced worship."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of Stalin’s policies on education and young people in the USSR between 1924 and 1941.",
+              "indicative_content": [
+                "Effect 1: sharp expansion in basic literacy, maths, science, and engineering skills to supply the Five-Year Plans.",
+                "Compulsory primary schooling, strict discipline, exams, uniforms, and technical colleges replaced freer 1920s experiments.",
+                "Effect 2: deep political indoctrination moulding loyal, obedient Soviet citizens through school and youth organisations.",
+                "History textbooks glorified Stalin and erased Trotsky while Octobrists, Young Pioneers, and Komsomol filled spare time.",
+                "Propaganda example: praising children such as Pavlik Morozov encouraged loyalty to the state above family."
+              ],
+              "wagoll_paragraphs": [
+                "One major effect of Stalin's policies was a dramatic rise in literacy and technical skills vital for industrial growth. Abandoning looser 1920s classroom experiments, the state made primary education compulsory and expanded secondary schools and technical colleges focused on mathematics, science, and engineering. Teachers restored firm discipline, uniforms, regular homework, and tough examinations to train dependable factory workers, engineers, and doctors. Consequently, Soviet literacy jumped sharply above Tsarist levels by the late 1930s.",
+                "A second major effect was intense ideological control shaping what young people believed and obeyed. History lessons were rewritten to glorify Stalin's role while erasing old Bolsheviks like Trotsky. Outside school, youth groups such as the Octobrists, Young Pioneers, and Komsomol organised camps, marches, sports, and political rallies promoting fierce loyalty to the Communist Party. Official propaganda even celebrated young Pavlik Morozov for allegedly reporting his father to state officials. As a result, a generation grew up conditioned to trust Stalin without questioning authority."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘The Great Purges weakened the Soviet Union more than they strengthened Stalin’s control between 1934 and 1941.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Removal of Red Army officers and skilled experts",
+                    "Show trials and fear across the Communist Party"
+                  ],
+                  "indicative_content": [
+                    "Criterion: separate Stalin's personal political grip from the real military, industrial, and social health of the Soviet state.",
+                    "Bullet 1: ~35,000 Red Army officers purged incl. three of five marshals and Tukhachevsky; poor Winter War 1939–40 and June 1941 disasters.",
+                    "Bullet 2: Kirov's Dec 1934 murder sparked 1936–38 show trials destroying Zinoviev, Kamenev, Bukharin; NKVD terror secured total party obedience.",
+                    "Third aspect: skilled engineers, railway bosses, and factory managers arrested for fake sabotage, breeding fear of initiative and social distrust.",
+                    "Balanced verdict: agree — personal dictatorship strengthened decisively, yet national strength and military readiness suffered gravely."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1934 and 1941, the Great Purges tore through the Communist Party, armed forces, industry, and ordinary families. Judged solely by Stalin's personal safety inside the Kremlin, the terror left him virtually untouchable. Judged by the strength and readiness of the USSR as a nation, however, it inflicted severe damage on the eve of total war.",
+                    "Inside party politics, the purges decisively cemented Stalin's absolute control. Following Sergei Kirov's assassination in December 1934, three staged Moscow Show Trials between 1936 and 1938 forced veteran Bolsheviks including Zinoviev, Kamenev, and Bukharin to confess to fabricated treason plots before execution. Under Nikolai Yezhov's NKVD, midnight arrests, torture, informers, and Gulag deportations swept aside every independent voice and terrified ordinary party officials into silence. Politburo members and regional secretaries obeyed Stalin swiftly without question, destroying any lingering prospect of an organised leadership challenge inside the Kremlin.",
+                    "Yet the military cost severely weakened Soviet national defence. Between 1937 and 1938, roughly 35,000 Red Army officers were executed, imprisoned, or dismissed—including three of five marshals such as Mikhail Tukhachevsky and almost every senior admiral. Replacing experienced commanders with terrified, inexperienced loyalists crippled planning and morale. That weakness showed sharply in the humiliating Winter War against Finland during 1939–40 and left the USSR dangerously exposed when Hitler launched Operation Barbarossa in June 1941.",
+                    "A third serious blow struck Soviet industry, science, and everyday public trust. Skilled engineers, factory directors, and railway specialists were routinely accused of deliberate wrecking whenever impossible Five-Year Plan targets slipped or machinery broke down. Surviving managers quickly learned to conceal faults rather than innovate, question orders, or take bold initiative. Meanwhile, ordinary families across cities and villages lived in constant exhaustion and distrust, terrified that careless jokes, old friendships, or jealous neighbours might trigger a sudden midnight knock from secret police.",
+                    "Overall, I agree with the statement. Stalin plainly strengthened his personal grip over the Communist Party by eliminating rival leaders and silencing dissent completely. Nevertheless, evaluating the impact on the USSR as a whole, gutting Red Army leadership, imprisoning skilled engineers, and poisoning trust across society gravely weakened the country just as Nazi aggression threatened Soviet survival."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘Soviet women and families gained more than they lost under Stalin’s rule between 1924 and 1941.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Expansion of women’s jobs and nurseries",
+                    "The Great Retreat, divorce laws and abortion ban"
+                  ],
+                  "indicative_content": [
+                    "Criterion: weigh new economic and educational independence against lost reproductive freedoms and exhausting domestic expectations.",
+                    "Bullet 1: Five-Year Plans opened factory, medicine, teaching, and engineering careers; free crèches expanded; women reached ~40% of industrial workforce.",
+                    "Bullet 2: 1936 Family Code restricted divorce, banned non-medical abortion, and paid bonuses for large families amid falling birth rates.",
+                    "Third aspect: exhausting double burden combining full-time factory shifts with unpaid housework, food queues, and male-dominated leadership.",
+                    "Balanced verdict: slightly disagree — gains in jobs and education were real, yet lost freedoms and daily strain balanced or outweighed them."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Stalin's rule reshaped daily life for Soviet women and families dramatically between 1924 and 1941. Women entered paid employment, technical colleges, and skilled professions on an unprecedented scale. Yet conservative family laws reversed earlier freedoms during the mid-1930s, while crushing domestic burdens left many women exhausted.",
+                    "In education and employment, women achieved substantial gains compared with Tsarist times. Because the Five-Year Plans desperately needed extra labour, the regime actively recruited women into heavy factories, railways, farming, medicine, and engineering. Factory crèches and free nurseries expanded to help mothers stay in work, and by the late 1930s women made up roughly forty per cent of industrial workers alongside a large majority of doctors and teachers. Earning independent wages and gaining university degrees represented genuine progress in public status.",
+                    "However, Stalin's Great Retreat during the 1930s sharply curtailed personal and family freedom. Alarmed by falling birth rates, soaring divorce numbers, and gangs of homeless abandoned children, the government issued the restrictive 1936 Family Code. Divorce fees rose sharply and required both spouses in court, abortion became illegal except for serious medical danger, and mothers raising six or more children earned state financial bonuses. Earlier revolutionary ideals celebrating free choice inside marriage were swiftly abandoned in favour of traditional duty.",
+                    "A third heavy drawback was the unfair double burden combined with grim, cramped living standards throughout the 1930s. Official propaganda celebrated equal Soviet women marching beside men into a modern future, yet traditional attitudes changed little at home. Husbands rarely shared cooking, cleaning, laundry, or long, freezing hours standing in queues for scarce bread, meat, and winter boots. Women finished demanding factory shifts only to return home to overcrowded communal apartments carrying virtually all childcare and housework alone. Moreover, despite expanding careers lower down, senior Communist Party leadership remained overwhelmingly male.",
+                    "Overall, I disagree slightly with the statement. Women gained genuinely valuable access to schooling, medical careers, and independent pay packets that transformed society permanently. Nevertheless, losing legal access to abortion and easy divorce while carrying exhausting paid shifts alongside unpaid family labour meant most ordinary Soviet women lost at least as much daily freedom as they gained."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_ussr_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — 4HI1/01 Opt 5 (Total War & Post-War USSR)",
+      "paper_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_3_paper.html",
+      "ms_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_ussr/igcse_edexcel_ussr_mock_3_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set C: Operation Barbarossa, Post-War Recovery & Stalin’s Final Years (1941–1953)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "Under howling winds and constant threat from German bombers, Soviet workers performed an astonishing rescue. Entire assembly lines were unbolted piece by piece, chalked with numbers, and packed onto flatbed trains rolling eastwards towards the Ural Mountains. Stepping off in freezing mud where no factory roofs yet stood, exhausted men, women, and teenagers bolted machines back down in the open air and started turning out T-34 tanks within weeks."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about the evacuation of Soviet factories to the Ural Mountains during 1941–42? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: the evacuation was heroic, remarkably organised, tough, and urgently triumphant.",
+                "Dramatic admiration: 'astonishing rescue' amid 'howling winds and constant threat from German bombers' highlights danger and bravery.",
+                "Orderly detail: 'unbolted piece by piece, chalked with numbers' shows careful discipline under chaos.",
+                "Endurance imagery: 'freezing mud', 'no factory roofs yet stood', and 'exhausted men, women, and teenagers' emphasise grim sacrifice.",
+                "Selection choice: ending with T-34 tanks rolling out 'within weeks' celebrates success while omitting railway losses or confusion."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives a deeply admiring impression of the evacuation as heroic, brave, and impressively organised. Opening with 'astonishing rescue' amid 'howling winds and constant threat from German bombers' sets a dramatic tone emphasising severe danger. Concrete practical phrases like 'unbolted piece by piece, chalked with numbers' highlight calm planning and discipline rather than chaotic panic.",
+                "The second half blends physical hardship with remarkable speed. Vivid imagery of 'freezing mud', 'no factory roofs yet stood', and working 'in the open air' evokes brutal sacrifice made by 'exhausted men, women, and teenagers'. Closing with workers producing T-34 tanks 'within weeks' stresses relentless determination and triumph. Omitting wrecked trains, shortages, or lost machinery keeps the author's tone firmly celebratory."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of Operation Barbarossa and the early German invasion of 1941–42 on the Soviet Union.",
+              "indicative_content": [
+                "Effect 1: devastating territorial, human, and resource losses across western Soviet regions during 1941–42.",
+                "Germany seized Ukraine's grain, coal mines, and Kiev, besieged Leningrad, and killed or captured millions of Red Army troops.",
+                "Effect 2: emergency relocation of over 1,500 factories east of the Urals alongside a pragmatic shift to patriotic propaganda.",
+                "Stalin reopened some churches and appealed to love of the Motherland rather than pure Communist ideology.",
+                "Causal consequence: total-war mobilisation and harsh discipline kept the USSR fighting long enough to counterattack."
+              ],
+              "wagoll_paragraphs": [
+                "One devastating effect of Operation Barbarossa was enormous loss of land, people, and economic resources across western Russia. Advancing rapidly from June 1941, German forces captured Ukraine's rich grain fields, major coal mines, and cities including Kiev, while trapping Leningrad inside a brutal siege that starved hundreds of thousands of civilians. Millions of Red Army soldiers were killed or taken prisoner in early encirclements. Consequently, Stalin introduced severe rationing and ruthless military discipline to prevent total collapse.",
+                "A second major effect was the huge evacuation of Soviet industry eastwards paired with a shift towards patriotic unity. Between 1941 and 1942, workers dismantled and moved over 1,500 factories by train behind the Ural Mountains, safely beyond German bomber range. Simultaneously, recognising ideology alone might not hold exhausted citizens together, Stalin relaxed attacks on religion, reopened selected churches, and appealed fiercely to Russian patriotism and defending the Motherland. As a result, Soviet industry recovered rapidly and society united behind resisting invasion."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Soviet industrial strength east of the Urals was more important than harsh winter weather in defeating Germany between 1941 and 1945.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Relocation of factories and T-34 tank production",
+                    "The Russian winter and German overstretch"
+                  ],
+                  "indicative_content": [
+                    "Criterion: separate halting German attack temporarily in late 1941 from generating sustained strength to win a four-year war.",
+                    "Bullet 1: 1,500+ factories moved east; mass output of T-34 tanks, Katyusha rockets, IL-2 aircraft outproduced Germany by 1943.",
+                    "Bullet 2: German summer uniforms, frostbite near Moscow Dec 1941, spring mud, and stretched supply lines stalled Blitzkrieg.",
+                    "Third aspect: decisive military leadership like Zhukov, massive sacrifice at Stalingrad 1942–43, and US Lend-Lease trucks and food.",
+                    "Balanced verdict: strongly agree — winter bought crucial time in 1941, yet Urals industrial output sustained victory to Berlin."
+                  ],
+                  "wagoll_paragraphs": [
+                    "When Germany invaded the USSR in June 1941, rapid early defeats led many observers to predict Soviet collapse. Harsh winter weather certainly helped halt Hitler outside Moscow, yet Soviet industrial strength east of the Urals mattered far more across the full war because factories supplied the weapons needed to push Germany back to Berlin.",
+                    "Relocating industry east proved decisive over four gruelling years of total war. Between 1941 and 1942, exhausted Soviet workers dismantled and shipped over 1,500 major factories by rail beyond the Ural Mountains, shielded safely from German air raids. Under ruthless wartime central planning, plants churned out huge quantities of simple, rugged weapons suited to extreme terrain—above all reliable T-34 tanks, Katyusha rocket launchers, and IL-2 ground-attack aircraft. By 1943, Soviet output consistently surpassed Germany's, providing the overwhelming armoured superiority behind decisive victories at Kursk and across Eastern Europe.",
+                    "Harsh Russian weather certainly hurt German attackers during the opening campaign. Expecting swift victory before autumn, German armies lacked winter coats and engine antifreeze; freezing temperatures near Moscow in December 1941 jammed rifles, stalled panzers, and caused massive frostbite, while spring mud bogged down long, overstretched supply lines. Even so, Soviet soldiers fought through the exact same storms and mud. Weather could only slow Blitzkrieg temporarily in 1941; snow alone could never recapture occupied cities or destroy Germany's army.",
+                    "A third vital factor was improved Soviet leadership, fierce human sacrifice, and crucial Allied support. After early blunders, Stalin increasingly trusted capable generals such as Georgy Zhukov, rallying armies and civilians through horrific losses at Stalingrad in 1942–43 to trap Germany's Sixth Army and seize the initiative permanently. Equally importantly, American Lend-Lease shipments supplied hundreds of thousands of sturdy Studebaker trucks, field radios, steel, boots, and tinned food, freeing Soviet factories to concentrate on armour while speeding Red Army logistics rapidly westwards.",
+                    "Overall, I strongly agree with the statement. Extreme winter weather and German overstretch saved Moscow and bought precious breathing space during late 1941. Across the entire conflict from 1941 to 1945, however, massive industrial output east of the Urals—sustained by determined command, immense sacrifice, and Allied Lend-Lease—was the primary engine that defeated Nazi Germany."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘Stalin successfully rebuilt the USSR while keeping total political control between 1945 and his death in 1953.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Fourth Five-Year Plan and heavy industry",
+                    "Renewed purges and the Doctors’ Plot"
+                  ],
+                  "indicative_content": [
+                    "Criterion: distinguish heavy-industrial recovery and tight dictatorship from living standards, farming failures, and human suffering.",
+                    "Bullet 1: 1946 Fourth Five-Year Plan boosted coal, steel, railways; heavy output passed 1940 levels by 1950; atomic bomb tested Aug 1949.",
+                    "Bullet 2: returning POWs imprisoned; Zhdanovshchina censorship; 1949 Leningrad Affair and 1953 Doctors' Plot maintained terror.",
+                    "Third aspect: severe consumer shortages, housing crises, weak collective farms, and deadly 1946 drought/famine across Ukraine and southern Russia.",
+                    "Balanced verdict: largely agree against heavy industry and political grip, though rebuilding failed ordinary Soviet families."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Victory in 1945 crowned the USSR as a global superpower while leaving roughly 27 million dead and western regions devastated. Between 1945 and 1953, Stalin rapidly restored heavy industry and held unbroken political power, yet ordinary families endured bleak poverty and renewed waves of terror.",
+                    "Reconstruction in heavy industry proved strikingly rapid across ruined Soviet cities. Launching the Fourth Five-Year Plan in 1946, Stalin poured investment once again into coal, steel, electricity, dams, and railways, aided by stripped machinery transported from occupied Germany plus huge numbers of Gulag prisoners and German prisoners of war. By 1950, heavy industrial output matched or exceeded pre-war 1940 totals across most key sectors. Even more impressively strategically, Soviet scientists tested the USSR's first atomic bomb in August 1949, breaking America's nuclear monopoly and cementing lasting global superpower status.",
+                    "Simultaneously, Stalin preserved absolute political control by crushing hopes of post-war relaxation. Returning Red Army veterans and former prisoners of war were interrogated suspiciously, with many sent directly to labour camps to block exposure to Western life. Andrei Zhdanov's cultural crackdown censored writers, composers, and scientists ruthlessly. Late purges such as the 1949 Leningrad Affair targeting rising officials and the antisemitic Doctors' Plot of early 1953 confirmed Stalin still governed through fear right up to his death in March 1953.",
+                    "However, rebuilding largely bypassed everyday living standards, housing, and collective agriculture. War-ravaged farms stayed chronically short of able-bodied men, horses, tractors, and state investment, while a catastrophic drought in 1946 triggered famine across Ukraine and southern Russia that killed hundreds of thousands and forced severe hunger upon rural families. City dwellers likewise endured overcrowded flats, rationed bread until late 1947, threadbare clothing, and scarce basic consumer goods while military spending soaked up scarce state budgets. Ordinary Soviet workers paid a bitter personal price so heavy industry and weapons could triumph.",
+                    "Overall, I largely agree with the statement. Stalin plainly failed to rebuild decent housing, plentiful harvests, or comfortable daily life for ordinary Soviet citizens after 1945. Yet judged strictly by restoring heavy industry, achieving nuclear capability, and maintaining total political control without challenge through renewed repression, Stalin largely achieved both objectives before dying in 1953."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

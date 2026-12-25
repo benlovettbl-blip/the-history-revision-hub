@@ -1,113 +1,596 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Alexander the Great, 356–323 BC (ocr_alexander_mock_2_paper) — Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="ocr_j198">
+  <meta name="hs-ms-unit" content="ocr_alexander">
+  <meta name="hs-ms-total-marks" content="45">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>OCR J198/01 Sec D Mock Paper 2: Issus, Tyre &amp; Battle of Gaugamela (333–331 BC) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #0f766e; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f766e; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #0f766e; text-transform: uppercase; }
-    .marks { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f0fdf4; border-left: 4px solid #059669; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #065f46; margin-bottom: 5px; }
-    mark.ocr-quote-green { background: #bbf7d0; color: #064e3b; padding: 0 3px; border-radius: 2px; font-weight: 700; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #14532d; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #14532d;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #14532d;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #065f46;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #14532d;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #14532d;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #14532d;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #065f46;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #14532d;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #14532d;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #14532d;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #14532d; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #065f46;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #065f46;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #14532d;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=ocr_alexander&view=mock-exams" style="color:#0f766e;text-decoration:none;font-weight:700;">&larr; Back to OCR Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f766e;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=ocr_alexander&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by OCR)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; OCR GCSE (9–1) Ancient History (J198)</div>
+        <h1>OCR J198/01 Sec D Mock Paper 2: Issus, Tyre &amp; Battle of Gaugamela (333–331 BC) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Alexander the Great, 356–323 BC &bull; Boundary: 356–323 BC</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">J198/01-D</div>
+        <div class="ms-code-meta">45 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">54 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 45 marks (0 SPaG marks on OCR J198 Depth Studies). Q16(a)–(c) is point-marked (AO1: 5). Q17 assesses AO3 Limb 1 inference from Source A only (no reliability evaluation). Q18 assesses AO3 Limb 2 accuracy and reliability of Source B using date, medium, purpose, and prescribed ancient sources. Q19 assesses AO1+AO2 explanation only (no AO3). Q20* carries a locked 1:1:2 ratio (AO1: 5, AO2: 5, AO3: 10, 0 SPaG): half of all marks reward contextual evaluation and comparison of prescribed ancient sources.
     </div>
-    <h1 style="margin:4px 0;font-size:1.3rem;">OCR J198/01 Sec D Mock Paper 2: Issus, Tyre &amp; Battle of Gaugamela (333–331 BC) &mdash; Teacher Mark Scheme &amp; Green-Quoted WAGOLLs</h1>
-    <div style="font-size:0.85rem;color:#e2e8f0;">
-      J198/01 Sec D &bull; Section D: Alexander the Great, 356–323 BC &bull; 45 Marks (0 SPaG) &bull; 54 Mins &bull; Green highlights show verbatim source evidence.
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section D — Alexander the Great, 356–323 BC (Questions 16–20*, 45 Marks, 0 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A: Arrian, The Campaigns of Alexander 2.24 <span class="ms-src-prov">&mdash; Prescribed Literary Source — Second-century AD Greek historian drawing on Ptolemy and Aristobulus describes the fall of Tyre after seven months in 332 BC (plain-English rendering).</span></div>
+          
+          <div class="ms-src-text">“Alexander himself climbed alongside his Hypaspist guards onto the breached wall where the rams had shattered the stone. Once the Macedonians forced their way into narrow streets, their fury burst out after the bitter seven-month siege—and especially because Tyrians had slaughtered captured Macedonians openly atop the walls in sight of the camp and hurled their corpses into the sea. Nearly eight thousand defenders fell fighting; thirty thousand survivors including women and children were sold into slavery, while Alexander spared only the king and suppliants inside the Temple of Heracles.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B: The Alexander Mosaic, House of the Faun, Pompeii <span class="ms-src-prov">&mdash; Prescribed Archaeological Source — Roman floor mosaic crafted c. 100 BC from an earlier Greek Hellenistic painting depicting Alexander charging Darius III (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/ocr_ancient/alexander_cover_mosaic.jpg" alt="Source B: The Alexander Mosaic, House of the Faun, Pompeii"></div>
+          <div class="ms-src-text">Wide mosaic scene showing bareheaded, wide-eyed Alexander charging on horseback from the left toward Darius III standing high in a four-horse chariot on the right beneath a forest of long angled spears; large areas of the lower left are damaged.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C: Babylonian Astronomical Diary Tablet (BM 36761, British Museum) <span class="ms-src-prov">&mdash; Prescribed Archaeological Source — Contemporary fractured reddish-brown baked clay cuneiform tablet compiled by Babylonian astronomer-priests recording events of September–October 331 BC (British Museum; CC BY-SA 4.0).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/ocr_ancient/alex_babylon_diary_gaugamela.jpg" alt="Source C: Babylonian Astronomical Diary Tablet (BM 36761, British Museum)"></div>
+          <div class="ms-src-text">“Month VI [Ululu], night of the 13th [20 September 331 BC]: a lunar eclipse occurred; Jupiter set and Saturn was visible. On the 24th day [1 October 331 BC], in the morning, the King of the World [Alexander] stood opposite the king’s troops at Arbela [Gaugamela]; they fought each other and a heavy defeat of the king’s troops was inflicted. The troops of the king abandoned their king and fled to their cities. In Month VII, the King of the World entered Babylon in peace.”</div>
+        </div>
     </div>
+    <article class="ms-question" data-q-id="16" data-rubric-key="ocr_j198.depth_discrete_5m">
+      <div class="q-header">
+        <h2>Question 16(a)–(c) — Discrete Factual Recall (5 Marks)</h2>
+        <span class="marks-badge">5 Marks &bull; AO1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">(a) Name the Phrygian city where Alexander untied or cut the mythical wagon knot in 333 BC. [1] (b) State two siege methods Alexander used to capture the island fortress of Tyre in 332 BC. [2] (c) Give two reasons Alexander marched across the desert to the Oracle of Amun at Siwa Oasis. [2]</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Depth Study Discrete Recall Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable factual material or contradicted answer.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1–5</td><td>Award 1 mark per accurate historical fact matching each sub-question requirement (up to 5 marks total).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 1 mark per verified fact across short sub-questions. Avoid guessed wrong additions.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Part (a): Accept Gordium (also spelled Gordion), capital of ancient Phrygia.</li>
+            <li>Part (b): Building a massive stone and timber causeway or mole across the strait from the mainland.</li>
+            <li>Part (b): Deploying mobile siege towers, battering rams, or allied Cypriot and Phoenician warships to blockade Tyre’s harbours.</li>
+            <li>Part (c): Emulating mythical heroes Perseus and Heracles who were said to have consulted the oasis oracle.</li>
+            <li>Part (c): Seeking divine reassurance or public confirmation regarding his divine descent from Zeus-Ammon and future conquests.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_discrete_5" data-marks="5" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 5/5 Marks</span>
+            <span class="ms-wagoll-wc">45 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>(a) Gordium.</p>
+            <p>(b) He built a stone causeway across the sea, and he brought Cypriot and Phoenician warships alongside battering rams and siege towers.</p>
+            <p>(c) He wanted to rival Perseus and Heracles, and he sought confirmation from the oracle that Zeus-Ammon was his divine father.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="17" data-rubric-key="ocr_j198.depth_source_learn_5m">
+      <div class="q-header">
+        <h2>Question 17 — What Can We Learn From Source A? (5 Marks)</h2>
+        <span class="marks-badge">5 Marks &bull; AO3 Limb 1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What can we learn from Source A about Alexander’s conduct during and after the capture of Tyre?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="What Can We Learn From the Source Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1</td><td>Literal description or paraphrase with minimal historical inference.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">2–3</td><td>Makes valid inferences supported by specific details from the source.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">4–5</td><td>Clear, developed inference chains drawn from multiple parts of the written or visual source.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Pure AO3 Limb 1 from the stimulus only — do NOT evaluate reliability or accuracy here.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Inference 1: Alexander led bravely from the front line rather than directing danger safely from the rear.</li>
+            <li>Inference 2: Alexander allowed or oversaw severe collective punishment against resisting cities after prolonged sieges.</li>
+            <li>Inference 3: Tyrian executions of prisoners sharpened Macedonian desire for vengeance inside the captured streets.</li>
+            <li>Inference 4: Even amid mass slaughter and enslavement, Alexander still observed selective religious clemency inside sacred sanctuaries.</li>
+            <li>AO3 Limb 1 only: focus on supported inferences from Arrian’s text without assessing source reliability.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_source_learn_5" data-marks="5" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 5/5 Marks</span>
+            <span class="ms-wagoll-wc">80 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A shows that Alexander led personally from the most exposed front line, climbing “onto the breached wall” right beside his Hypaspist guards. It also reveals ruthless brutality after hard resistance, because Macedonian anger over executed prisoners led to nearly “eight thousand defenders” killed and “thirty thousand survivors” sold into slavery, including women and children. Yet Source A further shows selective religious respect, since Alexander deliberately “spared only the king and suppliants” who sought sanctuary inside the Temple of Heracles.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="18" data-rubric-key="ocr_j198.depth_source_accuracy_5m">
+      <div class="q-header">
+        <h2>Question 18 — How Accurate Is Source B? (5 Marks)</h2>
+        <span class="marks-badge">5 Marks &bull; AO3 Limb 2: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Evaluate how accurate Source B is as evidence of Alexander’s battles against Darius III.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="How Accurate Is the Source / Passage Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1</td><td>Simple assertion about reliability/bias without contextual cross-checking.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">2–3</td><td>Explains strengths or limitations using specific source context or prescribed evidence.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">4–5</td><td>Balanced evaluation weighing both strengths and limitations via medium/purpose and prescribed cross-references to reach a clear verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Weigh medium, genre, date, and purpose against prescribed ancient sources — avoid generic bias clichés.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Strength: Correctly captures dramatic elements matched by Arrian and Plutarch, including personal cavalry charges and Darius’s elevated war chariot.</li>
+            <li>Visual detail: Forest of long angled Macedonian spears reflects real phalanx weapons pressing Persian troops while Darius’s driver wheels away.</li>
+            <li>Limitation: Floor mosaic from the House of the Faun in Pompeii was laid c. 100 BC, over two centuries after Issus and Gaugamela.</li>
+            <li>Artistic purpose: Copied from an earlier Greek court painting to display wealth and dramatic heroism inside a wealthy Roman home.</li>
+            <li>Tactical omissions: Leaves out terrain obstacles, army numbers, dust, flanking crises, and Alexander’s protective helmet for vivid portrait impact.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_source_accuracy_5" data-marks="5" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 5/5 Marks</span>
+            <span class="ms-wagoll-wc">108 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B accurately echoes key features of Alexander’s clashes with Darius III described by Arrian and Plutarch. The mosaic shows Alexander leading a fierce horseback charge straight toward Darius standing high in his four-horse chariot, surrounded by dense angled pikes evoking the Macedonian phalanx, while Darius’s driver whips the team away in panic. Its Persian armour and vivid royal chariot reflect genuine Hellenistic knowledge.</p>
+            <p>Nevertheless, Source B sacrifices strict military accuracy for drama. Crafted around 100 BC as a luxury Roman floor mosaic copying an earlier Greek court painting, it strips away terrain, army scale, and flanking threats, leaving Alexander bareheaded solely so viewers instantly recognise his face.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="19" data-rubric-key="ocr_j198.depth_explain_10m">
+      <div class="q-header">
+        <h2>Question 19 — Explain Why (10 Marks)</h2>
+        <span class="marks-badge">10 Marks &bull; AO1: 5 marks • AO2: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Alexander founded new cities such as Alexandria in Egypt during his campaigns.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Depth Study Explanation Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Describes relevant details with implicit explanation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Explains one or two relevant areas clearly with sound supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Developed analytical explanation across two or three well-evidenced areas.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">9–10</td><td>Thorough, direct explanation across three distinct areas anchored in precise ancient detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero marks for source reliability on Q9/14/19 — focus strictly on AO1 knowledge and AO2 explanation.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Strategic garrisons: Frontier settlements such as Alexandria Eschate and Alexandria-in-Aria guarded mountain passes, rivers, and fragile supply routes.</li>
+            <li>Veteran housing: Wounded, ageing, or discharged Macedonian and Greek mercenaries were settled permanently to hold rebellious regions like Bactria.</li>
+            <li>Economic and naval power: Alexandria in Egypt replaced ruined Tyre as a safe deep-water Mediterranean port opposite Pharos Island.</li>
+            <li>Trade network: Connecting Nile river traffic to sea trade boosted customs revenues, grain exports, and royal treasury wealth.</li>
+            <li>Civic prestige and Hellenisation: Temples, agoras, and gymnasia projected Greek culture and Alexander’s lasting fame as a royal founder.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_depth_explain_10" data-marks="10" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 10/10 Marks</span>
+            <span class="ms-wagoll-wc">202 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, Alexander founded new cities to solve urgent military and logistical problems across a rapidly expanding empire. Settlements positioned along key frontiers, such as Alexandria-in-Aria and Alexandria Eschate on the Jaxartes River, served as fortified garrison hubs rather than decorative monuments. By housing veterans, wounded soldiers, and hired Greek mercenaries inside walled towns, Alexander secured dangerous mountain passes, river crossings, and fragile supply lines linking his advancing army back toward Macedonia.</p>
+            <p>Second, major coastal foundations unlocked enormous commercial wealth and naval control. Alexander founded Alexandria in Egypt in early 331 BC beside Lake Mareotis and the shelter of Pharos Island, immediately after destroying the Phoenician trading hub of Tyre. Laid out with wide harbours and canals linked directly to the Nile, Alexandria drew grain, papyrus, and eastern goods safely into Mediterranean shipping lanes, enriching royal taxes while giving Alexander a loyal maritime base.</p>
+            <p>Finally, establishing Greek-style cities projected lasting royal prestige across conquered lands. Equipping foundations with temples, marketplaces, and gymnasia honoured Alexander’s role as a heroic founder in the mould of legendary kings. Although native resentment sometimes surfaced in far eastern settlements, these cities anchored loyal urban administrations that outlived Alexander himself and spread Greek language and trade deep into Asia.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="20*" data-rubric-key="ocr_j198.depth_essay_20m">
+      <div class="q-header">
+        <h2>Question 20* — Prescribed Set-Source Evaluative Essay (20 Marks, 0 SPaG)</h2>
+        <span class="marks-badge">20 Marks &bull; AO1: 5 • AO2: 5 • AO3: 10 (0 SPaG)</span>
+      </div>
+      <div class="q-stem">‘Alexander’s tactical discipline on the battlefield was more important than Darius III’s mistakes in explaining Macedonian victory at Gaugamela in 331 BC.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Depth Study Evaluative Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with minimal ancient knowledge or source reference.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Descriptive narrative with limited AO2 evaluation or uncontextualised source mentions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments with accurate knowledge and some source evaluation, though integration or balance is uneven.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Strong balanced analysis integrating prescribed ancient source comparisons with precise AO1 and AO2 reasoning.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">17–20</td><td>Sustained thematic evaluation weaving AO1, AO2, and critical comparison of two or more prescribed ancient sources from memory throughout to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Depth Study Q10/15/20*. Half of all marks (10/20) are AO3 — omitting contextual comparison of prescribed ancient sources caps scripts in Level 2/3.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source C analysis: Contemporary baked clay cuneiform tablet records lunar eclipse, battle date 1 October 331 BC, heavy defeat, troops abandoning Darius, and peaceful entry to Babylon.</li>
+            <li>Source C provenance: Compiled by independent Babylonian astronomer-priests close to events, free from Greek hero-worship yet omitting battlefield tactics.</li>
+            <li>Arrian tactical detail: Drawing on Ptolemy and Aristobulus, Arrian highlights overnight rest, reserve rear-facing phalanx, oblique march right, and Agrianian anti-chariot screen.</li>
+            <li>Plutarch corroboration: Notes Alexander’s calm sleep, bold Companion wedge through Bessus’s shifting gap, and Parmenio’s strained left wing.</li>
+            <li>Darius’s mistakes: Months of passivity after Issus, unguarded Tigris crossing, rigid reliance on levelled chariot ground, and premature flight triggering collapse.</li>
+            <li>Weighed judgement: Tactical discipline created the decisive wedge opening and prevented encirclement, proving more important than Darius’s errors while exploiting his loss of nerve.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_depth_essay_20" data-marks="20" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 20/20 Marks</span>
+            <span class="ms-wagoll-wc">392 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Alexander’s victory at Gaugamela on 1 October 331 BC owed much to Persian mistakes, yet Macedonian tactical discipline proved the decisive force that turned Darius III’s advantages into total collapse. I largely agree with the statement, because Darius’s errors only mattered once Alexander’s tightly drilled army exploited them under intense pressure.</p>
+            <p>Source C provides uniquely valuable independent evidence of the battle’s outcome and aftermath. Carved onto a baked clay cuneiform tablet by Babylonian astronomer-priests in autumn 331 BC, this astronomical diary sits completely outside later Greek praise of Alexander. Its matter-of-fact record notes the lunar eclipse alongside a “heavy defeat of the king’s troops,” explaining that Darius’s men “abandoned their king and fled” before Alexander “entered Babylon in peace.” Because its purpose was recording celestial omens and political shifts rather than military manoeuvres, Source C confirms the sudden scale of Persian collapse yet cannot explain how Macedonia achieved it. Historians must therefore test it against later literary narratives.</p>
+            <p>Arrian’s Campaigns of Alexander supplies that missing tactical detail, drawing chiefly on memoirs by Alexander’s eyewitness officers Ptolemy and Aristobulus. Unlike Darius keeping nervous troops under arms overnight against a rumoured surprise attack, Alexander ordered his army to rest thoroughly. On the field, he arranged a flexible double phalanx with rear-facing reserves to defeat encirclement, then marched obliquely rightwards off Darius’s carefully levelled chariot ground. When Persian scythed chariots charged, disciplined Agrianian javelin-throwers crippled horses while infantry ranks parted calmly to let carts pass harmlessly. That drill preserved cohesion until Bessus’s Bactrian cavalry drifted wide, exposing the fatal gap through which Alexander drove his Companion wedge directly toward the Great King.</p>
+            <p>Plutarch’s Life of Alexander reinforces both Alexander’s tactical calm and Darius’s costly blunders. Writing c. AD 100 to illuminate heroic character, Plutarch dramatises Alexander sleeping deeply before battle, yet his narrative still aligns with Arrian on critical Persian errors: Darius remained passive while Alexander conquered Egypt, failed to block Macedonia’s Tigris crossing, and fled early once the royal line broke. That premature escape directly explains Source C’s plain Babylonian report of soldiers abandoning their king. Although Ptolemy’s memoirs surely flattered Alexander and minimised danger on Parmenio’s hard-pressed left wing, the sharp contrast between disciplined Macedonian combined arms and Persian disintegration remains convincing. Overall, Darius’s strategic passivity and panic sped defeat, yet Alexander’s tactical discipline created the decisive blow that shattered the Persian army.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to OCR GCSE Ancient History J198) • Not affiliated with or endorsed by OCR.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 16(a)–(c) • Discrete Factual Recall</span>
-        <span class="marks">5 Marks (AO1: 5 · 0 SPaG)</span>
-      </div>
-      <div class="stem">(a) Name the Phrygian city where Alexander untied or cut the mythical wagon knot in 333 BC. [1] | (b) State two siege methods Alexander used to capture the island fortress of Tyre in 332 BC. [2] | (c) Give two reasons Alexander marched across the desert to the Oracle of Amun at Siwa Oasis. [2]</div>
-      <div class="ladder">Point-marked (1 mark per accurate fact). Stop cleanly without adding unverified guesses.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1m per fact (Gordium; stone causeway/mole, siege towers/battering rams, Cypriot/Phoenician navy sealing harbours; rivalling Perseus/Heracles + confirming divine sonship of Ammon/consultation).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>(a) Gordium. [1]</p><p>(b) Building a stone causeway/mole out across the sea [1], and assembling Cypriot and Phoenician warships plus floating siege towers and battering rams [1].</p><p>(c) Rivalling mythical ancestors Perseus and Heracles who consulted Siwa [1], and seeking divine confirmation that Zeus-Ammon was his true father [1].</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 17 • What Can We Learn From Source A?</span>
-        <span class="marks">5 Marks (AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">What can we learn from Source A about Alexander’s conduct during and after the capture of Tyre? [5]</div>
-      <div class="ladder"><strong>Pure AO3 Limb 1:</strong> Award Level 3/5 (4–5m) for 2+ explicit historical inferences drawn directly from multiple details in Source A (text or visual details), zero provenance assessment.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO3 Limb 1 (0 reliability judgement). Highlight personal bravery leading from front, extreme brutality/slavery, and selective religious clemency.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Source A shows Alexander led courageously from the most dangerous front line, personally climbing <mark class="ocr-quote-green">“alongside his Hypaspist guards onto the breached wall”</mark>. It also reveals ruthless collective punishment after resistance: his army killed <mark class="ocr-quote-green">“eight thousand”</mark> defenders and sold <mark class="ocr-quote-green">“thirty thousand survivors”</mark> into slavery. Yet it further shows selective religious respect, since Alexander deliberately <mark class="ocr-quote-green">“spared only the king and suppliants”</mark> seeking sanctuary in the Temple of Heracles.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 18 • How Accurate Is Source B?</span>
-        <span class="marks">5 Marks (AO3: 5 Limb 2 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Evaluate how accurate Source B is as evidence of Alexander’s battles against Darius III. [5]</div>
-      <div class="ladder"><strong>Pure AO3 Limb 2:</strong> Evaluate strengths and limitations via date, genre, purpose, audience, and cross-checking against prescribed ancient sources. Avoid generic clichés.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO3 Limb 2. Highlight matching details (personal cavalry charge at Darius, phalanx sarissas, Darius fleeing in chariot) vs artistic medium limits (Pompeii luxury floor copy c. 200 years later heroising bareheaded Alexander).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Source B accurately reflects genuine Macedonian battle tactics recorded in Arrian (2.11, 3.14) and Plutarch (Alex. 20, 33): long Macedonian <mark class="ocr-quote-green">sarissa</mark> pikes rise over Alexander’s phalanx pinning the centre while Alexander charges personally towards Darius’s distinctive elevated royal chariot, causing Persian horses and drivers to wheel into panic flight.</p><p>Nevertheless, its reliability is constrained by artistic convention and later patron taste. Created around 100 BC as a dramatic Roman floor mosaic inside a luxury Pompeii townhouse copying an earlier Hellenistic court painting (possibly by Philoxenus of Eretria), it omits army scale, dust, terrain obstacles, and Darius’s serious tactical flanking threats—heroically spotlighting Alexander fighting bareheaded amidst intense dramatic pathos rather than giving an objective military plan.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 19 • Explain Why / How</span>
-        <span class="marks">10 Marks (AO1: 5, AO2: 5 · 0 AO3 · 0 SPaG)</span>
-      </div>
-      <div class="stem">Explain why Alexander founded new cities such as Alexandria in Egypt during his campaigns. [10]</div>
-      <div class="ladder"><strong>Level 5 (9–10m):</strong> 3 tight analytical paragraphs explaining causes/impact with exact AO1 detail and explicit links to the question focus (0 AO3 marks here).</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO1:5 + AO2:5 (0 AO3). Cover 3 analytical pillars: military garrisons/communication hubs along supply lines, trade &amp; economic wealth (e.g. Alexandria Egypt harbour/Canopus), and Greek/Macedonian civic prestige.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>First, founding cities across conquered lands served urgent military and strategic needs. Stations like Alexandria-in-Aria (Herat), Alexandria Eschate on the Jaxartes, and settlements across Bactria and the Punjab acted as fortified garrison towns housing veterans, mercenaries, and wounded soldiers—guarding vulnerable mountain passes, river crossings, and fragile supply routes linking Macedonia to advancing front lines.</p><p>Second, cities like Alexandria in Egypt (founded early 331 BC between Lake Mareotis and the Mediterranean near Pharos Island) unlocked vast commercial trade. Designed personally by architect Deinocrates to replace ruined Tyre as the eastern Mediterranean’s prime grain and papyrus port, Alexandria connected Nile river barges safely behind an offshore breakwater, concentrating wealth inside royal treasuries while welcoming Greek and Egyptian merchants.</p><p>Finally, establishing polis-style cities with Greek temples, agoras, and gymnasia projected Alexander’s personal glory as a Hellenistic king and civilising founder—securing loyal urban centres that outlived his death.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 20* • Prescribed Set-Source Evaluative Essay</span>
-        <span class="marks">20 Marks (AO1: 5, AO2: 5, AO3: 10 · 0 SPaG)</span>
-      </div>
-      <div class="stem">‘Alexander’s tactical discipline on the battlefield was more important than Darius III’s mistakes in explaining Macedonian victory at Gaugamela in 331 BC.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied. [20]</div>
-      <div class="ladder"><strong>Critical 1:1:2 Weighting (10/20 Marks = AO3):</strong> Weave Source C alongside at least two additional prescribed ancient sources from memory inside every paragraph, comparing genre, purpose, and reliability to sustain a weighed judgement. (0 SPaG marks on Depth Studies.)</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1:1:2 AO weighting (10m AO3!). Evaluate Source C (contemporary independent Babylonian priestly diary showing swift collapse/abandonment + peaceful Babylon surrender) alongside Arrian &amp; Plutarch (scythed chariots, Bessus’s left gap, night rest vs Darius’s panic flight &amp; rigid chariot field).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Both Alexander’s disciplined combined-arms tactics and Darius III’s decisive errors shaped Macedonian triumph at Gaugamela on 1 October 331 BC, yet Alexander’s battlefield mastery proved the primary catalyst. Contemporary Source C—Babylonian Astronomical Diary BM 36761—offers remarkably objective evidence free from later Greek hero-worship because Babylonian astronomer-priests compiled daily sky observations at the time: they record simply that <mark class="ocr-quote-green">“a heavy defeat of the king’s troops was inflicted”</mark> on 1 October, causing Darius’s army to scatter so Alexander <mark class="ocr-quote-green">“entered Babylon in peace”</mark> weeks later. Because Source C omits tactical detail, historians turn to Arrian and Plutarch’s <mark class="ocr-quote-green">Life of Alexander</mark>.</p><p>Arrian—writing c. AD 150 from eye-witness officers Ptolemy and Aristobulus—reveals brilliant tactical foresight inside Alexander’s camp. Unlike Darius keeping troops standing under arms all night in fear of surprise attack, Alexander let his soldiers rest thoroughly, stationed a flexible second reserve phalanx line facing backward against encirclement, and marched obliquely rightwards off Darius’s smoothed terrain. Light Agrianians javelin-men calmly broke Persian scythed chariots while phalangites parted ranks cleanly, exposing a sudden gap on Persia’s left when Bessus’s Bactrian cavalry shifted sideways—allowing Alexander’s Companion wedge to strike straight at Darius, while Parmenio held the hard-pressed left until reinforcements turned.</p><p>Nevertheless, Plutarch and Arrian also show serious Persian blunders that magnified Alexander’s timing: Darius waited passively after Issus while Alexander rested in Egypt, picked an open plain yet failed to disrupt Alexander’s night bridge over the Tigris, and above all panicked first when Alexander’s wedge broke near his chariot—validating Source C’s plain statement that Persian <mark class="ocr-quote-green">“troops... abandoned their king”</mark> once Darius fled towards Arbela. While Arrian naturally heroises Alexander via Ptolemy’s memoirs, Darius’s strategic passivity and premature flight clearly compounded Macedonia’s unmatched tactical discipline. Overall, Alexander won primarily through superior flexibility and wedge precision exploiting Darius’s critical loss of nerve.</p>
-      </div>
-    </div>
-
-  <footer style="text-align:center;font-size:0.72rem;color:#475569;border-top:1px solid #cbd5e1;padding-top:8px;margin-top:12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
-  </footer>
 </body>
 </html>

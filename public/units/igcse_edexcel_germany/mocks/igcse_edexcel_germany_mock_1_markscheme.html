@@ -1,143 +1,534 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 1 — 4HI1/01 Opt 3 (Weimar Turmoil &amp; Early Republic) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #1d4ed8; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #1d4ed8; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #1d4ed8; border-bottom: 1.5px solid #1d4ed8; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #1d4ed8; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #1d4ed8; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #1d4ed8; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #1d4ed8; background: #f1f5f9; border: 1px dashed #1d4ed8; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #1d4ed8; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #1d4ed8; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #1d4ed8; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #1d4ed8; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_germany">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 1 — 4HI1/01 Opt 3 (Weimar Turmoil &amp; Early Republic) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 3 (2027–2029)</div>
-    <h1>Mock 1 — 4HI1/01 Opt 3 (Weimar Turmoil &amp; Early Republic) — Mark Scheme</h1>
-    <p>Germany: development of dictatorship, 1918–45 &bull; Pearson Edexcel 4HI1/01 Opt 3 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 3 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set A: Early Weimar Republic, Uprisings &amp; the Munich Putsch (1918–1923)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; What impression does the author give about the Weimar Constitution and early republican government between 1919 and 1923? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The author gives the impression that the Weimar Constitution looked fair on paper but worked poorly in real life. At the start, positive wording such as &quot;real democracy for the first time&quot; and &quot;guaranteeing basic freedoms&quot; suggests genuine ambition and progress for ordinary Germans who had previously lived under the Kaiser.</p>
-      <p>However, the phrase &quot;In practice, however&quot; signals a clear shift towards a critical tone. Words like &quot;struggled from birth&quot; and &quot;squabbling small parties&quot; portray a weak, divided system where governments could not last. By ending with voters feeling &quot;tired of democratic politicians&quot; while presidents used Article 48 alone, the author leaves the impression that Weimar was fragile and losing public trust. Selecting coalition instability and Article 48 without mentioning Weimar’s survival against the Kapp Putsch strengthens this pessimistic view.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two effects of the French and Belgian occupation of the Ruhr in January 1923 on Germany.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major effect of the Ruhr occupation was passive resistance and the collapse of industrial output. Because Germany fell behind on reparations deliveries, French and Belgian troops marched into the Ruhr coalfields and factories to take goods directly. Chancellor Wilhelm Cuno ordered workers to strike rather than cooperate. This halted production in Germany’s richest industrial region and cut tax revenue, pushing the government even deeper into debt.</p>
-      <p>A second effect was hyperinflation, which destroyed the savings of millions of Germans. To keep paying striking Ruhr workers and government bills, Weimar ministers printed huge amounts of paper money with nothing backing it. Prices spiralled out of control until a loaf of bread cost billions of marks by late 1923. Fixed-income pensioners and middle-class savers lost everything, while angry workers turned towards extreme parties such as the Nazis during the Munich Putsch in November 1923.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘Political extremists posed a greater threat to the Weimar Republic between 1919 and 1923 than its economic problems.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Between 1919 and 1923, the Weimar Republic faced both violent uprisings and severe economic shocks. Judging by how close each threat came to destroying the government permanently, economic problems posed the greater long-term danger because they damaged ordinary citizens’ loyalty and fed political extremism.</p>
-      <p>Political extremists certainly looked terrifying at first. In January 1919, Communist Spartacists tried to seize Berlin and start a revolution like Russia’s, forcing President Ebert to rely on Freikorps ex-soldiers to crush them. A year later, in March 1920, Wolfgang Kapp led Freikorps units into Berlin during the Kapp Putsch, and Ebert’s government had to flee temporarily. In November 1923, Hitler launched the Munich Putsch in Bavaria. Yet each rebellion failed relatively quickly because the republic survived through Freikorps force in 1919, a general strike by Berlin workers in 1920, and loyal army and police units in Munich in 1923.</p>
-      <p>By contrast, reparations and hyperinflation weakened the whole country at once. Under the Treaty of Versailles, Germany faced a bill of £6.6 billion set in 1921, which crippled confidence and caused the Ruhr crisis of 1923. Printing money to pay striking workers wiped out the value of the mark. Middle-class families who had worked hard and saved carefully saw their life savings disappear overnight, leaving them bitterly resentful towards Weimar politicians who had signed the peace treaty.</p>
-      <p>A third factor was the republic’s own constitutional weakness and lack of support from the old elite. Judges consistently gave harsh sentences to left-wing rebels while treating right-wing killers and Hitler leniently after the Munich Putsch. Many army officers and civil servants still disliked democracy and stayed loyal to the old empire.</p>
-      <p>Overall, I disagree with the statement. Although the Spartacist Uprising, Kapp Putsch, and Munich Putsch created immediate violence, each was defeated. Economic collapse, especially hyperinflation alongside weak backing from judges and officials, hurt far more ordinary Germans and poisoned trust in the republic for years to come.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘The Munich Putsch of November 1923 was a complete failure for Hitler and the Nazi Party.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>In November 1923, Adolf Hitler tried to copy Mussolini’s March on Rome by seizing control of Bavaria and then marching on Berlin. Judged by its immediate aim of taking power in 1923, the putsch failed badly. However, judged by its impact on Hitler’s national fame and future strategy, it actually helped the Nazi Party in important ways.</p>
-      <p>In the short term, the putsch clearly ended in disaster. Bavarian leaders Gustav von Kahr and Otto von Lossow backed out of Hitler’s plan and called in armed police. When about 2,000 Nazis marched into Munich on 9 November, police opened fire, killing sixteen Nazis and injuring Hitler’s shoulder. Hitler fled, was arrested two days later, and the Nazi Party was temporarily banned. On the surface, the uprising looked chaotic and badly planned.</p>
-      <p>On the other hand, Hitler’s trial in early 1924 turned defeat into valuable publicity. Friendly nationalist judges let Hitler give long speeches attacking the Weimar government and the Treaty of Versailles. Newspapers across Germany reported his trial every day, transforming an obscure Bavarian agitator into a famous national figure. He received only a five-year sentence for treason and served just nine months comfortably inside Landsberg Prison.</p>
-      <p>A third important outcome was a complete change in Nazi strategy while Hitler was in prison. There he wrote Mein Kampf, setting out his core beliefs on Lebensraum, race, and ending Versailles. Crucially, he realised he could not overthrow the republic by street violence while the army stayed loyal. Instead, the Nazis would have to enter elections and win votes legally to destroy democracy from within.</p>
-      <p>Overall, I disagree that the Munich Putsch was a complete failure. Militarily it failed on the day, and the party weakened sharply while Stresemann brought stability from 1924. Yet the trial, publicity, and shift to legal politics gave Hitler the platform and plan that later helped him become Chancellor in 1933.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 1 — 4HI1/01 Opt 3 (Weimar Turmoil &amp; Early Republic) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Germany: development of dictatorship, 1918–45 &bull; Boundary: 1918–1945</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/01 Opt 3</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set A: Early Weimar Republic, Uprisings &amp; the Munich Putsch (1918–1923)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract A <span class="ms-src-prov">&mdash; Practice extract: adapted historical overview for examination preparation.</span></div>
+          
+          <div class="ms-src-text">The new constitution drawn up at Weimar promised Germans real democracy for the first time, giving votes to every adult man and woman and guaranteeing basic freedoms. In practice, however, the republic struggled from birth. Proportional representation packed the Reichstag with squabbling small parties, so governments rose and fell almost every year. Whenever a crisis struck, presidents reached for Article 48 to pass laws alone, leaving ordinary voters tired of democratic politicians who seemed unable to protect them.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="(a)" data-rubric-key="edexcel_4hi1.p1a_impression_6m">
+      <div class="q-header">
+        <h2>Question (a) — Extract Impression (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO4/AO3: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What impression does the author give about the Weimar Constitution and early republican government between 1919 and 1923? You must use Extract A to explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Extract Impression Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statements mainly paraphrasing the extract.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains an impression backed by quotes with some comment on tone or language.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Analyses how tone, language choices, and content selection/emphasis convey an overall impression.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Overall impression: the constitution looked fair and ambitious on paper, yet worked weakly and unstably in daily practice.</li>
+            <li>Opening positive tone: 'real democracy for the first time' and 'guaranteeing basic freedoms' highlight inclusive voting rights and ideals.</li>
+            <li>Clear tonal pivot: 'In practice, however' turns the extract sharply from promise to disappointment and persistent failure.</li>
+            <li>Critical diction: 'struggled from birth', 'squabbling small parties', and 'rose and fell almost every year' portray division and chaos.</li>
+            <li>Closing selection: emphasising Article 48 solo rule and 'tired' voters conveys declining public trust while omitting constitutional strengths.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_impression_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">126 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The author gives the impression that the Weimar Constitution looked fair in theory but proved weak and unstable in practice. Initially, optimistic language such as 'promised Germans real democracy for the first time' and 'guaranteeing basic freedoms' creates a positive tone, emphasising equal voting rights and genuine democratic ambition.</p>
+            <p>However, the pivot 'In practice, however' shifts sharply towards criticism. Phrases like 'struggled from birth', 'squabbling small parties', and 'rose and fell almost every year' depict a fractured, ineffective parliament unable to govern steadily. By stressing that presidents 'reached for Article 48 to pass laws alone' and closing with voters feeling 'tired of democratic politicians who seemed unable to protect them', the author selectively highlights weakness and disillusionment. Omitting any achievements leaves an overwhelmingly pessimistic final impression.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(b)" data-rubric-key="edexcel_4hi1.p1b_effects_8m">
+      <div class="q-header">
+        <h2>Question (b) — Explain Two Effects (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two effects of the French and Belgian occupation of the Ruhr in January 1923 on Germany.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Effects Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comments about effects with limited historical detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes effects or explains only ONE effect clearly (single effect capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Explaining only one effect caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Effect 1: passive resistance led by Chancellor Wilhelm Cuno halted coal, steel, and factory production across the Ruhr.</li>
+            <li>Lost industrial output slashed tax income and goods for reparations, pushing the Weimar government deeper into crisis and debt.</li>
+            <li>Effect 2: printing paper money to pay striking workers triggered catastrophic hyperinflation by November 1923.</li>
+            <li>Hyperinflation wiped out middle-class savings and fixed pensions, fuelling bitter resentment and support for extremists like the Nazis.</li>
+            <li>Causal link: both effects must connect directly back to the January 1923 invasion by 60,000 French and Belgian troops.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_effects_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">156 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major effect of the January 1923 Ruhr occupation was passive resistance and the collapse of German industrial output. After Germany defaulted on reparations deliveries, around 60,000 French and Belgian troops seized mines and factories in the Ruhr to collect goods by force. Chancellor Wilhelm Cuno ordered workers to strike and refuse cooperation. Consequently, production halted across Germany's richest industrial region, slashing government tax revenues and worsening shortages of coal and steel nationwide.</p>
+            <p>A second devastating effect was hyperinflation, which shattered public trust in the Weimar Republic. To keep paying striking Ruhr workers and cover state bills without normal revenue, ministers printed vast quantities of unbacked paper marks. Prices spiralled wildly until a single loaf of bread cost roughly 200 billion marks by November 1923. As a result, pensioners and middle-class savers lost life savings overnight, wages became worthless within hours, and angry citizens grew far more open to extreme nationalist groups such as Hitler's Nazis.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(c)" data-rubric-key="edexcel_4hi1.p1c_essay_16m">
+      <div class="q-header">
+        <h2>Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluation Essay (EITHER/OR) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes events or offers basic explanations with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘Political extremists posed a greater threat to the Weimar Republic between 1919 and 1923 than its economic problems.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The Spartacist Uprising and Kapp Putsch &bull; Reparations and hyperinflation <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Criterion: compare immediate risk of violent overthrow against long-term erosion of public loyalty and democratic survival.</li>
+            <li>Bullet 1: Spartacist Uprising Jan 1919 crushed by Freikorps; Kapp Putsch Mar 1920 stopped by Berlin general strike; Munich Putsch Nov 1923 defeated.</li>
+            <li>Bullet 2: £6.6 billion reparations bill set in 1921, Ruhr default, passive resistance, and November 1923 hyperinflation ruining millions.</li>
+            <li>Third aspect: structural hostility inside Weimar's judiciary, civil service, and military elite weakening republican authority.</li>
+            <li>Balanced verdict: economic problems posed the greater long-term threat because they affected the whole population and fed extremism.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">378 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1919 and 1923, the Weimar Republic faced both armed rebellions and crippling financial shocks. Judged by how widely and deeply each danger eroded ordinary citizens' loyalty to democracy, economic problems posed a greater long-term threat than political extremists alone.</p>
+            <p>Political extremists certainly created dramatic immediate violence from both left and right. In January 1919, Communist Spartacists tried to launch a Russian-style revolution in Berlin, forcing President Ebert to deploy ex-soldier Freikorps units to crush them. In March 1920, Wolfgang Kapp led Freikorps fighters into Berlin during the Kapp Putsch, driving the government briefly out of the capital. Later, in November 1923, Hitler staged the Munich Putsch in Bavaria. Yet each uprising was defeated within days through Freikorps force, a Berlin workers' general strike in 1920, and loyal Bavarian police and troops in 1923. Extremists lacked nationwide backing to seize power permanently during these years.</p>
+            <p>By contrast, reparations and hyperinflation damaged almost every household simultaneously. Set at £6.6 billion in 1921, reparations strained Weimar finances and provoked the Franco-Belgian Ruhr occupation of January 1923. Printing paper money to fund passive resistance destroyed the mark entirely by November 1923. Middle-class savers and pensioners watched decades of careful thrift vanish overnight, while workers scrambled to spend wages before prices doubled. Economic misery deepened hatred towards politicians branded the November Criminals and pushed desperate voters directly towards extremist parties.</p>
+            <p>A third serious factor was weak support from Weimar's own conservative elites and flawed constitution. Nationalist judges routinely punished left-wing rebels harshly while handing right-wing conspirators, including Hitler and Wolfgang Kapp's allies, remarkably lenient sentences or quiet pardons. Senior army officers, landowners, and civil servants stayed loyal to the old Kaiser rather than democracy, while Article 48 and proportional representation bred fragile, short-lived coalitions that struggled to pass firm laws during emergencies. As political violence spread, voters also grew exhausted by repeated assassinations such as Matthias Erzberger in 1921 and Walther Rathenau in 1922.</p>
+            <p>Overall, I disagree with the statement. Although the Spartacist Uprising, Kapp Putsch, and Munich Putsch threatened violent coups, Weimar contained each one rapidly. Economic collapse through reparations and hyperinflation proved far more dangerous over time because it hurt millions of ordinary Germans, destroyed faith in moderate politicians, and fuelled the very extremism that weakened democracy alongside hostile elites.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘The Munich Putsch of November 1923 was a complete failure for Hitler and the Nazi Party.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The street battle in Munich and Hitler’s arrest &bull; Hitler’s trial and the writing of Mein Kampf <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Criterion: distinguish between immediate tactical failure in November 1923 and longer-term political and strategic consequences.</li>
+            <li>Bullet 1: Kahr and Lossow withdrew support; 9 November street clash killed 16 Nazis and 4 policemen; Hitler arrested and NSDAP banned.</li>
+            <li>Bullet 2: Feb–Apr 1924 trial gave nationwide newspaper publicity; lenient 5-year sentence with 9 months served; Mein Kampf written in Landsberg.</li>
+            <li>Third aspect: wider post-1924 Weimar recovery under Stresemann kept Nazi support marginal until the Great Depression.</li>
+            <li>Balanced verdict: tactical failure on the day, yet far from a complete failure because publicity and legal strategy shaped future success.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">375 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>In November 1923, Adolf Hitler tried to copy Mussolini's March on Rome by seizing Munich and marching on Berlin. Judged strictly by its immediate goal of overthrowing the Weimar Republic, the putsch failed badly. Judged by its longer-term impact on Hitler's fame and political strategy, however, it was far from a complete failure.</p>
+            <p>On the streets of Munich, the uprising collapsed in chaos. After briefly pressuring Bavarian leaders Gustav von Kahr and Otto von Lossow at gunpoint, Hitler failed to secure loyal army backing. Both men revoked their promises and mobilised armed police. When around 2,000 Nazis marched into central Munich on 9 November, police gunfire killed sixteen Nazis and four officers while dislocating Hitler's shoulder. Hitler fled, was arrested two days later, and the Nazi Party was officially banned. Militarily and organisationally, the attempt looked disastrous.</p>
+            <p>Yet Hitler's treason trial in early 1924 transformed defeat into valuable national propaganda. Sympathetic nationalist judges let Hitler turn the courtroom into a platform attacking the Weimar government and Treaty of Versailles. Newspapers across Germany reported his speeches daily, turning a little-known Bavarian agitator into a recognised national figure. Furthermore, he received only a five-year sentence, serving just nine comfortable months in Landsberg Prison. There he wrote Mein Kampf, clarifying core Nazi goals on race, Lebensraum, and destroying Versailles while resolving to win power legally through elections rather than armed revolt.</p>
+            <p>A third important angle is how weak the party remained immediately afterwards. Without Hitler leading directly, rival Nazis quarrelled bitterly over tactics and official membership dropped sharply across Germany. Simultaneously, Gustav Stresemann's new Rentenmark ended hyperinflation and the 1924 Dawes Plan restored economic stability with American loans, sharply shrinking extremist anger and reducing Nazi support to just twelve Reichstag seats by May 1928. Thus the putsch did not spark an imminent breakthrough during the mid-1920s, even though Hitler rebuilt a more disciplined national organisation after his release.</p>
+            <p>Overall, I disagree that the Munich Putsch was a complete failure. Its violent seizure of power failed completely on 9 November, and Stresemann's recovery kept the Nazis marginal for five years. Nevertheless, the nationwide trial publicity, Mein Kampf, and crucial shift towards legal electoral politics built the exact strategy and profile that helped Hitler exploit the Great Depression after 1929.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

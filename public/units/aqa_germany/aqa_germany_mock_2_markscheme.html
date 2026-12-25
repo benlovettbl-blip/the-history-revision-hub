@@ -1,83 +1,625 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 2 Mark Scheme &amp; Level 4 WAGOLLs — AQA 8145/1A/B</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="aqa_8145">
+  <meta name="hs-ms-unit" content="aqa_germany">
+  <meta name="hs-ms-total-marks" content="40">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 2: Nazi Economy, 1923 Crisis, Youth &amp; Rise of the Nazis — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-    * { box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 900px; }
-    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #1e3a5f; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #1e3a5f; text-transform: uppercase; }
-    .marks { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
-    .ladder { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 7px 10px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 13px; border-radius: 5px; font-size: 0.86rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 4px; }
-    @page { size: A4 portrait; margin: 12mm; }
-    @media print { body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a5f; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a5f;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #7f1d1d;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a5f;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a5f;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #7f1d1d;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a5f;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a5f;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a5f;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a5f; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #7f1d1d;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #7f1d1d;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a5f;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper (Not Endorsed by AQA)
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=aqa_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; AQA GCSE (9–1) History (8145)</div>
+        <h1>Hub Summative Mock Paper 2: Nazi Economy, 1923 Crisis, Youth &amp; Rise of the Nazis — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Germany, 1890–1945: Democracy and dictatorship &bull; Boundary: 1890–1945</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">8145/1A/B</div>
+        <div class="ms-code-meta">40 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">1 hour</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.35rem;">Hub Summative Mock Paper 2 &mdash; AQA Paper 1A (8145/1A/B)</h1>
-    <div style="font-size: 0.86rem; color: #e2e8f0;">Germany, 1890–1945: Democracy and Dictatorship &bull; 40 Marks Total (0 SPaG) &bull; Nazi Economy (1933–39), 1923 Crisis, Youth &amp; Education, and Why Voters Backed the Nazis (1929–32)</div>
-  </div>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 01 &bull; How Does Interpretation B Differ From A?</span><span class="marks">4 Marks (AO4)</span></div>
-    <div class="stem">How does Interpretation B differ from Interpretation A about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer based on what it says in Interpretations A and B.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple content difference. <strong>Level 2 (3–4m):</strong> Developed analysis of how B differs from A using explicit content detail from BOTH interpretations (zero provenance credited).</div>
-    <div class="wagoll"><div class="w-label">Level 2 Top Model Answer (4 / 4 Marks):</div><p>Interpretation A portrays Nazi economic policies as an unqualified triumph for German workers, claiming that unemployment vanished through autobahn and defence work while Strength Through Joy brought ordinary families Baltic cruises, theatre tickets, and cleaner workplaces. By contrast, Interpretation B argues that headline job figures hid severe losses for workers, stating that unemployment counts were manipulated by excluding Jews, women, and prisoners, while the DAF stripped trade unions, lengthened working weeks to forty-nine hours at frozen wage rates, and let rearmament push up food prices.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 02 &bull; Why Might the Authors Have a Different Interpretation?</span><span class="marks">4 Marks (AO4)</span></div>
-    <div class="stem">Why might the authors of Interpretations A and B have a different interpretation about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer using Interpretations A and B and your contextual knowledge.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple provenance remark. <strong>Level 2 (3–4m):</strong> Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</div>
-    <div class="wagoll"><div class="w-label">Level 2 Top Model Answer (4 / 4 Marks):</div><p>Their interpretations differ because of their contrasting authors, purposes, and evidence. Interpretation A was produced in 1938 by Robert Ley’s German Labour Front (DAF)—the Nazi state’s own monopoly labour organisation—specifically as celebratory propaganda to glorify five years of Nazi rule, highlight popular KdF leisure perks, and hide workplace coercion under censorship. Conversely, Interpretation B was written in 2020 by an independent modern social historian analysing statistical wage data and confidential Gestapo morale reports, allowing an objective exposure of hidden unemployment, frozen wages, and worker grumbling over rising food prices.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 03 &bull; Which Interpretation Is More Convincing?</span><span class="marks">8 Marks (AO4)</span></div>
-    <div class="stem">Which interpretation gives the more convincing opinion about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic judgement with minimal knowledge. <strong>Level 2 (3–4m):</strong> One interpretation evaluated with knowledge. <strong>Level 3 (5–6m):</strong> Both tested against contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Interpretation A is convincing in highlighting why many pre-war German families felt genuine relief after the trauma of the Great Depression. Public works projects building autobahns, Hjalmar Schacht’s New Plan controlling imports, and Hermann Göring’s 1936 Four-Year Plan rearmament slashed recorded unemployment from six million in 1933 to under one million by 1938. Moreover, Strength Through Joy (KdF) genuinely reached millions with subsidised holidays, concerts, and Beauty of Labour factory canteens—winning real pre-war gratitude among formerly jobless workers.</p><p>Nevertheless, Interpretation B is substantially more convincing overall because it reveals both the statistical manipulation and everyday hardships behind Nazi propaganda. Official jobless totals indeed excluded dismissed Jewish citizens, married women pushed out by marriage loans, and concentration camp inmates, while six-month compulsory National Labour Service (RAD) camps and 1935 military conscription absorbed hundreds of thousands of young men. Furthermore, after outlawing independent trade unions in May 1933, the DAF banned strikes, lengthened average shifts to 49 hours a week, and delivered zero Volkswagen “People’s Cars” to saving workers once factories pivoted to war. Because Göring’s “guns before butter” rearmament squeezed meat, butter, and consumer goods, Interpretation B offers the far more accurate, balanced evaluation of workers’ lives.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 04 &bull; Describe Two Problems / Ways (Part 1.3: The 1923 Crisis in the Weimar Republic)</span><span class="marks">4 Marks (AO1)</span></div>
-    <div class="stem">Describe two problems faced by the Weimar Republic in 1923.</div>
-    <div class="ladder"><strong>Marking Rule (2 &times; 2m):</strong> Award 1m for each valid point identified + 1m for accurate supporting factual detail (4/4 total).</div>
-    <div class="wagoll">
-      <div class="w-label">Point 1 (2 / 2 Marks):</div><p>One problem was the Franco-Belgian Occupation of the Ruhr (January 1923) and resulting hyperinflation. After Germany missed reparations deliveries, 60,000 troops occupied the Ruhr coalfields; Berlin funded striking workers by printing trillions of paper marks, driving a loaf of bread to 200 billion marks by November and wiping out middle-class savings.</p>
-      <div class="w-label" style="margin-top: 8px;">Point 2 (2 / 2 Marks):</div><p>A second problem was armed political extremism culminating in Hitler’s Munich (Beer Hall) Putsch in November 1923. Backed by wartime general Erich Ludendorff and armed SA stormtroopers, Hitler tried to seize power in Bavaria; though police crushed the march, Hitler turned his 1924 treason trial into nationwide nationalist publicity.</p>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Interpretations (Questions 01–03, 16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation A <span class="ms-src-prov">&mdash; German Labour Front Booklet (1938) — Adapted from a celebratory booklet published in 1938 by Robert Ley’s German Labour Front (DAF) marking five years of Nazi rule.</span></div>
+          
+          <div class="ms-src-text">“Five years ago six million Germans stood hopeless outside factory gates. Today every willing hand holds steady work building grand autobahns and defending the nation. Through Strength Through Joy, ordinary factory families enjoy sunlit Baltic cruises, theatre outings, and cleaner workplaces once reserved only for the wealthy.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation B <span class="ms-src-prov">&mdash; Modern Social Historian (2020) — Adapted from a 2020 scholarly study of working-class living standards in pre-war Nazi Germany based on wage and Gestapo morale records.</span></div>
+          
+          <div class="ms-src-text">“Official jobless figures hid the true price workers paid for Nazi recovery. Jews, married women, and political prisoners were erased from unemployment counts while conscription and RAD camps masked joblessness. Stripped of trade unions by the DAF, workers laboured forty-nine hours a week at frozen wage rates as rearmament drove up food prices.”</div>
+        </div>
     </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="01" data-rubric-key="aqa_8145.p1a_q1_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 01 — Interpretation Difference (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO4a/b: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How does Interpretation B differ from Interpretation A about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer based on what it says in Interpretations A and B.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="How Interpretations Differ (Content) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic analysis describing surface differences or summarising each interpretation separately without explicit contrast.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed analysis contrasting the underlying clash of views directly using short supporting quotes or details from both interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero marks for provenance commentary on 1A Q1 — focus strictly on HOW the content of Interpretations A and B differs.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation A portrays Nazi economic recovery as a clear triumph bringing steady work building autobahns and defence projects.</li>
+            <li>A highlights leisure gains through Strength Through Joy: Baltic cruises, theatre outings, and cleaner workplaces for factory families.</li>
+            <li>Interpretation B counters that headline figures masked hidden unemployment via excluded Jews, married women, prisoners, conscription, and RAD camps.</li>
+            <li>B stresses harsh working-class costs absent in A: banned trade unions, forty-nine-hour weeks, frozen wages, and rising food prices.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">89 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Interpretation A portrays Nazi economic policy as an unblemished triumph, claiming “every willing hand holds steady work” on autobahns and defence projects, while Strength Through Joy brought ordinary families Baltic cruises, theatre trips, and cleaner workplaces. By contrast, Interpretation B claims official jobless totals “hid the true price workers paid,” noting Jews, married women, and prisoners were erased from counts while conscription and RAD camps masked unemployment. Whereas A highlights new leisure perks, B stresses lost trade unions, forty-nine-hour weeks, frozen wages, and rising food prices caused by rearmament.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 05 &bull; In What Ways Were Lives Affected? (Part 3.2: Youth &amp; Education in Nazi Germany (1933–45))</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">In what ways were the lives of young people in Germany affected by Nazi control of schools and youth organisations between 1933 and 1945? Explain your answer.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of a change. <strong>Level 2 (3–4m):</strong> Simple explanation of one change. <strong>Level 3 (5–6m):</strong> Developed explanation of multiple changes. <strong>Level 4 (7–8m):</strong> Complex explanation across contrasting groups and changing time periods with precise factual knowledge.</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Inside schools, Nazi rule transformed daily education from academic learning into racial and military indoctrination. With 97% of German teachers enrolled in the Nazi Teachers’ League and Jewish or dissenting staff dismissed, textbooks were rewritten across every subject: Biology taught racist eugenics and skull measurement, History glorified German military pride and blamed “November Criminals”, Maths calculated the cost of caring for disabled people, and PE tripled to train future soldiers—while Jewish pupils suffered humiliation before total expulsion from state schools after Kristallnacht (1938).</p><p>Outside the classroom, the regime absorbed teenagers’ spare time through the Hitler Youth (HJ) for boys and the League of German Maidens (BDM) for girls, reaching eight million members after membership became compulsory in 1936–39. Boys practised map-reading, rifle shooting, and forced marches—before wartime conscription sent teenagers into flak batteries and the 1945 Volkssturm—while girls trained in athletics, nursing, and domestic motherhood. Yet youth experiences were not uniform: while many enjoyed camping and comradeship initially, growing boredom with endless military drills pushed thousands during the war into rebellious groups like the working-class Edelweiss Pirates and middle-class Swing Youth.</p></div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="02" data-rubric-key="aqa_8145.p1a_q2_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 02 — Reasons for Difference (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO4a/c: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Why might the authors of Interpretations A and B have a different interpretation about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer using Interpretations A and B and your contextual knowledge.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ (Provenance) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comment on who wrote the interpretations or generic remarks about bias without linking provenance to viewpoint.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed explanation connecting each author's specific role, date, purpose, or audience directly to why their views differ.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Focus 100% on author background, time, place, purpose, and audience — do NOT repeat content differences from Q1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Author A is Robert Ley’s German Labour Front in 1938, the Nazi state’s official replacement for banned trade unions.</li>
+            <li>A’s purpose is celebratory propaganda marking five years of Nazi rule under Goebbels’s censorship, omitting worker hardship.</li>
+            <li>Author B is a 2020 social historian writing outside Nazi control with full hindsight of the Second World War.</li>
+            <li>B examines statistical wage data alongside secret Gestapo morale reports unavailable to ordinary readers in 1938.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">86 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The authors differ because of their contrasting organisations, purposes, dates, and source bases. Interpretation A was issued in 1938 by Robert Ley’s German Labour Front, the Nazi state’s official organisation replacing independent unions. Its celebratory purpose was propaganda marking five years of Nazi rule under strict censorship, so it could never criticise state policy or acknowledge coercion. By contrast, Interpretation B is a 2020 scholarly study written free from dictatorship and with hindsight, analysing objective wage records alongside confidential Gestapo morale reports unavailable to contemporary readers.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 06 &bull; Two-Bullet Evaluative Essay (Part 2.1–2.2: Rise of the Nazi Party (1929–32))</span><span class="marks">12 Marks (0 SPaG)</span></div>
-    <div class="stem">Which of the following was the more important reason why the Nazi Party grew from 12 seats in 1928 to 230 seats in July 1932: &bull; the economic and political impact of the Great Depression (1929–32) &bull; Hitler’s personal appeal, Goebbels’s propaganda, and SA organisation</div>
-    <div class="ladder"><strong>Level 1 (1–3m):</strong> Basic points on one or both bullets. <strong>Level 2 (4–6m):</strong> Explains one bullet. <strong>Level 3 (7–9m):</strong> Developed analysis of both bullets. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH bullets, explicit interaction between them, and a decisive sustained judgement on which was more important (0 SPaG).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div><p>The Great Depression triggered by the October 1929 Wall Street Crash was vital because it shattered the economic stability that had kept the Nazis on the fringes with just 12 seats in May 1928. Once American banks recalled short-term Dawes Plan loans, German industrial production plunged over 40%, major banks collapsed in July 1931, and unemployment soared to six million with widespread homelessness. As Hermann Müller’s coalition broke apart in March 1930 and “Hunger Chancellor” Heinrich Brüning cut benefits via 66 Article 48 presidential decrees, desperate Protestant middle-class savers, indebted northern farmers, and fearful tycoons abandoned moderate Weimar parties—while the surging Communist KPD (rising to 89 seats in July 1932 and 100 in November) terrified property owners into backing the strongest anti-Communist force.</p><p>Equally, however, economic crisis alone did not guarantee voters would choose the Nazis over traditional conservatives or the KPD; Adolf Hitler’s leadership, Joseph Goebbels’s modern propaganda, and the 400,000-strong SA turned despair into Nazi ballots. Adapting the 25-Point Programme into flexible slogans like “Work and Bread”, Hitler offered simple scapegoats (Versailles, Weimar politicians, Communists, and Jews) tailored to each audience. Goebbels pioneered modern campaigning—flying Hitler to fifty cities during the 1932 “Hitler Over Germany” tour alongside posters, rallies, and films—while Ernst Röhm’s uniformed SA projected crisp order on parade even as brownshirts beat up Socialist and Communist rivals in the streets.</p><p>These two factors were deeply interdependent: Hitler and Goebbels had already refined their slogans and SA organisation before 1929 yet won only 2.6% of votes during Stresemann’s calm years. Overall, therefore, the Great Depression was the more important root cause because it created the mass misery, anti-Weimar fury, and fear of Communism that finally made millions of ordinary Germans willing to listen to Nazi propaganda.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="03" data-rubric-key="aqa_8145.p1a_q3_convincing_8m">
+      <div class="q-header">
+        <h2>Question 03 — Which Is More Convincing? (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO4a/d: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Which interpretation gives the more convincing opinion about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Which Interpretation Is More Convincing Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic assertion of convincingness with minimal relevant contextual detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple evaluation using accurate contextual knowledge to test mainly one interpretation (capped at 4/8).</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed contextual evaluation of BOTH interpretations with a supported overall judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex contextual evaluation testing BOTH interpretations against precise knowledge and weighing their relationship for a sustained verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Provenance is NOT credited on 1A Q3 — test claims strictly with contextual knowledge. Evaluating only one interpretation caps at Level 2 (4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Support A: Recorded unemployment fell from six million in 1933 to under one million by 1938 via autobahns, Schacht’s New Plan, and Göring’s Four-Year Plan.</li>
+            <li>Support A: Strength Through Joy genuinely provided subsidised trips, concerts, and Beauty of Labour factory canteens for millions.</li>
+            <li>Support B: Invisible unemployment hid sacked Jews, married women pushed out by marriage loans, camp inmates, RAD labour, and 1935 conscription.</li>
+            <li>Support B: DAF replaced banned trade unions in May 1933, froze wages, pushed shifts to 49 hours, and delivered zero Volkswagen cars to savers.</li>
+            <li>Sustained verdict: B is far more convincing because rearmament’s “guns before butter” squeeze outweighed real early relief and leisure perks.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_convincing_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">201 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Interpretation A convincingly reflects why many German families felt real relief after the Great Depression. Public works such as autobahn construction, Hjalmar Schacht’s New Plan regulating trade, and Hermann Göring’s 1936 Four-Year Plan slashed recorded unemployment from six million in 1933 to under one million by 1938. Likewise, Strength Through Joy reached millions of workers with affordable theatre tickets, sports clubs, and hiking holidays, while Beauty of Labour improved factory lighting and canteens, earning genuine gratitude among previously jobless households.</p>
+            <p>Nevertheless, Interpretation B is far more convincing overall because it uncovers both statistical distortion and everyday worker losses. Official figures excluded dismissed Jewish workers, married women deterred by marriage loans, and concentration camp prisoners, while six-month National Labour Service camps and 1935 military conscription absorbed hundreds of thousands of young men. After Hitler outlawed independent unions in May 1933, the DAF banned strikes, raised average working weeks to forty-nine hours, and froze basic pay near Depression levels. Even promised Volkswagen People’s Cars never reached saving workers as factories switched to armaments, while Göring’s guns before butter policy drove up meat, coffee, and fat shortages. Weighing genuine job security against lost rights and squeezed living standards, B delivers the more accurate judgement.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <footer style="text-align: center; font-size: 0.72rem; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 8px;">
-    AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
-  </footer>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section A — Knowledge &amp; Evaluation (Questions 04–06, 24 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="04" data-rubric-key="aqa_8145.p1a_q4_describe_4m">
+      <div class="q-header">
+        <h2>Question 04 — Describe Two Problems (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO1a/b: 4 marks (Levels of Response • 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe two problems faced by the Weimar Republic in 1923.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Describe Two Problems / Features Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic knowledge demonstrating understanding of one problem or feature with simple supporting detail (hard cap at 2/4 for one item).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed knowledge identifying and describing TWO distinct problems or features with accurate, specific historical detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> AQA 1A Q4 is marked by Levels of Response (NOT point-marked). Discussing only one problem or feature caps responses at Level 1 (max 2/4).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>January 1923 Franco-Belgian occupation of the Ruhr after missed reparations triggered passive resistance and production collapse.</li>
+            <li>Printing money to pay striking Ruhr workers caused hyperinflation; a loaf of bread hit 200 billion marks by November 1923, ruining savers.</li>
+            <li>November 1923 Munich Putsch saw Hitler, Ludendorff, and SA stormtroopers try to seize Bavaria amid extreme nationalist fury.</li>
+            <li>Communist revolts in Saxony and Thuringia plus separatist unrest in the Rhineland further threatened Weimar’s survival.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_describe_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">94 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One severe problem was the Franco-Belgian occupation of the Ruhr and resulting hyperinflation. After Germany defaulted on reparations, 60,000 troops occupied Germany’s industrial heartland in January 1923; paying striking workers with newly printed paper marks collapsed the currency so a loaf of bread cost 200 billion marks by November, destroying middle-class savings.</p>
+            <p>A second problem was violent political extremism, peaking in Hitler’s Munich Putsch of November 1923. Backed by General Erich Ludendorff and armed SA men, Hitler attempted to overthrow Bavarian leaders; police crushed the march, yet his 1924 trial spread Nazi ideas nationwide.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="05" data-rubric-key="aqa_8145.p1a_q5_in_what_ways_8m">
+      <div class="q-header">
+        <h2>Question 05 — In What Ways Were Lives Affected? (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">In what ways were the lives of young people in Germany affected by Nazi control of schools and youth organisations between 1933 and 1945? Explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="In What Ways Were Lives Affected Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic description of life or events with minimal explanation of impact.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple explanation describing one clear area of change or impact with relevant detail.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed explanation analysing two or more distinct ways lives were affected with accurate knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex explanation analysing multiple impacts alongside differences across social groups, time periods, or unintended consequences.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Focus on impact and change across the named dates (writing purely about causes scores 0). Covering only one change caps at Level 2 (4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>School indoctrination: 97% of teachers joined the Nazi Teachers’ League; Jewish and dissenting staff dismissed; rewritten textbooks.</li>
+            <li>Curriculum twisted to racial ideology and military prep: Eugenics in Biology, military History, Maths costing disabled care, tripled PE.</li>
+            <li>Exclusion of minorities: Jewish pupils humiliated in class before total expulsion from state schools after Kristallnacht in November 1938.</li>
+            <li>Hitler Youth and League of German Maidens reached eight million members after 1936–39 compulsion, replacing independent clubs.</li>
+            <li>Wartime shift and youth opposition: boys sent to flak guns and 1945 Volkssturm; bored youths formed Edelweiss Pirates and Swing Youth.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_in_what_ways_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">185 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inside classrooms, Nazi control reshaped daily learning into racial and military preparation. With 97 per cent of teachers enrolled in the Nazi Teachers’ League and Jewish or dissenting staff dismissed, every lesson served ideology. Biology taught racist eugenics and skull measurement, History blamed November Criminals for 1918 defeat, Maths calculated the cost of caring for disabled citizens, and physical education tripled to forge future soldiers. Experiences divided harshly by race: Jewish children endured public humiliation before total expulsion from state schools following Kristallnacht in November 1938.</p>
+            <p>Outside school, Nazi youth movements took over teenagers’ leisure time once rival religious and sports clubs were shut down. By 1939, compulsory laws drew eight million young people into the Hitler Youth for boys and League of German Maidens for girls. Boys drilled in map-reading, rifle shooting, and forced marches, while girls practised athletics, nursing, and future motherhood. Yet impact changed dramatically during the Second World War. Teenage boys were pushed into anti-aircraft flak units and the desperate 1945 Volkssturm, while resentment over rigid drills led working-class Edelweiss Pirates and middle-class Swing Youth into open defiance against regime authority.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="06" data-rubric-key="aqa_8145.p1a_q6_two_bullets_12m">
+      <div class="q-header">
+        <h2>Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Which of the following was the more important reason why the Nazi Party grew from 12 seats in 1928 to 230 seats in July 1932: the economic and political impact of the Great Depression (1929–32); Hitler’s personal appeal, Goebbels’s propaganda, and SA organisation. Explain your answer with reference to both bullet points.</div>
+      <div class="ms-stimulus"><strong>Required bullet points (explain with reference to both):</strong> the economic and political impact of the Great Depression (1929–32) &bull; Hitler’s personal appeal, Goebbels’s propaganda, and SA organisation</div>
+      
+      <table class="ms-rubric-table" aria-label="Which Bullet Was the Greater Reason Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Basic description of one or both bullets with minimal explanation of why they mattered.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Simple explanation covering mainly one bullet or describing both without comparative reasoning.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Developed explanation analysing BOTH bullets with accurate detail and a supported judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Complex comparative evaluation weighing how both bullets interacted across the period to reach a sustained, yardstick-led judgement.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 0 SPaG marks on 1A Q6. Addressing only one printed bullet caps at Level 2. Top level requires analysing how both bullets interacted.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Bullet 1: October 1929 Wall Street Crash recalled US loans; production dropped 40%, banks failed in 1931, and unemployment reached six million.</li>
+            <li>Bullet 1: Political breakdown from March 1930; Brüning cut welfare using 66 Article 48 decrees while KPD surged to 89 seats in July 1932.</li>
+            <li>Bullet 1: Desperate savers, northern farmers, and industrialists deserted moderate Weimar parties fearing economic ruin and Communism.</li>
+            <li>Bullet 2: Hitler’s charismatic speeches and flexible slogans like Work and Bread targeted specific grievances of farmers, workers, and middle classes.</li>
+            <li>Bullet 2: Goebbels’s modern campaigns included the 1932 Hitler Over Germany aeroplane tour, posters, rallies, and films.</li>
+            <li>Bullet 2 &amp; interaction: 400,000 SA offered order and intimidated rivals; without Depression misery, Nazi slogans stayed stuck at 2.6% in 1928.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_two_bullets_12" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">274 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The Great Depression triggered by the October 1929 Wall Street Crash shattered the prosperity that had kept the Nazis on the fringes with just 2.6 per cent of votes in 1928. When American banks recalled short-term Dawes Plan loans, industrial output plunged over forty per cent, banks collapsed in July 1931, and unemployment reached six million. Political deadlock quickly deepened economic panic. After Hermann Müller’s grand coalition split in March 1930, Chancellor Heinrich Brüning bypassed the Reichstag with sixty-six Article 48 presidential decrees, cutting benefits and earning the nickname Hunger Chancellor. Desperate middle-class savers, indebted northern farmers, and fearful business leaders abandoned moderate parties, especially as Communist KPD strength surged to eighty-nine seats in July 1932.</p>
+            <p>Yet economic misery alone did not force Germans to pick Hitler instead of the Communists or traditional conservatives. Hitler’s personal appeal, Joseph Goebbels’s propaganda, and Ernst Röhm’s 400,000-strong SA converted crisis into mass ballots. Shifting away from rigid anti-capitalist points, Hitler delivered emotional speeches promising Work and Bread while blaming Versailles, Weimar politicians, Communists, and Jews. Goebbels modernised electioneering through vivid posters, mass rallies, radio, and the dramatic 1932 Hitler Over Germany aeroplane tour reaching fifty cities. Meanwhile, uniformed SA columns projected strength and discipline while violently disrupting Socialist and Communist meetings.</p>
+            <p>Both factors interacted constantly, yet they carried unequal weight. Hitler, Goebbels, and the SA had already developed their rallies, slogans, and structure before 1929, yet won only twelve Reichstag seats during Stresemann’s stable years. Therefore, the Great Depression was the more important root reason for Nazi electoral growth, because mass economic collapse and fear of Communism created the desperation that made millions receptive to Nazi propaganda.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to AQA GCSE History 8145) • Not affiliated with or endorsed by AQA.
+    </footer>
+  </div>
 </body>
 </html>

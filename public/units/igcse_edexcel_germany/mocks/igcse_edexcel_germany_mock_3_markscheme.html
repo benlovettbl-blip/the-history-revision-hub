@@ -1,143 +1,534 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 3 — 4HI1/01 Opt 3 (Consolidation &amp; Wartime Germany) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #1d4ed8; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #1d4ed8; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #1d4ed8; border-bottom: 1.5px solid #1d4ed8; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #1d4ed8; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #1d4ed8; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #1d4ed8; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #1d4ed8; background: #f1f5f9; border: 1px dashed #1d4ed8; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #1d4ed8; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #1d4ed8; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #1d4ed8; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #1d4ed8; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_germany">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 3 — 4HI1/01 Opt 3 (Consolidation &amp; Wartime Germany) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 3 (2027–2029)</div>
-    <h1>Mock 3 — 4HI1/01 Opt 3 (Consolidation &amp; Wartime Germany) — Mark Scheme</h1>
-    <p>Germany: development of dictatorship, 1918–45 &bull; Pearson Edexcel 4HI1/01 Opt 3 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 3 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set C: Legal Dictatorship, Total War &amp; Occupied Europe (1933–1945)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; What impression does the author give about living conditions for German civilians during the later years of the Second World War, 1942–45? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The author creates a grim, exhausting impression of civilian life in late-war Germany. Contrasting &quot;confident promises of early victories&quot; with the word &quot;vanished&quot; immediately sets a mood of lost hope and collapse. Harsh imagery such as &quot;blackened rubble&quot;, &quot;damp cellars&quot;, and &quot;icy queues&quot; makes daily suffering feel physical and inescapable, showing that bombs and shortages hit ordinary families directly.</p>
-      <p>The closing sentence reinforces a mood of endurance driven by fear rather than enthusiasm. Describing people as &quot;too exhausted to rebel&quot; and &quot;terrified&quot; of Soviet troops explains why collapse did not bring mass revolt. By focusing strictly on hardship and fear without mentioning continued Nazi propaganda or loyal Hitler Youth fighters, the author leaves an overall impression of weary survival amid destruction.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two effects of the Reichstag Fire of February 1933 on Germany.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One immediate effect was the suspension of basic civil rights across Germany. Hitler blamed the fire on a Communist plot and persuaded President Hindenburg to sign the Reichstag Fire Decree on 28 February 1933. This emergency law abolished freedom of speech, the press, and assembly, and allowed police to arrest suspects without trial. As a result, the Nazis could legally crush Communist newspapers and stop rivals campaigning properly before the March election.</p>
-      <p>A second effect was a stronger Nazi result in the March 1933 Reichstag election, which paved the way for dictatorship. Around 4,000 Communists and opponents were locked up while SA stormtroopers intimidated voters in the streets. Although the Nazis still won 44 per cent rather than an overall majority, banning Communist deputies and allying with nationalist parties gave Hitler the power to pass the Enabling Act later in March.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘The Night of the Long Knives in June 1934 was more important than the Enabling Act of March 1933 in turning Hitler into a dictator.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Between March 1933 and August 1934, Hitler moved step by step from being an elected Chancellor to holding total power. Both the Enabling Act and the Night of the Long Knives were vital stages, yet the Enabling Act was slightly more important overall because it gave Hitler legal power to destroy democracy itself.</p>
-      <p>The Enabling Act of March 1933 completely ended parliamentary government. Passed by 444 votes to 94 while armed SA men surrounded the Kroll Opera House, it allowed Hitler’s cabinet to pass laws for four years without Reichstag approval or President Hindenburg’s signature. Using this law, Hitler banned trade unions in May 1933, outlawed all other political parties by July 1933, and abolished elected state governments. Without it, the Nazis would have remained trapped inside coalition politics.</p>
-      <p>Nevertheless, the Night of the Long Knives in June 1934 removed the last major threats to Hitler’s leadership. Ernst Röhm and the three-million-strong SA wanted a second revolution and hoped to absorb the regular German army. By ordering the SS to murder Röhm and around 85 to 100 rivals, including former Chancellor von Schleicher, Hitler silenced internal party criticism, elevated Himmler’s SS, and won the trust of cautious army generals.</p>
-      <p>A third key turning point came just weeks later when President Hindenburg died in August 1934. Hitler merged the offices of Chancellor and President into the single title of Führer, and every soldier swore a personal oath of unconditional loyalty to Hitler rather than to the constitution. That sealed military obedience permanently.</p>
-      <p>Overall, I disagree with the statement. The Night of the Long Knives secured Hitler’s grip over the party and won over the army, making his dictatorship safe from internal rivals. However, the Enabling Act created the legal foundation of the dictatorship in the first place by ending free parties, unions, and Reichstag power.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘Nazi rule in occupied Europe between 1939 and 1945 was driven more by economic exploitation than by racial ideology.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>As Germany conquered most of Europe between 1939 and 1942, Nazi occupation policies caused immense suffering from France to the Soviet Union. Economic looting was essential to keep Germany’s war machine running, yet in Eastern Europe especially, racial ideology proved just as powerful and often overrode economic sense.</p>
-      <p>Economic exploitation was certainly central to occupation policy. The Nazis seized coal, steel, machinery, and oil from conquered lands to supply German factories and armies. They also looted grain and livestock, especially from Ukraine and Poland, leaving millions of local civilians short of food while feeding German soldiers and citizens. On top of that, millions of foreign workers and prisoners of war were shipped to Germany as forced slave labour to replace German men fighting at the front.</p>
-      <p>However, racial ideology shaped who suffered most and led directly to mass murder. In western countries like Denmark or Norway, occupation was harsh but far less brutal than in the East. In Poland and the Soviet Union, Nazis viewed Slavs as inferior and planned to clear land for German settlement. Most horrifically, after the Wannsee Conference of January 1942, the Final Solution organised the systematic murder of six million Jews alongside Roma, disabled people, and Soviet prisoners in extermination camps such as Auschwitz-Birkenau and Treblinka.</p>
-      <p>A third factor was the need to crush growing resistance movements. As partisan fighters in Yugoslavia, Poland, and France attacked railways and German patrols, Nazi authorities reacted with brutal reprisals, executing innocent villagers and burning entire towns like Lidice in Czechoslovakia in 1942 to spread terror.</p>
-      <p>Overall, I disagree with the statement. Economic exploitation kept Germany supplied during total war, and Germany clearly looted every occupied country. Yet sending millions of productive Jewish workers and skilled craftspeople to death camps actually hurt the war economy, proving that racial ideology drove Nazi occupation at least as deeply as economic gain, and in the Holocaust far more ruthlessly.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 3 — 4HI1/01 Opt 3 (Consolidation &amp; Wartime Germany) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Germany: development of dictatorship, 1918–45 &bull; Boundary: 1918–1945</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/01 Opt 3</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set C: Legal Dictatorship, Total War &amp; Occupied Europe (1933–1945)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract A <span class="ms-src-prov">&mdash; Practice extract: adapted historical overview for examination preparation.</span></div>
+          
+          <div class="ms-src-text">By 1943, the confident promises of early victories had vanished from German towns. Night after night, Allied bombers reduced proud streets to blackened rubble while tired families huddled inside damp cellars. Ration cards stretched barely far enough for potatoes and dark bread, and mothers waited in icy queues for scraps of fuel. Still, many civilians kept working quietly in ruined factories, too exhausted to rebel and terrified of the Soviet armies advancing from the east.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="(a)" data-rubric-key="edexcel_4hi1.p1a_impression_6m">
+      <div class="q-header">
+        <h2>Question (a) — Extract Impression (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO4/AO3: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What impression does the author give about living conditions for German civilians during the later years of the Second World War, 1942–45? You must use Extract A to explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Extract Impression Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statements mainly paraphrasing the extract.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains an impression backed by quotes with some comment on tone or language.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Analyses how tone, language choices, and content selection/emphasis convey an overall impression.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Overall impression: civilian life in late-war Germany was bleak, exhausting, destroyed, and dominated by fear rather than confidence.</li>
+            <li>Opening contrast: 'confident promises of early victories' paired with 'vanished' immediately sets a tone of collapse and lost hope.</li>
+            <li>Harsh sensory imagery: 'blackened rubble', 'damp cellars', 'barely far enough', and 'icy queues' make hardship vivid and physical.</li>
+            <li>Relentless repetition: 'Night after night' conveys ceaseless danger and fatigue from bombing.</li>
+            <li>Closing selection: portraying civilians as 'too exhausted to rebel' and 'terrified' focuses on grim endurance while omitting resistance or loyalty.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_impression_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">130 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The author creates a grim, exhausting impression of living conditions in late-war Germany. Contrasting 'confident promises of early victories' with 'vanished' immediately signals collapse and shattered hope. Vivid sensory phrases such as 'blackened rubble', 'damp cellars', 'potatoes and dark bread', and 'icy queues for scraps of fuel' evoke severe physical misery, cold, and hunger. Saying bombers attacked 'Night after night' adds a relentless tone, making fear and destruction feel inescapable for ordinary families.</p>
+            <p>The final sentence deepens this bleak view by explaining endurance through fatigue and dread rather than enthusiasm. Describing workers as 'too exhausted to rebel' and 'terrified of the Soviet armies advancing' leaves an impression of weary, trapped survival. Focusing entirely on suffering, ruined factories, and fear omits any active support or defiance, keeping the tone relentlessly sombre.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(b)" data-rubric-key="edexcel_4hi1.p1b_effects_8m">
+      <div class="q-header">
+        <h2>Question (b) — Explain Two Effects (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two effects of the Reichstag Fire of February 1933 on Germany.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Effects Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comments about effects with limited historical detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes effects or explains only ONE effect clearly (single effect capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Explaining only one effect caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Effect 1: suspension of civil liberties via the Reichstag Fire Decree signed by President Hindenburg on 28 February 1933.</li>
+            <li>Free speech, free press, and assembly ended; police could arrest political rivals indefinitely without trial.</li>
+            <li>Effect 2: strengthened Nazi position in the March 1933 election through intimidation and mass arrest of roughly 4,000 Communists.</li>
+            <li>Although Nazis won 43.9 per cent, banning Communist deputies and allying with nationalists enabled the March Enabling Act.</li>
+            <li>Causal clarity: link both decrees and electoral impact straight back to the fire blamed on a Communist plot.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_effects_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">167 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One immediate effect of the February 1933 Reichstag Fire was the destruction of basic civil liberties across Germany. Blaming the fire on a Communist plot after Dutch Communist Marinus van der Lubbe was arrested, Hitler persuaded President Hindenburg to sign the Reichstag Fire Decree on 28 February 1933. This emergency order abolished freedom of speech, the press, and public assembly while letting police imprison suspects indefinitely without trial. Consequently, the Nazis could legally shut down rival newspapers and silence Communist campaigning overnight.</p>
+            <p>A second crucial effect was paving the way for the Enabling Act and legal dictatorship through the March 1933 election. Using emergency powers, Hermann Göring's police arrested roughly 4,000 Communists and opponents while armed SA stormtroopers intimidated voters outside polling stations. Even so, the Nazis won only 43.9 per cent of votes rather than an outright majority. However, barring elected Communist deputies from taking their seats and partnering with nationalist allies gave Hitler the two-thirds backing needed to pass the Enabling Act later that month.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(c)" data-rubric-key="edexcel_4hi1.p1c_essay_16m">
+      <div class="q-header">
+        <h2>Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluation Essay (EITHER/OR) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes events or offers basic explanations with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘The Night of the Long Knives in June 1934 was more important than the Enabling Act of March 1933 in turning Hitler into a dictator.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The Enabling Act and banning of opposition &bull; The purge of Ernst Röhm and the SA <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Criterion: distinguish between creating unchecked legal power over the state and securing internal loyalty from armed forces.</li>
+            <li>Bullet 1: Enabling Act 23 March 1933 passed 444–94 amid SA intimidation; unions banned May, rival parties outlawed July 1933.</li>
+            <li>Bullet 2: 30 June 1934 purge killed Röhm, SA leaders, and von Schleicher; ended second-revolution threat, elevated SS, reassured army generals.</li>
+            <li>Third aspect: Hindenburg's death on 2 August 1934 merged offices into Führer and introduced the personal military oath.</li>
+            <li>Balanced verdict: Enabling Act was more important because it built the legal foundation that even allowed the 1934 murders to be legalised.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">356 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between March 1933 and August 1934, Hitler transformed himself from a restricted coalition Chancellor into Germany's absolute dictator. Both the Enabling Act and the Night of the Long Knives played decisive roles, yet the Enabling Act was slightly more important overall because it dismantled parliamentary democracy legally and made later purges possible.</p>
+            <p>The Enabling Act of 23 March 1933 gave Hitler the legal engine of dictatorship. Passed by 444 votes to 94 while armed SA men surrounded the Kroll Opera House and Communist deputies stood excluded, it allowed Hitler's cabinet to decree laws for four years without Reichstag votes or presidential approval. Hitler immediately deployed this sweeping power to enforce Gleichschaltung: independent trade unions vanished in May 1933, elected state governments lost authority, and every rival political party was banned by July. Without the Enabling Act, the Nazis would have remained trapped inside coalition politics and constitutional limits.</p>
+            <p>Nevertheless, the Night of the Long Knives on 30 June 1934 eliminated Hitler's last serious internal rivals and armed threats. Ernst Röhm's three-million-strong SA demanded a second socialist revolution and sought to absorb the regular German army, terrifying cautious generals who still possessed force to topple Hitler. Ordering Himmler's SS to execute Röhm and at least eighty-five others, including conservative former Chancellor Kurt von Schleicher, crushed party dissent, elevated the SS, and won grateful backing from Germany's military leadership.</p>
+            <p>A third essential step followed barely a month later when President Hindenburg died on 2 August 1934. Merging the offices of Chancellor and President, Hitler named himself Führer and removed the final constitutional check capable of dismissing him. Equally importantly, every soldier swore a personal oath of unconditional obedience to Hitler rather than to the Weimar Constitution, cementing army loyalty behind his dictatorship.</p>
+            <p>Overall, I disagree with the statement. The Night of the Long Knives secured Hitler's command over his own movement and bought vital army backing, while Hindenburg's death sealed total personal authority. Even so, the Enabling Act remained the more important turning point because it destroyed democracy, free parties, and unions first, creating the unchecked decree power Hitler later used to declare the June 1934 killings legal.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘Nazi rule in occupied Europe between 1939 and 1945 was driven more by economic exploitation than by racial ideology.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Slave labour and plundering of food and industry &bull; The Holocaust and racial persecution <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Criterion: assess which priority took precedence when wartime economic needs collided directly with racial policy.</li>
+            <li>Bullet 1: looting coal, steel, machinery, Ukrainian grain, and shipping over seven million forced foreign workers into German industry.</li>
+            <li>Bullet 2: harsher eastern treatment of Slavs, Wannsee Conference Jan 1942, industrial murder of six million Jews at Auschwitz-Birkenau and Treblinka.</li>
+            <li>Third aspect: military security and brutal reprisals crushing resistance movements such as Lidice 1942 in Czechoslovakia.</li>
+            <li>Balanced verdict: racial ideology drove Nazi rule more fundamentally, because murdering skilled Jewish workers actively damaged wartime economic output.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">362 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>As Germany conquered much of Europe between 1939 and 1942, Nazi occupation regimes imposed brutal control from France to the Soviet Union. Economic looting was essential to sustain total war, yet racial ideology shaped the geography of suffering and often overrode rational economic interest.</p>
+            <p>Economic exploitation certainly dominated day-to-day occupation policy. German armies and agencies stripped coal, steel, factories, machinery, and oil from conquered nations to feed the Wehrmacht and protect German living standards at home. Grain and livestock looted heavily from Poland and Ukraine caused catastrophic local starvation while keeping Germany supplied. Furthermore, Albert Speer's war economy relied on over seven million forced foreign workers and prisoners of war, transported in appalling conditions to staff German farms, mines, and munitions plants.</p>
+            <p>However, racial ideology dictated who received harsher treatment and unleashed systematic genocide. Occupied western nations like Denmark or Norway endured repression and extraction, yet faced nothing resembling the terror inflicted on Poland and the Soviet Union, where Nazis viewed Slavs as inferior and cleared territory for German settlement. Most horrifically, after Reinhard Heydrich's January 1942 Wannsee Conference, the regime launched the Final Solution, diverting scarce trains, guards, and resources to murder six million Jews alongside Roma, Sinti, disabled people, and Soviet prisoners in extermination camps including Auschwitz-Birkenau and Treblinka.</p>
+            <p>A third factor guiding occupation was ruthless military security against rising resistance across conquered territories. As partisans in Yugoslavia, Poland, France, and the Soviet Union sabotaged railway lines, ambushed supply trucks, and attacked German patrols, occupying commanders retaliated with mass executions and collective terror against innocent civilians. Destroying the entire Czech village of Lidice in June 1942 after Reinhard Heydrich's assassination—murdering all men and deporting women and children—demonstrated how fear was deployed relentlessly to deter defiance regardless of economic disruption or loss of local labour.</p>
+            <p>Overall, I disagree with the statement. Economic exploitation kept Nazi Germany fighting for years, and brutal looting touched every occupied territory. Nevertheless, the crucial test occurs where ideology and economics clashed: diverting trains and murdering millions of productive Jewish workers and skilled craftspeople directly weakened Germany's war effort. That proves racial ideology drove Nazi occupation even more deeply than economic gain, turning conquest into unprecedented genocide.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,0 +1,207 @@
+{
+  "unit_id": "cie_russia",
+  "board": "cie_0470",
+  "option_code": "0470/0977",
+  "unit_title": "Russia, 1905–41",
+  "spec_boundary": "1905–1941",
+  "mocks": [
+    {
+      "id": "cie_russia_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — Paper 1 Sec B (Focuses 1–2)",
+      "paper_html": "public/units/cie_russia/mocks/cie_russia_mock_1_paper.html",
+      "ms_html": "public/units/cie_russia/mocks/cie_russia_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_russia/cie_russia_mock_1_markscheme.pdf",
+      "total_marks": 20,
+      "spag_marks": 0,
+      "time_label": "40 mins",
+      "marking_overview": "Total is 20 marks (0 SPaG marks). Paper 1 Section B Depth Study structured set: (a) 4m factual recall, (b) 6m two explained reasons, (c) 10m balanced evaluation reaching a weighed judgement on how far.",
+      "sections": [
+        {
+          "heading": "Question 1 (Focus 2): November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918) (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe how Trotsky and the Military Revolutionary Committee seized power in Petrograd in November 1917.",
+              "indicative_content": [
+                "As leader of the Military Revolutionary Committee, Leon Trotsky planned the takeover carefully for 6–7 November 1917.",
+                "Disciplined Red Guards quietly captured key bridges, railway stations, telephone exchanges, post offices, and the State Bank.",
+                "The cruiser Aurora fired a blank signal shot before Red Guards entered the lightly guarded Winter Palace.",
+                "Most defenders surrendered quickly while Prime Minister Alexander Kerensky fled Petrograd seeking loyal army units."
+              ],
+              "wagoll_paragraphs": [
+                "Leading the Military Revolutionary Committee, Leon Trotsky organised the Petrograd takeover for the night of 6–7 November 1917. Armed Red Guards quietly seized bridges, railway stations, telephone exchanges, and the State Bank against minimal resistance. Next evening, the cruiser Aurora fired a blank signal shot before Red Guards entered the Winter Palace, guarded mostly by young cadets and a women’s battalion. Prime Minister Kerensky had already escaped the capital."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did Lenin insist on signing the Treaty of Brest-Litovsk despite its harsh terms in March 1918?",
+              "indicative_content": [
+                "Russia’s exhausted army could no longer resist advancing German troops once Trotsky’s stalling tactic collapsed.",
+                "Continuing to fight risked swift German occupation of Petrograd and the destruction of the fragile Bolshevik government.",
+                "Ending the war immediately kept Lenin’s core 1917 promise of Peace, Bread, Land to soldiers and urban workers.",
+                "Although Russia forfeited one-third of its population, rich farmland, and heavy industry, peace bought vital survival time.",
+                "Withdrawal let Lenin redirect Red forces to defeat rising internal rivals and consolidate Bolshevik dictatorship."
+              ],
+              "wagoll_paragraphs": [
+                "First, Lenin recognised that Russia’s exhausted army could no longer hold back German divisions. When Trotsky stalled peace talks hoping German workers would revolt, Berlin resumed advancing east almost unopposed. Continuing the war threatened to topple Petrograd and extinguish the young Bolshevik regime within weeks, making even a humiliating treaty preferable to total defeat.",
+                "Second, ending fighting fulfilled Lenin’s vital pledge of Peace, Bread, Land that had rallied soldiers and factory workers during 1917. Even though the Treaty of Brest-Litovsk signed on 3 March 1918 stripped Russia of roughly one-third of its people, a quarter of its farmland, and over half its industry, buying breathing space let Lenin focus entirely on defeating internal political opponents and securing communist survival at home."
+              ]
+            },
+            {
+              "q_id": "1c",
+              "q_label": "Question 1(c) — Evaluation: How Far? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘The closing of the Constituent Assembly in January 1918 did more to secure Bolshevik rule than the seizure of the Winter Palace.’ How far do you agree?",
+              "indicative_content": [
+                "Winter Palace takeover gave Bolsheviks physical control over Petrograd, central ministries, and state communications.",
+                "Sovnarkom immediately issued popular decrees on land, peace, and workers’ hours while creating the Cheka secret police in December 1917.",
+                "Without capturing Petrograd first, the Bolsheviks would never have possessed military authority to shut down rivals later.",
+                "Conversely, free November 1917 elections handed Social Revolutionaries roughly 370 seats out of 707, versus 175 Bolshevik seats.",
+                "Closing the Assembly on 18 January 1918 with armed sailors ended legal democratic challenges in a single day.",
+                "Weighed judgement: partly agrees; taking the Palace won office, yet closing the Assembly locked in one-party survival."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, seizing the Winter Palace on 7 November 1917 gave the Bolsheviks the essential machinery of government. Once Trotsky’s Red Guards captured Petrograd and Lenin formed Sovnarkom, the new leadership wasted no time passing decrees legalising peasant seizures of noble land, promising peace talks, and announcing an eight-hour working day. Control over the capital also let Lenin ban rival opposition newspapers and launch the Cheka secret police under Felix Dzerzhinsky in December 1917. Without seizing state buildings first, the Bolsheviks could never have wielded military authority to silence future rivals.",
+                "On the other hand, closing the Constituent Assembly in January 1918 settled how long the Bolsheviks would actually survive in power. In Russia’s free nationwide elections of November 1917, peasant voters gave the rival Social Revolutionaries roughly 370 seats out of 707, leaving the Bolsheviks in a clear minority with around 175. When deputies met on 18 January 1918 and refused to rubber-stamp Sovnarkom’s authority, armed Red Guard sailors locked the hall after just one day. That ruthless shutdown ended parliamentary opposition permanently and proved Lenin meant to govern by force rather than public ballots.",
+                "Overall, I partly agree with the statement. Storming the Winter Palace was essential to put the Bolsheviks into office in November 1917, so neither step could exist alone. Yet closing the Constituent Assembly mattered slightly more for long-term security because it smashed the only elected body capable of legally overturning Bolshevik rule before the Civil War began."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cie_russia_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — Paper 1 Sec B (Focuses 3–4)",
+      "paper_html": "public/units/cie_russia/mocks/cie_russia_mock_2_paper.html",
+      "ms_html": "public/units/cie_russia/mocks/cie_russia_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_russia/cie_russia_mock_2_markscheme.pdf",
+      "total_marks": 20,
+      "spag_marks": 0,
+      "time_label": "40 mins",
+      "marking_overview": "Total is 20 marks (0 SPaG marks). Paper 1 Section B Depth Study structured set: (a) 4m factual recall, (b) 6m two explained reasons, (c) 10m balanced evaluation reaching a weighed judgement on how far.",
+      "sections": [
+        {
+          "heading": "Question 1 (Focus 3): The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939) (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe living and working conditions inside the Soviet Gulag camp system during the 1930s.",
+              "indicative_content": [
+                "Prisoners served harsh ten- or twenty-year sentences inside remote forced-labour camps across Siberia, Kolyma, and the Arctic north.",
+                "Surrounded by barbed wire and watchtowers, inmates built canals, railways, and mines or felled timber using crude hand tools.",
+                "Inadequate rations, freezing weather, thin ragged clothing, and brutal guards caused widespread frostbite, disease, and exhaustion.",
+                "Huge numbers died during extreme winters while quotas tied tiny bread portions directly to exhausting daily output."
+              ],
+              "wagoll_paragraphs": [
+                "Gulag inmates were imprisoned inside remote forced-labour camps across Siberia, Kolyma, and the Arctic north, often serving ten- to twenty-year sentences. Penned behind barbed wire and watchtowers, prisoners mined coal and gold, felled timber, and dug canals using primitive picks and wheelbarrows. Starvation rations tied strictly to output targets, ragged clothing, vicious guards, and severe frostbite killed vast numbers of ordinary citizens through sheer exhaustion and cold."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did Stalin purge senior commanders of the Red Army between 1937 and 1938?",
+              "indicative_content": [
+                "Stalin deeply feared that experienced army leaders formed the single group powerful enough to launch a military coup.",
+                "Senior officers commanded armed troops, transport, and prestige, feeding Stalin’s paranoia about potential rivals like Marshal Tukhachevsky.",
+                "Replacing veterans with loyal political appointees guaranteed unquestioning Communist Party control over every armed branch.",
+                "Three of five Marshals, nearly all admirals, and roughly 35,000 officers were arrested, imprisoned, or shot.",
+                "Crushing independent thought reassured Stalin politically, even though it left the Red Army badly weakened for war."
+              ],
+              "wagoll_paragraphs": [
+                "First, Stalin feared that seasoned military commanders represented the only group capable of overthrowing him in a coup. Senior generals controlled weapons, communications, and disciplined soldiers, feeding deep suspicion inside the Kremlin. Torturing talented Marshal Mikhail Tukhachevsky into signing a fabricated treason confession allowed Stalin to remove respected veterans before they could ever threaten his personal dictatorship.",
+                "Second, Stalin wanted absolute political obedience throughout every rank of the armed forces. Three of five Soviet Marshals, nearly every naval admiral, and roughly 35,000 officers were jailed, dismissed, or executed between 1937 and 1938. Replacing independent thinkers with nervous party loyalists secured Stalin’s political supremacy at home, even though it dangerously weakened military leadership ahead of war with Finland and Nazi Germany."
+              ]
+            },
+            {
+              "q_id": "1c",
+              "q_label": "Question 1(c) — Evaluation: How Far? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘The assassination of Sergei Kirov in December 1934 was the most important cause of the Great Purges.’ How far do you agree?",
+              "indicative_content": [
+                "Kirov’s shooting on 1 December 1934 gave Stalin the immediate public excuse to unleash sweeping emergency arrest powers.",
+                "Popular Leningrad chief Kirov had allegedly drawn stronger approval than Stalin at the 1934 Seventeenth Party Congress.",
+                "Stalin blamed a vast Trotskyite conspiracy, speeding up secret trials and immediate executions without appeal rights.",
+                "Yet deeper long-term causes drove the scale: Stalin wanted Old Bolsheviks like Zinoviev, Kamenev, and Bukharin eliminated permanently.",
+                "Economic failures inside Five-Year Plans created demand for convenient wrecking scapegoats and cheap Gulag forced labour.",
+                "Weighed judgement: partly agrees; Kirov was the vital trigger, yet paranoia, rivalry, and economic control drove the terror’s scale."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, Sergei Kirov’s assassination on 1 December 1934 supplied Stalin with the decisive spark needed to begin widespread terror. Kirov, the popular Leningrad party boss, had reportedly earned more approval than Stalin during the Seventeenth Party Congress earlier that year. Within hours of his murder, Stalin blamed a sweeping Trotskyite conspiracy and pushed through emergency decrees granting rapid arrests, secret hearings, and immediate executions without right of appeal. That single shooting turned underlying suspicion inside the party into an open hunt for hidden enemies.",
+                "On the other hand, deeper political and economic pressures explain why the Great Purges expanded far beyond one assassination. Stalin remained determined to destroy Old Bolsheviks including Zinoviev, Kamenev, and Bukharin, men who remembered Lenin personally and might challenge his unchecked rule. Meanwhile, chaotic Five-Year Plan targets triggered frequent accidents, late deliveries, and bitter living standards; staging dramatic show trials provided convenient scapegoats accused of industrial wrecking. Under NKVD chief Nikolai Yezhov, strict arrest quotas and torture fuelled over 700,000 executions in 1937 and 1938 while supplying massive forced labour to Siberia’s expanding Gulag camps.",
+                "Overall, I partly agree with the statement. Kirov’s murder was clearly the crucial trigger that unlocked emergency powers and launched the Great Purges in late 1934. Yet Stalin’s relentless paranoia toward Old Bolshevik rivals, obsession with total obedience, and need to supply scapegoats and camp labour were the deeper, far more important causes behind the terror’s horrific scale."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cie_russia_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — Paper 4 Alternative to Coursework",
+      "paper_html": "public/units/cie_russia/mocks/cie_russia_mock_3_paper.html",
+      "ms_html": "public/units/cie_russia/mocks/cie_russia_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_russia/cie_russia_mock_3_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hr",
+      "marking_overview": "Total is 40 marks (0 SPaG marks). Paper 4 Depth Study: Part (a) 15m sequenced chronological account (AO1); Part (b) 25m multi-facet evaluative discussion with sustained judgement (AO2).",
+      "sections": [
+        {
+          "heading": "Paper 4 Alternative to Coursework • Russia, 1905–41 (40 Marks)",
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Write an Account (15 Marks)",
+              "rubric_key": "cie_0470.p4a_account_15m",
+              "stem": "Write an account of how Stalin’s policies changed everyday life for workers, peasants, women and ethnic minorities in the Soviet Union between 1928 and 1941.",
+              "indicative_content": [
+                "From 1928, Five-Year Plans drove millions into new industrial cities like Magnitogorsk, living in barracks and shared kommunalka flats.",
+                "Rationing lasted until 1935, December 1932 internal passports restricted movement, and 1940 labour decrees punished lateness harshly.",
+                "Collectivisation from 1929 forced peasants onto kolkhoz farms, deported millions labelled kulaks, and caused devastating 1932–33 famine.",
+                "Early 1930s policies opened factory jobs, engineering, and nurseries to women before the 1936 Great Retreat banned abortion.",
+                "Ethnic minorities experienced growing Russian-language Russification in schools and public life alongside harsh surveillance.",
+                "In 1937, state suspicion culminated in the brutal forced deportation of roughly 172,000 Soviet Koreans from the Far East."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1928 and 1941, Stalin’s drive to industrialise rapidly reshaped everyday life for almost every group across the Soviet Union. Under the First Five-Year Plan beginning in 1928, millions of villagers moved or were directed to huge new industrial centres such as Magnitogorsk to erect steelworks and dams. Urban workers lived inside overcrowded barracks or shared kommunalka flats, enduring rationing for bread, meat, and soap until 1935. In December 1932, internal passports halted tired labourers from drifting between factories, while denying passports to villagers effectively trapped peasants inside rural areas.",
+                "In the countryside, collectivisation starting in 1929 dismantled independent farming and forced families onto state-controlled kolkhoz farms. Millions resisting seizure were branded kulaks, stripped of homes, shot, or exiled to freezing Siberian camps. Excessive grain requisitions left villages empty, causing catastrophic famine across Ukraine and southern Russia in 1932 and 1933 that killed millions.",
+                "Daily expectations also shifted sharply for women and ethnic minorities. Early Five-Year Plans recruited millions of women into heavy factories, engineering colleges, and tractor brigades backed by state nurseries. However, Stalin’s 1936 Great Retreat reversed earlier freedoms by outlawing abortion and tightening divorce rules to boost falling birth rates. Meanwhile, non-Russian minorities endured expanding Russification inside schools and official life, escalating into the brutal 1937 deportation of around 172,000 Soviet Koreans from the Far East to Central Asia. Finally, tough 1940 labour decrees punished arriving twenty minutes late with pay cuts or prison, locking everyday life under rigid state discipline."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Discuss the Extent / Impact (25 Marks)",
+              "rubric_key": "cie_0470.p4b_discuss_25m",
+              "stem": "Discuss the extent to which Soviet people benefited from Stalin’s social and economic policies between 1928 and 1941.",
+              "indicative_content": [
+                "Genuine gains existed for loyal urban youth: official unemployment vanished as heavy industry expanded rapidly during the 1930s.",
+                "Mass literacy passed eighty per cent, free healthcare and subsidised canteens grew, and the 1935 Moscow Metro symbolised modern pride.",
+                "Women gained historic access to paid industrial work, medicine, and engineering backed by expanding state childcare.",
+                "Severe urban costs offset progress: cramped kommunalka housing, rationing until 1935, 1932 internal passports, 1940 decrees, and women’s double shifts.",
+                "Devastating rural and minority impact: collectivisation caused 1932–33 famine, trapped peasants without passports, forced Russification, and deported Soviet Koreans.",
+                "Sustained judgement: gains helped a minority of urban workers, yet famine, lost freedoms, and terror outweighed benefits for most citizens."
+              ],
+              "wagoll_paragraphs": [
+                "Judging whether Soviet citizens benefited from Stalin’s policies between 1928 and 1941 requires balancing visible modernisation against severe daily hardship and brutal loss of freedom. Real opportunities certainly opened for specific groups, especially ambitious young urban workers. As Five-Year Plans expanded steelworks, coal mines, and railways, official unemployment vanished across Soviet cities while capitalist nations suffered the Great Depression. Energetic literacy drives lifted basic reading and writing past eighty per cent, free clinics and subsidised factory canteens broadened everyday care, and grand public landmarks like the gleaming 1935 Moscow Metro gave city residents genuine pride in national progress. Equally, millions of women entered paid industry, tractor driving, medicine, and technical institutes supported by state nurseries, breaking traditional barriers.",
+                "For most urban workers, however, these achievements came attached to punishing living costs and lost independence. Rapid city growth far outpaced construction, squeezing entire families into single rooms inside shared kommunalka flats with poor heating, thin walls, and limited plumbing. Clothing, footwear, and fresh food stayed chronically scarce, and rationing dragged on until 1935. Worse still, basic liberty disappeared: independent trade unions had already lost real bargaining power, December 1932 internal passports stopped citizens switching jobs freely, and 1940 labour decrees punished brief lateness or absenteeism with heavy fines or imprisonment. While Stakhanovite heroes won medals and bonus pay for breaking coal targets, ordinary workers faced impossible quotas and dangerous machinery. Women shouldered exhausting double shifts, working full factory hours before queueing endlessly for groceries and managing households after the 1936 Great Retreat banned abortion and restricted divorce.",
+                "Outside privileged city circles, consequences turned catastrophic. Collectivisation shattered rural communities, deported millions labelled kulaks, and triggered the devastating 1932 to 1933 famine across Ukraine and southern Russia. Surviving peasants remained effectively tied to collective farms with minimal pay and zero internal passports. Ethnic minorities faced relentless Russification in schooling alongside terrifying forced removals such as the 1937 deportation of Soviet Koreans. Overhanging every workplace, police terror and the Great Purges sent millions of ordinary citizens to freezing Gulag labour camps on fabricated charges.",
+                "Overall, most Soviet people did not benefit overall between 1928 and 1941. Genuine gains in employment, literacy, healthcare, and public pride lifted life for a minority of loyal city dwellers and created industrial strength vital for later war survival. Yet measured by everyday wellbeing and human freedom, devastating famine, cramped living conditions, coerced labour, and pervasive state terror heavily outweighed those advances for the majority of citizens."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

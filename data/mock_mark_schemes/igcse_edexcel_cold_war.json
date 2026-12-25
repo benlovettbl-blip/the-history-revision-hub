@@ -1,0 +1,345 @@
+{
+  "unit_id": "igcse_edexcel_cold_war",
+  "board": "edexcel_4hi1",
+  "option_code": "4HI1/01 Opt 6",
+  "unit_title": "A world divided: superpower relations, 1943–72",
+  "spec_boundary": "1943–1972",
+  "mocks": [
+    {
+      "id": "igcse_edexcel_cold_war_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — 4HI1/01 Opt 6 (Origins & Early Cold War)",
+      "paper_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_1_paper.html",
+      "ms_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_cold_war/igcse_edexcel_cold_war_mock_1_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set A: Ideology, Tehran, Marshall Plan & the Division of Europe (1943–1949)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "At Tehran, Roosevelt, Churchill, and Stalin managed to pose smiling together for photographers, united by the urgent task of defeating Hitler. Behind the warm toasts, however, quiet suspicion lingered around the table. Stalin pressed impatiently for an Allied landing in France to relieve his exhausted armies, while Churchill worried openly about Soviet troops advancing too far into Eastern Europe. Cooperation existed, yet it rested on shared enemies rather than shared trust."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about the relationship between the Big Three at the Tehran Conference in November 1943? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: cooperation was genuine for wartime survival yet fragile, tense, and undermined by hidden mistrust.",
+                "Surface unity: 'smiling together', 'warm toasts', and 'united by the urgent task' depict deliberate public friendliness.",
+                "Sharp tonal shift: 'Behind the warm toasts, however' signals tension lying underneath the polite photographs.",
+                "Suspicious diction: 'quiet suspicion lingered', 'pressed impatiently', and 'worried openly' reveal clashing priorities over Europe.",
+                "Closing balance: 'shared enemies rather than shared trust' summarises a cautious, sceptical judgement while omitting agreed military details."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives the impression that Big Three unity at Tehran was cordial on the surface yet strained underneath by deep mistrust. Opening phrases such as 'smiling together for photographers', 'united by the urgent task', and 'warm toasts' show genuine practical cooperation while fighting a common enemy.",
+                "However, the contrast 'Behind the warm toasts, however' immediately introduces a cautious, sceptical tone. Words like 'quiet suspicion lingered', 'pressed impatiently', and 'worried openly' portray leaders pulling in opposing directions over France and Eastern Europe. Closing with the balanced verdict 'shared enemies rather than shared trust' reinforces the author's doubt about lasting friendship. Selecting personal tensions while omitting practical agreements made at Tehran leaves an impression of a temporary alliance held together by necessity."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of the Truman Doctrine and Marshall Plan of 1947–48 on Europe and superpower relations.",
+              "indicative_content": [
+                "Effect 1: rapid Western European economic recovery and active US commitment to containment of Communism.",
+                "$400 million aid to Greece and Turkey in 1947 plus roughly $13 billion in Marshall Aid weakened local Communist parties.",
+                "Effect 2: hardened economic and political division of Europe into rival Western and Soviet blocs.",
+                "Stalin rejected Marshall Aid as dollar imperialism and barred Eastern European satellites from accepting US dollars.",
+                "Soviet counter-measures: Cominform formed in 1947 and Comecon in 1949 locked Eastern economies and politics firmly under Moscow."
+              ],
+              "wagoll_paragraphs": [
+                "One major effect of the Truman Doctrine and Marshall Plan was rapid Western European recovery backed by a permanent US policy of containment. Following Truman's March 1947 pledge to aid free peoples resisting Communism, Washington sent $400 million to Greece and Turkey before offering roughly $13 billion in Marshall Aid from 1948. Factories, railways, and farms rebuilt quickly across Western Europe. Consequently, living standards improved and voters lost appetite for domestic Communist parties in France and Italy.",
+                "A second major effect was the sharp hardening of Europe's split into two hostile blocs. Stalin dismissed Marshall Aid as American dollar imperialism designed to buy influence along Soviet borders, forbidding satellite states such as Poland and Czechoslovakia from applying. In direct response, Moscow created Cominform in 1947 to tighten political loyalty among Communist parties and Comecon in 1949 to bind Eastern European economies together. As a result, wartime cooperation ended decisively, cementing economic and ideological rivalry across the continent."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Ideological differences between the USA and the USSR were more important than the Yalta and Potsdam conferences in causing the Cold War by 1946.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Capitalism and democracy versus Communism",
+                    "Disagreements over Poland and Germany in 1945"
+                  ],
+                  "indicative_content": [
+                    "Criterion: distinguish long-term root causes of suspicion from immediate wartime triggers exposing distrust in 1945–46.",
+                    "Bullet 1: capitalist democracy and private property vs one-party Marxism-Leninism; legacy of 1917 Revolution and Western intervention.",
+                    "Bullet 2: Yalta Feb 1945 promises vs Potsdam July 1945 clashes over Poland, German reparations, Truman replacing Roosevelt, and atomic bomb.",
+                    "Third aspect: 1946 warning reports and speeches — Kennan's Long Telegram, Novikov Telegram, and Churchill's Iron Curtain speech.",
+                    "Balanced verdict: ideology was more important overall because it turned negotiable disputes over Poland and Germany into permanent rivalry."
+                  ],
+                  "wagoll_paragraphs": [
+                    "By 1946, the wartime Grand Alliance between Washington and Moscow had fractured into bitter hostility. Although the Yalta and Potsdam conferences dragged concrete disputes into the open, deep ideological differences were more important overall because they poisoned mutual trust long before 1945 and made lasting compromise virtually impossible.",
+                    "Ideological opposition divided the USA and USSR fundamentally. America championed capitalist free markets, private enterprise, and multi-party democracy, while the Soviet Union followed Marxist-Leninist Communism built on state ownership, one-party rule, and tight censorship. Each superpower viewed its own system as morally superior and assumed the other sought global expansion. Memories of Western intervention against the Bolsheviks after 1917 kept Soviet leaders suspicious, whereas Americans distrusted Stalin's totalitarian dictatorship and brutal purges.",
+                    "Even so, the Yalta and Potsdam conferences converted abstract suspicion into sharp diplomatic confrontation. At Yalta in February 1945, Stalin promised free elections in liberated Poland and agreed roughly on dividing Germany. By Potsdam in July 1945, however, Red Army troops remained across Eastern Europe installing Communist governments, and fierce clashes erupted over German reparations. Crucially, the more blunt Harry Truman replaced Franklin Roosevelt and told Stalin vaguely about a powerful new atomic bomb, convincing Moscow that Washington meant to intimidate it.",
+                    "A third factor hardening the Cold War during 1946 was the clash of official intelligence telegrams and dramatic public speeches. In February 1946, American diplomat George Kennan sent the Long Telegram warning Washington that the USSR was inherently expansionist and had to be firmly contained. In reply, the Soviet Novikov Telegram depicted America as aggressively chasing global dominance after winning the war. Winston Churchill's March 1946 Iron Curtain speech in Fulton then publicly framed Europe as already split behind Soviet control, pushing both governments further towards rigid, hostile defensive stances.",
+                    "Overall, I agree with the statement. Yalta, Potsdam, and the 1946 telegrams provided the immediate triggers and timetable for diplomatic breakdown once Hitler fell. Yet without the deep ideological gulf between capitalist democracy and Soviet Communism, leaders could likely have negotiated practical deals over Poland, borders, and German industry. Ideology ensured every disagreement felt like a threat to survival, laying the real foundation of the Cold War."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘The Berlin Airlift of 1948–49 was a greater success for the Western Allies than the creation of NATO in 1949.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Allied airlift flights supplying West Berlin",
+                    "Formation of NATO and West Germany in 1949"
+                  ],
+                  "indicative_content": [
+                    "Criterion: compare short-term symbolic crisis victory in 1948–49 against lasting strategic security architecture over subsequent decades.",
+                    "Bullet 1: Stalin's June 1948 blockade cut land links; 275,000+ Allied flights delivered food, coal, and medicine until Stalin lifted blockade May 1949.",
+                    "Bullet 2: NATO signed April 1949 by twelve nations committing to collective defence, overturning US isolationism permanently.",
+                    "Third aspect: permanent political split of Germany — West Germany formed May 1949 followed by East Germany October 1949.",
+                    "Balanced verdict: NATO was the greater long-term success, while the Berlin Airlift secured the decisive immediate triumph."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Stalin's Berlin Blockade of June 1948 triggered the first direct standoff of the Cold War. Both the Berlin Airlift and the creation of NATO strengthened Western unity while embarrassing Moscow, yet NATO proved the greater long-term success because it locked American military protection permanently into Western Europe.",
+                    "The Berlin Airlift delivered an extraordinary immediate triumph for the Western Allies. After Britain, France, and the USA united their zones and introduced the Deutschmark, Stalin severed road, rail, and canal routes into West Berlin. Refusing either to surrender Berlin or risk war with armed convoys, Truman and Attlee mounted a massive airlift lasting nearly eleven months. Roughly 275,000 flights supplied over two million tonnes of food, coal, and medicine. By May 1949, Stalin admitted defeat and reopened land routes without a single shot fired, boosting Western prestige worldwide.",
+                    "On the other hand, creating NATO in April 1949 achieved far deeper strategic security. Twelve Western nations including the USA, Britain, France, and Canada signed a permanent peacetime alliance pledging that an attack on one meant an attack on all. That commitment reversed decades of traditional American isolationism and guaranteed US troops, bases, and nuclear deterrence in Europe against any future Soviet advance.",
+                    "A third significant outcome was the formal political division of Germany itself, turning temporary occupation zones into rival Cold War states. Confidence gained from the successful airlift helped the Western Allies unite Bizonia and the French zone into the democratic Federal Republic of Germany in May 1949, complete with its own constitution and booming free-market economy. Stalin retaliated swiftly by establishing the Communist German Democratic Republic in October 1949. That permanent split turned West Berlin into a prosperous Western showcase while fixing the armed Cold War frontier directly across central Europe for the next forty years.",
+                    "Overall, I disagree with the statement. The Berlin Airlift won the urgent crisis of 1948–49 brilliantly, turning West Berlin into a potent symbol of Western resolve and forcing Stalin to back down. Nevertheless, NATO proved a greater lasting achievement because it reshaped global defence permanently, binding Western Europe and the USA together for decades beyond 1949."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_cold_war_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — 4HI1/01 Opt 6 (Arms Race, Berlin & Cuba)",
+      "paper_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_2_paper.html",
+      "ms_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_cold_war/igcse_edexcel_cold_war_mock_2_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set B: Peaceful Coexistence, Berlin Wall & Cuban Missile Crisis (1953–1962)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "Berliners woke on Sunday 13 August 1961 to a shocking sight: rolls of sharp barbed wire slicing straight through streets, tram lines, and back gardens. Within days, concrete slabs replaced the wire, watched over by armed East German guards. Khrushchev boasted the barrier kept Western spies out, yet Western reporters noticed every rifle barrel faced inwards towards East Berliners desperate to leave. Overnight, a city became a concrete scar separating mothers from sons."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about the building of the Berlin Wall in August 1961? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: the Berlin Wall was a sudden, violent, oppressive barrier designed to trap citizens rather than protect them.",
+                "Shocking imagery: 'shocking sight' and 'sharp barbed wire slicing straight through' convey brutality and abrupt disruption.",
+                "Irony mocking Soviet claims: juxtaposing Khrushchev's boast against 'every rifle barrel faced inwards' undermines official excuses.",
+                "Emotional closing metaphor: 'concrete scar separating mothers from sons' builds strong sympathy for divided ordinary families.",
+                "Content selection: focusing solely on hardship and Western reporters' observations omits any East German perspective."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives a starkly hostile impression of the Berlin Wall as a cruel prison rather than a defensive shield. Opening with 'shocking sight' and 'sharp barbed wire slicing straight through streets, tram lines, and back gardens' conveys sudden violence tearing through ordinary neighbourhoods without warning.",
+                "Furthermore, the extract uses sharp irony to dismiss Soviet claims. Placing Khrushchev's boast that it kept spies out right beside Western reporters noticing 'every rifle barrel faced inwards towards East Berliners desperate to leave' exposes the barrier as dishonest oppression. Finishing with the emotional metaphor 'a concrete scar separating mothers from sons' wins sympathy for trapped families. Selecting family grief and inward-pointing guns while omitting any Soviet security motive reinforces firm condemnation."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of the Cuban Missile Crisis of October 1962 on superpower relations.",
+              "indicative_content": [
+                "Effect 1: shock over nearing nuclear war spurred safer communication and early arms-control agreements in 1963.",
+                "Direct Moscow–Washington Hotline installed June 1963 and Limited Test Ban Treaty signed August 1963.",
+                "Effect 2: contrasting impacts on leadership standing and a sustained Soviet push towards nuclear equality.",
+                "Kennedy gained prestige while Khrushchev looked weak after removing missiles publicly despite a secret Turkey missile deal.",
+                "Long-term consequence: humiliation helped rival Soviet leaders oust Khrushchev in 1964 and accelerated missile building."
+              ],
+              "wagoll_paragraphs": [
+                "One major effect of the October 1962 Cuban Missile Crisis was an urgent shift towards faster communication and early nuclear restraint. Terrified at how narrowly slow diplomatic telegrams had nearly sparked nuclear war during the thirteen days, Washington and Moscow installed a direct teletype Hotline in June 1963. Shortly afterwards, in August 1963, the USA, USSR, and Britain signed the Limited Test Ban Treaty outlawing nuclear tests in the atmosphere, underwater, and in space. Consequently, relations cooled noticeably during the mid-1960s.",
+                "A second major effect was a shift in superpower prestige paired with a determined arms build-up. President Kennedy emerged strengthened after visibly securing the removal of Soviet missiles from Cuba. Conversely, Khrushchev looked defeated because the deal pulling American Jupiter missiles out of Turkey remained secret. As a result, Soviet elites lost confidence in his judgement, helping push him from power in 1964, while Moscow resolved never to be outgunned again and built nuclear stockpiles rapidly towards parity."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Khrushchev’s decision to build the Berlin Wall in 1961 was a victory for the Soviet Union.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The refugee crisis leaving East Germany",
+                    "International reaction and Cold War propaganda"
+                  ],
+                  "indicative_content": [
+                    "Criterion: separate immediate practical survival of East Germany and crisis stability from long-term propaganda damage.",
+                    "Bullet 1: 2.7 to 3 million East Germans fled 1949–61, crippling economy via skilled brain drain; wall sealed border instantly.",
+                    "Bullet 2: severe propaganda defeat showing Communism needed barbed wire to keep citizens in; Kennedy's 1963 West Berlin speech.",
+                    "Third aspect: reduced immediate risk of nuclear war over Berlin after the 1958 ultimatum and tense June 1961 Vienna Summit.",
+                    "Balanced verdict: short-term practical victory yet enduring moral and propaganda defeat for the USSR."
+                  ],
+                  "wagoll_paragraphs": [
+                    "By summer 1961, mass emigration through West Berlin threatened to collapse East Germany completely. Judged strictly as an emergency move to rescue an allied regime and avoid war, the Berlin Wall solved an urgent problem for Khrushchev. Judged by world opinion and ideological credibility, however, it inflicted a devastating propaganda defeat.",
+                    "In practical economic terms, the wall delivered real short-term relief for Moscow and Walter Ulbricht's government. Between 1949 and 1961, roughly 2.7 million to 3 million East Germans escaped through open Berlin crossings, draining away young doctors, engineers, teachers, and skilled factory hands. That steady brain drain humiliated East German leadership and stalled industrial output. Sealing the sector boundary in August 1961 halted refugee losses almost overnight, giving East Germany a captive, stable workforce that allowed steady economic recovery across the 1960s.",
+                    "Strategically, building the wall also defused an explosive risk of superpower war. Following Khrushchev's harsh 1958 ultimatum demanding Western withdrawal and the bruising June 1961 Vienna Summit with President Kennedy, fears grew that Soviet troops might seize West Berlin outright. By fencing off only East Berlin, Khrushchev probed Western resolve cautiously without invading Allied zones. Although Kennedy protested publicly and sent extra troops down the autobahn, he accepted privately that a wall remained far preferable to nuclear war.",
+                    "Yet in propaganda and moral terms, the Berlin Wall proved disastrous for Soviet standing worldwide. Free societies pointed instantly to watchtowers, coiled barbed wire, minefields, and armed guards carrying shoot-to-kill orders as striking proof that Communism could survive only by imprisoning its own citizens inside its borders. Refugees still risked their lives tunnelling underneath or leaping from tenement windows, generating unforgettable headlines abroad. President Kennedy captured this decisive victory during his June 1963 West Berlin visit, winning roaring crowds by pledging unwavering Western solidarity with free Berliners right beside the concrete divider.",
+                    "Overall, I only partly agree with the statement. As a short-term tactical fix, the wall rescued East Germany economically and lowered immediate flashpoint danger around Berlin without sacrificing Soviet control. Over the long run, however, it became the defining symbol of Soviet repression, severely undermining Communist legitimacy worldwide until its joyful collapse in November 1989."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘The arms race during the 1950s made the Cold War more dangerous than it had been in the 1940s.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The hydrogen bomb and long-range missiles",
+                    "Khrushchev’s peaceful coexistence and summits"
+                  ],
+                  "indicative_content": [
+                    "Criterion: weigh destructive capacity and speed of nuclear war against diplomatic caution and direct summit talks.",
+                    "Bullet 1: US hydrogen bomb 1952, Soviet 1953, Sputnik and ICBM 1957 created Mutually Assured Destruction within minutes.",
+                    "Bullet 2: post-Stalin thaw, peaceful coexistence, Geneva 1955 summit, Khrushchev's 1959 US visit, though shattered by 1960 U-2 crisis.",
+                    "Third aspect: militarised opposing alliances — West Germany joined NATO 1955, prompting Warsaw Pact 1955 and 1956 Hungary clash.",
+                    "Balanced verdict: largely agree because terrifying 1950s weaponry multiplied the catastrophic cost of any single miscalculation."
+                  ],
+                  "wagoll_paragraphs": [
+                    "During the 1950s, both superpowers poured immense wealth into deadlier nuclear weapons and intercontinental missiles. Because either side could now devastate entire cities within half an hour, the Cold War grew objectively far more dangerous, even though terror of mutual ruin also encouraged cautious summit diplomacy.",
+                    "The scale of weaponry in the 1950s dwarfing the 1940s made danger vastly greater. Only America possessed atomic bombs during most of the 1940s, ending briefly when the USSR tested its first in 1949. By contrast, America detonated a far more destructive hydrogen bomb in 1952, matched by the Soviets in 1953. In 1957, Moscow launched Sputnik and tested the first intercontinental ballistic missile, ending geographical safety for American cities. Growing arsenals locked both sides into Mutually Assured Destruction, meaning one radar glitch or rash order threatened civilisational ruin.",
+                    "Armed European alliances deepened this military hazard. West Germany entered NATO in May 1955, prompting Khrushchev to launch the rival Warsaw Pact days later. Rather than isolated Berlin disputes, two tightly integrated nuclear blocs now stared across the Iron Curtain. When Soviet tanks crushed the 1956 Hungarian Uprising, Western leaders stayed out strictly because risking intervention meant risking nuclear catastrophe.",
+                    "Even so, the 1950s also introduced encouraging diplomatic restraint that had been largely absent during Stalin's grim late 1940s. After Stalin died in March 1953, Khrushchev championed peaceful coexistence, openly acknowledging that rival capitalist and Communist superpowers had to negotiate rather than stumble into mutual annihilation. Superpower leaders met face to face at Geneva in 1955 for the first time in a decade, and Khrushchev toured American farms and cities warmly during 1959. Admittedly, Soviet forces shooting down Gary Powers's American U-2 spy plane wrecked the May 1960 Paris Summit, proving deep mistrust still simmered fiercely beneath summit smiles and hopeful newspaper headlines.",
+                    "Overall, I largely agree with the statement. The 1940s witnessed intense early crises including the Berlin Blockade, yet weapon limits restricted catastrophic speed. Despite promising peaceful coexistence talks and the 1955 Geneva thaw, hydrogen bombs, ballistic missiles, and opposing military pacts made the 1950s far more perilous because every fresh flashpoint risked instant global destruction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_cold_war_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — 4HI1/01 Opt 6 (Czechoslovakia & Détente)",
+      "paper_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_3_paper.html",
+      "ms_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_cold_war/igcse_edexcel_cold_war_mock_3_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set C: Prague Spring, Brezhnev Doctrine & Superpower Détente (1968–1972)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "In the spring of 1968, Prague felt like a city waking from a long grey winter. Alexander Dubček lifted harsh censorship, promised citizens freedom to travel abroad, and spoke warmly of socialism with a human face. Writers debated openly in cafés while students cheered hopes of fair courts and honest trade unions. Yet in Moscow, Brezhnev watched every headline with growing alarm, convinced that one relaxed border would unravel the entire Warsaw Pact."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about the Prague Spring reforms in Czechoslovakia in 1968? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: hopeful, peaceful, popular reforms offering fresh freedom, yet shadowed by growing Soviet threat.",
+                "Opening simile: 'like a city waking from a long grey winter' portrays earlier life as cold and stifling.",
+                "Warm, optimistic diction: 'lifted harsh censorship', 'spoke warmly', 'debated openly', and 'cheered hopes' highlight enthusiasm.",
+                "Sharp closing pivot: 'Yet in Moscow' shifts straight to tension and 'growing alarm'.",
+                "Selection choice: framing innocent cafés against Moscow's fear foreshadows threat while omitting internal critics inside Czechoslovakia."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives a hopeful, uplifting impression of the Prague Spring as a peaceful burst of fresh freedom. Opening with the simile 'like a city waking from a long grey winter' implies earlier rule felt dull and oppressive. Warm, positive phrases such as 'lifted harsh censorship', 'spoke warmly of socialism with a human face', 'debated openly in cafés', and 'cheered hopes' present Dubček's reforms as joyful, humane, and enthusiastically backed by ordinary writers and students.",
+                "However, the pivot 'Yet in Moscow' shifts abruptly into tension and foreboding. Showing Brezhnev watching 'with growing alarm' and fearing 'one relaxed border would unravel the entire Warsaw Pact' suggests the reforms felt dangerous to Soviet eyes. Selecting joyful openness alongside Moscow's alarm, without mentioning local opponents, creates a stark impression of innocent optimism threatened by anxious power."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of the Moscow–Washington Hotline and Limited Test Ban Treaty of 1963 on superpower relations.",
+              "indicative_content": [
+                "Effect 1: rapid, reliable direct crisis communication reducing danger of accidental nuclear war.",
+                "Installed June 1963 after Cuban Missile Crisis telegram delays showed leaders needed instant contact.",
+                "Effect 2: first meaningful arms-control cooperation limiting radioactive fallout and paving the way towards Détente.",
+                "August 1963 treaty signed by USA, USSR, and Britain outlawed atmospheric, underwater, and outer-space tests.",
+                "Long-term consequence: built modest diplomatic trust enabling the 1968 Non-Proliferation Treaty despite continuing missile stocks."
+              ],
+              "wagoll_paragraphs": [
+                "One direct effect was far safer, quicker communication between the White House and Kremlin during emergencies. The slow, confusing telegram exchanges of the October 1962 Cuban Missile Crisis had exposed terrifying risks of misreading intentions. By installing the direct teletype Hotline in June 1963, presidents and Soviet leaders could message each other within minutes during tense moments. Consequently, the danger of accidental nuclear war caused by delay or misunderstanding fell sharply.",
+                "A second major effect was establishing early practical cooperation on nuclear testing and laying foundations for Détente. Signed in August 1963 by the USA, USSR, and Britain, the Limited Test Ban Treaty prohibited nuclear explosions above ground, underwater, and in outer space. This forced tests underground, reduced harmful global fallout, and proved rivals could still negotiate enforceable treaties despite sharp ideology. Although both superpowers continued expanding missile arsenals, this breakthrough helped build diplomatic trust towards the 1968 Nuclear Non-Proliferation Treaty and early 1970s arms talks."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Mutual fear of nuclear war was the main reason both superpowers moved towards Détente between 1969 and 1972.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The cost of the nuclear arms race and Vietnam",
+                    "Nixon’s visit to China and SALT 1"
+                  ],
+                  "indicative_content": [
+                    "Criterion: separate background fear operating since 1962 from acute economic and diplomatic triggers shaping 1969–72 timing.",
+                    "Bullet 1: Vietnam drained US budgets and sparked protests; Soviet military spending starved consumer goods and agriculture.",
+                    "Bullet 2: Nixon's Feb 1972 Beijing visit exploited the Sino-Soviet split, pressuring Brezhnev into the May 1972 Moscow summit and SALT 1.",
+                    "Third aspect: nuclear parity by 1969 and lingering post-Cuba dread encouraged stabilising arms limits through SALT 1 and ABM Treaty.",
+                    "Balanced verdict: partly agree — nuclear fear underpinned caution, yet economic strain and triangular China diplomacy drove timing."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1969 and 1972, Washington and Moscow moved deliberately away from confrontation towards Détente, summits, and formal arms control. Mutual fear of nuclear war provided an essential background motive, yet pressing economic costs and clever triangular diplomacy with China drove the actual timing of agreements just as powerfully.",
+                    "Fear of nuclear disaster certainly encouraged both superpowers to stabilise the arms race. After the Cuban Missile Crisis exposed how easily catastrophe could happen, leaders recognised unchecked missile expansion brought immense hazard. By 1969, the USSR had achieved rough nuclear parity with America, removing either side's incentive to seek an impossible knockout strike. Signing SALT 1 and the Anti-Ballistic Missile Treaty in May 1972 froze key missile launchers and signalled shared willingness to manage deterrence safely rather than risk fatal miscalculation.",
+                    "However, severe economic strain made Détente financially urgent for both capitals. America's draining involvement in the Vietnam War cost billions, fuelled inflation, and divided society with bitter protests; President Nixon needed lower defence spending and Soviet help negotiating peace. Equally, Moscow poured huge shares of wealth into tanks and missiles while ordinary citizens faced empty shop shelves, weak farms, and stagnating living standards. Reducing weapons spending promised relief plus access to Western grain shipments and industrial technology.",
+                    "A third decisive trigger was Richard Nixon and Henry Kissinger's strategic opening to Communist China. Exploiting the bitter Sino-Soviet split that had flared into deadly armed border clashes along the Ussuri River during 1969, Nixon flew dramatically to Beijing in February 1972 to repair relations with Mao Zedong. That bold manoeuvre alarmed Brezhnev deeply: fearing Washington and Beijing might form a hostile partnership against Moscow's borders, the Soviet leader hurried to welcome Nixon warmly to the Kremlin just three months later and finalise SALT 1.",
+                    "Overall, I only partly agree with the statement. Fear of nuclear war after 1962 laid lasting groundwork and made formal limits logical once rough parity arrived. Nevertheless, nuclear dread alone had not delivered summits throughout the 1960s. What truly pushed both superpowers together specifically between 1969 and 1972 was acute economic pressure from Vietnam and Soviet stagnation combined with Nixon's skilful exploitation of the rift with China."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘The Prague Spring of 1968 was more damaging to the Soviet Union than the Hungarian Uprising of 1956.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Brezhnev Doctrine and splits among Communists",
+                    "Western criticism and loss of trust in Soviet rule"
+                  ],
+                  "indicative_content": [
+                    "Criterion: compare immediate bloodshed and global shock in 1956 against lasting fractures inside global Communism after 1968.",
+                    "Bullet 1: 500,000 Warsaw Pact troops invaded Aug 1968; Brezhnev Doctrine openly declared force; China, Romania, and Yugoslavia split harshly.",
+                    "Bullet 2: Western criticism condemned crushing peaceful reform, delaying US-Soviet talks briefly and crushing hopes of internal reform.",
+                    "Third aspect: Hungary 1956 caused far heavier bloodshed with ~20,000 dead, Nagy's execution, and mass resignations from Western Communist parties.",
+                    "Balanced verdict: slightly agree long-term on Communist unity, though Hungary caused deeper immediate shock and casualties."
+                  ],
+                  "wagoll_paragraphs": [
+                    "In both 1956 and 1968, Soviet-led armies crushed reform movements inside Eastern Europe to safeguard Warsaw Pact control. Measuring immediate bloodshed and global outrage, Hungary struck harder first, yet the Prague Spring inflicted deeper, longer-lasting fractures inside world Communism itself.",
+                    "Hungary in 1956 caused ferocious immediate damage to Soviet prestige around the world. When reformist leader Imre Nagy pledged free multi-party elections and withdrawal from the Warsaw Pact, Khrushchev sent tanks into Budapest in November 1956. Bitter street fighting killed roughly 20,000 Hungarians and drove 200,000 refugees abroad before Nagy was secretly executed in 1958. Coming barely months after Khrushchev promised de-Stalinisation and peaceful coexistence, the brutality shocked global opinion, disgusted Western socialists, and triggered mass resignations from Communist parties across Britain, France, and Italy.",
+                    "Czechoslovakia in 1968 unfolded with far less bloodshed because Alexander Dubček ordered passive resistance, yet it severely fractured Communist unity. Roughly 500,000 Warsaw Pact troops marched into Prague in August to extinguish socialism with a human face, even though Dubček promised loyalty to the Pact. Worse still for Moscow, the resulting Brezhnev Doctrine openly admitted Eastern European sovereignty lasted only while Soviet tanks approved. Romania, Yugoslavia, and Albania condemned the invasion sharply, while China feared Moscow might apply the same doctrine against Beijing, fuelling violent Sino-Soviet border clashes in 1969.",
+                    "A third factor was Western reaction and deepening disillusionment across Eastern Europe itself. Although Western governments protested fiercely at the United Nations and briefly delayed planned strategic arms talks in 1968, President Nixon soon resumed Détente because global nuclear stability outweighed regional outrage. Inside Eastern Europe, however, crushing Alexander Dubček's peaceful reforms shattered the final dream that Communism could humanise itself from within. Dissidents grew convinced that Soviet rule rested permanently on bayonets, sowing quiet bitterness that eventually resurfaced strongly during the late 1980s.",
+                    "Overall, I slightly agree with the statement when judged by lasting strategic damage. Hungary 1956 inflicted worse immediate violence, casualties, and hypocrisy after Khrushchev's thaw. Yet Prague 1968 proved harder to repair over time because the Brezhnev Doctrine shattered trust among fellow Communist states—especially driving China closer towards Washington—and destroyed any lingering hope of peaceful reform inside the Soviet bloc."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

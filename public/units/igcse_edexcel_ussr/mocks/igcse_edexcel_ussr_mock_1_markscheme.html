@@ -1,143 +1,534 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 1 — 4HI1/01 Opt 5 (Power Struggle &amp; Industrialisation) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #991b1b; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #991b1b; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #991b1b; border-bottom: 1.5px solid #991b1b; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #991b1b; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #991b1b; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #991b1b; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #991b1b; background: #f1f5f9; border: 1px dashed #991b1b; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #991b1b; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #991b1b; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #991b1b; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #991b1b; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_ussr">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 1 — 4HI1/01 Opt 5 (Power Struggle &amp; Industrialisation) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 5 (2027–2029)</div>
-    <h1>Mock 1 — 4HI1/01 Opt 5 (Power Struggle &amp; Industrialisation) — Mark Scheme</h1>
-    <p>Dictatorship and conflict in the USSR, 1924–53 &bull; Pearson Edexcel 4HI1/01 Opt 5 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 5 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set A: Lenin’s Legacy, Leadership Struggle &amp; Five-Year Plans (1924–1941)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; What impression does the author give about Joseph Stalin’s methods during the leadership struggle of 1924–29? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The author gives the impression that Stalin was calm, patient, and clever compared with flashier rivals. Opening with the contrast between Trotsky’s &quot;thrilling speeches&quot; and Stalin working &quot;patiently behind closed office doors&quot; shows Stalin winning through quiet organisation rather than showmanship. Practical verbs like &quot;hired&quot;, &quot;checked&quot;, and &quot;moved&quot; present him as a careful planner who understood how the party machine worked.</p>
-      <p>Words such as &quot;outmanoeuvre&quot; and &quot;simply shifted position&quot; add a slightly calculating tone, suggesting Stalin put winning power ahead of fixed beliefs. Closing with his rivals &quot;isolated and powerless&quot; while &quot;the quiet bureaucrat&quot; took control emphasises how completely Stalin’s steady strategy triumphed. Focusing purely on office tactics while leaving out policy debates like Socialism in One Country reinforces the view of Stalin as a master organiser.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two effects of Lenin’s Testament on the Communist Party leadership struggle after January 1924.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major effect was that Stalin avoided immediate dismissal from his powerful post as General Secretary. Lenin’s Testament warned that Stalin had concentrated enormous power and suggested removing him. However, Lenin also criticised Trotsky, Zinoviev, and Kamenev for past mistakes. Fearful of looking weak and worried about Trotsky’s popularity, Zinoviev and Kamenev agreed to keep the Testament secret rather than publishing it at the Thirteenth Party Congress in May 1924.</p>
-      <p>A second effect was that secrecy strengthened Stalin’s position against his rivals. Because party members never read Lenin’s warning openly, Stalin stayed in office and continued appointing loyal supporters to voting committees. He also posed publicly as Lenin’s loyal pupil during the funeral, while using the Testament’s criticism of Trotsky to weaken him. By the time rivals tried to turn against Stalin later, he already controlled the votes needed to defeat them.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘Leon Trotsky’s own mistakes were the main reason Stalin defeated his rivals by 1929.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>When Lenin died in January 1924, Leon Trotsky looked like the obvious successor because he had led the Red Army during the Civil War. Yet within five years Stalin had defeated every rival. Trotsky certainly damaged his own chances through serious errors, but Stalin’s control of the party machine mattered even more in securing total victory.</p>
-      <p>Trotsky made costly personal and political mistakes. He missed Lenin’s funeral in January 1924 after receiving the wrong date from Stalin, leaving Stalin to act as chief mourner and claim Lenin’s mantle. Trotsky also alienated fellow Bolsheviks with an arrogant manner, and he had joined the party only in 1917 after years as a Menshevik. Many party members feared he might use his command of the Red Army to become a military dictator like Napoleon.</p>
-      <p>However, Stalin’s position as General Secretary gave him a decisive practical advantage. From 1922, Stalin appointed regional party secretaries, controlled memberships, and influenced who became voting delegates at party congresses. During the Lenin Enrolment, thousands of new working-class recruits joined who owed their positions to Stalin’s office. Whenever rivals challenged him in votes, Stalin could rely on packed majorities to shout them down and expel them.</p>
-      <p>A third key factor was Stalin’s flexible choice of policies and alliances. He backed Socialism in One Country, which appealed to tired Russians far more than Trotsky’s risky call for Permanent Revolution abroad. Cleverly, he first teamed up with Zinoviev and Kamenev to isolate Trotsky, then allied with Bukharin to defeat the Left Opposition, and finally turned against Bukharin and the Right Opposition in 1928–29.</p>
-      <p>Overall, I disagree with the statement. Trotsky’s mistakes made it easier to isolate him, and rivals like Zinoviev and Kamenev badly underestimated Stalin. Even without Trotsky’s errors, though, Stalin’s control of appointments, patronage, and popular slogans like Socialism in One Country was the strongest reason he beat every opponent by 1929.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘Stalin’s Five-Year Plans between 1928 and 1941 transformed the USSR into a modern industrial power despite terrible human cost.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>In 1928, Stalin launched the Five-Year Plans under Gosplan to turn a backward farming nation into an industrial giant able to defend itself against hostile capitalist states. Judged strictly by factory output and military survival, the plans achieved a massive transformation. Yet they also caused huge waste, poor quality, and immense human suffering.</p>
-      <p>Heavy industry expanded dramatically across the USSR. Coal, steel, oil, and electricity output rose sharply through gigantic new projects such as the steel city of Magnitogorsk, the Dnieper Dam, and the Moscow Metro. By 1941, the USSR produced far more machinery, tanks, tractors, and aircraft than in 1928. Moving new factories east of the Ural Mountains also proved vital when Germany invaded in 1941, helping Soviet industry outproduce Nazi Germany during the war.</p>
-      <p>On the other hand, Gosplan’s unrealistic targets created widespread chaos and waste. Managers faced arrest for missing quotas, so they often forged figures or rushed out faulty goods just to hit tonnage goals. Consumer goods such as shoes, clothes, and soap stayed painfully scarce, because Stalin poured money into heavy industry and defence rather than everyday comfort. Workers suffered strict discipline, internal passports from 1932, and harsh punishments for lateness or absenteeism.</p>
-      <p>The human cost fell hardest on forced labourers and ordinary families. Overcrowded barracks, poor safety, and rationing made city life harsh, even though slogans praised record-breaking workers like Alexei Stakhanov. Worse still, millions of prisoners in Gulag labour camps were worked to exhaustion in freezing mines and on projects such as the White Sea Canal, where thousands died from cold, hunger, and beatings.</p>
-      <p>Overall, I strongly agree with the statement. The plans were messy, wasteful, and cruelly enforced, and ordinary citizens paid heavily through cramped housing, shortages, and terror. Nevertheless, without that rapid industrial drive between 1928 and 1941, the USSR almost certainly could not have built the tanks and guns needed to defeat Nazi Germany.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_ussr&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 1 — 4HI1/01 Opt 5 (Power Struggle &amp; Industrialisation) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Dictatorship and conflict in the USSR, 1924–53 &bull; Boundary: 1924–1953</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/01 Opt 5</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set A: Lenin’s Legacy, Leadership Struggle &amp; Five-Year Plans (1924–1941)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract A <span class="ms-src-prov">&mdash; Practice extract: adapted historical overview for examination preparation.</span></div>
+          
+          <div class="ms-src-text">While rivals like Trotsky delivered thrilling speeches to packed halls, Stalin worked patiently behind closed office doors. As General Secretary, he quietly hired loyal clerks, checked party files, and moved his supporters into key local committees. Whenever an opponent pushed too hard, Stalin simply shifted position to outmanoeuvre them before the next vote. By 1929, his dramatic rivals stood isolated and powerless while the quiet bureaucrat held the party firmly in his hands.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="(a)" data-rubric-key="edexcel_4hi1.p1a_impression_6m">
+      <div class="q-header">
+        <h2>Question (a) — Extract Impression (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO4/AO3: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What impression does the author give about Joseph Stalin’s methods during the leadership struggle of 1924–29? You must use Extract A to explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Extract Impression Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statements mainly paraphrasing the extract.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains an impression backed by quotes with some comment on tone or language.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Analyses how tone, language choices, and content selection/emphasis convey an overall impression.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Overall impression: Stalin was patient, methodical, and calculating, defeating flashier rivals through quiet party organisation.</li>
+            <li>Opening contrast: Trotsky's 'thrilling speeches' juxtaposed with Stalin working 'patiently behind closed office doors' sets style against substance.</li>
+            <li>Organisational verbs: 'quietly hired', 'checked', and 'moved his supporters' portray careful bureaucratic control.</li>
+            <li>Slightly sly diction: 'simply shifted position to outmanoeuvre' hints at flexible opportunism rather than fixed principle.</li>
+            <li>Selection choice: highlighting 'quiet bureaucrat' winning completely omits ideological arguments to emphasise organisational skill.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_impression_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">129 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The author gives the impression that Stalin was calm, methodical, and quietly calculating compared with more theatrical rivals. Opening with the contrast between Trotsky's 'thrilling speeches to packed halls' and Stalin working 'patiently behind closed office doors' presents victory as a triumph of steady organisation over public showmanship. Practical verbs like 'hired', 'checked', and 'moved' build a picture of deliberate planning inside local committees.</p>
+            <p>At the same time, phrases such as 'simply shifted position' and 'outmanoeuvre' add a slightly sly, opportunistic tone, implying Stalin valued winning votes above rigid loyalty. Finishing with 'dramatic rivals stood isolated and powerless' while 'the quiet bureaucrat held the party firmly' underlines total success. Focusing strictly on office tactics while omitting wider policy debates leaves an impression of Stalin as a shrewd backstage organiser.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(b)" data-rubric-key="edexcel_4hi1.p1b_effects_8m">
+      <div class="q-header">
+        <h2>Question (b) — Explain Two Effects (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two effects of Lenin’s Testament on the Communist Party leadership struggle after January 1924.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Effects Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comments about effects with limited historical detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes effects or explains only ONE effect clearly (single effect capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Explaining only one effect caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Effect 1: suppressing the Testament allowed Stalin to survive as General Secretary despite Lenin urging his dismissal.</li>
+            <li>Because the document also criticised Trotsky, Zinoviev, and Kamenev, rivals voted against publishing it in May 1924.</li>
+            <li>Effect 2: keeping the warning secret weakened Stalin's opponents and strengthened Stalin's patronage over future Congress votes.</li>
+            <li>Zinoviev and Kamenev feared Trotsky's popularity more than Stalin, giving Stalin time to pack committees with loyalists.</li>
+            <li>Causal consequence: by the time rivals later challenged Stalin, he controlled the voting machine to defeat them.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_effects_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">165 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One crucial effect of Lenin's Testament was that Stalin avoided immediate dismissal from his post as General Secretary. Written shortly before Lenin died in January 1924, the Testament warned that Stalin held excessive power and recommended removing him. However, Lenin also criticised Trotsky's arrogance and reminded colleagues that Zinoviev and Kamenev had opposed the October 1917 uprising. Fearing embarrassment and worrying more about Trotsky taking power, Zinoviev and Kamenev persuaded the Thirteenth Party Congress in May 1924 to keep the document secret, saving Stalin's career.</p>
+            <p>A second major effect was that secrecy tipped the entire power struggle steadily in Stalin's favour. Because rank-and-file members never read Lenin's warning openly, Stalin retained full control of party appointments and promotions throughout 1924 and beyond. He continued recruiting loyal supporters to key committees while pointing quietly to Lenin's criticisms of Trotsky. Consequently, when Zinoviev and Kamenev eventually realised Stalin's real danger and turned against him, he already commanded packed Congress majorities strong enough to outvote and isolate them.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(c)" data-rubric-key="edexcel_4hi1.p1c_essay_16m">
+      <div class="q-header">
+        <h2>Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluation Essay (EITHER/OR) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes events or offers basic explanations with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘Leon Trotsky’s own mistakes were the main reason Stalin defeated his rivals by 1929.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Trotsky’s missed funeral and arrogance &bull; Stalin’s role as General Secretary <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Criterion: compare rivals' self-inflicted errors against Stalin's structural control of appointments and strategic policy shifts.</li>
+            <li>Bullet 1: Trotsky missed Lenin's Jan 1924 funeral, appeared arrogant, joined Bolsheviks only in 1917, and sparked fears of military rule.</li>
+            <li>Bullet 2: as General Secretary from 1922, Stalin appointed regional secretaries, steered the Lenin Enrolment, and packed voting Congresses.</li>
+            <li>Third aspect: Stalin's ideological appeal via Socialism in One Country and ruthless shifting alliances with Zinoviev, Kamenev, then Bukharin.</li>
+            <li>Balanced verdict: disagree — Trotsky's mistakes helped, yet Stalin's party patronage and popular policy choices proved decisive.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">361 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>When Lenin died in January 1924, Leon Trotsky appeared the natural heir after leading the Red Army to Civil War victory. Yet within five years Stalin outlasted every rival. Trotsky's personal and political mistakes certainly opened doors for his enemies, but Stalin's command of the party machine mattered far more in guaranteeing total victory.</p>
+            <p>Trotsky committed several damaging errors that isolated him early. Famously, he missed Lenin's January 1924 funeral after accepting the wrong date from Stalin, enabling Stalin to act as chief mourner and present himself as Lenin's loyal pupil. Furthermore, Trotsky often came across as impatient and arrogant towards party colleagues, failed to speak up when Lenin's Testament was suppressed, and remained distrusted as an ex-Menshevik who had joined the Bolsheviks only in 1917. Many feared the brilliant Red Army commander might seize military dictatorship like Napoleon.</p>
+            <p>However, Stalin's institutional grip as General Secretary from 1922 handed him a decisive practical advantage. He appointed local and regional party secretaries, monitored personal files, and shaped who attended voting Party Congresses. During the Lenin Enrolment, thousands of new working-class members entered the party, largely grateful to Stalin's Secretariat for status and promotion. Whenever opponents attacked Stalin's policies, packed delegate majorities reliably voted them down and silenced debate.</p>
+            <p>A third vital factor was Stalin's ideological flexibility and cunning alliance-building throughout the 1920s. Whereas Trotsky preached risky Permanent Revolution encouraging foreign upheavals, Stalin backed Socialism in One Country, appealing strongly to exhausted Russians desperate for domestic recovery, security, and national pride. Tactically, Stalin never stuck to rigid friendships: he first teamed up with Zinoviev and Kamenev inside the Triumvirate to crush Trotsky, then joined Bukharin to defeat the Left Opposition, before reversing economic policy suddenly to back collectivisation and remove Bukharin's Right Opposition between 1928 and 1929.</p>
+            <p>Overall, I disagree with the statement. Trotsky's blunders and rivals' habit of underestimating Stalin clearly smoothed his path, exposed divisions among Old Bolsheviks, and accelerated Trotsky's eventual exile in 1929. Yet even if Trotsky had behaved tactfully throughout 1924, Stalin's tight control over patronage, voting lists, shifting alliances, and a reassuring message matching Russia's mood remained the strongest reason he defeated every opponent decisively by 1929.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘Stalin’s Five-Year Plans between 1928 and 1941 transformed the USSR into a modern industrial power despite terrible human cost.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Targets set by Gosplan for heavy industry &bull; Living conditions and forced labour <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Criterion: balance verifiable heavy-industrial output and wartime survival against inefficiency, shortages, and immense human suffering.</li>
+            <li>Bullet 1: Gosplan quotas built Magnitogorsk, Dnieper Dam, Moscow Metro; sharp rises in coal, steel, oil, electricity, tanks, and Urals plants.</li>
+            <li>Bullet 2: overcrowded barracks, rationing, internal passports 1932, absent consumer goods, and lethal Gulag labour on projects like White Sea Canal.</li>
+            <li>Third aspect: systemic waste, forged figures, faulty goods caused by punishing managers harshly for missed quotas.</li>
+            <li>Balanced verdict: strongly agree — waste and cruelty were colossal, yet output enabled Soviet industrial survival against Nazi Germany.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">350 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Launching the Five-Year Plans in 1928, Stalin vowed to turn a largely peasant economy into a modern industrial superpower within a decade. Measured by heavy-industry output and survival in war, the transformation was staggering, yet it was achieved through severe waste, scarcity, and immense human suffering.</p>
+            <p>Gosplan's relentless drive for heavy industry reshaped the Soviet landscape dramatically. Coal, steel, oil, and electricity output expanded sharply across brand-new industrial hubs such as Magnitogorsk, the Dnieper Dam, and the Moscow Metro. Tractor plants doubled as tank factories, aircraft production climbed steeply, and newly built industrial centres east of the Ural Mountains later sat safely out of German bomber range. By 1941, the USSR stood far stronger industrially than in 1928, giving the Red Army the material backbone needed to outproduce Nazi Germany.</p>
+            <p>At the same time, Gosplan's rigid targets bred widespread chaos, exhaustion, and poor product quality. Terrified of arrest for missing unrealistic quotas, factory managers routinely forged production statistics, bribed inspectors, or churned out defective boots, brittle steel, and broken machinery simply to hit tonnage goals on paper. Meanwhile, consumer goods such as clothing, shoes, furniture, and soap stayed painfully scarce across cities because Stalin poured almost every rouble relentlessly into heavy plant and military defence rather than ordinary household comfort.</p>
+            <p>Worst of all was the crushing human toll borne by ordinary workers and prisoners. Rapid urban migration crammed families into freezing wooden barracks with weak sanitation, food rationing, and strict discipline enforced through internal passports from 1932 and harsh penalties for lateness, alongside propaganda pressuring workers to match Alexei Stakhanov's staged records. Below them lay the brutal Gulag system, where millions of prisoners and peasants laboured in Arctic mines and on projects such as the White Sea Canal, dying in vast numbers from cold, hunger, and beatings.</p>
+            <p>Overall, I strongly agree with the statement. The Five-Year Plans were chaotic, wasteful, and cruelly enforced, trapping ordinary Soviet citizens in harsh shortages and fear. Nevertheless, judged strictly against the stated judgement, Stalin transformed the USSR into a formidable heavy-industrial power whose wartime output ultimately saved the nation from Nazi conquest after 1941.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

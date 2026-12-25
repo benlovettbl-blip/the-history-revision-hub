@@ -1,0 +1,337 @@
+{
+  "unit_id": "aqa_cold_war",
+  "board": "aqa_8145",
+  "option_code": "8145/1B/C",
+  "unit_title": "Conflict and tension between East and West, 1945–1972",
+  "spec_boundary": "1945–1972",
+  "mocks": [
+    {
+      "id": "aqa_cold_war_mock_1",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 1: Iron Curtain, Containment, Berlin Blockade & Grand Alliance Breakdown",
+      "paper_html": "public/units/aqa_cold_war/aqa_cold_war_mock_1_paper.html",
+      "ms_html": "public/units/aqa_cold_war/aqa_cold_war_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact publication dates in April and September 1947 without penalising them for later events such as the Berlin Blockade.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal boundary, July 1949 (Bundesarchiv Bild 183-N0415-363 / CC BY-SA 3.0 DE).",
+              "excerpt": "A bold wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” stands beside a narrow village stream separating barefoot children and a uniformed border policeman from a neighbour on the opposite bank."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Clifford K. Berryman, Washington Evening Star, 24 April 1947, following US Senate approval of aid for Greece and Turkey (U.S. National Archives / Public Domain).",
+              "image_src": "../../images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
+              "excerpt": "Senator Arthur Vandenberg, wearing glasses and chewing a cigar, and President Harry S. Truman grip a sack labelled “$400 MILLION FOR GREECE AND TURKEY” and “O.K. U.S. SENATE”. On the right, Henry Wallace gestures toward the sack, asking, “Can’t you fellows spare a little something—maybe $17,000,000,000—for my Russian friends?”"
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from a speech by Soviet Politburo member Andrei Zhdanov at the founding conference of Cominform in Poland, September 1947.",
+              "excerpt": "“The end of the Second World War has divided political forces into two opposite camps. The United States has abandoned cooperation and seeks world domination through what Washington calls the Truman Doctrine and the Marshall Plan. American dollars are not charitable relief; they are instruments of economic enslavement meant to buy European sovereignty and forge a hostile bloc against the Soviet Union and the new People’s Democracies.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A shows that Cold War rivalry divided ordinary European communities by 1949. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” divides a single village stream.",
+                "Human impact: barefoot children and a uniformed border policeman stand separated from a neighbour across narrow water.",
+                "Contextual link: Churchill’s March 1946 Iron Curtain speech warned Europe was splitting between East and West.",
+                "1949 division: superpower breakdown over Germany culminated in the rival FRG in May and GDR in October 1949."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows Cold War rivalry dividing ordinary life because a bold signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” stands beside a narrow stream in Mödlareuth, splitting barefoot children and a uniformed policeman from a neighbour on the opposite bank. Context confirms Europe had hardened since Churchill’s March 1946 Iron Curtain speech and Stalin’s consolidation of Eastern European satellite states. Following the Berlin Blockade, Germany formally split into the Federal Republic in May 1949 and the German Democratic Republic in October 1949, turning zonal lines into permanent borders."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying American containment and the Soviet response in 1947? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: Vandenberg and Truman guard the “$400 MILLION FOR GREECE AND TURKEY / O.K. U.S. SENATE” sack while Wallace asks for $17 billion for Moscow.",
+                "Source B provenance & context: Washington Evening Star cartoon of 24 April 1947 reflects bipartisan backing after Britain withdrew aid to Greece and Turkey.",
+                "Source B limitation: domestic satire ridiculing critic Henry Wallace omits Soviet wartime trauma and European recovery fears.",
+                "Source C content: Zhdanov condemns “two opposite camps”, branding the Truman Doctrine and Marshall Plan “economic enslavement” of Europe.",
+                "Source C provenance & context: September 1947 Cominform founding speech mirrors Stalin’s refusal of Marshall Aid and creation of a Communist bloc.",
+                "Pair judgement: Berryman shows US domestic consensus for containment in April, while Zhdanov captures Moscow’s hostile ideological counter-reaction in September."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for showing how American commentators defended early containment in spring 1947. Berryman depicts Republican Senator Arthur Vandenberg and President Harry Truman gripping a sack marked “$400 MILLION FOR GREECE AND TURKEY” and “O.K. U.S. SENATE”, while mocking former Vice-President Henry Wallace for begging seventeen billion dollars “for my Russian friends”. Context confirms that once Britain could no longer fund anti-communist forces in Greece and Turkey, Truman announced the Truman Doctrine on 12 March 1947 to contain Communist expansion. Published in the Washington Evening Star on 24 April 1947 right after Senate approval, this cartoon reliably captures bipartisan support and isolationist opposition at home. Naturally, as domestic satire, it ridicules pro-Soviet doves rather than explaining Kremlin security fears or June’s wider Marshall Plan.",
+                "Source C is equally useful for revealing how Moscow interpreted Washington’s economic strategy by autumn 1947. Andrei Zhdanov claims the world has split into “two opposite camps”, denouncing the Truman Doctrine and Marshall Plan as “economic enslavement” meant to buy European sovereignty. Context confirms George Marshall unveiled thirteen billion dollars in recovery aid in June 1947, which Stalin rejected as dollar imperialism before forbidding Poland and Czechoslovakia from applying. Spoken at Cominform’s founding conference in Poland in September 1947, Zhdanov’s address is overt propaganda designed to unite European Communists behind Moscow and omits Stalin’s own rigged elections and Red Army control. Yet its fierce tone faithfully reveals Kremlin paranoia.",
+                "Together, Sources B and C form an exceptionally useful pair: Berryman captures bipartisan US backing for containment in April 1947, while Zhdanov documents the Soviet ideological counter-offensive that cemented Europe’s rival blocs by September."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how Stalin’s blockade of West Berlin (1948–1949) became an international Cold War crisis.",
+              "indicative_content": [
+                "Phase 1 trigger: Western powers merged zones into Trizonia and launched the Deutschmark in June 1948 without consulting Moscow.",
+                "Soviet action: on 24 June 1948 Stalin severed road, rail, and canal routes plus electricity to isolate two million West Berliners.",
+                "Phase 2 escalation: Truman rejected forcing tanks down autobahns and launched the RAF and US Airlift delivering 2.3 million tons of supplies.",
+                "Deterrence & risk: Truman stationed nuclear-capable B-29 bombers in Britain, turning a local standoff into superpower brinkmanship.",
+                "Phase 3 outcome: Stalin lifted the blockade in May 1949; NATO formed in April 1949 and Germany split into FRG and GDR."
+              ],
+              "wagoll_paragraphs": [
+                "The blockade escalated rapidly after Britain, France, and the USA merged their German zones into Trizonia and introduced a new currency, the Deutschmark, in June 1948 without consulting Moscow. Alarmed by a thriving capitalist enclave inside his Soviet zone, Stalin severed every road, rail, and canal link into West Berlin on 24 June 1948, cutting electricity to force two million residents into submission.",
+                "This local squeeze became an international crisis when President Truman refused either to abandon Berlin or push armed convoys down blocked roads, which risked triggering a third world war. Instead, American and British aircraft mounted the Berlin Airlift along three legal air corridors, flying more than 277,000 sorties to deliver 2.3 million tons of coal, food, and medicine. Crucially, Truman also deployed nuclear-capable B-29 bombers to British airbases, raising the threat of atomic confrontation across Europe.",
+                "Unable to shoot down Western planes without provoking war, Stalin lifted the blockade in defeat on 12 May 1949. Yet the confrontation locked European division into permanent structures: Western allies created NATO in April 1949 and formed the Federal Republic of Germany in May, prompting Moscow to establish the German Democratic Republic that October."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“The main reason the wartime Grand Alliance broke down between 1945 and 1948 was ideological disagreement between capitalism and communism.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: democracy, free markets, and multi-party elections clashed directly with one-party Soviet communism once Hitler fell.",
+                "Mutual suspicion: George Kennan’s February 1946 Long Telegram and the Novikov Telegram cast both systems as irreconcilable enemies.",
+                "Yalta, Potsdam & bomb: clashes over Poland, leader changes to Truman and Attlee, and the secret August 1945 Hiroshima bomb bred distrust.",
+                "Soviet expansion: Red Army occupation, rigged elections, salami tactics, and the February 1948 Prague coup sealed the Iron Curtain.",
+                "US containment & reaction: 1947 Truman Doctrine, Marshall Plan, Cominform, and June 1948 Berlin Blockade turned rivalry into active crisis.",
+                "Sustained judgement: ideology supplied deep root suspicion, while concrete security shocks and rival blocs caused the decisive break by 1948."
+              ],
+              "wagoll_paragraphs": [
+                "Ideological disagreement between Western democratic capitalism and Soviet one-party communism certainly formed a deep root cause of the Grand Alliance’s collapse between 1945 and 1948. Only the urgent need to defeat Nazi Germany kept Britain, the USA, and the USSR cooperating during the Second World War. Once Germany surrendered in May 1945, core values collided sharply: Washington championed free multi-party elections, free speech, and open markets, whereas Stalin believed capitalist powers remained hostile and that survival demanded Communist state control. Both George Kennan’s February 1946 Long Telegram and the Soviet Novikov Telegram convinced leaders in Washington and Moscow that the rival system posed an unavoidable long-term threat to peace.",
+                "However, ideology alone did not destroy the alliance; concrete diplomatic clashes and atomic mistrust during 1945 turned background suspicion into open hostility. At Yalta in February 1945, Roosevelt and Churchill pressed Stalin for free Polish elections, while Stalin insisted on a friendly Polish buffer zone against future invasion from the west. By Potsdam in July 1945, Roosevelt had died and Clement Attlee replaced Churchill, leaving staunch anti-communist Harry Truman facing Stalin without warm personal ties or shared wartime trust. Truman’s secrecy over the atomic bomb before Hiroshima and Nagasaki in August 1945 stunned Stalin, convincing him America was attempting atomic blackmail and prompting a crash Soviet nuclear programme.",
+                "Between 1946 and 1948, reciprocal security moves across Europe locked this breakdown firmly into place. Through Red Army presence, rigged polls, and salami tactics—culminating in the February 1948 Communist coup in Prague under Klement Gottwald—Stalin built compliant satellite states behind what Churchill called the Iron Curtain, even though Yugoslavia’s Josip Broz Tito resisted direct Kremlin obedience. Washington responded with the 1947 Truman Doctrine and Marshall Plan, committing thirteen billion dollars to shield Western Europe from economic collapse and communist votes. Viewing Marshall Aid as dollar imperialism, Stalin forbade Eastern European states from joining, founded Cominform in September 1947, and launched the Berlin Blockade in June 1948.",
+                "Overall, I agree only partially with the statement. Ideological rivalry supplied the lasting distrust that made postwar harmony fragile, yet concrete clashes—above all America’s atomic secret, Red Army control of Poland and Czechoslovakia, and the cycle of Marshall Aid, Cominform, and Berlin—were equally decisive in destroying the Grand Alliance by 1948."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_cold_war_mock_2",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 2: Arms Race, Hungarian Uprising, Korean War & U-2 Crisis",
+      "paper_html": "public/units/aqa_cold_war/aqa_cold_war_mock_2_paper.html",
+      "ms_html": "public/units/aqa_cold_war/aqa_cold_war_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_2_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact dates in October and November 1956 without penalising Source B for not showing the 4 November Soviet invasion.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Official U.S. Federal Government photograph taken by the Atomic Energy Commission / National Nuclear Security Administration at the Nevada Proving Ground, 18 April 1953 (Public Domain, 17 U.S.C. § 105).",
+              "image_src": "../../images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
+              "excerpt": "A blinding 23-kiloton crimson and white atomic fireball erupts at dawn behind a 300-foot steel shot tower and silhouetted desert Joshua trees."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Contemporary street photograph taken in Budapest during the October 1956 Hungarian Uprising (Fortepan ID 23577 / CC BY-SA 3.0).",
+              "image_src": "../../images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg",
+              "excerpt": "Two Hungarian tricolour flags with their central Stalinist Rákosi coat of arms cut out hang above a misty cobblestone street in Budapest as pedestrians walk and talk beneath shopfronts and a parked car."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from the final radio broadcast at 5:20 a.m. on 4 November 1956 by Hungarian Prime Minister Imre Nagy as Soviet armoured divisions entered Budapest.",
+              "excerpt": "“This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at dawn Soviet troops started an attack against our capital city with the obvious intention of overthrowing the lawful democratic Hungarian government. Our troops are in combat! The government is at its post. This is my notification to the Hungarian people and the entire world.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A reveals the terrifying scale of the 1950s nuclear arms race. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: blinding white-and-crimson 23-kiloton fireball fills the frame above silhouetted Joshua trees.",
+                "Scale cue: a 300-foot steel shot tower appears tiny against the towering mushroom cloud.",
+                "Provenance detail: official US Atomic Energy Commission photo released in April 1953 to demonstrate military strength.",
+                "Contextual link: after the 1949 Soviet atomic test, both sides tested hydrogen bombs in 1952 and 1953 and raced to build missiles."
+              ],
+              "wagoll_paragraphs": [
+                "Source A reveals the terrifying scale of the 1950s nuclear arms race because a blinding white-and-crimson 23-kiloton fireball engulfs the dark sky, dwarfing a 300-foot steel shot tower and silhouetted desert Joshua trees. Released by the US Atomic Energy Commission in April 1953, the striking colour photograph visibly advertised American destructive power. Context confirms that after the USSR broke America’s atomic monopoly in August 1949, both superpowers escalated furiously, testing far deadlier hydrogen bombs in November 1952 and August 1953 while developing long-range bombers and ballistic missiles."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying the Hungarian Uprising of 1956? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: two Hungarian tricolour flags with the central Stalinist Rákosi emblem cut out hang above a quiet Budapest street.",
+                "Source B provenance & context: late October 1956 photo captures civic rejection of Soviet symbols during Nagy’s brief reform window.",
+                "Source B limitation: quiet street view omits bitter fighting against AVH secret police and Kremlin cabinet debates.",
+                "Source C content: Nagy announces a dawn Soviet attack to overthrow Hungary’s lawful government and alerts “the entire world”.",
+                "Source C provenance & context: live 5:20 a.m. radio SOS on 4 November 1956 reacts to Soviet tanks after Nagy quit the Warsaw Pact on 1 November.",
+                "Pair judgement: B documents grassroots anti-Stalinist defiance in October, while C captures Moscow’s crushing November crackdown."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is very useful for showing popular Hungarian defiance during the brief triumph of late October 1956. The street photograph captures ordinary pedestrians passing along a misty cobblestone pavement beneath two Hungarian tricolour flags whose central Stalinist Rákosi coat of arms has been sliced out. This physical gap shows rebels rejecting Soviet ideological domination while reclaiming national identity. Context confirms protesters had toppled Stalin’s statue, freed political prisoners, and pressed Imre Nagy into forming a reformist government. Taken before Moscow’s second intervention, its contemporary provenance reliably preserves everyday street symbolism, though this quiet view does not show violent clashes with the AVH secret police or Kremlin discussions.",
+                "Source C adds vital political urgency by recording the exact hour Soviet forces crushed the uprising on 4 November 1956. Nagy informs listeners that Soviet troops attacked Budapest at dawn to overthrow the “lawful democratic Hungarian government” and warns “the entire world”. Context explains Khrushchev refused to accept Nagy’s 1 November announcement of free elections and withdrawal from the Warsaw Pact, sending roughly 150,000 troops and thousands of tanks to restore obedience. Broadcast live at 5:20 a.m. while tanks rolled in, Nagy’s appeal was meant to rally desperate Western and United Nations help. Although framed emotionally for global sympathy, that very desperation exposes Western inaction during the Suez Crisis and America’s reluctance to risk nuclear war inside Moscow’s sphere.",
+                "Together, Sources B and C form a deeply useful pair: Source B preserves authentic street-level rebellion inside Budapest during October, while Source C captures the dramatic diplomatic end of Khrushchev’s promised Thaw in November."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how fighting in Korea (1950–1953) became an international Cold War crisis.",
+              "indicative_content": [
+                "Phase 1 invasion: Mao’s 1949 China victory and Stalin’s weapons encouraged Kim Il Sung’s 25 June 1950 attack across the 38th Parallel.",
+                "UN intervention: using the USSR’s Security Council boycott, Truman secured UN backing and MacArthur’s September 1950 Inchon landing.",
+                "Phase 2 escalation: UN forces pushed toward China’s Yalu River, provoking over 250,000 Chinese People’s Volunteers into Korea.",
+                "Nuclear tension: MacArthur demanded bombing China and using atomic weapons until Truman dismissed him in April 1951.",
+                "Phase 3 stalemate: trench warfare continued until Stalin’s death in March 1953 enabled the July 1953 Panmunjom armistice."
+              ],
+              "wagoll_paragraphs": [
+                "Fighting in Korea turned swiftly from a civil conflict into an international crisis in June 1950. Emboldened by Mao Zedong’s 1949 victory in China and supplied with Soviet tanks by Stalin, North Korean leader Kim Il Sung invaded US-backed South Korea across the 38th Parallel on 25 June, trapping defenders inside the Pusan Perimeter. Taking advantage of the USSR’s Security Council boycott, President Truman won UN approval for a sixteen-nation force, and General Douglas MacArthur reversed the war with daring September 1950 landings at Inchon.",
+                "Matters escalated dramatically once UN forces pushed past the 38th Parallel toward China’s Manchurian border. Fearing an American invasion, Mao sent over 250,000 Chinese People’s Volunteers across the Yalu River in late October 1950, driving UN troops south through brutal winter fighting. When MacArthur publicly urged bombing China and considering atomic weapons, Truman sacked him in April 1951 to stop a regional clash from triggering global nuclear war.",
+                "Grinding trench stalemate followed until Stalin’s death in March 1953 and Eisenhower’s warning shots encouraged compromise at Panmunjom in July 1953. Korea stayed divided along the 38th Parallel, while America expanded global defence spending under NSC-68 and built new anti-communist alliances across Asia."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“The main reason East–West relations remained tense between 1955 and 1960 was the U-2 spy plane crisis.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: on 1 May 1960 a Soviet missile downed Gary Powers’ U-2 spy plane, wrecking the Paris Peace Summit two weeks later.",
+                "Summit fallout: Eisenhower initially lied and refused to apologise on 16 May, leading Khrushchev to walk out and cancel Eisenhower’s Moscow visit.",
+                "Alliances & arms race: West Germany joining NATO in May 1955 triggered the Warsaw Pact; hydrogen bombs, Polaris submarines, and ICBMs fuelled fear.",
+                "Space Race: Sputnik 1 in October 1957 proved Soviet R-7 rocket reach, sparking American panic over a supposed missile gap.",
+                "Crises in Hungary & Asia: Soviet tanks crushed Nagy’s 1956 uprising, while US backing for Diem deepened Indochina tension.",
+                "Sustained judgement: the U-2 crisis smashed summit diplomacy in 1960, yet rival blocs, missiles, and Hungary drove deeper tension throughout 1955–1960."
+              ],
+              "wagoll_paragraphs": [
+                "The May 1960 U-2 spy plane crisis undoubtedly delivered the sharpest public collapse in East–West diplomacy between 1955 and 1960. Just before the Paris Peace Summit, Soviet air defences shot down Francis Gary Powers’ high-altitude reconnaissance plane on 1 May 1960. President Eisenhower initially claimed it was a stray weather aircraft, allowing Khrushchev to humiliate Washington by displaying intact aerial cameras and the captured pilot alive before the world’s press. When Eisenhower refused to apologise or ban future intelligence overflights on 16 May, Khrushchev stormed out of Paris, cancelled Eisenhower’s planned visit to Moscow, and abruptly ended hopes of a peaceful superpower thaw.",
+                "Yet calling the U-2 crisis the main cause ignores nearly five years of deeper structural hostility fuelled by military alliances and the intensifying arms race. When West Germany joined NATO in May 1955, Moscow immediately responded by creating the Warsaw Pact, dividing Europe into two heavily armed, opposing military blocs. Simultaneously, both superpowers raced to deploy hydrogen bombs, nuclear-armed submarines like Polaris, and intercontinental ballistic missiles capable of striking enemy capitals within thirty minutes. Once the USSR launched Sputnik 1 in October 1957 atop an R-7 rocket, Washington panicked over a supposed missile gap, pouring billions into defence budgets and school nuclear drills long before Gary Powers flew over Soviet territory.",
+                "Armed crises inside the Soviet bloc and in Asia further proved Khrushchev’s talk of peaceful coexistence carried strict limits. Despite his February 1956 Secret Speech attacking Stalin’s harsh rule, Khrushchev sent roughly 150,000 Soviet troops and thousands of tanks into Budapest in November 1956 to crush Imre Nagy’s reformist government, killing thousands of civilians and later executing Nagy in 1958. Meanwhile, after France’s 1954 withdrawal from Indochina and the Geneva Accords, Eisenhower applied the Domino Theory by funding Ngo Dinh Diem’s anti-communist regime in South Vietnam, widening Cold War friction well beyond Europe and keeping mutual suspicion intense across the decade.",
+                "Overall, I disagree that the U-2 crisis was the main reason East–West relations stayed tense between 1955 and 1960. While shooting down Powers’ aircraft wrecked the 1960 Paris Summit dramatically, it acted as a final spark inside an already poisoned atmosphere. The deeper, longer-lasting drivers of confrontation were the rival NATO and Warsaw Pact blocs, the ICBM and Sputnik race, and Moscow’s brutal suppression of Hungary in 1956."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_cold_war_mock_3",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 3: Cuba, Prague Spring, Berlin Wall & Détente / SALT I",
+      "paper_html": "public/units/aqa_cold_war/aqa_cold_war_mock_3_paper.html",
+      "ms_html": "public/units/aqa_cold_war/aqa_cold_war_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_3_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact dates in August and November 1968 without penalising Source B for not showing Brezhnev’s November Warsaw speech.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Official U.S. Navy photograph taken by Patrol Squadron VP-44 on 10 November 1962 as Soviet missiles departed Cuba (Naval History and Heritage Command / Public Domain, 17 U.S.C. § 105).",
+              "excerpt": "A U.S. Navy P-3A Orion aircraft flies above the Soviet cargo ship Metallurg Anosov—carrying canvas-covered missiles on deck—monitored closely by the destroyer USS Barry (DD-933)."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Contemporary street photograph captured during the Warsaw Pact invasion of Prague in August 1968 (NARA / CIA Archival Release / Public Domain).",
+              "image_src": "../../images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+              "excerpt": "Two young unarmed men walk across cobblestone tramlines—one holding the pole of a Czechoslovak flag, the other gripping its trailing corner—past a blazing armoured vehicle as smoke rises around onlookers and nearby invading tanks."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from Soviet leader Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’ Party in Warsaw, 13 November 1968.",
+              "excerpt": "“When internal and external forces hostile to socialism seek to reverse the development of any socialist state and push it back toward the restoration of capitalism, this is no longer merely a problem for that single country. It becomes a common concern and shared duty of all socialist states. Our community cannot remain indifferent if a vital link in the socialist alliance is threatened with being torn away.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A shows that the Cuban Missile Crisis ended through closely verified superpower restraint. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: US Navy P-3A Orion aircraft flies overhead while destroyer USS Barry monitors the Soviet ship Metallurg Anosov.",
+                "Peaceful withdrawal: long canvas-covered Soviet missiles sit openly strapped on deck for visual verification at sea.",
+                "Contextual link: Castro refused UN inspectors on Cuban soil, so open-sea observation confirmed Khrushchev’s 28 October pledge.",
+                "Diplomatic bargain: Moscow removed missiles in return for America’s non-invasion promise and secret Turkish Jupiter missile withdrawal."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows closely verified restraint because a US Navy P-3A Orion flies above the Soviet freighter Metallurg Anosov while the destroyer USS Barry tracks alongside without firing, checking long canvas-covered missiles displayed visibly on deck. Context confirms Fidel Castro barred UN inspectors from Cuban soil, making open-sea verification essential proof that Khrushchev kept his 28 October 1962 pledge after Black Saturday. Both leaders stepped back from nuclear war in exchange for America’s non-invasion promise and the secret removal of US Jupiter missiles from Turkey."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying the Prague Spring crisis of 1968? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: unarmed young men walk past a burning armoured vehicle carrying a Czechoslovak flag along tramlines lined with onlookers.",
+                "Source B provenance & context: August 1968 street photo reflects Dubček’s order keeping Czech troops in barracks during passive resistance against 500,000 invaders.",
+                "Source B limitation: raw street scene cannot reveal secret Kremlin fears or East German and Polish hardliner pressure.",
+                "Source C content: Brezhnev warns hostile forces trying to restore capitalism are a “shared duty of all socialist states”.",
+                "Source C provenance & context: 13 November 1968 Warsaw speech retroactively justifies crushing Dubček’s censorship reforms and codifies the Brezhnev Doctrine.",
+                "Pair judgement: B documents courageous urban resistance in August, while C articulates the authoritarian doctrine governing Eastern Europe afterward."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for showing fierce but unarmed Czechoslovak defiance during the August 1968 Warsaw Pact invasion. Across cobblestone tramlines filled with smoke, two young civilians stride past a burning armoured vehicle—one holding the pole of a Czechoslovak flag while the other lifts its trailing corner—as other tanks and onlookers crowd the avenue. Context confirms Alexander Dubček ordered the Czechoslovak army to stay in barracks, encouraging peaceful resistance through street protests, clandestine radio, and swapped road signs against roughly 500,000 invading troops. Captured live in August 1968 and released from CIA archival files, its contemporary provenance vividly preserves urban resistance, though it focuses on street drama rather than Moscow’s political motives.",
+                "Source C is equally useful for exposing the Kremlin’s official justification for crushing Dubček’s “socialism with a human face”. Brezhnev argues that threats to socialism inside any state become the “shared duty of all socialist states” whenever a “vital link” seems close to tearing away. Context reveals Soviet, East German, and Polish hardliners panicked after Dubček ended press censorship in April 1968, fearing calls for freedom might undermine Warsaw Pact discipline. Spoken to Polish Communists on 13 November 1968, its provenance is carefully crafted propaganda meant to defend the August invasion retroactively. It conceals Dubček’s repeated pledge to stay inside the Warsaw Pact, yet cleanly records the Brezhnev Doctrine that restricted Eastern European sovereignty for two decades.",
+                "Together, Sources B and C form a powerful pair: Source B witnesses popular Prague courage against invading armour in August, while Source C explains the ruthless Kremlin doctrine imposed in November to enforce bloc loyalty."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how East German refugee losses led to an international crisis and the building of the Berlin Wall in 1961.",
+              "indicative_content": [
+                "Phase 1 refugee drain: between 1949 and 1961 roughly 2.7 million East Germans fled through West Berlin’s open sector boundary.",
+                "Economic pressure: skilled young doctors, engineers, and workers left, pushing Walter Ulbricht to warn Moscow of economic collapse.",
+                "Phase 2 summit clash: at the June 1961 Vienna Summit Khrushchev pressed new President Kennedy with a six-month Berlin ultimatum.",
+                "Escalation: Kennedy raised defence budgets and called up reservists, triggering panic flights exceeding 30,000 refugees in July 1961 alone.",
+                "Phase 3 wall: on 13 August 1961 troops sealed Berlin with barbed wire then concrete, followed by October’s Checkpoint Charlie tank standoff."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1949 and 1961, East Germany suffered a crippling loss of people as roughly 2.7 million citizens escaped into prosperous West Berlin through the city’s open sector boundary. Because young doctors, engineers, teachers, and skilled factory workers dominated this flight, East German leader Walter Ulbricht warned Moscow that his Communist economy faced collapse without immediate action.",
+                "This migration drain escalated into a sharp superpower confrontation at the June 1961 Vienna Summit. Hoping to intimidate newly elected President John F. Kennedy, Nikita Khrushchev revived a six-month ultimatum demanding Western armies leave West Berlin. Kennedy refused to abandon two million West Berliners, increasing US defence spending and calling up 150,000 reservists. Terrified that borders would slam shut, over 30,000 East Germans fled west during July 1961 alone, intensifying pressure on the Kremlin.",
+                "Unwilling to risk nuclear war through another blockade, Khrushchev approved sealing the sector border instead. Before dawn on 13 August 1961, East German troops unrolled barbed wire across Berlin and soon replaced it with a concrete wall ninety-six miles around West Berlin. Although US and Soviet tanks later aimed live shells at Checkpoint Charlie in October 1961, quiet backchannel talks defused war while giving Washington a striking propaganda victory."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“The Cuban Missile Crisis of 1962 was the main turning point that pushed the superpowers toward Détente by 1972.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: thirteen days of nuclear brinkmanship in October 1962 shocked Kennedy and Khrushchev into seeking safer diplomacy.",
+                "Immediate outcomes: June 1963 Moscow–Washington Hotline and Limited Test Ban Treaty built lasting crisis-management habits.",
+                "Economic & Vietnam strain: Vietnam costs, inflation, and protests pushed Nixon and Kissinger toward limits; Soviet stagnation forced grain and ABM deals.",
+                "Nuclear parity: rough superpower parity by 1969 lowered incentives for a ruinous new Anti-Ballistic Missile arms race.",
+                "European & China diplomacy: Brandt’s Ostpolitik, the 1971 Berlin Agreement, 1969 Ussuri clashes, and Nixon’s February 1972 Beijing visit unlocked SALT I.",
+                "Sustained judgement: Cuba supplied the vital shock and communication tools, while 1969–1972 economic and China shifts actually delivered Détente."
+              ],
+              "wagoll_paragraphs": [
+                "The October 1962 Cuban Missile Crisis delivered an unforgettable shock that planted the earliest practical steps toward Détente. Thirteen days on the brink of nuclear war convinced John F. Kennedy and Nikita Khrushchev that slow telegrams and reckless threats could trigger accidental global catastrophe. After Moscow withdrew its Cuban missiles in return for America’s non-invasion pledge and the secret removal of Jupiter missiles from Turkey, both leaders installed the Moscow–Washington Hotline in June 1963 and signed the Limited Test Ban Treaty banning atmospheric nuclear tests. Those agreements created vital communication habits that helped later arms-control talks survive ongoing Cold War mistrust.",
+                "Nevertheless, economic exhaustion and shifting military realities between 1968 and 1972 proved equally powerful drivers of Détente. By 1969, America’s costly Vietnam War had fuelled steep inflation, social division, and fierce anti-war protest, pushing President Richard Nixon and adviser Henry Kissinger to cap runaway defence spending and seek honourable disengagement. Simultaneously, the Soviet economy stagnated under heavy military budgets, consumer shortages, and poor harvests, encouraging Leonid Brezhnev to pursue American grain imports and Western technology while avoiding a crippling new Anti-Ballistic Missile race once the USSR reached rough nuclear parity around 1969. Without mutual exhaustion, early goodwill from 1963 would not have produced binding treaties.",
+                "Fresh diplomatic breakthroughs in Europe and Asia between 1969 and May 1972 actually unlocked the historic SALT I agreement. West German Chancellor Willy Brandt’s Ostpolitik recognised eastern borders and produced the September 1971 Four-Power Berlin Agreement, defusing German tension even while Soviet security services suppressed dissidents such as Andrei Sakharov and Alexander Solzhenitsyn. Most decisively, violent 1969 Sino-Soviet border clashes along the Ussuri River gave Nixon strategic leverage to visit Mao Zedong in Beijing in February 1972. Anxious to prevent a hostile Sino-American partnership against Moscow, Brezhnev welcomed Nixon to the Kremlin three months later to sign SALT I’s five-year ICBM freeze and ABM Treaty on 26 May 1972.",
+                "Overall, I agree only partially with the statement. The Cuban Missile Crisis was the essential psychological turning point that frightened both capitals away from open brinkmanship and built the Hotline framework for emergency talks. Yet Cuba alone did not produce Détente: economic strain, Vietnam fatigue, nuclear parity, Ostpolitik, and Nixon’s 1972 China diplomacy were the decisive pressures that actually forged SALT I by 1972."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

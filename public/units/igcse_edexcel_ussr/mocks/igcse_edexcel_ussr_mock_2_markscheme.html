@@ -1,143 +1,534 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 2 — 4HI1/01 Opt 5 (Terror, Culture &amp; Society) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #991b1b; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #991b1b; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #991b1b; border-bottom: 1.5px solid #991b1b; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #991b1b; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #991b1b; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #991b1b; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #991b1b; background: #f1f5f9; border: 1px dashed #991b1b; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #991b1b; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #991b1b; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #991b1b; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #991b1b; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_ussr">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 2 — 4HI1/01 Opt 5 (Terror, Culture &amp; Society) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 5 (2027–2029)</div>
-    <h1>Mock 2 — 4HI1/01 Opt 5 (Terror, Culture &amp; Society) — Mark Scheme</h1>
-    <p>Dictatorship and conflict in the USSR, 1924–53 &bull; Pearson Edexcel 4HI1/01 Opt 5 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 5 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set B: Cult of Stalin, Education, Women &amp; Minorities (1924–1941)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; What impression does the author give about the Cult of Stalin and propaganda in the USSR during the 1930s? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The author gives the impression that the Cult of Stalin was overpowering, artificial, and backed by fear. Listing &quot;giant posters, factory walls, and classroom portraits&quot; shows Stalin’s image dominating both work and school life so citizens could not escape it. Exaggerated titles like &quot;wise father of the nation&quot; and praising his &quot;genius&quot; in every subject make the propaganda seem extreme and unrealistic.</p>
-      <p>The second half turns darker by showing censorship and intimidation. Mentioning textbooks that &quot;carefully erased old Bolshevik heroes&quot; highlights deliberate dishonesty and rewriting of history. The closing phrase &quot;end a career or a life&quot; tells the reader that writers offered &quot;cheerful praise&quot; out of terror, not genuine affection. Leaving out people who truly admired Stalin reinforces this impression of forced worship.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two effects of Stalin’s policies on education and young people in the USSR between 1924 and 1941.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major effect was a sharp rise in basic literacy and technical skills needed for industry. The government made primary schooling compulsory and expanded secondary schools and technical colleges focusing on maths, science, and engineering. Teachers returned to strict discipline, regular exams, and uniforms so pupils became reliable factory workers and engineers. By the late 1930s, literacy rates rose dramatically compared with Tsarist times.</p>
-      <p>A second effect was intense political control over what young people believed. History lessons were rewritten to glorify Stalin and erase Trotsky, while organisations such as the Octobrists, Young Pioneers, and Komsomol filled free time with marches, camps, and Communist slogans. Youth groups encouraged fierce loyalty to the state, even praising children such as Pavlik Morozov for reporting parents to the authorities. This helped produce a generation raised to obey Stalin without questioning.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘The Great Purges weakened the Soviet Union more than they strengthened Stalin’s control between 1934 and 1941.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Between 1934 and 1941, Stalin’s Great Purges swept through the Communist Party, army, industry, and ordinary society. Viewed strictly by Stalin’s personal grip on power, the purges made him practically untouchable. Viewed by the strength and safety of the USSR itself, however, they caused severe damage right before Nazi Germany invaded.</p>
-      <p>The purges clearly strengthened Stalin’s absolute control inside the party and state. Following Sergei Kirov’s murder in December 1934, three public show trials between 1936 and 1938 forced famous Old Bolsheviks such as Zinoviev, Kamenev, and Bukharin to confess to fake treason plots before execution. With every independent voice removed or intimidated, the Politburo and local committees obeyed Stalin without argument, while the NKVD crushed criticism through midnight arrests, informers, and Gulag labour camps.</p>
-      <p>However, the purges seriously weakened the USSR’s military defence. Roughly 35,000 officers—including three of five marshals such as Mikhail Tukhachevsky and almost every senior admiral—were shot, imprisoned, or dismissed between 1937 and 1938. Replacing skilled commanders with nervous, inexperienced loyalists left the Red Army badly led during the Winter War against Finland in 1939–40 and dangerously vulnerable when Hitler launched Operation Barbarossa in June 1941.</p>
-      <p>A third harmful effect hit Soviet industry, science, and everyday morale. Skilled engineers, factory managers, and railway experts were arrested on false sabotage charges when unrealistic Five-Year Plan targets were missed, encouraging remaining bosses to hide mistakes rather than take initiative. Families across the country lived in constant exhaustion and distrust, hurting cooperation across society.</p>
-      <p>Overall, I agree with the statement. The Great Purges clearly secured Stalin’s personal dictatorship by destroying rivals and terrifying the party into obedience. Yet judged by the health and safety of the Soviet Union as a nation, executing top generals, skilled engineers, and loyal citizens weakened the country gravely just before total war arrived in 1941.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘Soviet women and families gained more than they lost under Stalin’s rule between 1924 and 1941.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Stalin’s policies changed life for Soviet women and families sharply between 1924 and 1941. Women entered paid work, universities, and skilled professions in record numbers. Yet traditional family laws returned in the mid-1930s alongside exhausting double burdens at home and work, meaning losses weighed heavily alongside real gains.</p>
-      <p>In employment and education, women made genuine progress. Because the Five-Year Plans urgently needed millions of extra workers, the state encouraged women into factories, railways, farming, medicine, and engineering. Free nurseries and factory crèches expanded to help mothers work full-time, and by the late 1930s women formed roughly 40 per cent of the industrial workforce and a large share of doctors and teachers. Compared with strict Tsarist traditions, this brought new independence and opportunity.</p>
-      <p>However, Stalin’s Great Retreat in the 1930s rolled back earlier revolutionary freedoms. Alarmed by falling birth rates, rising homelessness among abandoned children, and unstable marriages, the government passed strict family laws in 1936. Divorce became expensive and much harder to get, abortion was banned except for serious medical reasons, and mothers were rewarded with bonuses for raising large families.</p>
-      <p>A third serious drawback was the unfair double burden combined with harsh living conditions. Although propaganda praised equal Soviet women, men rarely helped with housework, cooking, or standing in long queues for scarce bread and clothes. Women worked long shifts in demanding jobs before returning to cramped communal flats to raise children alone, while senior Communist Party leadership remained almost entirely male.</p>
-      <p>Overall, I disagree slightly with the statement. Women gained vital access to schooling, medical careers, and paid wages that transformed their role in society. Yet losing control over divorce and abortion while carrying both exhausting factory work and unpaid family duties meant most ordinary women lost at least as much freedom as they gained.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_ussr&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 2 — 4HI1/01 Opt 5 (Terror, Culture &amp; Society) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Dictatorship and conflict in the USSR, 1924–53 &bull; Boundary: 1924–1953</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/01 Opt 5</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set B: Cult of Stalin, Education, Women &amp; Minorities (1924–1941)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract A <span class="ms-src-prov">&mdash; Practice extract: adapted historical overview for examination preparation.</span></div>
+          
+          <div class="ms-src-text">Everywhere a Soviet citizen looked during the 1930s, Stalin stared calmly down from giant posters, factory walls, and classroom portraits. Newspapers called him the wise father of the nation and praised his genius in science, farming, and war. School textbooks carefully erased old Bolshevik heroes, turning Lenin and Stalin alone into the creators of the revolution. Even poets and composers dared write only cheerful praise, knowing a careless phrase could end a career or a life.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="(a)" data-rubric-key="edexcel_4hi1.p1a_impression_6m">
+      <div class="q-header">
+        <h2>Question (a) — Extract Impression (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO4/AO3: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What impression does the author give about the Cult of Stalin and propaganda in the USSR during the 1930s? You must use Extract A to explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Extract Impression Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statements mainly paraphrasing the extract.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains an impression backed by quotes with some comment on tone or language.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Analyses how tone, language choices, and content selection/emphasis convey an overall impression.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Overall impression: the Cult of Stalin was omnipresent, exaggerated, dishonest, and enforced through fear.</li>
+            <li>Opening imagery: 'Everywhere a Soviet citizen looked', 'giant posters, factory walls, and classroom portraits' emphasise inescapable visibility.</li>
+            <li>Mocking tone: inflated labels like 'wise father of the nation' and 'genius' in every field suggest artificial flattery.</li>
+            <li>Dishonesty highlighted: 'carefully erased old Bolshevik heroes' points to deliberate distortion of history.</li>
+            <li>Dark closing shift: 'cheerful praise' paired with 'end a career or a life' shows terror drove compliance while omitting genuine admirers.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_impression_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">126 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The author gives the impression that the Cult of Stalin was inescapable, inflated, and carefully forced upon society. Opening with 'Everywhere a Soviet citizen looked' and listing 'giant posters, factory walls, and classroom portraits' conveys constant surveillance across work and school life. Repeating exaggerated claims like 'wise father of the nation' and 'genius in science, farming, and war' creates a subtly critical tone, making the adoration appear absurd and manufactured.</p>
+            <p>The second half turns sharply darker to reveal dishonesty and fear. Noting that textbooks 'carefully erased old Bolshevik heroes' exposes deliberate rewriting of memory. Ending with artists offering 'cheerful praise' because 'a careless phrase could end a career or a life' proves terror lay beneath propaganda. Omitting any genuine admiration reinforces an impression of forced worship.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(b)" data-rubric-key="edexcel_4hi1.p1b_effects_8m">
+      <div class="q-header">
+        <h2>Question (b) — Explain Two Effects (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two effects of Stalin’s policies on education and young people in the USSR between 1924 and 1941.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Effects Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comments about effects with limited historical detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes effects or explains only ONE effect clearly (single effect capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Explaining only one effect caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Effect 1: sharp expansion in basic literacy, maths, science, and engineering skills to supply the Five-Year Plans.</li>
+            <li>Compulsory primary schooling, strict discipline, exams, uniforms, and technical colleges replaced freer 1920s experiments.</li>
+            <li>Effect 2: deep political indoctrination moulding loyal, obedient Soviet citizens through school and youth organisations.</li>
+            <li>History textbooks glorified Stalin and erased Trotsky while Octobrists, Young Pioneers, and Komsomol filled spare time.</li>
+            <li>Propaganda example: praising children such as Pavlik Morozov encouraged loyalty to the state above family.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_effects_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">157 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major effect of Stalin's policies was a dramatic rise in literacy and technical skills vital for industrial growth. Abandoning looser 1920s classroom experiments, the state made primary education compulsory and expanded secondary schools and technical colleges focused on mathematics, science, and engineering. Teachers restored firm discipline, uniforms, regular homework, and tough examinations to train dependable factory workers, engineers, and doctors. Consequently, Soviet literacy jumped sharply above Tsarist levels by the late 1930s.</p>
+            <p>A second major effect was intense ideological control shaping what young people believed and obeyed. History lessons were rewritten to glorify Stalin's role while erasing old Bolsheviks like Trotsky. Outside school, youth groups such as the Octobrists, Young Pioneers, and Komsomol organised camps, marches, sports, and political rallies promoting fierce loyalty to the Communist Party. Official propaganda even celebrated young Pavlik Morozov for allegedly reporting his father to state officials. As a result, a generation grew up conditioned to trust Stalin without questioning authority.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(c)" data-rubric-key="edexcel_4hi1.p1c_essay_16m">
+      <div class="q-header">
+        <h2>Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluation Essay (EITHER/OR) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes events or offers basic explanations with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘The Great Purges weakened the Soviet Union more than they strengthened Stalin’s control between 1934 and 1941.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Removal of Red Army officers and skilled experts &bull; Show trials and fear across the Communist Party <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Criterion: separate Stalin's personal political grip from the real military, industrial, and social health of the Soviet state.</li>
+            <li>Bullet 1: ~35,000 Red Army officers purged incl. three of five marshals and Tukhachevsky; poor Winter War 1939–40 and June 1941 disasters.</li>
+            <li>Bullet 2: Kirov's Dec 1934 murder sparked 1936–38 show trials destroying Zinoviev, Kamenev, Bukharin; NKVD terror secured total party obedience.</li>
+            <li>Third aspect: skilled engineers, railway bosses, and factory managers arrested for fake sabotage, breeding fear of initiative and social distrust.</li>
+            <li>Balanced verdict: agree — personal dictatorship strengthened decisively, yet national strength and military readiness suffered gravely.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">356 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1934 and 1941, the Great Purges tore through the Communist Party, armed forces, industry, and ordinary families. Judged solely by Stalin's personal safety inside the Kremlin, the terror left him virtually untouchable. Judged by the strength and readiness of the USSR as a nation, however, it inflicted severe damage on the eve of total war.</p>
+            <p>Inside party politics, the purges decisively cemented Stalin's absolute control. Following Sergei Kirov's assassination in December 1934, three staged Moscow Show Trials between 1936 and 1938 forced veteran Bolsheviks including Zinoviev, Kamenev, and Bukharin to confess to fabricated treason plots before execution. Under Nikolai Yezhov's NKVD, midnight arrests, torture, informers, and Gulag deportations swept aside every independent voice and terrified ordinary party officials into silence. Politburo members and regional secretaries obeyed Stalin swiftly without question, destroying any lingering prospect of an organised leadership challenge inside the Kremlin.</p>
+            <p>Yet the military cost severely weakened Soviet national defence. Between 1937 and 1938, roughly 35,000 Red Army officers were executed, imprisoned, or dismissed—including three of five marshals such as Mikhail Tukhachevsky and almost every senior admiral. Replacing experienced commanders with terrified, inexperienced loyalists crippled planning and morale. That weakness showed sharply in the humiliating Winter War against Finland during 1939–40 and left the USSR dangerously exposed when Hitler launched Operation Barbarossa in June 1941.</p>
+            <p>A third serious blow struck Soviet industry, science, and everyday public trust. Skilled engineers, factory directors, and railway specialists were routinely accused of deliberate wrecking whenever impossible Five-Year Plan targets slipped or machinery broke down. Surviving managers quickly learned to conceal faults rather than innovate, question orders, or take bold initiative. Meanwhile, ordinary families across cities and villages lived in constant exhaustion and distrust, terrified that careless jokes, old friendships, or jealous neighbours might trigger a sudden midnight knock from secret police.</p>
+            <p>Overall, I agree with the statement. Stalin plainly strengthened his personal grip over the Communist Party by eliminating rival leaders and silencing dissent completely. Nevertheless, evaluating the impact on the USSR as a whole, gutting Red Army leadership, imprisoning skilled engineers, and poisoning trust across society gravely weakened the country just as Nazi aggression threatened Soviet survival.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘Soviet women and families gained more than they lost under Stalin’s rule between 1924 and 1941.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Expansion of women’s jobs and nurseries &bull; The Great Retreat, divorce laws and abortion ban <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Criterion: weigh new economic and educational independence against lost reproductive freedoms and exhausting domestic expectations.</li>
+            <li>Bullet 1: Five-Year Plans opened factory, medicine, teaching, and engineering careers; free crèches expanded; women reached ~40% of industrial workforce.</li>
+            <li>Bullet 2: 1936 Family Code restricted divorce, banned non-medical abortion, and paid bonuses for large families amid falling birth rates.</li>
+            <li>Third aspect: exhausting double burden combining full-time factory shifts with unpaid housework, food queues, and male-dominated leadership.</li>
+            <li>Balanced verdict: slightly disagree — gains in jobs and education were real, yet lost freedoms and daily strain balanced or outweighed them.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">355 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Stalin's rule reshaped daily life for Soviet women and families dramatically between 1924 and 1941. Women entered paid employment, technical colleges, and skilled professions on an unprecedented scale. Yet conservative family laws reversed earlier freedoms during the mid-1930s, while crushing domestic burdens left many women exhausted.</p>
+            <p>In education and employment, women achieved substantial gains compared with Tsarist times. Because the Five-Year Plans desperately needed extra labour, the regime actively recruited women into heavy factories, railways, farming, medicine, and engineering. Factory crèches and free nurseries expanded to help mothers stay in work, and by the late 1930s women made up roughly forty per cent of industrial workers alongside a large majority of doctors and teachers. Earning independent wages and gaining university degrees represented genuine progress in public status.</p>
+            <p>However, Stalin's Great Retreat during the 1930s sharply curtailed personal and family freedom. Alarmed by falling birth rates, soaring divorce numbers, and gangs of homeless abandoned children, the government issued the restrictive 1936 Family Code. Divorce fees rose sharply and required both spouses in court, abortion became illegal except for serious medical danger, and mothers raising six or more children earned state financial bonuses. Earlier revolutionary ideals celebrating free choice inside marriage were swiftly abandoned in favour of traditional duty.</p>
+            <p>A third heavy drawback was the unfair double burden combined with grim, cramped living standards throughout the 1930s. Official propaganda celebrated equal Soviet women marching beside men into a modern future, yet traditional attitudes changed little at home. Husbands rarely shared cooking, cleaning, laundry, or long, freezing hours standing in queues for scarce bread, meat, and winter boots. Women finished demanding factory shifts only to return home to overcrowded communal apartments carrying virtually all childcare and housework alone. Moreover, despite expanding careers lower down, senior Communist Party leadership remained overwhelmingly male.</p>
+            <p>Overall, I disagree slightly with the statement. Women gained genuinely valuable access to schooling, medical careers, and independent pay packets that transformed society permanently. Nevertheless, losing legal access to abortion and easy divorce while carrying exhausting paid shifts alongside unpaid family labour meant most ordinary Soviet women lost at least as much daily freedom as they gained.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,41 +1,461 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework Mark Scheme</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
-  * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.8pt; line-height: 1.45; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #991b1b; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #991b1b; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #991b1b; border-bottom: 1.5px solid #991b1b; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #991b1b; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #991b1b; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.5mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9.1pt; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-.lvl-table{width:100%;border-collapse:collapse;margin:4px 0 7px;font-family:Arial,sans-serif;font-size:7.4pt;background:#fff}.lvl-table th,.lvl-table td{border:1px solid #cbd5e1;padding:3px 6px;text-align:left;vertical-align:top}.lvl-table th{background:#f1f5f9}</style></head><body>
-    <div class="cover"><div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) • Depth Study B (2027–2029)</div><h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1><p>Germany, 1918–45 • (a) 15m Account (AO1) + (b) 25m Discussion (AO2) • Zero SPaG Marks</p>
-      <div class="meta-grid"><div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div><div class="meta-box"><strong>Suggested Time</strong>1 hr</div><div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div></div>
-      <div class="notice"><strong>Independence Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. Independent commercial educational resource authored by HistoryStep — not endorsed by Cambridge International Education.</div></div>
-    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks • Zero SPaG)</h2>
-    <div class="ms-card" style="background:#ffffff;border-left-color:#334155;">
-      <div class="q-head"><span>Cambridge IGCSE Paper 4 Generic Level Descriptors</span><span class="mark-pill">AO1 + AO2 &bull; 0 SPaG</span></div>
-      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>Part (a) &bull; 15m (AO1)</strong></td><td><strong>L3 (11–15m):</strong> Well-structured, detailed chronological account focused tightly on the prompt with accurate names, dates and developments. <strong>L2 (6–10m):</strong> Clear narrative showing accurate knowledge of the main events, though sequence or depth may be uneven in places. <strong>L1 (1–5m):</strong> Simple or fragmented factual points with limited chronological structure.</td></tr><tr><td><strong>Part (b) &bull; 25m (AO2)</strong></td><td><strong>L5 (21–25m):</strong> Explains multiple facets or arguments using precise evidence, directly compares their importance, and sustains a supported judgement throughout. <strong>L4 (16–20m):</strong> Explains more than one facet clearly with strong factual support and reaches a reasoned overall conclusion. <strong>L3 (11–15m):</strong> Explains one facet well or describes several without firm analysis. Single-facet answers are capped at 15 marks. <strong>L2 (6–10m):</strong> Describes relevant developments or makes basic assertions with limited explanation. <strong>L1 (1–5m):</strong> General comments or brief factual recall with little focus on the question.</td></tr></table>
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="cie_0470">
+  <meta name="hs-ms-unit" content="cie_germany">
+  <meta name="hs-ms-total-marks" content="40">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 3 — Paper 4 Alternative to Coursework — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #115e59; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #115e59;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #115e59;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #0f766e;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #115e59;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #115e59;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #115e59;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #115e59;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #0f766e;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #115e59;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #115e59;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #115e59;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #115e59; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #115e59;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f766e;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0f766e;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #115e59;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
+</head>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=cie_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Cambridge IGCSE History (0470/0977)</div>
+        <h1>Mock 3 — Paper 4 Alternative to Coursework — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Germany, 1918–45 &bull; Boundary: 1918–1945</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">0470/0977</div>
+        <div class="ms-code-meta">40 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">1 hr</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 40 marks (0 SPaG marks). Paper 4 Depth Study: Part (a) 15m sequenced chronological account (AO1); Part (b) 25m multi-facet evaluative discussion with sustained judgement (AO2).
     </div>
-    <div class="ms-card"><div class="q-head"><span>(a) 15m Write an Account (AO1)</span><span class="mark-pill">15m • 0 SPaG</span></div><div><p>The Second World War rapidly shattered the relative stability of pre-war Nazi Germany. Days before invading Poland in September 1939, the regime imposed strict rationing cards covering bread, meat, clothes, and soap. Early victories in Western Europe briefly boosted morale and brought plundered luxuries home, yet lengthening winters and food shortages quickly emptied shelves. Desperate families turned to an illegal black market bartering butter, coffee, and coats, while mass evacuations sent urban children away from bombing targets to uneasy rural hosts.</p>
-<p>The turning point came after catastrophic defeat at Stalingrad in January 1943. At Berlin’s Sportpalast, Goebbels demanded “Total War”. Armaments Minister Albert Speer shut cafés, luxury shops, theatres, and non-essential workshops to channel steel and fuel straight into munitions. Extending working weeks towards 60 hours, Speer amazingly tripled German arms output by mid-1944. To fill labour gaps left by millions of dead soldiers, Hitler abandoned earlier bans and put women aged 17–45 into war factories. Simultaneously, the regime enslaved over seven million forced foreign labourers from Poland, the Soviet Union, and Western Europe inside German mines, farms, and plants under brutal SS starvation regimes.</p>
-<p>Between 1943 and 1945, Allied area bombing turned German cities into blazing ruins. In July 1943, firestorms swept Hamburg, killing around 40,000 and leaving one million homeless. In February 1945, waves of Allied bombers devastated historic Dresden, killing around 25,000 residents and refugees. Over half a million civilians died in raids, forcing exhausted families into dark basements without water, heat, or electricity.</p>
-<p>By April 1945, Nazi authority collapsed completely. Fanatical SS squads hanged deserters while untrained old men and Hitler Youth boys were thrown into the doomed <em>Volkssturm</em>. Trapped inside his bunker as Soviet armies stormed Berlin, Hitler killed himself on 30 April 1945. Eight days later, unconditional surrender sealed final defeat, leaving Germany shattered and forced to face the full horrors of its crimes.</p></div></div>
-    <div class="ms-card"><div class="q-head"><span>(b) 25m Discuss the Extent / Impact (AO2)</span><span class="mark-pill">25m • 0 SPaG</span></div><div><p>Between 1942 and May 1945, Total War shattered the bargain many Germans thought they had struck with Hitler in the 1930s—trading political freedom for jobs, order, and security. Yet measuring whether Total War destroyed Nazi support depends on distinguishing between the collapse of genuine <em>enthusiasm</em>, which fell sharply after Stalingrad, and the survival of <em>obedience</em>, which terror and fear maintained almost to the end.</p>
-<p>The destruction of active support was unmistakable. After Stalingrad in January 1943, Goebbels’s Sportpalast Total War speech asked Germans for relentless sacrifice. Under Albert Speer, cafés, theatres, and luxury stores shut down, working weeks stretched towards 60 hours, and mothers aged 17–45 faced factory labour alongside worsening food shortages and black markets. Most devastatingly, Allied area bombing exposed Hitler’s total inability to shield German skies. The July 1943 Hamburg firestorm killed 40,000 and left a million homeless; February 1945 raids flattened Dresden, killing 25,000. Secret Gestapo morale reports quietly warned that citizens stopped giving enthusiastic “Heil Hitler” greetings, lost trust in newspapers, and focused purely on surviving inside damp cellars.</p>
-<p>Yet collapsing morale produced remarkably few open uprisings—showing passive endurance rather than revolt. Ironically, Albert Speer tripled German weapons production between 1942 and mid-1944 even under constant air raids, powered by exhausted German civilians and more than seven million brutally enslaved forced foreign labourers. Courageous exceptions like the White Rose (1943), Cologne Edelweiss Pirates (1944), and Colonel Stauffenberg’s Bomb Plot (July 1944) stayed isolated and suffered rapid executions.</p>
-<p>Three forces kept Nazi control intact despite misery. First, terror intensified sharply: Roland Freisler’s People’s Court handed out thousands of death sentences, and SS squads hanged deserters from lampposts in 1945. Second, decades of Goebbels’s propaganda stoked terrified fear of Soviet vengeance in the East, pushing soldiers and teenagers to keep fighting long after defeat was certain. Third, wartime exhaustion left civilians physically drained—spending every spare hour queueing for bread, clearing rubble, and searching for missing relatives rather than organising revolution.</p>
-<p>Overall, I agree to a very large extent that Total War destroyed genuine <em>belief</em> and warmth towards the Nazi regime between 1942 and 1945, turning cheering crowds into cynical, terrified survivors. However, it did not destroy Nazi <em>control</em>: intense terror, forced labour, and dread of defeat kept the war machine running until Allied armies physically broke Germany in May 1945. Few civilians mourned the regime’s collapse once Allied troops ended the fighting, leaving millions to focus on food, missing relatives, and rebuilding shattered cities. Total War had hollowed out Nazi popularity from within long before the final surrender arrived.</p></div></div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE (0470/0977)</span><span>Zero SPaG Marks</span></div>
-  </body></html>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 4 Alternative to Coursework • Germany, 1918–45 (40 Marks)</div>
+    
+    <article class="ms-question" data-q-id="a" data-rubric-key="cie_0470.p4a_account_15m">
+      <div class="q-header">
+        <h2>Part (a) — Write an Account (15 Marks)</h2>
+        <span class="marks-badge">15 Marks &bull; AO1: 15 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Write an account of how the Second World War transformed life on the German home front between 1939 and May 1945.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Paper 4 Part (a) Account Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Fragmented or general statements with weak historical accuracy.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–7</td><td>Basic narrative with limited precision or missing key stages.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">8–11</td><td>Sound, sequenced account covering main events with relevant accurate detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">12–15</td><td>Rich, tightly focused, logically sequenced account demonstrating secure depth and factual precision.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Logically sequenced factual narrative targeting the exact prompt focus.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>September 1939 introduced strict rationing cards for bread, meat, soap, and clothing alongside mass urban evacuations of children.</li>
+            <li>Early Blitzkrieg victories brought brief pride and plundered goods, yet lengthening war soon emptied shops and sparked black markets.</li>
+            <li>After defeat at Stalingrad in January 1943, Goebbels declared Total War at the Berlin Sportpalast.</li>
+            <li>Albert Speer shut cafés and non-essential shops, pushed sixty-hour shifts, brought women into factories, and exploited over seven million forced labourers.</li>
+            <li>Allied area bombing devastated Hamburg in July 1943 and Dresden in February 1945, killing over half a million civilians overall.</li>
+            <li>By early 1945, Volkssturm militias conscripted boys and old men before surrender followed Hitler’s suicide on 30 April.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="cie_p4_account_15" data-marks="15" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 15/15 Marks</span>
+            <span class="ms-wagoll-wc">273 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The outbreak of the Second World War rapidly ended the consumer stability Nazi propaganda promised in the 1930s. Days before invading Poland in September 1939, authorities introduced strict rationing cards covering bread, meat, fats, clothing, and soap. Early Blitzkrieg victories across Western Europe lifted spirits briefly and delivered plundered luxuries, yet prolonged fighting soon emptied shelves. Desperate families turned to illegal black markets bartering butter, coffee, and winter coats, while air-raid fears pushed urban children into uneasy evacuations across rural villages.</p>
+            <p>Disaster at Stalingrad in January 1943 marked a brutal turning point. Weeks later at Berlin’s Sportpalast, Joseph Goebbels demanded Total War. Armaments Minister Albert Speer shut cafés, luxury stores, and theatres to funnel fuel and steel into munitions, driving factory weeks toward sixty hours and remarkably tripling arms output by mid-1944. Abandoning earlier bans, the regime conscripted women aged seventeen to forty-five into war plants while enslaving over seven million forced foreign labourers from occupied Poland, the Soviet Union, and Western Europe under lethal SS conditions.</p>
+            <p>Simultaneously, Allied area bombing brought front-line terror straight onto German streets. In July 1943, firestorms engulfed Hamburg, killing tens of thousands and leaving roughly one million homeless. By February 1945, devastating raids struck Dresden amid crowded refugee columns. Across the conflict, over half a million German civilians perished, forcing exhausted survivors to live inside cold cellars without gas, water, or electricity. By spring 1945, state control shattered completely: SS squads hanged suspected deserters while untrained old men and Hitler Youth teenagers entered the doomed Volkssturm. Following Hitler’s suicide inside Berlin on 30 April 1945, unconditional surrender arrived eight days later, leaving ruined cities and broken families.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="cie_0470.p4b_discuss_25m">
+      <div class="q-header">
+        <h2>Part (b) — Discuss the Impact (25 Marks)</h2>
+        <span class="marks-badge">25 Marks &bull; AO2: 25 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Discuss the extent to which Total War destroyed Nazi support among ordinary Germans between 1942 and 1945.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Paper 4 Part (b) Discuss Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–5</td><td>Unsupported assertions or vague descriptive points.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">6–10</td><td>Descriptive coverage with minimal analysis or evaluation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">11–15</td><td>Explains one facet clearly, or touches multiple facets unevenly (cap 15/25 for single facet).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">16–20</td><td>Analyses multiple facets with precise evidence and clear comparative reasoning.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">21–25</td><td>Sustained, balanced multi-facet evaluation with incisive evidence and a rigorously justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Single-facet responses are capped at Level 3 (max 15/25). Explore multiple facets with a sustained judgement.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Distinguish sharply between collapsing genuine enthusiasm and enduring outward obedience inside Germany between 1942 and 1945.</li>
+            <li>Material collapse after Stalingrad: Sportpalast Total War sacrifices, shut shops, sixty-hour weeks, female labour, rationing, and black markets eroded loyalty.</li>
+            <li>Allied bombing shattered faith in Hitler’s protection, especially Hamburg in July 1943 and Dresden in February 1945, as Gestapo morale reports warned.</li>
+            <li>Yet open rebellion remained rare: White Rose, Edelweiss Pirates, and Stauffenberg’s July 1944 Bomb Plot stayed isolated and were swiftly crushed.</li>
+            <li>Enduring compliance stemmed from intensified terror via Freisler’s People’s Court, SS deserter hangings, and terrifying propaganda warnings about Soviet vengeance.</li>
+            <li>Sustained judgement: Total War decisively destroyed genuine popularity and trust, though fear, exhaustion, and coercion kept obedience intact until May 1945.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="cie_p4_discuss_25" data-marks="25" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 25/25 Marks</span>
+            <span class="ms-wagoll-wc">412 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1942 and May 1945, Total War shattered the unspoken bargain many ordinary Germans felt they had struck with Hitler during the 1930s: surrendering political freedom in exchange for jobs, stability, and national security. Judging accurately how far Total War destroyed Nazi support requires separating two distinct realities. Genuine popular enthusiasm collapsed sharply after Stalingrad, yet outward obedience survived almost until Allied soldiers occupied Germany’s final ruins.</p>
+            <p>Evidence that active support withered away is overwhelming. After catastrophic defeat at Stalingrad in January 1943, Goebbels’s Sportpalast speech demanded relentless sacrifice. Under Albert Speer, cafés, theatres, and luxury shops closed, industrial shifts stretched toward sixty hours, and women aged seventeen to forty-five entered armaments factories while black-market bartering replaced empty grocery shelves. Above all, relentless Allied area bombing disproved Hitler’s promise to shield the Fatherland. Firestorms devastated Hamburg in July 1943 and Dresden in February 1945, driving millions into damp basements without heat or running water. Confidential Gestapo morale reports repeatedly admitted that ordinary citizens dropped enthusiastic Heil Hitler greetings, mocked official newsreels, stopped volunteering for Party collections, and focused purely on daily survival.</p>
+            <p>Nevertheless, collapsing affection rarely triggered open revolution. Strikingly, Albert Speer still tripled German munitions production between 1942 and mid-1944 despite constant air raids, relying heavily on exhausted workers alongside over seven million enslaved foreign labourers. Courageous opposition groups did emerge, including Hans and Sophie Scholl’s White Rose leaflets in 1943, Cologne’s Edelweiss Pirates in 1944, and Colonel Claus von Stauffenberg’s failed July 1944 Bomb Plot. Yet every challenge stayed isolated, lacked broad civilian backing, and suffered swift torture or execution.</p>
+            <p>Three powerful forces prevented disillusionment from turning into nationwide revolt. First, terror sharpened viciously: Roland Freisler’s biased People’s Court imposed thousands of death sentences for defeatist remarks, and SS squads hanged retreating soldiers from lampposts during 1945. Second, relentless propaganda stoked genuine dread of Soviet revenge in the east, encouraging both troops and civilians to keep resisting long after victory vanished. Third, sheer physical exhaustion left ordinary Germans spending every spare hour queueing for bread, clearing rubble, and tracing missing relatives instead of organising underground resistance.</p>
+            <p>Overall, Total War destroyed heartfelt Nazi support to a very large extent between 1942 and 1945, turning proud pre-war crowds into disillusioned, fearful survivors. However, it did not destroy outward Nazi control until Allied armies physically broke Germany in May 1945. Popular warmth had hollowed out completely long before the final surrender arrived, replaced by bitter endurance kept upright through fear, propaganda, and exhaustion.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Cambridge IGCSE History 0470/0977) • Not affiliated with or endorsed by Cambridge International Education.
+    </footer>
+  </div>
+</body>
+</html>

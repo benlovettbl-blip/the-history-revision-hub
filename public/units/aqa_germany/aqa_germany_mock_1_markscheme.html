@@ -1,83 +1,625 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 1 Mark Scheme &amp; Level 4 WAGOLLs — AQA 8145/1A/B</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="aqa_8145">
+  <meta name="hs-ms-unit" content="aqa_germany">
+  <meta name="hs-ms-total-marks" content="40">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 1: Weimar Recovery, Kaiser Wilhelm II, Women &amp; Dictatorship — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-    * { box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 900px; }
-    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #1e3a5f; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #1e3a5f; text-transform: uppercase; }
-    .marks { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
-    .ladder { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 7px 10px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 13px; border-radius: 5px; font-size: 0.86rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 4px; }
-    @page { size: A4 portrait; margin: 12mm; }
-    @media print { body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a5f; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a5f;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #7f1d1d;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a5f;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a5f;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #7f1d1d;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a5f;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a5f;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a5f;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a5f; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #7f1d1d;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #7f1d1d;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a5f;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper (Not Endorsed by AQA)
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=aqa_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; AQA GCSE (9–1) History (8145)</div>
+        <h1>Hub Summative Mock Paper 1: Weimar Recovery, Kaiser Wilhelm II, Women &amp; Dictatorship — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Germany, 1890–1945: Democracy and dictatorship &bull; Boundary: 1890–1945</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">8145/1A/B</div>
+        <div class="ms-code-meta">40 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">1 hour</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.35rem;">Hub Summative Mock Paper 1 &mdash; AQA Paper 1A (8145/1A/B)</h1>
-    <div style="font-size: 0.86rem; color: #e2e8f0;">Germany, 1890–1945: Democracy and Dictatorship &bull; 40 Marks Total (0 SPaG) &bull; Weimar Recovery (1924–29), Kaiser Wilhelm II, Women under the Nazis &amp; Dictatorship (1933–34)</div>
-  </div>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 01 &bull; How Does Interpretation B Differ From A?</span><span class="marks">4 Marks (AO4)</span></div>
-    <div class="stem">How does Interpretation B differ from Interpretation A about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer based on what it says in Interpretations A and B.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple content difference. <strong>Level 2 (3–4m):</strong> Developed analysis of how B differs from A using explicit content detail from BOTH interpretations (zero provenance credited).</div>
-    <div class="wagoll"><div class="w-label">Level 2 Top Model Answer (4 / 4 Marks):</div><p>Interpretation A presents Weimar’s 1924–29 recovery as a genuine, durable triumph, claiming that Ruhr factories hummed, the currency held firm, Berlin dazzled with cinemas and housing, and the Republic looked set for “lasting prosperity”. By contrast, Interpretation B argues that Weimar prosperity was superficial and fragile, insisting that industry rested on “dangerous foundations” of short-term American loans while farm prices slumped from 1927, two million people stayed unemployed, and traditionalists resented modern urban culture.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 02 &bull; Why Might the Authors Have a Different Interpretation?</span><span class="marks">4 Marks (AO4)</span></div>
-    <div class="stem">Why might the authors of Interpretations A and B have a different interpretation about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer using Interpretations A and B and your contextual knowledge.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple provenance remark. <strong>Level 2 (3–4m):</strong> Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</div>
-    <div class="wagoll"><div class="w-label">Level 2 Top Model Answer (4 / 4 Marks):</div><p>The two interpretations differ because of their contrasting dates, locations, purposes, and access to hindsight. The author of Interpretation A was a British trade delegate visiting industrial cities (Berlin and the Ruhr) in autumn 1927—at the height of the Dawes Plan boom and two years before the October 1929 Wall Street Crash—writing a commercial report focused on visible urban output and investment confidence. Conversely, the modern economic historian wrote in 2018 with full hindsight of Weimar’s 1929–33 collapse and access to nationwide German treasury and rural agricultural records, allowing them to look beyond Berlin’s theatres to expose short-term US loan dependence and hidden rural distress.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 03 &bull; Which Interpretation Is More Convincing?</span><span class="marks">8 Marks (AO4)</span></div>
-    <div class="stem">Which interpretation gives the more convincing opinion about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic judgement with minimal knowledge. <strong>Level 2 (3–4m):</strong> One interpretation evaluated with knowledge. <strong>Level 3 (5–6m):</strong> Both tested against contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Interpretation A is convincing in capturing real achievements during the Stresemann years (1924–29). After Gustav Stresemann and Hjalmar Schacht ended 1923 hyperinflation with the Rentenmark, the 1924 Dawes Plan brought 800 million gold marks in US loans and secured French withdrawal from the Ruhr, lifting industrial output past 1913 levels. Internationally, the 1925 Locarno Pact, 1926 League of Nations Council seat, and 1928 Kellogg-Briand Pact restored respect, while Bauhaus architecture, Fritz Lang’s <em>Metropolis</em>, and Marlene Dietrich made Berlin Europe’s cultural capital—and moderate parties won the May 1928 election while Nazis sank to just 12 seats.</p><p>However, Interpretation B is more convincing overall because it accurately identifies the structural weaknesses that proved fatal in 1929. As Stresemann himself warned shortly before his October 1929 death, Germany was “dancing on a volcano” because short-term US loans could be—and were—recalled within ninety days after Wall Street crashed. Furthermore, rural farm incomes plunged from 1927 onwards, pushing northern Protestant farmers toward extreme nationalism, conservative traditionalists despised Berlin cabaret as “degenerate”, and monarchist Field Marshal Hindenburg held the presidency with Article 48 powers. Therefore, while Interpretation A reflects genuine urban optimism in 1927, Interpretation B provides the fuller, more convincing assessment of Weimar’s hidden fragility.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 04 &bull; Describe Two Problems / Ways (Part 1.1: Kaiser Wilhelm II &amp; Imperial Germany (1890–1914))</span><span class="marks">4 Marks (AO1)</span></div>
-    <div class="stem">Describe two problems faced by Kaiser Wilhelm II in governing Germany between 1890 and 1914.</div>
-    <div class="ladder"><strong>Marking Rule (2 &times; 2m):</strong> Award 1m for each valid point identified + 1m for accurate supporting factual detail (4/4 total).</div>
-    <div class="wagoll">
-      <div class="w-label">Point 1 (2 / 2 Marks):</div><p>One problem was the rapid rise of socialism and the Social Democratic Party (SPD). As Ruhr industrialisation expanded the urban working class, millions joined trade unions and elected 110 SPD deputies in 1912—making socialists the largest Reichstag party demanding welfare reforms and blocking military taxes.</p>
-      <div class="w-label" style="margin-top: 8px;">Point 2 (2 / 2 Marks):</div><p>A second problem was the mounting financial debt and foreign encirclement caused by Weltpolitik and Admiral Tirpitz’s five Navy Laws (1898–1912). Racing Britain’s HMS Dreadnought drove imperial debt to five billion marks by 1913 while pushing Britain into the Triple Entente alongside France and Russia.</p>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Interpretations (Questions 01–03, 16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation A <span class="ms-src-prov">&mdash; British Trade Delegate (1927 Report) — Adapted from a commercial report written by a British trade delegate after visiting Berlin and the Ruhr in autumn 1927.</span></div>
+          
+          <div class="ms-src-text">“Germany has staged a remarkable recovery since the chaos of 1923. New factories hum across the Ruhr, the new currency holds firm, and Berlin dazzles visitors with modern cinemas, theatres, and gleaming housing estates. Foreign business confidence has returned completely, and the Republic looks set for lasting prosperity.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation B <span class="ms-src-prov">&mdash; Modern Economic Historian (2018) — Adapted from a 2018 academic textbook on interwar Europe written using German treasury and agricultural records.</span></div>
+          
+          <div class="ms-src-text">“Beneath Berlin’s sparkling surface, Weimar prosperity rested on dangerous foundations. German industry depended heavily on short-term American loans that could be recalled overnight, while farm prices slumped from 1927 and two million workers remained unemployed even before Wall Street crashed. Traditionalists hated modern city culture, leaving democracy fragile.”</div>
+        </div>
     </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="01" data-rubric-key="aqa_8145.p1a_q1_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 01 — Interpretation Difference (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO4a/b: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How does Interpretation B differ from Interpretation A about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer based on what it says in Interpretations A and B.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="How Interpretations Differ (Content) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic analysis describing surface differences or summarising each interpretation separately without explicit contrast.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed analysis contrasting the underlying clash of views directly using short supporting quotes or details from both interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero marks for provenance commentary on 1A Q1 — focus strictly on HOW the content of Interpretations A and B differs.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation A sees lasting, broad-based recovery: humming Ruhr factories, firm currency, modern Berlin, and returning business confidence.</li>
+            <li>Interpretation B sees fragile prosperity built on dangerous foundations beneath Berlin’s surface.</li>
+            <li>A highlights urban cultural dynamism; B stresses traditionalist hatred of modern city culture weakening democracy.</li>
+            <li>B adds hidden economic weaknesses absent in A: recalled short-term US loans, slumping farm prices, and two million unemployed.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">90 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Interpretation A presents Weimar’s 1924–29 recovery as genuine, broad, and secure, claiming Ruhr factories hummed, the new currency held firm, modern Berlin dazzled visitors, and “foreign business confidence has returned completely” for “lasting prosperity.” By contrast, Interpretation B argues recovery was dangerously shallow beneath Berlin’s surface. It warns industry relied on “short-term American loans that could be recalled overnight,” adds that farm prices slumped from 1927 with two million workers still unemployed, and contrasts A’s praise for cinemas and theatres with traditionalist hatred of modern city culture leaving democracy fragile.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 05 &bull; In What Ways Were Lives Affected? (Part 3.2: Social Policy — Women in Nazi Germany (1933–45))</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">In what ways were the lives of German women affected by Nazi policies between 1933 and 1945? Explain your answer.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of a change. <strong>Level 2 (3–4m):</strong> Simple explanation of one change. <strong>Level 3 (5–6m):</strong> Developed explanation of multiple changes. <strong>Level 4 (7–8m):</strong> Complex explanation across contrasting groups and changing time periods with precise factual knowledge.</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Between 1933 and 1937, Nazi policies sought to remove women from professional public life and confine them to domestic motherhood summed up by <em>Kinder, Küche, Kirche</em> (Children, Kitchen, Church). Female doctors, lawyers, and civil servants were dismissed, university places for women were capped at 10%, and 1,000-mark marriage loans rewarded brides who left work—with a quarter of the loan cancelled for each child born, alongside bronze, silver, and gold Mother’s Cross medals for large “Aryan” families. At the same time, Jewish, Roma, disabled, and politically dissenting women faced brutal persecution, forced sterilisation, and later genocide.</p><p>However, military needs steadily overturned early Nazi gender ideals between 1937 and 1945. As Göring’s Four-Year Plan rearmament drained male factory labour, the regime dropped the marriage-loan work ban in 1937; female employment rose from 11.6 million in 1933 to 14.6 million by 1939. During the Second World War—especially after Goebbels declared Total War in February 1943—three million additional women were mobilised into munitions plants, tram driving, and anti-aircraft auxiliaries while enduring strict rationing and Allied bombing firestorms, proving that Nazi policy toward women shifted sharply from domestic exclusion to wartime mobilisation.</p></div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="02" data-rubric-key="aqa_8145.p1a_q2_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 02 — Reasons for Difference (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO4a/c: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Why might the authors of Interpretations A and B have a different interpretation about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer using Interpretations A and B and your contextual knowledge.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ (Provenance) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comment on who wrote the interpretations or generic remarks about bias without linking provenance to viewpoint.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed explanation connecting each author's specific role, date, purpose, or audience directly to why their views differ.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Focus 100% on author background, time, place, purpose, and audience — do NOT repeat content differences from Q1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Author A is a British trade delegate writing in autumn 1927 during the Dawes Plan boom before 1929.</li>
+            <li>A’s purpose is a commercial report judging visible investment opportunities in Berlin and the industrial Ruhr.</li>
+            <li>Author B is a 2018 academic historian writing with full hindsight of the Wall Street Crash and Weimar’s 1933 collapse.</li>
+            <li>B draws on nationwide treasury and agricultural records, uncovering rural distress missed by a short city visit.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">95 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The authors differ because of their roles, timing, geographical focus, and hindsight. Author A was a British trade delegate visiting industrial hubs like Berlin and the Ruhr in autumn 1927, right at the peak of the Dawes Plan boom and two years before the Wall Street Crash. Writing a commercial report aimed at gauging investment opportunities, A naturally emphasised visible confidence. By contrast, Author B is a 2018 academic historian with full hindsight of Weimar’s collapse, consulting nationwide treasury and agricultural records to uncover hidden rural and financial pressures missed by a brief city visit.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 06 &bull; Two-Bullet Evaluative Essay (Part 2.4: Establishing the Nazi Dictatorship (1933–34))</span><span class="marks">12 Marks (0 SPaG)</span></div>
-    <div class="stem">Which of the following was the more important reason why Adolf Hitler established a dictatorship in Germany between January 1933 and 1934: &bull; the Reichstag Fire and the Enabling Act (February–March 1933) &bull; the Night of the Long Knives (June 1934) and the death of Hindenburg</div>
-    <div class="ladder"><strong>Level 1 (1–3m):</strong> Basic points on one or both bullets. <strong>Level 2 (4–6m):</strong> Explains one bullet. <strong>Level 3 (7–9m):</strong> Developed analysis of both bullets. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH bullets, explicit interaction between them, and a decisive sustained judgement on which was more important (0 SPaG).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div><p>The Reichstag Fire (27 February 1933) and the Enabling Act (23 March 1933) were crucial because they legally destroyed Weimar parliamentary democracy and crushed all external political opposition inside six months. Exploiting Dutch communist Marinus van der Lubbe’s arrest, Hitler persuaded Hindenburg to sign the Reichstag Fire Decree suspending free speech, press freedom, and assembly, allowing Göring’s Prussian police to arrest 4,000 Communists before the March election. Then, with armed SA stormtroopers intimidating deputies inside the Kroll Opera House and Communists barred, the Enabling Act passed 444–94 (defied solely by Otto Wels’s brave SPD)—granting Hitler power to pass laws without the Reichstag for four years. Under <em>Gleichschaltung</em>, Hitler swiftly banned independent trade unions in May 1933 and outlawed all rival political parties by July 1933.</p><p>However, the Night of the Long Knives (30 June 1934) and President Hindenburg’s death (2 August 1934) eliminated the final two internal obstacles still capable of removing Hitler: Ernst Röhm’s restless three-million-man SA and the regular German Army. Regular generals had threatened martial law if Röhm’s brownshirts absorbed the army; by using Himmler’s SS to execute Röhm, SA commanders, and conservative rivals like General Schleicher on 30 June 1934, Hitler won the grateful loyalty of Germany’s officer corps. Five weeks later, when ageing President Hindenburg died on 2 August 1934, Hitler merged Chancellor and President into absolute Führer, and every German soldier swore a personal oath of unconditional obedience to Adolf Hitler.</p><p>These two phases reinforced one another directly: without the Enabling Act’s legal dictatorship in 1933, Hitler could never have ordered the 1934 SS purge with cabinet approval declaring the murders “legal self-defence”. Overall, while the Night of the Long Knives and Army Oath completed total control over the armed forces, the Reichstag Fire and Enabling Act were the more important foundation because they dismantled the Weimar constitution, silenced parliament, and abolished every rival party and union within weeks of January 1933.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="03" data-rubric-key="aqa_8145.p1a_q3_convincing_8m">
+      <div class="q-header">
+        <h2>Question 03 — Which Is More Convincing? (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO4a/d: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Which interpretation gives the more convincing opinion about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Which Interpretation Is More Convincing Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic assertion of convincingness with minimal relevant contextual detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple evaluation using accurate contextual knowledge to test mainly one interpretation (capped at 4/8).</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed contextual evaluation of BOTH interpretations with a supported overall judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex contextual evaluation testing BOTH interpretations against precise knowledge and weighing their relationship for a sustained verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Provenance is NOT credited on 1A Q3 — test claims strictly with contextual knowledge. Evaluating only one interpretation caps at Level 2 (4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Support A: Rentenmark ended 1923 hyperinflation; 1924 Dawes Plan brought 800 million gold marks in US loans.</li>
+            <li>Support A: Locarno Pact 1925, League Council seat 1926, Kellogg-Briand 1928, and Nazi Reichstag drop to 12 seats in May 1928.</li>
+            <li>Support B: Stresemann warned Germany was “dancing on a volcano”; short-term US loans recalled after October 1929 crash.</li>
+            <li>Support B: Farm incomes fell from 1927, traditionalists hated Berlin cabaret, and President Hindenburg held Article 48.</li>
+            <li>Sustained verdict weighs visible 1924–29 recovery against structural fragility, favouring Interpretation B overall.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_convincing_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">210 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Interpretation A is convincing in capturing real Stresemann-era recovery between 1924 and 1929. Replacing the collapsed mark with the Rentenmark ended hyperinflation, while the 1924 Dawes Plan restructured reparations and delivered 800 million gold marks in American loans. Industrial production surpassed 1913 levels by 1928, urban workers gained new cinemas, Bauhaus housing estates, and better wages, and foreign confidence returned. Diplomatically, the 1925 Locarno Pact, League of Nations Council seat in 1926, and 1928 Kellogg-Briand Pact restored Germany’s standing. Political stability also strengthened temporarily as moderate parties dominated and the Nazis fell to just twelve Reichstag seats in May 1928.</p>
+            <p>Nevertheless, Interpretation B is substantially more convincing overall because it exposes fatal structural weaknesses beneath that recovery. Gustav Stresemann himself warned Germany was “dancing on a volcano” because short-term American loans funded long-term rebuilding and could be called in within ninety days once Wall Street crashed in October 1929. Meanwhile, farm prices fell steeply after 1927, pushing indebted rural families away from Weimar parties, while unemployment still hovered near two million before the slump. Culturally, conservative Germans resented Berlin cabaret and modern values, and monarchist President Hindenburg retained Article 48 emergency powers. Thus, while A captures genuine surface revival, B explains far more accurately how brittle Weimar prosperity truly remained.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <footer style="text-align: center; font-size: 0.72rem; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 8px;">
-    AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
-  </footer>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section A — Knowledge &amp; Evaluation (Questions 04–06, 24 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="04" data-rubric-key="aqa_8145.p1a_q4_describe_4m">
+      <div class="q-header">
+        <h2>Question 04 — Describe Two Problems (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO1a/b: 4 marks (Levels of Response • 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe two problems faced by Kaiser Wilhelm II in governing Germany between 1890 and 1914.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Describe Two Problems / Features Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic knowledge demonstrating understanding of one problem or feature with simple supporting detail (hard cap at 2/4 for one item).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed knowledge identifying and describing TWO distinct problems or features with accurate, specific historical detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> AQA 1A Q4 is marked by Levels of Response (NOT point-marked). Discussing only one problem or feature caps responses at Level 1 (max 2/4).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Rapid industrialisation grew the working class; SPD won 110 Reichstag seats in 1912, becoming the largest party.</li>
+            <li>SPD demanded welfare reforms and opposed naval spending, deadlocking Wilhelm’s conservative ministers inside the Reichstag.</li>
+            <li>Weltpolitik and Tirpitz’s five Navy Laws from 1898 to 1912 pushed imperial debt to five billion marks by 1913.</li>
+            <li>Naval rivalry alarmed Britain, forging the Triple Entente alongside France and Russia and encircling Germany.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_describe_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">88 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major problem was the rapid growth of socialism and the Social Democratic Party. As Ruhr industrialisation expanded the working class, workers elected 110 SPD deputies in 1912, making socialists the largest Reichstag party and blocking Wilhelm’s conservative ministers over military budgets and welfare reform.</p>
+            <p>A second problem was spiralling debt and diplomatic isolation driven by Weltpolitik and Admiral Tirpitz’s five Navy Laws. Racing Britain’s Dreadnought fleet pushed imperial debt to five billion marks by 1913 while alarming Britain into joining the Triple Entente with France and Russia.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="05" data-rubric-key="aqa_8145.p1a_q5_in_what_ways_8m">
+      <div class="q-header">
+        <h2>Question 05 — In What Ways Were Lives Affected? (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">In what ways were the lives of German women affected by Nazi policies between 1933 and 1945? Explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="In What Ways Were Lives Affected Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic description of life or events with minimal explanation of impact.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple explanation describing one clear area of change or impact with relevant detail.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed explanation analysing two or more distinct ways lives were affected with accurate knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex explanation analysing multiple impacts alongside differences across social groups, time periods, or unintended consequences.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Focus on impact and change across the named dates (writing purely about causes scores 0). Covering only one change caps at Level 2 (4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>1933–37 domestic ideology: Kinder, Küche, Kirche; female doctors, lawyers, and civil servants dismissed; 10% university cap.</li>
+            <li>Financial and honour incentives: 1,000-mark marriage loans cancelled per birth and Mother’s Cross medals for large families.</li>
+            <li>Severe racial and political difference: Jewish, Roma, disabled, and dissenting women faced persecution, forced sterilisation, and murder.</li>
+            <li>1937–45 reversal under rearmament and Total War: marriage-loan work ban dropped; women in work rose to 14.6 million by 1939.</li>
+            <li>Wartime strain from February 1943: three million extra women pushed into munitions, transport, rationing, and Allied bombing.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_in_what_ways_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">189 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1933 and 1937, Nazi ideology pushed German women out of public professions into domestic motherhood under the slogan Kinder, Küche, Kirche. Female doctors, lawyers, and civil servants lost posts, university admissions were capped at ten per cent, and Weimar gains in politics reversed. Meanwhile, the regime rewarded Aryan births with 1,000-mark marriage loans cancelled by a quarter per child, plus Mother’s Cross medals awarding gold for eight children. Yet daily impact divided sharply by race and politics: Jewish, Roma, disabled, and dissenting women suffered exclusion from public life, forced sterilisation under eugenics laws, camp imprisonment, and later mass murder.</p>
+            <p>However, rearmament and wartime survival forced Nazi policy to reverse sharply after 1937. Dropping the rule that marriage-loan recipients could not work lifted female employment from 11.6 million in 1933 to 14.6 million by 1939. After defeat at Stalingrad and Goebbels’s Total War speech in February 1943, three million extra women were directed into munitions factories, tram driving, farming, and anti-aircraft support. By 1944, millions juggled twelve-hour shifts alongside strict food rationing, family bereavement, and devastating Allied air raids, replacing early domestic ideals with gruelling wartime labour and survival.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="06" data-rubric-key="aqa_8145.p1a_q6_two_bullets_12m">
+      <div class="q-header">
+        <h2>Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Which of the following was the more important reason why Adolf Hitler established a dictatorship in Germany between January 1933 and 1934: the Reichstag Fire and the Enabling Act (February–March 1933); the Night of the Long Knives (June 1934) and the death of Hindenburg. Explain your answer with reference to both bullet points.</div>
+      <div class="ms-stimulus"><strong>Required bullet points (explain with reference to both):</strong> the Reichstag Fire and the Enabling Act (February–March 1933) &bull; the Night of the Long Knives (June 1934) and the death of Hindenburg</div>
+      
+      <table class="ms-rubric-table" aria-label="Which Bullet Was the Greater Reason Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Basic description of one or both bullets with minimal explanation of why they mattered.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Simple explanation covering mainly one bullet or describing both without comparative reasoning.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Developed explanation analysing BOTH bullets with accurate detail and a supported judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Complex comparative evaluation weighing how both bullets interacted across the period to reach a sustained, yardstick-led judgement.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 0 SPaG marks on 1A Q6. Addressing only one printed bullet caps at Level 2. Top level requires analysing how both bullets interacted.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Bullet 1: 27 Feb 1933 Reichstag Fire Decree suspended rights and let Göring arrest 4,000 Communists before March election.</li>
+            <li>Bullet 1: 23 March 1933 Enabling Act passed 444–94 amid SA intimidation, letting Hitler govern without the Reichstag for four years.</li>
+            <li>Bullet 1: Enabled Gleichschaltung — trade unions banned May 1933 and rival political parties outlawed July 1933.</li>
+            <li>Bullet 2: 30 June 1934 SS purge killed Röhm, SA leaders, and Schleicher, ending internal SA threat and winning army backing.</li>
+            <li>Bullet 2: 2 Aug 1934 Hindenburg’s death merged Chancellor and President into Führer with personal army oath of loyalty.</li>
+            <li>Interaction &amp; verdict: Enabling Act created the legal dictatorship making the 1934 purge possible, making Bullet 1 the foundation.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_two_bullets_12" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">288 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The Reichstag Fire and Enabling Act dismantled Weimar democracy legally within eight weeks of Hitler becoming Chancellor. Exploiting Marinus van der Lubbe’s arrest after the Reichstag burned on 27 February 1933, Hitler persuaded President Hindenburg to sign the Reichstag Fire Decree. This suspended civil liberties indefinitely, allowing Hermann Göring’s Prussian police to arrest 4,000 Communists and close rival newspapers before the March election. Although the Nazis still lacked an outright majority with 43.9 per cent of votes, banning Communist deputies and surrounding the Kroll Opera House with armed SA stormtroopers forced the Enabling Act through by 444 votes to 94 on 23 March. That law allowed Hitler to decree legislation without the Reichstag, immediately enabling Gleichschaltung: trade unions were abolished in May 1933, state parliaments were weakened, and all rival political parties were banned by July.</p>
+            <p>By contrast, the Night of the Long Knives and Hindenburg’s death removed the final armed and constitutional obstacles inside the state. Ernst Röhm’s restless three-million-strong SA demanded a second socialist revolution and absorption of the regular army, alarming generals who still possessed power to depose Hitler. On 30 June 1934, Himmler’s SS executed Röhm, senior SA commanders, and conservative rivals including Kurt von Schleicher, winning grateful backing from the Wehrmacht. When Hindenburg died on 2 August 1934, Hitler merged Chancellor and President into absolute Führer and bound every soldier by a personal oath of unconditional obedience.</p>
+            <p>Both stages were tightly linked: without the Enabling Act’s unchecked decree power, Hitler could never have passed cabinet legislation declaring the 1934 murders legal self-defence. Overall, February to March 1933 was more important because it destroyed the constitution, civil rights, and every opposition party first, making summer 1934 the final seal on an already established dictatorship.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to AQA GCSE History 8145) • Not affiliated with or endorsed by AQA.
+    </footer>
+  </div>
 </body>
 </html>

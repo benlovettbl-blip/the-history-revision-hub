@@ -1,143 +1,529 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 3 — 4HI1/02 Opt B2 (Interwar Advances &amp; the NHS) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #047857; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #047857; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #047857; border-bottom: 1.5px solid #047857; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #047857; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #047857; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #047857; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #047857; background: #f1f5f9; border: 1px dashed #047857; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #047857; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #047857; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #047857; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #047857; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #047857; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_medicine">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 3 — 4HI1/02 Opt B2 (Interwar Advances &amp; the NHS) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option B2 (2027–2029)</div>
-    <h1>Mock 3 — 4HI1/02 Opt B2 (Interwar Advances &amp; the NHS) — Mark Scheme</h1>
-    <p>Changes in medicine, c1848–c1948 &bull; Pearson Edexcel 4HI1/02 Opt B2 (Paper 2 Section B Breadth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt B2 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set C: Penicillin, Immunisation, Welfare &amp; Modern Healthcare (1918–c1948)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; Explain two ways the treatment of infectious diseases in 1905 was different from treatment in 1948.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Explain Two Similarities/Differences [6 marks • AO1 2m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple statements about one or both periods with limited explicit comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Explains one clear similarity or difference backed by detail from both periods, or makes two unsupported assertions.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Explains two clear similarities or differences using relevant factual detail from both named periods.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two sharply framed, explicit comparisons supported throughout by precise, accurate evidence from both named periods.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: One valid comparison is capped at Level 2 (max 3/6). Both named periods must be used. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One huge difference was the arrival of mass-produced antibiotics. In 1905, doctors had no effective chemical drugs to cure common bacterial infections like pneumonia or blood poisoning, relying mainly on rest and nursing care. By 1948, following Fleming’s 1928 discovery and Florey and Chain’s wartime mass production of penicillin from 1941 onwards, doctors could cure deadly bacterial infections quickly and cheaply.</p>
-      <p>A second difference was who paid for and organised prevention and treatment. In 1905, working-class families often avoided doctors because fees were expensive, and vaccines existed for only a handful of diseases such as smallpox and rabies. By 1948, nationwide immunisation campaigns protected children against diphtheria, while the brand-new National Health Service provided free doctors, hospitals, and medicine to every citizen based on need rather than income.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two causes of the mass production of penicillin during the Second World War.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Causes [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about the outcome with limited causal reasoning.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Describes causes with relevant detail, or explains only one cause fully.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct causes with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Focused, developed explanation of two distinct causes integrating precise historical evidence and clear links to the outcome.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: One explained cause alone is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major cause was the scientific determination of Howard Florey and Ernst Chain at Oxford University. Although Alexander Fleming spotted the penicillin mould in 1928, he struggled to purify it and published his findings with little follow-up. Florey and Chain revisited his paper in 1938, successfully tested penicillin on mice and then on Albert Alexander in 1941, proving it worked powerfully against real infections inside the body.</p>
-      <p>A second cause was urgent Second World War demand combined with American industrial backing. British factories were busy making weapons and vulnerable to German bombing, so Florey flew to the USA in 1941. Realising penicillin would save thousands of wounded soldiers from infected injuries, the US government gave huge grants to pharmaceutical firms to grow mould in deep fermentation tanks, producing billions of units in time for D-Day in June 1944.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘The Second World War did more than the First World War to advance medicine and public health between 1914 and 1948.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Both World Wars accelerated medical progress dramatically between 1914 and 1948. The First World War drove brilliant advances in battlefield surgery, yet the Second World War went even further because mass-produced penicillin saved millions worldwide and wartime unity directly triggered the birth of the NHS.</p>
-      <p>The Second World War transformed both drugs and public health planning. US and British government funding enabled Florey and Chain’s penicillin to be mass-produced in time for D-Day in 1944, finally defeating bacterial wound infections in both soldiers and peacetime civilians afterwards. On the home front, evacuation exposed severe poverty and poor health among city children, strengthening demand for fairness. William Beveridge’s 1942 report calling to slay the Five Giants sold over 600,000 copies and laid the blueprint for the National Health Service launched in July 1948.</p>
-      <p>Even so, the First World War delivered huge breakthroughs in emergency surgery and blood care. Surgeons developed the Thomas splint, slashing deaths from broken thigh bones, perfected skin grafts through Harold Gillies’ plastic surgery, deployed mobile X-ray vans, and set up early stored blood banks using sodium citrate in 1917. Without those skills, wartime survival and later civilian trauma care would have been far weaker.</p>
-      <p>A third key factor was peacetime scientific research between the wars. Alexander Fleming first spotted penicillin in 1928, scientists developed better diphtheria immunisation, and the 1929 Local Government Act helped improve former poor-law hospitals, creating steady foundations before war broke out in 1939.</p>
-      <p>Overall, I largely agree with the statement. The First World War made major breakthroughs inside surgical wards and emergency care. However, the Second World War combined a life-saving antibiotic revolution with nationwide welfare reform in the Beveridge Report and NHS, bringing wider lasting improvements to ordinary British citizens.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘Individual genius was more important than government action in improving medicine and public health between c1848 and c1948.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Over the century from 1848 to 1948, life expectancy in Britain rose dramatically. Brilliant individuals uncovered vital scientific truths about germs and drugs, yet government action proved equally essential—and often more decisive in everyday life—because only the state had the money and laws to deliver discoveries to the entire population.</p>
-      <p>Individual scientists and doctors unlocked the key breakthroughs. John Snow traced cholera to the Broad Street pump in 1854, Florence Nightingale transformed nursing, Louis Pasteur proved Germ Theory in 1861, Robert Koch identified killer bacteria, Joseph Lister pioneered carbolic acid, Paul Ehrlich created Salvarsan 606, and Alexander Fleming noticed penicillin in 1928. Without original curiosity and laboratory skill, governments would have had nothing effective to fund or spread.</p>
-      <p>However, discoveries stayed limited until governments stepped in with laws and money. Edwin Chadwick’s 1848 Act worked weakly while voluntary, yet the compulsory 1875 Public Health Act forced councils nationwide to build clean water and sewer systems. Similarly, the Liberal Reforms of 1906–14 brought school meals and National Insurance, while US and British wartime funding turned Florey and Chain’s penicillin from a tiny lab sample into mass production. Above all, Aneurin Bevan and the Labour government launched the NHS in 1948, bringing free healthcare to millions despite initial resistance from doctors.</p>
-      <p>A third important force was war and changing public attitudes. Two World Wars pushed governments to fund emergency medicine rapidly, while wider voting rights in 1867, 1918, and 1928 meant politicians had to listen to ordinary families demanding safer water, cleaner homes, and fair healthcare.</p>
-      <p>Overall, I disagree with the statement. Individual brilliance discovered what caused disease and how to treat it. Yet across the whole century to 1948, government action turned those laboratory breakthroughs into sewers, vaccines, pensions, mass-produced penicillin, and free hospitals that actually saved millions of ordinary lives.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_medicine&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 3 — 4HI1/02 Opt B2 (Interwar Advances &amp; the NHS) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Changes in medicine, c1848–c1948 &bull; Boundary: c1848–c1948</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/02 Opt B</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Section B Breadth Study: (a) 6 marks (compare BOTH named eras), (b) 8 marks (explain two distinct causes), and EITHER (c)(i) OR (c)(ii) 16 marks (three distinct aspects required for top Level 4). Candidates do not answer both (c)(i) and (c)(ii). Use best-fit level marking throughout.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set C — Penicillin, Immunisation, Welfare &amp; Modern Healthcare (1918–c1948)</div>
+    
+    <article class="ms-question" data-q-id="a" data-rubric-key="edexcel_4hi1.p2b_compare_6m">
+      <div class="q-header">
+        <h2>Part (a) — Explain Two Similarities/Differences (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 2 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two ways the treatment of infectious diseases in 1905 was different from treatment in 1948.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Explain Two Similarities/Differences Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple general claim without comparative detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>One developed comparison, or weak detail on the second named era (cap 3/6 for one).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>TWO explicit comparisons backed by accurate facts from BOTH named periods.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One comparison alone caps at 3/6. Every comparison must cite both named eras.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Drug therapy in 1905: no mass antibiotics or sulphonamides existed, leaving pneumonia, blood poisoning, and wound infections treated mainly with rest and nursing.</li>
+            <li>Drug therapy in 1948: mass-produced penicillin, pioneered by Fleming, Florey, and Chain, plus sulphonamides cured deadly bacterial infections rapidly.</li>
+            <li>Cost and access in 1905: working-class families often delayed seeing paid doctors, and routine immunisation existed only for a few diseases.</li>
+            <li>Cost and access in 1948: nationwide diphtheria immunisation protected children, and the newly launched NHS gave free doctors, hospitals, and medicines to everyone.</li>
+            <li>Both named dates must be cited and contrasted directly in each comparison.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_compare_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">132 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major difference between 1905 and 1948 was the availability of mass-produced antibiotic drugs. In 1905, doctors lacked effective medicines to cure common bacterial killers like pneumonia, scarlet fever, or blood poisoning, relying mainly on bed rest and clean nursing. By 1948, building on Alexander Fleming’s 1928 discovery and Howard Florey and Ernst Chain’s wartime production from 1941, doctors routinely prescribed penicillin and sulphonamides to defeat deadly bacterial infections quickly and cheaply.</p>
+            <p>A second difference was who organised and paid for prevention and care. In 1905, poorer families frequently avoided expensive doctor fees, and vaccines covered only rare threats such as smallpox and rabies. By 1948, national immunisation campaigns protected children against diphtheria, while the new National Health Service offered free doctors, hospitals, and prescriptions based strictly on need rather than income.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="edexcel_4hi1.p2b_causes_8m">
+      <div class="q-header">
+        <h2>Part (b) — Explain Two Causes (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two causes of the mass production of penicillin during the Second World War.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Causes Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple narrative assertion with minimal detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes causes or explains only ONE cause clearly (single cause capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct causes linked directly to the outcome with precise knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One cause alone is capped at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Oxford research team: Howard Florey and Ernst Chain revisited Alexander Fleming’s 1928 paper in 1938 and devised purification methods.</li>
+            <li>Successful trials: penicillin cured infected mice in 1940 and improved policeman Albert Alexander in 1941 before supplies ran out.</li>
+            <li>Wartime urgency: Allied military leaders realised penicillin could save thousands of soldiers from deadly infected battle wounds.</li>
+            <li>British industrial limits: bombed, overstretched British factories prioritised munitions, prompting Florey to fly to the USA in 1941.</li>
+            <li>US government backing: federal grants funded pharmaceutical firms to brew penicillin in deep fermentation tanks, delivering billions of units by D-Day in June 1944.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_causes_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">186 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One essential cause was the determined laboratory research of Howard Florey and Ernst Chain at Oxford University. Although Alexander Fleming discovered the penicillin mould killing bacteria in 1928, he struggled to purify stable quantities and moved onto other work after publishing his findings. In 1938, Florey and Chain rediscovered Fleming’s paper, assembled a skilled team, and developed reliable methods to extract pure penicillin. Their dramatic 1940 mouse experiments, followed by the partial recovery of policeman Albert Alexander in 1941 before supplies ran out, proved penicillin could genuinely defeat severe infections inside living bodies rather than merely inside dishes.</p>
+            <p>A second decisive cause was urgent Second World War demand backed by immense American industrial funding. British chemical firms stood stretched thin building weapons and vulnerable to German air raids, leaving little spare capacity for risky medical production. Flying to the United States in 1941, Florey persuaded government officials that penicillin would save thousands of wounded Allied troops from fatal sepsis. Backed by generous US federal grants, pharmaceutical companies pioneered deep-tank fermentation using corn-steep liquor, mass-producing billions of units in time for the D-Day landings in June 1944.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="c" data-rubric-key="edexcel_4hi1.p2b_essay_16m">
+      <div class="q-header">
+        <h2>Part (c) — Breadth Essay: Answer EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Thematic Essay Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with limited factual support.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained evaluation across at least three distinct aspects with clear criteria and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Three distinct aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘The Second World War did more than the First World War to advance medicine and public health between 1914 and 1948.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Mass production of penicillin and the Beveridge Report &bull; Trench surgery and blood banks in 1914–18 <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Support statement: WWII government backing mass-produced penicillin in time for D-Day 1944, transforming both military and peacetime infection care worldwide.</li>
+            <li>Support statement: evacuation exposed urban poverty, boosting support for the 1942 Beveridge Report and the launch of the NHS in July 1948.</li>
+            <li>Counter-argument: WWI produced dramatic surgical advances including the Thomas splint, wound debridement, mobile X-ray vans, and Harold Gillies’ plastic surgery.</li>
+            <li>Counter-argument: WWI enabled stored blood banks using sodium citrate in 1917, saving trauma victims long after 1918.</li>
+            <li>Third aspect: peacetime interwar progress included Fleming’s 1928 penicillin discovery, diphtheria immunisation, and the 1929 Local Government Act upgrading hospitals.</li>
+            <li>Verdict: largely agree—WWI transformed emergency surgery, yet WWII combined antibiotic medicine with universal NHS healthcare.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">350 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Both World Wars dramatically accelerated medical change between 1914 and 1948. The First World War drove impressive breakthroughs inside emergency surgery and blood transfusion, yet the Second World War achieved even broader lasting impact because mass-produced penicillin conquered lethal bacterial infections worldwide while wartime solidarity produced the National Health Service.</p>
+            <p>Compelling evidence shows the Second World War advanced both drug treatment and public health planning further. US and British government funding enabled Howard Florey and Ernst Chain’s team to scale up penicillin into billions of doses by D-Day in June 1944, cutting deaths from infected wounds sharply and saving millions of peacetime civilians afterwards. On the home front, wartime evacuation shocked middle-class families who witnessed widespread poverty, lice, and poor nutrition among city children. That shared national experience built overwhelming support for William Beveridge’s 1942 report promising to defeat the Five Giants of want, disease, ignorance, squalor, and idleness, directly inspiring the Labour government to launch the universal NHS in July 1948.</p>
+            <p>Nevertheless, the First World War delivered huge breakthroughs in frontline surgery and trauma care. Confronted by artillery injuries and mud-borne infection, doctors deployed the Thomas splint from late 1915, cutting thigh-fracture death rates sharply, alongside thorough wound debridement to curb gas gangrene. Harold Gillies pioneered reconstructive skin grafts at Sidcup, mobile X-ray vans located hidden shrapnel near the trenches, and sodium citrate blood banks launched at Cambrai in 1917 laid the foundations for modern emergency blood transfusion.</p>
+            <p>A third crucial factor was steady peacetime progress during the interwar decades between 1919 and 1939. Alexander Fleming spotted penicillin mould at St Mary’s Hospital in 1928, scientists expanded diphtheria immunisation programmes protecting young children, and the 1929 Local Government Act ended the old Poor Law boards, bringing former workhouse infirmaries under elected county councils to improve hospital standards nationwide.</p>
+            <p>Overall, I largely agree with the statement. First World War medicine achieved remarkable surgical and transfusion advances that still shape emergency trauma wards today. Yet the Second World War paired the life-saving antibiotic revolution with permanent universal welfare reform through Beveridge and the NHS, transforming daily health for every British citizen.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘Individual genius was more important than government action in improving medicine and public health between c1848 and c1948.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Pasteur, Koch, Lister and Fleming &bull; The 1875 Public Health Act, Liberal Reforms and the NHS <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Support statement: Snow mapped Broad Street cholera in 1854, Nightingale reformed nursing, and Pasteur proved Germ Theory in 1861.</li>
+            <li>Support statement: Koch isolated killer microbes, Lister introduced antiseptics, Ehrlich created Salvarsan 606, and Fleming noticed penicillin in 1928.</li>
+            <li>Counter-argument: governments passed compulsory laws including the 1875 Public Health Act, turning scientific ideas into clean water and sewers nationwide.</li>
+            <li>Counter-argument: Liberal Social Reforms of 1906–14, WWII penicillin grants, and Aneurin Bevan’s 1948 NHS delivered cures and free care to millions.</li>
+            <li>Third aspect: two World Wars plus expanding democracy in 1867, 1918, and 1928 forced politicians to fund urgent medicine and respond to voters.</li>
+            <li>Verdict: disagree overall—individual brilliance unlocked scientific knowledge, but government laws and money delivered mass survival across Britain.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">365 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Across the century between c1848 and c1948, British health transformed dramatically as cholera faded, safe surgery emerged, and antibiotics conquered deadly infections. Brilliant individuals unlocked vital scientific truths inside laboratories and wards, yet government action proved even more decisive overall because only the state possessed the laws, taxation, and organisation required to bring those breakthroughs to millions of ordinary citizens.</p>
+            <p>Individual researchers and reformers unmistakably ignited major turning points. In 1854 John Snow traced Soho’s cholera outbreak to contaminated pump water, while Florence Nightingale revolutionised nursing training and clean hospital design. In 1861 Louis Pasteur proved Germ Theory, giving Robert Koch the base to isolate specific bacteria causing anthrax, tuberculosis, and cholera. Joseph Lister applied germ science to pioneer carbolic acid antiseptics, Paul Ehrlich produced Salvarsan 606 in 1909, and Alexander Fleming spotted antibiotic penicillin mould in 1928. Without individual curiosity and persistence, governments would have had no effective treatments or theories to promote.</p>
+            <p>However, laboratory discoveries changed very few lives until governments funded and enforced them nationally. Edwin Chadwick’s weak 1848 Public Health Act achieved little while voluntary, yet the compulsory 1875 Public Health Act forced every town council to supply pure water, drains, and medical officers. Equally, the Liberal Social Reforms of 1906 to 1914 introduced school meals, pensions, and National Insurance far beyond private charity’s reach. Fleming’s penicillin stayed a fragile curiosity for over a decade until British and US wartime governments backed Howard Florey and Ernst Chain with industrial grants. Above all, Aneurin Bevan and the Labour government overcame fierce resistance from doctors to launch the NHS in July 1948, guaranteeing free healthcare based on need.</p>
+            <p>A third influential force was warfare combined with wider democracy. Both World Wars forced rapid state funding and coordinated medical teams, while giving working-class men and women the vote across 1867, 1918, and 1928 compelled politicians to deliver cleaner streets, immunisation, and fair hospitals.</p>
+            <p>Overall, I disagree with the statement. Individual genius discovered what caused disease and how to combat it. Across the entire century to 1948, however, government action proved more important because state laws and funding converted laboratory ideas into sewers, pensions, mass-produced penicillin, and free NHS care that saved millions of lives.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

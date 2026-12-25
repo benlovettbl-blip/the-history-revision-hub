@@ -1,144 +1,530 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 2 — 4HI1/02 Opt B2 (Vaccines, Welfare &amp; WWI) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #047857; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #047857; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #047857; border-bottom: 1.5px solid #047857; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #047857; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #047857; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #047857; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #047857; background: #f1f5f9; border: 1px dashed #047857; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #047857; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #047857; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #047857; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #047857; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #047857; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_medicine">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 2 — 4HI1/02 Opt B2 (Vaccines, Welfare &amp; WWI) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option B2 (2027–2029)</div>
-    <h1>Mock 2 — 4HI1/02 Opt B2 (Vaccines, Welfare &amp; WWI) — Mark Scheme</h1>
-    <p>Changes in medicine, c1848–c1948 &bull; Pearson Edexcel 4HI1/02 Opt B2 (Paper 2 Section B Breadth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt B2 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set B: Vaccines, Liberal Reforms &amp; First World War Surgery (1875–1918)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; Explain two ways government involvement in public health in 1875 was different from government involvement in 1914.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Explain Two Similarities/Differences [6 marks • AO1 2m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple statements about one or both periods with limited explicit comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Explains one clear similarity or difference backed by detail from both periods, or makes two unsupported assertions.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Explains two clear similarities or differences using relevant factual detail from both named periods.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two sharply framed, explicit comparisons supported throughout by precise, accurate evidence from both named periods.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: One valid comparison is capped at Level 2 (max 3/6). Both named periods must be used. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One clear difference was the shift from improving towns to supporting individual citizens directly. The 1875 Public Health Act forced local councils to provide clean water, proper drains, paved streets, and rubbish collection for everyone in a town. By 1914, following the Liberal Social Reforms, central government stepped directly into individual lives with free school meals from 1906, old age pensions from 1909, and sickness pay for workers through the 1911 National Insurance Act.</p>
-      <p>A second difference was the scale of central funding and national organisation. In 1875, improvements were paid for mostly through local council rates under the watchful eye of local sanitary inspectors. By 1914, Parliament used national taxes and compulsory contributions from workers, employers, and the state to fund welfare schemes nationwide, showing the end of strict laissez-faire ideas.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two causes of the rapid development of vaccines and chemical drugs between 1875 and 1909.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Causes [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about the outcome with limited causal reasoning.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Describes causes with relevant detail, or explains only one cause fully.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct causes with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Focused, developed explanation of two distinct causes integrating precise historical evidence and clear links to the outcome.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: One explained cause alone is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major cause was the rivalry and breakthrough methods of Louis Pasteur and Robert Koch. Koch discovered how to stain bacteria with dyes, grow pure cultures on solid agar jelly, and prove which specific germ caused anthrax in 1876, tuberculosis in 1882, and cholera in 1883. Spurred on by Franco-German rivalry, Pasteur’s team accidentally discovered weakened chicken cholera germs in 1879 and created vaccines for anthrax in 1881 and rabies in 1885.</p>
-      <p>A second cause was systematic laboratory testing funded by governments and growing chemical industries. Inspired by Koch’s staining methods, Paul Ehrlich hunted for a chemical compound that would destroy specific germs without harming the body. Supported by German chemical expertise, Ehrlich and Sahachiro Hata tested hundreds of arsenic compounds before discovering Salvarsan 606 in 1909, the first magic bullet targeting syphilis.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘The discovery of new vaccines and magic bullets was the most important medical advance between 1875 and 1914.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Between 1875 and 1914, medicine moved swiftly from understanding germs to preventing disease, curing specific infections, and protecting citizens through welfare. Vaccines and magic bullets were dramatic scientific milestones, yet early chemical cures remained limited, whereas the Liberal Social Reforms and better sanitation improved everyday health for millions immediately.</p>
-      <p>Vaccines and magic bullets clearly opened a new era of scientific medicine. Using Pasteur’s method of weakening germs, scientists produced vaccines against anthrax and rabies in the 1880s, helping stop deadly infections before symptoms appeared. In 1909, Paul Ehrlich and Sahachiro Hata developed Salvarsan 606, proving chemical drugs could target one microbe inside the human body without killing the patient. That discovery showed future scientists how antibiotics might work.</p>
-      <p>However, their practical impact before 1914 had real limits. Salvarsan 606 only treated syphilis, was toxic if given carelessly, and took painful injections. Ordinary families still feared killer diseases like tuberculosis, diphtheria, and measles, for which no mass chemical cure existed yet.</p>
-      <p>By contrast, the Liberal Social Reforms of 1906 to 1914 improved daily health across Britain on a huge scale. Shocked that roughly one-third of volunteers for the Boer War were physically unfit, and influenced by Booth and Rowntree’s poverty surveys, the Liberals passed free school meals in 1906, school medical checks in 1907, old age pensions in 1909, and the 1911 National Insurance Act providing sick pay and doctors for millions of low-paid workers.</p>
-      <p>A third key advance was aseptic surgery developing in the 1890s. Replacing messy carbolic sprays with sterilised instruments, surgical gloves, masks, and spotless operating theatres cut post-operative infections further and saved thousands of hospital patients every year.</p>
-      <p>Overall, I only partly agree with the statement. Scientifically, vaccines and Salvarsan 606 pointed straight towards modern medicine. Measured by how many ordinary lives improved straight away before 1914, though, the Liberal Social Reforms and aseptic surgery delivered broader immediate benefits across society.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘The need to save wounded soldiers was the main reason surgery improved during the First World War, 1914–18.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The First World War created terrible injuries from machine guns, artillery shells, and mud infected with bacteria. Urgent wartime pressure certainly drove rapid innovation, yet pre-war scientific discoveries and strong government funding worked alongside battlefield necessity to transform surgery.</p>
-      <p>Battlefield necessity directly forced surgeons to invent fast, practical fixes. Broken thigh bones killed roughly 80 per cent of casualties early in the war through shock and blood loss until the Thomas splint was widely used from 1915, keeping legs straight and cutting deaths from femur fractures to about 20 per cent. Likewise, wound debridement removed dead tissue quickly to stop gas gangrene, while Harold Gillies developed skin grafts and jaw reconstruction at Queen’s Hospital in Sidcup to help disfigured soldiers rebuild their faces and lives.</p>
-      <p>However, wartime surgery depended heavily on pre-war science already in place before 1914. Karl Landsteiner had identified blood groups in 1901, which allowed wartime doctors like Geoffrey Keynes and Oswald Robertson to add sodium citrate and store blood inside mobile blood banks for the Battle of Cambrai in 1917. Similarly, Wilhelm Röntgen had discovered X-rays in 1895, allowing Marie Curie and Allied engineers to mount mobile X-ray units on vans near the front lines to locate hidden shrapnel accurately.</p>
-      <p>A third vital factor was massive government organisation and funding. In peacetime, hospitals often lacked cash and surgeons worked separately. During the war, the British army pooled surgeons, nurses, ambulances, and clearing stations into an organised chain of care, backing new ideas immediately with unlimited wartime budgets and sharing results rapidly across medical teams.</p>
-      <p>Overall, I largely agree with the statement. Pre-war science like blood groups and X-rays supplied the basic tools, so war did not invent everything from scratch. Even so, the sheer urgency of saving thousands of wounded soldiers—backed by army funding and coordination—pushed improvements forward far faster than peacetime ever would have done.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_medicine&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 2 — 4HI1/02 Opt B2 (Vaccines, Welfare &amp; WWI) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Changes in medicine, c1848–c1948 &bull; Boundary: c1848–c1948</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/02 Opt B</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Section B Breadth Study: (a) 6 marks (compare BOTH named eras), (b) 8 marks (explain two distinct causes), and EITHER (c)(i) OR (c)(ii) 16 marks (three distinct aspects required for top Level 4). Candidates do not answer both (c)(i) and (c)(ii). Use best-fit level marking throughout.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set B — Vaccines, Liberal Reforms &amp; First World War Surgery (1875–1918)</div>
+    
+    <article class="ms-question" data-q-id="a" data-rubric-key="edexcel_4hi1.p2b_compare_6m">
+      <div class="q-header">
+        <h2>Part (a) — Explain Two Similarities/Differences (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 2 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two ways government involvement in public health in 1875 was different from government involvement in 1914.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Explain Two Similarities/Differences Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple general claim without comparative detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>One developed comparison, or weak detail on the second named era (cap 3/6 for one).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>TWO explicit comparisons backed by accurate facts from BOTH named periods.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One comparison alone caps at 3/6. Every comparison must cite both named eras.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Target in 1875: environmental infrastructure via the Public Health Act forcing councils to deliver clean water, drains, paved streets, and refuse collection.</li>
+            <li>Target in 1914: direct personal welfare through the Liberal Social Reforms including free school meals, medical checks, old-age pensions, and sick pay.</li>
+            <li>Funding in 1875: local council rates paid for sanitary inspectors and urban sewers inside individual boroughs.</li>
+            <li>Funding in 1914: central Parliament used national taxation and compulsory worker, employer, and state contributions under the 1911 National Insurance Act.</li>
+            <li>Both named years must be compared explicitly inside each point to earn full marks.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_compare_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">130 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One clear difference between 1875 and 1914 was the shift from improving towns to supporting individual citizens directly. Under the 1875 Public Health Act, Parliament focused on physical surroundings, requiring local councils to build clean water pipes, sewers, paved roads, and rubbish collection services for entire neighbourhoods. By 1914, following the Liberal Social Reforms, central government intervened directly in personal health through free school meals from 1906, school medical inspections from 1907, old-age pensions from 1909, and sick pay under the 1911 National Insurance Act.</p>
+            <p>A second difference was how public health was financed and organised. In 1875, local ratepayers funded council sewers and sanitary inspectors within separate towns. By 1914, national taxes plus compulsory worker, employer, and state contributions funded nationwide welfare schemes, proving laissez-faire attitudes had decisively ended.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="edexcel_4hi1.p2b_causes_8m">
+      <div class="q-header">
+        <h2>Part (b) — Explain Two Causes (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two causes of the rapid development of vaccines and chemical drugs between 1875 and 1909.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Causes Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple narrative assertion with minimal detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes causes or explains only ONE cause clearly (single cause capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct causes linked directly to the outcome with precise knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One cause alone is capped at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Scientific rivalry between Louis Pasteur and Robert Koch accelerated bacteriology after the 1870–71 Franco-Prussian War.</li>
+            <li>Koch’s dye-staining and solid agar jelly methods isolated exact bacteria for anthrax in 1876, tuberculosis in 1882, and cholera in 1883.</li>
+            <li>Pasteur’s weakened-germ method delivered vaccines against chicken cholera in 1879, anthrax in 1881, and rabies in 1885.</li>
+            <li>Systematic laboratory screening backed by growing German chemical industries let Paul Ehrlich and Sahachiro Hata test hundreds of compounds.</li>
+            <li>In 1909 they discovered Salvarsan 606, the first chemical magic bullet capable of destroying syphilis bacteria inside the human body.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_causes_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">184 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key cause was intense scientific rivalry and vastly improved laboratory methods between Louis Pasteur in France and Robert Koch in Germany. Fuelled partly by national pride after the Franco-Prussian War, both governments funded modern research institutes. Koch pioneered industrial dye staining, improved photography, and solid agar jelly plates to isolate exact microbes, identifying the specific germs causing anthrax in 1876, tuberculosis in 1882, and cholera in 1883. Spurred on by Koch’s breakthroughs, Pasteur’s team discovered by chance that weakened germs created immunity, rapidly producing effective vaccines for chicken cholera in 1879, anthrax in 1881, and rabies in 1885.</p>
+            <p>A second cause was systematic chemical testing backed by thriving German industry and state investment. Building on Koch’s staining discoveries, Paul Ehrlich realised chemical dyes could attach selectively to harmful germs without poisoning healthy human tissue. Working methodically with Japanese scientist Sahachiro Hata in Frankfurt, Ehrlich tested over six hundred arsenic compounds in sequence before isolating Salvarsan 606 in 1909. That breakthrough produced the first magic bullet against syphilis, demonstrating that targeted laboratory chemistry could cure infectious disease directly rather than relying solely on prevention.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="c" data-rubric-key="edexcel_4hi1.p2b_essay_16m">
+      <div class="q-header">
+        <h2>Part (c) — Breadth Essay: Answer EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Thematic Essay Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with limited factual support.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained evaluation across at least three distinct aspects with clear criteria and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Three distinct aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘The discovery of new vaccines and magic bullets was the most important medical advance between 1875 and 1914.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Pasteur’s vaccines and Ehrlich’s Salvarsan 606 &bull; Liberal Social Reforms between 1906 and 1914 <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Support statement: Pasteur’s anthrax and rabies vaccines plus Koch’s microbe identification transformed prevention and medical understanding.</li>
+            <li>Support statement: Ehrlich and Hata’s Salvarsan 606 in 1909 proved targeted chemical cures could attack specific infections inside humans.</li>
+            <li>Limits before 1914: Salvarsan 606 treated only syphilis, remained toxic and painful, and offered no cure for tuberculosis, measles, or pneumonia.</li>
+            <li>Counter-argument: Liberal Social Reforms of 1906–14, sparked by Boer War fitness shocks and Booth and Rowntree surveys, aided millions immediately.</li>
+            <li>Third aspect: aseptic surgery in the 1890s replaced carbolic spray with sterilised equipment, gloves, masks, and spotless theatres.</li>
+            <li>Verdict: partly agree scientifically, yet Liberal Reforms and aseptic surgery improved far more everyday British lives before 1914.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">364 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1875 and 1914, medicine moved swiftly from proving germs caused illness towards preventing infections, designing targeted drugs, and protecting ordinary families through welfare. Vaccines and magic bullets opened the door to modern pharmacology, yet their practical reach remained narrow before 1914 compared with the Liberal Social Reforms and aseptic surgery.</p>
+            <p>Scientifically, vaccines and magic bullets were landmark breakthroughs. Following Robert Koch’s identification of killer bacteria, Louis Pasteur’s team weakened live microbes to create vaccines for anthrax in 1881 and rabies in 1885, preventing deadly disease before symptoms struck. In 1909, Paul Ehrlich and Sahachiro Hata discovered Salvarsan 606, proving chemical compounds could hunt down one specific germ inside the human body without killing the patient. Conceptually, that breakthrough laid the vital foundation for twentieth-century drug research and antibiotics.</p>
+            <p>Nevertheless, the immediate impact of chemical drugs on ordinary families stayed severely limited before 1914. Salvarsan 606 only cured syphilis, demanded painful injections, and carried dangerous toxicity if given carelessly. Millions of British workers still died regularly from tuberculosis, diphtheria, scarlet fever, pneumonia, and measles, for which no chemical magic bullets yet existed.</p>
+            <p>By contrast, the Liberal Social Reforms of 1906 to 1914 transformed everyday health across the entire nation straight away. Shocked that roughly one-third of Boer War army volunteers failed medical inspections, and persuaded by Charles Booth’s and Seebohm Rowntree’s poverty surveys, Liberal ministers abandoned laissez-faire completely. They launched free school meals in 1906, compulsory school medical checks in 1907, old-age pensions in 1909, and the 1911 National Insurance Act giving low-paid workers free panel doctors and sick pay. Millions gained better food and medical care before the First World War began.</p>
+            <p>A third crucial advance was aseptic surgery spreading during the 1890s. Replacing messy carbolic sprays with steam-sterilised steel instruments, rubber surgical gloves, face masks, and spotless tiled operating theatres prevented microbes entering wounds at all, cutting hospital infection rates sharply and saving countless surgical patients.</p>
+            <p>Overall, I only partly agree with the statement. In scientific terms, vaccines and Salvarsan 606 pointed straight towards modern medicine. Judged by how many ordinary British lives improved immediately between 1875 and 1914, however, the Liberal Social Reforms and aseptic surgery delivered far wider real-world benefits.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘The need to save wounded soldiers was the main reason surgery improved during the First World War, 1914–18.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The Thomas splint and blood transfusions &bull; Mobile X-rays and Harold Gillies’ plastic surgery <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Support statement: industrial weapons inflicted horrific fractures, gas gangrene, and facial trauma, forcing rapid battlefield improvisation.</li>
+            <li>Support statement: Thomas splint cut thigh-fracture mortality from roughly 80 per cent to 20 per cent; Gillies pioneered skin grafts at Sidcup.</li>
+            <li>Counter-argument via pre-war science: Karl Landsteiner identified blood groups in 1901, enabling sodium citrate storage at Cambrai in 1917.</li>
+            <li>Counter-argument via pre-war science: Wilhelm Röntgen discovered X-rays in 1895, letting Marie Curie and engineers mount mobile X-ray vans near fronts.</li>
+            <li>Third aspect: unprecedented wartime government funding and army organisation pooled surgeons, clearing stations, and rapid clinical knowledge sharing.</li>
+            <li>Verdict: largely agree—pre-war science provided essential tools, yet urgent battlefield need backed by state funding drove unprecedented speed.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">374 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Industrial warfare between 1914 and 1918 inflicted devastating wounds from high-explosive shells, machine guns, and manure-soaked mud teeming with bacteria. Urgent battlefield pressure clearly forced surgeons to adapt rapidly, yet wartime progress also relied heavily upon pre-war scientific discoveries and massive government organisation.</p>
+            <p>There is compelling evidence that saving wounded soldiers drove remarkable innovation. Early in the war, shattered thigh bones killed roughly eighty per cent of victims through shock and blood loss during bumpy ambulance rides. Adopting the Thomas splint from late 1915 kept broken legs rigid and stretched, slashing mortality down to about twenty per cent. To defeat lethal gas gangrene caused by soil bacteria, surgeons perfected thorough wound debridement to cut out infected dead tissue alongside the Carrel-Dakin antiseptic method. Meanwhile, horrific shrapnel injuries to jaws and faces led Harold Gillies to establish Queen’s Hospital in Sidcup, pioneering tube-pedicle skin grafts and early plastic reconstruction so disfigured men could return home with dignity.</p>
+            <p>However, wartime surgery could never have leapt forward without pre-war science already in place before 1914. Karl Landsteiner discovered human blood groups in 1901, allowing wartime doctors like Geoffrey Keynes and Oswald Robertson to add sodium citrate as an anti-clotting agent and operate stored blood depots ahead of the Battle of Cambrai in 1917. Similarly, Wilhelm Röntgen had discovered X-rays back in 1895; wartime urgency merely let Marie Curie and Allied engineers mount mobile X-ray machines inside vans near casualty clearing stations to pinpoint hidden shrapnel safely before opening wounds.</p>
+            <p>A third essential factor was vast government funding and coordinated military organisation. In peacetime, rival hospitals frequently struggled for money and kept surgical discoveries isolated. During the war, the British Army built a continuous chain of evacuation linking regimental aid posts, casualty clearing stations, and base hospitals. Unlimited wartime budgets paid immediately for specialist centres, trained nurses, motor ambulances, and rapid medical conferences that spread successful methods straight across the Western Front.</p>
+            <p>Overall, I largely agree with the statement. Pre-war discoveries like blood groups and X-rays supplied essential scientific building blocks, so war did not invent everything from scratch. Even so, the sheer scale of wounded soldiers requiring urgent care, powerfully backed by state budgets and army teamwork, forced surgical improvements forward far faster than peacetime ever could.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

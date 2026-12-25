@@ -1,0 +1,388 @@
+{
+  "unit_id": "ocr_cleopatra",
+  "board": "ocr_j198",
+  "option_code": "J198/02-C",
+  "unit_title": "Cleopatra: Rome and Egypt, 69–30 BC",
+  "spec_boundary": "69–30 BC",
+  "mocks": [
+    {
+      "id": "ocr_cleopatra_mock_1",
+      "wave": "2",
+      "title": "OCR J198/02 Sec C Mock Paper 1: Accession, Julius Caesar & Rome (69–44 BC)",
+      "paper_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_1_paper.html",
+      "ms_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.pdf",
+      "total_marks": 45,
+      "spag_marks": 0,
+      "time_label": "54 mins",
+      "marking_overview": "Total is 45 marks (0 SPaG marks on OCR J198 Depth Studies). Q11(a)–(c) is point-marked (AO1: 5). Q12 assesses AO3 Limb 1 inference from Source A only (no reliability evaluation). Q13 assesses AO3 Limb 2 accuracy and reliability of Source B using date, medium, purpose, and prescribed ancient sources. Q14 assesses AO1+AO2 explanation only (no AO3). Q15* carries a locked 1:1:2 ratio (AO1: 5, AO2: 5, AO3: 10, 0 SPaG): half of all marks reward contextual evaluation and comparison of prescribed ancient sources.",
+      "sections": [
+        {
+          "heading": "Section C — Cleopatra: Rome and Egypt, 69–30 BC (Questions 11–15*, 45 Marks, 0 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A: Carved Sandstone Relief at the Temple of Hathor, Dendera",
+              "provenance": "Prescribed Archaeological Source — Contemporary monumental temple relief on the rear exterior wall of Hathor’s Temple at Dendera in Upper Egypt, 40s–30s BC (Public Domain).",
+              "image_src": "../../images/ocr_ancient/cleo_dendera_stone.jpg",
+              "excerpt": "Cleopatra VII stands on the left wearing the horned sun-disc and double-plume headdress of Hathor-Isis and shaking a sistrum rattle, positioned behind her young son Ptolemy XV Caesarion, carved as a full-grown pharaoh wearing the Double Crown of Upper and Lower Egypt beneath hieroglyphic cartouches."
+            },
+            {
+              "label": "Source B: Cicero, Letter to Atticus 15.15",
+              "provenance": "Prescribed Literary Source — Private Latin letter written in June 44 BC by Roman senator Marcus Tullius Cicero to his close friend Atticus, months after Caesar’s murder (plain-English rendering).",
+              "excerpt": "“I detest the Queen! Ammonius, her agent and guarantor, knows well I have just cause. The promises she made to me concerned scholarly and literary books fitting for my standing, which I could openly mention in public. As for her agent Sara, besides being a rascal I found him insolent towards me; I only saw him once at my house, when I asked what he wanted and he said he was looking for Atticus. As for the Queen’s own arrogance while staying in the gardens across the Tiber, I cannot recall it without deep bitterness.”"
+            },
+            {
+              "label": "Source C: Plutarch, Life of Caesar 48–49",
+              "provenance": "Prescribed Literary Source — Greek biographer writing c. AD 100 describes Cleopatra’s secret arrival before Julius Caesar in Alexandria, 48 BC (plain-English rendering).",
+              "excerpt": "“Taking only one trusted friend, Apollodorus the Sicilian, Cleopatra boarded a tiny skiff and landed near the royal palace just as dusk fell. Since slipping past guards otherwise looked impossible, she stretched out inside a bedding sack; Apollodorus tied it up with a leather strap and carried her straight through the palace gates to Caesar. People say Caesar was captivated immediately by this clever boldness, later fell completely under her charm, reconciled her to her brother in joint rule, and lingered until Pothinus sparked fierce palace warfare.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "11",
+              "q_label": "Question 11(a)–(c) — Discrete Factual Recall (5 Marks)",
+              "rubric_key": "ocr_j198.depth_discrete_5m",
+              "stem": "(a) Name Cleopatra VII’s father who relied on Roman bribes and Gabinius’s army to regain Alexandria in 55 BC. [1] (b) State two ways Cleopatra built popularity or legitimacy with native Egyptian subjects early in her reign. [2] (c) Name the two young brothers whom Cleopatra married in turn under Ptolemaic dynastic tradition. [2]",
+              "indicative_content": [
+                "Part (a): Accept Ptolemy XII Auletes, restored to Alexandria in 55 BC with Roman military backing.",
+                "Part (b): Learning and speaking the native Egyptian language, unlike earlier Greek-speaking Ptolemaic rulers.",
+                "Part (b): Honouring traditional Egyptian religious cults, such as attending the Buchis bull installation at Hermonthis or associating herself with Isis.",
+                "Part (b): Patronising major Egyptian temples and funding priestly building projects across Upper Egypt.",
+                "Part (c): Ptolemy XIII, co-ruler during the Alexandrian War, and younger brother Ptolemy XIV."
+              ],
+              "wagoll_paragraphs": [
+                "(a) Ptolemy XII Auletes.",
+                "(b) She learned to speak the native Egyptian language, and she honoured traditional cults such as attending the Buchis bull ceremony while associating herself with Isis.",
+                "(c) Ptolemy XIII and Ptolemy XIV."
+              ]
+            },
+            {
+              "q_id": "12",
+              "q_label": "Question 12 — What Can We Learn From Source A? (5 Marks)",
+              "rubric_key": "ocr_j198.depth_source_learn_5m",
+              "stem": "What can we learn from Source A about how Cleopatra presented herself and her dynasty to Egyptian subjects?",
+              "indicative_content": [
+                "Inference 1: Wearing traditional Egyptian divine headdress and shaking a sistrum presents Cleopatra as a pious native queen aligned with Isis-Hathor.",
+                "Inference 2: Carving the relief in classic pharaonic style stresses continuity with ancient Egypt rather than foreign Macedonian rule.",
+                "Inference 3: Showing young Caesarion as an adult pharaoh in the Double Crown claims united rule over Upper and Lower Egypt.",
+                "Inference 4: Placing royal hieroglyphic cartouches above Caesarion advertises secure dynastic succession pleasing native Egyptian priests.",
+                "AO3 Limb 1 only: infer from visible stone details without evaluating reliability or temple provenance."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows that Cleopatra chose to present herself to Egyptian subjects as a devoted, traditional pharaoh linked directly to Egypt’s gods rather than a foreign Macedonian Greek, since she wears the horned sun-disc and double plumes of Hathor-Isis while raising a sacred sistrum rattle. It also reveals strong dynastic ambition: by carving young Caesarion as a full-grown pharaoh wearing the Double Crown of Upper and Lower Egypt beneath royal hieroglyphic cartouches, Cleopatra publicly advertised a legitimate male heir uniting the entire kingdom."
+              ]
+            },
+            {
+              "q_id": "13",
+              "q_label": "Question 13 — How Accurate Is Source B? (5 Marks)",
+              "rubric_key": "ocr_j198.depth_source_accuracy_5m",
+              "stem": "Evaluate how accurate Source B is as evidence of how Romans viewed Cleopatra during her stay in Rome (46–44 BC).",
+              "indicative_content": [
+                "Strength: Private contemporary Latin letter written in June 44 BC, free from later imperial flattery or poetic hindsight.",
+                "Sincerity: Unfiltered frustration with her agents and her stay across the Tiber faithfully records conservative senatorial hostility.",
+                "Personal bias: Cicero felt personally slighted over unreturned scholarly books and what he saw as Sara’s insolence at his house.",
+                "Narrow viewpoint: One irritated republican senator cannot speak for every Roman citizen or loyal supporter of Julius Caesar.",
+                "Corroboration contrast: Suetonius and Cassius Dio note Caesar honoured Cleopatra with treaties and a golden statue inside the Temple of Venus Genetrix."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly accurate as contemporary evidence of conservative senatorial hostility toward Cleopatra. Because Cicero wrote privately to his close friend Atticus in June 44 BC without expecting public circulation, his sharp anger at “the Queen’s own arrogance” offers unguarded insight into resentment caused by a foreign monarch residing across the Tiber.",
+                "However, it is far from representative of every Roman viewpoint. Cicero’s bitterness was sharpened by personal slights over unfulfilled promises of scholarly books and an awkward visit from her agent Sara. By contrast, Suetonius and Cassius Dio show Julius Caesar and his followers publicly honouring Cleopatra with treaties and a golden statue."
+              ]
+            },
+            {
+              "q_id": "14",
+              "q_label": "Question 14 — Explain Why (10 Marks)",
+              "rubric_key": "ocr_j198.depth_explain_10m",
+              "stem": "Explain why Cleopatra defeated Ptolemy XIII and secured Egypt’s throne during the Alexandrian War (48–47 BC).",
+              "indicative_content": [
+                "Personal initiative: After fleeing to raise mercenaries near Pelusium, Cleopatra slipped past guards into Alexandria’s palace to plead her case directly to Caesar.",
+                "Legal legitimacy: Ptolemy XII’s Roman-guaranteed will named Cleopatra joint ruler alongside Ptolemy XIII, strengthening her diplomatic claim.",
+                "Ministers’ miscalculations: Pothinus and Achillas murdered Pompey to court Caesar, then angered him with rude debt demands and a palace siege.",
+                "Defensive resilience: Caesar’s outnumbered garrison held the Royal Quarter and harbour approaches around Pharos despite fierce street fighting.",
+                "Decisive Roman reinforcements: Mithridates of Pergamum marched across Syria with allied forces, helping Caesar crush Ptolemy XIII’s army along the Nile."
+              ],
+              "wagoll_paragraphs": [
+                "First, Cleopatra seized the diplomatic initiative ahead of her younger brother. Expelled by Ptolemy XIII’s advisers Pothinus and Achillas, she had gathered mercenaries near Pelusium before secretly entering Alexandria’s palace to confront Julius Caesar face to face in 48 BC. Reminding Caesar of Ptolemy XII’s Roman-backed will, which named both siblings as joint heirs, gave her strong legal standing, while her intelligence, multilingual charm, and confident poise quickly won Caesar’s backing.",
+                "Second, Ptolemy XIII’s own ministers pushed Caesar firmly into Cleopatra’s camp through serious political mistakes. Having murdered the fleeing Roman general Pompey on the Egyptian beach, Pothinus acted insolently over massive royal debts owed to Rome and encouraged Achillas to besiege Caesar’s small force inside the Royal Quarter. Attacking a Roman consul turned a succession dispute into a fight for Roman prestige and Caesar’s survival.",
+                "Finally, superior Roman reinforcements decided the war in spring 47 BC. Holding the harbour and burning docked ships kept Caesar supplied until Mithridates of Pergamum arrived through Syria with allied troops. Catching Ptolemy XIII’s army along the Nile, Caesar won decisively: Ptolemy drowned fleeing across the river, Arsinoe IV was captured for Caesar’s triumph, and Cleopatra secured Egypt alongside her younger brother Ptolemy XIV."
+              ]
+            },
+            {
+              "q_id": "15*",
+              "q_label": "Question 15* — Prescribed Set-Source Evaluative Essay (20 Marks, 0 SPaG)",
+              "rubric_key": "ocr_j198.depth_essay_20m",
+              "stem": "‘Cleopatra survived as ruler of Egypt between 48 and 44 BC mainly through Roman military strength rather than her own political skill.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied.",
+              "indicative_content": [
+                "Source C analysis: Plutarch dramatises Cleopatra’s daring bedding-sack entry winning Caesar over, yet closes with Pothinus sparking fierce palace warfare.",
+                "Source C provenance: Moralising biography written c. AD 100 foregrounds bold personality and romantic anecdote rather than military logistics.",
+                "Roman power evidence: Cassius Dio records Mithridates’s relief army and the three Roman legions left under Rufio in Alexandria to keep Cleopatra safe.",
+                "Suetonius and Cicero context: Suetonius notes Caesar’s Nile cruise, Roman recognition, and Cleopatra’s swift exit after March 44 BC; Cicero reveals hostility in Rome.",
+                "Cleopatra’s agency: Dendera temple reliefs, native Egyptian language, Isis-Hathor imagery, and wealth/grain diplomacy secured local priestly support and Roman interest.",
+                "Weighed judgement: Political nerve won Caesar’s alliance and steadied domestic loyalty, yet Roman legions ultimately kept her throne safe from rival siblings."
+              ],
+              "wagoll_paragraphs": [
+                "Cleopatra owed her survival between 48 and 44 BC to an inseparable partnership between sharp royal diplomacy and Roman military might. Overall, I mostly agree with the statement: her daring intelligence won Julius Caesar’s support and secured Egyptian goodwill, yet without Roman legions defending Alexandria she could not have defeated Ptolemy XIII or resisted domestic enemies.",
+                "Source C illustrates both sides of that balance, even while emphasising Cleopatra’s nerve. Writing around AD 100 as a Greek biographer fond of dramatic scenes, Plutarch highlights Cleopatra arriving secretly inside a tied “bedding sack” and captivating Caesar through “clever boldness.” Because Plutarch aims to paint vivid character portraits rather than military analysis, he pushes personality into the foreground and treats charm as decisive. Yet his final remark that “Pothinus sparked fierce palace warfare” unintentionally exposes her vulnerability: clever entry gained Caesar’s ear, but Roman steel still had to hold the palace once Alexandrian crowds and Achillas’s soldiers attacked.",
+                "Cassius Dio and Suetonius confirm how heavily Cleopatra relied on Roman armed backing once warfare erupted. Dio, writing in the third century AD as a Roman senator alert to high politics, credits her cultivated voice and persuasive skill alongside her legal claim. Nevertheless, his narrative makes clear that victory rested on Mithridates of Pergamum’s relief army crushing Ptolemy XIII at the Nile, followed by Caesar stationing three Roman legions under Rufio in Alexandria to protect Cleopatra and young Ptolemy XIV against revolt. Similarly, Suetonius documents Caesar’s lavish Nile cruise and Roman alliance yet shows how quickly her position turned fragile once Caesar was murdered in March 44 BC, prompting her cautious return to Egypt. Cicero’s private letter to Atticus in June 44 BC confirms the bitterness awaiting her among hostile senators.",
+                "Still, treating Cleopatra merely as a helpless Roman client misses her formidable skill inside Egypt itself. Monumental stone reliefs such as the Dendera Temple carving show her projecting timeless pharaonic authority as Hathor-Isis beside Caesarion, deliberately locking in powerful Upper Egyptian priesthoods. Meanwhile, turning Egypt’s immense grain harvests, gold, and strategic shipping into vital assets gave Rome pressing reasons to back her rather than annex Alexandria outright. Overall, Cleopatra’s diplomatic skill earned the Roman alliance and calmed native resistance, yet Roman military strength provided the essential shield that kept her crowned through 44 BC."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr_cleopatra_mock_2",
+      "wave": "2",
+      "title": "OCR J198/02 Sec C Mock Paper 2: Mark Antony, Tarsus & Donations of Alexandria (44–32 BC)",
+      "paper_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_2_paper.html",
+      "ms_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.pdf",
+      "total_marks": 45,
+      "spag_marks": 0,
+      "time_label": "54 mins",
+      "marking_overview": "Total is 45 marks (0 SPaG marks on OCR J198 Depth Studies). Q11(a)–(c) is point-marked (AO1: 5). Q12 assesses AO3 Limb 1 inference from Source A only (no reliability evaluation). Q13 assesses AO3 Limb 2 accuracy and reliability of Source B using date, medium, purpose, and prescribed ancient sources. Q14 assesses AO1+AO2 explanation only (no AO3). Q15* carries a locked 1:1:2 ratio (AO1: 5, AO2: 5, AO3: 10, 0 SPaG): half of all marks reward contextual evaluation and comparison of prescribed ancient sources.",
+      "sections": [
+        {
+          "heading": "Section C — Cleopatra: Rome and Egypt, 69–30 BC (Questions 11–15*, 45 Marks, 0 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A: Bronze Coin of Cleopatra VII and Infant Caesarion, Minted at Paphos, Cyprus",
+              "provenance": "Prescribed Numismatic Source — Contemporary Cypriot bronze coin minted under Cleopatra’s rule after 47 BC (British Museum; Public Domain).",
+              "image_src": "../../images/ocr_ancient/cleo_cyprus_coin_obv.jpg",
+              "excerpt": "Dark patinated bronze coin obverse showing draped Cleopatra VII in right profile with her hair gathered in a bun and a royal sceptre behind her shoulder, cradling small infant Ptolemy XV Caesarion against her chest; surface corrosion leaves lighter tan patches across the cheek and hair."
+            },
+            {
+              "label": "Source B: Plutarch, Life of Antony 26–27",
+              "provenance": "Prescribed Literary Source — Greek biographer writing c. AD 100 describes Cleopatra’s arrival up the River Cydnus to meet Mark Antony at Tarsus, 41 BC (plain-English rendering).",
+              "excerpt": "“Cleopatra sailed up the River Cydnus inside a barge with a gilded stern, purple sails spread wide, and silver oars beating in time to flutes, pipes, and harps. She herself reclined beneath an embroidered golden canopy adorned like Aphrodite in a painting, fanned by boys dressed like Cupids while her finest maids wore costumes of Nereids and Graces. Rare spices scented the banks as crowds shouted that Aphrodite had come to feast with Dionysus for the good of Asia.”"
+            },
+            {
+              "label": "Source C: Silver Denarius of Mark Antony and Cleopatra VII, 32 BC",
+              "provenance": "Prescribed Numismatic Source — Contemporary silver coin struck at a mobile eastern mint in 32 BC to pay Antony’s Roman legions before Actium (British Museum; CC BY-SA 4.0). Image shows the worn obverse.",
+              "image_src": "../../images/ocr_ancient/cleo_armenia_denarius_obv.jpg",
+              "excerpt": "Worn silver denarius obverse shows Mark Antony bareheaded facing right beside an Armenian tiara with legend “ANTONI ARMENIA DEVICTA” (“Antony, Armenia conquered”); the reverse portrays diademed Cleopatra beside a warship’s prow inscribed “CLEOPATRAE REGINAE REGUM FILIORUM REGUM” (“Of Cleopatra, Queen of Kings and of her sons who are kings”)."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "11",
+              "q_label": "Question 11(a)–(c) — Discrete Factual Recall (5 Marks)",
+              "rubric_key": "ocr_j198.depth_discrete_5m",
+              "stem": "(a) Name the city in Cilicia on the River Cydnus where Cleopatra met Mark Antony in 41 BC. [1] (b) Name the Roman wife Antony married under the Pact of Brundisium (40 BC) AND either twin born to Cleopatra after Tarsus. [2] (c) State two eastern territories or royal titles awarded during the Donations of Alexandria in 34 BC. [2]",
+              "indicative_content": [
+                "Part (a): Accept Tarsus, chief city of Cilicia where Antony summoned Cleopatra in 41 BC.",
+                "Part (b): Accept Octavia Minor, sister of Octavian, married in 40 BC under the Pact of Brundisium.",
+                "Part (b): Accept either Alexander Helios or Cleopatra Selene as the twins born after Tarsus.",
+                "Part (c): Titles such as Queen of Kings for Cleopatra or King of Kings for Caesarion.",
+                "Part (c): Territories such as Syria, Cilicia, Cyprus, Cyrene, Armenia, Media, or Parthia assigned to her children."
+              ],
+              "wagoll_paragraphs": [
+                "(a) Tarsus.",
+                "(b) Octavia Minor, and Alexander Helios or Cleopatra Selene.",
+                "(c) Cleopatra was titled Queen of Kings and Caesarion King of Kings, while eastern territories such as Cyprus, Syria, and Armenia were awarded to her children."
+              ]
+            },
+            {
+              "q_id": "12",
+              "q_label": "Question 12 — What Can We Learn From Source A? (5 Marks)",
+              "rubric_key": "ocr_j198.depth_source_learn_5m",
+              "stem": "What can we learn from Source A about Cleopatra’s political aims and image as queen?",
+              "indicative_content": [
+                "Inference 1: Holding infant Caesarion publicly displays maternal devotion alongside secure dynastic continuity through a male heir.",
+                "Inference 2: Carrying a royal sceptre behind her shoulder proves Cleopatra asserts supreme sovereign authority, not mere motherhood.",
+                "Inference 3: Issuing the coin in Cyprus advertises restoration of lost overseas Ptolemaic territory returned by Julius Caesar.",
+                "Inference 4: Placing her own draped bust dominantly frames Cleopatra as active ruler protecting her infant co-ruler.",
+                "AO3 Limb 1 only: draw supported inferences from coin details and context label without evaluating reliability."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows that Cleopatra wanted subjects to see her uniting royal command with maternal dynastic security. Wearing a queen’s drapery with a royal sceptre rising behind her shoulder confirms she claimed active sovereign power, while cradling small infant Caesarion at her chest publicly promoted a legitimate male heir to safeguard the Ptolemaic line. Furthermore, minting this bronze coin in Cyprus advertised Cleopatra’s success in regaining lost overseas Ptolemaic territory, projecting strength across eastern Mediterranean cities."
+              ]
+            },
+            {
+              "q_id": "13",
+              "q_label": "Question 13 — How Accurate Is Source B? (5 Marks)",
+              "rubric_key": "ocr_j198.depth_source_accuracy_5m",
+              "stem": "Evaluate how accurate Source B is as an explanation of why Mark Antony formed a partnership with Cleopatra in 41 BC.",
+              "indicative_content": [
+                "Strength: Reflects real diplomatic theatre and shared Aphrodite-Dionysus religious imagery used by Ptolemaic rulers to dazzle eastern cities.",
+                "Economic hint: Purple sails, gilded stern, and rare spices genuinely symbolised Egypt’s huge wealth attractive to Antony.",
+                "Limitation: Plutarch wrote c. AD 100 in dramatic biographical prose, magnifying seduction and spectacle ahead of strategic politics.",
+                "Omitted Roman motive: Antony summoned Cleopatra regarding aid to Cassius and urgently needed grain, warships, and silver for Parthia.",
+                "Omitted Egyptian motive: Cleopatra needed Antony’s backing to secure Cyprus, Cyrene, and the elimination of her rival sister Arsinoe IV."
+              ],
+              "wagoll_paragraphs": [
+                "Source B accurately reflects how Cleopatra used staged pageantry and eastern religious imagery to impress Mark Antony. Arriving as Aphrodite to meet a commander linked with Dionysus signalled both shared kingship ideals and Egypt’s vast silver, ships, and grain wealth behind the “purple sails” and gilded barge.",
+                "As a complete explanation, however, Plutarch falls short. Writing around AD 100 to dramatise character flaws, his biography overplays theatrical enchantment while sidelining hard calculation. Antony urgently needed Egyptian grain, fleets, and treasury cash to pay legions for Parthia, while Cleopatra wanted Roman power to eliminate Arsinoe IV and protect her borders."
+              ]
+            },
+            {
+              "q_id": "14",
+              "q_label": "Question 14 — Explain Why (10 Marks)",
+              "rubric_key": "ocr_j198.depth_explain_10m",
+              "stem": "Explain why the Donations of Alexandria (34 BC) damaged Mark Antony’s political support in Rome.",
+              "indicative_content": [
+                "Handing away Roman gains: Naming Cleopatra Queen of Kings and giving territories such as Syria, Cilicia, Cyprus, and Armenia angered senators.",
+                "Challenging Octavian’s legacy: Proclaiming Caesarion King of Kings and Julius Caesar’s true son directly threatened Octavian’s status as adopted heir.",
+                "Un-Roman triumph: Celebrating the capture of Artavasdes of Armenia through Alexandria violated Rome’s sacred monopoly over triumphs.",
+                "Family values: Publicly elevating Cleopatra’s children clashed with loyalty owed to Antony’s neglected Roman wife Octavia.",
+                "Gift to Octavian: Gave Octavian concrete public evidence to brand Antony disloyal to Roman laws and eastern provincial interests."
+              ],
+              "wagoll_paragraphs": [
+                "First, the Donations outraged Roman senators and citizens because Antony appeared to hand over hard-won Roman spheres of influence to a foreign queen and her non-Roman children. Proclaiming Cleopatra Queen of Kings and assigning territories such as Syria, Cilicia, Cyprus, Armenia, and Media to Alexander Helios, Cleopatra Selene, and young Ptolemy Philadelphus violated traditional senatorial control over foreign kingdoms and insulted legionaries who had fought across the East.",
+                "Second, elevating Caesarion directly threatened Octavian’s core political claim in Rome. Declaring Caesarion King of Kings and Julius Caesar’s legitimate biological son challenged Octavian’s own status as Caesar’s adopted heir. That move struck straight at the loyalty of Caesarian veterans and forced Octavian to move aggressively against Antony before eastern dynastic claims hardened further.",
+                "Finally, Antony damaged his standing by staging an eastern triumph-style celebration inside Alexandria after seizing King Artavasdes of Armenia. Traditionally, Roman triumphs belonged strictly to the Capitoline Hill in Rome, honouring Roman gods rather than a Ptolemaic queen. Combined with Antony’s humiliating coldness toward his devoted Roman wife Octavia, these ceremonies handed Octavian potent ammunition to portray Antony as increasingly un-Roman and unfit to command."
+              ]
+            },
+            {
+              "q_id": "15*",
+              "q_label": "Question 15* — Prescribed Set-Source Evaluative Essay (20 Marks, 0 SPaG)",
+              "rubric_key": "ocr_j198.depth_essay_20m",
+              "stem": "‘Cleopatra’s influence over Mark Antony was the main cause of the breakdown between Antony and Octavian by 32 BC.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied.",
+              "indicative_content": [
+                "Source C strength: Physical 32 BC military silver denarius proves Antony openly advertised Cleopatra as Queen of Kings alongside Armenia conquered.",
+                "Source C nuance: Obverse honours Antony as Roman imperator, showing partnership funded legions rather than turning him into a passive victim.",
+                "Plutarch comparison: Highlights Octavia’s rejection at Athens, formal divorce in 32 BC, and Octavian seizing Antony’s will from the Vestal Virgins.",
+                "Velleius Paterculus context: Tiberian loyalist senator exaggerates Cleopatra’s spell and Parthian setbacks while shielding Octavian’s own ruthless ambition.",
+                "Structural rivalry: Expiry of the Second Triumvirate, elimination of Lepidus, and Italy’s divided loyalties made two-man rule unsustainable.",
+                "Weighed judgement: Cleopatra furnished the sharpest political flashpoint, yet raw competition between Antony and Octavian for sole power caused the final split."
+              ],
+              "wagoll_paragraphs": [
+                "Cleopatra’s prominent alliance with Mark Antony gave the breakdown between Antony and Octavian its sharpest public flashpoint, yet she was not its deepest cause. I agree only in part: the Queen furnished damaging ammunition in Rome, but relentless rivalry between two ambitious Roman commanders made civil war virtually unavoidable by 32 BC.",
+                "Source C gives vital contemporary proof that Antony’s eastern partnership was real rather than merely invented slander. Struck on a silver denarius at a mobile eastern mint in 32 BC to pay Roman legions, the coin was produced right inside the crisis without later imperial hindsight. Its reverse naming Cleopatra “Queen of Kings and of her sons who are kings” confirms that Antony openly paraded Ptolemaic titles before his own soldiers. Crucially, however, its worn obverse celebrating “Armenia conquered” reminds historians that Antony still projected himself as a proud Roman victor relying on Egyptian bullion to fund legions, not simply a helpless captive obeying a foreign queen.",
+                "Literary sources reveal how deeply political manoeuvring in Rome drove the rupture. Plutarch’s Life of Antony notes that Antony’s cold dismissal of faithful Octavia at Athens and eventual divorce broke the family bond forged under the Pact of Brundisium. Yet Plutarch, despite moralising against eastern luxury, also documents Octavian’s aggressive illegal gambit of seizing Antony’s sealed will from the Vestal Virgins after Plancus and Titius defected, reading aloud its promise of Alexandrian burial to inflame public anger. Cassius Dio reinforces this picture, showing that Octavian actively worked through the Senate to isolate his rival. Turning Roman voters against Antony was an active choice by Octavian as much as an error by Antony.",
+                "Velleius Paterculus reinforces caution regarding source purpose. Writing c. AD 30 as a senator loyal to Emperor Tiberius, Velleius blames Cleopatra’s influence and Antony’s disastrous Parthian campaign heavily, while glossing smoothly over Octavian’s own earlier removal of fellow triumvir Lepidus and rival Sextus Pompeius. Once the Second Triumvirate legally expired at the end of 33 BC, only two armed men remained standing over the Roman world. Overall, Cleopatra amplified distrust and gave Octavian an ideal target to unify western Italy, yet Antony and Octavian’s irreconcilable clash for supreme Roman mastery remained the decisive cause of their breakdown by 32 BC."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr_cleopatra_mock_3",
+      "wave": "2",
+      "title": "OCR J198/02 Sec C Mock Paper 3: Propaganda, Actium & Death in Alexandria (32–30 BC)",
+      "paper_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_3_paper.html",
+      "ms_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.pdf",
+      "total_marks": 45,
+      "spag_marks": 0,
+      "time_label": "54 mins",
+      "marking_overview": "Total is 45 marks (0 SPaG marks on OCR J198 Depth Studies). Q11(a)–(c) is point-marked (AO1: 5). Q12 assesses AO3 Limb 1 inference from Source A only (no reliability evaluation). Q13 assesses AO3 Limb 2 accuracy and reliability of Source B using date, medium, purpose, and prescribed ancient sources. Q14 assesses AO1+AO2 explanation only (no AO3). Q15* carries a locked 1:1:2 ratio (AO1: 5, AO2: 5, AO3: 10, 0 SPaG): half of all marks reward contextual evaluation and comparison of prescribed ancient sources.",
+      "sections": [
+        {
+          "heading": "Section C — Cleopatra: Rome and Egypt, 69–30 BC (Questions 11–15*, 45 Marks, 0 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A: Silver Tetradrachm Portrait of Cleopatra VII, Ascalon Mint",
+              "provenance": "Prescribed Numismatic Source — Contemporary silver coin minted in the eastern Levantine city of Ascalon, first century BC (British Museum; Public Domain).",
+              "image_src": "../../images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+              "excerpt": "Sharp silver tetradrachm portrait framed by a dotted rim, depicting Cleopatra VII in right profile wearing a broad royal diadem over melon-coiffed hair gathered into a low bun, showing a strong chin, prominent eye, and curved aquiline nose."
+            },
+            {
+              "label": "Source B: Velleius Paterculus, Roman History 2.84–85",
+              "provenance": "Prescribed Literary Source — Roman senator and former army officer writing under Emperor Tiberius c. AD 30 describes the Battle of Actium in 31 BC (plain-English rendering).",
+              "excerpt": "“The fleet of Octavian was brisk, seasoned, and eager, whereas Antony’s ships held weak crews wracked by hunger and disease—many rowers missing so officers impressed travellers along Greek roads. When battle joined on 2 September, soldiers on Octavian’s side fought loyally for Caesar and Italy, while Antony’s side depended on foreign mercenaries. Cleopatra took the lead in fleeing across the waves with sixty Egyptian ships, and Antony chose to follow the runaway queen rather than stay with his loyal soldiers fighting on.”"
+            },
+            {
+              "label": "Source C: Horace, Odes 1.37",
+              "provenance": "Prescribed Literary Source — Roman lyric poet Quintus Horatius Flaccus celebrating Alexandria’s fall and Cleopatra’s death shortly after 30 BC (plain-English rendering).",
+              "excerpt": "“Now is the time to drink, now to strike the earth with free feet! Earlier it was wrong to bring forth ancient wine while a crazed queen plotted wild ruin against Rome’s Capitol and death for the empire alongside her diseased flock of filthy men, drunk on sweet fortune. Yet her madness cooled when scarcely one ship escaped the flames, and Caesar turned her mind wild with Egyptian wine to real fear. Still, seeking a nobler end, she did not shrink from the sword like a timid woman nor sail to hidden shores; she dared view her fallen palace calmly and grasped fierce serpents to drink black poison bravely—too proud to be led unqueened in Caesar’s lofty triumph!”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "11",
+              "q_label": "Question 11(a)–(c) — Discrete Factual Recall (5 Marks)",
+              "rubric_key": "ocr_j198.depth_discrete_5m",
+              "stem": "(a) Name the Roman admiral who blockaded Antony’s fleet at Actium in 31 BC. [1] (b) State two factors that explain why Antony and Cleopatra’s fleet failed at the Battle of Actium (31 BC). [2] (c) Name two Roman poets whose surviving works celebrated Octavian’s triumph over Cleopatra. [2]",
+              "indicative_content": [
+                "Part (a): Accept Marcus Vipsanius Agrippa, commander of Octavian’s fleet at Actium.",
+                "Part (b): Agrippa’s blockade cutting grain convoys, causing hunger, malaria, and missing rowers forced Antony to burn excess ships.",
+                "Part (b): Defections such as Quintus Dellius revealing battle plans, or agile Liburnian warships outmanoeuvring heavier vessels.",
+                "Part (b): Cleopatra’s sixty Egyptian ships breaking out for Egypt followed swiftly by Antony, damaging morale.",
+                "Part (c): Accept Virgil and Horace as surviving Augustan-era poets writing about Actium and Cleopatra."
+              ],
+              "wagoll_paragraphs": [
+                "(a) Marcus Agrippa.",
+                "(b) Agrippa’s naval blockade brought hunger and disease that shrank Antony’s crews, and lighter warships outmanoeuvred Antony’s heavy vessels after Dellius defected with plans.",
+                "(c) Virgil and Horace."
+              ]
+            },
+            {
+              "q_id": "12",
+              "q_label": "Question 12 — What Can We Learn From Source A? (5 Marks)",
+              "rubric_key": "ocr_j198.depth_source_learn_5m",
+              "stem": "What can we learn from Source A about how Cleopatra presented herself as a Hellenistic monarch?",
+              "indicative_content": [
+                "Inference 1: Broad royal diadem wrapped through braided melon-coiffed hair deliberately echoes established Ptolemaic queenly tradition.",
+                "Inference 2: Sharp aquiline nose, firm chin, and resolute eye project serious authority rather than decorative youthful beauty.",
+                "Inference 3: Putting her portrait on high-purity silver trade coinage demonstrates sovereign control across eastern Levantine cities.",
+                "Inference 4: Dotted circular rim and formal right profile conform cleanly to recognised Hellenistic royal minting conventions.",
+                "AO3 Limb 1 only: infer from coin imagery without evaluating reliability or Ascalon provenance."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows that Cleopatra projected traditional Greek Macedonian sovereignty across eastern cities, since she wears a “broad royal diadem” over classic melon-style hair gathered into a low bun, matching earlier Ptolemaic queens. Equally, the coin reveals a ruler who valued commanding authority over soft idealised beauty: her firm chin, prominent eye, and curved aquiline nose convey determination and political strength. Placing that stark portrait on official silver trade currency presented Cleopatra as a legitimate, powerful Hellenistic monarch."
+              ]
+            },
+            {
+              "q_id": "13",
+              "q_label": "Question 13 — How Accurate Is Source B? (5 Marks)",
+              "rubric_key": "ocr_j198.depth_source_accuracy_5m",
+              "stem": "Evaluate how accurate Source B is as an account of the Battle of Actium (31 BC).",
+              "indicative_content": [
+                "Strength: Accurately captures Agrippa’s blockade crushing Antony’s crews with hunger, malaria, and missing rowers forced to burn surplus ships.",
+                "Corroboration: Plutarch independently confirms disease, supply shortages, and rowers pressed from Greek towns prior to battle.",
+                "Limitation: Written c. AD 30 by a senator and former officer loyal to Octavian’s stepson Emperor Tiberius.",
+                "Slanted framing: Turns a hard-fought naval breakout into patriotic Italians versus foreign mercenaries led by a cowardly runaway queen.",
+                "Counter-evidence: Plutarch notes ships carried sails and Egyptian treasure deliberately for an emergency escape, while Antony’s centurions remained loyal."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is accurate regarding the dire conditions inside Antony’s fleet before battle. Velleius Paterculus notes weakened crews hit by “hunger and disease,” forced to press travellers along Greek roads—details strongly backed by Plutarch’s account of Agrippa cutting grain convoys and forcing Antony to burn under-manned ships.",
+                "However, Velleius distorts the fighting itself. Writing around AD 30 under Octavian’s stepson Tiberius, this loyalist senator flattens complex naval strategy into brave Italians crushing foreign mercenaries and a “runaway queen.” Plutarch instead indicates sails and treasure were loaded beforehand for a planned breakout once land routes failed, while Antony’s veterans fought loyally."
+              ]
+            },
+            {
+              "q_id": "14",
+              "q_label": "Question 14 — Explain Why (10 Marks)",
+              "rubric_key": "ocr_j198.depth_explain_10m",
+              "stem": "Explain why Octavian declared war on Cleopatra rather than on Mark Antony in 32 BC.",
+              "indicative_content": [
+                "Avoiding civil war stain: Decades of bloodshed since 49 BC made Romans exhausted by fighting fellow legions and Roman citizens.",
+                "Archaic legal ritual: Performing the fetial spear ceremony at the Temple of Bellona framed conflict as a righteous foreign war.",
+                "Antony cast as bewitched: Reading Antony’s seized will and attacking the Donations let Octavian depict Antony as controlled by Egypt.",
+                "Winning western allegiance: Focusing hostility on Alexandria encouraged Italy’s towns to swear Octavian their oath of loyalty in 32 BC.",
+                "Splitting Antony’s allies: Reluctant Roman senators could abandon Antony honourably without seeming to betray a fellow consul."
+              ],
+              "wagoll_paragraphs": [
+                "First, targeting Cleopatra allowed Octavian to disguise a ruthless power struggle between Roman rivals as a patriotic war against a foreign enemy. Exhausted by nearly twenty years of civil war since Julius Caesar crossed the Rubicon in 49 BC, ordinary Italians and senators recoiled from more bloodshed between Roman legions. Framing Egypt as the sole aggressor made taxes, levies, and sacrifices far easier to justify across Italy.",
+                "Second, naming Cleopatra exploited deep senatorial resentment of eastern monarchy and royal corruption. According to Cassius Dio, Octavian performed the ancient fetial spear ceremony outside Rome’s Temple of Bellona, formally casting Alexandria as an external threat. Paired with reading Antony’s seized will aloud in public and highlighting the Donations of Alexandria, this ritual painted Antony not as a legitimate Roman consul defending republican rights, but as an obsessed servant ruled by a foreign queen.",
+                "Finally, declaring war on Cleopatra created a clean escape route for Antony’s wavering Roman supporters. Senators uncomfortable with Antony’s eastern court could switch sides to Octavian without feeling they had betrayed a fellow citizen, strengthening the sweeping oath of western allegiance sworn to Octavian in 32 BC and isolating Antony diplomatically before Actium."
+              ]
+            },
+            {
+              "q_id": "15*",
+              "q_label": "Question 15* — Prescribed Set-Source Evaluative Essay (20 Marks, 0 SPaG)",
+              "rubric_key": "ocr_j198.depth_essay_20m",
+              "stem": "‘Roman poets and historians depict Cleopatra chiefly as a dangerous foreign threat rather than an admired, skilful queen.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied.",
+              "indicative_content": [
+                "Source C duality: Horace opens calling her a crazed queen plotting Capitol ruin, yet pivots sharply to admire her calm courage and nobler end.",
+                "Source C provenance: Lyric ode composed shortly after 30 BC to celebrate Octavian’s victory under patronage of Maecenas, making the closing admiration remarkable.",
+                "Harsh hostility: Virgil’s Aeneid portrays an unnamed Egyptian wife amid barking Anubis gods; Cicero’s June 44 BC letter vents fury at her arrogance.",
+                "Historian contrast: Velleius writes under Tiberius attacking Antony’s flight yet still concedes Cleopatra faced death without timid womanish fear.",
+                "Plutarch counterbalance: Detached Greek biographer praises her nine languages, political acumen, charm, and dignified royal burial in golden regalia.",
+                "Visual parity and verdict: Ascalon coinage and Dendera reliefs confirm real royal skill; Roman sources chiefly emphasise threat yet respect her defiance."
+              ],
+              "wagoll_paragraphs": [
+                "Roman writers frequently cast Cleopatra as an alarming foreign peril, yet closer reading reveals striking admiration for her defiance, intelligence, and royal poise running right alongside hostile rhetoric. I agree broadly that Roman poets and historians stress danger first when celebrating victory, yet they rarely reduce her solely to a foolish villain.",
+                "Source C provides the sharpest proof of this tension. Composing his celebratory ode shortly after Alexandria’s fall under the literary circle of Augustus’s friend Maecenas, Horace opens in triumphant relief against a “crazed queen” plotting “wild ruin against Rome’s Capitol” with “filthy men.” Because lyric poetry written to praise Octavian’s rescue of Rome had every motive to blacken a defeated enemy, Horace’s sudden turn midway through the poem is extraordinary. Confronting her ruined palace calmly, Cleopatra refuses to shrink from the sword and grasps serpents rather than “be led unqueened in Caesar’s lofty triumph.” Even in victory verse celebrating her defeat, Horace awards her a “nobler end” and quiet awe.",
+                "Other Roman texts tilt far harder toward danger, shaped closely by genre and political timing. Crafting Rome’s national epic under Augustus, Virgil reduces Cleopatra at Actium to an unnamed Egyptian consort backed by bizarre animal-headed gods fleeing before Roman Apollo, turning civil conflict into a clean clash of order against chaos. Outside epic verse, Velleius Paterculus writes decades later under Emperor Tiberius condemning Cleopatra as the cause of Antony’s disgraceful flight, yet even he concedes she met death calmly. Meanwhile, Cicero’s uncensored private letter to Atticus in June 44 BC proves elite irritation at a proud foreign queen existed long before Octavian declared war on Alexandria.",
+                "Plutarch offers the richest counterweight because he wrote as a Greek biographer around AD 100, far removed from the urgent politics of 30 BC. His Life of Antony admires Cleopatra’s effortless command of nine languages, sharp wit, and political grip, closing with a dignified death in golden royal dress that compelled Octavian to grant her a magnificent burial alongside Antony. Pairing Plutarch with contemporary material culture such as the authoritative silver tetradrachm from Ascalon and Dendera’s pharaonic stone reliefs exposes how far Roman literary stereotypes flattened a capable ruler. Overall, Roman poets and historians chiefly framed Cleopatra as a dangerous foreign threat to glorify Rome’s triumph, yet Horace’s sudden respect and Plutarch’s broader portrait confirm lasting admiration for her courage and skill."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

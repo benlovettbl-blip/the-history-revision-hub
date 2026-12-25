@@ -1,0 +1,469 @@
+{
+  "unit_id": "cie_20c_core",
+  "board": "cie_0470",
+  "option_code": "0470/0977",
+  "unit_title": "20th Century International Relations since 1919",
+  "spec_boundary": "1919–c.1989",
+  "mocks": [
+    {
+      "id": "mock_1",
+      "wave": "2",
+      "title": "Mock 1 — Paper 1 Core Option B (Structured Questions)",
+      "paper_html": "public/units/cie_20c_core/mocks/mock_1_paper.html",
+      "ms_html": "public/units/cie_20c_core/mocks/mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_markscheme.pdf",
+      "total_marks": 60,
+      "spag_marks": 0,
+      "time_label": "2 hours",
+      "marking_overview": "Total is 60 marks across three 20-mark Core structured sets (0 SPaG marks). Part (a) is point-marked up to 4 marks; Part (b) requires two distinct explained reasons for 6 marks; Part (c) requires both sides and a weighed judgement on how far for 10 marks.",
+      "sections": [
+        {
+          "heading": "Question 1: Section A • Key Topic 1: Treaty of Versailles (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe the territorial losses imposed on Germany by the Treaty of Versailles.",
+              "indicative_content": [
+                "Germany lost roughly 13 per cent of its European territory and around six million inhabitants in total.",
+                "Alsace-Lorraine was returned to France, reversing the annexation made after the Franco-Prussian War in 1871.",
+                "West Prussia and Posen went to Poland, creating the Polish Corridor and separating East Prussia from Germany.",
+                "Union between Germany and Austria, known as Anschluss, was strictly forbidden under the treaty terms.",
+                "All German overseas colonies in Africa and the Pacific were taken away and placed under League mandates."
+              ],
+              "wagoll_paragraphs": [
+                "The Treaty of Versailles stripped Germany of roughly 13 per cent of its European land and six million inhabitants. Alsace-Lorraine returned to France, ending German control since 1871. In the east, the Polish Corridor gave Poland sea access while cutting East Prussia off from the rest of Germany, and Danzig became a Free City. Union with Austria was forbidden, and every German overseas colony passed to the League of Nations as mandates."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did many Germans condemn the Treaty of Versailles as a ‘Diktat’ in 1919?",
+              "indicative_content": [
+                "Germany was completely excluded from the Paris Peace Conference talks in January 1919 and had no negotiating voice.",
+                "Allied leaders threatened renewed invasion and maintained the naval blockade until ministers signed the finished terms.",
+                "The treaty clashed sharply with expectations raised by Woodrow Wilson’s Fourteen Points and self-determination promises.",
+                "Losing 13 per cent of land and six million citizens left German speakers living under foreign governments.",
+                "Article 231 forced sole War Guilt onto Germany, which outraged citizens across every political party."
+              ],
+              "wagoll_paragraphs": [
+                "First, Germans condemned the treaty as a Diktat because they were barred completely from negotiations. Defeated Germany was not invited to the Paris Peace Conference in January 1919 and could neither amend clauses nor question figures. When delegates finally received the finished draft in May, Allied leaders demanded a signature under threat of renewed invasion and continued blockade. Because ministers had zero genuine choice, ordinary citizens viewed the settlement as forced dictation rather than lawful peace.",
+                "Second, the terms felt deeply unjust when measured against Woodrow Wilson’s Fourteen Points. Germans hoped self-determination would spare German-speaking lands, yet losing 13 per cent of European territory placed millions under Polish, Czech, or French rule. Adding Article 231 War Guilt blamed Germany alone for the entire conflict, uniting angry Germans from left to right against an imposed humiliation."
+              ]
+            },
+            {
+              "q_id": "1c",
+              "q_label": "Question 1(c) — Evaluation: How Far? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘Lloyd George was more satisfied with the Treaty of Versailles than Woodrow Wilson.’ How far do you agree with this statement?",
+              "indicative_content": [
+                "Lloyd George safeguarded British imperial power by acquiring former German colonies across Africa as League mandates.",
+                "He protected British naval supremacy as Germany’s fleet was scuttled and restricted to six battleships with no submarines.",
+                "He blocked Clemenceau’s plan to split Germany permanently, preserving a trading partner while still satisfying 1918 voters with reparations.",
+                "Wilson succeeded in writing the League of Nations Covenant directly into the peace treaty settlement.",
+                "Yet Wilson compromised heavily on self-determination, colonial independence, and reparations, leaving idealists disillusioned.",
+                "Crucially, the US Senate rejected the treaty and League membership, making Lloyd George clearly more satisfied overall."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, David Lloyd George achieved almost every core aim Britain carried to Paris. He safeguarded the British Empire by securing control over former German colonies as League mandates, while naval restrictions left Germany with just six battleships and zero submarines, protecting British sea lanes. At home, securing heavy reparations and Article 231 War Guilt satisfied British voters after the December 1918 election. Crucially, Lloyd George also restrained Georges Clemenceau from detaching the Rhineland permanently, hoping a surviving German economy would restore vital British export trade.",
+                "On the other hand, Woodrow Wilson did achieve his greatest personal ambition by embedding the League of Nations Covenant directly into the Treaty of Versailles. Yet securing Allied backing forced painful compromises across his Fourteen Points. Millions of German speakers ended up outside Germany without self-determination, European empires actually expanded through mandates instead of shrinking, and reparations climbed far higher than Wilson judged fair. Even worse, fierce isolationist opposition meant the United States Senate refused to ratify the treaty or join the League at all, stripping Wilson’s dream of American backing.",
+                "Overall, I strongly agree with the statement. Although Lloyd George privately feared severe reparations might fuel future resentment and weaken European recovery, Britain exited Paris with its empire intact, naval rivals dismantled, and voters satisfied. Wilson left with a heavily compromised settlement that his own Congress rejected, leaving him far less satisfied than Lloyd George."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Question 2: Section B • Key Topic 3: Collapse of Peace & Outbreak of War (20 Marks)",
+          "questions": [
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe the main events of the Anschluss between Germany and Austria in March 1938.",
+              "indicative_content": [
+                "Encouraged by Mussolini dropping Italian opposition, Hitler pushed Austrian Nazis to riot and destabilise Vienna.",
+                "Austrian Chancellor Kurt Schuschnigg called an independence plebiscite, prompting Hitler to threaten invasion and force his resignation.",
+                "Pro-Nazi Arthur Seyss-Inquart replaced Schuschnigg and promptly invited German forces into Austria to restore order.",
+                "German troops marched across the Austrian border unopposed on 12 March 1938 to complete the union.",
+                "An April 1938 plebiscite staged under Nazi intimidation reported over 99 per cent approval for Anschluss."
+              ],
+              "wagoll_paragraphs": [
+                "In March 1938, confident that Mussolini would no longer defend Austria, Hitler urged Austrian Nazis to stir violent unrest in Vienna. Chancellor Kurt Schuschnigg responded by announcing a plebiscite on Austrian independence. Hitler threatened immediate invasion, forcing Schuschnigg to resign in favour of Nazi Arthur Seyss-Inquart, who invited German troops inside. On 12 March 1938, the Wehrmacht crossed the border unopposed, and an April plebiscite under Nazi intimidation reported over 99 per cent approval."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did Britain and France follow a policy of appeasement towards Hitler between 1936 and 1938?",
+              "indicative_content": [
+                "Fresh memories of First World War trench casualties created deep public and political determination to avoid another war.",
+                "Both countries were militarily underprepared in 1936–38, so appeasement bought vital time for rearmament and radar defences.",
+                "Many British politicians believed the Treaty of Versailles had treated Germany harshly, making some demands seem reasonable.",
+                "Chamberlain and conservative leaders viewed Nazi Germany as a useful bulwark against Stalin’s communist Soviet Union.",
+                "Without firm backing from the United States or Britain’s Dominions, ministers feared fighting alone in Europe."
+              ],
+              "wagoll_paragraphs": [
+                "First, British and French leaders desperately wanted to avoid repeating the slaughter of the First World War while buying time to rearm. Memories of trench casualties left voters strongly opposed to fighting, and Prime Minister Neville Chamberlain dreaded modern German bombing raids on cities such as London. Because British fighter production, radar, and army strength lagged behind Germany in 1936 and 1938, making concessions gave factories vital breathing space to rebuild before any conflict began.",
+                "Second, widespread guilt over the Treaty of Versailles made several of Hitler’s demands appear defensible rather than purely aggressive. Many Britons felt German troops entering their own Rhineland or uniting German speakers in Austria and the Sudetenland simply corrected earlier unfairness. Conservative leaders also hoped a strong Germany would check Stalin’s communist Soviet Union, making compromise seem preferable to war."
+              ]
+            },
+            {
+              "q_id": "2c",
+              "q_label": "Question 2(c) — Evaluation: How Far? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘The Munich Agreement of September 1938 was the most serious mistake made by Britain and France in the 1930s.’ How far do you agree with this statement?",
+              "indicative_content": [
+                "Munich betrayed Czechoslovakia without consulting Prague or Moscow, stripping away mountain defences and vital Skoda armaments works.",
+                "Without those border fortresses, the rest of Czechoslovakia fell helplessly when Hitler seized Prague in March 1939.",
+                "Exclusion at Munich convinced Stalin that Western democracies could not be trusted, driving Moscow toward the Nazi–Soviet Pact.",
+                "Earlier failure over the Rhineland in March 1936 missed the easiest chance to halt 22,000 lightly armed German troops.",
+                "Weak responses to Manchuria in 1931 and Abyssinia in 1935 already shattered collective security through the League.",
+                "Overall verdict agrees largely that Munich was the gravest single blunder because it destroyed a strong ally and emboldened Hitler."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, the Munich Agreement of September 1938 inflicted severe strategic and diplomatic damage. Britain and France handed the Sudetenland directly to Hitler without even inviting Czechoslovakia or the Soviet Union to the negotiating table. That betrayal stripped a loyal democracy of its formidable mountain fortifications and major Skoda arms factories, leaving the rump state defenceless when Hitler occupied Prague in March 1939. Worse still, Munich convinced Joseph Stalin that Britain and France hoped to turn German aggression eastward instead of cooperating, directly encouraging the Nazi–Soviet Pact of August 1939. It also persuaded Hitler that Western leaders lacked the nerve to fight.",
+                "On the other hand, earlier missteps throughout the 1930s had already undermined peace long before Munich. In March 1936, Britain and France stayed passive while roughly 22,000 German soldiers reoccupied the demilitarised Rhineland, even though Hitler admitted Germany would have retreated if challenged. That inaction surrendered France’s western buffer permanently and let Hitler fortify the Siegfried Line. Earlier still, failing to halt Japanese conquest in Manchuria and Italian invasion in Abyssinia fatally discredited collective security, leaving aggressive dictators convinced that the League of Nations posed zero serious threat.",
+                "Overall, I largely agree with the statement. Missing the chance to stop Hitler in the Rhineland in 1936 was a terrible mistake, and weak League responses steadily eroded trust. Nevertheless, Munich remained the most serious error because Britain and France actively sacrificed a well-armed democratic ally, gifted Hitler crucial weapons, alienated the Soviet Union, and hastened war across Europe."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Question 3: Section C • Key Topic 5: US Containment in Korea & Cuba (20 Marks)",
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe the role played by General MacArthur during the Korean War in 1950 and 1951.",
+              "indicative_content": [
+                "General Douglas MacArthur commanded the sixteen-nation United Nations force sent to defend South Korea in 1950.",
+                "In September 1950, he directed bold amphibious landings at Inchon, trapping North Korean units and recapturing Seoul.",
+                "He drove UN forces across the 38th Parallel toward China’s Yalu River border, triggering massive Chinese intervention.",
+                "When MacArthur publicly urged bombing China and using atomic weapons, President Truman sacked him in April 1951."
+              ],
+              "wagoll_paragraphs": [
+                "General Douglas MacArthur commanded the sixteen-nation United Nations force defending South Korea during 1950 and early 1951. In September 1950, he planned the bold amphibious landings at Inchon, driving North Korean forces back across the 38th Parallel and retaking Seoul. Pushing onward toward China’s Yalu River border alarmed Mao Zedong and brought hundreds of thousands of Chinese soldiers into the fighting. After MacArthur publicly advocated bombing China and using atomic weapons, President Truman dismissed him in April 1951."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did Khrushchev place Soviet nuclear missiles on Cuba in 1962?",
+              "indicative_content": [
+                "Khrushchev wanted to protect Fidel Castro’s communist Cuba after the failed US-backed Bay of Pigs invasion in April 1961.",
+                "Missiles placed ninety miles from Florida acted as a powerful deterrent against any future American attempt to overthrow Castro.",
+                "The USSR lagged far behind America in long-range missiles, and US Jupiter missiles sat openly in Turkey near Soviet borders.",
+                "Stationing medium-range missiles in Cuba restored strategic balance cheaply while strengthening Khrushchev’s leverage over West Berlin.",
+                "A bold foreign-policy success also promised to silence hardline critics inside Moscow questioning Khrushchev’s leadership."
+              ],
+              "wagoll_paragraphs": [
+                "First, Nikita Khrushchev aimed to defend Fidel Castro’s new communist government from further American intervention. Following the failed CIA-backed Bay of Pigs invasion in April 1961, both Havana and Moscow expected Washington to launch a larger direct assault on Cuba. Installing Soviet nuclear missiles ninety miles from Florida seemed a strong deterrent that would keep America from removing the USSR’s only communist ally in the Western Hemisphere.",
+                "Second, the deployment addressed a sharp gap in nuclear striking power. The United States possessed far more intercontinental missiles and stationed older Jupiter nuclear missiles inside Turkey right beside Soviet borders. Putting medium-range Soviet rockets on Cuba cheaply restored nuclear balance, offered Khrushchev bargaining leverage over West Berlin and Turkey, and answered rival critics inside the Soviet leadership."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Evaluation: How Far? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘The United States achieved its main aims in the Korean War between 1950 and 1953.’ How far do you agree with this statement?",
+              "indicative_content": [
+                "Truman’s core goal of containment succeeded: North Korean forces were expelled and South Korea stayed non-communist in July 1953.",
+                "America proved the United Nations could act firmly against armed aggression, using the Soviet Security Council boycott effectively.",
+                "Successful defence of South Korea reassured Japan and Western European allies that Washington would back containment militarily.",
+                "However, US aims expanded to rollback after Inchon, seeking to unite Korea and eliminate Kim Il Sung’s communist rule.",
+                "Pushing to the Yalu River drew over 250,000 Chinese troops into Korea, forcing retreat and a bitter trench stalemate.",
+                "Over two million lives were lost and relations with China soured, showing clear limits alongside successful containment."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, the United States succeeded in its central aim of containment. When North Korean armies invaded South Korea in June 1950, President Truman feared communist expansion would threaten Japan and shake global confidence in American protection. Taking advantage of the Soviet boycott at the United Nations Security Council, Washington assembled sixteen nations to rescue the South. By the time the armistice was signed in July 1953, the border returned close to the 38th Parallel and South Korea remained independent and non-communist, showing that containment worked through decisive military strength as well as aid.",
+                "On the other hand, American aims shifted beyond containment during autumn 1950 and fell far short of success. After MacArthur’s triumph at Inchon, Washington attempted to roll back communism by marching north toward the Yalu River to reunify the entire peninsula. That decision provoked China to send over 250,000 troops south, throwing UN armies into costly retreat and grinding trench stalemate. North Korea stayed firmly under Kim Il Sung’s communist rule, total Korean and military casualties passed two million, and hostility between Washington and Beijing deepened for decades.",
+                "Overall, I partly agree with the statement. Measured strictly against Truman’s original goal of rescuing South Korea and proving America would stop communist aggression, the intervention succeeded. Measured against the broader ambition of rolling back communism and uniting Korea under pro-Western rule, however, the bloody stalemate of 1953 exposed clear limits to American power."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock_2",
+      "wave": "2",
+      "title": "Mock 2 (June 2027 Prescribed Topic) — Paper 2 Document Questions",
+      "paper_html": "public/units/cie_20c_core/mocks/mock_2_paper.html",
+      "ms_html": "public/units/cie_20c_core/mocks/mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_20c_core/cie_20c_core_mock_2_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hr 45 mins",
+      "marking_overview": "Total is 40 marks across five compulsory AO3 document questions (0 SPaG marks). Q1–Q4 evaluate message/purpose, agreement, usefulness, and surprise using source detail, provenance, and context. Q5 requires sorting ALL five sources A–E for and against the hypothesis, checking reliability, and reaching a weighed judgement.",
+      "sections": [
+        {
+          "heading": "Document Questions: How secure was the USSR’s control over Eastern Europe, 1948–c.1989? (40 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Hungarian Flag With Communist Crest Cut Out, Budapest (October 1956) — Fortepan Hungarian Photographic Archive.",
+              "image_src": "../../../images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg",
+              "excerpt": "Black-and-white street photograph in Budapest showing the Hungarian tricolour flag hanging from an upper window with a large circular hole cut cleanly out of its centre to remove the Soviet-style emblem, with a second holed flag visible further down the street above pedestrians and a parked car."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Armed East German Kampfgruppen Militia at the Brandenburg Gate (August 1961) — Bundesarchiv / CC BY-SA 3.0 DE.",
+              "image_src": "../../../images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
+              "excerpt": "Official East German photograph of uniformed Kampfgruppen factory militia holding drum-magazine submachine guns lined up along the street in front of armoured trucks near the pillars of the Brandenburg Gate as East Berlin sealed the sector border."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Prague Street Protest Against Soviet Tanks (August 1968) — Archival street photograph.",
+              "image_src": "../../../images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+              "excerpt": "Czechoslovak civilians walking along tram tracks past a burning Soviet armoured vehicle billowing thick dark smoke and flames, one holding up the Czechoslovak national flag while another raises a white cloth, with soldiers climbing on the burning vehicle and crowds lining the street."
+            },
+            {
+              "label": "Source D",
+              "provenance": "Schabowski’s Handwritten Press Briefing Note (9 November 1989) — Contemporary archival note.",
+              "image_src": "../../../images/ks3_cold_war/cw_l6_s3_schabowski_note_1989.jpg",
+              "excerpt": "Handwritten lined-paper briefing notes in German held by East German spokesman Günter Schabowski, covered in numbered items, crossings-out, heavy dividing lines, repeated underlined EXTRA markings, and a circled ZEIT! arrow pointing to Vorlesen Text Reiseregelung."
+            },
+            {
+              "label": "Source E",
+              "provenance": "East German Border Opening at Bornholmer Street (November 1989) — Archival photograph.",
+              "image_src": "../../../images/gcse_cold_war/kt3/cw_parallel_bornholmer_crossing_1989.jpg",
+              "excerpt": "Crowds of East Germans gathered smiling around Trabant and Lada cars beneath a steel bridge at the opened Bornholmer Street crossing, with a man holding a hand-painted Test the West! banner and another woman raising a smaller hand-lettered HURRA sign."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Message & Purpose (7 Marks)",
+              "rubric_key": "cie_0470.p2_source_7m",
+              "stem": "Study Source A. What is the message or main purpose of Source A? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: the Hungarian tricolour hangs above a Budapest street with a large white hole cut out where the communist emblem sat.",
+                "A second holed flag further along the street shows widespread public participation rather than one isolated act.",
+                "Main message: Hungarians rejected Moscow-imposed communism while keeping their own proud national identity intact.",
+                "Context: in October 1956, crowds protested Mátyás Rákosi’s Stalinist secret police, toppled Stalin’s statue, and backed Imre Nagy’s reforms.",
+                "Link to fragility: displaying altered flags openly proved Soviet symbols had lost fear until Warsaw Pact tanks returned."
+              ],
+              "wagoll_paragraphs": [
+                "The main message of Source A is that ordinary Hungarians wanted to tear Soviet communist control out of their country while keeping their national identity intact. Looking closely at the street scene in Budapest, a Hungarian tricolour hangs prominently from an upper building with a jagged circular hole cut straight through its middle, leaving only empty daylight where the Soviet-style coat of arms once sat. Notice also a second holed flag hanging further along the street above passing shoppers and a parked car. Repeating that symbol openly above ordinary cafés and cobbles showed protest was widespread rather than an isolated prank.",
+                "Historical context deepens this message clearly. In October 1956, anger boiled over against Mátyás Rákosi’s harsh Stalinist rule, chronic food shortages, and the feared secret police. Protesters tore down Stalin’s statue, fought Soviet troops across Budapest, and rallied behind Imre Nagy when he promised free elections and withdrawal from the Warsaw Pact. Preserved in the Fortepan archive, the photograph’s purpose is to record fearless popular defiance and demonstrate how fragile Moscow’s grip became the moment citizens stopped obeying communist symbols, even though Soviet tanks violently crushed the rising weeks later."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Cross-Source Comparison (8 Marks)",
+              "rubric_key": "cie_0470.p2_source_8m",
+              "stem": "Study Sources B and C. How far do these two sources agree or support similar views? Explain using details from both sources.",
+              "indicative_content": [
+                "Surface disagreement: Source B presents calm, disciplined state power, with armed Kampfgruppen factory militia lined neatly before armoured trucks.",
+                "Provenance contrast: Source B is an official East German photograph staged at the Brandenburg Gate to project loyal worker strength.",
+                "Surface disagreement: Source C displays open chaos and defiance, showing Prague civilians carrying the national flag past a burning Soviet vehicle.",
+                "Deeper agreement: both reveal communist authority across Eastern Europe depended on visible armed force and intimidation rather than willing consent.",
+                "Context links August 1961 Berlin border closure and the August 1968 Warsaw Pact invasion ending Dubček’s Prague Spring.",
+                "Weighed judgement: sharp contrast in tone and staging, yet strong underlying agreement about coercive Soviet bloc rule."
+              ],
+              "wagoll_paragraphs": [
+                "On the surface, Sources B and C show sharply contrasting views of communist authority in Eastern Europe. Source B is an official East German photograph taken at the Brandenburg Gate in August 1961, depicting disciplined rows of uniformed Kampfgruppen factory militia holding drum-magazine submachine guns beside heavy armoured trucks. Its calm, orderly staging reflects the regime’s purpose: convincing audiences that loyal armed workers stood solidly behind sealing the Berlin border. Source C shows the opposite atmosphere in Prague during August 1968. Civilians stride boldly along tram tracks right past a blazing Soviet armoured vehicle billowing thick black smoke, with one young man carrying the Czechoslovak flag high while another raises a white cloth in defiant protest.",
+                "Beneath those contrasting scenes, however, both sources agree strongly on a deeper historical truth: communist governments survived through armed force rather than willing loyalty. East Germany needed submachine guns and armoured trucks in 1961 specifically because millions had already voted against socialism with their feet by fleeing west. Similarly, Source C proves that seven years later Moscow still had to deploy Warsaw Pact tanks to crush Alexander Dubček’s Prague Spring reforms. Overall, while Sources B and C differ markedly in staging and mood, they agree fundamentally that Eastern European control rested on coercion rather than public consent."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Source Utility (8 Marks)",
+              "rubric_key": "cie_0470.p2_source_8m",
+              "stem": "Study Source D. How useful is this source to a historian studying how secure the USSR’s control was over Eastern Europe (1948–c.1989)? Explain using Source D and your own knowledge.",
+              "indicative_content": [
+                "High utility as contemporary primary artefact held personally by East German spokesman Günter Schabowski on 9 November 1989.",
+                "Physical details show hasty improvisation: numbered items, heavy dividers, crossings-out, circled ZEIT! arrow, and repeated underlined EXTRA markings.",
+                "Directly illuminates the live press conference error announcing relaxed travel rules took effect immediately, triggering crowds at checkpoints.",
+                "Proves East German authorities were confused, rushed, and losing command during the final hours of the Berlin Wall.",
+                "Major limitation in scope: covers only one evening in East Berlin, ignoring Hungary 1956, Czechoslovakia 1968, and Poland’s Solidarity.",
+                "Cannot explain wider causes alone, notably Mikhail Gorbachev abandoning the Brezhnev Doctrine under severe Soviet economic strain."
+              ],
+              "wagoll_paragraphs": [
+                "Source D is highly useful as rare, contemporary evidence revealing how abruptly East German authority broke down on 9 November 1989. These handwritten lined-paper notes were held directly by spokesman Günter Schabowski during a live televised press conference. Visually, the sheet radiates haste and confusion: points are scribbled, crossed out, split by thick lines, and marked with repeated underlined EXTRA reminders, while a circled ZEIT! warning with an arrow points straight to reading out the new travel text. When a journalist asked when those rules started, Schabowski shuffled his messy papers and blurted out immediately, without delay. That unscripted slip sent thousands surging toward checkpoints where outnumbered guards opened the barriers, proving regime leaders no longer controlled events.",
+                "Nevertheless, Source D carries major limitations for studying Soviet security across the whole period from 1948 to 1989. It records just one chaotic evening inside East Berlin and reveals nothing about earlier armed crackdowns in Hungary in 1956 or Czechoslovakia in 1968. Nor does it explain deeper causes behind collapse, such as Poland’s Solidarity trade union or Mikhail Gorbachev refusing to send Soviet tanks under the Sinatra Doctrine. Overall, Source D is exceptionally valuable for explaining the Berlin Wall’s sudden opening, though historians require broader evidence to track four decades of decline."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Surprise Evaluation (8 Marks)",
+              "rubric_key": "cie_0470.p2_source_8m",
+              "stem": "Study Source E. Are you surprised by this source given what you know about the period? Explain using Source E and your own knowledge.",
+              "indicative_content": [
+                "Surprising against 1961–1988 context: East German border guards held shoot-to-kill orders along the heavily fortified Berlin Wall.",
+                "Visual detail: crowds smile freely around Trabant cars holding a Test the West! banner and a smaller HURRA sign without armed resistance.",
+                "Surprising given earlier Warsaw Pact precedents: Soviet tanks crushed Hungarian defiance in 1956 and Czechoslovak reform in 1968.",
+                "Not surprising in late-1989 context: Gorbachev ended the Brezhnev Doctrine, promising Soviet troops would not rescue unpopular regimes.",
+                "Hungary opened its Austrian border fence in May 1989, Poland held semi-free elections in June, and Leipzig marches forced Honecker out in October.",
+                "Judgement: deeply surprising across four decades, yet entirely understandable inside the rapid collapse of autumn 1989."
+              ],
+              "wagoll_paragraphs": [
+                "Viewed across the whole Cold War period, Source E is deeply surprising. The photograph captures smiling East Germans crowding peacefully around Trabant cars beneath a steel bridge at Bornholmer Street in November 1989, one man raising a bold hand-painted Test the West! banner while a woman displays a smaller HURRA sign. For twenty-eight years after August 1961, crossing that same border meant risking guard dogs, watchtowers, minefields, and shoot-to-kill orders. Earlier experience also suggested Moscow would never allow open defiance like this, since Warsaw Pact tanks had swiftly crushed uprisings in East Germany in 1953, Hungary in 1956, and Czechoslovakia in 1968.",
+                "Yet set inside the specific context of 1989, Source E is far less surprising. Facing mounting economic crisis inside the Soviet Union, Mikhail Gorbachev had publicly abandoned the Brezhnev Doctrine, signalling that Soviet soldiers would no longer prop up failing communist leaders. Events then snowballed rapidly: Hungary dismantled its barbed-wire border with Austria in May 1989, Poland held semi-free elections in June, and vast peaceful Monday demonstrations in Leipzig helped force Erich Honecker to resign in October. Once fear of Soviet tanks evaporated, border guards lacked both orders and will to shoot, making joyful scenes like Bornholmer Street unsurprising by November 1989."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 — Hypothesis Testing Across All Sources A–E (9 Marks)",
+              "rubric_key": "cie_0470.p2_hypothesis_9m",
+              "stem": "Study all the sources (A–E). ‘Soviet policy alone ended control over Eastern Europe in 1989.’ How far do these sources support this view? Explain your answer using details from ALL five sources.",
+              "indicative_content": [
+                "Against 'Soviet policy alone': Source A shows ordinary Hungarians cutting out the communist crest across Budapest streets in October 1956.",
+                "Against: Source C captures brave Prague civilians holding the Czechoslovak flag beside a burning Soviet tank in August 1968.",
+                "Against: Source E highlights joyful East German citizen pressure pouring through Bornholmer Street waving Test the West! and HURRA banners.",
+                "Against: Source D exposes local East German leadership chaos through Schabowski’s hastily amended press briefing note on 9 November 1989.",
+                "Supports Soviet role indirectly: contrasting armed coercion in Source B and tank invasion in Source C against absent violence in Source E proves Moscow stopped enforcing control.",
+                "Reliability check and verdict: B is official staging whereas D is an unscripted working note; Soviet restraint enabled collapse, yet citizen defiance and local blunders drove it."
+              ],
+              "wagoll_paragraphs": [
+                "Taken together, the five sources largely challenge the claim that Soviet policy alone ended control over Eastern Europe in 1989, because they spotlight determined citizens and local leadership mistakes across the bloc. Source A proves deep hatred of Moscow’s rule existed thirty-three years earlier, showing Budapest streets hung with Hungarian tricolours whose communist crests had been cut away. Source C reinforces that long tradition of popular courage, capturing Prague civilians walking defiantly with their national flag past a burning Soviet vehicle in 1968. Source E continues that theme into 1989 itself, showing exuberant East Germans crowding Bornholmer Street around Trabants with Test the West! and HURRA banners, proving citizen momentum broke fear open. Meanwhile, Source D highlights an internal East German error rather than Moscow planning: Günter Schabowski’s scratched, hastily altered briefing sheet with its circled ZEIT! arrow directly triggered the chaotic televised announcement that sent crowds to the checkpoints.",
+                "Even so, cross-checking the reliability and dates of the sources reveals where Soviet policy remained essential. Source B is official East German propaganda, yet it faithfully documents armed Kampfgruppen militia locking Berlin shut with Soviet backing in 1961. Placing Source B and Source C beside Source E highlights one crucial absence: no armed militia or Soviet tanks stop the smiling crowds in November 1989. Because Moscow dropped the Brezhnev Doctrine, Soviet non-intervention created the vital opening. Overall, I only partly agree with the statement. Source D is especially trustworthy as an unedited working document, and alongside Sources A, C and E it proves persistent citizen pressure and local blunders pushed the wall down once Soviet restraint cleared the path."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock_3",
+      "wave": "2",
+      "title": "Mock 3 (Nov 2027 Prescribed Topic) — Paper 2 Document Questions",
+      "paper_html": "public/units/cie_20c_core/mocks/mock_3_paper.html",
+      "ms_html": "public/units/cie_20c_core/mocks/mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_20c_core/cie_20c_core_mock_3_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hr 45 mins",
+      "marking_overview": "Total is 40 marks across five compulsory AO3 document questions (0 SPaG marks). Q1–Q4 evaluate message/purpose, agreement, usefulness, and surprise using source detail, provenance, and context. Q5 requires sorting ALL five sources A–E for and against the hypothesis, checking reliability, and reaching a weighed judgement.",
+      "sections": [
+        {
+          "heading": "Document Questions: Was the Treaty of Versailles fair? (40 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "President Woodrow Wilson, speech to US Congress, 8 January 1918 (Fourteen Points).",
+              "excerpt": "“A general association of nations must be formed under specific covenants for the purpose of affording mutual guarantees of political independence and territorial integrity to great and small states alike.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Georges Clemenceau, French Prime Minister, remark at the Paris Peace Conference (1919).",
+              "excerpt": "“Mr Wilson bores me with his Fourteen Points. Why, God Almighty has only ten!”"
+            },
+            {
+              "label": "Source C",
+              "provenance": "Sir Eric Geddes, senior British minister, election speech at Cambridge Guildhall (December 1918).",
+              "excerpt": "“The Germans, if this government is returned, are going to pay every penny; they are going to be squeezed as a lemon is squeezed — until the pips squeak.”"
+            },
+            {
+              "label": "Source D",
+              "provenance": "Deutsche Zeitung, German nationalist newspaper headline (7 May 1919).",
+              "excerpt": "“Today German honour is being carried to its grave. Do not forget it! The German people will, with unceasing labour, press forward to reconquer the place among the nations to which it is entitled. Then will come vengeance for the shame of 1919!”"
+            },
+            {
+              "label": "Source E",
+              "provenance": "John Maynard Keynes, The Economic Consequences of the Peace (1919).",
+              "excerpt": "“If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp. Nothing can then delay for very long that final civil war between the forces of Reaction and the despairing convulsions of Revolution.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Message & Purpose (7 Marks)",
+              "rubric_key": "cie_0470.p2_source_7m",
+              "stem": "Study Source A. What is the message or main purpose of Source A? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Main message: replace secret alliances and power politics with a fair international body protecting every nation equally.",
+                "Direct textual support: calls for mutual guarantees of political independence and territorial integrity to great and small states alike.",
+                "Audience and timing: delivered to US Congress in January 1918 while fighting still raged across Europe.",
+                "Purpose: rally Allied publics behind a lasting peace and encourage Germany to accept a fair negotiated armistice.",
+                "Contextual link: became the League of Nations at Paris in 1919, though European allies wanted tougher security and America never joined."
+              ],
+              "wagoll_paragraphs": [
+                "The main message of Source A is that the world must abandon secret alliances and rival empires in favour of a fair international organisation defending every nation equally. Woodrow Wilson explicitly demands a general association of nations formed under binding rules to offer mutual guarantees of political independence and territorial integrity to great and small states alike. Those words reject the old idea that strong powers could carve up weaker neighbours without consequence, arguing collective security would keep peace permanently once the First World War ended.",
+                "Wilson’s exact purpose becomes clear from the timing and audience of his speech. Addressing the US Congress on 8 January 1918, ten months before the Armistice, he wanted to win American and Allied backing for a gentler, idealistic peace rather than vengeful annexation. At the same time, setting out public Fourteen Points aimed to tempt war-weary Germans to stop fighting by promising equitable treatment. From my own knowledge, this proposal directly produced the League of Nations Covenant at Paris in 1919, even though French fears of future German invasion watered down Wilson’s broader ideals and the US Senate ultimately refused to join."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Cross-Source Comparison (8 Marks)",
+              "rubric_key": "cie_0470.p2_source_8m",
+              "stem": "Study Sources B and C. How far do these two sources agree or support similar views? Explain using details from both sources.",
+              "indicative_content": [
+                "Strong agreement in tone: both reject soft idealism and demand tough, unforgiving treatment of defeated Germany after immense wartime losses.",
+                "Source B quote: Clemenceau sneers that Wilson’s Fourteen Points bore him because even God Almighty has only ten.",
+                "Source C quote: Geddes vows Germany will pay every penny and be squeezed like a lemon until the pips squeak.",
+                "Difference in target and focus: Source B attacks American diplomatic idealism over European security, whereas Source C stresses maximum financial reparations.",
+                "Difference in audience and purpose: B is a conference quip defending French safety; C is a British December 1918 election promise.",
+                "Balanced judgement: close agreement on harshness toward Germany, yet differing immediate priorities and audiences."
+              ],
+              "wagoll_paragraphs": [
+                "Sources B and C agree strongly that defeated Germany deserved tough, unsentimental terms rather than soft idealism. In Source B, French Prime Minister Georges Clemenceau sarcastically dismisses Wilson’s Fourteen Points by remarking that God Almighty has only ten, revealing sharp impatience with moral lecturing from an ally spared France’s devastation. Similarly, in Source C, senior British minister Sir Eric Geddes pledges that Germans will pay every penny and be squeezed like a lemon until the pips squeak. Both remarks reflect raw anger in Britain and France during 1918 and 1919, where voters demanded tangible punishment after losing millions of lives and incurring crushing war debts.",
+                "Nevertheless, the two sources differ clearly in focus, audience, and purpose. Source B is a private diplomatic jibe spoken during Paris talks, targeting American idealism because France prioritised lasting physical security such as crippling Germany’s army and separating the Rhineland. Source C is a public stump speech delivered at Cambridge Guildhall during the December 1918 khaki election, aimed squarely at winning British votes over reparations even though Lloyd George privately hoped Germany would survive as a trading partner. Overall, they share the same punitive mood towards Germany, yet pursue different national goals in very different arenas."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Source Utility (8 Marks)",
+              "rubric_key": "cie_0470.p2_source_8m",
+              "stem": "Study Source D. How useful is this source to a historian studying whether the Treaty of Versailles was fair? Explain using Source D and your own knowledge.",
+              "indicative_content": [
+                "Highly useful evidence of immediate German shock, fury, and nationalist calls for revenge on 7 May 1919 when draft terms appeared.",
+                "Captures emotional language surrounding the Diktat: declaring German honour buried and swearing vengeance for the shame of 1919.",
+                "Matches historical context: Article 231 War Guilt, 13 per cent European land loss, lost colonies, and strict 100,000-man army limits.",
+                "Major limitation for objective fairness: Deutsche Zeitung was a fiercely right-wing nationalist paper seeking to stir patriotic defiance.",
+                "Selectively omits Allied devastation in northern France and Belgium plus Germany’s own harsh Treaty of Brest-Litovsk in March 1918.",
+                "Judgement: priceless proof of German resentment, yet deeply biased as an impartial verdict on fairness."
+              ],
+              "wagoll_paragraphs": [
+                "Source D is extremely useful for understanding how furiously German nationalists reacted on 7 May 1919, the very day the draft Treaty of Versailles was published. Its dramatic headline proclaims German honour carried to its grave and vows unceasing labour to reconquer power and win vengeance for the shame of 1919. That emotional tone captures genuine widespread resentment inside Weimar Germany, where citizens across many parties condemned the peace as an imposed Diktat signed without negotiation. From my own knowledge, the treaty stripped away 13 per cent of European land, all colonies, most military power, and imposed Article 231 War Guilt, explaining why nationalist calls for revenge echoed strongly throughout the 1920s.",
+                "However, Source D has serious limitations if used to judge objectively whether the treaty was truly fair. Deutsche Zeitung was a partisan right-wing newspaper dedicated to whipping up patriotic outrage and discrediting Germany’s new democratic leaders. Naturally, it presents Germany purely as an innocent victim while ignoring massive deliberate destruction inflicted across northern France and Belgium. It also conceals the far harsher Treaty of Brest-Litovsk that Germany itself forced onto Russia in March 1918. Overall, Source D excels as evidence of German anger, not as a balanced test of fairness."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Surprise Evaluation (8 Marks)",
+              "rubric_key": "cie_0470.p2_source_8m",
+              "stem": "Study Source E. Are you surprised by this source given what you know about the period? Explain using Source E and your own knowledge.",
+              "indicative_content": [
+                "Surprising initially: an Englishman writes fiercely against Allied harshness in 1919 amid intense anti-German popular feeling.",
+                "Clashes directly with British election slogans like Sir Eric Geddes promising in Source C to squeeze Germany dry.",
+                "Not surprising given Keynes’s provenance: senior Treasury economist who resigned from Britain’s Paris delegation in protest at reparations.",
+                "Matches wider British economic fears: Germany was Britain’s vital pre-war customer, so ruining Central Europe threatened British jobs too.",
+                "Foreshadows genuine unrest: communist uprisings in Russia and Berlin’s Spartacist Revolt made warnings of revolution entirely plausible in 1919.",
+                "Judgement: surprising beside popular press rhetoric, yet unsurprising from an expert economist alarmed by trade collapse and instability."
+              ],
+              "wagoll_paragraphs": [
+                "At first glance, Source E seems genuinely surprising because a British writer is attacking Allied policy in 1919 during a period of fierce anti-German feeling. Just months earlier, politicians like Sir Eric Geddes in Source C won massive applause at election rallies by promising to squeeze Germany completely, and most British newspapers backed severe reparations to make taxpayers whole. Reading an English author warn against the impoverishment of Central Europe and predict vengeance and civil war therefore runs sharply counter to mainstream British public opinion right after the Armistice.",
+                "Once the author’s background is examined, however, Source E is not surprising at all. John Maynard Keynes was a leading British Treasury economist who resigned dramatically from Britain’s Paris delegation because he judged the proposed reparations economically reckless and unworkable. He understood clearly that Germany had been one of Britain’s largest pre-war export markets; crippling German industry risked harming British trade and pushing desperate workers toward extremism. Writing later in 1919 in The Economic Consequences of the Peace, he addressed readers anxious about Europe’s recovery. With Bolshevik revolution already raging in Russia and fresh Spartacist fighting inside Berlin during January 1919, his warning of despairing convulsions of Revolution matched anxieties quietly shared by David Lloyd George himself. Viewed alongside Keynes’s role, Source E feels perceptive rather than surprising."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 — Hypothesis Testing Across All Sources A–E (9 Marks)",
+              "rubric_key": "cie_0470.p2_hypothesis_9m",
+              "stem": "Study all the sources (A–E). ‘The Treaty of Versailles could not be justified.’ How far do these sources support this view? Explain your answer using details from ALL five sources.",
+              "indicative_content": [
+                "Supports hypothesis: Source A sets a lofty equal-protection ideal, highlighting how sharply later Paris compromises abandoned Wilson’s vision.",
+                "Supports hypothesis: Source D voices raw German outrage at buried honour and unfair humiliation, promising future vengeance.",
+                "Supports hypothesis: Source E gives expert economic warning from Keynes that punishing Central Europe would unleash revolution and fresh war.",
+                "Challenges hypothesis: Source B captures French impatience with moral idealism after suffering devastating German invasion and destruction.",
+                "Challenges hypothesis: Source C mirrors immense British voter anger demanding reparations to recover crushing Allied war debts.",
+                "Reliability and verdict: D is partisan propaganda and C election hype, whereas Keynes carries insider expertise; sources lean against Versailles economically while showing why Allies defended harshness."
+              ],
+              "wagoll_paragraphs": [
+                "Three of the five sources provide substantial backing for the claim that the Treaty of Versailles could not be justified. Source A establishes an ambitious test of fairness in January 1918, urging equal guarantees of political independence and territorial integrity for great and small states alike; judged beside that promise, harsh territorial losses and reparations later looked deeply inconsistent. Source D reflects fierce contemporary German opposition, attacking the draft as the grave of German honour and warning of vengeance for the shame of 1919. Most persuasively, Source E delivers an insider economic verdict from John Maynard Keynes, predicting that wrecking Central Europe would ignite both vengeance and civil war between reaction and revolution.",
+                "Conversely, Sources B and C challenge the hypothesis by explaining why Allied leaders and voters believed strict punishment was thoroughly justified. In Source B, Georges Clemenceau mocks Wilson’s Fourteen Points precisely because France feared another German invasion after bearing horrific devastation on its soil. In Source C, Sir Eric Geddes speaks for angry British taxpayers who demanded Germany pay every penny toward gigantic war debts rather than leaving Allied nations ruined alone.",
+                "Weighing reliability strengthens this balanced picture even further. Source C is inflated electioneering from December 1918 aimed at winning British votes at the height of post-war anger, while Source D is partisan nationalist propaganda that omits both devastation inside northern France and Germany’s own brutal Brest-Litovsk terms against Russia. By contrast, Keynes’s decision to resign from the British delegation gives Source E sharper analytical credibility as an informed insider warning, even though critics accused him of overlooking French security needs. Overall, the five sources lean noticeably toward supporting the statement regarding economic wisdom and Wilson’s broken ideals, yet Sources B and C remind historians why harsh punishment felt entirely justified to devastated victors in 1919."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

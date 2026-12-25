@@ -113,3 +113,19 @@ Applies to **8145/2B/A (Norman England, c1066–c1100)** and **8145/2B/C (Elizab
 * **2B Q2 (`8m`):** 2 paragraphs (~135w) analysing 2 distinct *consequences* ("what difference it made") + tie to broader context of the reign.
 * **2B Q3 (`8m`):** 2 chronologically ordered analytical paragraphs (~135w) explaining early change -> escalation/turning point + wider impact.
 * **2B Q4 (`16m`, 0 SPaG):** 4 paragraphs (~330w) integrating exact features of the specified Historic Environment site (design, location, function, people connected, culture/values, wider events) directly into every factor paragraph + substantiated judgement grounded in the preceding analysis.
+
+
+---
+
+## Empirical Real-Script Calibration Addendum (25 December 2026)
+
+*Methodology & Copyright Hygiene:* 37 publicly hosted official AQA `G00574` *Example Responses — Marked Papers* scripts spanning Papers 1A, 1B, 2A, and 2B were read **strictly as quantitative measurement rulers** (stored outside the repository; zero copyrighted questions, official descriptors, or student prose are reproduced here).
+
+| Mark Tariff | Stems | Official L3 Scripts (Words) | Official L4 / Top-Band Scripts (Words) | Old Lean Band | Locked Summative `word_envelope_override` |
+|---|---|---:|---:|---:|---:|
+| **4 marks** | 1A Q1/Q2/Q4, 1B Q1 | L1: 48w · L2: 67–111w | — | 50–80w | **65–100w** |
+| **8 marks** | 1A Q3/Q5, 1B Q3, 2A Q1–3, 2B Q1–3 | 107–176w (n=6) | 201–274w (n=10; +1 at 298w) | 100–150w *(inside L3!)* | **185–235w** |
+| **12 marks** | 1B Q2, 1A Q6 | 237w (1B Q2) | 276w (1B Q2) · 698w (1A Q6, flagged overlong) | 160–200w / 190–265w | **240–300w** |
+| **16 marks** | 1B Q4 (+4), 2A Q4 (+4), 2B Q4 (0) | 268–335w (n=3) | 452–466w (n=3) | 265–365w *(inside L3!)* | **360–435w** |
+
+*Key Takeaway:* Previous AQA 8m (`100–150w`) and 16m (`265–365w`) bands overlapped heavily with real Level 3 candidate scripts. Raising summative mock mark-scheme bands slightly into `word_envelope_override` in `data/calibration/board_rubric_tables.json` anchors top-band models unambiguously above Level 3 while staying noticeably tighter and cleaner for Year 11 pupils to replicate under timed conditions than 460–700w untimed outliers.

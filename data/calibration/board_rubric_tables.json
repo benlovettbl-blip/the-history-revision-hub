@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "purpose": "Central single source of truth for GCSE/IGCSE exam-board mark-scheme descriptor tables, SPaG grids, cross-board bleed bans, non-endorsement disclaimers, and the 43-unit summative mock registry.",
   "boards": {
     "edexcel_1hi0": {
@@ -71,7 +71,7 @@
       "banned_cross_board_patterns": [
         {
           "label": "edexcel_2x2_rule",
-          "regex": "Marking Rule \\(2\\s*[x×]\\s*2m\\)"
+          "regex": "Marking Rule \\(2\\s*(?:[x×]|&times;)\\s*2m\\)"
         },
         {
           "label": "edexcel_1hi0_code",
@@ -970,7 +970,11 @@
           "marks": "3–4",
           "descriptor": "Developed analysis contrasting the underlying clash of views directly using short supporting quotes or details from both interpretations."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 65,
+        "max": 100
+      }
     },
     "aqa_8145.p1a_q2_interp_why_4m": {
       "id": "aqa_8145.p1a_q2_interp_why_4m",
@@ -1000,7 +1004,11 @@
           "marks": "3–4",
           "descriptor": "Developed explanation connecting each author's specific role, date, purpose, or audience directly to why their views differ."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 65,
+        "max": 100
+      }
     },
     "aqa_8145.p1a_q3_convincing_8m": {
       "id": "aqa_8145.p1a_q3_convincing_8m",
@@ -1040,7 +1048,11 @@
           "marks": "7–8",
           "descriptor": "Complex contextual evaluation testing BOTH interpretations against precise knowledge and weighing their relationship for a sustained verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p1a_q4_describe_4m": {
       "id": "aqa_8145.p1a_q4_describe_4m",
@@ -1070,7 +1082,11 @@
           "marks": "3–4",
           "descriptor": "Developed knowledge identifying and describing TWO distinct problems or features with accurate, specific historical detail."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 65,
+        "max": 100
+      }
     },
     "aqa_8145.p1a_q5_in_what_ways_8m": {
       "id": "aqa_8145.p1a_q5_in_what_ways_8m",
@@ -1110,7 +1126,11 @@
           "marks": "7–8",
           "descriptor": "Complex explanation analysing multiple impacts alongside differences across social groups, time periods, or unintended consequences."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p1a_q6_two_bullets_12m": {
       "id": "aqa_8145.p1a_q6_two_bullets_12m",
@@ -1150,7 +1170,11 @@
           "marks": "10–12",
           "descriptor": "Complex comparative evaluation weighing how both bullets interacted across the period to reach a sustained, yardstick-led judgement."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 240,
+        "max": 300
+      }
     },
     "aqa_8145.p1b_q1_source_know_4m": {
       "id": "aqa_8145.p1b_q1_source_know_4m",
@@ -1180,7 +1204,11 @@
           "marks": "3–4",
           "descriptor": "Developed analysis linking specific content and/or provenance in Source A directly to accurate contextual knowledge."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 65,
+        "max": 100
+      }
     },
     "aqa_8145.p1b_q2_utility_12m": {
       "id": "aqa_8145.p1b_q2_utility_12m",
@@ -1220,7 +1248,11 @@
           "marks": "10–12",
           "descriptor": "Complex evaluation integrating content, specific provenance/purpose, and context across Sources B and C and weighing their combined utility as a pair."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 240,
+        "max": 300
+      }
     },
     "aqa_8145.p1b_q3_account_8m": {
       "id": "aqa_8145.p1b_q3_account_8m",
@@ -1260,7 +1292,11 @@
           "marks": "7–8",
           "descriptor": "Complex analytical sequence showing how interconnected events escalated into a wider crisis or turning point."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p1b_q4_essay_16m_spag": {
       "id": "aqa_8145.p1b_q4_essay_16m_spag",
@@ -1300,7 +1336,11 @@
           "marks": "13–16",
           "descriptor": "Complex evaluation weaving links and interactions across multiple factors to reach a sustained, substantiated verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 360,
+        "max": 435
+      }
     },
     "aqa_8145.p2a_q1_utility_8m": {
       "id": "aqa_8145.p2a_q1_utility_8m",
@@ -1340,7 +1380,11 @@
           "marks": "7–8",
           "descriptor": "Complex evaluation integrating both content and specific provenance in context for a reasoned judgement on utility."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p2a_q2_significance_8m": {
       "id": "aqa_8145.p2a_q2_significance_8m",
@@ -1380,7 +1424,11 @@
           "marks": "7–8",
           "descriptor": "Complex explanation linking short-term impact at the time with broader long-term significance over time."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p2a_q3_compare_8m": {
       "id": "aqa_8145.p2a_q3_compare_8m",
@@ -1420,7 +1468,11 @@
           "marks": "7–8",
           "descriptor": "Complex comparison developing two thematic points anchored in the broader context of both eras."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p2a_q4_factors_16m_spag": {
       "id": "aqa_8145.p2a_q4_factors_16m_spag",
@@ -1460,7 +1512,11 @@
           "marks": "13–16",
           "descriptor": "Complex evaluation weaving links between factors across at least two specification eras to sustain a justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 360,
+        "max": 435
+      }
     },
     "aqa_8145.p2b_q1_interpretation_8m": {
       "id": "aqa_8145.p2b_q1_interpretation_8m",
@@ -1500,7 +1556,11 @@
           "marks": "7–8",
           "descriptor": "Complex evaluation balancing convincing claims against limits or exaggerations using precise knowledge for a sustained verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p2b_q2_importance_8m": {
       "id": "aqa_8145.p2b_q2_importance_8m",
@@ -1540,7 +1600,11 @@
           "marks": "7–8",
           "descriptor": "Complex explanation linking multiple consequences directly to the wider context of the reign."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p2b_q3_account_8m": {
       "id": "aqa_8145.p2b_q3_account_8m",
@@ -1580,7 +1644,11 @@
           "marks": "7–8",
           "descriptor": "Complex analytical sequence showing how stages interacted to drive wider change or crisis."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 235
+      }
     },
     "aqa_8145.p2b_q4_historic_env_16m": {
       "id": "aqa_8145.p2b_q4_historic_env_16m",
@@ -1620,7 +1688,11 @@
           "marks": "13–16",
           "descriptor": "Complex evaluation embedding site design, function, location, and context throughout interacting factors to reach a sustained verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 360,
+        "max": 435
+      }
     },
     "ocr_j198.period_q1_discrete_4m": {
       "id": "ocr_j198.period_q1_discrete_4m",
@@ -1684,7 +1756,11 @@
           "marks": "5–6",
           "descriptor": "Detailed continuous-prose outline developing three distinct features anchored in accurate names, events, and BC dates."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 80,
+        "max": 120
+      }
     },
     "ocr_j198.period_q3_passage_10m": {
       "id": "ocr_j198.period_q3_passage_10m",
@@ -1729,7 +1805,11 @@
           "marks": "9–10",
           "descriptor": "Thorough, fully integrated explanation drawing details from start, middle, and end of Passage A seamlessly expanded with exact AO1 knowledge."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 175,
+        "max": 230
+      }
     },
     "ocr_j198.period_q4_passage_15m": {
       "id": "ocr_j198.period_q4_passage_15m",
@@ -1774,7 +1854,11 @@
           "marks": "13–15",
           "descriptor": "Sustained, balanced thematic evaluation seamlessly combining Passage A details, rich AO1 knowledge, and sharp second-order AO2 judgement."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 250,
+        "max": 330
+      }
     },
     "ocr_j198.period_q5_essay_20m_spag": {
       "id": "ocr_j198.period_q5_essay_20m_spag",
@@ -1819,7 +1903,11 @@
           "marks": "17–20",
           "descriptor": "Sustained, criteria-led comparative evaluation weighing multiple rulers/eras and themes with precise ancient evidence to reach a thoroughly justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 360,
+        "max": 460
+      }
     },
     "ocr_j198.depth_discrete_5m": {
       "id": "ocr_j198.depth_discrete_5m",
@@ -1870,20 +1958,24 @@
       "rows": [
         {
           "label": "Level 1",
-          "marks": "1–2",
+          "marks": "1",
           "descriptor": "Literal description or paraphrase with minimal historical inference."
         },
         {
           "label": "Level 2",
-          "marks": "3–4",
+          "marks": "2–3",
           "descriptor": "Makes valid inferences supported by specific details from the source."
         },
         {
           "label": "Level 3",
-          "marks": "5",
+          "marks": "4–5",
           "descriptor": "Clear, developed inference chains drawn from multiple parts of the written or visual source."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 75,
+        "max": 110
+      }
     },
     "ocr_j198.depth_source_accuracy_5m": {
       "id": "ocr_j198.depth_source_accuracy_5m",
@@ -1905,20 +1997,24 @@
       "rows": [
         {
           "label": "Level 1",
-          "marks": "1–2",
+          "marks": "1",
           "descriptor": "Simple assertion about reliability/bias without contextual cross-checking."
         },
         {
           "label": "Level 2",
-          "marks": "3–4",
+          "marks": "2–3",
           "descriptor": "Explains strengths or limitations using specific source context or prescribed evidence."
         },
         {
           "label": "Level 3",
-          "marks": "5",
+          "marks": "4–5",
           "descriptor": "Balanced evaluation weighing both strengths and limitations via medium/purpose and prescribed cross-references to reach a clear verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 85,
+        "max": 125
+      }
     },
     "ocr_j198.depth_explain_10m": {
       "id": "ocr_j198.depth_explain_10m",
@@ -1963,7 +2059,11 @@
           "marks": "9–10",
           "descriptor": "Thorough, direct explanation across three distinct areas anchored in precise ancient detail."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 175,
+        "max": 230
+      }
     },
     "ocr_j198.depth_essay_20m": {
       "id": "ocr_j198.depth_essay_20m",
@@ -2008,7 +2108,11 @@
           "marks": "17–20",
           "descriptor": "Sustained thematic evaluation weaving AO1, AO2, and critical comparison of two or more prescribed ancient sources from memory throughout to reach a justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 360,
+        "max": 460
+      }
     },
     "cie_0470.p1a_describe_4m": {
       "id": "cie_0470.p1a_describe_4m",
@@ -2077,7 +2181,11 @@
           "marks": "6",
           "descriptor": "Explains TWO distinct reasons thoroughly with precise detail and explicit causal links."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 105,
+        "max": 165
+      }
     },
     "cie_0470.p1c_agree_10m": {
       "id": "cie_0470.p1c_agree_10m",
@@ -2122,18 +2230,70 @@
           "marks": "10",
           "descriptor": "Explains both sides and reaches a substantiated judgement evaluating \"how far\"."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 220,
+        "max": 295
+      }
     },
     "cie_0470.p2_source_7m": {
       "id": "cie_0470.p2_source_7m",
       "board": "cie_0470",
       "paper_type": "P2",
       "title": "Document Source Question",
-      "marks": 8,
+      "marks": 7,
       "spag_marks": 0,
-      "ao_summary": "AO3: 7–8 marks (0 SPaG)",
+      "ao_summary": "AO3: 7 marks (0 SPaG)",
       "memory_bank_group": "cie_stems",
       "memory_bank_stem": "cie_p2_source_7",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Anchor deductions in short source quotes paired with provenance/purpose and historical context.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Surface paraphrase or copying from the source."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Valid inference or comparison supported by source detail."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Explains message, purpose, or comparison integrating contextual knowledge."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7",
+          "descriptor": "Developed evaluation combining specific source evidence, provenance/purpose, and precise historical context."
+        }
+      ],
+      "word_envelope_override": {
+        "min": 185,
+        "max": 255
+      }
+    },
+    "cie_0470.p2_source_8m": {
+      "id": "cie_0470.p2_source_8m",
+      "board": "cie_0470",
+      "paper_type": "P2",
+      "title": "Document Source Question (8m)",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 8 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p2_source_7",
+      "word_envelope_override": {
+        "min": 200,
+        "max": 275
+      },
       "marking_mode": "level_of_response",
       "ceiling_note": "Anchor deductions in short source quotes paired with provenance/purpose and historical context.",
       "columns": [
@@ -2169,9 +2329,9 @@
       "board": "cie_0470",
       "paper_type": "P2",
       "title": "Synoptic Hypothesis Evaluation",
-      "marks": 12,
+      "marks": 9,
       "spag_marks": 0,
-      "ao_summary": "AO3: 9–12 marks (0 SPaG)",
+      "ao_summary": "AO3: 9 marks (0 SPaG)",
       "memory_bank_group": "cie_stems",
       "memory_bank_stem": "cie_p2_hypothesis_9",
       "marking_mode": "level_of_response",
@@ -2189,25 +2349,29 @@
         },
         {
           "label": "Level 2",
-          "marks": "3–5",
+          "marks": "3–4",
           "descriptor": "Addresses only one side of the hypothesis using selected sources."
         },
         {
           "label": "Level 3",
-          "marks": "6–8",
+          "marks": "5–6",
           "descriptor": "Uses sources both FOR and AGAINST the hypothesis with explicit quotes."
         },
         {
           "label": "Level 4",
-          "marks": "9–10",
+          "marks": "7–8",
           "descriptor": "Uses all provided sources on both sides, weighing source context or reliability."
         },
         {
           "label": "Level 5",
-          "marks": "11–12",
+          "marks": "9",
           "descriptor": "Comprehensive synoptic evaluation testing ALL sources with critical provenance checks and a reasoned verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 260,
+        "max": 350
+      }
     },
     "cie_0470.p4a_account_15m": {
       "id": "cie_0470.p4a_account_15m",
@@ -2247,7 +2411,11 @@
           "marks": "12–15",
           "descriptor": "Rich, tightly focused, logically sequenced account demonstrating secure depth and factual precision."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 240,
+        "max": 330
+      }
     },
     "cie_0470.p4b_discuss_25m": {
       "id": "cie_0470.p4b_discuss_25m",
@@ -2292,7 +2460,11 @@
           "marks": "21–25",
           "descriptor": "Sustained, balanced multi-facet evaluation with incisive evidence and a rigorously justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 380,
+        "max": 490
+      }
     },
     "edexcel_4hi1.p1a_impression_6m": {
       "id": "edexcel_4hi1.p1a_impression_6m",
@@ -2324,15 +2496,14 @@
         },
         {
           "label": "Level 3",
-          "marks": "5",
-          "descriptor": "Analyses how tone, language choices, and content selection convey an overall impression."
-        },
-        {
-          "label": "Level 4",
-          "marks": "6",
-          "descriptor": "Sustained analysis integrating tone, specific wording, and selection/omissions for a sharply justified impression."
+          "marks": "5–6",
+          "descriptor": "Analyses how tone, language choices, and content selection/emphasis convey an overall impression."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 105,
+        "max": 155
+      }
     },
     "edexcel_4hi1.p1b_effects_8m": {
       "id": "edexcel_4hi1.p1b_effects_8m",
@@ -2359,20 +2530,19 @@
         },
         {
           "label": "Level 2",
-          "marks": "3–4",
-          "descriptor": "Describes effects or explains only ONE effect clearly (capped at 4/8)."
+          "marks": "3–5",
+          "descriptor": "Describes effects or explains only ONE effect clearly (single effect capped in Level 2)."
         },
         {
           "label": "Level 3",
-          "marks": "5–6",
-          "descriptor": "Explains TWO distinct effects with clear causal links and accurate context."
-        },
-        {
-          "label": "Level 4",
-          "marks": "7–8",
-          "descriptor": "Developed explanation of TWO distinct effects supported by precise evidence."
+          "marks": "6–8",
+          "descriptor": "Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 155,
+        "max": 215
+      }
     },
     "edexcel_4hi1.p1c_essay_16m": {
       "id": "edexcel_4hi1.p1c_essay_16m",
@@ -2412,7 +2582,11 @@
           "marks": "13–16",
           "descriptor": "Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 350,
+        "max": 440
+      }
     },
     "edexcel_4hi1.p2a_features_6m": {
       "id": "edexcel_4hi1.p2a_features_6m",
@@ -2447,7 +2621,11 @@
           "marks": "5–6",
           "descriptor": "Clearly explains TWO distinct features backed by accurate contextual knowledge."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 105,
+        "max": 155
+      }
     },
     "edexcel_4hi1.p2a_crossref_8m": {
       "id": "edexcel_4hi1.p2a_crossref_8m",
@@ -2474,20 +2652,19 @@
         },
         {
           "label": "Level 2",
-          "marks": "3–4",
-          "descriptor": "Compares sources on surface agreement or difference only."
+          "marks": "3–5",
+          "descriptor": "Compares sources on agreement or difference with partial support for extent judgement."
         },
         {
           "label": "Level 3",
-          "marks": "5–6",
-          "descriptor": "Cross-references both agreement AND difference with supporting details."
-        },
-        {
-          "label": "Level 4",
-          "marks": "7–8",
-          "descriptor": "Evaluates extent of support using explicit agreement, difference, and source precision."
+          "marks": "6–8",
+          "descriptor": "Cross-references both explicit agreement AND difference to evaluate extent of support with precise source detail."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 155,
+        "max": 215
+      }
     },
     "edexcel_4hi1.p2a_interp_16m": {
       "id": "edexcel_4hi1.p2a_interp_16m",
@@ -2527,7 +2704,11 @@
           "marks": "13–16",
           "descriptor": "Sustained evaluation integrating provided sources and precise context for a justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 350,
+        "max": 440
+      }
     },
     "edexcel_4hi1.p2b_compare_6m": {
       "id": "edexcel_4hi1.p2b_compare_6m",
@@ -2562,7 +2743,11 @@
           "marks": "5–6",
           "descriptor": "TWO explicit comparisons backed by accurate facts from BOTH named periods."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 105,
+        "max": 155
+      }
     },
     "edexcel_4hi1.p2b_causes_8m": {
       "id": "edexcel_4hi1.p2b_causes_8m",
@@ -2589,20 +2774,19 @@
         },
         {
           "label": "Level 2",
-          "marks": "3–4",
-          "descriptor": "Describes causes or explains only ONE cause fully (cap 4/8)."
+          "marks": "3–5",
+          "descriptor": "Describes causes or explains only ONE cause clearly (single cause capped in Level 2)."
         },
         {
           "label": "Level 3",
-          "marks": "5–6",
-          "descriptor": "Explains TWO distinct causes with clear links to the outcome."
-        },
-        {
-          "label": "Level 4",
-          "marks": "7–8",
-          "descriptor": "Developed analysis explaining how TWO distinct causes drove the outcome with precise knowledge."
+          "marks": "6–8",
+          "descriptor": "Analytical explanation of TWO distinct causes linked directly to the outcome with precise knowledge."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 155,
+        "max": 215
+      }
     },
     "edexcel_4hi1.p2b_essay_16m": {
       "id": "edexcel_4hi1.p2b_essay_16m",
@@ -2642,7 +2826,11 @@
           "marks": "13–16",
           "descriptor": "Sustained evaluation across at least three distinct aspects with clear criteria and a justified verdict."
         }
-      ]
+      ],
+      "word_envelope_override": {
+        "min": 350,
+        "max": 440
+      }
     }
   },
   "units": {
@@ -3952,7 +4140,7 @@
     },
     "igcse_edexcel_ussr": {
       "board": "edexcel_4hi1",
-      "option_code": "4HI1/01 Opt 4",
+      "option_code": "4HI1/01 Opt 5",
       "paper_archetype": "P1",
       "expected_total_marks": 30,
       "spag_marks": 0,

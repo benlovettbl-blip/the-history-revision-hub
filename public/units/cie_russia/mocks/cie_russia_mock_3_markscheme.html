@@ -1,60 +1,460 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.5pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #b91c1c; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 8pt; font-weight: 800; color: #b91c1c; text-transform: uppercase; letter-spacing: 0.6px; }
-  h1 { font-family: Georgia, serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: #b91c1c; border-bottom: 1.5px solid #b91c1c; padding-bottom: 3px; margin: 12px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #b91c1c; font-size: 7.3pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #b91c1c; padding: 8px 11px; margin: 8px 0 11px; page-break-inside: avoid; background: #fef2f2; border-radius: 2px; }
-  .q-head { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #b91c1c; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.6pt; white-space: nowrap; flex-shrink: 0; }
-  .q-stem { font-family: Arial, Helvetica, sans-serif; font-size: 8.3pt; font-weight: 700; color: #1e293b; margin: 2px 0 6px; }
-  .lvl-table { width: 100%; border-collapse: collapse; margin: 4px 0 7px; font-family: Arial, Helvetica, sans-serif; font-size: 7.4pt; background: #fff; }
-  .lvl-table th, .lvl-table td { border: 1px solid #cbd5e1; padding: 3px 6px; text-align: left; vertical-align: top; }
-  .lvl-table th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
-  .model-lbl { font-family: Arial, Helvetica, sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase; color: #b91c1c; margin: 5px 0 2px; }
-  .ms-card p { margin: 3px 0 5px; font-size: 8.8pt; line-height: 1.42; }
-  .ind { font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #334155; background: #fff; border: 1px solid #e2e8f0; padding: 4px 7px; margin: 4px 0 6px; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: Arial, Helvetica, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-    <div class="cover">
-      <div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) &bull; Depth Study C (2027–2029)</div>
-      <h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1>
-      <p style="font-family:Arial,Helvetica,sans-serif;font-size:9.8pt;color:#334155;margin:4px 0 0;">Russia, 1905–41 &bull; (a) 15m Account (AO1) + (b) 25m Discussion (AO2) &bull; Zero SPaG Marks</p>
-      <div class="meta-grid">
-        <div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div>
-        <div class="meta-box"><strong>Time Allowed</strong>1 hr</div>
-        <div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div>
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="cie_0470">
+  <meta name="hs-ms-unit" content="cie_russia">
+  <meta name="hs-ms-total-marks" content="40">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 3 — Paper 4 Alternative to Coursework — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #115e59; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #115e59;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #115e59;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #0f766e;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #115e59;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #115e59;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #115e59;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #115e59;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #0f766e;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #115e59;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #115e59;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #115e59;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #115e59; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #115e59;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f766e;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0f766e;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #115e59;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
+</head>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=cie_russia&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Cambridge IGCSE History (0470/0977)</div>
+        <h1>Mock 3 — Paper 4 Alternative to Coursework — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Russia, 1905–41 &bull; Boundary: 1905–1941</div>
       </div>
-      <div class="notice"><strong>Independence &amp; Non-Endorsement Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. This original HistoryStep practice assessment is independently authored and is <strong>not endorsed by Cambridge International Education</strong>. Zero live exam paper wording is reproduced. Zero SPaG marks apply.</div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">0470/0977</div>
+        <div class="ms-code-meta">40 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">1 hr</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 40 marks (0 SPaG marks). Paper 4 Depth Study: Part (a) 15m sequenced chronological account (AO1); Part (b) 25m multi-facet evaluative discussion with sustained judgement (AO2).
     </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 4 Alternative to Coursework • Russia, 1905–41 (40 Marks)</div>
     
-    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks &bull; Zero SPaG)</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>Part (a) &bull; Write an Account (AO1)</span><span class="mark-pill">15m &bull; 0 SPaG</span></div>
+    <article class="ms-question" data-q-id="a" data-rubric-key="cie_0470.p4a_account_15m">
+      <div class="q-header">
+        <h2>Part (a) — Write an Account (15 Marks)</h2>
+        <span class="marks-badge">15 Marks &bull; AO1: 15 marks (0 SPaG)</span>
+      </div>
       <div class="q-stem">Write an account of how Stalin’s policies changed everyday life for workers, peasants, women and ethnic minorities in the Soviet Union between 1928 and 1941.</div>
-      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Well-structured, detailed chronological account focused tightly on the prompt with accurate names, dates and developments.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Clear narrative showing accurate knowledge of the main events, though sequence or depth may be uneven in places.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>Simple or fragmented factual points with limited chronological structure.</td></tr></table>
-      <div class="ind"><strong>Indicative Content:</strong> Sequence Five-Year Plans, urban barracks and Magnitogorsk, internal passports in December 1932, collectivisation and the 1932–33 famine, the 1936 Great Retreat and 1937 minority deportations.</div>
-      <div class="model-lbl">Indicative Top-Band Answer (13–15/15)</div>
-      <p>Between 1928 and 1941, Joseph Stalin transformed almost every aspect of daily life inside the Soviet Union to drive rapid industrialisation. Under the First Five-Year Plan beginning in 1928, millions of villagers moved or were sent to huge new industrial towns like Magnitogorsk to build steelworks and factories. Living conditions were harsh, with crowded barracks, shared kommunalka flats, and rationing for bread, meat and soap until 1935. In December 1932, the government introduced internal passports to stop tired workers drifting between jobs, while denying passports to peasants tied them tightly to collective farms.</p>
-<p>In the countryside, collectivisation forced peasants onto state-run kolkhoz farms starting in 1929. Families who resisted had land seized, and millions classified as kulaks were deported to Siberia or executed. Unrealistic grain quotas stripped villages bare and triggered devastating famine across Ukraine and southern Russia in 1932 and 1933, killing millions.</p>
-<p>Family policy and minority rights shifted just as sharply. In the early 1930s, millions of women entered factories, medicine and engineering backed by state nurseries. However, in 1936 Stalin’s Great Retreat reversed earlier freedoms by banning abortion and making divorce harder to raise birth rates. Ethnic minorities faced growing Russification in schools, culminating in brutal 1937 deportations of around 172,000 Soviet Koreans. By 1940, harsh wartime labour decrees punished arriving twenty minutes late with pay cuts or prison, turning daily work into strict state discipline.</p>
-    </div>
-    <div class="ms-card">
-      <div class="q-head"><span>Part (b) &bull; Discuss Extent / Importance (AO2)</span><span class="mark-pill">25m &bull; 0 SPaG</span></div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Paper 4 Part (a) Account Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Fragmented or general statements with weak historical accuracy.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–7</td><td>Basic narrative with limited precision or missing key stages.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">8–11</td><td>Sound, sequenced account covering main events with relevant accurate detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">12–15</td><td>Rich, tightly focused, logically sequenced account demonstrating secure depth and factual precision.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Logically sequenced factual narrative targeting the exact prompt focus.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>From 1928, Five-Year Plans drove millions into new industrial cities like Magnitogorsk, living in barracks and shared kommunalka flats.</li>
+            <li>Rationing lasted until 1935, December 1932 internal passports restricted movement, and 1940 labour decrees punished lateness harshly.</li>
+            <li>Collectivisation from 1929 forced peasants onto kolkhoz farms, deported millions labelled kulaks, and caused devastating 1932–33 famine.</li>
+            <li>Early 1930s policies opened factory jobs, engineering, and nurseries to women before the 1936 Great Retreat banned abortion.</li>
+            <li>Ethnic minorities experienced growing Russian-language Russification in schools and public life alongside harsh surveillance.</li>
+            <li>In 1937, state suspicion culminated in the brutal forced deportation of roughly 172,000 Soviet Koreans from the Far East.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="cie_p4_account_15" data-marks="15" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 15/15 Marks</span>
+            <span class="ms-wagoll-wc">244 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1928 and 1941, Stalin’s drive to industrialise rapidly reshaped everyday life for almost every group across the Soviet Union. Under the First Five-Year Plan beginning in 1928, millions of villagers moved or were directed to huge new industrial centres such as Magnitogorsk to erect steelworks and dams. Urban workers lived inside overcrowded barracks or shared kommunalka flats, enduring rationing for bread, meat, and soap until 1935. In December 1932, internal passports halted tired labourers from drifting between factories, while denying passports to villagers effectively trapped peasants inside rural areas.</p>
+            <p>In the countryside, collectivisation starting in 1929 dismantled independent farming and forced families onto state-controlled kolkhoz farms. Millions resisting seizure were branded kulaks, stripped of homes, shot, or exiled to freezing Siberian camps. Excessive grain requisitions left villages empty, causing catastrophic famine across Ukraine and southern Russia in 1932 and 1933 that killed millions.</p>
+            <p>Daily expectations also shifted sharply for women and ethnic minorities. Early Five-Year Plans recruited millions of women into heavy factories, engineering colleges, and tractor brigades backed by state nurseries. However, Stalin’s 1936 Great Retreat reversed earlier freedoms by outlawing abortion and tightening divorce rules to boost falling birth rates. Meanwhile, non-Russian minorities endured expanding Russification inside schools and official life, escalating into the brutal 1937 deportation of around 172,000 Soviet Koreans from the Far East to Central Asia. Finally, tough 1940 labour decrees punished arriving twenty minutes late with pay cuts or prison, locking everyday life under rigid state discipline.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="cie_0470.p4b_discuss_25m">
+      <div class="q-header">
+        <h2>Part (b) — Discuss the Extent / Impact (25 Marks)</h2>
+        <span class="marks-badge">25 Marks &bull; AO2: 25 marks (0 SPaG)</span>
+      </div>
       <div class="q-stem">Discuss the extent to which Soviet people benefited from Stalin’s social and economic policies between 1928 and 1941.</div>
-      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L5 (21–25m)</strong></td><td>Explains multiple facets or arguments using precise evidence, directly compares their importance, and sustains a supported judgement throughout.</td></tr><tr><td><strong>L4 (16–20m)</strong></td><td>Explains more than one facet clearly with strong factual support and reaches a reasoned overall conclusion.</td></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Explains one facet well or describes several without firm analysis. Single-facet answers are capped at 15 marks.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Describes relevant developments or makes basic assertions with limited explanation.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>General comments or brief factual recall with little focus on the question.</td></tr></table>
-      <div class="ind"><strong>Indicative Content:</strong> Multi-facet balance: gains in literacy, employment, healthcare, women’s entry to industry and the 1935 Moscow Metro vs kommunalka housing, rationing, internal passports, 1940 labour laws, Holodomor famine, double shifts, Russification and deportations.</div>
-      <div class="model-lbl">Indicative Top-Band Answer (21–25/25)</div>
-      <p>Assessing whether Soviet people benefited from Stalin’s policies between 1928 and 1941 requires weighing visible social modernisation against severe material hardship and lost freedoms. There is genuine evidence that certain groups—especially young urban workers—gained new opportunities. Official unemployment disappeared as heavy industry expanded rapidly during the 1930s. Mass literacy campaigns pushed basic reading and writing past eighty per cent, free healthcare and subsidised factory canteens became widespread, and proud landmarks such as the 1935 Moscow Metro gave city residents a sense of national progress. Meanwhile, millions of women entered heavy industry, tractor driving and technical colleges supported by state nurseries, breaking traditional barriers to paid work.</p>
-<p>For the majority of Soviet citizens, however, these gains came at a devastating cost. In towns, families squeezed into single rooms inside shared kommunalka flats with poor sanitation and chronic shortages of clothing and shoes. Strict rationing persisted until 1935, and December 1932 internal passports alongside tough 1940 labour laws stripped workers of basic freedom to move or change jobs. Women also endured unequal pay and exhausting double shifts, doing full factory hours before queueing for food and running homes after the 1936 ban on abortion.</p>
-<p>Conditions outside loyal urban circles were far worse. Collectivisation destroyed independent farming and caused the catastrophic 1932–33 famine, leaving surviving peasants virtually trapped on collective farms without passports. Ethnic minorities faced compulsory Russian language rules and terrifying mass deportations such as the 1937 removal of Soviet Koreans, while the Great Terror filled Gulag labour camps with innocent citizens.</p>
-<p>Overall, most Soviet citizens did not benefit overall between 1928 and 1941. Real advances in jobs, literacy and public pride improved life for a minority of loyal city dwellers, yet famine, cramped housing, crushed freedoms and police terror outweighed those gains for the majority.</p>
-    </div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE 0470/0977</span><span>Independent Practice Resource &bull; Zero SPaG Marks</span></div>
-  </body></html>
+      
+      
+      <table class="ms-rubric-table" aria-label="Paper 4 Part (b) Discuss Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–5</td><td>Unsupported assertions or vague descriptive points.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">6–10</td><td>Descriptive coverage with minimal analysis or evaluation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">11–15</td><td>Explains one facet clearly, or touches multiple facets unevenly (cap 15/25 for single facet).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">16–20</td><td>Analyses multiple facets with precise evidence and clear comparative reasoning.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">21–25</td><td>Sustained, balanced multi-facet evaluation with incisive evidence and a rigorously justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Single-facet responses are capped at Level 3 (max 15/25). Explore multiple facets with a sustained judgement.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Genuine gains existed for loyal urban youth: official unemployment vanished as heavy industry expanded rapidly during the 1930s.</li>
+            <li>Mass literacy passed eighty per cent, free healthcare and subsidised canteens grew, and the 1935 Moscow Metro symbolised modern pride.</li>
+            <li>Women gained historic access to paid industrial work, medicine, and engineering backed by expanding state childcare.</li>
+            <li>Severe urban costs offset progress: cramped kommunalka housing, rationing until 1935, 1932 internal passports, 1940 decrees, and women’s double shifts.</li>
+            <li>Devastating rural and minority impact: collectivisation caused 1932–33 famine, trapped peasants without passports, forced Russification, and deported Soviet Koreans.</li>
+            <li>Sustained judgement: gains helped a minority of urban workers, yet famine, lost freedoms, and terror outweighed benefits for most citizens.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="cie_p4_discuss_25" data-marks="25" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 25/25 Marks</span>
+            <span class="ms-wagoll-wc">407 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Judging whether Soviet citizens benefited from Stalin’s policies between 1928 and 1941 requires balancing visible modernisation against severe daily hardship and brutal loss of freedom. Real opportunities certainly opened for specific groups, especially ambitious young urban workers. As Five-Year Plans expanded steelworks, coal mines, and railways, official unemployment vanished across Soviet cities while capitalist nations suffered the Great Depression. Energetic literacy drives lifted basic reading and writing past eighty per cent, free clinics and subsidised factory canteens broadened everyday care, and grand public landmarks like the gleaming 1935 Moscow Metro gave city residents genuine pride in national progress. Equally, millions of women entered paid industry, tractor driving, medicine, and technical institutes supported by state nurseries, breaking traditional barriers.</p>
+            <p>For most urban workers, however, these achievements came attached to punishing living costs and lost independence. Rapid city growth far outpaced construction, squeezing entire families into single rooms inside shared kommunalka flats with poor heating, thin walls, and limited plumbing. Clothing, footwear, and fresh food stayed chronically scarce, and rationing dragged on until 1935. Worse still, basic liberty disappeared: independent trade unions had already lost real bargaining power, December 1932 internal passports stopped citizens switching jobs freely, and 1940 labour decrees punished brief lateness or absenteeism with heavy fines or imprisonment. While Stakhanovite heroes won medals and bonus pay for breaking coal targets, ordinary workers faced impossible quotas and dangerous machinery. Women shouldered exhausting double shifts, working full factory hours before queueing endlessly for groceries and managing households after the 1936 Great Retreat banned abortion and restricted divorce.</p>
+            <p>Outside privileged city circles, consequences turned catastrophic. Collectivisation shattered rural communities, deported millions labelled kulaks, and triggered the devastating 1932 to 1933 famine across Ukraine and southern Russia. Surviving peasants remained effectively tied to collective farms with minimal pay and zero internal passports. Ethnic minorities faced relentless Russification in schooling alongside terrifying forced removals such as the 1937 deportation of Soviet Koreans. Overhanging every workplace, police terror and the Great Purges sent millions of ordinary citizens to freezing Gulag labour camps on fabricated charges.</p>
+            <p>Overall, most Soviet people did not benefit overall between 1928 and 1941. Genuine gains in employment, literacy, healthcare, and public pride lifted life for a minority of loyal city dwellers and created industrial strength vital for later war survival. Yet measured by everyday wellbeing and human freedom, devastating famine, cramped living conditions, coerced labour, and pervasive state terror heavily outweighed those advances for the majority of citizens.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Cambridge IGCSE History 0470/0977) • Not affiliated with or endorsed by Cambridge International Education.
+    </footer>
+  </div>
+</body>
+</html>

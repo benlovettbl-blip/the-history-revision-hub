@@ -1,60 +1,461 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.5pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #1e3a8a; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 8pt; font-weight: 800; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.6px; }
-  h1 { font-family: Georgia, serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: #1e3a8a; border-bottom: 1.5px solid #1e3a8a; padding-bottom: 3px; margin: 12px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #1e3a8a; font-size: 7.3pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #1e3a8a; padding: 8px 11px; margin: 8px 0 11px; page-break-inside: avoid; background: #eff6ff; border-radius: 2px; }
-  .q-head { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #1e3a8a; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.6pt; white-space: nowrap; flex-shrink: 0; }
-  .q-stem { font-family: Arial, Helvetica, sans-serif; font-size: 8.3pt; font-weight: 700; color: #1e293b; margin: 2px 0 6px; }
-  .lvl-table { width: 100%; border-collapse: collapse; margin: 4px 0 7px; font-family: Arial, Helvetica, sans-serif; font-size: 7.4pt; background: #fff; }
-  .lvl-table th, .lvl-table td { border: 1px solid #cbd5e1; padding: 3px 6px; text-align: left; vertical-align: top; }
-  .lvl-table th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
-  .model-lbl { font-family: Arial, Helvetica, sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase; color: #1e3a8a; margin: 5px 0 2px; }
-  .ms-card p { margin: 3px 0 5px; font-size: 8.8pt; line-height: 1.42; }
-  .ind { font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #334155; background: #fff; border: 1px solid #e2e8f0; padding: 4px 7px; margin: 4px 0 6px; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: Arial, Helvetica, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-    <div class="cover">
-      <div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) &bull; Depth Study D (2027–2029)</div>
-      <h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1>
-      <p style="font-family:Arial,Helvetica,sans-serif;font-size:9.8pt;color:#334155;margin:4px 0 0;">The United States, 1919–41 &bull; (a) 15m Account (AO1) + (b) 25m Discussion (AO2) &bull; Zero SPaG Marks</p>
-      <div class="meta-grid">
-        <div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div>
-        <div class="meta-box"><strong>Time Allowed</strong>1 hr</div>
-        <div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div>
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="cie_0470">
+  <meta name="hs-ms-unit" content="cie_usa">
+  <meta name="hs-ms-total-marks" content="40">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 3 — Paper 4 Alternative to Coursework: The New Deal, 1933–41 — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #115e59; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #115e59;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #115e59;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #0f766e;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #115e59;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #115e59;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #115e59;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #115e59;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #0f766e;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #115e59;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #115e59;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #115e59;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #115e59; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #115e59;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f766e;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0f766e;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #115e59;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
+</head>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=cie_usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Cambridge IGCSE History (0470/0977)</div>
+        <h1>Mock 3 — Paper 4 Alternative to Coursework: The New Deal, 1933–41 — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The United States, 1919–41 &bull; Boundary: 1919–41</div>
       </div>
-      <div class="notice"><strong>Independence &amp; Non-Endorsement Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. This original HistoryStep practice assessment is independently authored and is <strong>not endorsed by Cambridge International Education</strong>. Zero live exam paper wording is reproduced. Zero SPaG marks apply.</div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">0470/0977</div>
+        <div class="ms-code-meta">40 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">1 hour</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 40 marks (0 SPaG marks on Cambridge IGCSE History Paper 4). Part (a) assesses a tightly focused, logically sequenced factual account (AO1, 15m). Part (b) assesses multi-facet evaluation with a substantiated overall judgement (AO2, 25m; single-facet responses cap at Level 3, max 15/25).
     </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 4 Alternative to Coursework — The United States, 1919–41 (40 Marks)</div>
     
-    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks &bull; Zero SPaG)</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>Part (a) &bull; Write an Account (AO1)</span><span class="mark-pill">15m &bull; 0 SPaG</span></div>
+    <article class="ms-question" data-q-id="1(a)" data-rubric-key="cie_0470.p4a_account_15m">
+      <div class="q-header">
+        <h2>Part (a) — Write an Account (AO1, 15 Marks)</h2>
+        <span class="marks-badge">15 Marks &bull; AO1: 15 marks (0 SPaG)</span>
+      </div>
       <div class="q-stem">Write an account of how Franklin D. Roosevelt’s First and Second New Deals tackled unemployment, poverty and economic collapse between 1933 and 1938.</div>
-      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Well-structured, detailed chronological account focused tightly on the prompt with accurate names, dates and developments.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Clear narrative showing accurate knowledge of the main events, though sequence or depth may be uneven in places.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>Simple or fragmented factual points with limited chronological structure.</td></tr></table>
-      <div class="ind"><strong>Indicative Content:</strong> Sequence March 1933 bank holiday & Emergency Banking Act, Hundred Days alphabet agencies (CCC, FERA, AAA, NRA, TVA), Second New Deal 1935 (WPA, Social Security Act, Wagner Act) and 1937–38 Roosevelt Recession.</div>
-      <div class="model-lbl">Indicative Top-Band Answer (13–15/15)</div>
-      <p>When Franklin D. Roosevelt took office in March 1933, roughly thirteen million Americans were unemployed and thousands of banks had collapsed. During his first Hundred Days, Roosevelt moved immediately to restore confidence through his Emergency Banking Act, closing banks briefly for inspection before reopening healthy ones with federal backing. Fireside Chats on radio explained these steps plainly, stopping panic withdrawals and bringing money back into circulation.</p>
-<p>Next, the First New Deal created alphabet agencies aimed at immediate relief and recovery. The Civilian Conservation Corps put young men to work planting trees and building parks for thirty dollars a month, while the Federal Emergency Relief Administration sent urgent cash to state soup kitchens. To aid rural poverty, the Agricultural Adjustment Act paid farmers to cut surplus crops and raise prices, while the Tennessee Valley Authority built hydroelectric dams bringing cheap electricity and jobs to impoverished southern states.</p>
-<p>Facing criticism from figures such as Huey Long that recovery was too slow, Roosevelt launched a Second New Deal in 1935 focused on lasting reform. The Works Progress Administration employed millions building schools, roads and bridges, the Wagner Act protected workers’ rights to form trade unions, and the Social Security Act introduced America’s first federal pensions and unemployment insurance. Although spending cuts in 1937 sparked a sharp recession that pushed unemployment back up, New Deal laws had permanently expanded federal responsibility for welfare by 1938.</p>
-    </div>
-    <div class="ms-card">
-      <div class="q-head"><span>Part (b) &bull; Discuss Extent / Importance (AO2)</span><span class="mark-pill">25m &bull; 0 SPaG</span></div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Paper 4 Part (a) Account Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Fragmented or general statements with weak historical accuracy.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–7</td><td>Basic narrative with limited precision or missing key stages.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">8–11</td><td>Sound, sequenced account covering main events with relevant accurate detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">12–15</td><td>Rich, tightly focused, logically sequenced account demonstrating secure depth and factual precision.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Logically sequenced factual narrative targeting the exact prompt focus.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>March 1933 Hundred Days: four-day bank holiday, Emergency Banking Act, and radio Fireside Chats halted panic withdrawals and restored confidence.</li>
+            <li>First New Deal relief agencies: Civilian Conservation Corps employed young men outdoors; Federal Emergency Relief Administration funded state aid.</li>
+            <li>Recovery bodies: Agricultural Adjustment Act paid farmers to cut surpluses; National Recovery Administration set fair wages and codes.</li>
+            <li>Regional development: Tennessee Valley Authority constructed hydroelectric dams, stopped flooding, and electrified impoverished southern communities.</li>
+            <li>Second New Deal 1935: Works Progress Administration hired millions on public works; Wagner Act protected trade unions and collective bargaining.</li>
+            <li>Social Security Act 1935 introduced federal pensions and unemployment insurance before the 1937–38 Roosevelt Recession followed spending cuts.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="cie_p4_account_15" data-marks="15" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 15/15 Marks</span>
+            <span class="ms-wagoll-wc">310 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>When Franklin D. Roosevelt took office in March 1933, nearly thirteen million Americans were out of work and thousands of banks had collapsed. During his famous Hundred Days, Roosevelt acted immediately to halt economic panic. He declared a brief national bank holiday and passed the Emergency Banking Act so inspectors could close failing banks and reopen sound ones with government backing. Using plain-spoken radio Fireside Chats, he reassured anxious savers, stopping panic runs and bringing cash back into circulation.</p>
+            <p>Next, the First New Deal launched alphabet agencies targeted at urgent relief and economic recovery. The Civilian Conservation Corps put young unemployed men to work planting trees, building trails, and controlling erosion for thirty dollars a month, sending most wages home to struggling families. Alongside it, the Federal Emergency Relief Administration granted emergency cash to state soup kitchens and clothing drives. To tackle rural poverty and collapsing prices, the Agricultural Adjustment Act paid farmers to destroy surplus crops and livestock, while the National Recovery Administration encouraged firms to set fairer wages and shorter hours. Meanwhile, the Tennessee Valley Authority constructed hydroelectric dams that checked flooding, generated cheap electricity, and brought thousands of jobs to deeply impoverished southern states.</p>
+            <p>Facing sharp pressure from critics such as Huey Long who argued recovery remained too slow, Roosevelt introduced a Second New Deal in 1935 centred on lasting social reform. The Works Progress Administration spent billions hiring millions of builders, teachers, artists, and writers to construct schools, roads, hospitals, and airports. The Wagner Act guaranteed workers the legal right to join independent trade unions and bargain collectively, while the Social Security Act created America’s first federal old-age pensions and unemployment insurance. Although Roosevelt’s decision to cut federal spending in 1937 sparked the sharp Roosevelt Recession and pushed joblessness back upward, New Deal laws had permanently expanded federal responsibility for welfare and economic stability by 1938.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="1(b)" data-rubric-key="cie_0470.p4b_discuss_25m">
+      <div class="q-header">
+        <h2>Part (b) — Discuss Extent / Impact (AO2, 25 Marks)</h2>
+        <span class="marks-badge">25 Marks &bull; AO2: 25 marks (0 SPaG)</span>
+      </div>
       <div class="q-stem">Discuss the extent to which the New Deal was a success for American society between 1933 and 1941.</div>
-      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L5 (21–25m)</strong></td><td>Explains multiple facets or arguments using precise evidence, directly compares their importance, and sustains a supported judgement throughout.</td></tr><tr><td><strong>L4 (16–20m)</strong></td><td>Explains more than one facet clearly with strong factual support and reaches a reasoned overall conclusion.</td></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Explains one facet well or describes several without firm analysis. Single-facet answers are capped at 15 marks.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Describes relevant developments or makes basic assertions with limited explanation.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>General comments or brief factual recall with little focus on the question.</td></tr></table>
-      <div class="ind"><strong>Indicative Content:</strong> Multi-facet balance: restored banking confidence, cut unemployment from ~12.8m, jobs and infrastructure (TVA/WPA), Social Security & union rights vs uneven help for Black Americans & women, farm tenant evictions, Supreme Court clashes, lingering 9m+ jobless until WWII.</div>
-      <div class="model-lbl">Indicative Top-Band Answer (21–25/25)</div>
-      <p>The New Deal achieved major successes in restoring public hope and reforming American government, yet its economic and social results remained incomplete until the Second World War. On the positive side, Roosevelt immediately stopped the banking panic in 1933 and prevented mass starvation through relief agencies like FERA, the CCC and the WPA. These schemes did more than hand out charity: they built thousands of roads, hospitals, post offices and Tennessee Valley dams that modernised poorer regions. Just as importantly, the 1935 Social Security Act and Wagner Act created lasting pensions, unemployment support and stronger trade unions that transformed working-class security for decades.</p>
-<p>However, the New Deal fell short of solving unemployment or ending the Great Depression itself. Although jobless figures dropped from nearly thirteen million in 1933, roughly nine to ten million Americans still lacked work when the 1937 recession struck after Roosevelt cut federal spending to balance the budget. Full employment only returned after 1941 when massive wartime defence factories hired millions across the country.</p>
-<p>Social benefits were also distributed unevenly across American society. While white industrial workers gained strongly from union protection, the Agricultural Adjustment Act often hurt Black sharecroppers because southern landlords pocketed subsidies and evicted tenant farmers. Both the Social Security Act and minimum wage rules initially excluded domestic servants and farm labourers, leaving many African Americans and women outside the new safety net. Meanwhile, conservative Supreme Court judges struck down major agencies like the NRA and AAA, limiting how far federal reform could reach.</p>
-<p>Overall, the New Deal was a partial success. It saved American democracy from collapse, restored faith in government and built vital social protections, yet persistent unemployment and racial exclusion prevented it from delivering full prosperity for everyone by 1941.</p>
-    </div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE 0470/0977</span><span>Independent Practice Resource &bull; Zero SPaG Marks</span></div>
-  </body></html>
+      
+      
+      <table class="ms-rubric-table" aria-label="Paper 4 Part (b) Discuss Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–5</td><td>Unsupported assertions or vague descriptive points.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">6–10</td><td>Descriptive coverage with minimal analysis or evaluation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">11–15</td><td>Explains one facet clearly, or touches multiple facets unevenly (cap 15/25 for single facet).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">16–20</td><td>Analyses multiple facets with precise evidence and clear comparative reasoning.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">21–25</td><td>Sustained, balanced multi-facet evaluation with incisive evidence and a rigorously justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Single-facet responses are capped at Level 3 (max 15/25). Explore multiple facets with a sustained judgement.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Economic relief and stability: ended the 1933 bank panic, introduced deposit insurance, and prevented mass starvation across hard-hit cities.</li>
+            <li>Infrastructure and lasting reforms: TVA dams, WPA schools and roads, Social Security pensions, and Wagner Act union rights transformed working-class life.</li>
+            <li>Failure to end Depression: joblessness stayed around nine million in 1939 after the 1937 recession; full employment waited for WWII defence spending in 1941.</li>
+            <li>Unequal impact on Black Americans: AAA payments let southern landlords evict sharecroppers; Social Security excluded farm labourers and domestic staff.</li>
+            <li>Mixed gains for women and Native Americans: Eleanor Roosevelt championed reforms, yet women faced lower wages while the 1934 Indian Reorganization Act left deep poverty.</li>
+            <li>Constitutional and political limits: conservative Supreme Court justices invalidated the NRA and AAA, blocking deeper federal intervention.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="cie_p4_discuss_25" data-marks="25" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 25/25 Marks</span>
+            <span class="ms-wagoll-wc">448 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The New Deal achieved substantial successes in restoring public confidence, relieving desperate hardship, and reshaping the role of American government between 1933 and 1941. Above all, Roosevelt ended the immediate banking collapse in 1933 and prevented mass starvation through federal relief agencies such as FERA, the CCC, and the WPA. Crucially, these schemes preserved dignity by providing paid labour instead of pure charity while building thousands of roads, bridges, schools, post offices, and Tennessee Valley hydroelectric dams that modernised neglected rural regions. Equally important for ordinary families were the permanent reforms of the Second New Deal. The Social Security Act established federal pensions and unemployment insurance for the first time, while the Wagner Act empowered industrial trade unions to win safer conditions and stronger wages. By showing democracy could respond decisively to crisis, Roosevelt preserved faith in constitutional government during a decade when dictatorships rose across Europe.</p>
+            <p>However, the New Deal fell clearly short of ending the Great Depression itself or solving unemployment. Although jobless totals fell from almost thirteen million in March 1933, roughly eight to nine million workers still lacked jobs when Roosevelt cut government spending in 1937 to balance the budget. The resulting Roosevelt Recession pushed unemployment above ten million once again. Full economic recovery only arrived after 1940 and 1941, when vast wartime defence contracts and Lend-Lease orders forced factories across the United States to hire at full capacity.</p>
+            <p>Furthermore, the benefits of the New Deal were distributed sharply unequally across American society. White male industrial workers made the strongest gains through union protection and WPA building projects. By contrast, southern Black sharecroppers frequently suffered under the Agricultural Adjustment Act because white landlords pocketed federal subsidies for cutting acreage and evicted tenant families. Similarly, early Social Security pensions and minimum-wage laws excluded farm labourers and domestic servants, leaving large numbers of African Americans and women outside the new welfare safety net. Although the 1934 Indian Reorganization Act ended forced land division for Native Americans and Eleanor Roosevelt pressed for fairer treatment, deep racial discrimination and segregated CCC camps persisted throughout the era.</p>
+            <p>Political and legal obstacles also restricted how far reform could travel. Conservative judges on the Supreme Court declared key First New Deal agencies, including the National Recovery Administration and the original Agricultural Adjustment Act, unconstitutional, limiting federal control over industry and wages while business leaders rallied fiercely against Roosevelt.</p>
+            <p>Overall, the New Deal was a major partial success rather than a complete triumph for American society. It rescued the banking system, protected democratic stability, and left lasting social welfare and labour reforms, yet continuing unemployment and deep racial and gender exclusions prevented it from delivering full prosperity for all Americans by 1941.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Cambridge IGCSE History 0470/0977) • Not affiliated with or endorsed by Cambridge International Education.
+    </footer>
+  </div>
+</body>
+</html>

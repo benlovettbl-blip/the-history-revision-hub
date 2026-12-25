@@ -227,7 +227,7 @@ function auditCanonicalMs(html, paperPlainNorm, paperTokSet, unitCfg, mockCfg, r
     const stemDivs = extractBalancedTag(art.inner, 'div', 'q-stem');
     const optionHeads = extractBalancedTag(art.inner, 'div', 'ms-option-head');
     const stemsToCheck = optionHeads.length
-      ? optionHeads.map((o) => stripTags(o.inner).replace(/^Option\s+[A-Z0-9]+:\s*/i, ''))
+      ? optionHeads.map((o) => stripTags(o.inner).replace(/^[^:]{1,32}:\s*/, ''))
       : stemDivs.map((s) => stripTags(s.inner));
 
     for (const st of stemsToCheck) {

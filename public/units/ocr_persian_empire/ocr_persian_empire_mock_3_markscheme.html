@@ -1,113 +1,598 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>The Persian Empire, 559–465 BC (ocr_persian_empire_mock_3_paper) — Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="ocr_j198">
+  <meta name="hs-ms-unit" content="ocr_persian_empire">
+  <meta name="hs-ms-total-marks" content="60">
+  <meta name="hs-ms-spag-marks" content="5">
+  <title>OCR J198/01 Sec A Mock Paper 3: Persian Invasions &amp; Clash with Greece (499–465 BC) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #0f172a; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f0fdf4; border-left: 4px solid #059669; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #065f46; margin-bottom: 5px; }
-    mark.ocr-quote-green { background: #bbf7d0; color: #064e3b; padding: 0 3px; border-radius: 2px; font-weight: 700; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #14532d; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #14532d;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #14532d;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #065f46;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #14532d;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #14532d;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #14532d;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #065f46;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #14532d;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #14532d;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #14532d;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #14532d; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #065f46;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #065f46;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #14532d;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=ocr_persian_empire&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to OCR Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=ocr_persian_empire&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by OCR)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; OCR GCSE (9–1) Ancient History (J198)</div>
+        <h1>OCR J198/01 Sec A Mock Paper 3: Persian Invasions &amp; Clash with Greece (499–465 BC) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The Persian Empire, 559–465 BC &bull; Boundary: 559–465 BC</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">J198/01-A</div>
+        <div class="ms-code-meta">60 Marks (55 Content + 5 SPaG)</div>
+        <div class="ms-code-meta">1 hr 06 mins (66 mins)</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 60 marks (55 Content + 5 SPaG on Question 5* only). Q1(a)–(c) is point-marked (AO1: 4). Q2 requires continuous prose for Level 3 (AO1: 6). Period Study Q3 (AO1: 5, AO3: 5 Limb 1 only) and Q4 (AO1: 5, AO2: 5, AO3: 5 Limb 1 only) do NOT assess source provenance or reliability. Q5* assesses AO1: 10, AO2: 10, plus 5 SPaG.
     </div>
-    <h1 style="margin:4px 0;font-size:1.3rem;">OCR J198/01 Sec A Mock Paper 3: Persian Invasions &amp; Clash with Greece (499–465 BC) &mdash; Teacher Mark Scheme &amp; Green-Quoted WAGOLLs</h1>
-    <div style="font-size:0.85rem;color:#e2e8f0;">
-      J198/01 Sec A &bull; Section A: The Persian Empire, 559–465 BC &bull; 60 Marks (55 + 5 SPaG) &bull; 66 Mins &bull; Green highlights show verbatim source evidence.
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Factual Recall &amp; Period Outline (Questions 1–2, 10 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="ocr_j198.period_q1_discrete_4m">
+      <div class="q-header">
+        <h2>Question 1(a)–(c) — Discrete Factual Recall (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">(a) Name the two Persian commanders who sailed across the Aegean against Athens and Eretria in 490 BC. [2] (b) Name the narrow coastal pass defended by King Leonidas and Greek allies in August 480 BC. [1] (c) Name the river-mouth battle around 466 BC where Athenian commander Cimon defeated Persian land and sea forces. [1]</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Discrete Factual Recall Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable factual material or contradicted answer.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1–4</td><td>Award 1 mark per accurate historical fact matching each sub-question requirement (up to 4 marks total).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 1 mark per verified fact. Contradictory guessed additions cancel an otherwise correct mark. Accept recognisable phonetic spellings of ancient names.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Sub-question (a): Credit Datis (Median commander) and Artaphernes (nephew of Darius I) for 1 mark each.</li>
+            <li>Sub-question (b): Credit Thermopylae as the narrow coastal pass defended by King Leonidas and Greek allies.</li>
+            <li>Sub-question (c): Credit the Battle of the Eurymedon or Eurymedon River in southern Anatolia around 466 BC.</li>
+            <li>Reject guessed extra commanders or battles that contradict the verified answers under OCR point-marking rules.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_discrete_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">27 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>(a) The Median commander Datis [1] and Darius’s nephew Artaphernes [1].</p>
+            <p>(b) The narrow coastal pass of Thermopylae. [1]</p>
+            <p>(c) The Battle of the Eurymedon River. [1]</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="ocr_j198.period_q2_outline_6m">
+      <div class="q-header">
+        <h2>Question 2 — Period Outline (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Outline the main events of the Ionian Revolt from 499 to 493 BC.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Period Outline Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic, generalised outline with limited accurate detail or list-style recall.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clear outline describing relevant events or features with accurate supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Detailed continuous-prose outline developing three distinct features anchored in accurate names, events, and BC dates.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must be continuous prose — bullet-point lists cap below Level 3. Three developed features earn 6/6.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>In 499 BC Aristagoras of Miletus instigated the Ionian Revolt after his failed Naxos expedition, securing twenty ships from Athens and five from Eretria.</li>
+            <li>In 498 BC Greek and Ionian troops marched inland and burned lower Sardis, including the sanctuary of Cybele, before suffering defeat retreating near Ephesus.</li>
+            <li>Persian armies recaptured rebel cities across Cyprus and Caria before assembling roughly 600 Phoenician ships.</li>
+            <li>In 494 BC the Persian fleet defeated divided Ionian ships at the Battle of Lade, then besieged, sacked, and deported Miletus.</li>
+            <li>In 493 BC Satrap Artaphernes imposed measured land surveys for tribute and encouraged peaceful local agreements and democracies across Ionia.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_outline_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">99 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>In 499 BC Aristagoras of Miletus sparked the Ionian Revolt against Persian rule after a failed attack on Naxos, persuading Athens to send twenty ships and Eretria five. The next year Ionian and mainland Greek troops marched inland and burned lower Sardis, including the temple of Cybele, before retreating as Persian forces defeated them near Ephesus. Darius responded systematically by subduing Cyprus and Caria and assembling 600 Phoenician vessels to crush rebel ships at the Battle of Lade in 494 BC, afterwards sacking Miletus. In 493 BC Satrap Artaphernes restored order by fixing fair measured tribute rates across Ionia.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section A — Passage A &amp; Extended Evaluation (Questions 3–5*, 50 Marks incl. 5 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Passage A: Herodotus, The Histories 7.34–36 <span class="ms-src-prov">&mdash; Plain-English rendering of Herodotus describing Xerxes’ engineers bridging the Hellespont in 481–480 BC. Paired reference plate: oval hammered gold Persian daric coin depicting the bearded, crowned Great King kneeling-running right with a bow in his extended left hand and a spear held diagonally in his right (5th century BC).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/ocr_ancient/persia_gold_daric_coin.jpg" alt="Passage A: Herodotus, The Histories 7.34–36"></div>
+          <div class="ms-src-text">“Persian engineers built two bridges from Abydos to the opposite promontory of the Chersonese, one built by the Phoenicians with white flax cables and the other by the Egyptians with papyrus. No sooner were the straits bridged than a violent storm smashed both structures to pieces. When Xerxes heard this he flew into great anger, ordering the Hellespont to be given three hundred lashes of the whip and fetters thrown into the water, while executioners beheaded the chief engineers. Other engineers then fastened 674 penteconters and triremes side by side with giant cables, laid earth over timber planks, and built high wooden fences along both edges so the pack-animals would not panic at the sea below.”</div>
+        </div>
     </div>
+    <article class="ms-question" data-q-id="3" data-rubric-key="ocr_j198.period_q3_passage_10m">
+      <div class="q-header">
+        <h2>Question 3 — Passage A + Own Knowledge (10 Marks)</h2>
+        <span class="marks-badge">10 Marks &bull; AO1: 5 marks • AO3 Limb 1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Using details from Passage A and your own knowledge, what can we learn about Xerxes’ preparations for invading Greece in 480 BC?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="What Can We Learn (Passage A + Knowledge) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple description copying surface details from Passage A with minimal own knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Identifies basic points from Passage A with limited supporting context or separates source and knowledge.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Explains what can be learned using relevant Passage A quotes supported by sound contextual knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Well-developed integrated response weaving multiple Passage A details with accurate, detailed ancient knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">9–10</td><td>Thorough, fully integrated explanation drawing details from start, middle, and end of Passage A seamlessly expanded with exact AO1 knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> CRITICAL FIREWALL (per OCR J198 audit): Period Study Q3 asks &quot;what can we learn&quot; using Passage A + own knowledge. ZERO reliability/provenance evaluation is credited.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Passage A highlights massive multi-ethnic engineering: Phoenicians using white flax cables and Egyptians using papyrus across the Hellespont.</li>
+            <li>Passage A shows practical problem-solving after the storm: fastening 674 warships with cables, planking, earth, and high wooden fences for animals.</li>
+            <li>Pair with own knowledge of four-year planning from 484 BC: the Mount Athos ship canal, Thracian food depots, and bridges over the River Strymon.</li>
+            <li>Passage A reveals harsh autocratic command: ordering three hundred lashes on the sea and executing the chief engineers after the collapse.</li>
+            <li>Pair with own knowledge: Xerxes suppressed Egyptian and Babylonian revolts first, assembled a huge combined land-and-sea force, and ignored cautious warnings from Artabanus.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_passage_10" data-marks="10" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 10/10 Marks</span>
+            <span class="ms-wagoll-wc">207 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>From Passage A, we learn that Xerxes organised extraordinary engineering works drawing on specialist skills from across his empire. Phoenicians built one crossing with “white flax cables” while Egyptians constructed the second with “papyrus,” and after a storm broke both crossings, fresh teams “fastened 674 penteconters and triremes side by side” with earth roadways and “high wooden fences” so cavalry and pack-animals crossed without panicking. Own knowledge shows this bridge formed part of roughly four years of deliberate planning after 484 BC. Persian workers also dug a navigable ship canal across Mount Athos to avoid deadly storms like the wreck of Mardonius’s fleet in 492 BC, bridged the River Strymon, and filled huge supply depots across Thrace and Macedon before marching.</p>
+            <p>Passage A also reveals a fierce, uncompromising style of royal command during those preparations. When the storm wrecked the first crossing, Xerxes reportedly flew into anger, ordering “three hundred lashes” on the water and having executioners “behead the chief engineers.” Own knowledge reflects a similar determination to enforce absolute obedience, as Xerxes crushed rebellions in Egypt and Babylon before moving west and pressed ahead despite cautious advice from his uncle Artabanus. Together, Passage A and wider knowledge reveal immense logistical ambition driven by ruthless royal authority.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="ocr_j198.period_q4_passage_15m">
+      <div class="q-header">
+        <h2>Question 4 — Passage A + Second-Order Analysis (15 Marks)</h2>
+        <span class="marks-badge">15 Marks &bull; AO1: 5 • AO2: 5 • AO3 Limb 1: 5 (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Using Passage A and your own knowledge, explain why Xerxes’ expedition of 480–479 BC failed to conquer mainland Greece.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Second-Order Analysis (Passage A + Knowledge) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple assertions with minimal use of Passage A or contextual knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Basic narrative or surface source references with implicit second-order explanation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Sound explanation using Passage A details and accurate knowledge to address the second-order concept.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Strong thematic analysis integrating start/middle/end Passage A evidence with precise AO1 and explicit AO2 judgements.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">13–15</td><td>Sustained, balanced thematic evaluation seamlessly combining Passage A details, rich AO1 knowledge, and sharp second-order AO2 judgement.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> CRITICAL FIREWALL: Period Study Q4 assesses second-order concepts (change/continuity, causation, similarity/difference) — NOT source reliability/accuracy.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Logistical vulnerability from Passage A: expedition depended on artificial crossings from Abydos and sea supplies easily shattered by a violent storm.</li>
+            <li>Storms off Sepias and Magnesia damaged Persia’s fleet; fear that Greeks might sever the Hellespont bridges drove Xerxes’ withdrawal after Salamis.</li>
+            <li>Terrain nullified Persian numbers: Leonidas’s hoplites held narrow Thermopylae for three days until Ephialtes revealed the Anopaea path.</li>
+            <li>Naval defeat at Salamis in September 480 BC: Themistocles tricked Xerxes into narrow rocky straits where Greek rams shattered crowded triremes.</li>
+            <li>Greek unity and land victory: despite Athens’ burning, Pausanias led united Hellenic hoplites at Plataea in 479 BC as Mycale triggered fresh Ionian revolts.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_passage_15" data-marks="15" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 15/15 Marks</span>
+            <span class="ms-wagoll-wc">285 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One crucial reason for failure was the extreme logistical fragility visible right at the start of Passage A. Moving an enormous multi-ethnic army from Asia into Europe forced Xerxes to rely on artificial bridges “from Abydos to the opposite promontory” and coastal grain ships that remained highly exposed to “a violent storm.” Feeding tens of thousands of soldiers and pack-animals required constant cooperation between army and navy. Once fierce Aegean storms battered Persian ships along Magnesia and Euboea in August 480 BC, losses mounted dangerously. Every naval setback threatened starvation, helping explain why Xerxes hurried back towards Asia after Salamis rather than risk seeing Greek warships break his fragile Hellespont bridges.</p>
+            <p>Second, Greek commanders repeatedly used cramped geography to neutralise Persia’s numerical advantage. At the narrow coastal pass of Thermopylae in August 480 BC, King Leonidas’s Greek hoplites held off elite Persian Immortals for three days until Ephialtes showed Xerxes the mountain track, buying Athens vital time to evacuate civilians and launch its fleet. Weeks later, in September 480 BC, Athenian leader Themistocles sent a deceptive message luring Persia’s larger fleet into the narrow, rocky straits of Salamis. Crowded together, Persian and Phoenician vessels lost manoeuvrability and suffered shattering blows from bronze Greek rams, an eyewitness disaster vividly recalled by Athenian playwright Aeschylus in The Persians.</p>
+            <p>Finally, surprising Greek unity outlasted Persian command errors on land. Even after Xerxes burned Athens’ Acropolis, Spartan regent Pausanias commanded a combined Hellenic hoplite army at Plataea in 479 BC, killing Persian commander Mardonius and ending the land invasion permanently, while simultaneous defeat at Mycale sparked fresh Ionian revolts. Overall, Xerxes failed because overstretched supply lines exposed his huge expedition to storms, narrow Greek terrain, and stubborn Hellenic resolve.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="5*" data-rubric-key="ocr_j198.period_q5_essay_20m_spag">
+      <div class="q-header">
+        <h2>Question 5* — Evaluative Essay (+5 SPaG) (20 Marks + 5 SPaG)</h2>
+        <span class="marks-badge">20 Marks + 5 SPaG &bull; AO1: 10 marks • AO2: 10 marks • +5 SPaG</span>
+      </div>
+      <div class="q-stem">‘Darius I was a far more successful Persian Great King than his son Xerxes I.’ How far do you agree?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Period Study Evaluative Essay (+5 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with limited factual knowledge and no real line of argument.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Basic descriptive or chronological account with minimal evaluation or comparison.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Relevant explanation addressing both sides with accurate detail and an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Developed thematic evaluation comparing kings or eras with strong AO1 evidence and a supported conclusion.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">17–20</td><td>Sustained, criteria-led comparative evaluation weighing multiple rulers/eras and themes with precise ancient evidence to reach a thoroughly justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> ONLY OCR J198 question carrying +5 SPaG marks. Compare deeply across rulers/eras rather than writing chronological narrative.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: reasonably accurate spelling and punctuation with limited specialist ancient history terminology.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: considerable accuracy across spelling, punctuation, and grammar with a sound range of accurate specialist terms and ancient names.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4–5</td><td>High performance: consistent accuracy throughout with assured grammar and a wide range of specialist classical terminology used accurately and purposefully.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Darius’s crisis recovery and legitimacy: defeated nineteen battles in one year during 522–521 BC and recorded victory on Mount Bisitun.</li>
+            <li>Darius’s lasting administration: twenty fixed-tribute satrapies, gold daric coinage, 1,600-mile Royal Road, and completed Nile to Red Sea canal.</li>
+            <li>Darius’s expansion versus minor setback: added Indus valley, Thrace, Macedon, and crushed Ionian Revolt at Lade, suffering only a limited check at Marathon.</li>
+            <li>Case for Xerxes’ real achievements: swiftly suppressed Egyptian and Babylonian revolts, recorded order in the Daiva Inscription, and built Persepolis monuments.</li>
+            <li>Xerxes’ mixed Greek campaign: bridged the Hellespont, made northern Greece medise, forced Thermopylae, and burned Athens before Salamis, Plataea, and Eurymedon.</li>
+            <li>Verdict judging borders, institutions, and dynastic survival: largely agree Darius achieved far greater enduring success.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_period_essay_20" data-marks="20" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 20/20 (+5 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">381 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>There is a compelling case that Darius I achieved far greater military and institutional success between 522 and 486 BC than Xerxes I managed during his own reign. Inheriting an empire tearing itself apart after Cambyses’ death, Darius crushed nineteen battles across nine rebellious provinces inside a single year and carved his legitimacy permanently into the cliff at Mount Bisitun. Even more impressive were the administrative systems he built to hold three continents together: roughly twenty satrapies paying fixed annual tribute, standardised gold daric coins depicting the royal archer, the 1,600-mile Royal Road linking Susa and Sardis, and the canal uniting the Nile with the Red Sea. Abroad, Darius expanded Persian power east into the Indus valley and west into Thrace, Macedon, and Aegean islands after crushing the Ionian Revolt at Lade in 494 BC. His single overseas check at Marathon in 490 BC involved a modest raiding force and left imperial borders completely intact.</p>
+            <p>Even so, Xerxes I deserves greater credit than hostile Greek victory accounts normally allow, particularly for maintaining core stability inside Persia. Between 485 and 484 BC, Xerxes swiftly suppressed dangerous rebellions in Egypt and Babylon, dismantled rebellious cults as reflected in his Daiva Inscription, and ruled a united heartland for twenty-one years. At Persepolis, his builders raised monumental architecture celebrating imperial harmony, including the Gate of All Nations, the Apadana reliefs, and the Hall of a Hundred Columns. Nor was his western expedition in 480 BC a total failure from an Achaemenid standpoint: Xerxes achieved his father’s unfinished goal of punishing Athens by bridging the Hellespont, securing submissions across Thessaly and Boeotia, forcing Thermopylae, and burning the Athenian Acropolis before withdrawing with most of his empire still intact.</p>
+            <p>Yet measured strictly by territorial expansion, military prestige, and personal survival, Darius stands clearly ahead. While Darius handed Xerxes an expanding, solvent empire whose satrapal machinery lasted another 150 years, Xerxes lost control of Thrace, Ionia, and Aegean waters after Salamis, Plataea, Mycale, and Cimon’s victory at the Eurymedon around 466 BC. His reign ended in court assassination in 465 BC, exposing growing palace fractures. Overall, although Xerxes stabilised the imperial core and adorned Persepolis magnificently, I largely agree that Darius I was a far more successful Great King because he rescued, expanded, and organised Persia for generations.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to OCR GCSE Ancient History J198) • Not affiliated with or endorsed by OCR.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1(a)–(c) • Discrete Factual Recall</span>
-        <span class="marks">4 Marks (AO1: 4 · 0 SPaG)</span>
-      </div>
-      <div class="stem">(a) Name the two Persian commanders who sailed across the Aegean against Athens and Eretria in 490 BC. [2] | (b) Name the narrow coastal pass defended by King Leonidas and Greek allies in August 480 BC. [1] | (c) Name the river-mouth battle around 466 BC where Athenian commander Cimon defeated Persian land and sea forces. [1]</div>
-      <div class="ladder">Point-marked (1 mark per verified historical fact). Reject guessed contradictory additions beside a correct point.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1m per valid name (Datis &amp; Artaphernes; Thermopylae; Eurymedon).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>(a) Datis [1] and Artaphernes [1].</p><p>(b) Thermopylae. [1]</p><p>(c) Battle of the Eurymedon. [1]</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Period Outline</span>
-        <span class="marks">6 Marks (AO1: 6 · 0 SPaG)</span>
-      </div>
-      <div class="stem">Outline the main events of the Ionian Revolt from 499 to 493 BC.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic generalised events. <strong>Level 2 (3–4m):</strong> Clear narrative with some accurate detail. <strong>Level 3 (5–6m):</strong> Continuous prose covering 3+ developed, accurate events with specific names, places, and dates BC.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Cover Aristagoras of Miletus seeking Spartan/Athenian help, burning of lower Sardis (498 BC), Persian counter-offensive/Lade (494 BC), sack of Miletus &amp; Artaphernes’ settlement.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>In 499 BC Aristagoras of Miletus sparked an Ionian Greek uprising against Persian rule after a failed attack on Naxos, persuading Athens to send twenty ships and Eretria five. In 498 BC Ionian and Athenian troops marched inland to burn lower Sardis, including the temple of Cybele, before retreating as Persian forces defeated them near Ephesus. Darius responded systematically by mobilising 600 Phoenician vessels to crush rebel ships at the Battle of Lade in 494 BC, sacking and burning Miletus, yet afterwards Satrap Artaphernes imposed fair measured tribute surveys and encouraged moderate local governments across Ionia.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3 • Passage A + Own Knowledge</span>
-        <span class="marks">10 Marks (AO1: 5, AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Using details from Passage A and your own knowledge, what can we learn about Xerxes’ preparations for invading Greece in 480 BC?</div>
-      <div class="ladder"><strong>Firewall Rule:</strong> Period Study Q3 tests inference/use of Passage A details (AO3 Limb 1) + accurate own knowledge (AO1). Zero reliability/provenance evaluation credited. <strong>Level 5 (9–10m):</strong> Weaves Passage A quotes directly with exact own knowledge across all aspects to reach a clear judgement.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> AO1:5 + AO3:5 Limb 1 (zero provenance critique). Extract engineering scale &amp; leadership traits from Passage A and pair with own knowledge.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>From Passage A, we learn that Xerxes mounted extraordinary engineering preparations to move his army into Europe: when storms wrecked the first crossing, his <mark class="ocr-quote-green">“engineers then fastened 674 penteconters and triremes”</mark> using thick flax and papyrus cables, earth causeways, and <mark class="ocr-quote-green">“high wooden fences”</mark> so cavalry and pack-animals crossed safely. Own knowledge confirms four years of wider strategic planning from 484 BC: Persian labour dug a navigable ship canal across Mount Athos, stocked huge food depots across Thrace and Macedon, and crushed revolts in Egypt and Babylon before marching.</p><p>Passage A also reveals Xerxes’ harsh, autocratic style of leadership during those preparations. Furious when the storm broke his bridges, he reportedly ordered <mark class="ocr-quote-green">“three hundred lashes”</mark> and <mark class="ocr-quote-green">“beheaded the chief engineers”</mark>. Own knowledge shows similar intolerance of setbacks and warnings, such as ignoring cautious advice from Artabanus and Demaratus before committing a huge land-and-sea force dependent on fragile coastal supply fleets. Together, Passage A and own knowledge highlight both immense Persian engineering skill and ruthless royal command.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 4 • Passage A + Second-Order Concept</span>
-        <span class="marks">15 Marks (AO1: 5, AO2: 5, AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Using Passage A and your own knowledge, explain why Xerxes’ expedition of 480–479 BC failed to conquer mainland Greece.</div>
-      <div class="ladder"><strong>Firewall Rule:</strong> NOT a provenance question. <strong>Level 5 (13–15m):</strong> Analytical thematic paragraphs weaving start/middle/end details from Passage A with precise AO1 and explicit second-order AO2 judgement.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> AO1:5 + AO2:5 + AO3:5 Limb 1. Weigh logistical scale/supply limits, Greek terrain/naval tactics (Thermopylae, Salamis, Plataea), and Greek unity.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>One major reason for failure was the extreme logistical fragility exposed in Passage A: Xerxes’ gigantic multi-ethnic expedition depended on artificial bridges <mark class="ocr-quote-green">“between Abydos and the opposite promontory”</mark> and vulnerable maritime supply chains easily smashed by <mark class="ocr-quote-green">“a violent storm”</mark>. Feeding tens of thousands of men required strict coordination with the navy; once storms off Sepias and Magnesia damaged ships, every setback threatened starvation and forced Xerxes’ rapid retreat after Salamis lest Greeks cut the Hellespont bridges.</p><p>Second, Greek commanders cleverly exploited geography to nullify Persian size. At Thermopylae in August 480 BC, Leonidas’s hoplites held the fifteen-metre pass for three days against Immortals until Ephialtes betrayed the mountain track, buying Athens time to evacuate and man warships. Weeks later at Salamis (September 480 BC), Themistocles’ deceptive message lured Persia’s larger fleet into narrow rocky straits where heavy Greek rams crushed crowded Phoenician triremes—confirmed by Aeschylus’s eye-witness drama <mark class="ocr-quote-green">The Persians</mark>.</p><p>Finally, Greek defensive unity outlasted Persian command errors on land. Even after Athens burned, Spartan regent Pausanias led unified Hellenic hoplites at Plataea (479 BC), killing Mardonius and ending land invasion forever as Mycale triggered fresh Ionian revolts. Sheer size and geography defeated Persian logistics.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 5* • Evaluative Essay (+5 SPaG)</span>
-        <span class="marks">20 Marks (AO1: 10, AO2: 10) + 5 SPaG</span>
-      </div>
-      <div class="stem">‘Darius I was a far more successful Persian Great King than his son Xerxes I.’ How far do you agree? [20 marks + 5 SPaG]</div>
-      <div class="ladder"><strong>Level 5 (17–20m + up to 5 SPaG):</strong> Sustained analytical comparison across themes reaching a justified conclusion.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Weigh Darius’s 36-year expansion, satrapies/Royal Road/Indus-Thrace gains &amp; Marathon setback against Xerxes’ crushing Egypt/Babylon revolts, Persepolis architecture, Athens capture &amp; Aegean defeats. +5 SPaG.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>There is a compelling case that Darius I achieved far greater military and administrative success across 522–486 BC than Xerxes I managed after 486 BC. Inheriting a splintering empire wracked by nine provincial rebellions in 522 BC, Darius crushed nineteen battles inside one year, immortalised his legitimacy on the Bisitun cliff relief, and constructed enduring institutions: twenty fixed-tribute satrapies, gold daric coinage, the 1,600-mile Royal Road from Susa to Sardis, and a Red Sea canal in Egypt. Abroad, Darius expanded Persian rule east into the Indus valley and west into Thrace, Macedon, and across Aegean islands after suppressing the Ionian Revolt at Lade in 494 BC—suffering only a modest expeditionary check at Marathon in 490 BC before planning another campaign.</p><p>However, Xerxes I deserves greater credit than biased Greek victory histories allow, especially for imperial stability inside Persia. Between 485 and 484 BC, Xerxes swiftly suppressed dangerous uprisings in Egypt and Babylon, dismantled rebellious sanctuaries reflected in his Daiva Inscription, and prevented the empire from unravelling for twenty-one years. His builders raised monumental structures at Persepolis including the Gate of All Nations, Apadana reliefs, and Hall of a Hundred Columns celebrating imperial peace. Even against Greece in 480 BC, Xerxes achieved Darius’s unfulfilled vengeance by marching over the Hellespont, forcing Boeotia and Thessaly to medise, storming Thermopylae, and burning Athens’ Acropolis before Salamis, Plataea, and Eurymedon lost Aegean dominance.</p><p>Nevertheless, Darius expanded Persian borders on three continents and forged imperial institutions that survived another 150 years, whereas Xerxes lost Ionia, Thrace, and naval command of the Aegean and suffered court assassination in 465 BC. Therefore, I largely agree that Darius I stands as the substantially more successful Great King.</p>
-      </div>
-    </div>
-
-  <footer style="text-align:center;font-size:0.72rem;color:#475569;border-top:1px solid #cbd5e1;padding-top:8px;margin-top:12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
-  </footer>
 </body>
 </html>

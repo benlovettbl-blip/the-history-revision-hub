@@ -1,124 +1,514 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 3 — 4HI1/02 Opt A1 (Home Front, 1917 &amp; German Defeat) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #475569; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #475569; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #475569; border-bottom: 1.5px solid #475569; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #475569; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #475569; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #475569; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #475569; background: #f1f5f9; border: 1px dashed #475569; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #475569; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #475569; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #475569; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #475569; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #475569; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_ww1">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 3 — 4HI1/02 Opt A1 (Home Front, 1917 &amp; German Defeat) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option A1 (2027–2029)</div>
-    <h1>Mock 3 — 4HI1/02 Opt A1 (Home Front, 1917 &amp; German Defeat) — Mark Scheme</h1>
-    <p>The origins and course of the First World War, 1905–18 &bull; Pearson Edexcel 4HI1/02 Opt A1 (Paper 2 Section A Investigation) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt A1 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + (c) 16m Compulsory Investigation = 30 Marks.</li>
-        <li>All three parts (a), (b), and (c) are compulsory.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Investigation Set C: German Home Front, 1917 Turning Points &amp; Armistice (1916–1918)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; Describe two features of the Kiel Mutiny and German Revolution of October–November 1918.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Describe Two Features [6 marks • AO1 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple, generalised comments identifying one or two features with very limited factual detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Describes one feature with accurate supporting detail, or names two features with thin description.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Describes two distinct features with accurate, relevant historical detail for each.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two clearly distinct features thoroughly described with precise dates, names, or terms tightly focused on the question.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: Describing only one feature is capped at Level 2 (max 3/6). Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One key feature was sailors refusing suicidal orders in late October 1918. With defeat clearly close, naval commanders ordered the German High Seas Fleet at Kiel to sail out for one last desperate battle against the Royal Navy. Sailors refused to light the boilers, seized ships, and raised red flags rather than die needlessly.</p>
-      <p>A second feature was how rebellion spread rapidly across German cities, forcing Kaiser Wilhelm II to abdicate. Workers and soldiers formed revolutionary councils in ports and industrial towns like Hamburg, Munich, and Berlin. Losing army backing and terrified of a Russian-style revolution, the Kaiser fled to the Netherlands on 9 November 1918, and a new republic signed the Armistice two days later.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; How far does Source B support the evidence of Source A about why Germany lost the First World War in 1918? Explain your answer.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Cross-Reference Extent of Support [8 marks • AO3 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple comments or separate summaries of Sources A and B with little direct comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies similarity or difference (not both) using surface details or brief quotes from Sources A and B.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Cross-references Sources A and B to explain both agreement and difference using direct textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Sustained cross-referencing evaluating both agreement and difference, considering provenance or emphasis where relevant, to reach a clear judgement on extent of support.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Must examine BOTH agreement and difference to enter Level 3+. Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Source B offers limited support to Source A because each highlights a different cause of Germany’s defeat, though both point to exhaustion and collapse by late 1918. Source A focuses entirely on military defeat on the Western Front, stressing &quot;fresh American troops&quot;, &quot;tanks, planes, and endless shells&quot; overwhelming Germany’s &quot;worn-out soldiers&quot;. By contrast, Source B focuses on collapse on the home front, describing hunger since the &quot;Turnip Winter&quot;, angry bread queues, and &quot;starving workers and mutinous sailors&quot;.</p>
-      <p>Both sources agree that Germany had reached breaking point and lacked the strength to continue fighting into 1919. Their different focus comes naturally from each writer’s role: a frontline officer saw Allied armies and American manpower directly, whereas a civilian felt the British naval blockade through empty stomachs and mutiny in towns. Taken together, they complement each other rather than clashing outright, showing military defeat and home-front collapse worked side by side.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c) &bull; Extract C suggests that the entry of the USA in April 1917 was the single decisive reason Germany was defeated in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c) Evaluate Interpretation [16 marks • AO3 10m + AO4 6m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised comments paraphrasing Extract C or the sources with minimal own knowledge.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Uses Extract C and/or Sources A and B at a basic level to agree or disagree, with descriptive own knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments for and against Extract C’s interpretation using Sources A and B alongside accurate own knowledge; attempts a judgement.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained evaluation testing Extract C directly against Sources A and B and precise own knowledge, weighing differences and limitations to reach a justified judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Must use Extract C, Sources A and B, and own contextual knowledge. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Extract C makes a strong argument that US entry tipped the balance decisively against Germany. However, calling it the single decisive reason overlooks the crippling British naval blockade, Germany’s failed 1918 Spring Offensive, and improved Allied combined-arms tactics.</p>
-      <p>Strong evidence backs Extract C and Source A. Germany’s return to unrestricted U-boat warfare and the Zimmermann Telegram pushed President Wilson into war in April 1917. American loans kept Britain and France financially afloat, and by summer 1918 roughly 250,000 fresh US troops were landing in France each month. Source A confirms how badly that demoralised exhausted German soldiers facing &quot;this tide&quot; of fresh manpower, tanks, and shells.</p>
-      <p>However, Source B proves collapse began inside Germany long before US soldiers fought in large numbers. Britain’s naval blockade cut food, fertiliser, and medicine imports, causing terrible starvation during the Turnip Winter of 1916–17 and contributing to hundreds of thousands of civilian deaths. Anger on the home front boiled over into strikes and the Kiel Mutiny of October 1918, forcing the Kaiser to abdicate.</p>
-      <p>Own knowledge highlights two further military factors in 1918. First, after Russia left the war via the Treaty of Brest-Litovsk in March 1918, Ludendorff gambled everything on the Spring Offensive before US troops arrived fully. It gained ground initially but outran supplies and left Germany exhausted. Second, under unified command by Marshal Foch, Allied forces struck back during the Hundred Days using coordinated tanks, aircraft, creeping artillery barrages, and British, French, Dominion, and US troops together.</p>
-      <p>Overall, I only partly agree with Extract C. American entry delivered vital money, morale, and fresh troops that sealed victory in 1918, just as Source A shows. Yet defeat resulted from combined pressure: the naval blockade and home-front hunger in Source B, Ludendorff’s failed gamble, and superior Allied tactics all worked together to force the Armistice.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_ww1&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 3 — 4HI1/02 Opt A1 (Home Front, 1917 &amp; German Defeat) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The origins and course of the First World War, 1905–18 &bull; Boundary: 1905–1918</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/02 Opt A</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Investigation Set C — German Home Front, 1917 Turning Points &amp; Armistice (1916–1918)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Practice source: adapted viewpoint of a German army officer, September 1918.</span></div>
+          
+          <div class="ms-src-text">“Fresh American troops arrive by the hundred thousand every month, backed by tanks, planes, and endless shells. Our worn-out soldiers cannot hold shattered lines much longer against this tide.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Practice source: adapted viewpoint of a German civilian diary entry, November 1918.</span></div>
+          
+          <div class="ms-src-text">“During the Turnip Winter, children fainted in classrooms while queues for grey bread turned bitter and angry. By autumn 1918, starving workers and mutinous sailors simply refused to suffer any more.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract C <span class="ms-src-prov">&mdash; Practice extract: adapted interpretation for examination preparation.</span></div>
+          
+          <div class="ms-src-text">“Before 1917, neither side looked strong enough to break the Western Front deadlock. America’s declaration of war changed everything overnight, pouring fresh soldiers, money, and confidence into the Allied cause until Germany was simply overwhelmed.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="a" data-rubric-key="edexcel_4hi1.p2a_features_6m">
+      <div class="q-header">
+        <h2>Part (a) — Describe Two Features (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe two features of the Kiel Mutiny and German Revolution of October–November 1918.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Describe Two Features Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple general statements about the topic.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Describes two features with limited detail, or develops only one feature (cap 3/6).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Clearly explains TWO distinct features backed by accurate contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Describing only one feature caps responses at 3/6.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>In late October 1918 naval commanders ordered the High Seas Fleet at Kiel out for one final desperate clash against Britain.</li>
+            <li>Exhausted sailors refused to light ship boilers, disobeyed officers, took over vessels, and raised red revolutionary flags.</li>
+            <li>Rebellion spread swiftly through northern ports and major cities including Hamburg, Munich, and Berlin.</li>
+            <li>Workers and soldiers formed revolutionary councils demanding an immediate end to fighting and political reform.</li>
+            <li>Losing army backing and fearing a Russian-style revolution, Kaiser Wilhelm II abdicated on 9 November 1918 ahead of the Armistice.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_features_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">129 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key feature was sailors at Kiel refusing suicidal orders in late October 1918. Knowing Germany faced imminent defeat, naval commanders ordered the High Seas Fleet to sail out for one last glory battle against the Royal Navy. Angry sailors refused to light the boilers, arrested officers, seized warships, and raised red flags rather than throw away their lives needlessly.</p>
+            <p>A second feature was the rapid spread of revolution across Germany, toppling the monarchy. Sympathetic workers and soldiers established councils in ports and cities including Hamburg, Munich, and Berlin, calling mass strikes for peace. With the army refusing to crush unrest and leaders fearing a Bolshevik-style uprising, Kaiser Wilhelm II abdicated and fled to the Netherlands on 9 November 1918, clearing the path for the Armistice two days later.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="edexcel_4hi1.p2a_crossref_8m">
+      <div class="q-header">
+        <h2>Part (b) — Cross-Reference Extent of Support (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How far does Source B support the evidence of Source A about why Germany lost the First World War in 1918? Explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Cross-Reference Sources Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Summarises sources separately without cross-referencing.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Compares sources on agreement or difference with partial support for extent judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Cross-references both explicit agreement AND difference to evaluate extent of support with precise source detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must explicitly identify BOTH agreement and difference to access 5+ marks.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Agreement: both portray Germany as utterly exhausted and unable to keep fighting by autumn 1918.</li>
+            <li>Difference in cause: Source A emphasises battlefield defeat driven by fresh US troops, tanks, aircraft, and endless Allied artillery shells.</li>
+            <li>Difference in cause: Source B emphasises home-front collapse since the Turnip Winter, bread queues, starving workers, and mutinous sailors.</li>
+            <li>Provenance explains divergence: frontline army officer witnesses Allied military superiority directly, whereas civilian diarist endures blockade hunger and domestic revolt.</li>
+            <li>Balanced extent judgement: partial complementary support—different explanations, yet both reveal simultaneous collapse breaking Germany.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_crossref_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">178 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B offers partial, complementary support to Source A rather than direct agreement over one single cause. Both sources clearly agree that Germany had reached breaking point by autumn 1918 and lacked the strength to carry on fighting. Source A admits “worn-out soldiers cannot hold shattered lines much longer”, matching Source B’s conclusion that starving workers and mutinous sailors “simply refused to suffer any more”.</p>
+            <p>However, the two writers blame very different pressures for that defeat. Source A concentrates strictly on the battlefield, pointing to “fresh American troops” arriving monthly alongside “tanks, planes, and endless shells”. By contrast, Source B attributes collapse to the home front, recalling children fainting during the “Turnip Winter”, angry “queues for grey bread”, and domestic revolt. Those contrasting explanations grow naturally from provenance and daily experience. A frontline officer in September 1918 faced fresh Allied firepower directly, whereas a German civilian in November endured the Royal Navy blockade through empty larders and street unrest. Overall, Source B supports Source A’s picture of total exhaustion but highlights a different, equally vital cause behind defeat.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="c" data-rubric-key="edexcel_4hi1.p2a_interp_16m">
+      <div class="q-header">
+        <h2>Part (c) — Evaluate Interpretation (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO3: 10 marks • AO4: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Extract C suggests that the entry of the USA in April 1917 was the single decisive reason Germany was defeated in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Source A: German officer describing American troops and Allied weapons &bull; Source B: German civilian describing hunger and mutiny <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluate Interpretation Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Paraphrases extract with limited context.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Uses sources or context unevenly with simple judgement.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates interpretation using sources and contextual knowledge clearly.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained evaluation integrating provided sources and precise context for a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Integrate sources, extract, and contextual knowledge directly.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Support Extract C and Source A: US entry after unrestricted U-boat attacks and Zimmermann Telegram brought vital loans, morale, and roughly 250,000 fresh troops monthly by summer 1918.</li>
+            <li>Challenge via Source B: Britain’s naval blockade cut food, fertiliser, and medicine, producing the 1916–17 Turnip Winter, mass civilian suffering, strikes, and Kiel Mutiny.</li>
+            <li>Challenge via German mistakes: Ludendorff’s 1918 Spring Offensive after Brest-Litovsk outran supply lines, burning Germany’s best stormtroopers.</li>
+            <li>Challenge via Allied military evolution: under Marshal Foch’s unified command, the Hundred Days combined tanks, aircraft, creeping barrages, and British, French, Dominion, and US forces.</li>
+            <li>Challenge via ally collapse: Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered in autumn 1918, leaving Germany isolated.</li>
+            <li>Verdict: partly agree—US entry sealed defeat, yet naval blockade, home-front revolution, failed German strategy, and Allied tactics worked together.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_interp_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">373 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Extract C puts forward a strong case that American entry finally broke the Western Front deadlock and tipped victory towards the Allies. Even so, calling US intervention the single decisive reason exaggerates one factor and ignores Britain’s strangling naval blockade, Germany’s failed 1918 gamble, and improved Allied combined-arms warfare.</p>
+            <p>Solid evidence backs Extract C and Source A. Germany’s unrestricted U-boat campaign and the Zimmermann Telegram pushed President Woodrow Wilson into war in April 1917. American credit kept Britain and France financially solvent, while by summer 1918 roughly 250,000 fresh US troops landed in France each month. Source A proves how severely that reinforcement shattered German morale, describing “worn-out soldiers” overwhelmed by “this tide” of American manpower alongside “tanks, planes, and endless shells”. Knowing Allied strength would only grow convinced German generals like Ludendorff they could no longer win.</p>
+            <p>However, Source B proves Germany was crumbling internally long before American troops fought decisively in autumn 1918. Britain’s distant naval blockade choked imports of grain, meat, fertiliser, and medicines, turning the 1916–17 “Turnip Winter” into a disaster where children fainted in schools and hundreds of thousands of civilians died from malnutrition and disease. That enduring deprivation fuelled bitter strikes and ultimately the Kiel Mutiny of late October 1918, forcing Kaiser Wilhelm II to abdicate on 9 November and denying the army any domestic will to fight on.</p>
+            <p>Own knowledge highlights two further decisive pressures. First, after Russia exited via the Treaty of Brest-Litovsk in March 1918, General Ludendorff launched the Spring Offensive to beat the Allies before American armies arrived fully. Initial breakthroughs outran artillery and food supplies, exhausting Germany’s finest stormtroopers and leaving an exposed line. Second, under Marshal Foch’s unified command, Allied forces countered during the Hundred Days using well-coordinated tanks, reconnaissance aircraft, creeping artillery barrages, and British, French, Dominion, and US troops fighting together. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered, leaving Germany completely alone.</p>
+            <p>Overall, I only partly agree with Extract C. American entry delivered irreplaceable loans, confidence, and fresh troops that sealed the outcome, as Source A shows. Yet Germany did not lose through one single cause: the naval blockade and home-front collapse described in Source B, Ludendorff’s exhausted offensive, and superior Allied tactics combined to force the Armistice.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

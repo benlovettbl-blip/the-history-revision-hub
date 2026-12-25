@@ -1,0 +1,331 @@
+{
+  "unit_id": "igcse_edexcel_medicine",
+  "board": "edexcel_4hi1",
+  "option_code": "4HI1/02 Opt B",
+  "unit_title": "Changes in medicine, c1848–c1948",
+  "spec_boundary": "c1848–c1948",
+  "mocks": [
+    {
+      "id": "igcse_edexcel_medicine_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — 4HI1/02 Opt B2 (Mid-19th Century Medicine)",
+      "paper_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_1_paper.html",
+      "ms_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_medicine/igcse_edexcel_medicine_mock_1_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Section B Breadth Study: (a) 6 marks (compare BOTH named eras), (b) 8 marks (explain two distinct causes), and EITHER (c)(i) OR (c)(ii) 16 marks (three distinct aspects required for top Level 4). Candidates do not answer both (c)(i) and (c)(ii). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Option Question Set A — Nursing, Hospitals, Germ Theory & Antiseptic Surgery (c1848–c1883)",
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Explain Two Similarities/Differences (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_compare_6m",
+              "stem": "Explain two ways public health conditions in London in 1854 were different from conditions in 1875.",
+              "indicative_content": [
+                "Sewage disposal in 1854: overflowing cesspools and open drains dumped raw waste into the Thames, contaminating wells during the Broad Street cholera outbreak.",
+                "Sewage disposal in 1875: Joseph Bazalgette’s brick interceptor sewers carried waste safely eastwards away from London’s drinking water.",
+                "Law and enforcement in 1854: weak, voluntary 1848 Public Health Act left the General Board of Health powerless over reluctant ratepayers.",
+                "Law and enforcement in 1875: compulsory 1875 Public Health Act forced councils to provide clean water, drains, rubbish collection, and medical officers.",
+                "Every comparison must name and contrast BOTH 1854 and 1875 clearly to reach full marks."
+              ],
+              "wagoll_paragraphs": [
+                "One major difference between 1854 and 1875 was how London managed raw sewage. In 1854, overflowing cesspools and open street drains emptied waste straight into the River Thames, fouling drinking water pumps and spreading deadly cholera around Soho’s Broad Street. By 1875, Joseph Bazalgette’s vast network of underground brick interceptor sewers carried sewage safely eastwards away from central London’s water supply, sharply cutting waterborne epidemics.",
+                "A second difference was government authority forcing councils to act. In 1854, reform relied on the weak, voluntary 1848 Public Health Act, and laissez-faire ratepayers resisted taxes while the General Board of Health collapsed. By 1875, the compulsory Public Health Act legally obliged local authorities to provide clean water, sewers, paved streets, rubbish collection, and medical officers of health."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Explain Two Causes (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_causes_8m",
+              "stem": "Explain two causes of the opposition to anaesthetics and antiseptics in Britain between 1847 and 1875.",
+              "indicative_content": [
+                "Safety fears with chloroform: doctors struggled to measure accurate doses after 1847, highlighted by Hannah Greener’s sudden death in 1848.",
+                "Black period of surgery: pain-free stillness encouraged longer, deeper operations without germ control, pushing infection deaths higher.",
+                "Medical conservatism: established surgeons distrusted Louis Pasteur’s 1861 Germ Theory and rejected unfamiliar ideas from younger rivals.",
+                "Practical objections to Lister: carbolic acid spray irritated surgeons’ skin, slowed operations, smelled unpleasant, and seemed awkward to use.",
+                "Religious and cultural attitudes: some clergy and doctors believed pain during childbirth or surgery was natural until Queen Victoria used chloroform in 1853."
+              ],
+              "wagoll_paragraphs": [
+                "One major cause of opposition was genuine fear about patient safety and rising post-operative infection. After James Simpson introduced chloroform in 1847, surgeons struggled to judge safe dosages accurately, and otherwise healthy patients sometimes died unexpectedly, such as fifteen-year-old Hannah Greener in 1848. Furthermore, because chloroform kept patients unconscious and still, surgeons attempted longer, deeper operations without yet understanding bacteria. Unwashed hands and bloody aprons carried microbes directly into open wounds, producing the tragic black period of surgery when deaths from blood poisoning rose sharply during the 1850s and 1860s.",
+                "A second cause was deep conservatism and practical hostility among established doctors. Many senior surgeons doubted Louis Pasteur’s 1861 Germ Theory, clinging instead to older beliefs that spontaneous generation or bad air caused decay. When Joseph Lister introduced carbolic acid spray in 1865, critics complained it cracked their skin, stung their eyes, smelled foul, and slowed vital work in the operating theatre. Earlier religious objections had also opposed removing pain during childbirth, arguing suffering was God’s will, until Queen Victoria accepted chloroform in 1853 and gradually eased cultural resistance."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Breadth Essay: Answer EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Florence Nightingale did more than Joseph Lister to improve hospitals and surgery between 1848 and 1875.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Nightingale’s reforms in the Crimea and nursing training",
+                    "Lister’s use of carbolic acid in surgery"
+                  ],
+                  "indicative_content": [
+                    "Support statement: Nightingale cut death rates sharply at Scutari in 1854–56 through scrubbing wards, fresh drains, ventilation, clean bedding, and nutritious food.",
+                    "Support statement: Notes on Nursing in 1859, the Nightingale School at St Thomas’ Hospital in 1860, and pavilion-plan hospitals improved care nationwide.",
+                    "Counter-argument: Lister applied Pasteur’s Germ Theory from 1865, soaking dressings and instruments in carbolic acid and introducing antiseptic spray.",
+                    "Counter-argument: Glasgow Royal Infirmary amputation mortality fell from 46 per cent to 15 per cent within three years, solving surgical infection directly.",
+                    "Third aspect: James Simpson’s chloroform of 1847 and Louis Pasteur’s Germ Theory of 1861 underpinned safe, scientific surgical progress.",
+                    "Sustained verdict: Nightingale achieved broader immediate reform by 1875, while Lister unlocked modern surgery over the longer term."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1848 and 1875, British hospitals changed from filthy, dreaded institutions into cleaner places shaped by professional care and early science. Both Florence Nightingale and Joseph Lister made remarkable contributions, yet Nightingale transformed everyday hospital conditions nationwide faster before 1875, whereas Lister solved the specific deadly barrier inside operating theatres.",
+                    "Strong evidence backs the claim that Nightingale achieved more within this exact period. Arriving at Scutari barracks hospital during the Crimean War in 1854, she demanded unblocked drains, clean water, scrubbed floors, laundered sheets, and proper meals, slashing mortality dramatically through disciplined sanitation. Returning to Britain as a public hero, she published Notes on Nursing in 1859 and opened the Nightingale School for Nurses at St Thomas’ Hospital in 1860, turning nursing into a respected, properly trained profession. Her pavilion-plan designs also shaped new hospitals across Britain, introducing wide wards, tall windows, fresh airflow, and strict hygiene routines that benefited every patient, not only surgical cases.",
+                    "However, Joseph Lister solved a lethal problem cleanliness alone could never fix. Building directly on Louis Pasteur’s science, Lister began soaking bandages, instruments, and his own hands in carbolic acid at Glasgow Royal Infirmary in 1865, later adding a fine carbolic spray to kill invisible microbes around open wounds. Within three years, his amputation death rate plunged from forty-six per cent to just fifteen per cent. Unlike Nightingale’s general nursing standards, Lister’s antiseptic breakthrough struck directly at post-operative blood poisoning, allowing surgeons to attempt longer, more complex internal operations safely.",
+                    "A third vital aspect was the scientific and anaesthetic groundwork laid by others across the period. James Simpson’s introduction of chloroform in 1847 removed agonising pain, even though deeper operations initially raised infection risks. Crucially, Louis Pasteur’s Germ Theory of 1861 proved that living micro-organisms caused rot and disease rather than miasma or spontaneous generation, supplying the exact scientific explanation Lister needed to defend antiseptics against sceptical colleagues.",
+                    "Overall, I slightly agree with the statement for the years up to 1875. Many conservative surgeons still resisted Lister’s messy carbolic spray in the 1870s, whereas Nightingale’s trained nurses and airy pavilion wards were already spreading rapidly across Britain. Measured beyond 1875, though, Lister’s antiseptic method opened the door to safe modern surgery in ways cleanliness alone never could."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘Edwin Chadwick and early public health campaigners achieved very little between 1848 and 1875.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The 1848 Public Health Act",
+                    "The Great Stink of 1858 and Bazalgette’s sewers"
+                  ],
+                  "indicative_content": [
+                    "Support statement: Chadwick’s 1848 Public Health Act was voluntary, lacked enforcement powers, and faced fierce laissez-faire resistance from ratepayers.",
+                    "Support statement: the General Board of Health ended in 1854 after Chadwick’s dismissal, leaving many industrial slums unchanged in the short term.",
+                    "Counter-argument: the Great Stink of 1858 forced Parliament to fund Joseph Bazalgette’s 1,300 miles of brick interceptor sewers across London.",
+                    "Counter-argument: John Snow traced cholera to the Broad Street pump in 1854, challenging miasma theories and strengthening scientific pressure.",
+                    "Third aspect: Pasteur’s 1861 Germ Theory plus working-class voting rights from the 1867 Reform Act led directly to the compulsory 1875 Public Health Act.",
+                    "Verdict: disagree overall—early progress was slow, yet foundations laid between 1848 and 1875 delivered lasting compulsory public health."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Mid-nineteenth-century British cities suffered overcrowded slums, open cesspools, and terrifying cholera outbreaks. Early public health reformers faced stubborn politicians and landlords who resented higher local taxes and government interference. Although Chadwick’s initial achievements proved frustratingly slow before 1858, claiming early campaigners achieved very little across the whole period down to 1875 ignores a dramatic turning point.",
+                    "Some evidence supports criticism of early efforts. Edwin Chadwick’s 1842 report rightly linked filthy living conditions, poverty, and early death, yet Parliament remained firmly attached to laissez-faire ideas. Consequently, the resulting 1848 Public Health Act was voluntary rather than compulsory. Towns only had to establish local boards of health if ratepayers voted for them or if death rates passed twenty-three per thousand. Many stingy councils refused to spend money, local landlords called reformers interfering busybodies, and Chadwick was forced out of the General Board of Health in 1854 with crowded slums still rife.",
+                    "Nevertheless, decisive progress arrived after the scorching summer Great Stink of 1858 filled the River Thames with unbearable sewage fumes right outside Parliament. Suddenly alarmed for their own health, MPs funded engineer Joseph Bazalgette to build roughly 1,300 miles of underground brick sewers across London. Opened in 1865 and completed over the following decade, Bazalgette’s interceptor network carried raw waste far east of the city away from drinking water, helping end major cholera epidemics in London after the final 1866 outbreak.",
+                    "A third essential driver combined scientific evidence with democratic change. In 1854, Dr John Snow mapped Soho’s cholera deaths to the contaminated Broad Street water pump, directly challenging the old miasma explanation. Louis Pasteur’s Germ Theory of 1861 then supplied firm laboratory proof that germs caused disease, eroding excuses for inaction. Meanwhile, the 1867 Reform Act gave working-class men in towns the vote, forcing politicians to care about cleaner streets and safer housing. Those shifts culminated directly in the compulsory 1875 Public Health Act, ordering every council to provide pure water, proper drains, paved roads, rubbish collection, and medical officers.",
+                    "Overall, I strongly disagree with the statement. Early reform between 1848 and 1854 achieved limited immediate relief because laws remained voluntary. Across the full period to 1875, however, Chadwick’s investigations, Snow’s mapping, Bazalgette’s sewers, and the compulsory 1875 Act transformed urban sanitation permanently."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_medicine_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — 4HI1/02 Opt B2 (Vaccines, Welfare & WWI)",
+      "paper_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_2_paper.html",
+      "ms_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_medicine/igcse_edexcel_medicine_mock_2_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Section B Breadth Study: (a) 6 marks (compare BOTH named eras), (b) 8 marks (explain two distinct causes), and EITHER (c)(i) OR (c)(ii) 16 marks (three distinct aspects required for top Level 4). Candidates do not answer both (c)(i) and (c)(ii). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Option Question Set B — Vaccines, Liberal Reforms & First World War Surgery (1875–1918)",
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Explain Two Similarities/Differences (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_compare_6m",
+              "stem": "Explain two ways government involvement in public health in 1875 was different from government involvement in 1914.",
+              "indicative_content": [
+                "Target in 1875: environmental infrastructure via the Public Health Act forcing councils to deliver clean water, drains, paved streets, and refuse collection.",
+                "Target in 1914: direct personal welfare through the Liberal Social Reforms including free school meals, medical checks, old-age pensions, and sick pay.",
+                "Funding in 1875: local council rates paid for sanitary inspectors and urban sewers inside individual boroughs.",
+                "Funding in 1914: central Parliament used national taxation and compulsory worker, employer, and state contributions under the 1911 National Insurance Act.",
+                "Both named years must be compared explicitly inside each point to earn full marks."
+              ],
+              "wagoll_paragraphs": [
+                "One clear difference between 1875 and 1914 was the shift from improving towns to supporting individual citizens directly. Under the 1875 Public Health Act, Parliament focused on physical surroundings, requiring local councils to build clean water pipes, sewers, paved roads, and rubbish collection services for entire neighbourhoods. By 1914, following the Liberal Social Reforms, central government intervened directly in personal health through free school meals from 1906, school medical inspections from 1907, old-age pensions from 1909, and sick pay under the 1911 National Insurance Act.",
+                "A second difference was how public health was financed and organised. In 1875, local ratepayers funded council sewers and sanitary inspectors within separate towns. By 1914, national taxes plus compulsory worker, employer, and state contributions funded nationwide welfare schemes, proving laissez-faire attitudes had decisively ended."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Explain Two Causes (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_causes_8m",
+              "stem": "Explain two causes of the rapid development of vaccines and chemical drugs between 1875 and 1909.",
+              "indicative_content": [
+                "Scientific rivalry between Louis Pasteur and Robert Koch accelerated bacteriology after the 1870–71 Franco-Prussian War.",
+                "Koch’s dye-staining and solid agar jelly methods isolated exact bacteria for anthrax in 1876, tuberculosis in 1882, and cholera in 1883.",
+                "Pasteur’s weakened-germ method delivered vaccines against chicken cholera in 1879, anthrax in 1881, and rabies in 1885.",
+                "Systematic laboratory screening backed by growing German chemical industries let Paul Ehrlich and Sahachiro Hata test hundreds of compounds.",
+                "In 1909 they discovered Salvarsan 606, the first chemical magic bullet capable of destroying syphilis bacteria inside the human body."
+              ],
+              "wagoll_paragraphs": [
+                "One key cause was intense scientific rivalry and vastly improved laboratory methods between Louis Pasteur in France and Robert Koch in Germany. Fuelled partly by national pride after the Franco-Prussian War, both governments funded modern research institutes. Koch pioneered industrial dye staining, improved photography, and solid agar jelly plates to isolate exact microbes, identifying the specific germs causing anthrax in 1876, tuberculosis in 1882, and cholera in 1883. Spurred on by Koch’s breakthroughs, Pasteur’s team discovered by chance that weakened germs created immunity, rapidly producing effective vaccines for chicken cholera in 1879, anthrax in 1881, and rabies in 1885.",
+                "A second cause was systematic chemical testing backed by thriving German industry and state investment. Building on Koch’s staining discoveries, Paul Ehrlich realised chemical dyes could attach selectively to harmful germs without poisoning healthy human tissue. Working methodically with Japanese scientist Sahachiro Hata in Frankfurt, Ehrlich tested over six hundred arsenic compounds in sequence before isolating Salvarsan 606 in 1909. That breakthrough produced the first magic bullet against syphilis, demonstrating that targeted laboratory chemistry could cure infectious disease directly rather than relying solely on prevention."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Breadth Essay: Answer EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘The discovery of new vaccines and magic bullets was the most important medical advance between 1875 and 1914.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Pasteur’s vaccines and Ehrlich’s Salvarsan 606",
+                    "Liberal Social Reforms between 1906 and 1914"
+                  ],
+                  "indicative_content": [
+                    "Support statement: Pasteur’s anthrax and rabies vaccines plus Koch’s microbe identification transformed prevention and medical understanding.",
+                    "Support statement: Ehrlich and Hata’s Salvarsan 606 in 1909 proved targeted chemical cures could attack specific infections inside humans.",
+                    "Limits before 1914: Salvarsan 606 treated only syphilis, remained toxic and painful, and offered no cure for tuberculosis, measles, or pneumonia.",
+                    "Counter-argument: Liberal Social Reforms of 1906–14, sparked by Boer War fitness shocks and Booth and Rowntree surveys, aided millions immediately.",
+                    "Third aspect: aseptic surgery in the 1890s replaced carbolic spray with sterilised equipment, gloves, masks, and spotless theatres.",
+                    "Verdict: partly agree scientifically, yet Liberal Reforms and aseptic surgery improved far more everyday British lives before 1914."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1875 and 1914, medicine moved swiftly from proving germs caused illness towards preventing infections, designing targeted drugs, and protecting ordinary families through welfare. Vaccines and magic bullets opened the door to modern pharmacology, yet their practical reach remained narrow before 1914 compared with the Liberal Social Reforms and aseptic surgery.",
+                    "Scientifically, vaccines and magic bullets were landmark breakthroughs. Following Robert Koch’s identification of killer bacteria, Louis Pasteur’s team weakened live microbes to create vaccines for anthrax in 1881 and rabies in 1885, preventing deadly disease before symptoms struck. In 1909, Paul Ehrlich and Sahachiro Hata discovered Salvarsan 606, proving chemical compounds could hunt down one specific germ inside the human body without killing the patient. Conceptually, that breakthrough laid the vital foundation for twentieth-century drug research and antibiotics.",
+                    "Nevertheless, the immediate impact of chemical drugs on ordinary families stayed severely limited before 1914. Salvarsan 606 only cured syphilis, demanded painful injections, and carried dangerous toxicity if given carelessly. Millions of British workers still died regularly from tuberculosis, diphtheria, scarlet fever, pneumonia, and measles, for which no chemical magic bullets yet existed.",
+                    "By contrast, the Liberal Social Reforms of 1906 to 1914 transformed everyday health across the entire nation straight away. Shocked that roughly one-third of Boer War army volunteers failed medical inspections, and persuaded by Charles Booth’s and Seebohm Rowntree’s poverty surveys, Liberal ministers abandoned laissez-faire completely. They launched free school meals in 1906, compulsory school medical checks in 1907, old-age pensions in 1909, and the 1911 National Insurance Act giving low-paid workers free panel doctors and sick pay. Millions gained better food and medical care before the First World War began.",
+                    "A third crucial advance was aseptic surgery spreading during the 1890s. Replacing messy carbolic sprays with steam-sterilised steel instruments, rubber surgical gloves, face masks, and spotless tiled operating theatres prevented microbes entering wounds at all, cutting hospital infection rates sharply and saving countless surgical patients.",
+                    "Overall, I only partly agree with the statement. In scientific terms, vaccines and Salvarsan 606 pointed straight towards modern medicine. Judged by how many ordinary British lives improved immediately between 1875 and 1914, however, the Liberal Social Reforms and aseptic surgery delivered far wider real-world benefits."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘The need to save wounded soldiers was the main reason surgery improved during the First World War, 1914–18.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Thomas splint and blood transfusions",
+                    "Mobile X-rays and Harold Gillies’ plastic surgery"
+                  ],
+                  "indicative_content": [
+                    "Support statement: industrial weapons inflicted horrific fractures, gas gangrene, and facial trauma, forcing rapid battlefield improvisation.",
+                    "Support statement: Thomas splint cut thigh-fracture mortality from roughly 80 per cent to 20 per cent; Gillies pioneered skin grafts at Sidcup.",
+                    "Counter-argument via pre-war science: Karl Landsteiner identified blood groups in 1901, enabling sodium citrate storage at Cambrai in 1917.",
+                    "Counter-argument via pre-war science: Wilhelm Röntgen discovered X-rays in 1895, letting Marie Curie and engineers mount mobile X-ray vans near fronts.",
+                    "Third aspect: unprecedented wartime government funding and army organisation pooled surgeons, clearing stations, and rapid clinical knowledge sharing.",
+                    "Verdict: largely agree—pre-war science provided essential tools, yet urgent battlefield need backed by state funding drove unprecedented speed."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Industrial warfare between 1914 and 1918 inflicted devastating wounds from high-explosive shells, machine guns, and manure-soaked mud teeming with bacteria. Urgent battlefield pressure clearly forced surgeons to adapt rapidly, yet wartime progress also relied heavily upon pre-war scientific discoveries and massive government organisation.",
+                    "There is compelling evidence that saving wounded soldiers drove remarkable innovation. Early in the war, shattered thigh bones killed roughly eighty per cent of victims through shock and blood loss during bumpy ambulance rides. Adopting the Thomas splint from late 1915 kept broken legs rigid and stretched, slashing mortality down to about twenty per cent. To defeat lethal gas gangrene caused by soil bacteria, surgeons perfected thorough wound debridement to cut out infected dead tissue alongside the Carrel-Dakin antiseptic method. Meanwhile, horrific shrapnel injuries to jaws and faces led Harold Gillies to establish Queen’s Hospital in Sidcup, pioneering tube-pedicle skin grafts and early plastic reconstruction so disfigured men could return home with dignity.",
+                    "However, wartime surgery could never have leapt forward without pre-war science already in place before 1914. Karl Landsteiner discovered human blood groups in 1901, allowing wartime doctors like Geoffrey Keynes and Oswald Robertson to add sodium citrate as an anti-clotting agent and operate stored blood depots ahead of the Battle of Cambrai in 1917. Similarly, Wilhelm Röntgen had discovered X-rays back in 1895; wartime urgency merely let Marie Curie and Allied engineers mount mobile X-ray machines inside vans near casualty clearing stations to pinpoint hidden shrapnel safely before opening wounds.",
+                    "A third essential factor was vast government funding and coordinated military organisation. In peacetime, rival hospitals frequently struggled for money and kept surgical discoveries isolated. During the war, the British Army built a continuous chain of evacuation linking regimental aid posts, casualty clearing stations, and base hospitals. Unlimited wartime budgets paid immediately for specialist centres, trained nurses, motor ambulances, and rapid medical conferences that spread successful methods straight across the Western Front.",
+                    "Overall, I largely agree with the statement. Pre-war discoveries like blood groups and X-rays supplied essential scientific building blocks, so war did not invent everything from scratch. Even so, the sheer scale of wounded soldiers requiring urgent care, powerfully backed by state budgets and army teamwork, forced surgical improvements forward far faster than peacetime ever could."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_medicine_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — 4HI1/02 Opt B2 (Interwar Advances & the NHS)",
+      "paper_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_3_paper.html",
+      "ms_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_medicine/igcse_edexcel_medicine_mock_3_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Section B Breadth Study: (a) 6 marks (compare BOTH named eras), (b) 8 marks (explain two distinct causes), and EITHER (c)(i) OR (c)(ii) 16 marks (three distinct aspects required for top Level 4). Candidates do not answer both (c)(i) and (c)(ii). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Option Question Set C — Penicillin, Immunisation, Welfare & Modern Healthcare (1918–c1948)",
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Explain Two Similarities/Differences (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_compare_6m",
+              "stem": "Explain two ways the treatment of infectious diseases in 1905 was different from treatment in 1948.",
+              "indicative_content": [
+                "Drug therapy in 1905: no mass antibiotics or sulphonamides existed, leaving pneumonia, blood poisoning, and wound infections treated mainly with rest and nursing.",
+                "Drug therapy in 1948: mass-produced penicillin, pioneered by Fleming, Florey, and Chain, plus sulphonamides cured deadly bacterial infections rapidly.",
+                "Cost and access in 1905: working-class families often delayed seeing paid doctors, and routine immunisation existed only for a few diseases.",
+                "Cost and access in 1948: nationwide diphtheria immunisation protected children, and the newly launched NHS gave free doctors, hospitals, and medicines to everyone.",
+                "Both named dates must be cited and contrasted directly in each comparison."
+              ],
+              "wagoll_paragraphs": [
+                "One major difference between 1905 and 1948 was the availability of mass-produced antibiotic drugs. In 1905, doctors lacked effective medicines to cure common bacterial killers like pneumonia, scarlet fever, or blood poisoning, relying mainly on bed rest and clean nursing. By 1948, building on Alexander Fleming’s 1928 discovery and Howard Florey and Ernst Chain’s wartime production from 1941, doctors routinely prescribed penicillin and sulphonamides to defeat deadly bacterial infections quickly and cheaply.",
+                "A second difference was who organised and paid for prevention and care. In 1905, poorer families frequently avoided expensive doctor fees, and vaccines covered only rare threats such as smallpox and rabies. By 1948, national immunisation campaigns protected children against diphtheria, while the new National Health Service offered free doctors, hospitals, and prescriptions based strictly on need rather than income."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Explain Two Causes (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_causes_8m",
+              "stem": "Explain two causes of the mass production of penicillin during the Second World War.",
+              "indicative_content": [
+                "Oxford research team: Howard Florey and Ernst Chain revisited Alexander Fleming’s 1928 paper in 1938 and devised purification methods.",
+                "Successful trials: penicillin cured infected mice in 1940 and improved policeman Albert Alexander in 1941 before supplies ran out.",
+                "Wartime urgency: Allied military leaders realised penicillin could save thousands of soldiers from deadly infected battle wounds.",
+                "British industrial limits: bombed, overstretched British factories prioritised munitions, prompting Florey to fly to the USA in 1941.",
+                "US government backing: federal grants funded pharmaceutical firms to brew penicillin in deep fermentation tanks, delivering billions of units by D-Day in June 1944."
+              ],
+              "wagoll_paragraphs": [
+                "One essential cause was the determined laboratory research of Howard Florey and Ernst Chain at Oxford University. Although Alexander Fleming discovered the penicillin mould killing bacteria in 1928, he struggled to purify stable quantities and moved onto other work after publishing his findings. In 1938, Florey and Chain rediscovered Fleming’s paper, assembled a skilled team, and developed reliable methods to extract pure penicillin. Their dramatic 1940 mouse experiments, followed by the partial recovery of policeman Albert Alexander in 1941 before supplies ran out, proved penicillin could genuinely defeat severe infections inside living bodies rather than merely inside dishes.",
+                "A second decisive cause was urgent Second World War demand backed by immense American industrial funding. British chemical firms stood stretched thin building weapons and vulnerable to German air raids, leaving little spare capacity for risky medical production. Flying to the United States in 1941, Florey persuaded government officials that penicillin would save thousands of wounded Allied troops from fatal sepsis. Backed by generous US federal grants, pharmaceutical companies pioneered deep-tank fermentation using corn-steep liquor, mass-producing billions of units in time for the D-Day landings in June 1944."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Breadth Essay: Answer EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2b_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘The Second World War did more than the First World War to advance medicine and public health between 1914 and 1948.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Mass production of penicillin and the Beveridge Report",
+                    "Trench surgery and blood banks in 1914–18"
+                  ],
+                  "indicative_content": [
+                    "Support statement: WWII government backing mass-produced penicillin in time for D-Day 1944, transforming both military and peacetime infection care worldwide.",
+                    "Support statement: evacuation exposed urban poverty, boosting support for the 1942 Beveridge Report and the launch of the NHS in July 1948.",
+                    "Counter-argument: WWI produced dramatic surgical advances including the Thomas splint, wound debridement, mobile X-ray vans, and Harold Gillies’ plastic surgery.",
+                    "Counter-argument: WWI enabled stored blood banks using sodium citrate in 1917, saving trauma victims long after 1918.",
+                    "Third aspect: peacetime interwar progress included Fleming’s 1928 penicillin discovery, diphtheria immunisation, and the 1929 Local Government Act upgrading hospitals.",
+                    "Verdict: largely agree—WWI transformed emergency surgery, yet WWII combined antibiotic medicine with universal NHS healthcare."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Both World Wars dramatically accelerated medical change between 1914 and 1948. The First World War drove impressive breakthroughs inside emergency surgery and blood transfusion, yet the Second World War achieved even broader lasting impact because mass-produced penicillin conquered lethal bacterial infections worldwide while wartime solidarity produced the National Health Service.",
+                    "Compelling evidence shows the Second World War advanced both drug treatment and public health planning further. US and British government funding enabled Howard Florey and Ernst Chain’s team to scale up penicillin into billions of doses by D-Day in June 1944, cutting deaths from infected wounds sharply and saving millions of peacetime civilians afterwards. On the home front, wartime evacuation shocked middle-class families who witnessed widespread poverty, lice, and poor nutrition among city children. That shared national experience built overwhelming support for William Beveridge’s 1942 report promising to defeat the Five Giants of want, disease, ignorance, squalor, and idleness, directly inspiring the Labour government to launch the universal NHS in July 1948.",
+                    "Nevertheless, the First World War delivered huge breakthroughs in frontline surgery and trauma care. Confronted by artillery injuries and mud-borne infection, doctors deployed the Thomas splint from late 1915, cutting thigh-fracture death rates sharply, alongside thorough wound debridement to curb gas gangrene. Harold Gillies pioneered reconstructive skin grafts at Sidcup, mobile X-ray vans located hidden shrapnel near the trenches, and sodium citrate blood banks launched at Cambrai in 1917 laid the foundations for modern emergency blood transfusion.",
+                    "A third crucial factor was steady peacetime progress during the interwar decades between 1919 and 1939. Alexander Fleming spotted penicillin mould at St Mary’s Hospital in 1928, scientists expanded diphtheria immunisation programmes protecting young children, and the 1929 Local Government Act ended the old Poor Law boards, bringing former workhouse infirmaries under elected county councils to improve hospital standards nationwide.",
+                    "Overall, I largely agree with the statement. First World War medicine achieved remarkable surgical and transfusion advances that still shape emergency trauma wards today. Yet the Second World War paired the life-saving antibiotic revolution with permanent universal welfare reform through Beveridge and the NHS, transforming daily health for every British citizen."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘Individual genius was more important than government action in improving medicine and public health between c1848 and c1948.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Pasteur, Koch, Lister and Fleming",
+                    "The 1875 Public Health Act, Liberal Reforms and the NHS"
+                  ],
+                  "indicative_content": [
+                    "Support statement: Snow mapped Broad Street cholera in 1854, Nightingale reformed nursing, and Pasteur proved Germ Theory in 1861.",
+                    "Support statement: Koch isolated killer microbes, Lister introduced antiseptics, Ehrlich created Salvarsan 606, and Fleming noticed penicillin in 1928.",
+                    "Counter-argument: governments passed compulsory laws including the 1875 Public Health Act, turning scientific ideas into clean water and sewers nationwide.",
+                    "Counter-argument: Liberal Social Reforms of 1906–14, WWII penicillin grants, and Aneurin Bevan’s 1948 NHS delivered cures and free care to millions.",
+                    "Third aspect: two World Wars plus expanding democracy in 1867, 1918, and 1928 forced politicians to fund urgent medicine and respond to voters.",
+                    "Verdict: disagree overall—individual brilliance unlocked scientific knowledge, but government laws and money delivered mass survival across Britain."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Across the century between c1848 and c1948, British health transformed dramatically as cholera faded, safe surgery emerged, and antibiotics conquered deadly infections. Brilliant individuals unlocked vital scientific truths inside laboratories and wards, yet government action proved even more decisive overall because only the state possessed the laws, taxation, and organisation required to bring those breakthroughs to millions of ordinary citizens.",
+                    "Individual researchers and reformers unmistakably ignited major turning points. In 1854 John Snow traced Soho’s cholera outbreak to contaminated pump water, while Florence Nightingale revolutionised nursing training and clean hospital design. In 1861 Louis Pasteur proved Germ Theory, giving Robert Koch the base to isolate specific bacteria causing anthrax, tuberculosis, and cholera. Joseph Lister applied germ science to pioneer carbolic acid antiseptics, Paul Ehrlich produced Salvarsan 606 in 1909, and Alexander Fleming spotted antibiotic penicillin mould in 1928. Without individual curiosity and persistence, governments would have had no effective treatments or theories to promote.",
+                    "However, laboratory discoveries changed very few lives until governments funded and enforced them nationally. Edwin Chadwick’s weak 1848 Public Health Act achieved little while voluntary, yet the compulsory 1875 Public Health Act forced every town council to supply pure water, drains, and medical officers. Equally, the Liberal Social Reforms of 1906 to 1914 introduced school meals, pensions, and National Insurance far beyond private charity’s reach. Fleming’s penicillin stayed a fragile curiosity for over a decade until British and US wartime governments backed Howard Florey and Ernst Chain with industrial grants. Above all, Aneurin Bevan and the Labour government overcame fierce resistance from doctors to launch the NHS in July 1948, guaranteeing free healthcare based on need.",
+                    "A third influential force was warfare combined with wider democracy. Both World Wars forced rapid state funding and coordinated medical teams, while giving working-class men and women the vote across 1867, 1918, and 1928 compelled politicians to deliver cleaner streets, immunisation, and fair hospitals.",
+                    "Overall, I disagree with the statement. Individual genius discovered what caused disease and how to combat it. Across the entire century to 1948, however, government action proved more important because state laws and funding converted laboratory ideas into sewers, pensions, mass-produced penicillin, and free NHS care that saved millions of lives."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

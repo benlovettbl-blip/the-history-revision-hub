@@ -2,65 +2,553 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 2 Mark Scheme &amp; Level 4 WAGOLLs — AQA 8145/2A/A</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="aqa_8145">
+  <meta name="hs-ms-unit" content="aqa_health_people">
+  <meta name="hs-ms-total-marks" content="44">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Hub Summative Mock Paper 2: Industrial Slums &amp; Cholera, Joseph Lister, Public Health &amp; Science — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-    * { box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 900px; }
-    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #1e3a5f; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #1e3a5f; text-transform: uppercase; }
-    .marks { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
-    .ladder { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 7px 10px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 13px; border-radius: 5px; font-size: 0.86rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 4px; }
-    @page { size: A4 portrait; margin: 12mm; }
-    @media print { body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a5f; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a5f;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #7f1d1d;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a5f;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a5f;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #7f1d1d;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a5f;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a5f;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a5f;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a5f; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #7f1d1d;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #7f1d1d;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a5f;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by AQA
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=aqa_health_people&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; AQA GCSE (9–1) History (8145)</div>
+        <h1>Hub Summative Mock Paper 2: Industrial Slums &amp; Cholera, Joseph Lister, Public Health &amp; Science — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Britain: Health and the people: c1000 to the present day &bull; Boundary: c1000–present</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">8145/2A/A</div>
+        <div class="ms-code-meta">44 Marks (40 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its September 1852 publication date. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.35rem;">Hub Summative Mock Paper 2 &mdash; AQA Paper 2A (8145/2A/A)</h1>
-    <div style="font-size: 0.86rem; color: #e2e8f0;">Britain: Health and the People, c1000–Present &bull; 40 + 4 SPaG = 44 Marks Total &bull; Industrial Slums &amp; Cholera (1852), Joseph Lister (1865), Medieval vs 19th-C Public Health &amp; Science</div>
-  </div>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 01 &bull; Source A Utility (“A Court for King Cholera” — Punch Magazine Engraving (John Leech, 25 September 1852))</span><span class="marks">8 Marks (AO3)</span></div>
-    <div class="stem">Study Source A. How useful is Source A to a historian studying public health problems in nineteenth-century industrial British towns? Explain your answer using Source A and your contextual knowledge.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic surface description or simple assertion. <strong>Level 2 (3–4m):</strong> Simple evaluation of content or provenance. <strong>Level 3 (5–6m):</strong> Developed evaluation combining content, provenance, and contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex evaluation of content, exact-date provenance (nature/origin/purpose), and contextual knowledge reaching a reasoned utility judgement (~230–275w).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Source A is exceptionally useful to a historian studying nineteenth-century urban public health because its dense visual details document the exact squalor that bred deadly epidemic disease across industrial Britain. In content, John Leech depicts barefoot slum children playing on a rotting dunghill beside an open drain, overcrowded multi-storey lodging houses crammed wall-to-wall with zero ventilation, a woman rummaging in street rubbish, and a funeral coffin being hauled down a narrow alley. From contextual knowledge, this accurately reflects how explosive factory migration packed working-class families into damp back-to-back housing where twenty or thirty homes shared one overflowing courtyard privy next to drinking wells—dragging Manchester labourers’ average life expectancy down to seventeen years and fuelling lethal cholera waves in 1831–32 (30,000 dead) and 1848–49 (53,000 dead).</p><p>The provenance of Source A deepens its analytical utility significantly. Published in the influential middle-class satirical magazine <em>Punch</em> on 25 September 1852, this engraving was far more than comic entertainment: its serious campaigning purpose was to shock wealthy, voting readers out of Victorian <em>laissez-faire</em> complacency by showing that the voluntary <strong>1848 Public Health Act</strong> had failed to clean Britain’s slums. Judging Source A strictly at its 1852 date reveals one clear limitation: although it captures surface filth brilliantly, it cannot show Dr John Snow’s 1854 Broad Street pump proof that polluted water—rather than foul-smelling miasma—carried cholera, nor the later triumph of Bazalgette’s London sewers and Disraeli’s compulsory 1875 Public Health Act.</p><p>Overall, Source A is highly useful primary evidence of both industrial slum realities and mid-Victorian press pressure for sanitary reform.</p></div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; John Leech, “A Court for King Cholera”, satirical engraving published in Punch magazine, 25 September 1852, following the 1848–49 cholera epidemic and the voluntary 1848 Public Health Act (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/aqa_health_people/l11_b2_king_cholera_punch_1852.jpg" alt="Source A"></div>
+          <div class="ms-src-text">Barefoot slum children play beside a large mound of rubbish and muck in a cramped brick court lined with laundry and lodging-house signs reading “GOOD BEDS.” and “LODGINGS FOR TRAVELLERS.” Crowded residents lean from open windows while a man carries a small coffin on his shoulder through the alley.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="01" data-rubric-key="aqa_8145.p2a_q1_utility_8m">
+      <div class="q-header">
+        <h2>Question 01 — Source A Utility (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3a/b: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Study Source A. How useful is Source A to a historian studying public health problems in nineteenth-century industrial British towns? Explain your answer using Source A and your contextual knowledge.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Source A) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic statements describing details from Source A or undeveloped assertions about provenance.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple evaluation of content or provenance with basic contextual support.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed evaluation explaining how content and/or provenance makes Source A useful with relevant context.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex evaluation integrating both content and specific provenance in context for a reasoned judgement on utility.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires BOTH content AND specific provenance linked to wider contextual knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Visual content: barefoot children play beside a rubbish mound beneath lodging signs reading “GOOD BEDS.” while a small coffin is carried past crowded windows.</li>
+            <li>Contextual link: reflects rapid factory urbanisation, back-to-back slums, shared privies near wells, low Manchester life expectancy, and 1831–49 cholera outbreaks.</li>
+            <li>Provenance and purpose: 25 September 1852 Punch engraving aimed at wealthy middle-class voters to attack laissez-faire and the weak voluntary 1848 Act.</li>
+            <li>Limits at September 1852: captures surface filth and miasma fears, yet predates John Snow’s 1854 Broad Street water proof and Bazalgette’s sewers.</li>
+            <li>Utility verdict: highly useful primary evidence of both real Victorian slum squalor and mid-century press pressure for public health reform.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">216 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A is extremely useful for showing the overcrowding and filth that drove epidemic disease in nineteenth-century industrial towns. In content, John Leech draws barefoot children playing on and beside a huge mound of rubbish, a ragged crossing sweeper, and a woman rummaging through filth below cramped tenements displaying “GOOD BEDS.” and “LODGINGS FOR TRAVELLERS.” Washing hangs overhead while a man carries a small coffin on his shoulder past onlookers crowded at open windows. From contextual knowledge, this matches how explosive factory migration packed families into damp back-to-back housing where twenty homes shared one overflowing courtyard privy beside drinking wells. Such conditions dragged Manchester labourers’ average life expectancy to seventeen years and fuelled lethal cholera epidemics killing 30,000 in 1831 to 1832 and 53,000 in 1848 to 1849.</p>
+            <p>The provenance strengthens its utility further. Published in the respected middle-class magazine Punch on 25 September 1852, it was intended not merely to amuse readers but to shock wealthy voters out of laissez-faire complacency, exposing why the voluntary 1848 Public Health Act had failed to clear Britain’s slums. Judged strictly at 1852, Source A cannot show Dr John Snow’s 1854 proof that polluted water carried cholera, Bazalgette’s later London sewers, or Disraeli’s compulsory 1875 Act. Overall, it is highly useful evidence of slum realities and middle-class reform pressure.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 02 &bull; Explain Significance (Part 3.1: Joseph Lister &amp; Antiseptic/Aseptic Surgery)</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">Explain the significance of Joseph Lister’s work in the development of surgery in Britain.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic biographical recall without analysing significance. <strong>Level 2 (3–4m):</strong> Simple explanation of one aspect of significance. <strong>Level 3 (5–6m):</strong> Developed explanation covering two+ aspects of significance with specific evidence. <strong>Level 4 (7–8m):</strong> Complex explanation analysing how significance changed over time (short-term impact/limits AND long-term legacy across centuries, ~240–280w).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Joseph Lister’s work was a decisive turning point in British surgery because it conquered post-operative wound infection—transforming James Simpson’s painless operations from a deadly hazard into life-saving medical care. In the short term, Lister solved the tragic paradox of the 1850s–1860s "Black Period of Surgery." Although chloroform (1847) ended surgical agony, deeper operations performed with unwashed hands and blood-stiffened coats caused hospital gangrene deaths to soar. Reading Louis Pasteur’s 1861 Germ Theory in Glasgow, Lister realised airborne microbes rotted wounds just as they soured beer. Testing sewage-clearing <strong>carbolic acid</strong> on eleven-year-old Jamie Greenlees’s crushed leg in August 1865, and introducing carbolic hand-washing, sterile catgut ligatures, and a brass carbolic mist spray, Lister slashed amputation mortality at Glasgow Royal Infirmary from 46% to 15% by 1867. Even so, his immediate adoption was slowed across the 1870s by fierce British opposition: carbolic mist burned and cracked surgeons’ hands, stung eyes, and relied on Germ Theory many senior doctors still doubted.</p><p>In the longer term, however, Lister’s antiseptic principle revolutionised operating rooms permanently. Once Robert Koch confirmed specific wound-sepsis bacteria in 1878, opposition crumbled and Lister’s chemical sprays evolved into germ-free <strong>aseptic operating theatres</strong> by 1900—combining Ernst von Bergmann’s steam autoclaves (1886), white-tiled washable rooms, boiled gowns, masks, and William Halsted’s rubber gloves (1889). By conquering infection alongside pain, Lister unlocked safe twentieth-century abdominal, chest, heart-transplant, and keyhole surgery.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="02" data-rubric-key="aqa_8145.p2a_q2_significance_8m">
+      <div class="q-header">
+        <h2>Question 02 — Explain Significance (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 2 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain the significance of Joseph Lister’s work in the development of surgery in Britain.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Significance Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic narrative or descriptive recall without explaining significance.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple explanation identifying one area of impact or short-term significance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed explanation analysing two or more aspects of significance directly tied to the prompt.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex explanation linking short-term impact at the time with broader long-term significance over time.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Weighted 75% AO2 — avoid chronological biography; analyse short-term and long-term significance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Short-term crisis solved: tackled the 1850s–60s Black Period of Surgery when painless chloroform operations still ended in deadly wound sepsis.</li>
+            <li>Pasteur link and method: applied 1861 Germ Theory to sewage-clearing carbolic acid on Jamie Greenlees in 1865, plus hand-washing, ligatures, and spray.</li>
+            <li>Measurable immediate impact: slashed amputation mortality at Glasgow Royal Infirmary from forty-six percent to fifteen percent by 1867.</li>
+            <li>Short-term resistance: many senior British surgeons resisted during the 1870s because carbolic mist blistered hands, stung eyes, and relied on disputed Germ Theory.</li>
+            <li>Long-term surgical legacy: evolved into germ-free aseptic theatres with steam autoclaves, tiled walls, and rubber gloves, enabling safe modern operations.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_significance_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">216 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>In the short term, Joseph Lister’s work was vital because it broke the deadly crisis known as the Black Period of Surgery. Although James Simpson’s 1847 chloroform ended pain during operations, surgeons operating deeper with unwashed hands and blood-stiffened coats accidentally carried fatal microbes into wounds, pushing infection deaths higher. After reading Louis Pasteur’s 1861 Germ Theory in Glasgow, Lister realised airborne germs rotted flesh just as they soured beer. In August 1865, he applied sewage-clearing carbolic acid to eleven-year-old Jamie Greenlees’s broken leg, then introduced carbolic hand-washing, sterilised catgut ligatures, and a brass carbolic spray. These steps cut amputation mortality at Glasgow Royal Infirmary from forty-six percent down to fifteen percent by 1867. Even so, British adoption remained uneven during the 1870s because harsh carbolic mist cracked surgeons’ skin, stung their eyes, and depended on a Germ Theory that older doctors initially rejected.</p>
+            <p>In the longer term, Lister permanently turned surgery from a risky last resort into safe modern medicine. Once Robert Koch identified specific sepsis bacteria in 1878, resistance collapsed and chemical antisepsis evolved into germ-free aseptic operating theatres by 1900, combining Ernst von Bergmann’s 1886 steam sterilisers, washable white-tiled walls, boiled gowns, and William Halsted’s 1889 rubber gloves. By conquering wound infection alongside pain, Lister made twentieth-century chest, transplant, and keyhole surgery possible.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 03 &bull; Compare Two Periods (Part 1.3 vs Part 3.3: Medieval Public Health vs Industrial Public Health (pre-1875))</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">Compare public health in medieval towns and early nineteenth-century industrial towns before 1875. In what ways were they similar?</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of one surface similarity/difference. <strong>Level 2 (3–4m):</strong> Simple comparison identifying one similarity/difference. <strong>Level 3 (5–6m):</strong> Developed explanation of two explicit comparisons with factual detail. <strong>Level 4 (7–8m):</strong> Complex explanation of two thematic comparisons anchored in the broader historical context of both eras (~230–270w).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>One major similarity between medieval towns and industrial British cities before 1875 lay in the <strong>combination of severe overcrowding, open sewage, and contaminated drinking water</strong>. Inside walled medieval cities like London and York, citizens dumped household slop and butchers’ offal beside shallow wells and polluted streams. Nearly five centuries later, industrial boomtowns like Manchester and Soho packed rural migrants into damp back-to-back tenements where thirty houses shared one overflowing privy next to communal water pumps—leaving labourers’ life expectancy around seventeen years and fuelling lethal cholera outbreaks in 1831–54.</p><p>A second clear similarity lay in <strong>government hesitation and misplaced trust in miasma before scientific consensus</strong>. Medieval town councils issued temporary ordinances such as the 1388 Statute of Cambridge that crumbled without local tax enforcement, just as early Victorian MPs clung to <em>laissez-faire</em> and kept the 1848 Public Health Act voluntary—sacking Edwin Chadwick in 1854. Because neither medieval aldermen nor Chadwick before Pasteur’s 1861 Germ Theory understood waterborne microbes, effective compulsory sanitation was repeatedly delayed in both eras.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="03" data-rubric-key="aqa_8145.p2a_q3_compare_8m">
+      <div class="q-header">
+        <h2>Question 03 — Compare Two Periods (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Compare public health in medieval towns and early nineteenth-century industrial towns before 1875. In what ways were they similar?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Compare Two Events Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic claim of similarity or difference, or separate descriptions with no comparison.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple comparison developing one similarity or difference directly (capped at 4/8).</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed comparison explaining two explicit similarities or differences across both periods.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex comparison developing two thematic points anchored in the broader context of both eras.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Only one developed similarity or difference caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Similarity 1: severe urban overcrowding, open human and animal waste, and drinking wells contaminated by nearby cesspits or river sewage.</li>
+            <li>Period details 1: medieval London and York piled butchers’ offal near shallow wells, while 1840s Manchester packed thirty homes around one shared privy.</li>
+            <li>Similarity 2: weak central enforcement and reluctant local taxpayers left reform acts temporary or voluntary rather than compulsory nationwide.</li>
+            <li>Period details 2: medieval 1388 Statute of Cambridge lacked inspectors, just as Britain’s 1848 Public Health Act stayed voluntary under laissez-faire.</li>
+            <li>Scientific context: widespread belief in miasma before Germ Theory gained acceptance delayed clean-water and sewerage engineering in both periods.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_compare_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">203 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major similarity between medieval towns and industrial British cities before 1875 was the deadly combination of overcrowding, open sewage, and polluted drinking water. Inside walled medieval towns such as London and York, residents dumped household slop and butchers’ offal into narrow streets beside shallow wells and foul rivers. Nearly five centuries later, industrial boomtowns like Manchester and Leeds packed rural migrants into damp back-to-back tenements where twenty or thirty houses shared one overflowing courtyard privy directly beside communal water pumps. Although factory towns were far larger and more densely packed, untreated waste poisoned drinking supplies in both eras, helping fuel lethal medieval epidemics and repeated Victorian cholera waves between 1831 and 1854.</p>
+            <p>A second clear similarity was hesitant government action caused by limited taxation and misplaced faith in miasma. Medieval town councils struggled to enforce royal orders such as the 1388 Statute of Cambridge because they lacked paid inspectors or steady local taxes. Likewise, early Victorian MPs clung to laissez-faire economics, leaving the 1848 Public Health Act purely voluntary and dismissing Edwin Chadwick in 1854 when ratepayers resisted spending. Because neither medieval aldermen nor Victorian ministers before Pasteur’s 1861 Germ Theory understood waterborne microbes, compulsory clean-water reform stalled repeatedly across both eras.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 04 &bull; 7-Factor Evaluation Essay (AQA 7-Factor Synoptic Essay: Science &amp; Technology)</span><span class="marks">16 Marks + 4 SPaG</span></div>
-    <div class="stem">Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors.</div>
-    <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple, general narrative on medical progress. <strong>Level 2 (5–8m):</strong> Explains named factor clearly. <strong>Level 3 (9–12m):</strong> Developed evaluation of named factor plus alternative AQA factor(s) across eras. <strong>Level 4 (13–16m):</strong> Complex evaluation of named factor + alternative AQA factor(s) across 2+ chronological eras, explicit interaction links between factors, and a sustained overall judgement (~460–560w).<br><strong>SPaG (0–4 Marks):</strong> Threshold (1m): reasonable accuracy; Intermediate (2–3m): considerable accuracy; <strong>High Performance (4m): consistent spelling, punctuation, grammar, and precise medical terminology throughout.</strong></div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div><p><strong>Science and Technology</strong> has been the single most powerful engine of medical breakthrough in Britain since c1000—because only scientific instruments and experimental method could expose the invisible causes of disease and invent genuine cures—yet scientific discoveries consistently depended on <strong>Role of the Individual</strong>, <strong>Government</strong>, and <strong>War</strong> to transform everyday British survival. Throughout the medieval era (c1000–c1500), the lack of printing presses and microscopes left physicians trapped inside Hippocrates’s Four Humours, Galen’s Theory of Opposites, astrology, and miasma. The first scientific turning point arrived in the Renaissance when Gutenberg’s printing press circulated Andreas Vesalius’s accurate human dissections (1543), mechanical water pumps inspired William Harvey’s proof of blood circulation (1628), and the 1660 Royal Society and early compound microscopes (Robert Hooke’s 1665 <em>Micrographia</em>) championed repeatable experiments over ancient authority.</p><p>In the nineteenth and twentieth centuries, Science and Technology delivered total transformation across disease, surgery, and diagnosis. High-magnification Victorian microscopes enabled <strong>Louis Pasteur</strong> to prove <strong>Germ Theory (1861)</strong> with swan-neck flasks and <strong>Robert Koch</strong> to isolate anthrax, TB (1882), and cholera (1883) on agar—directly unlocking Joseph Lister’s carbolic acid (1865), Ernst von Bergmann’s steam autoclaves (1886), sterile aseptic theatres, and Paul Ehrlich’s chemical magic bullet <strong>Salvarsan 606 (1909)</strong>. After 1945, X-ray crystallography, physics, and computing produced the 1953 DNA double helix (Rosalind Franklin, Crick, Watson), the Human Genome Project (2003), Sir Godfrey Hounsfield’s 1971 CT scanner, MRI magnets, targeted radiation therapy, cyclosporine organ transplants, and tremor-free robotic keyhole surgery.</p><p>Nevertheless, Science and Technology never operated in a vacuum. First, pioneering <strong>Individuals</strong> and <strong>Chance</strong> frequently opened doors before scientific explanations existed: Edward Jenner proved safe cowpox vaccination in 1796 sixty years before Germ Theory, Dr John Snow mapped Soho’s 1854 Broad Street pump without seeing cholera bacteria, and Alexander Fleming spotted penicillin mould by chance in 1928 before Oxford’s Florey, Chain, and Heatley purified it (1940). Second, <strong>War</strong> dramatically accelerated technological scaling—turning Landsteiner’s blood groups into Oswald Robertson’s 1917 WWI blood banks and pushing $80 million in US wartime loans to mass-produce 2.3 million penicillin doses for D-Day (1944). Third, <strong>Government</strong> was essential to enforce and fund science for ordinary Britons: passing the 1853 compulsory Vaccination Act, the compulsory 1875 Public Health Act, the 1968 Medicines Act after thalidomide, and Aneurin Bevan’s universal <strong>National Health Service (1948)</strong>.</p><p>In conclusion, Science and Technology has indeed been the main factor driving medical progress since c1000: without Germ Theory, anaesthetics, antibiotics, DNA, and modern scanners, neither governments nor armies could conquer deadly disease. Yet science always relied on bold Individuals to discover, War to accelerate, and Government to deliver its benefits to every citizen.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="04" data-rubric-key="aqa_8145.p2a_q4_factors_16m_spag">
+      <div class="q-header">
+        <h2>Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 8 marks • AO2: 8 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Thematic Factors Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Basic description of the named factor with minimal explanation across time.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Simple explanation covering the named factor or listing factors descriptively.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Developed explanation weighing the named factor against rival factors across time with a reasoned judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Complex evaluation weaving links between factors across at least two specification eras to sustain a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Carries +4 SPaG marks. Full Level 4 requires examples from at least two chronological eras with factor interactions woven throughout.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or performance does not reach the threshold standard for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: reasonably accurate spelling and punctuation; rules of grammar used with some control and a limited range of specialist terms.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: considerable accuracy in spelling and punctuation; effective control of grammar and a good range of specialist historical terms.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: consistent accuracy in spelling and punctuation; sustained control of grammar and a wide range of specialist terms used precisely.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Pre-scientific limits and Renaissance shift: medieval Four Humours persisted until printing spread Vesalius 1543, pumps inspired Harvey 1628, and Hooke’s 1665 microscope.</li>
+            <li>Nineteenth-century breakthrough: microscopes powered Pasteur’s 1861 Germ Theory and Koch’s agar cultures, unlocking Lister 1865, autoclaves 1886, and Salvarsan 606.</li>
+            <li>Post-1945 modern science: X-ray crystallography aided 1953 DNA, followed by 1971 CT scanners, MRI magnets, Human Genome 2003, and robotic keyhole surgery.</li>
+            <li>Individuals and Chance link: Jenner’s 1796 vaccine, Snow’s 1854 pump map, and Fleming’s 1928 mould preceded full scientific explanation.</li>
+            <li>War and Government link: WWI scaled blood banks, WWII US loans mass-produced penicillin, and 1875, 1948 NHS, and 1968 Acts delivered care.</li>
+            <li>Sustained judgement: science and technology proved the primary driver by exposing real causes and cures, though individuals, war, and government scaled delivery.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_factors_16_spag" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">362 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Science and technology has been the main factor driving medical progress in Britain since c1000 because only scientific tools and experiments could reveal the real causes of disease and create genuine cures. Throughout the medieval era, without printing presses or reliable microscopes, physicians stayed trapped inside Hippocrates’s Four Humours, Galen’s Theory of Opposites, and astrology. That changed during the Renaissance when Gutenberg’s printing press spread Andreas Vesalius’s accurate anatomy books in 1543, mechanical water pumps inspired William Harvey’s 1628 proof of blood circulation, and the 1660 Royal Society backed repeatable experiments alongside Robert Hooke’s 1665 microscope.</p>
+            <p>In the nineteenth and twentieth centuries, science and technology delivered sweeping transformation across prevention, surgery, and diagnosis. Stronger Victorian lenses allowed Louis Pasteur to prove Germ Theory in 1861 and Robert Koch to isolate anthrax, tuberculosis, and cholera bacteria on solid agar. Those discoveries unlocked Joseph Lister’s carbolic acid in 1865, Ernst von Bergmann’s steam sterilisers in 1886, aseptic theatres, and Paul Ehrlich’s 1909 Salvarsan 606 magic bullet. After 1945, physics, computing, and X-ray crystallography produced the 1953 DNA double helix, Sir Godfrey Hounsfield’s 1971 CT scanner, MRI imaging, the 2003 Human Genome Project, organ transplants, and keyhole surgery.</p>
+            <p>Even so, science and technology always worked closely alongside other factors. Pioneering individuals and chance repeatedly made vital leaps before full laboratory proof existed: Edward Jenner tested cowpox vaccination in 1796 sixty years before Germ Theory, Dr John Snow mapped Soho’s 1854 cholera pump without seeing bacteria, and Alexander Fleming spotted penicillin mould by chance in 1928 before Oxford scientists Florey, Chain, and Heatley purified it in 1940. War then accelerated application, turning blood groups into 1917 battlefield blood banks and funding 2.3 million penicillin doses for D-Day. Finally, government converted laboratory breakthroughs into everyday survival through the compulsory 1853 Vaccination Act, the 1875 Public Health Act, the universal 1948 National Health Service, and the 1968 Medicines Act.</p>
+            <p>In conclusion, science and technology was the main factor in developing British medicine since c1000. Without Germ Theory, antibiotics, DNA research, and modern scanners, neither governments nor armies could conquer deadly disease. Nevertheless, bold individuals initiated breakthroughs, wars accelerated production, and government laws delivered scientific medicine to every citizen.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <footer style="text-align: center; font-size: 0.72rem; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 8px;">
-    <strong>Independent Practice Paper &bull; Not endorsed by AQA.</strong> AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
-  </footer>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to AQA GCSE History 8145) • Not affiliated with or endorsed by AQA.
+    </footer>
+  </div>
 </body>
 </html>

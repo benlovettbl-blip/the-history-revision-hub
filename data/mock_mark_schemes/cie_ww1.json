@@ -1,0 +1,209 @@
+{
+  "unit_id": "cie_ww1",
+  "board": "cie_0470",
+  "option_code": "0470/0977",
+  "unit_title": "The First World War, 1914–18",
+  "spec_boundary": "1914–18",
+  "mocks": [
+    {
+      "id": "cie_ww1_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — Paper 1 Sec B (Focuses 1–2): Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+      "paper_html": "public/units/cie_ww1/mocks/cie_ww1_mock_1_paper.html",
+      "ms_html": "public/units/cie_ww1/mocks/cie_ww1_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_ww1/cie_ww1_mock_1_markscheme.pdf",
+      "total_marks": 20,
+      "spag_marks": 0,
+      "time_label": "40 minutes",
+      "marking_overview": "Total is 20 marks (0 SPaG marks on Cambridge IGCSE History). Part (a) is point-marked for factual recall (AO1). Part (b) requires two distinct explained causes linking directly to the prompt (AO1 + AO2). Part (c) requires balanced explanation of both sides and a supported judgement evaluating 'how far' (AO1 + AO2).",
+      "sections": [
+        {
+          "heading": "Question 1 (Focus 2): Gallipoli, Middle East, Colonies & Imperial Troops (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1(a)",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe the role of the Arab Revolt and T. E. Lawrence in the Middle East campaign.",
+              "indicative_content": [
+                "Launched in June 1916 after Britain encouraged Arab leaders to rise against Ottoman rule with promises of independence.",
+                "British liaison officer T. E. Lawrence worked closely alongside Emir Faisal to coordinate fast desert guerrilla warfare.",
+                "Arab fighters repeatedly blew up tracks, bridges, and supply trains along the strategic Hejaz railway line.",
+                "Guerrilla raids tied down thousands of Ottoman troops guarding transport routes instead of fighting on the main front.",
+                "Helped Allied forces capture Aqaba in 1917, Jerusalem in December 1917, and Damascus in October 1918."
+              ],
+              "wagoll_paragraphs": [
+                "In 1916, Britain backed the Arab Revolt by promising Arab leaders independence if they rose up against Ottoman rule. British officer T. E. Lawrence worked alongside Emir Faisal to lead fast camel-back guerrilla raids across the desert. Arab fighters destroyed tracks, bridges, and supply trains along the vital Hejaz railway, tying down thousands of Ottoman troops. Their disruption aided General Allenby’s capture of Aqaba and Jerusalem in 1917 and Damascus in October 1918."
+              ]
+            },
+            {
+              "q_id": "1(b)",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did Allied commanders launch the attack on Gallipoli in 1915?",
+              "indicative_content": [
+                "Winston Churchill and Allied leaders sought to break the bloody stalemate gripping trenches on the Western Front.",
+                "Forcing the Dardanelles aimed to seize Constantinople and knock the Ottoman Empire rapidly out of the war.",
+                "A southern victory might encourage Balkan states such as Greece and Bulgaria to join the Allied side.",
+                "Opening the Dardanelles would provide an ice-free sea route through the Black Sea to supply Russia.",
+                "Russia desperately lacked shells, rifles, and modern equipment because northern ports froze over during winter months."
+              ],
+              "wagoll_paragraphs": [
+                "First, Allied leaders such as Winston Churchill wanted a strategic way to break the deadly stalemate on the Western Front. By pushing warships and troops through the Dardanelles strait, they hoped to capture Constantinople and knock the Ottoman Empire out of the war. Opening this new southern front was also meant to draw German and Austro-Hungarian forces away from France and Belgium and persuade nearby Balkan states to join the Allies.",
+                "Second, the Allies urgently needed a reliable, year-round sea supply route to assist Russia on the Eastern Front. Russian armies faced critical shortages of artillery shells, rifles, and medical supplies, while northern ports like Arkhangelsk froze solid every winter. Forcing the Dardanelles would let Allied cargo ships sail safely into the Black Sea to keep Russia fighting effectively."
+              ]
+            },
+            {
+              "q_id": "1(c)",
+              "q_label": "Question 1(c) — How Far Do You Agree? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘Poor planning by Allied commanders was more to blame than Ottoman resistance for the failure at Gallipoli.’ How far do you agree?",
+              "indicative_content": [
+                "Allied planning: March 1915 naval assault failed against hidden mines, losing three battleships and warning Ottoman defenders.",
+                "Allied landings: April 1915 amphibious assault suffered outdated maps, poor coordination, and currents landing ANZACs at wrong beaches.",
+                "Allied logistics: inadequate drinking water, medical supplies, and sanitation caused rampant dysentery, heat exhaustion, and fly plagues.",
+                "Ottoman resistance: Mustafa Kemal rallied troops swiftly to seize and hold high cliffs overlooking the narrow Allied beachheads.",
+                "Ottoman strength: accurate artillery and machine-gun fire sealed Allied soldiers near the sea, inflicting over 250,000 casualties.",
+                "Weighed judgement: Allied mistakes handed the Ottomans vital time and high ground, making poor planning the primary cause."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, serious Allied planning blunders undermined the Gallipoli campaign from the very beginning. In March 1915, British and French warships attempted to force the Dardanelles strait alone, losing three battleships to hidden sea mines and giving Ottoman commanders clear warning to fortify the peninsula. When Allied land forces arrived a month later in April 1915, outdated maps, weak coordination, and strong currents carried Australian and New Zealand troops onto the wrong narrow beaches at Anzac Cove beneath steep cliffs. Commanders then failed to organise reliable supplies of fresh drinking water, shells, or medical evacuation, allowing heat, flies, and severe dysentery to weaken already exhausted units trapped in shallow trenches.",
+                "On the other hand, determined and skilful Ottoman resistance proved decisive in trapping the invading armies. Having used the March warning to rush reinforcements and dig deep defences under German adviser Liman von Sanders, Ottoman soldiers fought fiercely for their homeland. Commander Mustafa Kemal famously ordered his troops to hold the crucial high ridges overlooking the beaches at all costs. From those dominant positions, Ottoman riflemen, machine-gunners, and heavy artillery poured deadly fire onto every uphill Allied attack, inflicting over 250,000 Allied casualties before the quiet evacuation ended in January 1916.",
+                "Overall, I largely agree with the statement. Ottoman troops fought bravely and exploited steep natural terrain with skill, yet poor Allied planning was more to blame because the premature naval attack threw away surprise and poor coordination landed soldiers beneath fortified cliffs they could never capture."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cie_ww1_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — Paper 1 Sec B (Focuses 3–4): German Home Front: Blockade, Turnip Winter & Hardship",
+      "paper_html": "public/units/cie_ww1/mocks/cie_ww1_mock_2_paper.html",
+      "ms_html": "public/units/cie_ww1/mocks/cie_ww1_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_ww1/cie_ww1_mock_2_markscheme.pdf",
+      "total_marks": 20,
+      "spag_marks": 0,
+      "time_label": "40 minutes",
+      "marking_overview": "Total is 20 marks (0 SPaG marks on Cambridge IGCSE History). Part (a) is point-marked for factual recall (AO1). Part (b) requires two distinct explained causes linking directly to the prompt (AO1 + AO2). Part (c) requires balanced explanation of both sides and a supported judgement evaluating 'how far' (AO1 + AO2).",
+      "sections": [
+        {
+          "heading": "Question 1 (Focus 3): German Home Front: Blockade, Turnip Winter & Hardship (20 Marks)",
+          "questions": [
+            {
+              "q_id": "1(a)",
+              "q_label": "Question 1(a) — Recall & Describe (4 Marks)",
+              "rubric_key": "cie_0470.p1a_describe_4m",
+              "stem": "Describe the ersatz foods and substitutes German civilians used because of wartime shortages.",
+              "indicative_content": [
+                "British naval blockade stopped food imports, forcing shops to stock ersatz, or artificial substitute, goods.",
+                "During the Turnip Winter of 1916–17, cattle turnips replaced potatoes in soups, mash, soggy bread, and roasted coffee.",
+                "Bakers stretched scarce wheat flour with sawdust, chalk, and mashed potato peelings in wartime war-bread.",
+                "Civilians brewed drinks from roasted acorns, barley, or tree bark because real coffee and tea vanished.",
+                "Factories spun stinging nettles and paper fibres into substitute cloth as rations dropped near 1,000 calories daily."
+              ],
+              "wagoll_paragraphs": [
+                "Because Britain’s naval blockade cut off food imports, German households relied heavily on ersatz, or substitute, products. During the Turnip Winter of 1916–17, families boiled cattle turnips for soup, mashed them like potatoes, baked them into heavy bread, and roasted them as coffee. Bakers stretched scarce flour with sawdust and potato peelings, drinkers used roasted acorns, and mills spun stinging nettles into cloth as daily urban rations plunged toward 1,000 calories."
+              ]
+            },
+            {
+              "q_id": "1(b)",
+              "q_label": "Question 1(b) — Explain Why (6 Marks)",
+              "rubric_key": "cie_0470.p1b_explain_6m",
+              "stem": "Why did serious strikes and protests break out inside Germany during 1917 and 1918?",
+              "indicative_content": [
+                "Extreme hunger caused by the Allied naval blockade drove urban rations near 1,000 calories daily as armies took priority food.",
+                "Conscription of coal miners and prioritising weapons trains left city flats freezing during severe winter fuel shortages.",
+                "Resentment grew sharply because wealthy Germans could still afford scarce meat, butter, and eggs on the black market.",
+                "Generals Hindenburg and Ludendorff exercised near-dictatorial military rule while censorship hid rising frontline losses.",
+                "War-weariness sparked mass protests, peaking when roughly one million munitions workers struck in January 1918 demanding bread and peace."
+              ],
+              "wagoll_paragraphs": [
+                "First, severe hunger and freezing living conditions drove exhausted workers past endurance. The Royal Navy’s blockade cut off vital imports, while the German army claimed first share of meat, grain, and fats, pushing urban rations close to 1,000 calories a day. Conscripting coal miners and using railways to move munitions left city apartments unheated through bitter winters. Seeing wealthy citizens bypass queues through the black market turned private misery into fierce public anger and workplace protests.",
+                "Second, political frustration grew rapidly against military rule and a seemingly endless war. By 1917, Generals Hindenburg and Ludendorff dominated government policy while censored newspapers continued promising victory despite staggering casualty lists. Ordinary workers stopped believing official claims and demanded democratic voting rights and peace, culminating in the January 1918 strike involving roughly one million metal and munitions workers across German cities."
+              ]
+            },
+            {
+              "q_id": "1(c)",
+              "q_label": "Question 1(c) — How Far Do You Agree? (10 Marks)",
+              "rubric_key": "cie_0470.p1c_agree_10m",
+              "stem": "‘The Turnip Winter of 1916–17 did more than military losses to shatter civilian morale inside Germany.’ How far do you agree?",
+              "indicative_content": [
+                "Turnip Winter impact: wet blight destroyed the autumn 1916 potato harvest just before bitter frost and severe coal shortages hit.",
+                "Health collapse: eating cattle turnips and sawdust bread left civilians weak against rickets, pneumonia, and tuberculosis.",
+                "Civilian deaths: malnutrition contributed to an estimated 420,000 to 760,000 excess German civilian deaths across the war.",
+                "Military losses: letters from trenches describing catastrophic casualties at Verdun and the Somme contradicted censored newspaper victories.",
+                "1918 crisis: January strikes, summer Spanish flu deaths, and failed Spring Offensive advances convinced civilians defeat was certain.",
+                "Weighed judgement: military defeat ended hopes of victory in late 1918, yet the Turnip Winter broke everyday trust much earlier."
+              ],
+              "wagoll_paragraphs": [
+                "On the one hand, the Turnip Winter of 1916–17 directly struck ordinary German families inside their own kitchens and homes. Cold, wet weather ruined the autumn 1916 potato crop through blight right before freezing temperatures cut coal deliveries to city flats. Forced to eat cattle turnips, sawdust bread, and acorn coffee while waiting hours in icy queues, civilians suffered exhaustion, cold, and deepening despair. Long-term malnutrition severely weakened immunity to rickets, tuberculosis, and pneumonia, helping cause an estimated 420,000 to 760,000 excess civilian deaths over the course of the war. Watching children starve while wealthy profiteers bought food on the black market rapidly destroyed faith in Kaiser Wilhelm II’s government.",
+                "On the other hand, mounting military losses and late-war disasters were also powerful blows to civilian morale. Soldiers wrote bleak letters home describing relentless slaughter at Verdun and the Somme, acute supply failures, and dwindling reserves, directly contradicting censored newspapers that boasted of imminent victory. That loss of trust erupted in the January 1918 munitions strikes involving roughly one million workers, worsened by the deadly Spanish flu epidemic sweeping underfed cities that summer. When Germany’s final 1918 advances collapsed into constant retreat, civilians realised their years of hunger had achieved nothing.",
+                "Overall, I largely agree with the statement. Battlefield defeat in late 1918 finally proved the war could not be won, yet the Turnip Winter shattered everyday civilian morale much earlier by destroying basic health, warmth, and trust in the Kaiser’s leadership long before the army retreated."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cie_ww1_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — Paper 4 Alternative to Coursework: Collapse of Germany & Naval Blockade, 1914–18",
+      "paper_html": "public/units/cie_ww1/mocks/cie_ww1_mock_3_paper.html",
+      "ms_html": "public/units/cie_ww1/mocks/cie_ww1_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/cie_ww1/cie_ww1_mock_3_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Cambridge IGCSE History Paper 4). Part (a) assesses a tightly focused, logically sequenced factual account (AO1, 15m). Part (b) assesses multi-facet evaluation with a substantiated overall judgement (AO2, 25m; single-facet responses cap at Level 3, max 15/25).",
+      "sections": [
+        {
+          "heading": "Paper 4 Alternative to Coursework — The First World War, 1914–18 (40 Marks)",
+          "questions": [
+            {
+              "q_id": "1(a)",
+              "q_label": "Part (a) — Write an Account (AO1, 15 Marks)",
+              "rubric_key": "cie_0470.p4a_account_15m",
+              "stem": "Write an account of the events that led to Germany’s military collapse, the Kiel Mutiny and the November 1918 Armistice.",
+              "indicative_content": [
+                "March–July 1918 Spring Offensive: German stormtroopers broke lines early yet overstretched supplies and stopped at the Marne.",
+                "Fresh US troops reinforced tired Allied armies, tipping manpower decisively against exhausted German divisions by summer 1918.",
+                "Hundred Days counter-offensive opened on 8 August 1918 at Amiens, Ludendorff’s Black Day of the German Army, forcing continuous retreat.",
+                "Germany’s allies surrendered: Bulgaria in September, the Ottoman Empire in late October, and Austria-Hungary in early November.",
+                "Late October 1918 Kiel Mutiny: sailors refused a final suicide sortie, forming revolutionary councils spreading rapidly across German ports.",
+                "Kaiser Wilhelm II abdicated on 9 November and fled to Holland; the new republic signed the Compiègne Armistice on 11 November."
+              ],
+              "wagoll_paragraphs": [
+                "Germany’s military collapse unfolded rapidly during 1918 after the failure of General Erich Ludendorff’s final Spring Offensive. Starting in March 1918, elite stormtroopers used surprise artillery barrages and rapid infiltration tactics to smash Allied trenches, pushing within striking distance of Paris by June. Yet German supply lines stretched far too thinly, elite units suffered devastating casualties, and the arrival of fresh American troops halted the exhausted advance at the Second Battle of the Marne in July.",
+                "In August 1918, the Allies responded with the decisive Hundred Days counter-offensive. On 8 August, which Ludendorff termed the Black Day of the German Army, British, Canadian, and Australian forces supported by tanks, aircraft, and accurate artillery broke through near Amiens. Thousands of demoralised German soldiers surrendered, forcing continuous retreat back toward the German frontier. At the same time, Germany’s allies collapsed around it: Bulgaria signed an armistice in September, the Ottoman Empire surrendered at the end of October, and Austria-Hungary broke apart in early November.",
+                "Accepting military defeat was inevitable, Ludendorff urged Germany’s civilian leaders to request peace based on President Wilson’s Fourteen Points, hoping a democratic cabinet would win softer terms. When German naval admirals secretly ordered the High Seas Fleet out for a final suicidal battle against the Royal Navy in late October 1918, sailors at Wilhelmshaven and Kiel mutinied rather than die pointlessly. Taking over ports, mutinous sailors and factory workers established revolutionary councils that spread swiftly to Munich, Hamburg, and Berlin. Facing nationwide strikes and internal revolution, Kaiser Wilhelm II abdicated on 9 November and fled to Holland. Two days later, representatives of the new German republic signed the Armistice inside a railway carriage at Compiègne, ending fighting on 11 November 1918."
+              ]
+            },
+            {
+              "q_id": "1(b)",
+              "q_label": "Part (b) — Discuss Extent / Impact (AO2, 25 Marks)",
+              "rubric_key": "cie_0470.p4b_discuss_25m",
+              "stem": "Discuss the importance of the Allied naval blockade and home-front shortages in causing Germany’s defeat in 1918.",
+              "indicative_content": [
+                "Blockade strangulation: Royal Navy shut sea lanes from 1914, cutting off imports of grain, fertiliser, rubber, oil, and raw materials.",
+                "Home-front hardship: Turnip Winter starvation and severe malnutrition weakened immunity against the 1918 Spanish flu, killing hundreds of thousands.",
+                "Industrial and political strain: shortages curtailed munitions quality and sparked January 1918 strikes plus the revolutionary Kiel Mutiny.",
+                "Battlefield defeat: Ludendorff’s failed Spring Offensive burnt through Germany’s remaining reserves before the Hundred Days retreat.",
+                "Allied superiority: over one million US troops landed by summer 1918, paired with combined-arms tanks, aircraft, artillery, and infantry.",
+                "Isolation of Central Powers: surrender of Bulgaria, Ottomans, and Austria-Hungary exposed Germany’s southern flank and ended any hope of resistance."
+              ],
+              "wagoll_paragraphs": [
+                "The Allied naval blockade and acute home-front shortages played a vital role in eroding Germany’s ability to sustain total war by 1918. From 1914 onwards, the Royal Navy tightly restricted sea lanes, blocking imports of food, chemical fertiliser, rubber, oil, and metals vital for both agriculture and munitions. By the bitter Turnip Winter of 1916 and 1917, city rations dropped toward starvation levels, forcing families onto cattle turnips and ersatz bread. Chronic malnutrition weakened resistance to the 1918 Spanish flu epidemic, contributing to hundreds of thousands of excess civilian deaths across the war. Just as importantly, shortages of steel, oil, and rubber slowed artillery repairs and transport, while bitter hunger drove one million workers onto strike in January 1918 and fed the revolutionary fury behind the Kiel Mutiny that toppled the Kaiser.",
+                "Even so, home-front hardship alone did not break the German army in France and Belgium. Battlefield defeat proved equally decisive during the summer and autumn of 1918. Ludendorff’s gamble on the Spring Offensive exhausted Germany’s best stormtroopers and left thinly held trenches exposed to attack. Meanwhile, American entry transformed the balance of power: over one million fresh United States troops had landed by summer 1918, rising past two million by November, supplying enormous manpower just as Germany ran out of recruits. Superior Allied combined-arms coordination linking tanks, aircraft, accurate creeping barrages, and infantry smashed through German defences during the Hundred Days offensive, proving defeat occurred decisively at the front as well as at home.",
+                "The collapse of Germany’s coalition partners further accelerated defeat in autumn 1918. Once Bulgaria signed an armistice in September, followed rapidly by the Ottoman Empire and Austria-Hungary, Germany lost vital grain and oil links through the Balkans and stood completely isolated against Allied advances from the south. This strategic collapse forced military commanders themselves to admit resistance was hopeless before civilian politicians ever signed the Armistice.",
+                "Overall, the Allied naval blockade and home-front shortages were highly important because they starved the war economy, shattered public morale, and sparked the domestic revolution that prevented Germany from continuing a desperate defence into 1919. Yet they did not win the war single-handedly. Decisive Allied military superiority, fresh American manpower, and the collapse of Germany’s allies worked directly alongside the blockade, making home-front exhaustion and battlefield defeat inseparable causes of Germany’s surrender in November 1918."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "unit_id": "aqa_america_opportunity",
+  "board": "aqa_8145",
+  "option_code": "8145/1A/D",
+  "unit_title": "America, 1920–1973: Opportunity and inequality",
+  "spec_boundary": "1920–1973",
+  "mocks": [
+    {
+      "id": "aqa_america_opportunity_mock_1",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 1: 1920s Women, Great Depression, Post-War Affluence & Economic Boom",
+      "paper_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.html",
+      "ms_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.",
+      "sections": [
+        {
+          "heading": "Section A — Interpretations (Questions 01–03, 16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Interpretation A",
+              "provenance": "New York Magazine Feature (1926) — Adapted from a 1926 lifestyle article in a New York women’s fashion magazine celebrating modern city life.",
+              "excerpt": "“The American woman of 1926 has broken free from Victorian chains. With shorter skirts, the vote, and electric vacuum cleaners saving hours of housework, young women flock into offices, drive cars, smoke in cafés, and dance the Charleston in full equality with men.”"
+            },
+            {
+              "label": "Interpretation B",
+              "provenance": "Modern Social Historian (2018) — Adapted from a 2018 academic study of women’s work and family life across urban and rural America during the 1920s.",
+              "excerpt": "“Flapper independence reached mainly affluent young women in northern cities. Most American wives lacked rural electricity, still shouldered heavy housework, earned roughly half of male factory wages, and found traditional churches and Black women’s exclusions virtually unchanged.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Interpretation Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q1_interp_diff_4m",
+              "stem": "How does Interpretation B differ from Interpretation A about the changing lives of women in America during the 1920s? Explain your answer based on what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Interpretation A presents women as broadly liberated from “Victorian chains” through fashion, the vote, and electric appliances.",
+                "A highlights urban office jobs, driving, café smoking, and dancing the Charleston in “full equality with men.”",
+                "Interpretation B counters that “flapper independence reached mainly affluent young women in northern cities,” not most Americans.",
+                "B stresses limits absent in A: missing rural electricity, heavy housework, half-male factory wages, traditional churches, and Black women’s exclusions."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A presents 1920s American women as liberated from “Victorian chains,” claiming shorter skirts, the vote, and vacuum cleaners let young women enter offices, drive, smoke, and dance the Charleston “in full equality with men.” By contrast, Interpretation B portrays change as narrow and uneven, arguing “flapper independence reached mainly affluent young women in northern cities.” Whereas A assumes widespread electrical convenience and equality, B emphasises most wives lacked rural electricity, carried heavy housework, earned half of male factory wages, and faced unchanged church disapproval and racial exclusions."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Reasons for Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q2_interp_why_4m",
+              "stem": "Why might the authors of Interpretations A and B have a different interpretation about the changing lives of women in America during the 1920s? Explain your answer using Interpretations A and B and your contextual knowledge.",
+              "indicative_content": [
+                "Author A is a 1926 New York fashion magazine targeting affluent urban consumers during the mid-1920s boom.",
+                "A’s commercial purpose sells modern clothes, cosmetics, and electrical appliances by spotlighting glamorous city lifestyles.",
+                "Author B is a 2018 academic social historian writing with scholarly detachment across urban and rural regions.",
+                "B draws on long-term census pay data and social surveys covering poorer working-class and Black women ignored by fashion media."
+              ],
+              "wagoll_paragraphs": [
+                "The authors differ because of their target audiences, commercial purposes, geographical focus, and dates. Interpretation A appeared in a 1926 New York women’s fashion magazine aimed at wealthier urban readers buying modern clothes, cosmetics, and electrical appliances. Its commercial motive was to celebrate glamorous city trends, naturally overlooking rural hardship. By contrast, Interpretation B is a 2018 academic study covering both urban and rural America, drawing on broader census wage data and family records to examine working-class and Black women neglected by fashion advertising."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Which Is More Convincing? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q3_convincing_8m",
+              "stem": "Which interpretation gives the more convincing opinion about the changing lives of women in America during the 1920s? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Support A: 1920 Nineteenth Amendment won women the vote; female workforce rose above ten million in clerical and switchboard roles.",
+                "Support A: Urban flappers abandoned corsets and chaperones, drove Model T cars, and adopted electric irons and washing machines.",
+                "Support B: Over 80% of rural farms lacked electricity in 1929, preserving exhausting hand-laundry and cooking.",
+                "Support B: Women earned roughly 55% of male wages, remained scarce in Congress and unions, faced Bible Belt Anti-Flirt opposition, and Black women faced Jim Crow poll taxes.",
+                "Sustained verdict: B is far more convincing because visible urban breakthroughs affected a minority compared to continuing national inequality."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A convincingly captures real breakthroughs enjoyed by younger middle-class women in thriving cities during the 1920s. Ratification of the Nineteenth Amendment in 1920 gave women the national vote, while expanding offices, department stores, and telephone exchanges lifted paid female employment past ten million workers. Electrified urban homes increasingly owned washing machines, irons, and vacuum cleaners, saving hours of labour. Culturally, unmarried urban flappers rejected strict Victorian chaperones, bobbed their hair, drove Model T cars, and frequented speakeasies and jazz clubs with noticeable new confidence.",
+                "Nevertheless, Interpretation B is substantially more convincing overall because it accurately reflects the realities facing the majority of American women. Across southern and Midwest farms, over eighty per cent of rural homes still lacked electricity in 1929, leaving wives hauling water and scrubbing clothes by hand. Even wage-earning women clustered inside lower-paid clerical, nursing, and textile jobs earning roughly fifty-five per cent of male pay, while state legislatures, courts, and trade unions remained heavily male-dominated. Traditionalist Bible Belt churches condemned flapper morality through groups like the Anti-Flirt Club, and southern Black women remained barred from voting by Jim Crow poll taxes and confined mainly to domestic service. Thus, while A describes an authentic urban minority, B provides the far more accurate nationwide picture."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Knowledge & Evaluation (Questions 04–06, 24 Marks)",
+          "questions": [
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Describe Two Problems (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q4_describe_4m",
+              "stem": "Describe two problems faced by unemployed Americans between 1929 and 1932.",
+              "indicative_content": [
+                "Mass homelessness and evictions: no national unemployment insurance, forcing jobless families into tin and cardboard Hoovervilles.",
+                "Acute hunger and exhausted charity relief: by 1932 roughly thirteen million, or 25%, were unemployed and queued at soup kitchens.",
+                "Bank collapses wiped out life savings, leaving families selling apples on street corners or migrating for seasonal farm work.",
+                "Shame and psychological distress among male breadwinners deepened family tension before New Deal federal relief began in 1933."
+              ],
+              "wagoll_paragraphs": [
+                "One severe problem was homelessness and eviction into shantytowns. With no national unemployment insurance under President Hoover, laid-off workers who fell behind on rent or mortgages were evicted, building makeshift tin and cardboard settlements nicknamed Hoovervilles on city wasteground.",
+                "A second problem was hunger and exhausted charity relief. By 1932 around thirteen million Americans, one quarter of the workforce, lacked jobs; city relief funds ran dry, forcing desperate families to queue for hours at church soup kitchens or sell apples on street corners."
+              ]
+            },
+            {
+              "q_id": "05",
+              "q_label": "Question 05 — In What Ways Were Lives Affected? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q5_in_what_ways_8m",
+              "stem": "In what ways were the lives of Americans affected by post-war affluence and consumer society between 1945 and 1960? Explain your answer.",
+              "indicative_content": [
+                "Middle-class living standards: $140 billion wartime savings and 1944 GI Bill fuelled suburbs like Levittown, 70 million cars, and TVs in ~90% of homes.",
+                "Youth consumer culture: teenagers emerged with disposable income for rock ’n’ roll records, blue jeans, and drive-in cinemas, worrying conservative parents.",
+                "Gender expectations: suburban domestic ideal pushed many married women out of wartime factory work back into full-time homemaking.",
+                "Racial inequality: Levittown restrictive covenants and FHA mortgage redlining barred Black families from suburbs, deepening inner-city poverty.",
+                "Rural and regional divide: Southern sharecroppers and Appalachian households largely missed booming suburban consumerism."
+              ],
+              "wagoll_paragraphs": [
+                "Post-war affluence transformed everyday living standards for millions of white middle-class and working-class Americans between 1945 and 1960. Backed by $140 billion in wartime savings and cheap mortgages under the 1944 GI Bill, mass-built suburbs like William Levitt’s Levittown offered modern fitted homes with refrigerators and washing machines. Car ownership surged past seventy million vehicles, interstate highways expanded commuting, and television sets entered nearly ninety per cent of homes by 1960, reshaping family leisure and advertising. Meanwhile, teenagers emerged as a distinct consumer group for the first time, spending disposable pocket money on rock ’n’ roll records, blue jeans, and drive-in cinemas, which triggered parental fears over juvenile rebellion.",
+                "However, consumer prosperity affected different social groups deeply unequally. Suburban domestic ideals pressured many married women out of wartime factory jobs back into full-time homemaking, fuelling quiet frustration later voiced by Betty Friedan. Even more sharply, Levittown developer covenants and Federal Housing Administration mortgage redlining barred African American families from purchasing suburban homes. Confining Black residents inside underfunded inner cities meant rising national wealth widened visible racial, urban, and rural inequality rather than lifting every American equally."
+              ]
+            },
+            {
+              "q_id": "06",
+              "q_label": "Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)",
+              "rubric_key": "aqa_8145.p1a_q6_two_bullets_12m",
+              "stem": "Which of the following was the more important reason for the 1920s economic ‘boom’ in America: Republican government policies (low taxes, tariffs and laissez-faire); Henry Ford’s mass production and new hire-purchase credit? Explain your answer with reference to both bullet points.",
+              "stimulus_bullets": [
+                "Republican government policies (low taxes, tariffs and laissez-faire)",
+                "Henry Ford’s mass production and new hire-purchase credit?"
+              ],
+              "indicative_content": [
+                "Bullet 1: Harding and Coolidge followed laissez-faire (“the business of America is business”), limiting regulation and checking trade unions.",
+                "Bullet 1: Treasury Secretary Andrew Mellon cut federal income and corporate taxes, freeing wealthy investors to fund industrial expansion.",
+                "Bullet 1: 1922 Fordney-McCumber Tariff taxed foreign imports up to 40%, protecting American factories inside a vast domestic market.",
+                "Bullet 2: Ford’s moving assembly line at Highland Park and River Rouge cut Model T price from $850 to $295, building a car every ten seconds by 1925.",
+                "Bullet 2: Car boom supported four million jobs in steel, glass, rubber, petrol, and highway construction across America.",
+                "Interaction & verdict: Credit bought 60% of cars and 80% of radios; tariffs built safe space, yet mass production and hire purchase directly powered consumer demand."
+              ],
+              "wagoll_paragraphs": [
+                "Republican government policies created vital domestic protection and investor confidence throughout the 1920s. Presidents Warren Harding and Calvin Coolidge embraced laissez-faire principles captured by Coolidge’s claim that the business of America is business, keeping federal regulation light and backing employers against striking trade unions. Treasury Secretary Andrew Mellon slashed income and corporate tax rates so wealthy shareholders retained larger profits to reinvest in modern factories, mines, and power stations. Simultaneously, the 1922 Fordney-McCumber Tariff raised duties on imported goods up to forty per cent. Shielded from cheaper European rivals, American corporations dominated their vast home market safely, generating high industrial profits and steady employment.",
+                "However, Henry Ford’s mass production and hire-purchase credit directly created the mass consumer demand powering the boom. Using moving assembly lines at Highland Park and River Rouge, Ford assigned each worker one simple repetitive task, dropping Model T prices from $850 down to $295 and rolling a finished car off the line every ten seconds by 1925. Auto output alone sustained roughly four million jobs across steel, rubber, plate glass, petrol refining, motels, and road building. Alongside falling prices, buy now, pay later hire-purchase instalments enabled ordinary families to afford expensive durable goods immediately, financing roughly sixty per cent of car sales and eighty per cent of radios by decade’s end.",
+                "These two causes clearly reinforced one another: Republican tax cuts and protective tariffs gave manufacturers capital and sheltered domestic markets, yet warehouses would have stalled full of unsold goods without affordable prices and credit. Overall, Ford’s mass production and hire purchase were the more dynamic direct driver of the 1920s economic boom, because they turned luxury inventions into everyday purchases for millions of ordinary Americans."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_mock_2",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 2: Prohibition, Immigration Quotas, WWII Home Front & Civil Rights",
+      "paper_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_2_paper.html",
+      "ms_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.",
+      "sections": [
+        {
+          "heading": "Section A — Interpretations (Questions 01–03, 16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Interpretation A",
+              "provenance": "Anti-Saloon League Speaker (1925) — Adapted from a 1925 speech to church congregations by an Anti-Saloon League organiser defending the Eighteenth Amendment.",
+              "excerpt": "“Five years of constitutional Prohibition have rescued thousands of working families from the curse of the saloon. Alcohol consumption has fallen dramatically, factory absentee rates have dropped, and respectable towns enjoy quieter streets and higher savings for wives and children.”"
+            },
+            {
+              "label": "Interpretation B",
+              "provenance": "Modern Historian of 1920s America (2020) — Adapted from a 2020 scholarly history examining federal Prohibition Bureau reports, Chicago court records, and treasury statistics.",
+              "excerpt": "“Far from purifying America, Prohibition turned millions of citizens into routine lawbreakers. Only 1,500 poorly paid federal agents could not guard borders or 30,000 New York speakeasies, handing Al Capone’s violent Chicago Outfit immense bootlegging profits while corrupting police and mayors.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Interpretation Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q1_interp_diff_4m",
+              "stem": "How does Interpretation B differ from Interpretation A about the impact of Prohibition on America between 1920 and 1933? Explain your answer based on what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Interpretation A claims Prohibition brought moral and economic gains: falling drinking, lower factory absenteeism, quieter streets, and higher family savings.",
+                "Interpretation B portrays Prohibition as a disastrous failure turning millions of ordinary Americans into routine lawbreakers.",
+                "B highlights weak enforcement absent in A: only 1,500 poorly paid agents facing borders and 30,000 New York speakeasies.",
+                "B points to organised crime and corruption: Al Capone’s Chicago Outfit profits, violence, and bribed police and mayors."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A presents Prohibition as a social triumph rescuing families “from the curse of the saloon,” claiming alcohol use and factory absenteeism dropped while towns gained quieter streets and higher savings. By contrast, Interpretation B portrays it as a corrupting failure that “turned millions of citizens into routine lawbreakers.” Rather than A’s respectable order, B emphasises collapsing enforcement with only 1,500 poorly paid agents unable to police borders or 30,000 New York speakeasies, enriching Al Capone’s violent bootlegging gang and corrupting police and mayors."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Reasons for Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q2_interp_why_4m",
+              "stem": "Why might the authors of Interpretations A and B have a different interpretation about the impact of Prohibition on America between 1920 and 1933? Explain your answer using Interpretations A and B and your contextual knowledge.",
+              "indicative_content": [
+                "Author A is an Anti-Saloon League organiser campaigning in 1925 to defend the Eighteenth Amendment before loyal churchgoers.",
+                "A speaks four years before peak gangster violence like the 1929 St Valentine’s Day Massacre exposed enforcement collapse.",
+                "Author B is a 2020 academic historian writing long after the 1933 Twenty-First Amendment repealed Prohibition.",
+                "B consults federal Prohibition Bureau files, Chicago court records, and treasury statistics revealing nationwide corruption and crime."
+              ],
+              "wagoll_paragraphs": [
+                "The authors differ because of their roles, audiences, dates, and source bases. Author A was a committed Anti-Saloon League organiser speaking in 1925 to sympathetic church congregations; their purpose was to defend the Eighteenth Amendment and reassure supporters before notorious horrors like the 1929 St Valentine’s Day Massacre shattered public trust. By contrast, Author B is a 2020 historian writing with full hindsight of the 1933 repeal, drawing on Prohibition Bureau reports, Chicago court records, and treasury statistics that expose widespread enforcement failure and corruption."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Which Is More Convincing? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q3_convincing_8m",
+              "stem": "Which interpretation gives the more convincing opinion about the impact of Prohibition on America between 1920 and 1933? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Support A: Recorded alcohol consumption fell initially by roughly half after the Volstead Act took effect in January 1920.",
+                "Support A: Small rural Bible Belt towns saw saloons close and public drunkenness arrests dip where dry beliefs stayed strong.",
+                "Support B: Only 1,500–3,000 low-paid dry agents invited bribery, exemplified by former agent George Remus turning bootlegger.",
+                "Support B: Illegal speakeasies thrived across cities while toxic moonshine killed thousands; Capone earned $60 million yearly, bribing Mayor Thompson and killing rivals in 1929.",
+                "Sustained verdict: B is far more convincing because national crime, corruption, and lost Depression tax revenue drove repeal via the 1933 Twenty-First Amendment."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A holds limited validity regarding early drinking trends and small rural communities. Immediately after the Volstead Act began operating in January 1920, recorded national alcohol consumption dropped by roughly half, saloons shut across rural Bible Belt states, and arrests for public drunkenness fell temporarily in small towns where temperance support remained genuinely strong. Some working families did redirect wages into savings and household goods during those early dry years.",
+                "However, Interpretation B is substantially more convincing overall because urban enforcement collapsed rapidly and bred devastating organised crime. Congress funded only around 1,500 to 3,000 federal dry agents on meagre salaries, encouraging wholesale bribery; former agent George Remus even quit to become a millionaire bootlegger. Tens of thousands of illegal speakeasies operated openly from Manhattan to Chicago, while unregulated moonshiners poisoned thousands with toxic industrial alcohol. Most notoriously, Al Capone’s Chicago Outfit earned roughly $60 million annually from illegal beer, bribed judges and Mayor Big Bill Thompson, and killed over two hundred rivals, peaking with the 1929 St Valentine’s Day Massacre. Once the Great Depression arrived, sacrificing alcohol tax revenue became unsustainable, prompting Congress and President Roosevelt to pass the 1933 Twenty-First Amendment. Therefore, B delivers the far more accurate nationwide verdict."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Knowledge & Evaluation (Questions 04–06, 24 Marks)",
+          "questions": [
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Describe Two Ways (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q4_describe_4m",
+              "stem": "Describe two ways in which immigration to America was restricted during the 1920s.",
+              "indicative_content": [
+                "1921 Emergency Quota Act ended the Open Door policy by capping annual immigrants at 3% of each group’s 1910 US census count.",
+                "Annual European immigration fell sharply from over 800,000 to around 357,000 under the 1921 law.",
+                "1924 National Origins Act lowered the quota to 2% using the older 1890 census, cutting southern and eastern European visas drastically.",
+                "1924 Act banned Asian immigration almost completely while favouring British, Irish, and German arrivals."
+              ],
+              "wagoll_paragraphs": [
+                "One restriction was the 1921 Emergency Quota Act, which formally ended America’s nineteenth-century Open Door policy. Responding to fears of job competition and political radicalism, it capped annual immigration from any country at three per cent of that nationality’s population already living in America in the 1910 census.",
+                "A second restriction was the harsher 1924 National Origins Act. It lowered the quota to two per cent calculated from the older 1890 census, deliberately slashing southern and eastern European arrivals while favouring northern Europeans and barring Asian immigration completely."
+              ]
+            },
+            {
+              "q_id": "05",
+              "q_label": "Question 05 — In What Ways Were Lives Affected? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q5_in_what_ways_8m",
+              "stem": "In what ways were the lives of American women and African Americans affected by the Second World War between 1941 and 1945? Explain your answer.",
+              "indicative_content": [
+                "Women: six million entered defence work, symbolised by Rosie the Riveter, welding aircraft and building ships as men fought abroad.",
+                "Women limits: lower pay than male colleagues and heavy pressure to vacate factory jobs for returning veterans in 1945.",
+                "African Americans military and politics: over one million served including the Tuskegee Airmen; Double V campaign targeted fascism abroad and racism at home.",
+                "Executive Order 8802 in 1941 followed A. Philip Randolph’s threatened March on Washington, banning racial bias inside defence plants.",
+                "Second Great Migration lifted urban incomes, yet segregated barracks and 1943 Detroit race riots fuelled post-war civil rights activism."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1941 and 1945, wartime mobilisation dramatically broadened job opportunities for American women while keeping long-term barriers standing. With millions of men conscripted overseas, the War Production Board recruited roughly six million women, celebrated by posters of Rosie the Riveter, into aircraft welding, munitions assembly, and shipbuilding. Female earnings and workplace confidence rose sharply, proving women could master skilled heavy industry. Yet change stayed uneven and temporary: women routinely received lower wages than men for identical jobs, lacked adequate childcare, and faced intense expectations to surrender factory benches to returning veterans in 1945.",
+                "Similarly, African Americans experienced real breakthroughs alongside stubborn racism under the Double V campaign for victory over fascism abroad and segregation at home. Over one million Black Americans served, with pilots like the Tuskegee Airmen earning national acclaim despite serving in segregated units. At home, A. Philip Randolph’s threatened 1941 March on Washington forced President Roosevelt to sign Executive Order 8802 outlawing discrimination in defence plants. Hundreds of thousands migrated north and west during the Second Great Migration for higher factory wages, yet overcrowded housing and deadly 1943 Detroit race riots exposed continuing inequality and sharpened post-war civil rights determination."
+              ]
+            },
+            {
+              "q_id": "06",
+              "q_label": "Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)",
+              "rubric_key": "aqa_8145.p1a_q6_two_bullets_12m",
+              "stem": "Which of the following was the more important factor in improving the lives of African Americans between 1954 and 1970: non-violent civil rights campaigns led by Dr Martin Luther King Jr. (1955–1965); Black Power, Malcolm X and urban Black Panther community programmes (1964–1970)? Explain your answer with reference to both bullet points.",
+              "stimulus_bullets": [
+                "non-violent civil rights campaigns led by Dr Martin Luther King Jr. (1955–1965)",
+                "Black Power, Malcolm X and urban Black Panther community programmes (1964–1970)?"
+              ],
+              "indicative_content": [
+                "Bullet 1: Montgomery Bus Boycott 1955–56, sit-ins, Freedom Rides, 1963 Birmingham protests, March on Washington, and 1965 Selma marches.",
+                "Bullet 1: Televised white violence created decisive federal pressure, passing the 1964 Civil Rights Act and 1965 Voting Rights Act.",
+                "Bullet 2: Malcolm X promoted racial pride, self-defence, and human rights beyond southern integration for alienated northern cities.",
+                "Bullet 2: After 1965 Watts and 1967 Detroit riots, Carmichael’s Black Power and Huey Newton and Bobby Seale’s Black Panthers built free breakfasts and health clinics.",
+                "Bullet 2: Tommie Smith and John Carlos raised Black Power salutes at the 1968 Mexico Olympics, spreading global cultural pride.",
+                "Interaction & verdict: King secured binding federal laws ending legal segregation, making Bullet 1 more important for measurable nationwide progress."
+              ],
+              "wagoll_paragraphs": [
+                "Non-violent campaigns led by Dr Martin Luther King Jr. achieved the landmark legal transformations of the era across the American South. Building on local grassroots organising by Jo Ann Robinson and Rosa Parks during the 1955–56 Montgomery Bus Boycott, disciplined protests exposed brutal white resistance on national television. Police dogs and water cannons hitting peaceful marchers in Birmingham in 1963, followed by the 250,000-strong March on Washington and the 1965 Selma voting-rights marches, built irresistible moral and political pressure on Presidents Kennedy and Johnson. Congress responded with the 1964 Civil Rights Act ending Jim Crow segregation in public spaces and the 1965 Voting Rights Act outlawing discriminatory literacy tests, rapidly trebling Black voter registration across southern states.",
+                "By contrast, Malcolm X, Black Power, and the Black Panther Party responded to poverty, police brutality, and racial humiliation inside northern and western cities that southern laws barely touched. Malcolm X urged self-respect, rejection of white-imposed surnames, and self-defence when threatened. Following urban uprisings in Watts in 1965 and Detroit in 1967, Stokely Carmichael’s Black Power slogan inspired renewed pride, vividly displayed by Tommie Smith and John Carlos at the 1968 Mexico Olympics. Meanwhile, Huey Newton and Bobby Seale’s Black Panthers founded free children’s breakfast programmes, community health clinics, and legal-rights patrols monitoring police conduct.",
+                "Both traditions tackled distinct halves of American racism, and urban unrest helped keep civil rights urgent after 1965. Yet King’s non-violent strategy proved far more effective at uniting sympathetic voters and passing enforceable federal statutes. Overall, King’s campaigns were the more important factor improving African American lives between 1954 and 1970 because legal desegregation and voting power delivered durable nationwide protection."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_mock_3",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 3: Great Society, Women’s Movement, McCarthyism & Economic Recovery",
+      "paper_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_3_paper.html",
+      "ms_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.",
+      "sections": [
+        {
+          "heading": "Section A — Interpretations (Questions 01–03, 16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Interpretation A",
+              "provenance": "Former Great Society Official (1979 Memoir) — Adapted from a 1979 memoir by a former aide who served in President Johnson’s Office of Economic Opportunity during 1964–68.",
+              "excerpt": "“Lyndon Johnson’s Great Society fulfilled the New Deal’s unfinished promise. Medicare and Medicaid brought dignity to elderly and poor patients, Head Start prepared underprivileged children for school, federal food aid slashed hunger, and poverty fell steeply across America before the decade closed.”"
+            },
+            {
+              "label": "Interpretation B",
+              "provenance": "Modern Political Historian (2021) — Adapted from a 2021 scholarly history assessing Lyndon Johnson’s domestic agenda through federal budget records and 1968 urban reports.",
+              "excerpt": "“While Medicare endured, Great Society ambitions faltered quickly under soaring federal spending commitments and fierce conservative backlash. Federal anti-poverty funds never matched the scale of urban ghetto unemployment exposed by the 1968 Kerner Report, leaving deep inner-city poverty intact.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Interpretation Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q1_interp_diff_4m",
+              "stem": "How does Interpretation B differ from Interpretation A about the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer based on what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Interpretation A portrays the Great Society as fulfilling “the New Deal’s unfinished promise” with steep falls in poverty.",
+                "A highlights lasting health, education, and welfare successes: Medicare, Medicaid, Head Start preschools, and federal food aid.",
+                "Interpretation B concedes Medicare endured, yet argues ambitions “faltered quickly” under soaring spending and conservative backlash.",
+                "B stresses inadequate anti-poverty funding failing to resolve urban ghetto unemployment highlighted by the 1968 Kerner Report."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A celebrates the Great Society as a major success that “fulfilled the New Deal’s unfinished promise,” highlighting Medicare and Medicaid dignity, Head Start schooling, federal food aid slashing hunger, and a steep drop in poverty. By contrast, Interpretation B argues that apart from enduring Medicare, reforms “faltered quickly” due to soaring federal spending commitments and fierce conservative backlash. Whereas A praises falling national poverty, B emphasises underfunded anti-poverty programmes failed to tackle urban ghetto unemployment exposed by the 1968 Kerner Report, leaving deep inner-city poverty intact."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Reasons for Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q2_interp_why_4m",
+              "stem": "Why might the authors of Interpretations A and B have a different interpretation about the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer using Interpretations A and B and your contextual knowledge.",
+              "indicative_content": [
+                "Author A is a former Office of Economic Opportunity aide writing a 1979 memoir defending work done under President Johnson.",
+                "A’s personal loyalty and desire to protect the War on Poverty’s legacy lead to spotlighting positive programmes.",
+                "Author B is a 2021 political historian detached from Johnson’s administration with fifty years of hindsight.",
+                "B relies on federal budget records and the 1968 Kerner Report exposing fiscal strain and continuing urban deprivation."
+              ],
+              "wagoll_paragraphs": [
+                "The authors differ because of their personal involvement, dates, motives, and sources. Author A worked inside President Johnson’s Office of Economic Opportunity from 1964 to 1968; writing a 1979 memoir, A had strong personal pride and loyalty to defend the War on Poverty against rising late-1970s criticism, emphasising constructive health and education schemes. By contrast, Author B is a 2021 political historian detached from the White House with decades of hindsight, consulting federal budget files and the 1968 Kerner Report to measure long-term funding limits and continuing inner-city poverty."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Which Is More Convincing? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q3_convincing_8m",
+              "stem": "Which interpretation gives the more convincing opinion about the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Support A: 1964 landslide enabled Economic Opportunity Act creating Head Start and Job Corps, plus 1965 Medicare and Medicaid.",
+                "Support A: Federal school aid, food stamps, and urban housing grants helped reduce overall US poverty from ~19% in 1964 to ~12% by 1969.",
+                "Support B: Escalating overseas defence spending drained federal budgets after 1965, starving domestic anti-poverty agencies of funds.",
+                "Support B: Republicans and southern Democrats blocked job bills; Watts 1965 and Detroit 1967 riots confirmed Kerner Report’s “two societies” warning.",
+                "Sustained verdict: B is more convincing overall because it balances durable healthcare gains against persistent, underfunded inner-city inequality."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A convincingly reflects the remarkable legislative scale of Johnson’s Great Society between 1964 and 1968. Backed by an overwhelming 1964 Democratic majority in Congress, Johnson signed the Economic Opportunity Act launching Head Start preschools and Job Corps youth training, created 1965 Medicare for citizens over sixty-five and Medicaid for low-income families, boosted federal school funding, and expanded food-stamp nutrition aid. Combined with strong mid-1960s economic growth, overall American poverty fell significantly from roughly nineteen per cent in 1964 to around twelve per cent by 1969, delivering lasting healthcare protection still operating today.",
+                "Yet Interpretation B is more convincing overall because it explains why those ambitious goals stalled short of ending entrenched urban poverty. After 1965, soaring overseas defence spending drained billions away from domestic anti-poverty programmes just as conservative Republicans and southern Democrats resisted deeper jobs and welfare legislation. Deadly riots in Watts in 1965 and Detroit in 1967 demonstrated that high urban unemployment, poor schools, and segregated housing endured inside northern ghettos. In 1968, the Kerner Report starkly warned America was moving toward two societies, one black, one white, separate and unequal. Weighing durable healthcare gains against unfinished structural inequality makes B the more balanced, convincing assessment."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Knowledge & Evaluation (Questions 04–06, 24 Marks)",
+          "questions": [
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Describe Two Achievements (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q4_describe_4m",
+              "stem": "Describe two achievements of the women’s movement in America between 1963 and 1973.",
+              "indicative_content": [
+                "Education protection: Betty Friedan and NOW campaigned publicly including the 1970 Women’s Strike for Equality, leading to Title IX in 1972.",
+                "Title IX banned sex discrimination inside federally funded university admissions, courses, and sports programmes.",
+                "Constitutional progress: Congress passed the Equal Rights Amendment for state ratification in 1972 alongside equal-pay gains.",
+                "January 1973 Roe v. Wade Supreme Court ruling established a constitutional right to safe, legal abortion across America."
+              ],
+              "wagoll_paragraphs": [
+                "One major achievement was winning strong legal protection against sex discrimination in education. Following campaigning by Betty Friedan, NOW, and the 1970 Women’s Strike for Equality, Congress passed the 1972 Education Amendments including Title IX, banning sex discrimination in university admissions and athletics.",
+                "A second achievement was constitutional and reproductive progress in 1972 and 1973. Congress approved the Equal Rights Amendment for state ratification in 1972, and in January 1973 the Supreme Court ruled in Roe v. Wade that women held a constitutional right to access safe, legal abortion."
+              ]
+            },
+            {
+              "q_id": "05",
+              "q_label": "Question 05 — In What Ways Were Lives Affected? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q5_in_what_ways_8m",
+              "stem": "In what ways were the lives of Americans affected by McCarthyism and the Second Red Scare between 1947 and 1954? Explain your answer.",
+              "indicative_content": [
+                "Federal workers: Truman’s 1947 loyalty checks investigated millions; hundreds dismissed and thousands resigned amid fear of espionage accusations.",
+                "Entertainment industry: HUAC jailed the Hollywood Ten for contempt and studios blacklisted over 300 actors, writers, and technicians.",
+                "Public paranoia: Alger Hiss perjury conviction and 1953 execution of Julius and Ethel Rosenberg stoked widespread fear of domestic traitors.",
+                "McCarthy’s 1950–54 campaign damaged innocent teachers, unionists, and diplomats while silencing politicians who feared seeming soft on Communism.",
+                "Turning point: Edward R. Murrow’s broadcasts and 1954 Army-McCarthy hearings exposed bullying, triggering Senate censure in December 1954."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1947 and 1954, Cold War fear of Soviet espionage severely curtailed personal freedom, careers, and public trust across America. After President Truman imposed federal loyalty checks in 1947, millions of civil servants faced intrusive questioning, while hundreds lost posts merely for past associations. In entertainment, the House Un-American Activities Committee investigated writers and directors, jailing the Hollywood Ten for contempt and prompting studios to blacklist over three hundred actors, scriptwriters, and technicians. High-profile prosecutions of State Department official Alger Hiss and the 1953 execution of Julius and Ethel Rosenberg convinced ordinary voters that hidden traitors threatened national safety.",
+                "From February 1950, Senator Joseph McCarthy widened that fear into reckless accusation across universities, trade unions, and government departments. Although he produced virtually no solid proof, suspected teachers, diplomats, and union leaders suffered ruined reputations, blacklisting, and lost livelihoods, while cautious politicians hesitated to challenge him lest voters label them soft on Communism. Only in 1954, when journalist Edward R. Murrow’s television broadcasts and the live Army-McCarthy hearings exposed his bullying to millions of viewers, did public opinion turn decisively, ending with formal Senate censure in December 1954."
+              ]
+            },
+            {
+              "q_id": "06",
+              "q_label": "Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)",
+              "rubric_key": "aqa_8145.p1a_q6_two_bullets_12m",
+              "stem": "Which of the following was the more important reason why America recovered from the Great Depression between 1933 and 1945: Franklin D. Roosevelt’s New Deal Alphabet Agencies and reforms (1933–1939); American industrial mobilisation for the Second World War (1939–1945)? Explain your answer with reference to both bullet points.",
+              "stimulus_bullets": [
+                "Franklin D. Roosevelt’s New Deal Alphabet Agencies and reforms (1933–1939)",
+                "American industrial mobilisation for the Second World War (1939–1945)?"
+              ],
+              "indicative_content": [
+                "Bullet 1: 1933 Hundred Days Emergency Banking Act and Fireside Chats halted bank panics and rescued public trust.",
+                "Bullet 1: CCC employed 2.5 million young men, TVA electrified the Tennessee Valley, and WPA hired 8.5 million building schools, roads, and bridges.",
+                "Bullet 1: 1935 Wagner Act and Social Security Act aided workers and pensioners, yet 1937 spending cuts triggered the Roosevelt Recession back to 19% jobless.",
+                "Bullet 2: Lend-Lease orders and War Production Board poured vast federal billions into tanks, Willow Run bombers, and Pacific shipyards after 1939.",
+                "Bullet 2: Wartime spending erased unemployment altogether by 1943 while lifting farm prices and factory wages across every region.",
+                "Interaction & verdict: New Deal preserved America’s banks and workforce base; WWII mobilisation was more important for delivering complete recovery."
+              ],
+              "wagoll_paragraphs": [
+                "Franklin D. Roosevelt’s New Deal rescued collapsing American capitalism and prevented despair from turning into social breakdown during the 1930s. Inside his 1933 Hundred Days, the Emergency Banking Act and reassuring Fireside Chats ended nationwide bank runs and restored depositor confidence. Alphabet Agencies created immediate work and lasting infrastructure: the CCC employed 2.5 million young men on forestry and flood projects, the TVA electrified the impoverished Tennessee Valley, and the WPA hired 8.5 million Americans to construct roads, schools, and airports. Further reforms like the 1935 Wagner Act protecting unions and the Social Security Act introducing federal pensions cut unemployment from twenty-five per cent in 1933 towards fourteen per cent by 1937. However, peacetime recovery stalled sharply when Roosevelt trimmed relief budgets, triggering the 1937–38 Roosevelt Recession back near nineteen per cent unemployment.",
+                "Complete economic recovery arrived only after war erupted in Europe in 1939 and America entered following Pearl Harbor in December 1941. Allied Lend-Lease orders and War Production Board contracts pumped unprecedented federal billions into Detroit tank plants, Willow Run bomber factories, and West Coast shipyards. Industrial production doubled rapidly, mass unemployment vanished altogether by 1943, and wages and farm incomes climbed across every region.",
+                "Both phases depended upon each other: New Deal banking regulation, power dams, and union laws kept America’s industrial base intact so factories could expand smoothly once war arrived. Nevertheless, Second World War industrial mobilisation was decisively more important for achieving full recovery, because only massive wartime government spending permanently eliminated mass unemployment where limited peacetime New Deal budgets had stalled in 1938."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

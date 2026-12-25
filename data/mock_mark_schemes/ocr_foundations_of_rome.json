@@ -1,0 +1,364 @@
+{
+  "unit_id": "ocr_foundations_of_rome",
+  "board": "ocr_j198",
+  "option_code": "J198/02-A",
+  "unit_title": "The Foundations of Rome: From Kingship to Republic, 753–440 BC",
+  "spec_boundary": "753–440 BC",
+  "mocks": [
+    {
+      "id": "ocr_foundations_of_rome_mock_1",
+      "wave": "2",
+      "title": "OCR J198/02 Sec A Mock Paper 1: Foundation Legends, Romulus & Regal Origins (753–616 BC)",
+      "paper_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_paper.html",
+      "ms_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.pdf",
+      "total_marks": 60,
+      "spag_marks": 5,
+      "time_label": "1 hr 06 mins (66 mins)",
+      "marking_overview": "Total is 60 marks (55 Content + 5 SPaG on Question 5* only). Q1(a)–(c) is point-marked (AO1: 4). Q2 requires continuous prose for Level 3 (AO1: 6). Period Study Q3 (AO1: 5, AO3: 5 Limb 1 only) and Q4 (AO1: 5, AO2: 5, AO3: 5 Limb 1 only) do NOT assess source provenance or reliability. Q5* assesses AO1: 10, AO2: 10, plus 5 SPaG and requires at least two eras of Roman history.",
+      "sections": [
+        {
+          "heading": "Section A — Factual Recall & Period Outline (Questions 1–2, 10 Marks)",
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1(a)–(c) — Discrete Factual Recall (4 Marks)",
+              "rubric_key": "ocr_j198.period_q1_discrete_4m",
+              "stem": "(a) Name the Trojan hero credited in Roman tradition as ancestor of the founders of Alba Longa and Rome. [1] (b) State two actions Romulus reportedly took to strengthen Rome’s population and government. [2] (c) Name the sacred priestesses established by Numa Pompilius to tend the eternal fire in the Forum. [1]",
+              "indicative_content": [
+                "Sub-question (a): Credit Aeneas as the Trojan hero who fled Troy and founded Lavinium, ancestral to Alba Longa and Rome.",
+                "Sub-question (b): Opening an asylum refuge on the Capitoline Hill for exiles and fugitives, or seizing Sabine women to forge marriage alliances.",
+                "Sub-question (b): Establishing the Senate of one hundred elders, patres, to advise the king and organising early tribes or legions.",
+                "Sub-question (c): Credit the Vestal Virgins as the priestesses tending Vesta’s sacred fire in the Roman Forum."
+              ],
+              "wagoll_paragraphs": [
+                "(a) Aeneas. [1]",
+                "(b) Opening the Capitoline asylum refuge for outsiders [1], and appointing a Senate of one hundred elders to advise him [1].",
+                "(c) The Vestal Virgins. [1]"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Period Outline (6 Marks)",
+              "rubric_key": "ocr_j198.period_q2_outline_6m",
+              "stem": "Outline the main events and achievements attributed to King Numa Pompilius and King Tullus Hostilius.",
+              "indicative_content": [
+                "Sabine-born Numa Pompilius, traditionally Rome’s second king, brought lasting peace and religious law, shutting the doors of the Temple of Janus.",
+                "Numa reportedly established the Vestal Virgins, pontiffs, Salian priests, and a twelve-month lunar calendar to guide festivals and public days.",
+                "Tullus Hostilius reversed that peaceful policy through aggressive expansion against neighbouring Alba Longa.",
+                "War with Alba Longa was settled by the champion duel of the Roman Horatii against the Alban Curiatii brothers.",
+                "After Alban leader Mettius Fufetius betrayed him, Tullus destroyed Alba Longa, resettled citizens on the Caelian Hill, and built the Curia Hostilia."
+              ],
+              "wagoll_paragraphs": [
+                "Sabine-born Numa Pompilius supposedly transformed early Rome from a violent frontier settlement into a law-abiding city governed by religious duty. He created the college of pontiffs, the Vestal Virgins, and Salian priests, introduced a twelve-month calendar, and kept the doors of the Temple of Janus shut throughout his peaceful reign. By contrast, his successor Tullus Hostilius revived aggressive warfare, fighting rival Alba Longa and settling the conflict through the champion duel of the Horatii and Curiatii brothers. After Alban leader Mettius Fufetius broke faith, Tullus razed Alba Longa, moved its population onto Rome’s Caelian Hill, and built the Curia Hostilia Senate house."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Passage A & Extended Evaluation (Questions 3–5*, 50 Marks incl. 5 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Passage A: Livy, The History of Rome Preface & 1.6–7",
+              "provenance": "Plain-English rendering of Titus Livius writing under Augustus c. 27 BC. Paired reference plate: bronze Lupa Capitolina, the Capitoline She-Wolf with stylized curled fur around neck and spine standing alert above two bronze infant twins, Romulus and Remus, displayed inside the Capitoline Museums atrium, Rome.",
+              "image_src": "../../images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+              "excerpt": "“The traditions before the city was founded belong more to poetic fables than to uncorrupted historical records, yet we grant the ancients leave to mingle divine things with human so as to make cities’ origins more sacred. Romulus and Remus were seized by lust for kingship after restoring their grandfather Numitor at Alba Longa. Because they were twins and age could not settle precedence, they sought signs from the gods by augury: Remus chose the Aventine Hill, Romulus the Palatine. Remus first saw six vultures, then twice that number appeared to Romulus. Their followers fought over priority, or as the commoner tale goes, Remus mocked his brother’s new wall and leaped across it, whereupon enraged Romulus struck him dead, crying: ‘So perish whoever else crosses my walls!’”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Passage A + Own Knowledge (10 Marks)",
+              "rubric_key": "ocr_j198.period_q3_passage_10m",
+              "stem": "Using details from Passage A and your own knowledge, what can we learn about Rome’s foundation legends and early origins?",
+              "indicative_content": [
+                "Passage A shows Roman stories blended sacred signs with poetic fable to make the city’s origins appear divine and prestigious.",
+                "Passage A highlights fraternal rivalry settled by augury on the Aventine and Palatine Hills, ending violently when Remus jumped Romulus’s wall.",
+                "Pair with wider foundation legends: descent from Aeneas, Alba Longa kings, Capitoline Asylum, Senate of one hundred elders, and joint rule with Titus Tatius.",
+                "Pair with eighth-century BC archaeology: thatched timber hut postholes on the Palatine Hill and terracotta hut-urn burials in the Forum valley.",
+                "Archaeology dates early hilltop settlements back to around 1000 BC, much earlier than the traditional 753 BC date, with no material proof of twins."
+              ],
+              "wagoll_paragraphs": [
+                "From Passage A, we learn that Roman foundation tales mingled sacred claims with harsh competition for power. The writer describes early traditions as “poetic fables” meant “to make cities’ origins more sacred,” linking Rome directly to divine favour through augury on the “Aventine” and “Palatine” Hills. Yet the legend also remembers bloodshed at the very beginning: after seeing twelve vultures against Remus’s six, Romulus killed his own brother for mocking the new wall, crying, “So perish whoever else crosses my walls!” Own knowledge adds that tradition continued this blend of violence and institution-building, crediting Romulus with opening a Capitoline Asylum, selecting a hundred-man Senate, and joining forces with Sabine king Titus Tatius.",
+                "Alongside Passage A, archaeology reveals real early communities behind these celebrated myths. Excavated postholes of oval thatched Iron Age huts on the Palatine Hill, terracotta hut-urns, and mixed cremation and burial graves in the Forum valley confirm separate Latin and Sabine hilltop villages growing beside the Tiber island crossing. Significantly, finds push initial settlement back near 1000 BC, centuries before the traditional 753 BC foundation, and offer no physical proof of twin brothers or a she-wolf. Together, Passage A and archaeology show real hilltop settlements later framed in dramatic sacred legends."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Passage A + Second-Order Analysis (15 Marks)",
+              "rubric_key": "ocr_j198.period_q4_passage_15m",
+              "stem": "Using Passage A and your own knowledge, explain how far early Rome depended on outsiders and neighbouring peoples between 753 and 616 BC.",
+              "indicative_content": [
+                "Passage A links Rome’s birth directly to Alba Longa, showing close ties to neighbouring Latin communities rather than isolated origins.",
+                "Romulus’s Capitoline Asylum welcomed exiles and fugitives while the abduction of Sabine women forged marriage alliances and joint rule with Titus Tatius.",
+                "Mixed cremation and inhumation burials in the early Forum valley confirm blending of neighbouring Latin and Sabine customs.",
+                "Outside leadership shaped core institutions: Sabine Numa Pompilius created religious order; Tullus Hostilius absorbed Alba Longa elites; Ancus Marcius settled Latins on the Aventine.",
+                "Balanced judgement noting local agency too: Rome’s Tiber crossing, Palatine position, and Senate gave local leaders control over how outsiders integrated."
+              ],
+              "wagoll_paragraphs": [
+                "Passage A and wider traditions strongly suggest that early Rome relied heavily on neighbouring peoples from the very start. Rather than emerging in isolation, Passage A traces Romulus and Remus back to “Alba Longa,” where they restored “their grandfather Numitor” before competing over Rome’s hills by augury. Literary tradition in Livy and Dionysius continues this pattern: Romulus supposedly opened an asylum refuge on the Capitoline Hill welcoming runaway slaves, exiles, and debtors from nearby towns to swell Rome’s tiny population. Soon afterwards, Roman men seized neighbouring Sabine women to secure families, forging a peace treaty and joint kingship between Romulus and Sabine king Titus Tatius. Archaeology reflects this mingling directly, uncovering both Latin-style cremation hut-urns and Sabine-style burials inside the early Forum valley.",
+                "Throughout the seventh century BC, early Rome also drew leadership, laws, and trade from surrounding communities. Roman tradition insisted that its second king, Numa Pompilius, came from the Sabine town of Cures, bringing sacred priesthoods, the Vestal Virgins, and a twelve-month calendar. Under Tullus Hostilius, the destruction of Alba Longa brought prominent Alban families straight into Rome’s Senate and army, while Ancus Marcius settled conquered Latins on the Aventine Hill and founded the Tiber salt port at Ostia to expand coastal trade.",
+                "Even so, Rome never simply surrendered its identity to newcomers. Its strategic Tiber island crossing and salt route drew merchants willingly, while Romulus’s Senate and early patrician families regulated how outside groups entered tribes, religious cults, and citizen legions. Overall, early Rome depended deeply on absorbing outsiders for manpower, marriage ties, and sacred knowledge between 753 and 616 BC, yet local control over institutions and geography turned that diversity into rising Latin power."
+              ]
+            },
+            {
+              "q_id": "5*",
+              "q_label": "Question 5* — Evaluative Essay (+5 SPaG) (20 Marks + 5 SPaG)",
+              "rubric_key": "ocr_j198.period_q5_essay_20m_spag",
+              "stem": "‘Religious and military institutions created under the early kings shaped Rome far more than political changes made under the early Republic.’ How far do you agree? You must refer to at least two eras of Roman history.",
+              "indicative_content": [
+                "Regal era foundations: Romulus’s Senate of one hundred elders, patron-client bonds, and early citizen infantry alongside Numa’s Vestals, pontiffs, calendar, and Janus temple.",
+                "Late Regal military-political link: Servius Tullius’s wealth census and Comitia Centuriata tied armour directly to voting power and lasted throughout the Republic.",
+                "Early Republic constitutional break: after expelling Tarquinius Superbus in 509 BC, two annually elected consuls replaced lifelong kingship with mutual veto.",
+                "Citizen protection and plebeian institutions: Valerius Publicola’s provocatio appeal right, 494 BC First Secession winning sacrosanct Tribunes, and 471 BC Lex Publilia.",
+                "Written law and social opening: the published Twelve Tables of 451–450 BC and Valerio-Horatian Laws curbed arbitrary patrician rule.",
+                "Explicit two-era comparison and verdict: kings built durable sacred and military structures, yet Republican politics fundamentally redefined Roman citizenship; disagree slightly."
+              ],
+              "wagoll_paragraphs": [
+                "Across the Regal era from 753 to 509 BC, Roman kings undoubtedly built enduring religious and military foundations that survived long after monarchy ended. Romulus was credited with creating the Senate of one hundred elders, patron-client obligations, and Rome’s earliest citizen infantry, while Sabine king Numa Pompilius established the sacred order guiding public life: the Vestal Virgins tending the Forum hearth, the college of pontiffs, the twelve-month calendar regulating festival and assembly days, and the Temple of Janus. Under the later Etruscan monarchy, Servius Tullius went even further by introducing the wealth-based census and Comitia Centuriata assembly, tying heavy bronze hoplite armour directly to voting weight. Even Tarquinius Superbus completed Rome’s towering religious centrepiece, the Temple of Jupiter Capitolinus, leaving religious rituals and military organisation deeply embedded in Roman identity.",
+                "Yet the political changes of the early Republic from 509 to 440 BC reshaped Roman government and citizenship just as profoundly, if not more so. Once nobles expelled Tarquinius Superbus in 509 BC, Romans broke permanently with lifelong monarchy by splitting executive imperium between two annually elected consuls who held equal veto powers over one another. Soon afterwards, Valerius Publicola’s law of provocatio granted citizens the vital right to appeal against summary execution by a magistrate. Even sharper transformation came through the Conflict of the Orders. Driven by crushing debt bondage and patrician domination, plebeians staged the First Secession to the Sacred Mount in 494 BC, forcing the Senate to accept sacrosanct Tribunes of the Plebs wielding veto and rescue powers. Volero Publilius strengthened plebeian independence through the Lex Publilia in 471 BC, before the Second Secession toppled the tyrannical Decemvirate and confirmed the publicly engraved Twelve Tables law code around 449 BC, stopping patricians from manipulating secret unwritten laws.",
+                "Comparing both eras shows why neither operated in isolation. Republican consuls still took religious auspices established under the kings and commanded citizen armies organised inside Servius Tullius’s wealth centuries. Nevertheless, dismantling one-man kingship in 509 BC and empowering ordinary citizens with tribunes, provocatio, and written law fundamentally transformed what it meant to be a Roman. Therefore, I disagree slightly with the statement: early kings built Rome’s sacred and military bones, yet early Republican political reforms created the constitutional liberty that truly defined the city."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr_foundations_of_rome_mock_2",
+      "wave": "2",
+      "title": "OCR J198/02 Sec A Mock Paper 2: Etruscan Kings, Urban Rome & Expulsion (616–509 BC)",
+      "paper_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_paper.html",
+      "ms_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.pdf",
+      "total_marks": 60,
+      "spag_marks": 5,
+      "time_label": "1 hr 06 mins (66 mins)",
+      "marking_overview": "Total is 60 marks (55 Content + 5 SPaG on Question 5* only). Q1(a)–(c) is point-marked (AO1: 4). Q2 requires continuous prose for Level 3 (AO1: 6). Period Study Q3 (AO1: 5, AO3: 5 Limb 1 only) and Q4 (AO1: 5, AO2: 5, AO3: 5 Limb 1 only) do NOT assess source provenance or reliability. Q5* assesses AO1: 10, AO2: 10, plus 5 SPaG and requires at least two eras of Roman history.",
+      "sections": [
+        {
+          "heading": "Section A — Factual Recall & Period Outline (Questions 1–2, 10 Marks)",
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1(a)–(c) — Discrete Factual Recall (4 Marks)",
+              "rubric_key": "ocr_j198.period_q1_discrete_4m",
+              "stem": "(a) Name the monumental drainage sewer constructed under Tarquinius Priscus to dry the Forum valley. [1] (b) Identify two major reforms introduced during the reign of King Servius Tullius (578–535 BC). [2] (c) Name one of the first two consuls appointed after the expulsion of Tarquinius Superbus in 509 BC. [1]",
+              "indicative_content": [
+                "Sub-question (a): Credit the Cloaca Maxima as the great stone sewer draining the marshy Forum valley.",
+                "Sub-question (b): Introducing the wealth-based census and Comitia Centuriata voting assembly tied to military equipment.",
+                "Sub-question (b): Replacing the three traditional tribes with four urban tribes by residence, or building the Servian defensive wall earthworks.",
+                "Sub-question (c): Credit Lucius Junius Brutus or Lucius Tarquinius Collatinus as one of the first two consuls in 509 BC."
+              ],
+              "wagoll_paragraphs": [
+                "(a) The Cloaca Maxima. [1]",
+                "(b) Creating the wealth-based census and Comitia Centuriata [1], and dividing Rome into four urban tribes based on residence [1].",
+                "(c) Lucius Junius Brutus. [1]"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Period Outline (6 Marks)",
+              "rubric_key": "ocr_j198.period_q2_outline_6m",
+              "stem": "Outline the main events leading to the overthrow of Tarquinius Superbus and the creation of the Republic in 509 BC.",
+              "indicative_content": [
+                "Tarquinius Superbus seized the throne violently around 534 BC by murdering his father-in-law King Servius Tullius.",
+                "He ruled without consulting the Senate, executed rival nobles, and exhausted citizens building the Temple of Jupiter Capitolinus and Cloaca Maxima.",
+                "During the siege of Ardea in 509 BC, the king’s son Sextus Tarquinius raped noblewoman Lucretia at Collatia.",
+                "Lucretia summoned her husband Collatinus, her father, and Lucius Junius Brutus to swear vengeance before taking her own life.",
+                "Brutus displayed her body in the Forum, persuaded citizens to exile the Tarquins, locked Ardea’s troops against Superbus, and established two annual consuls."
+              ],
+              "wagoll_paragraphs": [
+                "Tarquinius Superbus seized power violently around 534 BC by murdering King Servius Tullius, then governed with a bodyguard, bypassed the Senate, executed rivals, and forced exhausted Romans to build the Temple of Jupiter Capitolinus and enlarge the Cloaca Maxima. During the siege of Ardea in 509 BC, the king’s son Sextus Tarquinius assaulted noblewoman Lucretia. She summoned her husband Collatinus, her father, and Lucius Junius Brutus before taking her own life to preserve her honour. Brutus carried Lucretia’s body into the Forum, roused citizens to exile the Tarquin family forever, and helped establish two annually elected consuls."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Passage A & Extended Evaluation (Questions 3–5*, 50 Marks incl. 5 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Passage A: Dionysius of Halicarnassus, Roman Antiquities 4.16–18",
+              "provenance": "Plain-English rendering of a Greek historian writing in Augustan Rome describing King Servius Tullius’s military and voting organisation.",
+              "excerpt": "“Servius divided all citizens according to the value of their property into six classes. From the richest men whose estate exceeded a hundred thousand asses he enrolled eighty centuries of heavy-armed soldiers carrying round shields, bronze helmets, breastplates, greaves, spears, and swords, besides eighteen centuries of cavalry knights. Those of smaller means wore lighter armour without breastplates and were stationed behind the front ranks, while the poorest class, more numerous than all the rest combined, was freed from both military service and direct tax and packed into a single final century. Whenever assemblies met to declare war or elect leaders, the knights and First Class voted first, settling almost every decision before poorer centuries were even called.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Passage A + Own Knowledge (10 Marks)",
+              "rubric_key": "ocr_j198.period_q3_passage_10m",
+              "stem": "Using details from Passage A and your own knowledge, what can we learn about Servius Tullius’s military and voting reforms?",
+              "indicative_content": [
+                "Passage A reveals property-based military organisation: six classes enrolled by wealth, with rich citizens buying bronze helmets, breastplates, greaves, spears, and swords.",
+                "Pair with own knowledge: Servius introduced Greek-style hoplite phalanx warfare, reflected in sixth-century BC Etruscan-Italic bronze armour finds.",
+                "Passage A shows elite voting dominance: eighty First Class centuries plus eighteen cavalry centuries voted first, deciding outcomes before poorer citizens voted.",
+                "Passage A notes the poorest citizens, though most numerous, were exempted from war and direct tax and packed into a single century.",
+                "Pair with own knowledge: Servius also created four urban tribes for census and tax rolls, fortified eastern earthworks, and links to Mastarna in the François Tomb."
+              ],
+              "wagoll_paragraphs": [
+                "From Passage A, we learn that Servius Tullius reshaped Rome’s army by tying military duty directly to personal wealth instead of noble birth alone. He sorted “all citizens according to the value of their property into six classes,” requiring the richest landowners to supply bronze “helmets, breastplates, greaves, spears, and swords” plus cavalry mounts, while lighter-armed citizens stood behind them. Own knowledge shows this census supported the shift towards disciplined Greek-style hoplite warfare across central Italy, backed by archaeological finds of bronze warrior armour and votive offerings from the sixth century BC. Recruiting wealthy non-noble Romans also expanded manpower significantly beyond traditional patrician clans.",
+                "Passage A also reveals how sharply Servius tilted political power towards wealth inside the new assembly. Giving the First Class “eighty centuries” beside “eighteen centuries of cavalry knights” meant rich voters settled “almost every decision” before poorer citizens spoke, even though the poorest class outnumbered every other group and sat inside “a single final century.” Own knowledge adds that Servius created four urban tribes based on residence to register citizens for census and tax lists, built protective eastern earthworks, and appears in Etruscan tradition as Mastarna in the François Tomb at Vulci. Together, Passage A and wider evidence show reforms that widened military service while protecting wealthy political control."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Passage A + Second-Order Analysis (15 Marks)",
+              "rubric_key": "ocr_j198.period_q4_passage_15m",
+              "stem": "Using Passage A and your own knowledge, explain how Etruscan influence transformed Rome into an organised city-state between 616 and 509 BC.",
+              "indicative_content": [
+                "Political and military order from Passage A: Servius’s wealth classes, eighty heavy-armed centuries, and weighted assemblies replaced loose clan raiding with civic armies.",
+                "Etruscan symbols of authority persisted into the Republic: purple-bordered togas, ivory curule chairs, and lictors carrying bundled fasces rods and axes.",
+                "Urban engineering and drainage: the Cloaca Maxima dried the marshy Forum valley around 600 BC, allowing stone paving, markets, and the Circus Maximus.",
+                "Monumental religious architecture: painted terracotta temples at Sant’Omobono and Tarquinius Superbus’s huge Capitoline Temple of Jupiter Optimus Maximus.",
+                "Trade, literacy, and culture: bucchero pottery, Etruscan tomb murals, and Lapis Niger inscriptions prove Rome became a literate, connected Italian urban hub."
+              ],
+              "wagoll_paragraphs": [
+                "Etruscan kingship transformed Rome politically and militarily from scattered hilltop settlements into a disciplined city-state between 616 and 509 BC. Passage A demonstrates how Servius Tullius replaced informal clan war-bands with “heavy-armed soldiers” organised into six wealth classes, eighteen cavalry centuries, and voting assemblies where the “knights and First Class voted first.” Linking property, armour, and citizenship created a unified civic identity. Alongside this military shift, Rome adopted enduring Etruscan symbols of state authority, including the purple-bordered toga, ivory curule magistrate chair, triumphal celebrations, and the lictors’ fasces—bundled wooden rods holding an axe representing lawful command over life and death.",
+                "Physically, archaeology reveals sweeping sixth-century BC urban construction driven by Etruscan wealth and engineering. Beginning around 600 BC, the monumental Cloaca Maxima drained the stagnant Forum valley so citizens could pave it with stone as a civic meeting place and marketplace. Tarquinius Priscus laid out the Circus Maximus racetrack, while sanctuaries rose at Sant’Omobono decorated with bright painted terracotta sculpture in the style of Veii’s famous Apollo statue. Under Tarquinius Superbus, colossal stone foundations lifted the Temple of Jupiter Optimus Maximus atop the Capitoline Hill, visibly signalling Rome’s regional ambition above Latium.",
+                "Commercially and culturally, fine black bucchero pottery, expanding craft workshops, and the archaic stone inscription known as the Lapis Niger prove thriving trade and rising literacy linking Etruria, Latium, and Greek Campania. Even when Romans later expelled their Etruscan royal family in 509 BC, they preserved those urban foundations, state symbols, and property-based legions intact. Overall, Etruscan influence turned Rome decisively from modest Tiber villages into one of central Italy’s best-organised city-states."
+              ]
+            },
+            {
+              "q_id": "5*",
+              "q_label": "Question 5* — Evaluative Essay (+5 SPaG) (20 Marks + 5 SPaG)",
+              "rubric_key": "ocr_j198.period_q5_essay_20m_spag",
+              "stem": "‘Fear of one-man tyranny remained the most powerful force shaping Rome both under the late Etruscan kings and in the early Republic.’ How far do you agree? You must refer to at least two eras of Roman history.",
+              "indicative_content": [
+                "Late Regal era tyranny: Tarquinius Superbus murdered Servius, used an armed bodyguard, ignored the Senate, forced heavy building labour, and provoked the 509 BC Lucretia revolt.",
+                "Early Republic anti-tyranny reflex: dual annual consuls, Collatinus exiled for bearing the Tarquin name, Publicola demolishing his hilltop house and passing provocatio.",
+                "Later Republican fears: Spurius Cassius executed for suspected royal ambition; Appius Claudius’s Second Decemvirate overthrown in 449 BC after refusing to step down.",
+                "Competing driver across both eras — external warfare and expansion: Etruscan treaties, Gabii, Lars Porsena, Lake Regillus, Foedus Cassianum, and Volscian-Aequian threats.",
+                "Competing driver — urban prosperity and class hardship: Cloaca Maxima, hoplite census, and Republican nexum debt bondage triggering the 494 BC First Secession.",
+                "Balanced two-era verdict: fear of tyranny directly designed Rome’s constitutional safeguards, yet economy and warfare shaped daily survival just as strongly; agree in part."
+              ],
+              "wagoll_paragraphs": [
+                "Fear of unchecked one-man power repeatedly drove major political turning points across both the late Etruscan monarchy and the early Republic. Under the late kings from 616 to 509 BC, dynastic murders scarred royal succession, culminating in Tarquinius Superbus killing Servius Tullius and governing through an armed bodyguard without consulting the Senate. Executing suspected patricians and exhausting ordinary Romans on massive temple and sewer projects stored up bitter hatred that exploded when Sextus Tarquinius assaulted Lucretia in 509 BC. Once monarchy fell, dread of kingship, known as regnum, shaped almost every constitutional safeguard in the early Republic from 509 to 440 BC. Romans replaced lifelong rule with two annually elected consuls holding mutual veto power, forced co-consul Collatinus to retire merely for carrying the Tarquin name, and watched Valerius Publicola tear down his grand Velian Hill house and pass provocatio appeal rights to prove he sought no crown. Later, aristocrats executed Spurius Cassius over alleged royal ambition, and in 449 BC citizens toppled Appius Claudius’s oppressive Second Decemvirate when it refused to resign.",
+                "Yet fear of tyranny was never the sole force directing Roman life in either era; external survival and economic strain mattered just as deeply. During the late Etruscan monarchy, ambition, wealth, and civic engineering drove transformation more positively than terror alone: the Cloaca Maxima dried the Forum, Servius Tullius built the hoplite army and wealth census, and Superbus expanded alliances across Latium, including Gabii. Similarly, in the early Republic, relentless warfare against Lars Porsena, exiled Tarquins at Lake Regillus around 496 BC, and Aequian and Volscian raiders forced strict military discipline and the defensive Foedus Cassianum treaty of 493 BC. Inside the city, crushing nexum debt bondage, scarce farmland, and patrician legal secrecy—not fear of kings—pushed plebeian veterans onto the Sacred Mount in 494 BC and fuelled demands for written laws in the Twelve Tables.",
+                "Comparing the two eras reveals a sharp distinction in what fear achieved. Hatred of one-man tyranny directly shaped Rome’s political rules, producing annual dual consulships, provocatio, and the overthrow of the Decemvirate. Even so, foreign wars ensured Rome’s survival and economic conflict drove plebeian rights. Overall, I agree in part: fear of tyranny dominated constitutional design across both periods, yet warfare and social hardship proved equally powerful forces."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr_foundations_of_rome_mock_3",
+      "wave": "2",
+      "title": "OCR J198/02 Sec A Mock Paper 3: Early Republic Wars & Conflict of the Orders (509–440 BC)",
+      "paper_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_paper.html",
+      "ms_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.pdf",
+      "total_marks": 60,
+      "spag_marks": 5,
+      "time_label": "1 hr 06 mins (66 mins)",
+      "marking_overview": "Total is 60 marks (55 Content + 5 SPaG on Question 5* only). Q1(a)–(c) is point-marked (AO1: 4). Q2 requires continuous prose for Level 3 (AO1: 6). Period Study Q3 (AO1: 5, AO3: 5 Limb 1 only) and Q4 (AO1: 5, AO2: 5, AO3: 5 Limb 1 only) do NOT assess source provenance or reliability. Q5* assesses AO1: 10, AO2: 10, plus 5 SPaG and requires at least two eras of Roman history.",
+      "sections": [
+        {
+          "heading": "Section A — Factual Recall & Period Outline (Questions 1–2, 10 Marks)",
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1(a)–(c) — Discrete Factual Recall (4 Marks)",
+              "rubric_key": "ocr_j198.period_q1_discrete_4m",
+              "stem": "(a) Name the Etruscan king of Clusium who attacked Rome soon after 509 BC in support of the exiled Tarquins. [1] (b) State two grievances that drove plebeians into the First Secession to the Sacred Mount in 494 BC. [2] (c) Name the formal citizen right to appeal to the Roman people against a magistrate’s summary punishment. [1]",
+              "indicative_content": [
+                "Sub-question (a): Credit Lars Porsena, the Etruscan king of Clusium who marched on Rome soon after 509 BC.",
+                "Sub-question (b): Severe nexum debt bondage forcing indebted plebeian soldiers into chains or prison after war service.",
+                "Sub-question (b): Patrician monopoly over consulships, senate power, and unwritten laws, or loss of farmland and food shortages.",
+                "Sub-question (c): Credit provocatio as the formal citizen right of appeal against a magistrate’s summary execution or flogging."
+              ],
+              "wagoll_paragraphs": [
+                "(a) Lars Porsena. [1]",
+                "(b) Harsh nexum debt bondage enslaving indebted veterans [1], and patrician control over consulships and unwritten laws [1].",
+                "(c) Provocatio. [1]"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Period Outline (6 Marks)",
+              "rubric_key": "ocr_j198.period_q2_outline_6m",
+              "stem": "Outline the main events of Rome’s military struggles against neighbouring peoples between 509 and 493 BC.",
+              "indicative_content": [
+                "At the Battle of Silva Arsia in 509 BC, Tarquinius Superbus led Tarquinii and Veii against Rome; Brutus died fighting Arruns Tarquinius.",
+                "King Lars Porsena of Clusium besieged Rome soon after, inspiring legends of Horatius Cocles, Mucius Scaevola, and Cloelia.",
+                "Later authors such as Tacitus and Pliny suggest Rome briefly surrendered weapons to Porsena before his retreat following defeat at Aricia.",
+                "Around 496 BC Dictator Aulus Postumius defeated Superbus and the Latin League at Lake Regillus.",
+                "In 493 BC Spurius Cassius negotiated the defensive Foedus Cassianum alliance between Rome and the Latin cities."
+              ],
+              "wagoll_paragraphs": [
+                "Soon after 509 BC, exiled Tarquinius Superbus rallied Etruscan Tarquinii and Veii against Rome at the Battle of Silva Arsia, where consul Brutus fell in single combat yet Rome held the field. Next, King Lars Porsena of Clusium attacked Rome; though Livy celebrated heroes such as Horatius Cocles guarding the Sublician Bridge and Mucius Scaevola, Tacitus and Pliny suggest Rome may briefly have surrendered before Porsena withdrew after losing at Aricia. Around 496 BC Dictator Postumius defeated Superbus and the Latin League at Lake Regillus, leading directly to the defensive Foedus Cassianum treaty with Latin cities in 493 BC."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Passage A & Extended Evaluation (Questions 3–5*, 50 Marks incl. 5 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Passage A: Livy, History of Rome 2.32 (Menenius Agrippa on the Sacred Mount, 494 BC)",
+              "provenance": "Plain-English rendering of Roman historian Livy recounting how patrician envoy Menenius Agrippa persuaded angry plebeian soldiers to end the First Secession in 494 BC.",
+              "excerpt": "“In 494 BC the plebeians abandoned Rome and marched out to the Sacred Mount beyond the Anio river, building a fortified camp without any leader, waiting quietly and taking nothing except food. Great panic seized the city, while the Senate feared foreign enemies might attack an empty Rome. At last they sent Menenius Agrippa, an eloquent man dear to the plebeians, who told a simple fable: once all the body’s limbs grew angry with the lazy belly that sat receiving every morsel, and conspired to starve it—until arms, legs, and teeth grew weak together and realised the belly nourished every limb in turn. Comparing senatorial care to the stomach, he moved the crowd towards negotiation.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Passage A + Own Knowledge (10 Marks)",
+              "rubric_key": "ocr_j198.period_q3_passage_10m",
+              "stem": "Using details from Passage A and your own knowledge, what can we learn about the First Secession of the Plebeians in 494 BC?",
+              "indicative_content": [
+                "Passage A highlights peaceful, disciplined withdrawal: marching beyond the Anio, camping quietly, and taking only food without looting.",
+                "Passage A shows leverage over the Senate: great panic gripped Rome because foreign enemies could easily strike an undefended city.",
+                "Pair with own knowledge: veterans led by Lucius Sicinius Vellutus walked out over nexum debt chains and hardliner Appius Claudius amid Sabine and Volscian raids.",
+                "Passage A illustrates patrician persuasion: envoy Menenius Agrippa told the fable of the belly and limbs to stress mutual dependence.",
+                "Pair with own knowledge: the settlement created sacrosanct Tribunes of the Plebs and Plebeian Aediles, yet left debt bondage and patrician consulships unchanged."
+              ],
+              "wagoll_paragraphs": [
+                "From Passage A, we learn that the First Secession succeeded through remarkably disciplined, peaceful protest rather than civil war. Marching to the “Sacred Mount beyond the Anio river,” plebeians stayed quietly inside a fortified camp, “taking nothing except food.” That restraint created intense leverage because “great panic seized the city” while senators feared “foreign enemies might attack an empty Rome.” Own knowledge explains why the walkout carried such urgency: returning citizen-soldiers led by Lucius Sicinius Vellutus faced brutal nexum debt chains and lost farmland, while hardline consul Appius Claudius blocked debt relief during continuing Sabine, Aequian, and Volscian attacks.",
+                "Passage A also reveals how patricians tried to protect senatorial authority while calming anger. Sending the respected envoy “Menenius Agrippa,” the Senate offered his fable comparing itself to a stomach that “nourished every limb in turn,” urging plebeians to cooperate rather than break Rome apart. Own knowledge records the concrete compromise reached: plebeians gained sacrosanct Tribunes of the Plebs with rescue and veto powers, plus Plebeian Aediles based at Ceres’ Aventine temple, although debt bondage and patrician control of the consulship remained untouched. Together, Passage A and wider knowledge show a calculated military strike winning lasting legal protection."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Passage A + Second-Order Analysis (15 Marks)",
+              "rubric_key": "ocr_j198.period_q4_passage_15m",
+              "stem": "Using Passage A and your own knowledge, explain how patrician-plebeian relations changed between 494 BC and the 440s BC.",
+              "indicative_content": [
+                "Starting point in Passage A: 494 BC senatorial panic forced negotiation through Menenius Agrippa, producing Tribunes of the Plebs as defensive protectors.",
+                "Escalation in 471 BC: patrician interference in assemblies and Appius Claudius’s hostility led Volero Publilius to win the Lex Publilia creating the Concilium Plebis.",
+                "Mid-century crisis 451–449 BC: Terentilius Harsa’s pressure brought written Twelve Tables, yet the Second Decemvirate’s tyranny over Verginia sparked the Second Secession.",
+                "Settlement in 449 BC: Valerio-Horatian Laws confirmed provocatio, tribune sacrosanctity, and binding plebiscites under defined constitutional conditions.",
+                "Opening in the 440s: Lex Canuleia of 445 BC legalised intermarriage and Military Tribunes with Consular Power widened access to senior command."
+              ],
+              "wagoll_paragraphs": [
+                "Between 494 BC and the 440s BC, patrician-plebeian relations shifted from fragile emergency compromise towards formal constitutional rights, though sharp confrontations erupted repeatedly along the way. Passage A captures the starting breakthrough in 494 BC, when “great panic” drove senators to send Menenius Agrippa to persuade camping soldiers back through a fable arguing the belly “nourished every limb in turn.” That deal created sacrosanct Tribunes of the Plebs, yet gave plebeians defensive rescue rather than real equality. When wealthy patricians used client votes inside existing assemblies to influence tribunician elections and hardliners such as Appius Claudius resisted reform, friction hardened. In 471 BC Volero Publilius broke that interference by securing the Lex Publilia, shifting tribune elections into the independent Concilium Plebis assembly.",
+                "Mid-century tension produced the boldest leap towards public legal fairness, yet nearly broke the Republic in the process. After tribune Terentilius Harsa campaigned for limits on consular power, Romans suspended normal magistracies and appointed two Decemvirates to publish written law in the Forum as the Twelve Tables. Removing secret priestly control over customary rules marked a lasting change. However, Appius Claudius’s Second Decemvirate refused to resign, ruled violently, and attempted to enslave plebeian girl Verginia, provoking the Second Secession to the Aventine Hill in 449 BC.",
+                "After forcing the Decemvirate down, relations entered a firmer, legally recognised stage during the 440s. The Valerio-Horatian Laws of 449 BC reinforced provocatio, guaranteed tribune sacrosanctity, and recognised plebiscites passed by the Concilium Plebis. Four years later, the Lex Canuleia legalised patrician-plebeian intermarriage, while military tribunes with consular power gradually opened supreme command. Overall, repeated protest transformed plebeians from frightened debtors in Passage A into protected political partners within Rome’s Republic."
+              ]
+            },
+            {
+              "q_id": "5*",
+              "q_label": "Question 5* — Evaluative Essay (+5 SPaG) (20 Marks + 5 SPaG)",
+              "rubric_key": "ocr_j198.period_q5_essay_20m_spag",
+              "stem": "‘Political rights for ordinary citizens advanced faster through plebeian protest in the early Republic than through reforms under Rome’s kings.’ How far do you agree? You must refer to at least two eras of Roman history.",
+              "indicative_content": [
+                "Early Republic rapid gains through protest: 494 BC First Secession winning sacrosanct Tribunes with rescue and veto powers during military emergency.",
+                "Continued Republican momentum: 471 BC Lex Publilia created the Concilium Plebis; 449 BC Second Secession toppled the Decemvirate, confirming Twelve Tables and Valerio-Horatian Laws.",
+                "Social and political opening: 445 BC Lex Canuleia ended the intermarriage ban and military tribunes widened command within roughly five decades.",
+                "Regal era slow, top-down change: Romulus’s asylum and Senate served royal survival; Servius Tullius’s census gave non-nobles status yet weighted voting overwhelmingly to wealth.",
+                "Limits under late kings and surviving Republican inequality: Superbus stripped protections with arbitrary rule, yet nexum debt bondage still hurt poor plebeians after 440 BC.",
+                "Balanced two-era verdict: royal army structures unintentionally made organised protest possible, yet plebeian protest won enforceable rights dramatically faster; largely agree."
+              ],
+              "wagoll_paragraphs": [
+                "Organised plebeian protest during the early Republic between 509 and 440 BC clearly won concrete, enforceable rights for ordinary citizens far faster than any royal measure had delivered under Rome’s kings. Because patrician generals depended completely on plebeian citizen-soldiers to fend off Sabines, Aequians, and Volscians, mass military strikes carried extraordinary power. In just half a century, the First Secession onto the Sacred Mount in 494 BC forced the Senate to recognise sacrosanct Tribunes of the Plebs wielding direct veto and rescue rights. In 471 BC the Lex Publilia secured independent plebeian elections inside the Concilium Plebis. Crucially, the Second Secession of 449 BC overthrew Appius Claudius’s tyrannical Decemvirate, confirmed the publicly displayed Twelve Tables law code in bronze, reinforced provocatio and plebiscite authority through the Valerio-Horatian Laws, and opened the door to the Lex Canuleia legalising intermarriage in 445 BC. Within fifty years, written law and protected political representation became permanent features of Roman public life.",
+                "By contrast, reforms under the Regal era from 753 to 509 BC unfolded slowly over centuries and remained designed primarily to strengthen royal authority. Romulus’s asylum sanctuary brought newcomers into Rome, and Servius Tullius’s wealth-based census incorporated non-noble landowners into four urban tribes and the Comitia Centuriata. Nevertheless, Dionysius makes clear that Servius’s eighteen cavalry and eighty First Class centuries voted first and decided nearly every issue before poorer citizens spoke. Moreover, ordinary Romans possessed no written law code and no independent tribunes to check royal command: Tarquinius Superbus later ruled arbitrarily with a bodyguard, proving how fragile unguaranteed royal favours remained once a king chose coercion.",
+                "Even so, Regal reforms laid vital groundwork that enabled later Republican protest to succeed. By welding non-noble farmers and craftsmen together inside Servius’s hoplite army and urban tribes, the monarchy unintentionally created the shared solidarity plebeians used when marching out together in 494 BC. Equally, Republican victories were not complete by 440 BC: crushing nexum debt bondage, land shortages, and patrician hold over the ordinary consulship still oppressed poorer families. Overall, however, I largely agree with the statement. Royal reforms built the citizen army gradually over generations, whereas disciplined plebeian protest achieved genuine legal safeguards and political voice at remarkable speed."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

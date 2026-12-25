@@ -1,0 +1,337 @@
+{
+  "unit_id": "aqa_conflict_interwar",
+  "board": "aqa_8145",
+  "option_code": "8145/1B/B",
+  "unit_title": "Conflict and tension: the inter-war years, 1918–1939",
+  "spec_boundary": "1918–1939",
+  "mocks": [
+    {
+      "id": "aqa_conflict_interwar_mock_1",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 1: Peacemaking (1919), Reactions to Versailles, Manchurian Crisis & Outbreak of WWII",
+      "paper_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.html",
+      "ms_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their 1919–1920 publication dates without penalising them for events occurring afterwards.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Leonard Raven-Hill, “Overweighted”, Punch magazine cartoon, 26 March 1919 (Public Domain).",
+              "excerpt": "President Woodrow Wilson offers an enormous olive branch labelled “League of Nations” to a small dove of peace during the Paris Peace Conference."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Will Dyson, “Peace and Future Cannon Fodder”, Daily Herald, 17 May 1919 (Public Domain).",
+              "excerpt": "Georges Clemenceau (“The Tiger”) walks out of the Paris Peace Conference with Lloyd George, Wilson, and Orlando, noticing a weeping child labelled “1940 Class”."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from a public defence of the Treaty of Versailles written by French Prime Minister Georges Clemenceau, 1920.",
+              "excerpt": "“Our critics in London and New York sit safely behind seas and oceans, forgetting whose farmland and coalmines were flooded and blown to rubble between 1914 and 1918. France lost nearly one and a half million young men repelling a second German invasion inside fifty years. Stripping Germany of offensive weapons, recovering Alsace-Lorraine, and demanding honest reparations to rebuild our devastated north is not cruelty—it is simple justice and survival.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A criticises Woodrow Wilson’s plans for the League of Nations. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual contrast: Wilson hands an enormous, heavy olive branch marked “League of Nations” to a tiny, fragile dove of peace.",
+                "Implied criticism: the title “Overweighted” suggests Wilson’s huge scheme risks crushing peace rather than protecting it.",
+                "Contextual scepticism: in March 1919 Clemenceau and many British commentators doubted Wilson’s Fourteen Points could keep peace through moral goodwill alone.",
+                "Practical weakness: critics pointed out the proposed League possessed zero standing army to deter future aggression across devastated post-war Europe.",
+                "Provenance link: British magazine Punch often satirised foreign idealism from a cautious, realist perspective during the Paris talks."
+              ],
+              "wagoll_paragraphs": [
+                "Source A criticises Woodrow Wilson’s League of Nations plan as unrealistic and overly burdensome because Leonard Raven-Hill draws Wilson handing an enormous olive branch labelled “League of Nations” to a tiny dove of peace beneath the sarcastic title “Overweighted”. The disproportionate size implies the fragile bird will collapse rather than fly safely. From contextual knowledge, by March 1919 French leader Georges Clemenceau and many British observers doubted Wilson’s Fourteen Points could maintain peace on moral goodwill alone, warning that the planned League lacked any standing army to stop future European aggression."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying reactions to the Treaty of Versailles in 1919–1920? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: the Big Four leave Paris while ignoring a weeping child labelled “1940 Class”, forecasting another deadly war when the boy turns twenty.",
+                "Source B provenance & context: Will Dyson’s 17 May 1919 socialist Daily Herald cartoon echoes left-wing fears over harsh reparations, War Guilt, and lost territory.",
+                "Source B limitation: partisan British anti-treaty satire ignores strong British and French public pressure demanding heavy German punishment after 1918.",
+                "Source C content: Clemenceau cites nearly 1.5 million French dead, two German invasions, and ruined northern mines to justify arms cuts and reparations.",
+                "Source C provenance & context: 1920 defence answering London and New York critics captures French security fears, matching real devastation across northern France.",
+                "Combined pair judgement: Source B reveals early British fears of future revenge while Source C exposes French trauma demanding harsh security."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for capturing immediate left-wing British alarm that the Treaty of Versailles risked triggering a future war of revenge. Will Dyson shows Clemenceau, Lloyd George, Wilson, and Orlando leaving the conference room while a weeping child labelled “1940 Class” stands neglected beside them, suggesting boys born around 1919 would grow up to fight another conflict. From contextual knowledge, the draft terms handed to Germany included Article 231 War Guilt, massive reparations later set at £6.6 billion, and major territorial losses that angered Germans deeply. Published on 17 May 1919 in the British socialist newspaper Daily Herald, its partisan provenance reflects early liberal and socialist unease later echoed by John Maynard Keynes, though it overlooks intense Allied public pressure demanding Germany pay.",
+                "Source C provides an essential counterbalance by showing why French leaders viewed Versailles as essential self-defence rather than excessive cruelty. Georges Clemenceau stresses France’s huge war dead, ruined northern coalmines and farmland, and the trauma of facing two German invasions within fifty years, defending reparations and Alsace-Lorraine’s return as simple justice. This aligns with contextual knowledge that retreating German troops deliberately flooded French mines and left northern towns devastated. Written in 1920 directly to answer critics in London and New York, Clemenceau’s provenance is self-justifying and leaves out how angrily he regretted failing to win an independent Rhineland buffer state. Nevertheless, his sharp defensive tone proves how deeply Allied views had already split.",
+                "Together, Sources B and C form a remarkably useful pair. Source B illustrates rising British fears that harsh terms would cause renewed bloodshed, while Source C reveals the raw French trauma that made a softer settlement politically impossible."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how the Japanese invasion of Manchuria (1931–1933) became an international crisis that weakened the League of Nations.",
+              "indicative_content": [
+                "Phase 1 trigger: on 18 September 1931 Japan’s Kwantung Army staged the Mukden railway explosion, blamed China, and swiftly seized Manchuria.",
+                "Economic motive: the 1929 Great Depression wrecked Japan’s silk exports, pushing generals to seek Manchurian coal, iron, and farmland via puppet state Manchukuo.",
+                "Phase 2 weak response: Britain and France refused economic sanctions, fearing lost Asian trade and Pacific war without American backing inside Geneva.",
+                "Slow inquiry: Lord Victor Lytton’s commission travelled by sea, taking twelve full months until October 1932 to condemn Japanese aggression clearly.",
+                "Phase 3 consequence: after the Assembly voted 42–1 against Japan in February 1933, Tokyo walked out permanently, exposing League weakness to Mussolini and Hitler."
+              ],
+              "wagoll_paragraphs": [
+                "The crisis began on 18 September 1931 when Japan’s Kwantung Army staged an explosion on the Japanese-owned South Manchurian Railway near Mukden and blamed Chinese troops. Driven by the 1929 Great Depression—which collapsed Japanese silk exports and strengthened military leaders craving Manchuria’s coal, iron, and farmland—Japanese forces rapidly occupied the province and established the puppet state of Manchukuo in February 1932, breaking the League Covenant directly.",
+                "This regional aggression escalated into a major international crisis because the League responded with damaging slowness and self-interest. When China appealed to Geneva, Britain and France refused to impose economic sanctions, fearing lost Asian trade during the Depression and reluctant to risk their distant Pacific colonies without United States support. Instead, the League dispatched Lord Victor Lytton’s commission by sea, taking twelve whole months to issue the October 1932 Lytton Report. Although Lytton honestly ruled Japan the aggressor and the League Assembly voted forty-two to one to adopt his findings in February 1933, Japan simply defied Geneva, walked out of the League in March, and seized more Chinese land. Collective security stood exposed as powerless before ambitious European dictators."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“The main reason the Second World War broke out in September 1939 was Hitler’s aggressive foreign policy.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: Hitler’s Mein Kampf goals aimed to smash Versailles, unite German speakers, destroy Communism, and seize Lebensraum across Eastern Europe.",
+                "Aggressive actions: rearmament, 1936 Rhineland, 1938 Anschluss, Sudetenland demands, March 1939 Prague occupation, and 1 September 1939 invasion of Poland.",
+                "Appeasement & League failure: Manchuria and Abyssinia destroyed collective security, while Rhineland inaction and Munich convinced Hitler democracies would never fight.",
+                "Versailles & Great Depression: treaty resentment supplied propaganda fuel and Western guilt, while economic collapse smashed cooperation and helped Hitler gain power.",
+                "Nazi-Soviet Pact trigger: excluded from Munich and wary of Western talks, Stalin signed the 23 August 1939 pact partitioning Poland, freeing Hitler from two-front war.",
+                "Sustained judgement: earlier factors lowered obstacles and shaped timing, yet Hitler’s deliberate drive for Eastern conquest directly caused war."
+              ],
+              "wagoll_paragraphs": [
+                "Adolf Hitler’s aggressive foreign policy was clearly the main driving force behind the outbreak of the Second World War in September 1939. From his 1925 book Mein Kampf onwards, Hitler consistently planned to overturn the Treaty of Versailles, unite German-speaking peoples, crush Communism, and conquer Lebensraum in Eastern Europe. Step by step between 1933 and 1939, he escalated tension: quitting the Disarmament Conference, reintroducing conscription in 1935, remilitarising the Rhineland in March 1936, annexing Austria in March 1938, demanding the Sudetenland, and breaking his Munich pledge by seizing non-German Prague in March 1939. When German armies invaded Poland on 1 September 1939, Hitler’s deliberate choice for conquest triggered British and French declarations of war.",
+                "However, Hitler’s aggression gained momentum because British and French Appeasement and the collapse of the League of Nations repeatedly lowered the barriers against force. Failures over Japan in Manchuria and Britain and France’s leaked Hoare-Laval Pact during Italy’s 1935 invasion of Abyssinia shattered collective security and drove Mussolini closer to Berlin. Thereafter, Anglo-French inaction when troops entered the Rhineland in March 1936—and Neville Chamberlain’s surrender of Czechoslovakia’s fortified Sudetenland at Munich in September 1938—convinced Hitler that Western leaders were too war-weary to defend Poland under their March 1939 guarantee.",
+                "Long-term pressures and sudden diplomacy also interacted decisively with Hitler’s goals. Grievances over the 1919 Treaty of Versailles gave Hitler powerful propaganda weapons and left many British voters uneasy about enforcing its terms rigidly. Meanwhile, the 1929 Great Depression damaged trade, weakened democratic governments, and helped bring Hitler to power. Finally, sidelined at Munich and distrusting slow Anglo-French talks in summer 1939, Joseph Stalin signed the 23 August Nazi-Soviet Pact secretly dividing Poland. That cynical deal removed Hitler’s dread of a two-front war, unlocking the immediate invasion nine days later.",
+                "Overall, I strongly agree with the statement. Grievances from Versailles made compromise appealing in London and Paris, the Great Depression and League collapse stripped away peaceful restraints, Appeasement emboldened Berlin, and Stalin’s Nazi-Soviet Pact fixed the exact date of attack. Yet none of those surrounding factors would have unleashed global conflict in September 1939 without Adolf Hitler’s ruthless, unwavering determination to destroy Versailles and win German empire through war across Eastern Europe."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_conflict_interwar_mock_2",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 2: League Membership & Abyssinia, Rhineland Gamble & Why the League Failed",
+      "paper_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_paper.html",
+      "ms_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact 1935–1936 dates without criticising Hoare for later events.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Leonard Raven-Hill, “The Gap in the Bridge”, Punch magazine cartoon, 10 December 1919 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
+              "excerpt": "A signboard credits the President of the USA with designing the bridge. Stones marked “BELGIUM”, “FRANCE”, “ENGLAND”, and “ITALY” form an incomplete arch bridged by a thin strut while Uncle Sam relaxes beside “KEYSTONE USA”."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Photograph of Ethiopian Emperor Haile Selassie I addressing the League Assembly in Geneva, 30 June 1936 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+              "excerpt": "Emperor Haile Selassie stands solemnly at the assembly lectern wearing a dark cape while delegates and officials listen. He warned: “God and history will remember your judgement. It is us today. It will be you tomorrow.”"
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from British Foreign Secretary Sir Samuel Hoare’s resignation speech to the House of Commons, 19 December 1935.",
+              "excerpt": "“I have been terrified at the thought that our country might be dragged into an isolated war with Italy while no other League member moved a single ship or soldier to support us. Without American oil bans, full sanctions could trigger an immediate Mediterranean conflict that leaves Britain weakened while Germany rearms across the North Sea. A negotiated compromise seemed the only realistic way to halt bloodshed and keep Italy away from Hitler.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A suggests the League of Nations was fatally weakened by the absence of the USA. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: stone bridge blocks labelled Belgium, France, England, and Italy leave a gaping hole connected only by a thin strut.",
+                "Visual irony: Uncle Sam relaxes smoking beside the missing block labelled “KEYSTONE USA”, beneath a sign noting America’s president designed the bridge.",
+                "Contextual link: despite Woodrow Wilson drafting the Covenant, isolationist US Senators rejected the Treaty of Versailles in November 1919 and March 1920.",
+                "Practical consequence: lacking the world’s richest economy made League trade sanctions weak because American firms could keep supplying aggressors.",
+                "Provenance link: drawn for Punch on 10 December 1919, reflecting immediate British dismay after the US Senate vote."
+              ],
+              "wagoll_paragraphs": [
+                "Source A portrays America’s absence as fatal because Leonard Raven-Hill shows the bridge built from blocks marked Belgium, France, England, and Italy gaping open without its central stone labelled “KEYSTONE USA”, while Uncle Sam leans casually against it smoking beneath a sign stating America’s president designed the bridge. From contextual knowledge, although Woodrow Wilson created the League Covenant, isolationist US Senators rejected the Treaty of Versailles in November 1919. Leaving Geneva without the world’s strongest economy badly weakened future trade sanctions."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why the League of Nations failed during the Abyssinian Crisis (1935–1936)? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: dignified photograph of Haile Selassie standing alone at the Geneva lectern, coupled with his warning that abandoning Ethiopia threatened every nation.",
+                "Source B provenance & context: 30 June 1936 appearance after Italian mustard-gas conquest of Addis Ababa exposes Geneva’s betrayal days before sanctions ended.",
+                "Source B limitation: formal appeal by a defeated sovereign ruler highlights moral collapse rather than strategic calculations inside London and Paris.",
+                "Source C content: Hoare defends avoiding an isolated Mediterranean war without US oil bans while Nazi Germany rapidly rearmed across the North Sea.",
+                "Source C provenance & context: 19 December 1935 resignation speech after public outrage over the leaked Hoare-Laval Pact confirms self-interest kept Suez open.",
+                "Combined pair judgement: Source B reveals the human and moral failure of collective security while Source C exposes the Anglo-French fears driving betrayal."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is powerfully useful for showing how the Abyssinian Crisis shattered the moral authority of the League of Nations. The photograph captures Emperor Haile Selassie I standing composed and dignified in a dark cape before officials at the Geneva Assembly lectern, paired with his haunting warning, “It is us today. It will be you tomorrow.” From contextual knowledge, Benito Mussolini invaded sovereign Ethiopia in October 1935, using illegal mustard gas to capture Addis Ababa by May 1936 while League members imposed only half-hearted sanctions. Taken on 30 June 1936 just before Geneva lifted those sanctions altogether, the image authentically records an eyewitness moment of abandonment, though as a diplomatic plea by a defeated emperor it naturally stresses moral betrayal over British and French military anxieties.",
+                "Source C directly supplies that missing European perspective, making it very useful for explaining why Britain and France undermined sanctions from inside. Sir Samuel Hoare admits deep fear of fighting an “isolated war” against Italy without American oil restrictions while Germany rearmed menacingly. This aligns with contextual knowledge that London and Paris kept the Suez Canal open to Italian ships, left oil off the banned list, and secretly plotted the December 1935 Hoare-Laval Pact handing two-thirds of Ethiopia to Mussolini to preserve the anti-Hitler Stresa Front. Spoken during Hoare’s forced resignation speech on 19 December 1935 after public fury erupted over the leak, his self-defensive tone attempts to disguise betrayal as practical statesmanship, yet his candour proves great-power self-interest killed collective security.",
+                "Taken together, Sources B and C form a compelling pair. Source B exposes the tragic moral cost of abandoning collective security in Geneva, while Source C uncovers the strategic fears of Hitler and American absence that pushed Britain and France into sabotage."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how Hitler’s remilitarisation of the Rhineland (March 1936) became an international crisis that shattered the Treaty of Versailles.",
+              "indicative_content": [
+                "Phase 1 gamble: on 7 March 1936 Hitler marched 22,000 German troops into the demilitarised Rhineland, breaking both Versailles and the 1925 Locarno Treaties.",
+                "Opportunistic timing: Hitler exploited international distraction over Abyssinia and claimed the new Franco-Soviet Pact encircled Germany defensively.",
+                "Weakness of German forces: German generals carried orders to retreat immediately if French troops moved across the frontier to resist.",
+                "Phase 2 Allied paralysis: France refused action during an election year without Britain; British ministers viewed it as Hitler’s “own backyard” while watching Italy.",
+                "Phase 3 consequence: hollow League condemnation destroyed the buffer protecting France, weakened eastern alliances, and convinced Hitler democracies would never fight."
+              ],
+              "wagoll_paragraphs": [
+                "On 7 March 1936, Adolf Hitler triggered an acute international crisis by marching 22,000 German troops across the Rhine bridges into the demilitarised Rhineland, violating both the 1919 Treaty of Versailles and Germany’s voluntary 1925 Locarno Treaties. Exploiting global distraction during the Abyssinian Crisis and pointing to the recently ratified Franco-Soviet Pact as proof of encirclement, Hitler gambled heavily despite knowing his small army was far weaker than France’s. German generals later admitted carrying secret orders to pull back instantly if French forces resisted.",
+                "The crisis escalated into a lasting blow against Versailles because Britain and France failed to respond firmly. France was politically divided ahead of general elections and overestimated German strength, refusing to march without British support. In London, many politicians shared Lord Lothian’s view that Hitler was merely entering his “own backyard”, while Britain’s stretched navy focused on Mussolini in the Mediterranean and Geneva issued only empty protests. Consequently, Hitler’s bloodless success erased the demilitarised shield guarding France, lifted Nazi popularity at home, shattered French credibility among eastern allies, and persuaded Hitler that Western democracies would retreat before future gambles in Austria and Czechoslovakia."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“Structural weaknesses in its membership and organisation were the main reason the League of Nations failed in the 1930s.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: absent USA left sanctions hollow; Germany joined late then quit in 1933, while the USSR joined only in 1934 after Manchuria.",
+                "Organisational flaws: annual Assembly meetings, unanimous voting rules, permanent Council vetoes, and zero standing army slowed every decisive intervention.",
+                "1920s counter-evidence: despite identical rules, the League solved Aaland Islands, Upper Silesia, and Bulgarian disputes and ran strong humanitarian commissions.",
+                "Great Depression impact: 1929 crash wrecked trade, pushed Japan and Germany into aggressive expansion, and made democracies reject costly sanctions.",
+                "Great-power self-interest: Britain and France refused to close Suez or ban oil against Mussolini, signing the Hoare-Laval Pact to protect Stresa Front hopes.",
+                "Sustained judgement: built-in flaws handicapped Geneva from 1920, yet Depression-fuelled aggression and Anglo-French betrayal destroyed it in the 1930s."
+              ],
+              "wagoll_paragraphs": [
+                "Built-in structural flaws in membership and organisation clearly handicapped the League of Nations from January 1920. Because the US Senate rejected Versailles, Geneva never commanded the world’s richest trading power, allowing American firms to undermine sanctions by continuing shipments of oil and steel. Key powers also stayed outside during decisive moments: Germany joined only in 1926 before quitting in 1933, while the Soviet Union entered only in 1934. Organisationally, the Assembly met once a year, major votes required unanimity, permanent Council members held vetoes, and the League possessed zero standing army. Slow procedures—like the twelve-month Lytton Commission into Manchuria—let aggressors consolidate conquests well before Geneva acted.",
+                "Nevertheless, structural faults alone cannot explain why the League collapsed specifically in the 1930s rather than immediately. Identical rules did not stop Geneva settling disputes cleanly during the 1920s, including the Aaland Islands and Upper Silesia in 1921 and Greece’s border clash with Bulgaria in 1925, while Fridtjof Nansen and Dame Rachel Crowdy led respected humanitarian work. What shattered that fragile stability was the October 1929 Great Depression. Collapsing trade threw millions out of work, slashing British and French appetite for costly sanctions while fuelling militant nationalism in Japan—seizing Manchuria for resources—and Nazi Germany, which walked out of the Disarmament Conference and rapidly rearmed.",
+                "Crucially, even weakened structures might have deterred Mussolini had Britain and France not placed narrow self-interest ahead of the Covenant. During the 1935 to 1936 Abyssinian Crisis, British and French fleets could easily have closed the Suez Canal and imposed effective oil sanctions. Instead, fearing war with Italy while Hitler rearmed, London and Paris kept Suez open and drafted the secret Hoare-Laval Pact dividing Ethiopia behind Geneva’s back. That exposed hypocrisy drove humiliated smaller states to abandon collective security and pushed Mussolini towards Berlin.",
+                "Overall, I only partially agree with the statement. Structural weaknesses created a serious founding handicap whenever major powers defied the Covenant, leaving Geneva slow to react and dependent upon reluctant member armies, yet the League functioned tolerably through the calmer 1920s. What truly killed it by July 1936 was the lethal interaction between the 1929 Great Depression—breeding ruthless military aggressors across Asia and Europe—and Britain and France’s self-interested refusal to use the naval and economic strength they actually held."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_conflict_interwar_mock_3",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 3: Anschluss (1938), Munich & Nazi-Soviet Pact, Corfu Crisis & Appeasement",
+      "paper_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_paper.html",
+      "ms_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Note the editorial date note on Source B: the original Berryman drawing is signed 9 October 1939 in the lower right corner, though the student paper introduces it as reacting shortly after the August 1939 pact.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Official Nazi plebiscite ballot paper (“Stimmzettel”), Austria, 10 April 1938 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
+              "excerpt": "Ballot titled “Volksabstimmung und Großdeutscher Reichstag” asks voters whether they approve the 13 March 1938 reunion with Adolf Hitler’s Reich. The large central circle reads “Ja” while the tiny circle lower right reads “Nein”."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Clifford Berryman, “Wonder How Long the Honeymoon Will Last?”, Washington Evening Star, dated 9 October 1939 in lower right (Public Domain).",
+              "image_src": "../../images/aqa_conflict_interwar/l12_src_a_berryman_honeymoon_1939.jpg",
+              "excerpt": "Hitler dressed as a groom wearing a swastika boutonnière holds hands with a smiling Stalin dressed as a bride in white veil and gown beside a wedding cake decorated with swastikas and hammers and sickles."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from Conservative MP Winston Churchill’s speech to the House of Commons, 5 October 1938.",
+              "excerpt": "“We have sustained a total and unmitigated defeat, and France has suffered even more than we have. Without firing a single shot, we have surrendered the mountain fortresses and modern army of democratic Czechoslovakia, leaving Central Europe open to Nazi domination while pushing Soviet Russia away in bitter suspicion. Do not suppose that this is the end: this is only the first sip of a bitter cup that will be proffered to us year by year unless we recover our moral health and martial vigour.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A suggests the 1938 Anschluss plebiscite was rigged to favour Hitler. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual layout: oversized central “Ja” circle dominates directly beneath bold Gothic type reading “Adolf Hitler?” while “Nein” sits tiny and off to the right.",
+                "Loaded wording: ties approval of Austrian union directly to voting for Hitler’s Reichstag list, leaving voters no neutral choice.",
+                "Contextual occupation: German troops had already marched into Vienna on 12 March 1938 after Hitler forced Chancellor Kurt Schuschnigg to resign.",
+                "Intimidation: by 10 April, Gestapo and SS arrests targeted tens of thousands of opponents while armed Nazis supervised polling stations and barred Jewish voters.",
+                "Staged outcome: coercion and design delivered an official Nazi claim of over 99 per cent approval across Austria."
+              ],
+              "wagoll_paragraphs": [
+                "Source A proves the Anschluss vote was rigged because the ballot design prints a massive central circle labelled “Ja” directly beneath bold lettering naming “Adolf Hitler?”, whereas the tiny “Nein” circle sits pushed awkwardly lower right. Its phrasing ties union directly to supporting the Führer’s list. From contextual knowledge, German soldiers occupied Austria on 12 March 1938 after bullying Chancellor Kurt Schuschnigg out of office. By 10 April, SS squads had arrested roughly 70,000 opponents, barred Jewish citizens, and guarded polling booths—producing a staged result exceeding ninety-nine per cent approval."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why diplomacy collapsed into war between September 1938 and September 1939? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: Hitler as groom and Stalin as bride holding hands beside a swastika-and-sickle cake mock an unnatural partnership doomed to break.",
+                "Source B provenance & context: Clifford Berryman’s Washington Star cartoon reflects neutral American cynicism over the 23 August 1939 Nazi-Soviet Pact partitioning Poland.",
+                "Source B date note: drawing is dated 9 October 1939, after Poland fell, yet captures sceptical reaction without revealing secret Eastern European protocols.",
+                "Source C content: Churchill condemns handing over Czech fortresses and armies without a shot, warning this alienated Stalin and invited further Nazi demands.",
+                "Source C provenance & context: 5 October 1938 Commons speech by Chamberlain’s strongest Conservative critic omits the British case for buying twelve months to rearm.",
+                "Combined pair judgement: Source C explains Munich’s strategic mistake in October 1938, while Source B shows its shocking August 1939 outcome unleashing war."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for illustrating international shock and scepticism over the cynical Nazi-Soviet Pact that unlocked invasion. Clifford Berryman portrays Hitler as a dark-suited groom wearing a swastika badge holding hands with a smiling Stalin dressed as a white-veiled bride beside a cake bearing swastikas and hammers and sickles, asking “Wonder How Long the Honeymoon Will Last?”. From contextual knowledge, fascism and Communism were mortal enemies whose leaders signed the 23 August 1939 Ribbentrop-Molotov Pact purely out of ruthless short-term interest: Stalin gained breathing room to rearm, while Hitler avoided a two-front war in Poland. Published in the Washington Star—with Berryman’s original drawing dated 9 October 1939—its neutral American origin offers sharp outside scepticism, though as a caricature it simplifies Stalin’s deep distrust of Western democracies.",
+                "Source C is equally valuable for showing how British opponents predicted right after Munich that Appeasement would wreck security and alienate Moscow. Winston Churchill condemns surrendering Czechoslovakia’s mountain defences and modern army without firing a shot as “the first sip of a bitter cup”, warning it left Central Europe exposed while pushing Soviet Russia away in suspicion. Contextual knowledge confirms Hitler broke his Munich promise by occupying non-German Prague in March 1939 before turning to Poland. Delivered in the House of Commons on 5 October 1938 by Neville Chamberlain’s leading Conservative rival, Churchill’s speech is passionately partisan and leaves out military claims that Munich bought Britain twelve months to build Spitfires and radar. Even so, his warning exposes Munich’s fatal diplomatic cost.",
+                "Together, Sources B and C form a revealing pair. Source C explains how Munich poisoned Anglo-Soviet trust in October 1938, while Source B captures the startling Hitler-Stalin bargain that cleared Hitler’s path to war."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how the Corfu Crisis (1923) became an international crisis that weakened the League of Nations.",
+              "indicative_content": [
+                "Phase 1 trigger: in August 1923 Italian general Enrico Tellini and four staff were murdered on Greek soil mapping the Greek-Albanian border.",
+                "Italian retaliation: despite lacking proof, Mussolini blamed Greece, demanded fifty million lire, and bombarded and occupied Corfu on 31 August, killing civilians.",
+                "Phase 2 escalation: Greece appealed to Geneva, but Mussolini defied the League, threatened to quit permanently, and shifted the dispute to Paris.",
+                "Great-power weakness: Britain and France stayed divided and refused to confront a permanent Council member militarily over a Mediterranean island.",
+                "Phase 3 outcome: the Conference of Ambassadors forced Greece to pay fifty million lire before Italy withdrew, teaching dictators Geneva bowed to bullies."
+              ],
+              "wagoll_paragraphs": [
+                "The Corfu Crisis started in August 1923 when Italian general Enrico Tellini and four members of an international border commission were assassinated on Greek soil while mapping the frontier between Greece and Albania. Although zero proof connected Athens to the ambush, Italian dictator Benito Mussolini furiously blamed the Greek government, demanded fifty million lire in compensation, and ordered Italian warships to bombard and occupy the Greek island of Corfu on 31 August 1923, killing around fifteen civilians sheltering there.",
+                "This bilateral clash rapidly escalated into an international test for the young League of Nations once Greece appealed to Geneva for collective protection. Refusing independent arbitration, Mussolini openly defied League authority, threatened to quit Geneva altogether, and insisted the quarrel be transferred to the Great Power Conference of Ambassadors in Paris. Reluctant to risk conflict with a fellow permanent Council power and divided over Ruhr policy, Britain and France capitulated. Consequently, the Paris ambassadors overruled the League’s fair investigation and ordered Greece to pay Italy the full fifty million lire before Mussolini evacuated Corfu in September 1923. That surrender gravely damaged League authority, showing ambitious dictators that major powers could bypass collective security whenever self-interest overruled the Covenant."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“British and French Appeasement was the main reason Hitler was able to expand Nazi Germany between 1935 and 1939.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: driven by war horror, bombing fears, Depression budgets, and anti-Communism, Britain and France made repeated bloodless concessions from 1935 to 1938.",
+                "Appeasement milestones: June 1935 Anglo-German Naval Agreement, March 1936 Rhineland inaction, March 1938 Anschluss passivity, and September 1938 Munich betrayal.",
+                "Hitler’s own agency: conscription, Luftwaffe, 1935 Saar Plebiscite, Rome-Berlin Axis, Spanish Civil War, and internal agitators like Konrad Henlein drove each crisis.",
+                "Breaking point: Hitler seized non-German Prague in March 1939 regardless of Allied protests, forcing Britain to drop Appeasement and guarantee Poland.",
+                "Wider global limits: US Neutrality Acts, collapsed League collective security, Dominion reluctance, and incomplete Spitfire and radar defences narrowed Allied choices.",
+                "Sustained judgement: Hitler actively created expansion, yet Appeasement served as the decisive enabler—especially at the Rhineland—until March 1939."
+              ],
+              "wagoll_paragraphs": [
+                "British and French Appeasement gave Adolf Hitler repeated, bloodless openings to dismantle the Treaty of Versailles and expand Nazi Germany between 1935 and 1939. Haunted by First World War slaughter, fears of devastating aerial bombing like Guernica, Depression cuts, and deep distrust of Soviet Communism, London and Paris stepped back time after time. Britain signed the June 1935 Anglo-German Naval Agreement behind France’s back, both allies stayed passive when 22,000 German soldiers entered the Rhineland in March 1936, neither blocked Austria’s March 1938 Anschluss, and Neville Chamberlain handed Czechoslovakia’s fortified Sudetenland to Hitler at Munich in September 1938. Every concession boosted Germany’s economy and armed strength while convincing Hitler the democracies lacked nerve.",
+                "However, Appeasement alone did not manufacture expansion; Hitler’s own audacious opportunism, military build-up, and alliances actively drove every single crisis. Between 1935 and 1938, Hitler introduced open conscription, revealed the Luftwaffe, reclaimed the coal-rich Saar legally by plebiscite, built the 1936 Rome-Berlin Axis and Anti-Comintern Pact, and tested dive-bombing tactics in Spain. He also weaponised local Nazi agitators—such as Konrad Henlein inside the Sudetenland—to destabilise neighbours from within. Crucially, when Hitler broke his Munich promise by occupying non-German Prague in March 1939, he pressed ahead regardless of Allied disapproval, forcing Chamberlain to abandon Appeasement and guarantee Polish borders.",
+                "Wider international constraints also narrowed British and French room to resist earlier. Following the League’s collapse over Manchuria and Abyssinia, collective security stood broken, while the United States locked itself behind Neutrality Acts and British Dominions opposed fighting a European war in 1938. Defenders of Munich note Britain’s radar network and Spitfire factories remained incomplete, arguing Appeasement bought twelve vital months to rearm—even though snubbing Stalin at Munich fatally fed the suspicion behind his August 1939 Nazi-Soviet Pact.",
+                "Overall, I partly agree with the statement. Hitler’s relentless ambition, rapid rearmament, and fascist alliances supplied the engine pushing Nazi expansion forward year after year, yet British and French Appeasement served as the decisive enabler between 1935 and 1938. Failing to halt German troops in the Rhineland in March 1936—when Hitler’s army was still weak enough to stop—allowed Germany to absorb Austria’s resources and Czechoslovakia’s Skoda arms works before war finally erupted over Poland in September 1939."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

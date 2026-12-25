@@ -1,0 +1,300 @@
+{
+  "unit_id": "aqa_migration_empires",
+  "board": "aqa_8145",
+  "option_code": "8145/2A/C",
+  "unit_title": "Britain: Migration, empires and the people: c790 to the present day",
+  "spec_boundary": "c790–present",
+  "mocks": [
+    {
+      "id": "aqa_migration_empires_mock_1",
+      "wave": "2",
+      "title": "Mock Paper 1: Conquered, Colonisers & Crown — Angevin Loss, Hundred Years’ War, Vikings vs Normans & War",
+      "paper_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_1_paper.html",
+      "ms_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_1_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its June 1215 sealing date. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.",
+      "sections": [
+        {
+          "heading": "Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Original 1215 sheepskin manuscript of Magna Carta sealed by King John at Runnymede in June 1215 (British Library Cotton MS Augustus II.106 / Public Domain).",
+              "excerpt": "Enacted after King John lost Normandy at Bouvines (1214), binding royal power to English law across knights, barons, and London merchants."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Utility (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q1_utility_8m",
+              "stem": "How useful is Source A to a historian studying the impact of losing Angevin lands in Europe on King John’s England (1204–1215)?",
+              "indicative_content": [
+                "Content link to France: records the domestic political crisis inside England triggered by losing Normandy in 1204 and defeat at Bouvines in 1214.",
+                "Financial strain context: lost French tax revenues pushed John to squeeze knights, barons, and London merchants through harsh scutage and fines.",
+                "Provenance authenticity: original June 1215 Cotton MS Augustus II.106 charter, one of four surviving Runnymede exemplars sealed by John’s Chancery.",
+                "Limits in perspective: written in elite Latin primarily protecting free men, ignoring unfree peasants, Anglo-Irish settlers, and ordinary French subjects.",
+                "Utility verdict: highly useful primary evidence of elite English political backlash after Angevin defeat, despite narrow social coverage."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing the acute political crisis triggered inside England when King John lost his Angevin lands in France. In content, Magna Carta binds royal power to English law across knights, barons, and London merchants directly after the military disaster at Bouvines in 1214. From contextual knowledge, losing wealthy Normandy in 1204 deprived John of crucial tax income while sparking expensive, unsuccessful campaigns to win it back. Forced to stay in England, John squeezed elites with soaring scutage, feudal fines, and arbitrary justice until barons and London merchants combined to demand written legal limits in June 1215.",
+                "The provenance strengthens Source A’s value considerably. As the original Cotton MS Augustus II.106 sheepskin parchment, one of only four surviving 1215 exemplars drafted between John’s Chancery and rebel barons at Runnymede, it is authentic legal evidence of how directly continental defeat weakened the Crown at home. However, written in formal Latin chiefly to shield free men’s property and courts, it cannot reveal how unfree English villeins or Anglo-Irish settlers experienced John’s loss of France. Overall, Source A is highly useful evidence of elite English backlash between 1204 and 1215."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Explain Significance (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q2_significance_8m",
+              "stem": "Explain the significance of the Hundred Years’ War (1337–1453) in shaping a distinct English national identity.",
+              "indicative_content": [
+                "Short-term pride and rivalry: victories at Crécy 1346 and Agincourt 1415 celebrated English and Welsh longbowmen fighting alongside knights.",
+                "Separation of borders: Joan of Arc aided French recovery, leaving England only Calais by 1453 and ending cross-Channel Angevin ambitions.",
+                "Language transformation: 1362 Statute of Pleading moved courts from Norman French into English, reinforced by Chaucer and Henry V’s royal letters.",
+                "Economic migration impact: disrupted wool trade attracted skilled Flemish weavers into eastern English towns, strengthening domestic cloth manufacturing.",
+                "Long-term identity verdict: turned a French-speaking ruling elite into an unmistakably English nation with firmer cultural and political borders."
+              ],
+              "wagoll_paragraphs": [
+                "In the short term, the Hundred Years’ War built shared military pride and sharpened fierce rivalry against France. Celebrated victories at Crécy in 1346 and Agincourt in 1415 depended on ordinary English and Welsh longbowmen fighting beside armoured knights, fostering common songs, national heroes, and loyalty across social ranks. Yet French revival inspired by Joan of Arc and backed by French artillery reversed those gains steadily; by 1453 England retained only Calais. Losing virtually all continental territories ended centuries of cross-Channel dynastic ambition and pushed England to view France clearly as a separate foreign rival.",
+                "In the longer term, severing those French ties transformed English language, law, and economic identity permanently. Parliament’s 1362 Statute of Pleading ordered law courts to switch from Norman French into English so ordinary subjects could follow proceedings without translators. Writers like Geoffrey Chaucer elevated English into respected literature through The Canterbury Tales, and Henry V famously wrote official royal letters in English rather than French. Meanwhile, war-disrupted wool exports encouraged skilled Flemish weavers to settle in eastern English towns, building home-grown cloth industries instead of relying on continental looms. Overall, 1337 to 1453 forged a distinctly English national identity."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Compare Two Periods (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q3_compare_8m",
+              "stem": "Explain two ways in which Viking migration to the Danelaw (793–954) and Norman conquest (1066–1087) were similar.",
+              "indicative_content": [
+                "Similarity 1 conquest to settlement: Viking Great Heathen Army 865 and William’s 1066 Hastings campaign both converted warfare into lasting elite rule.",
+                "Landholding transformation: Danish families settled across Danelaw farmland, while Normans replaced nearly all Anglo-Saxon nobles after northern rebellions.",
+                "Similarity 2 towns and commerce: Jorvik boomed into an international Viking port, while Normans connected English trade closer to Normandy and Europe.",
+                "Law and control systems: Danelaw brought Danish legal customs and place names; Normans built stone castles, compiled 1086 Domesday Book, and invited Rouen Jews.",
+                "Contextual link: in both eras, maritime warrior elites integrated England tightly into broader northern European networks."
+              ],
+              "wagoll_paragraphs": [
+                "One strong similarity between Viking migration to the Danelaw and the Norman conquest was that violent invasion led directly to permanent rule by a foreign warrior elite. After seasonal coastal raids beginning in 793, the Viking Great Heathen Army landed in 865 to conquer entire Anglo-Saxon kingdoms, forcing King Alfred’s treaty that placed Danish soldiers and families permanently on eastern farmland. Similarly, William of Normandy won decisively at Hastings in 1066, crushed northern resistance during the brutal Harrying of the North in 1069 to 1070, and replaced nearly the entire Anglo-Saxon aristocracy with loyal Norman lords holding English estates.",
+                "A second major similarity was lasting transformation of English towns, law, and trade links. Under Viking rule, Jorvik expanded into a busy international trading port and craft centre linking England with Scandinavia and beyond, while the Danelaw reshaped local legal customs, vocabulary, and place names across northern and eastern shires. Likewise, the Normans strengthened royal government through commanding stone castles such as the Tower of London, the comprehensive 1086 Domesday survey, and closer commercial ties with France, including inviting Jewish financiers from Rouen to support construction and credit. Both migrations permanently reshaped English society and tied Britain firmly into wider northern European trade."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p2a_q4_factors_16m_spag",
+              "stem": "Has war been the main factor in shaping migration and empire from c790 to the present day? Explain your answer with reference to war and other factors.",
+              "indicative_content": [
+                "Medieval war shifts: 865 Great Heathen Army, 1066 Hastings conquest, and 1204–1453 losses in France forged new settlers and identity.",
+                "Modern war turning points: 1783 American defeat shifted migration to Canada and Australia, 1857 Rebellion created the Raj, and WWII sped decolonisation.",
+                "Economic pull factor: Viking farmland and silver, Caribbean sugar, Virginia tobacco, EIC Bengal revenue, and post-1945 Windrush NHS and transport jobs.",
+                "Government policy: Alfred’s burhs and Danelaw treaty, Ulster Plantations, 1884 Berlin Conference, 1948 Nationality Act, and 1962–71 immigration laws.",
+                "Factor interactions: armed conflict opened territory and created shortages, yet profit sustained colonies and laws governed long-term settlement.",
+                "Sustained judgement: war acted as the sharpest short-term trigger, while economic resources and government drove continuous long-term development."
+              ],
+              "wagoll_paragraphs": [
+                "War has repeatedly acted as a sharp turning point shaping Britain’s migration and empires since c790 because conflict redrew borders overnight and forced huge movements of people. In the medieval era, the Viking Great Heathen Army of 865 and William’s 1066 victory at Hastings installed foreign settlers who reshaped English language, law, and landholding. Later continental defeats between 1204 and 1453 pushed England to turn inward and build a clearer national identity. In early modern and modern centuries, warfare both built and broke overseas empires. Losing the American War of Independence in 1783 sent tens of thousands of Loyalists north to Canada and turned British expansion eastward toward India and Australia, while the 1857 Indian Rebellion triggered direct British Crown rule. In the twentieth century, the exhaustion of the Second World War sped up decolonisation across Asia and Africa and left severe labour shortages in Britain.",
+                "Even so, economic resources were often the deeper engine pulling migrants and keeping empires alive once fighting stopped. Vikings originally sought fertile English farmland and silver trade, while Tudor and Stuart rulers welcomed Flemish weavers to boost cloth wealth. Overseas, huge profits from Caribbean sugar plantations, Virginia tobacco, and East India Company taxes in Bengal financed global British power far more steadily than battlefields. Likewise, after 1945, Commonwealth citizens aboard HMT Empire Windrush and displaced Polish migrants arrived mainly to fill urgent jobs in the NHS, railways, and rebuilding industries.",
+                "Government policy interacted constantly with both war and economics to lock settlement patterns into law. Alfred the Great built fortified burhs and negotiated the Danelaw peace boundary. Tudor and Stuart ministers planted Protestant settlers in Ulster, and Victorian leaders carved imperial borders at the 1884 Berlin Conference. At home, modern governments regulated belonging through the 1948 British Nationality Act, stricter 1962 to 1971 immigration controls, and Race Relations Acts passed after determined anti-racist campaigning.",
+                "In conclusion, war was the most dramatic short-term force changing rulers, borders, and imperial turning points from 1066 to 1945. However, across the full span since c790, war was not the main factor alone: economic gain supplied the steady pull for migration and colonies, while governments locked those changes into permanent settlements and laws."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_mock_2",
+      "wave": "2",
+      "title": "Mock Paper 2: Atlantic Trade, Resistance & Imperial Rule — Slave Trade, America, Huguenots vs Irish & Economy",
+      "paper_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_2_paper.html",
+      "ms_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_2_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its 1788 publication context. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.",
+      "sections": [
+        {
+          "heading": "Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Abolitionist broadside engraving of the slave ship Brookes, published in 1788 by the Society for Effecting the Abolition of the Slave Trade (Library of Congress / Public Domain).",
+              "excerpt": "Shows 292 enslaved Africans crammed onto the lower deck and 130 additional captives packed under narrow timber shelves."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Utility (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q1_utility_8m",
+              "stem": "How useful is Source A to a historian studying the development of the slave trade and British settlements in the Caribbean and West Indies?",
+              "indicative_content": [
+                "Visual content: diagram packs 292 enslaved Africans across the lower deck and 130 more under narrow timber shelves on the Brookes.",
+                "Caribbean link: shows profit-driven dehumanisation supplying captive labour to brutal Barbados and Jamaica sugar plantations.",
+                "Provenance at 1788: broadside issued by the Society for Effecting the Abolition of the Slave Trade using Liverpool shipping measurements.",
+                "Purpose and limits: campaigning print aimed at shocking MPs and voters; omits plantation daily life and resistance such as Queen Nanny’s Maroons.",
+                "Utility verdict: highly useful primary evidence of regulated Middle Passage cruelty and 1788 abolition campaigning."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing the systematic, profit-driven cruelty of the transatlantic slave trade supplying British Caribbean settlements. In content, the ship plan of the Brookes illustrates 292 enslaved Africans crammed shoulder-to-shoulder across the lower deck alongside 130 additional captives squeezed beneath narrow timber shelves. From contextual knowledge, merchants sailing from Liverpool, Bristol, and London treated human beings purely as cargo to feed booming sugar plantations in Barbados and Jamaica, where brutal overwork and deadly disease kept planters constantly buying fresh captives to protect huge imperial profits.",
+                "The provenance strengthens Source A’s value further. Published in 1788 by the Society for Effecting the Abolition of the Slave Trade, this broadside relied on official Liverpool shipping measurements designed under the Dolben Act to shock Parliament and ordinary voters into ending the trade. Its persuasive purpose makes it excellent evidence of abolitionist visual campaigning as well as Atlantic packing conditions. Still, a technical ship diagram cannot capture harsh daily plantation labour ashore or active enslaved resistance, such as Queen Nanny leading the Jamaican Maroons against British troops. Overall, Source A is highly useful for Middle Passage conditions and 1788 abolitionism."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Explain Significance (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q2_significance_8m",
+              "stem": "Explain the significance of the American War of Independence (1775–1783) for Britain’s global empire and migration.",
+              "indicative_content": [
+                "Short-term territorial loss: defeats at Saratoga 1777 and Yorktown 1781 led to the 1783 Treaty of Paris losing thirteen wealthy colonies.",
+                "Immediate forced migration: roughly 80,000 white Loyalists and 3,000 freed Black Loyalists relocated north into Nova Scotia and Canada.",
+                "Convict crisis: losing American penal colonies overcrowded British prisons and forced the government to seek distant alternatives.",
+                "Long-term Pacific shift: triggered the 1788 First Fleet voyage to Botany Bay, establishing permanent British settlement in Australia.",
+                "Second British Empire: redirected ministers and merchants eastward toward India, Malaya, Africa, and China, building a far larger global empire."
+              ],
+              "wagoll_paragraphs": [
+                "In the short term, the American War of Independence shattered Britain’s First Empire and triggered large forced migrations across the Atlantic. Following major defeats at Saratoga in 1777, which brought France into the war, and Yorktown in 1781, the 1783 Treaty of Paris forced Britain to recognise the independence of thirteen prosperous colonies. Roughly 80,000 white Loyalists fled north into Nova Scotia and Canada alongside about 3,000 freed Black Loyalists who had been promised liberty for supporting the Crown. At the same time, losing the American colonies cut off Britain’s traditional overseas outlet for transported convicts, causing acute overcrowding across British gaols and floating prison hulks on the Thames.",
+                "In the longer term, however, defeat redirected rather than ended British imperial growth and global migration. Seeking new penal settlements, ministers despatched the First Fleet under Captain Arthur Phillip to Botany Bay in 1788, starting permanent British colonisation in Australia that dispossessed Aboriginal peoples. Even more importantly, merchants and politicians pivoted sharply eastward toward India, Malaya, Africa, and China, building a much larger Second British Empire anchored in Asian trade routes, East India Company expansion, and Royal Navy bases. Losing America therefore sparked worldwide migration and long-term imperial expansion."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Compare Two Periods (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q3_compare_8m",
+              "stem": "Explain two ways in which Huguenot migration to Britain (from 1685) and Irish migration to Britain (1845–1852) were different.",
+              "indicative_content": [
+                "Difference 1 cause of flight: Huguenots fled religious persecution after Louis XIV revoked the Edict of Nantes in 1685.",
+                "Irish cause contrast: Irish families fled mass starvation and eviction caused by 1845 potato blight while food exports continued under British rule.",
+                "Difference 2 skills and economic niche: skilled Protestant Huguenots enriched Spitalfields silk weaving alongside designers like Anna Maria Garthwaite and integrated smoothly.",
+                "Irish reception contrast: impoverished Catholic navvies endured anti-Irish prejudice and cramped slums in Liverpool, Glasgow, and London while building vital infrastructure.",
+                "Contextual link: religious kinship aided Protestant Huguenots in 1685, whereas anti-Catholic bias and poverty hardened Victorian hostility toward Irish migrants."
+              ],
+              "wagoll_paragraphs": [
+                "One clear difference between Huguenot migration from 1685 and Irish migration between 1845 and 1852 was why people left their homelands. Around 50,000 French Huguenots fled deliberate religious persecution after Catholic King Louis XIV revoked the Edict of Nantes in 1685, stripping legal protection from Protestant worship. By contrast, Irish migrants escaped catastrophic mass famine, landlord evictions, and deadly disease after potato blight destroyed Ireland’s main subsistence crop in 1845, claiming around a million lives while grain and livestock exports continued under British rule and laissez-faire relief fell short.",
+                "A second major difference lay in their economic roles and reception in Britain. Skilled, Protestant Huguenots shared Britain’s dominant faith, received royal encouragement from William III, and revitalised Spitalfields silk weaving alongside English designers such as Anna Maria Garthwaite, integrating smoothly as merchants, watchmakers, and bankers. Conversely, impoverished Catholic Irish arrivals crowded into damp slums in Liverpool, Glasgow, and London, where they faced fierce anti-Irish and anti-Catholic prejudice alongside stereotypes in Victorian newspapers. Although Irish navvies played a vital role digging Britain’s canals, docks, and railways during industrial expansion, their welcome remained far harsher than that given to the Huguenots."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p2a_q4_factors_16m_spag",
+              "stem": "Has economic gain been the main factor in developing British migration and empires from c790 to the present day? Explain your answer with reference to economic factors and other factors.",
+              "indicative_content": [
+                "Medieval economic pull: Viking silver trade and fertile English farmland plus kings encouraging skilled Flemish weavers to boost cloth profits.",
+                "Early modern and modern gain: Caribbean sugar, Virginia tobacco, EIC Bengal taxes, Victorian factory raw materials, and post-1945 Windrush NHS labour.",
+                "Religion factor: Lindisfarne raid wealth aside, Ulster Plantations, 1620 Mayflower Puritans, 1685 Huguenots, and East End Jewish refugees fleeing pogroms.",
+                "Science and technology: clinker-built longships, Victorian steamships, railways, 1869 Suez Canal, quinine against malaria, and the Maxim gun.",
+                "Interaction of factors: religious migrations created stable settlements, while transport and medical technology enabled profit-seekers to govern globally.",
+                "Sustained judgement: economic gain was the strongest continuous pull across every era, driving sustained migration and long-term colonial expansion."
+              ],
+              "wagoll_paragraphs": [
+                "Economic gain has been the most consistent factor driving British migration and empire since c790 because the promise of wealth, land, or wages pulled people across borders in every century. In the medieval period, Vikings settled eastern England chiefly for rich farmland and silver trading routes, while English kings actively invited Flemish weavers to boost domestic cloth exports. In the early modern era, enormous profits from Caribbean sugar plantations, Virginia tobacco, the transatlantic trade backed by the Royal African Company, and East India Company taxation across Bengal financed rapid British expansion far beyond Europe. During the nineteenth century, overseas colonies fed Victorian factories with cheap raw materials and protected markets, while slave-owner compensation in 1833 injected huge sums directly into British industry. After 1945, Britain again recruited Commonwealth citizens aboard HMT Empire Windrush, South Asian workers, and Polish refugees primarily to fill urgent shortages in the NHS, railways, textile mills, and rebuilding industries.",
+                "However, economic gain alone did not trigger every migration or colony. Religion repeatedly pushed distinct communities across seas even when immediate profit mattered less. Early Vikings attacked monasteries like Lindisfarne partly for unprotected silver, yet later Tudor and Stuart rulers planted Protestant settlers in Ulster chiefly to secure religious and political control. Similarly, the Mayflower Puritans crossed the Atlantic in 1620 seeking religious freedom, French Huguenots fled Catholic persecution in 1685, and nineteenth-century Jewish refugees escaped violent pogroms in Eastern Europe to rebuild safe lives in London’s East End.",
+                "Science and technology also worked closely with economic ambition by giving migrants and empires the tools to travel and govern. Medieval clinker-built longships crossed northern oceans reliably, while Victorian steamships, Indian and African railways, telegraph cables, the 1869 Suez Canal, quinine medicine against malaria, and the Maxim gun enabled tiny British forces to administer vast African and Asian territories. Without those practical inventions, profit-seekers could never have sustained a global empire or linked colonies quickly to British markets.",
+                "Overall, although religion triggered vital refugee and settler movements and technology gave Britain the physical means to expand, economic gain remained the main factor across the entire period since c790. From Viking farmland and Huguenot silk weavers to East India Company trade and post-war NHS recruitment, the pursuit of resources, trade, and livelihoods drove the lasting shape of British migration and empires."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_mock_3",
+      "wave": "2",
+      "title": "Mock Paper 3: High Empire, Decolonisation & Modern Britain — Windrush, 1857 Rebellion, Rhodes vs EIC & Ideas",
+      "paper_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_3_paper.html",
+      "ms_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_3_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its June 1948 arrival context alongside the 1948–1971 enquiry. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.",
+      "sections": [
+        {
+          "heading": "Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Press photograph of troopship HMT Empire Windrush docking at Tilbury Docks on 22 June 1948 with Caribbean Commonwealth citizens aboard (Daily Herald Archive / Public Domain).",
+              "excerpt": "H.M.T. EMPIRE WINDRUSH arrived at Tilbury Docks on 22 June 1948 carrying 492 Caribbean passengers invited as British subjects under the 1948 British Nationality Act."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Utility (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q1_utility_8m",
+              "stem": "How useful is Source A to a historian studying Commonwealth migration to Britain after the Second World War (1948–1971)?",
+              "indicative_content": [
+                "Content arrival: HMT Empire Windrush docks at Tilbury on 22 June 1948 carrying 492 Caribbean passengers entering legally as British subjects.",
+                "Economic and legal context: acute post-war NHS, transport, and rebuilding shortages drew Commonwealth workers whose status the 1948 Act confirmed.",
+                "Provenance at June 1948: Daily Herald press archive photo capturing upbeat newspaper framing of post-war rebuilding and imperial solidarity.",
+                "Limits across 1948–1971: exterior hull view hides later discrimination, the housing colour bar, 1963 Bristol Bus Boycott, and Claudia Jones’s activism.",
+                "Immigration tightening: omits growing political backlash resulting in stricter 1962, 1968, and 1971 Commonwealth Immigration Acts."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing the historic arrival and hopeful beginnings of post-war Commonwealth migration to Britain. In content, the photograph captures troopship HMT Empire Windrush docking at Tilbury on 22 June 1948 carrying 492 Caribbean passengers entering legally as British subjects, a citizenship status confirmed shortly afterwards by the 1948 British Nationality Act. From contextual knowledge, severe post-war labour shortages across the newly launched NHS, London Transport, and construction encouraged migrants who had grown up viewing Britain as the Mother Country to expect steady work and a warm welcome.",
+                "The provenance enhances Source A’s utility considerably. Taken for the Daily Herald press archive, this authentic June 1948 photograph reveals how mainstream British newspapers initially presented Windrush as a positive story of post-war recovery and Commonwealth unity. However, judged across the broader 1948 to 1971 enquiry, an exterior ship view carries obvious limits: it cannot show the harsh housing colour bar, Notting Hill racial tensions, the 1963 Bristol Bus Boycott, or Claudia Jones’s community activism, nor the tightening restrictions of the 1962, 1968, and 1971 Immigration Acts. Overall, Source A is highly useful for the 1948 arrival itself."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Explain Significance (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q2_significance_8m",
+              "stem": "Explain the significance of the 1857 Indian Rebellion for British rule in India.",
+              "indicative_content": [
+                "Short-term shock: sparked by greased rifle cartridges and Dalhousie’s annexations, spreading across Delhi, Kanpur, and Jhansi under leaders like Rani Lakshmibai.",
+                "Brutal suppression: severe bloodshed and harsh British reprisals proved a private trading company could no longer safely govern millions.",
+                "End of Company rule: 1858 Government of India Act abolished East India Company authority and established direct British Crown Raj rule.",
+                "Imperial restructuring: Queen Victoria named Empress in 1877, British artillery share strengthened, and promises made on religious tolerance.",
+                "Long-term nationalism: economic drain grievances after 1857 helped inspire leaders like Dadabhai Naoroji and the 1885 Indian National Congress."
+              ],
+              "wagoll_paragraphs": [
+                "In the short term, the 1857 Indian Rebellion deeply shook British control across northern India and exposed the dangers of private company rule. Sparked immediately by rumours of greased rifle cartridges alongside deeper resentment over Lord Dalhousie’s annexations and Westernising reforms, fighting erupted across Delhi, Kanpur, and Jhansi, where Rani Lakshmibai became a powerful symbol of resistance. Although British troops eventually crushed the uprising with severe reprisals, the enormous loss of life demonstrated clearly that the East India Company could no longer reliably govern tens of millions of subjects.",
+                "In the longer term, 1857 permanently transformed how Britain governed India and helped sow the seeds of organised nationalism. Parliament passed the 1858 Government of India Act, ending East India Company rule and establishing direct British Crown authority under the Raj, later crowned when Queen Victoria became Empress of India in 1877. Britain reorganised the Indian Army to keep firmer control of artillery, promised greater religious non-interference, and backed railway expansion. Simultaneously, anger over harsh repression and economic drain encouraged educated critics such as Dadabhai Naoroji and contributed directly to founding the Indian National Congress in 1885."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Compare Two Periods (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q3_compare_8m",
+              "stem": "Explain two ways in which Cecil Rhodes’s expansion in South Africa (1880s–1890s) and East India Company rule in India (1757–1857) were similar.",
+              "indicative_content": [
+                "Similarity 1 private monopoly force: EIC under Robert Clive won Plassey 1757 and took Bengal tax rights using its own private armies.",
+                "Rhodes parallel: British South Africa Company used Kimberley diamond and gold wealth plus private armed police to seize vast southern African lands.",
+                "Similarity 2 costly resistance: EIC annexations and abuses provoked the 1857 Rebellion, forcing Parliament to establish direct Crown Raj rule in 1858.",
+                "Boer War parallel: Rhodes’s expansion heightened conflict culminating in the 1899–1902 Boer War, where Emily Hobhouse’s camp exposures forced London intervention.",
+                "Wider imperial context: both showed commercial chartered companies repeatedly pulling the British state into direct, expensive colonial rule."
+              ],
+              "wagoll_paragraphs": [
+                "One clear similarity between Cecil Rhodes’s expansion in southern Africa and East India Company rule in India was the use of chartered trading companies backed by private force to build immense wealth. After Robert Clive’s decisive victory at Plassey in 1757, the East India Company gained Bengal’s diwani tax rights in 1765, combining monopoly trade with private armies to extract vast revenues for London shareholders. Likewise, during the 1880s and 1890s, Rhodes used his De Beers diamond monopoly and gold fortunes alongside the British South Africa Company’s private armed police to seize vast lands across southern Africa in pursuit of profit and his Cape-to-Cairo ambition.",
+                "A second major similarity was that fierce resistance eventually forced the British government to take direct, costly responsibility. Anger over Company annexations and exploitation ignited the bloody 1857 Rebellion, compelling Parliament to dissolve East India Company rule and create the direct Crown Raj in 1858. Similarly, Rhodes’s aggressive expansion inflamed tensions leading directly to the brutal 1899 to 1902 Boer War, during which Emily Hobhouse’s 1901 report exposing deadly British concentration camps caused public uproar at home and drew London deeper into direct regional governance."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p2a_q4_factors_16m_spag",
+              "stem": "Have ideas, such as imperialism and equality, been the main factor in changing Britain’s relationship with empires and migrants since c790? Explain your answer with reference to ideas and other factors.",
+              "indicative_content": [
+                "Imperial ideology: Victorian Social Darwinism and Cecil Rhodes’s civilising mission justified racial hierarchy and the Scramble for Africa.",
+                "Equality and independence ideas: Olaudah Equiano and Thomas Paine fought slavery; Gandhi and Nkrumah drove decolonisation; Mangrove Nine defended rights.",
+                "Modern sovereignty debates: ideas about national sovereignty shaped the 2016 Brexit referendum and debates over European migration.",
+                "Government authority: 1833 Abolition Act, 1858 Raj, 1884 Berlin Conference, 1948 Nationality Act, 1973 EEC entry, and Brexit turned ideas into law.",
+                "Economic and technology forces: longships, steamships, Indian railways, 1869 Suez Canal, jet airliners, and post-war jobs enabled movement.",
+                "Sustained judgement: ideas gave imperial growth and decolonisation clear moral direction, working closely alongside government power and technology."
+              ],
+              "wagoll_paragraphs": [
+                "Ideas about imperialism and equality have repeatedly reshaped Britain’s relationship with overseas empires and migrants arriving at home since c790. In the nineteenth century, racist beliefs including Social Darwinism, Rudyard Kipling’s poetry, and Cecil Rhodes’s claim of a British civilising mission convinced many politicians and voters that Britain had the right and duty to rule African and Asian populations, helping justify rapid expansion during the Scramble for Africa. Conversely, competing ideas of liberty and equality proved equally forceful over time. In the late eighteenth century, Olaudah Equiano’s memoirs, sugar boycotts, and Thomas Paine’s arguments helped turn public opinion against transatlantic slavery. In the twentieth century, anti-colonial leaders like Mahatma Gandhi in India and Kwame Nkrumah in Ghana mobilised millions to reject British rule, while activists such as the Mangrove Nine in 1970 pushed Britain to honour legal equality at home. More recently, ideas of national sovereignty strongly shaped the 2016 Brexit vote and modern debates over European migration.",
+                "Yet ideas rarely altered empires or migration alone without government power converting arguments into binding law. Parliament had to enact the 1833 Slavery Abolition Act, establish direct Crown Raj rule in 1858, negotiate borders at the 1884 Berlin Conference, and define citizenship in the 1948 British Nationality Act. Later, ministers responded to anti-racist campaigning with the Race Relations Acts starting in 1965, while Britain’s shifting link with Europe depended on treaties joining the European Economic Community in 1973 and leaving following the 2016 referendum.",
+                "Economic motives and technology also drove change far more practically than speeches on their own. Medieval Viking longships opened settlement across eastern England, while Victorian steamships, Indian railways, telegraph networks, and the 1869 Suez Canal allowed Britain to trade across and police distant continents. After 1945, cheaper jet airliners combined with urgent British job shortages pulled rapid migration from the Caribbean, South Asia, and Europe, physically reshaping society before public attitudes fully adjusted.",
+                "Overall, ideas were not the only factor changing Britain’s ties with empires and migrants, since technology enabled movement and governments controlled the legal rules. Still, ideas proved vital in giving both power and protest clear direction, first justifying imperial domination and later supplying the moral pressure that helped dismantle empire and widen equality at home."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,124 +1,514 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 2 — 4HI1/02 Opt A4 (Depression &amp; Hoover) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #b45309; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #b45309; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #b45309; border-bottom: 1.5px solid #b45309; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #b45309; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #b45309; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #b45309; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #b45309; background: #f1f5f9; border: 1px dashed #b45309; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #b45309; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #b45309; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #b45309; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #b45309; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #b45309; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_usa">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 2 — 4HI1/02 Opt A4 (Depression &amp; Hoover) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option A4 (2027–2029)</div>
-    <h1>Mock 2 — 4HI1/02 Opt A4 (Depression &amp; Hoover) — Mark Scheme</h1>
-    <p>The USA, 1918–41 &bull; Pearson Edexcel 4HI1/02 Opt A4 (Paper 2 Section A Investigation) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt A4 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + (c) 16m Compulsory Investigation = 30 Marks.</li>
-        <li>All three parts (a), (b), and (c) are compulsory.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Investigation Set B: Unemployment, Hoovervilles, the Dust Bowl &amp; the 1932 Election (1929–1933)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; Describe two features of the Dust Bowl during the early 1930s.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Describe Two Features [6 marks • AO1 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple, generalised comments identifying one or two features with very limited factual detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Describes one feature with accurate supporting detail, or names two features with thin description.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Describes two distinct features with accurate, relevant historical detail for each.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two clearly distinct features thoroughly described with precise dates, names, or terms tightly focused on the question.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: Describing only one feature is capped at Level 2 (max 3/6). Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major feature was terrible dust storms across the Great Plains states such as Oklahoma, Kansas, and Texas. Years of over-ploughing stripped natural grass away, so when severe drought struck in the early 1930s, dry topsoil blew away in choking black clouds that buried crops, killed livestock, and darkened daytime skies.</p>
-      <p>A second feature was mass migration of ruined farming families towards California. Bankrupted sharecroppers and smallholders, often nicknamed Okies and Arkies, packed old trucks and headed west along Route 66 hoping to pick fruit for low wages. Many ended up living in makeshift roadside camps without clean water or steady work.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; How far does Source B support the evidence of Source A about President Hoover’s response to the Great Depression? Explain your answer.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Cross-Reference Extent of Support [8 marks • AO3 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple comments or separate summaries of Sources A and B with little direct comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies similarity or difference (not both) using surface details or brief quotes from Sources A and B.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Cross-references Sources A and B to explain both agreement and difference using direct textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Sustained cross-referencing evaluating both agreement and difference, considering provenance or emphasis where relevant, to reach a clear judgement on extent of support.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Must examine BOTH agreement and difference to enter Level 3+. Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Source B strongly challenges Source A rather than supporting it. Source A argues the federal government should avoid direct charity to preserve &quot;sturdy self-reliance&quot;, leaving help to &quot;churches, neighbours, and local councils&quot; while focusing on business confidence. Source B shows that this hands-off approach failed horribly by 1932, pointing to men shivering outside &quot;soup kitchens&quot;, living in &quot;Hoovervilles&quot;, and peaceful veterans facing &quot;tear gas&quot;.</p>
-      <p>Both sources agree indirectly on one basic fact: federal relief was deliberately withheld from ordinary unemployed individuals during the early Depression. However, they judge that policy completely differently because of perspective. Source A defends Republican principles before unemployment peaked, whereas Source B expresses the anger and hunger of an unemployed worker in 1932 after private charities ran out of cash and General MacArthur cleared the Bonus Army. Overall, Source B gives almost no support to Source A’s belief that local charity and self-reliance were enough.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c) &bull; Extract C suggests that President Hoover did nothing to fight the Great Depression between 1929 and 1932. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c) Evaluate Interpretation [16 marks • AO3 10m + AO4 6m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised comments paraphrasing Extract C or the sources with minimal own knowledge.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Uses Extract C and/or Sources A and B at a basic level to agree or disagree, with descriptive own knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments for and against Extract C’s interpretation using Sources A and B alongside accurate own knowledge; attempts a judgement.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained evaluation testing Extract C directly against Sources A and B and precise own knowledge, weighing differences and limitations to reach a justified judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Must use Extract C, Sources A and B, and own contextual knowledge. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Extract C captures why Hoover became deeply unpopular by 1932, yet saying he &quot;sat frozen&quot; and &quot;did nothing&quot; goes too far. Hoover actually took more action than earlier presidents had ever tried, even though his help arrived too late and on far too small a scale to stop mass suffering.</p>
-      <p>Sources A and B help explain why Extract C feels convincing. Source A confirms Hoover’s strong belief in rugged individualism, claiming federal charity would destroy &quot;sturdy self-reliance&quot;. Source B shows the bitter human result by 1932: shantytowns named &quot;Hoovervilles&quot;, long soup kitchen queues, and the harsh clearance of Bonus Marchers using &quot;tear gas&quot; and troops under General MacArthur, which ruined Hoover’s public image.</p>
-      <p>However, own knowledge shows Extract C exaggerates by ignoring real steps Hoover did take. He cut taxes slightly in 1930, backed major building projects such as the Hoover Dam to create jobs, and set up the Reconstruction Finance Corporation in 1932 to lend roughly $2 billion to failing banks, railways, and large businesses. He also signed the Emergency Relief and Construction Act lending money to states for relief work. Compared with past Republican leaders, Hoover did not simply stay idle.</p>
-      <p>Even so, those actions fell far short of the crisis. Unemployment reached roughly 25 per cent—around 12 to 13 million Americans—by 1932, and local charities like those praised in Source A went bankrupt quickly. Helping big banks while refusing direct federal welfare looked heartless, and raising tariffs under the Smoot-Hawley Act actually damaged world trade and worsened farm exports.</p>
-      <p>Overall, I only partly agree with Extract C. It is fair about Hoover’s stubborn limits and disastrous image, clearly echoed in Sources A and B, which helped Franklin Roosevelt win a landslide election in November 1932. However, claiming he did nothing ignores real loans, tax cuts, and projects like the Hoover Dam.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 2 — 4HI1/02 Opt A4 (Depression &amp; Hoover) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The USA, 1918–41 &bull; Boundary: 1918–1941</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/02 Opt A</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Investigation Set B — Unemployment, Hoovervilles, the Dust Bowl &amp; the 1932 Election (1929–1933)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Practice source: adapted viewpoint echoing Republican rugged individualism, 1930–31.</span></div>
+          
+          <div class="ms-src-text">“Washington cannot hand out charity without destroying the sturdy self-reliance that built America. Churches, neighbours, and local councils must carry the burden of relief while the federal government protects sound business confidence.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Practice source: adapted viewpoint of an unemployed city worker, 1932.</span></div>
+          
+          <div class="ms-src-text">“Shivering men queue outside soup kitchens and sleep beneath cardboard roofs we call Hoovervilles. Veterans marched peacefully to ask for promised bonuses and met soldiers with tear gas. Promises that recovery lies round the corner bring no bread tonight.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract C <span class="ms-src-prov">&mdash; Practice extract: adapted interpretation for examination preparation.</span></div>
+          
+          <div class="ms-src-text">“As banks crashed and millions lost their jobs, President Hoover sat frozen behind his desk refusing to help. Stubbornly loyal to old beliefs that charity weakened character, he left cities to starve and answered desperate crowds only with troops and empty slogans. Voters understandably swept him aside in 1932.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="a" data-rubric-key="edexcel_4hi1.p2a_features_6m">
+      <div class="q-header">
+        <h2>Part (a) — Describe Two Features (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe two features of the Dust Bowl during the early 1930s.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Describe Two Features Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple general statements about the topic.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Describes two features with limited detail, or develops only one feature (cap 3/6).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Clearly explains TWO distinct features backed by accurate contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Describing only one feature caps responses at 3/6.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Severe black dust storms swept across Great Plains states including Oklahoma, Kansas, Texas, Colorado, and New Mexico.</li>
+            <li>Years of over-ploughing stripped protective prairie grass roots, letting drought turn fertile topsoil into blowing dust clouds.</li>
+            <li>Harvests failed, livestock suffocated, farms went bankrupt, and banks foreclosed on thousands of rural families.</li>
+            <li>Mass westward migration sent ruined farmers, often nicknamed Okies and Arkies, along Route 66 towards California.</li>
+            <li>Migrants crowded into makeshift roadside camps facing low fruit-picking wages, hostile locals, and poor sanitation.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_features_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">127 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One central feature of the Dust Bowl was the devastation caused by choking dust storms across Great Plains states such as Oklahoma, Kansas, and Texas. Throughout the 1920s, mechanised farming and over-ploughing stripped away tough native prairie grasses that held the soil down. When prolonged drought arrived in the early 1930s, dry topsoil lifted into vast black blizzards that buried crops, suffocated livestock, darkened midday skies, and forced thousands of bankrupted farms into foreclosure.</p>
+            <p>A second feature was mass westward migration towards California. Ruined tenant farmers and smallholders, commonly nicknamed Okies and Arkies, packed their remaining belongings into old trucks and travelled down Route 66 searching for fruit-picking work. Most arrived to find scarce low-paid jobs, overcrowded roadside camps, poor sanitation, and resentment from settled Californian residents.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="edexcel_4hi1.p2a_crossref_8m">
+      <div class="q-header">
+        <h2>Part (b) — Cross-Reference Extent of Support (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How far does Source B support the evidence of Source A about President Hoover’s response to the Great Depression? Explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Cross-Reference Sources Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Summarises sources separately without cross-referencing.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Compares sources on agreement or difference with partial support for extent judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Cross-references both explicit agreement AND difference to evaluate extent of support with precise source detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must explicitly identify BOTH agreement and difference to access 5+ marks.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Major difference: Source A justifies refusing direct federal charity to protect sturdy self-reliance, local councils, churches, and business confidence.</li>
+            <li>Major difference: Source B exposes the bitter failure of that approach via soup kitchens, cardboard Hoovervilles, and tear gas used on peaceful veterans.</li>
+            <li>Limited indirect agreement: both confirm the federal government refused to give direct welfare handouts to ordinary unemployed citizens.</li>
+            <li>Provenance explains divergence: A voices official Republican ideology in 1930–31 before peak misery; B voices an angry jobless worker in 1932.</li>
+            <li>Clear extent verdict: Source B offers almost no support for Source A’s defence of local relief and self-reliance.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_crossref_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">182 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B strongly undermines Source A rather than supporting its defence of President Hoover’s policies. Source A argues Washington must avoid direct welfare because federal charity would destroy “sturdy self-reliance”, insisting that “churches, neighbours, and local councils” should manage relief while federal leaders guard business confidence. In stark contrast, Source B shows that policy failing disastrously by 1932, pointing to shivering men outside “soup kitchens”, cardboard shantytowns named “Hoovervilles”, and peaceful Bonus Army veterans attacked with “tear gas”.</p>
+            <p>There is only one narrow point of indirect agreement between the sources: both confirm that the federal government deliberately withheld direct cash or food aid from jobless families during the early Depression. Yet they interpret that exact choice in opposite ways because of timing and perspective. Source A reflects early Republican ideology from 1930–31 before mass unemployment overwhelmed local charities, whereas Source B expresses the fury and hunger of an unemployed worker in 1932 after banks failed and General MacArthur violently cleared veteran camps in Washington. Overall, Source B provides almost no support for Source A’s claim that local charity and self-reliance were sufficient.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="c" data-rubric-key="edexcel_4hi1.p2a_interp_16m">
+      <div class="q-header">
+        <h2>Part (c) — Evaluate Interpretation (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO3: 10 marks • AO4: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Extract C suggests that President Hoover did nothing to fight the Great Depression between 1929 and 1932. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Source A: defence of rugged individualism and local relief &bull; Source B: unemployed worker describing Hoovervilles and the Bonus Army <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluate Interpretation Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Paraphrases extract with limited context.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Uses sources or context unevenly with simple judgement.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates interpretation using sources and contextual knowledge clearly.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained evaluation integrating provided sources and precise context for a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Integrate sources, extract, and contextual knowledge directly.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Support Extract C via Source A: rugged individualism opposed direct federal welfare, relying on overstretched charities and local councils.</li>
+            <li>Support Extract C via Source B: Hoovervilles, soup kitchens, empty prosperity slogans, and MacArthur’s tear-gas attack on the 1932 Bonus Army.</li>
+            <li>Challenge via own knowledge: 1930 tax cut, major federal building projects including the Hoover Dam, and the Federal Farm Board.</li>
+            <li>Challenge via own knowledge: 1932 Reconstruction Finance Corporation lent $2 billion to failing banks, railways, and large firms; Emergency Relief and Construction Act lent $300 million to states.</li>
+            <li>Assess limits: unemployment hit 25 per cent or 12–13 million by 1932, and the 1930 Smoot-Hawley tariff worsened global trade.</li>
+            <li>Balanced verdict: partly agree on Hoover’s inadequate scale and damaged image, but disagree that he sat frozen doing nothing.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_interp_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">400 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Extract C accurately captures why millions of Americans viewed President Hoover as cold and out of touch by 1932. However, claiming he sat frozen behind his desk refusing to help goes too far. Hoover actually intervened in the economy more than any previous president, even though his measures arrived too late and on far too small a scale to halt mass suffering.</p>
+            <p>Both Sources A and B reinforce the harsh judgement made in Extract C. Source A confirms Hoover’s firm attachment to rugged individualism, arguing federal charity would weaken “sturdy self-reliance” and pushing responsibility onto “churches, neighbours, and local councils”. Source B reveals the human cost of that philosophy once private charities ran dry: unemployed men lined up at “soup kitchens” and lived in “Hoovervilles”, while empty reassurance that prosperity waited around the corner brought “no bread tonight”. Most damningly, Source B recalls the summer 1932 Bonus Army march, when soldiers led by General MacArthur used cavalry, bayonets, and “tear gas” to clear peaceful veterans seeking promised payments. That single disaster destroyed Hoover’s public standing before the election.</p>
+            <p>Yet own knowledge shows Extract C exaggerates by claiming Hoover did nothing at all. Early in the slump he cut taxes slightly in 1930, created the Federal Farm Board to buy surplus crops, and launched major public works including the Hoover Dam to create construction jobs. In 1932 he went much further, establishing the Reconstruction Finance Corporation with authority to lend roughly $2 billion to struggling banks, railways, and industrial firms to prevent total financial collapse. He also signed the Emergency Relief and Construction Act, offering $300 million in loans to state governments running out of relief funds.</p>
+            <p>Even so, Hoover’s efforts clearly proved inadequate against an unprecedented crisis. Roughly twelve to thirteen million Americans, nearly a quarter of the workforce, were unemployed by 1932, and over 5,000 banks had collapsed. Worse still, raising import duties under the 1930 Smoot-Hawley Tariff provoked foreign retaliation that choked American farm exports. Lending billions to big banks while refusing direct federal welfare to starving families confirmed voters’ impression that Hoover cared more about business than ordinary people.</p>
+            <p>Overall, I only partly agree with Extract C. It judges Hoover’s political failure and public image accurately, as Sources A and B show, explaining Franklin Roosevelt’s landslide victory in November 1932. Nevertheless, asserting that Hoover took no action ignores genuine federal loans, tax cuts, and major construction schemes.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

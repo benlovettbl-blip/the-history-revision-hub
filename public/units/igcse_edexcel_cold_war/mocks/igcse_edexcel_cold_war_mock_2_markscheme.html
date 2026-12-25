@@ -1,143 +1,534 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 2 — 4HI1/01 Opt 6 (Arms Race, Berlin &amp; Cuba) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #0f766e; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #0f766e; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #0f766e; border-bottom: 1.5px solid #0f766e; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #0f766e; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #0f766e; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #0f766e; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #0f766e; background: #f1f5f9; border: 1px dashed #0f766e; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f766e; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #0f766e; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #0f766e; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #0f766e; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_cold_war">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 2 — 4HI1/01 Opt 6 (Arms Race, Berlin &amp; Cuba) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)</div>
-    <h1>Mock 2 — 4HI1/01 Opt 6 (Arms Race, Berlin &amp; Cuba) — Mark Scheme</h1>
-    <p>A world divided: superpower relations, 1943–72 &bull; Pearson Edexcel 4HI1/01 Opt 6 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 6 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set B: Peaceful Coexistence, Berlin Wall &amp; Cuban Missile Crisis (1953–1962)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; What impression does the author give about the building of the Berlin Wall in August 1961? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>The author gives a stark, critical impression of the Berlin Wall as a cruel trap rather than a protective shield. Opening with &quot;shocking sight&quot; and &quot;rolls of sharp barbed wire slicing straight through streets&quot; creates violence and sudden disruption, as though ordinary neighbourhoods were cut apart without warning.</p>
-      <p>The author also casts doubt on Soviet claims using irony and detail. Noting Khrushchev’s boast alongside Western reporters seeing &quot;every rifle barrel faced inwards&quot; exposes the wall as a way to stop East Germans escaping, not to keep spies out. The final image of a &quot;concrete scar separating mothers from sons&quot; adds strong emotional sympathy for trapped families. Leaving out Khrushchev’s fear of losing skilled workers strengthens this condemnation of Soviet rule.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two effects of the Cuban Missile Crisis of October 1962 on superpower relations.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major effect was a brief push towards calmer communication and arms control because both leaders had been terrified by nuclear war. Realising slow telegrams had nearly triggered disaster during the thirteen days, Washington and Moscow set up the direct Hotline link in June 1963. Soon afterwards, in August 1963, they signed the Limited Test Ban Treaty banning nuclear tests above ground, underwater, and in space.</p>
-      <p>A second effect was a shift in the personal fortunes of both leaders and a continued arms build-up. President Kennedy emerged looking firm and statesmanlike after securing the removal of Soviet missiles from Cuba, while Khrushchev looked weak after backing down publicly despite a secret deal removing US Jupiter missiles from Turkey. That humiliation helped rival Soviet leaders remove Khrushchev in 1964 and encouraged the USSR to build far more nuclear weapons to achieve equality.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘Khrushchev’s decision to build the Berlin Wall in 1961 was a victory for the Soviet Union.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>By 1961, East Germany was losing its population rapidly through West Berlin, pushing Khrushchev into extreme action. Judged purely as a practical move to stop the collapse of East Germany, the Berlin Wall solved an urgent problem for Moscow. Judged by world opinion and Cold War propaganda, however, it was a humiliating blow.</p>
-      <p>In practical economic terms, the wall clearly helped East Germany survive. Between 1949 and 1961, roughly 2.7 million to 3 million East Germans crossed to the West, many of them young doctors, engineers, teachers, and skilled factory workers. That brain drain was crippling East Germany’s economy and embarrassing Walter Ulbricht’s government. Once concrete went up in August 1961, the flow of refugees fell dramatically, giving East Germany a stable workforce to recover economically during the 1960s.</p>
-      <p>Strategically, the wall also avoided direct nuclear war with the USA. After Khrushchev’s harsh ultimatum in 1958 and the tense Vienna Summit with Kennedy in June 1961, many feared Soviet troops might seize West Berlin. Instead, building the wall inside East Berlin tested Western limits cautiously. Kennedy protested but refused to knock it down, saying privately that a wall was a lot better than a war.</p>
-      <p>On the other hand, in propaganda terms, the wall was a huge defeat for the Soviet Union. It proved to the entire world that Communism could only keep its own citizens inside by surrounding them with concrete, barbed wire, and guard towers. Kennedy turned it into a triumph during his famous 1963 visit to West Berlin, where cheering crowds greeted his solidarity with free Berliners.</p>
-      <p>Overall, I only partly agree with the statement. In the short term, the wall acted as an effective emergency fix that stabilised East Germany and eased immediate risk of war over Berlin. In the longer term, however, it became a lasting symbol of Soviet oppression that damaged Communist credibility until it fell in 1989.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘The arms race during the 1950s made the Cold War more dangerous than it had been in the 1940s.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>During the 1950s, both the USA and the USSR raced to build deadlier nuclear weapons and faster delivery systems. Because each side gained the power to destroy entire continents within minutes, the risks were certainly terrifying. Yet the fear of mutual destruction also forced cautious leaders to try diplomacy, making the picture more mixed.</p>
-      <p>The nuclear arms race clearly raised the stakes sharply. The USA exploded its first hydrogen bomb in 1952, far more powerful than the bombs dropped on Japan, and the USSR tested its own in 1953. By 1957, Moscow launched Sputnik and tested the first intercontinental ballistic missile, meaning warheads could strike American cities directly in half an hour. As stockpiles grew, both superpowers lived under the doctrine of Mutually Assured Destruction, where one mistake could wipe out civilisation.</p>
-      <p>Tensions also deepened in Europe through opposing military alliances. West Germany joined NATO in 1955, prompting Khrushchev to create the Warsaw Pact the same year. That locked Eastern and Western Europe into heavily armed blocs, confirmed by the brutal Soviet crushing of the Hungarian Uprising in 1956 when the USA refused to risk nuclear war to intervene.</p>
-      <p>At the same time, the 1950s also saw cautious moves towards reducing direct danger. After Stalin died in 1953, Khrushchev talked about peaceful coexistence and criticised Stalin in 1956. Leaders met face to face at Geneva in 1955 and Khrushchev toured the USA in 1959, showing both sides wanted to talk rather than fight blindly, even if the U-2 spy plane crisis of 1960 ruined the Paris Summit.</p>
-      <p>Overall, I largely agree with the statement. The 1940s had serious flashpoints like the Berlin Blockade, yet only America held the bomb for most of the decade. By the late 1950s, hydrogen bombs, ballistic missiles, and armed alliances meant any miscalculation carried catastrophic global danger.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_cold_war&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 2 — 4HI1/01 Opt 6 (Arms Race, Berlin &amp; Cuba) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">A world divided: superpower relations, 1943–72 &bull; Boundary: 1943–1972</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/01 Opt 6</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set B: Peaceful Coexistence, Berlin Wall &amp; Cuban Missile Crisis (1953–1962)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract A <span class="ms-src-prov">&mdash; Practice extract: adapted historical overview for examination preparation.</span></div>
+          
+          <div class="ms-src-text">Berliners woke on Sunday 13 August 1961 to a shocking sight: rolls of sharp barbed wire slicing straight through streets, tram lines, and back gardens. Within days, concrete slabs replaced the wire, watched over by armed East German guards. Khrushchev boasted the barrier kept Western spies out, yet Western reporters noticed every rifle barrel faced inwards towards East Berliners desperate to leave. Overnight, a city became a concrete scar separating mothers from sons.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="(a)" data-rubric-key="edexcel_4hi1.p1a_impression_6m">
+      <div class="q-header">
+        <h2>Question (a) — Extract Impression (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO4/AO3: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What impression does the author give about the building of the Berlin Wall in August 1961? You must use Extract A to explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Extract Impression Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statements mainly paraphrasing the extract.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains an impression backed by quotes with some comment on tone or language.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Analyses how tone, language choices, and content selection/emphasis convey an overall impression.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Overall impression: the Berlin Wall was a sudden, violent, oppressive barrier designed to trap citizens rather than protect them.</li>
+            <li>Shocking imagery: 'shocking sight' and 'sharp barbed wire slicing straight through' convey brutality and abrupt disruption.</li>
+            <li>Irony mocking Soviet claims: juxtaposing Khrushchev's boast against 'every rifle barrel faced inwards' undermines official excuses.</li>
+            <li>Emotional closing metaphor: 'concrete scar separating mothers from sons' builds strong sympathy for divided ordinary families.</li>
+            <li>Content selection: focusing solely on hardship and Western reporters' observations omits any East German perspective.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_impression_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">118 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The author gives a starkly hostile impression of the Berlin Wall as a cruel prison rather than a defensive shield. Opening with 'shocking sight' and 'sharp barbed wire slicing straight through streets, tram lines, and back gardens' conveys sudden violence tearing through ordinary neighbourhoods without warning.</p>
+            <p>Furthermore, the extract uses sharp irony to dismiss Soviet claims. Placing Khrushchev's boast that it kept spies out right beside Western reporters noticing 'every rifle barrel faced inwards towards East Berliners desperate to leave' exposes the barrier as dishonest oppression. Finishing with the emotional metaphor 'a concrete scar separating mothers from sons' wins sympathy for trapped families. Selecting family grief and inward-pointing guns while omitting any Soviet security motive reinforces firm condemnation.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(b)" data-rubric-key="edexcel_4hi1.p1b_effects_8m">
+      <div class="q-header">
+        <h2>Question (b) — Explain Two Effects (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two effects of the Cuban Missile Crisis of October 1962 on superpower relations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Effects Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comments about effects with limited historical detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes effects or explains only ONE effect clearly (single effect capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct effects with clear causal links and precise supporting evidence.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Explaining only one effect caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Effect 1: shock over nearing nuclear war spurred safer communication and early arms-control agreements in 1963.</li>
+            <li>Direct Moscow–Washington Hotline installed June 1963 and Limited Test Ban Treaty signed August 1963.</li>
+            <li>Effect 2: contrasting impacts on leadership standing and a sustained Soviet push towards nuclear equality.</li>
+            <li>Kennedy gained prestige while Khrushchev looked weak after removing missiles publicly despite a secret Turkey missile deal.</li>
+            <li>Long-term consequence: humiliation helped rival Soviet leaders oust Khrushchev in 1964 and accelerated missile building.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_effects_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">159 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major effect of the October 1962 Cuban Missile Crisis was an urgent shift towards faster communication and early nuclear restraint. Terrified at how narrowly slow diplomatic telegrams had nearly sparked nuclear war during the thirteen days, Washington and Moscow installed a direct teletype Hotline in June 1963. Shortly afterwards, in August 1963, the USA, USSR, and Britain signed the Limited Test Ban Treaty outlawing nuclear tests in the atmosphere, underwater, and in space. Consequently, relations cooled noticeably during the mid-1960s.</p>
+            <p>A second major effect was a shift in superpower prestige paired with a determined arms build-up. President Kennedy emerged strengthened after visibly securing the removal of Soviet missiles from Cuba. Conversely, Khrushchev looked defeated because the deal pulling American Jupiter missiles out of Turkey remained secret. As a result, Soviet elites lost confidence in his judgement, helping push him from power in 1964, while Moscow resolved never to be outgunned again and built nuclear stockpiles rapidly towards parity.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="(c)" data-rubric-key="edexcel_4hi1.p1c_essay_16m">
+      <div class="q-header">
+        <h2>Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluation Essay (EITHER/OR) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes events or offers basic explanations with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘Khrushchev’s decision to build the Berlin Wall in 1961 was a victory for the Soviet Union.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The refugee crisis leaving East Germany &bull; International reaction and Cold War propaganda <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Criterion: separate immediate practical survival of East Germany and crisis stability from long-term propaganda damage.</li>
+            <li>Bullet 1: 2.7 to 3 million East Germans fled 1949–61, crippling economy via skilled brain drain; wall sealed border instantly.</li>
+            <li>Bullet 2: severe propaganda defeat showing Communism needed barbed wire to keep citizens in; Kennedy's 1963 West Berlin speech.</li>
+            <li>Third aspect: reduced immediate risk of nuclear war over Berlin after the 1958 ultimatum and tense June 1961 Vienna Summit.</li>
+            <li>Balanced verdict: short-term practical victory yet enduring moral and propaganda defeat for the USSR.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">358 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>By summer 1961, mass emigration through West Berlin threatened to collapse East Germany completely. Judged strictly as an emergency move to rescue an allied regime and avoid war, the Berlin Wall solved an urgent problem for Khrushchev. Judged by world opinion and ideological credibility, however, it inflicted a devastating propaganda defeat.</p>
+            <p>In practical economic terms, the wall delivered real short-term relief for Moscow and Walter Ulbricht's government. Between 1949 and 1961, roughly 2.7 million to 3 million East Germans escaped through open Berlin crossings, draining away young doctors, engineers, teachers, and skilled factory hands. That steady brain drain humiliated East German leadership and stalled industrial output. Sealing the sector boundary in August 1961 halted refugee losses almost overnight, giving East Germany a captive, stable workforce that allowed steady economic recovery across the 1960s.</p>
+            <p>Strategically, building the wall also defused an explosive risk of superpower war. Following Khrushchev's harsh 1958 ultimatum demanding Western withdrawal and the bruising June 1961 Vienna Summit with President Kennedy, fears grew that Soviet troops might seize West Berlin outright. By fencing off only East Berlin, Khrushchev probed Western resolve cautiously without invading Allied zones. Although Kennedy protested publicly and sent extra troops down the autobahn, he accepted privately that a wall remained far preferable to nuclear war.</p>
+            <p>Yet in propaganda and moral terms, the Berlin Wall proved disastrous for Soviet standing worldwide. Free societies pointed instantly to watchtowers, coiled barbed wire, minefields, and armed guards carrying shoot-to-kill orders as striking proof that Communism could survive only by imprisoning its own citizens inside its borders. Refugees still risked their lives tunnelling underneath or leaping from tenement windows, generating unforgettable headlines abroad. President Kennedy captured this decisive victory during his June 1963 West Berlin visit, winning roaring crowds by pledging unwavering Western solidarity with free Berliners right beside the concrete divider.</p>
+            <p>Overall, I only partly agree with the statement. As a short-term tactical fix, the wall rescued East Germany economically and lowered immediate flashpoint danger around Berlin without sacrificing Soviet control. Over the long run, however, it became the defining symbol of Soviet repression, severely undermining Communist legitimacy worldwide until its joyful collapse in November 1989.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘The arms race during the 1950s made the Cold War more dangerous than it had been in the 1940s.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The hydrogen bomb and long-range missiles &bull; Khrushchev’s peaceful coexistence and summits <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Criterion: weigh destructive capacity and speed of nuclear war against diplomatic caution and direct summit talks.</li>
+            <li>Bullet 1: US hydrogen bomb 1952, Soviet 1953, Sputnik and ICBM 1957 created Mutually Assured Destruction within minutes.</li>
+            <li>Bullet 2: post-Stalin thaw, peaceful coexistence, Geneva 1955 summit, Khrushchev's 1959 US visit, though shattered by 1960 U-2 crisis.</li>
+            <li>Third aspect: militarised opposing alliances — West Germany joined NATO 1955, prompting Warsaw Pact 1955 and 1956 Hungary clash.</li>
+            <li>Balanced verdict: largely agree because terrifying 1950s weaponry multiplied the catastrophic cost of any single miscalculation.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">353 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>During the 1950s, both superpowers poured immense wealth into deadlier nuclear weapons and intercontinental missiles. Because either side could now devastate entire cities within half an hour, the Cold War grew objectively far more dangerous, even though terror of mutual ruin also encouraged cautious summit diplomacy.</p>
+            <p>The scale of weaponry in the 1950s dwarfing the 1940s made danger vastly greater. Only America possessed atomic bombs during most of the 1940s, ending briefly when the USSR tested its first in 1949. By contrast, America detonated a far more destructive hydrogen bomb in 1952, matched by the Soviets in 1953. In 1957, Moscow launched Sputnik and tested the first intercontinental ballistic missile, ending geographical safety for American cities. Growing arsenals locked both sides into Mutually Assured Destruction, meaning one radar glitch or rash order threatened civilisational ruin.</p>
+            <p>Armed European alliances deepened this military hazard. West Germany entered NATO in May 1955, prompting Khrushchev to launch the rival Warsaw Pact days later. Rather than isolated Berlin disputes, two tightly integrated nuclear blocs now stared across the Iron Curtain. When Soviet tanks crushed the 1956 Hungarian Uprising, Western leaders stayed out strictly because risking intervention meant risking nuclear catastrophe.</p>
+            <p>Even so, the 1950s also introduced encouraging diplomatic restraint that had been largely absent during Stalin's grim late 1940s. After Stalin died in March 1953, Khrushchev championed peaceful coexistence, openly acknowledging that rival capitalist and Communist superpowers had to negotiate rather than stumble into mutual annihilation. Superpower leaders met face to face at Geneva in 1955 for the first time in a decade, and Khrushchev toured American farms and cities warmly during 1959. Admittedly, Soviet forces shooting down Gary Powers's American U-2 spy plane wrecked the May 1960 Paris Summit, proving deep mistrust still simmered fiercely beneath summit smiles and hopeful newspaper headlines.</p>
+            <p>Overall, I largely agree with the statement. The 1940s witnessed intense early crises including the Berlin Blockade, yet weapon limits restricted catastrophic speed. Despite promising peaceful coexistence talks and the 1955 Geneva thaw, hydrogen bombs, ballistic missiles, and opposing military pacts made the 1950s far more perilous because every fresh flashpoint risked instant global destruction.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,83 +1,625 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 3 Mark Scheme &amp; Level 4 WAGOLLs — AQA 8145/1A/B</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="aqa_8145">
+  <meta name="hs-ms-unit" content="aqa_germany">
+  <meta name="hs-ms-total-marks" content="40">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 3: Control &amp; Resistance, WWI Collapse, Racial Persecution &amp; WWII Civilians — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-    * { box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 900px; }
-    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #1e3a5f; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #1e3a5f; text-transform: uppercase; }
-    .marks { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
-    .ladder { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 7px 10px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 13px; border-radius: 5px; font-size: 0.86rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 4px; }
-    @page { size: A4 portrait; margin: 12mm; }
-    @media print { body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a5f; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a5f;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #7f1d1d;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a5f;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a5f;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #7f1d1d;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a5f;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a5f;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a5f;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a5f; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #7f1d1d;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #7f1d1d;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a5f;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper (Not Endorsed by AQA)
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=aqa_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; AQA GCSE (9–1) History (8145)</div>
+        <h1>Hub Summative Mock Paper 3: Control &amp; Resistance, WWI Collapse, Racial Persecution &amp; WWII Civilians — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Germany, 1890–1945: Democracy and dictatorship &bull; Boundary: 1890–1945</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">8145/1A/B</div>
+        <div class="ms-code-meta">40 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">1 hour</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.35rem;">Hub Summative Mock Paper 3 &mdash; AQA Paper 1A (8145/1A/B)</h1>
-    <div style="font-size: 0.86rem; color: #e2e8f0;">Germany, 1890–1945: Democracy and Dictatorship &bull; 40 Marks Total (0 SPaG) &bull; Control &amp; Resistance, WWI Collapse, Racial Persecution &amp; Impact of WWII on Civilians (1939–45)</div>
-  </div>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 01 &bull; How Does Interpretation B Differ From A?</span><span class="marks">4 Marks (AO4)</span></div>
-    <div class="stem">How does Interpretation B differ from Interpretation A about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer based on what it says in Interpretations A and B.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple content difference. <strong>Level 2 (3–4m):</strong> Developed analysis of how B differs from A using explicit content detail from BOTH interpretations (zero provenance credited).</div>
-    <div class="wagoll"><div class="w-label">Level 2 Top Model Answer (4 / 4 Marks):</div><p>Interpretation A argues that ordinary Germans stayed silent primarily because of “paralyzing fear” of the Gestapo and Dachau concentration camp, where a single careless joke could destroy an entire family. By contrast, Interpretation B argues that fear alone cannot explain compliance because the Gestapo actually had relatively few officers and relied on voluntary denunciations from ordinary citizens—claiming instead that Goebbels’s propaganda, full employment, restored national pride, and anti-Communism won genuine pre-war approval that left resisters isolated.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 02 &bull; Why Might the Authors Have a Different Interpretation?</span><span class="marks">4 Marks (AO4)</span></div>
-    <div class="stem">Why might the authors of Interpretations A and B have a different interpretation about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer using Interpretations A and B and your contextual knowledge.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple provenance remark. <strong>Level 2 (3–4m):</strong> Developed explanation linking author, date, purpose, audience, or hindsight of BOTH interpretations directly to why their views differ.</div>
-    <div class="wagoll"><div class="w-label">Level 2 Top Model Answer (4 / 4 Marks):</div><p>Their views diverge because of personal involvement, memory, and historical sources. The retired Munich teacher in Interpretation A was recalling their own wartime survival in 1978—after the full horror of Nazi crimes was exposed—giving them a strong human motive to emphasise helpless terror under the Gestapo rather than remembering pre-war conformity or enthusiasm among ordinary citizens. Conversely, the modern historian writing in 2021 had no personal guilt to defend and examined archival Gestapo staffing files alongside contemporary 1930s diaries, revealing both the small size of the Gestapo workforce and the extent of voluntary citizen denunciations and genuine pre-war support.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 03 &bull; Which Interpretation Is More Convincing?</span><span class="marks">8 Marks (AO4)</span></div>
-    <div class="stem">Which interpretation gives the more convincing opinion about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic judgement with minimal knowledge. <strong>Level 2 (3–4m):</strong> One interpretation evaluated with knowledge. <strong>Level 3 (5–6m):</strong> Both tested against contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex contextual evaluation of BOTH interpretations reaching a sustained judgement on which is more convincing (zero provenance).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Interpretation A is convincing in stressing the genuine terror that enforced outward obedience, especially during the Second World War. Himmler’s SS ran concentration camps from Dachau (1933) onwards, biased People’s Courts executed thousands for “defeatism”, and open resisters paid with their lives: Munich students Sophie and Hans Scholl of the White Rose were guillotined in February 1943, Pastor Dietrich Bonhoeffer was hanged in April 1945, and Gestapo reprisals killed roughly 5,000 suspects after Stauffenberg’s failed 20 July 1944 July Bomb Plot.</p><p>However, Interpretation B is more convincing overall because historians’ studies of Gestapo files confirm the secret police employed fewer than 30,000 officers across a nation of 65 million—meaning surveillance worked largely because ordinary citizens volunteered denunciations and block wardens policed neighbours. Equally, before 1939 Goebbels’s censorship, cheap <em>Volksempfänger</em> radios in 70% of homes, Nuremberg rallies, and the 1936 Berlin Olympics blended seamlessly with real appreciation for falling unemployment and overturning Versailles. Because compliance rested on a mixture of real pre-war consent, citizen informing, AND escalating wartime terror—not Gestapo omni-presence alone—Interpretation B provides the deeper, more convincing explanation.</p></div>
-  </div>
-
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 04 &bull; Describe Two Problems / Ways (Part 1.2: Impact of the First World War on Germany (1914–18))</span><span class="marks">4 Marks (AO1)</span></div>
-    <div class="stem">Describe two ways in which the First World War weakened Imperial Germany by November 1918.</div>
-    <div class="ladder"><strong>Marking Rule (2 &times; 2m):</strong> Award 1m for each valid point identified + 1m for accurate supporting factual detail (4/4 total).</div>
-    <div class="wagoll">
-      <div class="w-label">Point 1 (2 / 2 Marks):</div><p>One way was catastrophic human and economic exhaustion: over two million German soldiers were killed and four million wounded while national debt tripled to 150 billion marks, leaving factories short of fuel and morale collapsing after the failed 1918 Spring Offensive.</p>
-      <div class="w-label" style="margin-top: 8px;">Point 2 (2 / 2 Marks):</div><p>A second way was severe home-front starvation caused by the British naval blockade, which caused over 400,000 civilian deaths from malnutrition and flu during crises like the 1916–17 Turnip Winter—igniting the October 1918 Kiel naval mutiny, workers’ councils, and Kaiser Wilhelm II’s abdication on 9 November.</p>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Interpretations (Questions 01–03, 16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation A <span class="ms-src-prov">&mdash; Former German Schoolteacher (1978 Interview) — Adapted from a 1978 oral-history interview with a retired German teacher who lived in Munich throughout the 1930s and Second World War.</span></div>
+          
+          <div class="ms-src-text">“People abroad ask why we did not march against Hitler, but they forget the paralyzing fear of the Gestapo. One careless joke about rationing in a stairwell or baker’s queue could bring a midnight knock from secret police or a neighbour’s denunciation, sending your entire family to Dachau concentration camp.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation B <span class="ms-src-prov">&mdash; Modern Historian of Nazi Germany (2021) — Adapted from a 2021 scholarly history of everyday consent and terror in the Third Reich using Gestapo case files and local diaries.</span></div>
+          
+          <div class="ms-src-text">“Fear alone cannot explain compliance because the Gestapo had far fewer officers than legend suggests—relying heavily on voluntary denunciations from ordinary neighbours. Many Germans conformed before 1939 because Goebbels’s propaganda, full employment, restored national pride, and hatred of Communism won genuine approval, leaving courageous resisters isolated.”</div>
+        </div>
     </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="01" data-rubric-key="aqa_8145.p1a_q1_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 01 — Interpretation Difference (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO4a/b: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How does Interpretation B differ from Interpretation A about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer based on what it says in Interpretations A and B.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="How Interpretations Differ (Content) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic analysis describing surface differences or summarising each interpretation separately without explicit contrast.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed analysis contrasting the underlying clash of views directly using short supporting quotes or details from both interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero marks for provenance commentary on 1A Q1 — focus strictly on HOW the content of Interpretations A and B differs.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation A attributes public silence mainly to “paralyzing fear” of the Gestapo arresting families into Dachau over a careless joke.</li>
+            <li>Interpretation B argues fear alone cannot explain compliance because the Gestapo actually employed far fewer officers than legend suggests.</li>
+            <li>B shifts responsibility toward ordinary citizens making voluntary denunciations, rather than solely secret police terror.</li>
+            <li>B adds genuine pre-1939 consent from Goebbels’s propaganda, full employment, national pride, and anti-Communism isolating resisters.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">88 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Interpretation A argues most Germans stayed silent because of “paralyzing fear” of Gestapo terror, claiming a careless joke about rationing could trigger a midnight knock or denunciation sending a whole family to Dachau. By contrast, Interpretation B insists “fear alone cannot explain compliance,” explaining the Gestapo had far fewer officers than legend claims and relied on voluntary denunciations from ordinary neighbours. Unlike A’s picture of helpless terror, B highlights genuine pre-1939 approval built on Goebbels’s propaganda, full employment, restored national pride, and anti-Communism, which left courageous resisters isolated.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 05 &bull; In What Ways Were Lives Affected? (Part 3.3: Nazi Racial Policy &amp; Persecution (1933–45))</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">In what ways were the lives of Jews and other persecuted minorities affected by Nazi racial policies between 1933 and 1945? Explain your answer.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of a change. <strong>Level 2 (3–4m):</strong> Simple explanation of one change. <strong>Level 3 (5–6m):</strong> Developed explanation of multiple changes. <strong>Level 4 (7–8m):</strong> Complex explanation across contrasting groups and changing time periods with precise factual knowledge.</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Between 1933 and 1939, Nazi racial theory systematically stripped minorities of citizenship, livelihoods, and bodily safety. Under eugenics laws, 350,000 disabled people were forcibly sterilised before the 1939 Aktion T4 programme murdered over 70,000 disabled children and adults—only slowed by Catholic Bishop Clemens von Galen’s brave sermons—while Roma, Sinti, gay men, and Jehovah’s Witnesses were arrested into camps. Against Germany’s Jewish citizens, persecution escalated from the April 1933 shop boycott and professional bans to the September 1935 Nuremberg Laws stripping citizenship and forbidding intermarriage, culminating in the 9–10 November 1938 Kristallnacht pogrom that burned over 250 synagogues, wrecked 7,500 shops, jailed 30,000 Jewish men, and forced 10,000 children to flee via the Kindertransport.</p><p>During the Second World War (1939–45), persecution escalated into continent-wide industrial genocide. Conquering Poland trapped three million Jews inside starving, disease-ridden walled ghettos such as Warsaw and Łódź; invading the USSR in June 1941 unleashed SS <em>Einsatzgruppen</em> mobile killing squads shooting over one million Jewish men, women, and children in mass graves. Following Reinhard Heydrich’s January 1942 Wannsee Conference, ministries and railways coordinated the “Final Solution”, deporting Jews and Roma across occupied Europe to extermination camps such as Auschwitz-Birkenau and Treblinka—murdering six million European Jews alongside millions of Roma, Poles, Soviet prisoners, and disabled victims before Allied liberation in 1945.</p></div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="02" data-rubric-key="aqa_8145.p1a_q2_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 02 — Reasons for Difference (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO4a/c: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Why might the authors of Interpretations A and B have a different interpretation about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer using Interpretations A and B and your contextual knowledge.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ (Provenance) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple comment on who wrote the interpretations or generic remarks about bias without linking provenance to viewpoint.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed explanation connecting each author's specific role, date, purpose, or audience directly to why their views differ.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Focus 100% on author background, time, place, purpose, and audience — do NOT repeat content differences from Q1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Author A is a retired Munich teacher interviewed in 1978, recalling personal survival during the Nazi years.</li>
+            <li>A’s defensive purpose answers foreigners asking why Germans did not protest, after full post-war awareness of Nazi atrocities.</li>
+            <li>Author B is a 2021 historian with emotional distance and no personal reputation or guilt to protect.</li>
+            <li>B draws on archival Gestapo case files and contemporary local diaries exposing real staffing levels and citizen informing.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">88 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The authors differ because of personal involvement, audience, date, and evidence base. Author A was a retired Munich teacher interviewed in 1978, answering foreigners questioning why Germans failed to resist. Speaking decades after Nazi crimes were exposed, A had a natural human motive to defend past inaction by recalling fear rather than pre-war enthusiasm. By contrast, Author B is a 2021 historian with emotional distance and no personal guilt to justify, drawing on archival Gestapo case files and local 1930s diaries that uncovered widespread informing and everyday consent.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 06 &bull; Two-Bullet Evaluative Essay (Part 3.1: Impact of the Second World War on German Civilians (1939–45))</span><span class="marks">12 Marks (0 SPaG)</span></div>
-    <div class="stem">Which of the following had the greater impact on ordinary German civilians during the Second World War (1939–45): &bull; wartime rationing, Total War, and labour mobilisation &bull; Allied bombing raids and the wartime refugee crisis</div>
-    <div class="ladder"><strong>Level 1 (1–3m):</strong> Basic points on one or both bullets. <strong>Level 2 (4–6m):</strong> Explains one bullet. <strong>Level 3 (7–9m):</strong> Developed analysis of both bullets. <strong>Level 4 (10–12m):</strong> Complex evaluation of BOTH bullets, explicit interaction between them, and a decisive sustained judgement on which was more important (0 SPaG).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (12 / 12 Marks):</div><p>Wartime rationing, Total War, and labour mobilisation reshaped everyday survival for almost every German household from September 1939 right through to May 1945. Strict food, soap, coal, and clothing ration cards immediately cut meat, coffee, and hot water, fostering a tense black market even during early Nazi victories. Following catastrophic defeat at Stalingrad in February 1943, Joseph Goebbels’s “Total War” decree closed non-essential shops, theatres, and hairdressers, pushed factory weeks past 60 hours, reversed gender ideology by drawing three million additional women into war plants and flak units, and relied on Albert Speer’s brutal exploitation of over seven million forced foreign workers and prisoners—before conscripting teenage boys and elderly men into the desperate 1944–45 <em>Volkssturm</em> militia.</p><p>By contrast, Allied strategic bombing and the 1944–45 eastern refugee crisis inflicted direct physical devastation, mass death, and total displacement during the war’s final two years. RAF night area-bombing and USAAF daylight raids flattened industrial hubs from the Ruhr to Hamburg (July 1943 firestorm killing ~40,000) and Dresden (February 1945), killing roughly 500,000 German civilians, destroying 3.6 million homes, and forcing millions of urban families into air-raid bunkers or rural evacuations. Simultaneously, as Soviet Red Army forces pushed west in 1944–45, millions of desperate eastern German refugees trekked through freezing winter snow to escape fighting, overwhelming shattered towns right before unconditional surrender in May 1945.</p><p>Both factors interacted catastrophically: Total War stripped fire brigades and repair crews just as bombing intensified, while bombed railways crippled food distribution. Overall, while rationing and Total War steadily ground down living standards across all six years of war, Allied bombing and the refugee crisis had the greater shattering impact on ordinary civilians’ lives and morale because they literally destroyed people’s homes, families, and cities, leaving Germany in physical ruin by May 1945.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="03" data-rubric-key="aqa_8145.p1a_q3_convincing_8m">
+      <div class="q-header">
+        <h2>Question 03 — Which Is More Convincing? (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO4a/d: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Which interpretation gives the more convincing opinion about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Which Interpretation Is More Convincing Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic assertion of convincingness with minimal relevant contextual detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple evaluation using accurate contextual knowledge to test mainly one interpretation (capped at 4/8).</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed contextual evaluation of BOTH interpretations with a supported overall judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex contextual evaluation testing BOTH interpretations against precise knowledge and weighing their relationship for a sustained verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Provenance is NOT credited on 1A Q3 — test claims strictly with contextual knowledge. Evaluating only one interpretation caps at Level 2 (4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Support A: SS ran concentration camps from Dachau in 1933; biased People’s Courts executed thousands for defeatism.</li>
+            <li>Support A: Brutal fate of open resisters — Sophie and Hans Scholl guillotined February 1943, Bonhoeffer hanged April 1945, 5,000 killed after July 1944 plot.</li>
+            <li>Support B: Gestapo had fewer than 30,000 officers for 65 million Germans, relying heavily on block wardens and voluntary denunciations.</li>
+            <li>Support B: Pre-war consent via cheap Volksempfänger radios in 70% of homes, Nuremberg rallies, 1936 Olympics, falling joblessness, and overturning Versailles.</li>
+            <li>Sustained verdict: B is more convincing because compliance combined terror, citizen informing, and genuine pre-war approval rather than terror alone.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_interp_convincing_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">198 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Interpretation A convincingly captures the lethal danger facing anyone who challenged the regime openly, particularly during the Second World War. Himmler’s SS operated Dachau and later concentration camps from March 1933, while biased People’s Courts handed down thousands of death sentences for defeatist jokes or listening to foreign broadcasts. Open opposition carried terrifying consequences: White Rose students Sophie and Hans Scholl were guillotined in February 1943, pastor Dietrich Bonhoeffer was hanged in April 1945, and Gestapo reprisals killed roughly 5,000 suspects after Stauffenberg’s failed July 1944 bomb plot.</p>
+            <p>Yet Interpretation B is more convincing overall because terror functioned only alongside widespread cooperation and genuine pre-war approval. Detailed research shows the Gestapo employed fewer than 30,000 officers across sixty-five million citizens, relying heavily on ordinary neighbours volunteering denunciations and local block wardens monitoring stairwells. Equally, before 1939 Goebbels’s censorship, cheap Volksempfänger radios reaching seventy per cent of homes, spectacular Nuremberg rallies, and the 1936 Berlin Olympics blended with real appreciation for falling unemployment and tearing up Versailles restrictions. Because most Germans conformed through a potent mixture of consent, conformity, citizen informing, and escalating wartime terror rather than omnipresent secret police alone, Interpretation B offers the fuller, more accurate explanation.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <footer style="text-align: center; font-size: 0.72rem; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 8px;">
-    AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
-  </footer>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section A — Knowledge &amp; Evaluation (Questions 04–06, 24 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="04" data-rubric-key="aqa_8145.p1a_q4_describe_4m">
+      <div class="q-header">
+        <h2>Question 04 — Describe Two Ways (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO1a/b: 4 marks (Levels of Response • 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe two ways in which the First World War weakened Imperial Germany by November 1918.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Describe Two Problems / Features Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic knowledge demonstrating understanding of one problem or feature with simple supporting detail (hard cap at 2/4 for one item).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Developed knowledge identifying and describing TWO distinct problems or features with accurate, specific historical detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> AQA 1A Q4 is marked by Levels of Response (NOT point-marked). Discussing only one problem or feature caps responses at Level 1 (max 2/4).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Human and financial exhaustion: over two million soldiers killed, four million wounded, and national debt tripled to 150 billion marks.</li>
+            <li>Factory fuel shortages and battlefield defeat after the failed 1918 Spring Offensive shattered military morale.</li>
+            <li>British naval blockade starved the home front, causing over 400,000 civilian deaths from malnutrition and illness including the 1916–17 Turnip Winter.</li>
+            <li>October 1918 Kiel mutiny spread workers’ councils nationwide, forcing Kaiser Wilhelm II to abdicate on 9 November 1918.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_describe_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">85 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One way was catastrophic military and financial exhaustion. Over two million German soldiers died and four million were wounded, while national debt tripled to 150 billion marks, leaving factories short of fuel and the army collapsing after the failed 1918 Spring Offensive.</p>
+            <p>A second way was home-front starvation caused by the British naval blockade. Over 400,000 civilians died from malnutrition and influenza following crises like the 1916–17 Turnip Winter, sparking the October 1918 Kiel mutiny, workers’ councils, and Kaiser Wilhelm II’s abdication on 9 November.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="05" data-rubric-key="aqa_8145.p1a_q5_in_what_ways_8m">
+      <div class="q-header">
+        <h2>Question 05 — In What Ways Were Lives Affected? (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">In what ways were the lives of Jews and other persecuted minorities affected by Nazi racial policies between 1933 and 1945? Explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="In What Ways Were Lives Affected Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic description of life or events with minimal explanation of impact.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple explanation describing one clear area of change or impact with relevant detail.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed explanation analysing two or more distinct ways lives were affected with accurate knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex explanation analysing multiple impacts alongside differences across social groups, time periods, or unintended consequences.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Focus on impact and change across the named dates (writing purely about causes scores 0). Covering only one change caps at Level 2 (4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>1933–39 non-Jewish minorities: 350,000 disabled people forcibly sterilised; 1939 Aktion T4 murdered over 70,000 disabled people until Bishop von Galen protested.</li>
+            <li>Roma, Sinti, gay men, and Jehovah’s Witnesses targeted as biological or social threats and sent to concentration camps.</li>
+            <li>1933–38 escalating persecution of Jews: April 1933 boycott, civil-service bans, 1935 Nuremberg Laws, and November 1938 Kristallnacht pogrom.</li>
+            <li>1939–41 wartime escalation: three million Polish Jews forced into walled ghettos like Warsaw; Einsatzgruppen shot over one million in USSR.</li>
+            <li>1942–45 Final Solution: Wannsee Conference organised deportations to Auschwitz-Birkenau and Treblinka; six million Jews murdered.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_in_what_ways_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">196 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1933 and 1939, Nazi racial policies stripped Jews and targeted minorities of legal rights, livelihoods, and bodily safety. Under eugenics laws, roughly 350,000 disabled Germans were forcibly sterilised, and from 1939 the Aktion T4 programme murdered over 70,000 disabled children and adults until Catholic Bishop Clemens von Galen’s sermons slowed the killings. Roma, Sinti, gay men, and Jehovah’s Witnesses faced police round-ups and concentration camps. Against Germany’s Jewish minority, persecution escalated steadily from the April 1933 shop boycott and professional bans to the September 1935 Nuremberg Laws revoking citizenship and banning intermarriage, culminating in Kristallnacht in November 1938, when over 250 synagogues burned, 30,000 Jewish men entered camps, and 10,000 children fled via the Kindertransport.</p>
+            <p>During the Second World War, persecution escalated dramatically into industrial genocide across occupied Europe. Conquest of Poland trapped three million Jews inside starving walled ghettos like Warsaw and Łódź, while invading the Soviet Union in June 1941 unleashed SS Einsatzgruppen mobile squads shooting over one million victims. Following Reinhard Heydrich’s January 1942 Wannsee Conference, railways transported Jews and Roma to extermination camps including Auschwitz-Birkenau and Treblinka, murdering six million Jews alongside millions of Roma, Poles, Soviet prisoners, and disabled victims.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="06" data-rubric-key="aqa_8145.p1a_q6_two_bullets_12m">
+      <div class="q-header">
+        <h2>Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Which of the following had the greater impact on ordinary German civilians during the Second World War (1939–45): wartime rationing, Total War, and labour mobilisation; Allied bombing raids and the wartime refugee crisis. Explain your answer with reference to both bullet points.</div>
+      <div class="ms-stimulus"><strong>Required bullet points (explain with reference to both):</strong> wartime rationing, Total War, and labour mobilisation &bull; Allied bombing raids and the wartime refugee crisis</div>
+      
+      <table class="ms-rubric-table" aria-label="Which Bullet Was the Greater Reason Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Basic description of one or both bullets with minimal explanation of why they mattered.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Simple explanation covering mainly one bullet or describing both without comparative reasoning.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Developed explanation analysing BOTH bullets with accurate detail and a supported judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Complex comparative evaluation weighing how both bullets interacted across the period to reach a sustained, yardstick-led judgement.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 0 SPaG marks on 1A Q6. Addressing only one printed bullet caps at Level 2. Top level requires analysing how both bullets interacted.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Bullet 1: Ration cards for food, soap, coal, and clothing operated from 1939–45, cutting meat and coffee and fuelling a black market.</li>
+            <li>Bullet 1: February 1943 Total War decree closed non-essential shops, pushed shifts past 60 hours, and drew three million extra women into war plants.</li>
+            <li>Bullet 1: Albert Speer exploited over seven million forced foreign workers; teenage boys and old men conscripted into 1944–45 Volkssturm.</li>
+            <li>Bullet 2: RAF night and USAAF daylight raids destroyed 3.6 million homes, killing ~500,000 civilians in hubs like Hamburg July 1943 and Dresden February 1945.</li>
+            <li>Bullet 2: 1944–45 Soviet advance drove millions of eastern German refugees west through winter snow into bombed towns.</li>
+            <li>Interaction &amp; verdict: Total War drained fire brigades while bombing wrecked supply lines; Bullet 2 had the greater shattering impact by physically destroying homes and lives.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_two_bullets_12" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">276 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Wartime rationing, Total War, and labour mobilisation reshaped everyday routines across Germany throughout all six years of conflict. From September 1939, strict ration cards limited meat, butter, coffee, soap, and coal, encouraging illegal black-market bartering even during early victories. After the catastrophic surrender at Stalingrad in February 1943, Joseph Goebbels’s Total War declaration closed non-essential shops, theatres, and hairdressers, stretched factory weeks beyond sixty hours, and pushed three million extra women into munitions factories and anti-aircraft units. Albert Speer’s war economy depended on over seven million brutalised forced foreign labourers, before desperate 1944–45 decrees conscripted teenage boys and elderly men into the ill-equipped Volkssturm militia.</p>
+            <p>By contrast, Allied strategic bombing and the eastern refugee crisis caused direct physical annihilation and total displacement across the war’s final years. RAF night area-bombing and USAAF daylight raids flattened industrial hubs from the Ruhr to Hamburg in July 1943, where firestorms killed roughly 40,000 people, and Dresden in February 1945. Overall, raids killed around 500,000 German civilians, destroyed 3.6 million homes, and forced millions into concrete bunkers or rural evacuations. Simultaneously, the Soviet Red Army’s 1944–45 advance drove millions of freezing eastern German refugees westward along clogged roads into already shattered cities.</p>
+            <p>Both pressures intensified one another catastrophically: Total War stripped firefighting, medical, and railway crews just as air raids peaked, while bombed tracks choked food distribution for rationed towns and starving refugees. Overall, although rationing and Total War steadily eroded daily living standards from 1939 onwards, Allied bombing and the refugee crisis had the greater shattering impact on ordinary civilians because they directly killed hundreds of thousands, erased entire neighbourhoods, and left Germany in physical ruin by May 1945.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to AQA GCSE History 8145) • Not affiliated with or endorsed by AQA.
+    </footer>
+  </div>
 </body>
 </html>

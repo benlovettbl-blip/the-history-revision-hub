@@ -1,0 +1,336 @@
+{
+  "unit_id": "aqa_conflict_asia",
+  "board": "aqa_8145",
+  "option_code": "8145/1B/D",
+  "unit_title": "Conflict and tension in Asia, 1950–1975",
+  "spec_boundary": "1950–1975",
+  "mocks": [
+    {
+      "id": "aqa_conflict_asia_mock_1",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 1: Conflict in Korea, 1950–1953 (UN Intervention, Inchon, China & MacArthur)",
+      "paper_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_1_paper.html",
+      "ms_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_1_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact 1950 dates without penalising Source B for not depicting MacArthur’s later dismissal in April 1951.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Official US Army photograph taken in Seoul when Syngman Rhee became President of the newly formed Republic of Korea, 15 August 1948 (NARA Public Domain).",
+              "excerpt": "President Syngman Rhee speaks at the microphone beneath the South Korean flag while US General Douglas MacArthur sits behind him wearing dark sunglasses."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official Harry S. Truman Library photograph taken at Wake Island in the Pacific one month after the Inchon landings, 15 October 1950 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_asia/l03_b4_truman_macarthur_wake_1950.jpg",
+              "excerpt": "General MacArthur in unbuttoned khaki uniform and visor cap stands hands-in-pockets beside President Truman in a formal dark double-breasted suit and fedora hat on an airfield after UN troops crossed the 38th parallel."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from public remarks by US Secretary of State Dean Acheson in 1950 defending President Truman’s response to North Korea’s invasion across the 38th parallel.",
+              "excerpt": "“When armed forces struck across the 38th parallel in June 1950, the United Nations faced a decisive test. If open aggression is allowed to overwhelm South Korea without collective resistance, then smaller nations across Asia and Europe will lose faith in international security, and larger dangers will follow.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A suggests that the USA strongly backed South Korea’s anti-communist leadership before the 1950 war. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: US General Douglas MacArthur sits visibly behind President Syngman Rhee on the official Seoul inauguration platform.",
+                "Symbolic setting: Rhee addresses the microphone beneath the South Korean flag in an official ceremony filmed by the US Army.",
+                "Contextual link: Korea was split along the 38th parallel in 1945 into US-backed and Soviet-backed occupation zones.",
+                "Rival states: Washington backed Rhee’s Republic of Korea in 1948 while Moscow supported Kim Il Sung in the communist North."
+              ],
+              "wagoll_paragraphs": [
+                "Source A suggests strong American backing because US Far East Commander General Douglas MacArthur sits prominently behind President Syngman Rhee at Seoul’s official inauguration platform under the South Korean flag, recorded by the US Army. Context confirms Korea had been divided along the 38th parallel after Japan’s defeat in 1945. By August 1948 Washington openly endorsed Rhee’s anti-communist Republic of Korea in the south, opposing Kim Il Sung’s Soviet-backed Democratic People’s Republic in the north before the 1950 invasion began."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying American aims and disagreements in Korea during 1950–1951? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: formal Truman in suit and fedora stands beside relaxed MacArthur in open-collar khaki uniform on the Wake Island airfield.",
+                "Source B provenance & context: official 15 October 1950 Truman Library photo captures peak UN optimism after Inchon as troops crossed into North Korea.",
+                "Source B limitation: staged airfield portrait conceals private tension over rollback, Chinese warnings, and MacArthur’s later April 1951 dismissal.",
+                "Source C content: Acheson frames June 1950 action as a UN “decisive test” against aggression to reassure smaller nations across Asia and Europe.",
+                "Source C provenance & context: 1950 public remarks reflect Domino Theory, NSC-68, and UN Resolution 83 passed during Moscow’s boycott.",
+                "Pair judgement: C explains Washington’s initial June 1950 containment aim, while B captures the strained civilian-military relationship by October 1950."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is valuable for showing both outward unity and quiet friction between civilian leadership and military command in October 1950. On the Wake Island airfield, President Truman wears a formal dark suit and fedora with hands clasped behind his back, while General MacArthur stands unsmiling in an unbuttoned khaki shirt with hands in his pockets. That sharp visual contrast hints at tension right after UN success at Inchon, when US aims shifted from containment to rollback past the 38th parallel. Context confirms MacArthur assured Truman China would not intervene, leaving Washington unprepared when Chinese armies crossed the Yalu weeks later and eventually prompting Truman to sack MacArthur for insubordination in April 1951. Released as an official Truman Library photograph, its calm framing hides sharp disputes over widening war into China.",
+                "Source C is strongly useful for explaining America’s stated aims at the start of fighting in June 1950. Secretary of State Dean Acheson calls the invasion a “decisive test” for collective security, warning smaller states across Asia and Europe would lose faith if aggression succeeded. Context matches NSC-68, Domino Theory fears after Mao’s 1949 Chinese victory, and UN Resolution 83 passed while the USSR boycotted the Security Council. Spoken publicly by a senior US diplomat, its provenance seeks allied and domestic backing, downplaying Washington’s dominant military role within the sixteen-nation UN force and Rhee’s desire to unify Korea by force.",
+                "Together, Sources B and C form a highly useful pair: Source C reveals Washington’s June 1950 rationale for containment under the UN banner, while Source B highlights the fragile Truman–MacArthur partnership as aims expanded in October 1950."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how China’s intervention in late 1950 turned the Korean War into a stalemate.",
+              "indicative_content": [
+                "Phase 1 advance: Inchon landings in September 1950 shattered North Korean forces; UN armies crossed the 38th parallel toward China’s border.",
+                "Ignored warning: Premier Zhou Enlai warned Washington against nearing Manchuria, yet MacArthur continued advancing northward.",
+                "Phase 2 entry: from late October 1950 over 250,000 Chinese People’s Volunteers encircled UN forces at Chosin Reservoir and briefly took Seoul.",
+                "Civilian restraint: Truman dismissed MacArthur in April 1951 to keep fighting limited rather than escalating against China.",
+                "Phase 3 stalemate: General Ridgway stabilised the front near the 38th parallel, locking trench warfare and slow Panmunjom truce talks."
+              ],
+              "wagoll_paragraphs": [
+                "Between October 1950 and mid-1951, Chinese intervention transformed a rapid UN advance into bitter positional deadlock. After General MacArthur’s September 1950 Inchon landings routed North Korean armies, UN forces crossed the 38th parallel and drove north toward the Yalu River. China’s Premier Zhou Enlai warned Washington not to threaten Manchuria, yet MacArthur dismissed intelligence warnings and pressed further into North Korea.",
+                "Mao Zedong responded in late October and November 1950 by sending more than 250,000 People’s Volunteer Army soldiers across the Yalu River. Moving silently at night without heavy air cover, Chinese troops encircled UN units in freezing temperatures at the Chosin Reservoir, forcing the longest retreat in US military history and recapturing Seoul briefly in January 1951. When MacArthur publicly urged bombing China and using atomic weapons, President Truman sacked him in April 1951 to preserve a limited war.",
+                "Appointed to replace him, General Matthew Ridgway used superior artillery and airpower to push the front back near the 38th parallel. By July 1951 neither side could force a decisive breakthrough; fighting hardened into hillside trench battles such as Pork Chop Hill while Panmunjom armistice talks dragged on for two years."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“US foreign policy, containment, and the Domino Theory were the main reasons conflict escalated in Korea in 1950.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: NSC-68, Mao’s 1949 Chinese victory, and the 1949 Soviet atomic test drove fears that losing South Korea would endanger Japan.",
+                "UN response: Truman rushed troops from Japan and used the USSR’s Security Council boycott to pass Resolution 83 for collective action.",
+                "Korean triggers: 1945 partition along the 38th parallel created rival nationalist dictators Kim Il Sung and Syngman Rhee clashing from 1948.",
+                "Communist bloc decisions: Stalin supplied T-34 tanks and approved invasion once Acheson’s January 1950 speech omitted Korea from US defences.",
+                "Rollback escalation: crossing the 38th parallel after Inchon provoked Mao to intervene with Chinese troops in autumn 1950.",
+                "Sustained judgement: local ambitions and Stalin’s weapons ignited invasion, while US containment and rollback turned it into an international war."
+              ],
+              "wagoll_paragraphs": [
+                "There is powerful evidence that American containment doctrine and Domino Theory fears drove Korea’s transformation into a major international war in 1950. Following the Soviet atomic test and Mao Zedong’s October 1949 victory in China, President Truman faced fierce domestic criticism from Republicans accusing him of losing China to communism. Guided by NSC-68, Washington feared that if Communist forces seized South Korea, neighbouring Japan and wider non-communist Asian allies would fall rapidly like dominoes. Consequently, once North Korea attacked on 25 June 1950, Truman quickly committed US air and ground forces from Japan and exploited the USSR’s Security Council boycott to secure UN Resolution 83 for a sixteen-nation intervention under American leadership.",
+                "However, local Korean nationalism and Communist bloc choices actually triggered the invasion before any American troops moved. Partition along the 38th parallel in 1945 produced two hostile rival states both determined to unify the peninsula by force, with violent border clashes raging from 1948 between Kim Il Sung’s northern regime and Syngman Rhee’s dictatorial southern government. Repeatedly lobbying Moscow for backing, Kim struck south only after Stalin supplied modern T-34 tanks and heavy artillery—and Mao pledged Chinese support once Secretary of State Dean Acheson’s January 1950 speech omitted Korea from America’s Pacific defence perimeter. Without Stalin’s approval and North Korean ambition, US containment would never have faced an open test in Korea.",
+                "Furthermore, military overreach during autumn 1950 escalated fighting far beyond its original June purpose of defending the south. After MacArthur’s daring September Inchon landings relieved the Pusan Perimeter and liberated Seoul, Truman approved shifting US war aims from containment to rolling back communism across the entire peninsula. Crossing the 38th parallel and pushing toward the Yalu River directly ignored Premier Zhou Enlai’s warnings and convinced Mao Zedong to commit the People’s Volunteer Army in late October 1950, locking America, the UN, and China into years of brutal stalemate.",
+                "Overall, I strongly agree that US containment policy and Domino Theory fears were the main reasons Korea escalated into a vast international conflict. While Kim Il Sung’s ambitions, Acheson’s speech, and Stalin’s weapons ignited the initial 25 June invasion, Washington’s commitment to global containment—and its fateful decision to pursue rollback after Inchon—decisively turned a divided peninsula’s civil war into a major Cold War clash."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_conflict_asia_mock_2",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 2: Escalation in Vietnam, 1954–1968 (Diệm, Tonkin, Guerrilla War & Tet)",
+      "paper_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_2_paper.html",
+      "ms_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_2_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact 1968 dates without penalising Source B for not mentioning Johnson’s March 1968 announcement or later 1969 My Lai disclosures.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Contemporary archival news photograph taken in Saigon during President Ngô Đình Diệm’s violent crackdown on Buddhist demonstrators, 1963 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_asia/l06_b2_buddhist_protest_1963.jpg",
+              "excerpt": "Steel-helmeted South Vietnamese soldiers carrying rifles with fixed bayonets advance through thick white clouds of tear gas before the arched entrance inscribed “VIỆT NAM QUỐC TỰ”."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official US Army / NARA photograph capturing the Saigon US Embassy street perimeter right after Vietcong commandos breached the compound, 31 January 1968 (Public Domain).",
+              "excerpt": "Armed US military police, jeeps, and press photographers inspect the battered US Embassy exterior in central Saigon during the surprise Tet attacks."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from the wartime field diary kept by Dr Đặng Thùy Trâm, a Hanoi-trained surgeon treating soldiers and villagers in Quảng Ngãi province in 1968.",
+              "excerpt": "“Aircraft roar overhead again before dawn, shaking earth down onto the operating table inside our clinic bunker. My hands ache from endless operations without proper supplies, yet our fighters and village families still carry wounded comrades through the dark forest paths because this struggle belongs to our own country.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A shows that President Ngô Đình Diệm’s government in South Vietnam was deeply unpopular by 1963. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: steel-helmeted South Vietnamese soldiers carry rifles with fixed bayonets outside the Việt Nam Quốc Tự pagoda archway.",
+                "Crackdown cue: dense clouds of tear gas engulf the street while one soldier hurls a canister toward fleeing figures.",
+                "Contextual link: Diệm’s Catholic-dominated government discriminated against Vietnam’s Buddhist majority and ran barbed-wire Strategic Hamlets.",
+                "Crisis outcome: monk Thích Quảng Đức’s June 1963 self-immolation outraged observers and preceded Diệm’s November 1963 overthrow."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows President Diệm’s unpopularity because steel-helmeted South Vietnamese soldiers carrying rifles with fixed bayonets advance through heavy clouds of tear gas directly before the Việt Nam Quốc Tự pagoda gate to crush street opposition. Context confirms Diệm’s corrupt Catholic-led government persecuted Vietnam’s Buddhist majority and forced peasants into fortified Strategic Hamlets. Monk Thích Quảng Đức’s June 1963 protest burning shocked global opinion, prompting Washington’s Cable 243 to clear the way for South Vietnamese generals to overthrow Diệm in November 1963."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why the USA struggled to win the Vietnam War between 1965 and 1968? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: armed US military police, jeeps, and press photographers surround the battered Saigon US Embassy on 31 January 1968.",
+                "Source B provenance & context: contemporary NARA photo proves Tet struck over 100 cities, undermining General Westmoreland’s optimism.",
+                "Source B limitation: Saigon snapshot focuses on media shock and omits heavy Vietcong battlefield casualties during Tet.",
+                "Source C content: Dr Đặng Thùy Trâm describes US air raids shaking her bunker clinic yet villagers carrying wounded comrades out of national commitment.",
+                "Source C provenance & context: private 1968 Quảng Ngãi diary illuminates why Operation Rolling Thunder failed to crush Ho Chi Minh Trail resolve.",
+                "Pair judgement: C reveals grassroots Vietnamese endurance against US firepower, while B shows Tet shattering American home-front confidence."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for exposing the psychological shock of the January 1968 Tet Offensive in eroding American public confidence. Showing armed US military police, jeeps, and press photographers inspecting the battered US Embassy in central Saigon, it reflects contextual knowledge that Vietcong commandos struck over 100 cities including Saigon and Huế during the Tet holiday. Those images directly contradicted General Westmoreland’s repeated claims that victory lay around the corner. As an official US Army and NARA photograph dated 31 January 1968, its presence of cameras reveals why Tet fuelled a damaging Credibility Gap inside America. Naturally, one Saigon street photograph does not show the severe military losses inflicted on Vietcong forces in following weeks.",
+                "Source C offers rare Vietnamese insight into why immense US firepower could not break morale between 1965 and 1968. Dr Đặng Thùy Trâm describes US aircraft shaking soil onto her underground operating table while exhausted fighters and village families still carry wounded comrades through forest paths “because this struggle belongs to our own country”. Context confirms heavy bombing under Operation Rolling Thunder often strengthened local nationalism alongside vital supplies arriving down the Ho Chi Minh Trail. Kept as a private wartime diary in Quảng Ngãi rather than published propaganda, its candid tone carries strong personal reliability, though one Hanoi-trained surgeon naturally records rural endurance rather than US political debates.",
+                "Together, Sources B and C form a remarkably useful pair: Source C explains stubborn Vietnamese motivation under bombing, while Source B reveals how Tet broke Washington’s story of steady progress back home."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how events in 1964–1965 led to full American military escalation in Vietnam.",
+              "indicative_content": [
+                "Phase 1 Saigon weakness: after Diệm’s November 1963 murder, repeated military coups left the ARVN crumbling against Vietcong gains.",
+                "Election pressure: President Johnson feared losing South Vietnam during the 1964 election campaign amid Domino Theory warnings.",
+                "Phase 2 Tonkin incident: August 1964 torpedo attack on USS Maddox and disputed radar reports led the Senate to pass the Gulf of Tonkin Resolution 88–2.",
+                "Phase 3 combat launch: after the February 1965 Pleiku airbase raid, Johnson began Operation Rolling Thunder bombing and landed Marines at Đà Nẵng in March.",
+                "Escalation outcome: advisory aid gave way to rapid troop build-ups reaching over 500,000 US personnel by 1968."
+              ],
+              "wagoll_paragraphs": [
+                "Between August 1964 and mid-1965, Saigon’s political collapse and a disputed naval clash transformed limited American advice into full-scale ground and air war. Following President Diệm’s November 1963 assassination, repeated military coups left the South Vietnamese army demoralised and steadily losing ground against rising Vietcong attacks. Facing the 1964 presidential election, Lyndon Johnson feared accusations of losing South Vietnam to communism amid Domino Theory pressures and looked for firm Congressional authority to respond.",
+                "In August 1964, North Vietnamese torpedo boats fired on the destroyer USS Maddox in the Gulf of Tonkin, followed two nights later by disputed radar reports during a fierce thunderstorm. Using both incidents, Johnson rushed the Gulf of Tonkin Resolution through Congress, winning 88 to 2 in the Senate. That sweeping authorisation handed the president broad power to take all necessary armed measures in Southeast Asia without seeking a formal declaration of war.",
+                "Escalation became irreversible after Vietcong fighters raided the American airbase at Pleiku in February 1965, killing eight US soldiers and destroying aircraft. Johnson immediately retaliated with sustained Operation Rolling Thunder bombing across North Vietnam and landed 3,500 Marines at Đà Nẵng in March 1965, opening the floodgates for American ground troop numbers to surpass 500,000 by 1968."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“Vietcong guerrilla tactics were the main reason the USA failed to win control of South Vietnam between 1965 and 1968.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: blending among peasants, avoiding fixed battles, bamboo punji traps, and Củ Chi bunker tunnels nullified US firepower.",
+                "Supply & support: modified bicycles along the Ho Chi Minh Trail through Laos and Cambodia sustained attacks culminating in Tet 1968.",
+                "Counterproductive US tactics: Search and Destroy raids, Zippo village burnings, Napalm, Agent Orange, and the March 1968 My Lai Massacre alienated civilians.",
+                "Bombing limits: Operation Rolling Thunder dropped massive tonnage yet failed to sever jungle trails or crush Northern resolve.",
+                "Saigon & US politics: corrupt South Vietnamese rulers lacked nationalist legitimacy, while Walter Cronkite’s post-Tet verdict eroded home support.",
+                "Sustained judgement: US brutality and Saigon weakness compounded failure, while disciplined guerrilla warfare formed the core barrier US forces could not defeat."
+              ],
+              "wagoll_paragraphs": [
+                "Vietcong guerrilla tactics played a decisive role in neutralising overwhelming American superiority in jet aircraft, heavy artillery, and helicopters between 1965 and 1968. Dressed as ordinary farmers with no fixed front lines or uniforms, guerrilla fighters deliberately avoided set-piece battles, laid concealed bamboo punji traps and mines, and sheltered inside vast multi-level bunker systems such as the Củ Chi tunnels equipped with kitchens, hospitals, and supply stores. Relentlessly resupplied along the Ho Chi Minh Trail winding through neighbouring Laos and Cambodia, Vietcong units wore down American morale through sudden night ambushes and booby traps before launching the shock nationwide Tet Offensive across more than one hundred cities in January 1968.",
+                "Yet counterproductive American tactics actively drove ordinary South Vietnamese villagers toward the National Liberation Front, turning military frustration into political failure. General Westmoreland’s Search and Destroy patrols relied on helicopter sweeps and judged success through inflated body counts, frequently burning suspected hamlets with Zippo lighters and culminating in Charlie Company’s horrific March 1968 massacre of hundreds of unarmed civilians at My Lai. Sustained bombing under Operation Rolling Thunder killed countless non-combatants while failing to sever hidden jungle supply paths, and chemical weapons including blinding Napalm and toxic Agent Orange destroyed crops, poisoned rivers, and alienated the very rural population Washington claimed to protect.",
+                "Political weakness inside Saigon and collapsing confidence back inside the United States compounded these battlefield failures sharply. Corrupt, unstable South Vietnamese military governments following Diệm’s 1963 overthrow relied heavily on American dollars and never inspired the patriotic unity achieved by Ho Chi Minh’s independence movement across the countryside. Simultaneously, nightly television journalism carried vivid scenes of American casualties straight into family living rooms. When respected news anchor Walter Cronkite concluded after the January 1968 Tet attacks that the conflict appeared mired in bloody stalemate, President Johnson realised domestic consensus had broken, announcing a partial bombing halt and declining re-election in March 1968.",
+                "Overall, I strongly agree that Vietcong guerrilla tactics were the main reason America failed to win control of South Vietnam between 1965 and 1968. Flawed US Search and Destroy brutality, toxic defoliants, Saigon’s weak governments, and shifting American television opinion all deepened defeat, yet every one of those problems grew out of a disciplined guerrilla strategy that prevented superior firepower from ever establishing lasting security."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_conflict_asia_mock_3",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 3: Ending of Conflict in Vietnam, 1969–1975 (Vietnamisation, Kent State & Paris Accords)",
+      "paper_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_3_paper.html",
+      "ms_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_3_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact dates in January 1973 and November 1969 without penalising Source C for not mentioning Kent State or Paris.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Contemporary American protest screenprint poster circulated across US universities immediately after 4 May 1970 (Library of Congress Public Domain).",
+              "excerpt": "Bold poster reading “Dare to Struggle Dare to Win!” above four multi-ethnic raised fists and large red text “Strike MAY 4th”."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official NARA photograph showing US Secretary of State William P. Rogers and conference delegates signing the Paris Peace Accords at the Hotel Majestic in Paris, 27 January 1973 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_asia/l11_s1_paris_peace_accords_signing_1973.jpg",
+              "excerpt": "Seated beneath gilded walls along a green baize table, US Secretary of State William P. Rogers signs the treaty beside solemn delegates while officials—including a chain-wearing protocol officer in white gloves—watch closely."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from President Richard Nixon’s televised address to the American public from the White House appealing to the “Silent Majority”, 3 November 1969.",
+              "excerpt": "“Let us understand: North Vietnam cannot defeat or humiliate the United States. Only Americans can do that. Under our new plan of Vietnamisation, we are steadily training and equipping South Vietnamese forces so that they can take over combat responsibility while American men return home in an orderly way that secures peace with honour.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A shows that events in May 1970 sparked widespread anger and unity among American student protesters. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual symbol: four raised fists of different skin tones convey multi-ethnic solidarity among opposing students.",
+                "Textual message: urgent red lettering “Strike MAY 4th” and slogan “Dare to Struggle Dare to Win!” call for collective campus action.",
+                "Contextual trigger: Nixon’s April 1970 incursion into neutral Cambodia ignited fierce anti-war demonstrations across universities.",
+                "Kent State toll: on 4 May 1970 Ohio National Guardsmen shot dead four unarmed students, closing over 400 colleges nationwide."
+              ],
+              "wagoll_paragraphs": [
+                "Source A displays intense protest unity and outrage because four raised fists of different skin tones group defiantly beneath “Dare to Struggle Dare to Win!” above bold red lettering calling “Strike MAY 4th”. Context confirms President Nixon’s secret bombing and April 1970 ground incursion into Cambodia inflamed anti-war campuses across America. On 4 May 1970 Ohio National Guardsmen opened fire on unarmed protesters at Kent State University, killing four students and sparking nationwide strikes that shut down more than 400 colleges."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why and how the USA ended its military involvement in Vietnam between 1969 and 1973? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: Rogers signs the Paris Peace Accords on 27 January 1973 amid solemn, guarded delegates and protocol officers.",
+                "Source B provenance & context: official NARA photo reflects tough Kissinger, Lê Đức Thọ, and Nguyễn Thị Bình talks plus Linebacker II bombing.",
+                "Source B limitation: formal ceremony masks South Vietnamese President Thiệu’s anger that northern troops remained inside South Vietnam.",
+                "Source C content: Nixon introduces “Vietnamisation”, arguing “only Americans” can humiliate the USA while pledging “peace with honour”.",
+                "Source C provenance & context: 3 November 1969 White House broadcast appeals to the “Silent Majority” against anti-war demonstrators.",
+                "Pair judgement: C reveals Nixon’s 1969 domestic exit blueprint, while B documents the formal 1973 treaty concluding direct US combat."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for documenting the formal diplomatic end of direct American combat on 27 January 1973. Around a green baize table, US Secretary of State William P. Rogers leans forward signing the Paris Peace Accords while solemn delegates and a gloved protocol officer watch closely, conveying fragile formality rather than celebration. Context confirms years of tough secret bargaining between Henry Kissinger, North Vietnam’s Lê Đức Thọ, and revolutionary delegate Nguyễn Thị Bình, sped up by Nixon’s 1972 China and Moscow summits and fierce December Linebacker II bombing. As an official NARA ceremony photograph, it records the pact securing American withdrawal and prisoner returns, yet omits President Thiệu’s fierce objections that North Vietnamese forces remained inside the south.",
+                "Source C is equally useful for revealing President Nixon’s domestic rationale for withdrawing troops without admitting defeat in November 1969. Nixon unveils “Vietnamisation”, promising to rearm South Vietnamese soldiers while bringing American troops home for “peace with honour”. Declaring “only Americans” could humiliate the United States directly targeted his patriotic “Silent Majority” against mounting protests and draft resistance. Delivered as a polished televised White House address on 3 November 1969, its careful persuasion hides simultaneous secret Operation Menu bombings of neutral Cambodia and nuclear pressure tactics.",
+                "Together, Sources B and C form a compelling pair: Source C exposes Nixon’s 1969 political strategy for phased disengagement, while Source B preserves the solemn January 1973 agreement that finally brought US combat soldiers home."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how Nixon’s policy of Vietnamisation led to wider conflict in Indochina and deep divisions inside the USA between 1969 and 1971.",
+              "indicative_content": [
+                "Phase 1 secret widening: as troops left under Vietnamisation, Nixon began secret Operation Menu B-52 bombings over Cambodia in 1969.",
+                "Border incursions: US and ARVN ground forces entered Cambodia in April 1970 and Laos during Lam Son 719 in 1971 to strike trails.",
+                "Phase 2 campus crisis: widening fighting while promising peace provoked furious protests; on 4 May 1970 Guardsmen shot four students at Kent State.",
+                "Social split: massive student strikes clashed with pro-government Hard Hat counter-rallies, polarising American voters.",
+                "Phase 3 distrust: Daniel Ellsberg’s June 1971 Pentagon Papers leak exposed official deceit, driving Congress to repeal the Tonkin Resolution."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1969 and 1971, President Nixon’s plan to withdraw American soldiers gradually through Vietnamisation paradoxically widened the Indochina war while tearing domestic society apart across three escalating stages. To shield departing troops and disrupt vital Ho Chi Minh Trail bases, Nixon secretly ordered Operation Menu B-52 bombings over neutral Cambodia in 1969, followed by joint American and ARVN ground incursions into Cambodia in April 1970 and into Laos during Operation Lam Son 719 in early 1971.",
+                "Broadening fighting across neighbouring borders after promising to wind down the war ignited explosive anger on American campuses. On 4 May 1970, Ohio National Guardsmen opened fire on anti-war demonstrators at Kent State University, killing four unarmed students and wounding nine more. Nationwide shock shut down more than 400 universities, while angry pro-government Hard Hat workers attacked student protesters in New York, revealing bitter generational and political division.",
+                "Public trust in the White House collapsed even further in June 1971 when former defence analyst Daniel Ellsberg leaked the secret Pentagon Papers to the press. Those classified records proved four successive administrations had repeatedly misled Congress and voters about Vietnam’s progress and escalation, driving Congress to repeal the Gulf of Tonkin Resolution and tighten legal limits on presidential warmaking."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“Anti-war protest and media coverage inside the USA were the main reason America withdrew and lost the Vietnam War.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: televised Tet combat, Cronkite’s broadcast, and 1969 My Lai revelations eroded public trust in America’s Living-Room War.",
+                "Protest & Congress: King, Muhammad Ali, Kent State, and the Pentagon Papers drove Congress to pass the 1973 War Powers Act and cut Saigon aid.",
+                "Vietnamese endurance: northern nationalists and Vietcong guerrillas fought persistently with Soviet and Chinese supplies, outlasting 12-month US tours.",
+                "Saigon weakness: Vietnamisation failed to cure corruption or ARVN desertions once US airpower left, enabling April 1975 collapse.",
+                "Economic costs: spending 168 billion dollars damaged Great Society reforms and strained the dollar, alongside 58,000 US deaths.",
+                "Sustained judgement: protests and Congress hastened withdrawal and collapse, while unbreakable Vietnamese resistance and weak Saigon rule caused defeat."
+              ],
+              "wagoll_paragraphs": [
+                "Domestic anti-war protest and television journalism played a powerful role in breaking Washington’s political will to keep fighting between 1968 and 1975. Inside America’s first Living-Room War, nightly broadcasts of Tet combat, Walter Cronkite’s sober verdict of stalemate, and the 1969 exposure of the My Lai Massacre deeply eroded public confidence in official victory claims. Outspoken opposition from civil rights leader Martin Luther King Jr and draft resister Muhammad Ali joined fierce shock over the 1970 Kent State shootings and Daniel Ellsberg’s 1971 Pentagon Papers leak. Pressured by war-weary voters and weakened sharply by the Watergate scandal, Congress repealed the Tonkin Resolution, passed the 1973 War Powers Act, and slashed military funding to Saigon, leaving South Vietnamese defenders desperately short of fuel, spare parts, and ammunition before 1975.",
+                "However, military and political realities inside Vietnam itself proved even more fundamental in deciding defeat. North Vietnamese armies and Vietcong guerrillas fought a thirty-year struggle for national independence with extraordinary resilience, reinforced by modern Soviet surface-to-air missiles and Chinese supplies along jungle trails, easily outlasting American conscripts rotated through twelve-month combat tours. Meanwhile, Nixon’s Vietnamisation programme never cured South Vietnamese leadership corruption, weak political legitimacy, or high ARVN desertion rates in the countryside. Once direct American airpower ended after the January 1973 Paris Peace Accords, North Vietnam’s Spring Offensive swiftly overwhelmed Phước Long and swept into Saigon during Operation Frequent Wind in April 1975.",
+                "Severe economic exhaustion and steep human losses reinforced this political retreat inside Washington. Spending roughly 168 billion dollars crippled President Johnson’s Great Society welfare reforms, fuelled stubborn inflation, and placed heavy pressure on the American dollar across international markets. Combined with more than 58,000 American fatalities, hundreds of thousands of wounded veterans returning to divided communities, and two to three million Indochinese dead, these costs created a lasting Vietnam Syndrome that ruled out renewed American intervention once fighting resumed after Paris.",
+                "Overall, I agree only partially with the statement. Anti-war protest, television reporting, Watergate, and Congressional funding cuts certainly accelerated American withdrawal and left South Vietnam fatally exposed during 1975. Yet defeat began inside Vietnam itself, where massive conventional firepower could neither forge a stable, popular Saigon government nor break fiercely determined Vietnamese nationalist resistance over three decades of warfare."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

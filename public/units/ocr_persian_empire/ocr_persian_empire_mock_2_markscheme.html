@@ -1,113 +1,598 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>The Persian Empire, 559–465 BC (ocr_persian_empire_mock_2_paper) — Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="ocr_j198">
+  <meta name="hs-ms-unit" content="ocr_persian_empire">
+  <meta name="hs-ms-total-marks" content="60">
+  <meta name="hs-ms-spag-marks" content="5">
+  <title>OCR J198/01 Sec A Mock Paper 2: Cambyses II, Bisitun Crisis &amp; Darius’s Rule (530–486 BC) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #0f172a; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f0fdf4; border-left: 4px solid #059669; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #065f46; margin-bottom: 5px; }
-    mark.ocr-quote-green { background: #bbf7d0; color: #064e3b; padding: 0 3px; border-radius: 2px; font-weight: 700; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #14532d; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #14532d;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #14532d;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #065f46;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #14532d;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #14532d;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #14532d;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #065f46;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #14532d;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #14532d;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #14532d;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #14532d; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #065f46;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #065f46;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #14532d;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=ocr_persian_empire&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to OCR Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=ocr_persian_empire&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by OCR)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; OCR GCSE (9–1) Ancient History (J198)</div>
+        <h1>OCR J198/01 Sec A Mock Paper 2: Cambyses II, Bisitun Crisis &amp; Darius’s Rule (530–486 BC) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The Persian Empire, 559–465 BC &bull; Boundary: 559–465 BC</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">J198/01-A</div>
+        <div class="ms-code-meta">60 Marks (55 Content + 5 SPaG)</div>
+        <div class="ms-code-meta">1 hr 06 mins (66 mins)</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 60 marks (55 Content + 5 SPaG on Question 5* only). Q1(a)–(c) is point-marked (AO1: 4). Q2 requires continuous prose for Level 3 (AO1: 6). Period Study Q3 (AO1: 5, AO3: 5 Limb 1 only) and Q4 (AO1: 5, AO2: 5, AO3: 5 Limb 1 only) do NOT assess source provenance or reliability. Q5* assesses AO1: 10, AO2: 10, plus 5 SPaG.
     </div>
-    <h1 style="margin:4px 0;font-size:1.3rem;">OCR J198/01 Sec A Mock Paper 2: Cambyses II, Bisitun Crisis &amp; Darius’s Rule (530–486 BC) &mdash; Teacher Mark Scheme &amp; Green-Quoted WAGOLLs</h1>
-    <div style="font-size:0.85rem;color:#e2e8f0;">
-      J198/01 Sec A &bull; Section A: The Persian Empire, 559–465 BC &bull; 60 Marks (55 + 5 SPaG) &bull; 66 Mins &bull; Green highlights show verbatim source evidence.
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Factual Recall &amp; Period Outline (Questions 1–2, 10 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="ocr_j198.period_q1_discrete_4m">
+      <div class="q-header">
+        <h2>Question 1(a)–(c) — Discrete Factual Recall (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">(a) Name the desert allies who supplied Cambyses II with water across the Sinai in 525 BC. [1] (b) Give two features of Darius I’s administrative or economic organisation of the Persian Empire. [2] (c) Name the Magian rebel overthrown by Darius I and six Persian nobles in September 522 BC. [1]</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Discrete Factual Recall Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable factual material or contradicted answer.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1–4</td><td>Award 1 mark per accurate historical fact matching each sub-question requirement (up to 4 marks total).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 1 mark per verified fact. Contradictory guessed additions cancel an otherwise correct mark. Accept recognisable phonetic spellings of ancient names.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Sub-question (a): Credit the Arabs or the Arabian king who supplied camel water skins across the Sinai desert.</li>
+            <li>Sub-question (b): Dividing the empire into roughly twenty satrapies paying fixed annual silver or gold tribute.</li>
+            <li>Sub-question (b): Constructing the 1,600-mile Royal Road from Susa to Sardis, issuing gold daric coins, or deploying King’s Eyes inspectors.</li>
+            <li>Sub-question (c): Credit Gaumata; accept false Bardiya or false Smerdis as equivalent names.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_discrete_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">28 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>(a) The Arabs. [1]</p>
+            <p>(b) Twenty satrapies paying fixed annual tribute [1], and the Royal Road linking Susa to Sardis with royal relay posts [1].</p>
+            <p>(c) Gaumata. [1]</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="ocr_j198.period_q2_outline_6m">
+      <div class="q-header">
+        <h2>Question 2 — Period Outline (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Outline the main events of Cambyses II’s conquest of Egypt in 525 BC.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Period Outline Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic, generalised outline with limited accurate detail or list-style recall.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clear outline describing relevant events or features with accurate supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Detailed continuous-prose outline developing three distinct features anchored in accurate names, events, and BC dates.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must be continuous prose — bullet-point lists cap below Level 3. Three developed features earn 6/6.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Cambyses assembled Persia’s first major navy from Phoenician and Cypriot fleets to support his coastal march westward.</li>
+            <li>Through treaties with Arabian chieftains, camel trains deposited water supplies across the arid Sinai desert.</li>
+            <li>Pharaoh Amasis died in 526 BC, leaving his inexperienced son Psammetichus III; Greek mercenary officer Phanes of Halicarnassus defected to Persia.</li>
+            <li>Persian forces crushed the Egyptian army and its Greek and Carian mercenaries at the frontier battle of Pelusium.</li>
+            <li>Cambyses advanced up the Nile, captured the capital Memphis after a siege, and received submission from Libya and Greek Cyrene.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_outline_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">100 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Before invading Egypt in 525 BC, Cambyses secured naval dominance by assembling triremes from Phoenicia and Cyprus, while forging an alliance with Arabian chieftains to lay water stores across the Sinai desert. Egypt weakened abruptly when Pharaoh Amasis died in 526 BC, leaving the throne to young Psammetichus III, and Phanes of Halicarnassus, a senior Greek mercenary officer, defected to advise Cambyses. Persian troops then defeated Egypt’s main army and foreign mercenaries at the frontier fortress of Pelusium before advancing along the Nile to besiege and capture Memphis. Soon afterwards, neighbouring Libya and Greek Cyrene submitted formally to Persian rule.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section A — Passage A &amp; Extended Evaluation (Questions 3–5*, 50 Marks incl. 5 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Passage A: The Bisitun Inscription of Darius I (§§10–14) <span class="ms-src-prov">&mdash; Monumental rock relief carved high on Mount Bisitun overlooking the Royal Road, showing Darius I standing with his foot upon prostrate Gaumata, flanked by two Persian attendants carrying spear and bow, facing nine bound rebel kings tied at the neck under the winged emblem of Ahuramazda and panels of trilingual Old Persian, Elamite, and Akkadian cuneiform (c. 520 BC).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/ocr_ancient/persia_bisitun_relief_darius.jpg" alt="Passage A: The Bisitun Inscription of Darius I (§§10–14)"></div>
+          <div class="ms-src-text">“King Darius declares: Cambyses killed his brother Bardiya, yet the people did not know Bardiya was dead. While Cambyses campaigned in Egypt, the Lie multiplied in Persia, Media, and all lands. A Magian called Gaumata rose up falsely proclaiming, ‘I am Bardiya, son of Cyrus.’ All provinces went over to him until Cambyses died by his own hand. None dared oppose Gaumata until I arrived; I prayed to Ahuramazda for help, and with six faithful nobles I slew Gaumata at Sikayauvati on the tenth day of Bagayadi. By Ahuramazda’s grace I became king, crushed nineteen battles in one single year, and restored the temples and pastures Gaumata had stolen.”</div>
+        </div>
     </div>
+    <article class="ms-question" data-q-id="3" data-rubric-key="ocr_j198.period_q3_passage_10m">
+      <div class="q-header">
+        <h2>Question 3 — Passage A + Own Knowledge (10 Marks)</h2>
+        <span class="marks-badge">10 Marks &bull; AO1: 5 marks • AO3 Limb 1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Using details from Passage A and your own knowledge, what can we learn about how Darius I secured his throne between 522 and 518 BC?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="What Can We Learn (Passage A + Knowledge) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple description copying surface details from Passage A with minimal own knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Identifies basic points from Passage A with limited supporting context or separates source and knowledge.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Explains what can be learned using relevant Passage A quotes supported by sound contextual knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Well-developed integrated response weaving multiple Passage A details with accurate, detailed ancient knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">9–10</td><td>Thorough, fully integrated explanation drawing details from start, middle, and end of Passage A seamlessly expanded with exact AO1 knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> CRITICAL FIREWALL (per OCR J198 audit): Period Study Q3 asks &quot;what can we learn&quot; using Passage A + own knowledge. ZERO reliability/provenance evaluation is credited.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Passage A shows Darius acting swiftly with six faithful nobles to kill Gaumata at Sikayauvati in September 522 BC.</li>
+            <li>Passage A records nineteen battles crushed in one year, matching wider revolts in Babylon, Media, Elam, and Parthia led by nine rival kings.</li>
+            <li>Own knowledge: loyal generals including Hydarnes, Dadarshish, and Vaumisa campaigned across the empire while Darius executed rebels like Fravartish and Nidintu-Bel.</li>
+            <li>Passage A stresses Ahuramazda’s divine grace and restoring stolen temples and pastures to rebuild elite loyalty.</li>
+            <li>Own knowledge: Darius cemented his claim by marrying Cyrus’s daughters Atossa and Artystone, honouring his six noble allies, and appeasing Egypt.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_passage_10" data-marks="10" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 10/10 Marks</span>
+            <span class="ms-wagoll-wc">208 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>From Passage A, we learn that Darius I secured power first through swift, decisive force backed by a small circle of loyal aristocrats. With “six faithful nobles,” he “slew Gaumata at Sikayauvati” after Cambyses died, then faced widespread provincial rebellion across Persia, Media, and neighbouring lands before claiming he “crushed nineteen battles in one single year.” Own knowledge fills out the true scale of this crisis from 522 to 521 BC: loyal generals such as Hydarnes, Dadarshish, and Vaumisa fought across mountains and deserts against nine rebel kings, twice recapturing Babylon under Nidintu-Bel and defeating Fravartish in Media before executing defeated leaders at Ecbatana and Susa.</p>
+            <p>Passage A also reveals that military victories were paired immediately with religious justification and social restoration. Darius declares he succeeded “by Ahuramazda’s grace” and claims he “restored the temples and pastures Gaumata had stolen” to reassure angry elites and landowners. Own knowledge shows Darius further stabilised his court by marrying Cyrus’s daughters Atossa and Artystone, rewarding the six noble conspirators with privileged positions, executing suspect satraps such as Oroetes in Lydia, and supporting the sacred Apis bull and Hibis temple in Egypt. Together, Passage A and wider evidence show Darius securing his throne through rapid warfare, divine legitimacy, and shrewd dynastic alliances.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="ocr_j198.period_q4_passage_15m">
+      <div class="q-header">
+        <h2>Question 4 — Passage A + Second-Order Analysis (15 Marks)</h2>
+        <span class="marks-badge">15 Marks &bull; AO1: 5 • AO2: 5 • AO3 Limb 1: 5 (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Using Passage A and your own knowledge, explain why Darius I relied heavily on royal inscriptions, road networks, and architecture to rule the Persian Empire.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Second-Order Analysis (Passage A + Knowledge) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple assertions with minimal use of Passage A or contextual knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Basic narrative or surface source references with implicit second-order explanation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Sound explanation using Passage A details and accurate knowledge to address the second-order concept.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Strong thematic analysis integrating start/middle/end Passage A evidence with precise AO1 and explicit AO2 judgements.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">13–15</td><td>Sustained, balanced thematic evaluation seamlessly combining Passage A details, rich AO1 knowledge, and sharp second-order AO2 judgement.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> CRITICAL FIREWALL: Period Study Q4 assesses second-order concepts (change/continuity, causation, similarity/difference) — NOT source reliability/accuracy.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Royal inscriptions legitimised a disputed coup: Passage A invokes Ahuramazda’s grace and frames rivals as followers of the Lie.</li>
+            <li>Trilingual carving at Bisitun above the Royal Road broadcast Darius’s official narrative across Old Persian, Elamite, and Akkadian audiences.</li>
+            <li>Road networks solved imperial distance: 1,600-mile Royal Road from Susa to Sardis with 111 guarded relay stations speeded decrees and armies.</li>
+            <li>Complementary infrastructure: King’s Eyes inspectors and the Nile to Red Sea canal linked Egyptian wealth directly to Persian heartlands.</li>
+            <li>Grand architecture turned diversity into loyalty: Susa Foundation Charter and Persepolis Apadana showed twenty-three subject peoples uniting in tribute.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_passage_15" data-marks="15" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 15/15 Marks</span>
+            <span class="ms-wagoll-wc">287 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, Darius relied heavily on monumental royal inscriptions because he seized power in a disputed coup rather than inheriting the crown directly from Cyrus’s sons. Throughout Passage A, Darius repeatedly justifies killing Gaumata and fighting nineteen battles by crediting “Ahuramazda’s grace” and condemning every opponent as serving “the Lie.” Carving this account alongside the huge relief of nine bound rebels high on Mount Bisitun overlooking a major highway ensured passing administrators, merchants, and soldiers absorbed Darius’s version of events in Old Persian, Elamite, and Akkadian. Even later Greek memory preserved in Herodotus recalls debate among the nobles over Darius’s right to rule, showing why permanent stone justification mattered so urgently.</p>
+            <p>Second, Darius invested in roads and canals to turn military victory into dependable everyday control across twenty vast satrapies. The 1,600-mile Royal Road stretching from Susa to Sardis held over one hundred guarded relay stations where mounted couriers changed horses and carried orders across Anatolia in roughly a week instead of months. Paired with travelling royal inspectors known as the King’s Eyes, fixed silver tribute, gold daric coins, and a completed canal linking the Nile to the Red Sea recorded on Darius’s Egyptian stelae, communications stopped regional satraps from quietly breaking away during crises like those described in Passage A.</p>
+            <p>Finally, ambitious imperial architecture at Susa and Persepolis converted conquered diversity into visible loyalty. Darius’s Susa Foundation Charter boasts that cedar arrived from Lebanon, gold from Sardis, ivory from India, and skilled masons from Ionia and Egypt to build his palace. At Persepolis, the sculpted Apadana staircases depict twenty-three subject peoples marching calmly upward with regional gifts rather than chains. Together, inscriptions legitimised Darius’s crown, roads enforced rapid administration, and palaces projected peaceful imperial unity under Ahuramazda.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="5*" data-rubric-key="ocr_j198.period_q5_essay_20m_spag">
+      <div class="q-header">
+        <h2>Question 5* — Evaluative Essay (+5 SPaG) (20 Marks + 5 SPaG)</h2>
+        <span class="marks-badge">20 Marks + 5 SPaG &bull; AO1: 10 marks • AO2: 10 marks • +5 SPaG</span>
+      </div>
+      <div class="q-stem">‘Cambyses II treated Egyptian gods and customs just as respectfully as Cyrus treated Babylon.’ How far do you agree?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Period Study Evaluative Essay (+5 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with limited factual knowledge and no real line of argument.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Basic descriptive or chronological account with minimal evaluation or comparison.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Relevant explanation addressing both sides with accurate detail and an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Developed thematic evaluation comparing kings or eras with strong AO1 evidence and a supported conclusion.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">17–20</td><td>Sustained, criteria-led comparative evaluation weighing multiple rulers/eras and themes with precise ancient evidence to reach a thoroughly justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> ONLY OCR J198 question carrying +5 SPaG marks. Compare deeply across rulers/eras rather than writing chronological narrative.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: reasonably accurate spelling and punctuation with limited specialist ancient history terminology.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: considerable accuracy across spelling, punctuation, and grammar with a sound range of accurate specialist terms and ancient names.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4–5</td><td>High performance: consistent accuracy throughout with assured grammar and a wide range of specialist classical terminology used accurately and purposefully.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Cyrus in Babylon benchmark: Cyrus Cylinder honours Marduk, ends forced labour, restores regional shrines, and leaves Esagila untouched after Opis.</li>
+            <li>Evidence for Cambyses’ respect: green basalt statue of Udjahorresnet proves Cambyses adopted the title Mesuti-Re and cleared troops from Neith’s temple at Sais.</li>
+            <li>Evidence from Saqqara: the Serapeum epitaph stele and granite sarcophagus record royal honours for the sacred Apis bull in 524 BC.</li>
+            <li>Evidence for sharper coercion: Demotic decree on the reverse of the Demotic Chronicle records sharp cuts in royal timber, silver, and cattle grants to most temples.</li>
+            <li>Hostile Greek and Memphite tradition: Herodotus claims Cambyses desecrated Amasis’s mummy, stabbed a new Apis calf, and punished Egyptian priests harshly after failed Kush and Siwa raids.</li>
+            <li>Balanced verdict weighing genuine early pragmatism against fiscal cuts and crisis backlash; agree only partly.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_period_essay_20" data-marks="20" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 20/20 (+5 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">379 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Contemporary Egyptian inscriptions demonstrate that Cambyses II initially copied much of the same respectful pragmatism that Cyrus used in Babylon. Just as Cyrus honoured Marduk and protected Esagila on the Cyrus Cylinder after defeating Nabonidus at Opis, the green basalt statue of Egyptian naval commander and physician Udjahorresnet shows Cambyses acting like a legitimate pharaoh. Adopting the sacred Egyptian name Mesuti-Re, meaning Offspring of Re, Cambyses ordered foreign troops camped inside the Temple of Neith at Sais to move out, cleaned the sanctuary, restored priestly offerings, and performed traditional prostration before the goddess. Equally powerful is the archaeological evidence from the Serapeum at Saqqara, where an official epitaph stele and monumental sarcophagus confirm that Cambyses funded a full royal burial for the sacred Apis bull in 524 BC. That contemporary record strongly challenges Greek stories claiming Cambyses hated Egyptian religion from the moment he arrived.</p>
+            <p>Nevertheless, clear documentary and literary evidence shows that Cambyses’ settlement became markedly harsher than Cyrus’s in Babylon. Whereas Cyrus abolished forced labour and publicly returned regional gods across Mesopotamia, a Demotic decree copied onto the reverse of the Demotic Chronicle reveals Cambyses drastically slashing state grants of silver, firewood, cattle, and poultry to every Egyptian temple except three major sanctuaries. For Egypt’s powerful priesthoods, who depended heavily on royal estates, cutting revenues struck directly at religious life and status. Furthermore, Herodotus records bitter Memphite traditions claiming that after failed expeditions towards Kush and the Siwa Oasis sparked unrest in 524 BC, Cambyses ordered the execution of Egyptian magistrates, humiliated captive Psammetichus III, opened Amasis’s tomb to burn his mummy, and even wounded a newly chosen Apis bull. Although Greek writers exaggerated Persian kings as mad tyrants, the sheer hostility preserved in Memphite memory suggests genuine friction erupted between Cambyses and local elites once military setbacks struck.</p>
+            <p>Overall, the comparison holds closely for the opening phase of Cambyses’ rule, yet breaks down once financial demands and frontier failures mounted. Cambyses adopted pharaonic ritual at Sais and Saqqara just as deliberately as Cyrus embraced Marduk in Babylon, but unlike Cyrus he left behind a lasting legacy of slashed temple budgets and violent repression. Therefore, I agree only partly with the statement: Cambyses matched Cyrus’s initial pragmatism, yet failed to match his broader generosity and diplomatic goodwill.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to OCR GCSE Ancient History J198) • Not affiliated with or endorsed by OCR.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1(a)–(c) • Discrete Factual Recall</span>
-        <span class="marks">4 Marks (AO1: 4 · 0 SPaG)</span>
-      </div>
-      <div class="stem">(a) Name the desert allies who supplied Cambyses II with water across the Sinai in 525 BC. [1] | (b) Give two features of Darius I’s administrative or economic organisation of the Persian Empire. [2] | (c) Name the Magian rebel overthrown by Darius I and six Persian nobles in September 522 BC. [1]</div>
-      <div class="ladder">Point-marked (1 mark per verified historical fact). Reject guessed contradictory additions beside a correct point.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1 mark per accurate fact (Arabs / Arab king; 20 satrapies / fixed tribute / Royal Road / darics / King’s Eye &amp; Ear; Gaumata / false Bardiya).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>(a) The Arabs. [1]</p><p>(b) Dividing the empire into around twenty satrapies paying fixed annual tribute [1], and building the 1,600-mile Royal Road from Susa to Sardis / issuing gold daric coins [1].</p><p>(c) Gaumata (claiming to be Bardiya / Smerdis). [1]</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Period Outline</span>
-        <span class="marks">6 Marks (AO1: 6 · 0 SPaG)</span>
-      </div>
-      <div class="stem">Outline the main events of Cambyses II’s conquest of Egypt in 525 BC.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic generalised events. <strong>Level 2 (3–4m):</strong> Clear narrative with some accurate detail. <strong>Level 3 (5–6m):</strong> Continuous prose covering 3+ developed, accurate events with specific names, places, and dates BC.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Continuous prose required. Cover planning (Phoenician/Cypriot navy + Arab water), Phanes’ defection, Battle of Pelusium &amp; capture of Memphis.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Before marching westwards around 525 BC, Cambyses built Persia’s first major navy by securing triremes from Phoenicia and Cyprus while negotiating water depots along the Sinai desert through Arab chieftains. Egyptian security suffered badly when Pharaoh Amasis died in 526 BC leaving young Psammetichus III on the throne and Greek mercenary officer Phanes of Halicarnassus deserted to Cambyses. At the frontier fortress of Pelusium, Persian troops routed the Egyptian army and its Carian mercenaries before advancing up the Nile to besiege and capture the capital Memphis, receiving formal submission from Libya and Greek Cyrene.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3 • Passage A + Own Knowledge</span>
-        <span class="marks">10 Marks (AO1: 5, AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Using details from Passage A and your own knowledge, what can we learn about how Darius I secured his throne between 522 and 518 BC?</div>
-      <div class="ladder"><strong>Firewall Rule:</strong> Period Study Q3 tests inference/use of Passage A details (AO3 Limb 1) + accurate own knowledge (AO1). Zero reliability/provenance evaluation credited. <strong>Level 5 (9–10m):</strong> Weaves Passage A quotes directly with exact own knowledge across all aspects to reach a clear judgement.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> AO1:5 + AO3:5 Limb 1 only (zero provenance evaluation). Extract concrete features from Passage A and pair with own knowledge.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>From Passage A, we learn that Darius I relied heavily on swift military action and trusted allies to seize and hold the throne: assisted by <mark class="ocr-quote-green">“six faithful nobles”</mark>, Darius <mark class="ocr-quote-green">“slew Gaumata”</mark> at Sikayauvati and boasts that he <mark class="ocr-quote-green">“crushed nineteen battles in one single year”</mark>. Own knowledge shows the scale of this 522–521 BC emergency: loyal Persian and Median armies led by generals like Hydarnes, Dadarshish, and Vaumisa defeated nine rebel kings, twice recapturing Babylon under Nidintu-Bel and crushing Fravartish in Media before executing rebel leaders at Ecbatana and Susa.</p><p>Passage A also reveals that Darius paired force with religious legitimacy and restoration of order. He credits his kingship to <mark class="ocr-quote-green">“Ahuramazda’s grace”</mark> and declares that he <mark class="ocr-quote-green">“restored the temples and pastures”</mark> damaged during the revolt. Own knowledge adds that Darius cemented elite loyalty by marrying Cyrus’s daughters Atossa and Artystone, granting his six noble conspirators high court status, and honouring the sacred Apis bull and Hibis temple in Egypt. Together, this shows Darius securing power through military victory, divine ideology, and dynastic marriage.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 4 • Passage A + Second-Order Concept</span>
-        <span class="marks">15 Marks (AO1: 5, AO2: 5, AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Using Passage A and your own knowledge, explain why Darius I relied heavily on royal inscriptions, road networks, and architecture to rule the Persian Empire.</div>
-      <div class="ladder"><strong>Firewall Rule:</strong> NOT a provenance question. <strong>Level 5 (13–15m):</strong> Analytical thematic paragraphs weaving start/middle/end details from Passage A with precise AO1 and explicit second-order AO2 judgement.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> AO1:5 + AO2:5 + AO3:5 Limb 1. Explain causal reasons: legitimising a disputed coup, binding ~20 diverse satrapies, and projecting harmony under Ahuramazda.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>First, Darius urgently needed monumental inscriptions because he came to power after a disputed coup rather than direct royal descent. In Passage A, Darius repeatedly justifies killing Gaumata by appealing to <mark class="ocr-quote-green">“Ahuramazda’s grace”</mark> and branding every rival follower of <mark class="ocr-quote-green">“the Lie”</mark>. Carving this message in Old Persian, Elamite, and Akkadian high on Mount Bisitun overlooking the busy Royal Road ensured merchants, soldiers, and administrators absorbed the official version across an empire where Herodotus (3.80–83) even preserves debate over Darius’s seizure of power.</p><p>Second, infrastructure like the 1,600-mile Royal Road from Susa to Sardis solved the practical problem of governing twenty vast satrapies. Equipped with 111 guarded relay stations, mounted couriers carried Darius’s orders in days rather than months, complemented by royal inspectors (“King’s Eyes”) and the Suez–Nile canal recorded on Darius’s Red Sea stelae to link Egyptian wealth to Persia.</p><p>Finally, grand architecture at Susa and Persepolis turned physical diversity into visual loyalty. As Darius’s Susa Foundation Charter (DSf) and the Persepolis Apadana staircases demonstrate, craftsmen from Ionia, Babylon, Lydia, and Egypt laboured together depicting twenty-three subject nations willingly offering gifts to the Great King—projecting peace, prosperity, and unchallengeable order.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 5* • Evaluative Essay (+5 SPaG)</span>
-        <span class="marks">20 Marks (AO1: 10, AO2: 10) + 5 SPaG</span>
-      </div>
-      <div class="stem">‘Cambyses II treated Egyptian gods and customs just as respectfully as Cyrus treated Babylon.’ How far do you agree? [20 marks + 5 SPaG]</div>
-      <div class="ladder"><strong>Level 5 (17–20m + up to 5 SPaG):</strong> Sustained analytical comparison across themes reaching a justified conclusion.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Compare Cambyses in Egypt (Udjahorresnet/Mesuti-Re/Serapeum Apis stele vs cutting temple grants, Memphis backlash, Herodotus) against Cyrus in Babylon (Cyrus Cylinder/Marduk/Opis violence). +5 SPaG.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Contemporary Egyptian evidence shows that Cambyses II practised much of the same religious pragmatism that Cyrus pioneered in Babylon. Just as Cyrus embraced Marduk on the Cyrus Cylinder, the green basalt statue of Egyptian admiral Udjahorresnet proves Cambyses adopted traditional pharaonic titulary as <mark class="ocr-quote-green">Mesuti-Re</mark> (“Offspring of Re”), expelled Persian troops camping inside the Temple of Neith at Sais, and performed pious prostration before the goddess. Likewise, the Serapeum epitaph stele and limestone sarcophagus from Saqqara confirm Cambyses presided over an official royal burial for the sacred Apis bull in his sixth regnal year (524 BC), contradicting Greek tales of immediate sacrilege. Even Herodotus (3.16) pauses over Amasis’s mummy, yet Cambyses mostly ruled Egypt through compliant local priests.</p><p>Nevertheless, clear evidence reveals that Cambyses’ approach differed sharply from Cyrus’s gentler settlement in Babylon, where Cyrus abolished forced labour and spared shrines after Opis. An Aramaic demotic decree preserved on the reverse of the Demotic Chronicle records Cambyses slashing state silver, wood, and cattle subsidies to most Egyptian temples except three major sanctuaries—deeply alienating Egyptian priests who depended on royal revenues. Furthermore, Herodotus (Book 3) relays vivid Memphite traditions claiming Cambyses executed rebellious magistrates, humiliated Psammetichus III, mocked desert cults, and fatally stabbed a new Apis calf after his failed Kush and Siwa expeditions sparked unrest in 524 BC.</p><p>Even discounting late priestly exaggerations in Herodotus, Cambyses clearly lacked Cyrus’s diplomatic warmth once fiscal pressures and military setbacks struck Egypt. Therefore, I agree only partly with the statement: initially Cambyses imitated Cyrus’s pragmatic respect at Sais and Saqqara, yet his harsh temple budget cuts and crisis reactions left a far more coercive reputation than Cyrus built in Babylon.</p>
-      </div>
-    </div>
-
-  <footer style="text-align:center;font-size:0.72rem;color:#475569;border-top:1px solid #cbd5e1;padding-top:8px;margin-top:12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
-  </footer>
 </body>
 </html>

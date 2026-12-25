@@ -1,0 +1,301 @@
+{
+  "unit_id": "aqa_power_people",
+  "board": "aqa_8145",
+  "option_code": "8145/2A/B",
+  "unit_title": "Britain: Power and the people: c1170 to the present day",
+  "spec_boundary": "c1170–present",
+  "mocks": [
+    {
+      "id": "aqa_power_people_mock_1",
+      "wave": "2",
+      "title": "Mock Paper 1: Protest, Parliament & Kingship — Magna Carta, Peasants’ Revolt, Rebellion & Government",
+      "paper_html": "public/units/aqa_power_people/aqa_power_people_mock_1_paper.html",
+      "ms_html": "public/units/aqa_power_people/aqa_power_people_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its June 1215 sealing date. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.",
+      "sections": [
+        {
+          "heading": "Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Cotton Augustus II.106 manuscript of Magna Carta sealed by King John at Runnymede in June 1215 (British Library / Public Domain).",
+              "excerpt": "“Clause 39: No free man shall be seized or imprisoned except by the lawful judgement of his equals or by the law of the land.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Utility (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q1_utility_8m",
+              "stem": "How useful is Source A to a historian studying constraints on kingship under King John (1215)?",
+              "indicative_content": [
+                "Clause 39 content: bans arbitrary arrest or imprisonment without lawful judgement of equals, placing written legal limits on King John’s royal authority.",
+                "Contextual grievances: heavy scutage taxes, unfair feudal fines, loss of Normandy in 1204, and defeat at Bouvines in 1214 broke baronial trust.",
+                "Provenance at June 1215: one of four surviving Runnymede exemplars sealed under military pressure after rebel barons captured London.",
+                "Limits in scope and duration: Latin text protected free men rather than unfree villeins, and Pope Innocent III annulled it within weeks.",
+                "Utility verdict: highly useful primary evidence of immediate baronial demands and written checks on medieval monarchy, even before 1225 reissue."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing that rebel barons forced King John to accept written limits on royal power in June 1215. In content, Clause 39 states directly that “no free man shall be seized or imprisoned except by the lawful judgement of his equals or by the law of the land.” From contextual knowledge, this struck straight at John’s habit of arresting rivals, demanding heavy scutage taxes, and imposing harsh feudal fines to fund failed French wars. After losing Normandy in 1204 and suffering defeat at Bouvines in 1214, the barons stopped trusting John’s spoken promises and insisted on putting royal limits into permanent legal wording.",
+                "The provenance strengthens Source A’s value significantly. As the Cotton Augustus II.106 charter, one of four surviving 1215 exemplars sealed by John’s Chancery at Runnymede, it is authentic legal evidence forged while rebel armies controlled London, proving John surrendered power only under severe military threat. Its scope is limited because Latin wording applied primarily to free men rather than unfree villeins, and Pope Innocent III annulled the charter weeks later before Henry III permanently reissued it in 1225. Overall, Source A is highly useful for showing baronial constraints on kingship in 1215."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Explain Significance (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q2_significance_8m",
+              "stem": "Explain the significance of the Peasants’ Revolt (1381) in the development of rights in Britain.",
+              "indicative_content": [
+                "Short-term defeat: King Richard II broke Mile End promises after Wat Tyler’s death at Smithfield, revoking charters and executing roughly 1,500 rebels.",
+                "Leadership crushed: royal judges hanged prominent rebels including priest John Ball, leaving feudal authority looking victorious immediately afterwards.",
+                "Long-term tax warning: apart from temporary seventeenth-century levies, flat-rate Poll Taxes disappeared until 1990 through fear of another mass rising.",
+                "End of serfdom: Black Death labour shortages combined with fear of unrest pushed landlords toward paid wages and leases within seventy years.",
+                "Radical memory: John Ball’s equality preaching echoed through centuries of later English protest movements demanding fairness before the law."
+              ],
+              "wagoll_paragraphs": [
+                "In the short term, the Peasants’ Revolt of 1381 appeared to be a crushing defeat that reinforced royal and feudal control. Although fourteen-year-old King Richard II met rebels at Mile End and promised charters freeing serfs, Wat Tyler was killed during talks at Smithfield. Richard immediately withdrew every promise, declared that villeins would remain bound to their lords, and sent royal judges across Kent and Essex to hang roughly 1,500 rebels, including the radical priest John Ball. At first glance, ordinary workers had failed completely to gain written freedom.",
+                "In the longer term, however, 1381 proved deeply significant for shifting power and rights in Britain. Terrified of triggering another nationwide rising over unfair flat taxation, governments avoided Poll Taxes almost completely for six centuries until 1990, apart from a few temporary seventeenth-century levies. Even more importantly, Black Death labour shortages already gave surviving peasants stronger bargaining power; combined with memories of 1381, landlords gradually abandoned unpaid feudal service in favour of paid wages and tenant leases, so serfdom largely disappeared within seventy years. Later radical movements also remembered John Ball’s equality message, proving ordinary Britons could challenge unjust rulers."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Compare Two Periods (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q3_compare_8m",
+              "stem": "Explain two ways in which the Pilgrimage of Grace (1536) and the English Revolution (1642–1649) were similar.",
+              "indicative_content": [
+                "Similarity 1 religious fears: Aske’s 1536 Pilgrims opposed Henry VIII’s abbey closures, while Charles I’s critics feared Archbishop Laud’s reforms looked Catholic.",
+                "Similarity 1 taxation anger: northern rebels resented Tudor subsidy taxes, paralleling resentment over Charles I’s inland Ship Money extended in 1635.",
+                "Similarity 2 armed escalation: both constitutional disputes moved beyond petitions into armed resistance and major confrontation with royal authority.",
+                "Similarity 2 severe punishment: Henry VIII hanged around 216 northern rebels in 1537, while Parliament defeated Charles at Naseby 1645 and executed him in 1649.",
+                "Contextual link: in both centuries, monarchs claiming wide prerogative power clashed with subjects defending traditional faith and lawful tax consent."
+              ],
+              "wagoll_paragraphs": [
+                "One clear similarity between the Pilgrimage of Grace in 1536 and the English Revolution of 1642 to 1649 was how religious change combined directly with anger over royal taxation. In 1536, Robert Aske’s 30,000 northern protestors marched under the Five Wounds banner because Henry VIII’s closure of monasteries damaged both traditional faith and local charity, while new Tudor subsidy taxes drained impoverished communities. Similarly, opponents of Charles I feared Archbishop Laud’s church reforms were quietly pushing England back toward Catholicism and resented inland Ship Money extended in 1635 and challenged by John Hampden in 1637 without Parliament’s consent. In both eras, subjects defended traditional religion alongside lawful limits on what a king could tax.",
+                "A second major similarity was that both crises escalated from protest into armed force and harsh, decisive punishment. After promising to hear grievances at Doncaster, Henry VIII waited until rebels dispersed, arrested the leaders, and executed roughly 216 northern Englishmen in 1537 to deter future defiance. Likewise, breakdown between Charles I and Parliament produced brutal civil war, royal defeat at Naseby in 1645, and the unprecedented execution of the king in January 1649. Despite different winners, both disputes ended through lethal state violence rather than quiet compromise."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p2a_q4_factors_16m_spag",
+              "stem": "Has government been the main factor in changing the relationship between rulers and people in Britain since c1170? Explain your answer with reference to government and other factors.",
+              "indicative_content": [
+                "Government repression: Henry VIII’s Council of the North, Liverpool’s 1819 Six Acts, Baldwin’s 1927 Trade Disputes Act, and Thatcher’s 1980–84 laws.",
+                "Government reform: 1689 Bill of Rights, 1832–1928 Reform and Franchise Acts, 1970 Equal Pay Act, and equality laws fixed rights in statute.",
+                "Ideas and protest pressure: Magna Carta 1215, 1647 Putney Debates, Thomas Paine in the 1790s, Chartist petitions, and Suffragette campaigns.",
+                "Economic triggers: Black Death and 1381 Poll Tax, 1888 matchgirls’ strike, 1889 dock strike, and 1968 Ford Dagenham sewing machinists’ strike.",
+                "War acceleration: King John’s 1214 defeat at Bouvines forced Magna Carta; WWI munitions work helped secure women’s votes in 1918.",
+                "Sustained judgement: government wrote the final binding laws, yet usually reacted only after protest, ideas, war, and economic pressure forced change."
+              ],
+              "wagoll_paragraphs": [
+                "Government has clearly played a major role in changing the relationship between rulers and people since c1170 because only the Crown and Parliament could turn demands into binding national law. Frequently, governments resisted change using tough crackdowns, such as Henry VIII strengthening the Council of the North after the 1536 Pilgrimage of Grace, Lord Liverpool passing the Six Acts after Peterloo in 1819, Stanley Baldwin’s 1927 Trade Disputes Act restricting unions after the General Strike, or Margaret Thatcher’s Employment Acts in the 1980s. At other moments, ministers widened rights permanently through landmark laws including the 1689 Bill of Rights, the Reform Acts of 1832, 1867, and 1884, the 1928 Equal Franchise Act, and the 1970 Equal Pay Act. Controlling courts, troops, and statute books meant government always held the final switch.",
+                "However, governments rarely gave away power voluntarily. New ideas and persistent protest movements normally forced rulers to shift direction first. In 1215, rebel barons forced King John to seal Magna Carta, and during the 1647 Putney Debates New Model Army soldiers argued that ordinary men deserved political consent. In the 1790s, Thomas Paine’s Rights of Man spread demands for natural rights far beyond Westminster, weakening old defences of elite rule. During the nineteenth and twentieth centuries, vast Chartist petitions and later Suffragette militancy kept franchise reform impossible for MPs to ignore.",
+                "Economic hardship and war repeatedly supplied the immediate sparks that forced government responses. Black Death labour shortages and the flat Poll Tax triggered the 1381 Peasants’ Revolt, while harsh pay and workplace danger drove the 1888 matchgirls’ strike, the 1889 London dock strike, and the 1968 Ford Dagenham strike. When vital industries halted, employers and ministers were compelled to negotiate. War magnified these pressures dramatically: defeat at Bouvines in 1214 emptied John’s treasury before Runnymede, while First World War munitions work strengthened the case for women’s votes in 1918 far faster than peacetime petitions alone.",
+                "Overall, government was not the main factor driving change from the start, because economic crises, war, and radical ideas repeatedly generated demand for reform. Instead, government acted as the essential final gatekeeper, resisting pressure while it could before sealing lasting concessions into law."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_power_people_mock_2",
+      "wave": "2",
+      "title": "Mock Paper 2: Revolution, Reform & Print — Peterloo, Charles I, Anti-Slavery vs Chartism & Communication",
+      "paper_html": "public/units/aqa_power_people/aqa_power_people_mock_2_paper.html",
+      "ms_html": "public/units/aqa_power_people/aqa_power_people_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_2_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its August 1819 context. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.",
+      "sections": [
+        {
+          "heading": "Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Contemporary hand-coloured print of the Peterloo Massacre at St Peter’s Field, Manchester, 16 August 1819, showing mounted cavalry dispersing unarmed reform crowds beside Henry Hunt and Mary Fildes (Manchester / Public Domain).",
+              "image_src": "../../images/aqa_power_people/cover_era3_reform.jpg",
+              "excerpt": "Mounted yeomanry cavalry charge with raised sabres through a dense crowd of unarmed men, women, and children. On the wooden hustings, speakers including Henry Hunt and a woman holding a reform banner stand beneath crimson, green, and pink flags topped with liberty caps reading “UNIVERSAL SUFFRAGE” and “UNIVERSAL CIVIL AND RELIGIOUS LIBERTY.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Utility (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q1_utility_8m",
+              "stem": "How useful is Source A to a historian studying radical protest before the Great Reform Act (1832)?",
+              "indicative_content": [
+                "Visual content: mounted cavalry slash at an unarmed Manchester crowd while hustings speakers hold liberty-cap banners demanding universal suffrage and civil liberty.",
+                "Gender and respectability: shows women actively on the platform beside Henry Hunt, matching context that working families marched peacefully in Sunday best.",
+                "August 1819 context: around eighteen died and roughly 600 were injured when local magistrates ordered yeomanry into St Peter’s Field.",
+                "Provenance and purpose: dramatic hand-coloured radical print designed to attack Tory brutality and win sympathetic middle-class public opinion.",
+                "Limits and verdict: partisan print exaggerates uniformity and omits Lord Liverpool’s 1819 Six Acts crackdown, yet powerfully records radical aims and publicity."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing both the political aims and the peaceful character of radical protest before the 1832 Great Reform Act. In content, armed mounted cavalry charge straight into a tightly packed crowd of unarmed men, women, and children, trampling protestors under hooves. Above them on the wooden hustings stand Henry Hunt and a woman in white carrying a reform banner, framed by flags topped with liberty caps proclaiming “UNIVERSAL SUFFRAGE” and “UNIVERSAL CIVIL AND RELIGIOUS LIBERTY.” From contextual knowledge, around 60,000 working-class Mancunians marched peacefully in Sunday best on 16 August 1819 demanding fair representation and relief from post-war hardship, before panicking magistrates ordered yeomanry cavalry to charge, killing about eighteen and injuring roughly 600.",
+                "The provenance increases Source A’s historical utility considerably. Produced shortly after the massacre as a hand-coloured contemporary print, its stark contrast between raised sabres and helpless families had a clear radical purpose: to shame Lord Liverpool’s Tory government and turn shocked middle-class readers toward parliamentary reform. Although partisan framing simplifies the crowd’s diverse motives and cannot show the repressive 1819 Six Acts that followed, Source A remains highly useful primary evidence of pre-1832 radical aims and print propaganda."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Explain Significance (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q2_significance_8m",
+              "stem": "Explain the significance of the trial and execution of Charles I (1649) in shifting the balance of power in Britain.",
+              "indicative_content": [
+                "Short-term fragility: only fifty-nine of 135 commissioners signed the death warrant, showing deep elite hesitation over regicide.",
+                "Temporary republic: the Commonwealth soon collapsed into Oliver Cromwell’s military Protectorate before Parliament restored Charles II in 1660.",
+                "Divine Right shattered: trying an anointed monarch for treason against his people permanently ended unchallenged royal absolutism in Britain.",
+                "Constitutional precedent: taught future monarchs they remained accountable to Parliament and English law, not simply to God.",
+                "Long-term legacy: underpinned the 1688 Glorious Revolution replacing James II and the binding 1689 Bill of Rights."
+              ],
+              "wagoll_paragraphs": [
+                "In the short term, executing Charles I in January 1649 did not create a lasting republic or democracy. Many MPs and gentry remained deeply uneasy about killing an anointed king, and only fifty-nine of the 135 appointed commissioners actually signed the death warrant. England’s new Commonwealth quickly struggled with political division and royalist threats, giving way to Oliver Cromwell’s military-backed Protectorate from 1653. Only two years after Cromwell’s death, Parliament restored the monarchy under Charles II in 1660. Viewed solely in the 1650s and 1660s, the execution looked like an extreme experiment that failed.",
+                "In the longer term, however, 1649 decisively and permanently shifted the balance of power away from absolute monarchy toward Parliament. Placing a reigning king on public trial for treason against his own subjects shattered the claim of absolute Divine Right forever. No British monarch could ever again govern securely by ignoring Parliament and taxing freely without fearing severe consequences. When James II repeated similar policies in the 1680s, leading politicians swiftly removed him in the 1688 Glorious Revolution and locked parliamentary supremacy into law with the 1689 Bill of Rights. Despite short-term restoration, 1649 permanently reset constitutional power."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Compare Two Periods (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q3_compare_8m",
+              "stem": "Explain two ways in which the Anti-Slavery movement and Chartism were different in their outcomes before 1850.",
+              "indicative_content": [
+                "Difference 1 legal outcome: abolitionists achieved the 1807 Slave Trade Act and 1833 Slavery Abolition Act before 1850.",
+                "Chartist outcome contrast: Parliament rejected all three mass Chartist petitions in 1839, 1842, and 1848 without enacting the Charter.",
+                "Difference 2 cross-class coalition: abolition united MPs like Wilberforce, middle-class sugar boycotters, workers, and Black writers like Olaudah Equiano.",
+                "Chartist division and fear: split between Moral Force and Physical Force tactics, with the 1839 Newport Rising frightening potential middle-class allies.",
+                "Threat to MPs’ self-interest: ending slavery left Westminster seats intact, whereas Chartist manhood suffrage directly threatened elite parliamentary control."
+              ],
+              "wagoll_paragraphs": [
+                "One major difference between the Anti-Slavery movement and Chartism before 1850 was their immediate legal success in Parliament. Abolitionists campaigned on one clear moral target that did not remove wealthy MPs from their own seats, allowing them to win both the 1807 Slave Trade Act and the 1833 Slavery Abolition Act, even though compensation favoured planters. By stark contrast, Chartism demanded six sweeping political changes at once, including universal manhood suffrage and annual parliaments. Because those demands directly threatened elite control over Westminster, MPs decisively rejected all three Chartist monster petitions in 1839, 1842, and 1848, leaving workers without votes before 1850.",
+                "A second sharp difference lay in cross-class support and fear of disorder. Anti-Slavery built an impressive coalition uniting gentry MPs such as William Wilberforce, middle-class women leading sugar boycotts, industrial workers signing petitions, and compelling testimonies from Olaudah Equiano and Mary Prince. Chartism, however, fractured bitterly between peaceful Moral Force leaders and militant Physical Force supporters. Violent clashes such as the 1839 Newport Rising frightened middle-class allies away, giving ministers public cover to arrest leaders, deploy troops, and break Chartism in the short term."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p2a_q4_factors_16m_spag",
+              "stem": "Has communication been the main factor in the development of protest and equality in Britain since c1170? Explain your answer with reference to communication and other factors.",
+              "indicative_content": [
+                "Medieval to early modern print: John Ball’s sermons before 1381, Civil War pamphlets, Thomas Paine’s Rights of Man, and Cobbett’s Political Register.",
+                "Modern campaigning media: Equiano and Mary Prince memoirs, Chartist Northern Star, Annie Besant’s 1888 matchgirls article, and 1968 television news.",
+                "Economic triggers: high food prices after the 1815 Corn Laws, 1888 matchgirls’ low pay, and 1889 dockers’ casual wages ignited action.",
+                "War acceleration: English Civil War broke royal power in the 1640s; WWI munitions work sped up 1918 votes faster than pre-war pamphlets.",
+                "Government control: Parliament ignored Chartist newspapers and sent police, yet later passed 1872 Ballot, 1918–28 voting, and 1965–75 equality Acts.",
+                "Sustained judgement: communication linked supporters and built national pressure, yet economic crises and war created turning points while government wrote laws."
+              ],
+              "wagoll_paragraphs": [
+                "Communication has been a remarkably influential factor in advancing protest and equality since c1170 because it transformed scattered local grievances into coordinated national campaigns. In the medieval era, travelling preacher John Ball used rousing sermons to spread ideas of social equality before the 1381 Peasants’ Revolt. Printing transformed that reach dramatically during the English Civil War, as cheap pamphlets spread Leveller and radical debates nationwide. In the 1790s, Thomas Paine’s bestselling Rights of Man brought natural-rights arguments into working-class workshops, while William Cobbett’s affordable Political Register kept reform alive after 1815. Later, memoirs by Olaudah Equiano and Mary Prince exposed slavery’s horrors, the Northern Star linked Chartist towns across the north, Annie Besant’s 1888 newspaper article backed the Bryant and May matchgirls, and evening television brought the 1968 Ford Dagenham strike directly into millions of British homes.",
+                "Even so, communication alone rarely drove ordinary people to risk arrest or lost wages without economic hardship creating acute anger. Steep bread prices after the 1815 Corn Laws helped pack St Peter’s Field in 1819, just as starvation-level wages, dangerous phosphorus work, and casual hiring sparked the 1888 matchgirls’ and 1889 London dock strikes. Similarly, war repeatedly broke constitutional resistance that pamphlets alone could not move: Parliament’s military victory in the Civil War overturned Divine Right far faster than tracts, and women’s vital munitions and transport service during the First World War helped secure the 1918 Representation of the People Act after decades of pre-war speeches had stalled.",
+                "Government also decided whether widely communicated ideas actually changed British law. Chartist newspapers sold tens of thousands of copies across industrial towns, yet MPs rejected all three petitions in the 1840s and used new police forces and troops to keep control. Lasting progress toward equality arrived only when governments passed statutes such as the 1872 Ballot Act, the 1918 and 1928 voting reforms, and the Race Relations and Sex Discrimination Acts of the 1960s and 1970s.",
+                "In conclusion, communication played a vital role in spreading new ideas, connecting distant reformers, and shaming governments publicly. Yet it was not the main factor acting alone: economic crises and war supplied the decisive sparks and political leverage, while communication amplified public pressure until government finally acted."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_power_people_mock_3",
+      "wave": "2",
+      "title": "Mock Paper 3: Rights, Workers & Modern Equality — Suffrage, 1968 Ford Strike, Unionism & War",
+      "paper_html": "public/units/aqa_power_people/aqa_power_people_mock_3_paper.html",
+      "ms_html": "public/units/aqa_power_people/aqa_power_people_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_3_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its June 1911 date. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.",
+      "sections": [
+        {
+          "heading": "Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Press photograph of the Women’s Coronation Procession in central London, 17 June 1911, displaying prison banners celebrating 690 imprisonments in the campaign for women’s suffrage (LSE Library / Public Domain).",
+              "excerpt": "Uniformed, disciplined ranks of suffragettes march through central London carrying banners reading “690 Imprisonments to Win Freedom for Women.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Utility (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q1_utility_8m",
+              "stem": "How useful is Source A to a historian studying methods used in the campaign for women’s suffrage before 1914?",
+              "indicative_content": [
+                "Content tactics: orderly, uniformed marchers mix respectable public spectacle with militant pride in the banner reading “690 Imprisonments to Win Freedom for Women.”",
+                "Contextual link: reflects the WSPU tactic of using parades, colours, and martyrdom to prove educated women endured jail for the vote.",
+                "Provenance timing: staged publicity photograph from 17 June 1911 just ahead of King George V’s Coronation to pressure Liberal ministers publicly.",
+                "Omissions and limits: focused on WSPU spectacle, omitting Millicent Fawcett’s quieter NUWSS lobbying and post-1911 arson and window-smashing backlash.",
+                "Utility verdict: strongly useful primary evidence of pre-1914 publicity tactics and proud militant identity, though incomplete across the whole movement."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing how pre-1914 suffrage campaigners combined respectable street theatre with proud celebration of militant sacrifice. In content, orderly, uniformed rows of women march through central London displaying a prominent banner reading “690 Imprisonments to Win Freedom for Women.” From contextual knowledge, by 1911 Emmeline Pankhurst’s Women’s Social and Political Union deliberately staged colourful, disciplined processions to counter critics portraying suffragettes as disorderly cranks, while turning prison sentences and hunger strikes into public badges of honour proving women’s determination to win parliamentary votes.",
+                "The provenance deepens Source A’s value considerably. Taken on 17 June 1911 during the Women’s Coronation Procession immediately before King George V’s Coronation, this press photograph reflects a deliberate strategy to capture huge newspaper attention and embarrass Liberal Prime Minister Herbert Asquith’s government during a truce over the Conciliation Bill. Because it captures one carefully staged rally in 1911, it omits quieter constitutional lobbying by Millicent Fawcett’s larger NUWSS and cannot reveal the escalating 1912 to 1913 arson and window-smashing that angered many voters and MPs. Overall, Source A is highly useful primary evidence of Edwardian suffrage publicity and militant pride."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Explain Significance (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q2_significance_8m",
+              "stem": "Explain the significance of the 1968 Ford strike in advancing women’s rights in Britain.",
+              "indicative_content": [
+                "Short-term trigger: 187 female sewing machinists led by Rose Boland walked out at Dagenham over unfair grading, halting lucrative car exports.",
+                "Immediate outcome: Employment Secretary Barbara Castle intervened, lifting women’s pay to ninety-two percent of male rates and winning national headlines.",
+                "Key legislation: directly pushed Parliament to pass the 1970 Equal Pay Act outlawing separate lower pay rates for identical work.",
+                "Long-term framework: followed by the 1975 Sex Discrimination Act barring unequal hiring and training, plus the 1984 equal-value legal ruling.",
+                "Limits and legacy: although gender pay gaps persisted, 1968 proved ordinary working-class women could force national equality legislation via union action."
+              ],
+              "wagoll_paragraphs": [
+                "In the short term, the 1968 Ford Dagenham strike was highly significant because it forced British ministers to treat unequal women’s pay as an urgent national issue rather than a private factory matter. When 187 female sewing machinists led by Rose Boland walked out for three weeks protesting that their skilled upholstery work had been unfairly classed as unskilled, they halted vital car exports and captured widespread press and television sympathy. Employment Secretary Barbara Castle personally negotiated a settlement lifting the women’s wages to ninety-two percent of the male rate, and used the momentum to steer the landmark 1970 Equal Pay Act through Parliament.",
+                "In the longer term, the 1968 strike reshaped legal workplace equality permanently for British women. The 1970 Act was reinforced by the 1975 Sex Discrimination Act, which outlawed unfair hiring, promotion, and training based on gender. Equally important, determined campaigning by the Ford machinists themselves carried on until an independent panel finally recognised their skill in the 1984 equal-value ruling. Although gender pay gaps did not vanish completely, Dagenham proved ordinary working-class women could harness trade union solidarity to rewrite British law."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Compare Two Periods (8 Marks)",
+              "rubric_key": "aqa_8145.p2a_q3_compare_8m",
+              "stem": "Explain two ways in which New Unionism (1888–1889) and the 1926 General Strike were different in their outcomes.",
+              "indicative_content": [
+                "Difference 1 immediate result: 1888 matchgirls under Sarah Chapman and 1889 London dockers under Ben Tillett won rapid employer concessions and public backing.",
+                "1926 defeat contrast: Stanley Baldwin’s Organisation for the Maintenance of Supplies kept essentials moving, forcing the TUC to surrender after nine days.",
+                "Difference 2 union power: New Unionism added roughly half a million unskilled members and strengthened the rise of the Labour Party.",
+                "1926 legislative setback: defeat triggered the restrictive 1927 Trade Disputes Act banning sympathy strikes and weakening Labour political funding.",
+                "Wider context: targeted strikes with public sympathy outlasted a broad national confrontation opposed by a prepared interwar government."
+              ],
+              "wagoll_paragraphs": [
+                "One clear difference between New Unionism in 1888 to 1889 and the 1926 General Strike was their immediate outcome for striking workers. During New Unionism, Bryant and May matchgirls led by Sarah Chapman in 1888 won safer factory rules against white phosphorus and higher pay, while Ben Tillett’s London dockers in 1889 secured the famous “docker’s tanner” hourly rate and more reliable shifts thanks to strong public sympathy and targeted stoppages. By sharp contrast, during the nine-day General Strike of May 1926, Prime Minister Stanley Baldwin’s prepared Organisation for the Maintenance of Supplies recruited volunteers to move food and fuel, while BBC radio broadcasts helped turn middle-class opinion against unions. The Trades Union Congress called off the strike in total defeat, leaving coal miners to endure longer hours and deeper wage cuts alone.",
+                "A second major difference lay in their lasting impact on British trade union strength and law. New Unionism swept roughly half a million previously unorganised, unskilled workers into trade unions and directly boosted political representation leading to the Labour Party. Conversely, failure in 1926 led Parliament to pass the punitive 1927 Trade Disputes Act, which outlawed sympathy strikes and weakened Labour’s union funding until Clement Attlee’s government repealed it in 1946."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p2a_q4_factors_16m_spag",
+              "stem": "Has war been the main factor in changing the relationship between rulers and people in Britain since c1170? Explain your answer with reference to war and other factors.",
+              "indicative_content": [
+                "War across eras: 1214 Bouvines defeat before Magna Carta, 1642–49 English Civil War, 1783 American loss, and WWI munitions driving 1918 votes.",
+                "Post-1945 war effects: wartime labour shortages drew HMT Empire Windrush and Commonwealth citizens, reshaping civil rights and equality law debates.",
+                "Economic pressure: 1381 Poll Tax, industrial boomtowns forcing 1832 and 1867 reform, 1888 matchgirls, 1926 General Strike, and 1984 miners’ strike.",
+                "Ideas and individuals: Simon de Montfort’s 1265 Parliament, Thomas Paine in the 1790s, Millicent Fawcett, and Emmeline Pankhurst shaped demands.",
+                "Interaction between factors: wars broke political deadlocks, yet pre-existing ideas and campaigning determined what concessions people demanded afterwards.",
+                "Sustained judgement: war acted in sharp bursts rather than driving continuous change alone; economic shifts and ideas built long-term pressure."
+              ],
+              "wagoll_paragraphs": [
+                "War has repeatedly acted as a powerful turning point in changing the relationship between rulers and people in Britain since c1170 because military defeat and total mobilisation forced governments to grant concessions they had previously refused. In the Middle Ages, King John’s loss of Normandy and defeat at Bouvines in 1214 drained royal cash, allowing barons to impose Magna Carta in 1215. In the seventeenth century, the English Civil War created the politicised New Model Army, led directly to Charles I’s execution in 1649, and shifted lasting power toward Parliament. Defeat in the American War of Independence in 1783 also encouraged critics to demand fairer representation at home. Most dramatically, the First World War transformed voting rights, as millions of soldiers and women munitions workers proved their worth, accelerating the 1918 Representation of the People Act. After 1945, war-driven labour shortages drew Commonwealth migrants aboard HMT Empire Windrush, sparking later battles for civil rights and anti-discrimination laws.",
+                "However, many equally major shifts occurred entirely during peacetime due to economic change and workplace conflict. Medieval peasants revolted in 1381 against heavy Poll Tax demands and feudal labour. Five centuries later, industrial growth packed workers into unrepresented factory towns, making Britain’s old voting map impossible to defend in 1832 and 1867. Likewise, the 1888 matchgirls’ strike, the 1926 General Strike, the 1968 Ford strike, and the 1984 miners’ strike all reshaped power between workers, employers, and ministers without foreign warfare.",
+                "Ideas and determined individuals were also essential in linking protest and warfare together, because fighting alone never decided which rights people sought. Simon de Montfort’s 1265 Parliament brought townsfolk into politics, Thomas Paine championed natural rights in the 1790s, and Millicent Fawcett and Emmeline Pankhurst built decades of organised suffrage pressure before 1914. Without those existing arguments and campaigns, wartime openings in 1649 or 1918 might never have translated into lasting constitutional reform.",
+                "Overall, war was not the main factor driving change on its own since c1170, because it operated in sharp, temporary bursts. Economic shifts and radical ideas generated steady, centuries-long pressure, while major wars broke stubborn political deadlocks and sped up concessions that campaigners had already placed firmly on the national agenda."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

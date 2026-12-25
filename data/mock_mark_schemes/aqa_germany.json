@@ -1,0 +1,426 @@
+{
+  "unit_id": "aqa_germany",
+  "board": "aqa_8145",
+  "option_code": "8145/1A/B",
+  "unit_title": "Germany, 1890–1945: Democracy and dictatorship",
+  "spec_boundary": "1890–1945",
+  "mocks": [
+    {
+      "id": "aqa_germany_mock_1",
+      "wave": "2a_pilot",
+      "title": "Hub Summative Mock Paper 1: Weimar Recovery, Kaiser Wilhelm II, Women & Dictatorship",
+      "paper_html": "public/units/aqa_germany/aqa_germany_mock_1_paper.html",
+      "ms_html": "public/units/aqa_germany/aqa_germany_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_germany/aqa_germany_mock_1_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.",
+      "sections": [
+        {
+          "heading": "Section A — Interpretations (Questions 01–03, 16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Interpretation A",
+              "provenance": "British Trade Delegate (1927 Report) — Adapted from a commercial report written by a British trade delegate after visiting Berlin and the Ruhr in autumn 1927.",
+              "excerpt": "“Germany has staged a remarkable recovery since the chaos of 1923. New factories hum across the Ruhr, the new currency holds firm, and Berlin dazzles visitors with modern cinemas, theatres, and gleaming housing estates. Foreign business confidence has returned completely, and the Republic looks set for lasting prosperity.”"
+            },
+            {
+              "label": "Interpretation B",
+              "provenance": "Modern Economic Historian (2018) — Adapted from a 2018 academic textbook on interwar Europe written using German treasury and agricultural records.",
+              "excerpt": "“Beneath Berlin’s sparkling surface, Weimar prosperity rested on dangerous foundations. German industry depended heavily on short-term American loans that could be recalled overnight, while farm prices slumped from 1927 and two million workers remained unemployed even before Wall Street crashed. Traditionalists hated modern city culture, leaving democracy fragile.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Interpretation Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q1_interp_diff_4m",
+              "stem": "How does Interpretation B differ from Interpretation A about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer based on what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Interpretation A sees lasting, broad-based recovery: humming Ruhr factories, firm currency, modern Berlin, and returning business confidence.",
+                "Interpretation B sees fragile prosperity built on dangerous foundations beneath Berlin’s surface.",
+                "A highlights urban cultural dynamism; B stresses traditionalist hatred of modern city culture weakening democracy.",
+                "B adds hidden economic weaknesses absent in A: recalled short-term US loans, slumping farm prices, and two million unemployed."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A presents Weimar’s 1924–29 recovery as genuine, broad, and secure, claiming Ruhr factories hummed, the new currency held firm, modern Berlin dazzled visitors, and “foreign business confidence has returned completely” for “lasting prosperity.” By contrast, Interpretation B argues recovery was dangerously shallow beneath Berlin’s surface. It warns industry relied on “short-term American loans that could be recalled overnight,” adds that farm prices slumped from 1927 with two million workers still unemployed, and contrasts A’s praise for cinemas and theatres with traditionalist hatred of modern city culture leaving democracy fragile."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Reasons for Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q2_interp_why_4m",
+              "stem": "Why might the authors of Interpretations A and B have a different interpretation about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer using Interpretations A and B and your contextual knowledge.",
+              "indicative_content": [
+                "Author A is a British trade delegate writing in autumn 1927 during the Dawes Plan boom before 1929.",
+                "A’s purpose is a commercial report judging visible investment opportunities in Berlin and the industrial Ruhr.",
+                "Author B is a 2018 academic historian writing with full hindsight of the Wall Street Crash and Weimar’s 1933 collapse.",
+                "B draws on nationwide treasury and agricultural records, uncovering rural distress missed by a short city visit."
+              ],
+              "wagoll_paragraphs": [
+                "The authors differ because of their roles, timing, geographical focus, and hindsight. Author A was a British trade delegate visiting industrial hubs like Berlin and the Ruhr in autumn 1927, right at the peak of the Dawes Plan boom and two years before the Wall Street Crash. Writing a commercial report aimed at gauging investment opportunities, A naturally emphasised visible confidence. By contrast, Author B is a 2018 academic historian with full hindsight of Weimar’s collapse, consulting nationwide treasury and agricultural records to uncover hidden rural and financial pressures missed by a brief city visit."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Which Is More Convincing? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q3_convincing_8m",
+              "stem": "Which interpretation gives the more convincing opinion about the recovery of the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Support A: Rentenmark ended 1923 hyperinflation; 1924 Dawes Plan brought 800 million gold marks in US loans.",
+                "Support A: Locarno Pact 1925, League Council seat 1926, Kellogg-Briand 1928, and Nazi Reichstag drop to 12 seats in May 1928.",
+                "Support B: Stresemann warned Germany was “dancing on a volcano”; short-term US loans recalled after October 1929 crash.",
+                "Support B: Farm incomes fell from 1927, traditionalists hated Berlin cabaret, and President Hindenburg held Article 48.",
+                "Sustained verdict weighs visible 1924–29 recovery against structural fragility, favouring Interpretation B overall."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A is convincing in capturing real Stresemann-era recovery between 1924 and 1929. Replacing the collapsed mark with the Rentenmark ended hyperinflation, while the 1924 Dawes Plan restructured reparations and delivered 800 million gold marks in American loans. Industrial production surpassed 1913 levels by 1928, urban workers gained new cinemas, Bauhaus housing estates, and better wages, and foreign confidence returned. Diplomatically, the 1925 Locarno Pact, League of Nations Council seat in 1926, and 1928 Kellogg-Briand Pact restored Germany’s standing. Political stability also strengthened temporarily as moderate parties dominated and the Nazis fell to just twelve Reichstag seats in May 1928.",
+                "Nevertheless, Interpretation B is substantially more convincing overall because it exposes fatal structural weaknesses beneath that recovery. Gustav Stresemann himself warned Germany was “dancing on a volcano” because short-term American loans funded long-term rebuilding and could be called in within ninety days once Wall Street crashed in October 1929. Meanwhile, farm prices fell steeply after 1927, pushing indebted rural families away from Weimar parties, while unemployment still hovered near two million before the slump. Culturally, conservative Germans resented Berlin cabaret and modern values, and monarchist President Hindenburg retained Article 48 emergency powers. Thus, while A captures genuine surface revival, B explains far more accurately how brittle Weimar prosperity truly remained."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Knowledge & Evaluation (Questions 04–06, 24 Marks)",
+          "questions": [
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Describe Two Problems (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q4_describe_4m",
+              "stem": "Describe two problems faced by Kaiser Wilhelm II in governing Germany between 1890 and 1914.",
+              "indicative_content": [
+                "Rapid industrialisation grew the working class; SPD won 110 Reichstag seats in 1912, becoming the largest party.",
+                "SPD demanded welfare reforms and opposed naval spending, deadlocking Wilhelm’s conservative ministers inside the Reichstag.",
+                "Weltpolitik and Tirpitz’s five Navy Laws from 1898 to 1912 pushed imperial debt to five billion marks by 1913.",
+                "Naval rivalry alarmed Britain, forging the Triple Entente alongside France and Russia and encircling Germany."
+              ],
+              "wagoll_paragraphs": [
+                "One major problem was the rapid growth of socialism and the Social Democratic Party. As Ruhr industrialisation expanded the working class, workers elected 110 SPD deputies in 1912, making socialists the largest Reichstag party and blocking Wilhelm’s conservative ministers over military budgets and welfare reform.",
+                "A second problem was spiralling debt and diplomatic isolation driven by Weltpolitik and Admiral Tirpitz’s five Navy Laws. Racing Britain’s Dreadnought fleet pushed imperial debt to five billion marks by 1913 while alarming Britain into joining the Triple Entente with France and Russia."
+              ]
+            },
+            {
+              "q_id": "05",
+              "q_label": "Question 05 — In What Ways Were Lives Affected? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q5_in_what_ways_8m",
+              "stem": "In what ways were the lives of German women affected by Nazi policies between 1933 and 1945? Explain your answer.",
+              "indicative_content": [
+                "1933–37 domestic ideology: Kinder, Küche, Kirche; female doctors, lawyers, and civil servants dismissed; 10% university cap.",
+                "Financial and honour incentives: 1,000-mark marriage loans cancelled per birth and Mother’s Cross medals for large families.",
+                "Severe racial and political difference: Jewish, Roma, disabled, and dissenting women faced persecution, forced sterilisation, and murder.",
+                "1937–45 reversal under rearmament and Total War: marriage-loan work ban dropped; women in work rose to 14.6 million by 1939.",
+                "Wartime strain from February 1943: three million extra women pushed into munitions, transport, rationing, and Allied bombing."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1933 and 1937, Nazi ideology pushed German women out of public professions into domestic motherhood under the slogan Kinder, Küche, Kirche. Female doctors, lawyers, and civil servants lost posts, university admissions were capped at ten per cent, and Weimar gains in politics reversed. Meanwhile, the regime rewarded Aryan births with 1,000-mark marriage loans cancelled by a quarter per child, plus Mother’s Cross medals awarding gold for eight children. Yet daily impact divided sharply by race and politics: Jewish, Roma, disabled, and dissenting women suffered exclusion from public life, forced sterilisation under eugenics laws, camp imprisonment, and later mass murder.",
+                "However, rearmament and wartime survival forced Nazi policy to reverse sharply after 1937. Dropping the rule that marriage-loan recipients could not work lifted female employment from 11.6 million in 1933 to 14.6 million by 1939. After defeat at Stalingrad and Goebbels’s Total War speech in February 1943, three million extra women were directed into munitions factories, tram driving, farming, and anti-aircraft support. By 1944, millions juggled twelve-hour shifts alongside strict food rationing, family bereavement, and devastating Allied air raids, replacing early domestic ideals with gruelling wartime labour and survival."
+              ]
+            },
+            {
+              "q_id": "06",
+              "q_label": "Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)",
+              "rubric_key": "aqa_8145.p1a_q6_two_bullets_12m",
+              "stem": "Which of the following was the more important reason why Adolf Hitler established a dictatorship in Germany between January 1933 and 1934: the Reichstag Fire and the Enabling Act (February–March 1933); the Night of the Long Knives (June 1934) and the death of Hindenburg. Explain your answer with reference to both bullet points.",
+              "stimulus_bullets": [
+                "the Reichstag Fire and the Enabling Act (February–March 1933)",
+                "the Night of the Long Knives (June 1934) and the death of Hindenburg"
+              ],
+              "indicative_content": [
+                "Bullet 1: 27 Feb 1933 Reichstag Fire Decree suspended rights and let Göring arrest 4,000 Communists before March election.",
+                "Bullet 1: 23 March 1933 Enabling Act passed 444–94 amid SA intimidation, letting Hitler govern without the Reichstag for four years.",
+                "Bullet 1: Enabled Gleichschaltung — trade unions banned May 1933 and rival political parties outlawed July 1933.",
+                "Bullet 2: 30 June 1934 SS purge killed Röhm, SA leaders, and Schleicher, ending internal SA threat and winning army backing.",
+                "Bullet 2: 2 Aug 1934 Hindenburg’s death merged Chancellor and President into Führer with personal army oath of loyalty.",
+                "Interaction & verdict: Enabling Act created the legal dictatorship making the 1934 purge possible, making Bullet 1 the foundation."
+              ],
+              "wagoll_paragraphs": [
+                "The Reichstag Fire and Enabling Act dismantled Weimar democracy legally within eight weeks of Hitler becoming Chancellor. Exploiting Marinus van der Lubbe’s arrest after the Reichstag burned on 27 February 1933, Hitler persuaded President Hindenburg to sign the Reichstag Fire Decree. This suspended civil liberties indefinitely, allowing Hermann Göring’s Prussian police to arrest 4,000 Communists and close rival newspapers before the March election. Although the Nazis still lacked an outright majority with 43.9 per cent of votes, banning Communist deputies and surrounding the Kroll Opera House with armed SA stormtroopers forced the Enabling Act through by 444 votes to 94 on 23 March. That law allowed Hitler to decree legislation without the Reichstag, immediately enabling Gleichschaltung: trade unions were abolished in May 1933, state parliaments were weakened, and all rival political parties were banned by July.",
+                "By contrast, the Night of the Long Knives and Hindenburg’s death removed the final armed and constitutional obstacles inside the state. Ernst Röhm’s restless three-million-strong SA demanded a second socialist revolution and absorption of the regular army, alarming generals who still possessed power to depose Hitler. On 30 June 1934, Himmler’s SS executed Röhm, senior SA commanders, and conservative rivals including Kurt von Schleicher, winning grateful backing from the Wehrmacht. When Hindenburg died on 2 August 1934, Hitler merged Chancellor and President into absolute Führer and bound every soldier by a personal oath of unconditional obedience.",
+                "Both stages were tightly linked: without the Enabling Act’s unchecked decree power, Hitler could never have passed cabinet legislation declaring the 1934 murders legal self-defence. Overall, February to March 1933 was more important because it destroyed the constitution, civil rights, and every opposition party first, making summer 1934 the final seal on an already established dictatorship."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_germany_mock_2",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 2: Nazi Economy, 1923 Crisis, Youth & Rise of the Nazis",
+      "paper_html": "public/units/aqa_germany/aqa_germany_mock_2_paper.html",
+      "ms_html": "public/units/aqa_germany/aqa_germany_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_germany/aqa_germany_mock_2_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.",
+      "sections": [
+        {
+          "heading": "Section A — Interpretations (Questions 01–03, 16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Interpretation A",
+              "provenance": "German Labour Front Booklet (1938) — Adapted from a celebratory booklet published in 1938 by Robert Ley’s German Labour Front (DAF) marking five years of Nazi rule.",
+              "excerpt": "“Five years ago six million Germans stood hopeless outside factory gates. Today every willing hand holds steady work building grand autobahns and defending the nation. Through Strength Through Joy, ordinary factory families enjoy sunlit Baltic cruises, theatre outings, and cleaner workplaces once reserved only for the wealthy.”"
+            },
+            {
+              "label": "Interpretation B",
+              "provenance": "Modern Social Historian (2020) — Adapted from a 2020 scholarly study of working-class living standards in pre-war Nazi Germany based on wage and Gestapo morale records.",
+              "excerpt": "“Official jobless figures hid the true price workers paid for Nazi recovery. Jews, married women, and political prisoners were erased from unemployment counts while conscription and RAD camps masked joblessness. Stripped of trade unions by the DAF, workers laboured forty-nine hours a week at frozen wage rates as rearmament drove up food prices.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Interpretation Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q1_interp_diff_4m",
+              "stem": "How does Interpretation B differ from Interpretation A about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer based on what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Interpretation A portrays Nazi economic recovery as a clear triumph bringing steady work building autobahns and defence projects.",
+                "A highlights leisure gains through Strength Through Joy: Baltic cruises, theatre outings, and cleaner workplaces for factory families.",
+                "Interpretation B counters that headline figures masked hidden unemployment via excluded Jews, married women, prisoners, conscription, and RAD camps.",
+                "B stresses harsh working-class costs absent in A: banned trade unions, forty-nine-hour weeks, frozen wages, and rising food prices."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A portrays Nazi economic policy as an unblemished triumph, claiming “every willing hand holds steady work” on autobahns and defence projects, while Strength Through Joy brought ordinary families Baltic cruises, theatre trips, and cleaner workplaces. By contrast, Interpretation B claims official jobless totals “hid the true price workers paid,” noting Jews, married women, and prisoners were erased from counts while conscription and RAD camps masked unemployment. Whereas A highlights new leisure perks, B stresses lost trade unions, forty-nine-hour weeks, frozen wages, and rising food prices caused by rearmament."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Reasons for Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q2_interp_why_4m",
+              "stem": "Why might the authors of Interpretations A and B have a different interpretation about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer using Interpretations A and B and your contextual knowledge.",
+              "indicative_content": [
+                "Author A is Robert Ley’s German Labour Front in 1938, the Nazi state’s official replacement for banned trade unions.",
+                "A’s purpose is celebratory propaganda marking five years of Nazi rule under Goebbels’s censorship, omitting worker hardship.",
+                "Author B is a 2020 social historian writing outside Nazi control with full hindsight of the Second World War.",
+                "B examines statistical wage data alongside secret Gestapo morale reports unavailable to ordinary readers in 1938."
+              ],
+              "wagoll_paragraphs": [
+                "The authors differ because of their contrasting organisations, purposes, dates, and source bases. Interpretation A was issued in 1938 by Robert Ley’s German Labour Front, the Nazi state’s official organisation replacing independent unions. Its celebratory purpose was propaganda marking five years of Nazi rule under strict censorship, so it could never criticise state policy or acknowledge coercion. By contrast, Interpretation B is a 2020 scholarly study written free from dictatorship and with hindsight, analysing objective wage records alongside confidential Gestapo morale reports unavailable to contemporary readers."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Which Is More Convincing? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q3_convincing_8m",
+              "stem": "Which interpretation gives the more convincing opinion about the impact of Nazi economic policies on German workers between 1933 and 1939? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Support A: Recorded unemployment fell from six million in 1933 to under one million by 1938 via autobahns, Schacht’s New Plan, and Göring’s Four-Year Plan.",
+                "Support A: Strength Through Joy genuinely provided subsidised trips, concerts, and Beauty of Labour factory canteens for millions.",
+                "Support B: Invisible unemployment hid sacked Jews, married women pushed out by marriage loans, camp inmates, RAD labour, and 1935 conscription.",
+                "Support B: DAF replaced banned trade unions in May 1933, froze wages, pushed shifts to 49 hours, and delivered zero Volkswagen cars to savers.",
+                "Sustained verdict: B is far more convincing because rearmament’s “guns before butter” squeeze outweighed real early relief and leisure perks."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A convincingly reflects why many German families felt real relief after the Great Depression. Public works such as autobahn construction, Hjalmar Schacht’s New Plan regulating trade, and Hermann Göring’s 1936 Four-Year Plan slashed recorded unemployment from six million in 1933 to under one million by 1938. Likewise, Strength Through Joy reached millions of workers with affordable theatre tickets, sports clubs, and hiking holidays, while Beauty of Labour improved factory lighting and canteens, earning genuine gratitude among previously jobless households.",
+                "Nevertheless, Interpretation B is far more convincing overall because it uncovers both statistical distortion and everyday worker losses. Official figures excluded dismissed Jewish workers, married women deterred by marriage loans, and concentration camp prisoners, while six-month National Labour Service camps and 1935 military conscription absorbed hundreds of thousands of young men. After Hitler outlawed independent unions in May 1933, the DAF banned strikes, raised average working weeks to forty-nine hours, and froze basic pay near Depression levels. Even promised Volkswagen People’s Cars never reached saving workers as factories switched to armaments, while Göring’s guns before butter policy drove up meat, coffee, and fat shortages. Weighing genuine job security against lost rights and squeezed living standards, B delivers the more accurate judgement."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Knowledge & Evaluation (Questions 04–06, 24 Marks)",
+          "questions": [
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Describe Two Problems (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q4_describe_4m",
+              "stem": "Describe two problems faced by the Weimar Republic in 1923.",
+              "indicative_content": [
+                "January 1923 Franco-Belgian occupation of the Ruhr after missed reparations triggered passive resistance and production collapse.",
+                "Printing money to pay striking Ruhr workers caused hyperinflation; a loaf of bread hit 200 billion marks by November 1923, ruining savers.",
+                "November 1923 Munich Putsch saw Hitler, Ludendorff, and SA stormtroopers try to seize Bavaria amid extreme nationalist fury.",
+                "Communist revolts in Saxony and Thuringia plus separatist unrest in the Rhineland further threatened Weimar’s survival."
+              ],
+              "wagoll_paragraphs": [
+                "One severe problem was the Franco-Belgian occupation of the Ruhr and resulting hyperinflation. After Germany defaulted on reparations, 60,000 troops occupied Germany’s industrial heartland in January 1923; paying striking workers with newly printed paper marks collapsed the currency so a loaf of bread cost 200 billion marks by November, destroying middle-class savings.",
+                "A second problem was violent political extremism, peaking in Hitler’s Munich Putsch of November 1923. Backed by General Erich Ludendorff and armed SA men, Hitler attempted to overthrow Bavarian leaders; police crushed the march, yet his 1924 trial spread Nazi ideas nationwide."
+              ]
+            },
+            {
+              "q_id": "05",
+              "q_label": "Question 05 — In What Ways Were Lives Affected? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q5_in_what_ways_8m",
+              "stem": "In what ways were the lives of young people in Germany affected by Nazi control of schools and youth organisations between 1933 and 1945? Explain your answer.",
+              "indicative_content": [
+                "School indoctrination: 97% of teachers joined the Nazi Teachers’ League; Jewish and dissenting staff dismissed; rewritten textbooks.",
+                "Curriculum twisted to racial ideology and military prep: Eugenics in Biology, military History, Maths costing disabled care, tripled PE.",
+                "Exclusion of minorities: Jewish pupils humiliated in class before total expulsion from state schools after Kristallnacht in November 1938.",
+                "Hitler Youth and League of German Maidens reached eight million members after 1936–39 compulsion, replacing independent clubs.",
+                "Wartime shift and youth opposition: boys sent to flak guns and 1945 Volkssturm; bored youths formed Edelweiss Pirates and Swing Youth."
+              ],
+              "wagoll_paragraphs": [
+                "Inside classrooms, Nazi control reshaped daily learning into racial and military preparation. With 97 per cent of teachers enrolled in the Nazi Teachers’ League and Jewish or dissenting staff dismissed, every lesson served ideology. Biology taught racist eugenics and skull measurement, History blamed November Criminals for 1918 defeat, Maths calculated the cost of caring for disabled citizens, and physical education tripled to forge future soldiers. Experiences divided harshly by race: Jewish children endured public humiliation before total expulsion from state schools following Kristallnacht in November 1938.",
+                "Outside school, Nazi youth movements took over teenagers’ leisure time once rival religious and sports clubs were shut down. By 1939, compulsory laws drew eight million young people into the Hitler Youth for boys and League of German Maidens for girls. Boys drilled in map-reading, rifle shooting, and forced marches, while girls practised athletics, nursing, and future motherhood. Yet impact changed dramatically during the Second World War. Teenage boys were pushed into anti-aircraft flak units and the desperate 1945 Volkssturm, while resentment over rigid drills led working-class Edelweiss Pirates and middle-class Swing Youth into open defiance against regime authority."
+              ]
+            },
+            {
+              "q_id": "06",
+              "q_label": "Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)",
+              "rubric_key": "aqa_8145.p1a_q6_two_bullets_12m",
+              "stem": "Which of the following was the more important reason why the Nazi Party grew from 12 seats in 1928 to 230 seats in July 1932: the economic and political impact of the Great Depression (1929–32); Hitler’s personal appeal, Goebbels’s propaganda, and SA organisation. Explain your answer with reference to both bullet points.",
+              "stimulus_bullets": [
+                "the economic and political impact of the Great Depression (1929–32)",
+                "Hitler’s personal appeal, Goebbels’s propaganda, and SA organisation"
+              ],
+              "indicative_content": [
+                "Bullet 1: October 1929 Wall Street Crash recalled US loans; production dropped 40%, banks failed in 1931, and unemployment reached six million.",
+                "Bullet 1: Political breakdown from March 1930; Brüning cut welfare using 66 Article 48 decrees while KPD surged to 89 seats in July 1932.",
+                "Bullet 1: Desperate savers, northern farmers, and industrialists deserted moderate Weimar parties fearing economic ruin and Communism.",
+                "Bullet 2: Hitler’s charismatic speeches and flexible slogans like Work and Bread targeted specific grievances of farmers, workers, and middle classes.",
+                "Bullet 2: Goebbels’s modern campaigns included the 1932 Hitler Over Germany aeroplane tour, posters, rallies, and films.",
+                "Bullet 2 & interaction: 400,000 SA offered order and intimidated rivals; without Depression misery, Nazi slogans stayed stuck at 2.6% in 1928."
+              ],
+              "wagoll_paragraphs": [
+                "The Great Depression triggered by the October 1929 Wall Street Crash shattered the prosperity that had kept the Nazis on the fringes with just 2.6 per cent of votes in 1928. When American banks recalled short-term Dawes Plan loans, industrial output plunged over forty per cent, banks collapsed in July 1931, and unemployment reached six million. Political deadlock quickly deepened economic panic. After Hermann Müller’s grand coalition split in March 1930, Chancellor Heinrich Brüning bypassed the Reichstag with sixty-six Article 48 presidential decrees, cutting benefits and earning the nickname Hunger Chancellor. Desperate middle-class savers, indebted northern farmers, and fearful business leaders abandoned moderate parties, especially as Communist KPD strength surged to eighty-nine seats in July 1932.",
+                "Yet economic misery alone did not force Germans to pick Hitler instead of the Communists or traditional conservatives. Hitler’s personal appeal, Joseph Goebbels’s propaganda, and Ernst Röhm’s 400,000-strong SA converted crisis into mass ballots. Shifting away from rigid anti-capitalist points, Hitler delivered emotional speeches promising Work and Bread while blaming Versailles, Weimar politicians, Communists, and Jews. Goebbels modernised electioneering through vivid posters, mass rallies, radio, and the dramatic 1932 Hitler Over Germany aeroplane tour reaching fifty cities. Meanwhile, uniformed SA columns projected strength and discipline while violently disrupting Socialist and Communist meetings.",
+                "Both factors interacted constantly, yet they carried unequal weight. Hitler, Goebbels, and the SA had already developed their rallies, slogans, and structure before 1929, yet won only twelve Reichstag seats during Stresemann’s stable years. Therefore, the Great Depression was the more important root reason for Nazi electoral growth, because mass economic collapse and fear of Communism created the desperation that made millions receptive to Nazi propaganda."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_germany_mock_3",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 3: Control & Resistance, WWI Collapse, Racial Persecution & WWII Civilians",
+      "paper_html": "public/units/aqa_germany/aqa_germany_mock_3_paper.html",
+      "ms_html": "public/units/aqa_germany/aqa_germany_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_germany/aqa_germany_mock_3_markscheme.pdf",
+      "total_marks": 40,
+      "spag_marks": 0,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 40 marks (0 SPaG marks on Paper 1 Section A). Q01 assesses content differences only; Q02 assesses provenance only; Q03 evaluates convincingness using contextual knowledge only. Q04 uses AQA Levels of Response (NOT point-marked). Q06 requires analysing both printed bullets and their interaction.",
+      "sections": [
+        {
+          "heading": "Section A — Interpretations (Questions 01–03, 16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Interpretation A",
+              "provenance": "Former German Schoolteacher (1978 Interview) — Adapted from a 1978 oral-history interview with a retired German teacher who lived in Munich throughout the 1930s and Second World War.",
+              "excerpt": "“People abroad ask why we did not march against Hitler, but they forget the paralyzing fear of the Gestapo. One careless joke about rationing in a stairwell or baker’s queue could bring a midnight knock from secret police or a neighbour’s denunciation, sending your entire family to Dachau concentration camp.”"
+            },
+            {
+              "label": "Interpretation B",
+              "provenance": "Modern Historian of Nazi Germany (2021) — Adapted from a 2021 scholarly history of everyday consent and terror in the Third Reich using Gestapo case files and local diaries.",
+              "excerpt": "“Fear alone cannot explain compliance because the Gestapo had far fewer officers than legend suggests—relying heavily on voluntary denunciations from ordinary neighbours. Many Germans conformed before 1939 because Goebbels’s propaganda, full employment, restored national pride, and hatred of Communism won genuine approval, leaving courageous resisters isolated.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Interpretation Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q1_interp_diff_4m",
+              "stem": "How does Interpretation B differ from Interpretation A about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer based on what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Interpretation A attributes public silence mainly to “paralyzing fear” of the Gestapo arresting families into Dachau over a careless joke.",
+                "Interpretation B argues fear alone cannot explain compliance because the Gestapo actually employed far fewer officers than legend suggests.",
+                "B shifts responsibility toward ordinary citizens making voluntary denunciations, rather than solely secret police terror.",
+                "B adds genuine pre-1939 consent from Goebbels’s propaganda, full employment, national pride, and anti-Communism isolating resisters."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A argues most Germans stayed silent because of “paralyzing fear” of Gestapo terror, claiming a careless joke about rationing could trigger a midnight knock or denunciation sending a whole family to Dachau. By contrast, Interpretation B insists “fear alone cannot explain compliance,” explaining the Gestapo had far fewer officers than legend claims and relied on voluntary denunciations from ordinary neighbours. Unlike A’s picture of helpless terror, B highlights genuine pre-1939 approval built on Goebbels’s propaganda, full employment, restored national pride, and anti-Communism, which left courageous resisters isolated."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Reasons for Difference (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q2_interp_why_4m",
+              "stem": "Why might the authors of Interpretations A and B have a different interpretation about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer using Interpretations A and B and your contextual knowledge.",
+              "indicative_content": [
+                "Author A is a retired Munich teacher interviewed in 1978, recalling personal survival during the Nazi years.",
+                "A’s defensive purpose answers foreigners asking why Germans did not protest, after full post-war awareness of Nazi atrocities.",
+                "Author B is a 2021 historian with emotional distance and no personal reputation or guilt to protect.",
+                "B draws on archival Gestapo case files and contemporary local diaries exposing real staffing levels and citizen informing."
+              ],
+              "wagoll_paragraphs": [
+                "The authors differ because of personal involvement, audience, date, and evidence base. Author A was a retired Munich teacher interviewed in 1978, answering foreigners questioning why Germans failed to resist. Speaking decades after Nazi crimes were exposed, A had a natural human motive to defend past inaction by recalling fear rather than pre-war enthusiasm. By contrast, Author B is a 2021 historian with emotional distance and no personal guilt to justify, drawing on archival Gestapo case files and local 1930s diaries that uncovered widespread informing and everyday consent."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Which Is More Convincing? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q3_convincing_8m",
+              "stem": "Which interpretation gives the more convincing opinion about why most Germans did not openly oppose Nazi rule between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.",
+              "indicative_content": [
+                "Support A: SS ran concentration camps from Dachau in 1933; biased People’s Courts executed thousands for defeatism.",
+                "Support A: Brutal fate of open resisters — Sophie and Hans Scholl guillotined February 1943, Bonhoeffer hanged April 1945, 5,000 killed after July 1944 plot.",
+                "Support B: Gestapo had fewer than 30,000 officers for 65 million Germans, relying heavily on block wardens and voluntary denunciations.",
+                "Support B: Pre-war consent via cheap Volksempfänger radios in 70% of homes, Nuremberg rallies, 1936 Olympics, falling joblessness, and overturning Versailles.",
+                "Sustained verdict: B is more convincing because compliance combined terror, citizen informing, and genuine pre-war approval rather than terror alone."
+              ],
+              "wagoll_paragraphs": [
+                "Interpretation A convincingly captures the lethal danger facing anyone who challenged the regime openly, particularly during the Second World War. Himmler’s SS operated Dachau and later concentration camps from March 1933, while biased People’s Courts handed down thousands of death sentences for defeatist jokes or listening to foreign broadcasts. Open opposition carried terrifying consequences: White Rose students Sophie and Hans Scholl were guillotined in February 1943, pastor Dietrich Bonhoeffer was hanged in April 1945, and Gestapo reprisals killed roughly 5,000 suspects after Stauffenberg’s failed July 1944 bomb plot.",
+                "Yet Interpretation B is more convincing overall because terror functioned only alongside widespread cooperation and genuine pre-war approval. Detailed research shows the Gestapo employed fewer than 30,000 officers across sixty-five million citizens, relying heavily on ordinary neighbours volunteering denunciations and local block wardens monitoring stairwells. Equally, before 1939 Goebbels’s censorship, cheap Volksempfänger radios reaching seventy per cent of homes, spectacular Nuremberg rallies, and the 1936 Berlin Olympics blended with real appreciation for falling unemployment and tearing up Versailles restrictions. Because most Germans conformed through a potent mixture of consent, conformity, citizen informing, and escalating wartime terror rather than omnipresent secret police alone, Interpretation B offers the fuller, more accurate explanation."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section A — Knowledge & Evaluation (Questions 04–06, 24 Marks)",
+          "questions": [
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Describe Two Ways (4 Marks)",
+              "rubric_key": "aqa_8145.p1a_q4_describe_4m",
+              "stem": "Describe two ways in which the First World War weakened Imperial Germany by November 1918.",
+              "indicative_content": [
+                "Human and financial exhaustion: over two million soldiers killed, four million wounded, and national debt tripled to 150 billion marks.",
+                "Factory fuel shortages and battlefield defeat after the failed 1918 Spring Offensive shattered military morale.",
+                "British naval blockade starved the home front, causing over 400,000 civilian deaths from malnutrition and illness including the 1916–17 Turnip Winter.",
+                "October 1918 Kiel mutiny spread workers’ councils nationwide, forcing Kaiser Wilhelm II to abdicate on 9 November 1918."
+              ],
+              "wagoll_paragraphs": [
+                "One way was catastrophic military and financial exhaustion. Over two million German soldiers died and four million were wounded, while national debt tripled to 150 billion marks, leaving factories short of fuel and the army collapsing after the failed 1918 Spring Offensive.",
+                "A second way was home-front starvation caused by the British naval blockade. Over 400,000 civilians died from malnutrition and influenza following crises like the 1916–17 Turnip Winter, sparking the October 1918 Kiel mutiny, workers’ councils, and Kaiser Wilhelm II’s abdication on 9 November."
+              ]
+            },
+            {
+              "q_id": "05",
+              "q_label": "Question 05 — In What Ways Were Lives Affected? (8 Marks)",
+              "rubric_key": "aqa_8145.p1a_q5_in_what_ways_8m",
+              "stem": "In what ways were the lives of Jews and other persecuted minorities affected by Nazi racial policies between 1933 and 1945? Explain your answer.",
+              "indicative_content": [
+                "1933–39 non-Jewish minorities: 350,000 disabled people forcibly sterilised; 1939 Aktion T4 murdered over 70,000 disabled people until Bishop von Galen protested.",
+                "Roma, Sinti, gay men, and Jehovah’s Witnesses targeted as biological or social threats and sent to concentration camps.",
+                "1933–38 escalating persecution of Jews: April 1933 boycott, civil-service bans, 1935 Nuremberg Laws, and November 1938 Kristallnacht pogrom.",
+                "1939–41 wartime escalation: three million Polish Jews forced into walled ghettos like Warsaw; Einsatzgruppen shot over one million in USSR.",
+                "1942–45 Final Solution: Wannsee Conference organised deportations to Auschwitz-Birkenau and Treblinka; six million Jews murdered."
+              ],
+              "wagoll_paragraphs": [
+                "Between 1933 and 1939, Nazi racial policies stripped Jews and targeted minorities of legal rights, livelihoods, and bodily safety. Under eugenics laws, roughly 350,000 disabled Germans were forcibly sterilised, and from 1939 the Aktion T4 programme murdered over 70,000 disabled children and adults until Catholic Bishop Clemens von Galen’s sermons slowed the killings. Roma, Sinti, gay men, and Jehovah’s Witnesses faced police round-ups and concentration camps. Against Germany’s Jewish minority, persecution escalated steadily from the April 1933 shop boycott and professional bans to the September 1935 Nuremberg Laws revoking citizenship and banning intermarriage, culminating in Kristallnacht in November 1938, when over 250 synagogues burned, 30,000 Jewish men entered camps, and 10,000 children fled via the Kindertransport.",
+                "During the Second World War, persecution escalated dramatically into industrial genocide across occupied Europe. Conquest of Poland trapped three million Jews inside starving walled ghettos like Warsaw and Łódź, while invading the Soviet Union in June 1941 unleashed SS Einsatzgruppen mobile squads shooting over one million victims. Following Reinhard Heydrich’s January 1942 Wannsee Conference, railways transported Jews and Roma to extermination camps including Auschwitz-Birkenau and Treblinka, murdering six million Jews alongside millions of Roma, Poles, Soviet prisoners, and disabled victims."
+              ]
+            },
+            {
+              "q_id": "06",
+              "q_label": "Question 06 — Two-Bullet Evaluative Essay (12 Marks, 0 SPaG)",
+              "rubric_key": "aqa_8145.p1a_q6_two_bullets_12m",
+              "stem": "Which of the following had the greater impact on ordinary German civilians during the Second World War (1939–45): wartime rationing, Total War, and labour mobilisation; Allied bombing raids and the wartime refugee crisis. Explain your answer with reference to both bullet points.",
+              "stimulus_bullets": [
+                "wartime rationing, Total War, and labour mobilisation",
+                "Allied bombing raids and the wartime refugee crisis"
+              ],
+              "indicative_content": [
+                "Bullet 1: Ration cards for food, soap, coal, and clothing operated from 1939–45, cutting meat and coffee and fuelling a black market.",
+                "Bullet 1: February 1943 Total War decree closed non-essential shops, pushed shifts past 60 hours, and drew three million extra women into war plants.",
+                "Bullet 1: Albert Speer exploited over seven million forced foreign workers; teenage boys and old men conscripted into 1944–45 Volkssturm.",
+                "Bullet 2: RAF night and USAAF daylight raids destroyed 3.6 million homes, killing ~500,000 civilians in hubs like Hamburg July 1943 and Dresden February 1945.",
+                "Bullet 2: 1944–45 Soviet advance drove millions of eastern German refugees west through winter snow into bombed towns.",
+                "Interaction & verdict: Total War drained fire brigades while bombing wrecked supply lines; Bullet 2 had the greater shattering impact by physically destroying homes and lives."
+              ],
+              "wagoll_paragraphs": [
+                "Wartime rationing, Total War, and labour mobilisation reshaped everyday routines across Germany throughout all six years of conflict. From September 1939, strict ration cards limited meat, butter, coffee, soap, and coal, encouraging illegal black-market bartering even during early victories. After the catastrophic surrender at Stalingrad in February 1943, Joseph Goebbels’s Total War declaration closed non-essential shops, theatres, and hairdressers, stretched factory weeks beyond sixty hours, and pushed three million extra women into munitions factories and anti-aircraft units. Albert Speer’s war economy depended on over seven million brutalised forced foreign labourers, before desperate 1944–45 decrees conscripted teenage boys and elderly men into the ill-equipped Volkssturm militia.",
+                "By contrast, Allied strategic bombing and the eastern refugee crisis caused direct physical annihilation and total displacement across the war’s final years. RAF night area-bombing and USAAF daylight raids flattened industrial hubs from the Ruhr to Hamburg in July 1943, where firestorms killed roughly 40,000 people, and Dresden in February 1945. Overall, raids killed around 500,000 German civilians, destroyed 3.6 million homes, and forced millions into concrete bunkers or rural evacuations. Simultaneously, the Soviet Red Army’s 1944–45 advance drove millions of freezing eastern German refugees westward along clogged roads into already shattered cities.",
+                "Both pressures intensified one another catastrophically: Total War stripped firefighting, medical, and railway crews just as air raids peaked, while bombed tracks choked food distribution for rationed towns and starving refugees. Overall, although rationing and Total War steadily eroded daily living standards from 1939 onwards, Allied bombing and the refugee crisis had the greater shattering impact on ordinary civilians because they directly killed hundreds of thousands, erased entire neighbourhoods, and left Germany in physical ruin by May 1945."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

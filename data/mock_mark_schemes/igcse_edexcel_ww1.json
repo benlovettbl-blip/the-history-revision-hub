@@ -1,0 +1,294 @@
+{
+  "unit_id": "igcse_edexcel_ww1",
+  "board": "edexcel_4hi1",
+  "option_code": "4HI1/02 Opt A",
+  "unit_title": "The origins and course of the First World War, 1905–18",
+  "spec_boundary": "1905–1918",
+  "mocks": [
+    {
+      "id": "igcse_edexcel_ww1_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — 4HI1/02 Opt A1 (Road to War, 1905–1914)",
+      "paper_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_1_paper.html",
+      "ms_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_ww1/igcse_edexcel_ww1_mock_1_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Investigation Set A — Alliances, Naval Race, Sarajevo & the July Crisis (1905–1914)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Practice source: adapted viewpoint reflecting German official thinking, July 1914.",
+              "excerpt": "“Berlin urged Vienna to deal firmly with Serbian provocation before Russian armies grew too strong to stop. Germany promised loyal backing to its only dependable ally in a hostile Europe.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Practice source: adapted viewpoint of a British diplomat, August 1914.",
+              "excerpt": "“Germany handed Austria a blank cheque to crush Serbia, brushing aside British calls for a peace conference. By mobilising swiftly and striking Belgium, Berlin turned a Balkan murder into a continental war.”"
+            },
+            {
+              "label": "Extract C",
+              "provenance": "Practice extract: adapted interpretation for examination preparation.",
+              "excerpt": "“Before June 1914, Europe had weathered several diplomatic crises without general war. It took the shocking murder of Archduke Franz Ferdinand in Sarajevo to light the fuse, dragging Austria, Russia, Germany, France, and Britain rapidly down an unstoppable slope into disaster.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Describe Two Features (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_features_6m",
+              "stem": "Describe two features of the Bosnian Crisis of 1908–09.",
+              "indicative_content": [
+                "In October 1908 Austria-Hungary permanently annexed Bosnia and Herzegovina, exploiting weakness inside the Ottoman Empire.",
+                "Serbia reacted furiously because annexation blocked its aim of uniting South Slav peoples into a larger independent nation.",
+                "Russia opposed Vienna’s move in support of fellow Slav Serbia, raising fears of a wider Balkan conflict.",
+                "Germany stood firmly behind Austria-Hungary, intimidating Russia into backing down in March 1909.",
+                "Still weak after losing the 1905 Russo-Japanese War, Russia vowed to rearm and never accept another Balkan humiliation."
+              ],
+              "wagoll_paragraphs": [
+                "One key feature of the Bosnian Crisis was Austria-Hungary’s sudden annexation of Bosnia and Herzegovina in October 1908. Exploiting political upheaval inside the weakening Ottoman Empire, Vienna turned temporary occupation into permanent rule. This infuriated neighbouring Serbia, which dreamed of uniting South Slav peoples across Bosnia into one larger independent state, and prompted Russia to protest loudly in defence of fellow Slavs.",
+                "A second feature was Germany’s firm military backing for Austria-Hungary, which humiliated Russia and hardened Europe’s rival alliances. Still recovering from defeat against Japan in 1905 and domestic unrest, Tsar Nicholas II dared not fight both Austria and Germany. Russia backed down in March 1909, but bitterness pushed Russian leaders to modernise their army rapidly and swear never to yield again."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Cross-Reference Extent of Support (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_crossref_8m",
+              "stem": "How far does Source B support the evidence of Source A about Germany’s actions during the July Crisis of 1914? Explain your answer.",
+              "indicative_content": [
+                "Agreement: both confirm Germany actively promised firm support to Austria-Hungary against Serbia during July 1914.",
+                "Agreement: both show wider European rivalry and Russian military strength shaped Berlin’s escalation.",
+                "Difference: Source A frames Germany defensively as backing its only dependable ally amid a hostile Europe.",
+                "Difference: Source B blames Germany directly for handing Austria a blank cheque, rejecting British peace talks, and invading neutral Belgium.",
+                "Provenance explains tension: German official justification versus a British diplomat defending British entry in August 1914."
+              ],
+              "wagoll_paragraphs": [
+                "Source B partly supports Source A over the basic fact of German action, yet strongly disagrees over Germany’s motives and blame. Both sources agree that Berlin actively backed Austria-Hungary against Serbia in July 1914. Source A reports Germany “promised loyal backing”, matching Source B’s statement that Germany “handed Austria a blank cheque to crush Serbia”. Both also show that decisions taken during the July Crisis pushed a Balkan dispute towards a wider European conflict.",
+                "However, the two accounts judge Germany’s behaviour in completely opposite ways. Source A portrays Berlin defensively, claiming it urged firm action before “Russian armies grew too strong” and stood loyally beside “its only dependable ally in a hostile Europe”. By contrast, Source B blames Germany outright for aggression, accusing Berlin of “brushing aside British calls for a peace conference”, mobilising rapidly, and invading Belgium to turn a murder into a “continental war”. That clash reflects clear authorship and purpose. German official thinking aimed to justify alliance loyalty and fear of encirclement, whereas a British diplomat in August 1914 sought to pin war guilt on Germany for wrecking diplomacy and violating Belgian neutrality. Overall, Source B confirms German backing occurred but firmly rejects Source A’s defensive excuse."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Evaluate Interpretation (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_interp_16m",
+              "stem": "Extract C suggests that the assassination at Sarajevo in June 1914 was the main cause of the First World War. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.",
+              "stimulus_bullets": [
+                "Source A: German defence of supporting Austria-Hungary",
+                "Source B: British diplomat blaming Germany’s blank cheque and Belgium invasion"
+              ],
+              "indicative_content": [
+                "Support Extract C: on 28 June 1914 Gavrilo Princip of the Black Hand shot Archduke Franz Ferdinand, giving Austria a pretext to strike Serbia after earlier crises had stayed peaceful.",
+                "Challenge via Source A: reveals pre-existing fear of encirclement and growing Russian armies pushing Berlin to act before the balance tilted.",
+                "Challenge via Source B: emphasises July Crisis decisions—the blank cheque, rejected British peace conference, swift mobilisation, and Belgian invasion.",
+                "Challenge via long-term alliances: Triple Alliance versus Triple Entente turned a Balkan quarrel into a five-power European chain reaction.",
+                "Challenge via militarism and imperial tension: Anglo-German naval race, rigid Schlieffen Plan timetable, Moroccan crises of 1905 and 1911, and Balkan Wars.",
+                "Verdict: Sarajevo was the immediate spark, while alliances, military plans, and July Crisis choices were the main underlying causes."
+              ],
+              "wagoll_paragraphs": [
+                "Extract C rightly identifies the Sarajevo assassination as the immediate spark that pushed Europe into general war in summer 1914. However, calling the murder itself the main cause overlooks the deeper alliance blocs, military timetables, and deliberate July Crisis decisions that transformed one shooting into a world conflict.",
+                "Some evidence supports Extract C’s case. On 28 June 1914, Gavrilo Princip, a Bosnian Serb nationalist linked to the Black Hand, assassinated Archduke Franz Ferdinand, heir to the Austro-Hungarian throne. Earlier flashpoints including the Moroccan crises of 1905 and 1911 and the Bosnian Crisis had passed without continent-wide fighting. Murdering a royal heir handed Vienna the clear pretext it wanted to crush Serbian nationalism once and for all, setting off the final chain of ultimatums and mobilisations.",
+                "Even so, Sources A and B reveal that government choices during July mattered far more than the shooting alone. Source A highlights German anxiety over encirclement and rising “Russian armies”, explaining why Berlin pressed Vienna to strike quickly before Germany’s military advantage disappeared. Source B takes that criticism further, arguing Berlin’s “blank cheque” emboldened Austria, while rejecting Sir Edward Grey’s peace conference and invading neutral Belgium dragged Britain into a “continental war”. Without great powers actively risking escalation, Sarajevo could have remained a regional Balkan clash.",
+                "Own knowledge exposes the long-term powder keg built over the preceding decade. Europe stood split between two suspicious blocs: the Triple Alliance of Germany, Austria-Hungary, and Italy facing the Triple Entente of Britain, France, and Russia. Meanwhile, Kaiser Wilhelm II’s naval race with Britain poisoned trust through Dreadnought construction and colonial clashes in Morocco. Above all, rigid mobilisation plans removed diplomatic breathing space. Germany’s Schlieffen Plan assumed war with Russia meant attacking France immediately through Belgium to avoid fighting on two fronts. Once Russia mobilised to defend Serbia, Germany activated that timetable automatically, guaranteeing Britain declared war on 4 August 1914 under the 1839 Treaty of London.",
+                "Overall, I largely disagree with Extract C. Sarajevo acted as the vital short-term fuse, lighting a crisis that finally ended fragile peace. Yet the main causes lay deeper: suspicious alliance blocs, aggressive militarism, rigid plans like the Schlieffen Plan, and calculated decisions taken in Berlin, Vienna, and St Petersburg shown in Sources A and B."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_ww1_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — 4HI1/02 Opt A1 (Stalemate & War on Land and Sea)",
+      "paper_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_2_paper.html",
+      "ms_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_ww1/igcse_edexcel_ww1_mock_2_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Investigation Set B — Schlieffen Plan, Trench Warfare & the War at Sea (1914–1918)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Practice source: adapted viewpoint of a British shipping official, spring 1917.",
+              "excerpt": "“In early 1917, unrestricted U-boat attacks sank merchant ships faster than shipyards could replace them. Britain held barely six weeks of wheat in reserve, staring quietly at starvation.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Practice source: adapted viewpoint of a Royal Navy officer, early 1918.",
+              "excerpt": "“Once cargo steamers sailed together inside escorted convoys, U-boat captains could no longer pick off lonely targets easily. Destroyers dropped depth charges while food shipments reached British ports safely again.”"
+            },
+            {
+              "label": "Extract C",
+              "provenance": "Practice extract: adapted interpretation for examination preparation.",
+              "excerpt": "“Germany’s gamble on unrestricted U-boat warfare in February 1917 brought Britain closer to defeat than any land battle. Merchant ships disappeared faster than shipyards could build replacements, food stocks dwindled sharply, and defeat at sea seemed only weeks away.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Describe Two Features (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_features_6m",
+              "stem": "Describe two features of trench warfare on the Western Front between 1914 and 1917.",
+              "indicative_content": [
+                "Deep multi-line trench network ran from the Belgian coast to the Swiss border after the 1914 Race to the Sea.",
+                "Front-line trenches sat behind barbed wire and machine-gun posts facing No Man’s Land, linked by zig-zag fire bays.",
+                "Support and reserve trenches connected via communication trenches enabled reinforcements and supplies to move forward safely.",
+                "Harsh daily living conditions included waterlogged mud, trench foot, rats, lice carrying trench fever, and spoiled rations.",
+                "Constant industrial danger from artillery shells, snipers, and poison gas killed or wounded troops even between major offensives."
+              ],
+              "wagoll_paragraphs": [
+                "One key feature of trench warfare was the layered defensive system running from the Belgian coast to the Swiss border. Following the 1914 Race to the Sea, both sides dug front-line trenches protected by thick coils of barbed wire, deep dugouts, and interlocking machine-gun nests facing No Man’s Land. Zig-zag fire bays limited blast damage from enemy shells, while support and reserve trenches linked by communication trenches allowed commanders to feed fresh troops and ammunition forward.",
+                "A second feature was harsh everyday living conditions paired with relentless industrial danger. Soldiers waded through freezing mud that rotted feet into trench foot, endured swarms of rats and lice spreading trench fever, and lived under constant fear of heavy artillery barrages, hidden snipers, and poison gas attacks introduced at Ypres in 1915."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Cross-Reference Extent of Support (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_crossref_8m",
+              "stem": "How far does Source B support the evidence of Source A about the Allied response to German U-boats at sea in 1917–18? Explain your answer.",
+              "indicative_content": [
+                "Difference in outcome: Source A depicts imminent catastrophe in spring 1917 with six weeks of wheat left and shipping losses beating shipbuilding.",
+                "Difference in outcome: Source B depicts successful Allied recovery by early 1918 through escorted convoys, depth charges, and safe food deliveries.",
+                "Indirect agreement: Source B admits U-boats could no longer pick off lonely targets easily, confirming the severe earlier danger described in Source A.",
+                "Provenance and timing explain contrast: April 1917 peak crisis warning versus 1918 naval officer reporting after Lloyd George backed convoys.",
+                "Balanced verdict: supports the reality of the initial threat, yet strongly contradicts any suggestion that defeat remained unstoppable."
+              ],
+              "wagoll_paragraphs": [
+                "Source B strongly contrasts with Source A regarding the outcome of the U-boat war, even though it indirectly confirms the seriousness of the early crisis. Writing in spring 1917, Source A paints Britain on the brink of collapse, warning unrestricted U-boats sank ships “faster than shipyards could replace them” while grain reserves fell to “barely six weeks of wheat”, leaving Britain facing “starvation”. By contrast, Source B shows Allied tactics defeating that danger by early 1918, reporting that escorted “convoys” and destroyer “depth charges” ensured food reached “British ports safely again”.",
+                "Still, there is clear underlying agreement about how dangerous lone merchant sailing had been. When Source B observes that U-boats “could no longer pick off lonely targets easily”, it verifies that German submarines had previously caused devastating losses just as Source A warns. Their differing tone reflects both timing and author role. A shipping official wrote at the peak crisis of spring 1917 before convoys began, whereas a Royal Navy officer wrote in 1918 after Prime Minister Lloyd George forced the Admiralty to adopt escorted convoys in May 1917. Overall, Source B supports Source A on the initial threat but shows Britain overcame it decisively."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Evaluate Interpretation (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_interp_16m",
+              "stem": "Extract C suggests that Germany’s U-boat campaign in 1917 nearly forced Britain to surrender through starvation. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.",
+              "stimulus_bullets": [
+                "Source A: British shipping official warning about wheat reserves in spring 1917",
+                "Source B: Royal Navy officer describing convoys and depth charges in 1918"
+              ],
+              "indicative_content": [
+                "Support Extract C via Source A: spring 1917 warnings of six weeks of wheat and losses beating shipyard replacements.",
+                "Support via own knowledge: in April 1917 U-boats sank over 850,000 tons of Allied and neutral shipping, causing real Cabinet panic.",
+                "Challenge via Source B: escorted convoys and destroyer depth charges sharply lowered losses and restored safe Atlantic food arrivals by early 1918.",
+                "Challenge via home-front measures: compulsory food rationing in 1918, ploughing extra farmland for wheat and potatoes, and North Sea mine barrages.",
+                "Challenge via strategic backfire: unrestricted U-boat warfare helped trigger US entry in April 1917, bringing American destroyers, shipbuilders, and loans.",
+                "Verdict: partly agree about the brief April 1917 crisis, but reject that U-boats kept Britain close to surrender across 1917–18."
+              ],
+              "wagoll_paragraphs": [
+                "Extract C captures the genuine alarm inside the British government during spring 1917. For a brief period, Germany’s return to unrestricted U-boat warfare threatened Britain’s lifelines at sea severely. However, claiming Britain stood near surrender across the whole campaign ignores how rapidly convoys, home-front adaptation, and American intervention reversed Germany’s gamble.",
+                "Source A strongly reinforces Extract C’s warning about early 1917. Writing as a shipping official during the peak crisis, the author reports submarines sinking merchant steamers “faster than shipyards could replace them” and leaving “barely six weeks of wheat in reserve, staring quietly at starvation”. Own knowledge matches that panic completely. After Germany resumed unrestricted attacks in February 1917, U-boats sank over 850,000 tons of Allied and neutral shipping in April alone. Because Britain imported roughly sixty per cent of its food, leaders briefly feared the nation could be starved out of the war before autumn harvests arrived.",
+                "Yet Source B directly undermines Extract C’s suggestion that Britain remained only weeks from defeat. By early 1918, the Royal Navy officer describes cargo ships sailing safely together inside escorted “convoys” where U-boats could no longer ambush “lonely targets easily”, while destroyers launched “depth charges” to drive attackers beneath the surface. Once Prime Minister Lloyd George overcame Admiralty reluctance and ordered systematic convoys from May 1917, merchant losses plunged dramatically and food reached “British ports safely again”.",
+                "Own historical knowledge reveals two further reasons Germany’s gamble failed disastrously. First, Britain protected domestic supplies through the Defence of the Realm Act, ordering farmers to plough extra pastureland for grain and potatoes and introducing compulsory rationing of meat, sugar, and butter in early 1918, alongside extensive minefields across the Dover Strait to trap submarines. Second, sinking American-bound vessels helped push President Woodrow Wilson into war in April 1917. Rather than knocking Britain out, the U-boat offensive handed the Allies fresh American destroyers, vast shipyard capacity, and financial loans that broke Germany’s blockade effort permanently.",
+                "Overall, I only partly agree with Extract C. In April 1917, the submarine campaign created a genuine survival crisis accurately echoed in Source A. Looking across 1917 and 1918 as a whole, though, the escorted convoys described in Source B, backed by rationing and US entry, defeated starvation and turned Germany’s gamble into a costly strategic defeat."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_ww1_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — 4HI1/02 Opt A1 (Home Front, 1917 & German Defeat)",
+      "paper_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_3_paper.html",
+      "ms_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_ww1/igcse_edexcel_ww1_mock_3_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Investigation Set C — German Home Front, 1917 Turning Points & Armistice (1916–1918)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Practice source: adapted viewpoint of a German army officer, September 1918.",
+              "excerpt": "“Fresh American troops arrive by the hundred thousand every month, backed by tanks, planes, and endless shells. Our worn-out soldiers cannot hold shattered lines much longer against this tide.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Practice source: adapted viewpoint of a German civilian diary entry, November 1918.",
+              "excerpt": "“During the Turnip Winter, children fainted in classrooms while queues for grey bread turned bitter and angry. By autumn 1918, starving workers and mutinous sailors simply refused to suffer any more.”"
+            },
+            {
+              "label": "Extract C",
+              "provenance": "Practice extract: adapted interpretation for examination preparation.",
+              "excerpt": "“Before 1917, neither side looked strong enough to break the Western Front deadlock. America’s declaration of war changed everything overnight, pouring fresh soldiers, money, and confidence into the Allied cause until Germany was simply overwhelmed.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Describe Two Features (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_features_6m",
+              "stem": "Describe two features of the Kiel Mutiny and German Revolution of October–November 1918.",
+              "indicative_content": [
+                "In late October 1918 naval commanders ordered the High Seas Fleet at Kiel out for one final desperate clash against Britain.",
+                "Exhausted sailors refused to light ship boilers, disobeyed officers, took over vessels, and raised red revolutionary flags.",
+                "Rebellion spread swiftly through northern ports and major cities including Hamburg, Munich, and Berlin.",
+                "Workers and soldiers formed revolutionary councils demanding an immediate end to fighting and political reform.",
+                "Losing army backing and fearing a Russian-style revolution, Kaiser Wilhelm II abdicated on 9 November 1918 ahead of the Armistice."
+              ],
+              "wagoll_paragraphs": [
+                "One key feature was sailors at Kiel refusing suicidal orders in late October 1918. Knowing Germany faced imminent defeat, naval commanders ordered the High Seas Fleet to sail out for one last glory battle against the Royal Navy. Angry sailors refused to light the boilers, arrested officers, seized warships, and raised red flags rather than throw away their lives needlessly.",
+                "A second feature was the rapid spread of revolution across Germany, toppling the monarchy. Sympathetic workers and soldiers established councils in ports and cities including Hamburg, Munich, and Berlin, calling mass strikes for peace. With the army refusing to crush unrest and leaders fearing a Bolshevik-style uprising, Kaiser Wilhelm II abdicated and fled to the Netherlands on 9 November 1918, clearing the path for the Armistice two days later."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Cross-Reference Extent of Support (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_crossref_8m",
+              "stem": "How far does Source B support the evidence of Source A about why Germany lost the First World War in 1918? Explain your answer.",
+              "indicative_content": [
+                "Agreement: both portray Germany as utterly exhausted and unable to keep fighting by autumn 1918.",
+                "Difference in cause: Source A emphasises battlefield defeat driven by fresh US troops, tanks, aircraft, and endless Allied artillery shells.",
+                "Difference in cause: Source B emphasises home-front collapse since the Turnip Winter, bread queues, starving workers, and mutinous sailors.",
+                "Provenance explains divergence: frontline army officer witnesses Allied military superiority directly, whereas civilian diarist endures blockade hunger and domestic revolt.",
+                "Balanced extent judgement: partial complementary support—different explanations, yet both reveal simultaneous collapse breaking Germany."
+              ],
+              "wagoll_paragraphs": [
+                "Source B offers partial, complementary support to Source A rather than direct agreement over one single cause. Both sources clearly agree that Germany had reached breaking point by autumn 1918 and lacked the strength to carry on fighting. Source A admits “worn-out soldiers cannot hold shattered lines much longer”, matching Source B’s conclusion that starving workers and mutinous sailors “simply refused to suffer any more”.",
+                "However, the two writers blame very different pressures for that defeat. Source A concentrates strictly on the battlefield, pointing to “fresh American troops” arriving monthly alongside “tanks, planes, and endless shells”. By contrast, Source B attributes collapse to the home front, recalling children fainting during the “Turnip Winter”, angry “queues for grey bread”, and domestic revolt. Those contrasting explanations grow naturally from provenance and daily experience. A frontline officer in September 1918 faced fresh Allied firepower directly, whereas a German civilian in November endured the Royal Navy blockade through empty larders and street unrest. Overall, Source B supports Source A’s picture of total exhaustion but highlights a different, equally vital cause behind defeat."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Evaluate Interpretation (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_interp_16m",
+              "stem": "Extract C suggests that the entry of the USA in April 1917 was the single decisive reason Germany was defeated in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.",
+              "stimulus_bullets": [
+                "Source A: German officer describing American troops and Allied weapons",
+                "Source B: German civilian describing hunger and mutiny"
+              ],
+              "indicative_content": [
+                "Support Extract C and Source A: US entry after unrestricted U-boat attacks and Zimmermann Telegram brought vital loans, morale, and roughly 250,000 fresh troops monthly by summer 1918.",
+                "Challenge via Source B: Britain’s naval blockade cut food, fertiliser, and medicine, producing the 1916–17 Turnip Winter, mass civilian suffering, strikes, and Kiel Mutiny.",
+                "Challenge via German mistakes: Ludendorff’s 1918 Spring Offensive after Brest-Litovsk outran supply lines, burning Germany’s best stormtroopers.",
+                "Challenge via Allied military evolution: under Marshal Foch’s unified command, the Hundred Days combined tanks, aircraft, creeping barrages, and British, French, Dominion, and US forces.",
+                "Challenge via ally collapse: Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered in autumn 1918, leaving Germany isolated.",
+                "Verdict: partly agree—US entry sealed defeat, yet naval blockade, home-front revolution, failed German strategy, and Allied tactics worked together."
+              ],
+              "wagoll_paragraphs": [
+                "Extract C puts forward a strong case that American entry finally broke the Western Front deadlock and tipped victory towards the Allies. Even so, calling US intervention the single decisive reason exaggerates one factor and ignores Britain’s strangling naval blockade, Germany’s failed 1918 gamble, and improved Allied combined-arms warfare.",
+                "Solid evidence backs Extract C and Source A. Germany’s unrestricted U-boat campaign and the Zimmermann Telegram pushed President Woodrow Wilson into war in April 1917. American credit kept Britain and France financially solvent, while by summer 1918 roughly 250,000 fresh US troops landed in France each month. Source A proves how severely that reinforcement shattered German morale, describing “worn-out soldiers” overwhelmed by “this tide” of American manpower alongside “tanks, planes, and endless shells”. Knowing Allied strength would only grow convinced German generals like Ludendorff they could no longer win.",
+                "However, Source B proves Germany was crumbling internally long before American troops fought decisively in autumn 1918. Britain’s distant naval blockade choked imports of grain, meat, fertiliser, and medicines, turning the 1916–17 “Turnip Winter” into a disaster where children fainted in schools and hundreds of thousands of civilians died from malnutrition and disease. That enduring deprivation fuelled bitter strikes and ultimately the Kiel Mutiny of late October 1918, forcing Kaiser Wilhelm II to abdicate on 9 November and denying the army any domestic will to fight on.",
+                "Own knowledge highlights two further decisive pressures. First, after Russia exited via the Treaty of Brest-Litovsk in March 1918, General Ludendorff launched the Spring Offensive to beat the Allies before American armies arrived fully. Initial breakthroughs outran artillery and food supplies, exhausting Germany’s finest stormtroopers and leaving an exposed line. Second, under Marshal Foch’s unified command, Allied forces countered during the Hundred Days using well-coordinated tanks, reconnaissance aircraft, creeping artillery barrages, and British, French, Dominion, and US troops fighting together. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered, leaving Germany completely alone.",
+                "Overall, I only partly agree with Extract C. American entry delivered irreplaceable loans, confidence, and fresh troops that sealed the outcome, as Source A shows. Yet Germany did not lose through one single cause: the naval blockade and home-front collapse described in Source B, Ludendorff’s exhausted offensive, and superior Allied tactics combined to force the Armistice."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

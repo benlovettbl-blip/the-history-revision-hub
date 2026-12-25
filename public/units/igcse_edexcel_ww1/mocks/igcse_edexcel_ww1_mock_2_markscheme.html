@@ -1,124 +1,514 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 2 — 4HI1/02 Opt A1 (Stalemate &amp; War on Land and Sea) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #475569; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #475569; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #475569; border-bottom: 1.5px solid #475569; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #475569; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #475569; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #475569; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #475569; background: #f1f5f9; border: 1px dashed #475569; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #475569; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #475569; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #475569; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #475569; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #475569; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_ww1">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 2 — 4HI1/02 Opt A1 (Stalemate &amp; War on Land and Sea) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option A1 (2027–2029)</div>
-    <h1>Mock 2 — 4HI1/02 Opt A1 (Stalemate &amp; War on Land and Sea) — Mark Scheme</h1>
-    <p>The origins and course of the First World War, 1905–18 &bull; Pearson Edexcel 4HI1/02 Opt A1 (Paper 2 Section A Investigation) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt A1 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + (c) 16m Compulsory Investigation = 30 Marks.</li>
-        <li>All three parts (a), (b), and (c) are compulsory.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Investigation Set B: Schlieffen Plan, Trench Warfare &amp; the War at Sea (1914–1918)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; Describe two features of trench warfare on the Western Front between 1914 and 1917.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Describe Two Features [6 marks • AO1 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple, generalised comments identifying one or two features with very limited factual detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Describes one feature with accurate supporting detail, or names two features with thin description.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Describes two distinct features with accurate, relevant historical detail for each.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two clearly distinct features thoroughly described with precise dates, names, or terms tightly focused on the question.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: Describing only one feature is capped at Level 2 (max 3/6). Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major feature was the multi-line defensive trench system stretching from the Belgian coast to Switzerland. Front-line trenches, protected by barbed wire and machine-gun nests, sat behind zig-zag fire bays facing No Man’s Land, backed up by support and reserve trenches linked by communication trenches so defenders could rush in fresh troops during attacks.</p>
-      <p>A second feature was harsh, miserable everyday living conditions alongside constant industrial danger. Soldiers endured deep mud, icy rainwater causing trench foot, swarms of rats, and lice carrying trench fever, all while fearing sudden artillery barrages, sniper bullets, and poison gas attacks that killed and maimed thousands even outside major battles.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; How far does Source B support the evidence of Source A about the Allied response to German U-boats at sea in 1917–18? Explain your answer.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Cross-Reference Extent of Support [8 marks • AO3 • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple comments or separate summaries of Sources A and B with little direct comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies similarity or difference (not both) using surface details or brief quotes from Sources A and B.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Cross-references Sources A and B to explain both agreement and difference using direct textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Sustained cross-referencing evaluating both agreement and difference, considering provenance or emphasis where relevant, to reach a clear judgement on extent of support.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Must examine BOTH agreement and difference to enter Level 3+. Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Source B contrasts strongly with Source A because the two sources describe different stages of the war at sea. Source A presents the U-boat crisis as near-catastrophic in spring 1917, warning ships sank faster than replacements and Britain had &quot;barely six weeks of wheat&quot;, facing &quot;starvation&quot;. By contrast, Source B presents Allied mastery over the threat by early 1918, reporting that escorted &quot;convoys&quot; and &quot;depth charges&quot; kept food shipments reaching &quot;British ports safely again&quot;.</p>
-      <p>However, Source B indirectly supports Source A on the seriousness of the original danger. Saying U-boats &quot;could no longer pick off lonely targets easily&quot; confirms they had previously been sinking lone merchant vessels at a frightening rate, matching Source A’s account of early 1917 losses. The shift reflects both timing and author perspective: a shipping official wrote during the darkest month of April 1917, while a naval officer wrote in 1918 after Lloyd George backed the convoy system. Overall, Source B confirms the early threat existed but shows it was overcome rather than fatal.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c) &bull; Extract C suggests that Germany’s U-boat campaign in 1917 nearly forced Britain to surrender through starvation. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c) Evaluate Interpretation [16 marks • AO3 10m + AO4 6m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised comments paraphrasing Extract C or the sources with minimal own knowledge.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Uses Extract C and/or Sources A and B at a basic level to agree or disagree, with descriptive own knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments for and against Extract C’s interpretation using Sources A and B alongside accurate own knowledge; attempts a judgement.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained evaluation testing Extract C directly against Sources A and B and precise own knowledge, weighing differences and limitations to reach a justified judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Must use Extract C, Sources A and B, and own contextual knowledge. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Extract C makes a strong point about how dangerous spring 1917 felt for Britain. In the short term, unrestricted U-boat attacks really did threaten British food supplies. However, claiming defeat was nearly inevitable ignores how quickly Britain adapted through convoys, rationing, and American help.</p>
-      <p>Source A directly backs Extract C’s warning about early 1917. Writing during the crisis, the British shipping official stresses that U-boats sank ships &quot;faster than shipyards could replace them&quot; and warns Britain had &quot;barely six weeks of wheat in reserve, staring quietly at starvation&quot;. Own knowledge matches this alarm: in April 1917 alone, U-boats sank over 850,000 tons of Allied and neutral shipping, triggering real fear inside the British government.</p>
-      <p>Yet Source B clearly challenges the idea that U-boats kept Britain close to surrender. By early 1918, the Royal Navy officer explains that sailing cargo ships inside escorted &quot;convoys&quot; stopped submarines picking off &quot;lonely targets easily&quot;, while destroyers using &quot;depth charges&quot; drove attackers away and let food arrive &quot;safely again&quot;. Once Prime Minister Lloyd George insisted on the convoy system from May 1917, shipping losses dropped sharply.</p>
-      <p>Own knowledge shows two further reasons Germany’s gamble backfired badly. First, unrestricted U-boat attacks helped pull the USA into the war in April 1917, adding fresh American destroyers, shipbuilding capacity, and huge loans to protect Atlantic trade. Second, Britain protected supplies at home through compulsory rationing in 1918, encouraging farmers to plough extra land for potatoes and grain, and laying mines to restrict U-boat routes through the North Sea.</p>
-      <p>Overall, I only partly agree with Extract C. In April 1917, the U-boat threat created a terrifying crisis, just as Source A shows. Across 1917–18 as a whole, though, Britain’s convoy system shown in Source B, alongside home rationing and American entry, turned Germany’s gamble into a major strategic failure.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_ww1&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 2 — 4HI1/02 Opt A1 (Stalemate &amp; War on Land and Sea) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The origins and course of the First World War, 1905–18 &bull; Boundary: 1905–1918</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/02 Opt A</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Investigation Set B — Schlieffen Plan, Trench Warfare &amp; the War at Sea (1914–1918)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Practice source: adapted viewpoint of a British shipping official, spring 1917.</span></div>
+          
+          <div class="ms-src-text">“In early 1917, unrestricted U-boat attacks sank merchant ships faster than shipyards could replace them. Britain held barely six weeks of wheat in reserve, staring quietly at starvation.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Practice source: adapted viewpoint of a Royal Navy officer, early 1918.</span></div>
+          
+          <div class="ms-src-text">“Once cargo steamers sailed together inside escorted convoys, U-boat captains could no longer pick off lonely targets easily. Destroyers dropped depth charges while food shipments reached British ports safely again.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Extract C <span class="ms-src-prov">&mdash; Practice extract: adapted interpretation for examination preparation.</span></div>
+          
+          <div class="ms-src-text">“Germany’s gamble on unrestricted U-boat warfare in February 1917 brought Britain closer to defeat than any land battle. Merchant ships disappeared faster than shipyards could build replacements, food stocks dwindled sharply, and defeat at sea seemed only weeks away.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="a" data-rubric-key="edexcel_4hi1.p2a_features_6m">
+      <div class="q-header">
+        <h2>Part (a) — Describe Two Features (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe two features of trench warfare on the Western Front between 1914 and 1917.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Describe Two Features Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple general statements about the topic.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Describes two features with limited detail, or develops only one feature (cap 3/6).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Clearly explains TWO distinct features backed by accurate contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Describing only one feature caps responses at 3/6.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Deep multi-line trench network ran from the Belgian coast to the Swiss border after the 1914 Race to the Sea.</li>
+            <li>Front-line trenches sat behind barbed wire and machine-gun posts facing No Man’s Land, linked by zig-zag fire bays.</li>
+            <li>Support and reserve trenches connected via communication trenches enabled reinforcements and supplies to move forward safely.</li>
+            <li>Harsh daily living conditions included waterlogged mud, trench foot, rats, lice carrying trench fever, and spoiled rations.</li>
+            <li>Constant industrial danger from artillery shells, snipers, and poison gas killed or wounded troops even between major offensives.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_features_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">129 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key feature of trench warfare was the layered defensive system running from the Belgian coast to the Swiss border. Following the 1914 Race to the Sea, both sides dug front-line trenches protected by thick coils of barbed wire, deep dugouts, and interlocking machine-gun nests facing No Man’s Land. Zig-zag fire bays limited blast damage from enemy shells, while support and reserve trenches linked by communication trenches allowed commanders to feed fresh troops and ammunition forward.</p>
+            <p>A second feature was harsh everyday living conditions paired with relentless industrial danger. Soldiers waded through freezing mud that rotted feet into trench foot, endured swarms of rats and lice spreading trench fever, and lived under constant fear of heavy artillery barrages, hidden snipers, and poison gas attacks introduced at Ypres in 1915.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="edexcel_4hi1.p2a_crossref_8m">
+      <div class="q-header">
+        <h2>Part (b) — Cross-Reference Extent of Support (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How far does Source B support the evidence of Source A about the Allied response to German U-boats at sea in 1917–18? Explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Cross-Reference Sources Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Summarises sources separately without cross-referencing.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Compares sources on agreement or difference with partial support for extent judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Cross-references both explicit agreement AND difference to evaluate extent of support with precise source detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must explicitly identify BOTH agreement and difference to access 5+ marks.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Difference in outcome: Source A depicts imminent catastrophe in spring 1917 with six weeks of wheat left and shipping losses beating shipbuilding.</li>
+            <li>Difference in outcome: Source B depicts successful Allied recovery by early 1918 through escorted convoys, depth charges, and safe food deliveries.</li>
+            <li>Indirect agreement: Source B admits U-boats could no longer pick off lonely targets easily, confirming the severe earlier danger described in Source A.</li>
+            <li>Provenance and timing explain contrast: April 1917 peak crisis warning versus 1918 naval officer reporting after Lloyd George backed convoys.</li>
+            <li>Balanced verdict: supports the reality of the initial threat, yet strongly contradicts any suggestion that defeat remained unstoppable.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_crossref_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">196 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B strongly contrasts with Source A regarding the outcome of the U-boat war, even though it indirectly confirms the seriousness of the early crisis. Writing in spring 1917, Source A paints Britain on the brink of collapse, warning unrestricted U-boats sank ships “faster than shipyards could replace them” while grain reserves fell to “barely six weeks of wheat”, leaving Britain facing “starvation”. By contrast, Source B shows Allied tactics defeating that danger by early 1918, reporting that escorted “convoys” and destroyer “depth charges” ensured food reached “British ports safely again”.</p>
+            <p>Still, there is clear underlying agreement about how dangerous lone merchant sailing had been. When Source B observes that U-boats “could no longer pick off lonely targets easily”, it verifies that German submarines had previously caused devastating losses just as Source A warns. Their differing tone reflects both timing and author role. A shipping official wrote at the peak crisis of spring 1917 before convoys began, whereas a Royal Navy officer wrote in 1918 after Prime Minister Lloyd George forced the Admiralty to adopt escorted convoys in May 1917. Overall, Source B supports Source A on the initial threat but shows Britain overcame it decisively.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="c" data-rubric-key="edexcel_4hi1.p2a_interp_16m">
+      <div class="q-header">
+        <h2>Part (c) — Evaluate Interpretation (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO3: 10 marks • AO4: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Extract C suggests that Germany’s U-boat campaign in 1917 nearly forced Britain to surrender through starvation. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Source A: British shipping official warning about wheat reserves in spring 1917 &bull; Source B: Royal Navy officer describing convoys and depth charges in 1918 <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Evaluate Interpretation Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Paraphrases extract with limited context.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Uses sources or context unevenly with simple judgement.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates interpretation using sources and contextual knowledge clearly.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained evaluation integrating provided sources and precise context for a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Integrate sources, extract, and contextual knowledge directly.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Support Extract C via Source A: spring 1917 warnings of six weeks of wheat and losses beating shipyard replacements.</li>
+            <li>Support via own knowledge: in April 1917 U-boats sank over 850,000 tons of Allied and neutral shipping, causing real Cabinet panic.</li>
+            <li>Challenge via Source B: escorted convoys and destroyer depth charges sharply lowered losses and restored safe Atlantic food arrivals by early 1918.</li>
+            <li>Challenge via home-front measures: compulsory food rationing in 1918, ploughing extra farmland for wheat and potatoes, and North Sea mine barrages.</li>
+            <li>Challenge via strategic backfire: unrestricted U-boat warfare helped trigger US entry in April 1917, bringing American destroyers, shipbuilders, and loans.</li>
+            <li>Verdict: partly agree about the brief April 1917 crisis, but reject that U-boats kept Britain close to surrender across 1917–18.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_interp_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">378 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Extract C captures the genuine alarm inside the British government during spring 1917. For a brief period, Germany’s return to unrestricted U-boat warfare threatened Britain’s lifelines at sea severely. However, claiming Britain stood near surrender across the whole campaign ignores how rapidly convoys, home-front adaptation, and American intervention reversed Germany’s gamble.</p>
+            <p>Source A strongly reinforces Extract C’s warning about early 1917. Writing as a shipping official during the peak crisis, the author reports submarines sinking merchant steamers “faster than shipyards could replace them” and leaving “barely six weeks of wheat in reserve, staring quietly at starvation”. Own knowledge matches that panic completely. After Germany resumed unrestricted attacks in February 1917, U-boats sank over 850,000 tons of Allied and neutral shipping in April alone. Because Britain imported roughly sixty per cent of its food, leaders briefly feared the nation could be starved out of the war before autumn harvests arrived.</p>
+            <p>Yet Source B directly undermines Extract C’s suggestion that Britain remained only weeks from defeat. By early 1918, the Royal Navy officer describes cargo ships sailing safely together inside escorted “convoys” where U-boats could no longer ambush “lonely targets easily”, while destroyers launched “depth charges” to drive attackers beneath the surface. Once Prime Minister Lloyd George overcame Admiralty reluctance and ordered systematic convoys from May 1917, merchant losses plunged dramatically and food reached “British ports safely again”.</p>
+            <p>Own historical knowledge reveals two further reasons Germany’s gamble failed disastrously. First, Britain protected domestic supplies through the Defence of the Realm Act, ordering farmers to plough extra pastureland for grain and potatoes and introducing compulsory rationing of meat, sugar, and butter in early 1918, alongside extensive minefields across the Dover Strait to trap submarines. Second, sinking American-bound vessels helped push President Woodrow Wilson into war in April 1917. Rather than knocking Britain out, the U-boat offensive handed the Allies fresh American destroyers, vast shipyard capacity, and financial loans that broke Germany’s blockade effort permanently.</p>
+            <p>Overall, I only partly agree with Extract C. In April 1917, the submarine campaign created a genuine survival crisis accurately echoed in Source A. Looking across 1917 and 1918 as a whole, though, the escorted convoys described in Source B, backed by rationing and US entry, defeated starvation and turned Germany’s gamble into a costly strategic defeat.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

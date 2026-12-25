@@ -2,65 +2,552 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 1 Mark Scheme &amp; Level 4 WAGOLLs — AQA 8145/2A/A</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="aqa_8145">
+  <meta name="hs-ms-unit" content="aqa_health_people">
+  <meta name="hs-ms-total-marks" content="44">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Hub Summative Mock Paper 1: Vaccination Opposition, Germ Theory, Plague vs Black Death &amp; War — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-    * { box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 900px; }
-    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #1e3a5f; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #1e3a5f; text-transform: uppercase; }
-    .marks { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
-    .ladder { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 7px 10px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 13px; border-radius: 5px; font-size: 0.86rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 4px; }
-    @page { size: A4 portrait; margin: 12mm; }
-    @media print { body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a5f; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a5f;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #7f1d1d;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a5f;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a5f;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #7f1d1d;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a5f;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a5f;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a5f;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a5f; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a5f;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #7f1d1d;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #7f1d1d;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a5f;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by AQA
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=aqa_health_people&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; AQA GCSE (9–1) History (8145)</div>
+        <h1>Hub Summative Mock Paper 1: Vaccination Opposition, Germ Theory, Plague vs Black Death &amp; War — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Britain: Health and the people: c1000 to the present day &bull; Boundary: c1000–present</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">8145/2A/A</div>
+        <div class="ms-code-meta">44 Marks (40 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 44 marks (40 content + 4 SPaG on Question 04). Evaluate Source A strictly at its June 1802 publication date. On Question 04, Level 4 requires factor interactions woven across at least two specification eras.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.35rem;">Hub Summative Mock Paper 1 &mdash; AQA Paper 2A (8145/2A/A)</h1>
-    <div style="font-size: 0.86rem; color: #e2e8f0;">Britain: Health and the People, c1000–Present &bull; 40 + 4 SPaG = 44 Marks Total &bull; Vaccination Opposition (1802), Germ Theory (1861–1909), Plague vs Black Death &amp; Role of War</div>
-  </div>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 01 &bull; Source A Utility (“The Cow-Pock — or — the Wonderful Effects of the New Inoculation!” (James Gillray, 1802))</span><span class="marks">8 Marks (AO3)</span></div>
-    <div class="stem">Study Source A. How useful is Source A to a historian studying opposition to Edward Jenner’s smallpox vaccination in the early nineteenth century? Explain your answer using Source A and your contextual knowledge.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic surface description or simple assertion. <strong>Level 2 (3–4m):</strong> Simple evaluation of content or provenance. <strong>Level 3 (5–6m):</strong> Developed evaluation combining content, provenance, and contextual knowledge. <strong>Level 4 (7–8m):</strong> Complex evaluation of content, exact-date provenance (nature/origin/purpose), and contextual knowledge reaching a reasoned utility judgement (~230–275w).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Source A is highly useful to a historian studying early nineteenth-century opposition to vaccination because its vivid visual satire captures both the religious disgust and popular physical terror provoked by Edward Jenner’s 1796 breakthrough. In content, James Gillray depicts Jenner calmly cutting a frightened woman’s arm while surrounding patients sprout miniature cows from their limbs, cheeks, and noses beneath a painting of the biblical Golden Calf. From contextual knowledge, this accurately reflects widespread fears that injecting animal matter (cowpox from milkmaid Sarah Nelmes’s blisters) into human blood violated God’s natural order. Equally, the crowded clinic scenes reflect genuine alarm when early doctors like William Woodville accidentally contaminated cowpox lancets with live smallpox, and when Jenner could not scientifically explain <em>why</em> immunity worked sixty years before Pasteur’s Germ Theory.</p><p>The provenance of Source A adds crucial historical value. Published in London on 12 June 1802—the exact year Parliament awarded Jenner his first £10,000 grant—and commissioned with the backing of the Anti-Vaccine Society, its deliberate purpose was to ridicule Jenner and protect the lucrative fees of established smallpox inoculators threatened by cheap cowpox vaccination. Rather than making the cartoon “unreliable,” that clear bias makes it priceless primary evidence of how aggressively opponents campaigned in print. Naturally, evaluated strictly at its June 1802 date, Source A cannot show how rapidly opinion shifted once the 1803 Royal Jennerian Society vaccinated 12,000 Londoners and slashed capital deaths by two-thirds, leading to the compulsory 1853 Vaccination Act.</p><p>Overall, Source A is exceptionally useful for explaining the religious, scientific, and financial roots of anti-vaccination resistance in 1802.</p></div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Thematic Study (Questions 01–04, 44 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; James Gillray, “The Cow-Pock — or — the Wonderful Effects of the New Inoculation!”, satirical etching published by H. Humphrey, St James’s Street, 12 June 1802, referencing the publications of the Anti-Vaccine Society (Wellcome Collection / Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/aqa_health_people/l08_b3_gillray_cow_pock_1802.jpg" alt="Source A"></div>
+          <div class="ms-src-text">Edward Jenner inoculates a seated woman’s right arm beside a boy holding a tub marked “VACCINE POCK hot from ye COW” and a left table holding an “OPENING MIXTURE” tub, bottles, and syringe. Panicked patients sprout miniature cattle heads, horns, and bodies beneath a wall painting of the biblical Golden Calf.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="01" data-rubric-key="aqa_8145.p2a_q1_utility_8m">
+      <div class="q-header">
+        <h2>Question 01 — Source A Utility (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3a/b: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Study Source A. How useful is Source A to a historian studying opposition to Edward Jenner’s smallpox vaccination in the early nineteenth century? Explain your answer using Source A and your contextual knowledge.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Source A) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic statements describing details from Source A or undeveloped assertions about provenance.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple evaluation of content or provenance with basic contextual support.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed evaluation explaining how content and/or provenance makes Source A useful with relevant context.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex evaluation integrating both content and specific provenance in context for a reasoned judgement on utility.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires BOTH content AND specific provenance linked to wider contextual knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Visual content: Edward Jenner cuts a seated woman’s arm while patients sprout cattle from mouths, cheeks, noses, and arms beneath a Golden Calf painting.</li>
+            <li>Religious and physical fear: links injecting animal cowpox matter to ungodliness, unnatural mutation, and real early worries over contaminated lancets.</li>
+            <li>Scientific context: Jenner could not prove how vaccination created immunity sixty years before Pasteur’s 1861 Germ Theory.</li>
+            <li>Provenance and purpose: published by H. Humphrey on 12 June 1802 satirising Anti-Vaccine Society pamphlets during Parliament’s £10,000 grant debate.</li>
+            <li>Limits at date: satirical exaggeration cannot show actual smallpox mortality falls after 1803, yet strongly documents early print opposition.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">222 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A is very useful for showing the religious disgust and physical terror provoked by Edward Jenner’s smallpox vaccination in 1802. In content, James Gillray depicts Jenner cutting a frightened woman’s right arm beside a boy holding a bucket labelled “VACCINE POCK hot from ye COW,” while a left table displays an “OPENING MIXTURE” tub and syringe. Previously vaccinated Londoners sprout miniature cattle from their noses, cheeks, mouths, and rumps beneath a framed painting of the biblical Golden Calf. From contextual knowledge, these exaggerated details mirror real objections: many clergy called inserting animal matter into human blood ungodly, ordinary patients feared turning beastly, and careless lancets occasionally spread actual smallpox. Because Jenner lacked Germ Theory for another sixty years, he could not explain how cowpox conferred safe immunity.</p>
+            <p>The provenance strengthens Source A’s value significantly rather than undermining it. Published on 12 June 1802 by H. Humphrey in St James’s Street, the print mocks the publications of the Anti-Vaccine Society at the exact moment Parliament voted Jenner a £10,000 reward. Its satirical exaggeration is therefore valuable evidence of fierce print campaigns and vested interests, including established smallpox inoculators eager to protect their fees. Judged strictly at June 1802, it naturally cannot show Britain’s later vaccination death-rate falls or compulsory 1853 legislation. Overall, Source A is highly useful evidence of early opposition arguments.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 02 &bull; Explain Significance (Part 3.2: Louis Pasteur, Robert Koch &amp; Germ Theory)</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">Explain the significance of Louis Pasteur and Robert Koch in the development of medicine in Britain.</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic biographical recall without analysing significance. <strong>Level 2 (3–4m):</strong> Simple explanation of one aspect of significance. <strong>Level 3 (5–6m):</strong> Developed explanation covering two+ aspects of significance with specific evidence. <strong>Level 4 (7–8m):</strong> Complex explanation analysing how significance changed over time (short-term impact/limits AND long-term legacy across centuries, ~240–280w).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>Louis Pasteur and Robert Koch were extraordinarily significant in the development of British medicine because together they overthrew two thousand years of miasma, Four Humours, and spontaneous generation, launching modern scientific medicine. In the short term, Pasteur’s 1861 curved swan-neck flask experiments proved that invisible airborne microorganisms caused decay rather than rotting matter creating germs spontaneously. Although conservative British physicians like Dr Henry Bastian initially resisted French theory during the 1860s–1870s, Glasgow surgeon Joseph Lister immediately applied Pasteur’s insight to pioneer carbolic acid antiseptic surgery in 1865—slashing amputation mortality from 46% to 15%. Building on Pasteur amid fierce Franco-Prussian War rivalry, German bacteriologist Robert Koch invented solid agar Petri plates and chemical dye staining to isolate the exact human microbes causing anthrax (1876), tuberculosis (1882), and cholera (1883). Koch’s undeniable bacteriological proof silenced remaining British sceptics, vindicated Dr John Snow’s 1854 Broad Street pump map, and removed all "Dirty Party" scientific excuses against compulsory clean-water reform.</p><p>In the longer term, Pasteur and Koch’s significance reshaped prevention, surgery, and pharmaceuticals across Britain permanently. Pasteur’s chance 1879 chicken-cholera discovery unlocked systematic laboratory vaccines—anthrax (1881), human rabies (1885), and Almroth Wright’s British typhoid vaccine (1896)—extending Jenner’s 1796 one-off breakthrough to dozens of killers. Simultaneously, Koch’s chemical staining inspired Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909), setting directly in motion the pharmaceutical research behind Prontosil (1932), penicillin (1940s), and sterile aseptic operating theatres by 1900.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="02" data-rubric-key="aqa_8145.p2a_q2_significance_8m">
+      <div class="q-header">
+        <h2>Question 02 — Explain Significance (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 2 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain the significance of Louis Pasteur and Robert Koch in the development of medicine in Britain.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Significance Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic narrative or descriptive recall without explaining significance.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple explanation identifying one area of impact or short-term significance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed explanation analysing two or more aspects of significance directly tied to the prompt.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex explanation linking short-term impact at the time with broader long-term significance over time.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Weighted 75% AO2 — avoid chronological biography; analyse short-term and long-term significance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Short-term cause breakthrough: Pasteur’s 1861 swan-neck flask disproved spontaneous generation and showed invisible airborne microbes caused decay.</li>
+            <li>British surgical impact: Joseph Lister read Pasteur in Glasgow and introduced carbolic acid antiseptic surgery in 1865, slashing ward deaths.</li>
+            <li>Koch’s bacteriology methods: solid agar plates, staining dyes, and photography identified exact anthrax, tuberculosis 1882, and cholera 1883 bacteria.</li>
+            <li>Public health turning point: laboratory proof silenced Dirty Party critics, backed John Snow’s 1854 Broad Street findings, and strengthened compulsory sanitation.</li>
+            <li>Long-term legacy: triggered preventative vaccines, Paul Ehrlich’s 1909 Salvarsan 606 magic bullet, antibiotics, and sterile aseptic operating theatres.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_significance_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">214 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>In the short term, Louis Pasteur and Robert Koch were hugely significant because they overturned centuries of miasma theory and spontaneous generation, giving British doctors reliable proof of what caused infection. Pasteur’s 1861 swan-neck flask experiments proved invisible airborne microbes caused decay and disease. Within four years, Glasgow surgeon Joseph Lister applied Pasteur’s Germ Theory directly to human wounds, pioneering carbolic acid antiseptic surgery in 1865 and slashing amputation mortality sharply. Building on Pasteur, Robert Koch invented solid agar plates, chemical staining dyes, and bacterial photography to isolate specific microbes causing anthrax in 1876, tuberculosis in 1882, and cholera in 1883. Together, their laboratory proof ended excuses used by Dirty Party opponents, vindicated Dr John Snow’s 1854 Broad Street pump map, and gave British reformers undeniable evidence for clean piped water and underground sewers.</p>
+            <p>In the longer term, Pasteur and Koch permanently transformed modern British prevention, diagnosis, and treatment. Pasteur’s weakened vaccines opened systematic laboratory immunisation, turning Edward Jenner’s one-off cowpox discovery into a weapon against killer diseases such as rabies and anthrax. Koch’s staining methods directly guided Paul Ehrlich toward Salvarsan 606 in 1909, launching the chemical magic-bullet search that later yielded Prontosil, penicillin, and targeted antibiotics. Likewise, their microbial proof shaped sterile aseptic operating theatres across twentieth-century Britain, making complex operations safe.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 03 &bull; Compare Two Periods (Part 1.4 vs Part 2.2: Black Death (1348) vs Great Plague (1665))</span><span class="marks">8 Marks (AO1/AO2)</span></div>
-    <div class="stem">Compare responses to the Black Death (1348–1350) and the Great Plague of London (1665). In what ways were they similar?</div>
-    <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic identification of one surface similarity/difference. <strong>Level 2 (3–4m):</strong> Simple comparison identifying one similarity/difference. <strong>Level 3 (5–6m):</strong> Developed explanation of two explicit comparisons with factual detail. <strong>Level 4 (7–8m):</strong> Complex explanation of two thematic comparisons anchored in the broader historical context of both eras (~230–270w).</div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (8 / 8 Marks):</div><p>One striking similarity between responses to the 1348 Black Death and the 1665 Great Plague of London lay in the <strong>shared belief in miasma and supernatural punishment as causes</strong>. Without knowledge of <em>Yersinia pestis</em> bacteria or flea vectors, people in both 1348 and 1665 explained catastrophic mortality as God’s judgement on human sin alongside toxic, bad-smelling air (<strong>miasma</strong>). Consequently, communities in both centuries attended fast days and church prayers while trying to purify corrupted air through bonfires, fragrant herbs, nosegays, and carrying sweet-smelling posies—failing completely in both eras to stop rat-borne transmission.</p><p>A second fundamental similarity lay in <strong>quarantine and civic street-clearing regulations</strong>. During 1348–50, port towns enforced quarantine delays while King Edward III ordered London’s Mayor to remove street dung and offal. By 1665, London’s Lord Mayor enforced tougher forty-day household lock-ups with watchmen and street sweeping, yet both periods still relied on isolating victims rather than medical cures—turning fear into panic as sufferers in both epidemics died rapidly without effective treatment.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="03" data-rubric-key="aqa_8145.p2a_q3_compare_8m">
+      <div class="q-header">
+        <h2>Question 03 — Compare Two Periods (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Compare responses to the Black Death (1348–1350) and the Great Plague of London (1665). In what ways were they similar?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Compare Two Events Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic claim of similarity or difference, or separate descriptions with no comparison.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Simple comparison developing one similarity or difference directly (capped at 4/8).</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Developed comparison explaining two explicit similarities or differences across both periods.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Complex comparison developing two thematic points anchored in the broader context of both eras.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Only one developed similarity or difference caps responses at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Shared cause beliefs: both eras blamed God’s anger alongside corrupted miasma air without knowing Yersinia pestis bacteria or rat fleas.</li>
+            <li>Religious and air-purifying actions: communities held fast days and prayers while burning fires, strewing fragrant herbs, and carrying sweet nosegays.</li>
+            <li>Civic containment: authorities relied on quarantine, isolating infected households, and clearing foul street waste rather than effective cures.</li>
+            <li>Wider scientific context: weak medical knowledge forced Edward III in 1348 and London’s Lord Mayor in 1665 to rely on prevention by separation.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_compare_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">227 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, responses to the Black Death between 1348 and 1350 and the Great Plague of 1665 were remarkably similar because both eras shared religious and miasma beliefs about the cause of disease. Neither medieval physicians nor seventeenth-century doctors knew that Yersinia pestis bacteria travelled via rat fleas. Consequently, communities in both outbreaks treated divine anger and poisoned air as twin threats. In 1348, English bishops organised prayers, church processions, and penance while wealthy households burned aromatic wood and spices indoors. Over three centuries later, Londoners in 1665 still held national fast days, painted crosses asking God for mercy, lit street coal fires to clear foul air, and carried sweet herbal nosegays past plague pits. Because medical theory had barely advanced, both periods fought an invisible flea-borne infection using prayers and pleasant smells.</p>
+            <p>Second, both periods relied heavily on civic quarantine and street-clearing orders rather than curative medicine. In 1348 and 1349, coastal towns delayed arriving ships and King Edward III instructed London’s mayor to remove human dung and rotting rubbish from the streets. Similarly, in 1665 London’s Lord Mayor enforced stricter forty-day household lock-ups guarded by paid watchmen, banned crowded plays, and cleared street filth alongside killing stray dogs and cats. Although 1665 administration was noticeably tighter and better organised, weak medical science left authorities in both eras able only to isolate victims rather than cure them.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="card">
-    <div class="q-head"><span class="q-title">Question 04 &bull; 7-Factor Evaluation Essay (AQA 7-Factor Synoptic Essay: War)</span><span class="marks">16 Marks + 4 SPaG</span></div>
-    <div class="stem">Has war been the main factor in the development of surgery and treatment in Britain since c1000? Explain your answer with reference to war and other factors.</div>
-    <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple, general narrative on medical progress. <strong>Level 2 (5–8m):</strong> Explains named factor clearly. <strong>Level 3 (9–12m):</strong> Developed evaluation of named factor plus alternative AQA factor(s) across eras. <strong>Level 4 (13–16m):</strong> Complex evaluation of named factor + alternative AQA factor(s) across 2+ chronological eras, explicit interaction links between factors, and a sustained overall judgement (~460–560w).<br><strong>SPaG (0–4 Marks):</strong> Threshold (1m): reasonable accuracy; Intermediate (2–3m): considerable accuracy; <strong>High Performance (4m): consistent spelling, punctuation, grammar, and precise medical terminology throughout.</strong></div>
-    <div class="wagoll"><div class="w-label">Level 4 Grade 9 Model Answer (16 / 16 + 4 / 4 SPaG Marks):</div><p><strong>War</strong> has repeatedly acted as a powerful short-term accelerator of British surgery and treatment since c1000—confronting doctors with massive casualty numbers and forcing governments to fund urgent innovation—yet war rarely created the underlying scientific breakthroughs, which depended far more deeply on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, military conflict spurred practical leaps. In the Middle Ages, the Hundred Years’ War taught English pioneer John of Arderne practical wound craft behind his 1376 <em>Practica</em>. In the Renaissance, running out of boiling oil by chance during the 1536 Siege of Turin led army surgeon <strong>Ambroise Paré</strong> to invent soothing egg-yolk and rose-oil ointment and silk artery ligatures. In the twentieth century, industrial total war transformed emergency care dramatically: the First World War scaled mobile X-rays, adopted the Thomas Splint (slashing thigh-fracture mortality from 80% to 20%), deployed Captain Oswald Robertson’s chilled 1917 blood banks at Cambrai, forced recognition of shell shock, and launched <strong>Harold Gillies’s</strong> tubed pedicle facial plastic surgery at Sidcup. In the Second World War, blazing RAF cockpits drove <strong>Archibald McIndoe’s</strong> saline-bath burns care and Guinea Pig Club at East Grinstead, while wartime urgency secured $80 million in US government loans to mass-produce 2.3 million doses of penicillin for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries that peacetime <strong>Science and Technology</strong> and <strong>Role of the Individual</strong> had already unlocked. WWI blood banks and mobile X-rays depended completely on peacetime science—Karl Landsteiner’s 1901 ABO blood groups and Wilhelm Röntgen’s 1895 X-ray discovery. Likewise, WWII mass-produced penicillin only because Alexander Fleming spotted the mould in 1928 and Oxford scientists Howard Florey, Ernst Chain, and Norman Heatley purified it in 1940. Even more tellingly, Britain’s greatest surgical revolution—overcoming pain and hospital gangrene—happened entirely in peacetime: James Simpson discovered chloroform in 1847, Louis Pasteur proved Germ Theory in 1861, Joseph Lister applied carbolic acid in 1865, and Ernst von Bergmann and William Halsted perfected aseptic operating theatres (1886–1889). Since 1945, peacetime physics and computing—not war—have delivered the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine organ transplants, and robotic keyhole surgery.</p><p>Furthermore, <strong>Government</strong> and <strong>Communication</strong> were indispensable to turn both wartime and peacetime discoveries into everyday British survival. War itself also destroyed hospitals and diverted civilian factories under the Blitz. It took peacetime parliamentary action—from the 1853 compulsory Vaccination Act and 1968 Medicines Act after thalidomide to Aneurin Bevan’s tax-funded <strong>National Health Service (1948)</strong>—to make blood transfusions, antibiotics, scanners, and safe surgery freely accessible to every British citizen.</p><p>In conclusion, War was an extraordinary catalyst that speeded up trauma surgery and antibiotic mass production—especially between 1914 and 1945—but it has not been the main factor overall since c1000. <strong>Science and Technology</strong> (pioneered by bold Individuals and delivered nationwide by Government) was the decisive primary factor, creating the scientific knowledge that wars merely accelerated.</p></div>
-  </div>
+    <article class="ms-question" data-q-id="04" data-rubric-key="aqa_8145.p2a_q4_factors_16m_spag">
+      <div class="q-header">
+        <h2>Question 04 — 7-Factor Evaluative Essay (16 Marks + 4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 8 marks • AO2: 8 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">Has war been the main factor in the development of surgery and treatment in Britain since c1000? Explain your answer with reference to war and other factors.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Thematic Factors Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Basic description of the named factor with minimal explanation across time.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Simple explanation covering the named factor or listing factors descriptively.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Developed explanation weighing the named factor against rival factors across time with a reasoned judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Complex evaluation weaving links between factors across at least two specification eras to sustain a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Carries +4 SPaG marks. Full Level 4 requires examples from at least two chronological eras with factor interactions woven throughout.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or performance does not reach the threshold standard for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: reasonably accurate spelling and punctuation; rules of grammar used with some control and a limited range of specialist terms.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: considerable accuracy in spelling and punctuation; effective control of grammar and a good range of specialist historical terms.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: consistent accuracy in spelling and punctuation; sustained control of grammar and a wide range of specialist terms used precisely.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>War across multiple eras: John of Arderne in the Hundred Years’ War, Ambroise Paré at Turin 1536, and twentieth-century battlefield surgery.</li>
+            <li>First World War surgery: Thomas Splint cut thigh-fracture deaths, mobile X-rays located shrapnel, Cambrai chilled blood banks, and Gillies’s facial repair.</li>
+            <li>Second World War impact: McIndoe’s saline burns care at East Grinstead and US loans mass-producing 2.3 million penicillin doses for D-Day.</li>
+            <li>Science and Individuals interaction: wartime X-rays, blood banks, and penicillin relied directly on Röntgen 1895, Landsteiner 1901, Fleming 1928, and Oxford 1940.</li>
+            <li>Peacetime surgical leaps: Simpson’s 1847 chloroform, Pasteur’s 1861 Germ Theory, Lister’s 1865 carbolic acid, aseptic theatres, DNA 1953, and CT scanners 1971.</li>
+            <li>Government and verdict: 1853 Vaccination Act, 1948 NHS, and 1968 Medicines Act scaled care; war accelerated breakthroughs, but peacetime science drove deeper progress.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="aqa_factors_16_spag" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">399 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>War repeatedly accelerated British surgery and trauma treatment across several eras by forcing surgeons to treat thousands of wounded men under extreme urgency. During the Hundred Years’ War, English surgeon John of Arderne gained vital battlefield experience closing wounds and reducing pain. In the Renaissance, running short of boiling oil at the 1536 Siege of Turin pushed French army surgeon Ambroise Paré to adopt gentle rose-oil ointment and silk ligatures instead of burning amputations. Industrial warfare in the twentieth century drove even faster advances. During the First World War, the Thomas Splint slashed fatal thigh-fracture deaths from eighty to twenty percent, Marie Curie’s mobile X-rays located buried shrapnel, Oswald Robertson organised chilled blood banks at Cambrai, and Harold Gillies pioneered skin-graft plastic surgery at Sidcup. In the Second World War, Archibald McIndoe improved saline burns care at East Grinstead while urgent Allied need secured American funding to mass-produce 2.3 million penicillin doses for D-Day.</p>
+            <p>Yet war rarely invented the underlying science; instead, it scaled discoveries already created by peacetime Science and Technology and determined Individuals. First World War X-rays and blood banks depended directly on Wilhelm Röntgen’s 1895 rays and Karl Landsteiner’s 1901 blood groups. Likewise, wartime penicillin rested entirely on Alexander Fleming’s 1928 mould observation and Oxford purification by Howard Florey, Ernst Chain, and Norman Heatley in 1940. Even bigger breakthroughs against pain and infection occurred completely outside war: James Simpson’s chloroform in 1847, Louis Pasteur’s Germ Theory in 1861, Joseph Lister’s carbolic acid in 1865, and Ernst von Bergmann’s sterile aseptic theatres by 1889. After 1945, peacetime laboratories delivered the 1953 DNA double helix, Sir Godfrey Hounsfield’s 1971 CT scanner, organ transplants, and keyhole surgery.</p>
+            <p>Government also played an essential connecting role by turning wartime urgency and scientific breakthroughs into everyday civilian care. Conflict frequently destroyed hospitals and drained peacetime research budgets, whereas parliamentary action locked medical gains permanently into British life. The 1853 compulsory Vaccination Act, Aneurin Bevan’s tax-funded National Health Service in 1948, and the 1968 Medicines Act after thalidomide guaranteed reliable, tested access to antibiotics, transfusions, and safe operations for millions of ordinary patients.</p>
+            <p>Overall, war was a powerful short-term accelerator, especially between 1914 and 1945, yet it was not the main factor in developing surgery and treatment since c1000. Peacetime Science and Technology, driven by creative Individuals and delivered nationwide by Government, supplied the core breakthroughs that warfare merely sped into widespread use.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <footer style="text-align: center; font-size: 0.72rem; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 8px;">
-    <strong>Independent Practice Paper &bull; Not endorsed by AQA.</strong> AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
-  </footer>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to AQA GCSE History 8145) • Not affiliated with or endorsed by AQA.
+    </footer>
+  </div>
 </body>
 </html>

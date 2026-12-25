@@ -1,113 +1,596 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Alexander the Great, 356–323 BC (ocr_alexander_mock_3_paper) — Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="ocr_j198">
+  <meta name="hs-ms-unit" content="ocr_alexander">
+  <meta name="hs-ms-total-marks" content="45">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>OCR J198/01 Sec D Mock Paper 3: Persianisation, Mutinies &amp; Death at Babylon (330–323 BC) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #0f766e; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f766e; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #0f766e; text-transform: uppercase; }
-    .marks { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f0fdf4; border-left: 4px solid #059669; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #065f46; margin-bottom: 5px; }
-    mark.ocr-quote-green { background: #bbf7d0; color: #064e3b; padding: 0 3px; border-radius: 2px; font-weight: 700; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #14532d; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #14532d;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #14532d;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #065f46;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #14532d;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #14532d;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #14532d;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #065f46;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #14532d;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #14532d;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #14532d;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #14532d; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #065f46;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #065f46;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #14532d;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=ocr_alexander&view=mock-exams" style="color:#0f766e;text-decoration:none;font-weight:700;">&larr; Back to OCR Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f766e;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=ocr_alexander&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by OCR)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; OCR GCSE (9–1) Ancient History (J198)</div>
+        <h1>OCR J198/01 Sec D Mock Paper 3: Persianisation, Mutinies &amp; Death at Babylon (330–323 BC) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Alexander the Great, 356–323 BC &bull; Boundary: 356–323 BC</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">J198/01-D</div>
+        <div class="ms-code-meta">45 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">54 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 45 marks (0 SPaG marks on OCR J198 Depth Studies). Q16(a)–(c) is point-marked (AO1: 5). Q17 assesses AO3 Limb 1 inference from Source A only (no reliability evaluation). Q18 assesses AO3 Limb 2 accuracy and reliability of Source B using date, medium, purpose, and prescribed ancient sources. Q19 assesses AO1+AO2 explanation only (no AO3). Q20* carries a locked 1:1:2 ratio (AO1: 5, AO2: 5, AO3: 10, 0 SPaG): half of all marks reward contextual evaluation and comparison of prescribed ancient sources.
     </div>
-    <h1 style="margin:4px 0;font-size:1.3rem;">OCR J198/01 Sec D Mock Paper 3: Persianisation, Mutinies &amp; Death at Babylon (330–323 BC) &mdash; Teacher Mark Scheme &amp; Green-Quoted WAGOLLs</h1>
-    <div style="font-size:0.85rem;color:#e2e8f0;">
-      J198/01 Sec D &bull; Section D: Alexander the Great, 356–323 BC &bull; 45 Marks (0 SPaG) &bull; 54 Mins &bull; Green highlights show verbatim source evidence.
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section D — Alexander the Great, 356–323 BC (Questions 16–20*, 45 Marks, 0 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A: Arrian, The Campaigns of Alexander 7.8–11 <span class="ms-src-prov">&mdash; Prescribed Literary Source — Second-century AD Greek historian describes the mutiny of Macedonian veterans at Opis in 324 BC (plain-English rendering).</span></div>
+          
+          <div class="ms-src-text">“When Alexander announced at Opis that age-worn or injured Macedonians would be discharged home with rich pay, the soldiers grew resentful—thinking he now preferred his newly trained Asian youths (‘Successors’) wearing Macedonian arms. Shouting angrily that he should dismiss every last one of them and campaign henceforth alongside his father Ammon, Alexander leaped furiously from the platform, ordered thirteen ringleaders executed, and locked himself inside his palace transferring guard duties to Persians until weeping Macedonians begged outside to be taken back.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B: Marble Sarcophagus from Sidon (“The Alexander Sarcophagus”, c. 320–310 BC) <span class="ms-src-prov">&mdash; Prescribed Archaeological Source — Carved Pentelic marble sarcophagus discovered in the royal necropolis of Sidon in Phoenicia; NOT Alexander’s tomb (Istanbul Archaeology Museums; CC BY-SA 4.0).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/ocr_ancient/alex_sarcophagus_sidon.jpg" alt="Source B: Marble Sarcophagus from Sidon (“The Alexander Sarcophagus”, c. 320–310 BC)"></div>
+          <div class="ms-src-text">Monumental white marble sarcophagus with pitched roof and sculpted pediment; long side relief shows Alexander wearing a lion-scalp helmet on horseback in fierce battle alongside Macedonian and Persian warriors, while the opposite panel depicts Macedonians and Persians hunting lions together.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C: Arrian, The Campaigns of Alexander 7.25 — Quoting the Royal Journals <span class="ms-src-prov">&mdash; Prescribed Literary Source — Second-century AD Greek historian quotes court records kept in Babylon during Alexander’s final illness in June 323 BC (plain-English rendering).</span></div>
+          
+          <div class="ms-src-text">“The Royal Journals state that Alexander feasted and drank heavily at Medius’s house, then bathed and slept. On the following day he dined again with Medius and drank far into the night before fever seized him. Over several days he continued making daily sacrifices and discussing upcoming Arabian naval orders from his bed, even when carried across the river in a litter, though fever steadily worsened until he lost speech. When veteran soldiers demanded entry fearing he was already dead, Alexander lay silent, lifting his eyes slightly and beckoning faintly as ranks filed past before dying shortly thereafter.”</div>
+        </div>
     </div>
+    <article class="ms-question" data-q-id="16" data-rubric-key="ocr_j198.depth_discrete_5m">
+      <div class="q-header">
+        <h2>Question 16(a)–(c) — Discrete Factual Recall (5 Marks)</h2>
+        <span class="marks-badge">5 Marks &bull; AO1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">(a) Name the Indian river where Alexander’s troops refused to march further east in 326 BC. [1] (b) State two Persian customs or policies Alexander adopted that alienated veteran Macedonians after 330 BC. [2] (c) Name two prominent Macedonian commanders or courtiers executed or killed in inner-circle crises between 330 and 328 BC. [2]</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Depth Study Discrete Recall Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable factual material or contradicted answer.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1–5</td><td>Award 1 mark per accurate historical fact matching each sub-question requirement (up to 5 marks total).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 1 mark per verified fact across short sub-questions. Avoid guessed wrong additions.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Part (a): Accept the River Hyphasis (modern Beas River in north-western India).</li>
+            <li>Part (b): Wearing items of Persian royal dress such as the white-and-purple diadem, Persian tunic, or sash.</li>
+            <li>Part (b): Introducing proskynesis court bowing, training thirty thousand Persian Epigoni youths, or arranging the Susa mass marriages.</li>
+            <li>Part (c): Philotas, commander of the Companion cavalry, executed after the 330 BC conspiracy trial.</li>
+            <li>Part (c): Veteran general Parmenio assassinated in Media in 330 BC, or Cleitus the Black killed during the Samarkand banquet in 328 BC.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_discrete_5" data-marks="5" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 5/5 Marks</span>
+            <span class="ms-wagoll-wc">32 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>(a) The River Hyphasis.</p>
+            <p>(b) He wore elements of Persian royal dress such as the diadem and tunic, and he attempted to introduce proskynesis court bowing.</p>
+            <p>(c) Philotas and Cleitus the Black.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="17" data-rubric-key="ocr_j198.depth_source_learn_5m">
+      <div class="q-header">
+        <h2>Question 17 — What Can We Learn From Source A? (5 Marks)</h2>
+        <span class="marks-badge">5 Marks &bull; AO3 Limb 1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What can we learn from Source A about the relationship between Alexander and his veteran soldiers by 324 BC?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="What Can We Learn From the Source Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1</td><td>Literal description or paraphrase with minimal historical inference.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">2–3</td><td>Makes valid inferences supported by specific details from the source.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">4–5</td><td>Clear, developed inference chains drawn from multiple parts of the written or visual source.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Pure AO3 Limb 1 from the stimulus only — do NOT evaluate reliability or accuracy here.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Inference 1: Veterans felt deeply jealous and threatened by Alexander’s integration of trained Asian youths into the army.</li>
+            <li>Inference 2: Soldiers openly mocked Alexander’s divine claims by sarcastically mentioning his father Ammon during the protest.</li>
+            <li>Inference 3: Alexander’s volatile temper and willingness to execute thirteen ringleaders showed rising autocratic authority over old comrades.</li>
+            <li>Inference 4: Beneath angry confrontation, mutual loyalty endured as weeping soldiers begged reconciliation after Persians took guard duty.</li>
+            <li>AO3 Limb 1 only: avoid evaluating Arrian’s reliability or late date on this question.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_source_learn_5" data-marks="5" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 5/5 Marks</span>
+            <span class="ms-wagoll-wc">85 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A shows that veteran Macedonians felt deeply sidelined by 324 BC, fearing Alexander “preferred his newly trained Asian youths” despite their years of loyal fighting. It also reveals that frustration had broken traditional awe, because shouting troops openly mocked his divine status by telling him to campaign with “his father Ammon.” Finally, Source A demonstrates fierce mutual dependence beneath brutal anger: Alexander executed “thirteen ringleaders” and transferred guards to Persians, yet the veterans still wept outside the palace begging to be forgiven and restored.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="18" data-rubric-key="ocr_j198.depth_source_accuracy_5m">
+      <div class="q-header">
+        <h2>Question 18 — How Accurate Is Source B? (5 Marks)</h2>
+        <span class="marks-badge">5 Marks &bull; AO3 Limb 2: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Evaluate how accurate Source B is as evidence of Alexander’s rule over Greeks and Persians.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="How Accurate Is the Source / Passage Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1</td><td>Simple assertion about reliability/bias without contextual cross-checking.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">2–3</td><td>Explains strengths or limitations using specific source context or prescribed evidence.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">4–5</td><td>Balanced evaluation weighing both strengths and limitations via medium/purpose and prescribed cross-references to reach a clear verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Weigh medium, genre, date, and purpose against prescribed ancient sources — avoid generic bias clichés.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Vital correction: Despite its modern nickname, this sarcophagus was NOT Alexander’s tomb, but that of a wealthy Phoenician patron.</li>
+            <li>Patron identity: Widely attributed by scholars to King Abdalonymus of Sidon, appointed by Alexander after Issus.</li>
+            <li>Strength: Carved in Pentelic marble near Alexander’s own lifetime, reflecting real iconography of Greek and Persian elite partnership.</li>
+            <li>Corroboration: Opposite lion-hunt scene echoes cooperation goals seen in the Susa marriages and Opis banquet prayer recorded by Arrian.</li>
+            <li>Limitation: Luxury funerary art glorifies loyalty and harmony, completely omitting bitter Macedonian resistance, executions, and the Opis mutiny.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_source_accuracy_5" data-marks="5" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 5/5 Marks</span>
+            <span class="ms-wagoll-wc">116 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B offers useful late fourth-century visual evidence of Alexander’s public ideal of partnership. Showing Macedonian and Persian nobles riding together in a shared royal lion hunt echoes policies recorded by Arrian, such as the mass marriages at Susa in 324 BC and Alexander’s Opis prayer for harmony between both peoples.</p>
+            <p>However, Source B is limited as realistic evidence of his rule. Crucially, it was not Alexander’s own tomb, but a luxury marble burial chest made for a Phoenician ruler, widely identified as King Abdalonymus of Sidon. Designed to flatter a loyal client king’s status alongside his conqueror, its idealised battle and hunting reliefs hide fierce Macedonian resentment seen in Cleitus’s murder and the Opis mutiny.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="19" data-rubric-key="ocr_j198.depth_explain_10m">
+      <div class="q-header">
+        <h2>Question 19 — Explain Why (10 Marks)</h2>
+        <span class="marks-badge">10 Marks &bull; AO1: 5 marks • AO2: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why tensions grew between Alexander and leading Macedonians between 330 and 324 BC.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Depth Study Explanation Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple statements with limited accurate knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Describes relevant details with implicit explanation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Explains one or two relevant areas clearly with sound supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Developed analytical explanation across two or three well-evidenced areas.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">9–10</td><td>Thorough, direct explanation across three distinct areas anchored in precise ancient detail.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero marks for source reliability on Q9/14/19 — focus strictly on AO1 knowledge and AO2 explanation.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Persian royal customs: White-and-purple diadem, Persian tunic, and attempted proskynesis at Bactra in 327 BC offended free-born Macedonian comrades.</li>
+            <li>Divine kingship tension: Callisthenes and older nobles viewed prostration as worship owed strictly to gods, not mortal rulers.</li>
+            <li>Military replacement fears: Training thirty thousand Persian Epigoni youths and admitting Persian nobles to Companion cavalry threatened veteran status.</li>
+            <li>Dynastic integration: The 324 BC Susa mass marriages appeared to dilute Macedonian dominance inside the ruling elite.</li>
+            <li>Inner-circle purges: Executions of Philotas, Parmenio, Callisthenes, and the drunken killing of Cleitus the Black replaced trust with fear.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_depth_explain_10" data-marks="10" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 10/10 Marks</span>
+            <span class="ms-wagoll-wc">210 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, Alexander’s adoption of Persian court dress and ceremony struck directly at traditional Macedonian comrade-kingship. After Darius’s death in 330 BC, Alexander increasingly wore the white-and-purple diadem alongside elements of Persian royal robes, and at Bactra in 327 BC he tried introducing proskynesis, the Persian custom of bowing deeply before the king. To proud Greeks and Macedonians such as the historian Callisthenes, prostrating before a living man looked like sacrilegious worship reserved strictly for gods, convincing nobles that Alexander had turned into an eastern tyrant.</p>
+            <p>Second, military and dynastic integration threatened veterans’ wealth, pride, and identity. Recruiting thirty thousand young Asian Epigoni trained in Macedonian armour, promoting Persian aristocrats into the elite Companion cavalry, and ordering mass marriages between officers and Persian noblewomen at Susa in 324 BC convinced hardened soldiers that they were being replaced. That resentment burst out openly during the mutiny at Opis when Alexander tried discharging older men.</p>
+            <p>Finally, brutal inner-circle crises destroyed mutual loyalty at court. Executing Philotas for failing to report a conspiracy and assassinating his father Parmenio in 330 BC alarmed senior commanders. When Alexander speared his old rescuer Cleitus the Black during a drunken quarrel in 328 BC and later executed the Royal Pages and Callisthenes, fear steadily replaced open Macedonian camaraderie.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="20*" data-rubric-key="ocr_j198.depth_essay_20m">
+      <div class="q-header">
+        <h2>Question 20* — Prescribed Set-Source Evaluative Essay (20 Marks, 0 SPaG)</h2>
+        <span class="marks-badge">20 Marks &bull; AO1: 5 • AO2: 5 • AO3: 10 (0 SPaG)</span>
+      </div>
+      <div class="q-stem">‘The ancient sources fail to provide a reliable explanation of why Alexander died in Babylon in 323 BC.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Depth Study Evaluative Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with minimal ancient knowledge or source reference.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Descriptive narrative with limited AO2 evaluation or uncontextualised source mentions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments with accurate knowledge and some source evaluation, though integration or balance is uneven.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Strong balanced analysis integrating prescribed ancient source comparisons with precise AO1 and AO2 reasoning.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">17–20</td><td>Sustained thematic evaluation weaving AO1, AO2, and critical comparison of two or more prescribed ancient sources from memory throughout to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Depth Study Q10/15/20*. Half of all marks (10/20) are AO3 — omitting contextual comparison of prescribed ancient sources caps scripts in Level 2/3.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source C strength: Royal Journals quoted by Arrian trace a coherent twelve-day illness from heavy drinking and fever to loss of speech and farewell parade.</li>
+            <li>Source C limit: Court diaries may have been edited after 323 BC, and Arrian favours Ptolemy and Aristobulus who highlight dutiful command over intrigue.</li>
+            <li>Plutarch corroboration: Life of Alexander quotes closely matching journal entries while openly weighing and dismissing dramatic poison rumours.</li>
+            <li>Poison tradition: Diodorus, Justin, and later whispers blame regent Antipater and his son Iolaus using toxic spring water inside a mule hoof.</li>
+            <li>Provenance of poison rumours: Surfaced years later during bitter Diadochi civil wars as political propaganda targeting Antipater’s son Cassander.</li>
+            <li>Weighed judgement: While exact medical diagnosis remains uncertain between malaria, typhoid, alcohol, and old wounds, sources reliably point toward natural fever rather than murder.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_depth_essay_20" data-marks="20" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 20/20 Marks</span>
+            <span class="ms-wagoll-wc">408 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Ancient writers disagreed sharply about Alexander’s final days in June 323 BC, and no surviving text gives a modern medical diagnosis. Even so, I largely disagree that the sources fail completely: once later political rumours are filtered out, contemporary court evidence preserves a remarkably consistent account of a fatal natural fever.</p>
+            <p>Source C offers strong evidence because Arrian claims to quote directly from the Royal Journals maintained inside Alexander’s palace at Babylon. Rather than inventing a sudden dramatic collapse, those entries describe a believable twelve-day progression: heavy drinking at “Medius’s house,” rising daily fever, routine morning sacrifices, plans for an Arabian fleet, gradual loss of speech, and a silent parade of grieving veterans filing past his bed. Recorded close to events by palace secretaries, that careful diary structure weighs heavily against hasty murder fantasies. Yet historians must still stay cautious, because Arrian selects sources like Ptolemy and Aristobulus to showcase an admirable leader dutiful until his final breath, leaving out messier disputes among generals waiting outside the sickroom.</p>
+            <p>Plutarch’s Life of Alexander strengthens Source C’s credibility precisely because it is an independent Greek biography written decades earlier around AD 100. Consulting the same journal tradition, Plutarch likewise traces escalating fever across nearly two weeks and explicitly questions the poisoning story as an unlikely tale invented years later. By contrast, Diodorus Siculus and Justin preserve sinister murder allegations blaming Alexander’s Macedonian regent Antipater, claiming his son Iolaus slipped poison drawn from freezing mountain water into Alexander’s wine at Medius’s banquet. Examining provenance explains why those rival accounts clash: poison stories flourished during the brutal civil wars among Alexander’s successors, giving rivals such as Olympias and Perdiccas useful ammunition to blacken Antipater’s surviving son Cassander. Tellingly, few ancient poisons match a slow twelve-day fever during which Alexander still spoke clearly and planned naval orders.</p>
+            <p>Physical context across Arrian’s earlier narrative makes natural illness far more persuasive. Years of relentless marching, the devastating Gedrosian desert crossing, heavy wine banquets, severe earlier chest wounds suffered against the Malli in India, and Babylon’s mosquito-ridden marshes left Alexander badly weakened against malaria, typhoid, or acute infection. Although scholars cannot pinpoint one single pathogen, and court diaries may omit tense succession plotting, Source C corroborated by Plutarch delivers a far more reliable core explanation than Diodorus’s or Justin’s later smear stories. Overall, I mostly disagree: ancient sources leave details uncertain, yet they provide dependable grounds for concluding Alexander died from severe fever rather than poison.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to OCR GCSE Ancient History J198) • Not affiliated with or endorsed by OCR.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 16(a)–(c) • Discrete Factual Recall</span>
-        <span class="marks">5 Marks (AO1: 5 · 0 SPaG)</span>
-      </div>
-      <div class="stem">(a) Name the Indian river where Alexander’s troops refused to march further east in 326 BC. [1] | (b) State two Persian customs or policies Alexander adopted that alienated veteran Macedonians after 330 BC. [2] | (c) Name two prominent Macedonian commanders or courtiers executed or killed in inner-circle crises between 330 and 328 BC. [2]</div>
-      <div class="ladder">Point-marked (1 mark per accurate fact). Stop cleanly without adding unverified guesses.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1m per fact (Hyphasis / Beas; Persian royal tunic/diadem, proskynesis bowing, recruiting Persian Epigoni/Companions/Susa marriages; Philotas, Parmenio, Cleitus the Black).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>(a) The River Hyphasis (Beas). [1]</p><p>(b) Wearing elements of Persian royal dress such as the diadem and tunic [1], and attempting to introduce court proskynesis / enrolling Persian Epigoni youths into the army [1].</p><p>(c) Philotas (or his father Parmenio) [1] and Cleitus the Black [1].</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 17 • What Can We Learn From Source A?</span>
-        <span class="marks">5 Marks (AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">What can we learn from Source A about the relationship between Alexander and his veteran soldiers by 324 BC? [5]</div>
-      <div class="ladder"><strong>Pure AO3 Limb 1:</strong> Award Level 3/5 (4–5m) for 2+ explicit historical inferences drawn directly from multiple details in Source A (text or visual details), zero provenance assessment.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO3 Limb 1. Identify wounded resentment over Asian Epigoni troops, mockery of Alexander’s divine pretensions, and deep mutual dependence / dramatic temper.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Source A reveals deep jealousy and distrust among veteran Macedonians, who feared Alexander <mark class="ocr-quote-green">“preferred his newly trained Asian youths”</mark> after decades of loyal service. It also reveals open mockery of Alexander’s claim to divine sonship, as shouting soldiers told him to fight with <mark class="ocr-quote-green">“his father Ammon”</mark>. Finally, it shows mutual dependency beneath severe conflict: after executing <mark class="ocr-quote-green">“thirteen ringleaders”</mark>, Alexander turned to <mark class="ocr-quote-green">“Persians”</mark>, breaking stubborn veterans until they wept for reconciliation.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 18 • How Accurate Is Source B?</span>
-        <span class="marks">5 Marks (AO3: 5 Limb 2 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Evaluate how accurate Source B is as evidence of Alexander’s rule over Greeks and Persians. [5]</div>
-      <div class="ladder"><strong>Pure AO3 Limb 2:</strong> Evaluate strengths and limitations via date, genre, purpose, audience, and cross-checking against prescribed ancient sources. Avoid generic clichés.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO3 Limb 2. MUST clarify this was NOT Alexander’s tomb (likely Abdalonymus, Phoenician king of Sidon installed by Alexander!) while praising contemporary fourth-century iconography of joint hunting &amp; fighting.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Source B provides valuable near-contemporary fourth-century evidence aligning with historical accounts: depicting <mark class="ocr-quote-green">Greeks and Persians side by side</mark> in a shared <mark class="ocr-quote-green">royal lion hunt</mark> and riding together in combat reflects Alexander’s genuine late-reign drive for elite cooperation—seen in Susa’s 324 BC mass marriages and his Opis banquet prayer for harmony between Macedonians and Persians as <mark class="ocr-quote-green">Arrian</mark> records.</p><p>However, as strict evidence of Alexander’s actual rule, Source B has clear limits: despite its modern nickname, it was NOT Alexander’s tomb, but the luxury burial chest of a local Phoenician ruler (widely identified as King Abdalonymus of Sidon, appointed by Alexander after Issus). Commissioned to celebrate the patron’s personal loyalty and prestige alongside the victorious conqueror, its idealised marble reliefs omit fierce Macedonian hatred toward Persianisation—visible in the murders of Cleitus, Callisthenes, and the Opis mutiny.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 19 • Explain Why / How</span>
-        <span class="marks">10 Marks (AO1: 5, AO2: 5 · 0 AO3 · 0 SPaG)</span>
-      </div>
-      <div class="stem">Explain why tensions grew between Alexander and leading Macedonians between 330 and 324 BC. [10]</div>
-      <div class="ladder"><strong>Level 5 (9–10m):</strong> 3 tight analytical paragraphs explaining causes/impact with exact AO1 detail and explicit links to the question focus (0 AO3 marks here).</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO1:5 + AO2:5 (0 AO3). Cover 3 distinct strands: Persian royal dress/proskynesis insult, military replacement fears (Epigoni/Bactrian cavalry/Susa), and court autocracy/paranoia (Philotas/Parmenio/Cleitus/Pages).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>First, Alexander’s adoption of Persian royal regalia and ceremony deeply offended proud Macedonian companions accustomed to traditional comrade-kingship. Wearing the white-and-purple diadem, Persian tunic, and especially demanding <mark class="ocr-quote-green">proskynesis</mark> (prostrating or bowing down before the king) at Bactra in 327 BC struck Greeks like Callisthenes as sacrilegious worship reserved for gods—confirming veteran fears that victory over Darius was turning Alexander into an Eastern autocrat.</p><p>Second, military and dynastic integration threatened veterans’ status and rewards. Enrolling thirty thousand young Persian “Successors” (<mark class="ocr-quote-green">Epigoni</mark>) in Macedonian armour, promoting Persian nobles into the Companion cavalry, and marrying Susa princesses in 324 BC triggered outrage at Opis because battle-scarred soldiers feared losing honour, booty, and primacy inside their own army.</p><p>Finally, bitter inner-circle purges destroyed mutual trust: executing Philotas and assassinating veteran general Parmenio (330 BC), spearing old rescuer Cleitus while drunk (328 BC), and executing Page conspirators alongside Callisthenes left court nobles fearful and resentful.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 20* • Prescribed Set-Source Evaluative Essay</span>
-        <span class="marks">20 Marks (AO1: 5, AO2: 5, AO3: 10 · 0 SPaG)</span>
-      </div>
-      <div class="stem">‘The ancient sources fail to provide a reliable explanation of why Alexander died in Babylon in 323 BC.’ How far do you agree? In your answer you must use Source C and the ancient sources you have studied. [20]</div>
-      <div class="ladder"><strong>Critical 1:1:2 Weighting (10/20 Marks = AO3):</strong> Weave Source C alongside at least two additional prescribed ancient sources from memory inside every paragraph, comparing genre, purpose, and reliability to sustain a weighed judgement. (0 SPaG marks on Depth Studies.)</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1:1:2 AO balance (10m AO3!). Test Royal Journals / Arrian against Plutarch, Diodorus, Antipater/Iolaus poison rumour &amp; Successor propaganda, plus battle wounds/alcohol/malaria fever.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>While ancient accounts of Alexander’s death in June 323 BC contain suspicious later rumours and literary embellishment, they nonetheless preserve coherent, credible clinical evidence pointing towards natural illness rather than total unreliability. Source C—preserved by Arrian from the contemporary <mark class="ocr-quote-green">Royal Journals</mark>—records an unmistakable twelve-day medical progression: heavy drinking at <mark class="ocr-quote-green">“Medius’s house”</mark>, escalating daily <mark class="ocr-quote-green">“fever”</mark>, continuing morning sacrifices, progressive loss of speech, and a silent farewell parade before death. Because these court diaries were likely compiled very close to events inside Babylon rather than invented decades afterwards, their core timeline of progressive fever carries exceptional weight—further corroborated independently by Plutarch in his <mark class="ocr-quote-green">Life of Alexander</mark> consulting the same Journals.</p><p>However, both Source C and rival authors reveal serious weaknesses that limit complete certainty. Arrian admits he selects Ptolemy and Aristobulus to portray a dutiful commander planning his Arabian fleet until his final breath—suspiciously omitting darker court divisions. Conversely, Diodorus, Justin, and whispers mentioned reluctantly by Plutarch and Arrian record poison allegations blaming Alexander’s fearful regent Antipater in Macedonia, claiming Antipater’s son Iolaus slipped toxic mule-hoof-carried spring water into Alexander’s wine at Medius’s banquet.</p><p>Assessing provenance explains why these stories clash: poison tales emerged only years after 323 BC amidst savage Diadochi civil wars, serving Perdiccas and Olympias as convenient propaganda to blacken Antipater’s son Cassander—and practically no classical poison mimics a twelve-day intermittent fever with alert speech days into illness. Meanwhile, Alexander’s exhausted body carried severe old chest wounds from Malli and Gaza, heavy Gedrosian strain, unrestrained wine feasts, and mosquito-ridden Babylonian marshes likely carrying malaria or typhoid. Thus, filtering out post-323 BC political smear campaigns reveals that the Royal Journals in Arrian and Plutarch remain largely reliable on a fatal natural fever, so I mostly disagree.</p>
-      </div>
-    </div>
-
-  <footer style="text-align:center;font-size:0.72rem;color:#475569;border-top:1px solid #cbd5e1;padding-top:8px;margin-top:12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
-  </footer>
 </body>
 </html>

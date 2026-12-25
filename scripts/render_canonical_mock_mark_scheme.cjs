@@ -217,7 +217,9 @@ function renderCanonicalHtml(sidecar, mock, rubricsData, memory) {
           const env = getEnvelope(memory, rubric);
 
           const stimHtml = q.stimulus_bullets && q.stimulus_bullets.length
-            ? `<div class="ms-stimulus"><strong>You may use the following in your answer:</strong> ${q.stimulus_bullets.map(esc).join(' &bull; ')} <em>(plus information of your own)</em></div>`
+            ? (sidecar.board === 'aqa_8145'
+              ? `<div class="ms-stimulus"><strong>Required bullet points (explain with reference to both):</strong> ${q.stimulus_bullets.map(esc).join(' &bull; ')}</div>`
+              : `<div class="ms-stimulus"><strong>You may use the following in your answer:</strong> ${q.stimulus_bullets.map(esc).join(' &bull; ')} <em>(plus information of your own)</em></div>`)
             : '';
 
           const followUpHtml = q.follow_up_prompts && q.follow_up_prompts.length
@@ -234,8 +236,12 @@ function renderCanonicalHtml(sidecar, mock, rubricsData, memory) {
                 if (env && (optWc < env.min || optWc > env.max)) {
                   console.warn(`[WARN wc] ${mock.id} ${q.q_id} ${opt.option_label}: ${optWc}w outside ${env.min}-${env.max}w`);
                 }
+                const optStimHtml = opt.stimulus_bullets && opt.stimulus_bullets.length
+                  ? `<div class="ms-stimulus"><strong>You may use the following in your answer:</strong> ${opt.stimulus_bullets.map(esc).join(' &bull; ')} <em>(plus information of your own)</em></div>`
+                  : '';
                 return `<div class="ms-option-block">
           <div class="ms-option-head"><strong>${esc(opt.option_label)}:</strong> ${esc(opt.stem)}</div>
+          ${optStimHtml}
           ${renderIndicative(opt.indicative_content, `Indicative Content — ${opt.option_label}`)}
           ${renderWagoll(opt.wagoll_paragraphs, rubric, {
             optionLabel: opt.option_label,

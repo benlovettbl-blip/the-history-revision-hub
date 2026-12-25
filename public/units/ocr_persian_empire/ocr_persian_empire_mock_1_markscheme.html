@@ -1,113 +1,598 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>The Persian Empire, 559–465 BC (ocr_persian_empire_mock_1_paper) — Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="ocr_j198">
+  <meta name="hs-ms-unit" content="ocr_persian_empire">
+  <meta name="hs-ms-total-marks" content="60">
+  <meta name="hs-ms-spag-marks" content="5">
+  <title>OCR J198/01 Sec A Mock Paper 1: Cyrus the Great &amp; Near Eastern Expansion (559–530 BC) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #0f172a; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.95rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f0fdf4; border-left: 4px solid #059669; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.56; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #065f46; margin-bottom: 5px; }
-    mark.ocr-quote-green { background: #bbf7d0; color: #064e3b; padding: 0 3px; border-radius: 2px; font-weight: 700; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #14532d; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #14532d;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #14532d;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #065f46;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #14532d;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #14532d;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #14532d;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #065f46;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #14532d;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #14532d;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #14532d;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #14532d; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #14532d;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #065f46;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #065f46;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #14532d;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=ocr_persian_empire&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to OCR Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=ocr_persian_empire&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by OCR)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; OCR GCSE (9–1) Ancient History (J198)</div>
+        <h1>OCR J198/01 Sec A Mock Paper 1: Cyrus the Great &amp; Near Eastern Expansion (559–530 BC) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The Persian Empire, 559–465 BC &bull; Boundary: 559–465 BC</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">J198/01-A</div>
+        <div class="ms-code-meta">60 Marks (55 Content + 5 SPaG)</div>
+        <div class="ms-code-meta">1 hr 06 mins (66 mins)</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 60 marks (55 Content + 5 SPaG on Question 5* only). Q1(a)–(c) is point-marked (AO1: 4). Q2 requires continuous prose for Level 3 (AO1: 6). Period Study Q3 (AO1: 5, AO3: 5 Limb 1 only) and Q4 (AO1: 5, AO2: 5, AO3: 5 Limb 1 only) do NOT assess source provenance or reliability. Q5* assesses AO1: 10, AO2: 10, plus 5 SPaG.
     </div>
-    <h1 style="margin:4px 0;font-size:1.3rem;">OCR J198/01 Sec A Mock Paper 1: Cyrus the Great &amp; Near Eastern Expansion (559–530 BC) &mdash; Teacher Mark Scheme &amp; Green-Quoted WAGOLLs</h1>
-    <div style="font-size:0.85rem;color:#e2e8f0;">
-      J198/01 Sec A &bull; Section A: The Persian Empire, 559–465 BC &bull; 60 Marks (55 + 5 SPaG) &bull; 66 Mins &bull; Green highlights show verbatim source evidence.
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A — Factual Recall &amp; Period Outline (Questions 1–2, 10 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="ocr_j198.period_q1_discrete_4m">
+      <div class="q-header">
+        <h2>Question 1(a)–(c) — Discrete Factual Recall (4 Marks)</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">(a) Name the royal homeland in Persis where Cyrus II became king in 559 BC. [1] (b) State two ways Cyrus overcame Lydian forces at Thymbra and Sardis (c. 547–546 BC). [2] (c) Name the Neo-Babylonian king defeated by Cyrus in 539 BC. [1]</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Discrete Factual Recall Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable factual material or contradicted answer.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1–4</td><td>Award 1 mark per accurate historical fact matching each sub-question requirement (up to 4 marks total).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> 1 mark per verified fact. Contradictory guessed additions cancel an otherwise correct mark. Accept recognisable phonetic spellings of ancient names.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Sub-question (a): Credit Anshan or Persis as the royal homeland where Cyrus II succeeded in 559 BC.</li>
+            <li>Sub-question (b): Placing baggage camels at the front line to panic Lydian cavalry horses at the Battle of Thymbra.</li>
+            <li>Sub-question (b): Marching unexpectedly in winter before Croesus could recall allies, or scaling the unguarded cliff wall of Sardis.</li>
+            <li>Sub-question (c): Credit Nabonidus as the last Neo-Babylonian king defeated in 539 BC; accept Belshazzar only if clearly linked as regent.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_discrete_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">32 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>(a) Anshan. [1]</p>
+            <p>(b) Placing baggage camels ahead of his line to frighten Lydian cavalry at Thymbra [1], and marching swiftly in winter to scale Sardis’s unguarded cliff [1].</p>
+            <p>(c) Nabonidus. [1]</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="ocr_j198.period_q2_outline_6m">
+      <div class="q-header">
+        <h2>Question 2 — Period Outline (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Outline the main events of Cyrus’s war against Media (c. 553–550 BC) and his final campaign against the Massagetae (530 BC).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Period Outline Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Basic, generalised outline with limited accurate detail or list-style recall.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clear outline describing relevant events or features with accurate supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Detailed continuous-prose outline developing three distinct features anchored in accurate names, events, and BC dates.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must be continuous prose — bullet-point lists cap below Level 3. Three developed features earn 6/6.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Around 553 BC Cyrus revolted against his Median overlord King Astyages, culminating in battles around 550 BC.</li>
+            <li>At Pasargadae Median general Harpagus and Astyages’ army defected to Cyrus, allowing capture of Ecbatana and the royal treasury.</li>
+            <li>The Nabonidus Chronicle confirms Astyages marched against Cyrus and was betrayed and handed over by his own troops.</li>
+            <li>In 530 BC Cyrus crossed the River Araxes or Jaxartes to confront Queen Tomyris and the nomadic Massagetae on the northeastern frontier.</li>
+            <li>After trapping Tomyris’s son Spargapises with wine, Cyrus fought a fierce battle in which the Massagetae defeated the Persians and killed Cyrus.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_outline_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">105 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Around 553 BC Cyrus launched a revolt against his Median overlord, King Astyages. According to the Nabonidus Chronicle and Greek accounts, Astyages marched against Cyrus around 550 BC, but Median nobles led by Harpagus defected and Astyages’ own soldiers handed him over. Cyrus captured Ecbatana, seized the Median treasury, and united Persians and Medes under one ruler. Twenty years later, in 530 BC, Cyrus crossed the River Araxes to secure his northeastern frontier against Queen Tomyris of the nomadic Massagetae. Although Cyrus initially tricked and captured Tomyris’s son Spargapises with wine, the Massagetae defeated the Persian army in a ferocious battle where Cyrus was killed.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section A — Passage A &amp; Extended Evaluation (Questions 3–5*, 50 Marks incl. 5 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Passage A: The Cyrus Cylinder (BM 90920, lines 20–36) <span class="ms-src-prov">&mdash; Baked clay barrel cylinder covered in dense horizontal rows of Akkadian cuneiform script, mounted on a clear museum stand with a deep vertical crack and chipped wedge on the right third. Buried as a foundation deposit in Babylon after October 539 BC (plain-English rendering; British Museum).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg" alt="Passage A: The Cyrus Cylinder (BM 90920, lines 20–36)"></div>
+          <div class="ms-src-text">“I am Cyrus, king of the world, great king, mighty king, king of Babylon, king of Sumer and Akkad, king of the four quarters. When I entered Babylon peacefully, I established my lordly seat in the palace amidst joy and jubilation. Marduk, the great lord, turned the noble hearts of the inhabitants of Babylon towards me because I feared him daily. My numerous troops walked peacefully through Babylon; I allowed none to terrorise the lands of Sumer and Akkad. I abolished forced labour and restored the sacred cities across the Tigris whose shrines had lain in ruins, returning their gods to their dwelling places forever.”</div>
+        </div>
     </div>
+    <article class="ms-question" data-q-id="3" data-rubric-key="ocr_j198.period_q3_passage_10m">
+      <div class="q-header">
+        <h2>Question 3 — Passage A + Own Knowledge (10 Marks)</h2>
+        <span class="marks-badge">10 Marks &bull; AO1: 5 marks • AO3 Limb 1: 5 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Using details from Passage A and your own knowledge, what can we learn about how Cyrus conquered and ruled Babylon?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="What Can We Learn (Passage A + Knowledge) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple description copying surface details from Passage A with minimal own knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Identifies basic points from Passage A with limited supporting context or separates source and knowledge.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>Explains what can be learned using relevant Passage A quotes supported by sound contextual knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">7–8</td><td>Well-developed integrated response weaving multiple Passage A details with accurate, detailed ancient knowledge.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">9–10</td><td>Thorough, fully integrated explanation drawing details from start, middle, and end of Passage A seamlessly expanded with exact AO1 knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> CRITICAL FIREWALL (per OCR J198 audit): Period Study Q3 asks &quot;what can we learn&quot; using Passage A + own knowledge. ZERO reliability/provenance evaluation is credited.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Passage A shows a peaceful royal entry into Babylon amidst joy and jubilation, forbidding troops from terrorising citizens.</li>
+            <li>Pair with Nabonidus Chronicle: Cyrus first fought a fierce battle at Opis on the Tigris and seized Sippar before Ugbaru entered Babylon peacefully.</li>
+            <li>Passage A highlights abolition of forced labour and restoration of ruined shrines and local gods across the Tigris.</li>
+            <li>Pair with Nabonidus’s unpopular removal of regional divine statues into Babylon and Cyrus returning them, alongside Ezra describing Jewish exiles freed.</li>
+            <li>Passage A reveals royal authority combining Mesopotamian titles like king of Sumer and Akkad with numerous troops holding the city.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_passage_10" data-marks="10" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 10/10 Marks</span>
+            <span class="ms-wagoll-wc">213 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>From Passage A, we learn that Cyrus wanted his conquest of Babylon to look peaceful, orderly, and welcome to ordinary citizens. He claims he “entered Babylon peacefully,” established his palace seat “amidst joy and jubilation,” and forbade soldiers from terrorising “the lands of Sumer and Akkad.” He also states that he “abolished forced labour” and returned exiled gods to restored shrines across the Tigris, presenting Marduk as choosing him because Cyrus “feared him daily.” Own knowledge from the Nabonidus Chronicle supports the claim that the city itself surrendered without street fighting, because Persian governor Ugbaru entered the gates unopposed and left the Esagila temple and daily civic life running smoothly. Likewise, the biblical Book of Ezra reflects a similar policy of restoring deported peoples and temple vessels in Jerusalem.</p>
+            <p>At the same time, Passage A reveals that Cyrus paired religious respect with unmistakable imperial power. He adopts grand traditional titles such as “king of the world, great king, mighty king” and emphasises his “numerous troops” marching through the streets. Own knowledge adds that Babylon opened its gates only after Cyrus crushed Nabonidus’s field army at Opis on the Tigris and captured Sippar in autumn 539 BC. Together, Passage A and wider evidence show Cyrus ruling Babylon through decisive force backed by calculated toleration.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="ocr_j198.period_q4_passage_15m">
+      <div class="q-header">
+        <h2>Question 4 — Passage A + Second-Order Analysis (15 Marks)</h2>
+        <span class="marks-badge">15 Marks &bull; AO1: 5 • AO2: 5 • AO3 Limb 1: 5 (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Using Passage A and your own knowledge, explain how far Cyrus’s policies changed the Near East between 559 and 530 BC.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Second-Order Analysis (Passage A + Knowledge) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple assertions with minimal use of Passage A or contextual knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Basic narrative or surface source references with implicit second-order explanation.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Sound explanation using Passage A details and accurate knowledge to address the second-order concept.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Strong thematic analysis integrating start/middle/end Passage A evidence with precise AO1 and explicit AO2 judgements.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">13–15</td><td>Sustained, balanced thematic evaluation seamlessly combining Passage A details, rich AO1 knowledge, and sharp second-order AO2 judgement.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> CRITICAL FIREWALL: Period Study Q4 assesses second-order concepts (change/continuity, causation, similarity/difference) — NOT source reliability/accuracy.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Significant religious change: Passage A records returning divine statues and restoring sacred cities across the Tigris, reversing Nabonidus’s centralisation.</li>
+            <li>Broader human change: Ezra records Jewish exiles returning to Jerusalem, contrasting with older Assyrian and Neo-Babylonian mass deportations.</li>
+            <li>Substantial administrative continuity: Passage A adopts traditional Mesopotamian titles rather than imposing Persian gods or tearing down civic laws.</li>
+            <li>Continuity in provincial control: Cyrus retained existing local taxation and satraps like Tabalus and Oroetes, while crushing Ionian revolts under Harpagus and Mazares.</li>
+            <li>Balanced judgement weighing Cyrus’s tolerant imperial synthesis, reflected in Pasargadae’s multi-cultural architecture, against traditional military dominance.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_passage_15" data-marks="15" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 15/15 Marks</span>
+            <span class="ms-wagoll-wc">286 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>In religion and treatment of conquered peoples, Cyrus brought substantial change to the Near East between 559 and 530 BC. Earlier Neo-Assyrian and Neo-Babylonian empires frequently punished defeated populations with mass deportation and the seizure of sacred images. By contrast, Passage A declares that Cyrus “restored the sacred cities across the Tigris” and sent “their gods to their dwelling places forever,” directly reversing Nabonidus’s unpopular policy of hauling regional statues into Babylon. Wider evidence matches this shift: the biblical books of Ezra and Isaiah celebrate Cyrus for allowing Jewish exiles to return and rebuild Jerusalem’s temple. Similarly, after defeating Media and Lydia, Cyrus kept cooperative elites such as the Median general Harpagus in high command rather than annihilating defeated ruling classes, establishing a gentler model of conquest than earlier Mesopotamian monarchs.</p>
+            <p>However, Cyrus also preserved deep political and administrative continuity so that a vast empire stayed profitable and obedient. In Passage A he deliberately calls himself “king of Babylon, king of Sumer and Akkad,” adopting centuries-old Mesopotamian titles instead of forcing Persian customs onto subject cities. Across newly conquered lands he maintained established local tax structures, appointed trusted governors such as Tabalus in Sardis and Gubaru in Babylon, and used harsh force whenever subjects rebelled, as seen when Mazares and Harpagus crushed the Ionian cities and forced Pactyes’s rebellion down in western Anatolia. Military strength remained decisive, backed by the “numerous troops” noted in Passage A.</p>
+            <p>Architecturally, Pasargadae blended change and continuity into a striking new imperial style, combining Ionian columns, Mesopotamian winged guardians, and Persian pairidaeza gardens. Overall, Cyrus changed the Near East considerably in religious toleration and elite co-option, yet kept older frameworks of royal title, local taxation, and firm military authority firmly intact.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="5*" data-rubric-key="ocr_j198.period_q5_essay_20m_spag">
+      <div class="q-header">
+        <h2>Question 5* — Evaluative Essay (+5 SPaG) (20 Marks + 5 SPaG)</h2>
+        <span class="marks-badge">20 Marks + 5 SPaG &bull; AO1: 10 marks • AO2: 10 marks • +5 SPaG</span>
+      </div>
+      <div class="q-stem">‘Cyrus the Great succeeded primarily because his enemies made fatal mistakes.’ How far do you agree?</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Period Study Evaluative Essay (+5 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with limited factual knowledge and no real line of argument.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Basic descriptive or chronological account with minimal evaluation or comparison.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Relevant explanation addressing both sides with accurate detail and an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Developed thematic evaluation comparing kings or eras with strong AO1 evidence and a supported conclusion.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 5</td><td class="ms-mks">17–20</td><td>Sustained, criteria-led comparative evaluation weighing multiple rulers/eras and themes with precise ancient evidence to reach a thoroughly justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> ONLY OCR J198 question carrying +5 SPaG marks. Compare deeply across rulers/eras rather than writing chronological narrative.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: reasonably accurate spelling and punctuation with limited specialist ancient history terminology.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: considerable accuracy across spelling, punctuation, and grammar with a sound range of accurate specialist terms and ancient names.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4–5</td><td>High performance: consistent accuracy throughout with assured grammar and a wide range of specialist classical terminology used accurately and purposefully.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Enemy mistakes in Media: Astyages alienating general Harpagus and Median nobility, prompting battlefield defection around 550 BC.</li>
+            <li>Enemy mistakes in Lydia: Croesus misreading the Delphic Oracle, crossing the Halys, and disbanding mercenary allies for winter before Sardis fell.</li>
+            <li>Enemy mistakes in Babylon: Nabonidus alienating Marduk’s priesthood through devotion to Sin at Harran and a decade-long absence in Tayma.</li>
+            <li>Cyrus’s military initiative: winter march on Sardis, baggage-camel tactic at Thymbra, cliff assault, and decisive victory at Opis.</li>
+            <li>Cyrus’s statecraft and administration: co-opting Median elites, Cyrus Cylinder religious policy, Esagila protection, and swift Ionian suppression.</li>
+            <li>Boundary case and verdict: Tomyris and the Massagetae defeated Cyrus in 530 BC, proving skill mattered alongside enemy errors; disagree overall.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="ocr_period_essay_20" data-marks="20" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 20/20 (+5 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">394 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>There is a persuasive case that fatal mistakes by Cyrus’s rivals opened rapid opportunities between 553 and 539 BC. In Media, King Astyages reportedly alienated his senior nobles through harsh suspicion and cruelty towards general Harpagus, allegedly serving Harpagus’s own son at a banquet. As a result, when Astyages marched out around 550 BC, Harpagus and disloyal Median troops deserted directly to Cyrus, handing over Ecbatana without a prolonged war. In Lydia, King Croesus misjudged both diplomacy and strategy: he accepted the Delphic Oracle’s ambiguous warning that crossing the River Halys would destroy a mighty empire, fought an indecisive clash at Pteria, and then foolishly dismissed his mercenary allies for winter, expecting the Persian army to pause until spring. Likewise, in Babylonia, King Nabonidus deeply angered Marduk’s wealthy priesthood by elevating the moon-god Sin at Harran, halting the vital New Year Akitu festival, and withdrawing to Tayma in Arabia for ten years. That domestic rift left Babylonian elites ready to welcome an alternative ruler once Persian forces reached the Euphrates.</p>
+            <p>Yet enemy blunders alone could never have forged Asia’s largest empire without Cyrus’s own speed, battlefield invention, and shrewd governance. Facing Croesus’s winter dismissal, Cyrus refused traditional seasonal pauses and marched swiftly straight onto Sardis. At Thymbra, following Harpagus’s advice, he placed baggage camels at his front line to spook famed Lydian cavalry horses, and when the citadel resisted, Persian troops exploited an unguarded cliff path to seize Sardis in just fourteen days. At Babylon, propaganda followed military dominance: Cyrus first crushed Nabonidus’s main army at Opis on the Tigris and seized Sippar before projecting himself on the Cyrus Cylinder as Marduk’s chosen protector who ended forced labour and shielded Esagila. Beyond conquest, Cyrus turned defeated rivals into loyal administrators, promoting Median aristocrats like Harpagus and responding swiftly to Ionian unrest so distant provinces paid steady tribute for twenty years.</p>
+            <p>Significantly, when Cyrus confronted Queen Tomyris of the nomadic Massagetae in 530 BC, an enemy who adapted to steppe terrain and refused easy concessions defeated and killed him. That final campaign confirms that Cyrus’s earlier victories were never guaranteed by weak opposition alone. Overall, while blunders by Astyages, Croesus, and Nabonidus certainly accelerated Persian expansion, I mostly disagree with the statement. Without Cyrus’s relentless winter campaigning, tactical adaptability, and pragmatic religious statecraft, divided rivals would never have been welded into a durable Achaemenid Empire.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to OCR GCSE Ancient History J198) • Not affiliated with or endorsed by OCR.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1(a)–(c) • Discrete Factual Recall</span>
-        <span class="marks">4 Marks (AO1: 4 · 0 SPaG)</span>
-      </div>
-      <div class="stem">(a) Name the royal homeland in Persis where Cyrus II became king in 559 BC. [1] | (b) State two ways Cyrus overcame Lydian forces at Thymbra and Sardis (c. 547–546 BC). [2] | (c) Name the Neo-Babylonian king defeated by Cyrus in 539 BC. [1]</div>
-      <div class="ladder">Point-marked (1 mark per verified historical fact). Reject guessed contradictory additions beside a correct point.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> 1 mark per verified fact (Anshan/Persis; Harpagus baggage camels frightening cavalry &amp; winter attack/scaling Sardis cliffs; Nabonidus).</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>(a) Anshan (Persis). [1]</p><p>(b) Cyrus placed baggage camels at the front to terrify Lydian cavalry horses at Thymbra [1], and marched quickly in winter to storm Sardis when soldiers scaled the unguarded cliff [1].</p><p>(c) Nabonidus. [1]</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Period Outline</span>
-        <span class="marks">6 Marks (AO1: 6 · 0 SPaG)</span>
-      </div>
-      <div class="stem">Outline the main events of Cyrus’s war against Media (c. 553–550 BC) and his final campaign against the Massagetae (530 BC).</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Basic generalised events. <strong>Level 2 (3–4m):</strong> Clear narrative with some accurate detail. <strong>Level 3 (5–6m):</strong> Continuous prose covering 3+ developed, accurate events with specific names, places, and dates BC.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Continuous prose required for Level 3 (5–6m). Look for 3 developed points with concrete names and dates.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>Around 553 BC, Cyrus revolted against his Median overlord King Astyages, whose forces rebelled at Pasargadae around 550 BC when Median general Harpagus and soldiers defected to Cyrus, as recorded in the Nabonidus Chronicle. Cyrus captured Ecbatana and took the Median treasury, uniting Persians and Medes into a single royal army. Twenty years later in 530 BC, Cyrus marched across the Jaxartes or Araxes River against Queen Tomyris of the nomadic Massagetae to secure his northeastern frontier; although Cyrus initially trapped Tomyris’s son Spargapises with wine, the Massagetae routed the Persian army in a fierce battle where Cyrus was killed.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3 • Passage A + Own Knowledge</span>
-        <span class="marks">10 Marks (AO1: 5, AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Using details from Passage A and your own knowledge, what can we learn about how Cyrus conquered and ruled Babylon?</div>
-      <div class="ladder"><strong>Firewall Rule:</strong> Period Study Q3 tests inference/use of Passage A details (AO3 Limb 1) + accurate own knowledge (AO1). Zero reliability/provenance evaluation credited. <strong>Level 5 (9–10m):</strong> Weaves Passage A quotes directly with exact own knowledge across all aspects to reach a clear judgement.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Pure AO1 (5) + AO3 Limb 1 (5). Do not evaluate provenance/propaganda reliability on Period Study Q3.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>From Passage A, we learn that Cyrus presented his entry into Babylon around 539 BC as peaceful and protective of local life: he claims he <mark class="ocr-quote-green">“entered Babylon peacefully”</mark>, stopped soldiers from terrorising citizens, <mark class="ocr-quote-green">“abolished forced labour”</mark>, and restored local shrines and gods so Marduk turned people’s hearts towards him. Own knowledge shows real policy matching this picture, as Cyrus left Babylonian officials and temples untouched while Ezra 1 records him returning temple treasures and freeing Jewish exiles to rebuild Jerusalem.</p><p>Passage A also reveals that Cyrus combined religious respect with unmistakable royal power and military strength. He proclaims himself <mark class="ocr-quote-green">“king of the world, great king, mighty king”</mark> marching into the city with <mark class="ocr-quote-green">“numerous troops”</mark>. Own knowledge from the Nabonidus Chronicle shows that in autumn 539 BC Cyrus crushed Nabonidus’s main field army at Opis on the Tigris and seized Sippar, frightening Babylon’s gates open to general Ugbaru. Together, Passage A and wider knowledge show Cyrus pairing overwhelming force with generous religious toleration to rule Babylon securely.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 4 • Passage A + Second-Order Concept</span>
-        <span class="marks">15 Marks (AO1: 5, AO2: 5, AO3: 5 Limb 1 only · 0 SPaG)</span>
-      </div>
-      <div class="stem">Using Passage A and your own knowledge, explain how far Cyrus’s policies changed the Near East between 559 and 530 BC.</div>
-      <div class="ladder"><strong>Firewall Rule:</strong> NOT a provenance question. <strong>Level 5 (13–15m):</strong> Analytical thematic paragraphs weaving start/middle/end details from Passage A with precise AO1 and explicit second-order AO2 judgement.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> AO1:5 + AO2:5 + AO3:5 Limb 1. Assess change and continuity across conquered elites, religion, and royal ideology.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>In religion and civic autonomy, Cyrus introduced notable change compared with earlier Assyrian and Neo-Babylonian empires. Passage A records that Cyrus returned deported peoples and <mark class="ocr-quote-green">“restored the sacred cities across the Tigris”</mark>, reversing Nabonidus’s unpopular centralisation of local gods in Babylon. Own knowledge from Ezra 1 and Isaiah 45 proves Jews hailed him as a liberator allowed to rebuild Jerusalem’s temple, while in Lydia and Media he kept local nobles like Harpagus and even spared or respected defeated elites, breaking old cycles of mass deportation.</p><p>Yet Cyrus also preserved strong administrative continuity so distant provinces paid steady tribute without rebellion. Calling himself <mark class="ocr-quote-green">“king of Babylon, king of Sumer and Akkad”</mark> in Passage A, he adopted traditional Mesopotamian royal titles instead of forcing Persian gods onto subjects. Across Ecbatana and Asia Minor he maintained existing tax systems and deployed loyal governors such as Tabalus and Oroetes, while ruthlessly crushing Ionian rebellions through Mazares and Harpagus.</p><p>Finally, architecturally at Pasargadae Cyrus pioneered a striking new imperial synthesis: commissioning four-fold <mark class="ocr-quote-green">pairidaeza</mark> gardens, Ionian columned palaces, and Babylonian-style winged guardian reliefs. Overall, while leaving local taxation and day-to-day hierarchies intact, Cyrus genuinely changed Near Eastern rule by blending supreme military authority with broad religious respect.</p>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 5* • Evaluative Essay (+5 SPaG)</span>
-        <span class="marks">20 Marks (AO1: 10, AO2: 10) + 5 SPaG</span>
-      </div>
-      <div class="stem">‘Cyrus the Great succeeded primarily because his enemies made fatal mistakes.’ How far do you agree? [20 marks + 5 SPaG]</div>
-      <div class="ladder"><strong>Level 5 (17–20m + up to 5 SPaG):</strong> Sustained analytical comparison across themes reaching a justified conclusion.</div>
-      <div class="note-box"><strong>Examiner Standardisation Note:</strong> Weigh enemies’ errors (Astyages alienating Harpagus, Croesus misreading Delphi &amp; crossing Halys/disbanding, Nabonidus angering Marduk priests) against Cyrus’s military strategy, diplomacy &amp; administration. +5 SPaG.</div>
-      <div class="wagoll">
-        <div class="w-label">Level-5 Green-Quoted Model Answer:</div>
-        <p>There is strong support for arguing that fatal blunders by Astyages, Croesus, and Nabonidus opened the door to Cyrus’s rapid conquests between 553 and 539 BC. In Media, King Astyages’ cruelty towards general Harpagus—allegedly serving Harpagus’s son at a banquet—provoked Harpagus and rebellious Median nobles to desert directly to Cyrus around 550 BC. Similarly, King Croesus of Lydia fatally misunderstood the Delphic Oracle’s warning that crossing the River Halys would destroy a mighty empire, fought an indecisive battle at Pteria in c. 547 BC, and then recklessly disbanded mercenary allies for winter expecting Persians to stay put. Equally in Babylon, King Nabonidus alienated Marduk’s powerful priesthood by promoting the moon-god Sin at Harran and staying absent in Tayma, leaving local elites ready to open Babylon’s gates after the defeat at Opis in 539 BC.</p><p>However, enemy errors alone could never have forged Asia’s largest empire without Cyrus’s decisive military speed and sharp political strategy. Whereas Croesus followed traditional seasonal warfare, Cyrus marched swiftly through Anatolian winter directly onto Sardis and improvised baggage camels to stampede famed Lydian cavalry at Thymbra before assaulting Sardis’s unguarded cliffside. At Babylon, Cyrus defeated Nabonidus decisively at Opis before exploiting religious anger by posing on the Cyrus Cylinder as Marduk’s chosen champion who protected Esagila and freed Jewish exiles. Furthermore, Cyrus combined rapid force against Ionian rebels under Harpagus with careful co-option of Median elites and tolerant local governance that prevented revolts across vast territories for twenty years.</p><p>Only against Tomyris’s nomadic Massagetae in 530 BC did Cyrus meet an enemy who avoided conventional traps and killed him beyond the frontier. Overall, enemy divisions and misjudgements certainly accelerated Cyrus’s victories, yet I mostly disagree with the statement: without Cyrus’s winter aggression, battlefield improvisation, and tolerant political statecraft, divided rivals would never have been transformed into a lasting Achaemenid Empire.</p>
-      </div>
-    </div>
-
-  <footer style="text-align:center;font-size:0.72rem;color:#475569;border-top:1px solid #cbd5e1;padding-top:8px;margin-top:12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
-  </footer>
 </body>
 </html>

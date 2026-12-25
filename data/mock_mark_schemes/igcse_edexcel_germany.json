@@ -1,0 +1,345 @@
+{
+  "unit_id": "igcse_edexcel_germany",
+  "board": "edexcel_4hi1",
+  "option_code": "4HI1/01 Opt 3",
+  "unit_title": "Germany: development of dictatorship, 1918–45",
+  "spec_boundary": "1918–1945",
+  "mocks": [
+    {
+      "id": "igcse_edexcel_germany_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — 4HI1/01 Opt 3 (Weimar Turmoil & Early Republic)",
+      "paper_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_1_paper.html",
+      "ms_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_germany/igcse_edexcel_germany_mock_1_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set A: Early Weimar Republic, Uprisings & the Munich Putsch (1918–1923)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "The new constitution drawn up at Weimar promised Germans real democracy for the first time, giving votes to every adult man and woman and guaranteeing basic freedoms. In practice, however, the republic struggled from birth. Proportional representation packed the Reichstag with squabbling small parties, so governments rose and fell almost every year. Whenever a crisis struck, presidents reached for Article 48 to pass laws alone, leaving ordinary voters tired of democratic politicians who seemed unable to protect them."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about the Weimar Constitution and early republican government between 1919 and 1923? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: the constitution looked fair and ambitious on paper, yet worked weakly and unstably in daily practice.",
+                "Opening positive tone: 'real democracy for the first time' and 'guaranteeing basic freedoms' highlight inclusive voting rights and ideals.",
+                "Clear tonal pivot: 'In practice, however' turns the extract sharply from promise to disappointment and persistent failure.",
+                "Critical diction: 'struggled from birth', 'squabbling small parties', and 'rose and fell almost every year' portray division and chaos.",
+                "Closing selection: emphasising Article 48 solo rule and 'tired' voters conveys declining public trust while omitting constitutional strengths."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives the impression that the Weimar Constitution looked fair in theory but proved weak and unstable in practice. Initially, optimistic language such as 'promised Germans real democracy for the first time' and 'guaranteeing basic freedoms' creates a positive tone, emphasising equal voting rights and genuine democratic ambition.",
+                "However, the pivot 'In practice, however' shifts sharply towards criticism. Phrases like 'struggled from birth', 'squabbling small parties', and 'rose and fell almost every year' depict a fractured, ineffective parliament unable to govern steadily. By stressing that presidents 'reached for Article 48 to pass laws alone' and closing with voters feeling 'tired of democratic politicians who seemed unable to protect them', the author selectively highlights weakness and disillusionment. Omitting any achievements leaves an overwhelmingly pessimistic final impression."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of the French and Belgian occupation of the Ruhr in January 1923 on Germany.",
+              "indicative_content": [
+                "Effect 1: passive resistance led by Chancellor Wilhelm Cuno halted coal, steel, and factory production across the Ruhr.",
+                "Lost industrial output slashed tax income and goods for reparations, pushing the Weimar government deeper into crisis and debt.",
+                "Effect 2: printing paper money to pay striking workers triggered catastrophic hyperinflation by November 1923.",
+                "Hyperinflation wiped out middle-class savings and fixed pensions, fuelling bitter resentment and support for extremists like the Nazis.",
+                "Causal link: both effects must connect directly back to the January 1923 invasion by 60,000 French and Belgian troops."
+              ],
+              "wagoll_paragraphs": [
+                "One major effect of the January 1923 Ruhr occupation was passive resistance and the collapse of German industrial output. After Germany defaulted on reparations deliveries, around 60,000 French and Belgian troops seized mines and factories in the Ruhr to collect goods by force. Chancellor Wilhelm Cuno ordered workers to strike and refuse cooperation. Consequently, production halted across Germany's richest industrial region, slashing government tax revenues and worsening shortages of coal and steel nationwide.",
+                "A second devastating effect was hyperinflation, which shattered public trust in the Weimar Republic. To keep paying striking Ruhr workers and cover state bills without normal revenue, ministers printed vast quantities of unbacked paper marks. Prices spiralled wildly until a single loaf of bread cost roughly 200 billion marks by November 1923. As a result, pensioners and middle-class savers lost life savings overnight, wages became worthless within hours, and angry citizens grew far more open to extreme nationalist groups such as Hitler's Nazis."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Political extremists posed a greater threat to the Weimar Republic between 1919 and 1923 than its economic problems.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Spartacist Uprising and Kapp Putsch",
+                    "Reparations and hyperinflation"
+                  ],
+                  "indicative_content": [
+                    "Criterion: compare immediate risk of violent overthrow against long-term erosion of public loyalty and democratic survival.",
+                    "Bullet 1: Spartacist Uprising Jan 1919 crushed by Freikorps; Kapp Putsch Mar 1920 stopped by Berlin general strike; Munich Putsch Nov 1923 defeated.",
+                    "Bullet 2: £6.6 billion reparations bill set in 1921, Ruhr default, passive resistance, and November 1923 hyperinflation ruining millions.",
+                    "Third aspect: structural hostility inside Weimar's judiciary, civil service, and military elite weakening republican authority.",
+                    "Balanced verdict: economic problems posed the greater long-term threat because they affected the whole population and fed extremism."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1919 and 1923, the Weimar Republic faced both armed rebellions and crippling financial shocks. Judged by how widely and deeply each danger eroded ordinary citizens' loyalty to democracy, economic problems posed a greater long-term threat than political extremists alone.",
+                    "Political extremists certainly created dramatic immediate violence from both left and right. In January 1919, Communist Spartacists tried to launch a Russian-style revolution in Berlin, forcing President Ebert to deploy ex-soldier Freikorps units to crush them. In March 1920, Wolfgang Kapp led Freikorps fighters into Berlin during the Kapp Putsch, driving the government briefly out of the capital. Later, in November 1923, Hitler staged the Munich Putsch in Bavaria. Yet each uprising was defeated within days through Freikorps force, a Berlin workers' general strike in 1920, and loyal Bavarian police and troops in 1923. Extremists lacked nationwide backing to seize power permanently during these years.",
+                    "By contrast, reparations and hyperinflation damaged almost every household simultaneously. Set at £6.6 billion in 1921, reparations strained Weimar finances and provoked the Franco-Belgian Ruhr occupation of January 1923. Printing paper money to fund passive resistance destroyed the mark entirely by November 1923. Middle-class savers and pensioners watched decades of careful thrift vanish overnight, while workers scrambled to spend wages before prices doubled. Economic misery deepened hatred towards politicians branded the November Criminals and pushed desperate voters directly towards extremist parties.",
+                    "A third serious factor was weak support from Weimar's own conservative elites and flawed constitution. Nationalist judges routinely punished left-wing rebels harshly while handing right-wing conspirators, including Hitler and Wolfgang Kapp's allies, remarkably lenient sentences or quiet pardons. Senior army officers, landowners, and civil servants stayed loyal to the old Kaiser rather than democracy, while Article 48 and proportional representation bred fragile, short-lived coalitions that struggled to pass firm laws during emergencies. As political violence spread, voters also grew exhausted by repeated assassinations such as Matthias Erzberger in 1921 and Walther Rathenau in 1922.",
+                    "Overall, I disagree with the statement. Although the Spartacist Uprising, Kapp Putsch, and Munich Putsch threatened violent coups, Weimar contained each one rapidly. Economic collapse through reparations and hyperinflation proved far more dangerous over time because it hurt millions of ordinary Germans, destroyed faith in moderate politicians, and fuelled the very extremism that weakened democracy alongside hostile elites."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘The Munich Putsch of November 1923 was a complete failure for Hitler and the Nazi Party.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The street battle in Munich and Hitler’s arrest",
+                    "Hitler’s trial and the writing of Mein Kampf"
+                  ],
+                  "indicative_content": [
+                    "Criterion: distinguish between immediate tactical failure in November 1923 and longer-term political and strategic consequences.",
+                    "Bullet 1: Kahr and Lossow withdrew support; 9 November street clash killed 16 Nazis and 4 policemen; Hitler arrested and NSDAP banned.",
+                    "Bullet 2: Feb–Apr 1924 trial gave nationwide newspaper publicity; lenient 5-year sentence with 9 months served; Mein Kampf written in Landsberg.",
+                    "Third aspect: wider post-1924 Weimar recovery under Stresemann kept Nazi support marginal until the Great Depression.",
+                    "Balanced verdict: tactical failure on the day, yet far from a complete failure because publicity and legal strategy shaped future success."
+                  ],
+                  "wagoll_paragraphs": [
+                    "In November 1923, Adolf Hitler tried to copy Mussolini's March on Rome by seizing Munich and marching on Berlin. Judged strictly by its immediate goal of overthrowing the Weimar Republic, the putsch failed badly. Judged by its longer-term impact on Hitler's fame and political strategy, however, it was far from a complete failure.",
+                    "On the streets of Munich, the uprising collapsed in chaos. After briefly pressuring Bavarian leaders Gustav von Kahr and Otto von Lossow at gunpoint, Hitler failed to secure loyal army backing. Both men revoked their promises and mobilised armed police. When around 2,000 Nazis marched into central Munich on 9 November, police gunfire killed sixteen Nazis and four officers while dislocating Hitler's shoulder. Hitler fled, was arrested two days later, and the Nazi Party was officially banned. Militarily and organisationally, the attempt looked disastrous.",
+                    "Yet Hitler's treason trial in early 1924 transformed defeat into valuable national propaganda. Sympathetic nationalist judges let Hitler turn the courtroom into a platform attacking the Weimar government and Treaty of Versailles. Newspapers across Germany reported his speeches daily, turning a little-known Bavarian agitator into a recognised national figure. Furthermore, he received only a five-year sentence, serving just nine comfortable months in Landsberg Prison. There he wrote Mein Kampf, clarifying core Nazi goals on race, Lebensraum, and destroying Versailles while resolving to win power legally through elections rather than armed revolt.",
+                    "A third important angle is how weak the party remained immediately afterwards. Without Hitler leading directly, rival Nazis quarrelled bitterly over tactics and official membership dropped sharply across Germany. Simultaneously, Gustav Stresemann's new Rentenmark ended hyperinflation and the 1924 Dawes Plan restored economic stability with American loans, sharply shrinking extremist anger and reducing Nazi support to just twelve Reichstag seats by May 1928. Thus the putsch did not spark an imminent breakthrough during the mid-1920s, even though Hitler rebuilt a more disciplined national organisation after his release.",
+                    "Overall, I disagree that the Munich Putsch was a complete failure. Its violent seizure of power failed completely on 9 November, and Stresemann's recovery kept the Nazis marginal for five years. Nevertheless, the nationwide trial publicity, Mein Kampf, and crucial shift towards legal electoral politics built the exact strategy and profile that helped Hitler exploit the Great Depression after 1929."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_germany_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — 4HI1/01 Opt 3 (Dictatorship, Propaganda & Youth)",
+      "paper_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_2_paper.html",
+      "ms_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_germany/igcse_edexcel_germany_mock_2_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set B: Goebbels, Censorship, Youth Indoctrination & Racial Policy (1933–1939)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "Joseph Goebbels made sure Nazi messages followed Germans from breakfast until bedtime. Cheap People’s Receivers brought Hitler’s voice into millions of living rooms, while bold posters and stirring rallies made the party look united and unstoppable. Newspapers printed only approved stories, and foreign broadcasts were strictly forbidden. Even a quiet evening at the cinema ended with patriotic newsreels cheering Germany’s revival."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about Nazi propaganda under Joseph Goebbels between 1933 and 1939? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: Nazi propaganda was inescapable, tightly controlled, and blended persuasion with strict censorship.",
+                "Pervasive reach: 'from breakfast until bedtime' and 'millions of living rooms' suggest total intrusion into everyday family routines.",
+                "Dynamic diction: 'bold posters', 'stirring rallies', and 'united and unstoppable' highlight how media projected strength and excitement.",
+                "Restrictive tone: 'only approved stories' and 'strictly forbidden' expose censorship blocking rival views and foreign news.",
+                "Content selection: ending with cinema newsreels shows leisure turned into propaganda while omitting any scepticism or resistance."
+              ],
+              "wagoll_paragraphs": [
+                "The author gives the impression that Nazi propaganda under Goebbels was constant, powerful, and impossible to escape. Opening with the phrase 'from breakfast until bedtime' immediately conveys total reach across daily routines, reinforced by 'Cheap People’s Receivers' bringing Hitler's voice straight into 'millions of living rooms'. Energetic descriptions such as 'bold posters', 'stirring rallies', and 'united and unstoppable' reflect a confident tone showing how carefully the regime projected strength and enthusiasm.",
+                "At the same time, the author stresses tight censorship alongside persuasion. Noting that newspapers printed 'only approved stories' and foreign broadcasts were 'strictly forbidden' presents ordinary Germans as trapped inside one controlled message. Ending with a 'quiet evening at the cinema' turning into 'patriotic newsreels' emphasises that even leisure was harnessed. Selecting only effective control while omitting doubt or failure reinforces an impression of sweeping domination."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of Nazi persecution of Jewish people in Germany between 1933 and 1938.",
+              "indicative_content": [
+                "Effect 1: systematic legal exclusion from jobs, public life, and citizenship from the April 1933 boycott onwards.",
+                "The September 1935 Nuremberg Laws stripped Jewish Germans of citizenship and banned marriage or relations with non-Jews.",
+                "Effect 2: sharp escalation into open nationwide terror, arrest, and forced emigration during Kristallnacht in November 1938.",
+                "Over 250 synagogues burned, around 91 Jews were killed, 30,000 Jewish men entered camps, and a one-billion-mark fine followed.",
+                "Causal impact: fear and impoverishment drove tens of thousands to flee Germany, including 10,000 children via the Kindertransport."
+              ],
+              "wagoll_paragraphs": [
+                "One major effect of Nazi persecution between 1933 and 1938 was the systematic stripping of Jewish rights, livelihoods, and citizenship. Beginning with the April 1933 shop boycott, Jews were dismissed from civil service, teaching, legal, and medical posts, steadily isolating families financially. Then the Nuremberg Laws of September 1935 formally revoked German citizenship and outlawed marriage between Jews and non-Jews. As a result, Jewish citizens were legally reduced to outsiders in their own country and barred from normal public life.",
+                "A second major effect was sudden escalation into nationwide violence, mass arrest, and desperate emigration following Kristallnacht in November 1938. Nazi stormtroopers smashed thousands of Jewish businesses, burned over 250 synagogues, killed around 91 Jewish people, and dragged roughly 30,000 Jewish men into concentration camps. Afterwards, the regime imposed a one-billion-mark collective fine on Jewish communities and barred Jewish pupils from state schools. Consequently, panic spread rapidly, pushing tens of thousands of families to seek visas abroad and prompting around 10,000 children to escape to Britain on the Kindertransport."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘Propaganda and censorship were more important than terror in keeping the Nazis in power between 1933 and 1939.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Ministry of Propaganda and mass rallies",
+                    "The SS, Gestapo and concentration camps"
+                  ],
+                  "indicative_content": [
+                    "Criterion: separate winning everyday acceptance and enthusiasm from silencing active opposition when persuasion failed.",
+                    "Bullet 1: Goebbels's Ministry controlled press, radio, film, art; Volksempfänger radios, Nuremberg rallies, May 1933 book burnings.",
+                    "Bullet 2: SS, Gestapo, Dachau concentration camp, People's Court, and fear of neighbour denunciations crushed open dissent.",
+                    "Third aspect: tangible pre-war economic recovery, falling unemployment, Strength Through Joy perks, and foreign policy pride built genuine consent.",
+                    "Balanced verdict: propaganda mattered more for everyday loyalty, yet terror served as the decisive safety net keeping critics silent."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1933 and 1939, the Nazi dictatorship combined constant persuasion with ruthless intimidation. Judged by how the regime built daily enthusiasm and loyalty among millions of citizens, propaganda was extremely powerful, yet terror remained the essential backstop whenever persuasion failed to convince.",
+                    "Propaganda and censorship worked tirelessly to shape public opinion. Through the Ministry of Propaganda, Joseph Goebbels tightly controlled newspapers, radio, cinema, literature, and music. Mass-produced Volksempfänger radios carried Hitler's speeches into roughly seventy per cent of homes, while spectacular Nuremberg rallies projected order, energy, and unity. Simultaneously, censorship silenced alternative voices through press bans and the May 1933 book burnings. By framing Hitler as a heroic leader restoring national pride, propaganda encouraged millions to accept Nazi rule willingly.",
+                    "However, terror ensured compliance wherever propaganda wore thin. Although the Gestapo employed fewer than 30,000 full-time officers nationwide, widespread fear of local block wardens and neighbours reporting disloyal jokes or foreign radio listening made secret police seem omnipresent. Suspects faced indefinite protective custody inside concentration camps such as Dachau without fair trial, supervised by Heinrich Himmler's expanding SS. Furthermore, Nazified courts replaced impartial law, with the People's Court issuing harsh sentences for treason and crushing organised political resistance before it could gather real strength.",
+                    "A third crucial factor was genuine material and national satisfaction for many non-Jewish Germans. Massive public works, autobahn construction, and accelerating rearmament slashed recorded unemployment from six million towards under one million by 1938, restoring regular pay packets and pride. Programmes such as Strength Through Joy delivered affordable Baltic cruises, holidays, and theatre tickets, while tearing up disliked Versailles restrictions won real applause after the humiliation of defeat. Many ordinary citizens conformed willingly simply because everyday life felt steadier and safer than during the Great Depression.",
+                    "Overall, I only partly agree with the statement. Propaganda and censorship mattered more on an ordinary day for shaping attitudes, reinforcing pride, and winning genuine affection for Hitler, especially alongside falling unemployment. Yet terror proved essential as the ultimate guarantee of power: when ordinary Germans doubted slogans privately, only fear of the Gestapo, biased courts, and concentration camps stopped discontent turning into open protest."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘The main aim of Nazi policies towards women and workers between 1933 and 1939 was to prepare Germany for war.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Mother’s Cross and marriage loans",
+                    "The German Labour Front and rearmament"
+                  ],
+                  "indicative_content": [
+                    "Criterion: distinguish early ideological and political aims between 1933 and 1936 from accelerating war mobilisation after 1936.",
+                    "Bullet 1: marriage loans, Mother's Cross, Kinder, Küche, Kirche promoted racial birth rate and future soldiers; reversed for factory labour by 1938–39.",
+                    "Bullet 2: banned trade unions May 1933, German Labour Front froze wages and lengthened hours; Four-Year Plan 1936 and RAD prepared economy for war.",
+                    "Third aspect: securing political loyalty and preventing socialist unrest through Strength Through Joy and Beauty of Labour.",
+                    "Balanced verdict: largely agree by 1939, though ideological family aims and domestic political stability shaped earlier policies."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between 1933 and 1939, Nazi policies transformed everyday life for both German workers and women. Although racial ideology and securing political stability strongly shaped early measures, preparing Germany for war became the overriding driver as rearmament accelerated after 1936.",
+                    "Policies towards workers pointed unmistakably towards war readiness. In May 1933, Hitler outlawed independent trade unions and forced workers into the German Labour Front, banning strikes, lengthening shifts, and keeping wages restrained so resources flowed into state spending. From 1936, Hermann Göring's Four-Year Plan poured investment into steel, coal, synthetic fuel, rubber, and weapons factories to make Germany self-sufficient in conflict. Unemployment tumbled largely because millions of young men entered armaments plants, military-style Reich Labour Service camps, and conscripted armed forces after 1935.",
+                    "Policies towards women initially appeared focused on traditional family ideology, yet even motherhood linked directly to future warfare. Slogans promoted Kinder, Küche, Kirche, while 1,000-mark marriage loans rewarded Aryan women who left paid jobs and had loans cancelled by a quarter per child. The Mother's Cross awarded bronze, silver, and gold medals for four, six, or eight children, explicitly aimed at raising healthy future soldiers and mothers. Moreover, when war loomed and labour shortages bit in 1938 and 1939, ideology bent pragmatically: marriage-loan work bans were dropped and millions of women were encouraged back into munitions and factory work.",
+                    "A third important aim was political stability and preventing working-class revolt after the Great Depression. Memories of the 1918 revolution and bitter socialist opposition terrified Nazi leaders who still feared organised strikes. Through Strength Through Joy and Beauty of Labour, the regime offered cheap cruises, theatre outings, hiking trips, sports clubs, and cleaner factory canteens to soften the loss of free trade unions. Winning working-class patience helped Hitler secure total loyalty at home before risking dangerous expansion abroad in the late 1930s.",
+                    "Overall, I largely agree with the statement. Between 1933 and 1935, racial beliefs about family roles and securing domestic loyalty weighed heavily alongside rearmament. By the late 1930s, however, banning strikes, driving Four-Year Plan self-sufficiency, conscripting young men, and pulling women back into factories demonstrate that preparing Germany for war had clearly become the central aim."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_germany_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — 4HI1/01 Opt 3 (Consolidation & Wartime Germany)",
+      "paper_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_3_paper.html",
+      "ms_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_germany/igcse_edexcel_germany_mock_3_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Structure: (a) 6m Extract Impression (extract only, zero own knowledge) + (b) 8m Explain Two Effects + EITHER (c)(i) OR (c)(ii) 16m Evaluation Essay. Use best-fit Levels of Response marking positively.",
+      "sections": [
+        {
+          "heading": "Option Question Set C: Legal Dictatorship, Total War & Occupied Europe (1933–1945)",
+          "sources_reference": [
+            {
+              "label": "Extract A",
+              "provenance": "Practice extract: adapted historical overview for examination preparation.",
+              "excerpt": "By 1943, the confident promises of early victories had vanished from German towns. Night after night, Allied bombers reduced proud streets to blackened rubble while tired families huddled inside damp cellars. Ration cards stretched barely far enough for potatoes and dark bread, and mothers waited in icy queues for scraps of fuel. Still, many civilians kept working quietly in ruined factories, too exhausted to rebel and terrified of the Soviet armies advancing from the east."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "(a)",
+              "q_label": "Question (a) — Extract Impression (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p1a_impression_6m",
+              "stem": "What impression does the author give about living conditions for German civilians during the later years of the Second World War, 1942–45? You must use Extract A to explain your answer.",
+              "indicative_content": [
+                "Overall impression: civilian life in late-war Germany was bleak, exhausting, destroyed, and dominated by fear rather than confidence.",
+                "Opening contrast: 'confident promises of early victories' paired with 'vanished' immediately sets a tone of collapse and lost hope.",
+                "Harsh sensory imagery: 'blackened rubble', 'damp cellars', 'barely far enough', and 'icy queues' make hardship vivid and physical.",
+                "Relentless repetition: 'Night after night' conveys ceaseless danger and fatigue from bombing.",
+                "Closing selection: portraying civilians as 'too exhausted to rebel' and 'terrified' focuses on grim endurance while omitting resistance or loyalty."
+              ],
+              "wagoll_paragraphs": [
+                "The author creates a grim, exhausting impression of living conditions in late-war Germany. Contrasting 'confident promises of early victories' with 'vanished' immediately signals collapse and shattered hope. Vivid sensory phrases such as 'blackened rubble', 'damp cellars', 'potatoes and dark bread', and 'icy queues for scraps of fuel' evoke severe physical misery, cold, and hunger. Saying bombers attacked 'Night after night' adds a relentless tone, making fear and destruction feel inescapable for ordinary families.",
+                "The final sentence deepens this bleak view by explaining endurance through fatigue and dread rather than enthusiasm. Describing workers as 'too exhausted to rebel' and 'terrified of the Soviet armies advancing' leaves an impression of weary, trapped survival. Focusing entirely on suffering, ruined factories, and fear omits any active support or defiance, keeping the tone relentlessly sombre."
+              ]
+            },
+            {
+              "q_id": "(b)",
+              "q_label": "Question (b) — Explain Two Effects (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p1b_effects_8m",
+              "stem": "Explain two effects of the Reichstag Fire of February 1933 on Germany.",
+              "indicative_content": [
+                "Effect 1: suspension of civil liberties via the Reichstag Fire Decree signed by President Hindenburg on 28 February 1933.",
+                "Free speech, free press, and assembly ended; police could arrest political rivals indefinitely without trial.",
+                "Effect 2: strengthened Nazi position in the March 1933 election through intimidation and mass arrest of roughly 4,000 Communists.",
+                "Although Nazis won 43.9 per cent, banning Communist deputies and allying with nationalists enabled the March Enabling Act.",
+                "Causal clarity: link both decrees and electoral impact straight back to the fire blamed on a Communist plot."
+              ],
+              "wagoll_paragraphs": [
+                "One immediate effect of the February 1933 Reichstag Fire was the destruction of basic civil liberties across Germany. Blaming the fire on a Communist plot after Dutch Communist Marinus van der Lubbe was arrested, Hitler persuaded President Hindenburg to sign the Reichstag Fire Decree on 28 February 1933. This emergency order abolished freedom of speech, the press, and public assembly while letting police imprison suspects indefinitely without trial. Consequently, the Nazis could legally shut down rival newspapers and silence Communist campaigning overnight.",
+                "A second crucial effect was paving the way for the Enabling Act and legal dictatorship through the March 1933 election. Using emergency powers, Hermann Göring's police arrested roughly 4,000 Communists and opponents while armed SA stormtroopers intimidated voters outside polling stations. Even so, the Nazis won only 43.9 per cent of votes rather than an outright majority. However, barring elected Communist deputies from taking their seats and partnering with nationalist allies gave Hitler the two-thirds backing needed to pass the Enabling Act later that month."
+              ]
+            },
+            {
+              "q_id": "(c)",
+              "q_label": "Question (c) — Evaluation Essay, EITHER (c)(i) OR (c)(ii) (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p1c_essay_16m",
+              "stem": "Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.",
+              "options": [
+                {
+                  "option_label": "Option (c)(i)",
+                  "stem": "‘The Night of the Long Knives in June 1934 was more important than the Enabling Act of March 1933 in turning Hitler into a dictator.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "The Enabling Act and banning of opposition",
+                    "The purge of Ernst Röhm and the SA"
+                  ],
+                  "indicative_content": [
+                    "Criterion: distinguish between creating unchecked legal power over the state and securing internal loyalty from armed forces.",
+                    "Bullet 1: Enabling Act 23 March 1933 passed 444–94 amid SA intimidation; unions banned May, rival parties outlawed July 1933.",
+                    "Bullet 2: 30 June 1934 purge killed Röhm, SA leaders, and von Schleicher; ended second-revolution threat, elevated SS, reassured army generals.",
+                    "Third aspect: Hindenburg's death on 2 August 1934 merged offices into Führer and introduced the personal military oath.",
+                    "Balanced verdict: Enabling Act was more important because it built the legal foundation that even allowed the 1934 murders to be legalised."
+                  ],
+                  "wagoll_paragraphs": [
+                    "Between March 1933 and August 1934, Hitler transformed himself from a restricted coalition Chancellor into Germany's absolute dictator. Both the Enabling Act and the Night of the Long Knives played decisive roles, yet the Enabling Act was slightly more important overall because it dismantled parliamentary democracy legally and made later purges possible.",
+                    "The Enabling Act of 23 March 1933 gave Hitler the legal engine of dictatorship. Passed by 444 votes to 94 while armed SA men surrounded the Kroll Opera House and Communist deputies stood excluded, it allowed Hitler's cabinet to decree laws for four years without Reichstag votes or presidential approval. Hitler immediately deployed this sweeping power to enforce Gleichschaltung: independent trade unions vanished in May 1933, elected state governments lost authority, and every rival political party was banned by July. Without the Enabling Act, the Nazis would have remained trapped inside coalition politics and constitutional limits.",
+                    "Nevertheless, the Night of the Long Knives on 30 June 1934 eliminated Hitler's last serious internal rivals and armed threats. Ernst Röhm's three-million-strong SA demanded a second socialist revolution and sought to absorb the regular German army, terrifying cautious generals who still possessed force to topple Hitler. Ordering Himmler's SS to execute Röhm and at least eighty-five others, including conservative former Chancellor Kurt von Schleicher, crushed party dissent, elevated the SS, and won grateful backing from Germany's military leadership.",
+                    "A third essential step followed barely a month later when President Hindenburg died on 2 August 1934. Merging the offices of Chancellor and President, Hitler named himself Führer and removed the final constitutional check capable of dismissing him. Equally importantly, every soldier swore a personal oath of unconditional obedience to Hitler rather than to the Weimar Constitution, cementing army loyalty behind his dictatorship.",
+                    "Overall, I disagree with the statement. The Night of the Long Knives secured Hitler's command over his own movement and bought vital army backing, while Hindenburg's death sealed total personal authority. Even so, the Enabling Act remained the more important turning point because it destroyed democracy, free parties, and unions first, creating the unchecked decree power Hitler later used to declare the June 1934 killings legal."
+                  ]
+                },
+                {
+                  "option_label": "Option (c)(ii)",
+                  "stem": "‘Nazi rule in occupied Europe between 1939 and 1945 was driven more by economic exploitation than by racial ideology.’ How far do you agree? Explain your answer.",
+                  "stimulus_bullets": [
+                    "Slave labour and plundering of food and industry",
+                    "The Holocaust and racial persecution"
+                  ],
+                  "indicative_content": [
+                    "Criterion: assess which priority took precedence when wartime economic needs collided directly with racial policy.",
+                    "Bullet 1: looting coal, steel, machinery, Ukrainian grain, and shipping over seven million forced foreign workers into German industry.",
+                    "Bullet 2: harsher eastern treatment of Slavs, Wannsee Conference Jan 1942, industrial murder of six million Jews at Auschwitz-Birkenau and Treblinka.",
+                    "Third aspect: military security and brutal reprisals crushing resistance movements such as Lidice 1942 in Czechoslovakia.",
+                    "Balanced verdict: racial ideology drove Nazi rule more fundamentally, because murdering skilled Jewish workers actively damaged wartime economic output."
+                  ],
+                  "wagoll_paragraphs": [
+                    "As Germany conquered much of Europe between 1939 and 1942, Nazi occupation regimes imposed brutal control from France to the Soviet Union. Economic looting was essential to sustain total war, yet racial ideology shaped the geography of suffering and often overrode rational economic interest.",
+                    "Economic exploitation certainly dominated day-to-day occupation policy. German armies and agencies stripped coal, steel, factories, machinery, and oil from conquered nations to feed the Wehrmacht and protect German living standards at home. Grain and livestock looted heavily from Poland and Ukraine caused catastrophic local starvation while keeping Germany supplied. Furthermore, Albert Speer's war economy relied on over seven million forced foreign workers and prisoners of war, transported in appalling conditions to staff German farms, mines, and munitions plants.",
+                    "However, racial ideology dictated who received harsher treatment and unleashed systematic genocide. Occupied western nations like Denmark or Norway endured repression and extraction, yet faced nothing resembling the terror inflicted on Poland and the Soviet Union, where Nazis viewed Slavs as inferior and cleared territory for German settlement. Most horrifically, after Reinhard Heydrich's January 1942 Wannsee Conference, the regime launched the Final Solution, diverting scarce trains, guards, and resources to murder six million Jews alongside Roma, Sinti, disabled people, and Soviet prisoners in extermination camps including Auschwitz-Birkenau and Treblinka.",
+                    "A third factor guiding occupation was ruthless military security against rising resistance across conquered territories. As partisans in Yugoslavia, Poland, France, and the Soviet Union sabotaged railway lines, ambushed supply trucks, and attacked German patrols, occupying commanders retaliated with mass executions and collective terror against innocent civilians. Destroying the entire Czech village of Lidice in June 1942 after Reinhard Heydrich's assassination—murdering all men and deporting women and children—demonstrated how fear was deployed relentlessly to deter defiance regardless of economic disruption or loss of local labour.",
+                    "Overall, I disagree with the statement. Economic exploitation kept Nazi Germany fighting for years, and brutal looting touched every occupied territory. Nevertheless, the crucial test occurs where ideology and economics clashed: diverting trains and murdering millions of productive Jewish workers and skilled craftspeople directly weakened Germany's war effort. That proves racial ideology drove Nazi occupation even more deeply than economic gain, turning conquest into unprecedented genocide."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

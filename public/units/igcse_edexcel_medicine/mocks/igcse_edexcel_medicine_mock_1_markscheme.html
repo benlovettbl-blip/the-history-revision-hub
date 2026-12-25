@@ -1,143 +1,529 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<title>Mock 1 — 4HI1/02 Opt B2 (Mid-19th Century Medicine) — Mark Scheme</title>
-<style>
-  @page { size: A4; margin: 11mm 12mm; }
-  * { box-sizing: border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #047857; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #047857; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
-  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #047857; border-bottom: 1.5px solid #047857; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
-  .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #047857; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
-  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
-  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
-  .notice { border-left: 3px solid #047857; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
-  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #047857; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
-  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #047857; background: #f1f5f9; border: 1px dashed #047857; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
-  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #047857; margin: 6px 0; letter-spacing: 1px; }
-  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
-  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
-  .lines { margin-top: 5px; }
-  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #047857; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
-  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
-  .ms-table th { background: #047857; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #047857; font-weight: 700; }
-  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
-  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
-  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #047857; text-align: center; width: 8%; }
-  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
-  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
-  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
-  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_4hi1">
+  <meta name="hs-ms-unit" content="igcse_edexcel_medicine">
+  <meta name="hs-ms-total-marks" content="30">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Mock 1 — 4HI1/02 Opt B2 (Mid-19th Century Medicine) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #1e3a8a; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #1d4ed8;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #1d4ed8;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1e3a8a;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #1e3a8a;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1e3a8a;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
-  <div class="cover">
-    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option B2 (2027–2029)</div>
-    <h1>Mock 1 — 4HI1/02 Opt B2 (Mid-19th Century Medicine) — Mark Scheme</h1>
-    <p>Changes in medicine, c1848–c1948 &bull; Pearson Edexcel 4HI1/02 Opt B2 (Paper 2 Section B Breadth Study) &bull; Zero SPaG Marks</p>
-    <div class="meta-grid">
-      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
-      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
-      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt B2 (2027–2029)</div>
-    </div>
-    <div class="instructions">
-      <strong>Marking Guidance:</strong>
-      <ul>
-        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
-        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
-        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
-        <li>Use best-fit marking across the Levels 1–4 descriptor tables. Award marks positively for what candidates demonstrate.</li>
-      </ul>
-    </div>
-    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
-  </div>
-  <h2>Mark Scheme — Option Question Set A: Nursing, Hospitals, Germ Theory &amp; Antiseptic Surgery (c1848–c1883)</h2>
-<div class="ms-card">
-    <div class="q-head"><span>(a) &bull; Explain two ways public health conditions in London in 1854 were different from conditions in 1875.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Explain Two Similarities/Differences [6 marks • AO1 2m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple statements about one or both periods with limited explicit comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Explains one clear similarity or difference backed by detail from both periods, or makes two unsupported assertions.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Explains two clear similarities or differences using relevant factual detail from both named periods.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two sharply framed, explicit comparisons supported throughout by precise, accurate evidence from both named periods.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: One valid comparison is capped at Level 2 (max 3/6). Both named periods must be used. Total: 6 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One major difference was how sewage and waste were dealt with. In 1854, overflowing cesspools and open drains poured raw sewage straight into streets and the River Thames, contaminating drinking wells and helping spread deadly cholera around Broad Street. By 1875, Joseph Bazalgette’s vast network of underground brick sewers carried waste safely eastwards away from London’s water supply, greatly lowering outbreaks of waterborne disease.</p>
-      <p>A second difference was the legal power forcing councils to protect citizens’ health. In 1854, public health action depended on the weak, voluntary 1848 Public Health Act, and the General Board of Health lacked real authority over reluctant ratepayers. By 1875, the compulsory Public Health Act legally obliged local authorities to provide clean water, proper drains, paved streets, rubbish collection, and trained medical officers of health.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(b) &bull; Explain two causes of the opposition to anaesthetics and antiseptics in Britain between 1847 and 1875.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Causes [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about the outcome with limited causal reasoning.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Describes causes with relevant detail, or explains only one cause fully.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct causes with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Focused, developed explanation of two distinct causes integrating precise historical evidence and clear links to the outcome.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Ceiling: One explained cause alone is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>One important cause was genuine safety fears and the problem of infection after pain-free operations. With chloroform, introduced by James Simpson in 1847, doctors struggled to judge the exact dose and healthy patients occasionally died suddenly, such as Hannah Greener in 1848. Furthermore, because patients lay still, surgeons tried longer, deeper operations without understanding germs, which actually pushed death rates from blood poisoning higher during the 1850s and 1860s.</p>
-      <p>A second cause was conservatism and distrust of new scientific theories among established surgeons. Many older doctors doubted Louis Pasteur’s Germ Theory of 1861 and dismissed Joseph Lister’s carbolic acid spray as messy, slow, and irritating to their hands and skin. Some also believed pain was natural during surgery or childbirth, and early religious objections questioned interfering with suffering until Queen Victoria used chloroform in 1853.</p>
-    </div>
-  </div>
-<div class="pb"></div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(i) &bull; ‘Florence Nightingale did more than Joseph Lister to improve hospitals and surgery between 1848 and 1875.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Between 1848 and 1875, British hospitals changed from dangerous places people feared into cleaner institutions guided by science. Both Florence Nightingale and Joseph Lister made huge breakthroughs, yet Nightingale transformed overall hospital care across the whole country first, while Lister’s antiseptic revolution solved the specific deadly problem inside operating theatres.</p>
-      <p>Florence Nightingale improved every aspect of daily hospital life. After travelling to Scutari during the Crimean War in 1854, she demanded clean drains, fresh water, good food, and scrubbed wards, cutting death rates sharply. Back in Britain, her Notes on Nursing in 1859 and the Nightingale School at St Thomas’ Hospital in 1860 turned nursing into a respected, trained profession. Her pavilion-plan hospital designs also brought better ventilation and space to new buildings nationwide.</p>
-      <p>However, Joseph Lister tackled surgical infection directly using Pasteur’s Germ Theory. Starting in 1865, Lister soaked dressings and instruments in carbolic acid and later used a carbolic spray to kill microbes around open wounds. At Glasgow Royal Infirmary, his amputation death rate fell dramatically from 46 per cent to 15 per cent within three years. That breakthrough allowed surgeons to move safely towards longer, more complex operations.</p>
-      <p>A third key development was the work of scientists and early anaesthetics that supported both reformers. James Simpson’s chloroform of 1847 ended agonising surgical pain, while Louis Pasteur’s Germ Theory of 1861 gave Lister the scientific proof explaining why rot and infection happened. Without Pasteur, Lister’s antiseptic method would not have had firm scientific backing.</p>
-      <p>Overall, I only slightly agree with the statement. By 1875, Lister’s carbolic acid was still resisted by some surgeons, whereas Nightingale’s nursing reforms and clean pavilion hospitals were already adopted widely across Britain. Even so, over the long run beyond 1875, Lister’s antiseptic principles—supported by Pasteur—unlocked safe modern surgery in ways cleanliness alone never could.</p>
-    </div>
-  </div>
-<div class="ms-card">
-    <div class="q-head"><span>(c)(ii) &bull; ‘Edwin Chadwick and early public health campaigners achieved very little between 1848 and 1875.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
-    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
-  <table class="ms-table">
-    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
-    <tbody>
-      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
-    </tbody>
-  </table>
-  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
-    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
-    <div class="ms-exemplar">
-      <p>Mid-nineteenth-century British towns suffered filthy slums, open sewage, and deadly cholera epidemics. Early public health reformers like Edwin Chadwick faced strong opposition from politicians and landlords who hated extra taxes and government interference. Early laws achieved limited immediate action, yet by 1875 their work laid the groundwork for a major turning point.</p>
-      <p>Initially, the 1848 Public Health Act had very limited impact because it was voluntary rather than compulsory. Inspired by Chadwick’s 1842 report linking dirt and poverty, the act created a General Board of Health and let towns set up local boards only if death rates were high or ratepayers agreed. Many councils refused to spend money, and Chadwick was dismissed in 1854 because laissez-faire attitudes stayed strong.</p>
-      <p>Nevertheless, serious progress came after the Great Stink of 1858. Hot summer weather turned the sewage-filled River Thames unbearable right outside Parliament. Politicians finally funded Joseph Bazalgette to build over 1,300 miles of underground brick sewers across London. Completed in the mid-1860s, those sewers carried waste away from drinking water and wiped out cholera outbreaks in London after 1866.</p>
-      <p>A third decisive shift arrived with scientific proof and wider voting rights. John Snow mapped the Broad Street cholera outbreak in 1854, and Pasteur’s Germ Theory of 1861 slowly undermined old miasma beliefs. Once working-class men won the vote in the 1867 Reform Act, politicians cared more about town sanitation, leading directly to the compulsory 1875 Public Health Act requiring clean water, drains, and medical officers.</p>
-      <p>Overall, I disagree with the statement. Between 1848 and 1854, Chadwick’s early reforms moved slowly because laws were voluntary. Yet his evidence, combined with the Great Stink, Bazalgette’s sewers, Snow’s work, and the compulsory 1875 Act, meant campaigners achieved major lasting progress by the end of the period.</p>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=igcse_edexcel_medicine&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1)</div>
+        <h1>Mock 1 — 4HI1/02 Opt B2 (Mid-19th Century Medicine) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Changes in medicine, c1848–c1948 &bull; Boundary: c1848–c1948</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">4HI1/02 Opt B</div>
+        <div class="ms-code-meta">30 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">45 mins</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). Section B Breadth Study: (a) 6 marks (compare BOTH named eras), (b) 8 marks (explain two distinct causes), and EITHER (c)(i) OR (c)(ii) 16 marks (three distinct aspects required for top Level 4). Candidates do not answer both (c)(i) and (c)(ii). Use best-fit level marking throughout.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Option Question Set A — Nursing, Hospitals, Germ Theory &amp; Antiseptic Surgery (c1848–c1883)</div>
+    
+    <article class="ms-question" data-q-id="a" data-rubric-key="edexcel_4hi1.p2b_compare_6m">
+      <div class="q-header">
+        <h2>Part (a) — Explain Two Similarities/Differences (6 Marks)</h2>
+        <span class="marks-badge">6 Marks &bull; AO1: 2 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two ways public health conditions in London in 1854 were different from conditions in 1875.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (a) Explain Two Similarities/Differences Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple general claim without comparative detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>One developed comparison, or weak detail on the second named era (cap 3/6 for one).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">5–6</td><td>TWO explicit comparisons backed by accurate facts from BOTH named periods.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One comparison alone caps at 3/6. Every comparison must cite both named eras.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Sewage disposal in 1854: overflowing cesspools and open drains dumped raw waste into the Thames, contaminating wells during the Broad Street cholera outbreak.</li>
+            <li>Sewage disposal in 1875: Joseph Bazalgette’s brick interceptor sewers carried waste safely eastwards away from London’s drinking water.</li>
+            <li>Law and enforcement in 1854: weak, voluntary 1848 Public Health Act left the General Board of Health powerless over reluctant ratepayers.</li>
+            <li>Law and enforcement in 1875: compulsory 1875 Public Health Act forced councils to provide clean water, drains, rubbish collection, and medical officers.</li>
+            <li>Every comparison must name and contrast BOTH 1854 and 1875 clearly to reach full marks.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_compare_6" data-marks="6" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 6/6 Marks</span>
+            <span class="ms-wagoll-wc">124 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major difference between 1854 and 1875 was how London managed raw sewage. In 1854, overflowing cesspools and open street drains emptied waste straight into the River Thames, fouling drinking water pumps and spreading deadly cholera around Soho’s Broad Street. By 1875, Joseph Bazalgette’s vast network of underground brick interceptor sewers carried sewage safely eastwards away from central London’s water supply, sharply cutting waterborne epidemics.</p>
+            <p>A second difference was government authority forcing councils to act. In 1854, reform relied on the weak, voluntary 1848 Public Health Act, and laissez-faire ratepayers resisted taxes while the General Board of Health collapsed. By 1875, the compulsory Public Health Act legally obliged local authorities to provide clean water, sewers, paved streets, rubbish collection, and medical officers of health.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="b" data-rubric-key="edexcel_4hi1.p2b_causes_8m">
+      <div class="q-header">
+        <h2>Part (b) — Explain Two Causes (8 Marks)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two causes of the opposition to anaesthetics and antiseptics in Britain between 1847 and 1875.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (b) Explain Two Causes Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple narrative assertion with minimal detail.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Describes causes or explains only ONE cause clearly (single cause capped in Level 2).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analytical explanation of TWO distinct causes linked directly to the outcome with precise knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One cause alone is capped at Level 2 (max 4/8).</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Safety fears with chloroform: doctors struggled to measure accurate doses after 1847, highlighted by Hannah Greener’s sudden death in 1848.</li>
+            <li>Black period of surgery: pain-free stillness encouraged longer, deeper operations without germ control, pushing infection deaths higher.</li>
+            <li>Medical conservatism: established surgeons distrusted Louis Pasteur’s 1861 Germ Theory and rejected unfamiliar ideas from younger rivals.</li>
+            <li>Practical objections to Lister: carbolic acid spray irritated surgeons’ skin, slowed operations, smelled unpleasant, and seemed awkward to use.</li>
+            <li>Religious and cultural attitudes: some clergy and doctors believed pain during childbirth or surgery was natural until Queen Victoria used chloroform in 1853.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="igcse_edexcel_causes_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">179 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major cause of opposition was genuine fear about patient safety and rising post-operative infection. After James Simpson introduced chloroform in 1847, surgeons struggled to judge safe dosages accurately, and otherwise healthy patients sometimes died unexpectedly, such as fifteen-year-old Hannah Greener in 1848. Furthermore, because chloroform kept patients unconscious and still, surgeons attempted longer, deeper operations without yet understanding bacteria. Unwashed hands and bloody aprons carried microbes directly into open wounds, producing the tragic black period of surgery when deaths from blood poisoning rose sharply during the 1850s and 1860s.</p>
+            <p>A second cause was deep conservatism and practical hostility among established doctors. Many senior surgeons doubted Louis Pasteur’s 1861 Germ Theory, clinging instead to older beliefs that spontaneous generation or bad air caused decay. When Joseph Lister introduced carbolic acid spray in 1865, critics complained it cracked their skin, stung their eyes, smelled foul, and slowed vital work in the operating theatre. Earlier religious objections had also opposed removing pain during childbirth, arguing suffering was God’s will, until Queen Victoria accepted chloroform in 1853 and gradually eased cultural resistance.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="c" data-rubric-key="edexcel_4hi1.p2b_essay_16m">
+      <div class="q-header">
+        <h2>Part (c) — Breadth Essay: Answer EITHER (c)(i) OR (c)(ii) (16 Marks)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Part (c) Thematic Essay Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple assertions with limited factual support.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with limited balance.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments across two or more aspects with an emerging judgement.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained evaluation across at least three distinct aspects with clear criteria and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on 4HI1. Three distinct aspects required for top Level 4.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(i):</strong> ‘Florence Nightingale did more than Joseph Lister to improve hospitals and surgery between 1848 and 1875.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Nightingale’s reforms in the Crimea and nursing training &bull; Lister’s use of carbolic acid in surgery <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content — Option (c)(i)</div>
+          <ul>
+            <li>Support statement: Nightingale cut death rates sharply at Scutari in 1854–56 through scrubbing wards, fresh drains, ventilation, clean bedding, and nutritious food.</li>
+            <li>Support statement: Notes on Nursing in 1859, the Nightingale School at St Thomas’ Hospital in 1860, and pavilion-plan hospitals improved care nationwide.</li>
+            <li>Counter-argument: Lister applied Pasteur’s Germ Theory from 1865, soaking dressings and instruments in carbolic acid and introducing antiseptic spray.</li>
+            <li>Counter-argument: Glasgow Royal Infirmary amputation mortality fell from 46 per cent to 15 per cent within three years, solving surgical infection directly.</li>
+            <li>Third aspect: James Simpson’s chloroform of 1847 and Louis Pasteur’s Germ Theory of 1861 underpinned safe, scientific surgical progress.</li>
+            <li>Sustained verdict: Nightingale achieved broader immediate reform by 1875, while Lister unlocked modern surgery over the longer term.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(i)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(i) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">373 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Between 1848 and 1875, British hospitals changed from filthy, dreaded institutions into cleaner places shaped by professional care and early science. Both Florence Nightingale and Joseph Lister made remarkable contributions, yet Nightingale transformed everyday hospital conditions nationwide faster before 1875, whereas Lister solved the specific deadly barrier inside operating theatres.</p>
+            <p>Strong evidence backs the claim that Nightingale achieved more within this exact period. Arriving at Scutari barracks hospital during the Crimean War in 1854, she demanded unblocked drains, clean water, scrubbed floors, laundered sheets, and proper meals, slashing mortality dramatically through disciplined sanitation. Returning to Britain as a public hero, she published Notes on Nursing in 1859 and opened the Nightingale School for Nurses at St Thomas’ Hospital in 1860, turning nursing into a respected, properly trained profession. Her pavilion-plan designs also shaped new hospitals across Britain, introducing wide wards, tall windows, fresh airflow, and strict hygiene routines that benefited every patient, not only surgical cases.</p>
+            <p>However, Joseph Lister solved a lethal problem cleanliness alone could never fix. Building directly on Louis Pasteur’s science, Lister began soaking bandages, instruments, and his own hands in carbolic acid at Glasgow Royal Infirmary in 1865, later adding a fine carbolic spray to kill invisible microbes around open wounds. Within three years, his amputation death rate plunged from forty-six per cent to just fifteen per cent. Unlike Nightingale’s general nursing standards, Lister’s antiseptic breakthrough struck directly at post-operative blood poisoning, allowing surgeons to attempt longer, more complex internal operations safely.</p>
+            <p>A third vital aspect was the scientific and anaesthetic groundwork laid by others across the period. James Simpson’s introduction of chloroform in 1847 removed agonising pain, even though deeper operations initially raised infection risks. Crucially, Louis Pasteur’s Germ Theory of 1861 proved that living micro-organisms caused rot and disease rather than miasma or spontaneous generation, supplying the exact scientific explanation Lister needed to defend antiseptics against sceptical colleagues.</p>
+            <p>Overall, I slightly agree with the statement for the years up to 1875. Many conservative surgeons still resisted Lister’s messy carbolic spray in the 1870s, whereas Nightingale’s trained nurses and airy pavilion wards were already spreading rapidly across Britain. Measured beyond 1875, though, Lister’s antiseptic method opened the door to safe modern surgery in ways cleanliness alone never could.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option (c)(ii):</strong> ‘Edwin Chadwick and early public health campaigners achieved very little between 1848 and 1875.’ How far do you agree? Explain your answer.</div>
+          <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The 1848 Public Health Act &bull; The Great Stink of 1858 and Bazalgette’s sewers <em>(plus information of your own)</em></div>
+          <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content — Option (c)(ii)</div>
+          <ul>
+            <li>Support statement: Chadwick’s 1848 Public Health Act was voluntary, lacked enforcement powers, and faced fierce laissez-faire resistance from ratepayers.</li>
+            <li>Support statement: the General Board of Health ended in 1854 after Chadwick’s dismissal, leaving many industrial slums unchanged in the short term.</li>
+            <li>Counter-argument: the Great Stink of 1858 forced Parliament to fund Joseph Bazalgette’s 1,300 miles of brick interceptor sewers across London.</li>
+            <li>Counter-argument: John Snow traced cholera to the Broad Street pump in 1854, challenging miasma theories and strengthening scientific pressure.</li>
+            <li>Third aspect: Pasteur’s 1861 Germ Theory plus working-class voting rights from the 1867 Reform Act led directly to the compulsory 1875 Public Health Act.</li>
+            <li>Verdict: disagree overall—early progress was slow, yet foundations laid between 1848 and 1875 delivered lasting compulsory public health.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="igcse_edexcel_essay_16" data-marks="16" data-option="Option (c)(ii)">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option (c)(ii) Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">373 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Mid-nineteenth-century British cities suffered overcrowded slums, open cesspools, and terrifying cholera outbreaks. Early public health reformers faced stubborn politicians and landlords who resented higher local taxes and government interference. Although Chadwick’s initial achievements proved frustratingly slow before 1858, claiming early campaigners achieved very little across the whole period down to 1875 ignores a dramatic turning point.</p>
+            <p>Some evidence supports criticism of early efforts. Edwin Chadwick’s 1842 report rightly linked filthy living conditions, poverty, and early death, yet Parliament remained firmly attached to laissez-faire ideas. Consequently, the resulting 1848 Public Health Act was voluntary rather than compulsory. Towns only had to establish local boards of health if ratepayers voted for them or if death rates passed twenty-three per thousand. Many stingy councils refused to spend money, local landlords called reformers interfering busybodies, and Chadwick was forced out of the General Board of Health in 1854 with crowded slums still rife.</p>
+            <p>Nevertheless, decisive progress arrived after the scorching summer Great Stink of 1858 filled the River Thames with unbearable sewage fumes right outside Parliament. Suddenly alarmed for their own health, MPs funded engineer Joseph Bazalgette to build roughly 1,300 miles of underground brick sewers across London. Opened in 1865 and completed over the following decade, Bazalgette’s interceptor network carried raw waste far east of the city away from drinking water, helping end major cholera epidemics in London after the final 1866 outbreak.</p>
+            <p>A third essential driver combined scientific evidence with democratic change. In 1854, Dr John Snow mapped Soho’s cholera deaths to the contaminated Broad Street water pump, directly challenging the old miasma explanation. Louis Pasteur’s Germ Theory of 1861 then supplied firm laboratory proof that germs caused disease, eroding excuses for inaction. Meanwhile, the 1867 Reform Act gave working-class men in towns the vote, forcing politicians to care about cleaner streets and safer housing. Those shifts culminated directly in the compulsory 1875 Public Health Act, ordering every council to provide pure water, proper drains, paved roads, rubbish collection, and medical officers.</p>
+            <p>Overall, I strongly disagree with the statement. Early reform between 1848 and 1854 achieved limited immediate relief because laws remained voluntary. Across the full period to 1875, however, Chadwick’s investigations, Snow’s mapping, Bazalgette’s sewers, and the compulsory 1875 Act transformed urban sanitation permanently.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

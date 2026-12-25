@@ -1,0 +1,337 @@
+{
+  "unit_id": "aqa_conflict_ww1",
+  "board": "aqa_8145",
+  "option_code": "8145/1B/A",
+  "unit_title": "Conflict and tension: the First World War, 1894–1918",
+  "spec_boundary": "1894–1918",
+  "mocks": [
+    {
+      "id": "aqa_conflict_ww1_mock_1",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 1: Alliance Rivalry, Balkan Crises, Schlieffen Plan & Causes of WWI",
+      "paper_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.html",
+      "ms_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact publication dates without penalising them for later events.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Jean-Jacques Henner, “L’Alsace. Elle attend” (“Alsace: She Waits”), oil painting, 1871.",
+              "image_src": "../../images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
+              "excerpt": "A young woman dressed in black Alsatian mourning wears a wide black headdress bow pinned with a small red-white-blue French cockade beneath the gold inscriptions “1871” and “ELLE ATTEND” (“She Waits”)."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Leonard Raven-Hill, “The Boiling Point”, Punch, 2 October 1912 (eve of the First Balkan War).",
+              "image_src": "../../images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
+              "excerpt": "Five European leaders sit on the lid of a steaming cauldron labelled “BALKAN TROUBLES”: Britain in top hat back-left, France in képi back-right, Kaiser Wilhelm II in spiked Pickelhaube helmet centre, Russia front-left, and Emperor Franz Joseph front-right."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from British Foreign Secretary Sir Edward Grey’s speech to the House of Commons, 3 August 1914.",
+              "excerpt": "“If, in a crisis like this, we run away from obligations of honour and interest as regards the Belgian Treaty, I doubt whether whatever material force we might have at the end would be of much value in the face of the respect we should have lost. We have great interests in Belgium’s independence along the Channel coast, and we cannot stand idly by while Europe falls under one military power.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A shows bitter French grief and hostility toward Germany over lost border lands. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: young woman dressed entirely in black Alsatian mourning clothes with clasped hands and a sorrowful expression.",
+                "Visual symbol: small red-white-blue French tricolour cockade pinned onto her wide black traditional headdress bow.",
+                "Textual inscription: gold lettering reads “1871” on the left and “ELLE ATTEND”, meaning “She Waits”, on the right.",
+                "Contextual link: Germany annexed iron-rich Alsace-Lorraine in 1871 after defeating France in the Franco-Prussian War, fuelling lasting French desire for revenge.",
+                "Provenance link: painted in 1871 by Alsatian-born French artist Jean-Jacques Henner to preserve public grief and anti-German feeling."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows bitter French grief and hostility because Jean-Jacques Henner paints a young Alsatian woman dressed entirely in black mourning with her hands clasped solemnly, wearing a small red-white-blue French cockade pinned onto her black bow beneath the gold words “1871” and “ELLE ATTEND”, meaning “She Waits”. From contextual knowledge, Germany seized Alsace-Lorraine in 1871 after defeating France in the Franco-Prussian War, stripping away valuable iron ore and coal. Henner’s 1871 painting reflects the lasting French desire for revenge that helped drive Paris into the 1894 Franco-Russian Alliance."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why European crises led to war in August 1914? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: five European Great Powers sit anxiously atop a steaming cauldron marked “BALKAN TROUBLES”, showing fear of imminent regional explosion.",
+                "Source B provenance & context: Punch cartoon of 2 October 1912 ahead of the First Balkan War mirrors tension after Austria’s 1908 Bosnian annexation.",
+                "Source B limitation: British satire exaggerates Great Power cooperation on the lid and omits local Serbian nationalist groups such as the Black Hand.",
+                "Source C content: Grey cites “obligations of honour” under the 1839 Treaty of London and Britain’s strategic safety along the Channel coast.",
+                "Source C provenance & context: 3 August 1914 House of Commons speech rallies divided MPs against Germany’s Schlieffen Plan invasion of neutral Belgium.",
+                "Combined pair judgement: Source B explains long-simmering Balkan instability while Source C reveals the immediate Belgian trigger that drew Britain into war."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is very useful for showing widespread pre-war alarm over Balkan instability. Leonard Raven-Hill depicts Britain, France, Kaiser Wilhelm II’s Germany, Russia, and Emperor Franz Joseph’s Austria-Hungary perched nervously on a steaming cauldron labelled “BALKAN TROUBLES”, capturing the danger that rival empires could be blown apart. From contextual knowledge, Austria-Hungary’s 1908 annexation of Bosnia had already angered Serbia and Russia, while the Balkan Wars of 1912 and 1913 doubled Serbian territory and intensified Vienna’s fear of Slavic nationalism. Published in British satirical magazine Punch on 2 October 1912 on the eve of the First Balkan War, its contemporary origin proves European observers understood the powder-keg threat, though focusing solely on monarchs leaves out local Serbian conspirators.",
+                "Source C is equally useful for explaining why Britain chose to enter continental war in August 1914. Sir Edward Grey appeals to “obligations of honour” under the 1839 Treaty of London guaranteeing Belgian neutrality, alongside Britain’s vital strategic interest in preventing one military power from controlling Channel ports. This matches contextual knowledge of Germany’s Schlieffen Plan strike through Belgium in August 1914. Because Grey delivered this speech to the House of Commons on 3 August 1914 to win urgent support from anti-war Liberal MPs, his rhetoric is deliberately persuasive and plays down secret Anglo-French naval talks from 1912 and fears over Germany’s Dreadnought fleet. Even so, it reveals the exact public trigger that turned cabinet hesitation into war.",
+                "Taken together, Sources B and C form a highly complementary pair. Source B illuminates the deep Balkan pressure building since 1912, while Source C explains how the 1914 Belgian invasion brought Britain into the wider European conflict."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how the failure of Germany’s Schlieffen Plan led to trench stalemate on the Western Front in 1914.",
+              "indicative_content": [
+                "Phase 1 assumption: Germany’s rigid 1905 plan gambled on knocking France out within six weeks via neutral Belgium before Russia could mobilise.",
+                "Phase 1 breakdown: Moltke weakened the Belgian right wing; stubborn Belgian resistance at Liège and British rifle fire at Mons slowed the German timetable.",
+                "Eastern trigger: unexpectedly fast Russian mobilisation in East Prussia panicked Moltke into transferring two corps away from the Paris offensive.",
+                "Phase 2 turning point: Kluck swung east short of Paris, exposing a gap exploited by French armies and the BEF at the September Battle of the Marne.",
+                "Phase 3 stalemate: Germans dug into high chalk ridges above the River Aisne; the autumn Race to the Sea collided at First Ypres, sealing a 475-mile front."
+              ],
+              "wagoll_paragraphs": [
+                "Germany’s Schlieffen Plan depended on defeating France inside six weeks by swinging rapidly through neutral Belgium before slower Russian armies mobilised. That tight timetable began collapsing within days of August 1914. General Helmuth von Moltke had weakened the attacking right wing to guard Germany’s eastern border, and fierce Belgian defence around the forts of Liège delayed German columns long enough for Britain’s Expeditionary Force to join France. At Mons on 23 August, rapid British rifle fire slowed the advance further. Worse still, Russia mobilised far faster than planners expected, forcing Moltke to pull two army corps eastward to East Prussia and draining German strength before the decisive battle outside Paris.",
+                "Consequently, exhausted German commander Alexander von Kluck turned east short of Paris in early September, exposing his flank. French forces rushed north by train and taxi alongside the BEF, driving a wedge through the gap at the Battle of the Marne and halting Germany’s invasion. Forced to retreat forty miles to high ground above the River Aisne, German soldiers dug deep protective trenches that halted Allied counter-attacks. Between September and November, both armies tried outflanking one another northwards during the Race to the Sea, colliding bloodily at First Ypres. By winter 1914, a continuous 475-mile trench line stretched from the Belgian coast to Switzerland, locking the war into stalemate."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“The Alliance System was the main reason the First World War broke out in August 1914.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: Triple Alliance of 1882 versus Triple Entente of 1907 divided Europe into rival armed camps tied by rigid mobilisation plans.",
+                "Alliance limits: both rival blocs already existed during the 1905 and 1911 Moroccan Crises and 1912–13 Balkan Wars without causing global war.",
+                "Militarism & naval race: Tirpitz’s Navy Laws and the Dreadnought race leaving Britain ahead 29 to 17 poisoned Anglo-German trust before 1914.",
+                "Imperialism & nationalism: Kaiser Wilhelm’s Weltpolitik, Tangier and Agadir crises, Austria’s 1908 Bosnian annexation, and Serbian nationalism escalated hostility.",
+                "July Crisis decisions: Princip’s Sarajevo assassination, Germany’s 5 July Blank Cheque, Austria’s harsh ultimatum, Russian mobilisation, and Belgian invasion pulled the trigger.",
+                "Sustained judgement: alliances widened a Balkan conflict into world war rapidly, yet reckless July 1914 choices and long-term rivalries ignited the fuse."
+              ],
+              "wagoll_paragraphs": [
+                "There is a strong case that the Alliance System turned a regional Balkan murder into a continental war in August 1914. By 1907 Europe was split into two armed camps: the Triple Alliance linking Germany, Austria-Hungary, and Italy, and the Triple Entente connecting Britain, France, and Russia. Fearing encirclement on two fronts, German generals built the rigid Schlieffen Plan while France adopted Plan XVII. Once Austria-Hungary blamed Serbia for the Sarajevo assassination in June 1914, alliance promises acted like interlocking gears. Russia vowed to protect fellow Slavs in Serbia, Germany backed Austria-Hungary, France stood by Russia, and Britain entered when Germany crossed neutral Belgium. Rigid railway mobilisation timetables left diplomats almost no space to pause.",
+                "However, the existence of rival alliances alone cannot explain why war began in 1914 rather than earlier. The exact same blocs already stood face to face during the 1905 and 1911 Moroccan Crises and throughout the 1912 and 1913 Balkan Wars, yet leaders stepped back each time. What changed in summer 1914 was a chain of reckless human decisions during the July Crisis. After Bosnian Serb nationalist Gavrilo Princip shot Archduke Franz Ferdinand on 28 June, Kaiser Wilhelm II issued the 5 July Blank Cheque encouraging Vienna to crush Serbia. Austria’s impossible ultimatum, Tsar Nicholas II’s general mobilisation on 30 July, and Germany’s strike into neutral Belgium on 4 August actively triggered war rather than waiting for diplomacy.",
+                "Moreover, long-term imperial, nationalist, and military rivalries created the toxic distrust that pushed leaders toward risky gambles. Kaiser Wilhelm’s aggressive Weltpolitik, Admiral Tirpitz’s Navy Laws, and the Anglo-German Dreadnought race—which left Britain ahead twenty-nine battleships to seventeen by 1914—convinced London that Germany threatened British survival. Gunboat diplomacy at Tangier in 1905 and Agadir in 1911 tightened Anglo-French military talks, while Austria’s 1908 Bosnian annexation humiliated Russia and inflamed Serbian nationalism, leaving Tsar Nicholas determined never to back down again.",
+                "Overall, I only partially agree with the statement. The Alliance System operated as the deadly transmission belt that rapidly dragged five empires into global war once fighting started, yet alliances did not pull their own triggers. Long-term imperial competition, the naval race, and Balkan nationalism stacked the explosive fuel, while reckless short-term decisions in Vienna, Berlin, and St Petersburg during July 1914 lit the match that destroyed European peace."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_conflict_ww1_mock_2",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 2: Anglo-German Naval Race, Western Front Attrition, War at Sea & Gallipoli",
+      "paper_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_paper.html",
+      "ms_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Evaluate Sources B and C strictly at their exact 1916 dates without penalising them for later battles or tactics.",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Louis M. Glackens, “No Limit”, Puck magazine cover cartoon, 22 September 1909.",
+              "excerpt": "Britain, Germany, France, Japan, and Uncle Sam gamble ever-larger Dreadnought battleships as chips across a card table marked “International Naval Race”."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official British War Photograph, near Ovillers-la-Boisselle during the Battle of the Somme, July 1916 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
+              "excerpt": "Two British soldiers wearing early cloth PH anti-gas hoods and goggles operate a belt-fed Vickers machine gun from a shell-torn trench while a third soldier watches in the background."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from a private letter written home by a British New Army volunteer serving in a Pals Battalion, summer 1916.",
+              "excerpt": "“For seven days our big guns roared until the sky shook, yet when we scrambled out over the parapet at dawn, enemy machine guns opened smoothly from thirty-foot chalk dugouts untouched by shrapnel. Boys from our street fell along unbroken barbed wire inside five minutes. Worse still are the flooded shell-holes, bloated rats, and cold mud that steals our boots and sanity alike.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A criticises the pre-1914 naval arms race among European powers. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual detail: rival powers including Britain, Germany, France, Japan, and the USA sit around a card table gambling battleship chips.",
+                "Textual clue: the title “No Limit” and label “International Naval Race” present warship building as an endless, reckless game.",
+                "Contextual trigger: Admiral Tirpitz’s German Navy Laws of 1898 and 1900 pushed Britain to launch the revolutionary HMS Dreadnought in 1906.",
+                "Escalating cost: public slogans demanding eight new ships raised taxes and left Britain ahead 29 Dreadnoughts to Germany’s 17 by 1914.",
+                "Provenance link: published in American magazine Puck in September 1909, mocking European spending from an outside observer’s perspective."
+              ],
+              "wagoll_paragraphs": [
+                "Source A criticises the naval arms race as a reckless, escalating gamble because Louis M. Glackens draws Britain, Germany, France, Japan, and Uncle Sam throwing ever-larger Dreadnought battleships across a poker table marked “International Naval Race” beneath the title “No Limit”. From contextual knowledge, Admiral Tirpitz’s 1898 and 1900 Navy Laws triggered Britain’s launch of the all-big-gun HMS Dreadnought in 1906, sparking fierce tax pressure and public chants for eight new ships. By 1914 Britain led twenty-nine Dreadnoughts to Germany’s seventeen, deepening mutual distrust."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why trench warfare became a brutal war of attrition (1914–1917)? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: two soldiers in cloth PH gas hoods operating a belt-fed Vickers machine gun highlight deadly defensive firepower and chemical threats.",
+                "Source B provenance & context: official July 1916 Somme photograph avoids showing British dead to protect morale, yet authentically captures real weapons and respirators.",
+                "Source B contextual link: matches Germany’s introduction of chlorine gas at Ypres in April 1915 and machine guns firing 500 to 600 rounds per minute.",
+                "Source C content: week-long bombardment failed against thirty-foot chalk dugouts and unbroken wire, killing neighbouring Pals Battalion recruits amidst flooded shell-holes.",
+                "Source C provenance & context: private summer 1916 letter exposes raw casualties matching the 57,470 British losses on 1 July 1916 without official censorship.",
+                "Combined pair judgement: Source B reveals defensive technology and gas protection while Source C uncovers the human cost of failed assaults and mud."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is highly useful for illustrating how defensive machine-gun firepower combined with terrifying chemical weapons on the Western Front. The photograph shows two British soldiers wearing early cloth PH anti-gas hoods and goggles while operating a tripod-mounted, belt-fed Vickers machine gun from a shell-torn trench near Ovillers-la-Boisselle. From contextual knowledge, water-cooled Vickers and Maxim guns could fire between 500 and 600 rounds per minute, while Germany’s first chlorine gas attack at Ypres in April 1915 forced armies to rely on makeshift protective hoods. Taken as an official British War Photograph in July 1916, its provenance deliberately avoids displaying British dead or panic so home-front morale stayed firm, yet its technical detail reliably captures real battlefield equipment.",
+                "Source C offers vital firsthand evidence explaining why attacking infantry suffered appalling losses during the 1916 Somme offensive. The soldier describes a seven-day artillery bombardment whose shrapnel shells left thirty-foot chalk dugouts and tangled barbed wire intact, allowing enemy machine guns to mow down men from his street within minutes, alongside flooded shell-holes and rats that broke morale. This matches contextual knowledge that British forces suffered 57,470 casualties on 1 July 1916, devastating tight-knit Pals Battalions. Because this is a private letter written home in summer 1916, its candid tone exposes failures missing from newspaper bulletins, though one frontline sector cannot show later creeping barrages or the 1917 Passchendaele mud.",
+                "Together, Sources B and C make an exceptionally useful pair. Source B reveals the lethal defensive weapons and gas hazards that froze movement, while Source C uncovers how failed bombardments and trench misery turned attacks into grim attrition."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how the Gallipoli Campaign (1915) ended in failure for the Allies.",
+              "indicative_content": [
+                "Strategic aim: Winston Churchill proposed forcing the narrow Dardanelles straits to knock out the Ottoman Empire and supply Russia by sea.",
+                "Phase 1 naval failure: hidden Ottoman sea mines sank three Allied battleships in March 1915; halting the fleet warned defenders to fortify the cliffs.",
+                "Phase 2 landing disaster: British, French, Indian, and ANZAC troops stormed narrow beaches on 25 April 1915 below heavily defended Turkish ridges.",
+                "Ottoman resistance: energetic Ottoman commander Mustafa Kemal rallied defenders to pin Allied forces onto cramped coastal strips.",
+                "Phase 3 stalemate & evacuation: summer heat, flies, scarce fresh water, dysentery, and failed August landings forced night evacuation by January 1916 after 250,000 Allied casualties."
+              ],
+              "wagoll_paragraphs": [
+                "Hoping to break Western Front deadlock in 1915, First Lord of the Admiralty Winston Churchill convinced Britain’s War Cabinet to attack the Ottoman Empire through the Dardanelles straits, aiming to capture Constantinople and reopen a supply route to Russia. However, the campaign unravelled across three linked failures. First, an attempted naval breakthrough in March 1915 struck hidden Ottoman sea mines that sank three Allied battleships. Rather than pressing ahead, naval commanders retreated, unintentionally giving Turkish leaders weeks to dig trenches, lay fresh barbed wire, and drag heavy artillery onto the steep hills overlooking the Gallipoli peninsula.",
+                "Second, when British, French, Indian, and ANZAC troops landed along narrow rocky beaches on 25 April 1915, they walked straight beneath entrenched Turkish riflemen and machine guns. Ottoman commander Mustafa Kemal rallied his men fiercely, pinning Allied forces onto crowded coves where advances stalled. Third, blistering summer heat, swarms of flies, polluted water, and widespread dysentery weakened both sides, while fresh August landings at Suvla Bay collapsed amid poor leadership and confusion. Recognising another costly stalemate, Allied commanders carried out secret night evacuations completed in January 1916. Roughly 250,000 Allied casualties had achieved nothing, costing Churchill his Admiralty post and strengthening Ottoman confidence."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“Barbed wire and machine guns were the main reason fighting locked into stalemate on the Western Front between 1914 and 1917.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: belt-fed Maxim and Vickers machine guns firing 500 to 600 rounds per minute combined with deep barbed-wire belts to slaughter crossing infantry.",
+                "Defensive shelter: zig-zagged three-line trench systems and deep chalk dugouts protected defenders during heavy artillery barrages before emerging rapidly.",
+                "Limits of attack weapons: week-long warning bombardments gave away surprise and churned drainage into mud, as seen during 1917 Passchendaele.",
+                "Flawed new technology: poison gas at Ypres in 1915 shifted with winds and met respirators; early 1916 Somme tanks broke down or sank in craters.",
+                "Command & scale: 475-mile front after First Ypres left zero open flanks; radios did not yet link pilots to moving infantry across vast industrial armies.",
+                "Sustained judgement: wire and machine guns provided the immediate killing barrier, yet outmatched offensive tactics and industrial scale prolonged stalemate until 1918."
+              ],
+              "wagoll_paragraphs": [
+                "There is compelling evidence that barbed wire and machine guns formed the lethal core of stalemate on the Western Front between 1914 and 1917. Sheltered inside zig-zagged three-line trench networks and thirty-foot chalk or concrete dugouts, defenders survived heavy shelling before rushing up wooden steps to mount belt-fed Maxim or Vickers guns. Capable of firing 500 to 600 rounds per minute, just two well-placed machine guns could sweep open ground cleanly. Dense belts of rusted barbed wire forced attacking soldiers to bunch slowly along narrow gaps in no man’s land, magnifying slaughter dramatically—shown on 1 July 1916 when Britain suffered 57,470 Somme casualties in a single day.",
+                "Yet barbed wire and machine guns only locked the front because 1914 to 1917 offensive methods and new weapons proved unable to overcome them. Lengthy week-long preliminary bombardments sacrificed surprise completely, alerting enemy commanders to rush reserve divisions behind targeted sectors. Worse still, heavy high-explosive shells shattered ancient Belgian drainage ditches during 1917 Passchendaele, trapping infantry inside liquid mud. Early weapons meant to break the deadlock fell short too: chlorine gas released at Ypres in April 1915 blew back unpredictably and quickly met effective gas masks, while Mark I tanks introduced in September 1916 were slow, mechanically unreliable, and frequently sank inside deep craters.",
+                "Geography, industrial backing, and poor battlefield communications interacted with these weapons to sustain the deadlock for years. After the autumn 1914 Race to the Sea collided at First Ypres, a continuous 475-mile trench wall from the coast to Switzerland removed every open flank available for cavalry manoeuvres. Meanwhile, vast factories and imperial manpower from India, Canada, Australia, and West Indian regiments allowed both coalitions to replace staggering attrition losses—such as over 700,000 casualties at Verdun in 1916—without cracking. Generals lacked portable radios to guide advancing troops once telephone wires were cut, turning promising breakthroughs into isolated disasters.",
+                "Overall, I strongly agree that barbed wire and machine guns were the main tactical reason defence defeated attack between 1914 and 1917. However, they held the front frozen so long only because flawed artillery planning, immature early tanks, zero open flanks, and immense industrial reserves prevented either army from coordinating combined-arms breakthroughs until 1918."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqa_conflict_ww1_mock_3",
+      "wave": "2",
+      "title": "Hub Summative Mock Paper 3: US Entry (1917), 1918 Spring Offensive, Hundred Days Victory & German Collapse",
+      "paper_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_paper.html",
+      "ms_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.pdf",
+      "total_marks": 44,
+      "spag_marks": 4,
+      "time_label": "1 hour",
+      "marking_overview": "Total is 44 marks (40 content + 4 SPaG on Question 04). Study Sources A, B and C before marking Questions 01 and 02. Note the exact chronological order between Source C (3 October 1918) and Source B (9 November 1918).",
+      "sections": [
+        {
+          "heading": "Section B — Wider World Depth Study (Questions 01–04, 44 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Contemporary archival colourised print of President Woodrow Wilson addressing a Joint Session of the US Congress, 2 April 1917 (Public Domain).",
+              "image_src": "../../images/aqa_conflict_ww1/l09_src_c_wilson_congress_war_1917.jpg",
+              "excerpt": "President Woodrow Wilson speaks from the rostrum beneath a large American flag in a packed chamber of seated Senators and Representatives with crowded upper galleries."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Deutscher Reichsanzeiger (official German Imperial Government Gazette), evening issue Nr. 267, Berlin, 9 November 1918 (Public Domain).",
+              "excerpt": "Prince Max of Baden’s urgent official notice announces Kaiser Wilhelm II’s abdication and transfers government leadership to Social Democrat Friedrich Ebert."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Adapted from a confidential letter sent by Field Marshal Paul von Hindenburg to Germany’s new civilian government, 3 October 1918.",
+              "excerpt": "“Because of the collapse of Macedonia and the irreplaceable losses suffered by our armies on the Western Front, there remains no human prospect of forcing peace upon the enemy. Every twenty-four hours could worsen our position and enable the enemy to break through our remaining lines. The Army insists that an immediate peace offer be sent to President Wilson.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "01",
+              "q_label": "Question 01 — Source A Analysis (4 Marks)",
+              "rubric_key": "aqa_8145.p1b_q1_source_know_4m",
+              "stem": "Study Source A. Source A shows that entering the war in April 1917 had major national significance for the USA. How do you know? Explain your answer using Source A and your contextual knowledge.",
+              "indicative_content": [
+                "Visual setting: President Wilson addresses a full Joint Session of Congress beneath a prominent Stars and Stripes flag hung above the rostrum.",
+                "Visual scale: every floor seat and upper public gallery row is tightly packed with attentive lawmakers and spectators witnessing a historic vote.",
+                "Contextual reversal: Wilson had narrowly won re-election in 1916 promising to stay neutral before German provocations forced him to shift policy.",
+                "Immediate triggers: Germany resumed unrestricted submarine warfare in February 1917 and sent the Zimmermann Telegram inviting Mexico to attack US states.",
+                "Impact link: Congress voted for war on 6 April 1917, unleashing vital Allied loans, convoy destroyers, and two million American troops by late 1918."
+              ],
+              "wagoll_paragraphs": [
+                "Source A shows American war entry carried major national significance because President Woodrow Wilson stands solemnly beneath a large Stars and Stripes flag addressing a Joint Session of Congress, with floor seats and upper galleries packed tightly with attentive politicians and spectators. From contextual knowledge, Wilson had campaigned on staying neutral in 1916 until Germany restarted unrestricted submarine warfare in February 1917 and British intelligence revealed the Zimmermann Telegram urging Mexico to invade the USA. Congress declared war four days later on 6 April 1917, committing vital finance and two million fresh soldiers."
+              ]
+            },
+            {
+              "q_id": "02",
+              "q_label": "Question 02 — Utility of Sources B and C (12 Marks)",
+              "rubric_key": "aqa_8145.p1b_q2_utility_12m",
+              "stem": "Study Sources B and C. How useful are Sources B and C to a historian studying why Germany collapsed and surrendered in autumn 1918? Explain your answer using Sources B and C and your contextual knowledge.",
+              "indicative_content": [
+                "Source B content: Prince Max of Baden announces Kaiser Wilhelm II’s abdication and hands power to Friedrich Ebert on 9 November 1918.",
+                "Source B provenance & context: official Deutscher Reichsanzeiger evening edition confirms domestic collapse after Turnip Winter hunger, blockade deaths, and the Kiel Mutiny.",
+                "Source B limitation: brief official state notice aimed at calming Berlin streets and preventing Bolshevik revolution omits earlier frontline military defeat.",
+                "Source C content: Hindenburg admits Bulgaria’s collapse and irreplaceable Western Front losses leave “no human prospect of forcing peace”, demanding an immediate armistice.",
+                "Source C provenance & context: private 3 October 1918 military memo predates Kiel Mutiny by a month, matching Amiens and the breached Hindenburg Line.",
+                "Combined pair judgement: Source C proves military failure came first, while Source B records the revolutionary home-front collapse that removed the Kaiser."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is extremely useful for pinpointing the political collapse of imperial Germany in November 1918. Its official notice from Prince Max of Baden announces Kaiser Wilhelm II’s abdication and hands government authority to Social Democrat leader Friedrich Ebert, confirming that Germany’s monarchy could no longer control the country. From contextual knowledge, four years of the British naval blockade caused severe food shortages—including the 1916 to 1917 Turnip Winter and over 750,000 civilian deaths linked to starvation and disease—before the late-October Kiel Mutiny ignited revolutionary councils across major cities. Published on the evening of 9 November 1918 in the official Deutscher Reichsanzeiger, its state origin reliably records the exact transfer of power, though its urgent aim to calm Berlin streets and stop Bolshevik takeover means it leaves out earlier battlefield defeats.",
+                "Source C provides remarkable insider military evidence proving Germany lost on the battlefield before revolution struck home. Supreme Commander Paul von Hindenburg privately concedes that Bulgaria’s defeat on the Macedonian front and irreplaceable Western Front losses left “no human prospect of forcing peace”, insisting on an immediate approach to President Wilson. This matches contextual knowledge of the 8 August Amiens shock and the late-September breach of the Hindenburg Line along the St Quentin Canal. Written confidentially on 3 October 1918—four weeks before the Kiel Mutiny—its candid private provenance carries high reliability and directly disproves the later “stab in the back” myth, even though Hindenburg shrewdly pushes civilian ministers into carrying the blame for surrendering.",
+                "Taken together, Sources B and C form a decisive pair. Source C shows battlefield collapse drove military leaders to demand peace first, while Source B demonstrates how domestic revolution swept away the Kaiser one month later."
+              ]
+            },
+            {
+              "q_id": "03",
+              "q_label": "Question 03 — Write an Account (8 Marks)",
+              "rubric_key": "aqa_8145.p1b_q3_account_8m",
+              "stem": "Write an account of how Ludendorff’s 1918 Spring Offensive achieved huge early breakthroughs before collapsing by July 1918.",
+              "indicative_content": [
+                "Strategic gamble: after Russia exited via the March 1918 Treaty of Brest-Litovsk, Ludendorff rushed fifty divisions west before American troops arrived in force.",
+                "Phase 1 breakthrough: Operation Michael began on 21 March 1918 with short hurricane barrages, fog, and fast stormtroopers advancing forty miles toward Amiens.",
+                "Phase 2 overextension: rapid advances outran heavy artillery and supplies across torn Somme craters; blockade shortages deprived Germany of petrol lorries and rubber.",
+                "Morale & attrition: exhausted, underfed soldiers lost roughly 800,000 troops, sometimes halting inside captured Allied supply depots to raid food and wine.",
+                "Phase 3 Allied counter-action: crisis forced unified command under Marshal Ferdinand Foch; fresh US divisions aided the July Second Battle of the Marne defeat."
+              ],
+              "wagoll_paragraphs": [
+                "General Erich Ludendorff launched Germany’s final gamble in March 1918 to win the Western Front before two million American soldiers tipped the balance permanently. Russia’s surrender under the Treaty of Brest-Litovsk freed over fifty German divisions for the west. On 21 March, Operation Michael opened with sharp five-hour hurricane barrages, morning fog, and elite stormtroopers trained to bypass strongpoints rather than attack head-on. The tactic shattered Britain’s Fifth Army and pushed German forces forty miles towards Amiens, restoring rapid mobile warfare for the first time since 1914.",
+                "However, that very speed soon triggered Germany’s collapse. Starved by four years of Britain’s naval blockade, German armies lacked petrol lorries, rubber tyres, and horses to haul heavy guns and food across the cratered 1916 Somme battlefield. Exhausted troops lost roughly 800,000 irreplaceable men and repeatedly stalled when starving units broke into captured Allied stores for tinned beef and wine. Crucially, the emergency forced Britain and France on 26 March to appoint French Marshal Ferdinand Foch as unified Supreme Commander. Reinforced by fresh American divisions fighting at Château-Thierry and Belleau Wood, Foch smashed Ludendorff’s last push at the July 1918 Second Battle of the Marne, seizing the permanent initiative."
+              ]
+            },
+            {
+              "q_id": "04",
+              "q_label": "Question 04 — Extended Statement Essay (16 Marks + 4 SPaG)",
+              "rubric_key": "aqa_8145.p1b_q4_essay_16m_spag",
+              "stem": "“The Allied Hundred Days Offensive was the main reason Germany lost the First World War in 1918.” How far do you agree with this statement? Explain your answer.",
+              "indicative_content": [
+                "Named factor: Amiens on 8 August 1918 used sound-ranged creeping barrages, 500 Mark V and Whippet tanks, aircraft, and Dominion troops in combined-arms attacks.",
+                "Hindenburg Line collapse: staggered Allied offensives breached the concrete Hindenburg Line at St Quentin Canal on 29 September, forcing Hindenburg’s 3 October peace demand.",
+                "British naval blockade: sustained after Jutland in 1916, cutting nitrates, grain, rubber, and oil—causing Turnip Winter deaths, January strikes, and Kiel Mutiny.",
+                "American intervention: unrestricted U-boat attacks and Zimmermann Telegram brought $7 billion in Allied loans, stronger May 1917 convoys, and two million US troops.",
+                "German & coalition failures: Ludendorff’s failed Spring Offensive spent final reserves, while Bulgaria, Ottoman Empire, and Austria-Hungary surrendered between September and November.",
+                "Sustained judgement: blockade and US entry hollowed out Germany’s capacity to endure, while the Hundred Days delivered the decisive battlefield knockout."
+              ],
+              "wagoll_paragraphs": [
+                "The Allied Hundred Days Offensive from August to November 1918 was clearly the decisive battlefield campaign that physically defeated Germany’s army. After Ludendorff bled away his best stormtroopers at the Second Battle of the Marne, unified Supreme Commander Marshal Ferdinand Foch and Sir Douglas Haig unveiled mature combined-arms warfare at Amiens on 8 August 1918. Secret sound-ranged creeping barrages, roughly 500 Mark V and Whippet tanks, ground-attack aircraft, and Australian and Canadian infantry surged forward seven miles, taking 16,000 prisoners on what Ludendorff termed “the black day of the German army”. Staggered assaults supported by Allied transport lorries and 140,000 Chinese Labour Corps workers then smashed the concrete Hindenburg Line across the St Quentin Canal on 29 September, directly driving Hindenburg on 3 October to demand an immediate armistice.",
+                "Yet the Hundred Days could never have achieved such swift victory without Britain’s four-year naval blockade starving Germany from behind. Maintained after the 1916 Battle of Jutland, the blockade cut imports of grain, oil, rubber, and chemical nitrates needed for shells. It caused severe rationing, the bitter Turnip Winter, and over 750,000 civilian deaths connected to malnutrition and disease. On the front, blockade shortages stopped Ludendorff’s advancing soldiers from keeping supplies moving during spring 1918, while hunger at home sparked million-strong January strikes and October’s Kiel Mutiny, toppling Kaiser Wilhelm II on 9 November.",
+                "Simultaneously, American entry in April 1917 decisively tilted long-term resources against Germany. Provoked by unrestricted U-boat attacks and the Zimmermann Telegram, the United States rescued Allied credit with huge loans, strengthened May 1917 Atlantic convoys to beat submarine losses, and shipped two million fresh doughboys to France. Even if German lines had held in 1918, Berlin could not match America’s industrial output or endless manpower. Meanwhile, Germany’s own Spring Offensive gambled away final reserves, and the swift surrenders of Bulgaria, the Ottoman Empire, and Austria-Hungary exposed Germany’s southern flank entirely.",
+                "Overall, I strongly agree that the Hundred Days Offensive was the decisive finishing blow that proved Germany was beaten before Matthias Erzberger signed the 11 November Armistice. Nevertheless, military victory depended tightly on earlier pressures: the naval blockade hollowed out German endurance and transport, while American entry made prolonged survival mathematically impossible."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "unit_id": "igcse_edexcel_usa",
+  "board": "edexcel_4hi1",
+  "option_code": "4HI1/02 Opt A",
+  "unit_title": "The USA, 1918–41",
+  "spec_boundary": "1918–1941",
+  "mocks": [
+    {
+      "id": "igcse_edexcel_usa_mock_1",
+      "wave": "2",
+      "title": "Mock 1 — 4HI1/02 Opt A4 (Boom & Social Tensions)",
+      "paper_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_1_paper.html",
+      "ms_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_1_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Investigation Set A — The Economic Boom, Prohibition & Social Divisions (1919–1929)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Practice source: adapted viewpoint of a small-town temperance supporter, mid-1920s.",
+              "excerpt": "“Closing saloons has brought quiet streets and happier families across our town. Workers no longer drink away Friday wages before reaching home, and factory managers report fewer accidents on Monday mornings.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Practice source: adapted viewpoint of a big-city newspaper reporter, late 1920s.",
+              "excerpt": "“Down along the waterfront, bootleg trucks unload every night while city speakeasies stay packed past midnight. Underpaid agents take bribes and look away, leaving armed gangs to divide the liquor trade between them.”"
+            },
+            {
+              "label": "Extract C",
+              "provenance": "Practice extract: adapted interpretation for examination preparation.",
+              "excerpt": "“The 1920s transformed the United States into a confident, prosperous nation. Affordable cars, radios, and electric appliances lifted living standards rapidly, Republican tax cuts encouraged bold business growth, and moral reforms like Prohibition helped tidy up American towns. Almost every citizen shared in this exciting new era of opportunity.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Describe Two Features (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_features_6m",
+              "stem": "Describe two features of Henry Ford’s mass production methods in the 1920s.",
+              "indicative_content": [
+                "Moving assembly line at Ford’s Highland Park factory broke production into single repetitive tasks performed as the chassis passed.",
+                "Assembly time for a Model T fell sharply, dropping the unit price from $850 to under $300 by 1925.",
+                "Standardisation produced one identical black Model T design with interchangeable parts and fast-drying black paint.",
+                "Five-dollar-a-day wages cut rapid worker turnover and created a reliable consumer market able to buy factory goods.",
+                "Mechanisation and division of labour raised output drastically, turning cars from luxury items into mass family purchases."
+              ],
+              "wagoll_paragraphs": [
+                "One key feature of Henry Ford’s mass production methods was the moving assembly line at his Highland Park plant in Michigan. Rather than skilled craftsmen walking around building one car by hand, each worker stayed in a single position performing one simple repetitive task as the chassis moved steadily past on a conveyor belt. This cut Model T assembly time from over twelve hours to around ninety minutes, allowing Ford to slash prices below $300 by 1925 so millions of ordinary families could buy cars.",
+                "A second feature was strict standardisation paired with high daily wages. Ford manufactured only the plain Model T in fast-drying black paint so every part stayed identical and easily replaceable. To cut high staff turnover on the monotonous line, he introduced the five-dollar-a-day wage, keeping workers loyal and turning them into customers."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Cross-Reference Extent of Support (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_crossref_8m",
+              "stem": "How far does Source B support the evidence of Source A about the impact of Prohibition in the USA during the 1920s? Explain your answer.",
+              "indicative_content": [
+                "Major difference: Source A praises quiet streets, happier families, saved Friday wages, and fewer Monday factory accidents.",
+                "Major difference: Source B exposes failure through nightly bootleg trucks, packed city speakeasies, bribed agents, and armed liquor gangs.",
+                "Limited agreement: both sources imply the Eighteenth Amendment made alcohol a major force shaping American daily life and law enforcement.",
+                "Provenance explains divergence: a small-town temperance supporter defends Prohibition in mid-1920s, whereas a big-city reporter covers late-1920s urban crime.",
+                "Balanced extent judgement: Source B offers very little support overall, contradicting A’s claim of orderly social improvement."
+              ],
+              "wagoll_paragraphs": [
+                "Source B strongly contradicts Source A rather than supporting its positive verdict on Prohibition. Source A claims closing saloons brought “quiet streets and happier families”, stopped workers drinking away “Friday wages”, and produced “fewer accidents on Monday mornings”. By contrast, Source B argues Prohibition broke down badly in practice, reporting nightly “bootleg trucks”, “packed” city speakeasies past midnight, underpaid enforcement agents accepting bribes, and “armed gangs” dividing the illegal liquor trade.",
+                "Nevertheless, there is minor indirect agreement between the two accounts. Both confirm that the Eighteenth Amendment and the Volstead Act reshaped everyday American life around alcohol, and neither denies that heavy drinking had been widespread before the ban. Their sharp disagreement reflects geography, timing, and motive. A small-town temperance supporter writing in the mid-1920s wanted to prove the moral reform worked where local communities backed it, whereas a late-1920s big-city reporter witnessed organised crime syndicates like Al Capone’s thriving in Chicago and New York after bribery eroded enforcement. Overall, Source B gives very little support to Source A’s claim that Prohibition succeeded peacefully across America."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Evaluate Interpretation (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_interp_16m",
+              "stem": "Extract C suggests that the 1920s brought widespread prosperity and harmony across American society. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.",
+              "stimulus_bullets": [
+                "Source A: small-town supporter praising Prohibition",
+                "Source B: big-city reporter describing bootlegging and gangs"
+              ],
+              "indicative_content": [
+                "Support Extract C: mass production, hire purchase, advertising, and Republican laissez-faire tax cuts plus Fordney-McCumber tariffs boosted consumer goods.",
+                "Support Extract C via Source A: small towns reported quieter streets, saved wages, and safer factory workplaces during Prohibition.",
+                "Challenge via Source B: bootleg trucks, packed speakeasies, bribed agents, and armed gangs mirror Chicago crime and the 1929 St Valentine’s Day Massacre.",
+                "Challenge via own knowledge: farmers suffered overproduction and falling prices while coal, textile, and shipbuilding industries stagnated throughout the decade.",
+                "Challenge via social divisions: Jim Crow segregation, KKK peaking near four million members, the Red Scare, Sacco and Vanzetti, and 1924 immigration quotas.",
+                "Sustained verdict: Extract C accurately describes urban middle-class boom consumers but seriously exaggerates national prosperity and social harmony."
+              ],
+              "wagoll_paragraphs": [
+                "Extract C captures the genuine prosperity enjoyed by many urban middle-class Americans during the 1920s, yet claiming that almost every citizen shared in prosperity and harmony goes far too far. The evidence of Sources A and B, combined with wider social and economic realities, shows a sharply divided decade.",
+                "Clear evidence supports part of Extract C’s case. Henry Ford’s mass production, cheap hire-purchase credit, and nationwide advertising lifted sales of Model T cars, radios, fridges, and vacuum cleaners dramatically. Republican presidents Harding and Coolidge followed laissez-faire policies, cutting taxes on business profits and protecting domestic factories through the 1922 Fordney-McCumber tariff. Source A reinforces Extract C’s claim that moral reform helped tidy up some communities, describing “quiet streets and happier families” alongside fewer workplace accidents where saloons closed.",
+                "However, Source B directly undermines Extract C’s claim that Prohibition brought orderly harmony. Its account of nightly “bootleg trucks”, “packed” speakeasies, corrupt agents taking bribes, and “armed gangs” reflects real urban lawlessness. In Chicago, Al Capone earned millions from illegal liquor and eliminated rivals in events like the 1929 St Valentine’s Day Massacre. Rather than tidying up cities, Prohibition fuelled organised crime and eroded respect for federal law. Source A’s rosy picture came from a committed temperance supporter in a small town, making it unrepresentative of major cities.",
+                "Wider historical knowledge reveals even deeper cracks beneath the boom. Prosperity bypassed roughly half of the population living in rural areas or older industries. Farmers suffered crashing crop prices after European demand recovered, while coal mining, cotton textiles, and shipbuilding stagnated as oil and synthetic fibres spread. Harmony was equally illusory. Black Americans endured Jim Crow segregation, lynching, and fierce discrimination even after migrating north. Membership of the Ku Klux Klan surged past four million in the mid-1920s, targeting Black, Jewish, and Catholic Americans. Fear of foreign radicals drove the Red Scare, the controversial execution of Italian immigrants Sacco and Vanzetti in 1927, and strict 1924 immigration quotas.",
+                "Overall, I largely disagree with Extract C. For white urban consumers working in new manufacturing sectors, the 1920s brought rising comfort and optimism, partly echoed in Source A. Yet saying almost every citizen shared in prosperity and harmony ignores struggling farmers, persecuted minorities, immigrant restrictions, and the violent gangland economy exposed in Source B."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_usa_mock_2",
+      "wave": "2",
+      "title": "Mock 2 — 4HI1/02 Opt A4 (Depression & Hoover)",
+      "paper_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_2_paper.html",
+      "ms_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_2_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Investigation Set B — Unemployment, Hoovervilles, the Dust Bowl & the 1932 Election (1929–1933)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Practice source: adapted viewpoint echoing Republican rugged individualism, 1930–31.",
+              "excerpt": "“Washington cannot hand out charity without destroying the sturdy self-reliance that built America. Churches, neighbours, and local councils must carry the burden of relief while the federal government protects sound business confidence.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Practice source: adapted viewpoint of an unemployed city worker, 1932.",
+              "excerpt": "“Shivering men queue outside soup kitchens and sleep beneath cardboard roofs we call Hoovervilles. Veterans marched peacefully to ask for promised bonuses and met soldiers with tear gas. Promises that recovery lies round the corner bring no bread tonight.”"
+            },
+            {
+              "label": "Extract C",
+              "provenance": "Practice extract: adapted interpretation for examination preparation.",
+              "excerpt": "“As banks crashed and millions lost their jobs, President Hoover sat frozen behind his desk refusing to help. Stubbornly loyal to old beliefs that charity weakened character, he left cities to starve and answered desperate crowds only with troops and empty slogans. Voters understandably swept him aside in 1932.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Describe Two Features (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_features_6m",
+              "stem": "Describe two features of the Dust Bowl during the early 1930s.",
+              "indicative_content": [
+                "Severe black dust storms swept across Great Plains states including Oklahoma, Kansas, Texas, Colorado, and New Mexico.",
+                "Years of over-ploughing stripped protective prairie grass roots, letting drought turn fertile topsoil into blowing dust clouds.",
+                "Harvests failed, livestock suffocated, farms went bankrupt, and banks foreclosed on thousands of rural families.",
+                "Mass westward migration sent ruined farmers, often nicknamed Okies and Arkies, along Route 66 towards California.",
+                "Migrants crowded into makeshift roadside camps facing low fruit-picking wages, hostile locals, and poor sanitation."
+              ],
+              "wagoll_paragraphs": [
+                "One central feature of the Dust Bowl was the devastation caused by choking dust storms across Great Plains states such as Oklahoma, Kansas, and Texas. Throughout the 1920s, mechanised farming and over-ploughing stripped away tough native prairie grasses that held the soil down. When prolonged drought arrived in the early 1930s, dry topsoil lifted into vast black blizzards that buried crops, suffocated livestock, darkened midday skies, and forced thousands of bankrupted farms into foreclosure.",
+                "A second feature was mass westward migration towards California. Ruined tenant farmers and smallholders, commonly nicknamed Okies and Arkies, packed their remaining belongings into old trucks and travelled down Route 66 searching for fruit-picking work. Most arrived to find scarce low-paid jobs, overcrowded roadside camps, poor sanitation, and resentment from settled Californian residents."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Cross-Reference Extent of Support (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_crossref_8m",
+              "stem": "How far does Source B support the evidence of Source A about President Hoover’s response to the Great Depression? Explain your answer.",
+              "indicative_content": [
+                "Major difference: Source A justifies refusing direct federal charity to protect sturdy self-reliance, local councils, churches, and business confidence.",
+                "Major difference: Source B exposes the bitter failure of that approach via soup kitchens, cardboard Hoovervilles, and tear gas used on peaceful veterans.",
+                "Limited indirect agreement: both confirm the federal government refused to give direct welfare handouts to ordinary unemployed citizens.",
+                "Provenance explains divergence: A voices official Republican ideology in 1930–31 before peak misery; B voices an angry jobless worker in 1932.",
+                "Clear extent verdict: Source B offers almost no support for Source A’s defence of local relief and self-reliance."
+              ],
+              "wagoll_paragraphs": [
+                "Source B strongly undermines Source A rather than supporting its defence of President Hoover’s policies. Source A argues Washington must avoid direct welfare because federal charity would destroy “sturdy self-reliance”, insisting that “churches, neighbours, and local councils” should manage relief while federal leaders guard business confidence. In stark contrast, Source B shows that policy failing disastrously by 1932, pointing to shivering men outside “soup kitchens”, cardboard shantytowns named “Hoovervilles”, and peaceful Bonus Army veterans attacked with “tear gas”.",
+                "There is only one narrow point of indirect agreement between the sources: both confirm that the federal government deliberately withheld direct cash or food aid from jobless families during the early Depression. Yet they interpret that exact choice in opposite ways because of timing and perspective. Source A reflects early Republican ideology from 1930–31 before mass unemployment overwhelmed local charities, whereas Source B expresses the fury and hunger of an unemployed worker in 1932 after banks failed and General MacArthur violently cleared veteran camps in Washington. Overall, Source B provides almost no support for Source A’s claim that local charity and self-reliance were sufficient."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Evaluate Interpretation (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_interp_16m",
+              "stem": "Extract C suggests that President Hoover did nothing to fight the Great Depression between 1929 and 1932. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.",
+              "stimulus_bullets": [
+                "Source A: defence of rugged individualism and local relief",
+                "Source B: unemployed worker describing Hoovervilles and the Bonus Army"
+              ],
+              "indicative_content": [
+                "Support Extract C via Source A: rugged individualism opposed direct federal welfare, relying on overstretched charities and local councils.",
+                "Support Extract C via Source B: Hoovervilles, soup kitchens, empty prosperity slogans, and MacArthur’s tear-gas attack on the 1932 Bonus Army.",
+                "Challenge via own knowledge: 1930 tax cut, major federal building projects including the Hoover Dam, and the Federal Farm Board.",
+                "Challenge via own knowledge: 1932 Reconstruction Finance Corporation lent $2 billion to failing banks, railways, and large firms; Emergency Relief and Construction Act lent $300 million to states.",
+                "Assess limits: unemployment hit 25 per cent or 12–13 million by 1932, and the 1930 Smoot-Hawley tariff worsened global trade.",
+                "Balanced verdict: partly agree on Hoover’s inadequate scale and damaged image, but disagree that he sat frozen doing nothing."
+              ],
+              "wagoll_paragraphs": [
+                "Extract C accurately captures why millions of Americans viewed President Hoover as cold and out of touch by 1932. However, claiming he sat frozen behind his desk refusing to help goes too far. Hoover actually intervened in the economy more than any previous president, even though his measures arrived too late and on far too small a scale to halt mass suffering.",
+                "Both Sources A and B reinforce the harsh judgement made in Extract C. Source A confirms Hoover’s firm attachment to rugged individualism, arguing federal charity would weaken “sturdy self-reliance” and pushing responsibility onto “churches, neighbours, and local councils”. Source B reveals the human cost of that philosophy once private charities ran dry: unemployed men lined up at “soup kitchens” and lived in “Hoovervilles”, while empty reassurance that prosperity waited around the corner brought “no bread tonight”. Most damningly, Source B recalls the summer 1932 Bonus Army march, when soldiers led by General MacArthur used cavalry, bayonets, and “tear gas” to clear peaceful veterans seeking promised payments. That single disaster destroyed Hoover’s public standing before the election.",
+                "Yet own knowledge shows Extract C exaggerates by claiming Hoover did nothing at all. Early in the slump he cut taxes slightly in 1930, created the Federal Farm Board to buy surplus crops, and launched major public works including the Hoover Dam to create construction jobs. In 1932 he went much further, establishing the Reconstruction Finance Corporation with authority to lend roughly $2 billion to struggling banks, railways, and industrial firms to prevent total financial collapse. He also signed the Emergency Relief and Construction Act, offering $300 million in loans to state governments running out of relief funds.",
+                "Even so, Hoover’s efforts clearly proved inadequate against an unprecedented crisis. Roughly twelve to thirteen million Americans, nearly a quarter of the workforce, were unemployed by 1932, and over 5,000 banks had collapsed. Worse still, raising import duties under the 1930 Smoot-Hawley Tariff provoked foreign retaliation that choked American farm exports. Lending billions to big banks while refusing direct federal welfare to starving families confirmed voters’ impression that Hoover cared more about business than ordinary people.",
+                "Overall, I only partly agree with Extract C. It judges Hoover’s political failure and public image accurately, as Sources A and B show, explaining Franklin Roosevelt’s landslide victory in November 1932. Nevertheless, asserting that Hoover took no action ignores genuine federal loans, tax cuts, and major construction schemes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igcse_edexcel_usa_mock_3",
+      "wave": "2",
+      "title": "Mock 3 — 4HI1/02 Opt A4 (New Deal & Its Critics)",
+      "paper_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_3_paper.html",
+      "ms_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_3_markscheme.pdf",
+      "total_marks": 30,
+      "spag_marks": 0,
+      "time_label": "45 mins",
+      "marking_overview": "Total is 30 marks (0 SPaG marks on Pearson Edexcel International GCSE History 4HI1). All three parts are compulsory: (a) 6 marks (AO1), (b) 8 marks (AO3 cross-reference requiring both agreement and difference plus an extent judgement), and (c) 16 marks (AO3 10m + AO4 6m evaluating Extract C alongside Sources A and B and own knowledge). Use best-fit level marking throughout.",
+      "sections": [
+        {
+          "heading": "Investigation Set C — The First New Deal, Opposition & Long-Term Impact (1933–1941)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Practice source: adapted viewpoint of a working-class mother, 1934.",
+              "excerpt": "“For the first time in years, my sons send home wages from the conservation camp, and our local bank stayed open when the President spoke calmly over the radio. Hope has returned to our kitchen table.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Practice source: adapted viewpoint of a radical left-wing critic, 1935.",
+              "excerpt": "“Roosevelt’s schemes pile up mountains of public debt while leaving millionaires untouched and sharecroppers hungry. Washington hands out temporary spades instead of sharing America’s wealth fairly among ordinary families.”"
+            },
+            {
+              "label": "Extract C",
+              "provenance": "Practice extract: adapted interpretation for examination preparation.",
+              "excerpt": "“Roosevelt entered office with high hopes, yet opposition closed in from every direction. Conservative judges struck down key laws, angry Republicans warned of dictatorship, and radical challengers accused him of doing far too little. Caught between fierce rivals, the New Deal stalled before it could fix the American economy.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "a",
+              "q_label": "Part (a) — Describe Two Features (6 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_features_6m",
+              "stem": "Describe two features of the First New Deal alphabet agencies set up in 1933.",
+              "indicative_content": [
+                "Immediate paid employment for young unemployed men via the Civilian Conservation Corps, planting trees, building parks, and clearing firebreaks.",
+                "CCC workers aged 18 to 25 earned $30 per month, sending $25 home to support struggling households.",
+                "Regional planning through the Tennessee Valley Authority constructed dams, halted flooding, and brought cheap electricity across seven states.",
+                "Agricultural Adjustment Act paid farmers subsidies to reduce output and slaughter excess livestock so depressed crop prices could recover.",
+                "Emergency job relief and industrial regulation under FERA, PWA, and NIRA sought to restart demand and set fair wage codes."
+              ],
+              "wagoll_paragraphs": [
+                "One key feature of the 1933 alphabet agencies was providing immediate paid work for unemployed Americans, clearly illustrated by the Civilian Conservation Corps. Around 2.5 million young men aged eighteen to twenty-five lived in outdoor camps planting millions of trees, fighting forest fires, and building national park trails. They earned thirty dollars a month, sending twenty-five dollars straight home to help struggling families buy food and pay rent.",
+                "A second feature was bold regional planning to fight long-term rural poverty and collapsing prices. The Tennessee Valley Authority built dams along the Tennessee River to stop destructive flooding, bring affordable electricity to remote farms, and create construction jobs across seven poor southern states. Alongside it, the Agricultural Adjustment Act paid farmers to cut crop production so market prices rose again."
+              ]
+            },
+            {
+              "q_id": "b",
+              "q_label": "Part (b) — Cross-Reference Extent of Support (8 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_crossref_8m",
+              "stem": "How far does Source B support the evidence of Source A about Franklin Roosevelt’s New Deal in the mid-1930s? Explain your answer.",
+              "indicative_content": [
+                "Major difference: Source A praises restored confidence, calm fireside chats keeping banks open, and sons sending wages home from conservation camps.",
+                "Major difference: Source B attacks rising public debt, untouched millionaires, hungry sharecroppers, and temporary make-work schemes.",
+                "Narrow agreement: both confirm the federal government spent money actively running public work schemes in the mid-1930s.",
+                "Provenance explains divergence: A represents a working-class mother benefiting in 1934; B echoes radical critics such as Huey Long in 1935.",
+                "Clear extent verdict: Source B offers very little support for Source A’s optimistic judgement of the New Deal."
+              ],
+              "wagoll_paragraphs": [
+                "Source B strongly disagrees with Source A’s warm praise for Roosevelt’s New Deal. Source A celebrates immediate household relief, explaining that sons sent home wages from a “conservation camp” while Roosevelt’s calm radio fireside chats kept the local bank open, concluding that “hope has returned”. By contrast, Source B condemns the New Deal as weak and unjust, accusing it of piling up “mountains of public debt” while leaving “millionaires untouched and sharecroppers hungry”, handing out only “temporary spades” rather than redistributing national wealth.",
+                "Both sources agree on one narrow factual point: federal agencies were spending money actively and running emergency work programmes across America in the mid-1930s. However, they evaluate that exact action completely differently because of authorship and expectations. Source A speaks as a grateful working-class mother in 1934 judging relief by steady food and banking security at her own table. Source B reflects a radical left-wing critic in 1935, echoing challengers like Huey Long and his Share Our Wealth campaign, who demanded far deeper taxation of the rich. Overall, Source B gives very little support to Source A’s optimistic conclusion."
+              ]
+            },
+            {
+              "q_id": "c",
+              "q_label": "Part (c) — Evaluate Interpretation (16 Marks)",
+              "rubric_key": "edexcel_4hi1.p2a_interp_16m",
+              "stem": "Extract C suggests that opposition from the Supreme Court and political critics stopped the New Deal from succeeding. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.",
+              "stimulus_bullets": [
+                "Source A: mother describing restored hope and bank confidence",
+                "Source B: critic attacking debt and failure to share wealth"
+              ],
+              "indicative_content": [
+                "Support Extract C via Source B: radical left attacks on debt, untouched wealth, and hungry sharecroppers mirror Huey Long, Father Coughlin, and Francis Townsend.",
+                "Support Extract C via right-wing and Court opposition: Republicans and American Liberty League warned of socialism; Supreme Court struck down eleven of sixteen New Deal cases in 1935–36 including NIRA and AAA.",
+                "Challenge via Source A: fireside chats, Emergency Banking Act, and CCC wages rebuilt public trust and daily survival for ordinary households.",
+                "Challenge via own knowledge: 1936 landslide victory and Second New Deal laws such as the 1935 Wagner Act and Social Security Act survived judicial review after 1937.",
+                "Assess deeper economic limits: unemployment fell from 13 million to 7.7 million in 1937 but spiked during the 1937–38 recession; Black Americans and women faced unequal access; WWII ended mass joblessness.",
+                "Verdict: disagree overall—critics forced adjustments but did not halt New Deal relief, reform, and lasting federal expansion."
+              ],
+              "wagoll_paragraphs": [
+                "Extract C highlights genuine obstacles that forced Roosevelt onto the defensive in the mid-1930s. Conservative judges, wealthy Republicans, and fiery radicals all attacked his programme fiercely. Yet claiming opposition stopped the New Deal from succeeding goes too far: Roosevelt overcame those challenges politically, delivered vital lasting reforms, and fell short of full economic recovery chiefly because of the Depression’s vast scale rather than rival critics.",
+                "Real evidence supports part of Extract C’s argument. Source B captures bitter criticism from the political left, complaining that Roosevelt left “millionaires untouched and sharecroppers hungry” while creating debt. In reality, Senator Huey Long’s Share Our Wealth clubs, Father Charles Coughlin’s radio broadcasts, and Dr Francis Townsend’s pension plans won millions of followers demanding bolder action. From the right, business leaders inside the American Liberty League accused Roosevelt of reckless spending and creeping dictatorship. Most damagingly, the conservative Supreme Court ruled against eleven of sixteen major New Deal cases heard in 1935 and 1936, dismantling core First New Deal agencies including the NIRA and the AAA.",
+                "Even so, Source A directly challenges the claim that the New Deal stalled completely. Emergency banking laws and Roosevelt’s calm radio fireside chats restored faith in local banks, while Civilian Conservation Corps wages brought dignity and “hope” back to working-class kitchens. Public approval remained overwhelming, shown when voters re-elected Roosevelt in a forty-six-state landslide in November 1936. Although his 1937 court-packing plan drew fierce backlash and failed in Congress, the justices stopped blocking later Second New Deal laws, allowing landmark reforms such as the 1935 Wagner Act protecting trade unions and the Social Security Act introducing old-age pensions to stand permanently.",
+                "Own historical knowledge suggests the real limit on full recovery lay inside the economy itself, not political opposition. Unemployment dropped steadily from thirteen million in 1933 to roughly 7.7 million in 1937, yet jumped again during the 1937–38 recession when Roosevelt cut federal spending too early. Meanwhile, Black Americans, women, and southern tenant farmers still received less generous help than white male industrial workers. Only massive wartime factory orders after 1941 eliminated mass unemployment entirely.",
+                "Overall, I disagree with Extract C. Opposition forced Roosevelt to abandon flawed early agencies and adapt his strategy. Nevertheless, deep popular support shown in Source A and the 1936 election kept vital relief and welfare reforms intact, permanently transforming the role of America’s federal government."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
