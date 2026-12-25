@@ -7260,9 +7260,9 @@ window.unitData = {
           "q": "Why did coastal smuggling begin to grow in seventeenth-century Britain?",
           "options": [
             "Governments introduced high import duties on foreign brandy, wine, tea, and silk",
-            "Fast steam railway freight wagons carried untaxed luxury goods inland every night",
-            "William I’s Norman Forest Laws extended royal hunting bans across southern beaches",
-            "Crown customs officers paid secret cash rewards to French smuggling boatmen"
+            "Coastal towns abolished all parish watchmen and constables during the 1660s",
+            "Poor harvests destroyed every English farm crop and forced food imports",
+            "Crown customs officers paid secret cash rewards to French merchant vessels"
           ],
           "answer": "Governments introduced high import duties on foreign brandy, wine, tea, and silk",
           "a": "Governments introduced high import duties on foreign brandy, wine, tea, and silk",
@@ -8596,9 +8596,9 @@ window.unitData = {
           "q": "What equipment did early modern town watchmen carry on night patrol?",
           "options": [
             "A lantern, a warning bell, and a wooden staff",
-            "A flintlock rifle and radio",
-            "A custodian helmet and whistle",
-            "A sword and shield for combat"
+            "A wooden rattle, a heavy cloak, and a pike",
+            "A brass trumpet, a flintlock pistol, and rope",
+            "A short sword, a leather shield, and a torch"
           ],
           "answer": "A lantern, a warning bell, and a wooden staff",
           "a": "A lantern, a warning bell, and a wooden staff",
@@ -19805,9 +19805,9 @@ window.unitData = {
           "q": "What major digital tool was launched in 1974 to link every UK police force instantaneously?",
           "options": [
             "The Police National Computer (PNC)",
-            "The Hue and Cry newspaper",
-            "The National DNA Database",
-            "TikTok safety alerts"
+            "The Hue and Cry police gazette",
+            "The National DNA Database (NDNAD)",
+            "The Integrated Fingerprint Bureau"
           ],
           "answer": "The Police National Computer (PNC)",
           "a": "The Police National Computer (PNC)",
@@ -24202,7 +24202,7 @@ window.unitData = {
               {
                 "name": "The 1881 Peabody Estate (Royal Mint Street)",
                 "answer": "One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.",
-                "question": "Describe two features of housing and poor relief in Whitechapel, c1870–c1900: 1(a) Describe one feature of the Peabody Estate."
+                "question": "1(a) Describe one feature of the Peabody Estate."
               },
               {
                 "name": "Whitechapel Workhouses & Casual Wards",
@@ -25805,7 +25805,7 @@ window.unitData = {
               {
                 "name": "Common Lodging Houses (\"Doss-Houses\")",
                 "answer": "One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.",
-                "question": "Describe two features of Whitechapel’s population and accommodation, c1870–c1900: 1(a) Describe one feature of common lodging houses in Whitechapel."
+                "question": "1(a) Describe one feature of common lodging houses in Whitechapel."
               },
               {
                 "name": "1880s Eastern European Jewish Migration",
@@ -27443,7 +27443,7 @@ window.unitData = {
               {
                 "name": "Work of an H Division ‘Beat Constable’",
                 "answer": "One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.",
-                "question": "Describe two features of policing in Whitechapel, c1870–c1900: 1(a) Describe one feature of the work of an H Division ‘beat constable’."
+                "question": "1(a) Describe one feature of the work of an H Division ‘beat constable’."
               },
               {
                 "name": "Protection Rackets in Whitechapel",
@@ -28858,9 +28858,9 @@ window.unitData = {
           "q": "Which three detective techniques DID Whitechapel investigators use in 1888?",
           "options": [
             "Crime-scene sketches, mortuary/Miller’s Court photographs, and house-to-house witness interviews",
-            "Forensic DNA profiling, roadside ANPR number-plate tracking, and automated street-corner CCTV networks",
-            "Edward Henry’s 1901 fingerprint registry, blood typing, and the Police National Computer",
-            "Medieval trial by glowing hot iron, ten-man tithings, and silver Saxon Wergild fines"
+            "Bertillon body-measuring cards, microscopic hair comparison, and inked latent fingerprint lifts",
+            "Handwriting comparison, staged crime reconstructions, and coded telegraph patrol alerts",
+            "Post-mortem blood-group typing, chemical poison tests, and full national photograph registries"
           ],
           "answer": "Crime-scene sketches, mortuary/Miller’s Court photographs, and house-to-house witness interviews",
           "a": "Crime-scene sketches, mortuary/Miller’s Court photographs, and house-to-house witness interviews",

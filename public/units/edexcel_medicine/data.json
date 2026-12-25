@@ -3917,6 +3917,20 @@
           "answer": "Clearing street dung and burning fragrant tar barrels",
           "a": "Clearing street dung and burning fragrant tar barrels",
           "explanation": "Municipal councils ordered street dung cleared and burned fragrant tar barrels to purify corrupt epidemic air."
+        },
+        {
+          "stage": 2,
+          "question": "Which ancient Greek physician originated the Theory of the Four Humours and clinical observation?",
+          "q": "Which ancient Greek physician originated the Theory of the Four Humours and clinical observation?",
+          "options": [
+            "Hippocrates",
+            "Claudius Galen",
+            "Andreas Vesalius",
+            "William Harvey"
+          ],
+          "answer": "Hippocrates",
+          "a": "Hippocrates",
+          "explanation": "Hippocrates developed the Theory of the Four Humours and bedside observation in ancient Greece; Claudius Galen later expanded his ideas in Rome."
         }
       ],
       "period": "Medieval England (c.1250–c.1500)",
@@ -5541,9 +5555,9 @@
           "question": "What was the most widespread rational physical treatment in medieval medicine to remove excess blood?",
           "q": "What was the most widespread rational physical treatment in medieval medicine to remove excess blood?",
           "options": [
-            "Aseptic steam surgery",
-            "Cinchona bark therapy",
-            "Tubed pedicle grafting",
+            "Herbal purging",
+            "Starvation",
+            "Sweat baths",
             "Bloodletting"
           ],
           "answer": "Bloodletting",
@@ -7500,9 +7514,9 @@
           "q": "How did medieval barber-surgeons seal bleeding amputation stumps without antiseptics?",
           "options": [
             "Boiling elderberry oil or red-hot cautery irons",
-            "Sterile silk ligatures and penicillin powder",
-            "Ice packs and sodium citrate dressings",
-            "Carrel-Dakin rubber irrigation tubes"
+            "Cold vinegar washes and tightly bound linen strips",
+            "Crushed willow bark poultices and oak-ash bandages",
+            "Warm wine dressings and prayer charms over the wound"
           ],
           "answer": "Boiling elderberry oil or red-hot cautery irons",
           "a": "Boiling elderberry oil or red-hot cautery irons",
@@ -12387,10 +12401,10 @@
           "question": "Which physical signs did Sydenham monitor and log across hundreds of clinical cases?",
           "q": "Which physical signs did Sydenham monitor and log across hundreds of clinical cases?",
           "options": [
-            "Astrological birth signs and palm lines",
+            "Astrological birth signs and palm-reading lines",
             "Pulse, skin tone, breathing, and fever patterns",
-            "ABO blood groups and X-ray shadows",
-            "Bacterial stains on agar jelly plates"
+            "Urine chart colours and zodiac body positions",
+            "Heredity charts and planetary alignment tables"
           ],
           "answer": "Pulse, skin tone, breathing, and fever patterns",
           "a": "Pulse, skin tone, breathing, and fever patterns",
@@ -12415,9 +12429,9 @@
           "question": "What everyday model did Sydenham copy when grouping illnesses into families?",
           "q": "What everyday model did Sydenham copy when grouping illnesses into families?",
           "options": [
-            "Planetary astrology",
-            "Medieval alchemy",
-            "X-ray crystallography",
+            "Astrological star charts and signs",
+            "Medieval humoral balance tables",
+            "Galen’s classical anatomy books",
             "Grouping plants in a garden book"
           ],
           "answer": "Grouping plants in a garden book",
@@ -20723,10 +20737,10 @@
           "question": "What heating process did Pasteur develop to kill spoilage bacteria in liquids?",
           "q": "What heating process did Pasteur develop to kill spoilage bacteria in liquids?",
           "options": [
-            "steam steriliser steam sterilisation",
+            "Distillation",
             "Pasteurisation",
-            "X-ray crystallography",
-            "Carrel-Dakin irrigation"
+            "Vaccination",
+            "Sterilisation"
           ],
           "answer": "Pasteurisation",
           "a": "Pasteurisation",
@@ -24612,10 +24626,10 @@
           "question": "How did graduates of the 1860 Nightingale Training School change hospitals across Britain?",
           "q": "How did graduates of the 1860 Nightingale Training School change hospitals across Britain?",
           "options": [
-            "By performing complex brain surgeries instead of doctors",
+            "By performing complex surgical amputations instead of male hospital doctors",
             "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals",
-            "By lobbying Parliament to close voluntary hospitals altogether",
-            "By inventing glass X-ray photography inside Poor Law wards"
+            "By lobbying Parliament to close all voluntary town hospitals altogether",
+            "By replacing trained physicians with religious sisters inside workhouse wards"
           ],
           "answer": "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals",
           "a": "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals",
@@ -33870,8 +33884,8 @@
           "options": [
             "Prontosil, which cured smallpox",
             "Salvarsan 606, which cured syphilis",
-            "Penicillin, which cured cholera",
-            "Laudanum, which cured malaria"
+            "Quinine, which cured tuberculosis",
+            "Aspirin, which cured typhoid fever"
           ],
           "answer": "Salvarsan 606, which cured syphilis",
           "a": "Salvarsan 606, which cured syphilis",
@@ -37211,7 +37225,7 @@
           "dates": "The Smoking Epidemic",
           "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
           "questionHeading": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
-          "prose_hash": "473bd3766f",
+          "prose_hash": "68f0b0dd13",
           "theme": "The Smoking Epidemic"
         },
         {
@@ -37361,7 +37375,7 @@
             "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
             "trigger": "Because the lungs contain few pain-sensing nerves, early tumours rarely cause symptoms until cancer has metastasised, while standard 2D chest X-rays often missed small nodules.",
             "desc": "Because the lungs contain few pain-sensing nerves, early tumours rarely cause symptoms until cancer has metastasised, while standard 2D chest X-rays often missed small nodules.",
-            "prose_hash": "473bd3766f",
+            "prose_hash": "68f0b0dd13",
             "theme": "The Smoking Epidemic",
             "dates": "The Smoking Epidemic"
           },
@@ -39912,10 +39926,10 @@
           "question": "What pioneering medical resource was deployed ahead of the November 1917 Battle of Cambrai?",
           "q": "What pioneering medical resource was deployed ahead of the November 1917 Battle of Cambrai?",
           "options": [
-            "The first penicillin fermentation tank",
-            "The first MRI scanner",
+            "The first mobile field hospital train",
+            "The first pavilion tented ward",
             "The world's first stored blood depot",
-            "The first pavilion hospital"
+            "The first horse-drawn surgical van"
           ],
           "answer": "The world's first stored blood depot",
           "a": "The world's first stored blood depot",
@@ -41731,16 +41745,16 @@
         },
         {
           "stage": 3,
-          "question": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
-          "q": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
+          "question": "How did body lice living in uniform seams transmit trench fever to frontline soldiers?",
+          "q": "How did body lice living in uniform seams transmit trench fever to frontline soldiers?",
           "options": [
-            "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
-            "Inside wheeled drinking water carts, spreading bacteria when troops drank unfiltered water",
-            "Inside damp leather boot soles, burrowing directly through swollen frostbitten toenails",
-            "Inside heavily manured Flanders soil, entering torn thigh muscles alongside shell splinters"
+            "Scratching infected lice droppings into broken skin spread bacteria",
+            "Drinking rainwater collected in rusty helmets spread fever bacteria",
+            "Inhaling damp chalk dust inside dugouts triggered high fevers",
+            "Standing barefoot in flooded Flanders clay infected swollen ankles"
           ],
-          "answer": "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
-          "a": "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
+          "answer": "Scratching infected lice droppings into broken skin spread bacteria",
+          "a": "Scratching infected lice droppings into broken skin spread bacteria",
           "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice droppings into skin abrasions."
         },
         {
@@ -42340,16 +42354,16 @@
             "explanation": "Daily whale-oil foot rubs formed a protective water-repellent barrier over soldiers' skin."
           },
           {
-            "stage": 3,
-            "question": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
-            "answer": "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
-            "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice droppings into skin abrasions."
-          },
-          {
             "stage": 5,
             "question": "Over how many British soldiers were formally diagnosed with psychological shell shock during the war?",
             "answer": "Over eighty thousand British soldiers",
             "explanation": "Relentless artillery blasts and trauma left over 80,000 British troops formally diagnosed with shell shock."
+          },
+          {
+            "stage": 3,
+            "question": "How did body lice living in uniform seams transmit trench fever to frontline soldiers?",
+            "answer": "Scratching infected lice droppings into broken skin spread bacteria",
+            "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice droppings into skin abrasions."
           },
           {
             "stage": 4,
@@ -45842,9 +45856,9 @@
           "q": "What immediate first aid did stretcher bearers give before carrying men 200 yards back to the RAP?",
           "options": [
             "Morphine for pain and basic bandages",
-            "Performing deep wound debridement under chloroform",
-            "Taking mobile X-ray shadow plates",
-            "Injecting penicillin into muscles"
+            "Splinting broken legs and applying pressure pads",
+            "Giving hot soup and dry socks inside shell holes",
+            "Stitching torn uniforms over open shrapnel cuts"
           ],
           "answer": "Morphine for pain and basic bandages",
           "a": "Morphine for pain and basic bandages",
@@ -49288,7 +49302,7 @@
           "questionHeading": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
           "para_ref": "[1.1–1.2]",
           "paraRef": "[1.1–1.2]",
-          "prose_hash": "c0802fb2bb"
+          "prose_hash": "cc5a9b39f0"
         },
         {
           "step": 2,
@@ -49434,7 +49448,7 @@
             "desc": "Before 1914, blood transfusions required connecting donor and patient arm-to-arm with rubber tubes because blood coagulated into solid clots within minutes of leaving the human body.",
             "connective": "Belgian doctor Albert Hustin discovered that adding non-toxic sodium citrate prevented clotting, allowing blood to be collected in advance and administered indirectly via glass funnels.",
             "question": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
-            "prose_hash": "c0802fb2bb"
+            "prose_hash": "cc5a9b39f0"
           },
           {
             "step": 2,

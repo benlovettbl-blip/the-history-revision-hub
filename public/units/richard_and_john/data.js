@@ -1021,10 +1021,10 @@ window.unitData = {
           "question": "Roughly how many elite barons and bishops held land directly from the king as tenants-in-chief?",
           "q": "Roughly how many elite barons and bishops held land directly from the king as tenants-in-chief?",
           "options": [
-            "Around 20",
+            "Roughly twenty earls",
             "Around two hundred",
-            "Around 2,000",
-            "Around 20,000"
+            "Around two thousand",
+            "Almost twenty thousand"
           ],
           "answer": "Around two hundred",
           "a": "Around two hundred",
@@ -1035,10 +1035,10 @@ window.unitData = {
           "question": "What did a kneeling baron physically do during the ceremony of homage?",
           "q": "What did a kneeling baron physically do during the ceremony of homage?",
           "options": [
-            "Signed a Magna Carta roll in ink",
+            "Stamped his personal wax seal beside the royal clerk’s roll and offered gold coins",
             "Placed his clasped hands between the king’s palms and swore lifelong loyalty",
-            "Surrendered his sword to a village bailiff",
-            "Paid thirty silver pennies at Dover"
+            "Laid his drawn sword across the altar steps and accepted a bishop’s blessing",
+            "Swore an oath on a parish reliquary and handed over his eldest son as a pledge"
           ],
           "answer": "Placed his clasped hands between the king’s palms and swore lifelong loyalty",
           "a": "Placed his clasped hands between the king’s palms and swore lifelong loyalty",
@@ -1069,9 +1069,9 @@ window.unitData = {
           "q": "Why did great tenants-in-chief divide their royal estates among local knights?",
           "options": [
             "To supply precise quotas of armed knights from smaller manors",
-            "Because barons were forbidden from owning ploughs",
-            "To elect MPs for London",
-            "Because knights threatened to leave for Jerusalem"
+            "Because great barons were legally barred from farming any demesne fields",
+            "To gather enough freeholders to sit on county juries and borough councils",
+            "Because royal writs forced lords to reward retainers with town burgage plots"
           ],
           "answer": "To supply precise quotas of armed knights from smaller manors",
           "a": "To supply precise quotas of armed knights from smaller manors",
@@ -1096,10 +1096,10 @@ window.unitData = {
           "question": "What shift was already occurring in military recruitment by Richard I’s reign?",
           "q": "What shift was already occurring in military recruitment by Richard I’s reign?",
           "options": [
-            "Armies relied solely on peasant pitchforks",
+            "Earls increasingly relied on unpaid peasant levies armed with farm tools",
             "Monarchs increasingly preferred cash payments to hire trained mercenaries",
-            "Barons abolished armour and shields",
-            "Town guilds took over castle garrisons"
+            "Kings began replacing mounted cavalry with garrisoned burgher militias",
+            "Barons shifted military quotas toward monastic estates supplying warhorses"
           ],
           "answer": "Monarchs increasingly preferred cash payments to hire trained mercenaries",
           "a": "Monarchs increasingly preferred cash payments to hire trained mercenaries",
@@ -1110,10 +1110,10 @@ window.unitData = {
           "question": "Which social group performed unpaid week-work ploughing and ditching on the lord’s land?",
           "q": "Which social group performed unpaid week-work ploughing and ditching on the lord’s land?",
           "options": [
-            "Barons",
-            "Knights",
+            "Great noble landowners (barons)",
+            "Mounted estate soldiers (knights)",
             "Unfree village peasants (villeins)",
-            "Bishops"
+            "Free town craftworkers (burgesses)"
           ],
           "answer": "Unfree village peasants (villeins)",
           "a": "Unfree village peasants (villeins)",
@@ -1145,8 +1145,8 @@ window.unitData = {
           "options": [
             "Gruelling unpaid week-work and harvest boon-work funded knights’ costly chainmail, steel, and chargers",
             "Villeins rode warhorses alongside barons after completing forty days of castle-guard duty",
-            "Paid royal bailiffs farmed every manor strip so knights could buy Flemish estates",
-            "Local bishops paid annual cash fees releasing unfree peasants from ploughing lords’ land"
+            "Paid royal bailiffs farmed every manor strip so knights could purchase estates across Normandy",
+            "Local bishops paid annual cash stipends releasing unfree villagers from ploughing lords’ land"
           ],
           "answer": "Gruelling unpaid week-work and harvest boon-work funded knights’ costly chainmail, steel, and chargers",
           "a": "Gruelling unpaid week-work and harvest boon-work funded knights’ costly chainmail, steel, and chargers",
@@ -1158,9 +1158,9 @@ window.unitData = {
           "q": "How did labour service support a knight’s military equipment?",
           "options": [
             "Unfree villeins ploughed and harvested the lord’s fields without pay to generate manor income",
-            "Peasants forged steel swords inside parish churches",
-            "Bailiffs sold town charters to France",
-            "Knights hunted stags in royal forests"
+            "Peasants forged steel chainmail and spears inside village smithies for their own unpaid service",
+            "Reeves auctioned surplus manor strips to borough guilds to buy imported Flemish warhorses",
+            "Knights collected parish tithes directly from villeins to fund seasonal castle-guard duties"
           ],
           "answer": "Unfree villeins ploughed and harvested the lord’s fields without pay to generate manor income",
           "a": "Unfree villeins ploughed and harvested the lord’s fields without pay to generate manor income",
@@ -1172,9 +1172,9 @@ window.unitData = {
           "q": "What restriction did an unfree villein face compared with a medieval knight?",
           "options": [
             "Villeins needed paid permission before leaving the manor",
-            "He could refuse to harvest grain",
-            "He owed forty days mounted war service",
-            "He could judge barons in Chancery"
+            "Villeins owed forty days of mounted campaign service abroad",
+            "Villeins could appeal manor fines straight to royal justices",
+            "Villeins had to surrender half their grain directly to the Pope"
           ],
           "answer": "Villeins needed paid permission before leaving the manor",
           "a": "Villeins needed paid permission before leaving the manor",
@@ -1185,10 +1185,10 @@ window.unitData = {
           "question": "What did the feudal penalty of forfeiture allow a king to do?",
           "q": "What did the feudal penalty of forfeiture allow a king to do?",
           "options": [
-            "Excommunicate a whole county",
+            "Place an entire shire under papal interdict until peace returned",
             "Seize every acre back to the Crown under treason law",
-            "Double silver penny weights",
-            "Force monks to fight at Bouvines"
+            "Double the annual knight-service quota owed by every local manor",
+            "Transfer a baron’s manor directly into a monastery’s endowment"
           ],
           "answer": "Seize every acre back to the Crown under treason law",
           "a": "Seize every acre back to the Crown under treason law",
@@ -1199,10 +1199,10 @@ window.unitData = {
           "question": "What was royal wardship?",
           "q": "What was royal wardship?",
           "options": [
-            "Guarding town gates at dusk",
+            "The right to garrison royal castles with mercenaries during a baron’s crusade",
             "The king’s control of an underage noble heir’s estate and its profits",
-            "Sending bishops on crusade",
-            "Cutting village timber"
+            "The duty of a county sheriff to guard town gates and collect market tolls",
+            "The king’s claim to confiscate parish church lands when a bishop died"
           ],
           "answer": "The king’s control of an underage noble heir’s estate and its profits",
           "a": "The king’s control of an underage noble heir’s estate and its profits",
@@ -1214,9 +1214,9 @@ window.unitData = {
           "q": "When did royal forfeiture and feudal controls threaten stability instead of strengthening it?",
           "options": [
             "When a suspicious king abused them",
-            "When harvest weather was sunny",
-            "When priests preached on Sunday",
-            "When knights stayed in Normandy"
+            "When a king delegated them to a loyal justiciar",
+            "When heirs swore homage openly at Westminster Hall",
+            "When tenants paid standard reliefs promptly in silver"
           ],
           "answer": "When a suspicious king abused them",
           "a": "When a suspicious king abused them",
@@ -1228,9 +1228,9 @@ window.unitData = {
           "q": "How did feudal wardship allow the king to profit between wars when a baron died?",
           "options": [
             "Claiming custody of underage heirs and selling marriages",
-            "Knights paid taxes directly to Rome",
-            "Barons were banned from holding two counties",
-            "Only freemen could swear oaths"
+            "Collecting double parish tithes from every abbey in the shire",
+            "Forcing local knights to serve eighty campaign days overseas",
+            "Reselling the deceased baron’s land to rival Flemish merchants"
           ],
           "answer": "Claiming custody of underage heirs and selling marriages",
           "a": "Claiming custody of underage heirs and selling marriages",
@@ -1241,10 +1241,10 @@ window.unitData = {
           "question": "Roughly what proportion of English land did the medieval Church own?",
           "q": "Roughly what proportion of English land did the medieval Church own?",
           "options": [
-            "Around one-twentieth",
+            "Around one-twentieth (5%)",
             "Around one-fifth (20%)",
-            "Over eighty per cent",
-            "Zero land"
+            "Around two-fifths (40%)",
+            "Nearly three-quarters (75%)"
           ],
           "answer": "Around one-fifth (20%)",
           "a": "Around one-fifth (20%)",
@@ -1256,9 +1256,9 @@ window.unitData = {
           "q": "Why did medieval kings rely heavily on clergy like Hubert Walter to run government?",
           "options": [
             "Almost nobody outside the Church read and wrote Latin",
-            "Clergy never paid any taxes",
-            "Barons refused to live in castles",
-            "Monks built warships in Dover"
+            "Lay barons refused to serve inside Westminster Exchequer",
+            "Clergy possessed hereditary claims to every county shrievalty",
+            "Monks controlled the royal mints and silver mines at Carlisle"
           ],
           "answer": "Almost nobody outside the Church read and wrote Latin",
           "a": "Almost nobody outside the Church read and wrote Latin",
@@ -1270,9 +1270,9 @@ window.unitData = {
           "q": "Why did the Church’s influence reach every humble English village?",
           "options": [
             "People feared Hell and sought salvation through parish priests",
-            "Parish priests raised mercenary armies",
-            "Every village housed an abbey scriptorium",
-            "Villagers read Latin Pipe Rolls"
+            "Parish priests raised paid knight quotas from each village manor",
+            "Every rural parish housed an abbey scriptorium drafting royal writs",
+            "Villagers attended weekly ecclesiastical courts auditing Pipe Rolls"
           ],
           "answer": "People feared Hell and sought salvation through parish priests",
           "a": "People feared Hell and sought salvation through parish priests",
@@ -2411,10 +2411,10 @@ window.unitData = {
           "question": "Which three core duties did every medieval English king swear in his coronation oath?",
           "q": "Which three core duties did every medieval English king swear in his coronation oath?",
           "options": [
-            "Abolish knight service, close ports, and conquer Rome",
+            "Abolish scutage levies, protect borough charters, and summon baronial councils",
             "Protect the Church and peace, punish crime, and deliver merciful justice",
-            "Grant London tax exemption and burn forests",
-            "Share royal lands equally with every peasant"
+            "Lead annual crusades east, obey papal decrees, and divide royal forests equally",
+            "Cancel feudal reliefs, free unfree villeins, and surrender Normandy to France"
           ],
           "answer": "Protect the Church and peace, punish crime, and deliver merciful justice",
           "a": "Protect the Church and peace, punish crime, and deliver merciful justice",
@@ -2445,9 +2445,9 @@ window.unitData = {
           "q": "Which royal rights gave English kings vast leverage over the realm?",
           "options": [
             "Levying taxes, summoning hosts, controlling justice, and holding forfeiture",
-            "Minting only bronze coins",
-            "Appointing the Pope in Rome",
-            "Banning all town markets"
+            "Minting gold coinage, appointing Italian bishops, and closing borough markets",
+            "Abolishing canon law, dissolving wealthy abbeys, and freeing unfree peasants",
+            "Selling papal indulgences, declaring parish tithes, and crowning French dukes"
           ],
           "answer": "Levying taxes, summoning hosts, controlling justice, and holding forfeiture",
           "a": "Levying taxes, summoning hosts, controlling justice, and holding forfeiture",
@@ -2459,9 +2459,9 @@ window.unitData = {
           "q": "What risked undermining a king’s authority if he ignored his coronation duties?",
           "options": [
             "Royal rule was meant to follow the threefold coronation oath",
-            "The Pope automatically crowned a Frenchman",
-            "All silver coins melted",
-            "Knights became unfree villeins"
+            "The Pope automatically transferred England’s crown to the French king",
+            "County sheriffs immediately surrendered every royal castle to the earls",
+            "Barons could legally refuse to swear homage to any royal heir"
           ],
           "answer": "Royal rule was meant to follow the threefold coronation oath",
           "a": "Royal rule was meant to follow the threefold coronation oath",
@@ -2486,10 +2486,10 @@ window.unitData = {
           "question": "Who freed political prisoners and toured England in summer 1189 to secure baronial loyalty for Richard?",
           "q": "Who freed political prisoners and toured England in summer 1189 to secure baronial loyalty for Richard?",
           "options": [
-            "Empress Matilda",
+            "Empress Matilda of Anjou",
             "Queen Mother Eleanor of Aquitaine",
             "Archbishop Stephen Langton",
-            "Nicola de la Haye"
+            "Lady Nicola de la Haye of Lincoln"
           ],
           "answer": "Queen Mother Eleanor of Aquitaine",
           "a": "Queen Mother Eleanor of Aquitaine",
@@ -2500,10 +2500,10 @@ window.unitData = {
           "question": "How did newly crowned Richard I try to keep his younger brother John loyal while preparing for crusade?",
           "q": "How did newly crowned Richard I try to keep his younger brother John loyal while preparing for crusade?",
           "options": [
-            "He exiled John to Scotland",
+            "He named John permanent Chief Justiciar and Regent of both England and Normandy",
             "He granted John six rich English counties and wealthy marriage lands",
-            "He made John Archbishop of Canterbury",
-            "He locked John inside Corfe Castle"
+            "He promised John immediate succession to the throne of Aquitaine upon reaching Tyre",
+            "He appointed John Archbishop of York and granted him custody of Dover Castle"
           ],
           "answer": "He granted John six rich English counties and wealthy marriage lands",
           "a": "He granted John six rich English counties and wealthy marriage lands",
@@ -2515,9 +2515,9 @@ window.unitData = {
           "q": "How did Richard I quickly secure baronial support before his September 1189 coronation?",
           "options": [
             "Freeing Eleanor of Aquitaine to gather oaths and rewarding John",
-            "Dissolving every abbey in Yorkshire",
-            "Borrowing silver directly from Saladin",
-            "Introducing a 50% land tax"
+            "Replacing every county sheriff with Norman barons and cancelling royal scutage",
+            "Borrowing vast sums from the Papacy and suspending all royal forest courts",
+            "Confirming ancient London liberties and granting York baronial self-rule"
           ],
           "answer": "Freeing Eleanor of Aquitaine to gather oaths and rewarding John",
           "a": "Freeing Eleanor of Aquitaine to gather oaths and rewarding John",
@@ -2528,10 +2528,10 @@ window.unitData = {
           "question": "How much of his ten-year reign (1189–99) did King Richard I physically spend in England?",
           "q": "How much of his ten-year reign (1189–99) did King Richard I physically spend in England?",
           "options": [
-            "Around nine years",
-            "Roughly half his reign",
+            "Around four years in total",
+            "Roughly half of his reign",
             "Barely six months in total",
-            "Zero days"
+            "Just under nine full years"
           ],
           "answer": "Barely six months in total",
           "a": "Barely six months in total",
@@ -2561,10 +2561,10 @@ window.unitData = {
           "question": "Which two sides of Richard’s character struck contemporaries most vividly?",
           "q": "Which two sides of Richard’s character struck contemporaries most vividly?",
           "options": [
-            "Shy cowardice and silence",
+            "Careful administrative patience and deep reluctance to risk open battle",
             "Explosive battlefield courage with cold strategic ruthlessness",
-            "Total neglect of religion and love of farming",
-            "Refusal ever to lift a sword"
+            "Devotion to monastic scholarship and indifference toward feudal warfare",
+            "Generous forgiveness to defeated rivals and distrust of heavy taxation"
           ],
           "answer": "Explosive battlefield courage with cold strategic ruthlessness",
           "a": "Explosive battlefield courage with cold strategic ruthlessness",
@@ -2576,9 +2576,9 @@ window.unitData = {
           "q": "Why did William Marshal stay intensely loyal to Richard I despite fighting him earlier in 1189?",
           "options": [
             "Richard spared Marshal after Marshal unhorsed him in battle",
-            "Marshal was Richard’s twin brother",
-            "Richard paid him with Jerusalem",
-            "Marshal feared Prince Arthur"
+            "Marshal had fought loyally alongside Richard against Henry II",
+            "Richard had promised Marshal custody of Normandy and Aquitaine",
+            "Marshal needed royal backing to defeat Prince Arthur’s allies"
           ],
           "answer": "Richard spared Marshal after Marshal unhorsed him in battle",
           "a": "Richard spared Marshal after Marshal unhorsed him in battle",
@@ -2604,9 +2604,9 @@ window.unitData = {
           "q": "Which two figures proved crucial in persuading barons to crown John in England and Aquitaine in 1199?",
           "options": [
             "Eleanor of Aquitaine and Archbishop Hubert Walter",
-            "Saladin and Emperor Henry VI",
-            "Robert FitzWalter and Prince Louis",
-            "Benedict of York and Thomas Becket"
+            "King Philip II Augustus and Emperor Henry VI",
+            "Earl Robert FitzWalter and French Prince Louis",
+            "Sheriff Nicola de la Haye and Geoffrey fitz Peter"
           ],
           "answer": "Eleanor of Aquitaine and Archbishop Hubert Walter",
           "a": "Eleanor of Aquitaine and Archbishop Hubert Walter",
@@ -2632,9 +2632,9 @@ window.unitData = {
           "q": "How did the 1199 split over Arthur’s claim leave John vulnerable from day one?",
           "options": [
             "Anjou and French nobles claimed twelve-year-old Arthur was rightful heir",
-            "English peasants refused to plough fields",
-            "Dover Castle closed its gates",
-            "Westminster Abbey burned down"
+            "Scottish armies invaded Yorkshire claiming John had usurped Henry II’s rightful heir",
+            "Papal legates refused to permit John’s Westminster coronation until Arthur submitted",
+            "English borough guilds closed their gates and withheld customs tolls from the Crown"
           ],
           "answer": "Anjou and French nobles claimed twelve-year-old Arthur was rightful heir",
           "a": "Anjou and French nobles claimed twelve-year-old Arthur was rightful heir",
@@ -2659,10 +2659,10 @@ window.unitData = {
           "question": "Where did chroniclers believe King John murdered Prince Arthur around April 1203?",
           "q": "Where did chroniclers believe King John murdered Prince Arthur around April 1203?",
           "options": [
-            "Winchester",
+            "Winchester Castle, buried beneath the keep",
             "Rouen, dumping his body in the Seine",
-            "Clifford’s Tower, York",
-            "Canterbury Cloister"
+            "Clifford’s Tower, York, during a winter raid",
+            "Dover Priory, poisoned after evening vespers"
           ],
           "answer": "Rouen, dumping his body in the Seine",
           "a": "Rouen, dumping his body in the Seine",
@@ -2674,9 +2674,9 @@ window.unitData = {
           "q": "Which positive administrative traits coexisted inside King John’s difficult character?",
           "options": [
             "Sharp intelligence and hard-working engagement with law courts and tax rolls",
-            "Legendary battlefield victory across Jerusalem",
-            "Warm humility and generosity to all enemies",
-            "Complete indifference to written accounts"
+            "Unmatched battlefield victories abroad and fearless leadership during prolonged sieges",
+            "Quiet humility toward defeated barons and restraint when setting feudal inheritance reliefs",
+            "Complete trust in loyal justiciars and reluctance to inspect royal treasury rolls personally"
           ],
           "answer": "Sharp intelligence and hard-working engagement with law courts and tax rolls",
           "a": "Sharp intelligence and hard-working engagement with law courts and tax rolls",
@@ -2695,7 +2695,7 @@ window.unitData = {
             "Arthur’s disappearance disgusted Christendom, convincing French and Norman lords to abandon their king",
             "Eleanor of Aquitaine surrendered Northampton to Brittany so John lost England immediately",
             "William Marshal declared young Arthur rightful king after Richard died outside Châlus",
-            "John refused to inspect law courts or tax rolls after Normandy fell in 1203"
+            "John refused to inspect law courts or tax rolls after Normandy fell to Philip II"
           ],
           "answer": "Arthur’s disappearance disgusted Christendom, convincing French and Norman lords to abandon their king",
           "a": "Arthur’s disappearance disgusted Christendom, convincing French and Norman lords to abandon their king",
@@ -3741,9 +3741,9 @@ window.unitData = {
           "q": "Who governed England most successfully as Chief Justiciar during Richard’s later absence (1193–98)?",
           "options": [
             "Archbishop Hubert Walter",
-            "Robert FitzWalter",
-            "Prince Arthur",
-            "Abbot Samson"
+            "Chancellor William Longchamp",
+            "Earl Robert FitzWalter",
+            "Geoffrey fitz Peter of Essex"
           ],
           "answer": "Archbishop Hubert Walter",
           "a": "Archbishop Hubert Walter",
@@ -3754,10 +3754,10 @@ window.unitData = {
           "question": "Why was William Longchamp driven out of England by barons and Prince John in 1191?",
           "q": "Why was William Longchamp driven out of England by barons and Prince John in 1191?",
           "options": [
-            "He refused to speak Latin",
+            "He sold Dover Castle directly to King Philip II of France",
             "Arrogant chancellor alienated Prince John and angered barons",
-            "He surrendered London to Saladin",
-            "He tried to abolish royal taxes"
+            "He tried to replace the royal Exchequer with papal collectors",
+            "He arrested Queen Eleanor after Richard sailed for Messina"
           ],
           "answer": "Arrogant chancellor alienated Prince John and angered barons",
           "a": "Arrogant chancellor alienated Prince John and angered barons",
@@ -3769,9 +3769,9 @@ window.unitData = {
           "q": "Which office kept England’s finances, writs, and judges running smoothly while Richard stayed abroad?",
           "options": [
             "The Chief Justiciar, travelling justices, and Westminster Exchequer",
-            "Monthly elected peasant assemblies",
-            "A French garrison from Paris",
-            "Town weavers alone"
+            "Monthly shire assemblies elected by freeholders and town burgesses",
+            "A permanent garrison of royal household knights stationed at Dover",
+            "The Archbishop’s monastic scriptorium working alongside guild wardens"
           ],
           "answer": "The Chief Justiciar, travelling justices, and Westminster Exchequer",
           "a": "The Chief Justiciar, travelling justices, and Westminster Exchequer",
@@ -3789,8 +3789,8 @@ window.unitData = {
           "options": [
             "Trained justiciars governed reliably while John’s face-to-face audits removed buffers over unpopular taxes",
             "Richard abolished the Westminster Exchequer and let county sheriffs keep all royal demesne rents",
-            "John ignored daily law courts and left arrogant William Longchamp to rule England",
-            "Travelling royal justices refused to hear shire suits once Normandy fell in 1204"
+            "John ignored daily law courts and left arrogant William Longchamp to rule England alone",
+            "Travelling royal justices refused to hear county suits once Normandy fell to France in 1204"
           ],
           "answer": "Trained justiciars governed reliably while John’s face-to-face audits removed buffers over unpopular taxes",
           "a": "Trained justiciars governed reliably while John’s face-to-face audits removed buffers over unpopular taxes",
@@ -3802,9 +3802,9 @@ window.unitData = {
           "q": "Why did King John spend nearly all of 1204–16 physically present inside England?",
           "options": [
             "France conquered Normandy in 1204",
-            "Richard I forbade him from ever sailing to France",
-            "England suffered a ten-year blizzard",
-            "Papal law confined him to Westminster"
+            "Richard I had made him swear never to leave England after 1194",
+            "Storms and French galleys permanently blockaded Dover harbour",
+            "Papal legates ordered him to stay at Westminster during talks"
           ],
           "answer": "France conquered Normandy in 1204",
           "a": "France conquered Normandy in 1204",
@@ -3816,9 +3816,9 @@ window.unitData = {
           "q": "How did John’s constant presence affect royal record-keeping and law courts?",
           "options": [
             "Kept parchment copies on new Chancery Rolls and sat in court",
-            "All written rolls were burned",
-            "Sheriffs lost permission to hold courts",
-            "Justices stopped riding on circuit"
+            "Chancery clerks stopped copying writs to save costly sheepskin",
+            "County sheriffs lost authority to summon juries in shire courts",
+            "Travelling royal justices ceased riding circuits around England"
           ],
           "answer": "Kept parchment copies on new Chancery Rolls and sat in court",
           "a": "Kept parchment copies on new Chancery Rolls and sat in court",
@@ -3836,9 +3836,9 @@ window.unitData = {
           "q": "How did selling sheriffdoms and demanding frequent scutages turn royal machinery into oppression?",
           "options": [
             "Greedy captains squeezed shires while eleven brutal scutages charged knights without foreign campaigns",
-            "Chancery clerks burned old tax rolls so sheriffs forgot to collect manor rents",
-            "Richard cancelled all feudal inheritance reliefs after losing Normandy to Philip II",
-            "Local English gentlemen paid cash rewards whenever foreign mercenaries abandoned royal castles"
+            "Chancery clerks burned old tax rolls so sheriffs forgot to collect standard manor rents",
+            "Richard cancelled all feudal inheritance reliefs after losing Normandy to King Philip II",
+            "Local English knights paid cash rewards whenever foreign mercenaries abandoned royal castles"
           ],
           "answer": "Greedy captains squeezed shires while eleven brutal scutages charged knights without foreign campaigns",
           "a": "Greedy captains squeezed shires while eleven brutal scutages charged knights without foreign campaigns",
@@ -3849,10 +3849,10 @@ window.unitData = {
           "question": "How fast did King John ride across English counties after losing Normandy in 1204?",
           "q": "How fast did King John ride across English counties after losing Normandy in 1204?",
           "options": [
-            "Once a year at Easter",
+            "Only once a year during the Easter crown-wearing",
             "Relentlessly across counties at thirty miles a day",
-            "Only when London flooded",
-            "Never left Westminster Hall"
+            "Rarely leaving Westminster Hall or Winchester keep",
+            "Principally along the southern Channel port towns"
           ],
           "answer": "Relentlessly across counties at thirty miles a day",
           "a": "Relentlessly across counties at thirty miles a day",
@@ -3864,9 +3864,9 @@ window.unitData = {
           "q": "What formed the core of the king’s ordinary income under the royal demesne?",
           "options": [
             "Rents and produce from estates, royal forests, ports, and castles kept directly by the Crown",
-            "Gifts from Jerusalem",
-            "Town church tithes",
-            "Loans from Venice alone"
+            "Annual tribute silver paid by Scottish earls and Welsh princes seeking peace with the Crown",
+            "Customs duties collected exclusively from Venetian spice ships anchoring at Southampton docks",
+            "Compulsory crusade offerings surrendered by parish priests and Cistercian wool houses yearly"
           ],
           "answer": "Rents and produce from estates, royal forests, ports, and castles kept directly by the Crown",
           "a": "Rents and produce from estates, royal forests, ports, and castles kept directly by the Crown",
@@ -3878,9 +3878,9 @@ window.unitData = {
           "q": "How did county sheriffs settle their shire revenue accounts twice a year at Westminster?",
           "options": [
             "Across the Exchequer’s chequered counting cloth using counters and notched wooden tally sticks",
-            "By bringing sacks of wheat directly into the Abbey",
-            "Through Scottish banking guilds",
-            "Wait-listed until a king died"
+            "By delivering wagonloads of threshed wheat and salted pork directly to Westminster Abbey doors",
+            "Through sworn money-lenders in London’s Guildhall who converted local tallages into French gold",
+            "By presenting sealed parchment IOUs promised for payment after the king’s next foreign campaign"
           ],
           "answer": "Across the Exchequer’s chequered counting cloth using counters and notched wooden tally sticks",
           "a": "Across the Exchequer’s chequered counting cloth using counters and notched wooden tally sticks",
@@ -3892,9 +3892,9 @@ window.unitData = {
           "q": "Why did English barons complain bitterly about sheriffs appointed by Richard and John?",
           "options": [
             "Kings auctioned sheriffdoms to greedy captains and mercenaries who squeezed shires for profit",
-            "Sheriffs gave away royal forests free",
-            "All sheriffs were illiterate peasants",
-            "Sheriffs refused to collect murder fines"
+            "Sheriffs ignored royal forest boundaries and allowed peasants to hunt deer freely",
+            "Kings appointed foreign monks who refused to conduct shire courts in Norman French",
+            "Sheriffs withheld murder fines from the Exchequer to fund private baronial armies"
           ],
           "answer": "Kings auctioned sheriffdoms to greedy captains and mercenaries who squeezed shires for profit",
           "a": "Kings auctioned sheriffdoms to greedy captains and mercenaries who squeezed shires for profit",
@@ -3906,9 +3906,9 @@ window.unitData = {
           "q": "What heavy fines could royal forest courts impose inside royal demesne woods?",
           "options": [
             "Heavy fines for poaching royal deer or timber",
-            "Free firewood for every village",
-            "Closing parish monasteries",
-            "Forcing sheriffs to move abroad"
+            "Compulsory confiscation of an entire village’s harvest",
+            "Automatic closure of nearby parish churches for a year",
+            "Forced exile of the poacher’s whole family to Normandy"
           ],
           "answer": "Heavy fines for poaching royal deer or timber",
           "a": "Heavy fines for poaching royal deer or timber",
@@ -3920,9 +3920,9 @@ window.unitData = {
           "q": "Which three payments were classic medieval feudal incidents?",
           "options": [
             "Reliefs, wardship profits, and selling widows’ and heiresses’ marriages",
-            "Salt tax, poll tax, and window tax",
-            "Guild dues, church tithes, and wool tolls",
-            "Ransom pennies, crusading crosses, and tallages"
+            "Forest fines, murder fines, and customary borough market tolls",
+            "Parish tithes, abbey alms, and papal Peter’s Pence payments",
+            "Crusade offerings, wool export customs, and royal tallages on towns"
           ],
           "answer": "Reliefs, wardship profits, and selling widows’ and heiresses’ marriages",
           "a": "Reliefs, wardship profits, and selling widows’ and heiresses’ marriages",
@@ -3934,9 +3934,9 @@ window.unitData = {
           "q": "What was scutage?",
           "options": [
             "‘Shield money’ paid per knight’s fee in place of sending knights for forty days",
-            "A fine for damaging Rochester bridge",
-            "An ecclesiastical tax ordered by Rome",
-            "A gift paid at Westminster Abbey"
+            "A special fine paid to the royal Exchequer when villagers broke Forest Law rules",
+            "An annual church levy demanded by Rome to fund repairs inside English cathedrals",
+            "A borough fee paid by merchants to obtain a royal charter for weekly market stalls"
           ],
           "answer": "‘Shield money’ paid per knight’s fee in place of sending knights for forty days",
           "a": "‘Shield money’ paid per knight’s fee in place of sending knights for forty days",
@@ -3947,10 +3947,10 @@ window.unitData = {
           "question": "How many times did King John levy scutage across his seventeen-year reign?",
           "q": "How many times did King John levy scutage across his seventeen-year reign?",
           "options": [
-            "Twice only",
-            "Four times",
+            "Twice only, before launching the campaign into Poitou",
+            "Four times, each approved by a full baronial council",
             "Eleven times in sixteen years, even without sailing abroad",
-            "Thirty times"
+            "Twenty-two times, levied twice during each campaign year"
           ],
           "answer": "Eleven times in sixteen years, even without sailing abroad",
           "a": "Eleven times in sixteen years, even without sailing abroad",
@@ -3976,9 +3976,9 @@ window.unitData = {
           "q": "How did the 1207 tax differ fundamentally from older feudal land dues?",
           "options": [
             "It assessed one-thirteenth of every layman’s personal moveables (goods, livestock, grain) and annual income",
-            "It taxed only French merchants in Calais",
-            "It applied strictly to knights’ armour",
-            "It excused merchants and peasants completely"
+            "It assessed one-fifth of every cathedral’s annual rents (tithes, glebe farms, offerings) to rebuild forts",
+            "It imposed a flat head-tax on every borough merchant guild (weavers, dyers, bakers) trading Flemish wool",
+            "It demanded two-thirds of every baron’s hereditary estates (manors, woods, mills) whenever war threatened"
           ],
           "answer": "It assessed one-thirteenth of every layman’s personal moveables (goods, livestock, grain) and annual income",
           "a": "It assessed one-thirteenth of every layman’s personal moveables (goods, livestock, grain) and annual income",
@@ -3989,10 +3989,10 @@ window.unitData = {
           "question": "Approximately how much silver did King John’s 1207 Thirteenth tax raise?",
           "q": "Approximately how much silver did King John’s 1207 Thirteenth tax raise?",
           "options": [
-            "£4,000",
-            "£15,000",
+            "A modest four thousand silver pounds",
+            "Around fifteen thousand silver pounds",
             "A staggering sixty thousand pounds",
-            "£500,000"
+            "Nearly five hundred thousand pounds"
           ],
           "answer": "A staggering sixty thousand pounds",
           "a": "A staggering sixty thousand pounds",
@@ -4004,9 +4004,9 @@ window.unitData = {
           "q": "Why did the 1207 Thirteenth tax provoke lasting anger among English taxpayers?",
           "options": [
             "John spent it mainly on domestic security, not invading France",
-            "York flooded in February 1207",
-            "Taxpayers wanted to join Philip II at Bouvines",
-            "London merchants burned the Exchequer"
+            "Assessors exempted London merchants while taxing church altars twice",
+            "Taxpayers expected the silver to fund a fresh crusade toward Acre",
+            "Sheriffs burned notched tally sticks before confirming shire receipts"
           ],
           "answer": "John spent it mainly on domestic security, not invading France",
           "a": "John spent it mainly on domestic security, not invading France",
@@ -4023,9 +4023,9 @@ window.unitData = {
           "q": "Why did King John’s 1207 Thirteenth tax shatter trust despite raising sixty thousand pounds?",
           "options": [
             "Spending personal-goods revenue on domestic security instead of invading France angered English taxpayers",
-            "Assessors spared wealthy barons and taxed only poor villagers’ stored winter grain",
-            "Archbishop Hubert Walter hid the silver inside Rochester instead of paying mercenaries",
-            "John used the entire sum to pay off French king Philip II peacefully"
+            "Assessors spared wealthy barons and taxed only poor villagers’ stored winter grain directly",
+            "Archbishop Hubert Walter hid the silver inside Rochester keep instead of hiring mercenaries",
+            "John surrendered the entire sum to buy a permanent peaceful truce from Philip II of France"
           ],
           "answer": "Spending personal-goods revenue on domestic security instead of invading France angered English taxpayers",
           "a": "Spending personal-goods revenue on domestic security instead of invading France angered English taxpayers",
@@ -5072,10 +5072,10 @@ window.unitData = {
           "question": "Roughly what share of England’s population lived and worked in the countryside between 1189 and 1216?",
           "q": "Roughly what share of England’s population lived and worked in the countryside between 1189 and 1216?",
           "options": [
-            "Around one-quarter",
-            "Half",
+            "Roughly one-quarter of England",
+            "Almost half of all English people",
             "Nine out of ten English subjects",
-            "Less than ten per cent"
+            "Fewer than one in ten inhabitants"
           ],
           "answer": "Nine out of ten English subjects",
           "a": "Nine out of ten English subjects",
@@ -5100,10 +5100,10 @@ window.unitData = {
           "question": "What basic food formed the daily meal of most medieval English rural peasants?",
           "q": "What basic food formed the daily meal of most medieval English rural peasants?",
           "options": [
-            "Roast venison and white wheaten loaves",
+            "White wheaten manchet loaves served with salted salmon and honey cakes",
             "Pottage stews of peas and beans with coarse black rye bread",
-            "Imported spices and sugar",
-            "Fresh Mediterranean figs"
+            "Spiced roast venison from royal forests alongside imported Gascon wine",
+            "Boiled barley porridge sweetened with dried Mediterranean figs and sugar"
           ],
           "answer": "Pottage stews of peas and beans with coarse black rye bread",
           "a": "Pottage stews of peas and beans with coarse black rye bread",
@@ -5134,9 +5134,9 @@ window.unitData = {
           "q": "How could a runaway unfree peasant legally win personal freedom in medieval England?",
           "options": [
             "By living unclaimed inside a chartered town for one year and one day",
-            "By paying one silver penny to a monk",
-            "By planting oak trees",
-            "By sailing across the Severn"
+            "By paying three silver pennies to the county sheriff at the shire court",
+            "By taking solemn pilgrimage vows to visit Thomas Becket’s Canterbury shrine",
+            "By working unpaid for a local merchant guild for three consecutive harvests"
           ],
           "answer": "By living unclaimed inside a chartered town for one year and one day",
           "a": "By living unclaimed inside a chartered town for one year and one day",
@@ -5148,9 +5148,9 @@ window.unitData = {
           "q": "What key institution regulated craft quality, wages, and fair prices inside towns?",
           "options": [
             "Merchant and craft guilds",
-            "Forest courts",
-            "Vatican cardinals",
-            "County sheriffs’ knights"
+            "Royal forest justices",
+            "The Exchequer of the Jews",
+            "County sheriffs’ bailiffs"
           ],
           "answer": "Merchant and craft guilds",
           "a": "Merchant and craft guilds",
@@ -5162,9 +5162,9 @@ window.unitData = {
           "q": "Which English raw commodity drove booming international trade through towns like Boston and London?",
           "options": [
             "Fine English wool craved by Flemish looms",
-            "Mediterranean olive oil",
-            "Timber from Normandy",
-            "Silver mines in York"
+            "Fine tin ore mined across Cornish moors",
+            "Salted herring cured off Yarmouth harbours",
+            "Tall oak timber floated down the Thames"
           ],
           "answer": "Fine English wool craved by Flemish looms",
           "a": "Fine English wool craved by Flemish looms",
@@ -5176,9 +5176,9 @@ window.unitData = {
           "q": "Why did Richard I and King John eagerly grant new royal charters to English towns?",
           "options": [
             "They swapped self-government rights for hefty cash sums",
-            "Kings hated owning towns",
-            "Pope Innocent III demanded it",
-            "Castles were closing down"
+            "Royal judges wanted towns to take over all Forest Law cases",
+            "Barons threatened rebellion unless boroughs closed their markets",
+            "Pope Innocent III ordered kings to grant towns independence"
           ],
           "answer": "They swapped self-government rights for hefty cash sums",
           "a": "They swapped self-government rights for hefty cash sums",
@@ -5189,10 +5189,10 @@ window.unitData = {
           "question": "What was the exact legal status of Jews in Medieval England?",
           "q": "What was the exact legal status of Jews in Medieval England?",
           "options": [
-            "Independent noble barons",
+            "Independent royal barons owing forty days of mounted knight service yearly",
             "Barred from Christian guilds, Jewish families belonged directly to the king",
-            "Members of Parliament",
-            "Vassals of the Pope"
+            "Free borough burgesses governed strictly by town merchant guild charters",
+            "Direct vassals of the Pope exempted from every English tax and tallage"
           ],
           "answer": "Barred from Christian guilds, Jewish families belonged directly to the king",
           "a": "Barred from Christian guilds, Jewish families belonged directly to the king",
@@ -5204,9 +5204,9 @@ window.unitData = {
           "q": "Why did Jews come to play a major role in medieval English moneylending?",
           "options": [
             "Church rules forbade Christians from lending money at interest",
-            "Jews refused to speak French",
-            "Kings abolished English silver coins",
-            "Town guilds forced them out of wool fairs"
+            "Town charters banned Jewish merchants from trading in wool fairs",
+            "Sheriffs barred Christians from borrowing coin for manor building",
+            "Royal writs prohibited Jewish families from farming open fields"
           ],
           "answer": "Church rules forbade Christians from lending money at interest",
           "a": "Church rules forbade Christians from lending money at interest",
@@ -5218,9 +5218,9 @@ window.unitData = {
           "q": "Who was Aaron of Lincoln (d. 1186)?",
           "options": [
             "A brilliant Jewish creditor whom knights and abbots borrowed from",
-            "Mayor of Dover Castle",
-            "Archbishop of York in 1190",
-            "A Norman general at Bouvines"
+            "The wealthy royal warden overseeing Dover harbour and castle",
+            "An Archbishop of York appointed during Richard’s absence in 1190",
+            "A veteran Flemish mercenary captain hired for the Normandy wars"
           ],
           "answer": "A brilliant Jewish creditor whom knights and abbots borrowed from",
           "a": "A brilliant Jewish creditor whom knights and abbots borrowed from",
@@ -5237,9 +5237,9 @@ window.unitData = {
           "q": "Why did Jewish moneylending become essential to medieval England yet trigger deadly 1189–90 pogroms?",
           "options": [
             "Church rules forbade Christian interest while indebted barons seized crusading riots to burn bonds",
-            "Jewish families owned vast farming manors and charged peasants heavy fees at mills",
-            "Royal knights guarded York Castle towers to help Christian guilds lend money freely",
-            "King Richard ordered London crowds to erase all royal debts before departing eastward"
+            "Jewish families owned vast farming manors and charged peasants heavy fees at village mills",
+            "Royal knights guarded York Castle towers to help Christian guilds lend money at high interest",
+            "King Richard ordered London crowds to burn all royal debt bonds before departing eastward"
           ],
           "answer": "Church rules forbade Christian interest while indebted barons seized crusading riots to burn bonds",
           "a": "Church rules forbade Christian interest while indebted barons seized crusading riots to burn bonds",
@@ -5251,9 +5251,9 @@ window.unitData = {
           "q": "Where did the 1189–90 anti-Jewish pogroms first ignite?",
           "options": [
             "At the September 1189 Westminster coronation of King Richard I in London",
-            "Inside Oxford University in 1207",
-            "At Runnymede meadow in 1215",
-            "On ships off Acre in 1191"
+            "Along the docks of King’s Lynn during the bustling autumn Flemish wool fair",
+            "Inside Clifford’s Tower in York after northern barons withheld their scutage",
+            "Beside the cathedral cloisters at Bury St Edmunds on Palm Sunday morning"
           ],
           "answer": "At the September 1189 Westminster coronation of King Richard I in London",
           "a": "At the September 1189 Westminster coronation of King Richard I in London",
@@ -5265,9 +5265,9 @@ window.unitData = {
           "q": "What twin motives drove the 1189–90 pogroms across eastern England?",
           "options": [
             "Antisemitism and indebted nobles longing to erase debt bonds",
-            "Famine in Normandy and flood damage",
-            "Dispute over Magna Carta",
-            "A war between York and Scotland"
+            "Famine in Normandy and widespread flooding across coastal Kent",
+            "Resentment over King John’s newly levied 1207 Thirteenth tax",
+            "Boundary disputes between Scottish earls and Yorkshire sheriffs"
           ],
           "answer": "Antisemitism and indebted nobles longing to erase debt bonds",
           "a": "Antisemitism and indebted nobles longing to erase debt bonds",
@@ -5279,9 +5279,9 @@ window.unitData = {
           "q": "How far did the 1189–90 anti-Jewish pogroms spread beyond London?",
           "options": [
             "To King’s Lynn, Norwich, Stamford, Bury St Edmunds, and York (March 1190)",
-            "Nowhere outside Westminster Abbey",
-            "Only across Dover docks",
-            "To Lincoln alone"
+            "To London, Dover, Winchester, Canterbury, and Salisbury (October 1189)",
+            "To Oxford, Cambridge, Gloucester, Bristol, and Exeter (January 1190)",
+            "To Durham, Carlisle, Newcastle, Berwick, and Edinburgh (August 1190)"
           ],
           "answer": "To King’s Lynn, Norwich, Stamford, Bury St Edmunds, and York (March 1190)",
           "a": "To King’s Lynn, Norwich, Stamford, Bury St Edmunds, and York (March 1190)",
@@ -5292,10 +5292,10 @@ window.unitData = {
           "question": "Roughly how many Jewish victims perished at York in March 1190?",
           "q": "Roughly how many Jewish victims perished at York in March 1190?",
           "options": [
-            "Ten people",
+            "Roughly fifteen Jewish men and women",
             "Around 150 Jewish men, women, and children",
-            "Three thousand people",
-            "Zero victims"
+            "Close to three thousand townspeople",
+            "Nearly twelve hundred royal guardsmen"
           ],
           "answer": "Around 150 Jewish men, women, and children",
           "a": "Around 150 Jewish men, women, and children",
@@ -5307,9 +5307,9 @@ window.unitData = {
           "q": "Why did Hubert Walter establish town Archa chests and the Exchequer of the Jews in 1194?",
           "options": [
             "Locked duplicate loan copies inside archae so the Crown could tax debts",
-            "To banish all barons from London",
-            "To print Hebrew Bibles",
-            "To outlaw wool markets"
+            "Stored parish tithe grain inside abbey cellars to prevent winter famines",
+            "Collected duplicate wool tariffs at Cinque Ports to fund Richard’s ransom",
+            "Archived royal forest fines inside shire keeps to audit corrupt sheriffs"
           ],
           "answer": "Locked duplicate loan copies inside archae so the Crown could tax debts",
           "a": "Locked duplicate loan copies inside archae so the Crown could tax debts",
@@ -5321,9 +5321,9 @@ window.unitData = {
           "q": "What kind of tax did monarchs like John repeatedly impose solely on English Jews?",
           "options": [
             "Sudden tallages without Council consent",
-            "Weekly grain boon-work",
-            "Forty-day knight service",
-            "Parish church tithes"
+            "Customary weekly harvest boon-work",
+            "Forty-day overseas knight service",
+            "Annual parish church tithe payments"
           ],
           "answer": "Sudden tallages without Council consent",
           "a": "Sudden tallages without Council consent",
@@ -5334,10 +5334,10 @@ window.unitData = {
           "question": "How much did King John attempt to extort from English Jews in the notorious 1210 Bristol Tallage?",
           "q": "How much did King John attempt to extort from English Jews in the notorious 1210 Bristol Tallage?",
           "options": [
-            "£500",
+            "15,000 marks (£10,000)",
             "66,000 marks (£44,000)",
-            "300 pennies",
-            "£1,000,000"
+            "30,000 marks (£20,000)",
+            "90,000 marks (£60,000)"
           ],
           "answer": "66,000 marks (£44,000)",
           "a": "66,000 marks (£44,000)",
@@ -5354,9 +5354,9 @@ window.unitData = {
           "q": "How did Crown treatment of English Jews shift between Hubert Walter’s 1194 chests and 1210?",
           "options": [
             "Guarding royal debt records turned into merciless Bristol tallages torturing wealthy creditors for silver",
-            "John abolished all Jewish taxes after 1194 and let creditors join Christian guilds",
-            "Exchequer officers repaid burned York loans out of Cistercian wool clips peacefully",
-            "Hubert Walter freed England’s Jewish community from royal protection inside stone castles"
+            "John abolished all Jewish taxes after 1194 and welcomed wealthy creditors into Christian guilds",
+            "Exchequer officers repaid burned York loans out of Cistercian monastery wool clips peacefully",
+            "Hubert Walter released England’s Jewish community entirely from direct royal Crown protection"
           ],
           "answer": "Guarding royal debt records turned into merciless Bristol tallages torturing wealthy creditors for silver",
           "a": "Guarding royal debt records turned into merciless Bristol tallages torturing wealthy creditors for silver",
@@ -6611,10 +6611,10 @@ window.unitData = {
           "question": "Which two traditional religious practices were fused inside the medieval concept of crusade?",
           "q": "Which two traditional religious practices were fused inside the medieval concept of crusade?",
           "options": [
-            "Monastic silence and sheep shearing",
+            "Monastic silence vows and charitable parish almsgiving",
             "Sacred pilgrimage to Jerusalem and papal-sanctioned holy war",
-            "Royal forest hunting and tax farming",
-            "Parliamentary voting and town charters"
+            "Feudal homage ceremonies and royal forest court justice",
+            "Annual borough wool fairs and sworn merchant guild oaths"
           ],
           "answer": "Sacred pilgrimage to Jerusalem and papal-sanctioned holy war",
           "a": "Sacred pilgrimage to Jerusalem and papal-sanctioned holy war",
@@ -6626,9 +6626,9 @@ window.unitData = {
           "q": "What spiritual reward did Pope Gregory VIII promise to volunteers who took the cross in 1187–89?",
           "options": [
             "Full crusade indulgence wiping away penance owed for past sins",
-            "Immediate elevation as Archbishop",
-            "Exemption from baptism",
-            "Ownership of London Bridge"
+            "Permanent exemption from all royal taxes, reliefs, and forest fines",
+            "Guaranteed elevation to bishopric upon returning safely from Outremer",
+            "Ownership of conquered Muslim castles granted directly by the Pope"
           ],
           "answer": "Full crusade indulgence wiping away penance owed for past sins",
           "a": "Full crusade indulgence wiping away penance owed for past sins",
@@ -6640,9 +6640,9 @@ window.unitData = {
           "q": "How did the Church support a knight’s household while he went on crusade?",
           "options": [
             "It guarded every crusader’s English manor and wife",
-            "It burned every castle in England",
-            "It transferred all land to France",
-            "It abolished villein work"
+            "It paid his village peasants cash wages for ploughing",
+            "It relieved his family of paying parish tithes entirely",
+            "It cancelled every feudal bond owed to his overlord"
           ],
           "answer": "It guarded every crusader’s English manor and wife",
           "a": "It guarded every crusader’s English manor and wife",
@@ -6659,9 +6659,9 @@ window.unitData = {
           "q": "Why did Pope Gregory VIII’s crusade indulgence appeal so powerfully to medieval knights?",
           "options": [
             "Dying for Jerusalem wiped away past penance while Church law froze mortgaged debt interest",
-            "Papal decrees gave every knight three thousand miles of free farmland in Normandy",
-            "Archbishop Baldwin exempted all crusading families from paying the 1188 Saladin Tithe",
-            "Taking the cross allowed elder brothers to sell mortgaged manors to Templars freely"
+            "Papal decrees promised every knight three thousand acres of free farmland outside Normandy",
+            "Archbishop Baldwin exempted all crusading families from paying the 1188 Saladin Tithe levy",
+            "Taking the cross allowed elder brothers to sell mortgaged manors to Templars immediately"
           ],
           "answer": "Dying for Jerusalem wiped away past penance while Church law froze mortgaged debt interest",
           "a": "Dying for Jerusalem wiped away past penance while Church law froze mortgaged debt interest",
@@ -6673,9 +6673,9 @@ window.unitData = {
           "q": "What disaster in July–October 1187 suddenly reignited English crusading zeal?",
           "options": [
             "Jerusalem and the True Cross had fallen in 1187",
-            "King John’s quarrel with Rome",
-            "Fire at Dover Castle",
-            "Fall of Chateau Gaillard"
+            "Philip II captured Gisors and burned Rouen docks",
+            "Pope Innocent III placed England under Interdict",
+            "Fire destroyed Westminster Hall and royal rolls"
           ],
           "answer": "Jerusalem and the True Cross had fallen in 1187",
           "a": "Jerusalem and the True Cross had fallen in 1187",
@@ -6687,9 +6687,9 @@ window.unitData = {
           "q": "Who led the famous 1188 preaching tour across Wales alongside chronicler Gerald of Wales?",
           "options": [
             "Archbishop Baldwin of Canterbury",
-            "Hubert Walter",
-            "William Marshal",
-            "Pope Innocent III"
+            "Archbishop Hubert Walter of York",
+            "Bishop William Longchamp of Ely",
+            "Cardinal Pandulf sent from Rome"
           ],
           "answer": "Archbishop Baldwin of Canterbury",
           "a": "Archbishop Baldwin of Canterbury",
@@ -6701,9 +6701,9 @@ window.unitData = {
           "q": "Why did the 1188 Saladin Tithe generate resentment alongside religious pride?",
           "options": [
             "Citizens faced taking one-tenth of every layman’s goods and income",
-            "Only poor peasants could vote on it",
-            "Money went strictly to Scotland",
-            "Knights had to pay twice"
+            "It exempted every baron and earl while taxing only rural peasants",
+            "The proceeds were promised strictly to defend Scottish border towns",
+            "Clergy who remained in England paid double their normal annual dues"
           ],
           "answer": "Citizens faced taking one-tenth of every layman’s goods and income",
           "a": "Citizens faced taking one-tenth of every layman’s goods and income",
@@ -6715,9 +6715,9 @@ window.unitData = {
           "q": "Why did many older barons and London merchants doubt joining the Third Crusade?",
           "options": [
             "Fearing three thousand miles over stormy seas plus steep taxes",
-            "Because women banned men from leaving farms",
-            "Out of anger against Canterbury Cathedral",
-            "To demand silver tallies"
+            "They feared leaving English manors undefended from Welsh raids",
+            "Papal preachers forbade older men from boarding overseas galleys",
+            "Barons resented paying knight quotas to the French king’s fleet"
           ],
           "answer": "Fearing three thousand miles over stormy seas plus steep taxes",
           "a": "Fearing three thousand miles over stormy seas plus steep taxes",
@@ -6728,10 +6728,10 @@ window.unitData = {
           "question": "Approximately how many supply ships and warships sailed in Richard I’s English crusading fleet?",
           "q": "Approximately how many supply ships and warships sailed in Richard I’s English crusading fleet?",
           "options": [
-            "Five small rowing boats",
+            "Barely twelve small coastal barges",
             "More than a hundred supply ships",
-            "Only French vessels",
-            "Two thousand iron steamers"
+            "Fewer than thirty French galleys",
+            "Over eight hundred large warships"
           ],
           "answer": "More than a hundred supply ships",
           "a": "More than a hundred supply ships",
@@ -6743,9 +6743,9 @@ window.unitData = {
           "q": "Which non-noble workers were essential inside Richard I’s English crusading army?",
           "options": [
             "Longbow/crossbow archers, siege miners (sappers), sailors, and camp laundresses",
-            "Exclusively dukes and kings",
-            "Only monks under silence vows",
-            "Scottish wool merchants"
+            "High-born earls, household knights (retainers), royal squires, and bishops",
+            "Sworn monks, cloister copyists (scribes), abbots, and cathedral choristers",
+            "Guild masters, Flemish weavers (drapers), wool merchants, and borough mayors"
           ],
           "answer": "Longbow/crossbow archers, siege miners (sappers), sailors, and camp laundresses",
           "a": "Longbow/crossbow archers, siege miners (sappers), sailors, and camp laundresses",
@@ -6790,9 +6790,9 @@ window.unitData = {
           "q": "Which single motive ranked highest across almost all English ranks for joining the crusade?",
           "options": [
             "Sincere religious faith rescuing Christ’s tomb under a papal indulgence",
-            "Opening wheat shops in Cairo",
-            "Escaping Magna Carta",
-            "Joining Saladin’s army"
+            "Securing exclusive rights to trade English wool across Syrian coastal ports",
+            "Escaping harsh royal forest fines and county sheriff courts inside England",
+            "Winning hereditary grants of northern Norman castles promised by Philip II"
           ],
           "answer": "Sincere religious faith rescuing Christ’s tomb under a papal indulgence",
           "a": "Sincere religious faith rescuing Christ’s tomb under a papal indulgence",
@@ -6804,9 +6804,9 @@ window.unitData = {
           "q": "Why did household knights and grooms often join even if less devout than bishops?",
           "options": [
             "Lords’ pull, steady royal wages, and chivalric glory",
-            "Forced conscription by parish courts",
-            "King John banished them",
-            "To hide from the 1207 tax"
+            "Compulsory conscription enforced by village bailiffs",
+            "Fear of losing English lands through royal forfeiture",
+            "Escape from paying the 1207 Thirteenth revenue tax"
           ],
           "answer": "Lords’ pull, steady royal wages, and chivalric glory",
           "a": "Lords’ pull, steady royal wages, and chivalric glory",
@@ -6818,9 +6818,9 @@ window.unitData = {
           "q": "How could taking the cross benefit an indebted English knight temporarily?",
           "options": [
             "Crusader vows legally froze interest on mortgaged debts",
-            "All loans to London Jews were legally torn up",
-            "He received Yorkshire land immediately",
-            "Rome gave him free gold"
+            "All debts owed to English Jews were permanently cancelled",
+            "His manor gained permanent exemption from royal scutage",
+            "He received a cash pension directly from the papal treasury"
           ],
           "answer": "Crusader vows legally froze interest on mortgaged debts",
           "a": "Crusader vows legally froze interest on mortgaged debts",
@@ -6832,9 +6832,9 @@ window.unitData = {
           "q": "Why did coastal sailors and foot archers join English crusading expeditions alongside knights?",
           "options": [
             "For steady royal wages, chivalric glory, and religious faith",
-            "Knights could not marry inside England",
-            "London guilds banned coastal sailors",
-            "England had zero tournaments"
+            "Borough guilds banned unmarried sailors from working at docks",
+            "Royal sheriffs threatened reluctant archers with heavy fines",
+            "Archbishop Baldwin promised every archer a knight’s manor"
           ],
           "answer": "For steady royal wages, chivalric glory, and religious faith",
           "a": "For steady royal wages, chivalric glory, and religious faith",
@@ -6846,9 +6846,9 @@ window.unitData = {
           "q": "How did King Richard punish a crusader who murdered another soldier aboard the 1190 fleet?",
           "options": [
             "Tied the killer to his victim’s corpse and threw him overboard",
-            "Fined him three silver pennies",
-            "Exiled him to York",
-            "Let bishops choose a psalm"
+            "Flogged him through the deck and left him ashore at Messina",
+            "Stripped him of armour and fined him twenty silver marks",
+            "Chained him beneath the oars until the fleet reached Acre"
           ],
           "answer": "Tied the killer to his victim’s corpse and threw him overboard",
           "a": "Tied the killer to his victim’s corpse and threw him overboard",
@@ -6860,9 +6860,9 @@ window.unitData = {
           "q": "What humiliating punishment did Richard’s naval code inflict on thieves caught aboard ship?",
           "options": [
             "Shaved, tarred, and feathered on shore",
-            "Locked in Rochester Castle",
-            "Sent home on a French ship",
-            "Made bishop’s clerk"
+            "Imprisoned inside the captain’s hold on bread",
+            "Thrown overboard tied to a heavy stone anchor",
+            "Excommunicated publicly by the ship’s priest"
           ],
           "answer": "Shaved, tarred, and feathered on shore",
           "a": "Shaved, tarred, and feathered on shore",
@@ -6874,9 +6874,9 @@ window.unitData = {
           "q": "Which two Crusading military orders guided Richard I inside Outremer and managed treasure from London’s Temple Church?",
           "options": [
             "Knights Templar and Knights Hospitaller",
-            "Cistercians and Benedictines",
-            "Barons of Runnymede and Cinque Ports",
-            "Flemish weavers and Exeter miners"
+            "Cistercian monks and Benedictine priors",
+            "Genoese bankers and Venetian shipwrights",
+            "Cinque Ports wardens and Dover bailiffs"
           ],
           "answer": "Knights Templar and Knights Hospitaller",
           "a": "Knights Templar and Knights Hospitaller",
@@ -6894,8 +6894,8 @@ window.unitData = {
           "options": [
             "Ruthless Chinon naval law kept order while Templar warrior-monks guarded silver and desert castles",
             "Generous tavern wages stopped sailors quarrelling so Richard needed zero shipboard penalties",
-            "Saladin’s 1188 Saladin Tithe paid coastal captains to stay home in Dartmouth",
-            "Gerald of Wales commanded English warships while bishops guarded London’s Temple Church"
+            "Proceeds from the 1188 Saladin Tithe paid coastal captains to stay behind at Dartmouth docks",
+            "Gerald of Wales commanded English warships while bishops guarded London’s Temple Church vault"
           ],
           "answer": "Ruthless Chinon naval law kept order while Templar warrior-monks guarded silver and desert castles",
           "a": "Ruthless Chinon naval law kept order while Templar warrior-monks guarded silver and desert castles",
@@ -7937,9 +7937,9 @@ window.unitData = {
           "q": "What were the immediate military causes of the Third Crusade in 1187?",
           "options": [
             "Saladin trapped the Christian army at Hattin and seized Jerusalem",
-            "King John lost Normandy at Chateau Gaillard",
-            "Philip II invaded Canterbury",
-            "Pope Innocent III placed an Interdict on England"
+            "Philip II crossed the Seine to seize Gisors and threaten Rouen’s walls",
+            "Emperor Henry VI imprisoned Richard returning from the eastern frontier",
+            "Pope Innocent III placed England and Wales under a fierce papal Interdict"
           ],
           "answer": "Saladin trapped the Christian army at Hattin and seized Jerusalem",
           "a": "Saladin trapped the Christian army at Hattin and seized Jerusalem",
@@ -7951,9 +7951,9 @@ window.unitData = {
           "q": "Why did Richard I conquer the wealthy Christian island of Cyprus in May 1191?",
           "options": [
             "Rich Cyprus gave Richard grain and supplies for Acre",
-            "Jerusalem lay inside Cyprus",
-            "Philip II asked him to",
-            "Saladin owned Cyprus"
+            "Cyprus lay directly across the overland road to Rome",
+            "King Philip II begged Richard to capture its tin mines",
+            "Saladin used Cyprus as his principal western shipyard"
           ],
           "answer": "Rich Cyprus gave Richard grain and supplies for Acre",
           "a": "Rich Cyprus gave Richard grain and supplies for Acre",
@@ -7965,9 +7965,9 @@ window.unitData = {
           "q": "Which western prince was first to take the crusading cross upon hearing of Hattin in 1187?",
           "options": [
             "Duke Richard (soon King Richard I)",
-            "Prince John",
-            "Duke Leopold of Austria",
-            "King Philip II Augustus"
+            "Prince John (Count of Mortain)",
+            "Duke Leopold (ruler of Austria)",
+            "Philip II (King of France then)"
           ],
           "answer": "Duke Richard (soon King Richard I)",
           "a": "Duke Richard (soon King Richard I)",
@@ -7984,9 +7984,9 @@ window.unitData = {
           "q": "Why did Anglo-French royal rivalry undermine the Third Crusade even as Acre fell?",
           "options": [
             "Richard married Berengaria instead, boasted twice Philip’s soldiers, and conquered rich Cyprus alone",
-            "Philip II marched straight to Jerusalem in July 1191 leaving Richard behind in Sicily",
-            "Saladin paid Austrian Duke Leopold to tear down English banners outside Acre’s walls",
-            "Berengaria of Navarre refused to let French miners share Sicilian silver at Acre"
+            "Philip II marched straight to Jerusalem in July 1191 leaving Richard behind in Sicilian ports",
+            "Saladin paid Austrian Duke Leopold to tear down English banners outside Acre’s stone walls",
+            "Berengaria of Navarre refused to let French miners share Sicilian silver during Acre’s siege"
           ],
           "answer": "Richard married Berengaria instead, boasted twice Philip’s soldiers, and conquered rich Cyprus alone",
           "a": "Richard married Berengaria instead, boasted twice Philip’s soldiers, and conquered rich Cyprus alone",
@@ -7998,9 +7998,9 @@ window.unitData = {
           "q": "Which marital slight sparked bitterness between Richard I and Philip II in Sicily in 1191?",
           "options": [
             "Jilting Philip’s sister Alice to marry Berengaria instead",
-            "Philip wed Eleanor of Aquitaine",
-            "Richard forbade French knights from sailing",
-            "Alice joined the Templars"
+            "Richard demanded custody of Paris and every French channel port",
+            "Philip accused Richard of stealing half of Cyprus’s royal tax",
+            "Richard arranged to wed Eleanor of Aquitaine’s niece instead"
           ],
           "answer": "Jilting Philip’s sister Alice to marry Berengaria instead",
           "a": "Jilting Philip’s sister Alice to marry Berengaria instead",
@@ -8012,9 +8012,9 @@ window.unitData = {
           "q": "Why did Philip II resent Richard even during the triumphant siege of Acre in July 1191?",
           "options": [
             "Richard had twice Philip’s soldiers and backed Guy of Lusignan",
-            "Richard spoke Arabic fluently",
-            "Philip II preferred Saladin",
-            "English archers shot French flags"
+            "Richard claimed sole custody of Jerusalem’s True Cross relic",
+            "Philip II secretly wished to ally with Saladin against England",
+            "English archers accidentally fired upon French siege towers"
           ],
           "answer": "Richard had twice Philip’s soldiers and backed Guy of Lusignan",
           "a": "Richard had twice Philip’s soldiers and backed Guy of Lusignan",
@@ -8026,9 +8026,9 @@ window.unitData = {
           "q": "How did the allies finally break the twenty-month deadlock to force Acre’s surrender in July 1191?",
           "options": [
             "Stone-miners shattered Acre’s Cursed Tower until it surrendered",
-            "Richard’s brother John brought ten thousand Scots",
-            "Saladin ran out of ships in Tyre",
-            "An earthquake hit Egypt"
+            "English warships blockaded Cairo until Saladin recalled Acre’s garrison",
+            "King John arrived from Normandy bringing four thousand fresh archers",
+            "Winter storms swept away Acre’s outer sea-walls beside the harbour"
           ],
           "answer": "Stone-miners shattered Acre’s Cursed Tower until it surrendered",
           "a": "Stone-miners shattered Acre’s Cursed Tower until it surrendered",
@@ -8040,9 +8040,9 @@ window.unitData = {
           "q": "Why did Richard order around 2,700 Muslim prisoners executed outside Acre in August 1191?",
           "options": [
             "Richard executed prisoners when ransom talks stalled",
-            "Pope Innocent III commanded it",
-            "Philip II asked him to",
-            "Lack of parchment"
+            "Pope Clement III ordered immediate execution of captives",
+            "King Philip II threatened to burn English supply ships",
+            "Saladin attacked Richard’s camp during the night truce"
           ],
           "answer": "Richard executed prisoners when ransom talks stalled",
           "a": "Richard executed prisoners when ransom talks stalled",
@@ -8054,9 +8054,9 @@ window.unitData = {
           "q": "Why did Richard I keep his marching army hugging the Mediterranean shore after leaving Acre?",
           "options": [
             "His supply fleet brought salted pork, biscuit, and water alongside shore",
-            "Because Richard feared hills",
-            "Muslim roads were wider inland",
-            "To wait for Emperor Henry VI"
+            "Inland Syrian roads were guarded strictly by French knight garrisons",
+            "Saladin promised safe passage only for armies marching near beaches",
+            "Richard feared losing touch with Emperor Henry VI’s incoming cavalry"
           ],
           "answer": "His supply fleet brought salted pork, biscuit, and water alongside shore",
           "a": "His supply fleet brought salted pork, biscuit, and water alongside shore",
@@ -8068,9 +8068,9 @@ window.unitData = {
           "q": "How did Richard prevent Muslim horse-archers from luring his knights into suicidal solo charges before Arsuf?",
           "options": [
             "A tight box with knights inside behind padded crossbowmen",
-            "Forbidding knights from bringing horses",
-            "Fighting strictly after midnight",
-            "Paying Saladin’s archers gold"
+            "Ordering knights to dismount and march on foot behind carts",
+            "Attacking strictly at night when Muslim archers could not aim",
+            "Sending ahead Cistercian monks to negotiate daily local truces"
           ],
           "answer": "A tight box with knights inside behind padded crossbowmen",
           "a": "A tight box with knights inside behind padded crossbowmen",
@@ -8100,9 +8100,9 @@ window.unitData = {
           "q": "How did Richard’s coastal marching box defeat Saladin’s horse-archers outside Arsuf in September 1191?",
           "options": [
             "Supply fleet brought biscuit while padded crossbowmen blocked Saladin until Christian cavalry wedges charged",
-            "English knights galloped miles inland away from ships to trap Saladin inside desert hills",
-            "French troops broke formation early and chased Muslim horsemen toward Jerusalem alone",
-            "Richard abandoned baggage wagons by the waves so infantrymen could sprint down the coast"
+            "English knights galloped miles inland away from ships to trap Saladin inside desert ravines",
+            "French troops broke formation early and chased Muslim horsemen toward Jerusalem unsupported",
+            "Richard abandoned baggage wagons by the waves so infantrymen could sprint down the coastline"
           ],
           "answer": "Supply fleet brought biscuit while padded crossbowmen blocked Saladin until Christian cavalry wedges charged",
           "a": "Supply fleet brought biscuit while padded crossbowmen blocked Saladin until Christian cavalry wedges charged",
@@ -8114,9 +8114,9 @@ window.unitData = {
           "q": "How close did Richard I’s army physically march toward Jerusalem before retreating?",
           "options": [
             "Within twelve miles of the city at Beit Nuba—twice (Jan & June 1192)",
-            "Never left Acre",
-            "Stood inside Rome instead",
-            "Crossed the Jordan River"
+            "Turned back forty miles west beside Jaffa’s walls (August 1191)",
+            "Reached the outer moat beside St Stephen’s Gate (October 1191)",
+            "Withdrew at Ramla castle before winter began (November 1191)"
           ],
           "answer": "Within twelve miles of the city at Beit Nuba—twice (Jan & June 1192)",
           "a": "Within twelve miles of the city at Beit Nuba—twice (Jan & June 1192)",
@@ -8128,9 +8128,9 @@ window.unitData = {
           "q": "What tactical measures by Saladin made a long siege of Jerusalem near impossible in 1192?",
           "options": [
             "Saladin poisoned wells, burned pastures, and fortified walls",
-            "Flooded the city with Danube water",
-            "Built twenty English ships",
-            "Allied with Eleanor of Aquitaine"
+            "Diverted coastal rivers to flood the dry Jordan valley",
+            "Built twenty large galleys to blockade Cyprus’s grain",
+            "Signed a secret mutual-defence pact with King Philip II"
           ],
           "answer": "Saladin poisoned wells, burned pastures, and fortified walls",
           "a": "Saladin poisoned wells, burned pastures, and fortified walls",
@@ -8142,9 +8142,9 @@ window.unitData = {
           "q": "Why did Templars and Hospitallers warn Richard NOT to assault Jerusalem even if he thought he could storm it?",
           "options": [
             "Homebound crusaders would sail away, leaving too few defenders",
-            "Templars feared Pope Gregory VIII",
-            "They preferred Acre’s fish markets",
-            "Saladin promised them Dover"
+            "Military orders feared angering Pope Gregory VIII over truces",
+            "Templar masters wished to keep Acre as Outremer’s capital city",
+            "Hospitallers secretly negotiated to purchase Jaffa harbour"
           ],
           "answer": "Homebound crusaders would sail away, leaving too few defenders",
           "a": "Homebound crusaders would sail away, leaving too few defenders",
@@ -8156,9 +8156,9 @@ window.unitData = {
           "q": "What news from Western Europe pushed Richard urgently toward retreat and peace in mid-1192?",
           "options": [
             "Urgent news that Prince John and Philip II threatened Normandy",
-            "News of the 1207 tax",
-            "Death of William Marshal",
-            "Battle of Rochester"
+            "Rumours of the harsh 1207 Thirteenth revenue levy at home",
+            "News that William Marshal had died inside Westminster Hall",
+            "Reports that King John had laid siege to Rochester Castle"
           ],
           "answer": "Urgent news that Prince John and Philip II threatened Normandy",
           "a": "Urgent news that Prince John and Philip II threatened Normandy",
@@ -8191,7 +8191,7 @@ window.unitData = {
             "Saladin poisoned wells, departing pilgrims left few defenders, and John threatened Normandy at home",
             "Winter snowstorms destroyed Richard’s red galley before English knights could reach Jaffa harbour",
             "Templars and Hospitallers demanded immediate assault despite empty biscuit casks at Beit Nuba",
-            "Saladin agreed to hand over Jerusalem’s citadel if Richard returned Cyprus to Byzantium"
+            "Saladin agreed to hand over Jerusalem’s citadel if Richard returned Cyprus to the Byzantines"
           ],
           "answer": "Saladin poisoned wells, departing pilgrims left few defenders, and John threatened Normandy at home",
           "a": "Saladin poisoned wells, departing pilgrims left few defenders, and John threatened Normandy at home",
@@ -8203,9 +8203,9 @@ window.unitData = {
           "q": "What were the main terms of the September 1192 Treaty of Jaffa?",
           "options": [
             "A three-year truce keeping coastal control from Tyre to Jaffa",
-            "Every coastal fort fell within six months",
-            "Crusaders conquered Baghdad permanently",
-            "Philip II was crowned king of Antioch"
+            "Muslim forces withdrew permanently from Damascus and inland Syria",
+            "Richard I received hereditary kingship over both Acre and Cyprus",
+            "Philip II returned eastward to govern the rebuilt port of Antioch"
           ],
           "answer": "A three-year truce keeping coastal control from Tyre to Jaffa",
           "a": "A three-year truce keeping coastal control from Tyre to Jaffa",
@@ -8217,9 +8217,9 @@ window.unitData = {
           "q": "How did the Third Crusade ultimately affect the survival of Crusader Outremer?",
           "options": [
             "Coastal control from Tyre to Jaffa and safe pilgrim passage",
-            "Every coastal fort fell within six months",
-            "Crusaders conquered Baghdad",
-            "Philip II ruled Antioch"
+            "Every coastal fort surrendered to Saladin within six months",
+            "Crusaders held permanent control over inland Damascus too",
+            "Philip II remained east governing the wealthy port of Tyre"
           ],
           "answer": "Coastal control from Tyre to Jaffa and safe pilgrim passage",
           "a": "Coastal control from Tyre to Jaffa and safe pilgrim passage",
@@ -9305,9 +9305,9 @@ window.unitData = {
           "q": "Why did Richard I sail home up the Adriatic Sea in late 1192 instead of landing cleanly in France?",
           "options": [
             "Philip II and southern French lords plotted to capture him at Marseille",
-            "Storms blew England eastward",
-            "Berengaria ordered him to Austria",
-            "Templars refused French ships"
+            "Severe winter gales drove every merchant galley eastward past Crete",
+            "Queen Berengaria insisted on visiting Duke Leopold’s court in Vienna",
+            "Templar captains banned English kings from boarding hired Genoese ships"
           ],
           "answer": "Philip II and southern French lords plotted to capture him at Marseille",
           "a": "Philip II and southern French lords plotted to capture him at Marseille",
@@ -9319,9 +9319,9 @@ window.unitData = {
           "q": "What disaster struck Richard’s small ship in autumn 1192 near Aquileia?",
           "options": [
             "Richard’s ship struck rocks near Aquileia",
-            "Saladin’s navy boarded his galley",
-            "Icebergs sank his food barges",
-            "William Marshal mutinied"
+            "Saladin’s coastal fleet intercepted his galley",
+            "Enemy French archers set his rigging ablaze",
+            "Mercenary sailors mutinied over unpaid wages"
           ],
           "answer": "Richard’s ship struck rocks near Aquileia",
           "a": "Richard’s ship struck rocks near Aquileia",
@@ -9333,9 +9333,9 @@ window.unitData = {
           "q": "What disguise did King Richard adopt while creeping north through winter Austria?",
           "options": [
             "A plain pilgrim or merchant travelling with two companions",
-            "A Venetian papal cardinal",
-            "A Cistercian wool merchant’s ox-driver",
-            "A French herald"
+            "A Benedictine abbot journeying to visit Cologne cathedral",
+            "A Cistercian wool merchant leading pack-horses northward",
+            "A Flemish papal envoy carrying sealed letters from Rome"
           ],
           "answer": "A plain pilgrim or merchant travelling with two companions",
           "a": "A plain pilgrim or merchant travelling with two companions",
@@ -9366,9 +9366,9 @@ window.unitData = {
           "q": "Why did Duke Leopold V of Austria bear such fierce hatred against Richard I in December 1192?",
           "options": [
             "Avenging his trampled banner from Acre",
-            "Richard killed Leopold’s wife",
-            "Leopold lost Normandy to John",
-            "Richard refused to lend him ships"
+            "Richard’s brother John had seized Leopold’s lands",
+            "Leopold blamed Richard for King Philip’s illness",
+            "Richard refused to sell Leopold surplus grain"
           ],
           "answer": "Avenging his trampled banner from Acre",
           "a": "Avenging his trampled banner from Acre",
@@ -9380,9 +9380,9 @@ window.unitData = {
           "q": "How did guards uncover Richard’s true identity at Erdberg near Vienna on 21 December 1192?",
           "options": [
             "His servant paid local innkeepers with eastern gold coins and carried a royal embroidered glove",
-            "Blondel sang beneath a tower",
-            "King John arrived with a warrant",
-            "Richard spoke English loudly in a cathedral"
+            "Minstrel Blondel wandered beneath Austrian castle walls singing a familiar Norman ballad",
+            "A French herald recognised Richard’s old tournament scar inside a crowded Vienna tavern",
+            "Local parish priests alerted guards after hearing Richard pray fluently in Norman French"
           ],
           "answer": "His servant paid local innkeepers with eastern gold coins and carried a royal embroidered glove",
           "a": "His servant paid local innkeepers with eastern gold coins and carried a royal embroidered glove",
@@ -9394,9 +9394,9 @@ window.unitData = {
           "q": "What serious Church law did Duke Leopold V break by arresting Richard returning from crusade?",
           "options": [
             "Pope Celestine III excommunicated captors for seizing a protected crusader",
-            "Dukes could not arrest foreign sailors without Magna Carta",
-            "Christmas truces barred castle guards",
-            "Only sheriffs could seize merchants"
+            "Imperial knights could not arrest a crowned king without Emperor Henry’s sealed writ",
+            "Feudal custom forbade holding noble prisoners during the twelve days of Christmastide",
+            "Secular dukes could detain pilgrims only after consulting Canterbury’s senior archbishop"
           ],
           "answer": "Pope Celestine III excommunicated captors for seizing a protected crusader",
           "a": "Pope Celestine III excommunicated captors for seizing a protected crusader",
@@ -9421,10 +9421,10 @@ window.unitData = {
           "question": "How large was the ransom Emperor Henry VI fixed for releasing King Richard I?",
           "q": "How large was the ransom Emperor Henry VI fixed for releasing King Richard I?",
           "options": [
-            "10,000 marks (£6,666)",
-            "50,000 marks (£33,333)",
+            "50,000 silver marks (around £33,333)",
+            "80,000 silver marks (around £53,333)",
             "150,000 silver marks (around £100,000)",
-            "1,000,000 marks"
+            "250,000 silver marks (around £166,666)"
           ],
           "answer": "150,000 silver marks (around £100,000)",
           "a": "150,000 silver marks (around £100,000)",
@@ -9436,9 +9436,9 @@ window.unitData = {
           "q": "What counter-offer did King Philip II and Prince John secretly send Emperor Henry VI in 1193?",
           "options": [
             "Vast bribes to keep Richard locked up until Michaelmas",
-            "An offer to pay the ransom early",
-            "Troops to rescue Richard from Trifels",
-            "Normandy’s castles free"
+            "An offer to deliver the full silver ransom six months early",
+            "Reinforcements to escort Richard safely across Germany home",
+            "Promise of royal marriage between Prince John and Alice"
           ],
           "answer": "Vast bribes to keep Richard locked up until Michaelmas",
           "a": "Vast bribes to keep Richard locked up until Michaelmas",
@@ -9450,9 +9450,9 @@ window.unitData = {
           "q": "Besides cash, what humiliating political concession did Henry VI extract from captive Richard?",
           "options": [
             "Surrendering two hundred noble hostages and doing homage to hold England from the German Emperor",
-            "Giving London to Venice",
-            "Converting all churches to Greek rites",
-            "Marrying Philip’s daughter"
+            "Ceding Dover, London, and York’s lucrative customs revenues permanently to German merchant guilds",
+            "Ordering every English abbey to pay annual papal Peter’s Pence through the Emperor’s Rhine treasury",
+            "Promising to marry his widowed sister Joan directly to King Philip II’s eldest living grandson"
           ],
           "answer": "Surrendering two hundred noble hostages and doing homage to hold England from the German Emperor",
           "a": "Surrendering two hundred noble hostages and doing homage to hold England from the German Emperor",
@@ -9482,10 +9482,10 @@ window.unitData = {
           "question": "What fraction of every layman’s goods and annual revenue did the ransom tax claim in 1193?",
           "q": "What fraction of every layman’s goods and annual revenue did the ransom tax claim in 1193?",
           "options": [
-            "One-thirteenth",
-            "One-tenth",
+            "One-thirteenth (8%)",
+            "One-tenth (10%)",
             "One-quarter (25%)",
-            "Half (50%)"
+            "Nearly half (50%)"
           ],
           "answer": "One-quarter (25%)",
           "a": "One-quarter (25%)",
@@ -9497,9 +9497,9 @@ window.unitData = {
           "q": "How did rich cathedrals and austere Cistercian abbeys help raise the 150,000 marks?",
           "options": [
             "Cathedrals melted gold and silver chalices while Cistercians surrendered an entire year’s wool clip",
-            "Monks minted bronze pennies",
-            "Abbeys refused all help",
-            "Only parish villagers paid"
+            "Cathedrals surrendered county market charters while Benedictines sold parish churches to local knights",
+            "Abbeys borrowed emergency gold from Saladin’s bankers while parish priests cancelled Sunday collections",
+            "Monasteries melted iron bells into coin while bishops forced every unfree villein to pay scutage twice"
           ],
           "answer": "Cathedrals melted gold and silver chalices while Cistercians surrendered an entire year’s wool clip",
           "a": "Cathedrals melted gold and silver chalices while Cistercians surrendered an entire year’s wool clip",
@@ -9511,9 +9511,9 @@ window.unitData = {
           "q": "Who led and enforced the massive ransom collection inside England during 1193–94?",
           "options": [
             "Eleanor of Aquitaine and newly appointed Chief Justiciar Hubert Walter",
-            "Prince John alone",
-            "Robert FitzWalter",
-            "Emperor Henry VI"
+            "Prince John acting alongside Chancellor William Longchamp in London",
+            "Baron Robert FitzWalter and northern earls meeting at Northampton",
+            "Emperor Henry VI’s German tax collectors stationed inside Dover keep"
           ],
           "answer": "Eleanor of Aquitaine and newly appointed Chief Justiciar Hubert Walter",
           "a": "Eleanor of Aquitaine and newly appointed Chief Justiciar Hubert Walter",
@@ -9544,9 +9544,9 @@ window.unitData = {
           "q": "Where did King Richard land safely in England on 13 March 1194?",
           "options": [
             "Sandwich in Kent",
-            "York",
-            "Bristol",
-            "Rochester"
+            "Dover docks, Kent",
+            "Portsmouth, Hants",
+            "Southampton port"
           ],
           "answer": "Sandwich in Kent",
           "a": "Sandwich in Kent",
@@ -9572,9 +9572,9 @@ window.unitData = {
           "q": "What did Richard I do in England between March and May 1194 after regaining freedom?",
           "options": [
             "Wore his crown at Winchester and sold sheriffdoms and charters",
-            "Immediately banned all foreign charters",
-            "Executed his younger brother John",
-            "Passed Magna Carta at Runnymede"
+            "Abolished all royal charters and restored William Longchamp",
+            "Ordered Prince John imprisoned permanently inside Corfe Castle",
+            "Summoned earls to Runnymede to confirm ancient feudal limits"
           ],
           "answer": "Wore his crown at Winchester and sold sheriffdoms and charters",
           "a": "Wore his crown at Winchester and sold sheriffdoms and charters",
@@ -9586,9 +9586,9 @@ window.unitData = {
           "q": "How did Richard I quickly raise fresh cash in spring 1194 before sailing back to France?",
           "options": [
             "Selling sheriffdoms and charters for cash",
-            "It made England permanently peaceful with France",
-            "It ended royal taxation under John",
-            "It forced Richard to stay in Westminster"
+            "Borrowing the entire sum from Pope Celestine",
+            "Cancelling every crusade vow across England",
+            "Doubling annual parish church tithe payments"
           ],
           "answer": "Selling sheriffdoms and charters for cash",
           "a": "Selling sheriffdoms and charters for cash",
@@ -10637,9 +10637,9 @@ window.unitData = {
           "q": "Why was King Philip II of France determined to conquer Normandy between 1194 and 1204?",
           "options": [
             "Felt trapped inside Paris and wanted to conquer the Seine Valley",
-            "Normandy owed no knight service",
-            "He wanted English chalk cliffs",
-            "Rome commanded it"
+            "Normandy owed zero knight service to its Angevin duke each year",
+            "Pope Innocent III encouraged France to punish Richard for Cyprus",
+            "English wool merchants traded exclusively through Rouen’s guilds"
           ],
           "answer": "Felt trapped inside Paris and wanted to conquer the Seine Valley",
           "a": "Felt trapped inside Paris and wanted to conquer the Seine Valley",
@@ -10651,9 +10651,9 @@ window.unitData = {
           "q": "What did John surrender in May 1200 under the Treaty of Le Goulet to buy temporary peace?",
           "options": [
             "Twenty thousand marks relief under the May 1200 treaty",
-            "London and York",
-            "Half of Ireland",
-            "His English crown"
+            "Direct ownership of Dover, London, and York’s market tolls",
+            "All surviving castles across Gascony and southern Aquitaine",
+            "His legal right to demand royal scutage inside England"
           ],
           "answer": "Twenty thousand marks relief under the May 1200 treaty",
           "a": "Twenty thousand marks relief under the May 1200 treaty",
@@ -10665,9 +10665,9 @@ window.unitData = {
           "q": "Which rash personal decision by King John gave Philip II an excuse to forfeit John’s French fiefs in 1202?",
           "options": [
             "His rash marriage to Isabella of Angoulême",
-            "Sailing to Jerusalem",
-            "Invading Rome",
-            "Freeing Arthur"
+            "His sudden departure toward Acre without leave",
+            "His secret treaty handing Dover to Emperor Otto",
+            "His refusal to attend Mass at Westminster Abbey"
           ],
           "answer": "His rash marriage to Isabella of Angoulême",
           "a": "His rash marriage to Isabella of Angoulême",
@@ -10684,9 +10684,9 @@ window.unitData = {
           "q": "How did Richard I and King John respond differently to French pressure in Normandy?",
           "options": [
             "Richard fought relentless campaigns and built Chateau Gaillard while John tried costly treaties",
-            "Richard paid twenty thousand marks at Le Goulet while John battered Gisors cleanly",
+            "Richard paid twenty thousand marks at Le Goulet while John battered Gisors without halting",
             "John spent twelve thousand pounds on Seine castles before marrying Isabella of Angoulême",
-            "Both brothers surrendered Rouen peacefully to avoid fighting Philip II across the Seine"
+            "Both brothers surrendered Rouen peacefully to avoid fighting Philip II across the River Seine"
           ],
           "answer": "Richard fought relentless campaigns and built Chateau Gaillard while John tried costly treaties",
           "a": "Richard fought relentless campaigns and built Chateau Gaillard while John tried costly treaties",
@@ -10697,10 +10697,10 @@ window.unitData = {
           "question": "Approximately how much did Richard I spend building Chateau Gaillard across just two years (1196–98)?",
           "q": "Approximately how much did Richard I spend building Chateau Gaillard across just two years (1196–98)?",
           "options": [
-            "£800",
+            "Barely eight hundred pounds",
             "Around twelve thousand pounds",
-            "£500,000",
-            "Zero silver"
+            "About three thousand pounds",
+            "Nearly five hundred thousand"
           ],
           "answer": "Around twelve thousand pounds",
           "a": "Around twelve thousand pounds",
@@ -10712,9 +10712,9 @@ window.unitData = {
           "q": "What pioneering defensive features protected Chateau Gaillard’s stone walls?",
           "options": [
             "Three concentric rings of scalloped curved walls and overhanging machicolations",
-            "Shallow earthen ditches without towers",
-            "Timber palisades only",
-            "Glass windows"
+            "Shallow earthen ditches reinforced solely by steep wooden palisades and dry moats",
+            "Thick square Norman keeps built directly on flat riverbank marshland without towers",
+            "Low circular garden walls topped by timber watchtowers and painted silk banners"
           ],
           "answer": "Three concentric rings of scalloped curved walls and overhanging machicolations",
           "a": "Three concentric rings of scalloped curved walls and overhanging machicolations",
@@ -10726,9 +10726,9 @@ window.unitData = {
           "q": "How did the design of Chateau Gaillard justify its massive £12,000 cost in 1196–98?",
           "options": [
             "Concentric baileys and curved scalloped towers crushed siege miners",
-            "Richard built it entirely from imported timber",
-            "Soldiers flooded the Seine around Paris",
-            "It held England’s entire royal treasury"
+            "Timber palisades and earthen mounds allowed rapid repairs by villeins",
+            "Deep river dams flooded Paris whenever French armies marched westward",
+            "Vaulted cellars safely stored England’s entire Westminster silver reserve"
           ],
           "answer": "Concentric baileys and curved scalloped towers crushed siege miners",
           "a": "Concentric baileys and curved scalloped towers crushed siege miners",
@@ -10740,9 +10740,9 @@ window.unitData = {
           "q": "What sarcastic boast did Richard I supposedly make about Chateau Gaillard’s strength?",
           "options": [
             "He could hold it even if its walls were made of butter",
-            "It would melt before winter",
-            "French boys could climb it daily",
-            "It cost one shilling"
+            "Not even Richard’s own knights could scale its towers",
+            "Philip’s stone engines would bounce cleanly into France",
+            "No English king would ever need another Norman fort"
           ],
           "answer": "He could hold it even if its walls were made of butter",
           "a": "He could hold it even if its walls were made of butter",
@@ -10754,9 +10754,9 @@ window.unitData = {
           "q": "Which vital Angevin city lay directly downstream along the Seine protected by Chateau Gaillard?",
           "options": [
             "Rouen (Normandy’s capital)",
-            "Westminster",
-            "Vienna",
-            "Bouvines"
+            "Gisors (Vexin border fort)",
+            "Angers (Anjou’s old seat)",
+            "Poitiers (Aquitaine town)"
           ],
           "answer": "Rouen (Normandy’s capital)",
           "a": "Rouen (Normandy’s capital)",
@@ -10768,9 +10768,9 @@ window.unitData = {
           "q": "Beyond blocking Philip II’s river fleet, what offensive strategic value did Chateau Gaillard hold?",
           "options": [
             "It acted as a heavily stocked forward supply depot barely forty miles from Paris",
-            "It guarded Channel ports at Dover",
-            "It housed England’s Exchequer cloth",
-            "It sent wool to Flanders"
+            "It secured Channel supply lines running directly between Dover and Southampton",
+            "It housed the permanent Exchequer counting cloth when kings stayed in Normandy",
+            "It served as the main winter wool market linking English flocks to Flemish looms"
           ],
           "answer": "It acted as a heavily stocked forward supply depot barely forty miles from Paris",
           "a": "It acted as a heavily stocked forward supply depot barely forty miles from Paris",
@@ -10796,9 +10796,9 @@ window.unitData = {
           "q": "How did defenders physically block the River Seine itself underneath the castle rock?",
           "options": [
             "Cliff-top towers with river bridges, stockades, and sunken oak stakes",
-            "By building stone dams",
-            "By parking English ships on land",
-            "With archers standing in mud"
+            "Stone river dams and iron chains stretched tightly across the channel",
+            "Burned hulks sunk in shallow mud beside seventy patrolling war galleys",
+            "Floating wooden pontoons guarded continuously by hired Flemish pikemen"
           ],
           "answer": "Cliff-top towers with river bridges, stockades, and sunken oak stakes",
           "a": "Cliff-top towers with river bridges, stockades, and sunken oak stakes",
@@ -10810,9 +10810,9 @@ window.unitData = {
           "q": "Why did King John’s 1203 relief attempt at Chateau Gaillard end in disaster?",
           "options": [
             "Mistimed the tide, stranding William Marshal while Philip destroyed the ships",
-            "Richard I returned to stop him",
-            "Roger de Lacy opened the front gate",
-            "Boats froze in mid-July"
+            "Richard’s returning knights refused to obey King John’s orders on the river",
+            "Constable Roger de Lacy mistook John’s relief boats for French attackers",
+            "Early winter ice froze the lower Seine River solid near Rouen harbour"
           ],
           "answer": "Mistimed the tide, stranding William Marshal while Philip destroyed the ships",
           "a": "Mistimed the tide, stranding William Marshal while Philip destroyed the ships",
@@ -10824,9 +10824,9 @@ window.unitData = {
           "q": "What did King John crucially do in December 1203 while Chateau Gaillard still held out?",
           "options": [
             "Sailed back to England promising relief that never came",
-            "He led thirty thousand knights to Paris",
-            "He signed Magna Carta",
-            "He bribed Philip II successfully"
+            "Led a fresh mercenary army straight down toward Paris",
+            "Agreed to surrender Rouen to end the siege cleanly",
+            "Bribed Philip II’s captains to abandon their catapults"
           ],
           "answer": "Sailed back to England promising relief that never came",
           "a": "Sailed back to England promising relief that never came",
@@ -10838,9 +10838,9 @@ window.unitData = {
           "q": "How did French knights finally break into Chateau Gaillard’s inner courtyard on 6 March 1204?",
           "options": [
             "By climbing up through a chapel latrine chute above a cellar and lowering the drawbridge",
-            "By digging under the ocean",
-            "After Roger de Lacy switched sides",
-            "By starving for three years"
+            "By undermining the rocky cliff face directly below the Seine until the inner keep collapsed",
+            "After bribing hungry English mercenaries to unbolt the main drawbridge gate after midnight",
+            "By starving Roger de Lacy’s garrison out completely across three consecutive winter seasons"
           ],
           "answer": "By climbing up through a chapel latrine chute above a cellar and lowering the drawbridge",
           "a": "By climbing up through a chapel latrine chute above a cellar and lowering the drawbridge",
@@ -10885,9 +10885,9 @@ window.unitData = {
           "q": "How did the 1203 murder of Prince Arthur speed up John’s loss of Normandy in 1204?",
           "options": [
             "Disillusioned Norman magnates abandoned John after losing Chateau Gaillard",
-            "Arthur escaped and crowned himself in Rouen",
-            "Richard I forgave Philip II",
-            "England ran out of wool"
+            "Rumours claimed Prince Arthur escaped Rouen to raise armies in Brittany",
+            "Pope Innocent III excommunicated Norman knights who stayed loyal to John",
+            "English wool merchants boycotted Rouen fairs until peace returned north"
           ],
           "answer": "Disillusioned Norman magnates abandoned John after losing Chateau Gaillard",
           "a": "Disillusioned Norman magnates abandoned John after losing Chateau Gaillard",
@@ -10899,9 +10899,9 @@ window.unitData = {
           "q": "What harsh nicknames did angry critics pin onto King John after the 1204 loss of Normandy?",
           "options": [
             "‘Lackland’ and ‘John Softsword’",
-            "‘Lionheart’",
-            "‘Alter Rex’",
-            "‘The Protector’"
+            "‘Lionheart’ and ‘The Crusader’",
+            "‘Alter Rex’ and ‘The Justiciar’",
+            "‘Peacemaker’ and ‘The Builder’"
           ],
           "answer": "‘Lackland’ and ‘John Softsword’",
           "a": "‘Lackland’ and ‘John Softsword’",
@@ -10918,7 +10918,7 @@ window.unitData = {
           "q": "Why did the 1204 collapse of Normandy directly trigger England’s 1215 political crisis?",
           "options": [
             "Losing half his revenues forced John inside England to tax barons mercilessly for reconquest",
-            "Normandy’s fall freed John from war costs so he lowered every English scutage rate",
+            "Normandy’s fall freed John from war costs so he lowered every English scutage rate sharply",
             "French troops crossed the Channel immediately in June 1204 to besiege Winchester’s treasury",
             "Proud English barons welcomed heavy taxes because they disliked continental estates anyway"
           ],
@@ -12209,9 +12209,9 @@ window.unitData = {
           "q": "Whom did King John pressure Canterbury monks into electing in late 1205?",
           "options": [
             "His loyal adviser Bishop John de Gray of Norwich",
-            "Sub-prior Reginald",
-            "King Philip II’s brother",
-            "Earl Robert FitzWalter"
+            "Canterbury’s junior Sub-prior Reginald of Dover",
+            "Prince Louis, the eldest son of King Philip II",
+            "Archbishop Stephen Langton teaching inside Paris"
           ],
           "answer": "His loyal adviser Bishop John de Gray of Norwich",
           "a": "His loyal adviser Bishop John de Gray of Norwich",
@@ -12243,8 +12243,8 @@ window.unitData = {
           "options": [
             "Rejecting John’s candidate for outsider Langton provoked royal seizures and halted parish Mass",
             "Monks elected Archbishop Hubert Walter illegally without asking Pope Innocent III first",
-            "John accepted Stephen Langton gladly yet refused to pay Peter’s Pence after 1207",
-            "Bishop John de Gray burned Canterbury wealth before fleeing across the Channel to Rome"
+            "John accepted Stephen Langton gladly yet refused to pay Peter’s Pence after 1207 anyway",
+            "Bishop John de Gray burned Canterbury’s wealth before fleeing across the Channel to Rome"
           ],
           "answer": "Rejecting John’s candidate for outsider Langton provoked royal seizures and halted parish Mass",
           "a": "Rejecting John’s candidate for outsider Langton provoked royal seizures and halted parish Mass",
@@ -12270,9 +12270,9 @@ window.unitData = {
           "q": "Which church services were strictly banned across England during the 1208–13 Interdict?",
           "options": [
             "Normal public Mass, church weddings, bells, and burials in consecrated churchyards",
-            "Only royal crown-wearings",
-            "Paying parish taxes",
-            "Monks eating bread"
+            "Royal crown-wearings, tournament jousts, and borough wool markets throughout the shire",
+            "Payment of annual parish tithes, monastery rent rolls, and customary peasant boon-work",
+            "Private infant baptisms, dying confessions, and weekly sermons read quietly by clergy"
           ],
           "answer": "Normal public Mass, church weddings, bells, and burials in consecrated churchyards",
           "a": "Normal public Mass, church weddings, bells, and burials in consecrated churchyards",
@@ -12284,9 +12284,9 @@ window.unitData = {
           "q": "Where were ordinary villagers often forced to bury dead relatives during the Interdict?",
           "options": [
             "Laid silently in unconsecrated ditches or hedgerows",
-            "Inside Westminster Abbey",
-            "At Runnymede",
-            "Across the English Channel"
+            "Inside local parish crypts beneath royal castle walls",
+            "Within temporary earthen plots beside London Bridge",
+            "Across the Channel inside friendly Norman churchyards"
           ],
           "answer": "Laid silently in unconsecrated ditches or hedgerows",
           "a": "Laid silently in unconsecrated ditches or hedgerows",
@@ -12317,9 +12317,9 @@ window.unitData = {
           "q": "How did King John turn the early years of the Interdict into a huge financial windfall?",
           "options": [
             "His sheriffs confiscated bishoprics and monastic lands, collecting around £100,000 in Church cash",
-            "He sold London Bridge",
-            "Pope Innocent III paid him",
-            "French merchants sent gold"
+            "Sheriffs doubled customs tolls at Dover and Bristol, taxing every Flemish wool ship entering port",
+            "John demanded emergency crusade vows from London guilds and sold royal charters across Yorkshire",
+            "Pope Innocent III refunded twenty thousand marks yearly to persuade John to reinstate loyal bishops"
           ],
           "answer": "His sheriffs confiscated bishoprics and monastic lands, collecting around £100,000 in Church cash",
           "a": "His sheriffs confiscated bishoprics and monastic lands, collecting around £100,000 in Church cash",
@@ -12331,9 +12331,9 @@ window.unitData = {
           "q": "What extra personal punishment did Innocent III pronounce on King John in November 1209?",
           "options": [
             "Personally excommunicated—cut off from Christian fellowship",
-            "Loss of Normandy",
-            "Death sentence at Rochester",
-            "A new Magna Carta"
+            "Total forfeiture of Normandy, Anjou, and Poitou to France",
+            "Permanent closure of Westminster Hall law courts nationwide",
+            "Forced royal pilgrimage barefoot to Rome and back again"
           ],
           "answer": "Personally excommunicated—cut off from Christian fellowship",
           "a": "Personally excommunicated—cut off from Christian fellowship",
@@ -12345,9 +12345,9 @@ window.unitData = {
           "q": "Which powerful royal bishop stayed openly loyal beside John throughout his excommunication?",
           "options": [
             "Bishop Peter des Roches of Winchester",
-            "Archbishop Stephen Langton",
-            "Bishop Hugh of Lincoln",
-            "Sub-prior Reginald"
+            "Archbishop Stephen Langton of Canterbury",
+            "Bishop William of London, papal envoy",
+            "Sub-prior Reginald of Christ Church"
           ],
           "answer": "Bishop Peter des Roches of Winchester",
           "a": "Bishop Peter des Roches of Winchester",
@@ -12359,9 +12359,9 @@ window.unitData = {
           "q": "What happened to Church authority during 1210–11 before John yielded?",
           "options": [
             "John crushed Irish and Welsh rivals, surviving papal fury",
-            "All castles collapsed",
-            "John fled to Cyprus",
-            "Philip II conquered Kent"
+            "Every English castle surrendered peacefully to papal legates",
+            "John fled abroad to seek military aid from Cyprus and Acre",
+            "King Philip II landed at Dover and occupied eastern Kent"
           ],
           "answer": "John crushed Irish and Welsh rivals, surviving papal fury",
           "a": "John crushed Irish and Welsh rivals, surviving papal fury",
@@ -12373,9 +12373,9 @@ window.unitData = {
           "q": "What dangerous double threat forced John to settle quickly with Innocent III in May 1213?",
           "options": [
             "English barons plotted murder while Innocent III blessed Philip’s invasion",
-            "A second Crusade to Jerusalem",
-            "Scottish armies burning Dover",
-            "A shortage of sheep wool"
+            "Pope Innocent called a fresh crusade straight toward Egypt and Jerusalem",
+            "Scottish armies burned Carlisle and threatened to capture Yorkshire castles",
+            "Flemish towns halted all English wool trade causing acute royal poverty"
           ],
           "answer": "English barons plotted murder while Innocent III blessed Philip’s invasion",
           "a": "English barons plotted murder while Innocent III blessed Philip’s invasion",
@@ -12387,9 +12387,9 @@ window.unitData = {
           "q": "At which Kent venue did John kneel before Papal Legate Pandulf on 15 May 1213?",
           "options": [
             "Temple Ewell near Dover",
-            "Runnymede Meadow",
-            "Lincoln Cathedral",
-            "Newark Castle"
+            "Runnymede Thames Meadow",
+            "Lincoln Cathedral Close",
+            "Newark Castle courtyard"
           ],
           "answer": "Temple Ewell near Dover",
           "a": "Temple Ewell near Dover",
@@ -12401,9 +12401,9 @@ window.unitData = {
           "q": "What annual tribute did John agree to pay Rome after surrendering England and Ireland as papal fiefs?",
           "options": [
             "1,000 marks sterling each year",
-            "100,000 marks once",
-            "One silver penny per sheep",
-            "Fifty French ships"
+            "500 marks sterling each year",
+            "10,000 marks sterling each year",
+            "100,000 marks paid once in gold"
           ],
           "answer": "1,000 marks sterling each year",
           "a": "1,000 marks sterling each year",
@@ -12420,7 +12420,7 @@ window.unitData = {
           "q": "Why did submitting to Rome at Dover in May 1213 turn a crisis into John’s triumph?",
           "options": [
             "Surrendering England as papal fiefs halted Philip’s invasion and gained Rome’s legal shield",
-            "Legate Pandulf paid John one thousand marks yearly to forgive Stephen Langton’s exile",
+            "Legate Pandulf paid John one thousand marks yearly to forgive Stephen Langton’s long exile",
             "English barons dropped all assassination plots permanently once John knelt at Temple Ewell",
             "French ships captured Damme harbour while Pope Innocent III annulled English royal taxes"
           ],
@@ -12434,9 +12434,9 @@ window.unitData = {
           "q": "What immediate diplomatic triumph did John win within days of submitting at Dover in May 1213?",
           "options": [
             "Pandulf ordered King Philip II to abandon his invasion fleet",
-            "Philip II handed Normandy back",
-            "Rebels surrendered Northampton",
-            "Saladin died"
+            "Philip II handed Normandy and Anjou back without any fighting",
+            "Northern rebels surrendered Northampton and York peacefully",
+            "Scottish King Alexander II swore homage to John at Lincoln"
           ],
           "answer": "Pandulf ordered King Philip II to abandon his invasion fleet",
           "a": "Pandulf ordered King Philip II to abandon his invasion fleet",
@@ -12448,9 +12448,9 @@ window.unitData = {
           "q": "How did the English navy follow up John’s diplomatic coup later in May 1213?",
           "options": [
             "English ships smashed grounded French transports at Damme",
-            "Bombarding Rome",
-            "Crossing to Acre",
-            "Dismantling Dover Castle"
+            "Royal galleys sailed down the Seine to burn Rouen docks",
+            "English cogs landed fresh crusaders outside Acre harbour",
+            "Mercenary ships raided Rome to compel papal tax rebates"
           ],
           "answer": "English ships smashed grounded French transports at Damme",
           "a": "English ships smashed grounded French transports at Damme",
@@ -12462,9 +12462,9 @@ window.unitData = {
           "q": "How did John’s 1213 reconciliation with Innocent III directly help the king in August 1215?",
           "options": [
             "As papal overlord, Innocent III angrily annulled Magna Carta and threatened rebels with excommunication",
-            "Innocent III marched into London with cavalry",
-            "Rome paid England’s baronial debts",
-            "Stephen Langton jailed Robert FitzWalter"
+            "Pope Innocent dispatched mercenary cavalry across the Channel to crush FitzWalter’s rebel London forces",
+            "Rome lent England fifty thousand silver marks to hire Flemish pikemen and reclaim rebellious northern keeps",
+            "Archbishop Stephen Langton obeyed Rome by jailing Robert FitzWalter inside Canterbury Cathedral’s dungeon"
           ],
           "answer": "As papal overlord, Innocent III angrily annulled Magna Carta and threatened rebels with excommunication",
           "a": "As papal overlord, Innocent III angrily annulled Magna Carta and threatened rebels with excommunication",
@@ -12476,9 +12476,9 @@ window.unitData = {
           "q": "Why did later monastic chroniclers nonetheless criticise John’s 1213 Dover settlement?",
           "options": [
             "John turned England into Rome’s rent-paying tenant",
-            "They wanted England ruled from Normandy",
-            "They disliked silver pennies",
-            "They favoured Philip II’s taxes"
+            "They wanted England governed permanently from Normandy",
+            "They objected to collecting silver pennies for tithes",
+            "They preferred paying higher feudal taxes to Philip II"
           ],
           "answer": "John turned England into Rome’s rent-paying tenant",
           "a": "John turned England into Rome’s rent-paying tenant",
@@ -13627,9 +13627,9 @@ window.unitData = {
           "q": "Why did John’s financial pressure inside England sharpen dramatically after June 1204?",
           "options": [
             "Losing Rouen left John trapped inside England needing war taxes",
-            "Gold mines opened in Kent",
-            "Richard I returned alive",
-            "Barons stopped eating meat"
+            "English wool shipments collapsed after Flemish looms closed down",
+            "Richard I’s ransom debts remained wholly unpaid inside Germany",
+            "Papal legates banned sheriffs from collecting ordinary shire rents"
           ],
           "answer": "Losing Rouen left John trapped inside England needing war taxes",
           "a": "Losing Rouen left John trapped inside England needing war taxes",
@@ -13641,9 +13641,9 @@ window.unitData = {
           "q": "Roughly how many scutages did King John demand across his sixteen-year reign?",
           "options": [
             "Eleven fierce scutages across sixteen years",
-            "Only one tiny tax",
-            "None at all",
-            "Fifty monthly levies"
+            "Only three light levies across sixteen years",
+            "Roughly six routine campaigns with barons",
+            "Twenty-five annual levies across his reign"
           ],
           "answer": "Eleven fierce scutages across sixteen years",
           "a": "Eleven fierce scutages across sixteen years",
@@ -13655,9 +13655,9 @@ window.unitData = {
           "q": "What record 20,000-mark charge revealed John’s misuse of feudal marriage and inheritance dues?",
           "options": [
             "Geoffrey de Mandeville’s 20,000 marks to marry an heiress",
-            "A single silver ferry toll",
-            "Stephen Langton’s church rent",
-            "York’s bridge tax"
+            "Hubert Walter’s ten-thousand-mark payment for Canterbury",
+            "William Marshal’s costly fine to keep his Pembroke manor",
+            "York’s steep borough payment to renew its trade charter"
           ],
           "answer": "Geoffrey de Mandeville’s 20,000 marks to marry an heiress",
           "a": "Geoffrey de Mandeville’s 20,000 marks to marry an heiress",
@@ -13688,9 +13688,9 @@ window.unitData = {
           "q": "Why did the 1210 starvation of Maud de Braose and her son outrage English barons?",
           "options": [
             "Starved Maud and her son William inside dungeon cells",
-            "Maud had defeated Philip II",
-            "She belonged to the Knights Templar",
-            "Cornwall flooded"
+            "Maud had led Welsh knights to defeat John at Lincoln",
+            "Maud belonged to the protected order of Knights Templar",
+            "Pope Innocent had crowned Maud’s husband King of Ireland"
           ],
           "answer": "Starved Maud and her son William inside dungeon cells",
           "a": "Starved Maud and her son William inside dungeon cells",
@@ -13702,9 +13702,9 @@ window.unitData = {
           "q": "Which foreign group inside England’s administration did English barons particularly resent?",
           "options": [
             "Foreign Poitevin captains",
-            "Scottish wool merchants",
-            "Sicilian monks",
-            "Irish farmers"
+            "Welsh marcher lords",
+            "Flemish wool merchants",
+            "Sicilian abbey clerks"
           ],
           "answer": "Foreign Poitevin captains",
           "a": "Foreign Poitevin captains",
@@ -13716,9 +13716,9 @@ window.unitData = {
           "q": "What phrase best describes John demanding barons’ sons as pledges and selling court judgements?",
           "options": [
             "Arbitrary power seizing castles and forcing noble sons as hostages",
-            "Democratic justice",
-            "Papal Indulgence",
-            "Royal almsgiving"
+            "Customary common counsel upheld by the king’s coronation oath",
+            "Strict feudal reciprocity protecting both overlord and vassal",
+            "Merciful papal justice administered inside cathedral tribunals"
           ],
           "answer": "Arbitrary power seizing castles and forcing noble sons as hostages",
           "a": "Arbitrary power seizing castles and forcing noble sons as hostages",
@@ -13730,9 +13730,9 @@ window.unitData = {
           "q": "What fatal flaw ruined John’s personal relationship with individual earls despite his hard administrative work?",
           "options": [
             "Ruling like a suspicious tyrant, seizing castles and starving rivals",
-            "Speaking only Latin",
-            "Never travelling north of London",
-            "Giving away Windsor Castle"
+            "Refusing to learn any Norman French or inspect tax parchment rolls",
+            "Staying permanently south of the Thames and ignoring northern earls",
+            "Handing royal castles like Windsor over to independent town guilds"
           ],
           "answer": "Ruling like a suspicious tyrant, seizing castles and starving rivals",
           "a": "Ruling like a suspicious tyrant, seizing castles and starving rivals",
@@ -13744,9 +13744,9 @@ window.unitData = {
           "q": "Who were the two chief noble conspirators behind the summer 1212 assassination plot?",
           "options": [
             "Robert FitzWalter and Eustace de Vesci",
-            "William Marshal and Hubert Walter",
-            "Roger de Lacy and Ranulf of Chester",
-            "Prince Louis and Pandulf"
+            "William Marshal and Geoffrey fitz Peter",
+            "Roger de Lacy and Earl Ranulf of Chester",
+            "Prince Louis and Papal Legate Pandulf"
           ],
           "answer": "Robert FitzWalter and Eustace de Vesci",
           "a": "Robert FitzWalter and Eustace de Vesci",
@@ -13760,7 +13760,7 @@ window.unitData = {
             "Nottingham",
             "Runnymede",
             "Rochester",
-            "Dover"
+            "Gloucester"
           ],
           "answer": "Nottingham",
           "a": "Nottingham",
@@ -13772,9 +13772,9 @@ window.unitData = {
           "q": "How did the two 1212 conspirators regain their English estates in May 1213?",
           "options": [
             "Pope Innocent III demanded pardons for them as part of John’s Dover reconciliation",
-            "They defeated John at Lincoln",
-            "William Marshal paid 50,000 marks",
-            "Scotland invaded York"
+            "They defeated John’s Poitevin captains inside a sharp skirmish outside Lincoln",
+            "Veteran William Marshal paid fifty thousand marks out of his own Welsh estates",
+            "King Alexander II of Scotland threatened to burn Yorkshire unless pardons came"
           ],
           "answer": "Pope Innocent III demanded pardons for them as part of John’s Dover reconciliation",
           "a": "Pope Innocent III demanded pardons for them as part of John’s Dover reconciliation",
@@ -13805,9 +13805,9 @@ window.unitData = {
           "q": "What was King John’s two-pronged military strategy to regain Normandy in summer 1214?",
           "options": [
             "John landed in Poitou while Otto IV led a northern army toward Paris",
-            "Sailing directly to Jerusalem",
-            "Attacking Scotland with Rome’s army",
-            "Flooding the Seine"
+            "Sailing directly down to Cyprus while rebels guarded Dover harbour",
+            "Invading southern Scotland alongside Papal Legate Pandulf’s knights",
+            "Blocking the lower Seine near Rouen while starving inland Paris out"
           ],
           "answer": "John landed in Poitou while Otto IV led a northern army toward Paris",
           "a": "John landed in Poitou while Otto IV led a northern army toward Paris",
@@ -13821,7 +13821,7 @@ window.unitData = {
             "La Roche-aux-Moines",
             "Chateau Gaillard",
             "Rochester Castle",
-            "Dover Keep"
+            "Chinon Fortress"
           ],
           "answer": "La Roche-aux-Moines",
           "a": "La Roche-aux-Moines",
@@ -13847,9 +13847,9 @@ window.unitData = {
           "q": "Why did the failure to regain Normandy in 1214 prove politically fatal inside England?",
           "options": [
             "Ten years of punishing taxes bought nothing, shattering royal fear",
-            "Barons wanted John to attack Spain immediately",
-            "Pope Innocent III excommunicated England again",
-            "London burned completely"
+            "Rebels immediately demanded John lead a fresh war into Spain",
+            "Pope Innocent III excommunicated John again inside Rome itself",
+            "Scottish armies marched southward and burned half of London"
           ],
           "answer": "Ten years of punishing taxes bought nothing, shattering royal fear",
           "a": "Ten years of punishing taxes bought nothing, shattering royal fear",
@@ -13861,9 +13861,9 @@ window.unitData = {
           "q": "Which sudden October 1214 demand triggered united baronial defiance after Bouvines?",
           "options": [
             "A steep three-mark scutage demanded from nobles who had stayed in England",
-            "Free grain for London guilds",
-            "Rebuilding Temple Church",
-            "Halving knight service"
+            "A mandatory grain levy demanding half of every northern manor’s winter wheat crop",
+            "A forced pilgrimage tax charging barons silver to rebuild London’s Temple Church",
+            "An extraordinary decree doubling traditional forty-day unpaid knight service yearly"
           ],
           "answer": "A steep three-mark scutage demanded from nobles who had stayed in England",
           "a": "A steep three-mark scutage demanded from nobles who had stayed in England",
@@ -13875,9 +13875,9 @@ window.unitData = {
           "q": "Why did King John publicly take the Crusader cross in March 1215?",
           "options": [
             "To shield his throne after winter talks failed",
-            "To sail to Egypt that spring",
-            "Because Saladin invaded France",
-            "To please Robert FitzWalter"
+            "To sail toward Egypt immediately that summer",
+            "To rally Welsh princes against Scottish raids",
+            "To win over Robert FitzWalter’s loyal knights"
           ],
           "answer": "To shield his throne after winter talks failed",
           "a": "To shield his throne after winter talks failed",
@@ -13894,7 +13894,7 @@ window.unitData = {
           "q": "Why did John’s October 1214 demand spark armed rebellion despite his crusader cross?",
           "options": [
             "English feudal custom barred foreign war taxes while sympathetic London opened rebels’ gates",
-            "Pope Innocent III excommunicated John in March 1215 for taking a fake crusader vow",
+            "Pope Innocent III excommunicated John in March 1215 for taking a hollow crusader vow",
             "Army of God knights captured Northampton Castle easily using heavy French siege engines",
             "Northern barons gladly paid three-mark scutages until winter talks collapsed at Dover"
           ],
@@ -14992,9 +14992,9 @@ window.unitData = {
           "q": "How did the rebel march on London succeed on 17 May 1215?",
           "options": [
             "Entering through Aldgate while citizens attended Sunday church",
-            "Rebels tunnelled under the Thames",
-            "Prince Louis burned London Bridge",
-            "John invited FitzWalter to Westminster"
+            "Rebels breached the western walls using heavy stone trebuchets",
+            "French Prince Louis sailed upstream and seized London Bridge",
+            "King John summoned FitzWalter inside Westminster for peace talks"
           ],
           "answer": "Entering through Aldgate while citizens attended Sunday church",
           "a": "Entering through Aldgate while citizens attended Sunday church",
@@ -15006,9 +15006,9 @@ window.unitData = {
           "q": "Why was Runnymede Meadow chosen for peace talks in June 1215?",
           "options": [
             "Neutral Thames water-meadows after rebels captured London",
-            "It sat beside York Minster",
-            "Rome ordered a crusade there",
-            "Rebels already burned Windsor"
+            "Neutral high ground overlooking York Minster and northern shires",
+            "Sacred papal sanctuary designated by Rome for crusade gatherings",
+            "Fortified stone castle replacing Windsor after rebels burned it"
           ],
           "answer": "Neutral Thames water-meadows after rebels captured London",
           "a": "Neutral Thames water-meadows after rebels captured London",
@@ -15020,9 +15020,9 @@ window.unitData = {
           "q": "Who mediated between King John and rebel knights at Runnymede to draft fair compromises?",
           "options": [
             "Archbishop Stephen Langton and loyal veteran William Marshal",
-            "Philip II and Prince Louis",
-            "Maud de Braose",
-            "Baldwin of Canterbury"
+            "King Philip II Augustus and his eldest son Prince Louis",
+            "Bishop Peter des Roches and mercenary Falkes de Breauté",
+            "Archbishop Baldwin of Canterbury and Hubert Walter"
           ],
           "answer": "Archbishop Stephen Langton and loyal veteran William Marshal",
           "a": "Archbishop Stephen Langton and loyal veteran William Marshal",
@@ -15034,9 +15034,9 @@ window.unitData = {
           "q": "What was King John’s private real reason for sealing Magna Carta on 15 June 1215?",
           "options": [
             "Merely to persuade rebels to hand London back until Rome annulled it",
-            "To retire peacefully to Dover",
-            "To marry into FitzWalter’s family",
-            "To share rule with London guilds forever"
+            "To retire peacefully to Dover Castle and hand rule to Henry",
+            "To reconcile personally with FitzWalter through a royal wedding",
+            "To govern jointly alongside London’s mayor and craft guilds"
           ],
           "answer": "Merely to persuade rebels to hand London back until Rome annulled it",
           "a": "Merely to persuade rebels to hand London back until Rome annulled it",
@@ -15050,7 +15050,7 @@ window.unitData = {
             "The Articles of the Barons",
             "The Assize of Clarendon",
             "The Bull Audita Tremendi",
-            "The Treaty of Messina"
+            "The Treaty of Le Goulet"
           ],
           "answer": "The Articles of the Barons",
           "a": "The Articles of the Barons",
@@ -15070,7 +15070,7 @@ window.unitData = {
             "John secretly sought papal annulment while rebels refused to surrender London under Clause 61",
             "Archbishop Stephen Langton tore up Clauses 39 and 40 to protect foreign Flemish mercenaries",
             "Unfree peasant villeins stormed Runnymede protesting their exclusion from peer trial rights",
-            "Barons handed London back peacefully yet Pope Innocent III invaded Kent in August"
+            "Barons handed London back peacefully yet Pope Innocent III invaded Kent in late August 1215"
           ],
           "answer": "John secretly sought papal annulment while rebels refused to surrender London under Clause 61",
           "a": "John secretly sought papal annulment while rebels refused to surrender London under Clause 61",
@@ -15082,9 +15082,9 @@ window.unitData = {
           "q": "What maximum sum did Clause 2 of Magna Carta fix for a baron’s inheritance relief?",
           "options": [
             "Capped baronial inheritance reliefs at £100",
-            "20,000 marks",
-            "One silver penny",
-            "Ten ships"
+            "Fixed reliefs at 20,000 silver marks",
+            "Lowered reliefs to ten silver shillings",
+            "Abolished all feudal reliefs completely"
           ],
           "answer": "Capped baronial inheritance reliefs at £100",
           "a": "Capped baronial inheritance reliefs at £100",
@@ -15096,9 +15096,9 @@ window.unitData = {
           "q": "How did Clause 12 limit King John’s future demand for scutages and extraordinary feudal taxes?",
           "options": [
             "Forbade extraordinary scutages without common counsel of earls and bishops",
-            "It abolished all soldiers",
-            "It made only peasants pay",
-            "It gave tax keys to France"
+            "Abolished mounted knight service entirely across all English shire manors",
+            "Shifted royal war taxes exclusively onto unfree villeins and town weavers",
+            "Required King Philip II’s personal seal before collecting any English levy"
           ],
           "answer": "Forbade extraordinary scutages without common counsel of earls and bishops",
           "a": "Forbade extraordinary scutages without common counsel of earls and bishops",
@@ -15110,9 +15110,9 @@ window.unitData = {
           "q": "What crucial legal principle did Clauses 39 and 40 of Magna Carta state?",
           "options": [
             "No freeman imprisoned save by lawful judgement of peers",
-            "Only knights paid church tithes",
-            "Villeins became barons",
-            "Sheriffs banned all courts"
+            "All freeholders owed double annual parish church tithes",
+            "Unfree villeins gained immediate ownership of manor strips",
+            "County sheriffs could imprison barons without royal writs"
           ],
           "answer": "No freeman imprisoned save by lawful judgement of peers",
           "a": "No freeman imprisoned save by lawful judgement of peers",
@@ -15124,9 +15124,9 @@ window.unitData = {
           "q": "Why did King John find Clause 61 of Magna Carta utterly unacceptable?",
           "options": [
             "It empowered twenty-five elected barons to seize royal castles if he broke the charter",
-            "It freed Jewish debtors",
-            "It closed Temple Church",
-            "It crowned William Marshal"
+            "It cancelled every unpaid debt owed by rebel barons to the royal Exchequer of the Jews",
+            "It dissolved the Knights Templar vault inside London’s Temple Church and seized its gold",
+            "It required John to abdicate immediately so William Marshal could rule as elected Regent"
           ],
           "answer": "It empowered twenty-five elected barons to seize royal castles if he broke the charter",
           "a": "It empowered twenty-five elected barons to seize royal castles if he broke the charter",
@@ -15138,9 +15138,9 @@ window.unitData = {
           "q": "What papal decree arrived in August 1215 to spark open civil war?",
           "options": [
             "Pope Innocent III annulled Magna Carta in late August 1215",
-            "A crusade against Norway",
-            "Orders freeing Maud de Braose",
-            "A second Interdict"
+            "A papal summons launching a fresh crusade against Scotland",
+            "Direct orders restoring Maud de Braose’s seized Irish lands",
+            "A renewed five-year Interdict closing every English church"
           ],
           "answer": "Pope Innocent III annulled Magna Carta in late August 1215",
           "a": "Pope Innocent III annulled Magna Carta in late August 1215",
@@ -15152,9 +15152,9 @@ window.unitData = {
           "q": "Why was Rochester Castle strategically vital at the start of the First Barons’ War?",
           "options": [
             "Guarded the road between London and Dover",
-            "It sat atop York’s mines",
-            "It bordered Scotland",
-            "Henry III was born there"
+            "Controlled rich silver mines outside York",
+            "Protected the main border crossing to Wales",
+            "Housed the royal Exchequer’s counting cloth"
           ],
           "answer": "Guarded the road between London and Dover",
           "a": "Guarded the road between London and Dover",
@@ -15166,9 +15166,9 @@ window.unitData = {
           "q": "What dramatic siege method did John’s engineers use to breach Rochester Castle’s keep in November 1215?",
           "options": [
             "Sappers dug underneath and burned forty fat bacon pigs",
-            "Using gunpowder cannons",
-            "Bribing Robert FitzWalter inside",
-            "Flooding Kent with seawater"
+            "Battering the keep walls with floating timber towers",
+            "Bribing garrison captains to open the lower river gate",
+            "Diverting the River Medway to flood the outer baileys"
           ],
           "answer": "Sappers dug underneath and burned forty fat bacon pigs",
           "a": "Sappers dug underneath and burned forty fat bacon pigs",
@@ -15185,7 +15185,7 @@ window.unitData = {
           "q": "Why did John’s ruthless capture of Rochester Castle lead English barons to invite France’s heir?",
           "options": [
             "Sappers collapsed the tower before winter ravaging drove cornered barons toward French help",
-            "William d’Albini burned forty fat pigs to hold Rochester road until May 1216",
+            "William d’Albini burned forty fat pigs to hold the Rochester road until May 1216",
             "Hubert de Burgh surrendered Dover Castle so Scottish King Alexander II could land",
             "Stormy Channel winds sank Prince Louis’s ships before rebels reached St Paul’s Cathedral"
           ],
@@ -15199,9 +15199,9 @@ window.unitData = {
           "q": "On what family grounds did barons justify inviting French Prince Louis to seize England’s crown?",
           "options": [
             "Barons formally deposed John in London and invited French Prince Louis",
-            "He was Richard I’s youngest son",
-            "He was Archbishop of Canterbury",
-            "He held Runnymede Castle"
+            "Louis was Richard I’s eldest surviving nephew through his sister Joan",
+            "Pope Innocent III had formally anointed Louis inside Rome during Easter",
+            "Louis held hereditary custody of Windsor Castle and Dover harbour tolls"
           ],
           "answer": "Barons formally deposed John in London and invited French Prince Louis",
           "a": "Barons formally deposed John in London and invited French Prince Louis",
@@ -15213,9 +15213,9 @@ window.unitData = {
           "q": "Why did King John fail to intercept Prince Louis’s invasion fleet at sea in May 1216?",
           "options": [
             "Stormy winds blew John’s fleet away",
-            "John sold every ship in 1215",
-            "William Marshal sank Dover docks",
-            "Louis marched through Wales"
+            "John had sold every royal galley in 1215",
+            "Hubert de Burgh closed Dover docks early",
+            "Louis marched overland across North Wales"
           ],
           "answer": "Stormy winds blew John’s fleet away",
           "a": "Stormy winds blew John’s fleet away",
@@ -15227,9 +15227,9 @@ window.unitData = {
           "q": "Roughly how much of England’s baronage and eastern towns accepted Prince Louis by autumn 1216?",
           "options": [
             "Around two-thirds of English barons, plus London, Winchester, and Scottish King Alexander II",
-            "Barely two knights",
-            "Only Lincoln village",
-            "Every single English castle"
+            "Barely two dozen northern knights holding remote border keeps near Carlisle and Berwick",
+            "Only eastern shire towns surrounding Lincoln while London stayed firmly loyal to John",
+            "Every stone castle in England including Dover, Lincoln, and the Tower of London intact"
           ],
           "answer": "Around two-thirds of English barons, plus London, Winchester, and Scottish King Alexander II",
           "a": "Around two-thirds of English barons, plus London, Winchester, and Scottish King Alexander II",
@@ -16291,9 +16291,9 @@ window.unitData = {
           "q": "Roughly how much of England lay under Prince Louis or rebel control when autumn 1216 began?",
           "options": [
             "Around two-thirds of English barons, London, Winchester, and eastern shires",
-            "Only three farms in Cornwall",
-            "Every stone castle without exception",
-            "Just the Isle of Wight"
+            "Barely three western shires surrounding Cornwall, Devon, and remote Somerset",
+            "Every stone royal castle nationwide including Dover, Windsor, and Lincoln keeps",
+            "Only the Isle of Wight and scattered ports along England’s southern Channel coast"
           ],
           "answer": "Around two-thirds of English barons, London, Winchester, and eastern shires",
           "a": "Around two-thirds of English barons, London, Winchester, and eastern shires",
@@ -16305,9 +16305,9 @@ window.unitData = {
           "q": "Why was the problem of the succession so dangerous in October 1216?",
           "options": [
             "Nine-year-old Henry faced adult Prince Louis while Westminster stood in French hands",
-            "John left twelve adult brothers fighting each other",
-            "Richard I still lived in Germany",
-            "England banned boy kings"
+            "King John left three rival adult sons competing fiercely for Normandy’s treasury",
+            "Richard I remained alive in German captivity demanding renewed feudal ransom silver",
+            "English coronation custom legally barred any minor under twenty-one from kingship"
           ],
           "answer": "Nine-year-old Henry faced adult Prince Louis while Westminster stood in French hands",
           "a": "Nine-year-old Henry faced adult Prince Louis while Westminster stood in French hands",
@@ -16319,9 +16319,9 @@ window.unitData = {
           "q": "How did eighteen months of civil war affect the wider condition of England by October 1216?",
           "options": [
             "Civil war scorched harvests and halted law courts in rebel shires",
-            "Everyone grew richer rapidly",
-            "Trade ships doubled cleanly",
-            "Domesday tax ended"
+            "Rural harvests thrived steadily while sheriffs lowered village rents",
+            "Channel wool shipping doubled swiftly under French naval protection",
+            "Peaceful travelling justices heard twice as many county shire suits"
           ],
           "answer": "Civil war scorched harvests and halted law courts in rebel shires",
           "a": "Civil war scorched harvests and halted law courts in rebel shires",
@@ -16347,9 +16347,9 @@ window.unitData = {
           "q": "What mishap struck King John’s supply column near King’s Lynn on 11 October 1216?",
           "options": [
             "Baggage train carrying treasure and silver sank in rising quicksand tides",
-            "French submarines sank Dover ferries",
-            "Fire burned Winchester Abbey",
-            "Rebels stole his horse"
+            "French coastal war-galleys intercepted and burned his baggage ships offshore",
+            "Rebel raiders set fire to his chapel wagons resting outside Winchester Abbey",
+            "A flash flood swept away his entire escort crossing the River Trent bridge"
           ],
           "answer": "Baggage train carrying treasure and silver sank in rising quicksand tides",
           "a": "Baggage train carrying treasure and silver sank in rising quicksand tides",
@@ -16375,9 +16375,9 @@ window.unitData = {
           "q": "What fatal illness most historians agree killed King John in October 1216?",
           "options": [
             "Acute dysentery (worsened by exhaustion and fever)",
-            "Battlefield crossbow bolt",
-            "Smallpox in Acre",
-            "Shipwreck drowning"
+            "Crossbow bolt wound (festering outside Dover keep)",
+            "Pleurisy caught on ship (during Channel gales)",
+            "Severe fever and dropsy (following a siege injury)"
           ],
           "answer": "Acute dysentery (worsened by exhaustion and fever)",
           "a": "Acute dysentery (worsened by exhaustion and fever)",
@@ -16422,9 +16422,9 @@ window.unitData = {
           "q": "What makeshift object was placed on young Henry III’s head instead of England’s stolen or distant Crown?",
           "options": [
             "His mother Queen Isabella’s plain golden circlet",
-            "William Marshal’s iron helmet",
-            "A wooden cross",
-            "Philip II’s ring"
+            "William Marshal’s polished iron battle helmet",
+            "A gilded wooden cross taken from Gloucester",
+            "Archbishop Langton’s silver ceremonial mitre"
           ],
           "answer": "His mother Queen Isabella’s plain golden circlet",
           "a": "His mother Queen Isabella’s plain golden circlet",
@@ -16455,9 +16455,9 @@ window.unitData = {
           "q": "Why was Henry III swiftly made to renew feudal homage to Rome at Gloucester?",
           "options": [
             "Binding Catholic Europe behind the boy-king against Prince Louis",
-            "To flee immediately to Italy",
-            "To avoid paying William Marshal",
-            "To restore the 1208 Interdict"
+            "To gain papal permission to flee abroad toward southern Italy",
+            "To avoid paying William Marshal’s agreed Protector cash stipend",
+            "To restore Pope Innocent III’s harsh 1208 Interdict on London"
           ],
           "answer": "Binding Catholic Europe behind the boy-king against Prince Louis",
           "a": "Binding Catholic Europe behind the boy-king against Prince Louis",
@@ -16469,9 +16469,9 @@ window.unitData = {
           "q": "What official title did elderly veteran William Marshal accept in late October 1216?",
           "options": [
             "Rector or Protector of young Henry III",
-            "Archbishop of York",
-            "Duke of Normandy",
-            "Mayor of London"
+            "Archbishop of Canterbury and York",
+            "Hereditary Duke of Normandy",
+            "Chief Chancellor of the Exchequer"
           ],
           "answer": "Rector or Protector of young Henry III",
           "a": "Rector or Protector of young Henry III",
@@ -16483,9 +16483,9 @@ window.unitData = {
           "q": "Why did Marshal’s November 1216 Bristol reissue of Magna Carta mark a stroke of political genius?",
           "options": [
             "Reissuing Clause 39 protections in Henry III’s name while cutting Clause 61",
-            "It raised scutage tenfold",
-            "It gave Kent to France",
-            "It executed all 25 barons"
+            "It raised royal scutages sharply to fund an immediate invasion across Normandy",
+            "It offered Kent and Dover harbour permanently to France in return for quick peace",
+            "It condemned all twenty-five Clause 61 barons to exile without any peer trial"
           ],
           "answer": "Reissuing Clause 39 protections in Henry III’s name while cutting Clause 61",
           "a": "Reissuing Clause 39 protections in Henry III’s name while cutting Clause 61",
@@ -16497,9 +16497,9 @@ window.unitData = {
           "q": "Why was seventy-year-old William Marshal chosen as Protector of young Henry III?",
           "options": [
             "Respect from loyalists and rebels plus shrewd statesmanship",
-            "He was only twenty years old",
-            "He owned London’s royal treasury",
-            "He had never fought in France"
+            "He was a fiery young knight barely twenty-four years old",
+            "He controlled London’s royal mints and Tower of London vault",
+            "He had avoided taking any side inside France or England"
           ],
           "answer": "Respect from loyalists and rebels plus shrewd statesmanship",
           "a": "Respect from loyalists and rebels plus shrewd statesmanship",
@@ -16525,9 +16525,9 @@ window.unitData = {
           "q": "How did Papal Legate Guala turn loyalist resistance against Prince Louis into religious warfare?",
           "options": [
             "Turned the struggle into a papal crusade with white crusader crosses",
-            "Putting Worcester under Interdict",
-            "Excommunicating Henry III",
-            "Ordering Philip II to London"
+            "Placing loyalist Gloucester and Worcester under papal Interdict",
+            "Excommunicating young Henry III until all rebels surrendered",
+            "Commanding King Philip II to march personally onto London"
           ],
           "answer": "Turned the struggle into a papal crusade with white crusader crosses",
           "a": "Turned the struggle into a papal crusade with white crusader crosses",
@@ -16544,7 +16544,7 @@ window.unitData = {
           "q": "Why did the November 1216 Bristol Charter poison French support across England?",
           "options": [
             "Reissuing Clause 39 liberties under Henry III removed grievances while white crosses rallied loyalists",
-            "Marshal promised French knights English castles if Prince Louis sailed home from Kent",
+            "Marshal promised French knights English castles if Prince Louis sailed home from Kent harbour",
             "Disillusioned English nobles stayed loyal to Louis until Lincoln Castle surrendered in winter",
             "Bristol merchants banned papal crusaders from guarding eastern communications for William Marshal"
           ],

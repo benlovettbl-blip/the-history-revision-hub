@@ -1114,9 +1114,9 @@
           "question": "What major complaint did backcountry settlers make against eastern assemblies?",
           "options": [
             "Eastern assemblies taxed frontier farms without enough forts or courts",
-            "Too many royal palaces",
-            "Bans on farming grain",
-            "Forced sea service"
+            "Coastal merchants blocked interior towns from using Atlantic shipping lanes",
+            "Colonial governors forced Presbyterian farmers to join the Anglican Church",
+            "Lawmakers barred frontier families from selling wheat in port marketplaces"
           ],
           "answer": "Eastern assemblies taxed frontier farms without enough forts or courts",
           "explanation": "Frontier families paid taxes without receiving adequate protection or roads.",
@@ -1142,9 +1142,9 @@
           "question": "What was an indentured servant?",
           "options": [
             "Poor labourers competing alongside an enslaved workforce",
-            "A wealthy landowner",
-            "A royal customs inspector",
-            "A pirate captain"
+            "Free artisans leasing town workshops from wealthy coastal landlords",
+            "Contracted migrants who sold several years of work for passage",
+            "Enslaved craftsmen hired out by planters on neighbouring estates"
           ],
           "answer": "Poor labourers competing alongside an enslaved workforce",
           "explanation": "Contracts usually lasted four to seven years before modest freedom dues.",
@@ -1169,10 +1169,10 @@
           "stage": 4,
           "question": "Roughly how long did royal orders take to cross the Atlantic Ocean?",
           "options": [
-            "Three days",
+            "About two weeks",
             "Six weeks or more",
-            "Two hours",
-            "Two years"
+            "Under nine days",
+            "Close to a year"
           ],
           "answer": "Six weeks or more",
           "explanation": "Distance made tight daily control from London impractical.",
@@ -1198,9 +1198,9 @@
           "question": "Why could Virginia’s House of Burgesses pressure its royal governor?",
           "options": [
             "It controlled local taxes and paid the governor’s salary",
-            "It commanded the Royal Navy",
-            "It appointed the King",
-            "It owned all British banks"
+            "It elected replacement governors whenever royal instructions failed",
+            "It held power to veto bills passed by the British Parliament",
+            "It commanded colonial militia regiments sent to guard the sea"
           ],
           "answer": "It controlled local taxes and paid the governor’s salary",
           "explanation": "The power of the purse forced governors to negotiate.",
@@ -1212,9 +1212,9 @@
           "question": "Which Indigenous nations lived beyond the Appalachian barrier?",
           "options": [
             "Powerful Indigenous nations who traded furs with Britain and France",
-            "Aztec and Maya",
-            "Taino and Carib",
-            "Inca and Moche"
+            "The Aztec and Maya empires ruling stone cities across Central America",
+            "The Inca confederacy holding mountain fortresses throughout the Andes",
+            "The Taino and Carib communities settled on islands of the Caribbean"
           ],
           "answer": "Powerful Indigenous nations who traded furs with Britain and France",
           "explanation": "Powerful nations controlled inland trade and hunting grounds.",
@@ -1226,9 +1226,9 @@
           "question": "Which statement best describes British America in 1741?",
           "options": [
             "Prosperous British subjects still divided by geography, faith, and class",
-            "Already united as one independent country",
-            "Completely emptied of Indigenous peoples",
-            "Ruled tightly by armies from London"
+            "A single unified colony governed directly by one continental parliament",
+            "Sparsely settled frontier outposts producing almost no export revenues",
+            "Thirteen strictly Catholic provinces ruled by appointed Spanish viceroys"
           ],
           "answer": "Prosperous British subjects still divided by geography, faith, and class",
           "explanation": "Colonists remained British subjects divided by regional interests.",
@@ -2099,9 +2099,9 @@
           "question": "Which cash crop formed the backbone of Virginia’s trade with Britain?",
           "options": [
             "Tobacco",
-            "Tea",
-            "Wheat",
-            "Coffee"
+            "Indigo",
+            "Cotton",
+            "Wheat"
           ],
           "answer": "Tobacco",
           "explanation": "Chesapeake plantations exported huge casks of tobacco to Britain.",
@@ -2113,9 +2113,9 @@
           "question": "What key goods did Northern colonies ship to the British West Indies?",
           "options": [
             "Fish, flour, and timber",
-            "Silk and porcelain",
-            "Silver gold and silver",
-            "Raw wool only"
+            "Sugar, rum, and molasses",
+            "Silk, spices, and china",
+            "Tobacco, pitch, and tar"
           ],
           "answer": "Fish, flour, and timber",
           "explanation": "New England and Middle Colonies supplied food and timber to sugar islands.",
@@ -2225,9 +2225,9 @@
           "question": "What did King George I’s Proclamation of September 1717 offer?",
           "options": [
             "A royal pardon for pirates who surrendered",
-            "Free land in Georgia",
-            "Lower taxes on molasses",
-            "A seat in Parliament"
+            "Tax exemptions for colonial merchants shipping goods",
+            "Plots of farmland for disbanded naval officers abroad",
+            "Cash bounties to privateers attacking Spanish vessels"
           ],
           "answer": "A royal pardon for pirates who surrendered",
           "explanation": "The pardon aimed to split pirate gangs cheaply.",
@@ -2253,9 +2253,9 @@
           "question": "How did the Piracy Act (1717) speed up trials?",
           "options": [
             "It allowed colonial courts to try pirates without shipping them to London",
-            "It banned all naval patrols",
-            "It gave pirates jury trials in Boston",
-            "It ended the death penalty"
+            "It required every accused captain to face a jury trial in Port Royal",
+            "It empowered local town councils to execute suspected smugglers quickly",
+            "It transferred all piracy offences to civilian courts run in Williamsburg"
           ],
           "answer": "It allowed colonial courts to try pirates without shipping them to London",
           "explanation": "Local vice-admiralty courts delivered fast verdicts and executions.",
@@ -2267,9 +2267,9 @@
           "question": "Why did London avoid using local colonial juries for pirate trials?",
           "options": [
             "Local juries refused to convict pirate neighbours",
-            "No colonists knew how to read",
-            "Juries only met once a century",
-            "Pirates owned the courtrooms"
+            "Colonial courts lacked magistrates trained in English statute law",
+            "Most port towns held jury sessions only once every five years",
+            "Merchants feared pirate allies would intimidate jurors into fleeing"
           ],
           "answer": "Local juries refused to convict pirate neighbours",
           "explanation": "Vice-admiralty judges answered directly to the Crown.",
@@ -2323,9 +2323,9 @@
           "question": "How did Spotswood fund the hunt against Blackbeard?",
           "options": [
             "Using his own money and a £100 bounty",
-            "Raising the Stamp Act tax",
-            "Borrowing from France",
-            "Selling Fort Detroit"
+            "Drawing funds from a colonial tobacco duty",
+            "Borrowing silver from merchants in Antigua",
+            "Requesting emergency grants from Parliament"
           ],
           "answer": "Using his own money and a £100 bounty",
           "explanation": "He acted independently rather than waiting for London orders.",
@@ -2337,9 +2337,9 @@
           "question": "How did authorities deter future piracy after trials?",
           "options": [
             "Public hangings and bodies displayed in iron chains",
-            "Sending pirates to college",
-            "Banning tobacco planting",
-            "Closing all harbours"
+            "Lifetime confinement aboard anchored prison hulks offshore",
+            "Heavy fines deducted directly from seized cargo profits",
+            "Forced labour clearing swamps across coastal Carolina"
           ],
           "answer": "Public hangings and bodies displayed in iron chains",
           "explanation": "Public harbour displays sent a sharp warning to sailors.",
@@ -2351,9 +2351,9 @@
           "question": "What economic benefit followed the suppression of piracy by the 1720s?",
           "options": [
             "Freight insurance dropped and tobacco convoys sailed safely",
-            "Immediate independence from Britain",
-            "The end of slavery in Virginia",
-            "Lower taxes on land"
+            "Parliament repealed duties on rum imported from French islands",
+            "Shipbuilding shifted permanently from New England ports to Bristol",
+            "Colonial assemblies gained authority to coin their own silver money"
           ],
           "answer": "Freight insurance dropped and tobacco convoys sailed safely",
           "explanation": "Safer shipping lanes lowered costs for merchants and planters.",
@@ -2365,9 +2365,9 @@
           "question": "Which lesson did the 1717 Piracy Act reinforce in London?",
           "options": [
             "Non-jury royal courts could enforce British control firmly",
-            "Colonies needed no laws at all",
-            "Only France could police the ocean",
-            "Piracy was unstoppable"
+            "Local elected assemblies could police Atlantic waters unaided",
+            "Naval patrols worked best when financed by private merchants",
+            "Amnesty offers alone prevented piracy from returning after war"
           ],
           "answer": "Non-jury royal courts could enforce British control firmly",
           "explanation": "Vice-admiralty courts later angered colonists again over smuggling.",
@@ -3233,9 +3233,9 @@
           "question": "What did British ships carry on the first leg of the Atlantic trade triangle?",
           "options": [
             "Cloth, iron goods, and firearms",
-            "Sugar and molasses",
-            "Tobacco hogsheads",
-            "Frozen fish"
+            "Molasses, raw sugar, and rum",
+            "Rice, indigo, and salt pork",
+            "Timber, pitch, and whale oil"
           ],
           "answer": "Cloth, iron goods, and firearms",
           "explanation": "Manufactured goods left Bristol and Liverpool for West Africa.",
@@ -3247,9 +3247,9 @@
           "question": "What was the Middle Passage?",
           "options": [
             "Crammed captives below deck on the Middle Passage crossing",
-            "A road over the Appalachians",
-            "A pirate shortcut near Cuba",
-            "The journey of tobacco from Virginia to London"
+            "The inland wagon trail hauling furs from Ohio forts to Albany",
+            "The northern shipping lane carrying dried cod from Boston east",
+            "The coastal route moving rice barrels between Savannah and York"
           ],
           "answer": "Crammed captives below deck on the Middle Passage crossing",
           "explanation": "Around one in seven captives died during the Middle Passage.",
@@ -3275,9 +3275,9 @@
           "question": "Why did Chesapeake planters switch from indentured servants to enslaved Africans after 1700?",
           "options": [
             "Fewer English servants migrated and enslaved status was lifelong",
-            "Britain outlawed servants in 1699",
-            "Tobacco stopped needing workers",
-            "Servants could not speak English"
+            "Parliament imposed steep annual levies on estates employing white servants",
+            "English courts forbade landlords from granting freedom dues after contracts",
+            "Tobacco demanded far fewer seasonal hands than growing northern grain crops"
           ],
           "answer": "Fewer English servants migrated and enslaved status was lifelong",
           "explanation": "Rising English wages reduced servants while lifelong slavery raised planter profits.",
@@ -3303,9 +3303,9 @@
           "question": "Approximately what share of Virginia’s population was enslaved by 1740?",
           "options": [
             "Nearly 40%",
-            "5%",
-            "90%",
-            "2%"
+            "Around 10%",
+            "Roughly 65%",
+            "Almost 80%"
           ],
           "answer": "Nearly 40%",
           "explanation": "Enslaved people formed roughly two-fifths of Virginia by 1740.",
@@ -3317,9 +3317,9 @@
           "question": "Why did South Carolina planters target captives from West Africa’s “Rice Coast”?",
           "options": [
             "They possessed expert knowledge of tidal rice farming",
-            "They spoke Spanish",
-            "They refused to work indoors",
-            "They built warships"
+            "Their resistance to cold winters suited northern barley plots",
+            "Their familiarity with European shipping eased dockyard labour",
+            "Their skill with tobacco curing cut spoilage inside hogsheads"
           ],
           "answer": "They possessed expert knowledge of tidal rice farming",
           "explanation": "English settlers relied on stolen African agricultural expertise.",
@@ -3345,9 +3345,9 @@
           "question": "By 1720, how did the enslaved population compare to white settlers in South Carolina?",
           "options": [
             "Outnumbered whites nearly two to one",
-            "Less than 5% of residents",
-            "Exactly equal",
-            "Zero enslaved people lived there"
+            "Made up barely a tenth of inhabitants",
+            "Remained slightly fewer than Europeans",
+            "Matched free settlers in equal numbers"
           ],
           "answer": "Outnumbered whites nearly two to one",
           "explanation": "The black majority fuelled constant white panic over rebellion.",
@@ -3359,9 +3359,9 @@
           "question": "Why did Carolina planters deliberately buy captives from West African rice regions?",
           "options": [
             "Wet coastal swamps needed West African farming skills",
-            "Colonists freed workers every year",
-            "Britain banned births",
-            "Rice farms moved north"
+            "Dry upland fields required skilled dryland wheat ploughmen",
+            "Port towns needed experienced shipwrights to build sloops",
+            "Colonial laws allowed only captives from Senegambia inland"
           ],
           "answer": "Wet coastal swamps needed West African farming skills",
           "explanation": "Death rates exceeded birth rates in the deadly swamps.",
@@ -3373,9 +3373,9 @@
           "question": "How did colonial slave codes define the legal position of enslaved people?",
           "options": [
             "Enslaved Africans could not legally marry, own land, or read",
-            "As temporary paid employees",
-            "As voting citizens",
-            "As protected tenants"
+            "Enslaved workers held fixed seven-year contracts set by assemblies",
+            "Captives could petition county magistrates to secure free land deeds",
+            "Bonded labourers possessed full rights to testify before local juries"
           ],
           "answer": "Enslaved Africans could not legally marry, own land, or read",
           "explanation": "Chattel laws stripped legal family and property rights.",
@@ -3387,9 +3387,9 @@
           "question": "Which legal right was denied to enslaved people under colonial slave codes?",
           "options": [
             "Could not legally marry, own land, or testify against white people",
-            "Working in fields",
-            "Attending auctions",
-            "Being taxed"
+            "Required to pay annual head taxes directly to colonial county treasurers",
+            "Forbidden to labour in rice paddies or harvest tobacco alongside others",
+            "Barred from serving on parish vestries or voting for royal council seats"
           ],
           "answer": "Could not legally marry, own land, or testify against white people",
           "explanation": "Laws blocked literacy, legal marriage, and court testimony.",
@@ -3401,9 +3401,9 @@
           "question": "How did colonies catch fugitive enslaved people?",
           "options": [
             "Reward adverts, bloodhounds, and night white patrols",
-            "Sending letters to London courts",
-            "Freeing them at borders",
-            "Paying wages to stay"
+            "Offering full pardons to captives who returned peacefully",
+            "Deploying Royal Navy frigates along every navigable creek",
+            "Requiring parish ministers to read curfews before sermons"
           ],
           "answer": "Reward adverts, bloodhounds, and night white patrols",
           "explanation": "Every white resident was enlisted to police runaways.",
@@ -3415,9 +3415,9 @@
           "question": "What cruel punishment might a repeat fugitive face?",
           "options": [
             "Whipping, branding, or sale to West Indies sugar mills",
-            "A fine of one penny",
-            "A month in a town inn",
-            "Exile to Boston"
+            "Public humiliation in village stocks lasting one full Sunday",
+            "Temporary confiscation of personal tools and garden patches",
+            "Mandatory transfer to an indentured contract lasting ten years"
           ],
           "answer": "Whipping, branding, or sale to West Indies sugar mills",
           "explanation": "Terrifying punishments tried to deter escape attempts.",
@@ -3457,9 +3457,9 @@
           "question": "Why did James Oglethorpe initially ban slavery in Georgia in 1735?",
           "options": [
             "As a buffer against Spanish Florida and a fresh start for Britain’s poor",
-            "Spain had no ships",
-            "Florida lay north of Canada",
-            "Spain supported Oglethorpe’s ban"
+            "To turn Savannah into a wealthy base producing sugar for French merchants",
+            "To attract experienced plantation owners migrating south from South Carolina",
+            "To satisfy Spanish diplomats negotiating a permanent truce along the coast"
           ],
           "answer": "As a buffer against Spanish Florida and a fresh start for Britain’s poor",
           "explanation": "Georgia sat right beside hostile Spanish St. Augustine.",
@@ -3499,9 +3499,9 @@
           "question": "What happened to Georgia’s economy after 1751?",
           "options": [
             "Rice plantations using enslaved labour spread rapidly",
-            "Everyone returned to England",
-            "Georgia banned farming",
-            "It joined Spain"
+            "Small family farms replaced export crops with woollen textiles",
+            "Trustees barred commercial ports from exporting goods to London",
+            "Parliament leased coastal swamps directly to Spanish sugar firms"
           ],
           "answer": "Rice plantations using enslaved labour spread rapidly",
           "explanation": "Coastal Georgia quickly mirrored South Carolina’s plantation system.",
@@ -4365,9 +4365,9 @@
           "question": "Why did Spain promise freedom to enslaved runaways escaping to Florida?",
           "options": [
             "To weaken South Carolina by offering freedom and land",
-            "To end the Atlantic trade",
-            "To ally with British governors",
-            "To support Georgia’s trustees"
+            "To secure trading rights across the British sugar islands",
+            "To supply skilled crewmen for Atlantic treasure galleons",
+            "To fulfil treaty promises signed with Quaker peace agents"
           ],
           "answer": "To weaken South Carolina by offering freedom and land",
           "explanation": "Spain used sanctuary at Fort Mose to hurt rival British colonies.",
@@ -4379,9 +4379,9 @@
           "question": "What was Fort Mose (established 1738)?",
           "options": [
             "The first legal free Black town in North America",
-            "A British naval base in Boston",
-            "A Quaker prison",
-            "A Dutch fur trading post"
+            "A coastal customs house built by South Carolina planters",
+            "A frontier fur depot leased by French Quebec merchants",
+            "A garrison stockade guarding British timber near Albany"
           ],
           "answer": "The first legal free Black town in North America",
           "explanation": "Located north of St. Augustine, it housed free Black defenders.",
@@ -4407,9 +4407,9 @@
           "question": "When did the Stono Rebellion break out?",
           "options": [
             "September 1739",
-            "March 1741",
-            "July 1776",
-            "May 1718"
+            "November 1735",
+            "October 1744",
+            "August 1751"
           ],
           "answer": "September 1739",
           "explanation": "It began on Sunday morning, 9 September 1739.",
@@ -4421,9 +4421,9 @@
           "question": "Who led the initial group of roughly twenty enslaved fighters at Stono?",
           "options": [
             "Jemmy (also called Cato)",
-            "Crispus Attucks",
-            "Boston King",
-            "Pontiac"
+            "Menéndez (Fort Mose)",
+            "Boston King (exile)",
+            "Attucks (dockworker)"
           ],
           "answer": "Jemmy (also called Cato)",
           "explanation": "Jemmy was a literate Kongolese leader.",
@@ -4449,9 +4449,9 @@
           "question": "Which official raised the White colonial militia to stop Stono?",
           "options": [
             "Lieutenant Governor William Bull",
-            "Governor Spotswood",
-            "General Braddock",
-            "Judge Horsmanden"
+            "Governor Alexander Spotswood",
+            "Judge Daniel Horsmanden",
+            "General Edward Braddock"
           ],
           "answer": "Lieutenant Governor William Bull",
           "explanation": "Bull spotted the rebels by chance and alerted mounted militia.",
@@ -4463,9 +4463,9 @@
           "question": "Roughly how many enslaved rebels joined the Stono march?",
           "options": [
             "Eighty to one hundred",
-            "Two thousand",
-            "Five",
-            "Ten thousand"
+            "About twenty-five men",
+            "Around twelve fighters",
+            "Nearly five hundred"
           ],
           "answer": "Eighty to one hundred",
           "explanation": "Numbers grew rapidly along the road toward Georgia and Florida.",
@@ -4477,9 +4477,9 @@
           "question": "Which law did South Carolina pass directly after Stono in 1740?",
           "options": [
             "The Negro Act (1740)",
-            "The Sugar Act",
-            "The Piracy Act",
-            "The Proclamation Act"
+            "The Piracy Act (1717)",
+            "The Molasses Act (1733)",
+            "The Sugar Act (1764)"
           ],
           "answer": "The Negro Act (1740)",
           "explanation": "The Act remained the core model of slave codes for over a century.",
@@ -4491,9 +4491,9 @@
           "question": "Which items or activities did the Negro Act (1740) ban for enslaved people?",
           "options": [
             "Drums, learning to read, growing food, and large groups",
-            "Working in rice fields",
-            "Attending church",
-            "Wearing coarse cloth"
+            "Harvesting timber, tending cattle, clearing swamps, and hauling grain",
+            "Attending parish worship, speaking English, and working on weekdays",
+            "Repairing fishing boats, baking bread, and weaving coarse wool cloth"
           ],
           "answer": "Drums, learning to read, growing food, and large groups",
           "explanation": "Each rule aimed to prevent communication and rebellion.",
@@ -4505,9 +4505,9 @@
           "question": "Why did South Carolina add a ten-year duty on new African imports in 1740?",
           "options": [
             "To slow the growing black majority after Stono",
-            "To abolish slavery permanently",
-            "To anger Georgia",
-            "To fund the Great Awakening"
+            "To finance new royal roads across northern colonies",
+            "To abolish plantation slavery within one generation",
+            "To compensate Spanish officials for lost shipping"
           ],
           "answer": "To slow the growing black majority after Stono",
           "explanation": "Planters feared recently arrived Africans with military skills.",
@@ -4519,9 +4519,9 @@
           "question": "What triggered panic in New York City in March 1741?",
           "options": [
             "Ten suspicious fires including Fort George after a harsh winter",
-            "A pirate attack by Blackbeard",
-            "A French invasion of Manhattan",
-            "The Stamp Act"
+            "Rumours that Spanish warships planned to bombard the East River docks",
+            "A sudden dockworkers strike halting timber and grain exports overseas",
+            "Violent protests opposing newly enacted customs duties on foreign rum"
           ],
           "answer": "Ten suspicious fires including Fort George after a harsh winter",
           "explanation": "Combined with a burglary at Hughson’s tavern, fires sparked terror.",
@@ -4533,9 +4533,9 @@
           "question": "Roughly what share of New York City’s population was enslaved in 1741?",
           "options": [
             "Nearly one-fifth",
-            "Zero",
-            "Nine-tenths",
-            "One per cent"
+            "About one-half",
+            "Roughly one-tenth",
+            "Less than 3%"
           ],
           "answer": "Nearly one-fifth",
           "explanation": "Slavery operated in northern docks and homes too.",
@@ -4547,9 +4547,9 @@
           "question": "Who was Mary Burton?",
           "options": [
             "A sixteen-year-old white indentured servant threatened with jail",
-            "The governor’s wife",
-            "A leader of the Stono march",
-            "A Quaker preacher"
+            "An outspoken Quaker preacher arrested for condemning colonial slave codes",
+            "A wealthy merchant widow who funded Fort George’s reconstruction costs",
+            "A runaway enslaved woman captured on the road leading toward Philadelphia"
           ],
           "answer": "A sixteen-year-old white indentured servant threatened with jail",
           "explanation": "She was offered freedom and £100 to name alleged conspirators.",
@@ -4575,9 +4575,9 @@
           "question": "Which judge ran the harsh 1741 conspiracy trials and printed their record?",
           "options": [
             "Judge Daniel Horsmanden",
-            "John Adams",
-            "Benjamin Franklin",
-            "James Otis"
+            "Attorney James Otis",
+            "Governor William Bull",
+            "Trustee James Oglethorpe"
           ],
           "answer": "Judge Daniel Horsmanden",
           "explanation": "Horsmanden published his Journal in 1744.",
@@ -4589,9 +4589,9 @@
           "question": "Why was John Ury executed in August 1741?",
           "options": [
             "Prosecutors arrested him as a suspected Spanish priest",
-            "He led the Stono march",
-            "He robbed a Boston bank",
-            "He sank the Whydah"
+            "Witnesses swore he had supplied powder for the Stono march",
+            "Magistrates convicted him of smuggling French sugar into port",
+            "Jurors blamed him for plotting with pirates near Long Island"
           ],
           "answer": "Prosecutors arrested him as a suspected Spanish priest",
           "explanation": "Anti-Catholic wartime hysteria swept him into the conspiracy trials.",
@@ -4603,9 +4603,9 @@
           "question": "How many people were executed during the New York Conspiracy trials?",
           "options": [
             "Thirty Black men and four whites were executed",
-            "3",
-            "300",
-            "None"
+            "Eighteen free sailors and nine merchants were hanged",
+            "Forty indentured servants and two soldiers were exiled",
+            "Twelve enslaved women and six magistrates were imprisoned"
           ],
           "answer": "Thirty Black men and four whites were executed",
           "explanation": "Thirteen enslaved men were burned at the stake; around 70 were banished.",
@@ -4631,9 +4631,9 @@
           "question": "What common truth did Stono and New York expose?",
           "options": [
             "Colonial wealth depended on nervous surveillance and harsh terror",
-            "Only southern colonies used enslaved labour",
-            "Enslaved people never resisted",
-            "Spanish Florida ended slavery"
+            "Enslaved resistance occurred strictly on isolated southern rice estates",
+            "Colonial courts routinely acquitted suspects accused without written proof",
+            "Urban enslaved communities outnumbered free townsfolk in northern ports"
           ],
           "answer": "Colonial wealth depended on nervous surveillance and harsh terror",
           "explanation": "Surveillance and terror held the entire colonial labour system together.",
@@ -5506,9 +5506,9 @@
           "question": "What did the Navigation Acts require?",
           "options": [
             "Prized exports onto British ships bound for British ports",
-            "Colonies could only trade with Spain",
-            "Zero taxes on foreign goods",
-            "Free land in Canada"
+            "All colonial goods carried freely aboard Dutch or French vessels",
+            "New England merchants paying import taxes only to local towns",
+            "Virginia planters selling tobacco directly to merchants in Spain"
           ],
           "answer": "Prized exports onto British ships bound for British ports",
           "explanation": "The Acts tried to keep profits inside the British Empire.",
@@ -5576,9 +5576,9 @@
           "question": "Which group lobbied Parliament for the Molasses Act?",
           "options": [
             "British West Indies sugar planters",
-            "New England rum distillers",
-            "Scots-Irish farmers",
-            "Cherokee diplomats"
+            "New England rum distillers and merchants",
+            "Virginia and Maryland tobacco exporters",
+            "Pennsylvania backcountry wheat farmers"
           ],
           "answer": "British West Indies sugar planters",
           "explanation": "British planters wanted to block cheaper French island sugar.",
@@ -5590,9 +5590,9 @@
           "question": "How did New England merchants mainly respond to the Molasses Act?",
           "options": [
             "Smuggling cheap French sugar to stay competitive",
-            "Closing every distillery",
-            "Declaring independence immediately",
-            "Joining Spain"
+            "Shutting down rum distilleries across coastal ports",
+            "Paying full sixpence duties faithfully every quarter",
+            "Switching entirely from sugar trade to timber sales"
           ],
           "answer": "Smuggling cheap French sugar to stay competitive",
           "explanation": "Smuggling became accepted daily practice.",
@@ -5604,9 +5604,9 @@
           "question": "Why did colonial customs collectors frequently take bribes?",
           "options": [
             "Modest pay far from London’s eyes",
-            "Fear of Blackbeard",
-            "Parliament told them to",
-            "They hated Britain"
+            "Governors ordered them to waive fees",
+            "Smugglers ran most county elections",
+            "Local guilds paid their dock wages"
           ],
           "answer": "Modest pay far from London’s eyes",
           "explanation": "Absentee collectors left poorly paid deputies on the docks.",
@@ -5618,9 +5618,9 @@
           "question": "What problem did honest customs officers face in colonial courts?",
           "options": [
             "Local colonial juries sided with merchants",
-            "No courthouses existed",
-            "Smugglers ran Parliament",
-            "The King pardoned everyone"
+            "Royal Admiralty judges ruled against port seizures",
+            "Port towns refused to build public courtrooms",
+            "Merchant guilds appointed the provincial attorneys"
           ],
           "answer": "Local colonial juries sided with merchants",
           "explanation": "Shared community interests shielded smugglers.",
@@ -5646,9 +5646,9 @@
           "question": "What was an “absentee” customs collector?",
           "options": [
             "Officials stayed in Britain and sent cheap deputies",
-            "A sailor lost at sea",
-            "A pirate pardon agent",
-            "A governor of Georgia"
+            "A naval captain who patrolled Caribbean shipping routes",
+            "A merchant hired to estimate cargo values on docks",
+            "A magistrate travelling between backcountry frontier towns"
           ],
           "answer": "Officials stayed in Britain and sent cheap deputies",
           "explanation": "Absenteeism crippled honest enforcement.",
@@ -5660,9 +5660,9 @@
           "question": "Which two exports drove Britain’s inland trade with Indigenous nations?",
           "options": [
             "Beaver pelts and deerskins",
-            "Silk and cotton",
-            "Coffee and tea",
-            "Iron and coal"
+            "Indigo dyes and raw sugar",
+            "Whale oil and dried codfish",
+            "Pine resin and milled flour"
           ],
           "answer": "Beaver pelts and deerskins",
           "explanation": "Northern hats used beaver pelts; southern trade shipped deerskins.",
@@ -5688,9 +5688,9 @@
           "question": "What illegal tactic did some dishonest British traders use inland?",
           "options": [
             "Using cheap rum to cheat Indigenous hunters",
-            "Giving away free land",
-            "Burning British ships",
-            "Closing Albany"
+            "Forcing hunters to accept stamped paper notes",
+            "Selling seized French muskets along the coast",
+            "Seizing fur depots guarded by royal garrisons"
           ],
           "answer": "Using cheap rum to cheat Indigenous hunters",
           "explanation": "Rum abuses damaged British trust on the frontier.",
@@ -5716,9 +5716,9 @@
           "question": "What was the Haudenosaunee also called by colonists?",
           "options": [
             "The Iroquois Confederacy",
-            "The Paxton Boys",
-            "The Old Lights",
-            "The Loyalists"
+            "The Cherokee Nation",
+            "The Algonquin League",
+            "The Catawba Alliance"
           ],
           "answer": "The Iroquois Confederacy",
           "explanation": "They controlled key trade routes across New York.",
@@ -5730,9 +5730,9 @@
           "question": "How did Haudenosaunee and Cherokee diplomats protect their independence?",
           "options": [
             "Traded furs where guns, blankets, and respect stayed highest",
-            "Refusing all European goods",
-            "Signing away all land in 1713",
-            "Moving to Europe"
+            "Ceding all Ohio hunting grounds to Britain in exchange for salt",
+            "Refusing every European metal tool, blanket, and flintlock trade",
+            "Signing permanent military alliances strictly with French forts"
           ],
           "answer": "Traded furs where guns, blankets, and respect stayed highest",
           "explanation": "Competition let Indigenous nations demand better prices and respect.",
@@ -5744,9 +5744,9 @@
           "question": "Which two Indigenous powers played Britain against France in the fur trade?",
           "options": [
             "The Haudenosaunee and the Cherokee",
-            "Britain never fought France",
-            "Smuggling stopped in 1740",
-            "All assemblies closed in 1733"
+            "The Pequot and the Narragansett",
+            "The Powhatan and the Wampanoag",
+            "The Huron and the Abenaki League"
           ],
           "answer": "The Haudenosaunee and the Cherokee",
           "explanation": "Sudden enforcement in 1764 felt like tyranny.",
@@ -5758,9 +5758,9 @@
           "question": "What decided where Haudenosaunee and Cherokee diplomats traded furs?",
           "options": [
             "Where guns, blankets, and respect stayed highest",
-            "Total obedience in every port",
-            "Colonies had banned British ships",
-            "France controlled Boston"
+            "Whichever European monarch offered land deeds inland",
+            "Annual quotas fixed by royal governors in Charleston",
+            "Orders issued by assemblies meeting in Philadelphia"
           ],
           "answer": "Where guns, blankets, and respect stayed highest",
           "explanation": "Cracks in empire were already visible before mid-century wars.",
@@ -6618,9 +6618,9 @@
           "question": "Which official church dominated New England before the Great Awakening?",
           "options": [
             "Congregationalist",
-            "Catholic",
-            "Quaker",
-            "Methodist"
+            "Presbyterianism",
+            "Church of England",
+            "Roman Catholicism"
           ],
           "answer": "Congregationalist",
           "explanation": "Congregationalist ministers held deep local influence in New England.",
@@ -6646,9 +6646,9 @@
           "question": "Why did backcountry settlers feel alienated from older coastal churches?",
           "options": [
             "Long travel and stiff, formal written sermons",
-            "Colonies banned church buildings",
-            "Preachers only spoke French",
-            "Services happened at midnight"
+            "Local assemblies banned congregations west of towns",
+            "Established parishes required worship in Latin only",
+            "Older churches charged heavy fines for owning Bibles"
           ],
           "answer": "Long travel and stiff, formal written sermons",
           "explanation": "Frontier families hungered for plain, emotional preaching.",
@@ -6674,9 +6674,9 @@
           "question": "What was Jonathan Edwards’s most famous 1741 sermon?",
           "options": [
             "Sinners in the Hands of an Angry God",
-            "Common Sense",
-            "Poor Richard’s Almanack",
-            "The Rights of Man"
+            "Letters from a Farmer in Pennsylvania",
+            "The Crisis of the Atlantic Empires",
+            "A Modest Defence of Colonial Liberty"
           ],
           "answer": "Sinners in the Hands of an Angry God",
           "explanation": "It urged listeners to seek immediate personal repentance.",
@@ -6688,9 +6688,9 @@
           "question": "What personal experience did Edwards insist mattered more than family wealth?",
           "options": [
             "A heartfelt personal “new birth”",
-            "Buying expensive pews",
-            "Owning tobacco land",
-            "Moving to London"
+            "Formal ordination at an English university",
+            "Strict attendance at weekday Latin lectures",
+            "Public donations for stone parish churches"
           ],
           "answer": "A heartfelt personal “new birth”",
           "explanation": "Salvation was offered personally, not through social status.",
@@ -6730,9 +6730,9 @@
           "question": "What other name did the specification give to revivalist preachers?",
           "options": [
             "Travelling preachers",
-            "Loyalists",
-            "Malcontents",
-            "Privateers"
+            "Parish circuit judges",
+            "Colonial lay deputies",
+            "Frontier tax wardens"
           ],
           "answer": "Travelling preachers",
           "explanation": "Itinerant preachers crossed parish and colony borders freely.",
@@ -6800,9 +6800,9 @@
           "question": "Which new colleges were founded by New Lights to train ministers?",
           "options": [
             "Princeton, Brown, Rutgers, and Dartmouth",
-            "Oxford and Cambridge",
-            "London and Bristol",
-            "Paris and Madrid"
+            "Oxford, Cambridge, Edinburgh, and Glasgow",
+            "Harvard, Yale, William & Mary, and King’s",
+            "Trinity, Leiden, Uppsala, and Heidelberg"
           ],
           "answer": "Princeton, Brown, Rutgers, and Dartmouth",
           "explanation": "Revivalism dramatically expanded colonial higher education.",
@@ -6814,9 +6814,9 @@
           "question": "What did Old Lights accuse travelling preachers of causing?",
           "options": [
             "Stirring hysteria, ruining church order, and stealing collections",
-            "Lower tobacco taxes",
-            "Piracy in Boston",
-            "War with Spain"
+            "Encouraging smuggling schemes that deprived local ports of customs fees",
+            "Pressuring backcountry farmers to refuse militia service during raids",
+            "Secretly negotiating treaties with Catholic missionaries from Quebec"
           ],
           "answer": "Stirring hysteria, ruining church order, and stealing collections",
           "explanation": "Established ministers feared losing authority and tithes.",
@@ -6828,9 +6828,9 @@
           "question": "What old social habit did the Great Awakening quietly weaken?",
           "options": [
             "Blind deference to elites and ministers",
-            "Farming grain",
-            "Building ships",
-            "Reading newspapers"
+            "Trading grain across colonial borders",
+            "Sending sons to study law in London",
+            "Reading weekly newspapers in taverns"
           ],
           "answer": "Blind deference to elites and ministers",
           "explanation": "Ordinary people began deciding truth for themselves.",
@@ -6842,9 +6842,9 @@
           "question": "Why was the Great Awakening British America’s first shared cultural movement?",
           "options": [
             "Colonists from Georgia to Maine followed the same preacher simultaneously",
-            "Parliament ordered everyone to attend",
-            "Britain banned regional newspapers",
-            "All colonies merged into one"
+            "Parliament mandated identical prayer books across every colonial parish",
+            "Colonial governors formed a joint council to fund travelling ministers",
+            "New England colleges closed older churches throughout the southern towns"
           ],
           "answer": "Colonists from Georgia to Maine followed the same preacher simultaneously",
           "explanation": "Shared revival news stitched disparate colonies closer together.",
@@ -6856,9 +6856,9 @@
           "question": "How did revivals affect ordinary colonists’ views of distant church leaders?",
           "options": [
             "Weakened blind obedience to traditional elites",
-            "Supporting the Negro Act",
-            "Leaving America for London",
-            "Rejecting all religion"
+            "Increased loyalty to bishops appointed by London",
+            "Convinced assemblies to outlaw outdoor preaching",
+            "Encouraged settlers to reject Christian doctrine"
           ],
           "answer": "Weakened blind obedience to traditional elites",
           "explanation": "Poet Phillis Wheatley praised Whitefield’s message of spiritual equality.",
@@ -6870,9 +6870,9 @@
           "question": "How did Great Awakening preaching affect enslaved African listeners?",
           "options": [
             "Blended Christian faith with African song and spirit",
-            "He fought at Stono",
-            "He freed every enslaved person in Virginia",
-            "He banned all Black listeners"
+            "Persuaded planters to free enslaved labourers immediately",
+            "Barred Black worshippers from every outdoor revival meeting",
+            "Replaced African musical traditions with silent readings"
           ],
           "answer": "Blended Christian faith with African song and spirit",
           "explanation": "Whitefield sought plantation income to fund his Bethesda orphanage.",
@@ -6884,9 +6884,9 @@
           "question": "How did the 1740s revivals link later to the 1760s political crisis?",
           "options": [
             "Questioning church authority made questioning British rule easier",
-            "It made colonists love British taxes",
-            "It ended colonial assemblies",
-            "It prevented war with France"
+            "Preachers urged congregations to accept Parliament’s tax powers loyally",
+            "Revivals persuaded northern merchants to end boycotts of British goods",
+            "Churches helped royal governors dissolve rebellious town assemblies"
           ],
           "answer": "Questioning church authority made questioning British rule easier",
           "explanation": "Habits of independent judgement carried from pews into politics.",
@@ -7739,9 +7739,9 @@
           "question": "What did the Enlightenment encourage people to trust above blind superstition?",
           "options": [
             "Reason, science, and experiment",
-            "Royal decrees alone",
-            "Fear of witches",
-            "Ancient myths"
+            "Hereditary rank and noble blood",
+            "Ancient custom and church decree",
+            "Magic charms and village omens"
           ],
           "answer": "Reason, science, and experiment",
           "explanation": "Thinkers tested ideas through observation and logical proof.",
@@ -7767,9 +7767,9 @@
           "question": "What did Locke say citizens could do if rulers broke the social contract?",
           "options": [
             "Resist or replace the government",
-            "Accept higher taxes silently",
-            "Move to Florida",
-            "Close all schools"
+            "Submit quietly and await divine justice",
+            "Surrender colonial charters to the Crown",
+            "Request mediation from foreign monarchs"
           ],
           "answer": "Resist or replace the government",
           "explanation": "This idea later echoed inside the 1776 Declaration of Independence.",
@@ -7781,9 +7781,9 @@
           "question": "How many colonial newspapers operated in 1704 compared to 1763?",
           "options": [
             "One in 1704 vs. over twenty-five by 1763",
-            "Twenty-five in 1704 vs. one in 1763",
-            "Zero in both years",
-            "Five hundred in 1704"
+            "Twelve in 1704 vs. only three left by 1763",
+            "None in 1704 vs. roughly five across Boston",
+            "Forty in 1704 vs. almost twelve by 1763"
           ],
           "answer": "One in 1704 vs. over twenty-five by 1763",
           "explanation": "Rapid print growth connected debates across all thirteen colonies.",
@@ -7809,9 +7809,9 @@
           "question": "How did subscription public libraries help ordinary colonists?",
           "options": [
             "Shared subscription libraries made books affordable for readers",
-            "They gave free housing",
-            "They collected Stamp Act taxes",
-            "They trained pirate crews"
+            "Town councils offered free university degrees to every apprentice",
+            "Royal governors distributed pamphlets praising new customs taxes",
+            "London printers shipped free almanacs to backcountry homesteads"
           ],
           "answer": "Shared subscription libraries made books affordable for readers",
           "explanation": "Self-education spread well beyond wealthy elites.",
@@ -7837,9 +7837,9 @@
           "question": "In which city did Benjamin Franklin build his printing empire?",
           "options": [
             "Philadelphia",
+            "Williamsburg",
             "Charleston",
-            "Boston",
-            "Halifax"
+            "Boston"
           ],
           "answer": "Philadelphia",
           "explanation": "Franklin arrived in Philadelphia as a young runaway in 1723.",
@@ -7851,9 +7851,9 @@
           "question": "Which sharp newspaper did Benjamin Franklin edit and expand?",
           "options": [
             "Pennsylvania Gazette",
-            "London Times",
-            "Boston Herald",
-            "New York Sun"
+            "Boston News-Letter",
+            "Virginia Gazette",
+            "New York Mercury"
           ],
           "answer": "Pennsylvania Gazette",
           "explanation": "The Gazette printed essays, trade news, and Franklin’s cartoons.",
@@ -7865,9 +7865,9 @@
           "question": "Roughly how many copies did Poor Richard’s Almanack sell each year?",
           "options": [
             "Up to 10,000",
-            "50",
-            "500",
-            "200,000"
+            "About 1,500",
+            "Nearly 500",
+            "Over 75,000"
           ],
           "answer": "Up to 10,000",
           "explanation": "It spread self-help wisdom across colonial households.",
@@ -7879,9 +7879,9 @@
           "question": "What personal qualities did Franklin praise in Poor Richard’s Almanack?",
           "options": [
             "Hard work, thrift, and self-improvement",
-            "Aristocratic birth and luxury",
-            "Refusing to read",
-            "Ignoring neighbours"
+            "Noble lineage, courtly manners, and ease",
+            "Blind obedience, silence, and high status",
+            "Lavish spending, gambling, and royal favour"
           ],
           "answer": "Hard work, thrift, and self-improvement",
           "explanation": "It fostered a proud middling colonial identity.",
@@ -7893,9 +7893,9 @@
           "question": "What civic service did Franklin organise in Philadelphia in 1736?",
           "options": [
             "A volunteer fire company",
-            "A royal army",
-            "A pirate fleet",
-            "A slave market"
+            "A royal cavalry garrison",
+            "A customs inspection board",
+            "A harbour toll commission"
           ],
           "answer": "A volunteer fire company",
           "explanation": "The Union Fire Company protected wooden colonial houses.",
@@ -7921,9 +7921,9 @@
           "question": "What institution launched by Franklin in 1731 was America’s first lending library?",
           "options": [
             "Library Company of Philadelphia",
-            "British Museum",
-            "Library of Congress",
-            "Bodleian Library"
+            "Harvard College Reading Room",
+            "Boston Athenaeum Archives",
+            "American Philosophical Hall"
           ],
           "answer": "Library Company of Philadelphia",
           "explanation": "Members pooled forty shillings each to share books.",
@@ -7963,9 +7963,9 @@
           "question": "Why did Franklin refuse to patent his lightning rod and stove?",
           "options": [
             "He wanted useful inventions shared freely with humanity",
-            "Nobody would buy them",
-            "Britain banned patents",
-            "They did not work"
+            "English law prohibited colonists from registering inventions",
+            "Philadelphia printers refused to advertise household gadgets",
+            "Early tests proved the iron rod failed during rainstorms"
           ],
           "answer": "He wanted useful inventions shared freely with humanity",
           "explanation": "Franklin embodied public-spirited Enlightenment philanthropy.",
@@ -7991,9 +7991,9 @@
           "question": "Which famous 1752 experiment brought Benjamin Franklin worldwide scientific fame?",
           "options": [
             "His kite experiment proving lightning was electricity",
-            "Britain loved the plan",
-            "France invaded Boston first",
-            "Nobody could read"
+            "His mercury barometer forecasting Atlantic winter storms",
+            "His brass lens measuring distances between bright stars",
+            "His pendulum clock tracking longitude aboard ocean ships"
           ],
           "answer": "His kite experiment proving lightning was electricity",
           "explanation": "Colonies still distrusted giving power to a central American council.",
@@ -8004,15 +8004,15 @@
           "stage": 5,
           "question": "Who later used Enlightenment words to expose the hypocrisy of slavery in 1774?",
           "options": [
-            "Franklin’s 1754 Albany Plan urged colonial unity",
-            "George Grenville",
-            "Lord Dunmore",
-            "John Ury"
+            "Phillis Wheatley",
+            "Abigail Adams",
+            "Anne Bradstreet",
+            "Mercy Otis Warren"
           ],
-          "answer": "Franklin’s 1754 Albany Plan urged colonial unity",
+          "answer": "Phillis Wheatley",
           "explanation": "Her writings forced white patriots to confront slavery directly.",
           "q": "Who later used Enlightenment words to expose the hypocrisy of slavery in 1774?",
-          "a": "Franklin’s 1754 Albany Plan urged colonial unity"
+          "a": "Phillis Wheatley"
         }
       ],
       "exam_practice": {
@@ -8899,9 +8899,9 @@
           "question": "Why did New Englanders feel betrayed after the 1748 peace treaty?",
           "options": [
             "Britain returned Louisbourg to France for forts in India",
-            "Britain burned Boston",
-            "France kept New York",
-            "Taxes rose tenfold"
+            "London granted fishing rights off Boston directly to Spain",
+            "Parliament dissolved the Massachusetts Bay colonial assembly",
+            "Britain traded Fort Oswego to France for Caribbean sugar"
           ],
           "answer": "Britain returned Louisbourg to France for forts in India",
           "explanation": "Colonists felt their sacrifices counted for little in London.",
@@ -8941,9 +8941,9 @@
           "question": "What did France build across the Ohio River Valley after 1748?",
           "options": [
             "A chain of timber forts crowned by Fort Duquesne",
-            "Britain offered zero trade goods",
-            "France freed all slaves",
-            "Spain forced them"
+            "A coastal harbour protecting sugar ships near Cuba",
+            "A stone canal linking Albany directly to Lake Erie",
+            "A brick settlement housing refugees from Nova Scotia"
           ],
           "answer": "A chain of timber forts crowned by Fort Duquesne",
           "explanation": "British settlers posed a sharper threat to permanent land loss.",
@@ -8997,9 +8997,9 @@
           "question": "Who led the disastrous 1755 British march toward Fort Duquesne?",
           "options": [
             "General Edward Braddock",
-            "General James Wolfe",
-            "William Pitt",
-            "Lord Cornwallis"
+            "Major-General Wolfe",
+            "General Thomas Gage",
+            "Lord Charles Cornwallis"
           ],
           "answer": "General Edward Braddock",
           "explanation": "Braddock ignored frontier tactics and rejected Indigenous allies.",
@@ -9025,9 +9025,9 @@
           "question": "How did Braddock’s defeat affect colonial opinions of British soldiers?",
           "options": [
             "Redcoats panicked in tight columns against forest ambushes",
-            "It convinced colonists never to fight",
-            "It ended colonial assemblies",
-            "It made Boston praise London"
+            "Settlers admired regular troops as unbeatable inside woods",
+            "Assemblies voted eagerly to send extra silver coins abroad",
+            "Militia leaders agreed to disband their own local companies"
           ],
           "answer": "Redcoats panicked in tight columns against forest ambushes",
           "explanation": "Washington criticised redcoats for firing blindly in panic.",
@@ -9039,9 +9039,9 @@
           "question": "Why were colonial forts badly supplied between 1755 and 1757?",
           "options": [
             "Assemblies argued over paying for troops and supplies",
-            "There was zero timber",
-            "Ships sank at Charleston",
-            "Pirates blocked every lake"
+            "Backcountry farmers refused to harvest wheat for garrisons",
+            "French corsairs blockaded every wagon trail across Virginia",
+            "Parliament forbade provincial depots from storing gunpowder"
           ],
           "answer": "Assemblies argued over paying for troops and supplies",
           "explanation": "Disunity crippled Britain’s early war effort.",
@@ -9067,9 +9067,9 @@
           "question": "What happened after the surrender of Fort William Henry?",
           "options": [
             "France’s Indigenous allies attacked retreating prisoners",
-            "France immediately surrendered Canada",
-            "Britain built Louisbourg",
-            "Washington resigned forever"
+            "British ships sailed up the Hudson and burned Montreal",
+            "French troops withdrew immediately north past Quebec City",
+            "Colonial militia recaptured the fort before dusk settled"
           ],
           "answer": "France’s Indigenous allies attacked retreating prisoners",
           "explanation": "Over a hundred died, fuelling bitter frontier propaganda.",
@@ -9081,9 +9081,9 @@
           "question": "Why did colonial assemblies struggle during 1755–57?",
           "options": [
             "Assemblies argued bitterly over paying for troops",
-            "Stamp Act Skull",
-            "Bloody Massacre",
-            "Common Sense"
+            "Royal governors closed courts to halt debt collection",
+            "Merchants stockpiled tea to protest port duties early",
+            "Ministers stopped sermons across backcountry parishes"
           ],
           "answer": "Assemblies argued bitterly over paying for troops",
           "explanation": "Colonies refused to unite under the Albany Plan.",
@@ -9095,9 +9095,9 @@
           "question": "What left frontier towns terrified during 1755–57?",
           "options": [
             "Frequent raids after British generals lost key forts",
-            "Puritan merchants",
-            "Georgia Malcontents",
-            "Loyalist refugees"
+            "Sudden slave uprisings sweeping inland across Maine",
+            "Spanish naval bombardments hitting Chesapeake ports",
+            "Pirates seizing supply barges along the Ohio River"
           ],
           "answer": "Frequent raids after British generals lost key forts",
           "explanation": "Indigenous nations fought to defend their own sovereignty.",
@@ -9109,9 +9109,9 @@
           "question": "What happened to Fort William Henry in August 1757?",
           "options": [
             "Britain surrendered Fort William Henry in August 1757",
-            "Redcoats refused muskets",
-            "French troops wore bright white plates",
-            "Horses could not walk inland"
+            "Virginia rangers captured it following a brief siege",
+            "Spanish gunboats shelled the ramparts from Lake George",
+            "Colonial troops abandoned the fort before summer ended"
           ],
           "answer": "Britain surrendered Fort William Henry in August 1757",
           "explanation": "Forest ambush tactics devastated European drill.",
@@ -9123,9 +9123,9 @@
           "question": "Who sat on the brink of defeat by late 1757?",
           "options": [
             "Britain, facing colonial division and lost forts",
-            "Too many French towns in Virginia",
-            "Spain captured Boston",
-            "The Great Awakening ended farming"
+            "France, having lost Quebec and Fort Duquesne early",
+            "Spain, struggling to hold Florida against pirates",
+            "Prussia, driven completely out of North America"
           ],
           "answer": "Britain, facing colonial division and lost forts",
           "explanation": "Britain urgently needed a total change of leadership.",
@@ -9137,9 +9137,9 @@
           "question": "What did Britain need by late 1757 to avoid losing North America?",
           "options": [
             "Bold new leadership from London",
-            "Blackbeard’s blockade",
-            "The Sugar Act",
-            "The Boston Tea Party"
+            "Fresh peace deals signed in Madrid",
+            "New sugar duties raised in Jamaica",
+            "Larger customs courts set in Halifax"
           ],
           "answer": "Bold new leadership from London",
           "explanation": "Pitt transformed the war into a decisive British victory.",
@@ -10021,9 +10021,9 @@
           "question": "What role did the Royal Navy play in Pitt’s 1758 plan?",
           "options": [
             "Blockading French ports to starve New France of troops and supplies",
-            "Sailing away to Spain",
-            "Capturing Boston",
-            "Transporting pirates"
+            "Convoying colonial tobacco fleets straight toward harbours in Lisbon",
+            "Guarding coastal plantations against raids launched from Spanish Cuba",
+            "Ferrying captured French colonists east to settlements in Bermuda"
           ],
           "answer": "Blockading French ports to starve New France of troops and supplies",
           "explanation": "Blockading France crippled French garrisons in Canada.",
@@ -10035,9 +10035,9 @@
           "question": "What did Britain promise in the October 1758 Treaty of Easton?",
           "options": [
             "To stop colonial settlements west of the Appalachians after the war",
-            "To give Canada to Spain",
-            "To abolish colonial trade",
-            "To arm the Paxton Boys"
+            "To transfer every Great Lakes fur post over to Cherokee diplomats",
+            "To abolish all royal customs taxes across coastal New England ports",
+            "To grant French Canadians voting seats inside Virginia’s assembly"
           ],
           "answer": "To stop colonial settlements west of the Appalachians after the war",
           "explanation": "Thirteen Indigenous nations stepped back from France after Easton.",
@@ -10091,9 +10091,9 @@
           "question": "Which French commander faced Major-General James Wolfe at Quebec?",
           "options": [
             "Montcalm, defending high-walled Quebec",
-            "Admiral de Grasse",
-            "Lafayette",
-            "Pontiac"
+            "Admiral de Grasse, sailing from Martinique",
+            "Bougainville, guarding forts on Lake Erie",
+            "Lafayette, directing coastal militia units"
           ],
           "answer": "Montcalm, defending high-walled Quebec",
           "explanation": "Both Wolfe and Montcalm died of wounds at Quebec.",
@@ -10105,9 +10105,9 @@
           "question": "Where did Wolfe’s army fight the decisive fifteen-minute battle outside Quebec?",
           "options": [
             "Plains of Abraham",
-            "Ohio Valley",
-            "Valley Forge",
-            "Bunker Hill"
+            "Monongahela River",
+            "Bunker Hill Ridge",
+            "Lake Champlain"
           ],
           "answer": "Plains of Abraham",
           "explanation": "British redcoats scaled cliffs overnight to surprise Montcalm.",
@@ -10119,9 +10119,9 @@
           "question": "How did British redcoats defeat Montcalm’s troops on the Plains of Abraham?",
           "options": [
             "Disciplined two-volley musket fire broke Montcalm’s line",
-            "Surprise cannon from Spain",
-            "Naval siege of Philadelphia",
-            "Pirate raids"
+            "Heavy siege mortars battered down the citadel walls overnight",
+            "Surprise cavalry charges struck the French camp before sunrise",
+            "Naval gunboats sailed upstream to shell the town marketplace"
           ],
           "answer": "Disciplined two-volley musket fire broke Montcalm’s line",
           "explanation": "Two thunderous volleys shattered French lines.",
@@ -10175,9 +10175,9 @@
           "question": "What vast territory did France cede to Britain in 1763?",
           "options": [
             "Canada and land east of the Mississippi River",
-            "Mexico and Peru",
-            "All of Spain",
-            "South Africa"
+            "All Spanish silver mines across northern Mexico",
+            "The entire coastline stretching down to Brazil",
+            "Every sugar island bordering the Spanish Main"
           ],
           "answer": "Canada and land east of the Mississippi River",
           "explanation": "Spain also traded Florida to Britain.",
@@ -10203,9 +10203,9 @@
           "question": "Roughly how much national debt did Britain face by 1763?",
           "options": [
             "About £130 million",
-            "£2 million",
-            "£50,000",
-            "Zero debt"
+            "Nearly £15 million",
+            "Around £45 million",
+            "Over £320 million"
           ],
           "answer": "About £130 million",
           "explanation": "Pitt’s borrowed wealth fuelled the tax crisis of 1764–65.",
@@ -10217,9 +10217,9 @@
           "question": "Why did France leaving North America weaken colonial loyalty to Britain?",
           "options": [
             "Colonists no longer needed redcoats to protect against French raids",
-            "Colonists hated Canada",
-            "France banned British ships",
-            "Spain conquered Boston"
+            "American merchants stopped exporting wheat and lumber to London ports",
+            "British ministers handed control of New York harbour to Spanish rule",
+            "Colonial assemblies lost their right to collect local property levies"
           ],
           "answer": "Colonists no longer needed redcoats to protect against French raids",
           "explanation": "Security dependence vanished overnight in 1763.",
@@ -10245,9 +10245,9 @@
           "question": "Which wartime British promise was quickly ignored by advancing settlers in 1763?",
           "options": [
             "Promising to stop colonial settlements west of the Appalachians",
-            "The Piracy Act",
-            "The Molasses Act",
-            "The Negro Act"
+            "Lowering customs rates imposed on imported foreign sugar and rum",
+            "Closing vice-admiralty courts stationed around Nova Scotia harbours",
+            "Freeing enslaved captives who volunteered to serve in local militias"
           ],
           "answer": "Promising to stop colonial settlements west of the Appalachians",
           "explanation": "Broken pledges fuelled Pontiac’s Rebellion.",
@@ -10259,9 +10259,9 @@
           "question": "What three problems hid inside Britain’s 1763 victory?",
           "options": [
             "Debt, confident colonies, and alarmed Indigenous nations",
-            "Britain lost Quebec immediately",
-            "France invaded Virginia",
-            "Slavery ended everywhere"
+            "Empty shipyards, falling grain harvests, and pirate fleets",
+            "French invasions, Spanish blockades, and weak naval power",
+            "Banned newspapers, closed churches, and halted trade ships"
           ],
           "answer": "Debt, confident colonies, and alarmed Indigenous nations",
           "explanation": "The roots of the American Revolution sprouted right inside triumph.",
@@ -11121,9 +11121,9 @@
           "question": "Why did General Jeffery Amherst stop giving gifts to Indigenous nations in 1761–63?",
           "options": [
             "To save money after the war, viewing allies as conquered subjects",
-            "He ran out of ships",
-            "France told him to",
-            "The Quaker Assembly forced him"
+            "Because French warships cut off Atlantic cargo convoys from Bristol",
+            "Because Pennsylvania’s Quaker elders forbade trading metal hatchets",
+            "Because Cherokee envoys refused to attend peace talks at Albany"
           ],
           "answer": "To save money after the war, viewing allies as conquered subjects",
           "explanation": "Ending gunpowder gifts caused hardship and deep insult.",
@@ -11149,9 +11149,9 @@
           "question": "What essential supply stopped flowing when Amherst cut diplomatic gifts?",
           "options": [
             "Traditional gifts of cloth, rum, and gunpowder",
-            "Tea from China",
-            "Tobacco from Virginia",
-            "Printed newspapers"
+            "Barrels of salted codfish and northern timber",
+            "Bales of imported tea and porcelain tableware",
+            "Sacks of Chesapeake tobacco and raw cotton"
           ],
           "answer": "Traditional gifts of cloth, rum, and gunpowder",
           "explanation": "Cutting powder threatened winter survival for hunting communities.",
@@ -11191,9 +11191,9 @@
           "question": "Which shocking tactic did General Amherst privately suggest at Fort Pitt?",
           "options": [
             "Spreading smallpox via infected blankets",
-            "Freeing enslaved people",
-            "Giving away Boston",
-            "Returning Louisbourg"
+            "Flooding valley farmlands by breaking dams",
+            "Poisoning river wells beside trade camps",
+            "Burning every northern fur storehouse shut"
           ],
           "answer": "Spreading smallpox via infected blankets",
           "explanation": "His letters reveal brutal contempt for Indigenous lives.",
@@ -11205,9 +11205,9 @@
           "question": "How many smaller British forts fell in weeks during Pontiac’s Rebellion?",
           "options": [
             "Eight of twelve smaller British forts",
-            "Killing every settler",
-            "Surrendering to France",
-            "Closing New York"
+            "All twenty forts across coastal Maine",
+            "Only two tiny outposts near Georgia",
+            "None fell despite months of siege"
           ],
           "answer": "Eight of twelve smaller British forts",
           "explanation": "Britain learned it could not police the West cheaply by force.",
@@ -11233,9 +11233,9 @@
           "question": "Which mountain range marked the 1763 Proclamation Line?",
           "options": [
             "Appalachian Mountains",
+            "Sierra Nevada Range",
             "Rocky Mountains",
-            "Andes",
-            "Alps"
+            "Cascade Mountains"
           ],
           "answer": "Appalachian Mountains",
           "explanation": "Settlement west of the ridge was banned temporarily.",
@@ -11247,9 +11247,9 @@
           "question": "Why did American colonists angrily oppose the Proclamation Act (1763)?",
           "options": [
             "Veterans and speculators felt cheated of western Ohio land they won",
-            "It raised tea prices",
-            "It abolished slavery",
-            "It forced them into Canada"
+            "Parliament outlawed exporting Chesapeake tobacco directly to Britain",
+            "London banned coastal towns from printing weekly political gazettes",
+            "Royal governors ordered settlers to surrender militia firearms inland"
           ],
           "answer": "Veterans and speculators felt cheated of western Ohio land they won",
           "explanation": "They expected open farms after defeating France.",
@@ -11275,9 +11275,9 @@
           "question": "Who were the Paxton Boys?",
           "options": [
             "Angry Scots-Irish Paxton Boys attacking Conestoga neighbours",
-            "Boston tea protesters",
-            "Virginia tobacco planters",
-            "British sailors"
+            "Wealthy Philadelphia Quakers funding coastal peace missions",
+            "Boston dockworkers dumping crates of taxed tea into harbour",
+            "Virginia planters petitioning London for western land deeds"
           ],
           "answer": "Angry Scots-Irish Paxton Boys attacking Conestoga neighbours",
           "explanation": "Mostly Scots-Irish settlers angered by frontier fear.",
@@ -11303,9 +11303,9 @@
           "question": "How many members of the Paxton Boys were ever convicted for the Lancaster killings?",
           "options": [
             "No attacker was ever convicted by colonial courts",
-            "All fifty",
-            "Twenty",
-            "Two"
+            "Twelve ringleaders were hanged in Philadelphia",
+            "Every suspect stood trial before a jury panel",
+            "Six officers paid steep fines to local courts"
           ],
           "answer": "No attacker was ever convicted by colonial courts",
           "explanation": "Colonial courts proved too weak and fearful to prosecute them.",
@@ -11331,9 +11331,9 @@
           "question": "Where did roughly 250 armed Paxton Boys march in February 1764?",
           "options": [
             "Philadelphia",
-            "Boston",
+            "Williamsburg",
             "Charleston",
-            "Quebec"
+            "Boston Town"
           ],
           "answer": "Philadelphia",
           "explanation": "Threatening Moravian Indigenous converts sheltered inside.",
@@ -11359,9 +11359,9 @@
           "question": "What major split did the Paxton pamphlet war expose?",
           "options": [
             "Deep anger between wealthy eastern elites and western settlers",
-            "War between Georgia and Florida",
-            "Dispute over piracy",
-            "Support for Spain"
+            "Sharp rivalry between Virginia planters and Canadian fur agents",
+            "Bitter disputes uniting merchants against Royal Navy admirals",
+            "Growing panic over Spanish warships raiding Carolina rivers"
           ],
           "answer": "Deep anger between wealthy eastern elites and western settlers",
           "explanation": "Under-representation fuelled lasting colonial divisions.",
@@ -11373,9 +11373,9 @@
           "question": "What did the 1764 march on Philadelphia reveal about Pennsylvania?",
           "options": [
             "Pennsylvania’s government could barely enforce the law",
-            "France offered to pay taxes",
-            "Virginia sent gold",
-            "Canada closed all trade"
+            "Coastal merchants funded frontier forts generously",
+            "Quaker elders commanded a large disciplined army",
+            "Royal governors jailed armed rioters swiftly"
           ],
           "answer": "Pennsylvania’s government could barely enforce the law",
           "explanation": "Britain decided colonists should pay for frontier defence.",
@@ -11387,9 +11387,9 @@
           "question": "Which lesson did the Paxton crisis teach about colonial government?",
           "options": [
             "Pennsylvania’s government could barely enforce the law",
-            "Quakers held a huge army",
-            "Colonial juries convicted every killer",
-            "Britain loved Pennsylvania"
+            "Frontier juries quickly punished vigilante murders",
+            "Backcountry militias obeyed Philadelphia unconditionally",
+            "Royal redcoats guarded every remote valley settlement"
           ],
           "answer": "Pennsylvania’s government could barely enforce the law",
           "explanation": "Weak government failed to protect innocent Indigenous lives.",
@@ -12251,9 +12251,9 @@
           "question": "Why did Britain feel urgent financial pressure after 1763?",
           "options": [
             "National debt doubled past £130 million",
-            "Piracy sank every ship",
-            "Spain seized Boston",
-            "Virginia stopped growing tobacco"
+            "Colonial piracy destroyed half the fleet",
+            "Bad harvests ruined exports from Jamaica",
+            "Spanish forces captured Boston Harbour"
           ],
           "answer": "National debt doubled past £130 million",
           "explanation": "British domestic taxpayers were already rioting at home.",
@@ -12265,9 +12265,9 @@
           "question": "How did British officers and colonial militia view each other by 1763?",
           "options": [
             "Officers scorned militia; colonists resented arrogant redcoats",
-            "Total lifelong affection",
-            "Militia had never fought",
-            "Colonies had zero assemblies"
+            "Soldiers respected local farmers as equals in every campaign",
+            "Militia leaders praised British discipline and generous wages",
+            "Both sides celebrated lasting friendship after French defeat"
           ],
           "answer": "Officers scorned militia; colonists resented arrogant redcoats",
           "explanation": "Wartime friction deepened postwar estrangement.",
@@ -12293,9 +12293,9 @@
           "question": "Why did keeping a peacetime standing army alarm American colonists?",
           "options": [
             "With France gone, colonists feared troops threatened their liberties",
-            "Troops farmed too much rice",
-            "Troops paid colonial debts",
-            "Britain barred them from forts"
+            "Residents feared soldiers would seize port warehouses for timber",
+            "Planters worried redcoats would lower export prices on rice crops",
+            "Merchants expected troops to abolish every colonial church parish"
           ],
           "answer": "With France gone, colonists feared troops threatened their liberties",
           "explanation": "British political tradition viewed standing armies with deep suspicion.",
@@ -12321,9 +12321,9 @@
           "question": "How did the 1764 Sugar Act change the 1733 Molasses Act duty?",
           "options": [
             "Cut from sixpence per gallon down to threepence",
-            "Raised it to 50 shillings",
-            "Abolished it completely",
-            "Made France pay it"
+            "Doubled the fee to twelvepence per hogshead",
+            "Replaced customs duties with a land poll tax",
+            "Removed every tax on foreign island sugar"
           ],
           "answer": "Cut from sixpence per gallon down to threepence",
           "explanation": "Grenville hoped lower duties would end smuggling—and raise money.",
@@ -12335,9 +12335,9 @@
           "question": "What new goal did the Sugar Act preamble boldly declare?",
           "options": [
             "Raising a revenue directly in America",
-            "Ending slavery in Virginia",
-            "Rebuilding Louisbourg",
-            "Freeing pirates"
+            "Funding naval bases along West Africa",
+            "Subsidising woollen mills near Leeds",
+            "Paying pensions to retired privateers"
           ],
           "answer": "Raising a revenue directly in America",
           "explanation": "Revenue taxes without consent horrified colonial assemblies.",
@@ -12363,9 +12363,9 @@
           "question": "Where did Britain set up the new vice-admiralty court for accused smugglers?",
           "options": [
             "Halifax, Nova Scotia",
-            "Boston Common",
-            "Williamsburg",
-            "Savannah"
+            "Charleston, Carolina",
+            "Newport, Rhode Island",
+            "Kingston, Jamaica"
           ],
           "answer": "Halifax, Nova Scotia",
           "explanation": "Hauling captains far from home stripped away friendly juries.",
@@ -12377,9 +12377,9 @@
           "question": "What financial perk did Halifax vice-admiralty judges receive?",
           "options": [
             "Five per cent of every seized ship and cargo",
-            "Zero pay",
-            "Free land in Florida",
-            "A seat in Congress"
+            "Half the value of every taxed tea shipment",
+            "Fixed annual bonuses paid by local towns",
+            "Free coastal farmland granted by the Crown"
           ],
           "answer": "Five per cent of every seized ship and cargo",
           "explanation": "Critics argued judges had a direct bribe-like motive to convict.",
@@ -12391,9 +12391,9 @@
           "question": "Which colonial group suffered sharpest pain from the Sugar Act enforcement?",
           "options": [
             "Boston merchants and rum distillers",
-            "Georgia trustees",
-            "Conestoga farmers",
-            "Spanish governors"
+            "Backcountry wheat growers inland",
+            "Georgia rice plantation trustees",
+            "French Quebec fur administrators"
           ],
           "answer": "Boston merchants and rum distillers",
           "explanation": "Tighter patrols crippled New England rum and shipping trades.",
@@ -12405,9 +12405,9 @@
           "question": "What British birthright did colonists say Halifax courts destroyed?",
           "options": [
             "No colonial jury sat inside the Halifax court",
-            "Free ship passage",
-            "Ownership of Canada",
-            "Building forts"
+            "The liberty to print untaxed paper currency",
+            "The guarantee of free passage to England",
+            "The privilege to vote inside Parliament"
           ],
           "answer": "No colonial jury sat inside the Halifax court",
           "explanation": "Non-jury royal courts felt despotic.",
@@ -12447,9 +12447,9 @@
           "question": "What economic protest tactic did Boston merchants launch in 1764?",
           "options": [
             "Boycotting British luxury imports",
-            "Sinking the Royal Navy",
-            "Invading Canada",
-            "Burning Philadelphia"
+            "Refusing to unload grain cargoes",
+            "Minting rival colonial silver coins",
+            "Destroying royal customs warehouses"
           ],
           "answer": "Boycotting British luxury imports",
           "explanation": "Women’s household spending made boycotts bite British profits.",
@@ -12461,9 +12461,9 @@
           "question": "How did Parliament initially view 1764 colonial complaints?",
           "options": [
             "Dismissed them as selfish complaints from smugglers",
-            "Immediately granted US independence",
-            "Apologised and cut all troops",
-            "Moved Parliament to Boston"
+            "Welcomed them as serious constitutional objections",
+            "Suspended all admiralty courts pending a review",
+            "Invited Boston delegates to debate inside Commons"
           ],
           "answer": "Dismissed them as selfish complaints from smugglers",
           "explanation": "Dismissing 1764 set up the explosive 1765 Stamp Act clash.",
@@ -12475,9 +12475,9 @@
           "question": "Which early boycott tactic did Boston merchants sign in 1764?",
           "options": [
             "Stopping luxury imports of British lace and gloves",
-            "Mercantilism",
-            "The Great Awakening",
-            "The slave codes"
+            "Refusing to export raw timber bound for Plymouth",
+            "Closing public taverns selling imported French wine",
+            "Withholding annual militia funds from local forts"
           ],
           "answer": "Stopping luxury imports of British lace and gloves",
           "explanation": "London moved firmly from light neglect to direct enforcement.",
@@ -12489,9 +12489,9 @@
           "question": "Which slogan summed up colonial resistance starting in 1764?",
           "options": [
             "No taxation without representation",
-            "Join, or Die",
-            "Liberty or Florida",
-            "Peace in Paris"
+            "Unite or perish on the frontier",
+            "Free trade across every ocean",
+            "Justice and peace for all kings"
           ],
           "answer": "No taxation without representation",
           "explanation": "Colonists demanded consent through elected assemblies.",
@@ -12503,9 +12503,9 @@
           "question": "Which slogan did lawyer James Otis publish against the 1764 Sugar Act?",
           "options": [
             "Taxation without representation is tyranny",
-            "Tobacco vanished from Virginia",
-            "France stopped buying wheat",
-            "Gold filled every pocket"
+            "Every loyal subject welcomes royal duties",
+            "Strong naval fleets ensure lasting wealth",
+            "Parliament governs trade without exception"
           ],
           "answer": "Taxation without representation is tyranny",
           "explanation": "Economic slowdown sharpened constitutional anger.",
@@ -13385,9 +13385,9 @@
           "question": "Why was the Stamp Act (1765) different from earlier colonial port duties?",
           "options": [
             "It was the first direct internal tax inside all 13 colonies",
-            "It only taxed Spain",
-            "It lowered paper prices",
-            "It was voted by colonists"
+            "It taxed only imported luxuries shipped straight from Holland",
+            "It required approval from every colonial town meeting first",
+            "It applied solely to legal deeds drafted by Virginia planters"
           ],
           "answer": "It was the first direct internal tax inside all 13 colonies",
           "explanation": "Newspapers, deeds, and playing cards all needed royal stamps.",
@@ -13399,9 +13399,9 @@
           "question": "In what currency did Stamp Act stamps have to be bought?",
           "options": [
             "Scarce silver coin",
-            "Paper IOUs",
-            "Tobacco leaves",
-            "French rum"
+            "Colonial paper",
+            "Tobacco receipts",
+            "Spanish copper"
           ],
           "answer": "Scarce silver coin",
           "explanation": "Silver was already short after the Currency Act.",
@@ -13441,9 +13441,9 @@
           "question": "How did Daughters of Liberty help defeat the Stamp Act and Townshend Duties?",
           "options": [
             "Weaving homespun cloth and boycotting British imports",
-            "Leading cavalry charges",
-            "Running Halifax courts",
-            "Printing royal stamps"
+            "Organising armed night raids on customs houses",
+            "Petitioning the French king to blockade Boston",
+            "Drafting legal writs inside county courthouses"
           ],
           "answer": "Weaving homespun cloth and boycotting British imports",
           "explanation": "Household boycotts slashed British factory profits.",
@@ -13455,9 +13455,9 @@
           "question": "What pushed Parliament to repeal the Stamp Act in March 1766?",
           "options": [
             "Boycotts squeezed British factories and intimidated stamp distributors",
-            "A French invasion",
-            "A treaty with Spain",
-            "Franklin buying all stamps"
+            "Spanish warships threatened to invade poorly defended southern harbours",
+            "Benjamin Franklin agreed to buy the entire first year of stamps himself",
+            "Royal governors warned that regular troops had joined Patriot militias"
           ],
           "answer": "Boycotts squeezed British factories and intimidated stamp distributors",
           "explanation": "British manufacturers begged Parliament to restore trade.",
@@ -13483,9 +13483,9 @@
           "question": "Which goods were taxed under the Townshend Duties of 1767?",
           "options": [
             "Tea, glass, lead, paint, and paper",
-            "Wheat and timber only",
-            "Tobacco exports",
-            "Beaver pelts"
+            "Wheat, oats, wool, and salt",
+            "Tobacco, indigo, and rice",
+            "Timber, fur pelts, and cod"
           ],
           "answer": "Tea, glass, lead, paint, and paper",
           "explanation": "Charles Townshend tried port taxes instead of internal stamps.",
@@ -13497,9 +13497,9 @@
           "question": "What hidden political aim lay behind the Townshend Duties?",
           "options": [
             "Paying royal governors’ salaries directly from port taxes",
-            "Closing Oxford University",
-            "Freeing Boston prisoners",
-            "Funding Fort Mose"
+            "Financing new naval shipyards along the Chesapeake coast",
+            "Compensating fur traders robbed during Pontiac’s rising",
+            "Building brick forts guarding the Proclamation frontier"
           ],
           "answer": "Paying royal governors’ salaries directly from port taxes",
           "explanation": "Colonists feared losing their vital power of the purse.",
@@ -13511,9 +13511,9 @@
           "question": "How did colonial non-importation agreements affect British exports to Boston and New York?",
           "options": [
             "Cut imports nearly in half",
-            "Doubled imports",
-            "Had zero effect",
-            "Ended tobacco forever"
+            "Doubled British sales",
+            "Caused almost no dip",
+            "Halted every shipment"
           ],
           "answer": "Cut imports nearly in half",
           "explanation": "Coordinated boycotts hit London’s wallet again.",
@@ -13539,9 +13539,9 @@
           "question": "Roughly how many British redcoats occupied Boston in 1768?",
           "options": [
             "Four thousand redcoats in a town of sixteen thousand",
-            "50 in a town of 100,000",
-            "50,000 in a town of 50,000",
-            "None"
+            "Five hundred soldiers among fifty thousand townsfolk",
+            "Twelve thousand troops occupying every single home",
+            "Two hundred guards stationed solely at the dockyard"
           ],
           "answer": "Four thousand redcoats in a town of sixteen thousand",
           "explanation": "One soldier for every four residents fuelled daily anger.",
@@ -13553,9 +13553,9 @@
           "question": "Why did Boston dockworkers clash with off-duty British soldiers?",
           "options": [
             "Off-duty soldiers competed for scarce spare-time jobs",
-            "Soldiers refused to buy rum",
-            "Dockworkers wanted higher taxes",
-            "Nobody worked in winter"
+            "Soldiers seized merchant vessels bound for the West Indies",
+            "Dockworkers refused to pay harbour tolls for coastal barges",
+            "Guards arrested town printers for publishing weekly papers"
           ],
           "answer": "Off-duty soldiers competed for scarce spare-time jobs",
           "explanation": "Economic competition sharpened street hostility.",
@@ -13637,9 +13637,9 @@
           "question": "How did Paul Revere’s famous engraving mislead viewers?",
           "options": [
             "Snowballs, ice chunks, and shells pelted cornered sentries",
-            "Showed Boston winning the war",
-            "Drew Washington in Boston",
-            "Placed French ships in harbour"
+            "It depicted armed French sailors firing from harbour ships",
+            "It portrayed George Washington leading the angry townsfolk",
+            "It showed British soldiers retreating harmlessly off King St"
           ],
           "answer": "Snowballs, ice chunks, and shells pelted cornered sentries",
           "explanation": "It was potent patriot propaganda, not a balanced photograph.",
@@ -13651,9 +13651,9 @@
           "question": "Why was the Boston Massacre so damaging to British rule?",
           "options": [
             "Propaganda spread across every colony, poisoning trust permanently",
-            "Parliament dissolved immediately",
-            "France declared war in 1770",
-            "Boston became capital of Canada"
+            "London disbanded Parliament and called emergency national polls",
+            "France immediately launched a naval blockade along New England",
+            "Royal troops abandoned Boston permanently before the year ended"
           ],
           "answer": "Propaganda spread across every colony, poisoning trust permanently",
           "explanation": "Even calm colonists now feared redcoat rule.",
@@ -14509,9 +14509,9 @@
           "question": "Why did patriots reject cheaper tea under the May 1773 Tea Act?",
           "options": [
             "It kept the tiny tea tax to prove Parliament’s right to tax them",
-            "It tasted sour",
-            "France supplied better tea",
-            "Tea was banned in Boston"
+            "It banned colonial merchants from selling coffee or cocoa drinks",
+            "It required ships to sail east via London before reaching port",
+            "It raised wholesale East India tea prices above smuggled cargo"
           ],
           "answer": "It kept the tiny tea tax to prove Parliament’s right to tax them",
           "explanation": "Accepting cheap taxed tea meant accepting Parliamentary taxation.",
@@ -14523,9 +14523,9 @@
           "question": "How many chests of East India tea were dumped at the Boston Tea Party?",
           "options": [
             "342 chests worth ~£10,000",
-            "12 chests worth £50",
-            "5,000 chests",
-            "None"
+            "45 chests worth £1,200",
+            "1,500 chests worth £40,000",
+            "90 chests worth £2,500"
           ],
           "answer": "342 chests worth ~£10,000",
           "explanation": "Protesters refused to steal even an ounce for themselves.",
@@ -14565,9 +14565,9 @@
           "question": "Which punishment struck Boston’s economy hardest under the Intolerable Acts?",
           "options": [
             "Closing Boston Harbour until tea was paid for",
-            "Banning tobacco",
-            "Burning New York",
-            "Ending slavery"
+            "Banning Massachusetts farms from harvesting wheat",
+            "Confiscating every printing press inside Boston",
+            "Forcing town merchants to trade solely with Cuba"
           ],
           "answer": "Closing Boston Harbour until tea was paid for",
           "explanation": "Thousands faced unemployment and hunger.",
@@ -14579,9 +14579,9 @@
           "question": "Why did the 1774 Quebec Act alarm Protestant colonists outside Boston?",
           "options": [
             "It expanded Catholic French Canada south into Ohio lands",
-            "It banned tea in Canada",
-            "It gave Boston to Spain",
-            "It freed pirates"
+            "It dissolved every elected assembly from Virginia to Maine",
+            "It placed heavy stamp duties on imported church hymnbooks",
+            "It handed Nova Scotia harbours over to Spanish control"
           ],
           "answer": "It expanded Catholic French Canada south into Ohio lands",
           "explanation": "Colonies saw it blocking western expansion and favouring Catholicism.",
@@ -14593,9 +14593,9 @@
           "question": "Which 1774 law extended Catholic French Canada into Ohio lands?",
           "options": [
             "The Quebec Act",
-            "Boston surrendered in two days",
-            "Virginia invaded Massachusetts",
-            "Georgia declared war on Boston"
+            "The Boston Port Act",
+            "The Quartering Act",
+            "The Currency Act"
           ],
           "answer": "The Quebec Act",
           "explanation": "Colonies feared losing their own elected charters next.",
@@ -14607,9 +14607,9 @@
           "question": "How many colonies attended the First Continental Congress (September 1774)?",
           "options": [
             "Twelve (all except Georgia)",
-            "Five",
-            "All thirteen",
-            "Two"
+            "Eleven (without Virginia or Georgia)",
+            "All thirteen (every colony arrived)",
+            "Nine (only northern delegates came)"
           ],
           "answer": "Twelve (all except Georgia)",
           "explanation": "Fifty-six delegates met in Carpenters’ Hall, Philadelphia.",
@@ -14621,9 +14621,9 @@
           "question": "What did the First Continental Congress agree to do?",
           "options": [
             "Demand repeal, launch colony-wide boycott, and drill militia",
-            "Declare instant independence",
-            "Pay for the dumped tea",
-            "Elect Washington President"
+            "Declare immediate independence and invite Spanish warships",
+            "Reimburse the East India Company for every dumped crate",
+            "Disband colonial militias and accept royal tax collectors"
           ],
           "answer": "Demand repeal, launch colony-wide boycott, and drill militia",
           "explanation": "Most still hoped for reconciliation inside the Empire.",
@@ -14634,15 +14634,15 @@
           "stage": 3,
           "question": "Which famous delegate declared “I am not a Virginian, but an American” in 1774?",
           "options": [
-            "Delegates formed the First Continental Congress in 1774",
-            "George Grenville",
-            "Lord North",
-            "Thomas Gage"
+            "Patrick Henry",
+            "John Dickinson",
+            "Samuel Adams",
+            "Joseph Galloway"
           ],
-          "answer": "Delegates formed the First Continental Congress in 1774",
+          "answer": "Patrick Henry",
           "explanation": "His phrase captured surging inter-colonial solidarity.",
           "q": "Which famous delegate declared “I am not a Virginian, but an American” in 1774?",
-          "a": "Delegates formed the First Continental Congress in 1774"
+          "a": "Patrick Henry"
         },
         {
           "stage": 4,
@@ -14690,29 +14690,29 @@
           "stage": 4,
           "question": "Who drew the famous 1775 eyewitness engraving of Lexington Green?",
           "options": [
-            "Shots on Lexington green sparked the Concord retreat",
-            "Benjamin West",
-            "Gilbert Stuart",
-            "John Trumbull"
+            "Amos Doolittle",
+            "Paul Revere",
+            "John Singleton Copley",
+            "Benjamin West"
           ],
-          "answer": "Shots on Lexington green sparked the Concord retreat",
+          "answer": "Amos Doolittle",
           "explanation": "Published swiftly from interviews in New Haven.",
           "q": "Who drew the famous 1775 eyewitness engraving of Lexington Green?",
-          "a": "Shots on Lexington green sparked the Concord retreat"
+          "a": "Amos Doolittle"
         },
         {
           "stage": 5,
           "question": "When did the Second Continental Congress first gather in Philadelphia?",
           "options": [
-            "Delegates reconvened in Philadelphia for the Second Congress",
+            "May 1775",
             "September 1774",
-            "October 1765",
-            "September 1783"
+            "December 1773",
+            "July 1776"
           ],
-          "answer": "Delegates reconvened in Philadelphia for the Second Congress",
+          "answer": "May 1775",
           "explanation": "Weeks after bloodshed at Lexington and Concord.",
           "q": "When did the Second Continental Congress first gather in Philadelphia?",
-          "a": "Delegates reconvened in Philadelphia for the Second Congress"
+          "a": "May 1775"
         },
         {
           "stage": 5,
@@ -14733,9 +14733,9 @@
           "question": "What was the Olive Branch Petition of July 1775?",
           "options": [
             "One final Olive Branch Petition begging for reconciliation",
-            "A threat to invade England",
-            "A treaty with France",
-            "A tax law on tea"
+            "A formal treaty securing French warships and loans early",
+            "An ultimatum demanding King George abdicate immediately",
+            "A joint declaration severing every tie to Great Britain"
           ],
           "answer": "One final Olive Branch Petition begging for reconciliation",
           "explanation": "Proof that moderates still hoped to stay British.",
@@ -14747,9 +14747,9 @@
           "question": "How did King George III respond to the Olive Branch Petition?",
           "options": [
             "Refused to read it and declared open rebellion",
-            "Repealed every tax immediately",
-            "Flew to Philadelphia",
-            "Appointed Washington Prime Minister"
+            "Repealed the Coercive Acts to calm New England",
+            "Invited colonial delegates to address Commons",
+            "Appointed Lord North to inspect Boston docks"
           ],
           "answer": "Refused to read it and declared open rebellion",
           "explanation": "Rejection destroyed moderate hopes for compromise.",
@@ -14763,7 +14763,7 @@
             "Bunker Hill",
             "Saratoga",
             "Yorktown",
-            "Quebec"
+            "Brandywine"
           ],
           "answer": "Bunker Hill",
           "explanation": "Over 1,000 British casualties shocked London.",
@@ -14775,9 +14775,9 @@
           "question": "Why was the Second Continental Congress like an emergency government?",
           "options": [
             "It built an army, printed money, and sent diplomacy",
-            "It crowned Patrick Henry king",
-            "It shut all courts",
-            "It dissolved every colony"
+            "It dissolved local assemblies and appointed governors",
+            "It crowned a colonial monarch to rival King George",
+            "It closed every court and suspended merchant trade"
           ],
           "answer": "It built an army, printed money, and sent diplomacy",
           "explanation": "It carried America straight into full war.",
@@ -15759,9 +15759,9 @@
           "question": "What was George Washington’s greatest strategic gift in 1776–78?",
           "options": [
             "Keeping an exhausted army alive until allies arrived",
-            "Never losing a battle",
-            "Conquering London",
-            "Commanding a giant navy"
+            "Winning every major pitched battle against redcoats",
+            "Launching bold amphibious raids on English ports",
+            "Directing a giant fleet blocking British convoys"
           ],
           "answer": "Keeping an exhausted army alive until allies arrived",
           "explanation": "As long as his army survived, the Revolution lived.",
@@ -15787,9 +15787,9 @@
           "question": "What fatal decision by General William Howe left Burgoyne stranded?",
           "options": [
             "Howe went south to capture Philadelphia instead of meeting Burgoyne",
-            "Howe surrendered Boston early",
-            "Howe joined France",
-            "Howe retired to Ireland"
+            "Howe evacuated Boston harbour without awaiting fresh instructions",
+            "Howe sailed north toward Halifax instead of marching downriver",
+            "Howe ordered cavalry regiments to defend ports across Georgia"
           ],
           "answer": "Howe went south to capture Philadelphia instead of meeting Burgoyne",
           "explanation": "Divided British command ruined the Hudson pincer plan.",
@@ -15843,9 +15843,9 @@
           "question": "What vital help did France provide after 1778?",
           "options": [
             "Troops, warships, loans, and gunpowder",
-            "Only kind letters",
-            "Tobacco seeds",
-            "Fort Detroit"
+            "Grain, timber, furs, and fur agents",
+            "Diplomatic letters and truce offers",
+            "Free passage for Loyalist refugees"
           ],
           "answer": "Troops, warships, loans, and gunpowder",
           "explanation": "French aid levelled Britain’s naval superiority.",
@@ -15871,9 +15871,9 @@
           "question": "How did French and Spanish entry hurt Britain globally?",
           "options": [
             "Forcing Britain into a global war stretching everywhere",
-            "Stopped all American farming",
-            "Ended British trade with India",
-            "Forced Washington to retire"
+            "Halted every export of colonial grain heading east",
+            "Forced General Washington to abandon Valley Forge",
+            "Ended all British commerce with ports across India"
           ],
           "answer": "Forcing Britain into a global war stretching everywhere",
           "explanation": "London could no longer concentrate on America alone.",
@@ -15885,9 +15885,9 @@
           "question": "What motivated King Louis XVI to back American republicans?",
           "options": [
             "Foreign allies eager to avenge Britain’s 1763 triumph",
-            "Love of democracy",
-            "Fear of George Whitefield",
-            "Cheap molasses"
+            "Genuine enthusiasm for ending hereditary monarchy",
+            "Urgent fears that Spain would annex New England",
+            "Promises of cheap Virginia tobacco duty-free"
           ],
           "answer": "Foreign allies eager to avenge Britain’s 1763 triumph",
           "explanation": "Rival empire politics trumped royal sympathy.",
@@ -15899,9 +15899,9 @@
           "question": "What global effect did Spain joining France in 1779 have on Britain?",
           "options": [
             "Forcing London to fight everywhere at once",
-            "Benjamin West",
-            "John Trumbull",
-            "Paul Revere"
+            "Convincing Patriot leaders to accept peace talks",
+            "Prompting Parliament to end the war by autumn",
+            "Securing Canada firmly for Spanish governors"
           ],
           "answer": "Forcing London to fight everywhere at once",
           "explanation": "Painted decades later as dramatic patriotic art.",
@@ -16772,9 +16772,9 @@
           "question": "How long did British supply voyages often take crossing the Atlantic?",
           "options": [
             "Up to three months",
-            "Three days",
-            "Two weeks always",
-            "One year"
+            "About ten days",
+            "Exactly two weeks",
+            "Over twelve months"
           ],
           "answer": "Up to three months",
           "explanation": "Delayed rotten provisions hampered redcoats constantly.",
@@ -16800,9 +16800,9 @@
           "question": "What effect did hiring German Hessian mercenaries have on neutral neighbours?",
           "options": [
             "Turned undecided neighbours into angry Patriots",
-            "Hessians joined Congress immediately",
-            "Hessians lowered taxes",
-            "Nobody noticed them"
+            "Encouraged hesitant colonists to support Britain",
+            "Convinced Congress to surrender without fighting",
+            "Persuaded French ministers to withdraw support"
           ],
           "answer": "Turned undecided neighbours into angry Patriots",
           "explanation": "Harsh conduct turned waverers into Patriots.",
@@ -16814,9 +16814,9 @@
           "question": "What happened after redcoats left coastal towns like New York or Philadelphia?",
           "options": [
             "Local Patriot militia returned inland",
-            "Britain burned every city",
-            "Cities had zero ports",
-            "America had no farms"
+            "Royal troops torched every port",
+            "Merchants closed coastal wharves",
+            "Loyalists held inland roads shut"
           ],
           "answer": "Local Patriot militia returned inland",
           "explanation": "Britain lacked troops to occupy the entire continent.",
@@ -16828,9 +16828,9 @@
           "question": "Which British commander led the 1780–81 Southern campaign?",
           "options": [
             "Lord Charles Cornwallis",
-            "General Wolfe",
-            "General Braddock",
-            "General Gage"
+            "General Thomas Gage",
+            "General John Burgoyne",
+            "General Edward Braddock"
           ],
           "answer": "Lord Charles Cornwallis",
           "explanation": "Cornwallis captured Charleston yet bled supplies inland.",
@@ -16842,9 +16842,9 @@
           "question": "What problem did Cornwallis meet in Georgia and the Carolinas in 1780?",
           "options": [
             "Loyalists were badly outnumbered by backcountry Patriot guerrillas",
-            "Ignoring naval power",
-            "Banning slavery in Charleston",
-            "Giving land to Spain"
+            "Royal supply ships could not reach any southern harbour safely",
+            "French armies already controlled Charleston and coastal Savannah",
+            "Parliament refused to pay salaries for any southern regiment"
           ],
           "answer": "Loyalists were badly outnumbered by backcountry Patriot guerrillas",
           "explanation": "Backcountry Patriot guerrillas harassed British columns relentlessly.",
@@ -16884,9 +16884,9 @@
           "question": "Which French admiral blocked the Royal Navy from rescuing Cornwallis?",
           "options": [
             "Admiral de Grasse",
-            "Rochambeau",
-            "Lafayette",
-            "Montcalm"
+            "General Rochambeau",
+            "Marquis Lafayette",
+            "General Montcalm"
           ],
           "answer": "Admiral de Grasse",
           "explanation": "Sea control sealed Yorktown’s peninsula completely.",
@@ -16912,9 +16912,9 @@
           "question": "What tune did British bands reportedly play at the Yorktown surrender?",
           "options": [
             "The World Turned Upside Down",
-            "Rule Britannia",
-            "Yankee Doodle",
-            "God Save the Queen"
+            "The British Grenadiers March",
+            "The Girl I Left Behind Me",
+            "God Save Our Gracious King"
           ],
           "answer": "The World Turned Upside Down",
           "explanation": "A fitting lament for losing an empire.",
@@ -16926,9 +16926,9 @@
           "question": "How many redcoats laid down arms at Yorktown on 19 October 1781?",
           "options": [
             "8,000 redcoats",
-            "500",
-            "40,000",
-            "100"
+            "1,200 soldiers",
+            "35,000 troops",
+            "250 redcoats"
           ],
           "answer": "8,000 redcoats",
           "explanation": "Britain lost political appetite to raise another army.",
@@ -16954,9 +16954,9 @@
           "question": "Why did Britain stop fighting America soon after Yorktown?",
           "options": [
             "Tax fatigue and global war against France, Spain, and the Dutch",
-            "America invaded London",
-            "The Royal Navy vanished",
-            "Parliament ran out of paper"
+            "Patriot frigates began bombarding commercial ports near Bristol",
+            "Cornwallis signed an unauthorised treaty ceding all of Canada",
+            "Bankers in London refused to honour existing national savings"
           ],
           "answer": "Tax fatigue and global war against France, Spain, and the Dutch",
           "explanation": "Britain chose to save India and the West Indies instead.",
@@ -16982,9 +16982,9 @@
           "question": "Why is the right side of Benjamin West’s 1783 painting left blank?",
           "options": [
             "Playing Britain cleverly against wary French allies",
-            "Fire destroyed half",
-            "West ran out of blue paint",
-            "Franklin stood there"
+            "British envoys refused to pose for their portrait",
+            "Fire damaged half the canvas inside West’s studio",
+            "West died suddenly before completing his sketch"
           ],
           "answer": "Playing Britain cleverly against wary French allies",
           "explanation": "It captured Britain’s humiliation at losing thirteen colonies.",
@@ -17010,9 +17010,9 @@
           "question": "What western border did Britain grant the new United States in 1783?",
           "options": [
             "West to the Mississippi River",
-            "The Appalachian ridge",
-            "The Pacific Ocean",
-            "The Hudson River"
+            "Line along the Appalachians",
+            "Coastline of the Pacific Ocean",
+            "Banks of the Hudson River"
           ],
           "answer": "West to the Mississippi River",
           "explanation": "Massive expansion west of the 1763 Proclamation Line.",
@@ -17038,9 +17038,9 @@
           "question": "Who was completely excluded from the Peace of Paris negotiations?",
           "options": [
             "Britain’s Indigenous allies",
-            "British diplomats",
-            "Benjamin Franklin",
-            "John Jay"
+            "American envoy diplomats",
+            "French royal negotiators",
+            "British Crown delegates"
           ],
           "answer": "Britain’s Indigenous allies",
           "explanation": "Ancestral lands west of the mountains were signed away without consent.",
@@ -17906,9 +17906,9 @@
           "question": "What did Lord Dunmore’s Proclamation (November 1775) offer?",
           "options": [
             "Freedom to rebel-owned enslaved people who joined British forces",
-            "Free land to Boston merchants",
-            "Peace with France",
-            "Ending slavery in Britain"
+            "Full tax relief to coastal merchants trading solely with London",
+            "Western Ohio homesteads to every loyalist farmer in Virginia",
+            "Immediate naval command to colonial captains joining the Crown"
           ],
           "answer": "Freedom to rebel-owned enslaved people who joined British forces",
           "explanation": "Dunmore acted as a wartime strategist targeting rebel plantations.",
@@ -17934,9 +17934,9 @@
           "question": "Roughly how many people remained enslaved across the United States after 1783?",
           "options": [
             "About 700,000",
-            "Zero",
-            "3,000",
-            "Ten million"
+            "Around 45,000",
+            "Nearly 120,000",
+            "Over 3 million"
           ],
           "answer": "About 700,000",
           "explanation": "Southern plantation slavery survived intact and deepened.",
@@ -17948,9 +17948,9 @@
           "question": "Which religious group pushed hardest for gradual abolition in northern states?",
           "options": [
             "Quaker activists and revolutionary words about equality",
-            "Old Lights",
-            "Jesuits",
-            "Hessians"
+            "Old Light clergy defending traditional parish hierarchy",
+            "Mercantile elites protecting West Indian sugar cargoes",
+            "Backcountry settlers seeking land beyond the mountains"
           ],
           "answer": "Quaker activists and revolutionary words about equality",
           "explanation": "Quaker moral campaigning linked liberty to ending slavery.",
@@ -17973,17 +17973,17 @@
         },
         {
           "stage": 2,
-          "question": "Who signed his Birch Certificate in April 1783 to sail free to Nova Scotia?",
+          "question": "Which freed Black Loyalist received a Birch Certificate in 1783 and sailed to Nova Scotia?",
           "options": [
-            "Boston King recorded freedom and winter poverty in exile",
+            "Boston King",
+            "Thomas Peters",
             "Crispus Attucks",
-            "Jemmy",
-            "John Ury"
+            "Olaudah Equiano"
           ],
-          "answer": "Boston King recorded freedom and winter poverty in exile",
+          "answer": "Boston King",
           "explanation": "Original Birch Certificates guaranteed safe evacuation passage.",
           "q": "Who signed his Birch Certificate in April 1783 to sail free to Nova Scotia?",
-          "a": "Boston King recorded freedom and winter poverty in exile"
+          "a": "Boston King"
         },
         {
           "stage": 2,
@@ -18004,9 +18004,9 @@
           "question": "What was Birchtown in Nova Scotia?",
           "options": [
             "The largest free Black community outside Africa",
-            "A British prison",
-            "A pirate haven",
-            "A Dutch fort"
+            "A fortified British garrison guarding Halifax",
+            "A seasonal fishing station run by merchants",
+            "A remote naval dockyard building supply ships"
           ],
           "answer": "The largest free Black community outside Africa",
           "explanation": "Roughly 1,500 Black Loyalists settled there.",
@@ -18018,9 +18018,9 @@
           "question": "Where did about 1,200 Black Loyalists sail onward to in 1792?",
           "options": [
             "Sierra Leone (West Africa)",
-            "Florida",
-            "Virginia",
-            "Boston"
+            "East Florida (Spanish port)",
+            "Barbados (West Indies isle)",
+            "Bermuda (Atlantic outpost)"
           ],
           "answer": "Sierra Leone (West Africa)",
           "explanation": "Harsh winters and unfair land plots drove a second crossing.",
@@ -18032,9 +18032,9 @@
           "question": "Which Mohawk leader allied with Britain to protect Iroquois homelands?",
           "options": [
             "Thayendanegea (Joseph Brant)",
-            "Pontiac",
-            "Neolin",
-            "Canasatego"
+            "Canasatego (Onondaga speaker)",
+            "Pontiac (Odawa war leader)",
+            "Neolin (Delaware prophet)"
           ],
           "answer": "Thayendanegea (Joseph Brant)",
           "explanation": "Brant led followers west to Canada’s Grand River after 1783.",
@@ -18046,9 +18046,9 @@
           "question": "How did the War of Independence affect the six-nation Iroquois Confederacy?",
           "options": [
             "Split it—four backed Britain while Oneida & Tuscarora backed Patriots",
-            "It stayed completely neutral",
-            "All six conquered Spain",
-            "It ruled New York"
+            "All six nations joined Britain to capture western New York permanently",
+            "Every member remained strictly neutral and preserved all valley towns",
+            "Leaders dissolved the council voluntarily and relocated near Montreal"
           ],
           "answer": "Split it—four backed Britain while Oneida & Tuscarora backed Patriots",
           "explanation": "Civil war broke the centuries-old Great Law of Peace.",
@@ -18060,9 +18060,9 @@
           "question": "What did Washington’s 1779 Sullivan Expedition do?",
           "options": [
             "Burned forty Haudenosaunee towns and winter crops",
-            "Signed Peace of Paris",
-            "Freed enslaved Africans",
-            "Attacked Halifax"
+            "Forced British troops out of coastal Savannah",
+            "Signed a lasting truce with Cherokee chiefs",
+            "Seized supply vessels anchoring off Halifax"
           ],
           "answer": "Burned forty Haudenosaunee towns and winter crops",
           "explanation": "Scorched-earth destruction starved Indigenous communities.",
@@ -18074,9 +18074,9 @@
           "question": "Why did American independence accelerate Indigenous land loss?",
           "options": [
             "Britain surrendered land east of the Mississippi without allies",
-            "Britain sent more troops south",
-            "France returned to Ohio",
-            "Spain closed the Mississippi"
+            "Britain dispatched extra garrisons to defend Ohio valley farms",
+            "Spain sealed New Orleans permanently against frontier commerce",
+            "France reclaimed Quebec and re-armed every Great Lakes outpost"
           ],
           "answer": "Britain surrendered land east of the Mississippi without allies",
           "explanation": "With Britain gone, Indigenous nations lost protective leverage.",
@@ -18088,9 +18088,9 @@
           "question": "Roughly what fraction of white colonists stayed Loyalists during the war?",
           "options": [
             "One in five white colonists",
-            "95%",
-            "1%",
-            "None"
+            "Nearly half of all settlers",
+            "Barely one in fifty adults",
+            "Over three in four families"
           ],
           "answer": "One in five white colonists",
           "explanation": "Included merchants, farmers, clergy, and ordinary labourers.",
@@ -18102,9 +18102,9 @@
           "question": "How many Loyalists left the new United States by 1783?",
           "options": [
             "60,000 to 80,000",
-            "500",
-            "2 million",
-            "100"
+            "10,000 to 15,000",
+            "3,000 to 5,000",
+            "250,000 to 300,000"
           ],
           "answer": "60,000 to 80,000",
           "explanation": "Many fled confiscation, lost rights, and mob attacks.",
@@ -18116,9 +18116,9 @@
           "question": "How well did American states obey Paris pledges to return Loyalist property?",
           "options": [
             "Angry states ignored refunds for lost farms",
-            "Repaid every penny twice",
-            "Gave extra western farms",
-            "Named Loyalists governors"
+            "Paid full compensation inside one year",
+            "Returned estates with bonus timber lots",
+            "Restored lost seats on local councils"
           ],
           "answer": "Angry states ignored refunds for lost farms",
           "explanation": "Bitter postwar resentment drove mass exile.",
@@ -18130,9 +18130,9 @@
           "question": "Which Canadian region received the largest Loyalist wave (~35,000)?",
           "options": [
             "Nova Scotia (splitting off New Brunswick in 1784)",
-            "Vancouver",
-            "Hudson Bay",
-            "Newfoundland only"
+            "Quebec (along the St Lawrence river valley)",
+            "Newfoundland (seasonal British fishing coast)",
+            "Hudson Bay (controlled by fur trade factors)"
           ],
           "answer": "Nova Scotia (splitting off New Brunswick in 1784)",
           "explanation": "Doubled the region’s population almost overnight.",
@@ -18144,9 +18144,9 @@
           "question": "Where did Joseph Brant’s Mohawk followers resettle in Upper Canada?",
           "options": [
             "Grand River near Niagara",
-            "Quebec City",
-            "Florida",
-            "Boston"
+            "St Lawrence valley",
+            "Cape Breton Island",
+            "Bay of Quinte shore"
           ],
           "answer": "Grand River near Niagara",
           "explanation": "Niagara became a key Loyalist gateway into British Canada.",
@@ -18158,9 +18158,9 @@
           "question": "What two lasting nations grew out of the 1713–83 British America era?",
           "options": [
             "A divided republic alongside loyal northern Canada",
-            "One French empire",
-            "A Spanish republic",
-            "A pirate federation"
+            "A French empire joined to a Spanish viceroyalty",
+            "One Atlantic kingdom spanning London and Boston",
+            "Two separate republics fighting over Florida"
           ],
           "answer": "A divided republic alongside loyal northern Canada",
           "explanation": "Two neighbouring nations born from one fractured empire.",
@@ -18172,9 +18172,9 @@
           "question": "What central contradiction marked the United States in 1783?",
           "options": [
             "Booming trade, slavery, Indigenous loss, and hard-won liberty",
-            "Having zero ports",
-            "Refusing to print newspapers",
-            "Obeying King George III"
+            "Strict royal governors, banned trade, and silent churches",
+            "Zero coastal ports, weak shipping, and closed newspapers",
+            "Total equality, restored Indigenous lands, and no taxes"
           ],
           "answer": "Booming trade, slavery, Indigenous loss, and hard-won liberty",
           "explanation": "Unfinished promises echoed deep into the nineteenth century.",

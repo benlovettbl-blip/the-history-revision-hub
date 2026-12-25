@@ -998,9 +998,9 @@
           "q": "Why did Britain, the USA, and the USSR form the Grand Alliance in 1941?",
           "options": [
             "Adolf Hitler’s Nazi aggression forced their marriage of convenience",
-            "Because they shared identical economic beliefs",
-            "To conquer China together",
-            "Because Stalin joined NATO"
+            "Shared democratic values created a permanent post-war alliance",
+            "Roosevelt and Stalin wanted joint control over European colonies",
+            "Japan’s attack on Moscow forced Britain and America to intervene"
           ],
           "answer": "Adolf Hitler’s Nazi aggression forced their marriage of convenience",
           "a": "Adolf Hitler’s Nazi aggression forced their marriage of convenience",
@@ -1028,9 +1028,9 @@
           "q": "Why did Stalin harbour deep historical suspicion of Britain and the USA before 1945?",
           "options": [
             "Western armies backed his anti-communist rivals in 1918",
-            "Britain invaded Moscow in 1941",
-            "The USA attacked Leningrad in 1939",
-            "Churchill signed the 1939 pact with Hitler"
+            "British and French leaders signed Munich without inviting Moscow",
+            "American troops occupied Siberian ports throughout the 1930s",
+            "Western bankers cancelled all trade with Russia after Stalingrad"
           ],
           "answer": "Western armies backed his anti-communist rivals in 1918",
           "a": "Western armies backed his anti-communist rivals in 1918",
@@ -1077,9 +1077,9 @@
           "q": "What did the Big Three agree at Yalta about defeated Germany?",
           "options": [
             "To divide Germany into four occupation zones",
-            "To unite Germany with Poland",
-            "To hand all of Germany to France",
-            "To abolish Berlin immediately"
+            "To reunite Germany as a neutral republic",
+            "To place Germany under United Nations rule",
+            "To strip Germany into twelve small states"
           ],
           "answer": "To divide Germany into four occupation zones",
           "a": "To divide Germany into four occupation zones",
@@ -1092,9 +1092,9 @@
           "q": "What did Stalin promise at Yalta regarding the war in the Pacific?",
           "options": [
             "To join the war against Japan after Germany fell",
-            "To hand Korea to Britain",
-            "To disarm the Red Army in 1945",
-            "To let US troops occupy Moscow"
+            "To withdraw Soviet troops from Poland within six months",
+            "To recognise Nationalist rule across northern Manchuria",
+            "To share atomic weapon designs with British scientists"
           ],
           "answer": "To join the war against Japan after Germany fell",
           "a": "To join the war against Japan after Germany fell",
@@ -1156,9 +1156,9 @@
           "q": "Why was Harry Truman far tougher toward Stalin than Roosevelt had been?",
           "options": [
             "He deeply distrusted communism and felt Stalin broke Yalta pledges",
-            "He wanted Stalin to conquer Western Europe",
-            "He admired the Soviet one-party system",
-            "He needed Soviet troops to invade Britain"
+            "He wanted Soviet forces pushed back across the Russian border immediately",
+            "He hoped to force Britain out of Germany before occupation zones opened",
+            "He feared Congress would cut trade loans unless Poland joined the West"
           ],
           "answer": "He deeply distrusted communism and felt Stalin broke Yalta pledges",
           "a": "He deeply distrusted communism and felt Stalin broke Yalta pledges",
@@ -1171,9 +1171,9 @@
           "q": "Why did the surrender of Germany in May 1945 weaken Allied unity?",
           "options": [
             "It removed the shared Nazi enemy keeping the allies together",
-            "Germany joined the Soviet Union immediately",
-            "America withdrew from the United Nations",
-            "France declared war on Britain"
+            "It handed full control of Japan’s empire directly to the Red Army",
+            "It ended wartime lend-lease aid to Britain before Potsdam opened",
+            "It left Soviet and American leaders sharing identical European aims"
           ],
           "answer": "It removed the shared Nazi enemy keeping the allies together",
           "a": "It removed the shared Nazi enemy keeping the allies together",
@@ -1201,9 +1201,9 @@
           "q": "Why did Truman oppose Stalin’s demand for massive German reparations at Potsdam?",
           "options": [
             "He remembered harsh 1919 reparations had bred Hitler’s rise",
-            "He wanted Germany to pay Japan instead",
-            "He believed the USSR had suffered no war damage",
-            "He wanted to abolish all German factories"
+            "He believed Germany had already settled its wartime debts",
+            "He hoped intact German factories would fund Soviet rebuilding",
+            "He feared French troops would seize the Ruhr coalfields alone"
           ],
           "answer": "He remembered harsh 1919 reparations had bred Hitler’s rise",
           "a": "He remembered harsh 1919 reparations had bred Hitler’s rise",
@@ -1216,9 +1216,9 @@
           "q": "How did the allies settle the reparations row at Potsdam in July 1945?",
           "options": [
             "Each occupying power took reparations from its own zone",
-            "Britain paid all Soviet war debts",
-            "Germany paid zero reparations anywhere",
-            "Poland received every German factory"
+            "Allied treasuries split German debts equally four ways",
+            "Moscow received heavy machinery from the Ruhr basin",
+            "Washington traded reparations for Baltic shipping ports"
           ],
           "answer": "Each occupying power took reparations from its own zone",
           "a": "Each occupying power took reparations from its own zone",
@@ -1231,9 +1231,9 @@
           "q": "Why did Stalin insist on controlling Poland’s borders and government?",
           "options": [
             "To keep a friendly buffer zone against future German invasion",
-            "To gain warm-water ports in France",
-            "To adopt Western capitalism in Warsaw",
-            "To hand Eastern Poland to Britain"
+            "To secure Mediterranean bases protecting Soviet merchant fleets",
+            "To create a democratic corridor linking Western zones to Moscow",
+            "To guarantee open routes for Polish coal into British docks"
           ],
           "answer": "To keep a friendly buffer zone against future German invasion",
           "a": "To keep a friendly buffer zone against future German invasion",
@@ -1276,9 +1276,9 @@
           "q": "What effect did the August 1945 atomic bombings have on superpower trust?",
           "options": [
             "Stalin felt threatened by nuclear blackmail and rushed a Soviet bomb",
-            "Stalin disbanded the Red Army immediately",
-            "Truman shared nuclear weapons freely with Moscow",
-            "Both powers abolished all military forces"
+            "Stalin withdrew Red Army units from Hungary to avoid confrontation",
+            "Truman invited Soviet engineers to inspect American research labs",
+            "Churchill proposed handing atomic weapons exclusively to the UN"
           ],
           "answer": "Stalin felt threatened by nuclear blackmail and rushed a Soviet bomb",
           "a": "Stalin felt threatened by nuclear blackmail and rushed a Soviet bomb",
@@ -2474,9 +2474,9 @@
           "q": "Where did Winston Churchill deliver his famous Iron Curtain speech on 5 March 1946?",
           "options": [
             "Fulton, Missouri in the USA",
-            "London in Britain",
-            "Yalta in Crimea",
-            "Geneva in Switzerland"
+            "Potsdam, near Berlin in Germany",
+            "Yalta, on the Crimean peninsula",
+            "Zurich, inside neutral Switzerland"
           ],
           "answer": "Fulton, Missouri in the USA",
           "a": "Fulton, Missouri in the USA",
@@ -2553,9 +2553,9 @@
           "q": "Which vital institutions did communists insist on grabbing inside 1945–47 coalitions?",
           "options": [
             "Control of the police, army, and radio",
-            "The Ministry of Sport",
-            "The Royal Mint",
-            "The Ministry of Tourism"
+            "Control of banking, shipping, and exports",
+            "Control of schools, hospitals, and pensions",
+            "Control of railways, coalmines, and harbours"
           ],
           "answer": "Control of the police, army, and radio",
           "a": "Control of the police, army, and radio",
@@ -2568,9 +2568,9 @@
           "q": "How did Polish communists ensure an 80 per cent election victory in January 1947?",
           "options": [
             "Security forces arrested Peasant Party campaigners and rigged the vote",
-            "The United Nations ran every polling station",
-            "Western observers declared the poll fully free",
-            "Only British troops supervised the count"
+            "Soviet soldiers expelled all non-communist candidates from Warsaw’s parliament",
+            "British and American diplomats boycotted counting rooms across every province",
+            "Coalition parties agreed to merge voluntarily under a single socialist banner"
           ],
           "answer": "Security forces arrested Peasant Party campaigners and rigged the vote",
           "a": "Security forces arrested Peasant Party campaigners and rigged the vote",
@@ -2602,9 +2602,9 @@
           "q": "Why was Czechoslovakia unique in Eastern Europe before February 1948?",
           "options": [
             "It held fair 1946 elections and kept genuine democratic freedom",
-            "It was ruled by British troops",
-            "It bordered Spain and Portugal",
-            "It had already banned all communist MPs in 1945"
+            "It refused Soviet liberation and invited American garrisons to Prague",
+            "It remained an independent royal monarchy backed by British treaties",
+            "It banned the local communist party before the Yalta talks concluded"
           ],
           "answer": "It held fair 1946 elections and kept genuine democratic freedom",
           "a": "It held fair 1946 elections and kept genuine democratic freedom",
@@ -2647,9 +2647,9 @@
           "q": "How did the 1948 Prague coup immediately affect Western governments?",
           "options": [
             "It convinced London and Washington democracy in Europe faced immediate peril",
-            "It convinced Truman to withdraw all troops from Berlin",
-            "It caused Britain to leave NATO",
-            "It led France to join the Warsaw Pact"
+            "It persuaded Western capitals to accept permanent Soviet control over Austria",
+            "It prompted Congress to cancel Marshall Plan funding for France and Italy",
+            "It led Britain and France to dissolve their combined western German zones"
           ],
           "answer": "It convinced London and Washington democracy in Europe faced immediate peril",
           "a": "It convinced London and Washington democracy in Europe faced immediate peril",
@@ -2677,9 +2677,9 @@
           "q": "How many countries formed Stalin’s solid Soviet buffer along Russia’s border in 1948?",
           "options": [
             "Seven countries from East Germany to Albania",
-            "Only two countries",
-            "All Western European states",
-            "Just East Germany alone"
+            "Twelve countries reaching across Western Europe",
+            "Four countries bordering the Baltic coastline",
+            "Nine countries including Yugoslavia and Greece"
           ],
           "answer": "Seven countries from East Germany to Albania",
           "a": "Seven countries from East Germany to Albania",
@@ -2711,9 +2711,9 @@
           "q": "Why did Western observers view the 1945–48 Eastern European takeovers differently from Stalin?",
           "options": [
             "Stalin called it defensive insurance; Western leaders saw ruthless empire-building",
-            "The West thought Stalin wanted less territory",
-            "Stalin supported multi-party capitalism in Poland",
-            "Neither side noticed any difference"
+            "Stalin demanded full union with the USSR; America backed neutral monarchies",
+            "Western diplomats welcomed communist coalitions; Stalin resisted new territory",
+            "Both sides viewed Eastern Europe as an unguarded buffer open to free trade"
           ],
           "answer": "Stalin called it defensive insurance; Western leaders saw ruthless empire-building",
           "a": "Stalin called it defensive insurance; Western leaders saw ruthless empire-building",
@@ -2726,9 +2726,9 @@
           "q": "Why did Marshal Tito have far greater independence from Moscow than other Eastern leaders?",
           "options": [
             "His Yugoslav Partisans had liberated their country largely without the Red Army",
-            "Yugoslavia bordered the United States",
-            "Tito was a British army general",
-            "Stalin never knew Yugoslavia existed"
+            "His army captured Vienna in 1945 and negotiated directly with British commanders",
+            "His government received early Marshall Plan loans backed by American naval fleets",
+            "His communist party retained close trade links with West Germany and Austria"
           ],
           "answer": "His Yugoslav Partisans had liberated their country largely without the Red Army",
           "a": "His Yugoslav Partisans had liberated their country largely without the Red Army",
@@ -2756,9 +2756,9 @@
           "q": "What kind of political system did Yugoslavia follow after its 1948 split with Stalin?",
           "options": [
             "Independent communism outside Soviet control",
-            "Western royal monarchy",
-            "American statehood",
-            "Fascist dictatorship"
+            "Multi-party capitalism backed by Washington",
+            "Strict Stalinist rule directed by Cominform",
+            "Constitutional monarchy aligned with Britain"
           ],
           "answer": "Independent communism outside Soviet control",
           "a": "Independent communism outside Soviet control",
@@ -2771,9 +2771,9 @@
           "q": "How did Stalin respond across the rest of Eastern Europe after failing to topple Tito in 1948?",
           "options": [
             "He launched bloody purges to stop any \"new Titos\" emerging",
-            "He gave every Eastern satellite free elections",
-            "He invited Tito to rule Russia",
-            "He dissolved the Soviet secret police"
+            "He offered satellite leaders wider autonomy to prevent uprisings",
+            "He withdrew Red Army advisers from Hungary and Czechoslovakia",
+            "He expelled Poland and Bulgaria from Cominform until 1953"
           ],
           "answer": "He launched bloody purges to stop any \"new Titos\" emerging",
           "a": "He launched bloody purges to stop any \"new Titos\" emerging",
@@ -4021,9 +4021,9 @@
           "q": "Who were British and US-backed Greek royalist forces fighting in 1947?",
           "options": [
             "Communist guerrilla rebels",
-            "Nazi German armies",
-            "Yugoslav tourists",
-            "French paratroopers"
+            "Royal monarchist loyalists",
+            "Turkish nationalist militias",
+            "Remaining German garrisons"
           ],
           "answer": "Communist guerrilla rebels",
           "a": "Communist guerrilla rebels",
@@ -4036,9 +4036,9 @@
           "q": "What did George Kennan mean by \"containment\"?",
           "options": [
             "Meeting Soviet expansion with patient, firm Western resistance",
-            "Invading Moscow immediately with nuclear weapons",
-            "Withdrawing all US forces back to America",
-            "Handing West Berlin to Stalin"
+            "Rolling back communist rule across Eastern Europe using force",
+            "Negotiating neutral buffer zones directly with Kremlin diplomats",
+            "Restricting American military aid solely to the Western Hemisphere"
           ],
           "answer": "Meeting Soviet expansion with patient, firm Western resistance",
           "a": "Meeting Soviet expansion with patient, firm Western resistance",
@@ -4115,9 +4115,9 @@
           "q": "Roughly how much economic recovery aid did the Marshall Plan provide to Western Europe?",
           "options": [
             "Over $13 billion",
-            "$400 million",
-            "$1 million",
-            "$500 billion"
+            "Around $400 million",
+            "Nearly $2.5 billion",
+            "About $45 billion"
           ],
           "answer": "Over $13 billion",
           "a": "Over $13 billion",
@@ -4130,9 +4130,9 @@
           "q": "Why did George Marshall worry about poverty and unemployment in France and Italy in 1947?",
           "options": [
             "Coal shortages and unemployment boosted powerful communist parties",
-            "Western factories produced too much food",
-            "France wanted to invade Russia",
-            "Italy had already joined Comecon"
+            "Soviet border armies threatened to cross the Alps and Rhine",
+            "Rival socialist governments demanded immediate union with Moscow",
+            "Hyperinflation destroyed trade between American ports and Europe"
           ],
           "answer": "Coal shortages and unemployment boosted powerful communist parties",
           "a": "Coal shortages and unemployment boosted powerful communist parties",
@@ -4145,9 +4145,9 @@
           "q": "What economic benefit did the Marshall Plan bring to the United States itself?",
           "options": [
             "Revived states gave American factories wealthy customers",
-            "America seized French coalmines",
-            "US factories shut down",
-            "Russia paid reparations to Texas"
+            "European governments repaid wartime loans within two years",
+            "German coalmines shipped cheap fuel straight to US mills",
+            "British shipyards agreed to build vessels for the US Navy"
           ],
           "answer": "Revived states gave American factories wealthy customers",
           "a": "Revived states gave American factories wealthy customers",
@@ -4194,9 +4194,9 @@
           "q": "Why did Stalin ban Poland and Czechoslovakia from accepting Marshall Aid?",
           "options": [
             "American inspectors would examine budgets and lure satellites west",
-            "Eastern Europe had zero war damage",
-            "America offered zero money to Poland",
-            "Tito ordered Stalin to ban it"
+            "Marshall funds required Eastern governments to disband their armies first",
+            "Congress barred aid from reaching countries liberated by Soviet forces",
+            "Comecon already supplied larger cash grants to Warsaw and Prague"
           ],
           "answer": "American inspectors would examine budgets and lure satellites west",
           "a": "American inspectors would examine budgets and lure satellites west",
@@ -4209,9 +4209,9 @@
           "q": "What was the purpose of Cominform when Stalin created it in September 1947?",
           "options": [
             "To coordinate European communist parties and enforce Soviet obedience",
-            "To deliver free tractors to West Berlin",
-            "To unite Germany into one democracy",
-            "To replace the United Nations"
+            "To distribute low-interest reconstruction loans across Eastern economies",
+            "To negotiate joint borders between Poland, Hungary, and East Germany",
+            "To organise shared military command for Eastern European armed forces"
           ],
           "answer": "To coordinate European communist parties and enforce Soviet obedience",
           "a": "To coordinate European communist parties and enforce Soviet obedience",
@@ -4254,9 +4254,9 @@
           "q": "How did Britain, France, and the USA reorganise their western German zones by 1948?",
           "options": [
             "They merged their western zones economically and poured Marshall dollars in",
-            "They handed them to the Soviet Red Army",
-            "They disbanded all local German councils",
-            "They banned coal mining"
+            "They dismantled heavy Ruhr industries to calm Soviet reparations demands",
+            "They scheduled immediate nationwide elections under United Nations observers",
+            "They separated Berlin completely from western trade routes and banks"
           ],
           "answer": "They merged their western zones economically and poured Marshall dollars in",
           "a": "They merged their western zones economically and poured Marshall dollars in",
@@ -4269,9 +4269,9 @@
           "q": "Which half of Germany benefited economically from 1948 division?",
           "options": [
             "Western shops refilled while eastern Germany endured rationing",
-            "Eastern Germany grew richer than the USA",
-            "Both halves abolished factories entirely",
-            "Only East Berlin received US dollars"
+            "Eastern factories expanded rapidly while western coalmines closed",
+            "Both German economies stagnated until the 1953 Korean armistice",
+            "Western inflation soared while Comecon loans stabilised prices"
           ],
           "answer": "Western shops refilled while eastern Germany endured rationing",
           "a": "Western shops refilled while eastern Germany endured rationing",
@@ -4284,9 +4284,9 @@
           "q": "Why did growing prosperity in western Germany alarm Stalin in spring 1948?",
           "options": [
             "He feared a booming capitalist magnet growing inside his zone",
-            "He wanted West Berlin to join NATO immediately",
-            "He hoped France would invade Poland",
-            "He was short of nuclear weapons in Moscow"
+            "He suspected British troops planned to annex Poland’s western ports",
+            "He worried Marshall Aid would fund a Franco-German nuclear weapon",
+            "He believed West Berlin would boycott Soviet coal and grain exports"
           ],
           "answer": "He feared a booming capitalist magnet growing inside his zone",
           "a": "He feared a booming capitalist magnet growing inside his zone",
@@ -5460,9 +5460,9 @@
           "q": "What economic move by the Western Allies on 20 June 1948 triggered Stalin’s Berlin Blockade?",
           "options": [
             "Introducing the new Deutschmark currency",
-            "Bombing East Berlin factories",
-            "Signing the Warsaw Pact",
-            "Pulling US troops out of France"
+            "Forming a joint West German army corps",
+            "Opening new Western bases near Potsdam",
+            "Uniting Berlin’s mayor under US command"
           ],
           "answer": "Introducing the new Deutschmark currency",
           "a": "Introducing the new Deutschmark currency",
@@ -5494,9 +5494,9 @@
           "q": "What did Soviet forces shut down alongside roads and railways into West Berlin?",
           "options": [
             "Every canal crossing and electrical power",
-            "Allied aircraft engines",
-            "French ports on the Atlantic",
-            "Yugoslavia’s coastline"
+            "Telephone lines and diplomatic mail bags",
+            "Coal barges on the Rhine and Saar rivers",
+            "Water reservoirs feeding the French zone"
           ],
           "answer": "Every canal crossing and electrical power",
           "a": "Every canal crossing and electrical power",
@@ -5554,9 +5554,9 @@
           "q": "Which airport in West Berlin handled a landing roughly every 45 seconds at the Airlift’s peak?",
           "options": [
             "Tempelhof",
-            "Heathrow",
-            "Orly",
-            "Warsaw"
+            "Schönefeld",
+            "Rhein-Main",
+            "Wunstorf"
           ],
           "answer": "Tempelhof",
           "a": "Tempelhof",
@@ -5588,9 +5588,9 @@
           "q": "Why did international law protect the Western supply flights over Soviet-controlled East Germany?",
           "options": [
             "1945 Allied agreements guaranteed three twenty-mile air corridors",
-            "The United Nations banned Soviet radar",
-            "Stalin had sold the sky to Britain",
-            "East Germany had no airfields"
+            "West Berlin’s charter allowed unrestricted civilian cargo flights",
+            "Neutral Swiss monitors operated radar beacons inside East Germany",
+            "Soviet fighter pilots lacked night-flying equipment before 1950"
           ],
           "answer": "1945 Allied agreements guaranteed three twenty-mile air corridors",
           "a": "1945 Allied agreements guaranteed three twenty-mile air corridors",
@@ -5603,9 +5603,9 @@
           "q": "Which aircraft did President Truman deploy to British airfields in July 1948 to deter Soviet attack?",
           "options": [
             "Nuclear-capable B-29 bombers",
-            "U-2 spy planes",
-            "Soviet MiG fighters",
-            "Apollo rockets"
+            "Propeller-driven C-47 Skytrains",
+            "Cargo-carrying C-54 Skymasters",
+            "Jet-powered F-86 Sabre fighters"
           ],
           "answer": "Nuclear-capable B-29 bombers",
           "a": "Nuclear-capable B-29 bombers",
@@ -5633,9 +5633,9 @@
           "q": "How did the Berlin Airlift affect international opinion of the two superpowers?",
           "options": [
             "Allied pilots won global admiration while Stalin suffered humiliation",
-            "It persuaded West Berliners to vote communist",
-            "It ended all Marshall Aid to Germany",
-            "It forced Britain out of Germany"
+            "European voters blamed American stubbornness for risking open warfare",
+            "Stalin gained sympathy across Western Europe for defending German unity",
+            "Both superpowers appeared reckless after prolonged civilian hardships"
           ],
           "answer": "Allied pilots won global admiration while Stalin suffered humiliation",
           "a": "Allied pilots won global admiration while Stalin suffered humiliation",
@@ -5649,8 +5649,8 @@
           "options": [
             "Federal Republic of Germany (FRG)",
             "German Democratic Republic (GDR)",
-            "Weimar Republic",
-            "People’s Republic of Berlin"
+            "Free Territory of West Berlin (FTWB)",
+            "Unified Republic of Germany (URG)"
           ],
           "answer": "Federal Republic of Germany (FRG)",
           "a": "Federal Republic of Germany (FRG)",
@@ -5679,8 +5679,8 @@
           "options": [
             "German Democratic Republic (GDR)",
             "Federal Republic of Germany (FRG)",
-            "Bizonia",
-            "Prussian Republic"
+            "People’s Republic of Germany (PRG)",
+            "Socialist Union of Berlin (SUB)"
           ],
           "answer": "German Democratic Republic (GDR)",
           "a": "German Democratic Republic (GDR)",
@@ -5723,9 +5723,9 @@
           "q": "What did Article 5 of the NATO treaty promise member nations?",
           "options": [
             "An attack on one member is treated as an attack on all",
-            "Free Marshall Plan loans forever",
-            "Guaranteed reunification of Berlin",
-            "Joint space flights to the Moon"
+            "Members must share atomic bomb research with allies",
+            "Each nation pledges to cut army budgets by ten percent",
+            "Western powers guarantee German unity before 1955"
           ],
           "answer": "An attack on one member is treated as an attack on all",
           "a": "An attack on one member is treated as an attack on all",
@@ -6983,9 +6983,9 @@
           "q": "What did the February 1950 Sino-Soviet Treaty agree between Mao and Stalin?",
           "options": [
             "Mutual military defence and Soviet industrial loans",
-            "Handing Manchuria to Japan",
-            "Ending communism in Asia",
-            "Joining NATO together"
+            "Joint occupation of Taiwan and western Manchuria",
+            "Immediate Chinese entry into the Korean Peninsula",
+            "Free atomic technology transfers from Moscow labs"
           ],
           "answer": "Mutual military defence and Soviet industrial loans",
           "a": "Mutual military defence and Soviet industrial loans",
@@ -6998,9 +6998,9 @@
           "q": "Why did Mao’s 1949 victory hit President Truman politically inside America?",
           "options": [
             "Critics accused Truman of \"losing China\" to communism",
-            "America had funded Mao’s army",
-            "Truman wanted China to rule California",
-            "Congress abolished the US Army"
+            "Congress blamed Truman for backing Nationalist warlords",
+            "Allies faulted Truman for invading northern Manchuria",
+            "Voters criticised Truman for refusing Soviet mediation"
           ],
           "answer": "Critics accused Truman of \"losing China\" to communism",
           "a": "Critics accused Truman of \"losing China\" to communism",
@@ -7077,9 +7077,9 @@
           "q": "Why could the Soviet Union not veto UN military intervention in June 1950?",
           "options": [
             "Moscow was boycotting the UN Security Council over China’s seat",
-            "The USSR was not a member of the UN",
-            "Stalin supported UN troops attacking North Korea",
-            "The veto did not exist in 1950"
+            "Soviet delegates were absent negotiating the Sino-Soviet Treaty",
+            "General Assembly rules suspended Moscow’s veto on Asian crises",
+            "Stalin abstained deliberately to draw US armies into Korea"
           ],
           "answer": "Moscow was boycotting the UN Security Council over China’s seat",
           "a": "Moscow was boycotting the UN Security Council over China’s seat",
@@ -7107,9 +7107,9 @@
           "q": "How did the September 1950 Inchon landings change the Korean War?",
           "options": [
             "UN forces cut behind North Korean lines and recaptured Seoul",
-            "North Korea captured Tokyo",
-            "China immediately surrendered to Taiwan",
-            "Soviet submarines sank the US Pacific fleet"
+            "North Korean forces trapped US troops inside Pusan perimeter",
+            "Chinese volunteers crossed the Yalu to reinforce Pyongyang",
+            "UN commanders signed an early truce along the 38th Parallel"
           ],
           "answer": "UN forces cut behind North Korean lines and recaptured Seoul",
           "a": "UN forces cut behind North Korean lines and recaptured Seoul",
@@ -7122,9 +7122,9 @@
           "q": "Which country supplied the vast majority of UN troops, aircraft, and money in Korea?",
           "options": [
             "American troops and supplies",
-            "France",
-            "Poland",
-            "Yugoslavia"
+            "British Commonwealth brigades",
+            "French and Turkish contingents",
+            "Canadian and Australian ships"
           ],
           "answer": "American troops and supplies",
           "a": "American troops and supplies",
@@ -7137,9 +7137,9 @@
           "q": "Why did China enter the Korean War in October 1950?",
           "options": [
             "UN armies approached the Yalu River border, threatening Manchuria",
-            "Truman invited Mao to occupy Seoul",
-            "North Korea attacked Beijing",
-            "Japan invaded Hong Kong"
+            "South Korean units bombed industrial shipyards near Shanghai",
+            "MacArthur ordered nuclear warheads stationed on Taiwanese bases",
+            "Stalin threatened to cancel industrial loans unless Mao intervened"
           ],
           "answer": "UN armies approached the Yalu River border, threatening Manchuria",
           "a": "UN armies approached the Yalu River border, threatening Manchuria",
@@ -7167,9 +7167,9 @@
           "q": "Why did President Truman sack General MacArthur in April 1951?",
           "options": [
             "MacArthur publicly demanded bombing China and risking nuclear World War III",
-            "MacArthur lost the Inchon landing",
-            "MacArthur secretly supported Mao",
-            "MacArthur retired peacefully"
+            "MacArthur ordered an unauthorised landing behind Soviet lines near Vladivostok",
+            "MacArthur surrendered the Pusan perimeter before reinforcements reached Korea",
+            "MacArthur refused to withdraw UN troops back across the 38th Parallel in 1950"
           ],
           "answer": "MacArthur publicly demanded bombing China and risking nuclear World War III",
           "a": "MacArthur publicly demanded bombing China and risking nuclear World War III",
@@ -7216,9 +7216,9 @@
           "q": "Which two 1953 leadership changes helped break the Panmunjom peace deadlock?",
           "options": [
             "Stalin died and new US President Eisenhower took office",
-            "Churchill’s resignation and Kennedy’s election",
-            "Tito’s split and Dubček’s reforms",
-            "Nixon’s visit to Beijing"
+            "Mao withdrew volunteers and Syngman Rhee resigned",
+            "Churchill retired and Khrushchev toured Washington",
+            "Truman left Congress and Malenkov visited Pusan"
           ],
           "answer": "Stalin died and new US President Eisenhower took office",
           "a": "Stalin died and new US President Eisenhower took office",
@@ -7231,9 +7231,9 @@
           "q": "Roughly how many people died across Korea during the 1950–1953 war?",
           "options": [
             "Over 3 million people (mostly Korean civilians)",
-            "Around 50,000 people",
-            "Fewer than 10,000 soldiers",
-            "Over 50 million people"
+            "Around 300,000 people (mostly Western soldiers)",
+            "Nearly 12 million people (mostly Chinese peasants)",
+            "About 800,000 people (mostly military prisoners)"
           ],
           "answer": "Over 3 million people (mostly Korean civilians)",
           "a": "Over 3 million people (mostly Korean civilians)",
@@ -7246,9 +7246,9 @@
           "q": "How did the Korean War transform wider US Cold War strategy?",
           "options": [
             "It tripled military budgets under NSC-68 and built Pacific alliances",
-            "It ended US involvement in Asia forever",
-            "It dissolved NATO",
-            "It caused America to cut its military budget"
+            "It prompted Congress to cut European defence spending and focus on Asia",
+            "It led Washington to dissolve NATO and negotiate regional neutrality",
+            "It forced Truman to abandon containment outside the Western Hemisphere"
           ],
           "answer": "It tripled military budgets under NSC-68 and built Pacific alliances",
           "a": "It tripled military budgets under NSC-68 and built Pacific alliances",
@@ -8471,9 +8471,9 @@
           "q": "What did President Eisenhower warn would happen under his April 1954 \"Domino Theory\"?",
           "options": [
             "If Vietnam fell, neighbouring nations would topple like dominoes",
-            "France would invade China",
-            "The USSR would collapse immediately",
-            "Korea would unite peacefully"
+            "If France left Indochina, China would invade Western Europe next",
+            "If rebels captured Hanoi, Britain would lose Hong Kong quickly",
+            "If Laos turned neutral, South Korea would fall to northern tanks"
           ],
           "answer": "If Vietnam fell, neighbouring nations would topple like dominoes",
           "a": "If Vietnam fell, neighbouring nations would topple like dominoes",
@@ -8505,9 +8505,9 @@
           "q": "Which Vietnamese military commander engineered the victory at Dien Bien Phu?",
           "options": [
             "General Võ Nguyên Giáp",
-            "Ngo Dinh Diem",
-            "Chiang Kai-shek",
-            "Marshal Tito"
+            "President Ho Chi Minh",
+            "President Ngo Dinh Diem",
+            "General Douglas MacArthur"
           ],
           "answer": "General Võ Nguyên Giáp",
           "a": "General Võ Nguyên Giáp",
@@ -8520,9 +8520,9 @@
           "q": "What did the July 1954 Geneva Accords agree about Vietnam’s territory?",
           "options": [
             "Temporary division at the 17th Parallel pending 1956 elections",
-            "Permanent annexation by China",
-            "Division at the 38th Parallel",
-            "Immediate US statehood"
+            "Permanent division at the 38th Parallel with UN border guards",
+            "Immediate independence under an elected neutral coalition cabinet",
+            "Joint Franco-American rule over Saigon until 1960 elections"
           ],
           "answer": "Temporary division at the 17th Parallel pending 1956 elections",
           "a": "Temporary division at the 17th Parallel pending 1956 elections",
@@ -8584,9 +8584,9 @@
           "q": "What guerrilla movement formed in December 1960 to overthrow Diem and unite Vietnam?",
           "options": [
             "The Vietcong (National Liberation Front)",
-            "The Red Guards",
-            "The Strategic Hamlets",
-            "The Marshall Plan"
+            "The Viet Minh (League for Independence)",
+            "The Khmer Rouge (Cambodian Communist Party)",
+            "The ARVN (South Vietnamese National Army)"
           ],
           "answer": "The Vietcong (National Liberation Front)",
           "a": "The Vietcong (National Liberation Front)",
@@ -8644,9 +8644,9 @@
           "q": "What dramatic protest shook world opinion against Diem’s South Vietnamese regime in 1963?",
           "options": [
             "Buddhist monks burned themselves alive protesting Diem’s repression",
-            "Soviet tanks entered Hanoi",
-            "France invaded Saigon again",
-            "Diem held free democratic elections"
+            "Saigon students seized the American embassy demanding French return",
+            "Rural priests led nationwide strikes shutting down northern railways",
+            "Army cadets marched across the 17th Parallel to defect to Hanoi"
           ],
           "answer": "Buddhist monks burned themselves alive protesting Diem’s repression",
           "a": "Buddhist monks burned themselves alive protesting Diem’s repression",
@@ -8659,9 +8659,9 @@
           "q": "Why was President Kennedy determined not to lose South Vietnam in 1961–63?",
           "options": [
             "He wanted to look tough after Cuba and Berlin",
-            "Vietnam supplied most of America’s oil",
-            "Diem was a popular democrat",
-            "Mao asked Kennedy to stay in Saigon"
+            "He hoped to honour the 1954 Geneva elections",
+            "He wanted to replace French sugar plantations",
+            "He needed air bases to strike northern China"
           ],
           "answer": "He wanted to look tough after Cuba and Berlin",
           "a": "He wanted to look tough after Cuba and Berlin",
@@ -8674,9 +8674,9 @@
           "q": "What tactical advantage helped the Vietcong survive superior American firepower?",
           "options": [
             "Ambushes, punji traps, and underground tunnel complexes",
-            "Giant aircraft carriers in Hanoi",
-            "Larger nuclear bombs than the USA",
-            "Fighting open tank battles like Europe"
+            "Armoured tank columns, siege guns, and river fleets",
+            "Night bomber raids, radar stations, and gunboats",
+            "Paratrooper drops, open-field charges, and cavalry"
           ],
           "answer": "Ambushes, punji traps, and underground tunnel complexes",
           "a": "Ambushes, punji traps, and underground tunnel complexes",
@@ -8689,9 +8689,9 @@
           "q": "Why did many Vietnamese peasants resent growing US involvement in the South?",
           "options": [
             "Many peasants thought Americans were replacing French colonialists",
-            "US soldiers spoke fluent Vietnamese",
-            "Americans handed all land to peasants",
-            "The Vietcong charged high taxes to build US bases"
+            "American troops demanded direct rice taxes from southern village elders",
+            "Washington forced southern farmers onto large Soviet-style collectives",
+            "US advisers ordered Buddhist pagodas closed across the Mekong delta"
           ],
           "answer": "Many peasants thought Americans were replacing French colonialists",
           "a": "Many peasants thought Americans were replacing French colonialists",
@@ -8704,9 +8704,9 @@
           "q": "How did Vietcong guerrilla tactics differ from Korea’s open battlefronts?",
           "options": [
             "The Vietcong avoided large battles using ambushes and tunnels",
-            "The Vietcong fought tank battles across northern cities",
-            "They relied solely on naval battleships",
-            "They surrendered at Dien Bien Phu"
+            "The Vietcong staged mass infantry charges across frozen ridges",
+            "The Vietcong relied on foreign air support over open battlefields",
+            "The Vietcong seized coastal ports using heavy Soviet tank units"
           ],
           "answer": "The Vietcong avoided large battles using ambushes and tunnels",
           "a": "The Vietcong avoided large battles using ambushes and tunnels",
@@ -8719,9 +8719,9 @@
           "q": "How did US involvement under Eisenhower and Kennedy trap Washington by late 1963?",
           "options": [
             "Advisory aid grew to over 16,300 US personnel after Diem’s fall",
-            "America withdrew cleanly from Asia in 1963",
-            "Vietnam reunited peacefully under UN troops",
-            "France returned to rule Saigon in 1963"
+            "Congress capped US involvement at 500 diplomats and medical staff",
+            "Kennedy ordered full withdrawal before handing Saigon to UN troops",
+            "Washington deployed 200,000 drafted combat troops to invade Hanoi"
           ],
           "answer": "Advisory aid grew to over 16,300 US personnel after Diem’s fall",
           "a": "Advisory aid grew to over 16,300 US personnel after Diem’s fall",
@@ -9913,9 +9913,9 @@
           "q": "How powerful was America’s March 1954 Castle Bravo hydrogen bomb test compared with Hiroshima?",
           "options": [
             "Roughly 1,000 times stronger",
-            "Half as powerful",
-            "Identical in size",
-            "Ten times weaker"
+            "Around 20 times stronger",
+            "Approximately 100 times stronger",
+            "Nearly 50,000 times stronger"
           ],
           "answer": "Roughly 1,000 times stronger",
           "a": "Roughly 1,000 times stronger",
@@ -9928,9 +9928,9 @@
           "q": "What dangerous consequence did 1950s open-air hydrogen bomb tests cause before the 1963 Test Ban?",
           "options": [
             "Widespread radioactive fallout harming civilians and islands",
-            "Instant end to all Cold War alliances",
-            "Immediate disarmament by Moscow",
-            "Free electricity across Europe"
+            "Permanent collapse of transatlantic radio across both hemispheres",
+            "Immediate destruction of coastal shipping throughout Europe",
+            "Accidental ignition of oil reserves beneath the Pacific seabed"
           ],
           "answer": "Widespread radioactive fallout harming civilians and islands",
           "a": "Widespread radioactive fallout harming civilians and islands",
@@ -9943,9 +9943,9 @@
           "q": "What Western decision triggered the formation of the Warsaw Pact on 14 May 1955?",
           "options": [
             "West Germany joining NATO and rearming",
-            "China entering the Korean War",
-            "France invading Dien Bien Phu",
-            "America landing on the Moon"
+            "American troops crossing the Yalu River",
+            "French forces pulling out of Indochina",
+            "West Berlin adopting the new Deutschmark"
           ],
           "answer": "West Germany joining NATO and rearming",
           "a": "West Germany joining NATO and rearming",
@@ -9977,9 +9977,9 @@
           "q": "Besides countering NATO, how did the Warsaw Pact help Moscow inside Eastern Europe?",
           "options": [
             "It gave Soviet forces legal authority to remain stationed in satellite states",
-            "It encouraged Yugoslavia to join NATO",
-            "It banned Soviet tanks from Prague",
-            "It brought Marshall Aid to Poland"
+            "It bound satellite treasuries to share gold reserves inside a common bank",
+            "It allowed Eastern European leaders to veto Soviet military moves inside Moscow",
+            "It required every member state to dismantle local secret police forces by 1960"
           ],
           "answer": "It gave Soviet forces legal authority to remain stationed in satellite states",
           "a": "It gave Soviet forces legal authority to remain stationed in satellite states",
@@ -9992,9 +9992,9 @@
           "q": "Which major Eastern European communist state stayed outside the 1955 Warsaw Pact?",
           "options": [
             "Tito’s Yugoslavia",
-            "Poland",
-            "East Germany",
-            "Czechoslovakia"
+            "Rákosi’s Hungary",
+            "Hoxha’s Albania",
+            "Ulbricht’s East Germany"
           ],
           "answer": "Tito’s Yugoslavia",
           "a": "Tito’s Yugoslavia",
@@ -10026,9 +10026,9 @@
           "q": "Roughly how long did an ICBM take to cross continents compared with bomber planes?",
           "options": [
             "Under 30 minutes",
-            "Nearly 12 hours",
-            "Three days",
-            "Four weeks"
+            "Around three hours",
+            "Roughly twelve hours",
+            "Almost two full days"
           ],
           "answer": "Under 30 minutes",
           "a": "Under 30 minutes",
@@ -10041,9 +10041,9 @@
           "q": "Why were US Polaris submarine missiles deployed from 1960 so decisive strategically?",
           "options": [
             "Submarines hid underwater, guaranteeing second-strike nuclear retaliation",
-            "They carried no warheads",
-            "They flew only across Western Europe",
-            "They could only launch from Berlin"
+            "Submarines launched missiles faster than land silos inside twenty seconds",
+            "Submarines carried anti-missile rockets capable of intercepting ICBMs",
+            "Submarines patrolled beneath Arctic ice to destroy Soviet fishing fleets"
           ],
           "answer": "Submarines hid underwater, guaranteeing second-strike nuclear retaliation",
           "a": "Submarines hid underwater, guaranteeing second-strike nuclear retaliation",
@@ -10056,9 +10056,9 @@
           "q": "What did \"MAD\" (Mutually Assured Destruction) mean during the nuclear Arms Race?",
           "options": [
             "Any nuclear strike guaranteed total destruction of both superpowers",
-            "Only America possessed missiles",
-            "Nuclear weapons were banned in 1955",
-            "Warheads could not reach cities"
+            "Only a massive first strike could eliminate an enemy’s missile silos",
+            "Both powers pledged to dismantle half their bombers inside five years",
+            "Nuclear warheads remained restricted strictly to European battlefields"
           ],
           "answer": "Any nuclear strike guaranteed total destruction of both superpowers",
           "a": "Any nuclear strike guaranteed total destruction of both superpowers",
@@ -10180,9 +10180,9 @@
           "q": "What broader economic impact did both the Arms Race and Space Race have by the late 1960s?",
           "options": [
             "Both cost tens of billions of dollars, straining superpower budgets",
-            "Both made the USSR richer than the USA",
-            "Both abolished military spending",
-            "Both ended Soviet nuclear stockpiles by 1965"
+            "Both generated surplus tax revenue that funded European welfare states",
+            "Both forced America and Russia to merge commercial aircraft industries",
+            "Both cut conventional army recruitment across NATO and the Warsaw Pact"
           ],
           "answer": "Both cost tens of billions of dollars, straining superpower budgets",
           "a": "Both cost tens of billions of dollars, straining superpower budgets",
@@ -11357,9 +11357,9 @@
           "q": "What did Nikita Khrushchev mean by \"peaceful coexistence\" in 1956?",
           "options": [
             "Capitalist and communist states should compete without nuclear war",
-            "The USSR would adopt Western capitalism immediately",
-            "Moscow would disband the Warsaw Pact",
-            "All Eastern satellites could join NATO"
+            "Moscow would allow free multi-party elections across satellite states",
+            "Both alliances would pull all armed forces out of divided Germany",
+            "Soviet planners would adopt private banking inside heavy industries"
           ],
           "answer": "Capitalist and communist states should compete without nuclear war",
           "a": "Capitalist and communist states should compete without nuclear war",
@@ -11372,9 +11372,9 @@
           "q": "What explosive step did Khrushchev take in his February 1956 \"Secret Speech\"?",
           "options": [
             "He denounced Stalin’s purges, terror, and cult of personality",
-            "He declared war on France",
-            "He ordered the building of the Berlin Wall",
-            "He handed East Germany to America"
+            "He admitted Soviet spies had stolen British atomic blueprints",
+            "He announced immediate withdrawal of Russian troops from Budapest",
+            "He proposed replacing the Warsaw Pact with a neutral buffer zone"
           ],
           "answer": "He denounced Stalin’s purges, terror, and cult of personality",
           "a": "He denounced Stalin’s purges, terror, and cult of personality",
@@ -11406,9 +11406,9 @@
           "q": "What symbolic act did Budapest protesters carry out on 23 October 1956?",
           "options": [
             "They sawed down Stalin’s 25-foot bronze statue, leaving only his boots",
-            "They built a wall across the Danube",
-            "They voted to join the USSR",
-            "They bombed Vienna"
+            "They barricaded Parliament Square until Nagy formed a royalist council",
+            "They burned Soviet wheat convoys waiting along the Danube riverbanks",
+            "They painted NATO flags across Moscow’s embassy in central Budapest"
           ],
           "answer": "They sawed down Stalin’s 25-foot bronze statue, leaving only his boots",
           "a": "They sawed down Stalin’s 25-foot bronze statue, leaving only his boots",
@@ -11436,9 +11436,9 @@
           "q": "Which announcement by Imre Nagy on 1 November 1956 finally forced Khrushchev to invade?",
           "options": [
             "Hungary would leave the Warsaw Pact and become neutral",
-            "Hungary would join Comecon forever",
-            "Hungary would triple coal exports to Moscow",
-            "Hungary would arrest all students"
+            "Hungary would accept Marshall Aid loans from Washington",
+            "Hungary would expel all Russian diplomats within ten days",
+            "Hungary would rejoin the Austrian customs union by 1957"
           ],
           "answer": "Hungary would leave the Warsaw Pact and become neutral",
           "a": "Hungary would leave the Warsaw Pact and become neutral",
@@ -11500,9 +11500,9 @@
           "q": "Why did US President Eisenhower refuse to send troops to save Hungary in November 1956?",
           "options": [
             "He feared triggering a nuclear war inside Moscow’s accepted European sphere",
-            "America had no army in 1956",
-            "Hungary bordered Mexico",
-            "Eisenhower supported János Kádár"
+            "He worried Congress would refuse funding after Suez Crisis costs drained Britain",
+            "He lacked long-range bombers capable of reaching airfields in central Hungary",
+            "He hoped Soviet crackdowns would distract China from intervening in Vietnam"
           ],
           "answer": "He feared triggering a nuclear war inside Moscow’s accepted European sphere",
           "a": "He feared triggering a nuclear war inside Moscow’s accepted European sphere",
@@ -11530,9 +11530,9 @@
           "q": "Whose CIA U-2 spy plane was shot down over the Soviet Union on 1 May 1960?",
           "options": [
             "Francis Gary Powers",
-            "Yuri Gagarin",
             "Gail Halvorsen",
-            "Adlai Stevenson"
+            "Adlai Stevenson",
+            "Yuri Gagarin"
           ],
           "answer": "Francis Gary Powers",
           "a": "Francis Gary Powers",
@@ -11579,9 +11579,9 @@
           "q": "What crucial timing made the 1 May 1960 U-2 shootdown doubly explosive?",
           "options": [
             "It happened just two weeks before the May 1960 Paris Peace Summit",
-            "It happened during the 1945 Potsdam talks",
-            "It happened one day after SALT I was signed",
-            "It happened during the 1968 Prague Spring"
+            "It happened on the exact morning Soviet forces rolled into Budapest",
+            "It happened one week before Kennedy landed at the Vienna Summit talks",
+            "It happened shortly after Washington signed the Limited Test Ban Treaty"
           ],
           "answer": "It happened just two weeks before the May 1960 Paris Peace Summit",
           "a": "It happened just two weeks before the May 1960 Paris Peace Summit",
@@ -11594,9 +11594,9 @@
           "q": "Why did Nikita Khrushchev walk out of the May 1960 Paris Peace Summit after one day?",
           "options": [
             "Eisenhower refused to apologise for the U-2 spy flights",
-            "Britain invaded Berlin",
-            "France refused to host the summit",
-            "Eisenhower resigned as president"
+            "America refused to pull Jupiter missiles from northern Turkey",
+            "Britain blocked Khrushchev’s proposal to disarm West Germany",
+            "France invited West German delegates into the private summit"
           ],
           "answer": "Eisenhower refused to apologise for the U-2 spy flights",
           "a": "Eisenhower refused to apologise for the U-2 spy flights",
@@ -11609,9 +11609,9 @@
           "q": "Which foreign and domestic pressures pushed Khrushchev to take a hard line at Paris in 1960?",
           "options": [
             "Pressure from Soviet military hardliners and criticism from Mao’s China",
-            "Fear of losing West Berlin’s Marshall Aid",
-            "Orders from the United Nations",
-            "Protests in Yugoslavia"
+            "Fear that Poland and Hungary would demand immediate free elections next",
+            "Warnings from West Germany that Berlin routes would shut down by June",
+            "Calls inside the United Nations to expel Moscow over spy plane trials"
           ],
           "answer": "Pressure from Soviet military hardliners and criticism from Mao’s China",
           "a": "Pressure from Soviet military hardliners and criticism from Mao’s China",
@@ -11624,9 +11624,9 @@
           "q": "What happened to Gary Powers after his August 1960 Moscow trial?",
           "options": [
             "He received ten years in prison and was swapped for a Soviet spy in 1962",
-            "He was executed on 16 May 1960",
-            "He became a Soviet cosmonaut",
-            "He stayed in Moscow until 1972"
+            "He was deported immediately to Turkey once Eisenhower issued an apology",
+            "He served twenty years in Siberia until Nixon visited Moscow in May 1972",
+            "He received a full pardon in return for testifying against CIA directors"
           ],
           "answer": "He received ten years in prison and was swapped for a Soviet spy in 1962",
           "a": "He received ten years in prison and was swapped for a Soviet spy in 1962",
@@ -11639,9 +11639,9 @@
           "q": "How did the collapse of the Paris Peace Summit affect East-West relations entering 1961?",
           "options": [
             "It killed the 1950s Thaw and left Berlin and nuclear crises unresolved for JFK",
-            "It ended the Cold War permanently",
-            "It united Germany peacefully in 1961",
-            "It caused the USSR to disband the Warsaw Pact"
+            "It pushed both superpowers directly into signing the 1963 Limited Test Ban Treaty",
+            "It eased tensions over Berlin and delayed Khrushchev’s six-month German ultimatum",
+            "It ended espionage flights completely across Soviet and Cuban territory after 1960"
           ],
           "answer": "It killed the 1950s Thaw and left Berlin and nuclear crises unresolved for JFK",
           "a": "It killed the 1950s Thaw and left Berlin and nuclear crises unresolved for JFK",
@@ -12819,9 +12819,9 @@
           "q": "Why was West Berlin uniquely attractive compared with East Berlin during the 1950s?",
           "options": [
             "Marshall Aid brought higher wages, full shops, and political freedom",
-            "West Berlin paid no taxes at all",
-            "Soviet tanks guarded West Berlin factories",
-            "East Germany abolished money"
+            "Western authorities abolished income taxes for migrants arriving from Saxony",
+            "West Berlin operated as a neutral free city outside Western legal control",
+            "East German factories exported consumer goods directly to West Berlin shops"
           ],
           "answer": "Marshall Aid brought higher wages, full shops, and political freedom",
           "a": "Marshall Aid brought higher wages, full shops, and political freedom",
@@ -12834,9 +12834,9 @@
           "q": "Why was East Germany’s refugee crisis called a \"brain drain\"?",
           "options": [
             "Most escapees were skilled young engineers, doctors, and teachers",
-            "Only retired pensioners left the East",
-            "Scientists moved from West to East Berlin",
-            "Schools closed in London"
+            "Western universities recruited Soviet atomic scientists from East Berlin",
+            "Factory managers transferred industrial blueprints to West German banks",
+            "Elderly pensioners fled eastward to claim cheaper state healthcare benefits"
           ],
           "answer": "Most escapees were skilled young engineers, doctors, and teachers",
           "a": "Most escapees were skilled young engineers, doctors, and teachers",
@@ -12849,9 +12849,9 @@
           "q": "Why could East Germans still escape in 1960 even though countryside borders were fenced?",
           "options": [
             "Berlin’s city streets and subway trains remained open between sectors",
-            "West Berlin lay on the Baltic coast",
-            "US helicopters airlifted every citizen daily",
-            "Poland allowed free boats to Britain"
+            "Checkpoints along the rural border closed nightly after eight o’clock",
+            "East German ferry boats carried refugees directly into Swedish harbours",
+            "Allied military lorries transported fleeing families through air corridors"
           ],
           "answer": "Berlin’s city streets and subway trains remained open between sectors",
           "a": "Berlin’s city streets and subway trains remained open between sectors",
@@ -12864,9 +12864,9 @@
           "q": "What did Khrushchev demand in his Berlin ultimatum first issued in 1958 and renewed at Vienna?",
           "options": [
             "Western troops must leave West Berlin within six months",
-            "East Germany must join NATO",
-            "All nuclear missiles must move to Cuba",
-            "Stalin must be buried in Berlin"
+            "West Germany must dismantle NATO airfields within a year",
+            "Allied airlines must suspend cargo flights across Germany",
+            "West Berlin must unite beneath East German legal courts"
           ],
           "answer": "Western troops must leave West Berlin within six months",
           "a": "Western troops must leave West Berlin within six months",
@@ -12879,9 +12879,9 @@
           "q": "Why did Khrushchev think he could bully President Kennedy at the June 1961 Vienna Summit?",
           "options": [
             "Kennedy was newly elected and bruised by the Bay of Pigs failure",
-            "America had disbanded NATO",
-            "Kennedy promised to give away West Berlin",
-            "US troops were fighting in Korea"
+            "America had lost half its nuclear bombers during the 1960 U-2 crisis",
+            "Congress refused to renew NATO defence commitments past spring 1961",
+            "British leaders urged Kennedy to recognise East Germany right away"
           ],
           "answer": "Kennedy was newly elected and bruised by the Bay of Pigs failure",
           "a": "Kennedy was newly elected and bruised by the Bay of Pigs failure",
@@ -12894,9 +12894,9 @@
           "q": "How did Kennedy react immediately after the Vienna Summit?",
           "options": [
             "He rejected retreat and called up 150,000 reserve soldiers",
-            "He withdrew US troops from West Berlin",
-            "He invaded Moscow",
-            "He resigned from NATO"
+            "He closed Tempelhof airport and halted western rail traffic",
+            "He proposed swapping West Berlin for neutral status in Cuba",
+            "He signed a temporary six-month ceasefire with Walter Ulbricht"
           ],
           "answer": "He rejected retreat and called up 150,000 reserve soldiers",
           "a": "He rejected retreat and called up 150,000 reserve soldiers",
@@ -12909,9 +12909,9 @@
           "q": "What unintended effect did Khrushchev’s Vienna threats have on ordinary East Germans in July 1961?",
           "options": [
             "Over 30,000 East Germans fled in July 1961",
-            "Refugees stopped leaving East Berlin",
-            "West Berliners moved east",
-            "Walter Ulbricht resigned immediately"
+            "Refugee numbers dropped sharply across Berlin",
+            "Western businesses began leaving West Berlin",
+            "Border guards dismantled highway checkpoints"
           ],
           "answer": "Over 30,000 East Germans fled in July 1961",
           "a": "Over 30,000 East Germans fled in July 1961",
@@ -12943,9 +12943,9 @@
           "q": "Why did Khrushchev agree to build a wall rather than blockade Western air and road links again?",
           "options": [
             "Closing East Berlin avoided touching Western routes and prevented nuclear war",
-            "The USSR had run out of lorries",
-            "The Berlin Airlift never happened",
-            "Kennedy invited Khrushchev to build the Wall"
+            "East German militia lacked enough fuel and lorries for another long blockade",
+            "Western armies had built elevated highways bypassing Soviet checkpoints safely",
+            "Soviet generals worried China would exploit another European airlift standoff"
           ],
           "answer": "Closing East Berlin avoided touching Western routes and prevented nuclear war",
           "a": "Closing East Berlin avoided touching Western routes and prevented nuclear war",
@@ -12958,9 +12958,9 @@
           "q": "How did the barrier evolve after the first night of barbed wire in August 1961?",
           "options": [
             "Into a concrete wall with watchtowers, floodlights, dogs, and a raked sand death strip",
-            "It was knocked down after one week",
-            "It became a toll highway",
-            "It stayed a simple rope fence"
+            "Into a temporary passport fence replaced by joint Anglo-Soviet checkpoint gates",
+            "Into a commercial border zone lined with duty-free markets and tourist toll roads",
+            "Into a double trench barrier flooded from the Spree River inside three short weeks"
           ],
           "answer": "Into a concrete wall with watchtowers, floodlights, dogs, and a raked sand death strip",
           "a": "Into a concrete wall with watchtowers, floodlights, dogs, and a raked sand death strip",
@@ -12973,9 +12973,9 @@
           "q": "What lethal security features turned the Berlin Wall into a deadly barrier after August 1961?",
           "options": [
             "Guard dogs, floodlit sand death strips, and three hundred watchtowers",
-            "Wooden bridges across the Rhine",
-            "Empty open turnstiles",
-            "Toll booths collecting Deutschmarks"
+            "Radar-guided missile batteries, naval mines, and concrete tank bunkers",
+            "Electrified highway barriers, border trenches, and joint NATO patrols",
+            "Acoustic listening stations, wooden barricades, and daytime curfews"
           ],
           "answer": "Guard dogs, floodlit sand death strips, and three hundred watchtowers",
           "a": "Guard dogs, floodlit sand death strips, and three hundred watchtowers",
@@ -13003,9 +13003,9 @@
           "q": "What happened at Checkpoint Charlie for sixteen hours in October 1961?",
           "options": [
             "US and Soviet tanks stood loaded and aimed 100 yards apart",
-            "Khrushchev and Kennedy shook hands",
-            "The Berlin Airlift resumed",
-            "East Germany joined NATO"
+            "East German bulldozers cleared rubble across the border strip",
+            "French diplomats traded detained spies under glowing floodlights",
+            "UN peacekeepers formed a neutral buffer line between two armies"
           ],
           "answer": "US and Soviet tanks stood loaded and aimed 100 yards apart",
           "a": "US and Soviet tanks stood loaded and aimed 100 yards apart",
@@ -13018,9 +13018,9 @@
           "q": "How was the October 1961 Checkpoint Charlie tank standoff peacefully ended?",
           "options": [
             "Secret diplomacy pulled US and Soviet tanks back step by step",
-            "UN peacekeepers built another wall",
-            "NATO bombed East Berlin",
-            "Tanks ran out of fuel"
+            "An emergency summit in Vienna drafted new shared border rules",
+            "Pressure from NATO commanders forced Ulbricht to reopen gates",
+            "Soviet tank crews withdrew after running short of winter fuel"
           ],
           "answer": "Secret diplomacy pulled US and Soviet tanks back step by step",
           "a": "Secret diplomacy pulled US and Soviet tanks back step by step",
@@ -13052,9 +13052,9 @@
           "q": "How did the Berlin Wall actually reduce the risk of war over Germany after 1961?",
           "options": [
             "Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline",
-            "Germany reunited peacefully in 1962",
-            "NATO disbanded its army in Europe",
-            "Khrushchev resigned in 1961"
+            "Joint border commissions ended Western military patrols across divided Berlin",
+            "Economic equality returned quickly between West and East German living standards",
+            "NATO agreed to withdraw tactical nuclear bombs stationed inside West Germany"
           ],
           "answer": "Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline",
           "a": "Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline",
@@ -13067,9 +13067,9 @@
           "q": "Why was the Berlin Wall a huge propaganda defeat for the Soviet Union worldwide?",
           "options": [
             "Communism looked like a system that had to trap its own citizens behind barbed wire",
-            "East Germany became richer than West Germany in 1962",
-            "The United Nations praised the death strip",
-            "Western tourists stopped visiting Europe"
+            "Soviet diplomats struggled to defend rising West Berlin consumer prices in public",
+            "Eastern European allies threatened to copy Yugoslavia’s split unless Moscow paid aid",
+            "American television crews filmed Allied tanks dismantling watchtowers within months"
           ],
           "answer": "Communism looked like a system that had to trap its own citizens behind barbed wire",
           "a": "Communism looked like a system that had to trap its own citizens behind barbed wire",
@@ -13082,9 +13082,9 @@
           "q": "What did President Kennedy declare outside West Berlin City Hall in June 1963?",
           "options": [
             "\"Ich bin ein Berliner\" — praising West Berlin’s freedom against communism’s wall",
-            "\"America will abandon West Berlin next year\"",
-            "\"Tito must join NATO\"",
-            "\"The Cold War is officially over\""
+            "\"Berlin must unite next autumn\" — announcing fresh troop pullbacks across Europe",
+            "\"Freedom requires quiet compromise\" — urging West Berliners to accept Moscow’s line",
+            "\"Peace stands above every border\" — promising to trade Berlin for Cuban neutrality"
           ],
           "answer": "\"Ich bin ein Berliner\" — praising West Berlin’s freedom against communism’s wall",
           "a": "\"Ich bin ein Berliner\" — praising West Berlin’s freedom against communism’s wall",
@@ -14273,9 +14273,9 @@
           "q": "Which US-backed Cuban dictator did Fidel Castro overthrow in January 1959?",
           "options": [
             "Fulgencio Batista",
-            "Ngo Dinh Diem",
-            "Syngman Rhee",
-            "Imre Nagy"
+            "Anastasio Somoza",
+            "Rafael Trujillo",
+            "Ngo Dinh Diem"
           ],
           "answer": "Fulgencio Batista",
           "a": "Fulgencio Batista",
@@ -14288,9 +14288,9 @@
           "q": "Why did relations between Castro’s new Cuban government and Washington quickly sour in 1959–60?",
           "options": [
             "Castro seized American ranches and oil refineries, triggering sugar bans",
-            "Cuba invaded Florida",
-            "America offered free Marshall Aid to Havana",
-            "Castro abolished all sugar farms"
+            "Castro invited Soviet submarine fleets into Guantánamo Bay within weeks",
+            "Washington ordered naval blockades right after Batista fled in January",
+            "Cuban exiles bombed American sugar warehouses across southern Florida"
           ],
           "answer": "Castro seized American ranches and oil refineries, triggering sugar bans",
           "a": "Castro seized American ranches and oil refineries, triggering sugar bans",
@@ -14322,9 +14322,9 @@
           "q": "How did Nikita Khrushchev respond when America cut off Cuba’s sugar trade in 1960?",
           "options": [
             "Moscow bought Cuban sugar and shipped Soviet oil and weapons",
-            "Moscow ordered Castro to surrender to Batista",
-            "Moscow banned trade with Havana",
-            "Moscow invited Cuba into NATO"
+            "Moscow demanded Castro surrender Guantánamo before sending aid",
+            "Moscow pressured Castro into joining the Warsaw Pact right away",
+            "Moscow refused to trade directly until America lifted sugar bans"
           ],
           "answer": "Moscow bought Cuban sugar and shipped Soviet oil and weapons",
           "a": "Moscow bought Cuban sugar and shipped Soviet oil and weapons",
@@ -14337,9 +14337,9 @@
           "q": "What happened during the April 1961 Bay of Pigs invasion?",
           "options": [
             "1,400 CIA-trained Cuban exiles landed without US air cover and were quickly crushed",
-            "200,000 US Marines conquered Havana",
-            "Soviet missiles hit Miami",
-            "Cuban workers overthrew Castro"
+            "Regular American Marine divisions seized Havana’s harbour before Soviet tanks arrived",
+            "Anti-Castro guerrilla bands toppled the regime inside three days of heavy street fighting",
+            "Soviet bombers destroyed landing craft offshore before any exiles stepped onto the beach"
           ],
           "answer": "1,400 CIA-trained Cuban exiles landed without US air cover and were quickly crushed",
           "a": "1,400 CIA-trained Cuban exiles landed without US air cover and were quickly crushed",
@@ -14352,9 +14352,9 @@
           "q": "Why did President Kennedy cancel follow-up US airstrikes during the Bay of Pigs attack?",
           "options": [
             "He wanted to hide US fingerprints and preserve deniability",
-            "The US Navy had no aircraft carriers",
-            "Khrushchev threatened to nuke Paris",
-            "Rain flooded Miami"
+            "He feared heavy tropical storms would ground Navy carriers",
+            "He worried Castro possessed nuclear warheads guarding Havana",
+            "He believed exiles could capture Havana unaided within hours"
           ],
           "answer": "He wanted to hide US fingerprints and preserve deniability",
           "a": "He wanted to hide US fingerprints and preserve deniability",
@@ -14367,9 +14367,9 @@
           "q": "How did the Bay of Pigs disaster affect Fidel Castro’s policies afterward?",
           "options": [
             "He declared Cuba Marxist-Leninist and asked Moscow for weapons to stop another invasion",
-            "He surrendered to the CIA",
-            "He cut ties with Khrushchev",
-            "He gave US sugar companies their land back"
+            "He accepted UN peacekeepers around Havana in return for resumed American sugar purchases",
+            "He broke off military contacts with Khrushchev to avoid provoking another CIA landing",
+            "He agreed to hold supervised multi-party elections across Cuba before the end of 1961"
           ],
           "answer": "He declared Cuba Marxist-Leninist and asked Moscow for weapons to stop another invasion",
           "a": "He declared Cuba Marxist-Leninist and asked Moscow for weapons to stop another invasion",
@@ -14382,9 +14382,9 @@
           "q": "How did the Bay of Pigs affect Khrushchev’s view of young President Kennedy?",
           "options": [
             "Kennedy looked reckless yet indecisive before Khrushchev",
-            "Khrushchev admired Kennedy’s victory",
-            "Moscow abandoned East Berlin immediately",
-            "Kennedy resigned as president"
+            "Kennedy gained respect across Moscow as a tough strategist",
+            "Kennedy scared Soviet generals into abandoning Cuban trade",
+            "Kennedy convinced Mao to draw closer to American diplomats"
           ],
           "answer": "Kennedy looked reckless yet indecisive before Khrushchev",
           "a": "Kennedy looked reckless yet indecisive before Khrushchev",
@@ -14416,9 +14416,9 @@
           "q": "Which nearby US missile deployment helped motivate Khrushchev to put missiles in Cuba?",
           "options": [
             "American Jupiter nuclear missiles in Turkey",
-            "British tanks in Austria",
-            "French ships in Vietnam",
-            "South Korean rifles in Seoul"
+            "British Vulcan atomic bombers based in Cyprus",
+            "American Polaris submarines cruising the Baltic",
+            "West German Matador rockets deployed near Bonn"
           ],
           "answer": "American Jupiter nuclear missiles in Turkey",
           "a": "American Jupiter nuclear missiles in Turkey",
@@ -14431,9 +14431,9 @@
           "q": "Why were Soviet medium-range missiles in Cuba so terrifying to Washington?",
           "options": [
             "They could strike major American cities in minutes and doubled Soviet nuclear reach",
-            "They were invisible under ice",
-            "Only Cuba knew how to launch them",
-            "They could reach the Moon"
+            "They rendered American Polaris submarines completely useless beneath Atlantic waters",
+            "They allowed Cuban commanders to fire nuclear warheads without any Kremlin approval",
+            "They carried radar-jamming payloads capable of blinding every US bomber in Europe"
           ],
           "answer": "They could strike major American cities in minutes and doubled Soviet nuclear reach",
           "a": "They could strike major American cities in minutes and doubled Soviet nuclear reach",
@@ -14446,9 +14446,9 @@
           "q": "What was \"ExComm\" formed by President Kennedy on 16 October 1962?",
           "options": [
             "Kennedy’s secret crisis committee weighing airstrikes, invasion, or blockade",
-            "A United Nations peace army",
-            "A Cuban rebel group",
-            "The Moscow–Washington telegraph office"
+            "The joint US–Soviet commission negotiating Jupiter missile removals in Turkey",
+            "A specialised CIA taskforce training Cuban exiles for a second beach landing",
+            "The permanent UN Security Council panel monitoring Caribbean shipping lanes"
           ],
           "answer": "Kennedy’s secret crisis committee weighing airstrikes, invasion, or blockade",
           "a": "Kennedy’s secret crisis committee weighing airstrikes, invasion, or blockade",
@@ -14461,9 +14461,9 @@
           "q": "What military action did President Kennedy announce on television on 22 October 1962?",
           "options": [
             "A US naval \"quarantine\" blockade stopping Soviet weapon ships entering Cuba",
-            "An immediate nuclear strike on Moscow",
-            "Full US withdrawal from Berlin",
-            "An invasion of North Vietnam"
+            "Immediate precision airstrikes targeting San Cristóbal launch pads at dawn",
+            "An emergency airborne invasion seizing Havana’s ports before nightfall",
+            "Total withdrawal of American Jupiter missiles stationed inside northern Turkey"
           ],
           "answer": "A US naval \"quarantine\" blockade stopping Soviet weapon ships entering Cuba",
           "a": "A US naval \"quarantine\" blockade stopping Soviet weapon ships entering Cuba",
@@ -14491,9 +14491,9 @@
           "q": "What happened when Soviet cargo ships approached Kennedy’s blockade line in October 1962?",
           "options": [
             "Soviet cargo ships halted inches before the blockade line",
-            "Soviet destroyers sank the US Navy",
-            "Castro launched ICBMs at Florida",
-            "US Marines conquered Moscow"
+            "Soviet naval escorts forced US destroyers to yield the lane",
+            "Cuban gunboats fired warning shots across the naval barrier",
+            "Allied warships boarded freighters and seized atomic bombs"
           ],
           "answer": "Soviet cargo ships halted inches before the blockade line",
           "a": "Soviet cargo ships halted inches before the blockade line",
@@ -14521,9 +14521,9 @@
           "q": "What public deal finally ended the Cuban Missile Crisis on 28 October 1962?",
           "options": [
             "Moscow removed Cuban missiles; America pledged never to invade Cuba",
-            "Cuba joined the United States",
-            "America bombed Havana and left NATO",
-            "East Germany pulled down the Berlin Wall"
+            "America withdrew from Berlin; Moscow surrendered Guantánamo Bay",
+            "Both powers destroyed every long-range submarine across oceans",
+            "Castro cut ties with Moscow; Washington restored sugar imports"
           ],
           "answer": "Moscow removed Cuban missiles; America pledged never to invade Cuba",
           "a": "Moscow removed Cuban missiles; America pledged never to invade Cuba",
@@ -14554,9 +14554,9 @@
           "q": "Why did the superpowers install the Moscow–Washington Hotline in 1963?",
           "options": [
             "Slow telegrams during crisis hours risked misunderstandings",
-            "To share Apollo Moon television feeds",
-            "To coordinate NATO tank drills",
-            "To broadcast Radio Free Europe"
+            "Joint space missions needed instant voice links for tracking",
+            "Trade negotiators wanted quicker talks on annual wheat sales",
+            "Diplomats sought private channels outside UN press briefings"
           ],
           "answer": "Slow telegrams during crisis hours risked misunderstandings",
           "a": "Slow telegrams during crisis hours risked misunderstandings",
@@ -14569,9 +14569,9 @@
           "q": "What did the August 1963 Limited Test Ban Treaty achieve?",
           "options": [
             "It banned nuclear explosions in air, space, or underwater",
-            "Eliminated all ICBMs on both sides",
-            "Created SALT I with Nixon",
-            "Reunited Korea peacefully"
+            "It halted underground weapon research on every continent",
+            "It capped long-range ICBM arsenals for five full years",
+            "It dismantled existing stockpiles across NATO and Russia"
           ],
           "answer": "It banned nuclear explosions in air, space, or underwater",
           "a": "It banned nuclear explosions in air, space, or underwater",
@@ -15708,9 +15708,9 @@
           "q": "Why did protests spread inside Czechoslovakia by late 1967?",
           "options": [
             "Wages stagnated, shops ran short, and police beat protesting students",
-            "Czechoslovakia had joined NATO",
-            "Dubček invaded Poland",
-            "America cut off Marshall Aid in 1967"
+            "Soviet troops replaced local factory managers with Russian officers",
+            "Mandatory collectivisation closed private farms across rural Slovakia",
+            "Novotný cancelled university places for students supporting the party"
           ],
           "answer": "Wages stagnated, shops ran short, and police beat protesting students",
           "a": "Wages stagnated, shops ran short, and police beat protesting students",
@@ -15723,9 +15723,9 @@
           "q": "Who replaced hardliner Antonín Novotný as Communist Party leader in January 1968?",
           "options": [
             "Alexander Dubček",
-            "Imre Nagy",
-            "Josip Broz Tito",
-            "Gustáv Husák"
+            "Gustáv Husák",
+            "Ludvík Svoboda",
+            "János Kádár"
           ],
           "answer": "Alexander Dubček",
           "a": "Alexander Dubček",
@@ -15738,9 +15738,9 @@
           "q": "Why did Leonid Brezhnev initially approve Dubček’s promotion in January 1968?",
           "options": [
             "Dubček was a trusted lifelong communist who had grown up partly in the USSR",
-            "Dubček promised to introduce capitalism overnight",
-            "Romania threatened to invade Moscow",
-            "Novotný asked to join the West"
+            "Dubček promised to crush university writers demanding looser press controls",
+            "Dubček supported raising Czech military spending inside the Warsaw Pact",
+            "Dubček vowed to reverse economic decentralisation reforms begun in 1965"
           ],
           "answer": "Dubček was a trusted lifelong communist who had grown up partly in the USSR",
           "a": "Dubček was a trusted lifelong communist who had grown up partly in the USSR",
@@ -15772,9 +15772,9 @@
           "q": "What famous phrase described Alexander Dubček’s Prague Spring reforms?",
           "options": [
             "\"Socialism with a human face\"",
-            "\"Peaceful coexistence\"",
-            "\"Containment\"",
-            "\"Domino Theory\""
+            "\"Coexistence without nuclear fear\"",
+            "\"Communism through open markets\"",
+            "\"Solidarity beyond eastern borders\""
           ],
           "answer": "\"Socialism with a human face\"",
           "a": "\"Socialism with a human face\"",
@@ -15787,9 +15787,9 @@
           "q": "Which key step in Dubček’s April 1968 Action Programme frightened neighbouring dictators most?",
           "options": [
             "Abolishing press, radio, and television censorship",
-            "Doubling tank factories",
-            "Closing Prague’s borders forever",
-            "Banning all trade unions"
+            "Opening border gates freely toward West Germany",
+            "Legalising rival conservative opposition parties",
+            "Transferring state steelworks to private owners"
           ],
           "answer": "Abolishing press, radio, and television censorship",
           "a": "Abolishing press, radio, and television censorship",
@@ -15802,9 +15802,9 @@
           "q": "How did Dubček’s foreign policy differ crucially from Hungary’s Imre Nagy in 1956?",
           "options": [
             "Dubček promised Czechoslovakia would stay loyal inside the Warsaw Pact",
-            "Dubček announced immediate withdrawal from the Warsaw Pact",
-            "Dubček invited US bases into Prague",
-            "Dubček declared war on East Germany"
+            "Dubček requested United Nations monitors along the Austrian frontier",
+            "Dubček secretly invited West German investment bankers into Prague",
+            "Dubček threatened to cancel trade shipments supplying Soviet factories"
           ],
           "answer": "Dubček promised Czechoslovakia would stay loyal inside the Warsaw Pact",
           "a": "Dubček promised Czechoslovakia would stay loyal inside the Warsaw Pact",
@@ -15817,9 +15817,9 @@
           "q": "Why did East German leader Ulbricht and Poland’s Gomułka urge Brezhnev to crush Prague?",
           "options": [
             "They feared freedom would spread across Berlin and Warsaw",
-            "They wanted Czech coal mines",
-            "Prague had stopped selling cars to Warsaw",
-            "Kennedy asked Ulbricht to attack"
+            "They worried Czech market reforms would undercut coal exports",
+            "They expected American troops to protect Prague’s new press",
+            "They resented Dubček bypassing Comecon on factory targets"
           ],
           "answer": "They feared freedom would spread across Berlin and Warsaw",
           "a": "They feared freedom would spread across Berlin and Warsaw",
@@ -15851,9 +15851,9 @@
           "q": "Which Warsaw Pact country famously refused to take part in the August 1968 invasion?",
           "options": [
             "Romania (under Nicolae Ceaușescu)",
-            "East Germany",
-            "Poland",
-            "Bulgaria"
+            "East Germany (under Walter Ulbricht)",
+            "Poland (under Władysław Gomułka)",
+            "Hungary (under János Kádár)"
           ],
           "answer": "Romania (under Nicolae Ceaușescu)",
           "a": "Romania (under Nicolae Ceaușescu)",
@@ -15866,9 +15866,9 @@
           "q": "Why was bloodshed far lower in Prague in 1968 than in Budapest in 1956?",
           "options": [
             "Dubček ordered the Czechoslovak army not to fight back with weapons",
-            "The USSR sent only ten observers",
-            "NATO troops protected Prague airport",
-            "Rain stopped all Soviet tanks"
+            "Western diplomatic threats held invading tank divisions outside Prague",
+            "Soviet paratroopers seized key bridges before radio alarms sounded",
+            "Invading generals avoided city streets to spare historic buildings"
           ],
           "answer": "Dubček ordered the Czechoslovak army not to fight back with weapons",
           "a": "Dubček ordered the Czechoslovak army not to fight back with weapons",
@@ -15881,9 +15881,9 @@
           "q": "What happened to Alexander Dubček in the days immediately after the August 1968 invasion?",
           "options": [
             "He was arrested, flown to Moscow, and forced to sign away his reforms",
-            "He escaped to Washington",
-            "He became leader of East Germany",
-            "He was elected UN Secretary-General"
+            "He fled across the Austrian border to lead a government inside exile",
+            "He remained party leader with full powers while Gustáv Husák resigned",
+            "He faced immediate execution alongside reformist ministers in Prague"
           ],
           "answer": "He was arrested, flown to Moscow, and forced to sign away his reforms",
           "a": "He was arrested, flown to Moscow, and forced to sign away his reforms",
@@ -15896,9 +15896,9 @@
           "q": "What did the November 1968 Brezhnev Doctrine state?",
           "options": [
             "Moscow had the right to invade any communist state threatening one-party socialism",
-            "All Soviet forces would leave Eastern Europe",
-            "Every Eastern nation could choose capitalism freely",
-            "Nuclear submarines were banned from Europe"
+            "Warsaw Pact states gained permission to pursue independent domestic reform paths",
+            "Neutral countries bordering Eastern Europe had to accept Soviet advisory garrisons",
+            "Eastern allies pledged to send economic subsidies supporting Moscow’s arms race"
           ],
           "answer": "Moscow had the right to invade any communist state threatening one-party socialism",
           "a": "Moscow had the right to invade any communist state threatening one-party socialism",
@@ -15926,9 +15926,9 @@
           "q": "How did student Jan Palach protest Soviet occupation in January 1969?",
           "options": [
             "He set himself on fire in Wenceslas Square to shake public conscience",
-            "He drove a tank into Moscow",
-            "He hijacked a plane to London",
-            "He won a Nobel Prize in Berlin"
+            "He led a nationwide miners’ strike halting coal supplies to East Germany",
+            "He broadcast illegal reformist speeches from a hidden Prague transmitter",
+            "He blocked advancing Soviet tanks by chaining himself to Charles Bridge"
           ],
           "answer": "He set himself on fire in Wenceslas Square to shake public conscience",
           "a": "He set himself on fire in Wenceslas Square to shake public conscience",
@@ -15960,9 +15960,9 @@
           "q": "How did US President Lyndon Johnson respond to the August 1968 Warsaw Pact invasion?",
           "options": [
             "He denounced the attack at the United Nations yet took zero action",
-            "He launched NATO airstrikes on Prague",
-            "He imposed a naval blockade on Odessa",
-            "He broke off all future diplomatic links forever"
+            "He threatened immediate cancellation of strategic arms talks for good",
+            "He dispatched extra American armoured divisions into western Germany",
+            "He imposed sweeping grain and technology embargoes across Eastern states"
           ],
           "answer": "He denounced the attack at the United Nations yet took zero action",
           "a": "He denounced the attack at the United Nations yet took zero action",
@@ -15975,9 +15975,9 @@
           "q": "How did Mao’s China react to the 1968 Soviet invasion and Brezhnev Doctrine?",
           "options": [
             "China feared Brezhnev’s invasion doctrine and drew closer to Washington",
-            "Joined the invasion with Chinese troops",
-            "Praised Brezhnev’s wisdom",
-            "Handed Taiwan to Moscow"
+            "China sent military advisers to help Gustáv Husák enforce normalisation",
+            "China praised Moscow’s discipline for silencing Western-style reformers",
+            "China offered Czechoslovakia security guarantees along the Soviet border"
           ],
           "answer": "China feared Brezhnev’s invasion doctrine and drew closer to Washington",
           "a": "China feared Brezhnev’s invasion doctrine and drew closer to Washington",
@@ -15990,9 +15990,9 @@
           "q": "How did Western European communist parties in Italy and France respond to Prague 1968?",
           "options": [
             "Many openly condemned Moscow and broke from Kremlin obedience",
-            "They celebrated the Soviet tanks",
-            "They formed a new Cominform",
-            "They marched into West Berlin"
+            "Most endorsed the crackdown to prevent capitalist restoration",
+            "Several requested Warsaw Pact protection for local protesters",
+            "All dissolved their national committees inside western capitals"
           ],
           "answer": "Many openly condemned Moscow and broke from Kremlin obedience",
           "a": "Many openly condemned Moscow and broke from Kremlin obedience",
@@ -16005,9 +16005,9 @@
           "q": "What happened to East–West arms talks soon after the 1968 Czechoslovakia crisis?",
           "options": [
             "NATO later signalled willingness to resume arms talks",
-            "Czechoslovakia joined NATO in 1970",
-            "The USSR collapsed in 1971",
-            "America pulled out of NATO"
+            "NATO suspended strategic missile negotiations indefinitely",
+            "Washington froze diplomatic contact with Moscow for years",
+            "Moscow expelled American ambassadors across allied capitals"
           ],
           "answer": "NATO later signalled willingness to resume arms talks",
           "a": "NATO later signalled willingness to resume arms talks",
@@ -17155,9 +17155,9 @@
           "q": "Which ongoing Asian conflict continued to strain US–Soviet relations into 1969–72?",
           "options": [
             "The Vietnam War (US bombing vs Soviet aid to Hanoi)",
-            "The Korean War (already halted in 1953)",
-            "The Berlin Airlift",
-            "The Greek Civil War"
+            "The Korean War (US troops vs Chinese border armies)",
+            "The Suez Crisis (Anglo-French raids vs Nasser’s rule)",
+            "The Laos Conflict (Thai forces vs neutral coalition)"
           ],
           "answer": "The Vietnam War (US bombing vs Soviet aid to Hanoi)",
           "a": "The Vietnam War (US bombing vs Soviet aid to Hanoi)",
@@ -17170,9 +17170,9 @@
           "q": "Which regional tension also involved rival US and Soviet arms supplies after 1967?",
           "options": [
             "Middle East rivalry over Israel, Egypt, and Syria",
-            "The Falklands",
-            "Scandinavia",
-            "Canada and Mexico"
+            "Southern African conflicts across Angola and Rhodesia",
+            "South Asian border clashes between India and Pakistan",
+            "Mediterranean disputes over Cyprus, Greece, and Turkey"
           ],
           "answer": "Middle East rivalry over Israel, Egypt, and Syria",
           "a": "Middle East rivalry over Israel, Egypt, and Syria",
@@ -17185,9 +17185,9 @@
           "q": "What did \"nuclear parity\" mean since 1968–70?",
           "options": [
             "Both superpowers possessed enough ICBMs and submarines to destroy each other",
-            "America banned all atomic bombs",
-            "Britain held more ICBMs than Moscow",
-            "Only China owned submarines"
+            "Both superpowers maintained equal troop totals stationed across divided Europe",
+            "Both superpowers scrapped long-range bombers in favour of battlefield rockets",
+            "Both superpowers held identical numbers of overseas naval and bomber bases"
           ],
           "answer": "Both superpowers possessed enough ICBMs and submarines to destroy each other",
           "a": "Both superpowers possessed enough ICBMs and submarines to destroy each other",
@@ -17200,9 +17200,9 @@
           "q": "Which border dispute broke into armed fighting in 1969, frightening Moscow?",
           "options": [
             "Soviet and Chinese troops fought Ussuri River skirmishes",
-            "The Berlin Wall crossing",
-            "Korea’s 38th Parallel",
-            "Austria’s border with Italy"
+            "Polish and East German guards clashed along the Oder",
+            "Hungarian and Yugoslav militias disputed Danube crossings",
+            "North Korean and Soviet patrols fired across Manchuria"
           ],
           "answer": "Soviet and Chinese troops fought Ussuri River skirmishes",
           "a": "Soviet and Chinese troops fought Ussuri River skirmishes",
@@ -17249,9 +17249,9 @@
           "q": "Which dissident novelist exposed Soviet Gulag prison camps and won the 1970 Nobel Prize?",
           "options": [
             "Aleksandr Solzhenitsyn",
-            "Alexander Dubček",
-            "Ludvík Vaculík",
-            "Maxim Gorky"
+            "Natalya Gorbanevskaya",
+            "Andrei Sakharov",
+            "Alexander Dubček"
           ],
           "answer": "Aleksandr Solzhenitsyn",
           "a": "Aleksandr Solzhenitsyn",
@@ -17264,9 +17264,9 @@
           "q": "How did Brezhnev’s KGB often silence sane political critics like Natalya Gorbanevskaya after 1968?",
           "options": [
             "Arrests, labour camps, and forced confinement in psychiatric hospitals",
-            "Promoting them to Kremlin ministers",
-            "Paying them US dollars",
-            "Letting them run on Moscow TV"
+            "Public show trials followed by swift executions outside Moscow prisons",
+            "Mandatory exile abroad after confiscating passports and family property",
+            "House arrest paired with generous stipends to guarantee silent compliance"
           ],
           "answer": "Arrests, labour camps, and forced confinement in psychiatric hospitals",
           "a": "Arrests, labour camps, and forced confinement in psychiatric hospitals",
@@ -17298,9 +17298,9 @@
           "q": "Why did President Richard Nixon strongly want Détente after taking office in 1969?",
           "options": [
             "Vietnam War costs and protests weakened America, and he hoped Moscow would press Hanoi",
-            "The US economy had no factories left",
-            "NATO collapsed in 1969",
-            "America wanted to join Comecon"
+            "American industrial decline stopped Congress funding vital European NATO airbases anyway",
+            "Rising trade deficits forced Washington to borrow reconstruction capital straight from Moscow",
+            "Public demand for nuclear shelters overwhelmed US city budgets following the Apollo landings"
           ],
           "answer": "Vietnam War costs and protests weakened America, and he hoped Moscow would press Hanoi",
           "a": "Vietnam War costs and protests weakened America, and he hoped Moscow would press Hanoi",
@@ -17313,9 +17313,9 @@
           "q": "Why did Soviet leader Leonid Brezhnev strongly want Détente by 1972?",
           "options": [
             "Military spending starved farms, needing American grain and Western technology",
-            "The USSR had run out of nuclear warheads",
-            "Czechoslovakia forced Brezhnev to resign",
-            "Poland had joined West Germany"
+            "Consumer surpluses pushed Moscow to seek fresh export markets in Western Europe",
+            "Domestic oil shortages stopped Soviet factories supplying Eastern satellite armies",
+            "Falling birth rates forced Kremlin planners to close heavy Ural steelworks early"
           ],
           "answer": "Military spending starved farms, needing American grain and Western technology",
           "a": "Military spending starved farms, needing American grain and Western technology",
@@ -17328,9 +17328,9 @@
           "q": "What bold diplomatic trip did Nixon make in February 1972 to pressure Moscow toward agreements?",
           "options": [
             "Visiting Chairman Mao Zedong in Beijing, China",
-            "Flying to Havana to see Castro",
-            "Visiting Budapest",
-            "Inspecting Checkpoint Charlie"
+            "Holding strategic arms talks in Vienna, Austria",
+            "Touring grain export depots in Ottawa, Canada",
+            "Meeting Chancellor Willy Brandt in Bonn, Germany"
           ],
           "answer": "Visiting Chairman Mao Zedong in Beijing, China",
           "a": "Visiting Chairman Mao Zedong in Beijing, China",
@@ -17358,9 +17358,9 @@
           "q": "What did the September 1971 Four-Power Berlin Agreement guarantee?",
           "options": [
             "It secured Western access into West Berlin",
-            "Pulled down the Berlin Wall in 1971",
-            "Gave West Berlin to East Germany",
-            "Created NATO bases in Prague"
+            "It reunited Berlin beneath United Nations law",
+            "It dismantled border watchtowers inside 1971",
+            "It ended East Germany’s diplomatic isolation"
           ],
           "answer": "It secured Western access into West Berlin",
           "a": "It secured Western access into West Berlin",
@@ -17373,9 +17373,9 @@
           "q": "Why did Soviet–US nuclear parity make limits on anti-ballistic missile shields attractive?",
           "options": [
             "Building costly ABM shields threatened a ruinous new spending race",
-            "Because the Hotline had broken permanently",
-            "To overthrow the UN",
-            "To invade North Korea"
+            "Radar interference made defensive shields unable to stop bombers",
+            "UN treaties already outlawed anti-missile systems across Europe",
+            "European allies feared shields would expose Britain to attack"
           ],
           "answer": "Building costly ABM shields threatened a ruinous new spending race",
           "a": "Building costly ABM shields threatened a ruinous new spending race",
@@ -17422,9 +17422,9 @@
           "q": "What did SALT I’s Interim Offensive Arms Agreement freeze for five years?",
           "options": [
             "Total numbers of land-based ICBMs and submarine missile launchers",
-            "All conventional army rifles",
-            "Space satellites and Moon rockets",
-            "East German border guards"
+            "Production rates for multiple-warhead MIRVs and heavy jet bombers",
+            "Total deployment of battlefield tanks and conventional field guns",
+            "Numbers of tactical nuclear warheads stored inside Western Europe"
           ],
           "answer": "Total numbers of land-based ICBMs and submarine missile launchers",
           "a": "Total numbers of land-based ICBMs and submarine missile launchers",
@@ -17437,9 +17437,9 @@
           "q": "What did the May 1972 ABM Treaty restrict?",
           "options": [
             "Anti-Ballistic Missile defensive shields, capping each side at two sites",
-            "All nuclear submarines worldwide",
-            "Dissident newspapers",
-            "Wheat sales to Moscow"
+            "Long-range submarine launchers, restricting patrols to home coastal waters",
+            "Heavy intercontinental bombers, banning flights within five hundred miles",
+            "Multiple-warhead rocket boosters, halting testing across every test range"
           ],
           "answer": "Anti-Ballistic Missile defensive shields, capping each side at two sites",
           "a": "Anti-Ballistic Missile defensive shields, capping each side at two sites",
@@ -17452,9 +17452,9 @@
           "q": "What major military weakness limited the practical impact of SALT I in May 1972?",
           "options": [
             "It did not ban multiple-warhead MIRVs, bombers, or new cruise missiles",
-            "Nixon refused to sign it",
-            "It forced France to invade Moscow",
-            "It cancelled the 1963 Hotline"
+            "It excluded Soviet submarine launchers stationed beneath northern waters",
+            "It permitted unrestricted expansion of defensive anti-missile networks",
+            "It lacked any satellite verification rules to monitor treaty compliance"
           ],
           "answer": "It did not ban multiple-warhead MIRVs, bombers, or new cruise missiles",
           "a": "It did not ban multiple-warhead MIRVs, bombers, or new cruise missiles",

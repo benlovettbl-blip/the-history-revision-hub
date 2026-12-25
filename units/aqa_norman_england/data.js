@@ -1013,9 +1013,9 @@ window.unitData = {
           "question": "What ambiguous deathbed gesture by Edward helped spark the 1066 succession crisis?",
           "options": [
             "He commended the kingdom and Queen Edith into Harold’s care",
-            "He crowned Edgar inside York Minster",
-            "He burned all royal writs",
-            "He ceded Sussex to Denmark"
+            "He summoned Duke William to swear fealty beside his sickbed",
+            "He wrote a Latin will granting Sussex to Harald Hardrada",
+            "He commanded Archbishop Stigand to crown Edgar Ætheling"
           ],
           "a": "He commended the kingdom and Queen Edith into Harold’s care",
           "answer": "He commended the kingdom and Queen Edith into Harold’s care",
@@ -1028,9 +1028,9 @@ window.unitData = {
           "question": "Why did Edgar Ætheling possess the strongest hereditary royal bloodline in 1066?",
           "options": [
             "He was grandson of Edmund Ironside and Edward’s great-nephew",
-            "He was William of Normandy’s eldest son",
-            "He was brother to King Harald Hardrada",
-            "He was chosen by Pope Alexander II"
+            "He was the eldest legitimate son of King Edward and Queen Edith",
+            "He descended directly from Danish conqueror King Cnut the Great",
+            "He married Edward’s younger sister after returning from Hungary"
           ],
           "a": "He was grandson of Edmund Ironside and Edward’s great-nephew",
           "answer": "He was grandson of Edmund Ironside and Edward’s great-nephew",
@@ -1078,9 +1078,9 @@ window.unitData = {
           "question": "What was the Witan in Anglo-Saxon government?",
           "options": [
             "The great royal council of nobles and bishops",
-            "A Norman wooden fortress",
-            "A Viking fleet tax",
-            "A monastic Latin rulebook"
+            "A fortified timber enclosure guarding a coastal river",
+            "An annual silver land tax raised to buy off raiders",
+            "A written register counting ploughs and manor rents"
           ],
           "a": "The great royal council of nobles and bishops",
           "answer": "The great royal council of nobles and bishops",
@@ -1108,9 +1108,9 @@ window.unitData = {
           "question": "Which vital English advantages supported Harold Godwinson’s claim?",
           "options": [
             "More land than Edward, crushed Welsh raiders, and Witan backing",
-            "A papal banner from Rome",
-            "Three hundred Norse longships",
-            "Direct descent from Edmund Ironside"
+            "Direct blood descent from the West Saxon king Edmund Ironside",
+            "A consecrated papal banner carried from Rome with clergy support",
+            "Control over three hundred Norwegian longships moored at York"
           ],
           "a": "More land than Edward, crushed Welsh raiders, and Witan backing",
           "answer": "More land than Edward, crushed Welsh raiders, and Witan backing",
@@ -1158,9 +1158,9 @@ window.unitData = {
           "question": "Upon what earlier pact did Harald Hardrada base his claim to England?",
           "options": [
             "A 1042 agreement between Magnus and Danish king Harthacnut",
-            "A marriage to Queen Edith",
-            "A written papal bull from 1065",
-            "The 1072 Accord of Winchester"
+            "An oath sworn by Harold Godwinson over relics at Bayeux",
+            "A blood claim through his marriage to Earl Godwin’s widow",
+            "A written grant signed by Edward the Confessor in 1051"
           ],
           "a": "A 1042 agreement between Magnus and Danish king Harthacnut",
           "answer": "A 1042 agreement between Magnus and Danish king Harthacnut",
@@ -1188,9 +1188,9 @@ window.unitData = {
           "question": "How many Viking longships roughly did Hardrada and Tostig bring toward northern England?",
           "options": [
             "Three hundred",
-            "Twenty",
+            "Five hundred",
             "Seven hundred",
-            "Fifty"
+            "One hundred"
           ],
           "a": "Three hundred",
           "answer": "Three hundred",
@@ -1238,9 +1238,9 @@ window.unitData = {
           "question": "How did William win Pope Alexander II’s consecrated papal banner?",
           "options": [
             "By promising to reform the English Church and remove Stigand",
-            "By paying a million gold coins",
-            "By surrendering Normandy to Rome",
-            "By building Battle Abbey first"
+            "By promising to hand southern Wessex estates to papal legates",
+            "By swearing feudal homage for Normandy directly to Pope Alexander II",
+            "By pledging to build a new cathedral over Harold’s manor hall"
           ],
           "a": "By promising to reform the English Church and remove Stigand",
           "answer": "By promising to reform the English Church and remove Stigand",
@@ -2407,9 +2407,9 @@ window.unitData = {
           "question": "How did Stamford Bridge weaken King Harold’s defence of southern England?",
           "options": [
             "Harold lost irreplaceable elite housecarls days before William crossed",
-            "It handed York to Normandy",
-            "It sank the Norman fleet",
-            "It left Harold without horses for travel"
+            "It allowed King Harald Hardrada to capture Winchester’s royal silver treasury",
+            "It forced Earl Edwin and Earl Morcar to surrender London before October began",
+            "It destroyed the English fleet guarding the narrow Channel crossings near Dover"
           ],
           "a": "Harold lost irreplaceable elite housecarls days before William crossed",
           "answer": "Harold lost irreplaceable elite housecarls days before William crossed",
@@ -2437,9 +2437,9 @@ window.unitData = {
           "question": "What sharp military innovation did Normans erect immediately inside Pevensey and at Hastings?",
           "options": [
             "Pre-cut timber castles",
-            "Stone cathedrals",
-            "Iron warships",
-            "Brick barracks"
+            "Stone-walled keeps",
+            "Circular ringforts",
+            "Turf siege towers"
           ],
           "a": "Pre-cut timber castles",
           "answer": "Pre-cut timber castles",
@@ -2452,9 +2452,9 @@ window.unitData = {
           "question": "How did Duke William provoke Harold into rushing straight south from London?",
           "options": [
             "By burning Sussex villages around Harold’s estates",
-            "By marching straight to Scotland",
-            "By crowning Edgar Ætheling in Dover",
-            "By executing Bishop Odo"
+            "By marching north to seize York before winter arrived",
+            "By executing Kentish hostages outside Pevensey’s gate",
+            "By crowning Edgar Ætheling inside Canterbury Cathedral"
           ],
           "a": "By burning Sussex villages around Harold’s estates",
           "answer": "By burning Sussex villages around Harold’s estates",
@@ -2502,9 +2502,9 @@ window.unitData = {
           "question": "Which natural features guarded Harold’s rear and flanks on Senlac Ridge?",
           "options": [
             "Anderida forest and muddy valleys",
-            "Deep Thames bridges",
-            "White limestone cliffs",
-            "Stone burh gates"
+            "Wide chalk cliffs and salt marshes",
+            "Steep limestone crags and dry moors",
+            "Old Roman ramparts and deep ditches"
           ],
           "a": "Anderida forest and muddy valleys",
           "answer": "Anderida forest and muddy valleys",
@@ -2517,9 +2517,9 @@ window.unitData = {
           "question": "What weapon did Harold’s full-time housecarls wield with devastating effect against riders?",
           "options": [
             "Long Danish battle-axes",
-            "Steel crossbows",
-            "Pike squares",
-            "Longbows"
+            "Short iron throwing spears",
+            "Curved Norse boarding swords",
+            "Heavy ash-wood cavalry lances"
           ],
           "a": "Long Danish battle-axes",
           "answer": "Long Danish battle-axes",
@@ -2552,9 +2552,9 @@ window.unitData = {
           "question": "What did Duke William do around midday to stop Breton panic over rumours of his death?",
           "options": [
             "He pushed back his nasal helmet and shouted he lived",
-            "He sailed back to Pevensey",
-            "He surrendered to Harold",
-            "He built a stone tower mid-battle"
+            "He ordered priests to carry the papal banner uphill",
+            "He sounded the retreat back towards Pevensey’s shore",
+            "He sent Bishop Odo to bargain for a three-day truce"
           ],
           "a": "He pushed back his nasal helmet and shouted he lived",
           "answer": "He pushed back his nasal helmet and shouted he lived",
@@ -2567,9 +2567,9 @@ window.unitData = {
           "question": "How did Norman feigned retreats break the Anglo-Saxon shieldwall?",
           "options": [
             "Cavalry pretended to flee until fyrd troops broke line, then wheeled back",
-            "Archers dressed as Saxon monks",
-            "Norman horses swam round Pevensey",
-            "Infantry burned Anderida forest"
+            "Mounted Flemish mercenaries charged straight through the forest edge behind Harold",
+            "Archers disguised themselves as beaten foot soldiers to slip inside the shieldwall",
+            "Breton riders circled Telham Hill at dawn to capture the royal supply wagons"
           ],
           "a": "Cavalry pretended to flee until fyrd troops broke line, then wheeled back",
           "answer": "Cavalry pretended to flee until fyrd troops broke line, then wheeled back",
@@ -2582,9 +2582,9 @@ window.unitData = {
           "question": "How did Norman archers adjust their shooting late on 14 October?",
           "options": [
             "They tilted bows skyward for plunging overhead volleys",
-            "They fired only at horses",
-            "They dropped bows to dig trenches",
-            "They retreated onto ships"
+            "They crept beside the shieldwall to shoot horses from below",
+            "They aimed flatter volleys directly into the dense shields",
+            "They paused shooting entirely until cavalry broke the line"
           ],
           "a": "They tilted bows skyward for plunging overhead volleys",
           "answer": "They tilted bows skyward for plunging overhead volleys",
@@ -2597,9 +2597,9 @@ window.unitData = {
           "question": "What crucial advantage did Norman combined arms hold over Harold’s army?",
           "options": [
             "Blending cavalry charges, feigned retreats, and massed archers",
-            "Bringing twice as many housecarls",
-            "Using wooden cannons",
-            "Fighting exclusively at night"
+            "Deploying twice as many full-time housecarls armed with axes",
+            "Digging deep siege trenches around the foot of Senlac Ridge",
+            "Using flaming catapult stones to splinter the Saxon shields"
           ],
           "a": "Blending cavalry charges, feigned retreats, and massed archers",
           "answer": "Blending cavalry charges, feigned retreats, and massed archers",
@@ -2627,9 +2627,9 @@ window.unitData = {
           "question": "How did part-time fyrd troops react once news spread that King Harold II was dead?",
           "options": [
             "They fled into Anderida forest while housecarls fought on",
-            "They crowned Edgar on the ridge",
-            "They captured William at Telham Hill",
-            "They swam out to Pevensey"
+            "They rushed downhill to recover Harold’s banner from Duke William",
+            "They formed a tight second shieldwall around surviving Mercian earls",
+            "They sent messengers offering to swear loyalty beside Telham Hill"
           ],
           "a": "They fled into Anderida forest while housecarls fought on",
           "answer": "They fled into Anderida forest while housecarls fought on",
@@ -3742,9 +3742,9 @@ window.unitData = {
           "question": "Roughly how many motte-and-bailey castles did Normans build across England in the early decades?",
           "options": [
             "Around five hundred",
-            "Twenty-five",
-            "Three thousand",
-            "Twelve"
+            "Around fifty",
+            "Around two thousand",
+            "Around three hundred"
           ],
           "a": "Around five hundred",
           "answer": "Around five hundred",
@@ -3772,9 +3772,9 @@ window.unitData = {
           "question": "Why did Normans demolish scores of English homes in towns like York and Lincoln?",
           "options": [
             "To clear space for urban motte-and-bailey castles",
-            "To widen farmland inside cities",
-            "To stop Viking ships sailing up",
-            "To build Cluniac fishponds"
+            "To create wide stone market plazas for wool traders",
+            "To widen defensive town ditches against Danish fleets",
+            "To clear open space for Benedictine abbey cloisters"
           ],
           "a": "To clear space for urban motte-and-bailey castles",
           "answer": "To clear space for urban motte-and-bailey castles",
@@ -3807,9 +3807,9 @@ window.unitData = {
           "question": "Who rallied citizens inside Exeter against William’s taxes during early 1068?",
           "options": [
             "Harold’s mother Gytha Thorkelsdóttir",
-            "Archbishop Lanfranc",
-            "Hereward the Wake",
-            "Earl Waltheof"
+            "Archbishop Ealdred of York",
+            "Queen Edith of Wessex",
+            "Edgar Ætheling’s sister Margaret"
           ],
           "a": "Harold’s mother Gytha Thorkelsdóttir",
           "answer": "Harold’s mother Gytha Thorkelsdóttir",
@@ -3822,9 +3822,9 @@ window.unitData = {
           "question": "How did William treat Exeter’s citizens once they surrendered after an eighteen-day siege?",
           "options": [
             "The city yielded on generous terms after eighteen days",
-            "He burned every house to ash",
-            "He executed all women and children",
-            "He moved Exeter citizens to Normandy"
+            "He burned every timber street and sacked the cathedral",
+            "He hanged the leading citizens and seized all land",
+            "He expelled native families to settle Flemish weavers"
           ],
           "a": "The city yielded on generous terms after eighteen days",
           "answer": "The city yielded on generous terms after eighteen days",
@@ -3882,9 +3882,9 @@ window.unitData = {
           "question": "What did William’s soldiers systematically destroy during the 1069–70 Harrying of the North?",
           "options": [
             "Barns, iron ploughs, cattle, and seed grain",
-            "Only castle walls in York",
-            "Cathedral roofs in Canterbury",
-            "Flemish merchant stalls"
+            "Stone castle keeps, iron armour, and wool looms",
+            "Abbey libraries, silver chalices, and Latin writs",
+            "Harbour quays, Flemish ships, and timber bridges"
           ],
           "a": "Barns, iron ploughs, cattle, and seed grain",
           "answer": "Barns, iron ploughs, cattle, and seed grain",
@@ -3962,9 +3962,9 @@ window.unitData = {
           "question": "How did William finally reach Hereward’s marshland island stronghold at Ely in 1071?",
           "options": [
             "Two-mile wooden bridge and local monks showing secret paths",
-            "Waiting for summer heat to dry the sea",
-            "Firing cannons across the fens",
-            "Marching down from Edinburgh"
+            "Waiting through a dry autumn until the tidal marshes turned solid",
+            "Surrounding Ely Abbey with stone siege towers mounted on barges",
+            "Cutting off the northern rivers with heavy earthen dams near York"
           ],
           "a": "Two-mile wooden bridge and local monks showing secret paths",
           "answer": "Two-mile wooden bridge and local monks showing secret paths",
@@ -5182,9 +5182,9 @@ window.unitData = {
           "question": "Which two faces appeared on opposite sides of William I’s Great Seal?",
           "options": [
             "King on throne and Duke on warhorse",
-            "Harold and Hardrada",
-            "Monk and merchant",
-            "Pope and Archbishop"
+            "Warrior with axe and bishop with staff",
+            "Mounted knight and monk holding Gospel",
+            "Seated king and sailing Norman longship"
           ],
           "a": "King on throne and Duke on warhorse",
           "answer": "King on throne and Duke on warhorse",
@@ -5197,9 +5197,9 @@ window.unitData = {
           "question": "Why did William I scatter newly granted English estates across several counties outside the Marches?",
           "options": [
             "Scattered estates across counties rather than giant compact duchies",
-            "Because Norman knights preferred tiny farms",
-            "To help Danes land easily",
-            "To obey Exeter city laws"
+            "To imitate old Anglo-Saxon earldoms by linking each lord to one shire",
+            "To make sure Norman tenants relied on local Flemish merchant guilds",
+            "To prevent bishops from collecting tithes across two different counties"
           ],
           "a": "Scattered estates across counties rather than giant compact duchies",
           "answer": "Scattered estates across counties rather than giant compact duchies",
@@ -5247,9 +5247,9 @@ window.unitData = {
           "question": "How did William remind tough barons of royal authority across England?",
           "options": [
             "Royal patronage, scattered estates, and wearing his crown yearly",
-            "Disbanding every castle",
-            "Handing Winchester’s silver to earls",
-            "Abolishing sheriffs"
+            "Abolishing native shire courts and disbanding all local sheriffs",
+            "Handing control of Winchester’s silver treasury to senior earls",
+            "Granting every tenant-in-chief a compact borderland earldom"
           ],
           "a": "Royal patronage, scattered estates, and wearing his crown yearly",
           "answer": "Royal patronage, scattered estates, and wearing his crown yearly",
@@ -5292,9 +5292,9 @@ window.unitData = {
           "question": "What legacy did William I leave his youngest son Henry in September 1087?",
           "options": [
             "Five thousand pounds of silver",
-            "Scotland and Wales",
-            "Durham Cathedral",
-            "The Earldom of Kent"
+            "The rich western Marcher earldoms",
+            "Control over the Duchy of Normandy",
+            "Custody of Winchester’s royal castle"
           ],
           "a": "Five thousand pounds of silver",
           "answer": "Five thousand pounds of silver",
@@ -5342,9 +5342,9 @@ window.unitData = {
           "question": "How did William II Rufus persuade ordinary English fyrd troops to fight for him in 1088?",
           "options": [
             "Promising mild laws, lower taxes, and hunting rights",
-            "Giving them Normandy’s castles",
-            "Abolishing all sheriffs forever",
-            "Making every soldier an earl"
+            "Granting them captured estates forfeited by rebel lords",
+            "Abolishing knight service and dismantling stone keeps",
+            "Freeing every unfree villein from paying manor labour"
           ],
           "a": "Promising mild laws, lower taxes, and hunting rights",
           "answer": "Promising mild laws, lower taxes, and hunting rights",
@@ -5372,9 +5372,9 @@ window.unitData = {
           "question": "Why did Robert Curthose fail to rescue Bishop Odo’s English rebels in 1088?",
           "options": [
             "He wasted time in Normandy and never crossed the Channel",
-            "He was killed at Stamford Bridge",
-            "He backed Rufus instead",
-            "He sailed straight to Scotland"
+            "He had sworn fealty to Rufus after falling ill during Lent",
+            "He feared King Malcolm of Scotland would raid northern Maine",
+            "He sent his troops to Rome instead of joining Bishop Odo"
           ],
           "a": "He wasted time in Normandy and never crossed the Channel",
           "answer": "He wasted time in Normandy and never crossed the Channel",
@@ -5437,9 +5437,9 @@ window.unitData = {
           "question": "How did William II Rufus’s reign end abruptly on 2 August 1100?",
           "options": [
             "Killed by an arrow while hunting in the New Forest",
-            "Executed after the 1095 Council",
-            "Died during a siege of Pevensey",
-            "Drowned crossing to Normandy"
+            "Struck down by fever during a siege outside Le Mans",
+            "Killed in an ambush while suppressing Welsh border raids",
+            "Drowned when his ship wrecked crossing toward Normandy"
           ],
           "a": "Killed by an arrow while hunting in the New Forest",
           "answer": "Killed by an arrow while hunting in the New Forest",
@@ -6532,9 +6532,9 @@ window.unitData = {
           "question": "Roughly what proportion of English land did King William keep directly as royal estates?",
           "options": [
             "Around one-fifth",
-            "Zero per cent",
-            "Ninety per cent",
-            "Half"
+            "Around one-third",
+            "Around two-thirds",
+            "Around one-tenth"
           ],
           "a": "Around one-fifth",
           "answer": "Around one-fifth",
@@ -6547,9 +6547,9 @@ window.unitData = {
           "question": "Roughly how many Norman tenants-in-chief held land directly from the king?",
           "options": [
             "Around two hundred",
-            "Five thousand",
-            "Twelve",
-            "Two million"
+            "Around two thousand",
+            "Around five hundred",
+            "Around forty"
           ],
           "a": "Around two hundred",
           "answer": "Around two hundred",
@@ -6577,9 +6577,9 @@ window.unitData = {
           "question": "Where did William I summon all major landowners to swear direct royal loyalty in 1086?",
           "options": [
             "Salisbury",
-            "York",
-            "Exeter",
-            "Durham"
+            "Gloucester",
+            "Winchester",
+            "Canterbury"
           ],
           "a": "Salisbury",
           "answer": "Salisbury",
@@ -6607,9 +6607,9 @@ window.unitData = {
           "question": "Roughly how many trained mounted knights did feudal knight service supply across England?",
           "options": [
             "Around five thousand",
-            "Fifty",
-            "One hundred thousand",
-            "Two hundred"
+            "Around one thousand",
+            "Around twenty thousand",
+            "Around five hundred"
           ],
           "a": "Around five thousand",
           "answer": "Around five thousand",
@@ -6623,8 +6623,8 @@ window.unitData = {
           "options": [
             "Subinfeudation",
             "Primogeniture",
-            "Simony",
-            "Burgage"
+            "Forfeiture",
+            "Burgage tenure"
           ],
           "a": "Subinfeudation",
           "answer": "Subinfeudation",
@@ -6692,9 +6692,9 @@ window.unitData = {
           "question": "Why did unfree villeins lose personal freedom compared with pre-1066 English ceorls?",
           "options": [
             "They could not leave the manor or marry without paying the lord",
-            "They had to fight as mounted knights",
-            "They moved to Normandy",
-            "They became town mayors"
+            "They were forced to serve forty days as mounted household knights",
+            "They lost all rights to hold strips inside shared open arable fields",
+            "They were relocated from rural hamlets into walled stone castles"
           ],
           "a": "They could not leave the manor or marry without paying the lord",
           "answer": "They could not leave the manor or marry without paying the lord",
@@ -6737,9 +6737,9 @@ window.unitData = {
           "question": "What was a feudal \"relief\" paid to the Norman king?",
           "options": [
             "A cash tax paid by an heir before receiving land",
-            "A monastery charity handout for beggars",
-            "A fine for missing church",
-            "Free corn given during winter"
+            "A charity payment distributed by abbeys to poor travellers",
+            "An annual land levy collected to pay off Danish fleets",
+            "A heavy penalty charged for poaching wild royal deer"
           ],
           "a": "A cash tax paid by an heir before receiving land",
           "answer": "A cash tax paid by an heir before receiving land",
@@ -6802,9 +6802,9 @@ window.unitData = {
           "question": "Which two native Englishmen remained the sole notable lay tenants-in-chief in 1086?",
           "options": [
             "Thurkill of Arden and Colswein of Lincoln",
-            "Harold and Tostig",
-            "Edwin and Morcar",
-            "Hereward and Waltheof"
+            "Siward Barn of Mercia and Eadric the Wild",
+            "Gyrth Godwinson and Leofwine of Kent",
+            "Morcar of Northumbria and Waltheof of Huntingdon"
           ],
           "a": "Thurkill of Arden and Colswein of Lincoln",
           "answer": "Thurkill of Arden and Colswein of Lincoln",
@@ -8003,9 +8003,9 @@ window.unitData = {
           "question": "What was the murdrum fine imposed by William I?",
           "options": [
             "A collective fine on a hundred if a murdered Norman’s killer escaped",
-            "A tax paid to visit Canterbury",
-            "A fee for grinding corn in a watermill",
-            "A fine for skipping Sunday Mass"
+            "A heavy royal toll paid whenever sheep crossed a lord’s river bridge",
+            "An annual silver tax raised by sheriffs to maintain coastal timber forts",
+            "A court penalty imposed on villagers caught missing compulsory Sunday Mass"
           ],
           "a": "A collective fine on a hundred if a murdered Norman’s killer escaped",
           "answer": "A collective fine on a hundred if a murdered Norman’s killer escaped",
@@ -8033,9 +8033,9 @@ window.unitData = {
           "question": "What new local court did Norman lords introduce on their own manors?",
           "options": [
             "Seigneurial or honorial courts",
-            "Parliament",
-            "Synods only",
-            "Forest parliaments"
+            "Regional shire moot assemblies",
+            "Ecclesiastical synod benches",
+            "Borough merchant guild courts"
           ],
           "a": "Seigneurial or honorial courts",
           "answer": "Seigneurial or honorial courts",
@@ -8113,9 +8113,9 @@ window.unitData = {
           "question": "What sudden military threat in late 1085 triggered William I’s Domesday survey?",
           "options": [
             "Planned invasion by King Cnut IV of Denmark and Flanders",
-            "French landing at Pevensey",
-            "Scottish capture of London",
-            "Welsh siege of Winchester"
+            "An expected invasion by King Malcolm III of Scotland",
+            "A threatened sea landing led by Robert Curthose and Maine",
+            "A sudden Welsh border raid launched toward Shrewsbury"
           ],
           "a": "Planned invasion by King Cnut IV of Denmark and Flanders",
           "answer": "Planned invasion by King Cnut IV of Denmark and Flanders",
@@ -8143,9 +8143,9 @@ window.unitData = {
           "question": "Which group answered Domesday commissioners’ questions under oath in each hundred?",
           "options": [
             "Panels of priests, reeves, and local French and English villagers",
-            "Norman knights from Caen only",
-            "Bishop Odo’s guards alone",
-            "Scottish border lords"
+            "Mounted Norman household knights accompanied by castle stewards",
+            "Selected abbots sent straight from Cluny and Bec across the sea",
+            "Senior royal sheriffs and Treasury clerks travelling from Winchester"
           ],
           "a": "Panels of priests, reeves, and local French and English villagers",
           "answer": "Panels of priests, reeves, and local French and English villagers",
@@ -8158,9 +8158,9 @@ window.unitData = {
           "question": "In which city did William I summon his Christmas 1085 council to launch the survey?",
           "options": [
             "Gloucester",
-            "Exeter",
-            "Durham",
-            "Carlisle"
+            "Winchester",
+            "Westminster",
+            "Canterbury"
           ],
           "a": "Gloucester",
           "answer": "Gloucester",
@@ -8173,9 +8173,9 @@ window.unitData = {
           "question": "Why did English observers nickname the 1086 survey the \"Domesday\" Book?",
           "options": [
             "Like the Day of Final Judgement, no appeal existed against it",
-            "It predicted Halley’s Comet",
-            "It freed all villeins on Judgement Day",
-            "It listed church bells only"
+            "It predicted disasters following the appearance of Halley’s Comet",
+            "It promised to free unfree villeins upon the final judgement day",
+            "It listed every parish church bell ringing out across the kingdom"
           ],
           "a": "Like the Day of Final Judgement, no appeal existed against it",
           "answer": "Like the Day of Final Judgement, no appeal existed against it",
@@ -8188,9 +8188,9 @@ window.unitData = {
           "question": "Where were the completed Great and Little Domesday volumes stored securely?",
           "options": [
             "Winchester royal treasury",
-            "Rochester Castle",
-            "Battle Abbey",
-            "Stamford Bridge"
+            "Tower of London keep",
+            "Gloucester Abbey vault",
+            "Canterbury Cathedral hall"
           ],
           "a": "Winchester royal treasury",
           "answer": "Winchester royal treasury",
@@ -9308,9 +9308,9 @@ window.unitData = {
           "question": "How were village arable fields arranged under the open-field system before and after 1066?",
           "options": [
             "Two or three huge shared fields split into narrow strips",
-            "Private fenced stone paddocks for each peasant",
-            "Roof gardens inside castles",
-            "Plantations run by knights"
+            "Individual fenced stone paddocks assigned separately per household",
+            "Small walled orchards cultivated solely around the manor bailiff",
+            "Single vast meadows cleared each spring for royal cavalry horses"
           ],
           "a": "Two or three huge shared fields split into narrow strips",
           "answer": "Two or three huge shared fields split into narrow strips",
@@ -9323,9 +9323,9 @@ window.unitData = {
           "question": "Who usually directed daily ploughing and village tasks on a Norman manor?",
           "options": [
             "An English village reeve or bailiff",
-            "A bishop from Rome",
-            "King William II personally",
-            "Danish sailors"
+            "A visiting Cluniac abbot from France",
+            "The regional earl residing in the keep",
+            "A travelling Flemish wool merchant"
           ],
           "a": "An English village reeve or bailiff",
           "answer": "An English village reeve or bailiff",
@@ -9373,9 +9373,9 @@ window.unitData = {
           "question": "What was \"pottage\" eaten daily by ordinary peasant families?",
           "options": [
             "Boiled oats, peas, beans, onions, and cabbage",
-            "Roasted venison and white wine",
-            "Spiced sugar cakes from France",
-            "Salted beef steak only"
+            "Salted venison steaks served alongside white bread",
+            "Imported Normandy cheese baked inside sweet pies",
+            "Fresh river salmon boiled with costly eastern spice"
           ],
           "a": "Boiled oats, peas, beans, onions, and cabbage",
           "answer": "Boiled oats, peas, beans, onions, and cabbage",
@@ -9388,9 +9388,9 @@ window.unitData = {
           "question": "Why did peasant families drink weak home-brewed ale rather than ditch water?",
           "options": [
             "Brewing boiled water safely while providing calories",
-            "Ale was imported free from Normandy",
-            "Forest laws banned drinking stream water",
-            "Only knights drank water"
+            "Shipments of ale came free from Normandy each harvest",
+            "Forest laws strictly banned villagers from touching streams",
+            "Local priests reserved clear spring water for baptisms"
           ],
           "a": "Brewing boiled water safely while providing calories",
           "answer": "Brewing boiled water safely while providing calories",
@@ -9433,9 +9433,9 @@ window.unitData = {
           "question": "What cheap local materials formed peasant \"wattle and daub\" cottage walls?",
           "options": [
             "Woven hazel sticks plastered with mud, straw, and dung",
-            "Imported pale Caen limestone",
-            "Fired red bricks and glass",
-            "Sheet iron plates"
+            "Dressed pale Caen limestone blocks joined with mortar",
+            "Thick planks of seasoned oak nailed over stone plinths",
+            "Layers of stacked riverside flint bound in lime wash"
           ],
           "a": "Woven hazel sticks plastered with mud, straw, and dung",
           "answer": "Woven hazel sticks plastered with mud, straw, and dung",
@@ -9448,9 +9448,9 @@ window.unitData = {
           "question": "How did peasant cottages stay warm inside during freezing winters without chimneys?",
           "options": [
             "Smoke from a central hearth drifted out through roof thatch",
-            "Iron coal stoves heated every bedroom",
-            "Glass windows trapped sunlight",
-            "Lords piped hot spring water"
+            "Tall masonry chimneys built along every outer gable wall",
+            "Thick glazed panes trapping summer warmth inside bedrooms",
+            "Underfloor clay channels fed from heated manor bathhouses"
           ],
           "a": "Smoke from a central hearth drifted out through roof thatch",
           "answer": "Smoke from a central hearth drifted out through roof thatch",
@@ -9493,9 +9493,9 @@ window.unitData = {
           "question": "What happened to many once-free English ceorls and sokemen under Norman manors?",
           "options": [
             "Squeezed into unfree villeins paying mill and oven fees",
-            "They became Marcher earls",
-            "They moved to Paris",
-            "They stopped paying any taxes"
+            "Elevated into wealthy freeholders exempt from manor courts",
+            "Forced off the land to settle inside new French boroughs",
+            "Granted royal charters allowing unrestricted forest hunting"
           ],
           "a": "Squeezed into unfree villeins paying mill and oven fees",
           "answer": "Squeezed into unfree villeins paying mill and oven fees",
@@ -9543,9 +9543,9 @@ window.unitData = {
           "question": "Besides Yorkshire, which other rural districts suffered sharp local devastation?",
           "options": [
             "1066 march routes, Welsh Marches, and New Forest clearances",
-            "Only coastal Scotland",
-            "Cornwall mines only",
-            "Isle of Wight towns"
+            "Cornish coastal fishing bays and southern tin mines",
+            "Fertile Kentish orchards around Canterbury and Dover",
+            "Flat East Anglian grazing fenlands near Ely Abbey"
           ],
           "a": "1066 march routes, Welsh Marches, and New Forest clearances",
           "answer": "1066 march routes, Welsh Marches, and New Forest clearances",
@@ -9558,9 +9558,9 @@ window.unitData = {
           "question": "Which parts of rural village life showed greatest continuity between 1066 and 1100?",
           "options": [
             "Open strips, ox teams, barley bread, and cottages",
-            "Language of royal courts and barons",
-            "Forest law hunting rights",
-            "Free ceorl status"
+            "French language used inside baronial honorial courts",
+            "Strict forest regulations guarding royal deer chases",
+            "Independent land rights held by prosperous free ceorls"
           ],
           "a": "Open strips, ox teams, barley bread, and cottages",
           "answer": "Open strips, ox teams, barley bread, and cottages",
@@ -9573,9 +9573,9 @@ window.unitData = {
           "question": "What visible change loomed over many Norman villages compared with Edward’s reign?",
           "options": [
             "French-speaking bailiff, stone tower, and steeper rents",
-            "Brick factories and railways",
-            "Protestant schools",
-            "Free hunting parks for all"
+            "Free village hunting chases open to every cottar family",
+            "Timber palisades torn down to widen shared cattle greens",
+            "Native Anglo-Saxon thanes presiding inside manor halls"
           ],
           "a": "French-speaking bailiff, stone tower, and steeper rents",
           "answer": "French-speaking bailiff, stone tower, and steeper rents",
@@ -10708,9 +10708,9 @@ window.unitData = {
           "question": "Why did towns like York, Lincoln, and Norwich initially suffer immediately after 1066?",
           "options": [
             "Castles cleared hundreds of timber houses",
-            "The sea dried up",
-            "William banned buying food",
-            "Vikings settled London permanently"
+            "King William banned regional wool fairs until 1086",
+            "Severe coastal flooding ruined inland river harbours",
+            "Danish settlers dismantled established Saxon mints"
           ],
           "a": "Castles cleared hundreds of timber houses",
           "answer": "Castles cleared hundreds of timber houses",
@@ -10723,9 +10723,9 @@ window.unitData = {
           "question": "What attracted new French and English settlers into Norman towns by the 1080s?",
           "options": [
             "Stone building sites and new trading boroughs",
-            "Free deer hunting in the streets",
-            "Abolishing money completely",
-            "Escaping wool taxes"
+            "Free permission to hunt royal deer outside town walls",
+            "Exemption from paying any customs duties or coinage",
+            "Guaranteed seats inside the king’s great seasonal council"
           ],
           "a": "Stone building sites and new trading boroughs",
           "answer": "Stone building sites and new trading boroughs",
@@ -10758,9 +10758,9 @@ window.unitData = {
           "question": "Away from which northern countries did English overseas trade shift after 1066?",
           "options": [
             "Denmark and Norway",
-            "Normandy",
-            "Flanders",
-            "Northern France"
+            "Normandy and Maine",
+            "Flanders and Bruges",
+            "Brittany and Poitou"
           ],
           "a": "Denmark and Norway",
           "answer": "Denmark and Norway",
@@ -10773,9 +10773,9 @@ window.unitData = {
           "question": "What raw English product surged as the chief export to Flemish cloth-making towns?",
           "options": [
             "Raw sheep wool",
-            "Olive oil",
-            "Coal and steam engines",
-            "Silver statues"
+            "Salted herring",
+            "Caen limestone",
+            "Pressed cider"
           ],
           "a": "Raw sheep wool",
           "answer": "Raw sheep wool",
@@ -10788,9 +10788,9 @@ window.unitData = {
           "question": "Which French goods regularly sailed into English ports like London and Southampton?",
           "options": [
             "Wine and Caen limestone",
-            "Tea and cotton",
-            "Norwegian longships",
-            "Silk from China"
+            "Baltic furs and amber",
+            "Norwegian pine masts",
+            "Mediterranean olive oil"
           ],
           "a": "Wine and Caen limestone",
           "answer": "Wine and Caen limestone",
@@ -10818,9 +10818,9 @@ window.unitData = {
           "question": "What key privilege defined \"burgage tenure\" for free town burgesses?",
           "options": [
             "Paying fixed cash rent with zero forced farm labour",
-            "Ploughing the lord’s field three days weekly",
-            "Owning a royal castle automatically",
-            "Paying double Danegeld"
+            "Working unpaid on the lord’s strips three days weekly",
+            "Supplying an armoured warhorse to the local castle",
+            "Paying twice the standard annual Danegeld land levy"
           ],
           "a": "Paying fixed cash rent with zero forced farm labour",
           "answer": "Paying fixed cash rent with zero forced farm labour",
@@ -10833,9 +10833,9 @@ window.unitData = {
           "question": "What were the main functions of craft and merchant guilds in Norman towns?",
           "options": [
             "Inspected weights, cloth quality, and trained young apprentices",
-            "Leading cavalry at Hastings",
-            "Writing the Domesday Book",
-            "Running rural monasteries"
+            "Directing garrison guards and patrolling new timber castle walls",
+            "Compiling the annual Domesday tax assessments across each shire",
+            "Administering daily prayer offices inside Benedictine cloisters"
           ],
           "a": "Inspected weights, cloth quality, and trained young apprentices",
           "answer": "Inspected weights, cloth quality, and trained young apprentices",
@@ -10848,9 +10848,9 @@ window.unitData = {
           "question": "How could an escaped unfree villein sometimes win legal freedom via a Norman town?",
           "options": [
             "Living inside a chartered borough for a year and a day",
-            "Paying a 46-mark murdrum fine",
-            "Serving in Normandy for a week",
-            "Sailing to Denmark"
+            "Paying the entire forty-six-mark collective murdrum penalty",
+            "Volunteering for forty days of cross-Channel military service",
+            "Swearing a solemn oath before the shire bishop and archdeacon"
           ],
           "a": "Living inside a chartered borough for a year and a day",
           "answer": "Living inside a chartered borough for a year and a day",
@@ -10913,9 +10913,9 @@ window.unitData = {
           "question": "Why were Jewish financiers vital to Norman building programmes and commerce?",
           "options": [
             "Church law banned Christians from lending money at interest",
-            "Normans lacked any silver coins",
-            "Jews quarried Caen stone personally",
-            "They built timber mottes"
+            "Anglo-Saxon silver mints refused to strike small silver pennies",
+            "Jewish masons quarried fine Caen limestone blocks along rivers",
+            "Norman lords relied on Jewish engineers to raise timber mottes"
           ],
           "a": "Church law banned Christians from lending money at interest",
           "answer": "Church law banned Christians from lending money at interest",
@@ -10928,9 +10928,9 @@ window.unitData = {
           "question": "Why did wealthy town merchants increasingly build stone townhouses instead of timber huts?",
           "options": [
             "Fireproof two-storey stone houses for rich traders",
-            "Timber forests ran out across England",
-            "Wattle was banned inside towns",
-            "Stone cost less than mud"
+            "Woodlands had vanished completely beneath expanding farms",
+            "Royal charters prohibited plastering wattle inside boroughs",
+            "Quarried limestone cost less than river mud and hazel"
           ],
           "a": "Fireproof two-storey stone houses for rich traders",
           "answer": "Fireproof two-storey stone houses for rich traders",
@@ -10943,9 +10943,9 @@ window.unitData = {
           "question": "Which two languages dominated Norman government and Church records after 1066?",
           "options": [
             "Anglo-Norman French and Latin",
-            "Old English and Norse",
-            "Welsh and Greek",
-            "Flemish and Hungarian"
+            "Old English and Danish Norse",
+            "Welsh Gaelic and Church Greek",
+            "Flemish Dutch and Old Saxon"
           ],
           "a": "Anglo-Norman French and Latin",
           "answer": "Anglo-Norman French and Latin",
@@ -10973,9 +10973,9 @@ window.unitData = {
           "question": "How did the bilingual divide between French barons and English farmers enter food words?",
           "options": [
             "Peasants tended \"cows\" and \"sheep\" while barons ate \"beef\" and \"mutton\"",
-            "English banned meat altogether",
-            "French words only described bread",
-            "Latin replaced every farm word"
+            "Norman lords forbade peasants from raising pigs, sheep, or cattle at all",
+            "French terms described only baked loaves while English named every meat",
+            "Church Latin swiftly replaced all everyday spoken farming terms in towns"
           ],
           "a": "Peasants tended \"cows\" and \"sheep\" while barons ate \"beef\" and \"mutton\"",
           "answer": "Peasants tended \"cows\" and \"sheep\" while barons ate \"beef\" and \"mutton\"",
@@ -12069,9 +12069,9 @@ window.unitData = {
           "question": "Why did continental Church reformers criticise many pre-1066 English village priests?",
           "options": [
             "They married openly and passed parish jobs to sons",
-            "They spoke only French",
-            "They built huge stone cathedrals",
-            "They banned Sunday Mass"
+            "They conducted Sunday Mass solely in Norman French",
+            "They spent parish wealth raising huge stone towers",
+            "They refused to recognise local saints or relics"
           ],
           "a": "They married openly and passed parish jobs to sons",
           "answer": "They married openly and passed parish jobs to sons",
@@ -12149,9 +12149,9 @@ window.unitData = {
           "question": "Which native bishop remained the sole surviving Anglo-Saxon bishop by 1080?",
           "options": [
             "Bishop Wulfstan of Worcester",
-            "Archbishop Stigand",
-            "Bishop Walkelin",
-            "Archbishop Anselm"
+            "Archbishop Stigand of Canterbury",
+            "Bishop Odo of Bayeux and Kent",
+            "Archbishop Thomas of York"
           ],
           "a": "Bishop Wulfstan of Worcester",
           "answer": "Bishop Wulfstan of Worcester",
@@ -12164,9 +12164,9 @@ window.unitData = {
           "question": "Why had Pope Alexander II already refused to recognise Archbishop Stigand before 1066?",
           "options": [
             "Stigand practised pluralism and received his pallium from an anti-pope",
-            "Stigand led Viking fleets",
-            "Stigand could not read Latin",
-            "Stigand moved Canterbury to York"
+            "Stigand abandoned Winchester to lead Danish fleets against Edward",
+            "Stigand could neither read Latin scripture nor celebrate Sunday Mass",
+            "Stigand shifted the chief archbishop’s seat from Canterbury to York"
           ],
           "a": "Stigand practised pluralism and received his pallium from an anti-pope",
           "answer": "Stigand practised pluralism and received his pallium from an anti-pope",
@@ -12209,9 +12209,9 @@ window.unitData = {
           "question": "What wise compromise did Lanfranc strike over married village priests in 1076?",
           "options": [
             "Existing rural married priests kept wives, yet no new priests could marry",
-            "All priests were exiled to France",
-            "Every priest had to marry immediately",
-            "Only bishops could marry"
+            "Every existing married priest was exiled immediately to northern France",
+            "Every parish cleric had to marry before receiving a bishop’s blessing",
+            "Only wealthy bishops and abbots were allowed to keep lawful families"
           ],
           "a": "Existing rural married priests kept wives, yet no new priests could marry",
           "answer": "Existing rural married priests kept wives, yet no new priests could marry",
@@ -12224,9 +12224,9 @@ window.unitData = {
           "question": "Why did Church reformers insist strictly on clerical celibacy?",
           "options": [
             "So priests devoted themselves fully to God without passing church land to heirs",
-            "To shrink English towns",
-            "To raise Danegeld faster",
-            "Because castles banned families"
+            "To free parish land so barons could expand royal deer chases and castles",
+            "To raise larger annual Danegeld payments from unmarried rural households",
+            "To reduce the size of expanding market towns surrounding older cathedrals"
           ],
           "a": "So priests devoted themselves fully to God without passing church land to heirs",
           "answer": "So priests devoted themselves fully to God without passing church land to heirs",
@@ -12324,9 +12324,9 @@ window.unitData = {
           "question": "Why did Lanfranc move bishoprics from villages like Elmham and Sherborne into towns like Norwich and Old Sarum?",
           "options": [
             "To base bishops in larger fortified urban centres beside royal sheriffs",
-            "Because rural churches burned down in winter",
-            "To escape English peasants",
-            "To stay close to fishing ports only"
+            "Because poorly built timber village churches collapsed each stormy winter",
+            "To shelter wealthy bishops safely behind walls away from local villagers",
+            "To place diocesan treasuries beside profitable coastal fishing harbours"
           ],
           "a": "To base bishops in larger fortified urban centres beside royal sheriffs",
           "answer": "To base bishops in larger fortified urban centres beside royal sheriffs",
@@ -12354,9 +12354,9 @@ window.unitData = {
           "question": "Why did King William strongly support Canterbury’s primacy over York in 1072?",
           "options": [
             "One united Church prevented northern rebellion",
-            "William hated Yorkshire stone",
-            "Thomas of York spoke Old English",
-            "Winchester lacked space"
+            "William distrusted pale limestone quarried in Yorkshire",
+            "Thomas of York insisted on preaching solely in English",
+            "Winchester lacked stone space for royal synod meetings"
           ],
           "a": "One united Church prevented northern rebellion",
           "answer": "One united Church prevented northern rebellion",
@@ -12369,9 +12369,9 @@ window.unitData = {
           "question": "How smoothly did William I and Archbishop Lanfranc work together up to 1087?",
           "options": [
             "In remarkable harmony across Church and Crown",
-            "In constant armed civil war",
-            "They never spoke after 1070",
-            "Lanfranc fled to Rome in 1072"
+            "In bitter open rivalry over royal taxation rights",
+            "They broke off all contact after the 1072 Accord",
+            "Lanfranc fled into exile at Rome soon after 1076"
           ],
           "a": "In remarkable harmony across Church and Crown",
           "answer": "In remarkable harmony across Church and Crown",
@@ -13452,9 +13452,9 @@ window.unitData = {
           "question": "Roughly what proportion of all English land was owned by the Church in the 1086 Domesday Book?",
           "options": [
             "Around twenty-six per cent (one quarter)",
-            "Two per cent",
-            "Seventy-five per cent",
-            "None"
+            "Around five per cent (one twentieth)",
+            "Around fifty per cent (half of England)",
+            "Around seventy-five per cent (three quarters)"
           ],
           "a": "Around twenty-six per cent (one quarter)",
           "answer": "Around twenty-six per cent (one quarter)",
@@ -13467,9 +13467,9 @@ window.unitData = {
           "question": "What annual compulsory tax did villagers pay to support their local church?",
           "options": [
             "Tithes (one-tenth of produce)",
-            "Murdrum fine",
-            "Scutage",
-            "Feudal relief"
+            "Murdrum fine (collective murder penalty)",
+            "Danegeld (annual land defence levy)",
+            "Feudal relief (heir inheritance payment)"
           ],
           "a": "Tithes (one-tenth of produce)",
           "answer": "Tithes (one-tenth of produce)",
@@ -13482,9 +13482,9 @@ window.unitData = {
           "question": "Which political roles did wealthy Norman bishops regularly perform for the king?",
           "options": [
             "Regents, judges, royal chancellors, and knight suppliers",
-            "Peasant ploughmen",
-            "Ship carpenters only",
-            "Village bailiffs"
+            "Peasant ploughmen overseeing shared strip fields",
+            "Master shipwrights supervising cross-Channel hulls",
+            "Local village bailiffs collecting weekly oven fees"
           ],
           "a": "Regents, judges, royal chancellors, and knight suppliers",
           "answer": "Regents, judges, royal chancellors, and knight suppliers",
@@ -13517,9 +13517,9 @@ window.unitData = {
           "question": "What happened to almost every major Anglo-Saxon cathedral between 1070 and c1100?",
           "options": [
             "Swept away and replaced in stone within one generation",
-            "Turned into wooden barracks",
-            "Closed permanently by Lanfranc",
-            "Sold to Flemish weavers"
+            "Converted swiftly into fortified barracks for mounted troops",
+            "Closed permanently under Lanfranc’s 1076 reform constitutions",
+            "Leased out as cloth warehouses to visiting Flemish merchants"
           ],
           "a": "Swept away and replaced in stone within one generation",
           "answer": "Swept away and replaced in stone within one generation",
@@ -13547,9 +13547,9 @@ window.unitData = {
           "question": "Which pale Normandy stone was often shipped across the Channel for fine cathedral trim?",
           "options": [
             "Caen limestone",
-            "Scottish granite",
-            "Yorkshire coal",
-            "Devon clay"
+            "Cornish granite",
+            "Cotswold slate",
+            "Purbeck marble"
           ],
           "a": "Caen limestone",
           "answer": "Caen limestone",
@@ -13607,9 +13607,9 @@ window.unitData = {
           "question": "How thick and sturdy were typical Norman Romanesque cathedral walls?",
           "options": [
             "Massive rubble-core stone walls with narrow windows",
-            "Thin fragile glass walls",
-            "Wattle and daub frames",
-            "Brick curtains"
+            "Slender timber pillars carrying tall fragile glass screens",
+            "Woven hazel wattle plastered thickly with straw and mud",
+            "Low wooden frames braced with simple external earth banks"
           ],
           "a": "Massive rubble-core stone walls with narrow windows",
           "answer": "Massive rubble-core stone walls with narrow windows",
@@ -13642,9 +13642,9 @@ window.unitData = {
           "question": "How did Norman bishops subdivide large English dioceses for tighter supervision?",
           "options": [
             "Into archdeaconries and rural deaneries",
-            "Into Forest zones",
-            "Into Viking ship districts",
-            "Into merchant guilds"
+            "Into royal deer forest hunting districts",
+            "Into coastal Viking ship-muster quadrants",
+            "Into urban craft and wool merchant guilds"
           ],
           "a": "Into archdeaconries and rural deaneries",
           "answer": "Into archdeaconries and rural deaneries",
@@ -13657,9 +13657,9 @@ window.unitData = {
           "question": "What background did most rural parish priests share across England under Norman rule?",
           "options": [
             "Native-born Englishmen sharing peasant hardships",
-            "Wealthy French dukes",
-            "Italian monks from Rome",
-            "Norman cavalry knights"
+            "Wealthy French-born nobles appointed by Lanfranc",
+            "Scholarly Italian monks dispatched straight from Rome",
+            "Younger sons of knights retiring from border war"
           ],
           "a": "Native-born Englishmen sharing peasant hardships",
           "answer": "Native-born Englishmen sharing peasant hardships",
@@ -13717,9 +13717,9 @@ window.unitData = {
           "question": "Where did urban grammar and cathedral schools flourish under Norman bishops?",
           "options": [
             "Canterbury, York, Lincoln, and Winchester",
-            "Only rural forests",
-            "Inside peasant huts",
-            "Nowhere before 1200"
+            "Inside remote forested royal hunting lodges",
+            "Inside ordinary peasant wattle-and-daub huts",
+            "Nowhere within England before the year 1200"
           ],
           "a": "Canterbury, York, Lincoln, and Winchester",
           "answer": "Canterbury, York, Lincoln, and Winchester",
@@ -13732,9 +13732,9 @@ window.unitData = {
           "question": "Who mainly attended Norman cathedral and abbey schools?",
           "options": [
             "Boys training as monks, priests, or royal clerks",
-            "All peasant boys and girls equally",
-            "Only older knights",
-            "Viking captives"
+            "All village boys and girls attending free of charge",
+            "Older knights studying Latin estate law in retirement",
+            "Captured Danish and Welsh hostages awaiting ransom"
           ],
           "a": "Boys training as monks, priests, or royal clerks",
           "answer": "Boys training as monks, priests, or royal clerks",
@@ -14843,9 +14843,9 @@ window.unitData = {
           "question": "How did William I respond to Gregory VII’s 1080 demand for feudal homage?",
           "options": [
             "He refused homage firmly while continuing Peter’s Pence",
-            "He knelt in Rome immediately",
-            "He banned Christianity in England",
-            "He sacked Archbishop Lanfranc"
+            "He travelled to Rome immediately to kneel before the pope",
+            "He expelled every Roman papal legate and banned Sunday Mass",
+            "He stripped Archbishop Lanfranc of Canterbury’s sacred office"
           ],
           "a": "He refused homage firmly while continuing Peter’s Pence",
           "answer": "He refused homage firmly while continuing Peter’s Pence",
@@ -14858,9 +14858,9 @@ window.unitData = {
           "question": "Which strict rules did William I enforce over papal letters and excommunications in England?",
           "options": [
             "No pope recognised or papal letter read without royal permission",
-            "Any baron could read papal decrees freely",
-            "Sheriffs ignored all royal writs",
-            "Archdeacons elected popes"
+            "Any baron could publish papal decrees freely across his fiefs",
+            "Shire sheriffs ignored royal writs whenever bishops disagreed",
+            "English archdeacons voted directly when choosing a new pope"
           ],
           "a": "No pope recognised or papal letter read without royal permission",
           "answer": "No pope recognised or papal letter read without royal permission",
@@ -14893,9 +14893,9 @@ window.unitData = {
           "question": "After Archbishop Lanfranc died in 1089, how long did William II Rufus leave Canterbury empty?",
           "options": [
             "Nearly four years",
-            "Two weeks",
-            "Twenty years",
-            "One month"
+            "Nearly two months",
+            "Nearly ten years",
+            "Nearly one year"
           ],
           "a": "Nearly four years",
           "answer": "Nearly four years",
@@ -14923,9 +14923,9 @@ window.unitData = {
           "question": "How did Rufus turn Church vacancies into royal cash?",
           "options": [
             "Royal bailiffs collected abbey rents and taxed church tenants into Winchester’s treasury",
-            "Monks minted bronze statues",
-            "Peasants bought abbey roofs",
-            "Rome paid Rufus gold"
+            "Sheriffs forced monks to melt cathedral silver chalices down to mint royal pennies",
+            "Peasants purchased abbey land leases outright from local borough merchant guilds",
+            "Rome paid Rufus annual gold tributes to keep English monastic seats safely filled"
           ],
           "a": "Royal bailiffs collected abbey rents and taxed church tenants into Winchester’s treasury",
           "answer": "Royal bailiffs collected abbey rents and taxed church tenants into Winchester’s treasury",
@@ -14958,9 +14958,9 @@ window.unitData = {
           "question": "What event frightened Rufus into appointing Anselm Archbishop of Canterbury in March 1093?",
           "options": [
             "Falling desperately ill at Gloucester and fearing hell",
-            "Losing the Battle of Rochester",
-            "A Danish invasion at York",
-            "A papal crusade against London"
+            "Losing the tense siege outside Rochester’s tall stone keep",
+            "Facing a sudden Danish naval landing along Yorkshire coasts",
+            "Hearing threats of a French crusade marching toward London"
           ],
           "a": "Falling desperately ill at Gloucester and fearing hell",
           "answer": "Falling desperately ill at Gloucester and fearing hell",
@@ -14973,9 +14973,9 @@ window.unitData = {
           "question": "Where had Italian scholar Anselm served as abbot before becoming Archbishop of Canterbury?",
           "options": [
             "Bec Abbey in Normandy",
-            "Caen",
-            "Cluny",
-            "Peterborough"
+            "Caen Abbey in Normandy",
+            "Cluny Abbey in Burgundy",
+            "Peterborough Abbey fen"
           ],
           "a": "Bec Abbey in Normandy",
           "answer": "Bec Abbey in Normandy",
@@ -14988,9 +14988,9 @@ window.unitData = {
           "question": "Why did Anselm compare himself and Rufus to \"an old sheep yoked to an untamed young bull\"?",
           "options": [
             "Rufus robbed churches and rejected reform synods",
-            "They owned sheep farms in Kent",
-            "Anselm liked hunting boar",
-            "Rufus wanted to become a monk"
+            "They jointly owned vast wool flocks grazing Kent",
+            "Anselm favoured hunting wild boar across Sussex",
+            "Rufus secretly wished to enter a quiet cloister"
           ],
           "a": "Rufus robbed churches and rejected reform synods",
           "answer": "Rufus robbed churches and rejected reform synods",
@@ -15003,9 +15003,9 @@ window.unitData = {
           "question": "What sacred woollen symbol did Anselm insist on collecting from Pope Urban II?",
           "options": [
             "The archbishop’s pallium",
-            "The Great Seal",
-            "A golden sword",
-            "Domesday scrolls"
+            "The royal Great Seal",
+            "A silver-hilted sword",
+            "The Domesday registers"
           ],
           "a": "The archbishop’s pallium",
           "answer": "The archbishop’s pallium",
@@ -15033,9 +15033,9 @@ window.unitData = {
           "question": "How did royal-appointed Norman bishops react toward Anselm at Rockingham in 1095?",
           "options": [
             "They urged Anselm to submit to King William II",
-            "They crowned Anselm king",
-            "They sailed to Normandy with Odo",
-            "They excommunicated Rufus"
+            "They walked out and crowned Anselm regent",
+            "They sailed straight to Normandy with Odo",
+            "They publicly excommunicated King William II"
           ],
           "a": "They urged Anselm to submit to King William II",
           "answer": "They urged Anselm to submit to King William II",
@@ -15048,9 +15048,9 @@ window.unitData = {
           "question": "Who surprisingly blocked Rufus from stripping Anselm’s office at Rockingham?",
           "options": [
             "Lay Norman barons refusing to condemn their primate",
-            "Welsh rebels",
-            "Danish sailors",
-            "Flambard’s clerks"
+            "Rebellious Welsh border lords marching to council",
+            "Visiting papal legates travelling up from Dover",
+            "Ranulf Flambard’s loyal household treasury clerks"
           ],
           "a": "Lay Norman barons refusing to condemn their primate",
           "answer": "Lay Norman barons refusing to condemn their primate",
@@ -15083,9 +15083,9 @@ window.unitData = {
           "question": "What drove Archbishop Anselm into voluntary exile in 1097 until 1100?",
           "options": [
             "Constant bullying, empty abbeys, and poorly equipped Wales knights",
-            "Exeter citizens drove him out",
-            "Pope Urban II fired him",
-            "He retired to farm in Norfolk"
+            "Angry Exeter burgesses drove him out after disputed market tolls",
+            "Pope Urban II removed him from Canterbury for tolerating simony",
+            "He chose to retire peacefully among farming monks in northern Norfolk"
           ],
           "a": "Constant bullying, empty abbeys, and poorly equipped Wales knights",
           "answer": "Constant bullying, empty abbeys, and poorly equipped Wales knights",
@@ -15128,9 +15128,9 @@ window.unitData = {
           "question": "Which 1100 event allowed Anselm to return swiftly from exile to Canterbury?",
           "options": [
             "Rufus died in the New Forest in August 1100",
-            "Victory at Hastings",
-            "Burning of Caen Abbey",
-            "Odo’s 1088 surrender"
+            "William’s decisive victory at Hastings in 1066",
+            "The sudden burning of Caen Abbey in Normandy",
+            "Bishop Odo’s surrender after Rochester’s siege"
           ],
           "a": "Rufus died in the New Forest in August 1100",
           "answer": "Rufus died in the New Forest in August 1100",
@@ -16221,9 +16221,9 @@ window.unitData = {
           "question": "Why did King William and Lanfranc replace most Anglo-Saxon abbots rapidly after 1070?",
           "options": [
             "Patriotism at Hastings and Ely plus tighter royal loyalty",
-            "Saxon abbots wanted to invade France",
-            "Monasteries had zero land",
-            "Pope Gregory hated Benedictines"
+            "Saxon abbots planned armed sea raids into northern France",
+            "Anglo-Saxon abbeys owned barely enough land to feed monks",
+            "Pope Gregory VII condemned all older Benedictine houses"
           ],
           "a": "Patriotism at Hastings and Ely plus tighter royal loyalty",
           "answer": "Patriotism at Hastings and Ely plus tighter royal loyalty",
@@ -16236,9 +16236,9 @@ window.unitData = {
           "question": "What sparked the deadly 1083 riot at Glastonbury Abbey under Abbot Thurstan?",
           "options": [
             "Enforcing harsh new continental singing chants with armed soldiers",
-            "Closing the abbey watermill",
-            "Converting the church into a castle",
-            "Burning Domesday scrolls"
+            "Shutting down the abbey corn mill during a harsh winter famine",
+            "Tearing down the cloister church to build a timber bailey fort",
+            "Destroying local copies of Domesday land records in the chapter"
           ],
           "a": "Enforcing harsh new continental singing chants with armed soldiers",
           "answer": "Enforcing harsh new continental singing chants with armed soldiers",
@@ -16271,9 +16271,9 @@ window.unitData = {
           "question": "Roughly how many monasteries did England grow to within decades after 1066 compared with sixty before?",
           "options": [
             "Over two hundred and fifty",
-            "Around twenty",
-            "Five thousand",
-            "Eighty only"
+            "Around one hundred and ten",
+            "Around four hundred total",
+            "Around seventy or eighty"
           ],
           "a": "Over two hundred and fifty",
           "answer": "Over two hundred and fifty",
@@ -16286,9 +16286,9 @@ window.unitData = {
           "question": "Where was England’s first Cluniac priory founded in 1077 by William de Warenne and Gundrada?",
           "options": [
             "Lewes Priory in Sussex",
-            "Durham Cathedral",
-            "Exeter Abbey",
-            "Rochester Keep"
+            "Durham Abbey in Northumbria",
+            "Exeter Priory inside Devon",
+            "Rochester Keep by Medway"
           ],
           "a": "Lewes Priory in Sussex",
           "answer": "Lewes Priory in Sussex",
@@ -16301,9 +16301,9 @@ window.unitData = {
           "question": "Which French mother abbey inspired Cluniac orders across England?",
           "options": [
             "Cluny Abbey in Burgundy",
-            "Notre-Dame in Paris",
-            "Caen Castle",
-            "Rouen Harbour"
+            "Bec Abbey in Normandy",
+            "St Denis north of Paris",
+            "Holy Trinity in Caen"
           ],
           "a": "Cluny Abbey in Burgundy",
           "answer": "Cluny Abbey in Burgundy",
@@ -16316,9 +16316,9 @@ window.unitData = {
           "question": "Why did Norman barons eagerly pour wealth into founding new Benedictine and Cluniac monasteries?",
           "options": [
             "Prayers to save their souls from purgatory after bloodshed",
-            "To dodge paying Domesday surveys",
-            "Because knights lived inside priories",
-            "To abolish village farming"
+            "To shield their scattered estates from Domesday assessors",
+            "Because Norman knights retired inside priories as wardens",
+            "To replace traditional village open-field strip ploughing"
           ],
           "a": "Prayers to save their souls from purgatory after bloodshed",
           "answer": "Prayers to save their souls from purgatory after bloodshed",
@@ -16331,9 +16331,9 @@ window.unitData = {
           "question": "Around what year did Archbishop Lanfranc issue his Monastic Constitutions from Canterbury?",
           "options": [
             "Around 1077",
-            "1066",
-            "1099",
-            "1088"
+            "Around 1066",
+            "Around 1099",
+            "Around 1088"
           ],
           "a": "Around 1077",
           "answer": "Around 1077",
@@ -16361,9 +16361,9 @@ window.unitData = {
           "question": "What personal habits did Lanfranc’s Monastic Constitutions ban inside English abbeys?",
           "options": [
             "Private coins, hunting dogs, and worldly meat feasts",
-            "Copying Latin Bibles",
-            "Growing medicinal herbs",
-            "Singing psalms in church"
+            "Copying Latin Gospel books inside quiet scriptoria",
+            "Cultivating healing herbs inside walled abbey beds",
+            "Singing solemn night psalms beneath vaulted arches"
           ],
           "a": "Private coins, hunting dogs, and worldly meat feasts",
           "answer": "Private coins, hunting dogs, and worldly meat feasts",
@@ -16426,9 +16426,9 @@ window.unitData = {
           "question": "How did monastic infirmaries help both sick monks and local travellers?",
           "options": [
             "Tended sick brothers and travellers using herbal gardens",
-            "Using trial by hot iron",
-            "Charging 46-mark fines",
-            "Sending everyone to London"
+            "Testing accused villagers with red-hot iron ordeals",
+            "Levying collective forty-six-mark murdrum penalties",
+            "Sending sick pilgrims directly to Winchester’s keep"
           ],
           "a": "Tended sick brothers and travellers using herbal gardens",
           "answer": "Tended sick brothers and travellers using herbal gardens",
@@ -16441,9 +16441,9 @@ window.unitData = {
           "question": "In which daily abbey meeting were monks disciplined and monastic estates discussed?",
           "options": [
             "Chapter meeting in the Chapter House",
-            "Shire court",
-            "Witan council",
-            "Forest trial"
+            "Weekly assembly in the Shire Court",
+            "Great council meeting with the Witan",
+            "Seasonal inquiry at a Forest court"
           ],
           "a": "Chapter meeting in the Chapter House",
           "answer": "Chapter meeting in the Chapter House",
@@ -16456,9 +16456,9 @@ window.unitData = {
           "question": "What was an abbey scriptorium used for?",
           "options": [
             "Copied manuscripts on calfskin vellum",
-            "Storing knight armour",
-            "Melting silver pennies",
-            "Stabling warhorses"
+            "Storing chainmail hauberks and lances",
+            "Melting down taxed pennies for silver",
+            "Stabling warhorses for visiting barons"
           ],
           "a": "Copied manuscripts on calfskin vellum",
           "answer": "Copied manuscripts on calfskin vellum",
@@ -16471,9 +16471,9 @@ window.unitData = {
           "question": "Which major English abbey famously kept writing the Anglo-Saxon Chronicle in Old English up to 1154?",
           "options": [
             "Peterborough Abbey",
-            "Battle Abbey",
-            "Lewes Priory",
-            "Caen"
+            "Westminster Abbey",
+            "Gloucester Abbey",
+            "Canterbury Priory"
           ],
           "a": "Peterborough Abbey",
           "answer": "Peterborough Abbey",
@@ -16486,9 +16486,9 @@ window.unitData = {
           "question": "Who were three leading Anglo-Norman monks who wrote celebrated Latin histories after 1070?",
           "options": [
             "Eadmer, Simeon of Durham, and Orderic Vitalis",
-            "Harold, Hardrada, and Tostig",
-            "Flambard, Odo, and Mortain",
-            "Edwin, Morcar, and Hereward"
+            "Harold, Hardrada, and Earl Tostig Godwinson",
+            "Flambard, Bishop Odo, and Robert of Mortain",
+            "Edwin, Morcar, and Hereward the Fenland rebel"
           ],
           "a": "Eadmer, Simeon of Durham, and Orderic Vitalis",
           "answer": "Eadmer, Simeon of Durham, and Orderic Vitalis",
@@ -17590,9 +17590,9 @@ window.unitData = {
           "question": "How many marks is AQA Paper 2B Question 4 worth, including SPaG?",
           "options": [
             "Sixteen marks with zero SPaG marks",
-            "20 marks with 4 SPaG",
-            "8 marks only",
-            "40 marks"
+            "Twenty marks with four SPaG marks",
+            "Twelve marks with zero SPaG marks",
+            "Sixteen marks with four SPaG marks"
           ],
           "a": "Sixteen marks with zero SPaG marks",
           "answer": "Sixteen marks with zero SPaG marks",
@@ -17605,9 +17605,9 @@ window.unitData = {
           "question": "Which five lenses should every strong Historic Environment study cover?",
           "options": [
             "Location, functions, physical layout, key people, and wider context",
-            "Modern gift shop prices and train routes",
-            "Random facts from other centuries",
-            "Only military battles without buildings"
+            "Focusing solely on architectural dimensions and stone mason marks",
+            "Listing unrelated medieval events from later Plantagenet centuries",
+            "Describing battlefield tactics while omitting the surrounding site"
           ],
           "a": "Location, functions, physical layout, key people, and wider context",
           "answer": "Location, functions, physical layout, key people, and wider context",
@@ -17620,9 +17620,9 @@ window.unitData = {
           "question": "What is the \"tour-guide trap\" on Paper 2B Question 4?",
           "options": [
             "Writing a flat guidebook description without wider Norman society",
-            "Using exact site dimensions",
-            "Comparing three factors fairly",
-            "Mentioning key builders"
+            "Quoting exact measurements and materials from site blueprints",
+            "Comparing the stated factor against two genuine alternatives",
+            "Explaining how key builders reflected wider Norman authority"
           ],
           "a": "Writing a flat guidebook description without wider Norman society",
           "answer": "Writing a flat guidebook description without wider Norman society",
@@ -17670,9 +17670,9 @@ window.unitData = {
           "question": "What key terrain features protected King Harold’s shieldwall on Senlac Ridge?",
           "options": [
             "Steep 750-metre slope flanked by muddy valleys and forest rear",
-            "Flat open beaches",
-            "Stone town walls",
-            "Deep Thames moats"
+            "Open coastal sandbanks bordered by calm tidal waters",
+            "Old Roman town walls repaired before late autumn rain",
+            "Deep riverside moats linked directly to timber forts"
           ],
           "a": "Steep 750-metre slope flanked by muddy valleys and forest rear",
           "answer": "Steep 750-metre slope flanked by muddy valleys and forest rear",
@@ -17685,9 +17685,9 @@ window.unitData = {
           "question": "Which nearby coastal strongholds anchored William’s campaign before 14 October 1066?",
           "options": [
             "Pevensey Roman fort and Hastings wooden motte",
-            "White Tower and Rochester",
-            "Durham and York",
-            "Exeter and Chester"
+            "White Tower and Rochester’s river keep",
+            "Durham cliff castle and York’s mottes",
+            "Exeter city gate and Chester’s walls"
           ],
           "a": "Pevensey Roman fort and Hastings wooden motte",
           "answer": "Pevensey Roman fort and Hastings wooden motte",
@@ -17700,9 +17700,9 @@ window.unitData = {
           "question": "What religious building did William later erect directly over the spot where Harold fell?",
           "options": [
             "Battle Abbey’s high altar",
-            "Castle Acre Priory",
-            "St John’s Chapel",
-            "Lewes Keep"
+            "Castle Acre Priory church",
+            "St John’s vaulted chapel",
+            "Lewes Cluniac chapter"
           ],
           "a": "Battle Abbey’s high altar",
           "answer": "Battle Abbey’s high altar",
@@ -17730,9 +17730,9 @@ window.unitData = {
           "question": "Who supervised construction of London’s White Tower for King William I around 1078?",
           "options": [
             "Bishop Gundulf of Rochester",
-            "Archbishop Stigand",
-            "Hereward the Wake",
-            "William de Warenne"
+            "Archbishop Stigand of Canterbury",
+            "Abbot Thurstan of Glastonbury",
+            "William de Warenne of Sussex"
           ],
           "a": "Bishop Gundulf of Rochester",
           "answer": "Bishop Gundulf of Rochester",
@@ -17760,9 +17760,9 @@ window.unitData = {
           "question": "How did the White Tower’s internal design guard against siege while housing royal majesty?",
           "options": [
             "4.6m walls, first-floor entry, and internal well alongside Council Chamber and St John’s Chapel",
-            "Ground-floor glass shop windows",
-            "Wooden fences only",
-            "Zero upper halls"
+            "Wide ground-level market arcades, thin sandstone arches, and open outer wooden stairs",
+            "Deep underground timber tunnels, low thatched halls, and circular northern barbican gates",
+            "Open monastic cloisters, broad stained-glass walls, and unguarded riverside boat steps"
           ],
           "a": "4.6m walls, first-floor entry, and internal well alongside Council Chamber and St John’s Chapel",
           "answer": "4.6m walls, first-floor entry, and internal well alongside Council Chamber and St John’s Chapel",
@@ -17805,9 +17805,9 @@ window.unitData = {
           "question": "Which continental monastic order did Castle Acre Priory belong to?",
           "options": [
             "Cluniac order (daughter of Lewes and Cluny)",
-            "Cistercian order",
-            "Carthusian order",
-            "Franciscan friars"
+            "Benedictine order (reformed from Bec Abbey)",
+            "Carthusian order (founded near Grenoble)",
+            "Cistercian order (revived at Cîteaux Abbey)"
           ],
           "a": "Cluniac order (daughter of Lewes and Cluny)",
           "answer": "Cluniac order (daughter of Lewes and Cluny)",
@@ -17840,9 +17840,9 @@ window.unitData = {
           "question": "How should a Level 4 Paper 2B Question 4 essay organise its argument?",
           "options": [
             "Analyse the stated factor first, compare two alternatives, and give a judgement",
-            "Write a chronological story without mentioning the site",
-            "Evaluate author provenance for Interpretation A",
-            "List ten random dates without explanation"
+            "Narrate the site’s chronological story without answering the exact prompt",
+            "Evaluate author bias and source provenance as if handling Interpretation A",
+            "List ten dates and architectural measurements without linking to power"
           ],
           "a": "Analyse the stated factor first, compare two alternatives, and give a judgement",
           "answer": "Analyse the stated factor first, compare two alternatives, and give a judgement",
@@ -17855,9 +17855,9 @@ window.unitData = {
           "question": "Why must candidates NEVER waste time writing author bias or source provenance in Question 4?",
           "options": [
             "Question 4 awards zero SPaG and evaluates site evidence without source provenance",
-            "Provenance only counts on Question 1",
-            "All sites were built after 1200",
-            "Examiners ban mentioning William I"
+            "Provenance and utility belong solely to Question 1’s source analysis task",
+            "Every Historic Environment site dates strictly from the later Tudor century",
+            "Examiners penalise candidates for mentioning King William or Bishop Gundulf"
           ],
           "a": "Question 4 awards zero SPaG and evaluates site evidence without source provenance",
           "answer": "Question 4 awards zero SPaG and evaluates site evidence without source provenance",
@@ -17870,9 +17870,9 @@ window.unitData = {
           "question": "What distinguishes a Level 4 physical feature sentence from a weak tour-guide sentence?",
           "options": [
             "Tying site-specific physical evidence to wider Norman power, society, or faith",
-            "Measuring every brick in millimetres only",
-            "Naming modern tour opening hours",
-            "Ignoring key people connected with the site"
+            "Describing carved stone arches without explaining their political purpose",
+            "Copying a long list of site room names directly from a tourist floorplan",
+            "Naming founders and dates without linking back to conquest or governance"
           ],
           "a": "Tying site-specific physical evidence to wider Norman power, society, or faith",
           "answer": "Tying site-specific physical evidence to wider Norman power, society, or faith",

@@ -811,9 +811,9 @@
           "q": "Which foreign ally supplied the Guomindang with modern rifles and planes in 1945?",
           "options": [
             "The United States of America",
-            "The Soviet Union",
-            "Imperial Japan",
-            "Britain"
+            "The Soviet Union under Stalin",
+            "British colonial advisers",
+            "Post-war French diplomats"
           ],
           "answer": "The United States of America",
           "explanation": "American aid provided Chiang’s forces with modern rifles, planes, and military equipment."
@@ -856,9 +856,9 @@
           "q": "Why did Mao order mobile retreats instead of defending towns in 1946–47?",
           "options": [
             "To avoid annihilation and exhaust Nationalist supply lines",
-            "Because the CCP had surrendered all rifles",
-            "To sail straight to Taiwan",
-            "Because the USSR forbade fighting"
+            "Because the CCP had agreed to disarm all northern guerrillas",
+            "To withdraw across the sea and establish a base on Taiwan",
+            "Because Soviet advisers forbade pitched battles in Manchuria"
           ],
           "answer": "To avoid annihilation and exhaust Nationalist supply lines",
           "explanation": "Trading exposed cities preserved Communist forces while trapping Guomindang garrisons along vulnerable railways."
@@ -869,9 +869,9 @@
           "q": "How did CCP cadres win millions of peasant recruits and stretcher-bearers across the countryside?",
           "options": [
             "By redistributing landlords’ fields to poor peasants",
-            "By doubling rural grain taxes",
-            "By shutting down village markets",
-            "By copying Guomindang conscription"
+            "By doubling grain taxes on prosperous coastal estates",
+            "By shutting village markets to protect urban rationing",
+            "By copying Guomindang conscription quotas across villages"
           ],
           "answer": "By redistributing landlords’ fields to poor peasants",
           "explanation": "Land redistribution gave poor farmers a direct stake in defending Communist gains."
@@ -882,9 +882,9 @@
           "q": "What weakness damaged Nationalist military leadership between 1946 and 1948?",
           "options": [
             "Chiang kept rigid personal command and ignored rural reform",
-            "Chiang had no American rifles or planes",
-            "Chiang redistributed too much land",
-            "Nationalist troops refused to enter cities"
+            "Chiang lacked American rifles, ammunition, and transport planes",
+            "Chiang pushed through sweeping land redistribution too hastily",
+            "Nationalist divisions refused to garrison major northern cities"
           ],
           "answer": "Chiang kept rigid personal command and ignored rural reform",
           "explanation": "Rigid top-down orders from Chiang combined with neglect of reform eroded Nationalist morale."
@@ -908,9 +908,9 @@
           "q": "What name did Communist guerrilla forces adopt as they merged into conventional field armies by 1948?",
           "options": [
             "The People’s Liberation Army (PLA)",
-            "The Red Guards",
-            "The Imperial Guards",
-            "The Five-Year Brigade"
+            "The Chinese Nationalist Army (GMD)",
+            "The Socialist Youth Brigade (SYB)",
+            "The Revolutionary Peasants’ Corps (RPC)"
           ],
           "answer": "The People’s Liberation Army (PLA)",
           "explanation": "Renamed the PLA, Communist units fought large conventional encirclements backed by captured artillery."
@@ -940,9 +940,9 @@
           "q": "Why did whole regiments of Nationalist conscripts desert or surrender at Huaihai?",
           "options": [
             "Starving men had been forced into service at gunpoint",
-            "They wanted to retire to Beijing universities",
-            "American generals ordered them home",
-            "They had already won the battle"
+            "Many hoped to return home to resume university studies",
+            "American military advisers ordered a general withdrawal",
+            "Officers believed the Huaihai campaign was already won"
           ],
           "answer": "Starving men had been forced into service at gunpoint",
           "explanation": "Coerced and underfed Nationalist conscripts lacked loyalty and surrendered in vast numbers."
@@ -953,9 +953,9 @@
           "q": "What caused runaway hyperinflation inside Nationalist-held cities by late 1948?",
           "options": [
             "Chiang’s treasury printed vast floods of paper money",
-            "Mao banned rice markets in Shanghai",
-            "American ships blockaded Beijing",
-            "Workers refused to accept silver coins"
+            "Communist armies shut down coastal rice markets early",
+            "United States ships blockaded Shanghai and Beiping ports",
+            "Urban factory workers refused payment in silver dollars"
           ],
           "answer": "Chiang’s treasury printed vast floods of paper money",
           "explanation": "Printing paper money to cover endless war bills made rice prices double within days, ruining urban savers."
@@ -966,9 +966,9 @@
           "q": "Which two urban groups led protests and strikes against Guomindang rule in 1947–49?",
           "options": [
             "Factory workers and university students",
-            "Wealthy landlords and warlords",
-            "Foreign diplomats and generals",
-            "Manchurian cavalry officers"
+            "Provincial landlords and former warlords",
+            "Foreign embassies and military attaches",
+            "Manchurian cavalry and merchant guilds"
           ],
           "answer": "Factory workers and university students",
           "explanation": "Strikes and student peace marches shook Shanghai, Nanjing, and Beiping as living standards collapsed."
@@ -979,9 +979,9 @@
           "q": "How did Guomindang secret police respond to city strikes and peace protests?",
           "options": [
             "With mass arrests and street executions",
-            "By raising factory wages immediately",
-            "By legalising Communist newspapers",
-            "By withdrawing from Taiwan"
+            "By raising urban factory wages sharply",
+            "By legalising rival Communist newspapers",
+            "By evacuating Shanghai ports immediately"
           ],
           "answer": "With mass arrests and street executions",
           "explanation": "Brutal police repression alienated shopkeepers, teachers, and industrialists across China’s cities."
@@ -992,9 +992,9 @@
           "q": "How did PLA discipline contrast with Nationalist troops inside Chinese towns?",
           "options": [
             "PLA soldiers paid for food and refused to loot",
-            "PLA soldiers seized shopkeepers’ savings",
-            "PLA soldiers burnt university libraries",
-            "PLA soldiers marched without uniforms"
+            "PLA soldiers confiscated urban merchants’ savings",
+            "PLA soldiers burned coastal university libraries",
+            "PLA soldiers marched openly in civilian disguise"
           ],
           "answer": "PLA soldiers paid for food and refused to loot",
           "explanation": "Strict discipline rules forbade looting and reassured townspeople tired of Nationalist corruption."
@@ -1031,9 +1031,9 @@
           "q": "What new state did Mao Zedong proclaim from Beijing’s Gate of Heavenly Peace in October 1949?",
           "options": [
             "The People’s Republic of China",
-            "The Republic of Taiwan",
-            "The Soviet Far East Union",
-            "The Empire of China"
+            "The Socialist Republic of Taiwan",
+            "The Soviet Far Eastern Federation",
+            "The Constitutional Empire of China"
           ],
           "answer": "The People’s Republic of China",
           "explanation": "Standing above Tiananmen on 1 October 1949, Mao proclaimed the People’s Republic of China."
@@ -1998,9 +1998,9 @@
           "q": "Which three top pillars of power did Mao hold simultaneously after 1949?",
           "options": [
             "Party Chairmanship, State Presidency, and army command",
-            "Mayor of Shanghai, Premier, and Judge",
-            "Ambassador to Moscow, Finance Minister, and Mayor",
-            "Parliamentary Speaker, Banker, and Editor"
+            "Mayor of Shanghai, Chief Justice, and Trade Minister",
+            "Ambassador to Moscow, Finance Minister, and Premier",
+            "Parliamentary Speaker, Central Banker, and Chief Editor"
           ],
           "answer": "Party Chairmanship, State Presidency, and army command",
           "explanation": "Holding top Party, government, and military command left no institutional check on Mao."
@@ -2024,9 +2024,9 @@
           "q": "Why did Politburo colleagues rarely challenge Mao’s judgement immediately after 1949?",
           "options": [
             "His Civil War victory seemed to prove his instincts infallible",
-            "Because Mao lived abroad in Moscow",
+            "Because Mao directed the CCP remotely from Moscow offices",
             "Because the 1954 Constitution banned Politburo meetings",
-            "Because Zhou Enlai was out of the country"
+            "Because Zhou Enlai remained overseas during negotiations through 1953"
           ],
           "answer": "His Civil War victory seemed to prove his instincts infallible",
           "explanation": "Unexpectedly rapid victory in 1949 convinced colleagues that Mao’s strategic vision outperformed theirs."
@@ -2050,9 +2050,9 @@
           "q": "How did the CCP control China’s provinces immediately after 1949?",
           "options": [
             "Through six Military-Administrative Committees led by Party secretaries",
-            "Through elected conservative governors",
-            "Through American peacekeeping advisers",
-            "Through provincial monarchies"
+            "Through elected conservative governors loyal to former warlords",
+            "Through American peacekeeping commissions stationed in provincial capitals",
+            "Through hereditary regional princes supervised by Beijing judges"
           ],
           "answer": "Through six Military-Administrative Committees led by Party secretaries",
           "explanation": "Senior Communist cadres and generals headed the six regional committees overseeing police and courts."
@@ -2063,9 +2063,9 @@
           "q": "Which supreme executive group held real power behind the 1954 National People’s Congress?",
           "options": [
             "Mao’s inner Politburo Standing Committee",
-            "The CPPCC minority delegates",
-            "Independent supreme judges",
-            "Foreign trade chambers"
+            "The CPPCC minority-party delegates",
+            "Independent provincial supreme judges",
+            "Joint Sino-Soviet chambers of foreign trade"
           ],
           "answer": "Mao’s inner Politburo Standing Committee",
           "explanation": "Although the 1954 Constitution created a formal congress, real policy stayed locked inside the Politburo."
@@ -2095,9 +2095,9 @@
           "q": "Roughly how large did the CCP’s new mass party membership grow between 1949 and 1954?",
           "options": [
             "From 4.5 million to over six million members",
-            "From 100,000 to 500,000 members",
-            "To fewer than one million members",
-            "It shrank below two million"
+            "From 100,000 to about 500,000 members",
+            "To fewer than one million loyal cadres",
+            "It contracted below two million members"
           ],
           "answer": "From 4.5 million to over six million members",
           "explanation": "Rapid recruitment lifted CCP membership past six million by 1954 to staff the vast new state."
@@ -2108,9 +2108,9 @@
           "q": "What was an urban Chinese \"danwei\"?",
           "options": [
             "A workplace unit controlling rations, housing, and permits",
-            "A rural farm tractor station",
-            "A Nationalist newspaper in Taiwan",
-            "A Buddhist mountain temple"
+            "A rural machine-tractor station sharing ploughs across villages",
+            "A Nationalist exile newspaper distributed secretly from Taipei",
+            "A state-registered Buddhist temple managing municipal granaries"
           ],
           "answer": "A workplace unit controlling rations, housing, and permits",
           "explanation": "Danwei work units tied everyday essentials like ration cards, flats, and marriage permits to CCP oversight."
@@ -2134,9 +2134,9 @@
           "q": "Which youth organisation offered young citizens an upward path into Party careers?",
           "options": [
             "The Communist Youth League",
-            "The Guomindang Scouts",
-            "The Boy Brigade",
-            "The Rural Guild"
+            "The Guomindang Youth Scouts",
+            "The Provincial Civil Brigade",
+            "The National Apprentice Guild"
           ],
           "answer": "The Communist Youth League",
           "explanation": "Joining the Communist Youth League gave ambitious students and workers access to Party careers."
@@ -2147,9 +2147,9 @@
           "q": "What did Lenin’s rule of \"democratic centralism\" require inside the CCP?",
           "options": [
             "Total obedience downward once the Politburo reached a decision",
-            "Free public referendums on every law",
-            "Secret ballots inside provincial factories",
-            "Independent newspapers criticising Mao"
+            "Free national referendums before any Politburo law took effect",
+            "Secret ballots inside provincial factories to dismiss ministers",
+            "Independent newspapers auditing decisions made by Mao and Liu"
           ],
           "answer": "Total obedience downward once the Politburo reached a decision",
           "explanation": "Although branch discussion existed on paper, central Politburo rulings demanded unquestioning compliance."
@@ -3134,9 +3134,9 @@
           "q": "Which internal groups still threatened CCP stability across southern provinces in 1950?",
           "options": [
             "Nationalist stragglers, rural bandits, and secret societies",
-            "Red Guards and sent-down youth",
-            "Soviet steel advisers",
-            "University student unions"
+            "Discharged Long March veterans demanding higher pensions",
+            "Soviet technical advisers refusing to share blueprints",
+            "Northern industrial apprentices striking for lower factory quotas"
           ],
           "answer": "Nationalist stragglers, rural bandits, and secret societies",
           "explanation": "Over a million Nationalist stragglers, bandits, and secret societies operated across southern provinces in 1950."
@@ -3173,9 +3173,9 @@
           "q": "Who did local police sweep up under the 1951 counter-revolutionary regulations?",
           "options": [
             "Former Nationalist officials, gang leaders, and suspected spies",
-            "Long March army generals",
-            "Cotton factory apprentices",
-            "Barefoot doctors"
+            "Decorated Long March generals opposing China’s Korean intervention",
+            "State cotton-factory apprentices who missed production quotas",
+            "Rural midwives and village teachers trained before the war"
           ],
           "answer": "Former Nationalist officials, gang leaders, and suspected spies",
           "explanation": "Police targeted former GMD officials, gang bosses, and suspected Taiwan agents."
@@ -3186,9 +3186,9 @@
           "q": "How did the CCP turn 1951 executions into public political theatre?",
           "options": [
             "By staging mass accusation rallies in stadiums and parks",
-            "By holding secret night trials without witnesses",
-            "By publishing foreign newspaper interviews",
-            "By banning loudspeakers"
+            "By holding sealed night trials without civilian witnesses",
+            "By circulating foreign press transcripts inside factories",
+            "By outlawing loudspeakers across southern market squares"
           ],
           "answer": "By staging mass accusation rallies in stadiums and parks",
           "explanation": "Crowds watched accusation rallies broadcast over loudspeakers before prisoners were shot publicly."
@@ -3231,9 +3231,9 @@
           "q": "What effect did the 1951 public executions have across southern China?",
           "options": [
             "They eliminated organised anti-CCP resistance",
-            "They restored Chiang Kai-shek to Nanjing",
-            "They ended the Korean War overnight",
-            "They abolished the Politburo"
+            "They restored Chiang Kai-shek to power in Nanjing",
+            "They forced an immediate ceasefire in the Korean War",
+            "They weakened Politburo control over southern armies"
           ],
           "answer": "They eliminated organised anti-CCP resistance",
           "explanation": "Shocking public terror terrified critics and crushed remaining anti-CCP networks."
@@ -3257,9 +3257,9 @@
           "q": "Which two senior Hebei Long March veterans were publicly tried and shot in February 1952?",
           "options": [
             "Liu Qingshan and Zhang Zishan",
-            "Peng Dehuai and Lin Biao",
+            "Peng Dehuai and Marshal Lin Biao",
             "Liu Shaoqi and Deng Xiaoping",
-            "Wu Han and Lao She"
+            "Historian Wu Han and Lao She"
           ],
           "answer": "Liu Qingshan and Zhang Zishan",
           "explanation": "Executing Party veterans Liu and Zhang at Baoding Stadium proved nobody stood above Beijing discipline."
@@ -3289,9 +3289,9 @@
           "q": "How did the 1952 Baoding stadium trial affect junior CCP bureaucrats?",
           "options": [
             "It terrified junior officials into strict obedience",
-            "It sparked a nationwide officials’ strike",
-            "It abolished Party membership",
-            "It ended the Five-Year Plan"
+            "It triggered a nationwide boycott by provincial clerks",
+            "It prompted Beijing to suspend Party recruitment drives",
+            "It convinced cadres to abandon central economic plans"
           ],
           "answer": "It terrified junior officials into strict obedience",
           "explanation": "Seeing Long March heroes shot showed every official the fatal cost of corruption or disobedience."
@@ -3302,9 +3302,9 @@
           "q": "Who was the primary target of the January 1952 \"Five Antis\" movement?",
           "options": [
             "China’s remaining private business owners",
-            "Peasant grain hoarders",
-            "Rural village priests",
-            "University professors"
+            "Peasant families accused of hoarding grain",
+            "Former Nationalist officers hiding in Fujian",
+            "Foreign missionaries running coastal clinics"
           ],
           "answer": "China’s remaining private business owners",
           "explanation": "The Five Antis hit urban capitalists and shopkeepers in Shanghai, Beijing, and Tianjin."
@@ -3315,9 +3315,9 @@
           "q": "Name three of the offences attacked under the Five Antis campaign.",
           "options": [
             "Bribery, tax evasion, and cheating on government contracts",
-            "Waste, bureaucracy, and laziness",
-            "Foot binding, religion, and superstition",
-            "Desertion, mutiny, and hoarding"
+            "Corruption, official waste, and bureaucratic arrogance in offices",
+            "Foot binding, ancestral worship, and temple gambling",
+            "Army desertion, grain hoarding, and illegal migration"
           ],
           "answer": "Bribery, tax evasion, and cheating on government contracts",
           "explanation": "The Five Antis attacked bribery, tax evasion, theft of state property, contract cheating, and stealing state economic secrets."
@@ -3328,9 +3328,9 @@
           "q": "Who formed inspection teams to audit factory bosses’ account books during 1952?",
           "options": [
             "Shop clerks, factory workers, and Youth League squads",
-            "American trade inspectors",
-            "Former Guomindang tax collectors",
-            "Soviet engineers"
+            "American trade observers inspecting coastal shipyards",
+            "Former Nationalist tax collectors recalled by Beijing",
+            "Soviet industrial engineers dispatched from Manchuria"
           ],
           "answer": "Shop clerks, factory workers, and Youth League squads",
           "explanation": "The CCP mobilised employees to inspect ledgers and denounce owners at street rallies."
@@ -3341,9 +3341,9 @@
           "q": "What tragic human toll hit Shanghai’s business class during the 1952 Five Antis?",
           "options": [
             "Hundreds of humiliated business owners took their own lives",
-            "All factory owners emigrated to Moscow",
-            "Shopkeepers defeated the Youth League",
-            "Private banks took over state ministries"
+            "Thousands of factory owners relocated permanently to Moscow",
+            "Armed shopkeepers overwhelmed Youth League audit committees",
+            "Private banking families seized control of finance ministries"
           ],
           "answer": "Hundreds of humiliated business owners took their own lives",
           "explanation": "Relentless street denunciations and ruinous fines drove hundreds of owners to suicide."
@@ -3373,9 +3373,9 @@
           "q": "How did surviving factory owners continue working after paying Five Antis fines?",
           "options": [
             "As salaried managers under Communist Party committees",
-            "As independent millionaires free of taxes",
-            "As provincial governors",
-            "As army commanders"
+            "As independent capitalists exempted from state taxation",
+            "As appointed provincial governors overseeing heavy steel",
+            "As senior PLA logistics officers stationed in Manchuria"
           ],
           "answer": "As salaried managers under Communist Party committees",
           "explanation": "Many owners kept running technical production but lost real control to Party committees."
@@ -3399,9 +3399,9 @@
           "q": "What overall political result did the 1951–52 campaigns achieve for the CCP?",
           "options": [
             "Broke independent urban classes and left cities compliant",
-            "Created free multi-party democracy",
-            "Ended state surveillance",
-            "Returned land to Shanghai landlords"
+            "Established competitive multi-party municipal elections",
+            "Scaled back police surveillance across major treaty ports",
+            "Returned confiscated workshops to wealthy Shanghai clans"
           ],
           "answer": "Broke independent urban classes and left cities compliant",
           "explanation": "Eliminating opponents and breaking private capitalists left China’s cities quiet for socialist transformation."
@@ -4360,7 +4360,7 @@
             "Nikita Khrushchev",
             "Leon Trotsky",
             "Vladimir Lenin",
-            "Leonid Brezhnev"
+            "Marshal Georgy Zhukov"
           ],
           "answer": "Nikita Khrushchev",
           "explanation": "Khrushchev’s 1956 attack on Stalin’s dictatorship shook Communist parties worldwide."
@@ -4371,9 +4371,9 @@
           "q": "Which groups did Mao invite to comment under the \"Hundred Flowers\" slogan in 1956?",
           "options": [
             "Teachers, writers, and scientists",
-            "Former Guomindang generals",
-            "Rural village landlords",
-            "Foreign ambassadors"
+            "Former Guomindang field generals",
+            "Prosperous southern village elders",
+            "Foreign diplomatic attachés in Beijing"
           ],
           "answer": "Teachers, writers, and scientists",
           "explanation": "Mao invited educated intellectuals and specialists to point out minor bureaucratic flaws."
@@ -4403,9 +4403,9 @@
           "q": "Why did intellectuals remain cautiously silent throughout most of 1956?",
           "options": [
             "Because they feared punishment after earlier CCP purges",
-            "Because universities were closed for harvest",
-            "Because all newspapers stopped printing",
-            "Because nobody knew how to read"
+            "Because Beijing closed universities for the autumn harvest",
+            "Because state newspapers halted printing after Khrushchev spoke",
+            "Because censorship banned all non-Party academic journals"
           ],
           "answer": "Because they feared punishment after earlier CCP purges",
           "explanation": "Memories of the 1951–52 terror made writers wary until Mao reassured them in February 1957."
@@ -4416,9 +4416,9 @@
           "q": "What happened in February 1957 that persuaded cautious intellectuals to speak up?",
           "options": [
             "Mao promised gentle debate on \"contradictions among the people\"",
-            "Mao abolished the Politburo",
-            "Zhou Enlai resigned as Premier",
-            "Taiwan signed a peace treaty"
+            "Mao dissolved the Politburo Standing Committee temporarily",
+            "Zhou Enlai stepped down as Premier after budget disputes",
+            "Beijing and Taipei opened talks toward a formal ceasefire"
           ],
           "answer": "Mao promised gentle debate on \"contradictions among the people\"",
           "explanation": "Mao’s Feb 1957 speech promised non-violent, constructive handling of honest complaints."
@@ -4455,9 +4455,9 @@
           "q": "What topics did May 1957 critics attack that shocked Beijing leaders?",
           "options": [
             "CCP censorship, rigged elections, and the Party monopoly",
-            "Only faulty factory boots",
-            "Soviet farm tractors alone",
-            "School lunch menus"
+            "Faulty rubber footwear and shortages of woollen overcoats",
+            "Mechanical breakdowns affecting imported Soviet tractors",
+            "Rising canteen fees and crowded university dormitories"
           ],
           "answer": "CCP censorship, rigged elections, and the Party monopoly",
           "explanation": "Criticism went far beyond minor waste, comparing Party rule to ancient Qin tyranny."
@@ -4468,9 +4468,9 @@
           "q": "What insulting label did official June 1957 editorials apply to outspoken critics?",
           "options": [
             "Poisonous weeds",
-            "Iron girls",
+            "Running dogs",
             "Paper tigers",
-            "Red Guards"
+            "Class traitors’ clique"
           ],
           "answer": "Poisonous weeds",
           "explanation": "Mao’s press suddenly declared critics were \"poisonous weeds\" plotting capitalist restoration."
@@ -4481,9 +4481,9 @@
           "q": "What metaphor did Mao use privately in June 1957 to claim he had tricked critics?",
           "options": [
             "Luring snakes out from their holes",
-            "Crossing the Yangtze by night",
-            "Lighting a prairie fire",
-            "Smashing the four olds"
+            "Crossing the Yangtze River at midnight",
+            "A single spark on a dry prairie",
+            "Uprooting weeds from winter soil"
           ],
           "answer": "Luring snakes out from their holes",
           "explanation": "After reversing course, Mao claimed the campaign was an \"open conspiracy\" to expose hidden foes."
@@ -4515,7 +4515,7 @@
             "Deng Xiaoping",
             "Zhou Enlai",
             "Peng Dehuai",
-            "Zhu De"
+            "Marshal Zhu De"
           ],
           "answer": "Deng Xiaoping",
           "explanation": "Party General Secretary Deng Xiaoping oversaw the harsh Anti-Rightist purge across workplaces."
@@ -4547,7 +4547,7 @@
             "Writer Ding Ling and student Lin Zhao",
             "Liu Qingshan and Zhang Zishan",
             "Chiang Kai-shek and Zhou Enlai",
-            "Lin Biao and Jiang Qing"
+            "Marshal Lin Biao and Jiang Qing"
           ],
           "answer": "Writer Ding Ling and student Lin Zhao",
           "explanation": "Acclaimed novelist Ding Ling and student journalist Lin Zhao suffered years of exile and imprisonment."
@@ -4558,9 +4558,9 @@
           "q": "Approximately how many intellectuals, teachers, and engineers lost careers in the Anti-Rightist purge?",
           "options": [
             "Half a million (500,000)",
-            "Ten thousand",
-            "Fifty thousand",
-            "Five million"
+            "Ten thousand (10,000)",
+            "Fifty thousand (50,000)",
+            "Five million (5,000,000)"
           ],
           "answer": "Half a million (500,000)",
           "explanation": "Around 500,000 educated people were dismissed and banished to countryside labour camps."
@@ -4571,9 +4571,9 @@
           "q": "How did university admissions shift as a result of the 1957 Anti-Rightist purge?",
           "options": [
             "Admissions favoured political loyalty over exam grades",
-            "Admissions opened purely to foreign scholars",
-            "Universities banned Party committees",
-            "Entrance exams became completely anonymous"
+            "Admissions prioritised overseas students from Eastern Europe",
+            "Universities abolished Party supervision inside departments",
+            "Entrance examinations became wholly blind and anonymous"
           ],
           "answer": "Admissions favoured political loyalty over exam grades",
           "explanation": "Political reliability replaced academic excellence across Chinese schools and universities."
@@ -4597,9 +4597,9 @@
           "q": "Why did the Anti-Rightist purge prove tragic during the 1958 Great Leap Forward?",
           "options": [
             "Silenced scientists and engineers feared challenging impossible targets",
-            "Too many experts fled to Taiwan on ships",
-            "Backyard furnaces ran out of coal mines",
-            "Intellectuals ran the people’s communes"
+            "Thousands of trained geologists fled across the sea to Taiwan",
+            "Rural iron-smelting furnaces depleted northern bituminous coal reserves quickly",
+            "Purged academics were placed directly in charge of grain quotas"
           ],
           "answer": "Silenced scientists and engineers feared challenging impossible targets",
           "explanation": "Terror of being labelled Rightist stopped experts from warning Mao against reckless 1958 farm and steel claims."
@@ -4610,9 +4610,9 @@
           "q": "What lasting lesson did Chinese writers and teachers draw from 1957?",
           "options": [
             "Never to trust Party promises of free speech",
-            "To hang larger posters every spring",
-            "To join the Five Antis audits",
-            "To demand immediate Soviet intervention"
+            "To post bolder wall criticisms each spring festival",
+            "To volunteer for Five Antis accounting inspections",
+            "To petition Moscow directly for editorial protection"
           ],
           "answer": "Never to trust Party promises of free speech",
           "explanation": "The rapid reversal from blooming flowers to labour camps chilled open debate for decades."
@@ -6077,9 +6077,9 @@
           "q": "Why did Mao urge poor peasants to seize land through class conflict rather than quiet decrees?",
           "options": [
             "To smash rural elites and bind villagers to the revolution",
-            "To restore Nationalist judges",
-            "To protect rich landlord rents",
-            "To copy American farms"
+            "To restore county magistrates trained by the Guomindang",
+            "To preserve traditional clan rents across southern villages",
+            "To imitate large mechanised estates found in North America"
           ],
           "answer": "To smash rural elites and bind villagers to the revolution",
           "explanation": "Involving villagers directly in dividing land ensured rural communities backed Beijing permanently."
@@ -6090,9 +6090,9 @@
           "q": "How did the CCP hope land reform would affect farm output after 1950?",
           "options": [
             "Motivated peasant owners would boost harvests",
-            "Villages would stop planting rice",
-            "Landlords would stay in charge",
-            "Cities would import all grain"
+            "Smallholders would abandon grain for cash crops",
+            "Landlords would stay on to supervise ploughing",
+            "Cities would buy surplus grain purely overseas"
           ],
           "answer": "Motivated peasant owners would boost harvests",
           "explanation": "Ending crushing rents gave working families reason to improve harvests."
@@ -6103,9 +6103,9 @@
           "q": "What were the tense 1950–52 village rallies where peasants denounced landlords called?",
           "options": [
             "Speak Bitterness meetings",
-            "Three Antis trials",
-            "Pinyin seminars",
-            "Lushan conferences"
+            "Five Antis audit rallies",
+            "Three Antis party courts",
+            "Central Committee sessions"
           ],
           "answer": "Speak Bitterness meetings",
           "explanation": "At Speak Bitterness rallies, villagers publicly accused landlords of past exploitation."
@@ -6129,9 +6129,9 @@
           "q": "Approximately how many landlords were executed or beaten to death during 1950–52 land reform?",
           "options": [
             "Between one and two million landlords",
-            "About five thousand landlords",
-            "Fewer than five hundred landlords",
-            "Ten million landlords"
+            "About five thousand prosperous landlords",
+            "Fewer than fifty thousand landlords",
+            "Roughly ten million rural landlords"
           ],
           "answer": "Between one and two million landlords",
           "explanation": "Class violence claimed between one and two million landlords’ lives across rural China."
@@ -6142,9 +6142,9 @@
           "q": "Why did CCP teams temporarily spare richer peasants during 1950–52?",
           "options": [
             "To keep vital harvests flowing while recovery continued",
-            "Because richer peasants ran city banks",
-            "Because Mao banned further reform",
-            "Because Chiang ordered it"
+            "Because richer peasants financed municipal steelworks",
+            "Because Mao halted further rural redistribution after 1950",
+            "Because Soviet diplomats insisted on keeping estate rents"
           ],
           "answer": "To keep vital harvests flowing while recovery continued",
           "explanation": "Moderate cadres protected productive \"rich peasants\" briefly to prevent food shortages."
@@ -6155,9 +6155,9 @@
           "q": "Why could tiny private family plots struggle to raise yields sharply after 1952?",
           "options": [
             "They could barely afford steel ploughs or irrigation pumps",
-            "Peasants refused to plant crops",
-            "There was too much land per family",
-            "Cities stopped eating grain"
+            "Peasants refused to sow rice without higher cash subsidies",
+            "Families received larger plots than they could possibly farm",
+            "Urban demand for staple grains collapsed after the civil war"
           ],
           "answer": "They could barely afford steel ploughs or irrigation pumps",
           "explanation": "Fragmented small strips lacked capital for modern tools and pumps, keeping grain growth modest."
@@ -6187,9 +6187,9 @@
           "q": "How many farms joined together in a 1953 lower-stage Agricultural Producers’ Cooperative (APC)?",
           "options": [
             "Thirty to fifty farms",
-            "Two farms",
-            "Five thousand farms",
-            "Ten city factories"
+            "Only two neighbouring farms",
+            "Around five thousand farms",
+            "Ten urban factory brigades"
           ],
           "answer": "Thirty to fifty farms",
           "explanation": "Lower-stage APCs pooled 30–50 households and paid dividends for both land and labour."
@@ -6226,9 +6226,9 @@
           "q": "Why did China’s First Five-Year Plan push Mao toward enforced collectivisation in 1955?",
           "options": [
             "Growing factory cities needed larger grain taxes and exports",
-            "Soviet advisers demanded private farms",
-            "Peasants asked to abolish wages",
-            "Cities had too much surplus grain"
+            "Soviet technical advisers pushed for private farming",
+            "Poor villagers petitioned Beijing to end cash wages",
+            "City warehouses held huge unbought grain surpluses"
           ],
           "answer": "Growing factory cities needed larger grain taxes and exports",
           "explanation": "Industrialisation required reliable state grain procurement to feed workers and buy Soviet machinery."
@@ -6239,9 +6239,9 @@
           "q": "Who did Mao accuse of \"tottering like bound-feet women\" in his July 1955 speech?",
           "options": [
             "Cautious ministers warning against rushing collectivisation",
-            "Red Guard university students",
-            "Nationalist troops in Taiwan",
-            "Shanghai textile clerks"
+            "University lecturers advocating slower industrial targets",
+            "Nationalist garrison commanders entrenched along Taiwan’s coast",
+            "Shanghai textile clerks protesting longer factory shifts"
           ],
           "answer": "Cautious ministers warning against rushing collectivisation",
           "explanation": "Mao mocked Party moderates who urged gradual voluntary farming reform."
@@ -6252,9 +6252,9 @@
           "q": "How did prosperous peasants react to voluntary cooperatives before 1955?",
           "options": [
             "They clung to private plots and resisted state grain quotas",
-            "They eagerly surrendered every cow",
-            "They moved to Beijing factories",
-            "They burned down Mutual Aid Teams"
+            "They eagerly handed over livestock to village committees",
+            "They migrated immediately into Manchurian steel factories",
+            "They disbanded Mutual Aid Teams through organised village uprisings"
           ],
           "answer": "They clung to private plots and resisted state grain quotas",
           "explanation": "Reluctance from better-off farmers slowed grain procurement, convincing Mao to use compulsion."
@@ -6284,9 +6284,9 @@
           "q": "How were peasants paid inside Higher-Stage collectives after private land rent ended?",
           "options": [
             "Solely according to daily state work-points",
-            "By selling private harvests in Shanghai",
-            "In gold coins from Taiwan",
-            "In Soviet roubles"
+            "By auctioning private grain directly in Shanghai",
+            "In silver dollars issued by provincial banks",
+            "In rouble credits backed by Moscow planners"
           ],
           "answer": "Solely according to daily state work-points",
           "explanation": "Abolishing private land rent meant families earned income purely from daily work-points."
@@ -6310,9 +6310,9 @@
           "q": "How did Chinese collectivisation compare with Stalin’s 1930s Soviet collectivisation in violence?",
           "options": [
             "It achieved 95%+ pooling with far less bloodshed than Stalin’s purge",
-            "It killed more peasants than Stalin in 1956",
-            "It took twenty years longer than Stalin’s drive",
-            "It left private estates intact"
+            "It caused higher immediate famine deaths than Stalin’s 1932–33 purge",
+            "It dragged on twenty years longer than Stalin’s Soviet drive",
+            "It left private landlord estates untouched across southern China"
           ],
           "answer": "It achieved 95%+ pooling with far less bloodshed than Stalin’s purge",
           "explanation": "Because CCP cadres were rooted inside villages, collectivisation moved rapidly with far less open violence than Stalin’s 1930s drive—though silent resentment grew."
@@ -7285,9 +7285,9 @@
           "q": "According to Marxist theory, what social class did industrial growth strengthen for socialism?",
           "options": [
             "The industrial working class",
-            "Rural hereditary landlords",
-            "Private Shanghai bankers",
-            "Buddhist monks"
+            "Hereditary rural landlords",
+            "Private Shanghai financiers",
+            "Traditional Buddhist monastic clergy"
           ],
           "answer": "The industrial working class",
           "explanation": "Marxist ideology required expanding the urban factory proletariat alongside rural peasants."
@@ -7324,9 +7324,9 @@
           "q": "Roughly how much financial credit did the USSR extend to China—and on what terms?",
           "options": [
             "About $300 million in repayable loans, not free grants",
-            "Ten billion dollars in free gifts",
-            "Zero money, only tractors",
-            "Fifty million pounds in gold grants"
+            "Ten billion dollars in non-repayable aid grants",
+            "Zero financial credit, supplying tractors alone",
+            "Fifty million pounds in interest-free gold loans"
           ],
           "answer": "About $300 million in repayable loans, not free grants",
           "explanation": "Moscow lent China roughly $300m, which Beijing had to repay with interest via farm exports."
@@ -7337,9 +7337,9 @@
           "q": "How many major industrial projects did Soviet blueprints equip during the Plan?",
           "options": [
             "156 major industrial projects",
-            "12 small workshops",
-            "5,000 village communes",
-            "40 rural canals"
+            "12 small regional workshops",
+            "5,000 rural steel communes",
+            "40 provincial irrigation canals"
           ],
           "answer": "156 major industrial projects",
           "explanation": "Soviet aid equipped 156 core steel, power, oil, and engineering projects."
@@ -7369,9 +7369,9 @@
           "q": "What percentage of industrial investment did the First Five-Year Plan pour into heavy industry?",
           "options": [
             "Almost eighty-eight per cent",
-            "Only twenty per cent",
-            "Fifty per cent equally",
-            "Ten per cent"
+            "Only twenty per cent overall",
+            "Fifty per cent split evenly",
+            "Barely ten per cent annually"
           ],
           "answer": "Almost eighty-eight per cent",
           "explanation": "Planners devoted ~88% of industrial funds to coal, steel, power, chemicals, and machine tools."
@@ -7415,9 +7415,9 @@
           "q": "Which engineering landmark opened in 1957 to link northern and southern Chinese railways?",
           "options": [
             "The Wuhan Yangtze River Bridge",
-            "The Belomor Canal",
-            "The Great Wall Highway",
-            "The Shanghai Airport Tunnel"
+            "The Great Wall Motorway Expansion",
+            "The Yellow River Hydro Dam",
+            "The Shanghai Harbour Tunnel"
           ],
           "answer": "The Wuhan Yangtze River Bridge",
           "explanation": "The double-deck Wuhan Bridge carried trains across the Yangtze River for the first time in 1957."
@@ -7428,9 +7428,9 @@
           "q": "How much steel did China actually produce by 1957 compared with its target?",
           "options": [
             "5.35 million tonnes — beating the target",
-            "1.2 million tonnes — failing badly",
-            "Zero increase",
-            "100 million tonnes"
+            "1.2 million tonnes — missing the steel target",
+            "2.1 million tonnes — flat since 1952",
+            "18.5 million tonnes — tripling target"
           ],
           "answer": "5.35 million tonnes — beating the target",
           "explanation": "Steel output hit 5.35 million tonnes and coal reached 130 million tonnes, surpassing official targets."
@@ -7441,9 +7441,9 @@
           "q": "Roughly how fast did Chinese industrial production grow each year between 1953 and 1957?",
           "options": [
             "Nearly nineteen per cent per year",
-            "Two per cent per year",
-            "Sixty per cent per year",
-            "It shrank by five per cent"
+            "Two per cent every year",
+            "Sixty per cent every year",
+            "Shrank five per cent yearly"
           ],
           "answer": "Nearly nineteen per cent per year",
           "explanation": "Heavy industrial output surged at roughly 19% annually across the five-year period."
@@ -7454,9 +7454,9 @@
           "q": "How did urban factory wages change between 1953 and 1957?",
           "options": [
             "Wages rose around a third alongside new clinics and literacy drives",
-            "Wages fell by half",
-            "Wages were abolished entirely",
-            "Workers were paid only in grain"
+            "Wages fell by half as inflation wiped out urban pay packets",
+            "Cash wages were abolished in favour of equal grain stipends",
+            "Bonus payments ended while factory clinics closed across industrial cities"
           ],
           "answer": "Wages rose around a third alongside new clinics and literacy drives",
           "explanation": "City industrial workers saw wages climb ~33% with expanded basic healthcare and literacy classes."
@@ -7486,9 +7486,9 @@
           "q": "Why did ordinary Chinese families still face long queues for cloth, soap, and oil in 1957?",
           "options": [
             "Heavy-industry spending starved consumer goods production",
-            "Foreign ships stole China’s cloth",
-            "Factories banned all wages",
-            "Shanghai banned shops"
+            "Foreign naval blockades halted domestic cotton spinning",
+            "State factories replaced cash wages with ration tokens",
+            "Urban municipalities closed private retail storefronts during 1953"
           ],
           "answer": "Heavy-industry spending starved consumer goods production",
           "explanation": "Devoting 88% of industrial funds to steel and machines kept light consumer goods scarce."
@@ -7499,9 +7499,9 @@
           "q": "How fast did agriculture grow yearly compared with swelling city populations?",
           "options": [
             "Barely four per cent yearly while urban numbers grew by forty million",
-            "Twenty-five per cent yearly",
-            "Faster than steel output",
-            "Cities shrank by ten million"
+            "Twenty-five per cent yearly while urban centres stayed flat",
+            "Faster than steel output while rural towns shrank sharply",
+            "Barely ten per cent while cities shrank by ten million"
           ],
           "answer": "Barely four per cent yearly while urban numbers grew by forty million",
           "explanation": "Sluggish ~4% annual agricultural growth struggled to feed 40 million new urban residents."
@@ -7512,9 +7512,9 @@
           "q": "What problem hurt industrial quality inside some Five-Year Plan factories?",
           "options": [
             "Bosses hid poor quality just to hit raw tonnage targets",
-            "Engineers stopped measuring steel",
-            "Workers refused to use electric power",
-            "Trains stopped crossing Wuhan"
+            "Inspectors lacked basic scales to measure raw steel output",
+            "Factory workers boycotted electric power inside Anshan mills",
+            "Freight trains bypassed Wuhan because tracks were unfinished"
           ],
           "answer": "Bosses hid poor quality just to hit raw tonnage targets",
           "explanation": "Rigid tonnage quotas encouraged managers to sacrifice quality and ignore real consumer demand."
@@ -7525,9 +7525,9 @@
           "q": "How did Mao view China’s heavy dependence on Soviet advisers and central bureaucracy by 1957?",
           "options": [
             "He grew impatient and wanted a faster, distinctly Chinese leap",
-            "He asked Stalin to run Beijing ministries",
-            "He decided to cancel all steel targets",
-            "He privatised Anshan Steel"
+            "He invited Soviet planners to oversee Beijing ministries directly",
+            "He suspended steel expansion targets to boost rural cotton mills",
+            "He sold Anshan steelworks back to private Shanghai merchant firms"
           ],
           "answer": "He grew impatient and wanted a faster, distinctly Chinese leap",
           "explanation": "Resenting debt repayments and bloated bureaucracy, Mao sought a mass mobilisation leap in 1958."
@@ -8484,9 +8484,9 @@
           "q": "What was China’s greatest asset that Mao hoped to rely on instead of expensive foreign machinery?",
           "options": [
             "Hundreds of millions of working people",
-            "Vast gold mines in Tibet",
-            "American factory loans",
-            "Automated oil refineries"
+            "Untapped gold reserves across rural Tibet",
+            "Long-term loans from American banks",
+            "Automated oil refineries in Sichuan"
           ],
           "answer": "Hundreds of millions of working people",
           "explanation": "Mao believed sheer human willpower and mass labour could replace scarce industrial machinery."
@@ -8497,9 +8497,9 @@
           "q": "What did Mao’s slogan \"walking on two legs\" mean during the Great Leap Forward?",
           "options": [
             "Developing small rural workshops alongside giant modern factories",
-            "Closing all cities and farming solely by hand",
-            "Relying purely on Soviet engineers",
-            "Exporting steel to pay for European trains"
+            "Closing urban factories and returning workers to farm solely by hand",
+            "Relying exclusively on Soviet blueprints inside Manchurian steel plants",
+            "Exporting surplus coal to purchase passenger trains from Western Europe"
           ],
           "answer": "Developing small rural workshops alongside giant modern factories",
           "explanation": "Walking on two legs meant combining modern industry with mass rural iron and workshop projects."
@@ -8510,9 +8510,9 @@
           "q": "How did worsening friction with Khrushchev influence Mao’s reasons for the Great Leap?",
           "options": [
             "Mao wanted to prove China could reach pure communism without Moscow",
-            "Mao asked Khrushchev to direct Chinese communes",
-            "Mao cancelled all steel plans to please Moscow",
-            "Mao returned China to capitalism"
+            "Mao invited Khrushchev to inspect and direct rural Chinese communes",
+            "Mao cancelled heavy-industry targets to avoid antagonising Moscow",
+            "Mao restored private urban factories to secure Soviet trade deals"
           ],
           "answer": "Mao wanted to prove China could reach pure communism without Moscow",
           "explanation": "Rivalry with Khrushchev drove Mao to attempt a faster, distinctly Chinese leap into communism."
@@ -8542,9 +8542,9 @@
           "q": "What happened to private garden plots and family kitchens inside People’s Communes?",
           "options": [
             "Private farming was abolished and families ate in communal canteens",
-            "Private plots doubled in size",
-            "Every family received a tractor",
-            "Canteens sold luxury restaurant meals"
+            "Private plots doubled in size while grain taxes dropped sharply",
+            "Each production brigade received imported Soviet combine harvesters",
+            "Communal canteens served subsidised meat dishes throughout 1959–61"
           ],
           "answer": "Private farming was abolished and families ate in communal canteens",
           "explanation": "Communes abolished private plots, seized cooking pots for scrap steel, and fed villagers in communal canteens."
@@ -8555,9 +8555,9 @@
           "q": "What damaging crop practices did Lysenkoism force onto Chinese farms?",
           "options": [
             "Deep ploughing and extreme close planting that suffocated seeds",
-            "Using chemical fertilisers on every field",
-            "Leaving fields unplanted for three years",
-            "Replacing wheat with cotton"
+            "Excessive chemical fertiliser applications that scorched young crops",
+            "Leaving fertile grain acreage fallow across three straight harvests",
+            "Replacing staple winter wheat fields entirely with cotton and hemp"
           ],
           "answer": "Deep ploughing and extreme close planting that suffocated seeds",
           "explanation": "Pseudoscientific Lysenkoist methods ruined soil structure and choked young seedlings."
@@ -8568,9 +8568,9 @@
           "q": "Why did the 1958 Four Pests sparrow purge hurt harvests?",
           "options": [
             "Locusts and crop insects multiplied unchecked without sparrows",
-            "Villagers stopped growing grain",
-            "Sparrows had fertilised rice fields",
-            "Canteens ran out of firewood"
+            "Mobilised farmers abandoned spring sowing to guard grain stores",
+            "Sparrows had previously helped pollinate and fertilise rice paddies",
+            "Noisemaking campaigns exhausted villagers before winter firewood runs"
           ],
           "answer": "Locusts and crop insects multiplied unchecked without sparrows",
           "explanation": "Wiping out grain-eating sparrows removed natural predators, letting insect swarms devour crops."
@@ -8581,9 +8581,9 @@
           "q": "Which infrastructure projects did communal labour genuinely construct during 1958–59?",
           "options": [
             "Large irrigation reservoirs, canals, and local workshops",
-            "Modern passenger jetliners",
-            "Undersea railway tunnels",
-            "Nuclear aircraft carriers"
+            "Major passenger airports constructed across inland provinces",
+            "Transcontinental electrified rail lines into Siberia",
+            "Ocean-going steel shipyards across coastal provinces"
           ],
           "answer": "Large irrigation reservoirs, canals, and local workshops",
           "explanation": "Mobilised commune teams built lasting irrigation reservoirs and canals alongside industrial plants."
@@ -8594,9 +8594,9 @@
           "q": "What kind of metal did village backyard blast furnaces actually produce?",
           "options": [
             "Brittle lumps of useless pig iron",
-            "High-grade aircraft steel",
-            "Refined copper wire",
-            "Pure stainless steel"
+            "High-grade alloy steel for rail",
+            "Refined copper wire for turbines",
+            "Corrosion-proof industrial sheet steel"
           ],
           "answer": "Brittle lumps of useless pig iron",
           "explanation": "Smelting pots and hinges with timber produced unusable pig iron slag rather than industrial steel."
@@ -8607,9 +8607,9 @@
           "q": "How did backyard steel campaigns directly damage the 1958 autumn harvest?",
           "options": [
             "Pulling fit farmers away from fields left ripe grain rotting unharvested",
-            "Steel factories paid farmers too much gold",
-            "Tractors used too much petrol",
-            "Cadres banned planting winter wheat"
+            "Heavy steel bonuses lured peasants away toward coastal urban shipyards",
+            "Transporting scrap iron consumed scarce fuel meant for harvest tractors",
+            "Provincial cadres banned winter wheat sowing to free space for brick furnaces"
           ],
           "answer": "Pulling fit farmers away from fields left ripe grain rotting unharvested",
           "explanation": "Diverting millions of able-bodied peasants into smelting left crops rotting in the fields."
@@ -8620,9 +8620,9 @@
           "q": "Why did terrified local cadres fabricate wildly exaggerated harvest figures in 1958–59?",
           "options": [
             "To please Mao and avoid being labelled Rightists",
-            "Because scales were broken across China",
-            "To win Soviet medals",
-            "To lower village tax quotas"
+            "Because weighing scales were scarce in rural granaries",
+            "To win prestigious Soviet agricultural honour medals",
+            "To qualify for lower state grain procurement quotas"
           ],
           "answer": "To please Mao and avoid being labelled Rightists",
           "explanation": "Afraid after 1957’s purge, officials invented huge yields—leading Beijing to tax away real village food."
@@ -8646,9 +8646,9 @@
           "q": "How did Mao respond to Peng Dehuai’s Lushan letter in summer 1959?",
           "options": [
             "He purged Peng as a right-opportunist and replaced him with Lin Biao",
-            "He thanked Peng and ended communes immediately",
-            "He retired from the Politburo",
-            "He invited Peng to run agriculture"
+            "He accepted Peng’s criticism and dismantled communal canteens swiftly",
+            "He stepped down from the Politburo to oversee rural reconstruction",
+            "He placed Peng in charge of revising grain quotas across Anhui"
           ],
           "answer": "He purged Peng as a right-opportunist and replaced him with Lin Biao",
           "explanation": "Mao denounced Peng before the Politburo and appointed loyalist Lin Biao as Defence Minister."
@@ -8659,9 +8659,9 @@
           "q": "What major blow hit China from Moscow in 1960 after rising Sino-Soviet hostility?",
           "options": [
             "Khrushchev abruptly withdrew 1,400 Soviet specialists and blueprints",
-            "Moscow invaded Manchuria",
-            "The USSR gifted China 50 million tonnes of wheat",
-            "Stalin returned to Beijing"
+            "Soviet troops crossed into Manchuria to seize railway depots",
+            "The USSR demanded immediate repayment solely in fresh pork and rice",
+            "Moscow signed a mutual defence pact with Chiang Kai-shek’s regime in Taipei"
           ],
           "answer": "Khrushchev abruptly withdrew 1,400 Soviet specialists and blueprints",
           "explanation": "Pulling 1,400 advisers and technical plans in 1960 crippled hundreds of half-built industrial projects."
@@ -8691,9 +8691,9 @@
           "q": "What natural shocks worsened China’s food crisis between 1959 and 1961?",
           "options": [
             "Severe droughts and floods across farming provinces",
-            "Major volcanic eruptions",
-            "Severe winter blizzards in Shanghai only",
-            "Earthquakes in Tibet"
+            "Widespread volcanic ash clouds darkening northern skies",
+            "Record blizzards isolating Shanghai docks every winter",
+            "Coastal typhoons permanently flooding Manchurian steelworks"
           ],
           "answer": "Severe droughts and floods across farming provinces",
           "explanation": "Drought along the Yellow River and southern floods compounded man-made commune devastation."
@@ -8704,9 +8704,9 @@
           "q": "Why did state policies prove deadlier than weather during the Great Famine?",
           "options": [
             "Cadres seized seed grain for false quotas and continued grain exports",
-            "Farmers refused to harvest free crops",
-            "Cities stopped sending clothes",
-            "Foreign armies burned granaries"
+            "Peasant brigades withheld grain from local markets to push urban prices higher",
+            "Industrial cities cut off clothing and tool deliveries to communes",
+            "Sabotage teams crossed the coast to burn regional grain warehouses"
           ],
           "answer": "Cadres seized seed grain for false quotas and continued grain exports",
           "explanation": "Meeting inflated paper targets forced brigades to surrender vital seed grain while Beijing kept exporting food."
@@ -8717,9 +8717,9 @@
           "q": "How did militia cordons affect starving villagers in provinces like Henan, Anhui, and Sichuan?",
           "options": [
             "Cordons trapped villagers inside starving areas while families ate bark and grass",
-            "Militias escorted villagers to Beijing canteens",
-            "Cordons distributed foreign food aid",
-            "Militias reopened private farms"
+            "Cordons guided displaced families safely toward better-stocked city canteens",
+            "Armed guards supervised equitable distribution of emergency foreign grain aid",
+            "Militias dismantled collective boundaries so farmers could reclaim private family plots"
           ],
           "answer": "Cordons trapped villagers inside starving areas while families ate bark and grass",
           "explanation": "Local patrols prevented starving peasants from fleeing or begging in cities."
@@ -9693,8 +9693,8 @@
           "options": [
             "Seventy per cent man-made errors",
             "Ten per cent man-made errors",
-            "Zero per cent",
-            "Fifty per cent"
+            "Twenty per cent policy mistakes overall",
+            "Fifty per cent balanced evenly"
           ],
           "answer": "Seventy per cent man-made errors",
           "explanation": "At the 7,000 Cadres Conference, Liu told 7,000 officials that 70% of the disaster resulted from human mistakes."
@@ -9750,9 +9750,9 @@
           "q": "Why did peasants work reluctantly inside oversized People’s Communes in 1961?",
           "options": [
             "Work-points bought barely any food and canteens had wasted reserves",
-            "Communes banned planting rice",
-            "They preferred urban steel mills",
-            "Taxes were zero"
+            "Provincial decrees prohibited planting traditional rice varieties",
+            "Villagers preferred transferring straight to coastal urban steel foundries",
+            "Grain taxes were scrapped so harvests brought no extra credit"
           ],
           "answer": "Work-points bought barely any food and canteens had wasted reserves",
           "explanation": "Without personal rewards, starving peasants lacked motivation inside vast 25,000-person communes."
@@ -9776,9 +9776,9 @@
           "q": "What famous pragmatic saying did Deng Xiaoping use to defend restoring private farming?",
           "options": [
             "\"Whether black or white, a good cat catches mice\"",
-            "\"Politics must always command steel\"",
-            "\"Let a hundred flowers bloom\"",
-            "\"Never forget class struggle\""
+            "\"Politics must always command iron and steel\"",
+            "\"Let a hundred flowers bloom across fields\"",
+            "\"Never forget class struggle inside rural villages\""
           ],
           "answer": "\"Whether black or white, a good cat catches mice\"",
           "explanation": "Deng argued whatever practical system fed China’s starving people should be used."
@@ -9789,9 +9789,9 @@
           "q": "Who teamed up with Deng Xiaoping to restore private farming between 1961 and 1965?",
           "options": [
             "Head of State Liu Shaoqi",
-            "Jiang Qing",
-            "Lin Biao",
-            "Kang Sheng"
+            "Defence Chief Lin Biao",
+            "Security Chief Kang Sheng",
+            "Premier Zhou Enlai"
           ],
           "answer": "Head of State Liu Shaoqi",
           "explanation": "Liu Shaoqi and Deng Xiaoping spearheaded practical recovery across countryside and cities."
@@ -9834,9 +9834,9 @@
           "q": "How many households usually made up a rural \"production team\" under Liu and Deng?",
           "options": [
             "Around thirty neighbouring households",
-            "About five thousand households",
-            "Two households only",
-            "Five hundred households"
+            "Around five thousand households",
+            "Only five neighbouring peasant households",
+            "Roughly five hundred households"
           ],
           "answer": "Around thirty neighbouring households",
           "explanation": "Small 30-family production teams restored neighbours working together and sharing harvests fairly."
@@ -9860,9 +9860,9 @@
           "q": "How many loss-making workshops did Liu, Deng, and Chen Yun close during industrial reform?",
           "options": [
             "Twenty-five thousand workshops",
-            "Fifty factories only",
-            "Five hundred steel plants",
-            "Zero workshops"
+            "Fifty urban factories overall",
+            "Five hundred steel foundries",
+            "Two thousand village smithies"
           ],
           "answer": "Twenty-five thousand workshops",
           "explanation": "Shutting 25,000 wasteful Great Leap workshops saved coal, steel, and raw materials for efficient plants."
@@ -9886,9 +9886,9 @@
           "q": "Who replaced Party slogans in directing daily factory work during 1962–65?",
           "options": [
             "Trained engineers using strict bookkeeping and piece-rate bonuses",
-            "Young Red Guard students",
-            "Soviet military commissars",
-            "Commune canteen cooks"
+            "Young secondary-school students deployed through militia squads",
+            "Soviet military commissars recalled to audit regional plants",
+            "Rural brigade leaders transferred directly from communal village kitchens"
           ],
           "answer": "Trained engineers using strict bookkeeping and piece-rate bonuses",
           "explanation": "Restoring engineers, accountants, and skill bonuses lifted factory quality and output."
@@ -9912,9 +9912,9 @@
           "q": "How did Chinese grain harvests in 1965 compare with 1957 pre-Leap levels?",
           "options": [
             "Harvests climbed back above 1957 levels",
-            "Harvests stayed half of 1957",
-            "Harvests collapsed completely",
-            "China stopped growing rice"
+            "Harvests remained barely half of 1957",
+            "Harvests dropped further below 1961 lows",
+            "China replaced rice acreage with imports"
           ],
           "answer": "Harvests climbed back above 1957 levels",
           "explanation": "By 1965, practical incentives lifted food output back past 1957 levels and filled markets."
@@ -11423,9 +11423,9 @@
           "q": "Why did Liu and Deng’s post-1962 economic policies anger Mao by 1965?",
           "options": [
             "Private plots, markets, and bonuses looked like treasonable capitalism",
-            "Factories stopped paying bonuses",
-            "They forced peasants back into giant canteens",
-            "They cut steel output to zero"
+            "State factories halted wage incentives and lowered productivity norms",
+            "Rural directives pushed peasants back into oversized communal canteens",
+            "Industrial planners halted steel investment to cut coal consumption"
           ],
           "answer": "Private plots, markets, and bonuses looked like treasonable capitalism",
           "explanation": "Mao believed family plots and factory incentives eroded socialist equality."
@@ -11436,9 +11436,9 @@
           "q": "Why did Mao feel isolated inside his own Communist Party by 1965?",
           "options": [
             "Moderate leaders quietly ignored his appeals to renew class struggle",
-            "He had been expelled from the CCP",
-            "He lived abroad in Moscow",
-            "The PLA refused to salute him"
+            "Politburo rivals had quietly removed him from official Party membership",
+            "He resided abroad in Moscow seeking backing from Khrushchev’s heirs",
+            "Senior People’s Liberation Army officers refused to obey his orders"
           ],
           "answer": "Moderate leaders quietly ignored his appeals to renew class struggle",
           "explanation": "Beijing Party committees preferred steady economic recovery over constant revolutionary campaigns."
@@ -11449,9 +11449,9 @@
           "q": "Which 1962–65 campaign sent students and cadres into villages to fight corruption and revive socialism?",
           "options": [
             "The Socialist Education Movement",
-            "The Three Antis Movement",
-            "The Five-Year Plan",
-            "The Hundred Flowers Campaign"
+            "The Three Antis Campaign",
+            "The Five-Year Recovery Plan",
+            "The Hundred Flowers Criticism"
           ],
           "answer": "The Socialist Education Movement",
           "explanation": "Mao launched the Socialist Education Movement to purify rural Party branches and rekindle class struggle."
@@ -11462,9 +11462,9 @@
           "q": "Why did Mao fear China’s revolution would soften like Nikita Khrushchev’s Soviet Union?",
           "options": [
             "He believed young people needed firsthand class struggle to stay pure",
-            "Because Russia wanted to buy Shanghai",
-            "Because Khrushchev praised the Great Leap",
-            "Because Soviet schools banned science"
+            "He warned Moscow planned to annex Manchuria and northern industrial ports",
+            "He resented Khrushchev’s public praise for Great Leap communes",
+            "He believed Soviet universities had abandoned science for arts"
           ],
           "answer": "He believed young people needed firsthand class struggle to stay pure",
           "explanation": "Mao blamed Soviet \"revisionism\" on privileged bureaucrats and called for purification of communism."
@@ -11475,9 +11475,9 @@
           "q": "What complaint did Mao raise against Chinese city schools and universities before 1966?",
           "options": [
             "Exam cramming favoured officials’ children over peasant labour values",
-            "Schools taught too much farming",
-            "Universities banned exams completely",
-            "Students spent too much time in factories"
+            "Curricula devoted too many hours to manual rice transplanting",
+            "Universities abolished written entrance exams during recovery",
+            "Teenagers spent excessive months inside urban steel foundries"
           ],
           "answer": "Exam cramming favoured officials’ children over peasant labour values",
           "explanation": "Mao pushed reform of education because competitive exams privileged urban elites’ children."
@@ -11507,9 +11507,9 @@
           "q": "Which two key allies formed Mao’s alternative power base outside Beijing ministries?",
           "options": [
             "Defence Minister Lin Biao and Mao’s wife Jiang Qing",
-            "Liu Shaoqi and Peng Zhen",
-            "Peng Dehuai and Zhou Enlai",
-            "Wu Han and Ding Ling"
+            "Head of State Liu Shaoqi and Mayor Peng Zhen",
+            "Marshal Peng Dehuai and Premier Zhou Enlai",
+            "Historian Wu Han and novelist Ding Ling"
           ],
           "answer": "Defence Minister Lin Biao and Mao’s wife Jiang Qing",
           "explanation": "Lin Biao commanded the PLA while Jiang Qing led radical cultural attacks from Shanghai."
@@ -11533,8 +11533,8 @@
           "q": "Where did Jiang Qing and Yao Wenyuan launch media attacks against Beijing plays and writers?",
           "options": [
             "Shanghai",
-            "Yan’an",
-            "Tianjin",
+            "Nanjing",
+            "Chongqing",
             "Lhasa"
           ],
           "answer": "Shanghai",
@@ -11560,8 +11560,8 @@
           "options": [
             "Hai Rui Dismissed from Office",
             "The Red Detachment of Women",
-            "Teahouse by Lao She",
-            "The East Is Red"
+            "Teahouse by playwright Lao She",
+            "The East Is Red pageant"
           ],
           "answer": "Hai Rui Dismissed from Office",
           "explanation": "Mao claimed Wu Han’s Ming-dynasty drama secretly defended purged Marshal Peng Dehuai."
@@ -11585,9 +11585,9 @@
           "q": "What famous public spectacle did seventy-two-year-old Mao perform in July 1966?",
           "options": [
             "Swimming across the Yangtze River",
-            "Marching across Manchuria",
-            "Leading a parade in Shanghai",
-            "Climbing Mount Lushan"
+            "Marching alongside soldiers in Shanxi",
+            "Reviewing factory militias in Shanghai",
+            "Addressing Party elders on Mount Lushan"
           ],
           "answer": "Swimming across the Yangtze River",
           "explanation": "Mao’s televised Yangtze swim proved his physical vigour before returning to Beijing."
@@ -11656,9 +11656,9 @@
           "q": "Which two overarching motives combined to trigger the Cultural Revolution in 1966?",
           "options": [
             "Mao’s power struggle with Liu/Deng and ideological purification of communism",
-            "World War Three and American invasion",
-            "Reversing the 1950 Marriage Law and restoring landlords",
-            "Ending the Korean War and buying Canadian wheat"
+            "Preparing for imminent Soviet invasion and defending coastal shipping",
+            "Reversing the 1950 Marriage Law and restoring provincial land titles",
+            "Ending the Korean armistice and purchasing emergency Canadian grain"
           ],
           "answer": "Mao’s power struggle with Liu/Deng and ideological purification of communism",
           "explanation": "Personal political survival against Liu and Deng fused with Mao’s fear of ideological decay."
@@ -12658,9 +12658,9 @@
           "q": "What did youths wave continuously during the eight Tiananmen rallies of 1966?",
           "options": [
             "Crimson Little Red Books",
-            "White surrender flags",
-            "1954 Constitutions",
-            "Foreign newspapers"
+            "White cloth banners",
+            "1954 state constitutions",
+            "Foreign press pamphlets"
           ],
           "answer": "Crimson Little Red Books",
           "explanation": "Millions waved Mao’s Little Red Book of quotations like a sacred guide."
@@ -12684,9 +12684,9 @@
           "q": "Which historic Confucian site suffered severe Red Guard vandalism in late 1966?",
           "options": [
             "The Temple of Confucius at Qufu",
-            "The Forbidden City airport",
-            "Shanghai Daxin steel plant",
-            "Wuhan railway bridge"
+            "Beijing’s Forbidden City library",
+            "Shanghai’s Daxin steel plant",
+            "The Wuhan Yangtze railway bridge"
           ],
           "answer": "The Temple of Confucius at Qufu",
           "explanation": "Red Guards travelled to Qufu to smash statues, stone steles, and ancestral graves."
@@ -12716,9 +12716,9 @@
           "q": "Why did city police fail to stop Red Guard looting and cultural destruction in 1966?",
           "options": [
             "Police stood under strict orders not to interfere",
-            "China had no police stations left",
-            "Police joined the Guomindang",
-            "Police were all away in Korea"
+            "Municipal police bureaus had been disbanded in 1964",
+            "Most city officers defected secretly to Taiwan agents",
+            "Provincial forces remained deployed along Korea’s border"
           ],
           "answer": "Police stood under strict orders not to interfere",
           "explanation": "Public Security Minister Xie Fuzhi forbade police from blocking Red Guard actions."
@@ -12729,9 +12729,9 @@
           "q": "Which leader steered Red Guard and rebel-worker attacks directly against CCP officials?",
           "options": [
             "Jiang Qing and her Central Cultural Revolution Group",
-            "Liu Shaoqi and Deng Xiaoping",
-            "Peng Dehuai",
-            "Chiang Kai-shek"
+            "Liu Shaoqi and Deng Xiaoping’s Secretariat",
+            "Marshal Peng Dehuai and his military allies",
+            "Chiang Kai-shek’s intelligence agents abroad"
           ],
           "answer": "Jiang Qing and her Central Cultural Revolution Group",
           "explanation": "Jiang Qing used radical speeches and posters to direct youth against provincial Party committees."
@@ -12755,9 +12755,9 @@
           "q": "How were overthrown provincial governors and mayors treated during 1966–67?",
           "options": [
             "Dragged out in dunce caps to be spat upon and beaten",
-            "Retired quietly with full pensions",
-            "Sent as ambassadors to London",
-            "Given seats in the Politburo"
+            "Retired quietly with full state pensions and housing",
+            "Posted overseas as junior trade diplomats in Europe",
+            "Promoted into advisory seats inside the Politburo"
           ],
           "answer": "Dragged out in dunce caps to be spat upon and beaten",
           "explanation": "Even Long March veterans suffered public humiliation at the hands of teenage militants."
@@ -12768,9 +12768,9 @@
           "q": "Which two groups did Jiang Qing urge to expose \"capitalist roaders\" inside ministries?",
           "options": [
             "Red Guards and rebel factory workers",
-            "Soviet engineers and teachers",
-            "Private landlords and merchants",
-            "Foreign diplomats"
+            "Soviet engineers and urban professors",
+            "Former landlords and coastal merchants",
+            "Foreign correspondents and attachés"
           ],
           "answer": "Red Guards and rebel factory workers",
           "explanation": "Combining student Red Guards with rebel worker factions broke local Party committees."
@@ -12781,9 +12781,9 @@
           "q": "What groups were labelled \"black elements\" and targeted by Red Guard house raids?",
           "options": [
             "Landlords’ descendants, teachers, doctors, and writers",
-            "PLA soldiers and Lin Biao aides",
-            "Rural poor peasants only",
-            "Young Pioneer children"
+            "Decorated PLA commanders and Lin Biao’s loyal aides",
+            "Impoverished rural tenants holding poor-peasant status",
+            "Young Pioneers marching inside Tiananmen assemblies"
           ],
           "answer": "Landlords’ descendants, teachers, doctors, and writers",
           "explanation": "Educated professionals and \"bad class\" families endured brutal raids and struggle sessions."
@@ -12794,9 +12794,9 @@
           "q": "What painful stress posture were struggle-session victims forced into before beating crowds?",
           "options": [
             "The \"jet-plane\" crouching position",
-            "Sitting quietly on wooden desks",
-            "Kneeling inside libraries",
-            "Standing atop trains"
+            "Standing upright holding chalkboards",
+            "Kneeling quietly inside school halls",
+            "Sitting silently atop wooden benches"
           ],
           "answer": "The \"jet-plane\" crouching position",
           "explanation": "Victims bent forward with arms twisted painfully behind their backs while wearing heavy placards."
@@ -12820,9 +12820,9 @@
           "q": "How did Red Guards physically beat victims during schoolyard struggle sessions?",
           "options": [
             "With brass-buckled leather belts and sticks",
-            "Never violently, only through essays",
-            "Only by taking away ration cards",
-            "By holding secret court votes"
+            "They avoided violence, limiting attacks to essays",
+            "They punished teachers solely by cutting rations",
+            "They relied on formal votes from county courts"
           ],
           "answer": "With brass-buckled leather belts and sticks",
           "explanation": "Brass-buckled army belts became notorious weapons during Red August 1966 beatings."
@@ -12833,9 +12833,9 @@
           "q": "Why did Red Guard units begin fighting each other violently by 1967?",
           "options": [
             "Rival factions each claimed to be Mao’s truest defenders",
-            "They wanted to restore Chiang Kai-shek",
-            "Schools reopened early in January",
-            "Liu Shaoqi armed them against Mao"
+            "Rival squads sought to restore Nationalist rule in Nanjing",
+            "Universities reopened prematurely under Liu Shaoqi’s allies",
+            "Liu Shaoqi secretly distributed rifles to challenge Mao"
           ],
           "answer": "Rival factions each claimed to be Mao’s truest defenders",
           "explanation": "Without shared targets left, competing \"Bloodline\" and rebel youth factions waged bloody turf wars."
@@ -12846,9 +12846,9 @@
           "q": "Where did armed Red Guard factions obtain rifles, machine guns, and artillery in 1967?",
           "options": [
             "By raiding People’s Liberation Army depots",
-            "From American supply drops",
-            "From Beijing museums",
-            "From Hong Kong markets"
+            "From covert American air drops over Sichuan",
+            "From captured stocks inside Beijing museums",
+            "From smugglers crossing Hong Kong’s border"
           ],
           "answer": "By raiding People’s Liberation Army depots",
           "explanation": "Armed clashes escalated sharply once competing gangs looted local PLA weapons stores."
@@ -13876,9 +13876,9 @@
           "q": "Where was \"Number Two Capitalist Roader\" Deng Xiaoping banished to work during his purge?",
           "options": [
             "Repairing tractors inside a Jiangxi workshop",
-            "Commanding troops in Manchuria",
-            "Teaching in Moscow",
-            "Running Shanghai docks"
+            "Commanding border troops across northern Manchuria",
+            "Lecturing on Marxist theory in Moscow",
+            "Supervising freight docks in Shanghai"
           ],
           "answer": "Repairing tractors inside a Jiangxi workshop",
           "explanation": "Demoted and exiled to rural Jiangxi, Deng repaired tractors while his son was crippled at Peking University."
@@ -13889,9 +13889,9 @@
           "q": "What new bodies replaced purged provincial Party committees across China?",
           "options": [
             "Army-backed Revolutionary Committees",
-            "Elected multi-party parliaments",
-            "Private landlord councils",
-            "Student senate assemblies"
+            "Elected multi-party urban assemblies",
+            "Private clan and merchant councils",
+            "Autonomous university senate boards"
           ],
           "answer": "Army-backed Revolutionary Committees",
           "explanation": "Three-way Revolutionary Committees gave PLA officers dominant control over provincial government."
@@ -13915,9 +13915,9 @@
           "q": "Roughly how much of the Politburo did PLA generals fill after the 1969 Congress?",
           "options": [
             "Half of the Politburo",
-            "None at all",
-            "Only one seat",
-            "Ten per cent"
+            "None — soldiers stayed out",
+            "Only two advisory seats",
+            "Barely ten per cent overall"
           ],
           "answer": "Half of the Politburo",
           "explanation": "Military commanders filled roughly half the Politburo, alarming Mao over excessive army power."
@@ -13941,9 +13941,9 @@
           "q": "How and where did Lin Biao die in September 1971?",
           "options": [
             "In a September 1971 Trident crash over Mongolia",
-            "Executed inside Baoding Stadium",
-            "In a Shanghai hospital",
-            "Drowned in the Yangtze River"
+            "Executed publicly inside Baoding’s stadium",
+            "Of illness inside a guarded military hospital in Shanghai",
+            "Drowned fleeing across the Yangtze estuary"
           ],
           "answer": "In a September 1971 Trident crash over Mongolia",
           "explanation": "Lin Biao, his wife, and his son died when their Trident jet crashed in Mongolia in Sept 1971."
@@ -13986,9 +13986,9 @@
           "q": "What determined university entry when colleges cautiously reopened in 1970?",
           "options": [
             "Political class background rather than academic skill",
-            "English fluency exams",
-            "High tuition fees",
-            "Soviet admission tests"
+            "Written English and classical literature examinations",
+            "High annual tuition fees paid by prosperous families",
+            "Standardised admission papers drafted in Moscow"
           ],
           "answer": "Political class background rather than academic skill",
           "explanation": "Class origin and political recommendations replaced academic exams, starving China of trained specialists."
@@ -13999,9 +13999,9 @@
           "q": "How did Cultural Revolution struggle politics affect everyday Chinese families?",
           "options": [
             "Children denounced parents and mutual suspicion poisoned trust",
-            "All families moved into luxury flats",
-            "Parents controlled student unions",
-            "Divorce was completely banned"
+            "Urban families were rewarded with larger state-built apartments",
+            "Parents gained formal veto power over school Red Guard boards",
+            "Legal divorce was prohibited to preserve traditional family ties"
           ],
           "answer": "Children denounced parents and mutual suspicion poisoned trust",
           "explanation": "Encouraging youths to expose elders divided homes and ruined neighbourhood trust."
@@ -14012,9 +14012,9 @@
           "q": "By roughly how much did Chinese industrial output plunge in 1967 alone?",
           "options": [
             "Nearly fourteen per cent",
-            "Two per cent",
-            "Fifty per cent",
-            "Zero decline"
+            "Barely two per cent overall",
+            "Over fifty per cent sharply",
+            "Zero measurable decline"
           ],
           "answer": "Nearly fourteen per cent",
           "explanation": "Rail tie-ups, factional strikes, and banned incentives dragged industrial production down ~14% in 1967."
@@ -14025,9 +14025,9 @@
           "q": "Why did radical committees scrap factory wage bonuses and management rules?",
           "options": [
             "They attacked incentives as \"bourgeois economism\"",
-            "Factories ran out of banknotes",
-            "Soviet advisers banned bonuses",
-            "Workers asked for pay cuts"
+            "State mints ran short of printed currency notes",
+            "Soviet advisers ordered Beijing to halt incentives",
+            "Trade unions petitioned to reduce overtime pay"
           ],
           "answer": "They attacked incentives as \"bourgeois economism\"",
           "explanation": "Dismissing bonuses as economism removed productivity rewards across plants."
@@ -14038,9 +14038,9 @@
           "q": "What insulting label targeted skilled engineers, scientists, and intellectuals removed from jobs?",
           "options": [
             "\"Stinking ninth category\"",
-            "\"Iron girls\"",
-            "\"Barefoot experts\"",
-            "\"Red pioneers\""
+            "\"Iron girls of industry\"",
+            "\"Bourgeois barefoot medics\"",
+            "\"Corrupt red pioneers\""
           ],
           "answer": "\"Stinking ninth category\"",
           "explanation": "Engineers and specialists were mocked as \"stinking ninth-category\" enemies and forced to clean floors."
@@ -14051,9 +14051,9 @@
           "q": "Why did Chinese railway networks clog up badly during 1966–67?",
           "options": [
             "Hauling eleven million Red Guards across the country free",
-            "Floods washed out Wuhan Bridge",
-            "All trains went to Taiwan",
-            "Fuel oil ran out completely"
+            "Heavy Yangtze floods destroyed Wuhan’s main rail bridge",
+            "Military leaders diverted locomotives toward Fujian ports",
+            "Severe fuel shortages halted coal freight nationwide"
           ],
           "answer": "Hauling eleven million Red Guards across the country free",
           "explanation": "Free revolutionary travel jammed freight lines carrying coal and factory supplies."
@@ -14083,9 +14083,9 @@
           "q": "How did sending millions of city teenagers to villages affect commune farming?",
           "options": [
             "Extra mouths strained grain rations while teens struggled with ploughs",
-            "Teens immediately doubled rice yields",
-            "Villagers paid city teens high salaries",
-            "Every commune bought tractors"
+            "Trained urban students quickly doubled rice yields per acre",
+            "Prosperous communes paid sent-down youths generous cash salaries",
+            "Mass arrivals prompted Beijing to supply modern tractors to every brigade"
           ],
           "answer": "Extra mouths strained grain rations while teens struggled with ploughs",
           "explanation": "Inexperienced urban youths required food and housing while struggling with heavy farm work."
@@ -14096,9 +14096,9 @@
           "q": "Why did China avoid a repeat of the 1958–62 Great Famine during the Cultural Revolution?",
           "options": [
             "Zhou Enlai kept basic 1962 production teams intact",
-            "America sent free rice ships",
-            "All communes were privatised in 1967",
-            "Red Guards harvested every crop"
+            "American grain ships delivered emergency relief cargo",
+            "Radical committees privatised collective farms in 1967",
+            "Sent-down Red Guards doubled regional grain harvests"
           ],
           "answer": "Zhou Enlai kept basic 1962 production teams intact",
           "explanation": "Premier Zhou protected core rural production teams from chaotic backyard schemes."
@@ -14109,9 +14109,9 @@
           "q": "What happened to peasant living standards under strict bans on private plots and rural markets?",
           "options": [
             "Peasant incomes remained stagnant across the decade",
-            "Villagers grew richer than city engineers",
-            "Private markets boomed openly",
-            "Commune canteens reopened free"
+            "Villagers out-earned skilled urban factory engineers",
+            "Private county markets expanded openly after 1968",
+            "Free communal mess halls reopened across provinces"
           ],
           "answer": "Peasant incomes remained stagnant across the decade",
           "explanation": "Restricting sideline plots and village markets left rural cash incomes flat."
@@ -15060,9 +15060,9 @@
           "q": "Why did Mao finally order the end of the Red Guards by mid-1968?",
           "options": [
             "Factional fighting halted trains and coal while Soviet border risks grew",
-            "Red Guards refused to read his books",
-            "Taiwan invaded Shanghai",
-            "Every school reopened normally in 1967"
+            "Disillusioned students refused to carry quotations from the Little Red Book",
+            "Nationalist troops crossed the strait and occupied coastal Shanghai",
+            "Urban schools reopened calmly, leaving militias with nothing to do"
           ],
           "answer": "Factional fighting halted trains and coal while Soviet border risks grew",
           "explanation": "Once Party rivals were purged, ongoing street fights crippled transport and endangered defence against the USSR."
@@ -15073,9 +15073,9 @@
           "q": "Which institution carried out the restoration of order across China in 1968?",
           "options": [
             "The People’s Liberation Army (PLA)",
-            "The Shanghai Youth League",
-            "The Guomindang police",
-            "University professors"
+            "The Communist Youth League (CYL)",
+            "The Central Cultural Group (CCG)",
+            "The National People’s Congress (NPC)"
           ],
           "answer": "The People’s Liberation Army (PLA)",
           "explanation": "Armed PLA soldiers occupied universities, disarmed rival gangs, and ran provincial Revolutionary Committees."
@@ -15086,9 +15086,9 @@
           "q": "What happened at Tsinghua University when stubborn Red Guard factions resisted disarmament?",
           "options": [
             "PLA-backed teams crushed student resistance directly",
-            "Mao promoted them to the Politburo",
-            "Police withdrew permanently",
-            "Students captured Beijing"
+            "Mao promoted student leaders directly into Beijing ministries",
+            "Municipal police withdrew permanently from university grounds",
+            "Armed students seized control of northern rail headquarters"
           ],
           "answer": "PLA-backed teams crushed student resistance directly",
           "explanation": "Workers and soldiers forcefully disarmed holdout factions at Tsinghua University in 1968."
@@ -15099,9 +15099,9 @@
           "q": "What provincial bodies did PLA officers dominate to restore factory discipline in 1968?",
           "options": [
             "Revolutionary Committees",
-            "Mutual Aid Teams",
-            "Private city councils",
-            "Town chambers"
+            "Mutual Aid Committees",
+            "Private Trade Associations",
+            "Urban Chambers of Law"
           ],
           "answer": "Revolutionary Committees",
           "explanation": "PLA officers chaired Revolutionary Committees across provinces to end street chaos."
@@ -15112,9 +15112,9 @@
           "q": "What was the official name of Mao’s December 1968 campaign clearing teenagers from cities?",
           "options": [
             "\"Up to the mountains and down to the villages\"",
-            "\"Let a hundred flowers bloom\"",
-            "\"Smash the four olds\"",
-            "\"Walking on two legs\""
+            "\"Let a hundred flowers bloom in villages\"",
+            "\"Smash the four olds across every county\"",
+            "\"Walking on two legs toward socialism\""
           ],
           "answer": "\"Up to the mountains and down to the villages\"",
           "explanation": "Launched in Dec 1968, the campaign sent restless youths out to distant farms."
@@ -15157,9 +15157,9 @@
           "q": "How did years in mud huts without university access affect most sent-down youths?",
           "options": [
             "Disillusioned young people silently doubted Mao’s promises",
-            "They eagerly requested twenty more years on farms",
-            "They became wealthy city bankers",
-            "They launched new Red Guard rallies"
+            "Most enthusiastically volunteered for permanent frontier exile",
+            "Returning youths quickly secured lucrative banking posts",
+            "Exiled students regrouped to spark fresh Red Guard rallies"
           ],
           "answer": "Disillusioned young people silently doubted Mao’s promises",
           "explanation": "Stranded without city hukou or study chances, former Red Guards felt discarded and betrayed."
@@ -15170,9 +15170,9 @@
           "q": "Which 1971 shock increased the influence of moderate Premier Zhou Enlai?",
           "options": [
             "The fall and plane crash of Lin Biao",
-            "The launch of the Great Leap Forward",
-            "The 1954 Constitution",
-            "The Korean War armistice"
+            "The collapse of Great Leap harvests",
+            "The adoption of the 1954 Constitution",
+            "The signing of the Korean armistice"
           ],
           "answer": "The fall and plane crash of Lin Biao",
           "explanation": "After Lin Biao died in 1971, Mao relied heavily on Zhou Enlai to steady government and diplomacy."
@@ -15196,9 +15196,9 @@
           "q": "In which year did dying Premier Zhou Enlai persuade Mao to allow Deng Xiaoping’s return to power?",
           "options": [
             "1973–74",
-            "1966",
-            "1958",
-            "1949"
+            "1966–67",
+            "1958–59",
+            "1949–50"
           ],
           "answer": "1973–74",
           "explanation": "Deng returned from Jiangxi exile in 1973–74 as First Vice-Premier to manage recovery."
@@ -15235,9 +15235,9 @@
           "q": "What sparked two million Beijing mourners to protest against the Gang of Four in April 1976?",
           "options": [
             "Grief after Zhou Enlai’s death in January 1976",
-            "The arrest of Liu Shaoqi",
-            "The launch of the Five-Year Plan",
-            "The 1957 Anti-Rightist purge"
+            "News of Liu Shaoqi’s earlier arrest",
+            "Targets set by the Fifth Five-Year Plan",
+            "Memories of the 1957 Anti-Rightist purge"
           ],
           "answer": "Grief after Zhou Enlai’s death in January 1976",
           "explanation": "Mourners laying wreaths for Zhou Enlai in Tiananmen Square denounced the Gang of Four openly."
@@ -15280,9 +15280,9 @@
           "q": "How soon after Mao’s September 1976 death did the Gang of Four fall?",
           "options": [
             "Barely four weeks later, on 6 October 1976",
-            "Five years later in 1981",
-            "Two days before Mao died",
-            "In 1972"
+            "Five years later during the 1981 trials",
+            "Two days before Mao died inside Beijing",
+            "During the 1972 summit with President Nixon"
           ],
           "answer": "Barely four weeks later, on 6 October 1976",
           "explanation": "On 6 October 1976, Hua Guofeng and veteran marshals arrested Jiang Qing and her allies."
@@ -15293,9 +15293,9 @@
           "q": "How did Beijing and Shanghai crowds react to news of the Gang of Four’s arrest?",
           "options": [
             "Crowds celebrated openly, holding up four crabs to mock them",
-            "Millions staged armed riots to free Jiang Qing",
-            "Factories went on a year-long strike",
-            "Red Guards marched back to Tiananmen"
+            "Supporters mounted armed street uprisings to free Jiang Qing",
+            "State factories called prolonged strikes protesting the arrests",
+            "Former Red Guards regrouped to occupy Tiananmen Square again"
           ],
           "answer": "Crowds celebrated openly, holding up four crabs to mock them",
           "explanation": "Exhausted by ten years of terror and hardship, citizens celebrated their arrest with joy."
@@ -15325,9 +15325,9 @@
           "q": "Which leader soon outmanoeuvred Hua Guofeng to reshape China after 1978?",
           "options": [
             "Rehabilitated Deng Xiaoping",
-            "Marshal Lin Biao",
-            "Wu Han",
-            "Peng Zhen"
+            "Marshal Lin Biao’s loyal deputy",
+            "Playwright Wu Han’s ally",
+            "Former Mayor Peng Zhen"
           ],
           "answer": "Rehabilitated Deng Xiaoping",
           "explanation": "Returning permanently in 1977–78, Deng Xiaoping replaced Hua and launched China’s modern reforms."
@@ -16777,9 +16777,9 @@
           "q": "How did CCP propaganda reach peasant villagers who could not yet read newspapers?",
           "options": [
             "Through loudspeakers, woodcut posters, murals, and cinema newsreels",
-            "Through private television sets in every hut",
-            "Through foreign BBC broadcasts",
-            "Through postal leaflets from Taipei"
+            "Through weekly illustrated magazines mailed directly to peasant households",
+            "Through approved BBC Mandarin broadcasts relayed by communes",
+            "Through printed leaflets dropped regularly from Taipei planes"
           ],
           "answer": "Through loudspeakers, woodcut posters, murals, and cinema newsreels",
           "explanation": "Loudspeakers and vivid visual posters made state messages unavoidable even in illiterate villages."
@@ -16809,9 +16809,9 @@
           "q": "How did CCP propaganda portray complex campaigns like the Korean War or Great Leap?",
           "options": [
             "As simple morality tales pitting heroic workers against class enemies",
-            "As open parliamentary debates with opposing parties",
-            "As uncertain financial gambles",
-            "As foreign missionary enterprises"
+            "As open parliamentary debates featuring rival political parties",
+            "As cautious economic experiments carrying considerable financial risks",
+            "As humanitarian partnerships led by foreign church missionaries"
           ],
           "answer": "As simple morality tales pitting heroic workers against class enemies",
           "explanation": "Posters and storybooks simplified policy into heroic collective duty versus selfish traitors."
@@ -16835,9 +16835,9 @@
           "q": "How did Beijing block citizens from hearing outside views over radio?",
           "options": [
             "By jamming foreign shortwave stations like the BBC and Voice of America",
-            "By banning electricity in factories",
-            "By importing American radio sets",
-            "By publishing foreign magazines in schools"
+            "By cutting electricity to residential districts after dusk",
+            "By replacing domestic radios with locked American receivers",
+            "By circulating foreign magazines inside university libraries"
           ],
           "answer": "By jamming foreign shortwave stations like the BBC and Voice of America",
           "explanation": "Listening to jammed \"enemy stations\" became a serious political offence punishable by arrest."
@@ -16848,9 +16848,9 @@
           "q": "What happened to pre-1949 history books, foreign novels, and religious texts in libraries?",
           "options": [
             "They were purged as feudal or bourgeois poison",
-            "They were translated for every village",
-            "They were sent to Shanghai banks",
-            "They became compulsory exam texts"
+            "They were translated into simplified Mandarin for schools",
+            "They were stored inside state-owned Shanghai bank vaults",
+            "They became compulsory texts on entrance examinations"
           ],
           "answer": "They were purged as feudal or bourgeois poison",
           "explanation": "State censors removed independent books repeatedly, especially during Cultural Revolution raids."
@@ -16887,9 +16887,9 @@
           "q": "Which daily household rituals expressed devotion under the cult of Mao?",
           "options": [
             "Bowing twice daily before Mao’s portrait and singing The East Is Red",
-            "Praying quietly at Confucian shrines",
-            "Voting in multi-party elections",
-            "Reading private newspapers aloud"
+            "Lighting incense silently before ancestral Confucian house shrines",
+            "Casting regular ballots inside contested multi-party neighbourhood elections",
+            "Reading independent municipal newspapers aloud over breakfast"
           ],
           "answer": "Bowing twice daily before Mao’s portrait and singing The East Is Red",
           "explanation": "Citizens bowed morning and evening, wore Mao badges, and quoted Mao before everyday tasks."
@@ -16900,9 +16900,9 @@
           "q": "Who first built mass distribution of the Little Red Book inside the PLA in 1964?",
           "options": [
             "Defence Minister Lin Biao",
-            "Premier Zhou Enlai",
-            "Deng Xiaoping",
-            "Peng Dehuai"
+            "Premier Zhou Enlai’s staff",
+            "General Secretary Deng",
+            "Marshal Peng Dehuai"
           ],
           "answer": "Defence Minister Lin Biao",
           "explanation": "Lin Biao promoted Quotations from Chairman Mao as daily military scripture before 1966."
@@ -16932,9 +16932,9 @@
           "q": "What happened during compulsory criticism and self-criticism meetings in workplaces?",
           "options": [
             "Colleagues confessed hidden political doubts aloud before peers",
-            "Workers negotiated higher overtime wages secretly",
-            "Managers dismissed local Party secretaries freely",
-            "Families applied for passports abroad"
+            "Workers bargained discreetly for higher factory overtime bonuses",
+            "Plant managers freely dismissed unpopular Party secretaries",
+            "Families petitioned committees for overseas travel passports"
           ],
           "answer": "Colleagues confessed hidden political doubts aloud before peers",
           "explanation": "Group study sessions forced everyone to expose their private thoughts and accuse dissenting peers."
@@ -16945,9 +16945,9 @@
           "q": "What was a Chinese citizen’s secret dang’an?",
           "options": [
             "A permanent political dossier tracking class label, grades, and loyalty",
-            "A bicycle registration license",
-            "A private wedding invitation",
-            "A rural harvest quota receipt"
+            "A municipal bicycle registration permit issued by work units",
+            "A formal household wedding licence stamped by local elders",
+            "A seasonal harvest quota receipt retained by village teams"
           ],
           "answer": "A permanent political dossier tracking class label, grades, and loyalty",
           "explanation": "Controlled by one’s danwei, a bad dang’an mark ruined housing, marriage, and promotion prospects."
@@ -16971,9 +16971,9 @@
           "q": "Why did the dang’an and danwei system make private rebellion extraordinarily risky?",
           "options": [
             "One bad mark could ruin a whole family’s jobs, housing, and rations",
-            "It doubled bank interest rates",
-            "It barred citizens from riding trains forever",
-            "It forced immediate emigration"
+            "Disloyal workers faced doubled interest rates on urban savings accounts",
+            "Citizens lost permission to purchase railway tickets permanently",
+            "Offenders were forcibly deported to foreign ports immediately"
           ],
           "answer": "One bad mark could ruin a whole family’s jobs, housing, and rations",
           "explanation": "With survival tied to work-unit approval, families feared ruining children’s futures by speaking out."
@@ -17016,9 +17016,9 @@
           "q": "Besides heavy fourteen-hour labour, what else were Laogai prisoners forced to do?",
           "options": [
             "Write weekly confessions proving inner \"thought reform\"",
-            "Elect provincial governors annually",
-            "Edit independent literary journals",
-            "Train urban Red Guard bands"
+            "Cast ballots annually to elect provincial labour-camp governors",
+            "Contribute articles to independent prison journals",
+            "Drill urban Red Guard squads in camp courtyards"
           ],
           "answer": "Write weekly confessions proving inner \"thought reform\"",
           "explanation": "Inmates endured starvation and gruelling labour alongside relentless ideological self-criticism."
@@ -17029,9 +17029,9 @@
           "q": "How did the Laogai also serve the state economically?",
           "options": [
             "Prisoners produced cheap coal, canal earthworks, and goods for the state economy",
-            "Camps paid high private salaries to workers",
-            "Inmates managed coastal export banks",
-            "Camps ran private peasant markets"
+            "Camp inmates earned competitive factory wages matching coastal industrial workers",
+            "Detainees administered overseas trading accounts for state-run export banks",
+            "Prison brigades operated independent peasant markets selling surplus farm grain"
           ],
           "answer": "Prisoners produced cheap coal, canal earthworks, and goods for the state economy",
           "explanation": "Forced convict labour dug infrastructure and mined minerals at minimal state expense."
@@ -18072,9 +18072,9 @@
           "q": "Why did rural husbands and mothers-in-law resist the 1950 Marriage Law fiercely?",
           "options": [
             "Divorce threatened paid bride-prices and unpaid household daughters-in-law",
-            "Because cities closed marriage offices",
-            "Because landlords demanded more weddings",
-            "Because Beijing outlawed all weddings"
+            "Municipal authorities closed county marriage offices after harvest",
+            "Former landlords demanded higher fees for traditional clan weddings",
+            "Beijing prohibited all ceremonial weddings outside Party offices"
           ],
           "answer": "Divorce threatened paid bride-prices and unpaid household daughters-in-law",
           "explanation": "Traditional families feared losing bride wealth and domestic labour if unhappy brides could leave."
@@ -18085,9 +18085,9 @@
           "q": "Why did Beijing slow aggressive divorce campaigns in villages by 1953?",
           "options": [
             "Male peasant backlash and violence threatened rural farm stability",
-            "Every village woman had already divorced",
-            "Concubines regained legal protection",
-            "Foreign judges overturned the law"
+            "Nearly every dissatisfied village wife had already won divorce",
+            "Traditional concubinage regained formal protection under state law",
+            "Overseas legal advisers persuaded Beijing to suspend the statute"
           ],
           "answer": "Male peasant backlash and violence threatened rural farm stability",
           "explanation": "Tragic suicides, beatings, and male anger forced cadres to preach family harmony by 1953."
@@ -18111,9 +18111,9 @@
           "q": "How did collectivisation weaken traditional village patriarchs inside rural families?",
           "options": [
             "Losing ancestral land plots stripped elders of financial hold over sons",
-            "Elders moved permanently to Tokyo",
-            "All sons were forced into military prisons",
-            "Grandfathers were barred from farming"
+            "Wealthy village elders relocated permanently to coastal Japanese cities",
+            "Younger sons were conscripted automatically into distant army garrisons",
+            "Older grandfathers were barred legally from tilling collective fields"
           ],
           "answer": "Losing ancestral land plots stripped elders of financial hold over sons",
           "explanation": "When communes took family land, sons no longer relied on inherited plots from fathers."
@@ -18124,9 +18124,9 @@
           "q": "Why did 1958 People’s Communes set up giant communal mess halls and nurseries?",
           "options": [
             "To replace private cooking and free peasant mothers for field labour",
-            "To turn farms into tourist hotels",
-            "To train army chefs for Moscow",
-            "To abolish wheat harvests"
+            "To turn rural villages into self-funded provincial holiday hostels",
+            "To train brigade cooks for exchange posts in Soviet industrial towns",
+            "To abolish household wheat cultivation across southern counties"
           ],
           "answer": "To replace private cooking and free peasant mothers for field labour",
           "explanation": "Socialising cooking and childcare aimed to bring every rural woman onto collective work brigades."
@@ -18137,9 +18137,9 @@
           "q": "What happened to 1958 commune mess halls after Great Famine starvation hit?",
           "options": [
             "Private cottage cooking returned by 1961 after canteens collapsed",
-            "Canteens tripled meat rations",
-            "Every village closed home kitchens permanently",
-            "Soviet chefs staffed village kitchens"
+            "Communal canteens tripled weekly meat rations across rural brigades",
+            "Authorities permanently sealed private home kitchens to save coal",
+            "Soviet catering advisers arrived to reorganise county dining halls"
           ],
           "answer": "Private cottage cooking returned by 1961 after canteens collapsed",
           "explanation": "Famine and waste killed off giant communal mess halls during 1961 recovery reforms."
@@ -18169,9 +18169,9 @@
           "q": "How did urban danwei units transform daily family dependency in Chinese cities?",
           "options": [
             "By supplying flats, childcare crèches, pensions, and ration coupons directly",
-            "By paying cash bonuses for staying home",
-            "By giving land plots to city clerks",
-            "By ending state factory clinics"
+            "By issuing generous cash grants encouraging mothers to stay at home",
+            "By allocating private vegetable plots to clerical staff inside cities",
+            "By closing workplace clinics so households hired private city doctors"
           ],
           "answer": "By supplying flats, childcare crèches, pensions, and ration coupons directly",
           "explanation": "Urban families looked to their work unit rather than extended clans for welfare and housing."
@@ -18182,9 +18182,9 @@
           "q": "How much did women’s share of China’s urban non-agricultural workforce grow between 1949 and 1976?",
           "options": [
             "From under 8% in 1949 to roughly 30% by 1976",
-            "It fell from 40% to 5%",
-            "It stayed flat at 2%",
-            "It reached 85% of Party generals"
+            "It declined sharply from 40% to barely 5% by 1976",
+            "It stayed nearly unchanged around 2% throughout",
+            "It climbed to roughly 85% of senior Party leaders"
           ],
           "answer": "From under 8% in 1949 to roughly 30% by 1976",
           "explanation": "State industrialisation and nursery support pulled millions of urban women into factories and services."
@@ -18208,9 +18208,9 @@
           "q": "How did the Cultural Revolution strain town family bonds after 1966?",
           "options": [
             "Youths denounced parents’ class pasts and 17m teenagers were exiled to farms",
-            "Parents banned children from school permanently",
-            "Urban flats doubled in size",
-            "Grandparents took control of ministries"
+            "Parents withdrew children from state schooling permanently in protest",
+            "Housing reforms doubled the floor space of typical urban apartments",
+            "Older grandparents took over daily leadership of Beijing ministries"
           ],
           "answer": "Youths denounced parents’ class pasts and 17m teenagers were exiled to farms",
           "explanation": "Political betrayals and forced youth separations tore apart countless city households."
@@ -18221,9 +18221,9 @@
           "q": "Why were rural commune wages still unfair to women despite \"equality\" slogans?",
           "options": [
             "Women typically earned at most 8 work-points per day compared with 10 for men",
-            "Women received no grain rations at all",
-            "Men were barred from harvest brigades",
-            "Women worked only three hours daily"
+            "Female fieldworkers received zero seasonal grain rations from brigades",
+            "Male villagers were exempted from strenuous autumn harvest labour",
+            "Women were permitted to work only three hours daily inside fields"
           ],
           "answer": "Women typically earned at most 8 work-points per day compared with 10 for men",
           "explanation": "Male brigade leaders routinely capped female farm tasks below men’s top 10 work-points."
@@ -18253,9 +18253,9 @@
           "q": "What do historians mean by the \"double burden\" faced by Chinese women under Mao?",
           "options": [
             "Full-time labour plus evening cooking and housework",
-            "Paying double income taxes in towns",
-            "Serving twice as long in Red Guard troops",
-            "Farming two private plots simultaneously"
+            "Paying doubled income taxes inside urban mills",
+            "Serving longer tours inside Red Guard militias",
+            "Farming two separate private garden plots simultaneously"
           ],
           "answer": "Full-time labour plus evening cooking and housework",
           "explanation": "Men rarely shared housework, leaving employed women exhausted by two daily shifts."
@@ -18266,9 +18266,9 @@
           "q": "Which balanced judgement best summarises changes in women’s status from 1949 to 1976?",
           "options": [
             "Huge gains in law, literacy, and jobs alongside persistent male pay and power gaps",
-            "Total erasure of all inequality by 1953",
-            "Zero change from nineteenth-century foot binding",
-            "Complete ban on women entering factories"
+            "Complete elimination of pay, domestic, and political inequality by 1953",
+            "Virtually no legal or social change from nineteenth-century foot binding",
+            "Strict prohibition on married women entering paid urban factory jobs"
           ],
           "answer": "Huge gains in law, literacy, and jobs alongside persistent male pay and power gaps",
           "explanation": "Legal rights and employment transformed women’s lives even though patriarchy persisted at home and on communes."
@@ -19265,9 +19265,9 @@
           "q": "Why did the CCP expand free primary schools and winter peasant classes after 1949?",
           "options": [
             "Both economic modernisation and spreading ideological loyalty required literate citizens",
-            "To train villagers for overseas university degrees",
-            "To replace factory work with art history",
-            "Because foreign banks paid for all schools"
+            "To prepare rural villagers for advanced scholarships at Western universities",
+            "To replace heavy factory production with classical Chinese art appreciation",
+            "Because overseas banking loans required compulsory schooling in every province"
           ],
           "answer": "Both economic modernisation and spreading ideological loyalty required literate citizens",
           "explanation": "Workers needed basic reading for machines while Beijing needed citizens able to read slogans."
@@ -19291,9 +19291,9 @@
           "q": "What political lessons sat alongside reading and arithmetic in 1950s classrooms?",
           "options": [
             "Patriotic stories praising Mao, collectivisation, and hard manual labour",
-            "Ancient Confucian poetry exams",
-            "Western parliamentary law",
-            "Multi-party debating"
+            "Classical Confucian poetry memorisation prepared for imperial exams",
+            "Western parliamentary procedures and rival constitutional charters",
+            "Formal multi-party debating exercises critiquing Party directives"
           ],
           "answer": "Patriotic stories praising Mao, collectivisation, and hard manual labour",
           "explanation": "Textbooks woven politics directly into early reading lessons."
@@ -19304,7 +19304,7 @@
           "q": "Who led the state committee that created Hanyu Pinyin in the mid-1950s?",
           "options": [
             "Linguist Zhou Youguang",
-            "General Lin Biao",
+            "Marshal Lin Biao",
             "Author Lao She",
             "Historian Wu Han"
           ],
@@ -19362,9 +19362,9 @@
           "q": "Why did Mao cancel university entrance exams and shut campuses in June 1966?",
           "options": [
             "He feared schools created proud \"bourgeois experts\" divorced from workers",
-            "Because China had too many engineers already",
-            "Because every university building burned down",
-            "Because students demanded longer Latin exams"
+            "China already possessed more trained engineers than factories needed",
+            "Factional fires destroyed every major university lecture hall in May",
+            "Student associations demanded harder classical Latin entrance papers"
           ],
           "answer": "He feared schools created proud \"bourgeois experts\" divorced from workers",
           "explanation": "Mao attacked academic testing as elitist and urged youth into revolution instead."
@@ -19375,9 +19375,9 @@
           "q": "What decided university admission when campuses partly reopened after 1970?",
           "options": [
             "Peasant family class labels and political recommendations",
-            "Blind mathematics olympiad scores",
-            "Private tuition fees in gold",
-            "Foreign language entrance essays"
+            "Anonymous national mathematics olympiad scores",
+            "Annual private tuition fees payable in silver",
+            "Foreign language fluency essays graded in Beijing"
           ],
           "answer": "Peasant family class labels and political recommendations",
           "explanation": "Academic merit gave way to Worker-Peasant-Soldier political selection."
@@ -19401,9 +19401,9 @@
           "q": "How long did shortened Cultural Revolution university courses typically last after 1970?",
           "options": [
             "Three years spent largely on farm toil and Mao quotes",
-            "Ten years of medical research",
-            "Seven years including foreign travel",
-            "Six weeks inside rural barns"
+            "Ten years focused strictly on pure laboratory research",
+            "Seven years including overseas study tours in Europe",
+            "Six weeks of practical training inside village barns"
           ],
           "answer": "Three years spent largely on farm toil and Mao quotes",
           "explanation": "Shortened courses prioritised ideology and manual labour over rigorous science."
@@ -19415,8 +19415,8 @@
           "options": [
             "Near thirty-five years",
             "Over seventy-two years",
-            "Sixty years",
-            "Twenty years"
+            "Roughly sixty years old",
+            "About twenty years old"
           ],
           "answer": "Near thirty-five years",
           "explanation": "Poverty, civil war, parasites, and scarce clinics kept 1949 life expectancy around 35."
@@ -19428,8 +19428,8 @@
           "options": [
             "The \"Ministry of Urban Gentlemen\"",
             "The \"Peasant Miracle Board\"",
-            "The \"Barefoot Brigade\"",
-            "The \"Soviet Clinic Guild\""
+            "The \"Rural Barefoot Brigade\"",
+            "The \"Soviet Urban Clinic Committee\""
           ],
           "answer": "The \"Ministry of Urban Gentlemen\"",
           "explanation": "Mao attacked Beijing’s health ministry for concentrating hospitals inside wealthy city centres."
@@ -19472,9 +19472,9 @@
           "q": "How much did average Chinese life expectancy rise between 1949 and 1976?",
           "options": [
             "From 35 years up to nearly 65 years",
-            "It dropped from 50 to 30",
-            "It stayed unchanged at 38",
-            "It rose by only two years"
+            "It dropped steeply from 50 to 30",
+            "It stayed largely unchanged near 38 years",
+            "It rose barely two years overall"
           ],
           "answer": "From 35 years up to nearly 65 years",
           "explanation": "Clean water, vaccines, and basic village clinics almost doubled average life expectancy."
@@ -19485,9 +19485,9 @@
           "q": "What prevented doctors from treating or reporting starvation during the 1959–61 Great Famine?",
           "options": [
             "Political censorship banned listing starvation or malnutrition on hospital records",
-            "Every clinic ran out of paper",
-            "Peasants refused hospital beds",
-            "Foreign embassies blocked grain"
+            "Severe paper shortages left county clinics unable to print patient charts",
+            "Suspicious villagers boycotted rural clinics in favour of herbal markets",
+            "Foreign embassies blockaded emergency medical shipments at coastal ports"
           ],
           "answer": "Political censorship banned listing starvation or malnutrition on hospital records",
           "explanation": "Fear of political purges forced clinics to silence real famine mortality figures."
@@ -19517,9 +19517,9 @@
           "q": "Why could barefoot doctors not solve serious emergencies like cancer or major surgery?",
           "options": [
             "Short three-to-six-month courses lacked surgical skill and modern equipment",
-            "Because barefoot doctors worked only in big cities",
-            "Because peasants banned all antibiotics",
-            "Because Mao outlawed clinics in 1972"
+            "Barefoot doctors were deployed exclusively inside wealthy coastal hospitals",
+            "Peasant committees banned modern penicillin and vaccines across villages",
+            "Mao shut down all rural brigade clinics permanently after the 1972 summit"
           ],
           "answer": "Short three-to-six-month courses lacked surgical skill and modern equipment",
           "explanation": "Barefoot medics transformed preventive hygiene yet had strict clinical limits on severe illnesses."
@@ -20502,9 +20502,9 @@
           "q": "Why did Marxist ideology oppose China’s traditional operas, clan halls, and village customs?",
           "options": [
             "It saw them as landlord-era tools keeping peasants obedient",
-            "Because traditional operas cost too little to stage",
-            "Because Moscow demanded Peking opera only",
-            "Because peasants preferred Mozart"
+            "Traditional operas cost too little to justify state theatre budgets",
+            "Soviet advisers insisted Chinese theatres stage only Russian dramas",
+            "Rural peasants rejected folk plays in favour of European symphonies"
           ],
           "answer": "It saw them as landlord-era tools keeping peasants obedient",
           "explanation": "Communists claimed imperial culture distracted workers and justified old inequality."
@@ -20534,9 +20534,9 @@
           "q": "What traditional leisure arts suffered during 1966 Four Olds home raids?",
           "options": [
             "Classical paintings, porcelain heirlooms, and Peking operas of emperors",
-            "Tractor repair manuals",
-            "Model ballet shoes",
-            "Little Red Books"
+            "Technical tractor manuals and workshop safety handbooks",
+            "Approved model-opera scripts and revolutionary ballet shoes",
+            "Bound editions of Chairman Mao’s selected wartime writings"
           ],
           "answer": "Classical paintings, porcelain heirlooms, and Peking operas of emperors",
           "explanation": "Red Guards burnt scrolls and smashed family antiques as feudal poison."
@@ -20547,9 +20547,9 @@
           "q": "Why did erasing traditional cultural memories matter politically to Mao?",
           "options": [
             "It aimed to clear minds exclusively for socialist and Maoist loyalty",
-            "It helped boost antique export prices",
-            "It reopened private merchant theatres",
-            "It restored ancient village festivals"
+            "Confiscated heirlooms boosted state antique exports to Europe",
+            "It allowed private merchant guilds to reopen urban theatres",
+            "It revived ancient county festivals suppressed by former warlords"
           ],
           "answer": "It aimed to clear minds exclusively for socialist and Maoist loyalty",
           "explanation": "Removing competing past traditions concentrated citizens’ reverence solely on the CCP."
@@ -20562,7 +20562,7 @@
             "Mao’s wife Jiang Qing",
             "Premier Zhou Enlai",
             "Historian Wu Han",
-            "Writer Lao She"
+            "Propaganda chief Lu Dingyi"
           ],
           "answer": "Mao’s wife Jiang Qing",
           "explanation": "Former Shanghai actress Jiang Qing took sweeping personal command of national stage and film policy."
@@ -20593,9 +20593,9 @@
           "q": "How many approved \"Model Operas and Ballets\" dominated China’s stages and radio?",
           "options": [
             "Just Eight Model Operas and Ballets",
-            "Over five hundred folk plays",
-            "Only two silent films",
-            "Forty foreign musicals"
+            "Over five hundred regional folk plays",
+            "Only two silent propaganda newsreels",
+            "Forty translated European stage works"
           ],
           "answer": "Just Eight Model Operas and Ballets",
           "explanation": "Eight tightly vetted works—like The Red Detachment of Women—played incessantly for ten years."
@@ -20619,9 +20619,9 @@
           "q": "Why did Beijing view Christianity especially suspiciously after 1949–50?",
           "options": [
             "It linked churches to Western imperialism during the Korean War",
-            "Because churches taught Chinese calligraphy",
-            "Because missionaries funded the Long March",
-            "Because popes lived in Nanjing"
+            "Mission schools taught traditional brush calligraphy and poetry",
+            "Foreign missionaries had financed Communist retreats in Jiangxi",
+            "Catholic bishops controlled state banks inside Nanjing’s suburbs"
           ],
           "answer": "It linked churches to Western imperialism during the Korean War",
           "explanation": "Expelling foreign missionaries framed Christianity as dangerous Western interference."
@@ -20632,9 +20632,9 @@
           "q": "What state-monitored Christian bodies did Beijing force churches to join in the 1950s?",
           "options": [
             "\"Three-Self Patriotic\" church committees cutting foreign ties",
-            "Independent village guilds",
-            "Red Guard bible clubs",
-            "Vatican trade unions"
+            "Independent village mutual-aid worship guilds",
+            "Provincial Youth League bible reading clubs",
+            "Vatican-affiliated urban trade associations"
           ],
           "answer": "\"Three-Self Patriotic\" church committees cutting foreign ties",
           "explanation": "Clergy rejecting state Patriotic supervision faced imprisonment in Laogai camps."
@@ -20645,9 +20645,9 @@
           "q": "What happened to physical church buildings and Bibles during the Cultural Revolution?",
           "options": [
             "Red Guards shut chapels completely and burnt Bibles on bonfires",
-            "Churches doubled weekly Sunday schools",
-            "Missionaries returned freely from Europe",
-            "Bibles replaced Little Red Books"
+            "Municipal churches expanded Sunday schooling across major cities",
+            "Foreign missionaries returned openly from Europe to staff chapels",
+            "Translated Bibles sat alongside Little Red Books inside libraries"
           ],
           "answer": "Red Guards shut chapels completely and burnt Bibles on bonfires",
           "explanation": "Public worship vanished completely in 1966, pushing Christians into tiny hidden house meetings."
@@ -20658,9 +20658,9 @@
           "q": "Which foreign church property did the CCP seize immediately in the early 1950s?",
           "options": [
             "Mission schools, hospitals, and chapels",
-            "Foreign railway tracks only",
-            "Soviet diplomatic buildings",
-            "Coal mines in Mongolia"
+            "Privately owned railway depots alone",
+            "Soviet diplomatic embassy compounds",
+            "Border coal mines inside Inner Mongolia"
           ],
           "answer": "Mission schools, hospitals, and chapels",
           "explanation": "Nationalising Christian schools and hospitals broke church social influence."
@@ -20671,9 +20671,9 @@
           "q": "Why did Maoists attack Confucianism—including Qufu’s ancient temple in 1966?",
           "options": [
             "Confucianism preached obedience to elders and social hierarchy against class struggle",
-            "Confucius invented industrial capitalism",
-            "Confucius supported Soviet tanks",
-            "Confucian priests ran urban banks"
+            "Confucian scholars invented industrial capitalism inside coastal treaty ports",
+            "Confucian leaders openly backed Soviet tank deployments along northern borders",
+            "Confucian priests controlled urban banking houses throughout Shanghai’s districts"
           ],
           "answer": "Confucianism preached obedience to elders and social hierarchy against class struggle",
           "explanation": "Maoists hated Confucian filial hierarchy and attacked Confucius again in 1973–74."
@@ -20697,9 +20697,9 @@
           "q": "Why did the CCP confiscate Buddhist monastery lands during the 1950s?",
           "options": [
             "It attacked Buddhism as peasant superstition while seizing temple wealth in Land Reform",
-            "To build luxury tourist resorts",
-            "Because monks volunteered to close every shrine",
-            "To restore Confucian altars"
+            "To convert historic temple grounds into foreign-currency tourist resorts",
+            "Because Buddhist abbots voluntarily offered to dismantle every rural shrine",
+            "To restore confiscated estates to traditional Confucian clan associations"
           ],
           "answer": "It attacked Buddhism as peasant superstition while seizing temple wealth in Land Reform",
           "explanation": "Marxist anti-religion doctrine combined with stripping monasteries of land and income."
@@ -20710,9 +20710,9 @@
           "q": "Why did Party activists condemn even private family ancestor worship at home?",
           "options": [
             "Burning incense to spirit tablets looked like wasteful superstition splitting loyalty from the Party",
-            "Because wooden tablets cost heavy foreign currency",
-            "Because ancestors voted against communes",
-            "Because rural villages banned firewood"
+            "Carved wooden tablets consumed expensive timber reserved for heavy foreign exports",
+            "Clan associations formally nominated rival candidates against commune directors",
+            "Strict fuel regulations banned burning wood or paper inside rural households"
           ],
           "answer": "Burning incense to spirit tablets looked like wasteful superstition splitting loyalty from the Party",
           "explanation": "Cadres smashed household spirit tablets so devotion centred purely on Mao and socialism."
@@ -20723,9 +20723,9 @@
           "q": "Why was Beijing initially cautious toward Islam in western China during the early 1950s?",
           "options": [
             "To stabilise western frontier control in Xinjiang and Ningxia before later crackdowns",
-            "Because Mao promoted Islamic law in Beijing",
-            "Because every mosque moved to Hong Kong",
-            "Because Uyghur leaders wrote the 1954 Constitution"
+            "Because Mao incorporated Islamic family law into Beijing’s central statutes",
+            "Because Muslim clergy relocated major urban mosques across Hong Kong’s border",
+            "Because Uyghur delegates drafted China’s national 1954 constitutional charter"
           ],
           "answer": "To stabilise western frontier control in Xinjiang and Ningxia before later crackdowns",
           "explanation": "Strategic frontier caution in 1950 gave way to fierce suppression during later campaigns."
@@ -20736,9 +20736,9 @@
           "q": "How did Red Guards humiliate Muslim communities during the Cultural Revolution after 1966?",
           "options": [
             "Shutting mosques, burning Qurans, and forcing pork/pig-farming in some districts",
-            "Funding pilgrimages abroad",
-            "Building giant mosques in Beijing factories",
-            "Printing Arabic schoolbooks everywhere"
+            "By financing overseas pilgrimages while leaving local mosques open",
+            "By constructing large new mosques adjacent to Beijing steelworks",
+            "By printing Arabic-language primary schoolbooks across coastal towns"
           ],
           "answer": "Shutting mosques, burning Qurans, and forcing pork/pig-farming in some districts",
           "explanation": "Cultural Revolution radicals targeted Uyghur and Hui Islamic practices ruthlessly."
@@ -20769,9 +20769,9 @@
           "q": "What broad pattern links attacks on Christianity, Buddhism, Confucianism, Islam, and ancestor worship?",
           "options": [
             "All threatened the CCP’s total ideological monopoly and loyalty to Mao",
-            "All were foreign European imports",
-            "All supported Chiang Kai-shek’s navy",
-            "All ran Shanghai banks"
+            "All five traditions were imported directly by European colonial powers",
+            "All five openly financed Chiang Kai-shek’s naval forces off Fujian",
+            "All five held controlling shares inside major Shanghai private banks"
           ],
           "answer": "All threatened the CCP’s total ideological monopoly and loyalty to Mao",
           "explanation": "A totalitarian Party could tolerate no rival moral authority outside Mao Zedong Thought."

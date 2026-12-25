@@ -979,9 +979,9 @@ export default {
           "stage": 2,
           "question": "Where did Kaiser Wilhelm II flee after abdicating?",
           "options": [
-            "France",
-            "Russia",
-            "Switzerland",
+            "Neutral Switzerland",
+            "The United States",
+            "Czechoslovakia",
             "The Netherlands"
           ],
           "correct": 3,
@@ -1120,9 +1120,9 @@ export default {
           "question": "What was the Reichstag?",
           "options": [
             "Germany’s elected national parliament",
-            "The central German bank",
-            "The supreme military court",
-            "The secret police force"
+            "The appointed upper chamber of princes",
+            "Germany’s supreme military high command",
+            "The central imperial treasury department"
           ],
           "correct": 0,
           "answer": "Germany’s elected national parliament",
@@ -1133,9 +1133,9 @@ export default {
           "stage": 5,
           "question": "How did proportional representation allocate Reichstag seats?",
           "options": [
-            "First-past-the-post in local towns",
-            "Equally to the two largest parties",
-            "By presidential appointment",
+            "By winner-take-all voting inside local districts",
+            "By dividing seats equally among registered parties",
+            "By presidential decree after each national census",
             "By each party’s exact share of the national vote"
           ],
           "correct": 3,
@@ -1147,10 +1147,10 @@ export default {
           "stage": 5,
           "question": "Why did Weimar rely on coalition governments?",
           "options": [
-            "The President banned large parties",
-            "Coalitions cost less money",
+            "The constitution barred single-party cabinets",
+            "President Ebert banned major parties from office",
             "No single party ever won an outright majority",
-            "Single-party rule was illegal"
+            "Coalitions lowered parliamentary salary expenses"
           ],
           "correct": 2,
           "answer": "No single party ever won an outright majority",
@@ -1189,9 +1189,9 @@ export default {
           "stage": 1,
           "question": "Roughly how many German soldiers died during the First World War?",
           "options": [
-            "Under 200,000",
-            "Five million",
-            "Ten million",
+            "Almost five million",
+            "Around three hundred thousand",
+            "Roughly ten million",
             "Nearly two million"
           ],
           "correct": 3,
@@ -2345,9 +2345,9 @@ export default {
           "question": "Which share of European territory did Germany lose under Versailles?",
           "options": [
             "Around 13 per cent",
-            "2 per cent",
-            "40 per cent",
-            "70 per cent"
+            "Around 35 per cent",
+            "Nearly 50 per cent",
+            "About 4 per cent"
           ],
           "correct": 0,
           "answer": "Around 13 per cent",
@@ -2484,9 +2484,9 @@ export default {
           "stage": 5,
           "question": "How much did a loaf of bread cost by November 1923?",
           "options": [
-            "1,000 marks",
-            "100,000 marks",
-            "250 marks",
+            "100 million marks",
+            "500 thousand marks",
+            "2 million marks",
             "200 billion marks"
           ],
           "correct": 3,
@@ -2499,9 +2499,9 @@ export default {
           "question": "Which groups suffered most during hyperinflation?",
           "options": [
             "Middle-class savers and pensioners",
-            "Debt-laden landowners",
-            "Foreign dollar holders",
-            "Huge industrial borrowers"
+            "Major industrial loan borrowers",
+            "Wealthy landlords repaying mortgages",
+            "Foreign merchants paying in dollars"
           ],
           "correct": 0,
           "answer": "Middle-class savers and pensioners",
@@ -2527,9 +2527,9 @@ export default {
           "question": "Which province returned to France under the Treaty of Versailles?",
           "options": [
             "Alsace-Lorraine",
-            "Silesia",
-            "Bavaria",
-            "Schleswig"
+            "Upper Silesia",
+            "East Prussia",
+            "West Prussia"
           ],
           "correct": 0,
           "answer": "Alsace-Lorraine",
@@ -2554,10 +2554,10 @@ export default {
           "stage": 2,
           "question": "What happened to Rosa Luxemburg and Karl Liebknecht in January 1919?",
           "options": [
-            "They fled to France",
-            "They joined the Kaiser",
+            "They escaped into exile in Russia",
+            "Courts sentenced both to life terms",
             "Freikorps murdered both leaders",
-            "They won the presidency"
+            "They joined Ebert’s coalition cabinet"
           ],
           "correct": 2,
           "answer": "Freikorps murdered both leaders",
@@ -3709,10 +3709,10 @@ export default {
           "stage": 1,
           "question": "What happened in the Ruhr after the Dawes Plan took effect?",
           "options": [
-            "All coal mines closed",
+            "The Allies annexed every coal mine",
             "French and Belgian troops withdrew",
-            "More troops arrived",
-            "The Ruhr joined France permanently"
+            "Germany stopped paying all reparations",
+            "Additional Belgian forces moved eastward"
           ],
           "correct": 1,
           "answer": "French and Belgian troops withdrew",
@@ -3751,10 +3751,10 @@ export default {
           "stage": 2,
           "question": "What did the 62 nations signing the 1928 Kellogg-Briand Pact promise?",
           "options": [
-            "To cancel all reparations",
-            "To share nuclear secrets",
+            "To abolish all national armies immediately",
+            "To forgive unpaid German war reparations",
             "Not to use war to settle disputes",
-            "To cut armies to zero"
+            "To form a single European trade union"
           ],
           "correct": 2,
           "answer": "Not to use war to settle disputes",
@@ -5116,10 +5116,10 @@ export default {
           "stage": 4,
           "question": "How long did Hitler actually serve inside Landsberg Fortress?",
           "options": [
-            "Ten years",
-            "Three weeks",
+            "Nearly five years",
+            "Almost three years",
             "Barely nine months",
-            "Five full years"
+            "Exactly twelve months"
           ],
           "correct": 2,
           "answer": "Barely nine months",
@@ -5145,9 +5145,9 @@ export default {
           "question": "What key tactical change did Hitler adopt after 1924?",
           "options": [
             "Winning power legally through elections",
-            "Joining the Communist Party",
-            "Leaving Germany for Austria",
-            "Focusing only on Bavaria"
+            "Forming an armed alliance with communists",
+            "Staging further coups across rural Bavaria",
+            "Organising nationwide factory general strikes"
           ],
           "correct": 0,
           "answer": "Winning power legally through elections",
@@ -5230,7 +5230,7 @@ export default {
           "options": [
             "Appeasement",
             "Collective security",
-            "Containment",
+            "Grossdeutschland",
             "Lebensraum"
           ],
           "correct": 3,
@@ -5256,10 +5256,10 @@ export default {
           "stage": 5,
           "question": "Roughly how many members did the NSDAP have by 1928?",
           "options": [
-            "Only 40",
+            "Around 15,000",
             "Around 100,000",
-            "12,000",
-            "5 million"
+            "Nearly 1 million",
+            "Roughly 3 million"
           ],
           "correct": 1,
           "answer": "Around 100,000",
@@ -6509,10 +6509,10 @@ export default {
           "stage": 1,
           "question": "Why was Heinrich Brüning nicknamed the \"Hunger Chancellor\"?",
           "options": [
-            "He banned farming",
+            "He seized grain harvests for reparations",
             "He cut wages and unemployment benefits",
-            "He imported luxury food",
-            "He gave free bread daily"
+            "He ended emergency food relief schemes",
+            "He imported foreign beef at high tariffs"
           ],
           "correct": 1,
           "answer": "He cut wages and unemployment benefits",
@@ -6551,10 +6551,10 @@ export default {
           "stage": 5,
           "question": "Who appointed Hitler Chancellor on 30 January 1933?",
           "options": [
-            "Gustav Stresemann",
+            "Foreign Minister Stresemann",
             "President Paul von Hindenburg",
-            "Kaiser Wilhelm II",
-            "Joseph Goebbels"
+            "Former Chancellor von Papen",
+            "General Kurt von Schleicher"
           ],
           "correct": 1,
           "answer": "President Paul von Hindenburg",
@@ -6579,9 +6579,9 @@ export default {
           "stage": 5,
           "question": "Which famous phrase did von Papen use to boast he could control Hitler?",
           "options": [
-            "Give him total freedom",
-            "Wait until he retires",
-            "Hand him the army",
+            "Keep him quiet until elections pass",
+            "Give him offices without real budgets",
+            "Hand him foreign policy and restrain him",
             "Push him into a corner until he squeaks"
           ],
           "correct": 3,
@@ -6607,10 +6607,10 @@ export default {
           "stage": 1,
           "question": "What banking disaster hit Germany directly in July 1931?",
           "options": [
-            "Hyperinflation reached 1 trillion",
+            "Hyperinflation returned above one trillion",
             "Major banks closed during a mass bank run",
-            "US banks doubled loans",
-            "Gold mines flooded Bavaria"
+            "American lenders doubled German loan terms",
+            "The Rentenmark replaced paper Reichsmarks"
           ],
           "correct": 1,
           "answer": "Major banks closed during a mass bank run",
@@ -6635,9 +6635,9 @@ export default {
           "stage": 2,
           "question": "Which newspaper slogan did Hitler use during 1932 rallies to attack rivals?",
           "options": [
-            "Supporting the Weimar Constitution",
-            "Defending trade unions",
-            "Praising the Locarno Pact",
+            "Defending the Weimar parliamentary system",
+            "Supporting Stresemann’s Locarno diplomacy",
+            "Protecting independent workers’ trade unions",
             "Blaming Versailles, communists, and Jews"
           ],
           "correct": 3,
@@ -7749,9 +7749,9 @@ export default {
           "question": "Who was arrested inside the burning Reichstag on 27 February 1933?",
           "options": [
             "Marinus van der Lubbe",
-            "Ernst Röhm",
+            "Ernst Thälmann",
             "Dietrich Bonhoeffer",
-            "Otto Wels"
+            "Philipp Scheidemann"
           ],
           "correct": 0,
           "answer": "Marinus van der Lubbe",
@@ -7944,10 +7944,10 @@ export default {
           "stage": 5,
           "question": "What happened on 2 August 1934?",
           "options": [
-            "Dachau opened",
+            "Hitler ordered the Enabling Act renewed",
             "President Paul von Hindenburg died",
-            "Germany invaded Poland",
-            "The Enabling Act expired"
+            "The first Dachau camp opened near Munich",
+            "German troops re-entered the Rhineland"
           ],
           "correct": 1,
           "answer": "President Paul von Hindenburg died",
@@ -7987,9 +7987,9 @@ export default {
           "question": "Roughly what approval did Hitler’s controlled August 1934 plebiscite claim?",
           "options": [
             "Around 90 per cent",
-            "51 per cent",
-            "12 per cent",
-            "37 per cent"
+            "Almost 51 per cent",
+            "Nearly 37 per cent",
+            "About 64 per cent"
           ],
           "correct": 0,
           "answer": "Around 90 per cent",
@@ -9127,10 +9127,10 @@ export default {
           "stage": 2,
           "question": "Roughly how many full-time officers did the Gestapo have across 70 million Germans?",
           "options": [
-            "500,000",
+            "Nearly 500,000",
             "Around 30,000",
-            "1,000",
-            "2 million"
+            "Over 2 million",
+            "Around 150,000"
           ],
           "correct": 1,
           "answer": "Around 30,000",
@@ -9268,9 +9268,9 @@ export default {
           "question": "What breakaway Protestant movement resisted Nazi control?",
           "options": [
             "The Confessional Church",
-            "The Swing Youth",
-            "The White Rose",
-            "The Spartacus League"
+            "The Barmen Alliance",
+            "The Catholic Centre",
+            "The German Christians"
           ],
           "correct": 0,
           "answer": "The Confessional Church",
@@ -9281,10 +9281,10 @@ export default {
           "stage": 5,
           "question": "Which brave Confessional Church pastor spent 1938–1945 in camps?",
           "options": [
-            "Ernst Röhm",
-            "Robert Ley",
+            "Ludwig Müller",
+            "Franz von Papen",
             "Martin Niemöller",
-            "Franz von Papen"
+            "Wilhelm Frick"
           ],
           "correct": 2,
           "answer": "Martin Niemöller",
@@ -10478,13 +10478,13 @@ export default {
           "stage": 1,
           "question": "What were cheap Nazi-promoted household radios called?",
           "options": [
-            "Reichstag receivers",
-            "Concordat radios",
-            "Blitz broadcasts",
-            "Cheap state radios"
+            "People’s Receivers (Volksempfänger)",
+            "Reich Newsreels (Wochenschau)",
+            "Labour Newspapers (Arbeitsblätter)",
+            "Party Bulletins (Reichsblätter)"
           ],
-          "correct": 3,
-          "answer": "Cheap state radios",
+          "correct": 0,
+          "answer": "People’s Receivers (Volksempfänger)",
           "explanation": "Known as People’s Receivers, they piped Hitler’s speeches into homes and blocked foreign stations."
         },
         {
@@ -10493,9 +10493,9 @@ export default {
           "question": "Roughly what share of German homes owned a radio by 1939?",
           "options": [
             "Around 70 per cent",
-            "25 per cent",
-            "99 per cent",
-            "10 per cent"
+            "Around 25 per cent",
+            "Nearly 95 per cent",
+            "About 12 per cent"
           ],
           "correct": 0,
           "answer": "Around 70 per cent",
@@ -10549,9 +10549,9 @@ export default {
           "question": "How many Jewish men were arrested and sent to camps during Kristallnacht?",
           "options": [
             "Around 30,000",
-            "3,000",
-            "200,000",
-            "500"
+            "Around 3,000",
+            "Nearly 200,000",
+            "About 100,000"
           ],
           "correct": 0,
           "answer": "Around 30,000",
@@ -10562,10 +10562,10 @@ export default {
           "stage": 3,
           "question": "How much did Nazis cruelly fine the Jewish community after Kristallnacht?",
           "options": [
-            "100,000 marks",
+            "500 million marks",
             "One billion marks",
-            "50 million marks",
-            "Nothing — the state paid damages"
+            "250 million marks",
+            "Ten million marks"
           ],
           "correct": 1,
           "answer": "One billion marks",
@@ -10619,9 +10619,9 @@ export default {
           "question": "Roughly how many homosexual men were convicted under harsher Nazi laws?",
           "options": [
             "Around 50,000",
-            "500,000",
-            "5,000",
-            "500"
+            "Around 5,000",
+            "Nearly 500,000",
+            "About 150,000"
           ],
           "correct": 0,
           "answer": "Around 50,000",
@@ -10675,9 +10675,9 @@ export default {
           "question": "Which infamous camp complex in occupied Poland became the largest extermination centre?",
           "options": [
             "Auschwitz-Birkenau",
-            "Buchenwald",
-            "Sachsenhausen",
-            "Dachau"
+            "Buchenwald-Ettersberg",
+            "Sachsenhausen camp",
+            "Majdanek near Lublin"
           ],
           "correct": 0,
           "answer": "Auschwitz-Birkenau",
@@ -11815,8 +11815,8 @@ export default {
           "stage": 1,
           "question": "Who served as Reich Youth Leader overseeing the Hitler Youth?",
           "options": [
-            "Albert Speer",
-            "Heinrich Himmler",
+            "Reinhard Heydrich",
+            "Hermann Göring",
             "Baldur von Schirach",
             "Robert Ley"
           ],
@@ -11872,9 +11872,9 @@ export default {
           "question": "Roughly how many members did Nazi youth groups reach by 1939?",
           "options": [
             "Around eight million",
-            "Two million",
-            "Twenty million",
-            "500,000"
+            "Roughly two million",
+            "Nearly twenty million",
+            "Around twelve million"
           ],
           "correct": 0,
           "answer": "Around eight million",
@@ -11900,9 +11900,9 @@ export default {
           "question": "What share of school timetables was devoted to physical fitness (PE)?",
           "options": [
             "Around 15 per cent",
-            "Under 2 per cent",
-            "50 per cent",
-            "5 per cent"
+            "Roughly 50 per cent",
+            "About 5 per cent",
+            "Around 35 per cent"
           ],
           "correct": 0,
           "answer": "Around 15 per cent",
@@ -11955,9 +11955,9 @@ export default {
           "stage": 5,
           "question": "Why did many poorer working-class boys enjoy the Hitler Youth initially?",
           "options": [
-            "High weekly salaries",
-            "Permission to skip school forever",
-            "Free foreign holidays to Paris",
+            "Paid apprenticeships and guaranteed factory posts",
+            "Permission to abandon secondary school examinations",
+            "Subsidised holidays abroad to France and Britain",
             "Free camps, sports trips, and classless uniforms"
           ],
           "correct": 3,
@@ -12067,9 +12067,9 @@ export default {
           "stage": 4,
           "question": "What happened to university exam standards under Nazi rule?",
           "options": [
-            "Germany won ten times more science prizes",
-            "Girls gained equal university places",
-            "They doubled overnight",
+            "Admission exams became harder for non-scientists",
+            "Standards stayed fixed despite teacher purges",
+            "Women gained equal places across medical faculties",
             "They fell as loyalty and sport outranked scholarship"
           ],
           "correct": 3,
@@ -12082,9 +12082,9 @@ export default {
           "question": "Why did the Nazis need 1939 compulsion laws if youth support was strong?",
           "options": [
             "Enthusiasm was declining as constant drills bored older teens",
-            "Parents petitioned the Reichstag for stricter fines",
-            "All secondary schools had shut down nationwide",
-            "Very few boys had joined during the early 1930s"
+            "Parents lobbied regional governors for compulsory uniforms",
+            "Most grammar schools shut down after war planning started",
+            "Membership figures had never passed one million nationwide"
           ],
           "correct": 0,
           "answer": "Enthusiasm was declining as constant drills bored older teens",
@@ -13209,9 +13209,9 @@ export default {
           "question": "How many children earned a mother the Gold Mother’s Cross?",
           "options": [
             "Eight or more children",
-            "Two children",
-            "Four children",
-            "Six children"
+            "Three or four children",
+            "Six or seven children",
+            "Ten or more children"
           ],
           "correct": 0,
           "answer": "Eight or more children",
@@ -13222,9 +13222,9 @@ export default {
           "stage": 1,
           "question": "Why did Nazi policy towards working women reverse after 1937?",
           "options": [
-            "Women protested on strike nationwide",
-            "Factories closed down",
-            "Marriage loans ran out",
+            "Organised women’s strikes halted production",
+            "Consumer goods factories doubled their profits",
+            "Marriage loan funding ran completely dry",
             "Rearmament caused severe labour shortages"
           ],
           "correct": 3,
@@ -13237,9 +13237,9 @@ export default {
           "question": "What did men aged 18–25 do for six months inside the RAD?",
           "options": [
             "Digging ditches",
-            "Regional Arts Directorate",
-            "Royal Army Division",
-            "Reichsbank Assistance Department"
+            "Staffed embassies",
+            "Trained as pilots",
+            "Taught primary boys"
           ],
           "correct": 0,
           "answer": "Digging ditches",
@@ -13250,10 +13250,10 @@ export default {
           "stage": 2,
           "question": "Roughly how many kilometres of autobahns were built under Nazi schemes?",
           "options": [
-            "100 km",
+            "Almost 1,000 km",
             "Around 3,500 km",
-            "None before 1945",
-            "25,000 km"
+            "Nearly 25,000 km",
+            "Over 10,000 km"
           ],
           "correct": 1,
           "answer": "Around 3,500 km",
@@ -13278,9 +13278,9 @@ export default {
           "stage": 3,
           "question": "What phrase described hiding Jews, women, and prisoners from jobless statistics?",
           "options": [
-            "Full prosperity",
-            "Free market boom",
-            "Golden Twenties",
+            "Economic autarky",
+            "Total mobilisation",
+            "Balanced prosperity",
             "Invisible unemployment"
           ],
           "correct": 3,
@@ -13320,9 +13320,9 @@ export default {
           "stage": 4,
           "question": "What happened to workers who saved weekly for the KdF-Wagen (Volkswagen)?",
           "options": [
-            "They received full cash refunds in 1940",
-            "They were exported to Britain",
-            "Every worker got one in 1938",
+            "Savers received full cash refunds when war began in 1939",
+            "Nearly half collected their cars before the end of 1938",
+            "Finished vehicles were exported mainly to Britain and France",
             "Zero buyers received the promised Volkswagen before war"
           ],
           "correct": 3,
@@ -13348,10 +13348,10 @@ export default {
           "stage": 4,
           "question": "How did average weekly working hours change from 1933 to 1939?",
           "options": [
-            "They fell from 48 to 30",
-            "They dropped to 20",
+            "They fell from 43 to 35 hours",
+            "They remained steady at 40 hours",
             "They rose from 43 to 47 hours",
-            "They stayed unchanged"
+            "They dropped from 48 to 38 hours"
           ],
           "correct": 2,
           "answer": "They rose from 43 to 47 hours",
@@ -14559,10 +14559,10 @@ export default {
           "stage": 2,
           "question": "Which Catholic bishop publicly condemned the T4 murder of disabled people in 1941?",
           "options": [
-            "Roland Freisler",
+            "Pastor Martin Niemöller",
             "Bishop Galen of Münster",
-            "Ludwig Müller",
-            "Martin Niemöller"
+            "Bishop Ludwig Müller",
+            "Judge Roland Freisler"
           ],
           "correct": 1,
           "answer": "Bishop Galen of Münster",
@@ -14574,9 +14574,9 @@ export default {
           "question": "Which Protestant pastor joined anti-Hitler plotters and was executed in April 1945?",
           "options": [
             "Dietrich Bonhoeffer",
-            "Ernst Röhm",
-            "Franz von Papen",
-            "Robert Ley"
+            "Helmuth von Moltke",
+            "Hans Oster",
+            "Ludwig Beck"
           ],
           "correct": 0,
           "answer": "Dietrich Bonhoeffer",
@@ -14630,9 +14630,9 @@ export default {
           "question": "Who placed the briefcase bomb during the July 1944 Bomb Plot?",
           "options": [
             "Colonel Claus von Stauffenberg",
+            "Field Marshal Erwin Rommel",
             "General Erich Ludendorff",
-            "Ernst Röhm",
-            "Heinrich Himmler"
+            "Admiral Wilhelm Canaris"
           ],
           "correct": 0,
           "answer": "Colonel Claus von Stauffenberg",
@@ -14658,9 +14658,9 @@ export default {
           "question": "Roughly how many suspected opponents were executed after the July 1944 plot?",
           "options": [
             "Around 5,000",
-            "200",
-            "500,000",
-            "20"
+            "Around 500",
+            "Nearly 50,000",
+            "About 120,000"
           ],
           "correct": 0,
           "answer": "Around 5,000",
@@ -14756,9 +14756,9 @@ export default {
           "question": "Who led the Kreisau Circle planning a democratic post-war Germany?",
           "options": [
             "Helmuth James von Moltke",
-            "Ludwig Müller",
-            "Roland Freisler",
-            "Martin Niemöller"
+            "Pastor Martin Niemöller",
+            "Judge Roland Freisler",
+            "Carl Friedrich Goerdeler"
           ],
           "correct": 0,
           "answer": "Helmuth James von Moltke",
@@ -15883,9 +15883,9 @@ export default {
           "question": "When did Nazi Germany introduce strict wartime food and clothing rationing?",
           "options": [
             "September 1939",
-            "July 1944",
-            "January 1943",
-            "May 1945"
+            "February 1943",
+            "December 1941",
+            "October 1944"
           ],
           "correct": 0,
           "answer": "September 1939",
@@ -15911,9 +15911,9 @@ export default {
           "question": "Why were millions of German children evacuated from major cities?",
           "options": [
             "To protect them from Allied air raids",
-            "To avoid HJ camps",
-            "To work in the Ruhr",
-            "To attend Versailles schools"
+            "To supply extra harvest workers on farms",
+            "To ease urban housing and coal shortages",
+            "To complete mandatory rural military drill"
           ],
           "correct": 0,
           "answer": "To protect them from Allied air raids",
@@ -15924,10 +15924,10 @@ export default {
           "stage": 2,
           "question": "Which catastrophic January 1943 defeat triggered Goebbels’s Total War speech?",
           "options": [
-            "Dunkirk",
-            "Munich",
+            "El Alamein",
+            "Leningrad",
             "Stalingrad",
-            "Locarno"
+            "Dunkirk"
           ],
           "correct": 2,
           "answer": "Stalingrad",
@@ -15952,9 +15952,9 @@ export default {
           "stage": 2,
           "question": "How long did factory working weeks stretch under Total War?",
           "options": [
-            "30 hours",
-            "100 hours",
-            "40 hours",
+            "Roughly 35 hours weekly",
+            "Nearly 100 hours weekly",
+            "Around 42 hours weekly",
             "Up to 60 hours per week"
           ],
           "correct": 3,
@@ -15966,10 +15966,10 @@ export default {
           "stage": 3,
           "question": "What did Nazi rule force over seven million people in eastern Europe to become?",
           "options": [
-            "All married women were ordered to remain strictly at home",
-            "Women were barred from working on rural family farms",
+            "Voluntary farm immigrants",
+            "Regular Wehrmacht soldiers",
             "Forced foreign labourers",
-            "Only unmarried women under 18 could enter factories"
+            "Allied diplomatic hostages"
           ],
           "correct": 2,
           "answer": "Forced foreign labourers",
@@ -15980,10 +15980,10 @@ export default {
           "stage": 3,
           "question": "Roughly how many enslaved forced foreign labourers worked inside Germany by 1944?",
           "options": [
-            "25 million",
+            "Around 25 million",
             "Over seven million",
-            "200,000",
-            "1 million"
+            "Nearly one million",
+            "About 400,000"
           ],
           "correct": 1,
           "answer": "Over seven million",
@@ -16022,10 +16022,10 @@ export default {
           "stage": 4,
           "question": "Roughly how many German civilians died overall from Allied air raids?",
           "options": [
-            "5 million",
+            "Around 50,000–70,000",
             "Around 400,000–500,000",
-            "20,000",
-            "100,000"
+            "Nearly two million total",
+            "Roughly 100,000–120,000"
           ],
           "correct": 1,
           "answer": "Around 400,000–500,000",
@@ -16092,10 +16092,10 @@ export default {
           "stage": 2,
           "question": "What happened to non-essential cafés, theatres, and luxury shops after 1943?",
           "options": [
-            "They moved to Vienna",
-            "They expanded into nightclubs",
+            "Most relocated to safer towns in Austria",
+            "Many reopened as munitions training schools",
             "Most were closed to save fuel and labour",
-            "They became free schools"
+            "They stayed open with extended evening hours"
           ],
           "correct": 2,
           "answer": "Most were closed to save fuel and labour",
@@ -16121,9 +16121,9 @@ export default {
           "question": "What happened as Allied troops liberated concentration camps in 1945?",
           "options": [
             "The full horror of the Holocaust was exposed globally",
-            "Nazi leaders remained free inside Berlin",
-            "Most camps were converted into Allied factories",
-            "All camp records had vanished completely"
+            "Senior SS commanders were immediately released on bail",
+            "Allied units converted the sites into supply depots",
+            "Every surviving camp record had already been destroyed"
           ],
           "correct": 0,
           "answer": "The full horror of the Holocaust was exposed globally",

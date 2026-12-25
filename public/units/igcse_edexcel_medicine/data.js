@@ -1058,9 +1058,9 @@ export default {
           "stage": 2,
           "question": "How did Dr John Snow make chloroform dramatically safer to administer?",
           "options": [
-            "He banned its use in childbirth",
-            "He boiled it in steam autoclaves",
-            "He mixed chloroform with carbolic acid",
+            "He banned its use during long childbirth cases",
+            "He warmed it in sealed copper kettles before use",
+            "He mixed chloroform with diluted carbolic acid",
             "He invented an inhaler to regulate exact doses"
           ],
           "correct": 3,
@@ -1073,9 +1073,9 @@ export default {
           "question": "Why did surgical death rates ironically rise during the \"Black Period of Surgery\" (1850s–1860s)?",
           "options": [
             "Surgeons attempted deeper operations with dirty hands, increasing infection",
-            "Doctors abandoned anatomy textbooks",
-            "Hospitals ran out of bandages",
-            "Chloroform poisoned every single patient"
+            "Doctors abandoned anatomical textbooks once patients lay completely unconscious",
+            "Voluntary hospitals suffered severe shortages of lint bandages and timber splints",
+            "Unmeasured ether and chloroform fumes poisoned almost every surgical amputee"
           ],
           "correct": 0,
           "answer": "Surgeons attempted deeper operations with dirty hands, increasing infection",
@@ -1100,10 +1100,10 @@ export default {
           "stage": 3,
           "question": "What germ-killing chemical did Joseph Lister test on Jamie Greenlees’s crushed leg in August 1865?",
           "options": [
-            "Penicillin",
-            "Chloroform",
+            "Mercuric oxide",
+            "Sodium citrate",
             "Carbolic acid",
-            "Sodium citrate"
+            "Chloroform oil"
           ],
           "correct": 2,
           "answer": "Carbolic acid",
@@ -1115,9 +1115,9 @@ export default {
           "question": "What did proud Victorian surgeons wear as badges of experience?",
           "options": [
             "Blood-caked frock coats",
-            "From 10% down to 9%",
-            "From 80% down to 70%",
-            "Mortality stayed unchanged"
+            "Powdered linen waistcoats",
+            "Starched calico aprons",
+            "Oiled leather oversleeves"
           ],
           "correct": 0,
           "answer": "Blood-caked frock coats",
@@ -1128,9 +1128,9 @@ export default {
           "stage": 3,
           "question": "What did deep cuts push hospital amputation death rates up near?",
           "options": [
-            "Pasteur invented rubber gloves and steam autoclaves to sterilise Edinburgh maternity wards",
-            "Surgeons replaced ether inhalers with carbolic acid vapours to numb crushed bones",
-            "Hospital cleaners poured boiling beer over amputated stumps to eliminate poisonous miasma air",
+            "Eighty per cent",
+            "Twenty per cent",
+            "Thirty per cent",
             "Fifty per cent"
           ],
           "correct": 3,
@@ -1142,10 +1142,10 @@ export default {
           "stage": 4,
           "question": "What mistaken cause of sickness did most physicians blame?",
           "options": [
-            "It permanently stained bones blue",
-            "It exploded near electric lights",
+            "Humours",
+            "Famine",
             "Miasma",
-            "It put surgeons to sleep mid-cut"
+            "Scurvy"
           ],
           "correct": 2,
           "answer": "Miasma",
@@ -1156,10 +1156,10 @@ export default {
           "stage": 4,
           "question": "Which taxpayer attitude refused funds for sewers or hospitals?",
           "options": [
-            "Lister refused to publish any figures",
+            "Mercantilism",
             "Laissez-faire",
-            "They already owned steam autoclaves",
-            "Parliament outlawed carbolic acid"
+            "Utilitarianism",
+            "Protectionism"
           ],
           "correct": 1,
           "answer": "Laissez-faire",
@@ -1171,9 +1171,9 @@ export default {
           "question": "What backed Florence Nightingale and John Snow when overcoming barriers?",
           "options": [
             "Statistical evidence",
-            "Edwin Chadwick",
-            "John Hunter",
-            "Alexander Fleming"
+            "Aristocratic patronage",
+            "Royal medical charters",
+            "Humoral casebook notes"
           ],
           "correct": 0,
           "answer": "Statistical evidence",
@@ -1184,9 +1184,9 @@ export default {
           "stage": 5,
           "question": "Who became Britain’s first qualified female doctor in 1865?",
           "options": [
-            "Bloody frock coats and bare hands",
-            "Open fires and sawdust floors",
-            "Wooden saws and scented pomanders",
+            "Lady Mary Wortley Montagu",
+            "Sophia Louisa Jex-Blake",
+            "Florence Nightingale",
             "Elizabeth Garrett Anderson"
           ],
           "correct": 3,
@@ -1198,10 +1198,10 @@ export default {
           "stage": 5,
           "question": "Which licence did Elizabeth Garrett Anderson earn in 1865?",
           "options": [
-            "It returned to boiling oil and cautery",
-            "It relied solely on herbal posies",
+            "Royal College of Surgeons diploma",
+            "Edinburgh medical degree certificate",
             "Society of Apothecaries licence",
-            "It stopped using anaesthetics completely"
+            "College of Physicians fellowship"
           ],
           "correct": 2,
           "answer": "Society of Apothecaries licence",
@@ -1212,10 +1212,10 @@ export default {
           "stage": 5,
           "question": "Who led the Edinburgh Seven fighting to study medicine in Scotland?",
           "options": [
-            "The chloroform inhaler",
+            "Elizabeth Blackwell",
             "Sophia Jex-Blake",
-            "The carbolic donkey engine",
-            "The X-ray tube"
+            "Florence Nightingale",
+            "Elizabeth Garrett"
           ],
           "correct": 1,
           "answer": "Sophia Jex-Blake",
@@ -1227,9 +1227,9 @@ export default {
           "question": "Which law permitted British universities to license women?",
           "options": [
             "1876 Medical Act",
-            "Robert Liston",
-            "Oswald Robertson",
-            "Harold Gillies"
+            "1858 Medical Act",
+            "1848 Health Act",
+            "1867 Reform Act"
           ],
           "correct": 0,
           "answer": "1876 Medical Act",
@@ -2301,10 +2301,10 @@ export default {
           "stage": 1,
           "question": "Why did deadly fevers and infections spread so quickly inside early Victorian hospital wards?",
           "options": [
-            "Malaria and cowpox",
-            "Scurvy and rickets",
+            "Malaria parasites multiplied inside warm brick chimneys directly beneath overcrowded hospital cots",
+            "Frozen winter winds shattered pavilion skylights and chilled recovering surgical patients overnight",
             "Ward doctors moved from dead bodies to patients in blood-stiff coats without washing hands",
-            "Trench foot and shell shock"
+            "Parish workhouse cooks served unboiled Thames river water laced with lead and chalky sediment"
           ],
           "correct": 2,
           "answer": "Ward doctors moved from dead bodies to patients in blood-stiff coats without washing hands",
@@ -2442,8 +2442,8 @@ export default {
           "question": "What pioneering statistical graphic did Nightingale design to persuade politicians and generals?",
           "options": [
             "The twenty-shade urine wheel",
-            "The double-helix wire model",
-            "The Broad Street cholera spot map",
+            "The engraved anatomical atlas",
+            "The Broad Street cholera map",
             "Wedge-shaped coxcomb charts"
           ],
           "correct": 3,
@@ -2553,9 +2553,9 @@ export default {
           "stage": 5,
           "question": "How did graduates of the 1860 Nightingale Training School change hospitals across Britain?",
           "options": [
-            "By performing complex brain surgeries instead of doctors",
-            "By inventing glass X-ray photography inside Poor Law wards",
-            "By lobbying Parliament to close voluntary hospitals altogether",
+            "Graduate nurses performed complex abdominal operations in place of senior male surgeons",
+            "Nightingale nurses introduced carbolic acid steam sprays inside Poor Law fever infirmaries",
+            "Trained matrons lobbied Parliament to close all voluntary charity hospitals by the 1870s",
             "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals"
           ],
           "correct": 3,
@@ -3698,9 +3698,9 @@ export default {
           "question": "Why did deadly cholera spread rapidly inside Victorian industrial towns before 1848?",
           "options": [
             "Overcrowded slums and laissez-faire refusal to act",
-            "Cold winters and fresh rivers",
-            "Too many trained doctors",
-            "Compulsory sewage taxes"
+            "Cold winters, damp clay soil, and failing crops",
+            "Shortages of bleeding leeches and herbal tonics",
+            "Compulsory borough sanitary rates on poor tenants"
           ],
           "correct": 0,
           "answer": "Overcrowded slums and laissez-faire refusal to act",
@@ -3725,10 +3725,10 @@ export default {
           "stage": 2,
           "question": "Why did Victorian cholera terrify middle-class citizens even more than slum typhus?",
           "options": [
-            "It lasted for ten years per victim",
-            "It came from rural farms",
+            "Victims lingered feverish for nearly a decade before dying",
+            "Spread followed cattle wagons straight from northern farms",
             "It killed rich and poor alike within twenty-four hours",
-            "It only attacked politicians"
+            "Only sitting members of Parliament appeared to catch cholera"
           ],
           "correct": 2,
           "answer": "It killed rich and poor alike within twenty-four hours",
@@ -3782,9 +3782,9 @@ export default {
           "question": "What clever economic argument did Edwin Chadwick use to persuade wealthy taxpayers?",
           "options": [
             "Clean water and drainage would cut disease and lower poor rates",
-            "Germs could be sold abroad",
-            "Clean towns would win wars",
-            "Sewers would turn sewage into gold"
+            "Exporting purified town water would double foreign trade profits",
+            "Healthier factory hands would win Britain’s next European campaign",
+            "Selling collected nightsoil manure would repay every parish loan"
           ],
           "correct": 0,
           "answer": "Clean water and drainage would cut disease and lower poor rates",
@@ -3796,9 +3796,9 @@ export default {
           "question": "What practical improvements did Edwin Chadwick recommend to clean British towns?",
           "options": [
             "Glazed sewer pipes, piped clean water, and rubbish collection",
-            "Closing every cotton factory",
-            "Flagellants and herbal posies",
-            "Free antibiotics and NHS hospitals"
+            "Closing every steam cotton mill inside northern industrial towns",
+            "Public fumigation bonfires, vinegar washes, and herbal sachets",
+            "Parish infirmaries funded through compulsory national income tax"
           ],
           "correct": 0,
           "answer": "Glazed sewer pipes, piped clean water, and rubbish collection",
@@ -3823,10 +3823,10 @@ export default {
           "stage": 2,
           "question": "What immediate crisis panicked Parliament into passing the 1848 Public Health Act?",
           "options": [
-            "The Boer War fitness crisis",
-            "The Great Stink of the Thames",
+            "Alarm over unfit Boer War army recruits in 1900",
+            "The foul Great Stink rising past Parliament in 1858",
             "A second cholera epidemic killing 53,000 people",
-            "The 1867 Reform Act"
+            "Violent riots demanding the vote for factory men"
           ],
           "correct": 2,
           "answer": "A second cholera epidemic killing 53,000 people",
@@ -3837,9 +3837,9 @@ export default {
           "stage": 4,
           "question": "What was the fatal flaw of the 1848 Public Health Act?",
           "options": [
-            "It taxed only poor factory workers",
-            "It had no Central Board of Health",
-            "It banned sewers in London",
+            "Only unskilled factory labourers paid sanitary rates",
+            "Parliament omitted any Central Board of Health role",
+            "London districts were banned from laying clay drains",
             "Taking action was voluntary for most local towns"
           ],
           "correct": 3,
@@ -3893,9 +3893,9 @@ export default {
           "stage": 5,
           "question": "Why did workers at the Lion Brewery near Broad Street escape cholera in 1854?",
           "options": [
-            "They received smallpox vaccines",
-            "They lived outside London",
-            "They wore plague beak masks",
+            "They received Jenner’s cowpox vaccinations in May",
+            "They slept inside dry brick cottages outside Soho",
+            "They boiled raw river water with pungent vinegar",
             "They drank free brewed beer instead of pump water"
           ],
           "correct": 3,
@@ -3908,9 +3908,9 @@ export default {
           "question": "What physical discovery was made when officials dug beneath the Broad Street pump?",
           "options": [
             "A cracked cesspit leaking sewage one metre from the well",
-            "Buried plague coffins from 1665",
-            "Rotting fish from the Thames",
-            "A broken medieval lead pipe"
+            "Buried wooden plague coffins dating from the 1665 outbreak",
+            "Rotting timber barges wedged beneath the brick street drain",
+            "A collapsed seventeenth-century lead water main from Surrey"
           ],
           "correct": 0,
           "answer": "A cracked cesspit leaking sewage one metre from the well",
@@ -4999,9 +4999,9 @@ export default {
           "stage": 1,
           "question": "Alongside spontaneous generation, what environmental cause did early-19th-century doctors blame for cholera and typhus?",
           "options": [
-            "Comma-shaped bacteria in pump water",
-            "Inherited chromosomal mutations",
-            "Fleas living on black rats",
+            "Comma-shaped germs breeding in well water",
+            "Inherited weakness passed through families",
+            "Infectious fleas carried on merchant ships",
             "Foul miasma stenches rising from cesspools"
           ],
           "correct": 3,
@@ -5069,10 +5069,10 @@ export default {
           "stage": 2,
           "question": "What heating process did Pasteur develop to kill spoilage bacteria in liquids?",
           "options": [
-            "X-ray crystallography",
-            "Carrel-Dakin irrigation",
+            "Carbolisation",
+            "Inoculation",
             "Pasteurisation",
-            "steam steriliser steam sterilisation"
+            "Distillation"
           ],
           "correct": 2,
           "answer": "Pasteurisation",
@@ -6538,10 +6538,10 @@ export default {
           "stage": 5,
           "question": "How did late-1880s 'aseptic surgery' differ from Lister's earlier 'antiseptic surgery'?",
           "options": [
-            "Aseptic surgery relied on bleeding patients before incisions",
+            "Aseptic surgery relied on bleeding patients heavily before opening deep wounds",
             "Aseptic surgery excluded all microbes from the theatre before operating began",
-            "Aseptic surgery used thicker carbolic fog",
-            "Aseptic surgery operated outdoors in open fields"
+            "Aseptic surgery misted far thicker clouds of carbolic spray around the patient",
+            "Aseptic surgery moved operating tables outdoors into sunlit hospital courtyards"
           ],
           "correct": 1,
           "answer": "Aseptic surgery excluded all microbes from the theatre before operating began",
@@ -6566,9 +6566,9 @@ export default {
           "stage": 5,
           "question": "What sterile protective clothing did surgical staff wear by 1900 after scrubbing thoroughly?",
           "options": [
-            "Grey cloaks and leather aprons",
-            "Lead aprons and rubber waders",
-            "Woollen puttees, steel helmets, and gas respirators",
+            "Thick woollen frock coats, leather aprons, and heavy boots",
+            "Waxed canvas overalls, brass goggles, and cork breathing pads",
+            "Starched linen aprons, felt skullcaps, and boiled silk sleeves",
             "Sterile rubber gloves, surgical masks, and clean white gowns"
           ],
           "correct": 3,
@@ -7631,9 +7631,9 @@ export default {
           "question": "Which Pasteur assistant left chicken cholera cultures out in 1879?",
           "options": [
             "Charles Chamberland",
-            "Laissez-faire",
-            "Miasma theory",
-            "Theory of Opposites"
+            "Wilhelm Röntgen",
+            "Paul Ehrlich",
+            "Sahachiro Hata"
           ],
           "correct": 0,
           "answer": "Charles Chamberland",
@@ -7644,10 +7644,10 @@ export default {
           "stage": 1,
           "question": "Which boy did Pasteur’s 1885 rabies vaccine save?",
           "options": [
-            "London coal miners",
+            "Jamie Greenlees",
             "Joseph Meister",
-            "German steel mills",
-            "Scottish shipbuilders"
+            "James Phipps",
+            "Albert Alexander"
           ],
           "correct": 1,
           "answer": "Joseph Meister",
@@ -7658,10 +7658,10 @@ export default {
           "stage": 1,
           "question": "Which 1896 vaccine did British army scientist Almroth Wright develop?",
           "options": [
-            "Brass steam sprays",
-            "Glass urine matulas",
+            "Cholera vaccine",
+            "Tetanus antitoxin",
             "Typhoid vaccine",
-            "Wooden blood boxes"
+            "Anthrax vaccine"
           ],
           "correct": 2,
           "answer": "Typhoid vaccine",
@@ -7672,9 +7672,9 @@ export default {
           "stage": 2,
           "question": "What did Wilhelm Röntgen discover in 1895?",
           "options": [
-            "Testing arsenic dyes on Parisian brewers isolated tuberculosis bacteria before 1861",
-            "Dissecting silkworms proved rotting meat magically generated cholera inside dirty ponds",
-            "Boiling wine inside swan-neck flasks exposed invisible human viruses under weak optical lenses",
+            "Radium",
+            "Agar",
+            "Phenol",
             "X-rays"
           ],
           "correct": 3,
@@ -7687,9 +7687,9 @@ export default {
           "question": "Who discovered ABO blood groups in 1901?",
           "options": [
             "Karl Landsteiner",
-            "The Hundred Years’ War",
-            "The Seven Years’ War",
-            "The Boer War"
+            "Robert Koch",
+            "Almroth Wright",
+            "John Tyndall"
           ],
           "correct": 0,
           "answer": "Karl Landsteiner",
@@ -7700,10 +7700,10 @@ export default {
           "stage": 2,
           "question": "Why did random blood transfusions fail before 1901?",
           "options": [
-            "Carbolic acid",
-            "Chloroform",
+            "Cold glass tubes froze red cells",
+            "Ether fumes spoiled donated blood",
             "Mismatched blood clumped together",
-            "Turpentine"
+            "Air bubbles dissolved fibrin clots"
           ],
           "correct": 2,
           "answer": "Mismatched blood clumped together",
@@ -7715,9 +7715,9 @@ export default {
           "question": "Which four ABO blood groups did Karl Landsteiner identify?",
           "options": [
             "A, B, AB, and O",
-            "He boiled them in wine",
-            "He froze them in ice",
-            "He coated them in lead"
+            "I, II, III, IV",
+            "Alpha and Beta",
+            "R1, R2, and R3"
           ],
           "correct": 0,
           "answer": "A, B, AB, and O",
@@ -7728,9 +7728,9 @@ export default {
           "stage": 2,
           "question": "Which three major killer bacteria did Robert Koch isolate between 1876 and 1883?",
           "options": [
-            "Smallpox, malaria, and scurvy",
-            "Plague, leprosy, and rickets",
-            "Syphilis, polio, and influenza",
+            "Smallpox, malaria (ague), and scurvy",
+            "Plague, leprosy (Hansen’s), and rickets",
+            "Typhus, diphtheria (croup), and measles",
             "Anthrax, tuberculosis (TB), and cholera"
           ],
           "correct": 3,
@@ -7742,10 +7742,10 @@ export default {
           "stage": 3,
           "question": "How did chance help Louis Pasteur discover how to make weakened germ vaccines in 1879?",
           "options": [
-            "Boiling oil ran out in battle",
-            "A pump handle broke in Soho",
+            "A French surgeon ran out of boiling oil during an amputation",
+            "A broken well pump stopped a Soho cholera cluster overnight",
             "His assistant left chicken cholera germs out over a holiday",
-            "Mould drifted onto a glass dish"
+            "Unwanted mould drifted onto a glass plate beside bacteria"
           ],
           "correct": 2,
           "answer": "His assistant left chicken cholera germs out over a holiday",
@@ -7756,10 +7756,10 @@ export default {
           "stage": 3,
           "question": "Which two famous vaccines did Louis Pasteur develop between 1881 and 1885?",
           "options": [
-            "Measles and cholera",
+            "Plague (1897) and tetanus serum (1890)",
             "Anthrax (1881) and human rabies (1885)",
-            "Smallpox and polio",
-            "Penicillin and insulin"
+            "Typhoid (1896) and diphtheria (1894)",
+            "Cholera (1883) and tuberculosis (1882)"
           ],
           "correct": 1,
           "answer": "Anthrax (1881) and human rabies (1885)",
@@ -7798,10 +7798,10 @@ export default {
           "stage": 4,
           "question": "What laboratory observation gave Paul Ehrlich the idea for chemical \"magic bullets\"?",
           "options": [
-            "Carbolic acid cured smallpox",
-            "X-rays revealed broken bones",
+            "Carbolic acid dressings healed a fractured boy’s leg without gangrene",
+            "Weakened chicken cholera germs protected hens against fresh lethal doses",
             "Chemical dyes attached to specific germs without staining healthy cells",
-            "Mould killed bacteria in broth"
+            "Steam heat inside curved swan-neck flasks stopped broth from turning sour"
           ],
           "correct": 2,
           "answer": "Chemical dyes attached to specific germs without staining healthy cells",
@@ -7840,10 +7840,10 @@ export default {
           "stage": 4,
           "question": "Why did doctors have to administer Salvarsan 606 with great caution?",
           "options": [
-            "It turned patients’ skin permanently blue",
-            "It stopped blood circulating",
+            "Excess doses turned patients’ hair and fingernails bright red",
+            "Rapid injections made blood clot solid inside arm veins",
             "Arsenic side-effects meant doctors had to dose it carefully",
-            "It exploded near theatre lamps"
+            "Heated glass vials burst open near open gas theatre lamps"
           ],
           "correct": 2,
           "answer": "Arsenic side-effects meant doctors had to dose it carefully",
@@ -7854,10 +7854,10 @@ export default {
           "stage": 5,
           "question": "Which two ancient disease theories did Germ Theory finally overthrow?",
           "options": [
-            "Inoculation and blood groups",
+            "Astrology and evil spirits",
             "The Four Humours and miasma",
-            "Vaccination and antiseptics",
-            "Genetics and radiotherapy"
+            "Bad diet and cold draughts",
+            "Bleeding and herbal purges"
           ],
           "correct": 1,
           "answer": "The Four Humours and miasma",
@@ -7882,9 +7882,9 @@ export default {
           "stage": 5,
           "question": "What major limitation remained for ordinary patients even in 1910 after Salvarsan 606?",
           "options": [
-            "No vaccines existed for any illness",
-            "Surgeons had not heard of chloroform",
-            "London still had no sewers",
+            "No scientist had produced a working vaccine for any disease",
+            "Surgeons still operated on conscious patients without ether",
+            "Britain’s industrial towns still lacked paved waterworks",
             "Identifying a germ did not automatically provide a safe cure"
           ],
           "correct": 3,
@@ -8981,9 +8981,9 @@ export default {
           "stage": 1,
           "question": "Why did the River Thames smell unbearably foul during the scorching summer of 1858?",
           "options": [
-            "Coal barges sank near Westminster",
-            "Factories dumped carbolic acid",
-            "Fishermen burned rotting nets",
+            "Loaded coal barges sank near Westminster stairs",
+            "Thames wharves dumped barrels of carbolic waste",
+            "Saturated tanneries emptied hides above bridges",
             "Raw sewage from toilets baked in low river mud"
           ],
           "correct": 3,
@@ -9052,9 +9052,9 @@ export default {
           "question": "How many miles of giant brick interceptor sewers and street drains did Bazalgette build?",
           "options": [
             "83 miles of interceptor sewers and 1,100 miles of street drains",
-            "Five hundred miles of open ditches",
-            "Ten miles of wooden pipes",
-            "Only five miles near Parliament"
+            "Five hundred miles of open brick ditches and 400 miles of pipes",
+            "Twelve miles of wooden culverts and eighty miles of paved gutters",
+            "Twenty-five miles of iron mains serving Westminster offices only"
           ],
           "correct": 0,
           "answer": "83 miles of interceptor sewers and 1,100 miles of street drains",
@@ -9080,9 +9080,9 @@ export default {
           "question": "Why do Joseph Bazalgette’s Victorian tunnels still serve London in the twenty-first century?",
           "options": [
             "He had the foresight to build them twice as wide as demanded",
-            "They were lined with solid gold",
-            "London’s population shrank after 1870",
-            "They were rebuilt in 1948"
+            "He cast every tunnel lining from solid Scottish granite blocks",
+            "Greater London’s population steadily fell after the year 1870",
+            "Post-war councils rebuilt the central mains larger in 1948"
           ],
           "correct": 0,
           "answer": "He had the foresight to build them twice as wide as demanded",
@@ -9094,8 +9094,8 @@ export default {
           "question": "Which 1861 scientific discovery destroyed the \"Dirty Party’s\" excuses about harmless smells?",
           "options": [
             "James Simpson’s chloroform",
-            "William Harvey’s blood circulation",
-            "Wilhelm Röntgen’s X-rays",
+            "William Harvey’s circulation",
+            "Edward Jenner’s vaccination",
             "Louis Pasteur’s Germ Theory"
           ],
           "correct": 3,
@@ -9108,9 +9108,9 @@ export default {
           "question": "Who gained the right to vote under the 1867 Reform Act?",
           "options": [
             "Over one million skilled urban working-class men",
-            "Rural farm labourers only",
-            "Only wealthy landowners",
-            "All British women over twenty-one"
+            "Agricultural labourers across rural English shires",
+            "Only wealthy landlords and university graduates",
+            "Every married British woman aged over thirty years"
           ],
           "correct": 0,
           "answer": "Over one million skilled urban working-class men",
@@ -9122,9 +9122,9 @@ export default {
           "question": "How did the 1867 Reform Act immediately change how MPs treated public health?",
           "options": [
             "Parties had to promise clean cities to win working-class votes",
-            "Workers voted to keep laissez-faire",
-            "Councils closed all town boards",
-            "MPs lowered local sanitary taxes"
+            "New urban voters overwhelmingly demanded lower sanitary rates",
+            "Borough councils abolished local health boards to save funds",
+            "Parliament handed slum drainage wholly to private water firms"
           ],
           "correct": 0,
           "answer": "Parties had to promise clean cities to win working-class votes",
@@ -9163,9 +9163,9 @@ export default {
           "stage": 4,
           "question": "What key difference made the 1875 Public Health Act far more effective than the 1848 Act?",
           "options": [
-            "It was completely voluntary for towns",
-            "It abolished local councils",
-            "It applied only to London",
+            "It remained strictly voluntary for smaller boroughs",
+            "It abolished elected town councils and magistrates",
+            "It covered London parishes only, sparing the North",
             "It was legally compulsory on every local council"
           ],
           "correct": 3,
@@ -9178,9 +9178,9 @@ export default {
           "question": "What qualified official did every council have to appoint under the 1875 Public Health Act?",
           "options": [
             "A Medical Officer of Health",
-            "A Plague Doctor",
-            "A Parish Searcher",
-            "A Royal Surgeon"
+            "A Parish Plague Overseer",
+            "A Borough Poor-Law Beadle",
+            "A Royal Sanitary Inspector"
           ],
           "correct": 0,
           "answer": "A Medical Officer of Health",
@@ -9191,10 +9191,10 @@ export default {
           "stage": 4,
           "question": "What two vital partner laws did Disraeli’s government pass alongside the 1875 Public Health Act?",
           "options": [
-            "The Vaccination Act and Anatomy Act",
-            "The Statute of Labourers and Statute of Edexcel 4HI1",
+            "The 1853 Compulsory Vaccination Act and 1832 Anatomy Act",
+            "The 1848 Public Health Act and 1834 Poor Law Amendment Act",
             "The Artisans’ Dwellings Act and Sale of Food and Drugs Act",
-            "The National Insurance Act and NHS Act"
+            "The 1867 Second Reform Act and 1858 Medical Act"
           ],
           "correct": 2,
           "answer": "The Artisans’ Dwellings Act and Sale of Food and Drugs Act",
@@ -10397,7 +10397,7 @@ export default {
           "stage": 2,
           "question": "Which 1906 Liberal reform allowed local councils to feed hungry working-class schoolchildren?",
           "options": [
-            "The National Health Service Act",
+            "The Old Age Pensions Act",
             "The Public Health Act",
             "The Artisans’ Dwellings Act",
             "The Free School Meals Act"
@@ -10412,9 +10412,9 @@ export default {
           "question": "What did the 1908 Old Age Pensions Act pay to poor Britons aged over seventy?",
           "options": [
             "Five shillings a week (7s 6d for couples)",
-            "Free university places",
-            "Ten pounds a month from age fifty",
-            "Free hospital surgery for everyone"
+            "Ten shillings a week (15s for families)",
+            "Two shillings a month (5s for widows)",
+            "Twenty shillings a week (free lodging)"
           ],
           "correct": 0,
           "answer": "Five shillings a week (7s 6d for couples)",
@@ -10453,9 +10453,9 @@ export default {
           "stage": 3,
           "question": "What two main health benefits did the 1911 National Insurance Act give insured workers?",
           "options": [
-            "Free council houses and pensions",
-            "Free antibiotics and CT scans",
-            "Free hospital operations and spectacles",
+            "Free council cottages and weekly old-age pensions",
+            "Free hospital beds and annual seaside convalescence",
+            "Free dental treatment, eye tests, and new spectacles",
             "10s weekly sick pay and free visits to a panel doctor"
           ],
           "correct": 3,
@@ -10467,10 +10467,10 @@ export default {
           "stage": 3,
           "question": "Who was notably excluded from free doctor visits under the 1911 National Insurance Act?",
           "options": [
-            "All male factory workers",
+            "Full-time male cotton spinners earning weekly wages",
             "Insured workers’ wives, children, and elderly relatives",
-            "Doctors and nurses",
-            "All skilled shipbuilders"
+            "Qualified panel doctors and trained district nurses",
+            "Skilled shipyard engineers and union coal miners"
           ],
           "correct": 1,
           "answer": "Insured workers’ wives, children, and elderly relatives",
@@ -10481,10 +10481,10 @@ export default {
           "stage": 3,
           "question": "What major medical cost did the 1911 National Insurance Act still fail to cover?",
           "options": [
-            "A 30-shilling maternity grant",
-            "Basic panel GP consultations",
+            "The thirty-shilling childbirth maternity allowance",
+            "Ordinary consultations with a local panel doctor",
             "Hospital treatment, dental care, and spectacles",
-            "Short-term 26-week sick pay"
+            "Up to twenty-six weeks of statutory sickness pay"
           ],
           "correct": 2,
           "answer": "Hospital treatment, dental care, and spectacles",
@@ -10495,9 +10495,9 @@ export default {
           "stage": 4,
           "question": "How did September 1939 wartime evacuation shock middle-class rural families?",
           "options": [
-            "Rural villages had no schools at all",
-            "Evacuees brought cholera epidemics",
-            "City children refused free school meals",
+            "Rural parish schools lacked desks, books, and heating for visiting pupils",
+            "Evacuated families carried widespread outbreaks of Asiatic cholera west",
+            "Urban schoolchildren boycotted hot midday dinners offered by village hosts",
             "City children arrived barefoot, undernourished, and with lice or rickets"
           ],
           "correct": 3,
@@ -10510,9 +10510,9 @@ export default {
           "question": "How did Second World War food rationing unexpectedly affect working-class children’s health?",
           "options": [
             "Fair shares, cod-liver oil, and orange juice improved nutrition",
-            "It increased childhood rickets",
-            "It ended all school meals",
-            "It caused widespread famine in cities"
+            "Strict sugar shortages rapidly increased severe childhood rickets",
+            "Wartime austerity forced councils to suspend free school dinners",
+            "Convoy blockades triggered widespread starvation in industrial towns"
           ],
           "correct": 0,
           "answer": "Fair shares, cod-liver oil, and orange juice improved nutrition",
@@ -10523,10 +10523,10 @@ export default {
           "stage": 4,
           "question": "What national wartime hospital system treated Blitz casualties free and served as a trial run for the NHS?",
           "options": [
-            "The Central Board of Health",
-            "The Voluntary Hospital League",
+            "The Local Government Board (LGB)",
+            "The National Health Insurance (NHI)",
             "The Emergency Medical Service (EMS)",
-            "The Royal Jennerian Society"
+            "The Royal Army Medical Corps (RAMC)"
           ],
           "correct": 2,
           "answer": "The Emergency Medical Service (EMS)",
@@ -11696,9 +11696,9 @@ export default {
           "stage": 1,
           "question": "After surgical debridement, how long were wounds left open before delayed primary closure?",
           "options": [
-            "Nailed shut under bandages for forty days",
-            "Stitched closed within thirty seconds",
-            "Sealed immediately with hot wax",
+            "Packed tightly under soaked bandages for nearly six weeks",
+            "Stitched firmly shut with silk thread within thirty minutes",
+            "Sealed completely beneath molten paraffin wax at the aid post",
             "Left open to fresh air for forty-eight hours before stitching"
           ],
           "correct": 3,
@@ -11850,10 +11850,10 @@ export default {
           "stage": 4,
           "question": "How did the RAMC bring diagnostic radiology directly to frontline Casualty Clearing Stations?",
           "options": [
-            "Building subterranean Gas lamps in firebays",
+            "Installing permanent brick X-ray rooms inside front firebays",
             "Deploying fleets of mobile X-ray vans mounted in light trucks",
-            "Using canal barges fitted with PET-CT",
-            "Carrying handheld fibre-optic endoscopes"
+            "Towing steam-powered dynamo barges along rear supply canals",
+            "Issuing compact pocket fluoroscopes to stretcher bearers"
           ],
           "correct": 1,
           "answer": "Deploying fleets of mobile X-ray vans mounted in light trucks",
@@ -13041,9 +13041,9 @@ export default {
           "stage": 2,
           "question": "Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?",
           "options": [
-            "Within thirty seconds",
-            "After four weeks",
-            "Within five minutes",
+            "Roughly thirty seconds after drawing",
+            "Almost four full weeks in cold storage",
+            "Just under five minutes inside bottles",
             "Two days in a fridge before spoiling"
           ],
           "correct": 3,
@@ -13069,10 +13069,10 @@ export default {
           "stage": 2,
           "question": "What chemical solution did Rous and Turner add alongside refrigeration to preserve red blood cells?",
           "options": [
-            "A sodium hypochlorite bleach solution",
+            "Sodium hypochlorite (bleach) to kill stray microbes",
             "Citrate and sugar (glucose) to feed red blood cells",
-            "A boiling elderberry oil emulsion",
-            "An opium and sherry laudanum mix"
+            "Carbolic acid (phenol) to keep glass flasks sterile",
+            "Saline and camphor (oil) to stop fatal wound shock"
           ],
           "correct": 1,
           "answer": "Citrate and sugar (glucose) to feed red blood cells",
@@ -13097,9 +13097,9 @@ export default {
           "stage": 3,
           "question": "Which Canadian-American medical officer created the world's first mobile blood bank in autumn 1917?",
           "options": [
-            "Richard Lewisohn",
-            "Harvey Cushing",
-            "Robert Jones",
+            "Major Richard Lewisohn",
+            "Colonel Harvey Cushing",
+            "Major Robert Jones",
             "Captain Oswald Robertson"
           ],
           "correct": 3,
@@ -13125,10 +13125,10 @@ export default {
           "stage": 3,
           "question": "How did Captain Robertson store and chill his twenty-two glass bottles of universal donor blood?",
           "options": [
-            "Stored inside high-heat steam baths",
-            "Frozen with liquid nitrogen vans",
+            "Warmed steadily inside insulated copper steam-water baths",
+            "Sealed in dark oak barrels packed tightly with dry wool",
             "Packed inside iced ammunition boxes insulated with sawdust",
-            "Kept inside subterranean chalk streams at Arras"
+            "Submerged beneath shallow chalk streams near Arras caves"
           ],
           "correct": 2,
           "answer": "Packed inside iced ammunition boxes insulated with sawdust",
@@ -13182,8 +13182,8 @@ export default {
           "question": "What ingenious tool did Harvey Cushing use to draw metal splinters gently out of deep brain tissue?",
           "options": [
             "Surgical electromagnets",
-            "Flexible fibre-optic endoscopes",
-            "CyberKnife radiation beams",
+            "Silver artery ligatures",
+            "Glass suction catheters",
             "Iron bladder-stone scoops"
           ],
           "correct": 0,
@@ -13238,9 +13238,9 @@ export default {
           "question": "What pioneering skin-grafting technique did Harold Gillies invent to rebuild shattered noses, lips, and jaws?",
           "options": [
             "Tubed pedicle skin grafting",
-            "Carrel-Dakin chemical irrigation",
-            "Cauterised flap stitching",
-            "VATS keyhole lobectomy"
+            "Carrel-Dakin tube irrigation",
+            "Delayed primary closure flaps",
+            "Thiersch split-skin dressings"
           ],
           "correct": 0,
           "answer": "Tubed pedicle skin grafting",
@@ -14575,9 +14575,9 @@ export default {
           "question": "What danger did Fleming warn about during his 1945 Nobel lecture?",
           "options": [
             "Allow tougher surviving microbes to build antibiotic resistance",
-            "Penicillin cost too little to make",
-            "Mould would stop growing in Britain",
-            "Hospitals would close down completely"
+            "Drive drug prices so high that hospitals stopped ordering stocks",
+            "Prevent laboratory moulds from reproducing inside damp climates",
+            "Cause sudden internal bleeding whenever dosed before major surgery"
           ],
           "correct": 0,
           "answer": "Allow tougher surviving microbes to build antibiotic resistance",
@@ -15656,9 +15656,9 @@ export default {
             "Joseph Lister",
             "Alexander Fleming"
           ],
-          "correct": 2,
+          "correct": 0,
           "answer": "Archibald McIndoe",
-          "explanation": "Paul Ehrlich sought synthetic chemical 'magic bullets' that killed specific microbes without harming human tissues."
+          "explanation": "Working at Queen Victoria Hospital in East Grinstead, New Zealand surgeon Archibald McIndoe pioneered reconstructive skin grafts for burned RAF airmen."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_2",
@@ -15672,7 +15672,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Guinea Pig Club",
-          "explanation": "Unlike toxic antiseptics, a magic bullet targeted specific disease bacteria internally without poisoning the patient."
+          "explanation": "McIndoe founded the Guinea Pig Club in 1941 so burned RAF pilots could support each other’s recovery and rebuild confidence outside hospital."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_3",
@@ -15698,9 +15698,9 @@ export default {
             "Carbolic acid serum",
             "Red Prontosil dye"
           ],
-          "correct": 2,
+          "correct": 0,
           "answer": "Freeze-dried plasma",
-          "explanation": "Developed in 1909, Salvarsan 606 destroyed the syphilis spirochaete bacterium inside living patients."
+          "explanation": "Britain’s wartime National Blood Transfusion Service stored freeze-dried plasma, which kept without refrigeration and could be mixed quickly near battlefields."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_5",
@@ -15740,7 +15740,7 @@ export default {
             "British army doctors",
             "American chemists"
           ],
-          "correct": 3,
+          "correct": 0,
           "answer": "French researchers",
           "explanation": "Scientists at the Pasteur Institute isolated Prontosil's active chemical ingredient, launching mass-produced drugs."
         },
@@ -15768,9 +15768,9 @@ export default {
             "Local Government Board",
             "British Medical Association"
           ],
-          "correct": 1,
+          "correct": 0,
           "answer": "Ministry of Health",
-          "explanation": "Wives, children, and elderly citizens lacked cover under the 1911 Act and relied on charity or personal savings."
+          "explanation": "Created in 1919, the Ministry of Health brought sanitation, hospitals, and public-health planning under one central government department."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_10",
@@ -15784,7 +15784,7 @@ export default {
           ],
           "correct": 0,
           "answer": "Midwives and Health Visitors",
-          "explanation": "Shared wartime sacrifice during the Blitz, evacuation, and rationing fuelled demand for egalitarian post-war healthcare."
+          "explanation": "The 1918 Maternity and Child Welfare Act funded local clinics and trained midwives and Health Visitors to cut maternal and infant mortality."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_11",
@@ -15794,11 +15794,11 @@ export default {
             "1919 Addison Act",
             "1875 Public Health Act",
             "1911 National Insurance Act",
-            "1946 NHS Act"
+            "1919 Ministry of Health Act"
           ],
-          "correct": 2,
+          "correct": 0,
           "answer": "1919 Addison Act",
-          "explanation": "The Emergency Medical Service broke the patchwork of means-tested wards and uninsured families, laying the practical groundwork for the 1948 NHS."
+          "explanation": "The 1919 Addison Act offered government subsidies to local councils to build quality council homes (‘homes fit for heroes’) after the First World War."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_12",
@@ -15810,9 +15810,9 @@ export default {
             "Insured male factory workers",
             "Military pilots and sailors"
           ],
-          "correct": 3,
+          "correct": 0,
           "answer": "Wives, children, and pensioners",
-          "explanation": "The wartime Emergency Medical Service united voluntary and council hospitals to treat air-raid and military casualties without fees."
+          "explanation": "The 1911 National Insurance Act covered mainly insured male workers, leaving wives, children, and elderly pensioners facing steep doctor and hospital bills until 1948."
         },
         {
           "id": "igcse_edexcel_medicine_l12_mcq_13",
@@ -15848,9 +15848,9 @@ export default {
           "question": "Through which professional body did over ninety percent of doctors initially oppose joining the NHS?",
           "options": [
             "The British Medical Association (BMA)",
-            "The Company of Barber-Surgeons",
-            "The Royal Society of London",
-            "The Anti-Vaccination League"
+            "The Royal College of Surgeons (RCS)",
+            "The Royal College of Physicians (RCP)",
+            "The General Medical Council (GMC)"
           ],
           "correct": 0,
           "answer": "The British Medical Association (BMA)",

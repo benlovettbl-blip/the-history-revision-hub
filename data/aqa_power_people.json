@@ -1071,9 +1071,9 @@
           "question": "What did medieval serfdom mean for most English villagers around c1170?",
           "options": [
             "They were unfree villeins tied to their lord’s manor",
-            "They voted by secret ballot every year",
-            "They served directly as barons in Westminster",
-            "They earned fixed factory wages"
+            "They owned freehold plots free from every noble obligation",
+            "They paid annual cash rents instead of serving in sheriffs’ juries",
+            "They rented town market stalls directly from royal commissioners"
           ],
           "answer": "They were unfree villeins tied to their lord’s manor",
           "explanation": "Serfdom bound villeins to provide unpaid farm labour and pay marriage or inheritance dues without leaving the estate."
@@ -1084,9 +1084,9 @@
           "question": "Why did Archbishop Thomas Becket’s murder in 1170 embarrass King Henry II?",
           "options": [
             "Public shock forced Henry to accept public penance and Church limits",
-            "It gave Henry complete control over French taxes",
-            "It ended the feudal system overnight",
-            "It sparked an immediate workers’ strike in London"
+            "Rebellious barons seized Canterbury Cathedral and expelled papal legates",
+            "The Pope crowned Henry’s young son Richard as rival king in Westminster",
+            "Royal sheriffs lost the right to collect feudal scutage from knight fees"
           ],
           "answer": "Public shock forced Henry to accept public penance and Church limits",
           "explanation": "Becket’s killing in Canterbury Cathedral showed that unchecked royal anger carried fierce religious and political limits."
@@ -1141,9 +1141,9 @@
           "question": "What was \"scutage\", which King John raised eleven times in sixteen years?",
           "options": [
             "A cash tax paid instead of personal knight service",
-            "A peasant tithe paid to parish priests",
-            "A fine paid by factories for child labour",
-            "A customs toll on Boston tea"
+            "A fixed grain levy paid directly to parish monasteries",
+            "A customs toll charged on wool sacks crossing at Dover",
+            "An inheritance relief paid by earls to claim crown lands"
           ],
           "answer": "A cash tax paid instead of personal knight service",
           "explanation": "John levied scutage repeatedly at steep rates to fund mercenaries for campaigns to recover France."
@@ -1154,9 +1154,9 @@
           "question": "Why did the fate of Matilda de Braose and her son outrage English nobles?",
           "options": [
             "John starved them inside royal dungeons, deepening dissatisfaction",
-            "They led the 1381 Peasants’ Revolt across Kent",
-            "They signed a secret alliance with Oliver Cromwell",
-            "They led the 1834 Tolpuddle farm union"
+            "John banished them to Normandy and confiscated their Welsh border castles",
+            "John forced them to fund his papal tribute by selling family estates to Rome",
+            "John bypassed baronial courts to seize their manors for unpaid knight service"
           ],
           "answer": "John starved them inside royal dungeons, deepening dissatisfaction",
           "explanation": "Starving a prominent noblewoman and her heir convinced barons that no family was safe from royal vindictiveness."
@@ -1193,9 +1193,9 @@
           "question": "How did King John finally end his dispute with Pope Innocent III in May 1213?",
           "options": [
             "He surrendered England to Rome as a papal fief and promised annual tribute",
-            "He dissolved all English monasteries and seized their land",
-            "He conquered Paris before Easter",
-            "He summoned the first elected House of Commons"
+            "He agreed to let Stephen Langton choose England’s sheriffs and royal judges",
+            "He promised to fund a royal crusade to Jerusalem with baronial castle taxes",
+            "He dissolved wealthy northern monasteries and distributed their estates to Rome"
           ],
           "answer": "He surrendered England to Rome as a papal fief and promised annual tribute",
           "explanation": "Fearing French invasion, John knelt before envoy Pandulf, received his crown back as a vassal of Rome, and promised 1,000 marks yearly."
@@ -1224,9 +1224,9 @@
           "question": "What historical precedent did rebels demand John restore in January 1215?",
           "options": [
             "The 1100 coronation charter of King Henry I",
-            "The 1689 Bill of Rights",
-            "The 1838 People’s Charter",
-            "The 1948 Windrush passenger roll"
+            "The 1164 Constitutions of Clarendon on clergy",
+            "The 1086 Domesday Book land survey of baronies",
+            "The 1194 royal charter governing borough fairs"
           ],
           "answer": "The 1100 coronation charter of King Henry I",
           "explanation": "Langton urged rebels to demand concrete written limits modelled on Henry I’s coronation promises rather than vague oaths."
@@ -1250,9 +1250,9 @@
           "question": "Why did King John lose his ability to hold out militarily on 17 May 1215?",
           "options": [
             "Rebel sympathisers opened London’s gates, cutting off John’s main tax base",
-            "Scottish armies captured Dover Castle",
-            "Pope Innocent III joined the rebels with French ships",
-            "King John was captured at Lewes"
+            "Scottish forces captured Dover Castle and blocked supplies crossing from France",
+            "Pope Innocent III revoked John’s crusader vow and joined Fitzwalter’s campaign",
+            "John’s Flemish mercenaries deserted unpaid after failing to breach Lincoln walls"
           ],
           "answer": "Rebel sympathisers opened London’s gates, cutting off John’s main tax base",
           "explanation": "Londoners backed the barons against John’s tallages, leaving the king short of money, troops, and allies."
@@ -1263,9 +1263,9 @@
           "question": "Why did King John take a crusader vow in March 1215?",
           "options": [
             "To win papal protection branding Christian rebels as heretics",
-            "To lead barons on an expedition to Jerusalem in April",
-            "To end serfdom across Yorkshire",
-            "To replace scutage with income tax"
+            "To summon northern earls on an immediate armed expedition to Acre",
+            "To abolish scutage levies across crown estates and royal forests",
+            "To grant Stephen Langton command over Dover and Windsor castles"
           ],
           "answer": "To win papal protection branding Christian rebels as heretics",
           "explanation": "Crux-vow privileges placed a monarch’s lands under Church protection, deterring rebels from striking."
@@ -1302,9 +1302,9 @@
           "question": "How did King John authenticate Magna Carta at Runnymede on 15 June 1215?",
           "options": [
             "By pressing his Great Seal in beeswax onto the charter",
-            "By holding a secret ballot in London",
-            "By giving a televised address from Windsor",
-            "By signing an Act of the House of Commons"
+            "By reading a signed royal proclamation aloud in Westminster Hall",
+            "By swearing a public oath before Pope Innocent III’s papal legates",
+            "By delivering signed parchment copies to every English county sheriff"
           ],
           "answer": "By pressing his Great Seal in beeswax onto the charter",
           "explanation": "Medieval monarchs authenticated royal charters using the Great Seal rather than modern personal signatures."
@@ -2311,9 +2311,9 @@
           "question": "What famous legal right did Clause 39 of Magna Carta guarantee?",
           "options": [
             "No free man imprisoned without lawful judgement of equals or the law of the land",
-            "Annual secret ballot elections for every villager",
-            "Complete abolition of medieval serfdom",
-            "Right of trade unions to call general strikes"
+            "Every English villager gained equal rights to hold land free from manorial courts",
+            "Only Pope Innocent III could imprison earls or seize baronial castles for treason",
+            "All royal sheriffs had to be elected annually by townsmen inside county gatherings"
           ],
           "answer": "No free man imprisoned without lawful judgement of equals or the law of the land",
           "explanation": "Clause 39 barred monarchs from arresting, seizing, or exiling free men without proper legal process."
@@ -2342,9 +2342,9 @@
           "question": "Which large group in English society received very little direct protection from Clause 39 in 1215?",
           "options": [
             "Roughly three-quarters living under unfree serfdom",
-            "Licensed London merchants",
-            "English earls and barons",
-            "Parish bishops and abbots"
+            "Wealthy London guild merchants holding trade charters",
+            "Senior English earls owing direct military homage",
+            "Abbots and bishops controlling wealthy church lands"
           ],
           "answer": "Roughly three-quarters living under unfree serfdom",
           "explanation": "Clause 39 explicitly applied to \"free men\" (liberi homines), leaving bound villeins under their local manorial lord’s courts."
@@ -2355,9 +2355,9 @@
           "question": "What controversial mechanism did Clause 61 set up to force King John to obey Magna Carta?",
           "options": [
             "A committee of 25 barons empowered to seize royal castles if he broke terms",
-            "Monthly newspapers publishing royal tax accounts",
-            "Armed House of Commons guards inside Windsor Castle",
-            "An independent Supreme Court appointed by bishops"
+            "A council of twelve bishops ordered to excommunicate sheriffs who overtaxed shires",
+            "An annual gathering of shire knights approving every royal castle repair in advance",
+            "A panel of London aldermen empowered to imprison royal judges who ignored custom"
           ],
           "answer": "A committee of 25 barons empowered to seize royal castles if he broke terms",
           "explanation": "Clause 61 legitimised armed rebellion by twenty-five barons if John refused to correct breaches within forty days."
@@ -2381,9 +2381,9 @@
           "question": "Why did King John find Clause 61 utterly unacceptable in practice?",
           "options": [
             "It turned him into the barons’ servant rather than anointed sovereign",
-            "It banned him from speaking French at court",
-            "It halved the size of England’s navy overnight",
-            "It abolished knighthood across England"
+            "It stripped him of the right to command royal castles during foreign invasions",
+            "It forced him to surrender Normandy’s surviving ports back to Philip Augustus",
+            "It outlawed hereditary knight service across every English county immediately"
           ],
           "answer": "It turned him into the barons’ servant rather than anointed sovereign",
           "explanation": "A medieval monarch could not reign safely while twenty-five opponents held legal power to seize his castles."
@@ -2477,9 +2477,9 @@
           "question": "Which 1217 royalist victory helped drive Prince Louis out of England and preserve Henry III’s charter?",
           "options": [
             "Battle of Lincoln (Lincoln Fair)",
-            "Battle of Bouvines",
-            "Battle of Evesham",
-            "Battle of Naseby"
+            "Battle of Bouvines (Philip II’s win)",
+            "Battle of Evesham (Montfort’s defeat)",
+            "Battle of Lewes (Henry III captured)"
           ],
           "answer": "Battle of Lincoln (Lincoln Fair)",
           "explanation": "Marshal’s victory at Lincoln (May 1217) alongside Hubert de Burgh’s naval victory off Sandwich ended the French invasion."
@@ -2490,9 +2490,9 @@
           "question": "Why was Henry III’s 1225 reissue of Magna Carta especially important legally?",
           "options": [
             "Issued freely for tax consent, turning it into lasting English statute law",
-            "It established five-yearly general elections",
-            "It returned Normandy to King John’s heirs",
-            "It abolished the House of Lords"
+            "It restored Clause 61 permanently so barons could seize royal castles at will",
+            "It forced Louis of France to renounce every claim to Normandy and Anjou forever",
+            "It ended unfree serfdom across southern manors in exchange for a flat poll tax"
           ],
           "answer": "Issued freely for tax consent, turning it into lasting English statute law",
           "explanation": "Because Henry III granted the 1225 version voluntarily for a fifteenth tax, later Parliaments treated it as binding statutory law."
@@ -2529,9 +2529,9 @@
           "question": "Which 1948 international document echoed Magna Carta’s principle that no ruler sits above lawful rights?",
           "options": [
             "The Universal Declaration of Human Rights",
-            "The Treaty of Paris",
-            "The Six Points Charter",
-            "The Stamp Act"
+            "The 1789 Declaration of the Rights of Man",
+            "The 1689 English Bill of Rights of Parliament",
+            "The 1950 European Convention on Human Rights"
           ],
           "answer": "The Universal Declaration of Human Rights",
           "explanation": "Eleanor Roosevelt hailed the 1948 UN Universal Declaration as a global \"Magna Carta for all mankind.\""
@@ -3514,9 +3514,9 @@
           "question": "Why did English barons strongly resent King Henry III’s court during the 1240s and 1250s?",
           "options": [
             "French Poitevin in-laws and Savoyard courtiers got top castles",
-            "He abolished feudalism across rural villages",
-            "He refused to build any churches or cathedrals",
-            "He allied with Wat Tyler against northern earls"
+            "He stripped English earls of royal castles to fund new crusades",
+            "He replaced common law sheriffs with elected borough representatives",
+            "He taxed parish churches heavily to pay ransom debts to Normandy"
           ],
           "answer": "French Poitevin in-laws and Savoyard courtiers got top castles",
           "explanation": "Native barons complained that royal patronage and tax wealth flowed to Henry’s foreign in-laws."
@@ -3527,9 +3527,9 @@
           "question": "Which expensive foreign project bankrupted Henry III and provoked his April 1258 tax demand?",
           "options": [
             "A papal scheme to buy Sicily’s throne for his son Edmund",
-            "A war against the American colonies",
-            "Rebuilding Dover siege tunnels",
-            "Sending knights to fight at Bouvines"
+            "A costly naval expedition to reconquer Normandy’s lost ports",
+            "Constructing massive stone castles along the Welsh frontier",
+            "Hiring Flemish mercenaries to garrison Dover and Tower keeps"
           ],
           "answer": "A papal scheme to buy Sicily’s throne for his son Edmund",
           "explanation": "Henry pledged 135,000 marks to the Pope for Sicily’s throne without baronial consent, infuriating nobles."
@@ -3540,9 +3540,9 @@
           "question": "How did barons protest when Henry III demanded a third of their income in April 1258?",
           "options": [
             "They marched armed into Westminster Hall demanding sweeping reform",
-            "They signed a petition inside Oxford University",
-            "They staged a general strike in London docks",
-            "They invited Oliver Cromwell to rule"
+            "They appealed directly to King Louis IX to arbitrate royal taxation",
+            "They seized Windsor Castle treasury carts to block Sicilian payments",
+            "They marched unarmed to Canterbury seeking papal support for reform"
           ],
           "answer": "They marched armed into Westminster Hall demanding sweeping reform",
           "explanation": "Seven leading barons arrived in armour to remind Henry that feudal consent had limits."
@@ -3571,9 +3571,9 @@
           "question": "What did the 1258 Provisions of Oxford force Henry III to accept?",
           "options": [
             "Government through an elected Council of Fifteen and three parliaments per year",
-            "Total abolition of the monarchy",
-            "Universal manhood suffrage by secret ballot",
-            "Returning Normandy to King John’s heirs"
+            "Complete abolition of feudal knight service and hereditary earldoms across Wales",
+            "Direct election of town burgesses to approve every foreign treaty signed in Paris",
+            "Permanent surrender of Dover, Windsor, and Lincoln castles to Pope Alexander’s legates"
           ],
           "answer": "Government through an elected Council of Fifteen and three parliaments per year",
           "explanation": "The Provisions transferred royal appointments and expenditure scrutiny to a baronial Council of Fifteen."
@@ -3610,9 +3610,9 @@
           "question": "How often did the 1258 Provisions of Oxford order parliaments to meet?",
           "options": [
             "Three regular meetings each year",
-            "Once every ten years",
-            "Monthly without barons",
-            "Every Tuesday morning"
+            "Once every year at Michaelmas day",
+            "Twice every year after Easter Mass",
+            "Monthly while war taxes continued"
           ],
           "answer": "Three regular meetings each year",
           "explanation": "Regular assemblies brought county knights together alongside barons to audit royal and bailiff conduct."
@@ -3623,9 +3623,9 @@
           "question": "Which nobleman led the Second Barons’ War against Henry III in 1263–1265?",
           "options": [
             "Simon de Montfort, Earl of Leicester",
-            "William Marshal",
-            "Robert Fitzwalter",
-            "Robert Aske"
+            "William Marshal, Earl of Pembroke",
+            "Robert Fitzwalter, Lord of Dunmow",
+            "Hubert de Burgh, Earl of Kent"
           ],
           "answer": "Simon de Montfort, Earl of Leicester",
           "explanation": "Montfort fused idealistic religious reform with fierce ambition, rallying Londoners and younger knights."
@@ -3680,9 +3680,9 @@
           "question": "Which two non-noble groups did Simon de Montfort famously summon to his January 1265 Parliament?",
           "options": [
             "Two knights of each shire and two burgesses from major towns",
-            "Twenty-five barons under Clause 61 only",
-            "Archbishops and French ambassadors",
-            "Unfree rural serfs and female weavers"
+            "Twenty-four papal legates and four abbots from northern shires",
+            "Three elected villeins from each manor and all parish priests",
+            "Twelve London guild masters and six earls from Welsh marches"
           ],
           "answer": "Two knights of each shire and two burgesses from major towns",
           "explanation": "Inviting urban merchant burgesses alongside county knights created the earliest Commons prototype."
@@ -3706,9 +3706,9 @@
           "question": "Which limitation explains why Montfort’s 1265 Parliament was NOT a modern democracy?",
           "options": [
             "Montfort invited only friendly allies rather than holding elections",
-            "Women were barred for the first time in 1265",
-            "Members sat only in French forests",
-            "Kings had already lost all royal vetoes"
+            "Barons retained full control over electing all royal sheriffs in shires",
+            "Town burgesses refused to attend unless Henry III abdicated his throne",
+            "Papal legates vetoed every clause drafted inside Westminster’s assembly"
           ],
           "answer": "Montfort invited only friendly allies rather than holding elections",
           "explanation": "Sheriffs selected compliant knights and friendly towns rather than holding democratic public polls."
@@ -3719,9 +3719,9 @@
           "question": "Which city and ports received some of the earliest 1265 parliamentary summonses?",
           "options": [
             "York, Lincoln, London, and the Cinque Ports",
-            "Manchester, Birmingham, and Leeds",
-            "Liverpool and Tolpuddle",
-            "Dagenham and Brixton"
+            "Oxford, Winchester, Dover, and Northampton",
+            "Bristol, Norwich, Salisbury, and Canterbury",
+            "Cambridge, Gloucester, Chester, and Durham"
           ],
           "answer": "York, Lincoln, London, and the Cinque Ports",
           "explanation": "Ancient royal boroughs and key Channel ports were rich enough to supply Montfort political and financial aid."
@@ -3745,9 +3745,9 @@
           "question": "What happened in the short term immediately after Evesham (1265–1266)?",
           "options": [
             "Henry III regained royal power under the Dictum of Kenilworth and Montfortians lost estates",
-            "Parliament abolished the Crown immediately",
-            "Montfort’s son ruled England as Lord Protector",
-            "Serfdom ended nationwide"
+            "Montfort’s surviving sons held London firmly and forced Henry III to keep the 1265 assembly",
+            "King Louis IX cancelled the Mise of Amiens and crowned Prince Edward regent over royal lands",
+            "Henry III executed every knight who had attended Westminster and closed borough courts forever"
           ],
           "answer": "Henry III regained royal power under the Dictum of Kenilworth and Montfortians lost estates",
           "explanation": "Royalist victory restored Henry III’s kingship, though Kenilworth still confirmed Magna Carta to pacify rebels."
@@ -3758,9 +3758,9 @@
           "question": "How did King Edward I turn Montfort’s 1265 tactic into lasting parliamentary growth by 1295?",
           "options": [
             "Summoned two knights and two burgesses in 1295 Model Parliament",
-            "Banned town merchants from Westminster forever",
-            "Dissolved all counties into royal forests",
-            "Abolished royal councils"
+            "Banned borough merchants from attending tax debates at Westminster",
+            "Replaced English shire knights with baronial delegates from Gascony",
+            "Restored Clause 61 so twenty-five earls audited every royal levy"
           ],
           "answer": "Summoned two knights and two burgesses in 1295 Model Parliament",
           "explanation": "Necessity in Scottish and French wars pushed Edward I to adopt his former rival’s 1265 assembly model."
@@ -4798,9 +4798,9 @@
           "question": "How much did the notorious 1381 Third Poll Tax charge every adult over age fifteen regardless of wealth?",
           "options": [
             "One shilling (three groats) flat rate",
-            "Ten percent of land profits",
-            "£100 per county",
-            "Free of charge for workers"
+            "Two groats (eight pence) per household",
+            "One penny (four farthings) per acre held",
+            "Ten shillings (half a pound) per village"
           ],
           "answer": "One shilling (three groats) flat rate",
           "explanation": "Charging rich merchants and poor labourers the exact same shilling looked blatantly unfair across England."
@@ -4881,9 +4881,9 @@
           "question": "What did fourteen-year-old Richard II promise rebels at Mile End on 14 June 1381?",
           "options": [
             "Royal charters abolishing serfdom and promising forgiveness",
-            "Executing all English barons at Westminster",
-            "A permanent seat in Parliament for Wat Tyler",
-            "Paying higher Poll Taxes to France"
+            "Signed pledges lowering every peasant rent to two pence per acre",
+            "New royal decrees allowing London guilds to govern southern shires",
+            "Formal treaties ending French war taxes across coastal county ports"
           ],
           "answer": "Royal charters abolishing serfdom and promising forgiveness",
           "explanation": "Granting rapid Mile End charters persuaded moderate Essex rebels to return home peacefully."
@@ -4894,9 +4894,9 @@
           "question": "What shocking event happened inside the Tower of London while Richard II met rebels at Mile End?",
           "options": [
             "Rebels broke in and executed royal Chancellor Archbishop Sudbury",
-            "King John signed Magna Carta inside the White Tower",
-            "French Prince Louis captured London Bridge",
-            "Parliament met in the Chapter House"
+            "John of Gaunt bribed Essex rebels to lay down bows outside the moat",
+            "King Richard’s guards successfully held the drawbridge until dusk fell",
+            "City aldermen hid Archbishop Sudbury safely aboard a Thames barge"
           ],
           "answer": "Rebels broke in and executed royal Chancellor Archbishop Sudbury",
           "explanation": "The execution of top royal ministers convinced courtiers that negotiation alone could never satisfy hardcore Kentish rebels."
@@ -4925,9 +4925,9 @@
           "question": "Who wounded Wat Tyler at Smithfield after an altercation beside Richard II?",
           "options": [
             "William Walworth, Lord Mayor of London",
-            "William Marshal",
-            "Sir Thomas Fairfax",
-            "Archbishop Laud"
+            "John of Gaunt, Duke of Lancaster",
+            "Sir Robert Knolles, royal captain",
+            "Simon Sudbury, Lord Chancellor"
           ],
           "answer": "William Walworth, Lord Mayor of London",
           "explanation": "Mayor Walworth slashed Tyler with a dagger/sword before royal squires fatally stabbed him."
@@ -4938,9 +4938,9 @@
           "question": "How did fourteen-year-old Richard II prevent rebel archers opening fire immediately after Tyler fell?",
           "options": [
             "He galloped toward the crowd crying, \"I am your captain, follow me!\"",
-            "He ordered knights to charge into the archers instantly",
-            "He signed the People’s Charter on the spot",
-            "He fled back down the Thames by barge"
+            "He ordered his mounted knights to charge directly into the rebel bowmen",
+            "He offered to crown John Ball regent if Essex men dropped their longbows",
+            "He rode swiftly back inside the Tower gates to summon Welsh archers"
           ],
           "answer": "He galloped toward the crowd crying, \"I am your captain, follow me!\"",
           "explanation": "Richard’s astonishing nerve bought vital minutes until Mayor Walworth surrounded the field with London’s trained militia."
@@ -4951,9 +4951,9 @@
           "question": "How did Mayor Walworth quickly end the Smithfield standoff once Richard drew the crowd aside?",
           "options": [
             "Walworth led London’s armed militia around St John’s fields and forced rebel surrender",
-            "John of Gaunt marched down from Scotland that hour",
-            "John Ball signed a truce for Essex",
-            "French troops rescued Richard"
+            "John of Gaunt marched rapidly from the Scottish border to disperse the Kentish archers",
+            "Mayor Walworth promised permanent charters freeing every villein who returned home safely",
+            "John Ball persuaded remaining rebels to surrender quietly in return for lower grain rents"
           ],
           "answer": "Walworth led London’s armed militia around St John’s fields and forced rebel surrender",
           "explanation": "Deprived of Wat Tyler and surrounded by armed cavalry, the exhausted villagers scattered homeward."
@@ -4990,9 +4990,9 @@
           "question": "Which financial lesson did English governments quietly learn immediately after 1381?",
           "options": [
             "Never impose another flat Poll Tax for six centuries",
-            "Abolished Parliament completely",
-            "Raised the Poll Tax to five shillings in 1382",
-            "Ended income tax"
+            "Lowered labourer wages back below 1346 levels by law",
+            "Replaced annual tithes with a heavy wealth levy on lords",
+            "Suspended royal tax collection during French truce years"
           ],
           "answer": "Never impose another flat Poll Tax for six centuries",
           "explanation": "Fearing another social explosion, Parliaments never revived flat-rate Poll Taxes until late twentieth-century Britain."
@@ -5977,9 +5977,9 @@
           "question": "Roughly how many smaller monasteries did Thomas Cromwell begin closing in 1536 under the first Dissolution Act?",
           "options": [
             "376 houses worth under £200 a year",
-            "50 London hospitals",
-            "Only 12 York chapels",
-            "Every parish church in Kent"
+            "120 major abbeys across Yorkshire",
+            "85 wealthy cathedrals in southern England",
+            "215 friaries inside London boroughs"
           ],
           "answer": "376 houses worth under £200 a year",
           "explanation": "Parliament passed the 1536 Suppression Act claiming small houses were corrupt, targeting 376 abbeys."
@@ -5990,9 +5990,9 @@
           "question": "Why did closing northern abbeys like Fountains or Rievaulx hurt ordinary rural families practically?",
           "options": [
             "Offered food to travellers, ran schools, and sheltered widows",
-            "Abbeys printed weekly Chartist newspapers",
-            "Abbeys elected county MPs to Parliament",
-            "Abbeys organised dockyard strikes"
+            "Trained local parish archers and repaired coastal castle walls",
+            "Collected royal ship levies and oversaw county election polls",
+            "Printed cheap English Bibles distributed free to farm labourers"
           ],
           "answer": "Offered food to travellers, ran schools, and sheltered widows",
           "explanation": "In northern uplands, monasteries acted as banks, inns, alms-houses, and gentle landlords."
@@ -6034,9 +6034,9 @@
           "question": "Which Lincolnshire market town sparked the first October 1536 uprising before spreading north to Yorkshire?",
           "options": [
             "Louth (St James’s Church)",
-            "Lewes",
-            "Putney",
-            "Tolpuddle"
+            "Pontefract (St Giles’s Chapel)",
+            "Beverley (the Minster gate)",
+            "Doncaster (Greyfriars Bridge)"
           ],
           "answer": "Louth (St James’s Church)",
           "explanation": "On 1 October 1536, Louth shoemakers and townsmen seized royal tax commissioners."
@@ -6073,9 +6073,9 @@
           "question": "Why did economic anger join religious rage across Yorkshire in 1536?",
           "options": [
             "Poor 1535–36 harvests, peacetime subsidies, and entry fines",
-            "A collapse in Liverpool cotton shipping",
-            "1840s Irish corn duties",
-            "Poll Tax collectors in Essex"
+            "Coastal raiding by Scottish armies across York farms",
+            "Forced loans demanded to fund Henry’s war against Spain",
+            "Sharp wool tariffs enacted by Cromwell’s merchants’ guild"
           ],
           "answer": "Poor 1535–36 harvests, peacetime subsidies, and entry fines",
           "explanation": "Poor farmers feared greedy lay landlords buying ex-monastery estates would raise entry fines and fence commons."
@@ -6099,9 +6099,9 @@
           "question": "Roughly how did rebel numbers under Aske compare to the Duke of Norfolk’s royal force in October 1536?",
           "options": [
             "Norfolk barely mustered 8,000 against 30,000 fighters",
-            "Norfolk outnumbered rebels 5 to 1 with cannons",
-            "Both sides had only 200 knights",
-            "No armies met anywhere near Doncaster"
+            "Norfolk commanded roughly 25,000 veteran mercenaries against 6,000 rebels",
+            "Both sides fielded nearly equal forces of around 15,000 armed fighters",
+            "Aske led barely 4,000 farmers against Norfolk’s 18,000 county militia"
           ],
           "answer": "Norfolk barely mustered 8,000 against 30,000 fighters",
           "explanation": "England had no standing royal army, exposing Henry VIII’s acute military vulnerability."
@@ -6112,9 +6112,9 @@
           "question": "How did Robert Aske prove his Pilgrims’ discipline across Yorkshire and York?",
           "options": [
             "Every man paid fairly for food and no looting occurred",
-            "To fund French armies",
-            "To destroy manorial court rolls",
-            "To provoke the Duke of Norfolk into immediate battle"
+            "He ordered rebels to burn abbey charters in York market",
+            "He forced Norfolk’s royal garrisons to surrender provisions",
+            "He seized church silver to finance marches south to London"
           ],
           "answer": "Every man paid fairly for food and no looting occurred",
           "explanation": "By paying for food and halting looting, Aske won noble gentry support alongside ordinary villagers."
@@ -6143,9 +6143,9 @@
           "question": "What were the \"Pontefract Articles\" drafted by rebel leaders in early December 1536?",
           "options": [
             "Twenty-four demands mixing Church restoration and Cromwell removal",
-            "Three clauses of Henry III’s Magna Carta",
-            "The Levellers’ draft constitution",
-            "Six points of the People’s Charter"
+            "A draft constitution replacing Henry VIII with a baronial regency",
+            "Twelve articles demanding universal peasant freedom from manorial dues",
+            "Fifteen clauses repealing Magna Carta and restoring papal taxation"
           ],
           "answer": "Twenty-four demands mixing Church restoration and Cromwell removal",
           "explanation": "The 24 Pontefract Articles proved how clearly Aske blended Church restoration, tax complaints, and a northern Parliament."
@@ -6169,9 +6169,9 @@
           "question": "How did Robert Aske symbolically celebrate the December 1536 truce?",
           "options": [
             "He tore off his Five Wounds badge saying they would wear only the King’s badge",
-            "He arrested the Duke of Norfolk at Pontefract",
-            "He sailed into exile in France",
-            "He marched south to burn Whitehall"
+            "He demanded written signatures from Cromwell before lowering the Pontefract banners",
+            "He marched his disciplined army south toward London to witness the pardon sealed",
+            "He fortified Doncaster Bridge through winter until Parliament met at York Minster"
           ],
           "answer": "He tore off his Five Wounds badge saying they would wear only the King’s badge",
           "explanation": "Aske genuinely believed Henry VIII would honour a gentleman’s word and listen in a free Parliament."
@@ -6182,9 +6182,9 @@
           "question": "What did most of the 30,000 pilgrims do immediately after Aske accepted the December pardon?",
           "options": [
             "Peacefully packed up and went home for Christmas",
-            "The King already owned a nuclear army",
-            "York had burned down in November",
-            "Thomas Cromwell escaped to America"
+            "Marched swiftly south to demand Cromwell’s immediate arrest",
+            "Garrisoned York Castle throughout winter awaiting royal writs",
+            "Joined Sir Francis Bigod in attacking Hull’s fortified walls"
           ],
           "answer": "Peacefully packed up and went home for Christmas",
           "explanation": "Once pilgrims dispersed homeward for winter, they lost the leverage needed to enforce promises."
@@ -6195,9 +6195,9 @@
           "question": "Whose small January 1537 uprising in Cumberland handed Henry VIII his excuse to break the pardon?",
           "options": [
             "Sir Francis Bigod",
-            "John Ball",
-            "John Hampden",
-            "Henry Hunt"
+            "Lord Thomas Darcy",
+            "Robert Aske’s brother",
+            "Thomas Cromwell"
           ],
           "answer": "Sir Francis Bigod",
           "explanation": "Bigod distrusted Henry’s truce and attacked Scarborough and Hull, triggering ruthless martial-law retaliation."
@@ -6226,9 +6226,9 @@
           "question": "How did Henry VIII strengthen Tudor regional control immediately after crushing the Pilgrimage of Grace?",
           "options": [
             "Strengthened the Council of the North for local policing",
-            "Moved England’s capital permanently to York",
-            "Repealed the Break with Rome",
-            "Granted northern farmers secret-ballot elections"
+            "Replaced Yorkshire sheriffs with papal legates loyal to Rome",
+            "Created a permanent royal army stationed inside York Minster",
+            "Granted northern landowners full exemption from royal subsidies"
           ],
           "answer": "Strengthened the Council of the North for local policing",
           "explanation": "Reforming the Council of the North gave Tudor monarchs tighter everyday supervision far from London."
@@ -7261,9 +7261,9 @@
           "question": "What controversial tax did Charles I extend inland in 1635 while bypassing Parliament?",
           "options": [
             "Ship Money coastal naval taxes",
-            "It funded free NHS hospitals",
-            "It gave women the vote in towns",
-            "It paid French kings an annual tribute"
+            "Forced knighthood composition fines",
+            "Customs tonnage and poundage levies",
+            "Parliamentary hearth and window tax"
           ],
           "answer": "Ship Money coastal naval taxes",
           "explanation": "Turning a maritime emergency levy into an annual inland tax looked like bypassing Parliament permanently."
@@ -7287,9 +7287,9 @@
           "question": "Whose ceremonial High Church reforms made English Puritans suspect Charles I’s court of hidden Catholicism?",
           "options": [
             "Archbishop William Laud",
-            "Archbishop Stephen Langton",
-            "John Ball",
-            "Ben Tillett"
+            "Archbishop Richard Bancroft",
+            "Bishop John Williams of Lincoln",
+            "Archbishop George Abbot"
           ],
           "answer": "Archbishop William Laud",
           "explanation": "Laud brought back stained glass, stone altars, and bishop power, punishing critics by ear-slitting in Star Chamber."
@@ -7300,9 +7300,9 @@
           "question": "Which neighbouring country rebelled when Laud tried forcing an English Prayer Book on it in 1637, bankrupted Charles?",
           "options": [
             "Scotland (the Bishops’ Wars)",
-            "France",
-            "Spain",
-            "American colonies"
+            "Ireland (the Ulster rebellion)",
+            "Wales (the Royalist rising)",
+            "France (the Huguenot crisis)"
           ],
           "answer": "Scotland (the Bishops’ Wars)",
           "explanation": "Presbyterian Scots occupied Newcastle and demanded £850 a day, forcing bankrupt Charles to recall Parliament in 1640."
@@ -7339,9 +7339,9 @@
           "question": "What fatal act of armed aggression did King Charles I commit on 4 January 1642?",
           "options": [
             "He took 300 armed guards into Westminster to arrest the Five Members",
-            "He bombed York Minster",
-            "He abolished feudal serfdom",
-            "He sailed with French forces to Dover"
+            "He dissolved the House of Lords and placed London under martial law",
+            "He arrested Archbishop Laud and surrendered command of the royal navy",
+            "He marched Royalist cavalry into Oxford to summon a rival assembly"
           ],
           "answer": "He took 300 armed guards into Westminster to arrest the Five Members",
           "explanation": "Entering the Commons chamber armed shattered parliamentary privilege forever; the Five Members had fled by Thames boat."
@@ -7383,9 +7383,9 @@
           "question": "How many soldiers served in the newly established New Model Army under Thomas Fairfax in 1645?",
           "options": [
             "Around 22,000 regular paid soldiers",
-            "Only 200 knights",
-            "Over 500,000 conscripts",
-            "5,000 French mercenaries"
+            "Around 12,000 county trained-band levies",
+            "Nearly 60,000 unpaid Puritan volunteers",
+            "About 8,000 Scottish Covenanting cavalry"
           ],
           "answer": "Around 22,000 regular paid soldiers",
           "explanation": "Funded reliably by Parliament’s London Excise taxes, the 22,000 red-coats fought anywhere in England."
@@ -7396,9 +7396,9 @@
           "question": "What shocked aristocratic Royalists most about promotion inside Cromwell’s New Model Army?",
           "options": [
             "Soldiers were promoted by battle merit and ability rather than noble family birth",
-            "Soldiers voted on every tax bill in London",
-            "Only bishops could become cavalry officers",
-            "Women led infantry brigades"
+            "Soldiers elected their own regional generals through county parliamentary ballots",
+            "Royal bishops lost every seat inside the army’s court-martial disciplinary boards",
+            "Wealthy London merchants purchased officer commissions directly from Parliament’s fund"
           ],
           "answer": "Soldiers were promoted by battle merit and ability rather than noble family birth",
           "explanation": "Cromwell’s preference for \"plain russet-coated captains\" elevated artisans, yeomen, and radicals to officer rank."
@@ -7440,9 +7440,9 @@
           "question": "What damaging secret evidence fell into Parliament’s hands after Naseby?",
           "options": [
             "Secret royal papers plotting to hire Catholic Irish troops",
-            "A forged copy of Magna Carta",
-            "Thomas Paine’s Common Sense",
-            "Henry VIII’s Pontefract promises"
+            "Orders directing Prince Rupert to surrender Oxford quietly",
+            "Letters promising to grant Scottish Presbyterians church control",
+            "Accounts revealing Parliament’s unpaid debts to London bankers"
           ],
           "answer": "Secret royal papers plotting to hire Catholic Irish troops",
           "explanation": "Publishing The King’s Cabinet Opened horrified moderate English Protestants and ruined Charles’s moral credibility."
@@ -7466,9 +7466,9 @@
           "question": "Which new political division emerged immediately after Parliament won the First Civil War in 1646?",
           "options": [
             "Victorious MPs and their politicised red-coat army arguing over supreme power",
-            "Total restoration of medieval serfdom",
-            "Unanimous election of Oliver Cromwell as king in 1646",
-            "Union with France"
+            "Scottish Covenanters invading southern counties to restore Anglican episcopacy",
+            "Rebellious Royalist earls recapturing Oxford after Parliament disbanded its cavalry",
+            "French ambassadors demanding Dover Castle in exchange for recognising Charles’s defeat"
           ],
           "answer": "Victorious MPs and their politicised red-coat army arguing over supreme power",
           "explanation": "Having bled for victory, common New Model troopers refused disbandment without arrears and sweeping democratic rights."
@@ -8475,9 +8475,9 @@
           "question": "Where did army generals and soldier radicals fiercely debate voting rights in October 1647?",
           "options": [
             "Putney (the Putney Debates)",
-            "Runnymede",
-            "York Minster",
-            "Brixton"
+            "Burford (the army mutiny site)",
+            "Naseby (the cavalry victory)",
+            "Windsor (the officers’ council)"
           ],
           "answer": "Putney (the Putney Debates)",
           "explanation": "Inside St Mary’s Church, Putney, Thomas Rainborough clashed with Henry Ireton over manhood suffrage vs property."
@@ -8506,9 +8506,9 @@
           "question": "What did Gerrard Winstanley’s Diggers do at St George’s Hill in April 1649?",
           "options": [
             "They farmed common land peacefully without landlords or rent",
-            "They seized Windsor Castle cannons",
-            "They marched on Tolpuddle farms",
-            "They burned the 1689 Bill of Rights"
+            "They presented a petition demanding annual secret ballots in MPs’ seats",
+            "They seized Cromwell’s artillery wagons to free Lilburne from the Tower",
+            "They refused military orders until army pay arrears were paid in gold"
           ],
           "answer": "They farmed common land peacefully without landlords or rent",
           "explanation": "Calling themselves True Levellers, Diggers argued England’s earth belonged as a common treasury to everyone."
@@ -8558,9 +8558,9 @@
           "question": "What convinced Cromwell and army commanders in 1648 that Charles I was \"that man of blood\" who had to be tried?",
           "options": [
             "Charles secretly launched the 1648 Second Civil War while supposedly negotiating peace",
-            "Charles joined the Quaker movement",
-            "Charles freed Wat Tyler from prison",
-            "Charles repealed Ship Money in 1630"
+            "Charles fled abroad to hire French armies after rejecting the Newcastle Propositions",
+            "Charles ordered Anglican bishops to excommunicate Fairfax and senior army commanders",
+            "Charles refused to accept parliamentary taxes unless Star Chamber courts reopened"
           ],
           "answer": "Charles secretly launched the 1648 Second Civil War while supposedly negotiating peace",
           "explanation": "Signing a secret \"Engagement\" with Scottish armies convinced soldiers that regicide was the only route to lasting peace."
@@ -8571,9 +8571,9 @@
           "question": "What did Colonel Thomas Pride do in December 1648 to clear MPs opposing the king’s trial?",
           "options": [
             "Pride’s Purge barred moderate MPs at Westminster’s door, leaving only the Rump Parliament",
-            "He abolished London’s guildhalls",
-            "He released all imprisoned bishops",
-            "He burned the Articles of the Barons"
+            "He surrounded the House of Lords and arrested every royalist peer refusing to sign warrants",
+            "He read a parliamentary decree granting Leveller soldiers universal votes across rural shires",
+            "He expelled Oliver Cromwell’s cavalry officers and restored moderate Presbyterian MPs quickly"
           ],
           "answer": "Pride’s Purge barred moderate MPs at Westminster’s door, leaving only the Rump Parliament",
           "explanation": "Roughly 140 Presbyterian MPs were turned away or arrested, leaving a small radical \"Rump\" of around 70 members."
@@ -8615,9 +8615,9 @@
           "question": "What form of government replaced monarchy and the House of Lords in England in May 1649?",
           "options": [
             "The Commonwealth (a republic)",
-            "An absolute French monarchy",
-            "Feudal baronial rule",
-            "The Chartist Convention"
+            "The Protectorate (military rule)",
+            "The Restoration (Stuart return)",
+            "The Rump Regime (gentry council)"
           ],
           "answer": "The Commonwealth (a republic)",
           "explanation": "Without king or Lords, England operated as a republic—first under the Rump, then Lord Protector Cromwell."
@@ -8641,9 +8641,9 @@
           "question": "Which military governors made Oliver Cromwell’s Protectorate deeply unpopular with ordinary English townspeople?",
           "options": [
             "Unpopular Puritan Major-Generals closing theatres and banning Christmas",
-            "Baronial sheriffs levying scutage",
-            "London matchgirl pickets",
-            "Archbishop Laud’s bishops"
+            "Royalist sheriffs enforcing forced loans and quartering Cavalier troops",
+            "Parliamentary committees auditing parish tithes and closing rural grammar schools",
+            "Scottish Covenanting ministers replacing English justices inside county courts"
           ],
           "answer": "Unpopular Puritan Major-Generals closing theatres and banning Christmas",
           "explanation": "Puritan policing of sports, theatres, and Christmas left many yearning for monarchy again."
@@ -8667,9 +8667,9 @@
           "question": "Who was restored to the English throne in May 1660 after Richard Cromwell resigned?",
           "options": [
             "Charles II (the Restoration)",
-            "Henry VIII",
-            "William of Orange",
-            "Simon de Montfort"
+            "James II (the Catholic heir)",
+            "William III (Dutch prince)",
+            "Richard Cromwell (Protector)"
           ],
           "answer": "Charles II (the Restoration)",
           "explanation": "General George Monck paved the way for Charles II’s Declaration of Breda in 1660, restoring bishops and Parliament."
@@ -8711,9 +8711,9 @@
           "question": "Which 1689 settlement sealed Parliament’s long-term victory after James II was removed in the Glorious Revolution?",
           "options": [
             "The 1689 Bill of Rights (parliamentary supremacy and regular elections)",
-            "The Articles of the Barons",
-            "The 1832 Great Reform Act",
-            "The 1918 Representation Act"
+            "The 1660 Declaration of Breda (amnesty and return of Anglican worship)",
+            "The 1628 Petition of Right (banning forced loans and billeting troops)",
+            "The 1653 Instrument of Government (written rule by Lord Protector)"
           ],
           "answer": "The 1689 Bill of Rights (parliamentary supremacy and regular elections)",
           "explanation": "Confirming parliamentary control over taxation, law, and succession completed the constitutional shift begun in 1642–49."
@@ -9686,9 +9686,9 @@
           "question": "What constitutional principle did the 1765 Stamp Act protests famously sum up?",
           "options": [
             "\"No taxation without representation!\"",
-            "\"One nation, one ruler\"",
-            "\"Villeins you shall remain\"",
-            "\"Deeds not words\""
+            "\"Give me liberty, or give me death!\"",
+            "\"Every colony answers solely to Rome\"",
+            "\"Crown, Church, and ancient custom\""
           ],
           "answer": "\"No taxation without representation!\"",
           "explanation": "Colonists insisted ancient English rights meant MPs could tax only citizens represented at Westminster."
@@ -9699,9 +9699,9 @@
           "question": "Why did British Parliament repeal the Stamp Act within a year in March 1766?",
           "options": [
             "Boycotts by Sons of Liberty and British merchants",
-            "George Washington captured London",
-            "King John annulled it",
-            "France invaded Kent"
+            "George Washington defeated British redcoats outside Boston",
+            "France threatened immediate invasion across southern England",
+            "King George III feared colonial rebellion against his cabinet"
           ],
           "answer": "Boycotts by Sons of Liberty and British merchants",
           "explanation": "Economic pressure from British merchants forced Westminster to drop stamp duties—while passing the Declaratory Act."
@@ -9738,9 +9738,9 @@
           "question": "What prompted Patriots to dump 342 chests of East India Company tea into Boston Harbour in December 1773?",
           "options": [
             "Anger at a British parliamentary tea tax and trading monopoly forced without colonial consent",
-            "A famine in Massachusetts",
-            "Protests against child factory shifts",
-            "A call by Oliver Cromwell"
+            "Protests against British soldiers quartered inside Boston warehouses during winter shortages",
+            "Fury over the closure of Harvard College and cancellation of Massachusetts town elections",
+            "Resistance to the 1765 Stamp Act surcharge placed on locally printed colonial newspapers"
           ],
           "answer": "Anger at a British parliamentary tea tax and trading monopoly forced without colonial consent",
           "explanation": "Patriots refused to let cheap East India tea undercut smuggling and concede Parliament’s right to tax."
@@ -9751,9 +9751,9 @@
           "question": "How did Lord North’s British government respond to the Boston Tea Party in early 1774?",
           "options": [
             "With the harsh Intolerable (Coercive) Acts closing Boston port and imposing military rule",
-            "By giving Massachusetts twenty seats in Westminster",
-            "By abolishing the monarchy",
-            "By recalling all troops immediately"
+            "By passing the Declaratory (Supremacy) Act claiming authority over colonial taxes",
+            "By repealing the Tea (Revenue) Act while keeping Stamp duties on legal parchment",
+            "By summoning the Quebec (Border) Council to administer all thirteen colonial ports"
           ],
           "answer": "With the harsh Intolerable (Coercive) Acts closing Boston port and imposing military rule",
           "explanation": "Punishing Boston united the other twelve colonies in fear of losing local self-government."
@@ -9795,9 +9795,9 @@
           "question": "Why was Thomas Paine’s Common Sense so influential in 1776?",
           "options": [
             "Simple English broke loyalty to George III, urging total independence",
-            "It supported raising Stamp Act taxes",
-            "It ordered colonists to crown Oliver Cromwell’s grandson",
-            "It was written only in Latin for lawyers"
+            "It promised colonies immediate seats inside London’s House of Commons",
+            "It urged Loyalists to raise militias protecting King George’s governors",
+            "It defended the East India Company monopoly as vital for colonial trade"
           ],
           "answer": "Simple English broke loyalty to George III, urging total independence",
           "explanation": "Paine shifted public consensus away from petitioning Parliament toward creating a democratic republic."
@@ -9808,9 +9808,9 @@
           "question": "Why had many moderate colonists hesitated to declare independence before Common Sense in early 1776?",
           "options": [
             "Hoped to reconcile with George III while ditching taxes",
-            "All colonists wanted Henry VIII back",
-            "France banned independence",
-            "George Washington was in London"
+            "Trusted British redcoats to guard frontiers against French raids",
+            "Feared Spain would seize Boston’s merchant harbour if war erupted",
+            "Expected George III to grant every colony equal Commons seats"
           ],
           "answer": "Hoped to reconcile with George III while ditching taxes",
           "explanation": "Before 1776, many leaders blamed Westminster’s taxes rather than the monarch himself."
@@ -9878,9 +9878,9 @@
           "question": "Which 1783 international agreement saw Britain formally recognise American independence?",
           "options": [
             "Treaty of Paris (1783)",
-            "Treaty of Amiens",
-            "Bill of Rights",
-            "Magna Carta"
+            "Treaty of Amiens (1802)",
+            "Treaty of Utrecht (1713)",
+            "Treaty of Ghent (1814)"
           ],
           "answer": "Treaty of Paris (1783)",
           "explanation": "Recognising the thirteen United States marked Britain’s biggest imperial loss of the 1700s."
@@ -9891,9 +9891,9 @@
           "question": "How did defeat in the American War affect King George III’s personal power inside Britain?",
           "options": [
             "Abandoned direct personal meddling, strengthening William Pitt the Younger",
-            "George III dissolved Parliament forever",
-            "George III reinstated feudal serfdom",
-            "George III executed Lord North"
+            "Forced him to abdicate in favour of his brother, ending Hanoverian rule",
+            "Allowed him to dismiss Parliament and rule colonies by direct royal decree",
+            "Compelled him to abolish the House of Lords before signing the 1783 peace"
           ],
           "answer": "Abandoned direct personal meddling, strengthening William Pitt the Younger",
           "explanation": "Lord North’s fall in 1782 proved Commons confidence mattered more than royal favour."
@@ -9904,9 +9904,9 @@
           "question": "Why did American independence encourage British political reformers in industrial cities from the 1780s?",
           "options": [
             "Birmingham and Manchester had zero MPs, inspiring reform through Thomas Paine’s 1791 book",
-            "British MPs immediately abolished the House of Lords",
-            "All British men gained votes in 1785",
-            "Britain ended all import tariffs immediately"
+            "American victory prompted Westminster to abolish rotten boroughs before the 1790 election",
+            "King George III funded radical clubs across Yorkshire to weaken Whig cabinet ministers",
+            "Britain immediately adopted a written constitution guaranteeing universal manhood suffrage"
           ],
           "answer": "Birmingham and Manchester had zero MPs, inspiring reform through Thomas Paine’s 1791 book",
           "explanation": "Thomas Paine’s 1791 Rights of Man spread American constitutional ideals directly into British radical clubs."
@@ -9917,9 +9917,9 @@
           "question": "Which later British reform book by Thomas Paine brought American and French rights arguments back to British workers?",
           "options": [
             "Rights of Man (1791–92)",
-            "Doomsday Book",
-            "Beveridge Report",
-            "Provisions of Oxford"
+            "Wealth of Nations (1776)",
+            "Common Sense (Jan 1776)",
+            "Reflections on France (1790)"
           ],
           "answer": "Rights of Man (1791–92)",
           "explanation": "Rights of Man sold hundreds of thousands of cheap copies before Tory ministers banned Paine for treason."
@@ -10935,9 +10935,9 @@
           "question": "Roughly how many wealthy landowners could vote in Britain before 1832?",
           "options": [
             "Fewer than four hundred thousand landowners",
-            "Over 90% of adults",
-            "Only barons in Westminster Hall",
-            "Zero—there were no elections"
+            "Roughly two million urban factory workers",
+            "Only hereditary peers sitting in the Lords",
+            "Nearly half of all adult male householders"
           ],
           "answer": "Fewer than four hundred thousand landowners",
           "explanation": "Open polling and property limits locked most townspeople and farmworkers out of Westminster."
@@ -10948,9 +10948,9 @@
           "question": "Which thriving industrial cities sent zero MPs directly to Parliament before 1832?",
           "options": [
             "Manchester, Birmingham, Leeds, and Sheffield",
-            "London and York",
-            "Canterbury and Winchester",
-            "Dover and Oxford"
+            "Bristol, Norwich, York, and Exeter",
+            "Cambridge, Oxford, Dover, and Bath",
+            "Canterbury, Gloucester, Chester, and Ely"
           ],
           "answer": "Manchester, Birmingham, Leeds, and Sheffield",
           "explanation": "Fast-growing northern and Midland factory centres had no parliamentary voice despite soaring wealth."
@@ -11005,9 +11005,9 @@
           "question": "Approximately how many people died and were injured in the August 1819 Peterloo Massacre?",
           "options": [
             "Killing eighteen and injuring six hundred",
-            "500 executed on the field",
-            "Zero—nobody got hurt",
-            "1 soldier killed"
+            "Killing over two hundred in cavalry sweeps",
+            "Arresting sixty with zero recorded deaths",
+            "Wounding twelve yeomanry troopers only"
           ],
           "answer": "Killing eighteen and injuring six hundred",
           "explanation": "Mocking Waterloo’s heroes, shocked journalists coined \"Peterloo\" for cavalry hacking unarmed families."
@@ -11018,9 +11018,9 @@
           "question": "How did Lord Liverpool’s Tory cabinet respond to public anger after Peterloo in late 1819?",
           "options": [
             "By passing the harsh Six Acts restricting radical newspapers, arms, and mass meetings",
-            "By passing immediate universal male suffrage",
-            "By repealing the Corn Laws in 1820",
-            "By arresting the Manchester magistrates"
+            "By appointing Whig magistrates across Lancashire and abolishing rotten boroughs early",
+            "By suspending Parliament for five years and taxing northern cotton mills directly",
+            "By granting Manchester two MPs immediately in exchange for ending reform meetings"
           ],
           "answer": "By passing the harsh Six Acts restricting radical newspapers, arms, and mass meetings",
           "explanation": "The 1819 Six Acts clamped heavy 4d taxes onto political pamphlets and banned large rallies."
@@ -11044,9 +11044,9 @@
           "question": "How did Thomas Attwood’s 1830 Birmingham Political Union increase pressure on Westminster?",
           "options": [
             "It united rich factory owners with skilled workers",
-            "It formed an army of Cavaliers",
-            "It banned newspapers across Warwickshire",
-            "It refused to pay ship money"
+            "It broke away from the Whigs to form a Chartist group",
+            "It funded armed militias to seize Old Sarum’s polls",
+            "It petitioned Lords directly to restore the Corn Laws"
           ],
           "answer": "It united rich factory owners with skilled workers",
           "explanation": "Cross-class Political Unions threatened both peaceful tax resistance and nationwide unrest."
@@ -11088,9 +11088,9 @@
           "question": "How many rotten boroughs lost both MPs outright under the June 1832 Great Reform Act?",
           "options": [
             "56 small rotten boroughs (plus 30 losing one seat)",
-            "All 658 seats",
-            "Only Old Sarum",
-            "2 seats in Kent"
+            "120 county seats (giving every industrial city four)",
+            "14 tiny boroughs (leaving most pocket seats untouched)",
+            "All 658 existing seats (rebuilding Parliament completely)"
           ],
           "answer": "56 small rotten boroughs (plus 30 losing one seat)",
           "explanation": "Redistributing 143 total seats transferred power toward northern and Midland industrial counties and towns."
@@ -11101,9 +11101,9 @@
           "question": "What property qualification kept nearly all working-class men out of town voting under the 1832 Act?",
           "options": [
             "Setting a £10 annual property rule for middle-class men",
-            "Voters had to own a castle",
-            "Voters had to pay 1 shilling Poll Tax",
-            "Voters had to belong to the WSPU"
+            "Paying a £50 annual land tax assessed by parish vestries",
+            "Holding freehold estates valued above £40 in every shire",
+            "Proving direct descent from pre-1689 county electors"
           ],
           "answer": "Setting a £10 annual property rule for middle-class men",
           "explanation": "High £10 thresholds excluded skilled artisans, mill hands, and farm labourers—leaving ~650,000 middle-class male voters."
@@ -11127,9 +11127,9 @@
           "question": "Why did landlord bribery thrive after the 1832 Great Reform Act?",
           "options": [
             "Open public voting kept landlord bribery thriving",
-            "Giving seats to Birmingham and Manchester",
-            "Abolishing Old Sarum",
-            "Letting middle-class shopkeepers vote"
+            "Cutting county MPs while keeping borough seats open",
+            "Ending the £10 rule inside larger industrial towns",
+            "Allowing absentee landlords to vote in two parishes"
           ],
           "answer": "Open public voting kept landlord bribery thriving",
           "explanation": "Public open voting meant landlords and employers still intimidated tenants until 1872."
@@ -11140,9 +11140,9 @@
           "question": "Why did 1832 fail to satisfy working-class campaigners who had marched for Earl Grey’s Bill?",
           "options": [
             "Trade unionists and Chartists felt cheated by exclusion",
-            "Industrial cities lost their MPs in 1833",
-            "Corn Laws stayed tripled",
-            "Parliament moved back to Oxford"
+            "Northern industrial towns lost their newly created seats",
+            "Tory peers restored Old Sarum after the 1835 election",
+            "Secret ballots were cancelled after widespread bribery"
           ],
           "answer": "Trade unionists and Chartists felt cheated by exclusion",
           "explanation": "Feeling betrayed by 1832 directly sparked Chartism and working-class unions within six years."
@@ -11153,9 +11153,9 @@
           "question": "Which 1867 statute finally granted urban skilled working-class men the vote, doubling voters to 2.5 million?",
           "options": [
             "Disraeli’s Second Reform Act (1867)",
-            "The Toleration Act",
-            "The Equal Pay Act",
-            "The Charter of the Forest"
+            "Gladstone’s Third Reform Act (1884)",
+            "The 1872 Secret Ballot Act (voting law)",
+            "Grey’s First Great Reform Act (1832)"
           ],
           "answer": "Disraeli’s Second Reform Act (1867)",
           "explanation": "Passed amid Reform League Hyde Park protests, 1867 extended borough household suffrage to skilled male workers."
@@ -11166,9 +11166,9 @@
           "question": "Why is the 1832 Great Reform Act still viewed by historians as a major constitutional turning point despite its limits?",
           "options": [
             "Shattered the myth that Parliament could never be rebuilt",
-            "Gave all adults the vote instantly in 1832",
-            "Abolished the House of Lords in 1833",
-            "Ended poverty in Manchester"
+            "It ended aristocratic influence in the House of Lords",
+            "It granted urban shopworkers equal votes with landowners",
+            "It abolished open hustings and landlord bribery outright"
           ],
           "answer": "Shattered the myth that Parliament could never be rebuilt",
           "explanation": "Once 1832 proved the \"old constitution\" was reformable, further widening became unstoppable."
@@ -12150,9 +12150,9 @@
           "question": "Which cruel 1834 Whig law pushed angry working-class families into founding Chartism?",
           "options": [
             "The Poor Law Amendment Act (creating harsh separated workhouses)",
-            "The 1833 Factory Act",
-            "The Equal Pay Act",
-            "The Grand Remonstrance"
+            "The 1833 Factory Act (limiting mill shifts for young children)",
+            "The 1815 Corn Laws (imposing steep tariffs on imported foreign grain)",
+            "The 1819 Six Acts (restricting radical pamphlets and public meetings)"
           ],
           "answer": "The Poor Law Amendment Act (creating harsh separated workhouses)",
           "explanation": "Middle-class 1832 MPs passed the 1834 New Poor Law treating poverty like a crime inside workhouses."
@@ -12176,9 +12176,9 @@
           "question": "Why did working-class organisers feel betrayed by the 1832 Great Reform Act?",
           "options": [
             "Whig MPs passed the hated 1834 Poor Law Amendment Act",
-            "Old Sarum kept four MPs",
-            "Kings regained Divine Right",
-            "All newspapers became free"
+            "Whig ministers raised grain tariffs to protect landlords",
+            "Parliament reinstated the old 1799 Combination Acts",
+            "Northern factories stopped hiring adult male weavers"
           ],
           "answer": "Whig MPs passed the hated 1834 Poor Law Amendment Act",
           "explanation": "1832 empowered middle-class £10 voters whose MPs passed harsh workhouses and ignored working families."
@@ -12233,9 +12233,9 @@
           "question": "What approach did William Lovett’s \"Moral Force\" Chartists support?",
           "options": [
             "Orderly petitions, newspapers, temperance, and persuading MPs peacefully",
-            "Burning royal palaces and factories",
-            "Assassinating Sir Robert Peel",
-            "Boycotting general elections forever"
+            "Armed insurrection in Welsh towns and burning landowners’ grain stores",
+            "Mass emigration schemes funded through Feargus O’Connor’s Land Plan",
+            "Nationwide tax strikes refusing to pay parish poor rates or rents"
           ],
           "answer": "Orderly petitions, newspapers, temperance, and persuading MPs peacefully",
           "explanation": "Moral Force activists feared violence would invite police crackdowns and alienate allies."
@@ -12272,9 +12272,9 @@
           "question": "Where did John Frost’s armed Welsh Chartists clash fatally with soldiers in November 1839?",
           "options": [
             "Westgate Hotel, Newport",
-            "Peterloo, Manchester",
-            "Runnymede",
-            "Pontefract Castle"
+            "St Peter’s Field, Manchester",
+            "Kennington Common, London",
+            "Queen Square, Bristol"
           ],
           "answer": "Westgate Hotel, Newport",
           "explanation": "Troops firing from Westgate Hotel killed 22 Welsh marchers during the 1839 Newport Rising."
@@ -12303,9 +12303,9 @@
           "question": "What modern 1840s transport helped Sir Robert Peel crush 1842 Chartist strikes swiftly?",
           "options": [
             "Police moved by new railways",
-            "Armoured World War One tanks",
-            "Televised broadcasts",
-            "Helicopter surveillance"
+            "Troops dispatched by steamship",
+            "Cavalry stationed along canals",
+            "Constables riding royal coaches"
           ],
           "answer": "Police moved by new railways",
           "explanation": "Britain’s new railway network plus uniformed police gave ministers unprecedented speed."
@@ -12316,9 +12316,9 @@
           "question": "Where did Chartism hold its huge final rally on 10 April 1848 to deliver the third petition?",
           "options": [
             "Kennington Common (South London)",
-            "Whitehall Gardens",
-            "Bristol Queen Square",
-            "Tolpuddle Village"
+            "St Peter’s Field (North Manchester)",
+            "Birmingham Bull Ring (Midlands)",
+            "Queen Square (Central Bristol)"
           ],
           "answer": "Kennington Common (South London)",
           "explanation": "Inspired by 1848 European revolutions, crowds packed Kennington Common before Wellington’s troops blocked Thames bridges."
@@ -12329,9 +12329,9 @@
           "question": "How did Russell and Wellington stop the 10 April 1848 Kennington Common march peacefully?",
           "options": [
             "Swore in 85,000 special constables and blocked Thames bridges",
-            "Arrested Queen Victoria",
-            "Passed all Six Points on 11 April",
-            "Opened Westminster Bridge with cavalry sabres"
+            "Read the Riot Act and ordered cavalry charges into the crowd",
+            "Accepted the petition inside Parliament after a formal truce",
+            "Suspended rail services into London and closed every press"
           ],
           "answer": "Swore in 85,000 special constables and blocked Thames bridges",
           "explanation": "Avoiding a bloody Peterloo repeat pressured O’Connor into peacefully dispersing crowds while sending the petition by cab."
@@ -12342,9 +12342,9 @@
           "question": "Why did Westminster clerks mock the 1848 Chartist petition inside Parliament?",
           "options": [
             "Mocked forged names like \"Victoria Rex\" and \"Pug Nose\"",
-            "It was written entirely in Latin",
-            "Only three men signed it",
-            "John Frost burned it in Newport"
+            "It contained fewer than fifty thousand authentic names",
+            "Feargus O’Connor submitted it one week past deadline",
+            "Clerks claimed Chartists copied the 1832 Reform Bill"
           ],
           "answer": "Mocked forged names like \"Victoria Rex\" and \"Pug Nose\"",
           "explanation": "Exposing joke signatures humiliated O’Connor and wrecked Chartist prestige inside Parliament."
@@ -12355,9 +12355,9 @@
           "question": "Who was William Cuffay, transported to Australian penal exile in 1848?",
           "options": [
             "Black London tailor leading an attempted summer rising",
-            "Mayor of Bristol in 1831",
-            "Duke of Wellington’s deputy",
-            "Prime Minister in 1848"
+            "Welsh mine manager arrested after the 1839 Newport clash",
+            "Irish journalist who launched the Northern Star in Leeds",
+            "Moderate clerk who co-authored the 1838 People’s Charter"
           ],
           "answer": "Black London tailor leading an attempted summer rising",
           "explanation": "Born to a formerly enslaved St Kitts sailor, Cuffay led radical London Chartists until spies betrayed him."
@@ -12368,9 +12368,9 @@
           "question": "Why did mass Chartist rallies fade away rapidly during the early 1850s?",
           "options": [
             "Divided tactics, 1850s Victorian prosperity, and O’Connor’s failed Land Plan",
-            "Every Chartist was executed in 1848",
-            "Parliament banned the English language",
-            "Britain lost all factories"
+            "Parliament arrested every Northern Star printer and closed all trade unions",
+            "Peel passed all Six Points in 1850, removing the movement’s main grievance",
+            "Irish famine migrants displaced northern weavers from political committees"
           ],
           "answer": "Divided tactics, 1850s Victorian prosperity, and O’Connor’s failed Land Plan",
           "explanation": "Better living standards and New Model Unions drew skilled artisans away from desperate mass petitions."
@@ -12412,9 +12412,9 @@
           "question": "How did Chartism leave a lasting impact on British politics after 1848?",
           "options": [
             "United millions across cheap newspapers and disciplined organising",
-            "Ended Parliament permanently",
-            "Restored feudal serfdom in Yorkshire",
-            "Stopped working women from campaigning"
+            "Convinced Parliament to pass all Six Points together in 1858",
+            "Ended working-class newspaper publishing across northern mill towns",
+            "Forced skilled artisans to abandon political petitions for violence"
           ],
           "answer": "United millions across cheap newspapers and disciplined organising",
           "explanation": "Chartism proved millions of working people could organise newspapers, rallies, and coherent national reform agendas."
@@ -13448,9 +13448,9 @@
           "question": "Why did factory bosses unite with workers behind the Anti-Corn Law League?",
           "options": [
             "Workers desired cheaper loaves and repealed 1815 grain tariffs",
-            "Wanted to give workers secret ballots",
-            "Hated railways",
-            "Wanted high bread prices"
+            "Landlords promised lower cottage rents if tariffs remained high",
+            "Parliament offered free railway freight to every northern mill",
+            "Farmers agreed to raise labourers’ wages once imports ceased"
           ],
           "answer": "Workers desired cheaper loaves and repealed 1815 grain tariffs",
           "explanation": "Self-interest and free-trade ideals aligned industrialists with workers against aristocratic landlords."
@@ -13461,9 +13461,9 @@
           "question": "Which tragic 1845 crisis pushed Conservative Prime Minister Sir Robert Peel to repeal the Corn Laws in 1846?",
           "options": [
             "The Irish Potato Famine causing catastrophic starvation",
-            "The Crimean War",
-            "The 1834 Tolpuddle trial",
-            "The 1848 Kennington rally"
+            "Mass Chartist rallies blocking every London Thames bridge",
+            "A sharp decline in Liverpool exports after 1842 tariffs",
+            "Violent strikes among Dorset farm labourers for higher pay"
           ],
           "answer": "The Irish Potato Famine causing catastrophic starvation",
           "explanation": "Charging high import duties on corn while Ireland starved became politically impossible for Peel."
@@ -13474,9 +13474,9 @@
           "question": "What communication tactics did Cobden’s League use alongside Exeter Hall rallies?",
           "options": [
             "Funded railway tours, penny-post pamphlets, and voter registration",
-            "Physical Force rioting at Newport",
-            "Sugar boycotts in Jamaica",
-            "Armed marches on Westminster"
+            "Armed marches threatening Whig estates across northern shires",
+            "Silent sugar boycotts led by Quaker women in London parishes",
+            "Secret oath societies organised inside rural friendly clubs"
           ],
           "answer": "Funded railway tours, penny-post pamphlets, and voter registration",
           "explanation": "Exploiting Rowland Hill’s 1840 Penny Post and voter drives flooded constituencies with arguments."
@@ -13500,9 +13500,9 @@
           "question": "Whose 1832 Parliamentary Committee published shocking child worker injuries inside an official Westminster Blue Book?",
           "options": [
             "Michael Sadler (assisted by Lord Shaftesbury)",
-            "Henry Hunt",
-            "Earl Grey",
-            "John Hampden"
+            "Edwin Chadwick (backed by Whig commissioners)",
+            "Richard Oastler (allied with northern weavers)",
+            "William Lovett (writing for London artisans)"
           ],
           "answer": "Michael Sadler (assisted by Lord Shaftesbury)",
           "explanation": "Sadler’s 1832 Report exposed beatings and twisted limbs across Yorkshire and Lancashire mills."
@@ -13513,9 +13513,9 @@
           "question": "What did Lord Shaftesbury’s 1833 Factory Act critically introduce for the first time to make rules stick?",
           "options": [
             "Four salaried government factory inspectors empowered to inspect mills and ban workers under nine",
-            "Equal pay for women",
-            "Abolition of steam engines",
-            "Votes for mill girls"
+            "A full ten-hour daily maximum applied equally to every adult man working inside textile mills",
+            "Compulsory employer pensions paid to injured cotton weavers aged fifty or older from profits",
+            "Free public boarding schools financed by mill owners for orphaned apprentice children nationwide"
           ],
           "answer": "Four salaried government factory inspectors empowered to inspect mills and ban workers under nine",
           "explanation": "Earlier laws without inspectors had been ignored; four inspectors proved state regulation could enforce standards."
@@ -13557,9 +13557,9 @@
           "question": "Which 1823 statute grew directly from Elizabeth Fry’s evidence alongside Home Secretary Robert Peel?",
           "options": [
             "The 1823 Gaols Act (separating women inmates, paying gaolers, banning irons & adding female warders)",
-            "The 1834 Poor Law",
-            "The 1847 Ten Hours Act",
-            "The 1872 Secret Ballot"
+            "The 1834 Poor Law Amendment Act (ending outdoor parish relief and enforcing strict workhouse tests)",
+            "The 1842 Mines Act (barring women and boys under ten from hauling coal carts underground)",
+            "The 1848 Public Health Act (creating local boards empowered to inspect urban water supplies)"
           ],
           "answer": "The 1823 Gaols Act (separating women inmates, paying gaolers, banning irons & adding female warders)",
           "explanation": "The 1823 Gaols Act first required humane minimum standards inside British local prisons."
@@ -13570,9 +13570,9 @@
           "question": "What 1842 report by Edwin Chadwick proved dirty streets, bad water, and slum overcrowding caused cholera and shortened life expectancy?",
           "options": [
             "Report on the Sanitary Condition of the Labouring Population",
-            "The Beveridge Report",
-            "The People’s Charter",
-            "The Scarman Report"
+            "The Royal Commission Report on Children’s Employment in Mines",
+            "The Parliamentary Blue Book on Factory Conditions and Health",
+            "The Official Inquiry into the 1834 Poor Law Administration"
           ],
           "answer": "Report on the Sanitary Condition of the Labouring Population",
           "explanation": "Selling 100,000 copies, Chadwick’s report shattered laissez-faire complacency—eventually leading to the 1875 Public Health Act."
@@ -13640,9 +13640,9 @@
           "question": "Why did factory and prison reformers take far longer than Cobden to bend Parliament?",
           "options": [
             "Factory and prison reformers fought decades against industrial profit",
-            "Inspectors immediately closed every mine and prison",
-            "Slavery continued legally in London until 1900",
-            "Chadwick’s 1848 Board stayed compulsory immediately"
+            "Landowners united immediately to demand shorter hours in southern cornfields",
+            "Parliament passed compulsory prison inspections months before Elizabeth Fry arrived",
+            "Northern manufacturers backed child labour limits earlier than grain tariff repeal"
           ],
           "answer": "Factory and prison reformers fought decades against industrial profit",
           "explanation": "Moral reforms improved work and prisons piecemeal against stubborn profit interests."
@@ -14646,9 +14646,9 @@
           "question": "Why did Owen’s 500,000-strong GNCTU collapse within just months during 1834?",
           "options": [
             "Coordinated employer lockouts crushed the giant federation",
-            "Parliament repealed the 1832 Reform Act",
-            "Tolpuddle labourers refused to join",
-            "World War One began"
+            "Chartist leaders persuaded factory men to abandon trade unions",
+            "Parliament immediately reinstated the 1799 Combination Acts",
+            "Skilled engineers refused to admit Owen’s London weavers"
           ],
           "answer": "Coordinated employer lockouts crushed the giant federation",
           "explanation": "Employers forced workers to sign pledges quitting unions, starving fragile central funds."
@@ -14677,9 +14677,9 @@
           "question": "What wage cut forced George Loveless and five Tolpuddle farm labourers to form their Friendly Society in 1834?",
           "options": [
             "Their weekly pay was cut repeatedly from nine shillings down to seven shillings",
-            "Factory shifts rose to 20 hours",
-            "Parliament taxed agricultural tools",
-            "A 1848 dock strike"
+            "Corn Laws doubled rural cottage rents across southern Dorsetshire farms",
+            "Squires replaced plough teams with threshing machines, sacking labourers",
+            "Poor Law guardians stopped parish wage supplements without prior notice"
           ],
           "answer": "Their weekly pay was cut repeatedly from nine shillings down to seven shillings",
           "explanation": "Nine shillings already meant hunger; seven shillings left Dorset families starving."
@@ -14690,9 +14690,9 @@
           "question": "Which obsolete 1797 law did Dorset magistrates use to convict the Tolpuddle Martyrs in March 1834?",
           "options": [
             "Obsolete 1797 naval mutiny law against secret oaths",
-            "The 1834 Poor Law Amendment Act",
-            "The 1351 Statute of Labourers",
-            "Magna Carta Clause 39"
+            "The 1819 Six Acts banning seditious public rallies",
+            "The 1825 Combination Act limiting picket line sizes",
+            "The 1834 Poor Law restricting rural parish relief"
           ],
           "answer": "Obsolete 1797 naval mutiny law against secret oaths",
           "explanation": "Because trade unions were legal, ministers stretched a 1797 naval mutiny statute against secret initiation oaths."
@@ -14703,9 +14703,9 @@
           "question": "What sentence did the Tolpuddle Martyrs receive, and how did British workers reverse it by 1836–38?",
           "options": [
             "Seven years’ transportation to Australia; overturned after 800,000 signatures and London marches",
-            "Hanging at Smithfield; reversed by Queen Victoria",
-            "Ten pounds fine; paid by Owen",
-            "Prison in Newgate for two weeks"
+            "Ten years’ hard labour in Dartmoor; commuted after Lord Melbourne consulted county magistrates",
+            "Public execution at Dorchester gaol; cancelled once Dorset squires feared local farm burning",
+            "Indefinite detention inside Newgate; ended when Robert Owen paid steep surety bail bonds"
           ],
           "answer": "Seven years’ transportation to Australia; overturned after 800,000 signatures and London marches",
           "explanation": "Huge trade-union marches to Copenhagen Fields forced Melbourne’s Whig cabinet to pardon all six."
@@ -14734,9 +14734,9 @@
           "question": "Which flagship union founded in 1851 set the cautious \"New Model Union\" blueprint?",
           "options": [
             "Amalgamated Society of Engineers (ASE)",
-            "GNCTU",
-            "Matchmakers’ Union",
-            "Dockers’ Union"
+            "Grand National Consolidated Union (GNCTU)",
+            "Miners’ Federation of Great Britain (MFGB)",
+            "National Agricultural Labourers’ Union (NALU)"
           ],
           "answer": "Amalgamated Society of Engineers (ASE)",
           "explanation": "Skilled engineers pooled high one-shilling weekly subscriptions into national welfare insurance and quiet arbitration."
@@ -14760,9 +14760,9 @@
           "question": "Which huge weakness left New Model Unions failing millions of Britain’s poorest workers by the 1880s?",
           "options": [
             "Steep weekly dues (around 1s) completely excluded low-paid dockers, gasmen, and factory women",
-            "They banned skilled carpenters",
-            "They refused to operate in London",
-            "They abolished welfare funds"
+            "They barred skilled mechanics (above age 30) from joining northern lodges or strike funds",
+            "They admitted unpaid apprentices (under 18) while excluding experienced workshop craftsmen",
+            "They banned sick-pay reserves (welfare funds) and opposed every 1867 franchise campaign"
           ],
           "answer": "Steep weekly dues (around 1s) completely excluded low-paid dockers, gasmen, and factory women",
           "explanation": "Earners on five shillings a week could never pay a shilling subscription, demanding a cheaper militant model."
@@ -14773,9 +14773,9 @@
           "question": "What right did New Model Union lobbying finally secure alongside the 1871 Trade Union Act in 1875?",
           "options": [
             "Peaceful picketing rights",
-            "The Six Acts",
-            "1834 Poor Law",
-            "Universal female vote"
+            "Mandatory eight-hour shifts",
+            "Universal male voting rights",
+            "State-funded injury pensions"
           ],
           "answer": "Peaceful picketing rights",
           "explanation": "Disraeli’s 1875 Conspiracy and Protection of Property Act legalised peaceful persuasion outside workplace gates."
@@ -14786,9 +14786,9 @@
           "question": "Which brutal industrial disease caused by white phosphorus struck teenage Bryant & May workers in 1888?",
           "options": [
             "\"Phossy jaw\" (rotting jawbone and chronic poisoning)",
-            "Black Death buboes",
-            "Coal dust fever",
-            "Cholera"
+            "\"Black lung\" (coal-dust scarring inside miners’ chests)",
+            "\"Mule-spinner’s palsy\" (nerve damage in cotton mills)",
+            "\"Typhus fever\" (louse-borne sickness in packed slums)"
           ],
           "answer": "\"Phossy jaw\" (rotting jawbone and chronic poisoning)",
           "explanation": "Cheaper white phosphorus rotted workers’ jaws while management fined girls arbitrarily for dropping matches."
@@ -14812,9 +14812,9 @@
           "question": "How did the 1,400 Matchgirls surprise Victorian employers and win complete victory in July 1888?",
           "options": [
             "Won public sympathy and full victory inside two weeks",
-            "Parliament outlawed matches immediately",
-            "New Model Engineers went out on general strike",
-            "Queen Victoria paid their wages"
+            "Faced swift defeat and lost jobs inside two weeks",
+            "Stayed out six months until Parliament passed laws",
+            "Merged immediately into the engineers’ craft union"
           ],
           "answer": "Won public sympathy and full victory inside two weeks",
           "explanation": "Besant’s articles triggered public outrage until Bryant & May conceded all demands."
@@ -14825,9 +14825,9 @@
           "question": "What famous wage demand did Ben Tillett’s 1889 London Dockers win after five weeks on strike?",
           "options": [
             "Sixpence an hour (the Dockers’ Tanner)",
-            "One pound an hour",
-            "Guaranteed lifetime pensions at age 40",
-            "A four-day working week"
+            "One shilling an hour (double night rate)",
+            "Fivepence an hour (plus winter coal pay)",
+            "Ninepence a day (fixed meal allowance)"
           ],
           "answer": "Sixpence an hour (the Dockers’ Tanner)",
           "explanation": "Sustained by £30,000 wired from sympathetic Australian dockers, East End port unity brought complete triumph."
@@ -14838,9 +14838,9 @@
           "question": "What impact did the 1888–89 strikes have on national trade union membership within three years?",
           "options": [
             "Doubled toward two million with cheap fighting unions",
-            "Banned unskilled dockers from uniting",
-            "Merged every union back into Robert Owen’s GNCTU",
-            "Ended all strikes until 1926"
+            "Shrank sharply below half a million after lockouts",
+            "Stayed flat until Taff Vale sparked fresh strikes",
+            "Fell once skilled craftsmen left for Labour clubs"
           ],
           "answer": "Doubled toward two million with cheap fighting unions",
           "explanation": "Low weekly dues (~2d) welcomed gasworkers, railwaymen, and women textile hands into New Unionism."
@@ -14864,9 +14864,9 @@
           "question": "What landmark political body did TUC unions and Keir Hardie create in 1900 to win working-class MPs inside Parliament?",
           "options": [
             "The Labour Representation Committee (later the Labour Party)",
-            "The Birmingham Political Union",
-            "The Chartist Convention",
-            "The Anti-Corn Law League"
+            "The Trades Union Congress Parliamentary Board (founded 1868)",
+            "The Independent Liberal Reform League (backed by Gladstone)",
+            "The Socialist Democratic Workers’ Federation (led by Hyndman)"
           ],
           "answer": "The Labour Representation Committee (later the Labour Party)",
           "explanation": "Realising court rulings could undo strikes pushed unions directly into forming Britain’s Labour Party."
@@ -15854,9 +15854,9 @@
           "question": "What did the 1882 Married Women’s Property Act change, and what major right remained denied?",
           "options": [
             "Wives kept their own earnings, yet all women remained barred from parliamentary votes and juries",
-            "Women gained parliamentary votes aged 30",
-            "Women entered the House of Lords",
-            "Equal pay was passed"
+            "Women over thirty gained local council votes, yet remained excluded from earning independent wages",
+            "Married women could sit inside county juries, yet husbands still controlled every pound of income",
+            "Single women secured equal pay in textile mills, yet lost rights to own inherited family property"
           ],
           "answer": "Wives kept their own earnings, yet all women remained barred from parliamentary votes and juries",
           "explanation": "Property law advanced in 1882, highlighting how glaringly outdated political exclusion looked by 1900."
@@ -15880,9 +15880,9 @@
           "question": "Why did working-class factory women join suffragist campaigns despite daily wage hardship?",
           "options": [
             "So female voters could mend maternal health and low pay",
-            "They already earned double male pay",
-            "They owned rotten boroughs",
-            "They wanted to ban trade unions"
+            "They wanted Parliament to repeal the 1882 Property Act",
+            "They feared Liberal ministers planned to cut factory hours",
+            "They hoped to replace the Labour Party inside northern seats"
           ],
           "answer": "So female voters could mend maternal health and low pay",
           "explanation": "As Hannah Mitchell argued, working women saw the vote as vital protection for families."
@@ -15911,9 +15911,9 @@
           "question": "Who founded the peaceful constitutional NUWSS (\"Suffragists\") in 1897?",
           "options": [
             "Millicent Garrett Fawcett",
-            "Emmeline Pankhurst",
-            "Barbara Castle",
-            "Elizabeth Fry"
+            "Emmeline Pankhurst of Manchester",
+            "Christabel Pankhurst of London",
+            "Annie Besant of Bryant and May"
           ],
           "answer": "Millicent Garrett Fawcett",
           "explanation": "Fawcett united regional suffrage committees behind patient lawful lobbying."
@@ -15924,9 +15924,9 @@
           "question": "Which peaceful methods defined NUWSS campaigning by 1913?",
           "options": [
             "Petitions, public meetings, MPs’ lobbying, and the 1913 Great Pilgrimage to Hyde Park",
-            "Slashing paintings and arson",
-            "Secret naval oaths",
-            "Armed pikes"
+            "Chaining themselves to Downing Street railings, disrupting speeches, and window smashing",
+            "Refusing war munitions work, boycotting census forms, and blocking railway freight depots",
+            "Organising dockyard sympathy strikes, burning empty churches, and smuggling arms by sea"
           ],
           "answer": "Petitions, public meetings, MPs’ lobbying, and the 1913 Great Pilgrimage to Hyde Park",
           "explanation": "Over fifty thousand Suffragists joined marches and backed pro-suffrage candidates peacefully."
@@ -15937,9 +15937,9 @@
           "question": "Why did the NUWSS build closer links with Keir Hardie’s young Labour Party before 1914?",
           "options": [
             "To keep MPs supportive and lay respected foundations",
-            "To oppose factory reforms",
-            "To abolish all elections",
-            "To support the Corn Laws"
+            "To urge Keir Hardie to expel trade union delegates",
+            "To block Liberal bills raising working men’s franchise",
+            "To replace peaceful petitions with WSPU militant tactics"
           ],
           "answer": "To keep MPs supportive and lay respected foundations",
           "explanation": "Labour backed full adult suffrage far more consistently than Asquith’s divided Liberals."
@@ -15950,9 +15950,9 @@
           "question": "What criticism led some activists to doubt pure NUWSS patience after 1900?",
           "options": [
             "Polite petitions were shelved by Liberal Prime Minister Asquith",
-            "Fawcett supported violent arson",
-            "Men refused to sign newspapers",
-            "Newspapers praised petitions daily"
+            "Conservative opposition blocked every bill passed by Asquith’s cabinet",
+            "Most women rejected Fawcett’s demand for full voting equality at 21",
+            "NUWSS membership collapsed sharply after supporting Labour candidates"
           ],
           "answer": "Polite petitions were shelved by Liberal Prime Minister Asquith",
           "explanation": "Even when MPs voted in favour at second readings, Asquith’s cabinet denied parliamentary time."
@@ -15963,9 +15963,9 @@
           "question": "Who founded the militant Women’s Social and Political Union (WSPU) in Manchester in 1903?",
           "options": [
             "Emmeline Pankhurst and daughters Christabel and Sylvia",
-            "Millicent Fawcett",
-            "Margaret Thatcher",
-            "Sarah Chapman"
+            "Millicent Garrett Fawcett and the NUWSS executive board",
+            "Sylvia Pankhurst and the East London Federation leaders",
+            "Elizabeth Garrett Anderson and Sophia Duleep Singh"
           ],
           "answer": "Emmeline Pankhurst and daughters Christabel and Sylvia",
           "explanation": "Their motto \"Deeds, not words\" shifted campaigning into urgent confrontational headlines."
@@ -15976,9 +15976,9 @@
           "question": "What colours symbolised the WSPU’s Suffragette identity across badges and banners?",
           "options": [
             "Purple (dignity), white (purity), and green (hope)",
-            "Red and gold",
-            "Black and blue",
-            "Orange and brown"
+            "Red (courage), white (truth), and blue (loyalty)",
+            "Gold (justice), silver (peace), and crimson (faith)",
+            "Scarlet (action), amber (hope), and black (resolve)"
           ],
           "answer": "Purple (dignity), white (purity), and green (hope)",
           "explanation": "WSPU shops and parades turned these three colours into a recognisable national brand."
@@ -16007,9 +16007,9 @@
           "question": "What tragedy occurred at the June 1913 Epsom Derby involving Emily Wilding Davison?",
           "options": [
             "Stepped before the King’s horse at the Epsom Derby and died",
-            "Addressed the House of Lords",
-            "Signed the 1918 Act",
-            "Opened Chilwell Factory"
+            "Arrested while chaining herself to Buckingham Palace railings",
+            "Force-fed inside Holloway Prison until dying from pneumonia",
+            "Delivered a peaceful petition directly into Asquith’s carriage"
           ],
           "answer": "Stepped before the King’s horse at the Epsom Derby and died",
           "explanation": "Five thousand Suffragettes turned her London funeral into a powerful demonstration."
@@ -16020,9 +16020,9 @@
           "question": "What happened during \"Black Friday\" in November 1910 outside Parliament?",
           "options": [
             "Mounted officers battered protesting women for six hours",
-            "Women won equal votes",
-            "Asquith resigned immediately",
-            "A general strike began"
+            "Parliament passed the first Conciliation Bill at dusk",
+            "WSPU militants smashed every window along Regent Street",
+            "Police escorted Emmeline Pankhurst straight into Downing Street"
           ],
           "answer": "Mounted officers battered protesting women for six hours",
           "explanation": "Reports of police brutality shocked many observers, yet Home Office ministers blocked inquiries."
@@ -16033,9 +16033,9 @@
           "question": "How did the government counter Suffragette hunger strikes inside prison from 1909?",
           "options": [
             "First by painful tube force-feeding, then via the 1913 Cat and Mouse Act",
-            "By freeing all Suffragettes permanently",
-            "By passing Equal Pay in 1910",
-            "By abolishing prisons"
+            "By granting Suffragettes political prisoner status and warmer cells",
+            "By deporting militant ringleaders permanently to overseas penal colonies",
+            "By suspending all Suffragette arrests until Parliament’s next session"
           ],
           "answer": "First by painful tube force-feeding, then via the 1913 Cat and Mouse Act",
           "explanation": "Repeatedly releasing and rearresting weak prisoners turned public opinion against Asquith.’"
@@ -16046,9 +16046,9 @@
           "question": "Why did Sylvia Pankhurst split from Christabel and Emmeline by 1914?",
           "options": [
             "Built the non-violent East London Federation with dockers",
-            "Opposed women voting",
-            "Joined Tory anti-suffragists",
-            "Retired to Bristol"
+            "She backed continuing violent arson attacks throughout 1914",
+            "She joined Millicent Fawcett’s anti-Labour faction inside NUWSS",
+            "She demanded votes restricted strictly to wealthy property owners"
           ],
           "answer": "Built the non-violent East London Federation with dockers",
           "explanation": "Sylvia linked democratic suffrage directly to poor working families’ living standards."
@@ -16059,9 +16059,9 @@
           "question": "How did the 1913 Cat and Mouse Act treat starving WSPU hunger strikers?",
           "options": [
             "Released starving prisoners until healthy, then rearrested them",
-            "Every prisoner starved immediately",
-            "Waiters went on strike",
-            "Suffragists praised force-feeding"
+            "Transferred militant leaders into separate rural workhouse cells",
+            "Permitted starving inmates immediate release with permanent pardons",
+            "Doubled prison sentences for every meal refused after three days"
           ],
           "answer": "Released starving prisoners until healthy, then rearrested them",
           "explanation": "Posters mocking the Liberal Cat biting a limp woman drew widespread voter sympathy."
@@ -16072,9 +16072,9 @@
           "question": "How many women worked across wartime munitions factories, farms, transport, and offices during WWI (1914–18)?",
           "options": [
             "Close to one million women replaced men in munitions factories",
-            "Only two hundred nurses",
-            "Zero women worked outside home",
-            "Only MPs’ daughters"
+            "Around fifty thousand volunteers stayed strictly in nursing wards",
+            "Over four million women enlisted directly into front-line regiments",
+            "Roughly two hundred thousand replaced clerks solely inside London"
           ],
           "answer": "Close to one million women replaced men in munitions factories",
           "explanation": "Hazardous shell-filling work by \"Canary Girls\" made pre-war stereotypes of weak women ridiculous."
@@ -16103,9 +16103,9 @@
           "question": "Why did Conservative and Liberal politicians agree to include women in the 1918 electoral reform?",
           "options": [
             "Soldiers lost voting residency, so Lloyd George urgently updated rolls",
-            "WSPU bombed Westminster in 1918",
-            "Queen Victoria demanded it",
-            "Miners refused coal unless 1918 passed"
+            "WSPU arson threats forced cautious cabinet ministers to concede in 1918",
+            "Every male MP feared losing northern textile seats without women’s ballots",
+            "Parliament pledged equal voting ages for men and women immediately in 1918"
           ],
           "answer": "Soldiers lost voting residency, so Lloyd George urgently updated rolls",
           "explanation": "War service offered politicians a face-saving exit from pre-war deadlock without appearing defeated by militancy."
@@ -17035,9 +17035,9 @@
           "question": "What happened to most wartime state nurseries and women’s industrial roles immediately after 1945?",
           "options": [
             "Nurseries closed rapidly and employers expected women to vacate skilled work for returning soldiers",
-            "Free 24-hour nurseries became universal",
-            "Every firm introduced equal pay in 1946",
-            "Women took half of Commons seats"
+            "Post-war governments expanded wartime nurseries nationally to keep mothers inside heavy engineering",
+            "Equal pay legislation passed in 1946 guaranteed female clerks the exact same wages as male bosses",
+            "Most factories offered shared job rotations so returning veterans and wartime women split each shift"
           ],
           "answer": "Nurseries closed rapidly and employers expected women to vacate skilled work for returning soldiers",
           "explanation": "Postwar policy assumed men were family breadwinners, restoring unequal wage bands."
@@ -17048,9 +17048,9 @@
           "question": "How did women’s average factory pay compare with men’s across Britain during the 1950s and 1960s?",
           "options": [
             "Around 53% of average male wages, reinforced by separate female job wage scales",
-            "100% equal by law",
-            "95% of male pay",
-            "Higher than male engineers"
+            "About 85% of male pay, narrowed further by wartime equal-rate union agreements",
+            "Roughly 92% of male wages, differing mainly through overtime weekend bonuses",
+            "Around 74% of male earnings, protected by the 1946 National Wage Equality Board"
           ],
           "answer": "Around 53% of average male wages, reinforced by separate female job wage scales",
           "explanation": "Employers openly advertised lower female pay columns prior to 1970."
@@ -17061,9 +17061,9 @@
           "question": "Which everyday financial barrier blocked single and married women from buying property before 1975?",
           "options": [
             "Banks regularly demanded a husband’s or father’s male signature for a mortgage or loan",
-            "Women could not own bank coins",
-            "Property ownership was outlawed since 1882",
-            "Only MPs could buy houses"
+            "Law barred married women from holding personal savings accounts without a solicitor’s bond",
+            "Building societies demanded double cash deposits from every female borrower until 1992",
+            "Employment contracts forbade single women from renting council flats in English cities"
           ],
           "answer": "Banks regularly demanded a husband’s or father’s male signature for a mortgage or loan",
           "explanation": "Financial independence remained tightly restricted until the 1975 Sex Discrimination Act."
@@ -17092,9 +17092,9 @@
           "question": "Why did 187 female sewing machinists at Ford Dagenham go on strike in June 1968?",
           "options": [
             "Ford regraded stitching as \"unskilled\" Grade B on 15% less pay",
-            "Ford shut the entire plant down",
-            "They opposed unions",
-            "They demanded shorter holidays"
+            "Ford threatened to move all stitching machines overseas to Detroit",
+            "Unions expelled female machinists from skilled engineering branches",
+            "Managers cut Saturday overtime pay for every Dagenham department"
           ],
           "answer": "Ford regraded stitching as \"unskilled\" Grade B on 15% less pay",
           "explanation": "Their precision leather and vinyl upholstery work deserved Grade C skilled status."
@@ -17105,9 +17105,9 @@
           "question": "Why did Ford Dagenham bosses panic so quickly during the June 1968 women’s strike?",
           "options": [
             "Without seat covers, car assembly halted across Dagenham and Halewood",
-            "Female MPs bombed the factory",
-            "The Cold War forced car rationing",
-            "Parliament closed Westminster"
+            "Parliament immediately fined Ford £500,000 for breaching equality laws",
+            "Dagenham’s male assembly workers staged a six-month sympathy strike",
+            "Car buyers cancelled orders worldwide over negative newspaper coverage"
           ],
           "answer": "Without seat covers, car assembly halted across Dagenham and Halewood",
           "explanation": "The machinists occupied a vital link inside Ford’s entire British assembly chain."
@@ -17131,9 +17131,9 @@
           "question": "When did Ford Dagenham women finally win official \"skilled Grade C\" classification?",
           "options": [
             "After a second resolute strike in 1984",
-            "Immediately in 1928",
-            "Before World War Two",
-            "Only in 2010"
+            "Immediately after the 1968 talks ended",
+            "When the 1970 Equal Pay Act passed",
+            "Under the 1975 Sex Discrimination Act"
           ],
           "answer": "After a second resolute strike in 1984",
           "explanation": "Winning Grade C took sixteen more years of determined workplace solidarity."
@@ -17144,9 +17144,9 @@
           "question": "What did the 1970 Equal Pay Act (enforced 1975) make illegal across Britain?",
           "options": [
             "Paying women less than men employed on the same or broadly similar work",
-            "All part-time jobs",
-            "Employing mothers",
-            "Trade unions at Ford"
+            "Requiring employers to close every gender pay gap across all firms by 1976",
+            "Guaranteeing free twenty-four-hour workplace nurseries for working mothers",
+            "Banning newspapers from publishing separate adverts for skilled factory jobs"
           ],
           "answer": "Paying women less than men employed on the same or broadly similar work",
           "explanation": "Bosses could no longer print separate lower wage rates for female staff."
@@ -17157,9 +17157,9 @@
           "question": "Why was the 1975 Sex Discrimination Act needed on top of the 1970 Equal Pay Act?",
           "options": [
             "Illegal to refuse jobs, promotions, mortgages, or university places",
-            "To lower voting age to 16",
-            "To repeal Magna Carta",
-            "To nationalise Ford Motor Company"
+            "To force employers to introduce equal pay across Ford plants early",
+            "To establish paid twelve-month maternity leave for every mother",
+            "To replace male-only trade union leaderships by legal quotas"
           ],
           "answer": "Illegal to refuse jobs, promotions, mortgages, or university places",
           "explanation": "Without 1975 protection, firms could still keep all high-paying jobs male."
@@ -17170,9 +17170,9 @@
           "question": "Which two late-1960s social laws alongside equal pay expanded women’s personal independence?",
           "options": [
             "The 1967 Abortion Act and 1969 Divorce Reform Act",
-            "The 1913 Cat and Mouse Act and Six Acts",
-            "The 1834 Poor Law and Corn Laws",
-            "The 1927 Trade Disputes Act"
+            "The 1975 Sex Discrimination Act and Equal Pay Act",
+            "The 1965 Race Relations Act and 1968 Housing Act",
+            "The 1971 Industrial Relations Act and Health Act"
           ],
           "answer": "The 1967 Abortion Act and 1969 Divorce Reform Act",
           "explanation": "Reforms to healthcare and ending trapped marriages gave women wider life choices."
@@ -17201,9 +17201,9 @@
           "question": "Which four demands did the 1970 Ruskin College Women’s Liberation Conference adopt?",
           "options": [
             "Equal pay, equal education/opportunities, free contraception and abortion, and free 24-hour nurseries",
-            "Separate pay, fewer schools, royal veto, and shorter pensions",
-            "Abolishing elections, higher grain taxes, and workhouses",
-            "Joining the Corn Laws"
+            "Equal jury rights, guaranteed ministerial quotas, state pensions at fifty, and part-time holidays",
+            "Mandatory co-education, free housing for mothers, shorter working weeks, and higher tax allowances",
+            "Equal inheritance law, paid university grants, workplace union seats, and lower mortgage rates"
           ],
           "answer": "Equal pay, equal education/opportunities, free contraception and abortion, and free 24-hour nurseries",
           "explanation": "Feminists insisted childcare and social roles mattered as much as formal statutes."
@@ -17214,9 +17214,9 @@
           "question": "What life-saving network did Erin Pizzey launch in Chiswick in 1971?",
           "options": [
             "Domestic violence refuge, Women’s Aid, and 1976 Act",
-            "London Dockers’ union",
-            "Oxford University women’s college",
-            "WSPU hunger strike medals"
+            "A nationwide network of workplace childcare nurseries",
+            "An equal-pay legal advice bureau for Ford machinists",
+            "A parliamentary lobby demanding female Commons seats"
           ],
           "answer": "Domestic violence refuge, Women’s Aid, and 1976 Act",
           "explanation": "Police could no longer dismiss domestic violence purely as a private matter."
@@ -17227,9 +17227,9 @@
           "question": "What happened at RAF Greenham Common on 12 December 1982?",
           "options": [
             "Thirty thousand women linked hands to \"Embrace the Base\"",
-            "Miners bought Dagenham",
-            "Margaret Thatcher signed the Equal Pay Act",
-            "Women voted for the first time"
+            "Parliament repealed the 1967 Abortion Act after marches",
+            "Ford Dagenham women marched against new grade demotions",
+            "Margaret Thatcher banned trade union picketing at gates"
           ],
           "answer": "Thirty thousand women linked hands to \"Embrace the Base\"",
           "explanation": "Greenham demonstrated women-led grassroots protest could sustain global media attention for years."
@@ -17253,9 +17253,9 @@
           "question": "Which constitutional barrier did Margaret Thatcher break in May 1979?",
           "options": [
             "Became Britain’s first female Prime Minister",
-            "First woman Speaker of the Commons",
-            "Passed the 1970 Equal Pay Act",
-            "Led Ford Dagenham strike"
+            "Appointed Britain’s first female Commons Speaker",
+            "Passed the landmark 1975 Sex Discrimination Act",
+            "Led the first majority-female cabinet at Westminster"
           ],
           "answer": "Became Britain’s first female Prime Minister",
           "explanation": "Though Thatcher appointed few women to her cabinet, reaching Downing Street reshaped public assumptions."
@@ -17279,9 +17279,9 @@
           "question": "How did employers sometimes sidestep the 1970 Equal Pay Act during the late 20th century?",
           "options": [
             "Re-labelled female care, retail, and cleaning jobs into lower grades",
-            "Hiring only 19-year-old miners",
-            "Cancelling all pensions",
-            "Abolishing money"
+            "Closing workplace nurseries so mothers quit skilled factory shifts",
+            "Transferring assembly lines overseas to evade 1975 tribunal fines",
+            "Replacing union agreements with unpaid overtime contracts for men"
           ],
           "answer": "Re-labelled female care, retail, and cleaning jobs into lower grades",
           "explanation": "Job segregation kept a persistent gender pay gap alive even without explicit male-female rates."
@@ -18213,9 +18213,9 @@
           "question": "What cuts sparked coal conflict in 1925–26 leading up to the General Strike?",
           "options": [
             "Mine owners proposed cutting pay by 13% and lengthening shifts amidst falling coal exports",
-            "Miners demanded closing all pits",
-            "Factory women demanded equal pay",
-            "Churchill passed the 1980 Employment Act"
+            "Miners rejected a nationalised coal board offering higher pay for shorter seven-hour shifts",
+            "Stanley Baldwin proposed closing every northern colliery immediately to import cheap oil",
+            "Rail unions demanded a 13% pay rise while refusing to transport Welsh coal across England"
           ],
           "answer": "Mine owners proposed cutting pay by 13% and lengthening shifts amidst falling coal exports",
           "explanation": "Miners’ secretary Arthur Cook answered with \"Not a penny off the pay, not a minute on the day.\""
@@ -18226,9 +18226,9 @@
           "question": "Why did Baldwin grant a nine-month subsidy on \"Red Friday\" in July 1925?",
           "options": [
             "Bought time, built OMS, and stockpiled fuel",
-            "To nationalise all pits immediately",
-            "To obey Arthur Scargill",
-            "To join the TUC"
+            "To buy time to pass nationalisation bills cleanly",
+            "To avoid offending Labour MPs before elections",
+            "To let mine owners cut shifts down to six hours"
           ],
           "answer": "Bought time, built OMS, and stockpiled fuel",
           "explanation": "By April 1926, Baldwin’s OMS had prepared volunteer drivers and fuel stocks thoroughly."
@@ -18239,9 +18239,9 @@
           "question": "What prompted Baldwin to break off talks with union leaders in spring 1926?",
           "options": [
             "1926 Samuel pay cuts and Daily Mail printer disputes",
-            "Doubling all rail wages",
-            "Ending the 1832 Reform Act",
-            "Secret strike ballots"
+            "Miners refused a seven-hour shift deal offered by bosses",
+            "Parliament outlawed the TUC General Council in March",
+            "Dockers walked out over unpaid winter coal bonuses"
           ],
           "answer": "1926 Samuel pay cuts and Daily Mail printer disputes",
           "explanation": "Miners rejected instant wage cuts and printers refused an anti-strike editorial."
@@ -18270,9 +18270,9 @@
           "question": "Roughly how many British workers walked out on 4 May 1926 supporting the miners?",
           "options": [
             "Over 1.7 million workers across rail, docks, buses, printing, and heavy industry",
-            "Fifty thousand Dorset labourers",
-            "Only Yorkshire coal miners",
-            "Twelve thousand Suffragettes"
+            "Around 350,000 coal miners acting strictly alone without any transport support",
+            "Nearly 5 million workers across every office, shop, school, and hospital sector",
+            "Roughly 800,000 railwaymen and dockers after printing workers stayed at work"
           ],
           "answer": "Over 1.7 million workers across rail, docks, buses, printing, and heavy industry",
           "explanation": "Enthusiasm among rank-and-file unionists ran high despite TUC nervousness."
@@ -18283,9 +18283,9 @@
           "question": "How did the Organisation for the Maintenance of Supplies (OMS) weaken the May 1926 strike?",
           "options": [
             "Middle-class volunteers and students drove food lorries, ran buses, and unloaded dock ships under guard",
-            "It arrested Margaret Thatcher",
-            "It paid strikers £5 a day",
-            "It burned down coal mines"
+            "Parliament passed an emergency law replacing striking railwaymen with regular infantry soldiers",
+            "Police seized TUC strike funds across London banks, leaving families without food vouchers early",
+            "Mine owners imported cheap German coal directly into northern pits to keep power stations running"
           ],
           "answer": "Middle-class volunteers and students drove food lorries, ran buses, and unloaded dock ships under guard",
           "explanation": "Essential food and electricity kept reaching cities, removing pressure on Baldwin."
@@ -18296,9 +18296,9 @@
           "question": "Why did frightened TUC chiefs call off the General Strike after only nine days on 12 May 1926?",
           "options": [
             "Exhausted strike funds and fear of violent clashes",
-            "Mine owners surrendered completely",
-            "World War Two began",
-            "King George V joined the picket line"
+            "Mine owners accepted the Samuel Report wage rates",
+            "Stanley Baldwin promised a fresh nine-month subsidy",
+            "King George V warned Parliament to dismiss Baldwin"
           ],
           "answer": "Exhausted strike funds and fear of violent clashes",
           "explanation": "Moderate TUC officials capitulated unconditionally without protecting miners.’"
@@ -18309,9 +18309,9 @@
           "question": "How did everyday relations between 1926 strikers and local communities mostly behave?",
           "options": [
             "Remarkably peaceful overall—even staging football matches between Plymouth strikers and police",
-            "Instant civil war everywhere",
-            "No buses stopped anywhere",
-            "Only London went on strike"
+            "Bitter street battles erupted nightly in every industrial city, forcing tanks onto high streets",
+            "Miners looted railway depots across northern towns after police refused to guard food lorries",
+            "Dockers severed telegraph lines nationwide, leaving emergency volunteers unable to move supplies"
           ],
           "answer": "Remarkably peaceful overall—even staging football matches between Plymouth strikers and police",
           "explanation": "TUC leaders deliberately banned violent disruption to reassure public opinion."
@@ -18335,9 +18335,9 @@
           "question": "What happened to Britain’s coal miners after the TUC surrendered on 12 May 1926?",
           "options": [
             "Starved alone for six months before lower pay",
-            "Won a 50% pay rise",
-            "Miners bought every coal pit",
-            "Struck until 1939"
+            "Returned smoothly on old pre-1925 wage terms",
+            "Won a seven-hour shift via Samuel arbitration",
+            "Joined a fresh TUC sympathy strike in autumn"
           ],
           "answer": "Starved alone for six months before lower pay",
           "explanation": "Bitterness over 1926’s TUC betrayal lasted for generations in coalfield towns."
@@ -18348,9 +18348,9 @@
           "question": "Which punitive law did Baldwin pass in 1927 following defeat of the General Strike?",
           "options": [
             "The 1927 Trade Disputes Act banning sympathy strikes and cutting Labour funding",
-            "The 1970 Equal Pay Act",
-            "The 1871 Trade Union Act",
-            "The 1965 Race Relations Act"
+            "The 1926 Coal Mines Act cutting minimum wages and ending regional safety inspections",
+            "The 1927 Emergency Powers Act placing TUC leaders under permanent police supervision",
+            "The 1928 Union Registration Act banning miners from joining the Labour Party outright"
           ],
           "answer": "The 1927 Trade Disputes Act banning sympathy strikes and cutting Labour funding",
           "explanation": "Requiring unionists to \"opt in\" hit Labour finances hard until Attlee repealed the Act in 1946."
@@ -18392,9 +18392,9 @@
           "question": "Why did the 1978–79 \"Winter of Discontent\" damage trade union popularity among voters?",
           "options": [
             "Rubbish piled up and hospital strikes hit voters",
-            "Unions refused to strike anywhere",
-            "Coals ran out in 1926",
-            "Britain won the World Cup"
+            "Coal stocks collapsed, forcing power cuts all year",
+            "TUC leaders refused to bargain with Labour ministers",
+            "Mass union marches closed Westminster for three weeks"
           ],
           "answer": "Rubbish piled up and hospital strikes hit voters",
           "explanation": "Images of uncollected Leicester Square rubbish alienated voters before May 1979."
@@ -18405,9 +18405,9 @@
           "question": "What peak number of members did British trade unions reach by 1979 before late 20th-century reform?",
           "options": [
             "Around thirteen million members across British workplaces",
-            "Two hundred thousand",
-            "Five hundred thousand",
-            "Fifty million"
+            "Just under five million workers across mining and railways",
+            "Slightly over twenty million covering every adult employee",
+            "Roughly eight million members, falling sharply since 1965"
           ],
           "answer": "Around thirteen million members across British workplaces",
           "explanation": "Unions had even toppled Edward Heath’s Conservative government in 1974 over miners’ strikes."
@@ -18431,9 +18431,9 @@
           "question": "What key restrictions did Thatcher’s 1980, 1982, and 1984 Employment Acts place on trade unions?",
           "options": [
             "Banned secondary \"flying\" picketing, ended closed shops, enabled court fines, and forced secret strike ballots",
-            "Banned all unions outright forever",
-            "Raised union dues by 500%",
-            "Made every strike compulsory"
+            "Outlawed all national trade unions, dissolved the TUC council, and froze every pension fund permanently",
+            "Required annual government approval before any union could collect dues or negotiate factory pay scales",
+            "Restricted legal strike action solely to coal miners while banning hospital and rail staff from walking out"
           ],
           "answer": "Banned secondary \"flying\" picketing, ended closed shops, enabled court fines, and forced secret strike ballots",
           "explanation": "Incremental legal steps weakened strike muscle long before miners walked out."
@@ -18444,9 +18444,9 @@
           "question": "Which critical mistake divided miners during Arthur Scargill’s 1984–85 Miners’ Strike?",
           "options": [
             "Calling the national strike without holding a UK-wide secret postal ballot of all miners",
-            "Holding ten secret ballots first",
-            "Refusing help from Yorkshire miners",
-            "Paying workers too much"
+            "Ordering Nottinghamshire pits back to work while Yorkshire miners stayed out on strike",
+            "Signing a separate pay deal with the government before regional delegates held a vote",
+            "Calling an early national ballot that showed only forty percent supported industrial action"
           ],
           "answer": "Calling the national strike without holding a UK-wide secret postal ballot of all miners",
           "explanation": "Nottinghamshire miners kept working, letting courts brand picket actions unlawful."
@@ -18457,9 +18457,9 @@
           "question": "What bitter clash symbolised fierce confrontation between miners and police during 1984?",
           "options": [
             "Picket violence at Orgreave",
-            "Battle of Lewes",
-            "Kennington Common",
-            "Peterloo Field"
+            "Bitter lockout at Grunwick",
+            "Clashes at Saltley coal depot",
+            "Stand-off at Tilbury Docks"
           ],
           "answer": "Picket violence at Orgreave",
           "explanation": "Mounted police charges and mass arrests scarred industrial relations for decades."
@@ -19441,9 +19441,9 @@
           "question": "What daily discrimination did Black and Asian newcomers face in 1950s housing?",
           "options": [
             "Landlords pinned signs reading \"No Blacks, No Dogs, No Irish\"",
-            "Free council flats for every arrival",
-            "Immediate Equalities Act protection",
-            "Compulsory bank mortgages"
+            "Immediate protection under the 1965 Race Relations Act boards",
+            "Priority access to new municipal flats in central London",
+            "Guaranteed bank mortgages reserved for Commonwealth workers"
           ],
           "answer": "Landlords pinned signs reading \"No Blacks, No Dogs, No Irish\"",
           "explanation": "No law banned racist housing refusals until the 1968 Race Relations Act."
@@ -19472,9 +19472,9 @@
           "question": "What racist hiring policy sparked the famous sixty-day Bristol Bus Boycott in 1963?",
           "options": [
             "Bristol Omnibus Company refused to employ Black or Asian drivers and conductors despite worker shortages",
-            "Bristol raised bus fares to 10 shillings",
-            "Unions demanded higher pensions",
-            "Cars were banned from Bristol"
+            "Bristol Omnibus bosses cut drivers’ pay solely for Caribbean staff while protecting white routes",
+            "Transport unions called a walkout opposing the company’s offer to train newly arrived Asian crews",
+            "City councillors restricted Caribbean passengers to upper-deck seats during morning rush hours"
           ],
           "answer": "Bristol Omnibus Company refused to employ Black or Asian drivers and conductors despite worker shortages",
           "explanation": "Dr Paul Stephenson, Roy Hackett, and Guy Bailey mobilised public boycotts across the city."
@@ -19485,9 +19485,9 @@
           "question": "Who led the 1963 Bristol Bus Boycott alongside West Indian Development Council founders Roy Hackett and Guy Bailey?",
           "options": [
             "Youth worker Dr Paul Stephenson",
-            "Earl Grey",
-            "Arthur Scargill",
-            "Lord Scarman"
+            "Labour minister Harold Wilson",
+            "MP Fenner Brockway of Slough",
+            "Activist Claudia Jones of London"
           ],
           "answer": "Youth worker Dr Paul Stephenson",
           "explanation": "Stephenson’s peaceful US-inspired boycott ended Bristol’s colour bar within two months."
@@ -19498,9 +19498,9 @@
           "question": "What did the 1965 Race Relations Act ban, and what major loophole stayed open?",
           "options": [
             "Outlawed public hotels and buses bias, leaving housing untouched",
-            "Banned all immigration immediately",
-            "Arrested all racist landlords",
-            "Set up the Scarman Inquiry"
+            "Banned indirect job bias, while leaving private clubs untouched",
+            "Outlawed racist speech in Parliament, while ignoring bus depots",
+            "Created the CRE board, while keeping the Sus Law active on streets"
           ],
           "answer": "Outlawed public hotels and buses bias, leaving housing untouched",
           "explanation": "Further pressure produced stronger Acts in 1968 and 1976 covering housing and jobs."
@@ -19511,9 +19511,9 @@
           "question": "Which 1976 statute strengthened anti-racism law by outlawing indirect discrimination and creating the CRE?",
           "options": [
             "The 1976 Race Relations Act (Commission for Racial Equality)",
-            "The 1832 Reform Act",
-            "The 1927 Trade Disputes Act",
-            "The 1970 Equal Pay Act"
+            "The 1968 Race Relations Act (extending bias bans to housing)",
+            "The 1965 Race Relations Act (setting up Conciliation Boards)",
+            "The 1984 Police Act (PACE stop-and-search safeguards)"
           ],
           "answer": "The 1976 Race Relations Act (Commission for Racial Equality)",
           "explanation": "Employers could no longer invent sneaky job tests designed to exclude minority applicants."
@@ -19524,9 +19524,9 @@
           "question": "What 1824 law was revived by 1970s police to stop and search young Black men disproportionately on city streets?",
           "options": [
             "The \"Sus Law\" (Section 4 of the 1824 Vagrancy Act for \"suspected persons\")",
-            "Magna Carta Clause 39",
-            "The 1975 Sex Discrimination Act",
-            "The 1875 Picketing Act"
+            "The \"Riot Act\" (Section 1 of the 1714 statute against \"unlawful assemblies\")",
+            "The \"Combination Act\" (Clause 3 of the 1799 law banning \"worker societies\")",
+            "The \"Sedition Act\" (Section 2 of the 1819 Six Acts banning \"mass rallies\")"
           ],
           "answer": "The \"Sus Law\" (Section 4 of the 1824 Vagrancy Act for \"suspected persons\")",
           "explanation": "Officers could arrest someone purely on suspicion of intending an offence without hard proof."
@@ -19537,9 +19537,9 @@
           "question": "Why did the 1971 Old Bailey trial of the \"Mangrove Nine\" mark a landmark judicial victory?",
           "options": [
             "All nine won acquittal and proved police \"racial hatred\"",
-            "Frank Crichlow paid £50,000 fines",
-            "Parliament abolished all courts",
-            "Notting Hill Carnival was banned"
+            "Frank Crichlow won heavy compensation but ten defendants served terms",
+            "The judge upheld police raid powers despite criticising search methods",
+            "Parliament immediately repealed the 1824 Vagrancy Act the next week"
           ],
           "answer": "All nine won acquittal and proved police \"racial hatred\"",
           "explanation": "Darcus Howe and Altheia Jones-LeCointe exposed twelve unprovoked raids in court."
@@ -19581,9 +19581,9 @@
           "question": "Which aggressive April 1981 Metropolitan Police operation directly triggered the Brixton Riots?",
           "options": [
             "Operation Swamp ’81, flooding Brixton with plain-clothes squads stopping over 900 youths in six days",
-            "Operation Red Friday",
-            "The 1984 Employment Act",
-            "Bristol Bus checks"
+            "Operation Red Watch, deploying mounted officers across Railton Road to close community youth clubs",
+            "Operation Iron Gate, imposing a strict midnight curfew on every teenager living in central Lambeth",
+            "Operation Clear Line, arresting shopkeepers along Brixton High Street for hosting unlicensed meetings"
           ],
           "answer": "Operation Swamp ’81, flooding Brixton with plain-clothes squads stopping over 900 youths in six days",
           "explanation": "Police failed to consult Brixton community leaders, convincing locals they were under military siege."
@@ -19594,9 +19594,9 @@
           "question": "Alongside Operation Swamp ’81, what severe economic reality fuelled frustration along Brixton’s Railton Road?",
           "options": [
             "Over 50% unemployment among young Black men alongside crumbling housing",
-            "Sudden wealth boom in Lambeth",
-            "1926 coal mine closures",
-            "Equal Pay laws"
+            "Rapid closures across southern coal mines leaving fathers without work",
+            "Sharp rent hikes imposed by newly privatised railway housing estates",
+            "Removal of Commonwealth voting rights following the 1971 Immigration Act"
           ],
           "answer": "Over 50% unemployment among young Black men alongside crumbling housing",
           "explanation": "Structural poverty made aggressive street harassment unbearable by April 1981."
@@ -19607,9 +19607,9 @@
           "question": "Which other English cities witnessed serious copycat urban riots during summer 1981?",
           "options": [
             "Toxteth (Liverpool), Handsworth (Birmingham), Moss Side (Manchester), and Chapeltown (Leeds)",
-            "Only Windsor Castle",
-            "Only Bristol in 1963",
-            "Only Runnymede"
+            "Cardiff (Butetown), Glasgow (Govan), Nottingham (St Ann’s), and Coventry (Hillfields)",
+            "Swindon (Wiltshire), Bath (Somerset), Salisbury (Wiltshire), and Truro (Cornwall)",
+            "Brighton (Sussex), Cambridge (Fenland), York (Minster Ward), and Norwich (Cathedral)"
           ],
           "answer": "Toxteth (Liverpool), Handsworth (Birmingham), Moss Side (Manchester), and Chapeltown (Leeds)",
           "explanation": "Countrywide unrest forced Prime Minister Margaret Thatcher to order an urgent inquiry."
@@ -19620,9 +19620,9 @@
           "question": "How many days did the main April 1981 Brixton Riots rage, leaving nearly 300 police injured and scores of buildings burned?",
           "options": [
             "Three fierce days (10–12 April 1981)",
-            "Six months in winter",
-            "One hour on Sunday",
-            "Nine days like 1926"
+            "Ten tense days (10–19 April 1981)",
+            "Two quiet weeks (10–24 April 1981)",
+            "Six stormy weeks (April–May 1981)"
           ],
           "answer": "Three fierce days (10–12 April 1981)",
           "explanation": "TV scenes of burning Railton Road shocked Britain globally."
@@ -19633,9 +19633,9 @@
           "question": "What core causes did Lord Scarman identify in his November 1981 Report on Brixton?",
           "options": [
             "Terrible youth unemployment, housing deprivation, and insensitive Swamp policing that destroyed community trust",
-            "Communist foreign spies alone",
-            "The 1832 Reform Act",
-            "Trade union ballots"
+            "Deliberate political conspiracy organised by outside radical leaders targeting Lambeth council offices",
+            "Sudden collapse of Brixton’s local manufacturing dockyards coupled with weak sentencing inside courts",
+            "Complete failure of the 1976 Race Relations Act to allow local councils to repair damaged street lighting"
           ],
           "answer": "Terrible youth unemployment, housing deprivation, and insensitive Swamp policing that destroyed community trust",
           "explanation": "Scarman dismissed racist \"criminal conspiracy\" excuses while listening to Brixton youth."
@@ -19646,9 +19646,9 @@
           "question": "Which 1984 law stemmed directly from the Scarman Report to regulate police stop-and-search powers?",
           "options": [
             "Police and Criminal Evidence Act (PACE, 1984)",
-            "The 1927 Trade Disputes Act",
-            "The 1970 Equal Pay Act",
-            "Magna Carta Clause 61"
+            "Race Relations Act (amended CRE, 1976)",
+            "Public Order Act (banning marches, 1986)",
+            "Criminal Justice Act (riot rules, 1988)"
           ],
           "answer": "Police and Criminal Evidence Act (PACE, 1984)",
           "explanation": "Officers had to record written reasons for stops under PACE, reducing arbitrary Sus-style raids."
@@ -19659,9 +19659,9 @@
           "question": "What serious limitation in Lord Scarman’s 1981 Report left racial discrimination in policing partly unresolved?",
           "options": [
             "Scarman denied the police force was \"institutionally racist\", blaming individual \"bad apples\"",
-            "He banned Black officers",
-            "He recommended bringing back Operation Swamp",
-            "He abolished community meetings"
+            "He blamed Parliament entirely and opposed written police records or independent lay visitors",
+            "He urged expanding stop-and-search quotas while closing community liaison boards across London",
+            "He argued racial bias never existed inside individual officers or wider policing procedures"
           ],
           "answer": "Scarman denied the police force was \"institutionally racist\", blaming individual \"bad apples\"",
           "explanation": "Official diagnosis of institutional racism waited eighteen more years for the 1999 Macpherson Report."
@@ -19677,9 +19677,9 @@
           "question": "Why did Lord Scarman's 1981 recommendations improve policing rules yet still leave deeper systemic change for the 1990s?",
           "options": [
             "PACE regulated street searches, yet denying institutional racism delayed comprehensive reform until Stephen Lawrence",
-            "Scarman praised Swamp searches and blocked community policing boards across Liverpool and Leeds",
-            "The 1984 Police Act abolished housing poverty immediately across Handsworth and Chapeltown",
-            "Macpherson rejected Scarman's community ideas and repealed the 1976 Race Relations Act"
+            "Scarman praised Swamp stops warmly while blocking community liaison panels across Liverpool, Leeds, and Birmingham",
+            "The 1984 Police Act eliminated youth unemployment quickly inside Handsworth, Moss Side, and Chapeltown housing areas",
+            "Macpherson rejected Scarman’s community policing proposals and repealed the 1976 Race Relations Act soon after"
           ],
           "answer": "PACE regulated street searches, yet denying institutional racism delayed comprehensive reform until Stephen Lawrence",
           "explanation": "While Scarman brought procedural rules like PACE, acknowledging institutional racism awaited the 1999 Macpherson Report."

@@ -966,9 +966,9 @@
           "q": "How large was the Crown debt inherited by Elizabeth upon her accession in November 1558?",
           "options": [
             "£300,000 Crown debt",
-            "£10,000 debt",
-            "£5 million debt",
-            "Zero debt"
+            "£50,000 Exchequer loan",
+            "£1.2 million war arrears",
+            "£750,000 Antwerp bond"
           ],
           "answer": "£300,000 Crown debt",
           "a": "£300,000 Crown debt",
@@ -1129,10 +1129,10 @@
           "question": "Which unpaid local county officials enforced royal statutes, collected taxes, and held quarter sessions in the shires?",
           "q": "Which unpaid local county officials enforced royal statutes, collected taxes, and held quarter sessions in the shires?",
           "options": [
-            "Lord High Admirals",
+            "Lord Lieutenants (Shire Deputies)",
             "Justices of the Peace (JPs)",
-            "Privy Councillors",
-            "Town Bailiffs only"
+            "Privy Councillors (Court Advisers)",
+            "High Sheriffs (County Officers)"
           ],
           "answer": "Justices of the Peace (JPs)",
           "a": "Justices of the Peace (JPs)",
@@ -2932,9 +2932,9 @@
           "question": "What service book was made mandatory for all church services under the 1559 Act of Uniformity?",
           "q": "What service book was made mandatory for all church services under the 1559 Act of Uniformity?",
           "options": [
-            "The Latin Missal",
-            "The King James Bible",
-            "The Geneva Bible",
+            "The Authorized Latin Missal",
+            "The First Prayer Book",
+            "The Geneva English Bible",
             "The Book of Common Prayer"
           ],
           "answer": "The Book of Common Prayer",
@@ -3031,9 +3031,9 @@
           "q": "What fine was imposed on recusants who refused to attend parish church on Sundays and holy days in 1559?",
           "options": [
             "One shilling (12 pence)",
-            "£20 per month",
-            "One pound (£1)",
-            "Five shillings"
+            "Twenty pounds (£20) monthly",
+            "Sixpence every holy day",
+            "Five shillings per quarter"
           ],
           "answer": "One shilling (12 pence)",
           "a": "One shilling (12 pence)",
@@ -4652,10 +4652,10 @@
         {
           "q": "Why did Puritan bishops threaten to resign during the Crucifix Controversy?",
           "options": [
-            "Elizabeth refused to ban Latin Bibles",
+            "Elizabeth forbade English translations of the Psalms",
             "Elizabeth kept a silver crucifix in her Royal Chapel",
-            "Parliament abolished bishops across England",
-            "Pope Pius V praised Puritan preaching"
+            "Parliament passed harsher penalties against sermons",
+            "Archbishop Parker restored Latin chants in cathedrals"
           ],
           "answer": "Elizabeth kept a silver crucifix in her Royal Chapel",
           "explanation": "Puritans rejected crucifixes as ungodly Catholic idols, forcing Elizabeth to remove her chapel crucifix when bishops threatened to quit.",
@@ -4666,10 +4666,10 @@
         {
           "q": "Why did Elizabeth quietly give way over the silver crucifix in her Royal Chapel?",
           "options": [
-            "She feared a French naval blockade of London",
+            "She feared violent London riots provoked by returning Marian exiles",
             "She lacked enough Protestant clergy to replace resigning bishops",
-            "Parliament threatened to withhold her crown revenues",
-            "The Duke of Alba demanded its removal"
+            "Archbishop Parker refused to crown her without removing royal altars",
+            "Spanish ambassador de Quadra advised her to placate Geneva preachers"
           ],
           "answer": "She lacked enough Protestant clergy to replace resigning bishops",
           "explanation": "Because most Queen Mary I’s bishops had resigned in 1559, Elizabeth had too few Protestant replacements to risk losing Puritan bishops.",
@@ -4713,10 +4713,10 @@
         {
           "q": "How did Archbishop Matthew Parker crush Puritan defiance over vestments in 1566?",
           "options": [
-            "He exiled all Puritans to Geneva",
+            "He asked the Privy Council to imprison nonconforming ministers in the Tower",
             "He dismissed 37 London clergymen who refused to wear the surplice",
-            "He abolished the Book of Common Prayer",
-            "He imprisoned Puritan bishops in the Tower"
+            "He persuaded Parliament to raise Sunday recusancy fines to twenty pounds",
+            "He replaced parish churches' English Bibles with Latin service books"
           ],
           "answer": "He dismissed 37 London clergymen who refused to wear the surplice",
           "explanation": "Parker summoned London clergy to conform; 37 who refused to wear the white linen surplice lost their livings, ending the revolt.",
@@ -4729,10 +4729,10 @@
           "question": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their posts and preaching licences?",
           "q": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their posts and preaching licences?",
           "options": [
-            "Around 500 parish clergymen resigned",
+            "Roughly 500 rural parish ministers lost their livings",
             "37 clergymen lost their posts and preaching licences",
-            "Zero London clergymen lost their livings",
-            "Only five cathedral canons were suspended"
+            "No London clergymen lost their livings or licences",
+            "Only twelve cathedral canons faced short suspensions"
           ],
           "answer": "37 clergymen lost their posts and preaching licences",
           "a": "37 clergymen lost their posts and preaching licences",
@@ -4848,7 +4848,7 @@
             "Dutch Sea Beggars",
             "French Huguenot Protestants",
             "German Lutheran princes",
-            "Scottish Covenanters"
+            "Flemish Calvinist exiles"
           ],
           "answer": "French Huguenot Protestants",
           "a": "French Huguenot Protestants",
@@ -4857,10 +4857,10 @@
         {
           "q": "Why did the Duke of Alba’s arrival in the Netherlands in 1567 alarm Elizabeth’s council?",
           "options": [
-            "Alba allied with French Huguenot Protestants",
+            "Alba signed a joint treaty with Scottish Protestants attacking Berwick",
             "Alba brought 10,000 Spanish troops right across the English Channel",
-            "Alba abolished all wool taxes in Antwerp",
-            "Alba offered Mary, Queen of Scots the Dutch crown"
+            "Alba seized English merchant vessels docked inside Portsmouth harbour",
+            "Alba promised Pope Pius V that Spanish veterans would land in Cornwall"
           ],
           "answer": "Alba brought 10,000 Spanish troops right across the English Channel",
           "explanation": "Having 10,000 veteran Catholic Spanish soldiers stationed just across the narrow sea created a clear invasion danger for Protestant England.",
@@ -4873,9 +4873,9 @@
           "question": "What ship cargo carrying 400,000 florins of Spanish silver and gold took refuge in English ports in November 1568?",
           "q": "What ship cargo carrying 400,000 florins of Spanish silver and gold took refuge in English ports in November 1568?",
           "options": [
-            "The Golden Hind",
-            "The Santa Maria",
-            "The Armada fleet",
+            "The Antwerp wool fleet",
+            "The Lisbon spice convoy",
+            "The Caribbean plate fleet",
             "The Genoese loan ships"
           ],
           "answer": "The Genoese loan ships",
@@ -7102,10 +7102,10 @@
           "question": "Which Catholic Scottish Queen returned to Edinburgh in 1561 following the sudden death of her husband King Francis II of France?",
           "q": "Which Catholic Scottish Queen returned to Edinburgh in 1561 following the sudden death of her husband King Francis II of France?",
           "options": [
-            "Mary of Guise",
+            "Mary of Guise, Queen Regent",
             "Mary Stuart, Queen of Scots",
-            "Elizabeth I",
-            "Lady Jane Grey"
+            "Margaret Tudor, Queen Dowager",
+            "Catherine de' Medici, Queen"
           ],
           "answer": "Mary Stuart, Queen of Scots",
           "a": "Mary Stuart, Queen of Scots",
@@ -7161,10 +7161,10 @@
         {
           "q": "Why was Mary, Queen of Scots’ marriage to Lord Darnley in 1565 alarming for Elizabeth?",
           "options": [
-            "Darnley was a French Catholic general",
+            "Darnley commanded a veteran French garrison defending Edinburgh Castle",
             "It produced a son, James, strengthening her Tudor succession claim",
-            "Darnley promised to invade Wales with Spain",
-            "It united Scotland and Spain against Calais"
+            "The match brought Mary vast Spanish silver revenues from the Low Countries",
+            "It fulfilled the Pope's demand to unite Catholic Scotland and Ireland"
           ],
           "answer": "It produced a son, James, strengthening her Tudor succession claim",
           "explanation": "Giving birth to a healthy son, James, made Catholic Mary look even more attractive as a rival claimant while Elizabeth had no child.",
@@ -7218,9 +7218,9 @@
           "q": "Why did Elizabeth refuse to hand Mary back to the Scottish Protestant rebels?",
           "options": [
             "Mary was a fellow anointed monarch and Elizabeth’s cousin",
-            "Scotland had no prisons for royal captives",
-            "Parliament voted to crown Mary in London",
-            "France paid Elizabeth to protect her"
+            "French envoys paid a ransom protecting Mary inside Carlisle",
+            "Northern nobles threatened rebellion if she left England alive",
+            "Privy Councillors wanted Mary married swiftly to Robert Dudley"
           ],
           "answer": "Mary was a fellow anointed monarch and Elizabeth’s cousin",
           "explanation": "Executing or returning an anointed queen risked setting a dangerous example against monarchy and angering Catholic Europe.",
@@ -7231,10 +7231,10 @@
         {
           "q": "Why did Elizabeth rule out helping Mary regain the Scottish throne by force?",
           "options": [
-            "England had no standing army",
+            "Philip II warned that Spanish troops in Flanders would occupy Dover",
             "It would destroy England’s friendly border with Protestant Scotland",
-            "Philip II threatened to invade Cornwall",
-            "Mary refused to return to Edinburgh"
+            "The Treaty of Edinburgh barred English soldiers from crossing the Tweed",
+            "Parliament refused to vote subsidies for any campaign north of York"
           ],
           "answer": "It would destroy England’s friendly border with Protestant Scotland",
           "explanation": "Restoring a Catholic ruler in Scotland risked reviving the Auld Alliance with France on England’s northern border.",
@@ -7295,9 +7295,9 @@
           "q": "What formal judicial inquiry was convened between October 1568 and January 1569 to examine Mary's complicity in Darnley's death?",
           "options": [
             "The York and Westminster Inquiries",
-            "The Trial of Fotheringhay",
-            "The Star Chamber Commission",
-            "The Ridolfi Trial"
+            "The Fotheringhay Trial Commission",
+            "The Privy Council Star Chamber Board",
+            "The Berwick Border Marches Tribunal"
           ],
           "answer": "The York and Westminster Inquiries",
           "a": "The York and Westminster Inquiries",
@@ -7321,9 +7321,9 @@
           "q": "Why did letting Mary leave England for France seem too dangerous for Elizabeth in 1568?",
           "options": [
             "France could use Mary to launch a Catholic invasion of England",
-            "Mary promised to ally with Dutch pirates",
-            "France was already allied with Sweden",
-            "English merchants traded wool in Paris"
+            "Regent Moray threatened to break the Treaty of Edinburgh and raid York",
+            "French Huguenots planned to crown Mary Queen of Protestant Flanders",
+            "Philip II vowed to embargo English wool ships if Mary reached Paris"
           ],
           "answer": "France could use Mary to launch a Catholic invasion of England",
           "explanation": "Mary had strong French family ties (the Guise family) and could rally French Catholic armies against England.",
@@ -7353,10 +7353,10 @@
         {
           "q": "Why was Mary kept under close guard in English castles from 1568–69 onward?",
           "options": [
-            "To train her as Elizabeth’s Protestant heir",
+            "To hold her as leverage until Regent Moray paid England's border debts",
             "She became a magnet for secret Catholic court plots against Elizabeth",
-            "To punish Scotland for raiding Calais",
-            "To force Philip II to sign a trade treaty"
+            "To await a papal commission deciding whether Darnley's murder was proven",
+            "To prevent her marrying the Duke of Alba and commanding Spanish troops"
           ],
           "answer": "She became a magnet for secret Catholic court plots against Elizabeth",
           "explanation": "Keeping Mary under guard was intended to contain her claim, though she still became the focus of the 1569 Norfolk plot.",
@@ -9084,10 +9084,10 @@
           "question": "Which two northern Catholic earls led the armed rebellion against Elizabeth in November 1569?",
           "q": "Which two northern Catholic earls led the armed rebellion against Elizabeth in November 1569?",
           "options": [
-            "Duke of Norfolk and Earl of Leicester",
+            "Duke of Norfolk and Earl of Arundel",
             "Earl of Northumberland and Earl of Westmorland",
-            "Earl of Essex and Earl of Southampton",
-            "Earl of Warwick and Earl of Pembroke"
+            "Earl of Shrewsbury and Earl of Derby",
+            "Earl of Pembroke and Earl of Bedford"
           ],
           "answer": "Earl of Northumberland and Earl of Westmorland",
           "a": "Earl of Northumberland and Earl of Westmorland",
@@ -9112,9 +9112,9 @@
           "question": "How many ordinary rebels were executed under martial law following the collapse of the 1569 Northern Rebellion?",
           "q": "How many ordinary rebels were executed under martial law following the collapse of the 1569 Northern Rebellion?",
           "options": [
-            "Ten rebels",
-            "10,000 rebels",
-            "Zero rebels",
+            "Roughly fifty ringleaders",
+            "About two thousand peasants",
+            "Over five thousand tenants",
             "450 ordinary rebels"
           ],
           "answer": "450 ordinary rebels",
@@ -9140,10 +9140,10 @@
           "question": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
           "q": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
           "options": [
-            "Inter Caetera",
+            "Exsurge Domine bull",
             "Regnans in Excelsis",
-            "Sublimis Deus",
-            "Unam Sanctam"
+            "Inter Caetera edict",
+            "Unam Sanctam decree"
           ],
           "answer": "Regnans in Excelsis",
           "a": "Regnans in Excelsis",
@@ -9221,9 +9221,9 @@
           "q": "Which Spanish ambassador was permanently expelled from England following the discovery of the Throckmorton Plot in 1584?",
           "options": [
             "Bernardino de Mendoza",
-            "Count of Feria",
-            "Bishop Quadra",
-            "Diego de Silva"
+            "Don Guerau de Spes",
+            "Alvaro de Quadra, Bishop",
+            "Gomez Suarez de Figueroa"
           ],
           "answer": "Bernardino de Mendoza",
           "a": "Bernardino de Mendoza",
@@ -9235,8 +9235,8 @@
           "q": "What patriotic pledge was drawn up by Cecil and Walsingham in 1584, swearing to execute anyone who attempted to assassinate Elizabeth?",
           "options": [
             "The Act of Uniformity",
-            "The Covenant of Grace",
-            "The Solemn League",
+            "The Treaty of Nonsuch",
+            "The Northern Oath of Loyalty",
             "The Bond of Association"
           ],
           "answer": "The Bond of Association",
@@ -11011,10 +11011,10 @@
           "question": "Why did Elizabeth fear Spanish military rule in the Netherlands?",
           "q": "Why did Elizabeth fear Spanish military rule in the Netherlands?",
           "options": [
-            "Spain planned to move its capital to Antwerp",
+            "Spain planned to annex Scotland directly through the Treaty of Joinville",
             "Philip II might station a permanent Catholic army opposite southern England",
-            "Scotland promised to hand Calais to Spain",
-            "English wool could only be sold in Rome"
+            "English parishes depended on Spanish grain shipments to prevent famine",
+            "Philip II threatened to close all Channel ports to Tudor royal couriers"
           ],
           "answer": "Philip II might station a permanent Catholic army opposite southern England",
           "a": "Philip II might station a permanent Catholic army opposite southern England",
@@ -11025,10 +11025,10 @@
           "question": "What name was given to the Dutch Protestant privateers Elizabeth expelled from English ports in 1572?",
           "q": "What name was given to the Dutch Protestant privateers Elizabeth expelled from English ports in 1572?",
           "options": [
-            "Corsairs",
-            "Cavaliers",
+            "Huguenot corsairs",
+            "Genoese mariners",
             "Sea Beggars",
-            "Armada"
+            "Flemish merchants"
           ],
           "answer": "Sea Beggars",
           "a": "Sea Beggars",
@@ -11040,9 +11040,9 @@
           "q": "Why did commercial rivalry between England and Spain sharpen in the New World?",
           "options": [
             "Spain barred foreign merchants from its American colonies without a royal licence",
-            "England closed London docks to Spanish ships",
-            "Spain banned all woollen cloth inside Europe",
-            "Drake refused to sail west of Ireland"
+            "England imposed heavy customs duties on Spanish wine and citrus entering London",
+            "Spain financed Scottish privateers attacking English cod fleets off Newfoundland",
+            "Dutch Sea Beggars bought English licences to confiscate silver mines in Peru"
           ],
           "answer": "Spain barred foreign merchants from its American colonies without a royal licence",
           "a": "Spain barred foreign merchants from its American colonies without a royal licence",
@@ -11072,9 +11072,9 @@
           "question": "What is meant by privateering in Elizabethan England?",
           "q": "What is meant by privateering in Elizabethan England?",
           "options": [
-            "Building private royal palaces in London",
-            "Smuggling wool through Scottish ports",
-            "Teaching navigation in grammar schools",
+            "Secretly ferrying seminary priests across the narrow Channel",
+            "Collecting unpaid Crown customs duties in provincial seaports",
+            "Selling exclusive monopolies over foreign cloth and salt imports",
             "State-licensed sea raiding against rival foreign shipping"
           ],
           "answer": "State-licensed sea raiding against rival foreign shipping",
@@ -11101,9 +11101,9 @@
           "q": "How did Elizabeth respond publicly and privately to Drake’s 1570s raids on Spanish silver?",
           "options": [
             "She apologised publicly to Madrid while taking secret Crown shares",
-            "She arrested Drake and returned all treasure",
-            "She declared immediate open war on Spain",
-            "She handed Plymouth over to Philip II"
+            "She rewarded him openly in Parliament while refusing any Crown profit",
+            "She imprisoned him at Plymouth until Spain lifted the Antwerp embargo",
+            "She returned the bullion to Genoa while funding Dutch Sea Beggars openly"
           ],
           "answer": "She apologised publicly to Madrid while taking secret Crown shares",
           "a": "She apologised publicly to Madrid while taking secret Crown shares",
@@ -11142,9 +11142,9 @@
           "question": "Why were Spanish ports and treasure ships along South America’s Pacific coast so easy for Drake to raid?",
           "q": "Why were Spanish ports and treasure ships along South America’s Pacific coast so easy for Drake to raid?",
           "options": [
-            "Spain had given up sailing to America",
-            "Philip II had disbanded his navy in 1575",
-            "French galleons escorted Drake’s ships",
+            "Philip II withdrew Pacific garrisons to reinforce Alba's army in Flanders",
+            "Local colonial governors mistook English galleons for friendly French traders",
+            "Severe winter storms destroyed Spain's coastal cannon forts during 1578",
             "No English warship had reached the Pacific, so they were left unguarded"
           ],
           "answer": "No English warship had reached the Pacific, so they were left unguarded",
@@ -11185,9 +11185,9 @@
           "q": "What did Philip II demand after Drake returned from the Pacific in 1580?",
           "options": [
             "That Elizabeth return the stolen silver and execute Drake as a pirate",
-            "That Elizabeth marry the Duke of Parma",
-            "That England close all grammar schools",
-            "That Drake become governor of Flanders"
+            "That England grant Spain control of Plymouth and Portsmouth harbours",
+            "That Elizabeth banish all Dutch Protestant refugees back to Flanders",
+            "That English merchants surrender half of their wool trade at Antwerp"
           ],
           "answer": "That Elizabeth return the stolen silver and execute Drake as a pirate",
           "a": "That Elizabeth return the stolen silver and execute Drake as a pirate",
@@ -11198,10 +11198,10 @@
           "question": "How did Elizabeth publicly answer Philip II’s demands aboard the Golden Hind in 1581?",
           "q": "How did Elizabeth publicly answer Philip II’s demands aboard the Golden Hind in 1581?",
           "options": [
-            "She sold the Golden Hind to Spain",
+            "She confiscated the ship's treasure to compensate Genoa's bankers",
             "She publicly knighted Francis Drake on his flagship’s deck",
-            "She banned all English sailors from the sea",
-            "She imprisoned Drake in the Tower"
+            "She stripped Drake of his command and barred him from Plymouth",
+            "She ordered the galleon burned at Deptford to appease Madrid"
           ],
           "answer": "She publicly knighted Francis Drake on his flagship’s deck",
           "a": "She publicly knighted Francis Drake on his flagship’s deck",
@@ -11259,9 +11259,9 @@
           "question": "What stark choice did Elizabeth face by mid-1585 as Spain advanced in the Netherlands?",
           "q": "What stark choice did Elizabeth face by mid-1585 as Spain advanced in the Netherlands?",
           "options": [
-            "Crown Mary Queen of Scots in Scotland",
-            "Sell Ireland to King Philip II",
-            "Abolish the Church of England",
+            "Recognise Philip II as rightful king of France or abandon Scotland's border",
+            "Hand Calais back to Spanish troops or halt all privateering against Cadiz",
+            "Sign the Treaty of Joinville with the Catholic League or disband the fleet",
             "Abandon Dutch Protestants or intervene directly and risk war with Spain"
           ],
           "answer": "Abandon Dutch Protestants or intervene directly and risk war with Spain",
@@ -12842,10 +12842,10 @@
           "question": "Whom did Elizabeth appoint to command English forces in the Netherlands in 1585?",
           "q": "Whom did Elizabeth appoint to command English forces in the Netherlands in 1585?",
           "options": [
-            "Sir Francis Drake",
+            "William Cecil, Lord Burghley",
             "Robert Dudley, Earl of Leicester",
-            "William Cecil",
-            "Sir Walter Raleigh"
+            "Charles Howard, Baron of Effingham",
+            "Sir Francis Walsingham, Secretary"
           ],
           "answer": "Robert Dudley, Earl of Leicester",
           "a": "Robert Dudley, Earl of Leicester",
@@ -12857,9 +12857,9 @@
           "q": "How did King Philip II immediately respond to England’s 1585 Treaty of Nonsuch?",
           "options": [
             "He treated it as war and seized English ships in Spanish ports",
-            "He invited Elizabeth to Madrid for peace talks",
-            "He withdrew all Spanish forces from Flanders",
-            "He gave Antwerp back to Dutch rebels"
+            "He recalled the Duke of Parma from Antwerp to defend Cadiz Bay",
+            "He opened secret peace talks with Francis Walsingham at Dover",
+            "He financed an immediate French invasion of the Kent coastline"
           ],
           "answer": "He treated it as war and seized English ships in Spanish ports",
           "a": "He treated it as war and seized English ships in Spanish ports",
@@ -12890,9 +12890,9 @@
           "q": "Why did Dudley accepting the title Governor-General anger Queen Elizabeth?",
           "options": [
             "It implied she was claiming rule over Spanish lands while still hoping for peace",
-            "It cost the English treasury £400,000",
-            "It handed Cadiz over to France",
-            "It abolished the Church of England"
+            "It broke Parliament's 1585 statute forbidding nobles from commanding overseas",
+            "It ceded English control of Flushing and Brill back to the Duke of Parma",
+            "It committed England to funding forty thousand Dutch mercenaries every winter"
           ],
           "answer": "It implied she was claiming rule over Spanish lands while still hoping for peace",
           "a": "It implied she was claiming rule over Spanish lands while still hoping for peace",
@@ -12903,9 +12903,9 @@
           "question": "How did Elizabeth’s aims in the Netherlands differ from Robert Dudley’s aims?",
           "q": "How did Elizabeth’s aims in the Netherlands differ from Robert Dudley’s aims?",
           "options": [
-            "Elizabeth wanted to annex Antwerp while Dudley wanted peace",
-            "Dudley wanted Catholic rule while Elizabeth wanted war",
-            "They both sought to invade Portugal",
+            "Elizabeth favoured invading Lisbon directly whereas Dudley sought peace talks with Parma",
+            "Dudley hoped to hand Flushing to France whereas Elizabeth demanded full union with England",
+            "Elizabeth backed Catholic nobles in Brabant whereas Dudley funded only Calvinist sea captains",
             "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence"
           ],
           "answer": "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence",
@@ -12917,9 +12917,9 @@
           "question": "How did Elizabeth’s reluctance over war aims affect Dudley’s soldiers in the Netherlands?",
           "q": "How did Elizabeth’s reluctance over war aims affect Dudley’s soldiers in the Netherlands?",
           "options": [
-            "She sent 40,000 extra soldiers to Paris",
-            "She ordered Drake to sink Dudley’s supply ships",
-            "She recalled Parliament every month",
+            "She ordered them to surrender Flushing and Brill whenever Spain offered a truce",
+            "She reassigned all English pikemen to guard Scotland's frontier against Mary's allies",
+            "She replaced Dudley's captains with Dutch burghers who refused to march on Zutphen",
             "She starved the expedition of money and supplies, leaving unpaid troops demoralised"
           ],
           "answer": "She starved the expedition of money and supplies, leaving unpaid troops demoralised",
@@ -12946,9 +12946,9 @@
           "q": "Besides underfunding, what weakened joint English and Dutch campaigns in 1586–87?",
           "options": [
             "Quarrels between English commanders and Dutch leaders",
-            "A deadly flood that sank London docks",
-            "England signing an alliance with Rome",
-            "Parliament abolishing English taxes"
+            "Outbreaks of plague that killed half of Dudley's horse",
+            "Mutinies among English garrisons refusing to cross Dover",
+            "Scottish border raids forcing troops home from Flanders"
           ],
           "answer": "Quarrels between English commanders and Dutch leaders",
           "a": "Quarrels between English commanders and Dutch leaders",
@@ -13015,9 +13015,9 @@
           "question": "What famous nickname described Drake’s three-day raid on Cadiz in 1587?",
           "q": "What famous nickname described Drake’s three-day raid on Cadiz in 1587?",
           "options": [
-            "Breaking the Crescent",
-            "The Protestant Wind",
-            "The Golden Hind Raid",
+            "Breaking the Spanish Crescent",
+            "Raising the Protestant Standard",
+            "Capturing the Lisbon Treasure",
             "Singeing the King of Spain’s beard"
           ],
           "answer": "Singeing the King of Spain’s beard",
@@ -13048,10 +13048,10 @@
           "question": "What did Drake do after leaving Cadiz harbour in 1587?",
           "q": "What did Drake do after leaving Cadiz harbour in 1587?",
           "options": [
-            "He sailed directly back to Antwerp",
-            "He invaded Paris with 7,400 men",
+            "He sailed north to blockade Parma's invasion barges outside Dunkirk",
+            "He escorted Dutch merchant convoys safely from Antwerp back to London",
             "He raided Spanish coastal ports and captured returning treasure ships",
-            "He anchored off Scotland for winter"
+            "He seized Spanish forts along the coast of Brittany to trap the galleons"
           ],
           "answer": "He raided Spanish coastal ports and captured returning treasure ships",
           "a": "He raided Spanish coastal ports and captured returning treasure ships",
@@ -13095,10 +13095,10 @@
           "question": "Why was the twelve-month delay won at Cadiz so important for England?",
           "q": "Why was the twelve-month delay won at Cadiz so important for England?",
           "options": [
-            "It convinced France to invade Madrid",
-            "It allowed Dudley to conquer all of Flanders",
+            "It let Dudley recapture Antwerp and drive Parma's veterans out of Flanders",
+            "It persuaded Philip II to dismiss the Duke of Medina Sidonia from Lisbon's fleet",
             "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
-            "It ended religious divisions in Scotland"
+            "It enabled English merchants to reopen the wool staple inside Spanish-held Bruges"
           ],
           "answer": "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
           "a": "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
@@ -15386,9 +15386,9 @@
           "q": "What fatal flaw undermined Philip II’s plan to link Medina Sidonia’s fleet with Parma’s army?",
           "options": [
             "Parma controlled no deep-water port in the Netherlands for heavy galleons to dock",
-            "Parma had no soldiers in Flanders",
-            "England had already conquered Antwerp",
-            "Spanish ships could not enter the English Channel"
+            "Parma refused to march south from Brussels until France promised safe passage",
+            "Medina Sidonia's captains lacked charts showing the route around Plymouth Sound",
+            "England controlled both sides of the Strait of Dover after seizing Calais harbour"
           ],
           "answer": "Parma controlled no deep-water port in the Netherlands for heavy galleons to dock",
           "explanation": "Without a deep-water port in Flanders, Parma’s barges could not safely meet Spain’s large Armada ships.",
@@ -15429,10 +15429,10 @@
           "question": "What modern warship design pioneered by John Hawkins gave the English navy superior manoeuvrability against the Armada?",
           "q": "What modern warship design pioneered by John Hawkins gave the English navy superior manoeuvrability against the Armada?",
           "options": [
-            "Heavy galleasses",
-            "Oared galleys",
+            "High-castle carracks",
+            "Triple-banked galleys",
             "Race-built warships",
-            "Caravels"
+            "Broad-beamed hulks"
           ],
           "answer": "Race-built warships",
           "a": "Race-built warships",
@@ -15456,9 +15456,9 @@
           "q": "Why could English captains out-turn and out-shoot Spanish galleons at Gravelines?",
           "options": [
             "England used sleek race-built warships firing rapid broadsides",
-            "Spain sailed without any cannons",
-            "France sent 100 galleys to aid Howard",
-            "English sailors used steam engines"
+            "Spanish galleons carried no iron shot capable of piercing English oak",
+            "Dutch flat-bottomed flyboats towed English flagship hulls into wind",
+            "English gunners fired heavy iron chains from long medieval siege mortars"
           ],
           "answer": "England used sleek race-built warships firing rapid broadsides",
           "explanation": "John Hawkins’s faster, lower race-built warships turned quickly and reloaded broadsides far faster than Spanish crews.",
@@ -15469,10 +15469,10 @@
         {
           "q": "How many Spanish warships were sunk or wrecked during eight hours of fighting at Gravelines?",
           "options": [
-            "None",
+            "Seventeen large galleons",
             "Five Spanish warships",
-            "Fifty Spanish warships",
-            "All 130 ships"
+            "Nearly forty escort ships",
+            "Only one supply hulk"
           ],
           "answer": "Five Spanish warships",
           "explanation": "Eight hours of close English gunfire sank or wrecked five Spanish warships and drove the Armada north away from Parma.",
@@ -15485,10 +15485,10 @@
           "question": "Where was Medina Sidonia instructed to rendezvous with the Duke of Parma's invasion army of 27,000 troops?",
           "q": "Where was Medina Sidonia instructed to rendezvous with the Duke of Parma's invasion army of 27,000 troops?",
           "options": [
-            "Inside the sheltered harbour of Plymouth Sound",
-            "Along the southern anchorages of the Isle of Wight",
+            "Along the Sussex shoreline (Rye/Pevensey)",
+            "Inside the Thames estuary (Tilbury/Gravesend)",
             "Off the coast of Flanders (Calais/Dunkirk)",
-            "Inside Dublin Bay to link up with Irish rebels"
+            "Off the southern Irish coast (Kinsale/Waterford)"
           ],
           "answer": "Off the coast of Flanders (Calais/Dunkirk)",
           "a": "Off the coast of Flanders (Calais/Dunkirk)",
@@ -17238,9 +17238,9 @@
           "question": "Who founded dozens of new town grammar schools in the 1560s and 1570s to replace dissolved monastic schools?",
           "q": "Who founded dozens of new town grammar schools in the 1560s and 1570s to replace dissolved monastic schools?",
           "options": [
-            "Jesuit missionaries from Flanders",
-            "Spanish ambassadors in London",
-            "Medieval Benedictine monasteries",
+            "Local parish churchwardens using weekly poor rates",
+            "County sheriffs funded by Crown recusancy revenues",
+            "University scholars sent out by Oxford and Cambridge",
             "Wealthy Protestant benefactors and merchant guilds"
           ],
           "answer": "Wealthy Protestant benefactors and merchant guilds",
@@ -17384,10 +17384,10 @@
           "question": "What was the name of the first purpose-built permanent public theatre in London, opened by James Burbage in Shoreditch in 1576?",
           "q": "What was the name of the first purpose-built permanent public theatre in London, opened by James Burbage in Shoreditch in 1576?",
           "options": [
-            "The Globe",
+            "The Red Lion",
             "The Theatre",
-            "The Rose",
-            "The Swan"
+            "The Curtain",
+            "The Bell Savage"
           ],
           "answer": "The Theatre",
           "a": "The Theatre",
@@ -19038,9 +19038,9 @@
           "question": "What term describes the sharp economic phenomenon where food prices doubled and tripled while real wages plunged during Elizabeth's reign?",
           "q": "What term describes the sharp economic phenomenon where food prices doubled and tripled while real wages plunged during Elizabeth's reign?",
           "options": [
-            "Deflation",
-            "Stagflation",
-            "The Gold Standard",
+            "Deflation (Falling Prices)",
+            "Debasement (Coin Alloying)",
+            "Enclosure (Fenced Commons)",
             "Inflation (Price Rise)"
           ],
           "answer": "Inflation (Price Rise)",
@@ -19149,9 +19149,9 @@
           "q": "Why did Tudor authorities fear bands of wandering vagabonds across the countryside?",
           "options": [
             "England had no police force and officials feared crime, plague, and rebellion",
-            "Vagabonds demanded Parliament abolish the monarchy",
-            "Vagrants refused to pay ship taxes",
-            "Vagrants controlled Antwerp wool markets"
+            "Justices feared homeless labourers would ally with French troops near Kent",
+            "Parish clergy believed vagrants caused poor harvests by evading Sunday tithes",
+            "Guild masters complained that travelling paupers raised wages in town markets"
           ],
           "answer": "England had no police force and officials feared crime, plague, and rebellion",
           "explanation": "Without a local police force, magistrates feared wandering bands of poor people threatened law, order, and public health.",
@@ -19165,9 +19165,9 @@
           "q": "What landmark compulsory tax on property owners was introduced by the 1572 Vagabonds Act to fund relief for the impotent poor?",
           "options": [
             "A national parish church tithe",
-            "Royal coastal ship money",
+            "A royal wool export subsidy",
             "A compulsory poor rate",
-            "An annual chimney hearth tax"
+            "A county muster defence levy"
           ],
           "answer": "A compulsory poor rate",
           "a": "A compulsory poor rate",
@@ -19260,9 +19260,9 @@
           "q": "What institution was established under the 1576 Act for the Relief of the Poor to punish sturdy beggars and force them to labour?",
           "options": [
             "The House of Correction (Bridewell)",
-            "The Victorian Union Parish Workhouse",
-            "The County Gaol and Debtors' Chancery",
-            "The Royal Almshouse and Orphan Asylum"
+            "The Parish Alms Cottage (Poorhouse)",
+            "The City Debtors' Prison (Compter)",
+            "The Diocesan Charity Hospital (Spital)"
           ],
           "answer": "The House of Correction (Bridewell)",
           "a": "The House of Correction (Bridewell)",
@@ -19273,9 +19273,9 @@
           "question": "What raw materials were parishes ordered to provide under the 1576 Poor Act so that the able-bodied unemployed could work?",
           "q": "What raw materials were parishes ordered to provide under the 1576 Poor Act so that the able-bodied unemployed could work?",
           "options": [
-            "Silk and satin",
-            "Timber for shipbuilding",
-            "Gold and silver treasure",
+            "Fine Flemish silk, lace, and dye",
+            "Seasoned oak, pitch, and sailcloth",
+            "Tanned calfskin, tallow, and lead",
             "Raw wool, hemp, flax, and iron"
           ],
           "answer": "Raw wool, hemp, flax, and iron",
@@ -19290,7 +19290,7 @@
             "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
             "It abolished all compulsory local poor rates and ordered parish almshouses across England to close",
             "It legalised unlicensed begging across London and northern market towns during poor harvest seasons",
-            "It replaced unpaid county Justices of the Peace with a salaried royal police force paid by the Crown"
+            "It replaced unpaid county Justices of the Peace with salaried Crown officers hired to patrol roads"
           ],
           "answer": "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
           "a": "It recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells",
@@ -20991,10 +20991,10 @@
           "question": "Which more stable navigational instrument, alongside John Davis's back-staff, helped mariners measure latitude at sea?",
           "q": "Which more stable navigational instrument, alongside John Davis's back-staff, helped mariners measure latitude at sea?",
           "options": [
-            "Barometric pendulums",
+            "Lead-line soundings",
             "Marine quadrants",
-            "Steam chronometers",
-            "Optical periscopes"
+            "Hourly sandglasses",
+            "Tide almanac tables"
           ],
           "answer": "Marine quadrants",
           "a": "Marine quadrants",
@@ -21031,10 +21031,10 @@
         {
           "q": "Which North American Pacific territory did Francis Drake claim for Elizabeth during his voyage?",
           "options": [
-            "Roanoke Island",
+            "Newfoundland",
             "Nova Albion",
-            "Jamestown",
-            "Florida"
+            "St Augustine",
+            "Roanoke Island"
           ],
           "answer": "Nova Albion",
           "explanation": "In June 1579 Drake landed on California’s coast, naming it Nova Albion and claiming it for Queen Elizabeth.",
@@ -21079,9 +21079,9 @@
           "q": "How did English merchants share the high cost and risk of funding distant ocean voyages?",
           "options": [
             "By pooling capital inside joint-stock companies",
-            "By borrowing directly from Philip II",
-            "By taxing parish church attendance",
-            "By selling English castles"
+            "By securing low-interest loans from Antwerp Guilds",
+            "By levying compulsory port tolls on Dutch fishing boats",
+            "By pledging parish tithes to the Lord High Admiral"
           ],
           "answer": "By pooling capital inside joint-stock companies",
           "explanation": "Investors used joint-stock companies to split costs and share voyage profits.",
@@ -21093,9 +21093,9 @@
           "q": "Why did the disruption of the Antwerp cloth market push English merchants to explore further afield?",
           "options": [
             "They needed new overseas markets for woollen cloth and direct spice routes",
-            "Antwerp banned all English ships from Europe forever",
-            "Wool stopped growing in England",
-            "Elizabeth outlawed foreign trade"
+            "Parliament banned all English wool exports across the North Sea in 1563",
+            "French pirates seized every merchant ship leaving Southampton for Flanders",
+            "Dutch weavers undercut English broadcloth by importing silk from Moscow"
           ],
           "answer": "They needed new overseas markets for woollen cloth and direct spice routes",
           "explanation": "Spanish embargoes at Antwerp forced English merchants to look beyond traditional European wool ports.",
@@ -21154,10 +21154,10 @@
           "question": "Through which notoriously stormy waterway at the southern tip of South America did Drake navigate into the Pacific Ocean in 1578?",
           "q": "Through which notoriously stormy waterway at the southern tip of South America did Drake navigate into the Pacific Ocean in 1578?",
           "options": [
-            "Cape Horn",
-            "Beagle Channel",
+            "Windward Passage",
+            "Northwest Passage",
             "Strait of Magellan",
-            "Panama Isthmus"
+            "Isthmus of Panama"
           ],
           "answer": "Strait of Magellan",
           "a": "Strait of Magellan",
@@ -21229,10 +21229,10 @@
           "question": "What astronomical return did Drake's global circumnavigation deliver to his royal and aristocratic investors in 1580?",
           "q": "What astronomical return did Drake's global circumnavigation deliver to his royal and aristocratic investors in 1580?",
           "options": [
-            "10% return",
+            "A 400% net return",
             "4,700% return",
-            "50% loss",
-            "Zero return"
+            "A 50% total loss",
+            "A 120% dividend"
           ],
           "answer": "4,700% return",
           "a": "4,700% return",
@@ -21241,10 +21241,10 @@
         {
           "q": "How did Drake’s 1577–80 voyage affect England’s relations with Spain?",
           "options": [
-            "It ended all rivalry permanently",
+            "It persuaded Philip II to open Caribbean ports to licensed English ships",
             "It sharpened Spanish anger and helped push England and Spain toward war",
-            "It persuaded Philip II to give Peru to Elizabeth",
-            "It led to the Treaty of Joinville with England"
+            "It convinced Spanish admirals to abandon the Antwerp cloth embargo",
+            "It sparked immediate invasion fleets sailing from Cadiz in early 1581"
           ],
           "answer": "It sharpened Spanish anger and helped push England and Spain toward war",
           "explanation": "Raiding Spanish silver and knighting Drake in 1581 deeply angered Philip II and worsened Anglo-Spanish relations.",
@@ -23470,9 +23470,9 @@
           "q": "What strategic advantage against Spain did Raleigh hope a Virginia colony would provide?",
           "options": [
             "A base from which English privateers could raid Spanish treasure fleets",
-            "A land bridge to Moscow",
-            "A supply of silver mines inside London",
-            "A truce with Pope Pius V"
+            "A fortified harbour guarding England's route to Baltic timber and hemp",
+            "A permanent land garrison protecting English wool fleets in Antwerp",
+            "A Protestant trading depot breaking Portugal's monopoly over India"
           ],
           "answer": "A base from which English privateers could raid Spanish treasure fleets",
           "explanation": "Raleigh hoped a North American base would let English ships attack Spanish treasure fleets returning from the Caribbean.",
@@ -23499,10 +23499,10 @@
           "question": "Who commanded the naval fleet of seven ships carrying the first 108 English colonists to Roanoke Island in April 1585?",
           "q": "Who commanded the naval fleet of seven ships carrying the first 108 English colonists to Roanoke Island in April 1585?",
           "options": [
-            "Ralph Lane",
+            "Governor Ralph Lane",
             "Sir Richard Grenville",
-            "John White",
-            "Walter Raleigh"
+            "Sir Francis Drake",
+            "Captain John White"
           ],
           "answer": "Sir Richard Grenville",
           "a": "Sir Richard Grenville",
@@ -23582,9 +23582,9 @@
           "q": "What happened after flagship The Tiger hit a sandbar in 1585 and seawater ruined its seed corn?",
           "options": [
             "Lane’s men depended on local Indigenous peoples for maize",
-            "Grenville planted wheat before winter",
-            "Spanish ships supplied Roanoke with grain",
-            "Elizabeth sent 7,400 soldiers to Virginia"
+            "Grenville turned back immediately with every single colonist",
+            "Spanish patrols seized the wreck and burned Roanoke's storehouse",
+            "Settlers survived exclusively on salted Atlantic fish and acorns"
           ],
           "answer": "Lane’s men depended on local Indigenous peoples for maize",
           "explanation": "With their seed corn ruined and too few farmers, Lane’s men depended heavily on local Indigenous peoples for maize.",
@@ -23597,10 +23597,10 @@
           "question": "Which Secotan tribal chief turned against the English settlers after they burned a native village over a stolen silver cup?",
           "q": "Which Secotan tribal chief turned against the English settlers after they burned a native village over a stolen silver cup?",
           "options": [
-            "Manteo",
-            "Wanchese",
+            "Chief Manteo",
+            "Chief Wanchese",
             "Chief Wingina",
-            "Powhatan"
+            "Sachem Granganimeo"
           ],
           "answer": "Chief Wingina",
           "a": "Chief Wingina",

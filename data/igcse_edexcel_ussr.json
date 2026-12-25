@@ -988,10 +988,10 @@
           "stage": 1,
           "question": "Why did Politburo rivals refuse to publish Lenin’s Testament?",
           "options": [
-            "It praised the former Tsar",
+            "It ordered an immediate end to NEP",
             "It criticised other rivals too",
-            "It was lost inside archives",
-            "It ordered ending the NEP"
+            "It backed returning land to nobles",
+            "It was destroyed inside Kremlin archives"
           ],
           "correct": 1,
           "answer": "It criticised other rivals too",
@@ -1016,9 +1016,9 @@
           "stage": 2,
           "question": "What party office gave Stalin control over hiring and promotions?",
           "options": [
-            "State Prosecutor",
-            "War Commissar",
-            "Foreign Minister",
+            "People’s Commissar for War",
+            "Chairman of Sovnarkom",
+            "Head of Foreign Affairs",
             "General Secretary"
           ],
           "correct": 3,
@@ -1058,10 +1058,10 @@
           "stage": 3,
           "question": "What was Stalin’s reassuring alternative slogan?",
           "options": [
-            "Market Freedom",
-            "Back to Tsarism",
+            "Immediate World Revolution",
+            "Permanent Class Warfare",
             "Socialism in One Country",
-            "World War Now"
+            "State Capitalism Recovery"
           ],
           "correct": 2,
           "answer": "Socialism in One Country",
@@ -1133,9 +1133,9 @@
             "Leningrad Affair",
             "Tambov harvest strike"
           ],
-          "correct": 2,
+          "correct": 0,
           "answer": "Kronstadt unrest",
-          "explanation": "He accused Bukharin of sabotaging fast industrialisation."
+          "explanation": "The March 1921 Kronstadt sailors’ rebellion alarmed Lenin and prompted the Tenth Party Congress to pass the Ban on Factions."
         },
         {
           "id": "igcse_edexcel_ussr_l1_mcq_13",
@@ -1149,7 +1149,7 @@
           ],
           "correct": 1,
           "answer": "Trotsky missed the funeral",
-          "explanation": "He continued writing against Stalin from exile abroad."
+          "explanation": "Stalin acted as chief mourner at Lenin’s January 1924 funeral while Trotsky stayed away in the Caucasus, making Stalin appear Lenin’s natural heir."
         },
         {
           "id": "igcse_edexcel_ussr_l1_mcq_14",
@@ -1157,22 +1157,22 @@
           "question": "In what month did rivals vote to keep Lenin’s Testament hidden?",
           "options": [
             "May 1924",
-            "1924",
-            "1934",
-            "1925"
+            "July 1924",
+            "March 1923",
+            "October 1925"
           ],
           "correct": 0,
           "answer": "May 1924",
-          "explanation": "Trotsky continued writing against Stalin from exile abroad."
+          "explanation": "In May 1924, Central Committee leaders voted to suppress Lenin’s Testament because it criticised Zinoviev, Kamenev, Trotsky, and Bukharin as well as Stalin."
         },
         {
           "id": "igcse_edexcel_ussr_l1_mcq_15",
           "stage": 1,
           "question": "Inside which seven-member body did the leadership struggle take place?",
           "options": [
-            "The Mir",
-            "The State Duma",
-            "The Assembly",
+            "The Central Executive Committee",
+            "The Supreme Economic Council",
+            "The All-Russian Peasant Union",
             "Seven-member Politburo"
           ],
           "correct": 3,
@@ -1198,14 +1198,14 @@
           "stage": 5,
           "question": "What did any rival challenging Stalin’s majority look like under the Ban on Factions?",
           "options": [
-            "July 1927",
+            "A disciplined party critic",
             "A treacherous splitter",
-            "January 1924",
-            "March 1921"
+            "An authorised opposition bloc",
+            "A loyal regional delegate"
           ],
           "correct": 1,
           "answer": "A treacherous splitter",
-          "explanation": "His rivals were defeated, expelled, or exiled abroad."
+          "explanation": "Under Lenin’s 1921 Ban on Factions, anyone opposing Stalin’s packed party majority could be branded a disloyal splitter and expelled."
         },
         {
           "id": "igcse_edexcel_ussr_l1_mcq_18",
@@ -1213,22 +1213,22 @@
           "question": "Which two leaders chaired Leningrad and Moscow yet had hesitated in October 1917?",
           "options": [
             "Grigory Zinoviev and Lev Kamenev",
-            "Izvestia",
-            "The Times",
-            "Le Miroir"
+            "Nikolai Bukharin and Alexei Rykov",
+            "Leon Trotsky and Felix Dzerzhinsky",
+            "Mikhail Tomsky and Sergei Kirov"
           ],
           "correct": 0,
           "answer": "Grigory Zinoviev and Lev Kamenev",
-          "explanation": "Losing Pravda silenced the Right’s main public voice."
+          "explanation": "Zinoviev (Leningrad party boss) and Kamenev (Moscow party boss) had opposed seizing power in October 1917, a weakness Stalin later exploited."
         },
         {
           "id": "igcse_edexcel_ussr_l1_mcq_19",
           "stage": 4,
           "question": "Why did exhausted Russians reject Trotsky’s Permanent Revolution?",
           "options": [
-            "Support for the old Tsar",
-            "Ban on modern farm tractors",
-            "Closure of village schools",
+            "Feared rising grain taxes on villages",
+            "Opposed expanding heavy coal mining",
+            "Wanted to dissolve the Red Army",
             "Dreaded endless foreign conflict"
           ],
           "correct": 3,
@@ -1241,13 +1241,13 @@
           "question": "What slogan did Stalin unveil in late 1924 to flatter patriotic pride?",
           "options": [
             "Socialism in One Country",
-            "Trotsky winning a congress",
-            "Orders from British bankers",
-            "Record surplus grain stocks"
+            "Revolution Across All Europe",
+            "Enrich Yourselves Slowly",
+            "All Power to the Factory Soviets"
           ],
           "correct": 0,
           "answer": "Socialism in One Country",
-          "explanation": "Turning on the NEP isolated Bukharin and Right rivals."
+          "explanation": "Unveiled in late 1924, ‘Socialism in One Country’ appealed to war-weary Russians by promising to build a strong socialist USSR without waiting for world revolution."
         }
       ],
       "exam_practice": {
@@ -2380,9 +2380,9 @@
           "question": "What did Lenin advise Party leaders to do regarding Joseph Stalin in his secret Political Testament?",
           "options": [
             "Remove Stalin from the post of General Secretary because he was too rude",
-            "Send Stalin to command the Baltic Fleet",
-            "Put Stalin in charge of private farming",
-            "Crown Stalin as lifelong dictator immediately"
+            "Appoint Stalin as Chairman of Sovnarkom while keeping Trotsky as deputy",
+            "Transfer Stalin to command the Petrograd garrison away from central politics",
+            "Promote Stalin to oversee agriculture and end the New Economic Policy"
           ],
           "correct": 0,
           "answer": "Remove Stalin from the post of General Secretary because he was too rude",
@@ -2421,9 +2421,9 @@
           "stage": 2,
           "question": "What Party post gave Stalin secret control over regional appointments and Congress delegates?",
           "options": [
-            "Commissar for War",
-            "Chief Editor of Pravda",
-            "Chairman of the Kronstadt Soviet",
+            "People’s Commissar for Military and Naval Affairs",
+            "Chairman of the Supreme Economic Council",
+            "Chief Editor of the newspaper Pravda",
             "General Secretary of the Communist Party"
           ],
           "correct": 3,
@@ -2436,9 +2436,9 @@
           "question": "Which political weakness seriously hurt Leon Trotsky inside the Communist Party?",
           "options": [
             "Looked arrogant and joined Bolsheviks only in 1917",
-            "He had fought alongside Admiral Kolchak",
-            "He knew nothing about military organisation",
-            "He refused ever to speak in public"
+            "Supported returning peasant grain to private export",
+            "Refused to defend Moscow during the Civil War",
+            "Lacked skill as a writer or public speaker"
           ],
           "correct": 0,
           "answer": "Looked arrogant and joined Bolsheviks only in 1917",
@@ -2449,10 +2449,10 @@
           "stage": 2,
           "question": "Why were Old Bolsheviks Grigory Zinoviev and Lev Kamenev weakened by their 1917 record?",
           "options": [
-            "They signed Brest-Litovsk alone without Lenin",
+            "They had served as ministers in Kerensky’s Provisional Government",
             "They had opposed Lenin’s plan to seize power in October 1917",
-            "They refused to join Moscow’s Politburo",
-            "They commanded White forces in Ukraine"
+            "They had backed the White Army retreat across southern Ukraine",
+            "They had drafted the 1918 Brest-Litovsk treaty without Lenin"
           ],
           "correct": 1,
           "answer": "They had opposed Lenin’s plan to seize power in October 1917",
@@ -2506,9 +2506,9 @@
           "question": "Why did Stalin’s slogan “Socialism in One Country” appeal to weary Communists?",
           "options": [
             "Russians could build a strong socialist homeland without foreign wars",
-            "It disbanded the Red Army altogether",
-            "It legalised capitalist landlords in Ukraine",
-            "It promised immediate return of Tsar Nicholas II"
+            "Promised to restore multi-party debates inside regional Party congresses",
+            "Allowed peasants and private traders to keep factories permanently",
+            "Guaranteed immediate revolutions in Germany, Britain and France"
           ],
           "correct": 0,
           "answer": "Russians could build a strong socialist homeland without foreign wars",
@@ -2590,9 +2590,9 @@
           "question": "What economic crisis in winter 1927–28 gave Stalin an excuse to attack Bukharin and abandon the NEP?",
           "options": [
             "A sharp grain procurement crisis as peasants withheld crops over low prices",
-            "Massive overproduction of wheat flooding Moscow",
-            "Gold miners striking in Britain",
-            "American tractors breaking down in Siberia"
+            "A collapse in foreign demand that left coal stockpiles rotting in mines",
+            "A sudden flood of cheap grain forcing state bakeries into bankruptcy",
+            "A nationwide factory strike demanding the return of War Communism"
           ],
           "correct": 0,
           "answer": "A sharp grain procurement crisis as peasants withheld crops over low prices",
@@ -2603,9 +2603,9 @@
           "stage": 5,
           "question": "Which policies did Stalin suddenly steal from his defeated Left rivals in 1928?",
           "options": [
-            "Restoring free Constituent Assembly elections",
-            "Expanding private Nepman cafés",
-            "Disbanding Soviet factories",
+            "Gradual expansion of private trading alongside light consumer goods",
+            "Exporting surplus steel abroad to fund smaller village workshops",
+            "Returning grain collection entirely to private market merchants",
             "Rapid industrialisation and forced grain collection from peasants"
           ],
           "correct": 3,
@@ -2631,10 +2631,10 @@
           "stage": 5,
           "question": "Which milestone in December 1929 publicly confirmed Stalin’s emergence as unchallenged leader of the USSR?",
           "options": [
-            "Trotsky returning as War Commissar",
+            "Publication of Lenin’s Political Testament on the front page of Pravda",
             "Sumptuous nationwide fiftieth birthday celebrations hailing him as Lenin’s true heir",
-            "Free multi-party national elections across Moscow",
-            "Publishing Lenin’s critical Testament in Pravda"
+            "Appointment of Leon Trotsky as ambassador to the German Weimar Republic",
+            "Opening of the first multi-candidate elections to the Supreme Soviet"
           ],
           "correct": 1,
           "answer": "Sumptuous nationwide fiftieth birthday celebrations hailing him as Lenin’s true heir",
@@ -3726,9 +3726,9 @@
           "stage": 1,
           "question": "Why did Stalin want to export surplus grain abroad?",
           "options": [
-            "To repay 1905 Japan loans",
-            "To stop tractor production",
-            "To feed Tsarist exiles",
+            "To finance rapid expansion of rural schools",
+            "To pay off pre-war debts to European banks",
+            "To subsidise cheap bread in foreign cities",
             "To buy foreign machinery for industry"
           ],
           "correct": 3,
@@ -3740,10 +3740,10 @@
           "stage": 1,
           "question": "What was a large Soviet collective farm called?",
           "options": [
-            "A gulag",
-            "A duma",
+            "A sovnarkom",
+            "A zemstvo",
             "A kolkhoz",
-            "A mir"
+            "A rabfak"
           ],
           "correct": 2,
           "answer": "A kolkhoz",
@@ -3782,9 +3782,9 @@
           "stage": 3,
           "question": "How did furious peasants resist forced collectivisation of livestock?",
           "options": [
-            "Selling herds to Britain",
-            "Moving livestock to Poland",
-            "Hiding cows in Moscow",
+            "Smuggling herds across western borders",
+            "Pledging livestock as church property",
+            "Transferring cattle to urban relatives",
             "Slaughtering their own animals"
           ],
           "correct": 3,
@@ -3824,10 +3824,10 @@
           "stage": 4,
           "question": "Which Central Asian republic lost over a third of its population in famine?",
           "options": [
-            "Poland",
-            "Latvia",
+            "Azerbaijan",
+            "Tajikistan",
             "Kazakhstan",
-            "Finland"
+            "Uzbekistan"
           ],
           "correct": 2,
           "answer": "Kazakhstan",
@@ -3838,9 +3838,9 @@
           "stage": 4,
           "question": "What did armed brigades confiscate even from starving huts in 1932–33?",
           "options": [
-            "Excess tractors only",
-            "Tsarist gold coins",
-            "Foreign radios only",
+            "Wooden ploughs and iron tools",
+            "Livestock hides and wool yarn",
+            "Private household garden deeds",
             "Seed grain and hidden food"
           ],
           "correct": 3,
@@ -3852,10 +3852,10 @@
           "stage": 4,
           "question": "Roughly how many people died in the 1932–33 Soviet famine?",
           "options": [
-            "Under 50,000",
+            "Around half a million",
             "Four to seven million",
-            "Over thirty million",
-            "Around 200,000"
+            "Between one and two million",
+            "Over twelve million"
           ],
           "correct": 1,
           "answer": "Four to seven million",
@@ -3895,9 +3895,9 @@
           "question": "What depots rented scarce tractors to kolkhoz farms for grain fees?",
           "options": [
             "Motor Tractor Stations",
-            "Cheka Yards",
-            "NEP Exchanges",
-            "Sovnarkom Hubs"
+            "Grain Procurement Offices",
+            "Agrarian Credit Bureaus",
+            "Regional Seed Exchanges"
           ],
           "correct": 0,
           "answer": "Motor Tractor Stations",
@@ -3936,9 +3936,9 @@
           "stage": 5,
           "question": "When did total Soviet grain harvests finally surpass 1913 levels?",
           "options": [
-            "1933",
-            "1929",
-            "1932",
+            "Early 1930s",
+            "Mid 1920s",
+            "Early 1940s",
             "Late 1930s"
           ],
           "correct": 3,
@@ -3950,10 +3950,10 @@
           "stage": 2,
           "question": "What armed groups marched into villages enforcing dekulakisation?",
           "options": [
-            "British trade clerks",
-            "German engineers",
+            "Regional Red Army tank divisions",
+            "Local village elders and judges",
             "Urban workers and OGPU police",
-            "White Cossack riders"
+            "Foreign agricultural advisers"
           ],
           "correct": 2,
           "answer": "Urban workers and OGPU police",
@@ -5090,9 +5090,9 @@
           "question": "Why did “Socialism in One Country” require rapid heavy industrialisation?",
           "options": [
             "Needed steel, tractors and tanks without capitalist loans",
-            "To close all Soviet railways by 1935",
-            "To rely permanently on German steelworks",
-            "To employ more wealthy Nepmen"
+            "Wanted enough luxury shoes and radios to export to Western Europe",
+            "Sought to replace central planning with private domestic factories",
+            "Hoped to reduce coal output and concentrate on light textiles"
           ],
           "correct": 0,
           "answer": "Needed steel, tractors and tanks without capitalist loans",
@@ -5103,9 +5103,9 @@
           "stage": 1,
           "question": "How did the 1929 Western Great Depression aid Soviet industrial propaganda?",
           "options": [
-            "American bankers paid Stalin to stop building factories",
-            "Soviet shops imported free American luxury goods",
-            "Britain copied the Five-Year Plans in 1930",
+            "Forced Western banks to lend huge sums for Soviet tractor factories",
+            "Allowed Soviet shops to match American wages and consumer supplies",
+            "Persuaded Britain and France to copy the Gosplan quota model",
             "Proved socialist planning beat Western Great Depression unemployment"
           ],
           "correct": 3,
@@ -5131,10 +5131,10 @@
           "stage": 2,
           "question": "What was the chief role of “Gosplan”?",
           "options": [
-            "Organising private retail stalls for Nepmen",
+            "Allocating private business licences to wealthy Nepmen and urban shopkeepers",
             "Drafting central Five-Year Plan output targets for every factory, mine and railway",
-            "Running village Orthodox church choirs",
-            "Printing anti-Stalin pamphlets"
+            "Negotiating grain import treaties with European governments and American banks",
+            "Supervising internal passport checks for rural peasants migrating into cities"
           ],
           "correct": 1,
           "answer": "Drafting central Five-Year Plan output targets for every factory, mine and railway",
@@ -5146,9 +5146,9 @@
           "question": "Which industries received top priority during the First Five-Year Plan (1928–32)?",
           "options": [
             "Heavy industry: coal, iron, steel, oil and electricity",
-            "Fashion shoes, cafés and cosmetics",
-            "Private car holidays in France",
-            "Small artisan jewellery shops"
+            "Consumer goods: textiles, footwear, furniture and paper",
+            "Precision trades: watches, radios, cameras and clocks",
+            "Light agriculture: dairy processing, orchards and sugar"
           ],
           "correct": 0,
           "answer": "Heavy industry: coal, iron, steel, oil and electricity",
@@ -5159,9 +5159,9 @@
           "stage": 2,
           "question": "How did the priorities of the Third Five-Year Plan (1938–41) shift?",
           "options": [
-            "Away from weapons toward silk clothing only",
-            "Back to restoring Lenin’s private NEP",
-            "Ending steel production across the Urals",
+            "Shifted sharply toward housing, hospitals and cheap consumer items",
+            "Returned investment to small private workshops and village markets",
+            "Paused heavy steel output to concentrate on canal transport links",
             "Switched desperately into tanks, aircraft and military munitions"
           ],
           "correct": 3,
@@ -5187,10 +5187,10 @@
           "stage": 3,
           "question": "Roughly how did annual Soviet steel output change between 1928 and 1940?",
           "options": [
-            "It dropped by half due to the NEP",
+            "It nearly doubled, rising gradually from 4 million to just over 7 million tonnes",
             "It grew more than fourfold, from around 4 million to over 18 million tonnes",
-            "Steel output ceased completely in 1935",
-            "It stayed unchanged at 4 million tonnes"
+            "It dipped slightly to 3 million tonnes because purges shut major Ural blast furnaces",
+            "It remained stuck near 4 million tonnes despite large imports of German ore"
           ],
           "correct": 1,
           "answer": "It grew more than fourfold, from around 4 million to over 18 million tonnes",
@@ -5201,10 +5201,10 @@
           "stage": 3,
           "question": "Where were vital heavy factories built—and why did that help Soviet survival after 1941?",
           "options": [
-            "Inside Petrograd docks",
-            "Right beside the Polish border in Minsk",
+            "Along the Baltic coast, easing British sea shipments",
+            "Close to Leningrad ports, speeding rail export routes",
             "East of Moscow, saving Soviet war output after 1941",
-            "On Crimean holiday beaches"
+            "Near the western frontier, lowering coal haulage costs"
           ],
           "correct": 2,
           "answer": "East of Moscow, saving Soviet war output after 1941",
@@ -5215,10 +5215,10 @@
           "stage": 3,
           "question": "What iconic energy project opened across the Dnieper River in 1932?",
           "options": [
-            "The Kronstadt nuclear plant",
-            "The Belomor wooden bridge",
+            "The Magnitogorsk coal complex",
+            "The Belomor shipping canal lock",
             "The Dnieproges hydroelectric dam",
-            "The Moscow coal windmill"
+            "The Donbas turbine station"
           ],
           "correct": 2,
           "answer": "The Dnieproges hydroelectric dam",
@@ -5229,9 +5229,9 @@
           "stage": 3,
           "question": "How did the USSR rank among industrial powers by 1940 despite chaotic waste?",
           "options": [
-            "Behind every small European nation",
-            "Still purely agricultural without cities",
-            "Tied last alongside 1913 levels",
+            "Western Europe’s leading exporter of finished goods (ahead of Britain)",
+            "A minor industrial power ranking below Italy (level with 1913 output)",
+            "The world’s largest producer of consumer goods (surpassing America)",
             "Europe’s second-largest industrial producer (behind only Germany)"
           ],
           "correct": 3,
@@ -5244,9 +5244,9 @@
           "question": "Why did many Soviet factories produce brittle tractors or unusable bolts under Gosplan?",
           "options": [
             "Measuring output solely by weight encouraged brittle tractors",
-            "Western machines banned careful manufacturing",
-            "Gosplan paid bonuses for making zero items",
-            "Workers deliberately refused to use iron"
+            "Trade unions banned night shifts across every Ural steelworks",
+            "Gosplan rewarded managers chiefly for cutting raw material use",
+            "Export rules forced factories to reserve high-grade steel abroad"
           ],
           "correct": 0,
           "answer": "Measuring output solely by weight encouraged brittle tractors",
@@ -5300,9 +5300,9 @@
           "question": "Who sparked the nationwide Stakhanovite Movement in August 1935?",
           "options": [
             "Donbas coal miner Alexei Stakhanov, allegedly cutting 102 tonnes in a single shift",
-            "Vera Mukhina in Paris",
-            "Sergei Kirov in Leningrad",
-            "Marshal Tukhachevsky at Smolensk"
+            "Leningrad Party boss Sergei Kirov, overseeing Baltic shipyard quotas after 1932",
+            "Steelworks engineer Viktor Kravchenko, tripling furnace output at Magnitogorsk",
+            "Collective farm driver Pasha Angelina, completing double autumn ploughing norms"
           ],
           "correct": 0,
           "answer": "Donbas coal miner Alexei Stakhanov, allegedly cutting 102 tonnes in a single shift",
@@ -5313,10 +5313,10 @@
           "stage": 5,
           "question": "Why was Alexei Stakhanov’s record shift actually staged?",
           "options": [
-            "Stakhanov worked completely blindfolded",
-            "He dug 102 tonnes using a wooden spoon",
+            "His team imported German drills forbidden in regular mines",
+            "Party officials copied an earlier American output record",
             "Extra helpers cleared coal during a staged publicity shift",
-            "British miners secretly mined it for him"
+            "Coal wagons were weighed twice to double his official tally"
           ],
           "correct": 2,
           "answer": "Extra helpers cleared coal during a staged publicity shift",
@@ -6499,10 +6499,10 @@
           "stage": 3,
           "question": "Who was the brilliant Red Army Marshal executed in 1937?",
           "options": [
-            "General Denikin",
-            "Marshal Zhukov",
+            "Marshal Voroshilov",
+            "Marshal Budyonny",
             "Marshal Tukhachevsky",
-            "General Kornilov"
+            "Marshal Shaposhnikov"
           ],
           "correct": 2,
           "answer": "Marshal Tukhachevsky",
@@ -6556,9 +6556,9 @@
           "question": "What cruel system forced local NKVD officers to arrest innocent people?",
           "options": [
             "Fixed regional arrest quotas",
-            "Newspaper polls",
-            "Random lottery draws",
-            "Public elections"
+            "Forced workplace denunciations",
+            "Compulsory village grain audits",
+            "Centralised passport inspections"
           ],
           "correct": 0,
           "answer": "Fixed regional arrest quotas",
@@ -6654,9 +6654,9 @@
           "question": "Why did Stalin pass emergency arrest laws right after Kirov’s murder?",
           "options": [
             "He blamed a Trotskyite conspiracy",
-            "He ended the NKVD",
-            "He freed political rivals",
-            "He cut army budgets"
+            "He feared a German border invasion",
+            "He ended trials by special troikas",
+            "He curbed the authority of the NKVD"
           ],
           "correct": 0,
           "answer": "He blamed a Trotskyite conspiracy",
@@ -6681,10 +6681,10 @@
           "stage": 4,
           "question": "What did terrified citizens keep beside their front doors in 1937?",
           "options": [
-            "Party flags",
-            "Wedding albums",
+            "Spare coal rations",
+            "Passport papers",
             "Packed suitcases",
-            "Extra radios"
+            "Ration booklets"
           ],
           "correct": 2,
           "answer": "Packed suitcases",
@@ -7829,9 +7829,9 @@
           "question": "What were the two most famous national Soviet daily newspapers controlled by the Party?",
           "options": [
             "Pravda (“Truth”) and Izvestia (“News”)",
-            "Gazette and Duma Review",
-            "The Petrograd Messenger and New York Times",
-            "The Times and The Guardian"
+            "Krasnaya Zvezda (“Red Star”) and Trud (“Labour”)",
+            "Bezbozhnik (“Godless”) and Ogonek (“Little Flame”)",
+            "Literaturnaya Gazeta (“Literary Gazette”) and Golos (“Voice”)"
           ],
           "correct": 0,
           "answer": "Pravda (“Truth”) and Izvestia (“News”)",
@@ -7842,10 +7842,10 @@
           "stage": 1,
           "question": "Which grim 1930s events were completely hidden from Soviet newspapers and radio?",
           "options": [
-            "Steel output figures from Magnitogorsk",
-            "Soviet polar expeditions",
+            "Stakhanovite coal records from the Donbas basin and new Ural blast furnaces",
+            "Completion dates for the Moscow Metro lines and Belomor shipping canal",
             "The 1932–33 Ukrainian famine, industrial crashes and secret NKVD mass shootings",
-            "May Day parades across Red Square"
+            "Official May Day speeches from Red Square praising Five-Year Plan targets"
           ],
           "correct": 2,
           "answer": "The 1932–33 Ukrainian famine, industrial crashes and secret NKVD mass shootings",
@@ -7870,9 +7870,9 @@
           "stage": 2,
           "question": "What did Stalin replace independent 1920s writers’ and artists’ groups with in April 1932?",
           "options": [
-            "Private galleries owned by Nepmen",
-            "Exiled groups in Berlin",
-            "Democratic village painting clubs",
+            "Regional publishing trusts competing freely for ordinary Soviet book buyers",
+            "Local trade-union workshops printing independent criticism of Party leaders",
+            "Co-operative art societies licensed directly by foreign cultural embassies",
             "Strict state-controlled creative unions, such as the Union of Soviet Writers"
           ],
           "correct": 3,
@@ -7884,10 +7884,10 @@
           "stage": 2,
           "question": "What was \"socialist realism\"?",
           "options": [
-            "Abstract geometric art banned in 1932",
-            "Traditional medieval Orthodox icons",
+            "Exposing factory accidents and famine honestly to spur local reform",
+            "Reviving avant-garde geometric posters from the early 1920s revolution",
             "Showing life in radiant “revolutionary development” to inspire workers",
-            "Painting grim slums and starving prisoners honestly"
+            "Preserving traditional Orthodox icons across newly built industrial towns"
           ],
           "correct": 2,
           "answer": "Showing life in radiant “revolutionary development” to inspire workers",
@@ -7913,9 +7913,9 @@
           "question": "What fate befell critical poets like Osip Mandelstam under socialist realism?",
           "options": [
             "Perished en route to a Gulag camp",
-            "Free seats in the Politburo",
-            "Promotion to head Glavlit",
-            "Tax rebates under the NEP"
+            "Allowed to emigrate freely to Paris",
+            "Appointed chief editors of Glavlit",
+            "Fined briefly then reinstated to print"
           ],
           "correct": 0,
           "answer": "Perished en route to a Gulag camp",
@@ -7926,9 +7926,9 @@
           "stage": 3,
           "question": "Which state-backed organisation spearheaded Soviet anti-religious propaganda in the 1930s?",
           "options": [
-            "The Union of Orthodox Priests",
-            "The Red Guards of Petrograd",
-            "The Boy Scouts of Moscow",
+            "The All-Union Writers’ Committee",
+            "The Young Communist League Bureau",
+            "The Supreme Soviet Culture Board",
             "The League of the Militant Godless"
           ],
           "correct": 3,
@@ -7968,10 +7968,10 @@
           "stage": 3,
           "question": "What did the suppressed 1937 Soviet census shockingly reveal about religious belief?",
           "options": [
-            "99% of Russians wanted tsarist landlords back",
+            "Fewer than five percent of Soviet citizens still observed religious holidays",
             "Over half of adult citizens still bravely declared themselves religious believers",
-            "Every single citizen admitted to atheism",
-            "Only Muslims in Siberia kept religious belief"
+            "Only elderly villagers in Siberia retained any memory of Orthodox Christian rites",
+            "Almost every urban factory worker openly demanded the closure of local churches"
           ],
           "correct": 1,
           "answer": "Over half of adult citizens still bravely declared themselves religious believers",
@@ -7983,9 +7983,9 @@
           "question": "Which apparent democratic freedoms did Stalin’s New Constitution of 1936 promise on paper?",
           "options": [
             "Universal secret-ballot voting, free speech, press freedom and social welfare rights",
-            "Legalising monarchist and Kadet opposition parties",
-            "Restoring private Nepman factories",
-            "Ending the Communist Party’s existence"
+            "Legal opposition parties, independent trade unions and unrestricted private business",
+            "Free travel abroad, abolition of internal passports and end of state censorship",
+            "Direct regional control over army divisions, taxation and collective farm prices"
           ],
           "correct": 0,
           "answer": "Universal secret-ballot voting, free speech, press freedom and social welfare rights",
@@ -7996,9 +7996,9 @@
           "stage": 4,
           "question": "How did Article 126 inside the 1936 Constitution make multi-party democracy impossible?",
           "options": [
-            "It banned elections in Moscow and Leningrad",
-            "It gave Britain veto power over Soviet laws",
-            "It outlawed anyone under 50 from voting",
+            "It barred industrial workers and collective farmers from standing for local office",
+            "It gave the NKVD formal authority to veto every candidate inside district soviets",
+            "It required citizens to pass an ideological Party exam before receiving a ballot",
             "It permanently named the Communist Party as the “leading core” of every organisation"
           ],
           "correct": 3,
@@ -8011,9 +8011,9 @@
           "question": "Why did Stalin publish a democratic-looking Constitution in December 1936 just as Show Trials began?",
           "options": [
             "Showcase propaganda aimed at admiring Western anti-fascists",
-            "To allow Trotsky to run for president",
-            "Because peasants demanded Latin textbooks",
-            "Because the NKVD had dissolved itself permanently"
+            "Concession demanded by striking Donbas industrial workers",
+            "Legal reform needed to release former NEP private traders",
+            "Attempt to restore Lenin’s original 1918 Soviet assembly"
           ],
           "correct": 0,
           "answer": "Showcase propaganda aimed at admiring Western anti-fascists",
@@ -8024,10 +8024,10 @@
           "stage": 4,
           "question": "What happened if citizens tried claiming written rights under the 1936 Constitution?",
           "options": [
-            "Pravda printed their letters proudly",
+            "District courts routinely overruled Party committee orders",
             "Citizens claiming written rights risked instant NKVD arrest",
-            "They received extra bread rations from Sovnarkom",
-            "Courts automatically overruled Stalin"
+            "Local soviets refunded taxes and granted bonus bread cards",
+            "Glavlit published their complaints inside national papers"
           ],
           "correct": 1,
           "answer": "Citizens claiming written rights risked instant NKVD arrest",
@@ -8039,9 +8039,9 @@
           "question": "What was the “Cult of Stalin”?",
           "options": [
             "Making Stalin an infallible “Great Leader” and father figure",
-            "A secret religious monastery near Lake Baikal",
-            "An underground anti-Stalin youth club",
-            "A traditional peasant harvest festival"
+            "An official campaign praising collective farming across Ukraine",
+            "A secret Orthodox brotherhood surviving inside rural villages",
+            "A youth training programme for promising technical engineers"
           ],
           "correct": 0,
           "answer": "Making Stalin an infallible “Great Leader” and father figure",
@@ -9220,9 +9220,9 @@
           "stage": 1,
           "question": "What was a “kommunalka” inside 1930s Soviet cities?",
           "options": [
-            "A rural collective barn for horses",
-            "A Moscow railway station",
-            "A private luxury villa for factory workers",
+            "A collective village storehouse holding surplus seed grain",
+            "A factory canteen serving rationed meals during night shifts",
+            "A state apartment block built exclusively for senior managers",
             "Crowded single rooms sharing one stove, toilet and corridor"
           ],
           "correct": 3,
@@ -9235,9 +9235,9 @@
           "question": "How did builders in brand-new cities like Magnitogorsk house tens of thousands of early recruits?",
           "options": [
             "In freezing tents, earth dugouts and crowded timber barracks without running water",
-            "On cruise ships along the Volga",
-            "Inside finished Moscow hotels",
-            "In heated stone suburban cottages with lawns"
+            "In brick multi-storey flats equipped with central heating and gas cookers",
+            "In requisitioned bourgeois townhouses scattered near old town squares",
+            "In temporary rail sleepers parked inside completed railway workshops"
           ],
           "correct": 0,
           "answer": "In freezing tents, earth dugouts and crowded timber barracks without running water",
@@ -9276,9 +9276,9 @@
           "stage": 2,
           "question": "What did the December 1938 “Labour Book” system enforce across Soviet workplaces?",
           "options": [
-            "Factory strikes became completely legal again",
-            "Wages doubled automatically each winter",
-            "Workers received free novel collections every Friday",
+            "Equal wages for skilled engineers and unskilled labourers",
+            "Automatic promotions after two years without absence",
+            "Guaranteed summer passes to Black Sea factory resorts",
             "Bosses held books to prevent quitting without permission"
           ],
           "correct": 3,
@@ -9319,9 +9319,9 @@
           "question": "Why did collective farm (kolkhoz) peasants stay trapped in the countryside after 1932?",
           "options": [
             "They were excluded from receiving internal passports needed to live legally in towns",
-            "Peasants already earned higher wages than Moscow bosses",
-            "Village trains charged five million roubles per ticket",
-            "Every village had brand-new cinemas and metros"
+            "Rural grain bonuses paid far higher incomes than heavy factory shifts",
+            "New regional decrees barred industrial cities from hiring farm labourers",
+            "Railway stations refused to sell tickets to travellers lacking Party cards"
           ],
           "correct": 0,
           "answer": "They were excluded from receiving internal passports needed to live legally in towns",
@@ -9332,9 +9332,9 @@
           "stage": 3,
           "question": "How were kolkhoz villagers paid for their farm work under Stalin?",
           "options": [
-            "In generous guaranteed monthly salaries matching engineers",
-            "Only through gold medals",
-            "In American dollars paid weekly",
+            "In fixed monthly cash wages matching skilled city workers",
+            "In state vouchers valid inside urban department stores",
+            "In annual bonus shares drawn from export grain profits",
             "Only leftover grain after state quotas and tractor fees"
           ],
           "correct": 3,
@@ -9346,10 +9346,10 @@
           "stage": 3,
           "question": "Where did kolkhoz families obtain most of their family vegetables, eggs and milk?",
           "options": [
-            "From luxurious village department stores",
-            "From Moscow’s Kremlin kitchens",
+            "From subsidised co-operative shops attached to Motor Tractor Stations",
+            "From free weekly state deliveries shared out by district Party bosses",
             "From their tiny half-acre private household garden plots and single milk cow",
-            "From free American deliveries"
+            "From communal kolkhoz orchards reserved for loyal brigade families"
           ],
           "correct": 2,
           "answer": "From their tiny half-acre private household garden plots and single milk cow",
@@ -9388,10 +9388,10 @@
           "stage": 4,
           "question": "Who belonged to the privileged Soviet “nomenklatura” elite during the 1930s?",
           "options": [
-            "Deported kulak farmers in Siberia",
-            "Teenage factory apprentices",
+            "Collective farm chairmen, rural teachers and village clerks",
+            "Skilled textile workers, rail mechanics and miners’ wives",
             "Engineers, army officers and senior Party officials",
-            "Unemployed former tsarist priests"
+            "Former bourgeois merchants admitted to state trade trusts"
           ],
           "correct": 2,
           "answer": "Engineers, army officers and senior Party officials",
@@ -9417,9 +9417,9 @@
           "question": "Which powerless groups lingered at the very bottom of Stalin’s social hierarchy?",
           "options": [
             "Collective farmers, Gulag prisoners and powerless former elites",
-            "Stakhanovite miners and tank designers",
-            "Politburo secretaries and Marshals",
-            "Chief writers of the Writers’ Union"
+            "Industrial managers, railway inspectors and foreign specialists",
+            "Red Army officers, NKVD investigators and senior journalists",
+            "Shock-brigade foremen, prize miners and technical students"
           ],
           "correct": 0,
           "answer": "Collective farmers, Gulag prisoners and powerless former elites",
@@ -9444,10 +9444,10 @@
           "stage": 5,
           "question": "Why were Moscow’s ornate 1935 Metro stations nicknamed “Palaces for the People”?",
           "options": [
-            "Peasants parked cattle carts inside tunnels",
-            "Tickets cost ten gold roubles per ride",
+            "Stalin reserved the deepest platforms for Politburo offices",
+            "Free tickets were granted only to visiting farm delegates",
             "Chandelier-lit marble stations offered tired commuters grand halls",
-            "Stalin moved his family permanently inside a train station"
+            "Housing committees converted upper halls into workers’ flats"
           ],
           "correct": 2,
           "answer": "Chandelier-lit marble stations offered tired commuters grand halls",
@@ -9458,10 +9458,10 @@
           "stage": 5,
           "question": "What social leisure opportunities did urban factory clubs provide workers in the 1930s?",
           "options": [
-            "Private shop ownership permits",
+            "Independent debating societies reviewing Party congress votes",
             "Factory sports halls, cheap cinema and Crimean health passes",
-            "Multi-party election rallies against Stalin",
-            "Foreign skiing trips to Switzerland"
+            "Private co-operative shops selling imported Western clothing",
+            "Annual seaside holidays along the French Mediterranean coast"
           ],
           "correct": 1,
           "answer": "Factory sports halls, cheap cinema and Crimean health passes",
@@ -10574,10 +10574,10 @@
           "stage": 1,
           "question": "How did Stalin’s 1931–35 school reforms reverse 1920s progressive classrooms?",
           "options": [
-            "By banning maths, science and reading classes",
+            "By cutting literacy targets to focus strictly on rural farm labour",
             "By restoring uniforms, homework, formal exams and strict teacher authority",
-            "By handing state schools back to Orthodox priests",
-            "By letting pupils vote on firing headteachers"
+            "By abolishing formal examinations in favour of group project marks",
+            "By ending central curricula so regional soviets wrote their own books"
           ],
           "correct": 1,
           "answer": "By restoring uniforms, homework, formal exams and strict teacher authority",
@@ -10602,9 +10602,9 @@
           "stage": 1,
           "question": "What slogan hung visibly across Soviet schoolrooms during the 1930s?",
           "options": [
-            "“Return Landlords to Our Villages!”",
-            "“Vote Freely Between Five Parties!”",
-            "“Long Live the Free Market and Nepmen!”",
+            "“Build Every Factory Twice as Fast for Our Great Five-Year Plan!”",
+            "“Forward to World Revolution Under the Banner of Leon Trotsky!”",
+            "“Defend the Rights of Independent Trade Unions and Free Farmers!”",
             "“Thank You, Dear Comrade Stalin, for Our Happy Childhood!”"
           ],
           "correct": 3,
@@ -10617,9 +10617,9 @@
           "question": "What language rule did Moscow impose on all non-Russian Soviet schools in 1938?",
           "options": [
             "Compulsory Russian lessons across non-Russian republics",
-            "Peasant children studied only German",
-            "Schools switched lessons into French",
-            "Every republic banned the Russian language"
+            "Exclusive use of local dialects in secondary classrooms",
+            "Mandatory German instruction for future trade engineers",
+            "Replacement of Cyrillic with the Latin alphabet nationwide"
           ],
           "correct": 0,
           "answer": "Compulsory Russian lessons across non-Russian republics",
@@ -10644,10 +10644,10 @@
           "stage": 2,
           "question": "Why did ambitious young people eagerly join the Komsomol in the 1930s?",
           "options": [
-            "Members paid no grain taxes on private farms",
-            "It exempted members from ever going to school",
+            "Full exemption from factory quotas and compulsory shifts",
+            "Immediate right to vote against regional Party leaders",
             "Sports camps and career entry into technical institutes",
-            "It let youths criticise Stalin safely"
+            "Higher starting pay than experienced plant engineers"
           ],
           "correct": 2,
           "answer": "Sports camps and career entry into technical institutes",
@@ -10658,9 +10658,9 @@
           "stage": 2,
           "question": "Who was Pavlik Morozov in Stalinist youth propaganda?",
           "options": [
-            "A White Army sniper from Crimea",
-            "Lenin’s childhood schoolteacher",
-            "The architect of the Moscow Metro",
+            "A young coal cutter celebrated for beating Donbas mining norms during the First Plan",
+            "A Komsomol volunteer praised for rebuilding the Magnitogorsk steelworks in winter",
+            "A Red Army scout commemorated for halting Polish border raids during the 1920s",
             "A peasant boy celebrated as a hero for reportedly denouncing his own father to police"
           ],
           "correct": 3,
@@ -10686,10 +10686,10 @@
           "stage": 3,
           "question": "What was the “Short Course” published across the USSR in 1938?",
           "options": [
-            "A one-week farming guide by Nikolai Bukharin",
-            "A German railway manual",
+            "A condensed industrial handbook teaching rural recruits how to repair collective tractors",
+            "A rapid literacy primer distributed by Komsomol teachers across remote Asian villages",
             "Stalin’s compulsory Party history textbook rewriting 1917 to glorify himself and smear rivals",
-            "A quick medical handbook for nurses"
+            "An officer training manual outlining Red Army tank doctrine after the 1937 purges"
           ],
           "correct": 2,
           "answer": "Stalin’s compulsory Party history textbook rewriting 1917 to glorify himself and smear rivals",
@@ -10701,9 +10701,9 @@
           "question": "How did Soviet censors alter historic photographs after the 1936–38 purges?",
           "options": [
             "Airbrush retouchers erased disgraced officials from historic photos",
-            "They banned all cameras across the USSR forever",
-            "They enlarged Trotsky’s face on every museum wall",
-            "They added captions thanking Kamenev"
+            "Stamped bold warnings across portraits of arrested former officials",
+            "Published cropped reprints explaining why Old Bolsheviks were shot",
+            "Locked archival prints away while leaving newspaper copies intact"
           ],
           "correct": 0,
           "answer": "Airbrush retouchers erased disgraced officials from historic photos",
@@ -10728,9 +10728,9 @@
           "stage": 3,
           "question": "How did the 1938 Short Course rewrite 1917 history for younger Soviet citizens?",
           "options": [
-            "Because printers forgot all dates before 1924",
-            "To match British history books",
-            "To save paper during Five-Year Plans",
+            "Credited Trotsky and Bukharin equally alongside Lenin’s leadership",
+            "Minimised Stalin’s role to highlight collective Party rule",
+            "Focused purely on factory statistics while omitting Bolshevik names",
             "Portrayed Lenin and Stalin together, turning rivals into spies"
           ],
           "correct": 3,
@@ -10784,9 +10784,9 @@
           "stage": 4,
           "question": "What genuine achievements did enthusiastic student diaries of the 1930s praise?",
           "options": [
-            "Foreign holidays to London and New York",
-            "Higher wages than factory bosses",
-            "Trotsky’s Mexican newspapers every morning",
+            "Abundant meat rations and spacious private apartments",
+            "Open political debates inside Komsomol lecture halls",
+            "Relaxed factory hours allowing longer family holidays",
             "Building dams, defeating illiteracy and mourning Kirov"
           ],
           "correct": 3,
@@ -10812,10 +10812,10 @@
           "stage": 5,
           "question": "How did the 1936 Constitution blend with the Cult of Stalin in official messaging?",
           "options": [
-            "It granted independence to Siberia",
+            "Positioned Stalin as a temporary caretaker pending elections",
             "Served as a democratic mask alongside the Cult of Stalin",
-            "It abolished the Politburo permanently",
-            "It created independent supreme courts stopping the NKVD"
+            "Guaranteed legal immunity to critics inside district soviets",
+            "Replaced praise of Lenin with homage to Marshal Tukhachevsky"
           ],
           "correct": 1,
           "answer": "Served as a democratic mask alongside the Cult of Stalin",
@@ -10840,9 +10840,9 @@
           "stage": 5,
           "question": "How did Stalin’s purges create personal opportunity for ambitious loyal workers by 1941?",
           "options": [
-            "Free multi-party elections in Moscow",
-            "Abolishing factory shifts altogether",
-            "Reopening private Nepman shops",
+            "Tax breaks letting skilled labourers open private workshops",
+            "Early pensions freeing younger recruits from factory work",
+            "Direct promotion seats gained through independent elections",
             "Literacy, technical colleges and vacated purged posts"
           ],
           "correct": 3,
@@ -12042,9 +12042,9 @@
           "stage": 1,
           "question": "Who were the street orphans alarming Soviet city authorities in the early 1930s?",
           "options": [
-            "Privileged sons of Politburo leaders",
-            "Visiting German industrial engineers",
-            "Female Stakhanovite tractor heroes",
+            "Unruly apprentices transferred from rural farms to new cities",
+            "Runaway Komsomol youths escaping compulsory technical study",
+            "Abandoned children of urban factory managers arrested as rivals",
             "Homeless orphans roaming streets after famine and divorces"
           ],
           "correct": 3,
@@ -12057,9 +12057,9 @@
           "question": "Roughly how many women were working in paid Soviet urban and industrial employment by 1940?",
           "options": [
             "Over 13 million women (around 43% of the industrial workforce)",
-            "Over 95% of heavy coal miners",
-            "Zero women outside farms",
-            "Only 500,000 women"
+            "Under 4 million women (barely 15% of the industrial workforce)",
+            "Around 8 million women (roughly 25% of the industrial workforce)",
+            "Nearly 22 million women (close to 70% of the industrial workforce)"
           ],
           "correct": 0,
           "answer": "Over 13 million women (around 43% of the industrial workforce)",
@@ -12084,10 +12084,10 @@
           "stage": 2,
           "question": "What did historians mean by Soviet women’s “double burden”?",
           "options": [
-            "Receiving double the pay of male factory bosses",
-            "Holding two seats inside Stalin’s Politburo",
+            "Combining kolkhoz grain harvesting with military reserve drills",
+            "Paying dual income taxes when both husband and wife worked shifts",
             "Factory shifts plus bread queues and scrubbing kitchens alone",
-            "Serving at the same time in the Navy and Air Force"
+            "Working compulsory overtime shifts while losing paid maternity leave"
           ],
           "correct": 2,
           "answer": "Factory shifts plus bread queues and scrubbing kitchens alone",
@@ -12098,9 +12098,9 @@
           "stage": 2,
           "question": "Who became a celebrated female symbol of Soviet Five-Year Plan farming alongside Alexei Stakhanov?",
           "options": [
-            "Poet Anna Akhmatova",
-            "Nina Lugovskaya",
-            "Princess Anastasia Romanova",
+            "Sculptor Vera Mukhina",
+            "Revolutionary Alexandra Kollontai",
+            "Diplomat Nadezhda Krupskaya",
             "Tractor driver Pasha Angelina"
           ],
           "correct": 3,
@@ -12196,9 +12196,9 @@
           "stage": 4,
           "question": "Which alphabet replaced local scripts across non-Russian schools?",
           "options": [
-            "Greek letters",
-            "Arabic script",
-            "Latin script",
+            "Classical Greek",
+            "Arabic letters",
+            "Reformed Latin",
             "Cyrillic letters"
           ],
           "correct": 3,
@@ -12211,9 +12211,9 @@
           "question": "What happened to local republic leaders under Stalin’s tighter control?",
           "options": [
             "Arrested as enemies of the state",
-            "Given royal titles",
-            "Sent to London",
-            "Elected freely"
+            "Granted wider autonomy in taxation",
+            "Promoted to chair Moscow’s Politburo",
+            "Kept on as honorary regional governors"
           ],
           "correct": 0,
           "answer": "Arrested as enemies of the state",
@@ -12252,9 +12252,9 @@
           "stage": 5,
           "question": "Where were 172,000 Soviet Koreans sent by NKVD trains in 1937?",
           "options": [
-            "West Germany",
-            "Norway",
-            "Crimea",
+            "Timber camps near Arkhangelsk",
+            "Border garrisons inside western Ukraine",
+            "Industrial towns along the Volga",
             "Kazakhstan and Uzbekistan steppes"
           ],
           "correct": 3,
@@ -13394,9 +13394,9 @@
           "stage": 1,
           "question": "Why were Red Army officers poorly prepared in June 1941?",
           "options": [
-            "Britain refused to sell rifles",
-            "Troops fought in China",
-            "Snow melted early",
+            "Factory strikes halted rifle supplies",
+            "Most divisions lacked winter greatcoats",
+            "Rail gauges slowed border deployments",
             "Great Purges killed experienced officers"
           ],
           "correct": 3,
@@ -13478,10 +13478,10 @@
           "stage": 3,
           "question": "Across which mountains were Soviet factories relocated for safety?",
           "options": [
-            "Alps",
-            "Pyrenees",
+            "Caucasus Mountains",
+            "Carpathian Range",
             "Ural Mountains",
-            "Carpathians"
+            "Crimean Highlands"
           ],
           "correct": 2,
           "answer": "Ural Mountains",
@@ -13507,9 +13507,9 @@
           "question": "Which Ural industrial city helped absorb evacuated Soviet machines?",
           "options": [
             "Magnitogorsk",
-            "Minsk",
-            "Riga",
-            "Odessa"
+            "Sevastopol",
+            "Dnepropetrovsk",
+            "Stalingrad"
           ],
           "correct": 0,
           "answer": "Magnitogorsk",
@@ -13563,9 +13563,9 @@
           "question": "When did Soviet counter-attacks drive German armies back from Moscow?",
           "options": [
             "December 1941",
-            "May 1945",
-            "August 1942",
-            "July 1941"
+            "October 1941",
+            "November 1942",
+            "January 1943"
           ],
           "correct": 0,
           "answer": "December 1941",
@@ -13576,10 +13576,10 @@
           "stage": 5,
           "question": "What name did Stalin give to the 1941–45 war against Nazi invasion?",
           "options": [
-            "Red Revolution",
-            "Eastern Campaign",
+            "Second Patriotic War",
+            "People’s Liberation",
             "Great Patriotic War",
-            "Second Civil War"
+            "Eastern Front Crusade"
           ],
           "correct": 2,
           "answer": "Great Patriotic War",
@@ -14752,9 +14752,9 @@
           "question": "When did German forces surrender at Stalingrad?",
           "options": [
             "February 1943",
-            "June 1941",
-            "July 1943",
-            "May 1945"
+            "December 1942",
+            "November 1942",
+            "September 1943"
           ],
           "correct": 0,
           "answer": "February 1943",
@@ -14807,10 +14807,10 @@
           "stage": 2,
           "question": "What rugged rocket weapons did Soviet factories build alongside T-34s?",
           "options": [
-            "Polaris missiles",
-            "V-2 rockets",
+            "Nebelwerfer tubes",
+            "V-2 flying bombs",
             "Katyusha rockets",
-            "Tomahawks"
+            "Panzerfaust launchers"
           ],
           "correct": 2,
           "answer": "Katyusha rockets",
@@ -14821,8 +14821,8 @@
           "stage": 3,
           "question": "Which Allied programme shipped trucks, radios, and food to the USSR?",
           "options": [
-            "Dawes Plan",
-            "Young Plan",
+            "Cash-and-Carry",
+            "Atlantic Charter",
             "Marshall Plan",
             "Lend-Lease aid"
           ],
@@ -14836,9 +14836,9 @@
           "question": "Which American truck model became famous supplying Red Army mobility?",
           "options": [
             "Studebaker trucks",
-            "Volkswagen",
-            "Morris Minor",
-            "Ford Model T"
+            "Chevrolet pickups",
+            "Willys cargo vans",
+            "Dodge staff cars"
           ],
           "correct": 0,
           "answer": "Studebaker trucks",
@@ -14975,10 +14975,10 @@
           "stage": 5,
           "question": "What dual legacy did victory leave for the USSR in 1945?",
           "options": [
-            "Easy democracy and wealth",
-            "Loss of Siberia",
+            "Rapid consumer recovery and eased central controls",
+            "Collapsed industrial base and lost western territory",
             "Global superpower and scarred an entire generation",
-            "Weak army and peace"
+            "Full military demobilisation and Western trade ties"
           ],
           "correct": 2,
           "answer": "Global superpower and scarred an entire generation",
@@ -16076,9 +16076,9 @@
           "stage": 1,
           "question": "From where did Stalin take dismantled factories as war reparations?",
           "options": [
-            "Britain",
-            "Japan",
-            "France",
+            "Northern Norway",
+            "Southern France",
+            "Central Belgium",
             "Eastern Germany"
           ],
           "correct": 3,
@@ -16104,10 +16104,10 @@
           "stage": 1,
           "question": "What caused the deadly 1946–47 post-war famine?",
           "options": [
-            "Floods",
+            "Wartime damage and lost Lend-Lease",
             "Drought and rigid grain quotas",
-            "Nuclear fallout",
-            "British blockade"
+            "Severe floods across the Volga basin",
+            "Failed collectivised tractor imports"
           ],
           "correct": 1,
           "answer": "Drought and rigid grain quotas",
@@ -16119,9 +16119,9 @@
           "question": "When did the USSR detonate its first atomic bomb?",
           "options": [
             "August 1949",
-            "May 1945",
-            "March 1953",
-            "July 1946"
+            "November 1947",
+            "January 1951",
+            "October 1948"
           ],
           "correct": 0,
           "answer": "August 1949",
@@ -16147,9 +16147,9 @@
           "question": "With which communist country did Stalin sign a treaty in February 1950?",
           "options": [
             "Mao Zedong’s China",
-            "West Germany",
-            "United States",
-            "Yugoslavia"
+            "Tito’s Yugoslavia",
+            "Rakosi’s Hungary",
+            "Bierut’s Poland"
           ],
           "correct": 0,
           "answer": "Mao Zedong’s China",
@@ -16160,10 +16160,10 @@
           "stage": 2,
           "question": "What shielded western Soviet borders after 1945?",
           "options": [
-            "Open markets",
+            "Demilitarised border zones",
             "Communist satellite states",
-            "Neutral deserts",
-            "US bases"
+            "Neutral buffer democracies",
+            "Joint Allied peacekeepers"
           ],
           "correct": 1,
           "answer": "Communist satellite states",
@@ -16175,9 +16175,9 @@
           "question": "Why did Stalin distrust Soviet soldiers returning from German captivity?",
           "options": [
             "Glimpsed higher Western living standards abroad",
-            "Low literacy rates",
-            "Refusal to wear boots",
-            "Too many medals"
+            "Refused to rejoin collective farms in Ukraine",
+            "Fought poorly during the defence of Leningrad",
+            "Demanded higher pensions than Red Army officers"
           ],
           "correct": 0,
           "answer": "Glimpsed higher Western living standards abroad",
@@ -16202,10 +16202,10 @@
           "stage": 3,
           "question": "What happened to Gulag camp populations by 1950?",
           "options": [
-            "Moved abroad",
+            "Dropped below five hundred thousand",
             "Past two and a half million inmates",
-            "Closed completely",
-            "Shrank by half"
+            "Remained frozen at 1941 war levels",
+            "Shifted entirely to northern Siberia"
           ],
           "correct": 1,
           "answer": "Past two and a half million inmates",
@@ -16217,9 +16217,9 @@
           "question": "Who expected warm gratitude upon returning from wartime captivity?",
           "options": [
             "Returning prisoners of war",
-            "German generals",
-            "Tsarist nobles",
-            "US reporters"
+            "German Wehrmacht officers",
+            "Evacuated Ural engineers",
+            "Former kulak deportees"
           ],
           "correct": 0,
           "answer": "Returning prisoners of war",
@@ -16301,9 +16301,9 @@
           "question": "Where did Stalin suffer his fatal stroke in March 1953?",
           "options": [
             "Kuntsevo dacha",
-            "Yalta Palace",
-            "Leningrad",
-            "Kremlin wall"
+            "Kremlin Senate",
+            "Livadia Palace",
+            "Bolshoi Theatre"
           ],
           "correct": 0,
           "answer": "Kuntsevo dacha",
@@ -16314,10 +16314,10 @@
           "stage": 5,
           "question": "Why did frightened doctors and ministers hesitate to check on Stalin?",
           "options": [
-            "Bad winter snow",
+            "Strict orders barring entry",
             "Decades of paralysing terror",
-            "Foreign war",
-            "Missing telephones"
+            "Severe blizzards outside Moscow",
+            "Confusion over party seniority"
           ],
           "correct": 1,
           "answer": "Decades of paralysing terror",
@@ -16328,10 +16328,10 @@
           "stage": 5,
           "question": "What combined legacy did Stalin leave in March 1953?",
           "options": [
-            "Abundant consumer wealth",
-            "Free democratic Europe",
+            "Abundant housing and light trade",
+            "Weak army dependent on West",
             "Nuclear superpower built on fear",
-            "Weak army"
+            "Peaceful multi-party federation"
           ],
           "correct": 2,
           "answer": "Nuclear superpower built on fear",

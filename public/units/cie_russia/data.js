@@ -1077,9 +1077,9 @@ window.unitData = {
           "stage": 5,
           "question": "Which revolutionary party focused mainly on redistributing land to peasants?",
           "options": [
-            "Octobrists",
-            "Monarchists",
-            "Kadets",
+            "Constitutional Democrats",
+            "Union of October 17",
+            "Russian Social Democrats",
             "Social Revolutionaries"
           ],
           "correct": 3,
@@ -1133,9 +1133,9 @@ window.unitData = {
           "stage": 1,
           "question": "Which religious institution preached obedience to the Tsar?",
           "options": [
-            "Catholic Vatican",
-            "Lutheran Council",
-            "Protestant Union",
+            "Roman Catholic hierarchy",
+            "Evangelical Lutheran Synod",
+            "Reformed Protestant Council",
             "Russian Orthodox Church"
           ],
           "correct": 3,
@@ -1147,10 +1147,10 @@ window.unitData = {
           "stage": 4,
           "question": "Why did ethnic minorities make up such a sensitive part of the empire?",
           "options": [
-            "They owned all railways",
-            "They elected the Tsar",
+            "They controlled the Imperial railways",
+            "They voted directly for the ministers",
             "They formed over half the population",
-            "They controlled every army"
+            "They commanded the garrison regiments"
           ],
           "correct": 2,
           "answer": "They formed over half the population",
@@ -2270,10 +2270,10 @@ window.unitData = {
           "stage": 1,
           "question": "When did the Bloody Sunday massacre happen?",
           "options": [
-            "12 June 1906",
-            "27 April 1912",
+            "30 October 1905 (17 Oct OS)",
+            "10 May 1906 (27 Apr OS)",
             "22 January 1905 (9 Jan OS)",
-            "17 October 1905"
+            "17 April 1912 (4 Apr OS)"
           ],
           "correct": 2,
           "answer": "22 January 1905 (9 Jan OS)",
@@ -2299,9 +2299,9 @@ window.unitData = {
           "question": "What council organised strikes in the capital in October 1905?",
           "options": [
             "St Petersburg Soviet",
-            "State Duma",
-            "Sovnarkom",
-            "Politburo"
+            "Imperial State Council",
+            "Peasants’ Land Assembly",
+            "Russian Judicial Senate"
           ],
           "correct": 0,
           "answer": "St Petersburg Soviet",
@@ -2340,10 +2340,10 @@ window.unitData = {
           "stage": 3,
           "question": "How did the October Manifesto help save Nicholas II’s throne?",
           "options": [
-            "It jailed every peasant",
+            "It bought off peasants with free estates",
             "It split Liberals from radical workers",
-            "It abolished the Russian army",
-            "It ended the war in Europe"
+            "It disbanded the entire imperial army",
+            "It concluded a swift victory over Japan"
           ],
           "correct": 1,
           "answer": "It split Liberals from radical workers",
@@ -2494,10 +2494,10 @@ window.unitData = {
           "stage": 1,
           "question": "What did workers lose faith in immediately after Bloody Sunday?",
           "options": [
-            "The need for food",
-            "The Russian Orthodox religion",
+            "Their local zemstvo council relief",
+            "The Russian Orthodox parish clergy",
             "The Tsar as their “Little Father”",
-            "All factory jobs"
+            "Their factory guild representatives"
           ],
           "correct": 2,
           "answer": "The Tsar as their “Little Father”",
@@ -2509,9 +2509,9 @@ window.unitData = {
           "question": "Which council coordinated the October 1905 general strike in the capital?",
           "options": [
             "St Petersburg Soviet",
-            "Land Bank",
-            "State Duma",
-            "Okhrana Court"
+            "Imperial State Duma",
+            "Supreme Military Synod",
+            "Okhrana Security Bureau"
           ],
           "correct": 0,
           "answer": "St Petersburg Soviet",
@@ -3610,9 +3610,9 @@ window.unitData = {
           "question": "What major supply crisis struck Russian infantry in 1915?",
           "options": [
             "Shell and rifle shortages",
-            "Excessive fuel oil",
-            "Too many tanks",
-            "Surplus boot leather"
+            "Shortages of petrol lorries",
+            "Mutinies in the Black Sea Fleet",
+            "Loss of all southern coal mines"
           ],
           "correct": 0,
           "answer": "Shell and rifle shortages",
@@ -3623,9 +3623,9 @@ window.unitData = {
           "stage": 1,
           "question": "Why did grain rot at railway stations while cities went hungry?",
           "options": [
-            "Peasants banned trains",
-            "Boats replaced all rail",
-            "Germans occupied Moscow",
+            "Peasant communes destroyed rail tracks",
+            "Steam barges replaced all freight lines",
+            "German forces occupied central Moscow",
             "Railways prioritised army trains"
           ],
           "correct": 3,
@@ -3679,9 +3679,9 @@ window.unitData = {
           "stage": 2,
           "question": "Why did Tsarina Alexandra rely so heavily on Grigori Rasputin?",
           "options": [
-            "He led the Baltic Fleet",
-            "He drafted the Duma laws",
-            "He built railways",
+            "He commanded the Baltic Fleet forces",
+            "He drafted new State Duma legislation",
+            "He managed vital wartime rail logistics",
             "He seemed to ease her son’s illness"
           ],
           "correct": 3,
@@ -3693,10 +3693,10 @@ window.unitData = {
           "stage": 2,
           "question": "What nickname described chaotic ministerial changes under Alexandra and Rasputin?",
           "options": [
-            "Red roulette",
-            "Duma rotation",
+            "The Cabinet carousel",
+            "The Duma rotation crisis",
             "Ministerial leapfrog",
-            "Cabinet shuffle"
+            "The Imperial reshuffle"
           ],
           "correct": 2,
           "answer": "Ministerial leapfrog",
@@ -3820,9 +3820,9 @@ window.unitData = {
           "question": "What did senior generals advise Nicholas II to do at Pskov?",
           "options": [
             "Abdicate to save the war effort",
-            "Recall Rasputin’s family",
-            "Join the Bolsheviks",
-            "Bombard Petrograd"
+            "Dismiss ministers and close the Duma",
+            "Sign an immediate peace with Germany",
+            "Order Cossack troops to shell Petrograd"
           ],
           "correct": 0,
           "answer": "Abdicate to save the war effort",
@@ -4974,10 +4974,10 @@ window.unitData = {
           "stage": 1,
           "question": "What did the Petrograd Soviet represent?",
           "options": [
-            "German diplomats",
-            "Wealthy nobles and bishops",
+            "Former Tsarist cabinet ministers",
+            "Wealthy landowners and clergy",
             "Factory workers and soldiers",
-            "Foreign bankers"
+            "Allied diplomatic representatives"
           ],
           "correct": 2,
           "answer": "Factory workers and soldiers",
@@ -5086,9 +5086,9 @@ window.unitData = {
           "stage": 3,
           "question": "What demand did Lenin make regarding power in the capital?",
           "options": [
-            "Back the Duma",
-            "Crown a new Tsar",
-            "Join the League",
+            "Restore the former Tsarist Duma",
+            "Defend the Provisional Cabinet",
+            "Maintain coalition with the Kadets",
             "All Power to the Soviets"
           ],
           "correct": 3,
@@ -6376,9 +6376,9 @@ window.unitData = {
           "question": "What did the November 1917 Decree on Land legalise?",
           "options": [
             "Peasant seizures of noble estates",
-            "Raising noble rents",
-            "Ending all harvests",
-            "Selling farms to Germany"
+            "Higher rents paid to noble landlords",
+            "Immediate collectivisation of villages",
+            "Grain exports to the Central Powers"
           ],
           "correct": 0,
           "answer": "Peasant seizures of noble estates",
@@ -6389,10 +6389,10 @@ window.unitData = {
           "stage": 2,
           "question": "What did the Decree on Peace seek immediately?",
           "options": [
-            "Attacking Austria-Hungary",
-            "Joining Britain permanently",
+            "A renewed offensive against Austria",
+            "A permanent alliance with Britain",
             "An immediate ceasefire in the war",
-            "Invading Poland"
+            "The annexation of eastern Poland"
           ],
           "correct": 2,
           "answer": "An immediate ceasefire in the war",
@@ -7666,9 +7666,9 @@ window.unitData = {
           "stage": 1,
           "question": "Who made up the independent Green armies during the Civil War?",
           "options": [
-            "Foreign British officers",
-            "Petrograd factory owners",
-            "German naval crews",
+            "British and French expeditionary troops",
+            "Former Petrograd factory directors",
+            "German naval mutineers from Kiel",
             "Local peasants defending villages"
           ],
           "correct": 3,
@@ -7708,10 +7708,10 @@ window.unitData = {
           "stage": 2,
           "question": "How did Trotsky travel between critical Civil War fronts?",
           "options": [
-            "By battleship",
-            "By royal carriage",
+            "Aboard a river gunboat convoy",
+            "Inside a Tsarist royal carriage",
             "Aboard an armoured train",
-            "By airship"
+            "By long-range reconnaissance biplane"
           ],
           "correct": 2,
           "answer": "Aboard an armoured train",
@@ -7750,10 +7750,10 @@ window.unitData = {
           "stage": 2,
           "question": "Where were ex-Tsar Nicholas II and his family executed in July 1918?",
           "options": [
-            "Pskov",
-            "Moscow",
+            "Arkhangelsk",
+            "Tsarskoye Selo",
             "Ekaterinburg",
-            "Petrograd"
+            "Nizhny Novgorod"
           ],
           "correct": 2,
           "answer": "Ekaterinburg",
@@ -9086,9 +9086,9 @@ window.unitData = {
           "stage": 3,
           "question": "What was Stalin’s reassuring alternative slogan?",
           "options": [
-            "Back to Tsarism",
-            "Market Freedom",
-            "World War Now",
+            "Permanent World Revolution",
+            "Return to Tsarist Autocracy",
+            "Immediate Market Liberalism",
             "Socialism in One Country"
           ],
           "correct": 3,
@@ -10482,9 +10482,9 @@ window.unitData = {
           "question": "What cruel system forced local NKVD officers to arrest innocent people?",
           "options": [
             "Fixed regional arrest quotas",
-            "Public elections",
-            "Newspaper polls",
-            "Random lottery draws"
+            "Public judicial jury ballots",
+            "Verified treason indictments",
+            "Independent court warrant reviews"
           ],
           "correct": 0,
           "answer": "Fixed regional arrest quotas",
@@ -10580,9 +10580,9 @@ window.unitData = {
           "question": "Why did Stalin pass emergency arrest laws right after Kirov’s murder?",
           "options": [
             "He blamed a Trotskyite conspiracy",
-            "He cut army budgets",
-            "He ended the NKVD",
-            "He freed political rivals"
+            "He sought to disband the NKVD corps",
+            "He aimed to halve Red Army budgets",
+            "He pledged amnesty to former rivals"
           ],
           "correct": 0,
           "answer": "He blamed a Trotskyite conspiracy",
@@ -11717,8 +11717,8 @@ window.unitData = {
           "question": "What nickname praised Stalin as a godlike leader across posters?",
           "options": [
             "Socialist Realism",
-            "Dual Power",
-            "Glavlit",
+            "Democratic Centralism",
+            "Dictatorship of Labour",
             "Cult of personality"
           ],
           "correct": 3,
@@ -11800,10 +11800,10 @@ window.unitData = {
           "stage": 3,
           "question": "Which youth organisation enrolled children aged ten to fifteen?",
           "options": [
-            "The Cadets",
+            "The Komsomol League",
             "The Young Pioneers",
-            "The Red Guards",
-            "The Komsomol"
+            "The Little Octobrists",
+            "The Young Bolsheviks"
           ],
           "correct": 1,
           "answer": "The Young Pioneers",
@@ -11828,9 +11828,9 @@ window.unitData = {
           "stage": 4,
           "question": "Which famous Moscow church was dynamited in December 1931?",
           "options": [
-            "St Basil’s Cathedral",
-            "Winter Palace Chapel",
-            "Kiev Pechersk Lavra",
+            "St Basil’s Cathedral, Red Square",
+            "Dormition Cathedral, Moscow",
+            "Saint Isaac’s Cathedral, Leningrad",
             "Cathedral of Christ the Saviour"
           ],
           "correct": 3,
@@ -11870,10 +11870,10 @@ window.unitData = {
           "stage": 5,
           "question": "What did the 1936 Soviet Constitution claim to be?",
           "options": [
-            "A capitalist charter",
+            "A restored Tsarist legal charter",
             "The most democratic in the world",
-            "A temporary war decree",
-            "A return to Tsarism"
+            "A temporary military emergency law",
+            "A capitalist free-market blueprint"
           ],
           "correct": 1,
           "answer": "The most democratic in the world",
@@ -11898,9 +11898,9 @@ window.unitData = {
           "stage": 1,
           "question": "Which city was renamed in Stalin’s honour during his cult?",
           "options": [
+            "Vladivostok",
             "Kronstadt",
-            "Pskov",
-            "Odessa",
+            "Novosibirsk",
             "Stalingrad"
           ],
           "correct": 3,
@@ -11913,9 +11913,9 @@ window.unitData = {
           "question": "What danger faced audience members during Stalin’s timed applause?",
           "options": [
             "Nobody dared stop clapping first",
-            "Radios lost their signal",
-            "Guards locked the hall",
-            "Lights were turned off"
+            "Officials closed the assembly hall",
+            "Reporters cut the broadcast lines",
+            "Guards halted all metro departures"
           ],
           "correct": 0,
           "answer": "Nobody dared stop clapping first",
@@ -13064,9 +13064,9 @@ window.unitData = {
           "question": "Why did Stalin want to export surplus grain abroad?",
           "options": [
             "To buy foreign machinery for industry",
-            "To repay 1905 Japan loans",
-            "To feed Tsarist exiles",
-            "To stop tractor production"
+            "To settle Tsarist war debts to France",
+            "To subsidise private peasant landlords",
+            "To halt further urban factory building"
           ],
           "correct": 0,
           "answer": "To buy foreign machinery for industry",
@@ -13077,9 +13077,9 @@ window.unitData = {
           "stage": 1,
           "question": "What was a large Soviet collective farm called?",
           "options": [
-            "A mir",
-            "A gulag",
-            "A duma",
+            "A komsomol",
+            "A rabfak",
+            "A sovnarkom",
             "A kolkhoz"
           ],
           "correct": 3,
@@ -13161,10 +13161,10 @@ window.unitData = {
           "stage": 4,
           "question": "Which Central Asian republic lost over a third of its population in famine?",
           "options": [
-            "Latvia",
+            "Uzbekistan",
             "Kazakhstan",
-            "Poland",
-            "Finland"
+            "Turkmenistan",
+            "Tajikistan"
           ],
           "correct": 1,
           "answer": "Kazakhstan",
@@ -13175,10 +13175,10 @@ window.unitData = {
           "stage": 4,
           "question": "What did armed brigades confiscate even from starving huts in 1932–33?",
           "options": [
-            "Foreign radios only",
-            "Excess tractors only",
+            "Spare steel ploughs and tools",
+            "Private bonds and foreign cash",
             "Seed grain and hidden food",
-            "Tsarist gold coins"
+            "Surplus fuelwood and charcoal"
           ],
           "correct": 2,
           "answer": "Seed grain and hidden food",
@@ -13190,9 +13190,9 @@ window.unitData = {
           "question": "Roughly how many people died in the 1932–33 Soviet famine?",
           "options": [
             "Four to seven million",
-            "Under 50,000",
-            "Around 200,000",
-            "Over thirty million"
+            "Around fifty thousand",
+            "Roughly half a million",
+            "Around thirty million"
           ],
           "correct": 0,
           "answer": "Four to seven million",
@@ -13231,10 +13231,10 @@ window.unitData = {
           "stage": 3,
           "question": "What depots rented scarce tractors to kolkhoz farms for grain fees?",
           "options": [
-            "Sovnarkom Hubs",
+            "Regional Kolkhoz Depots",
             "Motor Tractor Stations",
-            "NEP Exchanges",
-            "Cheka Yards"
+            "Gosplan Supply Exchanges",
+            "Sovnarkom Grain Bureaus"
           ],
           "correct": 1,
           "answer": "Motor Tractor Stations",
@@ -13274,9 +13274,9 @@ window.unitData = {
           "question": "When did total Soviet grain harvests finally surpass 1913 levels?",
           "options": [
             "Late 1930s",
-            "1933",
-            "1932",
-            "1929"
+            "Early 1920s",
+            "Early 1930s",
+            "Mid-1930s"
           ],
           "correct": 0,
           "answer": "Late 1930s",
@@ -13287,10 +13287,10 @@ window.unitData = {
           "stage": 2,
           "question": "What armed groups marched into villages enforcing dekulakisation?",
           "options": [
-            "White Cossack riders",
+            "Former White Cossack detachments",
             "Urban workers and OGPU police",
-            "British trade clerks",
-            "German engineers"
+            "Regional railway security guards",
+            "Foreign military adviser teams"
           ],
           "correct": 1,
           "answer": "Urban workers and OGPU police",
@@ -13315,9 +13315,9 @@ window.unitData = {
           "stage": 5,
           "question": "Where did millions of displaced villagers go during the 1930s?",
           "options": [
-            "White Army camps",
-            "Tsarist palaces",
-            "Foreign farms in France",
+            "Abandoned Tsarist royal estates",
+            "Emigration ports in western Europe",
+            "White Army resettlement barracks",
             "New industrial factory towns"
           ],
           "correct": 3,
@@ -14507,9 +14507,9 @@ window.unitData = {
           "stage": 3,
           "question": "What major engineering flaw limited the Belomor Canal?",
           "options": [
-            "It froze permanently in July",
-            "It flowed backwards",
-            "It lacked any water",
+            "It bypassed every northern river basin",
+            "Its stone locks collapsed during spring",
+            "It remained frozen throughout mid-summer",
             "It was too shallow for big ships"
           ],
           "correct": 3,
@@ -14535,10 +14535,10 @@ window.unitData = {
           "stage": 3,
           "question": "Why did Stakhanovites anger exhausted coworkers?",
           "options": [
-            "Wages doubled for managers",
+            "Managers cut all overtime wages to zero",
             "Frantic target-raising angered coworkers",
-            "Machines were shut down",
-            "Coal output fell sharply"
+            "Foreign engineers took every foreman job",
+            "Mine shafts were closed for safety checks"
           ],
           "correct": 1,
           "answer": "Frantic target-raising angered coworkers",
@@ -14676,9 +14676,9 @@ window.unitData = {
           "question": "What did managers sometimes do to hide missed Gosplan targets?",
           "options": [
             "Bribed suppliers and falsified figures",
-            "Resigned safely with pensions",
-            "Asked voters to lower plans",
-            "Held open press debates"
+            "Requested open parliamentary hearings",
+            "Published shortfalls in central Pravda",
+            "Resigned peacefully with full pensions"
           ],
           "correct": 0,
           "answer": "Bribed suppliers and falsified figures",
@@ -15769,9 +15769,9 @@ window.unitData = {
           "stage": 1,
           "question": "What were crowded shared city apartments called?",
           "options": [
-            "Gulag camps",
-            "Duma halls",
-            "Kolkhoz farms",
+            "Sovkhoz hostels",
+            "Gosplan barracks",
+            "Komsomol hostels",
             "Kommunalka flats"
           ],
           "correct": 3,
@@ -15965,10 +15965,10 @@ window.unitData = {
           "stage": 2,
           "question": "How did peasants’ travel rights compare with city workers after 1932?",
           "options": [
-            "Peasants rode planes free",
-            "Both held identical rights",
+            "Both groups enjoyed equal travel rights",
+            "Peasants moved freely between regions",
             "Peasants lacked internal passports",
-            "Peasants travelled abroad freely"
+            "Workers faced stricter rural restrictions"
           ],
           "correct": 2,
           "answer": "Peasants lacked internal passports",

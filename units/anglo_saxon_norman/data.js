@@ -1040,10 +1040,10 @@ window.unitData = {
           "question": "What was the nationwide land tax originally raised to pay off Viking raiders and fund royal defence?",
           "q": "What was the nationwide land tax originally raised to pay off Viking raiders and fund royal defence?",
           "options": [
-            "The earl’s third penny",
+            "The third penny (court cut)",
             "The geld (Danegeld)",
-            "The murdrum collective fine",
-            "Feudal inheritance relief"
+            "The wergild (blood price)",
+            "The fyrd-wite (war fine)"
           ],
           "answer": "The geld (Danegeld)",
           "a": "The geld (Danegeld)",
@@ -1068,10 +1068,10 @@ window.unitData = {
           "question": "What financial reward did an Anglo-Saxon earl receive from shire court revenues?",
           "q": "What financial reward did an Anglo-Saxon earl receive from shire court revenues?",
           "options": [
-            "All royal mint profits",
+            "The royal hideage (full land-tax receipts)",
             "The third penny (one-third of court fines)",
-            "Complete exemption from military service",
-            "Half of all wool exports"
+            "The fyrd-wite (half of military service fines)",
+            "The minting fee (all silver-coinage profits)"
           ],
           "answer": "The third penny (one-third of court fines)",
           "a": "The third penny (one-third of court fines)",
@@ -1083,9 +1083,9 @@ window.unitData = {
           "q": "Which royal official answered directly to the king inside each shire?",
           "options": [
             "The shire reeve (sheriff)",
-            "The diocesan archdeacon",
-            "The royal tenant-in-chief",
-            "The chief forest warden"
+            "The hundred reeve (bailiff)",
+            "The housecarl (bodyguard)",
+            "The staller (royal marshal)"
           ],
           "answer": "The shire reeve (sheriff)",
           "a": "The shire reeve (sheriff)",
@@ -1199,10 +1199,10 @@ window.unitData = {
           "question": "Which English raw export was already prized by cloth-weaving towns in Flanders around 1060?",
           "q": "Which English raw export was already prized by cloth-weaving towns in Flanders around 1060?",
           "options": [
-            "Raw silk",
+            "Cornish mined tin ore",
             "English sheep’s wool",
-            "Olive oil",
-            "Timber masts"
+            "English salted herring",
+            "Sussex seasoned timber"
           ],
           "answer": "English sheep’s wool",
           "a": "English sheep’s wool",
@@ -2346,10 +2346,10 @@ window.unitData = {
           "question": "Which sister of Harold Godwinson was married to King Edward the Confessor?",
           "q": "Which sister of Harold Godwinson was married to King Edward the Confessor?",
           "options": [
-            "Gytha",
+            "Lady Gytha",
             "Queen Edith",
-            "Matilda",
-            "Ealdgyth"
+            "Queen Matilda",
+            "Lady Ealdgyth"
           ],
           "answer": "Queen Edith",
           "a": "Queen Edith",
@@ -2374,10 +2374,10 @@ window.unitData = {
           "question": "Which Welsh ruler did Harold and Tostig defeat in 1063, strengthening Harold’s military reputation?",
           "q": "Which Welsh ruler did Harold and Tostig defeat in 1063, strengthening Harold’s military reputation?",
           "options": [
-            "Malcolm III",
+            "Bleddyn ap Cynfyn",
             "Gruffudd ap Llywelyn",
-            "Conan II",
-            "Bleddyn"
+            "Caradog ap Gruffydd",
+            "Gruffudd ap Rhydderch"
           ],
           "answer": "Gruffudd ap Llywelyn",
           "a": "Gruffudd ap Llywelyn",
@@ -2458,10 +2458,10 @@ window.unitData = {
           "question": "Upon what sacred objects did the Bayeux Tapestry show Harold swearing his oath to William?",
           "q": "Upon what sacred objects did the Bayeux Tapestry show Harold swearing his oath to William?",
           "options": [
-            "A silver penny and a sword",
+            "An illuminated Latin Gospel book",
             "Two reliquaries of saints’ relics",
-            "The Domesday Book",
-            "Edward’s royal seal"
+            "The golden cross of Saint Stephen",
+            "Edward the Confessor’s royal seal"
           ],
           "answer": "Two reliquaries of saints’ relics",
           "a": "Two reliquaries of saints’ relics",
@@ -3828,13 +3828,13 @@ window.unitData = {
           "question": "Where was Harold Godwinson crowned King on 6 January 1066?",
           "q": "Where was Harold Godwinson crowned King on 6 January 1066?",
           "options": [
-            "Winchester Cathedral",
-            "In London right after Edward’s burial",
+            "Westminster Abbey",
             "Canterbury Cathedral",
-            "York Minster"
+            "Winchester Cathedral",
+            "Glastonbury Abbey"
           ],
-          "answer": "In London right after Edward’s burial",
-          "a": "In London right after Edward’s burial",
+          "answer": "Westminster Abbey",
+          "a": "Westminster Abbey",
           "explanation": "Harold was crowned at newly consecrated Westminster Abbey on 6 January 1066."
         },
         {
@@ -8101,10 +8101,10 @@ window.unitData = {
           "question": "Which member of the House of Godwin rallied resistance inside walled Exeter in early 1068?",
           "q": "Which member of the House of Godwin rallied resistance inside walled Exeter in early 1068?",
           "options": [
-            "Queen Edith",
+            "Queen Edith (King Edward’s widow)",
             "Countess Gytha (Harold’s mother)",
-            "Ealdgyth",
-            "Tostig’s widow Judith"
+            "Lady Ealdgyth (Harold’s own widow)",
+            "Lady Judith (Tostig’s young widow)"
           ],
           "answer": "Countess Gytha (Harold’s mother)",
           "a": "Countess Gytha (Harold’s mother)",
@@ -9646,16 +9646,16 @@ window.unitData = {
         },
         {
           "stage": 2,
-          "question": "How far south did starving northern refugees walk seeking monastic charity in 1070?",
+          "question": "Which Worcestershire abbey fed starving northern refugees who walked south in 1070?",
           "q": "How far south did starving northern refugees walk seeking monastic charity in 1070?",
           "options": [
-            "Destitute refugees walked south to Evesham Abbey",
-            "Only five miles south of York",
-            "Across the Channel to Bayeux",
-            "To Cornwall"
+            "Evesham Abbey",
+            "Glastonbury Abbey",
+            "Malmesbury Abbey",
+            "Peterborough Abbey"
           ],
-          "answer": "Destitute refugees walked south to Evesham Abbey",
-          "a": "As far as Worcestershire towns like Evesham",
+          "answer": "Evesham Abbey",
+          "a": "Evesham Abbey",
           "explanation": "Abbot Aethelwig of Evesham fed destitute refugees from Yorkshire and Staffordshire."
         },
         {
@@ -9752,10 +9752,10 @@ window.unitData = {
           "question": "What happened under Norman feudal custom if a tenant-in-chief died leaving no legitimate heirs?",
           "q": "What happened under Norman feudal custom if a tenant-in-chief died leaving no legitimate heirs?",
           "options": [
-            "Peasants and village reeves divided the empty manor equally inside the hundred court",
+            "The manor reverted (‘divided equally’) among the surviving ceorls and village reeves",
             "The estate reverted (‘escheated’) straight back to King William to keep or re-grant",
-            "The local shire sheriff auctioned the entire manor to the highest bidder at market",
-            "Neighbouring Marcher barons fought a formal judicial duel to claim the empty fief"
+            "The land was claimed (‘held in custody’) permanently by the archbishop of Canterbury",
+            "The holding was seized (‘forfeited to peers’) by neighbouring Marcher earls and barons"
           ],
           "answer": "The estate reverted (‘escheated’) straight back to King William to keep or re-grant",
           "a": "The estate reverted (‘escheated’) straight back to King William to keep or re-grant",
@@ -9766,10 +9766,10 @@ window.unitData = {
           "question": "What happened to a tenant-in-chief’s estate if he died without an heir or rebelled?",
           "q": "How did Norman reorganisation affect free Anglo-Saxon ceorls between 1066 and 1086?",
           "options": [
-            "Village ceorls shared the manor equally",
+            "Village ceorls divided heirless manors equally, and rebels paid only fines",
             "Childless estates reverted to the Crown, and rebellion brought forfeiture",
-            "The Pope auctioned the land in Normandy",
-            "Sheriffs inherited the title automatically"
+            "Shire sheriffs claimed heirless estates directly, and rebels lost half a manor",
+            "The Pope redistributed heirless fiefs in Normandy, and rebels served penance"
           ],
           "answer": "Childless estates reverted to the Crown, and rebellion brought forfeiture",
           "a": "Thousands lost their independent status and sank into unfree villeinage tied to Norman manors",
@@ -11007,10 +11007,10 @@ window.unitData = {
           "question": "What spiritual weapon did Archbishop Lanfranc deploy against Earl Roger de Breteuil when Roger ignored warnings?",
           "q": "What spiritual weapon did Archbishop Lanfranc deploy against Earl Roger de Breteuil when Roger ignored warnings?",
           "options": [
-            "Trial by hot iron",
+            "Public penance barefoot at Rouen",
             "Excommunication from the Church",
-            "Interdict on Normandy",
-            "Papal deposition"
+            "An interdict across all Normandy",
+            "Deprivation of Christian burial"
           ],
           "answer": "Excommunication from the Church",
           "a": "Excommunication from the Church",
@@ -11091,10 +11091,10 @@ window.unitData = {
           "question": "Where was Earl Waltheof’s body reburied, becoming a shrine for English pilgrims?",
           "q": "Where was Earl Waltheof’s body reburied, becoming a shrine for English pilgrims?",
           "options": [
-            "Battle Abbey",
+            "Ely Abbey in Cambridgeshire",
             "Crowland Abbey in Lincolnshire",
-            "Saint-Étienne in Caen",
-            "Durham Cathedral"
+            "Glastonbury Abbey in Somerset",
+            "Winchester Cathedral in Hampshire"
           ],
           "answer": "Crowland Abbey in Lincolnshire",
           "a": "Crowland Abbey in Lincolnshire",
@@ -11180,10 +11180,10 @@ window.unitData = {
           "question": "Roughly what proportion of his time between 1076 and 1087 was King William able to spend outside England in Normandy?",
           "q": "Roughly what proportion of his time between 1076 and 1087 was King William able to spend outside England in Normandy?",
           "options": [
-            "Under 10 per cent",
+            "Just under 10 per cent (one-tenth)",
             "Around 25 per cent (one-quarter)",
             "Around 75 per cent (three-quarters)",
-            "100 per cent"
+            "Roughly 50 per cent (half the time)"
           ],
           "answer": "Around 75 per cent (three-quarters)",
           "a": "Around 75 per cent (three-quarters)",
@@ -12459,10 +12459,10 @@ window.unitData = {
           "question": "What legal penalty struck any tenant-in-chief or knight who broke his oath of fealty to the King?",
           "q": "What legal penalty struck any tenant-in-chief or knight who broke his oath of fealty to the King?",
           "options": [
-            "Payment of wergild",
+            "Heavy wergild fines compensated the royal court",
             "Instant forfeiture stripped away every manor",
-            "Loss of the third penny only",
-            "Transfer to a different hundred"
+            "Loss of the third penny cut shire court income",
+            "Royal banishment lasted only twelve full months"
           ],
           "answer": "Instant forfeiture stripped away every manor",
           "a": "Forfeiture of all lands and titles",
@@ -12665,10 +12665,10 @@ window.unitData = {
           "question": "Which profitable Anglo-Saxon tax did William retain and levy repeatedly at higher rates?",
           "q": "Which profitable Anglo-Saxon tax did William retain and levy repeatedly at higher rates?",
           "options": [
-            "Ship-money",
+            "Relief (heir’s fee)",
             "The geld (land tax)",
-            "Poll tax",
-            "Hearth tax"
+            "Murdrum (kill fine)",
+            "Wergild (man price)"
           ],
           "answer": "The geld (land tax)",
           "a": "The geld (land tax)",
@@ -12698,10 +12698,10 @@ window.unitData = {
           "question": "What new judicial method of proof did the Normans add alongside Anglo-Saxon water and iron ordeals?",
           "q": "What new judicial method of proof did the Normans add alongside Anglo-Saxon water and iron ordeals?",
           "options": [
-            "Trial by sworn Domesday jury voting secretly on written scrolls",
+            "Compurgation (twelve oath-helpers swearing to a neighbour’s honesty)",
             "Trial by combat (armed duel to judge God’s will in noble disputes)",
-            "Judicial torture on the rack inside royal stone castle keeps",
-            "Formal appeal from hundred courts straight to an elected Witan"
+            "Hue and cry (armed village chase to catch fleeing suspects red-handed)",
+            "Wergild tariff (sliding blood-price payments fixed for each social rank)"
           ],
           "answer": "Trial by combat (armed duel to judge God’s will in noble disputes)",
           "a": "Trial by combat (armed duel to judge God’s will in noble disputes)",
@@ -13898,10 +13898,10 @@ window.unitData = {
           "question": "By 1080, who was the ONLY surviving Anglo-Saxon bishop still in office across England?",
           "q": "By 1080, who was the ONLY surviving Anglo-Saxon bishop still in office across England?",
           "options": [
-            "Archbishop Ealdred",
+            "Archbishop Ealdred of York",
             "Bishop Wulfstan of Worcester",
-            "Bishop Walkelin",
-            "Bishop Gundulf"
+            "Bishop Walkelin of Winchester",
+            "Bishop Gundulf of Rochester"
           ],
           "answer": "Bishop Wulfstan of Worcester",
           "a": "Bishop Wulfstan of Worcester",
@@ -14047,10 +14047,10 @@ window.unitData = {
           "question": "Which spoken language became the everyday badge of elite status inside Norman castles and royal courts?",
           "q": "Which spoken language became the everyday badge of elite status inside Norman castles and royal courts?",
           "options": [
-            "Classical Latin",
+            "Ecclesiastical Latin",
             "Anglo-Norman French",
-            "Old English",
-            "Old Norse"
+            "West Saxon English",
+            "Scandinavian Norse"
           ],
           "answer": "Anglo-Norman French",
           "a": "Anglo-Norman French",
@@ -14090,9 +14090,9 @@ window.unitData = {
           "q": "What favourite aristocratic pastime led Normans to fence off vast woodland tracts across England?",
           "options": [
             "Falconry and horseback deer/boar hunting",
-            "Archery tournaments for ceorls",
-            "Sheep shearing",
-            "Boat racing"
+            "Competitive archery contests for villagers",
+            "Large-scale horse breeding on open meadows",
+            "Seasonal timber clearing for charcoal pits"
           ],
           "answer": "Falconry and horseback deer/boar hunting",
           "a": "Falconry and horseback deer/boar hunting",
@@ -14104,9 +14104,9 @@ window.unitData = {
           "q": "How was Bishop Odo of Bayeux related to King William I?",
           "options": [
             "They were maternal half-brothers (sons of Herleva)",
-            "Odo was William’s eldest son",
-            "Odo was Queen Matilda’s uncle",
-            "They were cousins via Edward the Confessor"
+            "They were half-brothers (sons of Duke Robert I)",
+            "They were uncle and nephew (via Duke Richard II)",
+            "They were royal cousins (via Queen Matilda’s line)"
           ],
           "answer": "They were maternal half-brothers (sons of Herleva)",
           "a": "They were maternal half-brothers (sons of Herleva)",
@@ -15309,10 +15309,10 @@ window.unitData = {
           "question": "What harsh physical punishment did William’s Forest laws prescribe for anyone caught killing a royal stag?",
           "q": "What harsh physical punishment did William’s Forest laws prescribe for anyone caught killing a royal stag?",
           "options": [
-            "Two days in the stocks",
+            "Branding (marking the right cheek)",
             "Blinding (putting out the eyes)",
-            "Banishment to Scotland",
-            "Twenty-shilling wergild"
+            "Outlawry (exile beyond the shire)",
+            "Heavy fine (twenty silver pennies)"
           ],
           "answer": "Blinding (putting out the eyes)",
           "a": "Blinding (putting out the eyes)",
@@ -15428,13 +15428,13 @@ window.unitData = {
         },
         {
           "stage": 4,
-          "question": "Roughly how many individual settlements across England were recorded in Domesday Book?",
+          "question": "How many individual settlements across England were recorded in Domesday Book?",
           "q": "Roughly how many individual settlements across England were recorded in Domesday Book?",
           "options": [
-            "Around 1,200",
+            "3,260 settlements",
             "13,418 settlements",
-            "Around 50,000",
-            "Around 400"
+            "28,640 settlements",
+            "61,950 settlements"
           ],
           "answer": "13,418 settlements",
           "a": "13,418 settlements",
@@ -15487,10 +15487,10 @@ window.unitData = {
           "question": "Where and on what exact date did William summon England’s landholders to swear direct loyalty as Domesday neared completion?",
           "q": "Where and on what exact date did William summon England’s landholders to swear direct loyalty as Domesday neared completion?",
           "options": [
-            "Gloucester on 25 December 1085",
+            "Gloucester (abbey hall) on 25 December 1085",
             "Salisbury (Old Sarum) on 1 August 1086",
-            "Westminster on 14 October 1086",
-            "Winchester on 31 May 1086"
+            "Westminster (St Peter’s) on 14 October 1086",
+            "Winchester (royal palace) on 31 May 1086"
           ],
           "answer": "Salisbury (Old Sarum) on 1 August 1086",
           "a": "Salisbury (Old Sarum) on 1 August 1086",
@@ -16765,10 +16765,10 @@ window.unitData = {
           "question": "On what date and where did William the Conqueror die?",
           "q": "On what date and where did William the Conqueror die?",
           "options": [
-            "14 October 1086 at Westminster",
+            "14 October 1086 near Westminster in England",
             "9 September 1087 outside Rouen in Normandy",
-            "25 December 1087 at Winchester",
-            "31 May 1088 at Caen"
+            "25 December 1087 outside Winchester in Hampshire",
+            "31 May 1088 outside Caen in Normandy"
           ],
           "answer": "9 September 1087 outside Rouen in Normandy",
           "a": "9 September 1087 outside Rouen in Normandy",
@@ -16854,10 +16854,10 @@ window.unitData = {
           "question": "Which two strategic Kent/Sussex castles did Odo and Robert of Mortain fortify to await Duke Robert’s fleet from Normandy?",
           "q": "Which two strategic Kent/Sussex castles did Odo and Robert of Mortain fortify to await Duke Robert’s fleet from Normandy?",
           "options": [
-            "Dover and Windsor",
+            "Dover Castle and Tonbridge Castle",
             "Pevensey Castle and Rochester Castle",
-            "Portchester and Chepstow",
-            "Norwich and Lincoln"
+            "Hastings Castle and Arundel Castle",
+            "Canterbury Castle and Bramber Castle"
           ],
           "answer": "Pevensey Castle and Rochester Castle",
           "a": "Pevensey Castle and Rochester Castle",
@@ -16868,10 +16868,10 @@ window.unitData = {
           "question": "How did William Rufus rally thousands of English fyrd infantry to march enthusiastically for him in 1088?",
           "q": "How did William Rufus rally thousands of English fyrd infantry to march enthusiastically for him in 1088?",
           "options": [
-            "Threatening to unleash a second scorched-earth Harrying across every southern English county",
+            "Promising every loyal fyrd soldier five hides of forfeited Norman land and the rank of a \"thegn\" (nobleman)",
             "Promising lower taxes, fair laws, and eased Forest hunting rights while branding shirkers \"nithing\" (cowards)",
-            "Promising every loyal Anglo-Saxon fyrd soldier five hides of forfeited Norman baronial land and full thegnly rank",
-            "Crowning Edgar Aethling as joint English co-king inside Westminster Abbey before the campaign"
+            "Threatening a harsh scorched-earth campaign across southern shires and imposing a heavy \"murdrum\" (murder fine)",
+            "Summoning Edgar Aethling as joint English co-ruler to revive the old Anglo-Saxon \"Witan\" (royal council)"
           ],
           "answer": "Promising lower taxes, fair laws, and eased Forest hunting rights while branding shirkers \"nithing\" (cowards)",
           "a": "Promising lower taxes, fair laws, and eased Forest hunting rights while branding shirkers \"nithing\" (cowards)",

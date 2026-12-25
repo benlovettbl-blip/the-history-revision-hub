@@ -1011,10 +1011,10 @@ window.unitData = {
           "q": "What did \"hire purchase\" allow 1920s American shoppers to do?",
           "question": "What did \"hire purchase\" allow 1920s American shoppers to do?",
           "options": [
-            "Borrow cash from trade unions interest-free",
+            "Borrow interest-free cash advances from local factory union funds",
             "Take goods home for a small deposit and pay monthly instalments",
-            "Exchange farm crops directly at post offices",
-            "Buy shares without paying taxes"
+            "Exchange surplus wheat bushels for store vouchers at post offices",
+            "Purchase corporate stock shares directly without paying sales tax"
           ],
           "a": "Take goods home for a small deposit and pay monthly instalments",
           "answer": "Take goods home for a small deposit and pay monthly instalments",
@@ -1060,10 +1060,10 @@ window.unitData = {
           "q": "Through which media did 1920s advertising persuade American shoppers?",
           "question": "Through which media did 1920s advertising persuade American shoppers?",
           "options": [
-            "Newspaper tax forms only",
+            "State tax circulars, telegraph slips, and municipal posters",
             "Glossy magazines, highway billboards, and radio broadcasts",
-            "Church sermons alone",
-            "Government factory notices"
+            "Local church parish bulletins, almanacs, and town notices",
+            "Federal factory inspection sheets, leaflets, and rail maps"
           ],
           "a": "Glossy magazines, highway billboards, and radio broadcasts",
           "answer": "Glossy magazines, highway billboards, and radio broadcasts",
@@ -1075,10 +1075,10 @@ window.unitData = {
           "q": "What did President Coolidge’s Republican policy of \"laissez-faire\" mean in practice?",
           "question": "What did President Coolidge’s Republican policy of \"laissez-faire\" mean in practice?",
           "options": [
-            "Nationalising major car factories",
+            "Bought controlling stakes in Detroit car and steel plants",
             "Kept government rules, trade unions, and inspectors weak",
-            "Banning all stock market trading",
-            "Paying subsidies to every coal miner"
+            "Imposed strict price ceilings on radios and farm produce",
+            "Funded federal wage boards to protect immigrant mill hands"
           ],
           "a": "Kept government rules, trade unions, and inspectors weak",
           "answer": "Kept government rules, trade unions, and inspectors weak",
@@ -1105,10 +1105,10 @@ window.unitData = {
           "q": "Why did Treasury Secretary Andrew Mellon cut federal income taxes on the wealthy?",
           "question": "Why did Treasury Secretary Andrew Mellon cut federal income taxes on the wealthy?",
           "options": [
-            "To force factories to close early",
+            "To compensate factory owners hurt by rising duties on raw imports",
             "To encourage rich investors to put spare capital into factories and shares",
-            "To pay higher wages to cotton pickers",
-            "To abolish the New York Stock Exchange"
+            "To raise extra cash for municipal kitchens serving jobless miners",
+            "To stop wealthy financiers shifting company offices up to Canada"
           ],
           "a": "To encourage rich investors to put spare capital into factories and shares",
           "answer": "To encourage rich investors to put spare capital into factories and shares",
@@ -1121,9 +1121,9 @@ window.unitData = {
           "question": "What danger lay beneath the late-1920s Wall Street stock market boom?",
           "options": [
             "Share prices rose far faster than real factory production and relied on credit",
-            "Only foreign governments could buy shares",
-            "Banks refused to lend money to brokers",
-            "Share prices never changed between 1925 and 1929"
+            "European central banks owned over half of all shares traded in New York daily",
+            "Brokers barred ordinary middle-class households from buying industrial stocks",
+            "Dividend payouts fell below zero whenever manufacturers expanded output quotas"
           ],
           "a": "Share prices rose far faster than real factory production and relied on credit",
           "answer": "Share prices rose far faster than real factory production and relied on credit",
@@ -1135,10 +1135,10 @@ window.unitData = {
           "q": "Why did American farmers suffer severe overproduction after 1920?",
           "question": "Why did American farmers suffer severe overproduction after 1920?",
           "options": [
-            "Americans stopped eating bread completely",
+            "Federal price boards forced midwestern wheat growers to halt tractor purchases",
             "European farms recovered after WWI and foreign tariffs blocked US crop exports",
-            "The federal government banned tractors in 1921",
-            "Southern farms switched to producing motor cars"
+            "Rapid growth in city bakeries failed to match shrinking demand for maize flour",
+            "Southern cotton planters switched swiftly to exporting chilled beef to Europe"
           ],
           "a": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
           "answer": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
@@ -1195,10 +1195,10 @@ window.unitData = {
           "q": "What share of total personal income did the richest five per cent of Americans hold by 1929?",
           "question": "What share of total personal income did the richest five per cent of Americans hold by 1929?",
           "options": [
-            "Around ten per cent",
+            "Around one-tenth (10%)",
             "Around one-third (33%)",
-            "Over eighty per cent",
-            "Less than two per cent"
+            "Just over half (55%)",
+            "Almost two-thirds (65%)"
           ],
           "a": "Around one-third (33%)",
           "answer": "Around one-third (33%)",
@@ -1244,10 +1244,10 @@ window.unitData = {
           "q": "Which groups consistently earned the lowest pay and faced the worst insecurity during the 1920s?",
           "question": "Which groups consistently earned the lowest pay and faced the worst insecurity during the 1920s?",
           "options": [
-            "Wall Street stockbrokers and car executives",
+            "Stockbrokers, Detroit plant managers, utility owners, and federal accountants",
             "Sharecroppers, Black industrial newcomers, recent immigrants, and coal miners",
-            "Advertising executives in New York",
-            "Hollywood cinema studio owners"
+            "Real estate developers, advertising agents, railway directors, and bank clerks",
+            "Film studio executives, corporate lawyers, radio hosts, and wholesale merchants"
           ],
           "a": "Sharecroppers, Black industrial newcomers, recent immigrants, and coal miners",
           "answer": "Sharecroppers, Black industrial newcomers, recent immigrants, and coal miners",
@@ -2208,10 +2208,10 @@ window.unitData = {
           "q": "Roughly how many cinema tickets were Americans buying every week by 1929?",
           "question": "Roughly how many cinema tickets were Americans buying every week by 1929?",
           "options": [
-            "Five million",
-            "Twenty million",
+            "Around twenty-five million",
+            "Nearly five hundred million",
             "Over one hundred million",
-            "Five hundred million"
+            "Just under fifteen million"
           ],
           "a": "Over one hundred million",
           "answer": "Over one hundred million",
@@ -2225,8 +2225,8 @@ window.unitData = {
           "options": [
             "Harlem",
             "Wall Street",
-            "Levittown",
-            "Hollywood"
+            "Beacon Hill",
+            "Greenwich Village"
           ],
           "a": "Harlem",
           "answer": "Harlem",
@@ -2287,10 +2287,10 @@ window.unitData = {
           "q": "How did the affordable motor car change social life for young Americans in the 1920s?",
           "question": "How did the affordable motor car change social life for young Americans in the 1920s?",
           "options": [
-            "It stopped teenagers from visiting dance halls",
+            "Stopped teenagers from attending crowded dance halls",
             "Escaped strict parental supervision on weekend drives",
-            "It closed all cinemas in cities",
-            "It ended radio broadcasting"
+            "Reduced weekend travel to cinemas and coastal resorts",
+            "Encouraged older adults to chaperone courtship outings"
           ],
           "a": "Escaped strict parental supervision on weekend drives",
           "answer": "Escaped strict parental supervision on weekend drives",
@@ -2332,10 +2332,10 @@ window.unitData = {
           "q": "What types of \"new jobs\" opened widely to young unmarried city women in the 1920s?",
           "question": "What types of \"new jobs\" opened widely to young unmarried city women in the 1920s?",
           "options": [
-            "Coal mining and steel smelting",
+            "Coal miners, foundry hands, locomotive drivers, and dockers",
             "Typists, secretaries, telephone operators, and shop clerks",
-            "Federal judges and Senate leaders",
-            "Shipyard welders and pilots"
+            "Federal circuit judges, senators, governors, and city mayors",
+            "Shipyard welders, airline pilots, builders, and electricians"
           ],
           "a": "Typists, secretaries, telephone operators, and shop clerks",
           "answer": "Typists, secretaries, telephone operators, and shop clerks",
@@ -2411,10 +2411,10 @@ window.unitData = {
           "q": "How did rural traditionalists and church groups react to flapper culture?",
           "question": "How did rural traditionalists and church groups react to flapper culture?",
           "options": [
-            "They funded free jazz clubs in every village",
+            "They sponsored church jazz halls to keep teenagers off city roads",
             "They condemned short skirts, speakeasies, and dancing as immoral",
-            "They abolished the 19th Amendment",
-            "They banned radio sets across New York"
+            "They campaigned to repeal the Nineteenth Amendment on voting rights",
+            "They persuaded Congress to outlaw glossy magazines and silent films"
           ],
           "a": "They condemned short skirts, speakeasies, and dancing as immoral",
           "answer": "They condemned short skirts, speakeasies, and dancing as immoral",
@@ -2426,10 +2426,10 @@ window.unitData = {
           "q": "What percentage of American rural farms still lacked electricity by 1929?",
           "question": "What percentage of American rural farms still lacked electricity by 1929?",
           "options": [
-            "Ten per cent",
-            "Twenty-five per cent",
+            "Just under forty per cent",
+            "Around twenty-five per cent",
             "Over eighty-five per cent",
-            "Zero per cent"
+            "Barely sixty-five per cent"
           ],
           "a": "Over eighty-five per cent",
           "answer": "Over eighty-five per cent",
@@ -2456,10 +2456,10 @@ window.unitData = {
           "q": "Where were many working-class immigrant and Black women forced to work in the 1920s?",
           "question": "Where were many working-class immigrant and Black women forced to work in the 1920s?",
           "options": [
-            "Wall Street stockbroker offices",
+            "Brokerage offices, regional banks, and insurance head offices",
             "Exhausting textile mills, sweatshops, or white families’ kitchens",
-            "Hollywood film studios",
-            "Automobile assembly lines"
+            "Hollywood editing suites, radio studios, and press newsrooms",
+            "Detroit engineering bays, aircraft hangars, and rail depots"
           ],
           "a": "Exhausting textile mills, sweatshops, or white families’ kitchens",
           "answer": "Exhausting textile mills, sweatshops, or white families’ kitchens",
@@ -3605,9 +3605,9 @@ window.unitData = {
           "question": "Which wartime feeling helped Prohibitionists win support in 1917–1918?",
           "options": [
             "Anti-German patriotism branding German-American brewers unpatriotic",
-            "Sympathy for Canadian whisky smugglers",
-            "Desire to expand beer exports to Berlin",
-            "Demand for higher saloon taxes"
+            "Widespread fear of Canadian whisky cartels taking over border towns",
+            "Anger at British rum fleets blockading Atlantic passenger steamers",
+            "Resentment over southern wine growers refusing to pay wartime taxes"
           ],
           "a": "Anti-German patriotism branding German-American brewers unpatriotic",
           "answer": "Anti-German patriotism branding German-American brewers unpatriotic",
@@ -3620,9 +3620,9 @@ window.unitData = {
           "question": "Which lobbying organisation led Protestant rural church campaigns for Prohibition?",
           "options": [
             "The Anti-Saloon League",
-            "The NAACP",
-            "The Black Panthers",
-            "The National Recovery Administration"
+            "The American Legion",
+            "The Knights of Labor",
+            "The Grange Movement"
           ],
           "a": "The Anti-Saloon League",
           "answer": "The Anti-Saloon League",
@@ -3634,10 +3634,10 @@ window.unitData = {
           "q": "What were the secret, unlicensed bars that thrived across 1920s cities called?",
           "question": "What were the secret, unlicensed bars that thrived across 1920s cities called?",
           "options": [
-            "Hoovervilles",
+            "Roadhouses",
             "Speakeasies",
-            "Levittowns",
-            "Breadlines"
+            "Boardwalks",
+            "Saloon halls"
           ],
           "a": "Speakeasies",
           "answer": "Speakeasies",
@@ -3669,9 +3669,9 @@ window.unitData = {
           "question": "Where did \"rum-runner\" bootleggers smuggle most of their genuine whisky from?",
           "options": [
             "Canada and the Caribbean",
-            "Oklahoma farms",
-            "Appalachian coal mines",
-            "Levittown suburbs"
+            "Mexico and coastal Yucatan",
+            "Ireland and Newfoundland",
+            "Azores and French colonies"
           ],
           "a": "Canada and the Caribbean",
           "answer": "Canada and the Caribbean",
@@ -3683,10 +3683,10 @@ window.unitData = {
           "q": "Why did homemade \"moonshine\" injure or kill thousands of poorer drinkers?",
           "question": "Why did homemade \"moonshine\" injure or kill thousands of poorer drinkers?",
           "options": [
-            "It was made in federal laboratories",
+            "Federal labs spiked legal wine with toxic acids",
             "Poisonous wood alcohol killed or blinded drinkers",
-            "Police poisoned legal beer supplies",
-            "It contained too much sugar"
+            "Local stills diluted spirits with tainted lead",
+            "Excessive cane sugar spoiled barrels in storage"
           ],
           "a": "Poisonous wood alcohol killed or blinded drinkers",
           "answer": "Poisonous wood alcohol killed or blinded drinkers",
@@ -3699,9 +3699,9 @@ window.unitData = {
           "question": "Approximately how many federal Prohibition agents guarded nineteen thousand miles of borders?",
           "options": [
             "Fifteen hundred to three thousand agents",
-            "Fifty thousand agents",
-            "Two hundred thousand soldiers",
-            "Zero federal agents existed"
+            "Roughly twelve to fifteen thousand guards",
+            "Nearly forty thousand armed border troops",
+            "Around nine hundred unpaid county deputies"
           ],
           "a": "Fifteen hundred to three thousand agents",
           "answer": "Fifteen hundred to three thousand agents",
@@ -3728,10 +3728,10 @@ window.unitData = {
           "q": "Which Chicago mayor openly protected gangsters and promised to keep the city \"wide open\"?",
           "question": "Which Chicago mayor openly protected gangsters and promised to keep the city \"wide open\"?",
           "options": [
-            "Herbert Hoover",
+            "Governor Gifford Pinchot",
             "Mayor \"Big Bill\" Thompson",
-            "Frances Perkins",
-            "A. Philip Randolph"
+            "Mayor Fiorello La Guardia",
+            "Attorney Mabel Willebrandt"
           ],
           "a": "Mayor \"Big Bill\" Thompson",
           "answer": "Mayor \"Big Bill\" Thompson",
@@ -3743,10 +3743,10 @@ window.unitData = {
           "q": "Why did local law officers often fail to raid bootleggers?",
           "question": "Why did local law officers often fail to raid bootleggers?",
           "options": [
-            "Citizens obeyed every speed limit strictly",
+            "Federal courts forbade municipal arrests of gang bosses",
             "Bootleggers paid police, judges, and mayors huge bribes",
-            "All jury trials were abolished",
-            "Churches stopped preaching"
+            "State juries refused to hear testimony from detectives",
+            "City councils slashed patrol shifts after violent raids"
           ],
           "a": "Bootleggers paid police, judges, and mayors huge bribes",
           "answer": "Bootleggers paid police, judges, and mayors huge bribes",
@@ -3777,10 +3777,10 @@ window.unitData = {
           "q": "What happened during the St Valentine’s Day Massacre on 14 February 1929?",
           "question": "What happened during the St Valentine’s Day Massacre on 14 February 1929?",
           "options": [
-            "Police raided Congress",
+            "Federal Prohibition agents ambushed Capone’s liquor convoy near the Detroit pier",
             "Capone’s gunmen dressed partly in police uniforms murdered seven rival gangsters",
-            "Bootleggers burned down Wall Street",
-            "Prohibition agents rescued Al Capone"
+            "Rival Irish mobs bombed a crowded Cicero speakeasy, killing twelve night patrons",
+            "Chicago detectives raided Moran’s garage, seizing forty crates of Canadian whisky"
           ],
           "a": "Capone’s gunmen dressed partly in police uniforms murdered seven rival gangsters",
           "answer": "Capone’s gunmen dressed partly in police uniforms murdered seven rival gangsters",
@@ -3792,10 +3792,10 @@ window.unitData = {
           "q": "Roughly how many gangland murders occurred in Chicago during the 1920s?",
           "question": "Roughly how many gangland murders occurred in Chicago during the 1920s?",
           "options": [
-            "Ten",
-            "Fifty",
+            "About seventy-five",
+            "Around two thousand",
             "Over four hundred",
-            "Ten thousand"
+            "Fewer than twenty"
           ],
           "a": "Over four hundred",
           "answer": "Over four hundred",
@@ -3808,9 +3808,9 @@ window.unitData = {
           "question": "How did Al Capone stop local courts and rivals from interfering with his gang?",
           "options": [
             "Used bodyguards, bribed mayors, and intimidated witnesses",
-            "Murder was legal in Illinois",
-            "No witnesses ever lived in Chicago",
-            "Capone held diplomatic immunity"
+            "Hired federal marshals, owned judges, and lobbied senators",
+            "Funded police unions, built clinics, and controlled aldermen",
+            "Claimed state immunity, fled abroad, and stalled prosecutors"
           ],
           "a": "Used bodyguards, bribed mayors, and intimidated witnesses",
           "answer": "Used bodyguards, bribed mayors, and intimidated witnesses",
@@ -4816,10 +4816,10 @@ window.unitData = {
           "q": "Who led the 1919–1920 federal raids arresting around 6,000 suspected radicals without warrants?",
           "question": "Who led the 1919–1920 federal raids arresting around 6,000 suspected radicals without warrants?",
           "options": [
-            "President Calvin Coolidge",
+            "Secretary of State Charles E. Hughes",
             "Attorney General A. Mitchell Palmer",
-            "Senator Huey Long",
-            "Henry Ford"
+            "Chief Justice William Howard Taft",
+            "Treasury Secretary Andrew W. Mellon"
           ],
           "a": "Attorney General A. Mitchell Palmer",
           "answer": "Attorney General A. Mitchell Palmer",
@@ -4850,10 +4850,10 @@ window.unitData = {
           "q": "What happened to over five hundred detainees arrested in the 1919–1920 Palmer Raids?",
           "question": "What happened to over five hundred detainees arrested in the 1919–1920 Palmer Raids?",
           "options": [
-            "Executed without trial",
+            "Sent to Atlanta federal prison",
             "Deported aboard the ship Buford",
-            "Elected to Congress",
-            "Sent to Hollywood"
+            "Placed on parole in New York",
+            "Tried for treason in the Senate"
           ],
           "a": "Deported aboard the ship Buford",
           "answer": "Deported aboard the ship Buford",
@@ -4880,10 +4880,10 @@ window.unitData = {
           "q": "Which migrants did the 1924 National Origins Act deliberately starve of visas?",
           "question": "Which migrants did the 1924 National Origins Act deliberately starve of visas?",
           "options": [
-            "British and German Protestants",
+            "Newcomers from Britain, Ireland, and Wales",
             "Migrants from Italy, Poland, and Russia",
-            "Canadian farmers",
-            "Australian sailors"
+            "Farmers arriving from Ontario and Alberta",
+            "Workers travelling from Mexico and Cuba"
           ],
           "a": "Migrants from Italy, Poland, and Russia",
           "answer": "Migrants from Italy, Poland, and Russia",
@@ -4895,10 +4895,10 @@ window.unitData = {
           "q": "Which continent’s migrants were banned completely under the 1924 National Origins Act?",
           "question": "Which continent’s migrants were banned completely under the 1924 National Origins Act?",
           "options": [
-            "Britain and Ireland",
+            "Southern European migrants",
             "Asian immigration outright",
-            "Canada and Mexico",
-            "Scandinavia"
+            "Caribbean island labourers",
+            "Latin American farmworkers"
           ],
           "a": "Asian immigration outright",
           "answer": "Asian immigration outright",
@@ -4925,10 +4925,10 @@ window.unitData = {
           "q": "Who were Nicola Sacco and Bartolomeo Vanzetti?",
           "question": "Who were Nicola Sacco and Bartolomeo Vanzetti?",
           "options": [
-            "Two Chicago Prohibition agents",
+            "Two Chicago bootleggers indicted for bribing aldermen",
             "Two Italian-born anarchists convicted of a 1920 murder",
-            "Two Republican senators from Ohio",
-            "Two Harlem jazz musicians"
+            "Two Boston labour leaders accused of rail sabotage",
+            "Two New York editors jailed for opposing World War One"
           ],
           "a": "Two Italian-born anarchists convicted of a 1920 murder",
           "answer": "Two Italian-born anarchists convicted of a 1920 murder",
@@ -4940,10 +4940,10 @@ window.unitData = {
           "q": "Why did critics doubt Sacco and Vanzetti’s murder conviction?",
           "question": "Why did critics doubt Sacco and Vanzetti’s murder conviction?",
           "options": [
-            "The crime never happened",
+            "Federal prosecutors withheld confessions from rival factory guards",
             "Eyewitnesses disagreed and ballistics failed to match Sacco’s gun",
-            "Sacco was in London in 1920",
-            "Capone admitted committing the robbery"
+            "Defence lawyers proved both defendants held alibis in New Jersey",
+            "Ballistics experts linked the fatal bullets to police sidearms"
           ],
           "a": "Eyewitnesses disagreed and ballistics failed to match Sacco’s gun",
           "answer": "Eyewitnesses disagreed and ballistics failed to match Sacco’s gun",
@@ -4974,10 +4974,10 @@ window.unitData = {
           "q": "How did Judge Webster Thayer display prejudice during the Sacco and Vanzetti trial?",
           "question": "How did Judge Webster Thayer display prejudice during the Sacco and Vanzetti trial?",
           "options": [
-            "Dropped all charges immediately",
+            "Refused to seat any jurors living outside Suffolk County",
             "Openly mocked their foreign accents and radical beliefs",
-            "Replaced jurors with Italian workers",
-            "Pardoned them in 1925"
+            "Allowed federal agents to testify anonymously behind screens",
+            "Barred defence counsel from questioning payroll eyewitnesses"
           ],
           "a": "Openly mocked their foreign accents and radical beliefs",
           "answer": "Openly mocked their foreign accents and radical beliefs",
@@ -4989,10 +4989,10 @@ window.unitData = {
           "q": "What did \"Jim Crow laws\" enforce across the American South during the 1920s?",
           "question": "What did \"Jim Crow laws\" enforce across the American South during the 1920s?",
           "options": [
-            "Equal pay for women",
+            "Federal minimum wage floors for tenant cotton croppers",
             "Strict segregation across schools, hospitals, and buses",
-            "Free land for sharecroppers",
-            "Bans on Model T cars"
+            "Compulsory union membership across southern textile mills",
+            "Mandatory property grants for returning war veterans"
           ],
           "a": "Strict segregation across schools, hospitals, and buses",
           "answer": "Strict segregation across schools, hospitals, and buses",
@@ -5049,10 +5049,10 @@ window.unitData = {
           "q": "Which 1915 silent film helped inspire the 1920s revival of the Ku Klux Klan?",
           "question": "Which 1915 silent film helped inspire the 1920s revival of the Ku Klux Klan?",
           "options": [
-            "The Jazz Singer",
+            "The Ten Commandments",
             "The Birth of a Nation",
-            "Metropolis",
-            "The Kid"
+            "The Great Train Robbery",
+            "The Hunchback of Notre Dame"
           ],
           "a": "The Birth of a Nation",
           "answer": "The Birth of a Nation",
@@ -5083,10 +5083,10 @@ window.unitData = {
           "q": "Besides African Americans, which other groups did the 1920s Ku Klux Klan target?",
           "question": "Besides African Americans, which other groups did the 1920s Ku Klux Klan target?",
           "options": [
-            "White Protestants",
+            "Midwestern farmers and railway mechanics",
             "Catholics, Jews, and recent immigrants",
-            "Republican presidents",
-            "Ford assembly-line engineers"
+            "Anglican clergy and small-town merchants",
+            "English-speaking Scots and rural veterans"
           ],
           "a": "Catholics, Jews, and recent immigrants",
           "answer": "Catholics, Jews, and recent immigrants",
@@ -5098,10 +5098,10 @@ window.unitData = {
           "q": "Why did Ku Klux Klan membership collapse rapidly after 1925?",
           "question": "Why did Ku Klux Klan membership collapse rapidly after 1925?",
           "options": [
-            "The Supreme Court banned the Klan in 1925",
+            "The Supreme Court ruled the Second Klan unconstitutional and banned all local state chapters",
             "Grand Dragon D.C. Stephenson’s brutal murder conviction exposed Klan hypocrisy and corruption",
-            "All Black citizens left Indiana",
-            "Prohibition ended in 1925"
+            "Federal Treasury agents seized Klan funds after uncovering massive tax fraud across Indiana",
+            "President Coolidge deployed federal troops across southern towns to disarm hooded nightriders"
           ],
           "a": "Grand Dragon D.C. Stephenson’s brutal murder conviction exposed Klan hypocrisy and corruption",
           "answer": "Grand Dragon D.C. Stephenson’s brutal murder conviction exposed Klan hypocrisy and corruption",
@@ -6170,10 +6170,10 @@ window.unitData = {
           "q": "What did \"buying on the margin\" mean on Wall Street in the late 1920s?",
           "question": "What did \"buying on the margin\" mean on Wall Street in the late 1920s?",
           "options": [
-            "Buying shares only after saving full cash",
+            "Purchasing blue-chip industrial stocks only after saving the entire price",
             "Paying roughly ten per cent deposit and borrowing the rest to buy shares",
-            "Trading farm crops directly for rail bonds",
-            "Paying extra taxes on foreign imports"
+            "Trading municipal tax bonds directly for surplus agricultural land deeds",
+            "Borrowing interest-free reserve cash from regional branches of the Treasury"
           ],
           "a": "Paying roughly ten per cent deposit and borrowing the rest to buy shares",
           "answer": "Paying roughly ten per cent deposit and borrowing the rest to buy shares",
@@ -6205,9 +6205,9 @@ window.unitData = {
           "question": "Why did factory orders begin slowing down before October 1929?",
           "options": [
             "High poverty left forty-two per cent of households unable to buy more consumer goods",
-            "Ford closed every Detroit plant in 1927",
-            "Electricity stopped working across eastern cities",
-            "Workers banned hire purchase"
+            "European manufacturers undersold American firms with cheaper electric kitchen gadgets",
+            "Federal Reserve officials prohibited banks from financing consumer instalment loans",
+            "Rising trade union wages priced American refrigerators out of domestic city markets"
           ],
           "a": "High poverty left forty-two per cent of households unable to buy more consumer goods",
           "answer": "High poverty left forty-two per cent of households unable to buy more consumer goods",
@@ -6234,10 +6234,10 @@ window.unitData = {
           "q": "What happened on \"Black Tuesday\", 29 October 1929?",
           "question": "What happened on \"Black Tuesday\", 29 October 1929?",
           "options": [
-            "FDR closed every bank for four days",
+            "President Hoover declared a four-day holiday shutting regional banks",
             "Panicked investors dumped sixteen million shares at collapsing prices",
-            "Al Capone opened Chicago’s first soup kitchen",
-            "The Bonus Army arrived in Washington"
+            "Congress passed the Smoot-Hawley Tariff doubling duties on raw imports",
+            "Brokerage houses halted stock trading entirely across Manhattan exchanges"
           ],
           "a": "Panicked investors dumped sixteen million shares at collapsing prices",
           "answer": "Panicked investors dumped sixteen million shares at collapsing prices",
@@ -6294,10 +6294,10 @@ window.unitData = {
           "q": "Why were city shanty towns sarcastically nicknamed \"Hoovervilles\"?",
           "question": "Why were city shanty towns sarcastically nicknamed \"Hoovervilles\"?",
           "options": [
-            "Hoover personally designed affordable wood cottages",
+            "Congress named federal timber camps after Hoover’s bill",
             "Evicted families mocked the President with shanty towns",
-            "They were built inside government parks in Indiana",
-            "Hoover lived in one before 1928"
+            "Relief architects praised Hoover for standardised cabins",
+            "City mayors dedicated winter shelters to the cabinet team"
           ],
           "a": "Evicted families mocked the President with shanty towns",
           "answer": "Evicted families mocked the President with shanty towns",
@@ -6310,9 +6310,9 @@ window.unitData = {
           "question": "How did unemployed city workers try to survive without federal dole money?",
           "options": [
             "Through charity breadlines, apple selling, and municipal soup kitchens",
-            "By receiving automatic weekly government cheques",
-            "By buying cheap Wall Street shares",
-            "Through compulsory farm grants"
+            "By claiming automatic weekly unemployment cheques from county offices",
+            "Through federally subsidised housing vouchers issued by the Treasury",
+            "By taking guaranteed public-works positions inside national park crews"
           ],
           "a": "Through charity breadlines, apple selling, and municipal soup kitchens",
           "answer": "Through charity breadlines, apple selling, and municipal soup kitchens",
@@ -6358,10 +6358,10 @@ window.unitData = {
           "q": "Which states suffered most fiercely from the 1930s Dust Bowl?",
           "question": "Which states suffered most fiercely from the 1930s Dust Bowl?",
           "options": [
-            "Maine and Vermont",
+            "Maine, Vermont, Ohio, and Pennsylvania",
             "Oklahoma, Kansas, Texas, and Colorado",
-            "Florida and Hawaii",
-            "New York and Rhode Island"
+            "Oregon, Montana, Idaho, and Washington",
+            "Virginia, Georgia, Maine, and Maryland"
           ],
           "a": "Oklahoma, Kansas, Texas, and Colorado",
           "answer": "Oklahoma, Kansas, Texas, and Colorado",
@@ -6374,9 +6374,9 @@ window.unitData = {
           "question": "What human farming practice helped cause the Dust Bowl alongside drought?",
           "options": [
             "Deep tractor ploughing stripped away natural prairie grass that held soil in place",
-            "Irrigation canals flooded too many towns",
-            "Farmers refused to grow wheat after 1919",
-            "Cattle eating forest trees in Oregon"
+            "Overbuilt irrigation dams flooded low-lying valleys and ruined deep fertile topsoil",
+            "Chemical fertiliser runoff poisoned wheat roots across arid midwestern river plains",
+            "Dense timber plantations drained underground aquifers serving northern dairy farms"
           ],
           "a": "Deep tractor ploughing stripped away natural prairie grass that held soil in place",
           "answer": "Deep tractor ploughing stripped away natural prairie grass that held soil in place",
@@ -6438,9 +6438,9 @@ window.unitData = {
           "question": "Who formed the Bonus Army that camped in Washington DC in summer 1932?",
           "options": [
             "Twenty thousand unemployed First World War veterans demanding early bonus pay",
-            "Unemployed Wall Street stockbrokers",
-            " striking Detroit car engineers",
-            "Ku Klux Klan delegates"
+            "Fifteen thousand displaced Oklahoma farmers seeking emergency federal mortgages",
+            "Thirty thousand striking Detroit assembly workers demanding higher union pay",
+            "Ten thousand jobless New York bank clerks petitioning for federal relief aid"
           ],
           "a": "Twenty thousand unemployed First World War veterans demanding early bonus pay",
           "answer": "Twenty thousand unemployed First World War veterans demanding early bonus pay",
@@ -6453,9 +6453,9 @@ window.unitData = {
           "question": "How did the Bonus Army protest end in July 1932?",
           "options": [
             "Hoover ordered General MacArthur’s troops to evict veterans with tanks, tear gas, and fire",
-            "Congress paid every veteran double cash bonuses immediately",
-            "The veterans voted to stay until 1936",
-            "Hoover joined their march to Wall Street"
+            "Congress approved immediate full cash payouts financed through higher tariffs on imports",
+            "Senate leaders negotiated a temporary winter camp inside Maryland while drafting relief",
+            "Treasury officials offered returning veterans guaranteed railroad jobs across western states"
           ],
           "a": "Hoover ordered General MacArthur’s troops to evict veterans with tanks, tear gas, and fire",
           "answer": "Hoover ordered General MacArthur’s troops to evict veterans with tanks, tear gas, and fire",
@@ -6468,9 +6468,9 @@ window.unitData = {
           "question": "What was the outcome of the November 1932 presidential election?",
           "options": [
             "Franklin D. Roosevelt won a landslide victory, carrying forty-two of forty-eight states",
-            "Herbert Hoover narrowly kept the White House",
-            "The Supreme Court cancelled voting",
-            "Huey Long won thirty states"
+            "Herbert Hoover narrowly held the presidency despite heavy losses across industrial towns",
+            "Third-party progressive Huey Long carried enough rural states to deadlock the electoral vote",
+            "Southern Democrats broke away from Roosevelt to back an independent conservative ticket"
           ],
           "a": "Franklin D. Roosevelt won a landslide victory, carrying forty-two of forty-eight states",
           "answer": "Franklin D. Roosevelt won a landslide victory, carrying forty-two of forty-eight states",
@@ -7547,9 +7547,9 @@ window.unitData = {
           "question": "What was FDR’s immediate aim in passing the March 1933 Emergency Banking Act?",
           "options": [
             "Ordered a four-day bank holiday so sound banks could reopen",
-            "To abolish all paper currency",
-            "To ban every private bank in Chicago",
-            "To lend federal taxes to Wall Street speculators"
+            "Nationalised every private commercial bank under Treasury control",
+            "Replaced fragile paper banknotes permanently with silver coinage",
+            "Cancelled unpaid personal mortgages owed by midwestern farmers"
           ],
           "a": "Ordered a four-day bank holiday so sound banks could reopen",
           "answer": "Ordered a four-day bank holiday so sound banks could reopen",
@@ -7610,9 +7610,9 @@ window.unitData = {
           "question": "Who were hired by the Civilian Conservation Corps (CCC)?",
           "options": [
             "Unemployed unmarried young men aged 18–25 for forest and conservation work",
-            "Retired Wall Street stockbrokers",
-            "Married mothers working in factories",
-            "Supreme Court lawyers"
+            "Unemployed craftsmen aged 35–55 repairing privately owned office blocks",
+            "Retired factory managers advising southern textile and timber companies",
+            "Married mothers laid off from urban department stores and textile workshops"
           ],
           "a": "Unemployed unmarried young men aged 18–25 for forest and conservation work",
           "answer": "Unemployed unmarried young men aged 18–25 for forest and conservation work",
@@ -7643,9 +7643,9 @@ window.unitData = {
           "question": "What did Harry Hopkins’s FERA agency provide in 1933?",
           "options": [
             "$500 million in emergency federal cash to states for soup kitchens and relief",
-            "Free tractors for Wall Street banks",
-            "Pensions exclusively for army generals",
-            "Lower tariffs on European coal"
+            "Low-interest federal mortgages allowing city families to buy suburban cottages",
+            "Guaranteed minimum hourly wages enforced across private steel and car plants",
+            "Direct crop subsidies rewarding farmers for ploughing surplus wheat back under"
           ],
           "a": "$500 million in emergency federal cash to states for soup kitchens and relief",
           "answer": "$500 million in emergency federal cash to states for soup kitchens and relief",
@@ -7703,9 +7703,9 @@ window.unitData = {
           "question": "How did the Tennessee Valley Authority (TVA) change life across seven southern states?",
           "options": [
             "Twenty-one dams stopped floods and brought cheap electric light",
-            "Cleared every farm in Tennessee for parking",
-            "Closed all cotton textile factories",
-            "Forced residents to move to California"
+            "Federal rail lines hauled cotton faster toward Atlantic harbours",
+            "Public timber reserves funded free housing for tenant croppers",
+            "Regional irrigation canals turned dry plains into citrus orchards"
           ],
           "a": "Twenty-one dams stopped floods and brought cheap electric light",
           "answer": "Twenty-one dams stopped floods and brought cheap electric light",
@@ -7752,9 +7752,9 @@ window.unitData = {
           "question": "Apart from manual builders, whom did the WPA employ?",
           "options": [
             "Writers, musicians, actors, teachers, and documentary photographers",
-            "Wall Street brokers",
-            "Foreign ambassadors",
-            "Private bank owners"
+            "Stockbrokers, corporate attorneys, realtors, and private bank tellers",
+            "Airline pilots, radio engineers, chemists, and shipboard navigators",
+            "Tax collectors, tariff inspectors, diplomats, and customs officials"
           ],
           "a": "Writers, musicians, actors, teachers, and documentary photographers",
           "answer": "Writers, musicians, actors, teachers, and documentary photographers",
@@ -7767,9 +7767,9 @@ window.unitData = {
           "question": "What key protection did the 1935 Wagner Act give American workers?",
           "options": [
             "The legal right to join independent trade unions and bargain collectively",
-            "Automatic four-week paid foreign holidays",
-            "Free Ford cars for factory staff",
-            "Banning all machinery in factories"
+            "Mandatory company-run arbitration boards to outlaw all industrial strikes",
+            "Guaranteed lifetime employment for senior staff inside steel corporations",
+            "Automatic four-week paid holidays funded jointly by employers and states"
           ],
           "a": "The legal right to join independent trade unions and bargain collectively",
           "answer": "The legal right to join independent trade unions and bargain collectively",
@@ -7812,9 +7812,9 @@ window.unitData = {
           "question": "What two major protections did the 1935 Social Security Act introduce?",
           "options": [
             "Old-age retirement pensions and unemployment insurance",
-            "Free university places and paid cars",
-            "Higher farm tariffs and military bonuses",
-            "Free housing in Levittown"
+            "Universal hospital coverage and subsidised dental care",
+            "Guaranteed farm price floors and crop failure insurance",
+            "Low-cost college tuition loans and veteran home grants"
           ],
           "a": "Old-age retirement pensions and unemployment insurance",
           "answer": "Old-age retirement pensions and unemployment insurance",
@@ -8822,9 +8822,9 @@ window.unitData = {
           "question": "What happened during the 1937 \"Roosevelt Recession\"?",
           "options": [
             "FDR trimmed relief spending, leaving ten million jobless",
-            "All American banks closed permanently",
-            "Farm prices reached record highs",
-            "Prohibition was brought back"
+            "Banks failed again after Congress recalled paper notes",
+            "Rising import tariffs choked overseas demand for cotton",
+            "The Supreme Court struck down every federal banking law"
           ],
           "a": "FDR trimmed relief spending, leaving ten million jobless",
           "answer": "FDR trimmed relief spending, leaving ten million jobless",
@@ -8837,9 +8837,9 @@ window.unitData = {
           "question": "What tragedy in Chicago during 1937 proved industrial conflict remained violent?",
           "options": [
             "Police shot dead ten unarmed steel strikers in the Memorial Day Massacre",
-            "A skyscraper collapsed during WPA repairs",
-            "Al Capone returned to lead bootleggers",
-            "Hoovervilles burned across Illinois"
+            "State militia fired on auto workers occupying Flint General Motors plants",
+            "Private guards killed twelve coal miners marching inside Harlan County",
+            "Federal marshals dispersed protesting dockworkers along Lake Michigan"
           ],
           "a": "Police shot dead ten unarmed steel strikers in the Memorial Day Massacre",
           "answer": "Police shot dead ten unarmed steel strikers in the Memorial Day Massacre",
@@ -8886,9 +8886,9 @@ window.unitData = {
           "question": "How did NRA factory codes treat many female workers?",
           "options": [
             "Often permitted lower minimum wages for women than men doing similar work",
-            "Guaranteed equal executive pay across every firm",
-            "Banned men from all sewing workshops",
-            "Required every factory to hire 70% women"
+            "Required equal hourly rates regardless of gender across industrial plants",
+            "Prohibited textile mills from hiring married women during morning shifts",
+            "Guaranteed paid maternity leave for clerical workers in northern offices"
           ],
           "a": "Often permitted lower minimum wages for women than men doing similar work",
           "answer": "Often permitted lower minimum wages for women than men doing similar work",
@@ -8965,9 +8965,9 @@ window.unitData = {
           "question": "Why did some tribes still criticise the 1934 \"Indian Reorganization Act\"?",
           "options": [
             "Over seventy tribes rejected federal rules and poverty remained",
-            "It abolished tribal crafts completely",
-            "It doubled income taxes on reservations",
-            "It restored General Custer’s army forts"
+            "Federal courts forced tribes to surrender remaining fishing laws",
+            "State legislatures doubled income tax levies inside reservations",
+            "Bureau officials abolished traditional craft cooperatives outright"
           ],
           "a": "Over seventy tribes rejected federal rules and poverty remained",
           "answer": "Over seventy tribes rejected federal rules and poverty remained",
@@ -8980,9 +8980,9 @@ window.unitData = {
           "question": "What did Senator Huey Long’s \"Share Our Wealth\" movement propose?",
           "options": [
             "Tax fortunes above five million to fund every family",
-            "Cutting corporate taxes to zero",
-            "Returning to laissez-faire economics",
-            "Privatising the Tennessee Valley dams"
+            "Lower corporate taxes sharply to spur private hiring",
+            "Repeal the Wagner Act to restore open-shop factories",
+            "Privatise federal hydroelectric dams in southern states"
           ],
           "a": "Tax fortunes above five million to fund every family",
           "answer": "Tax fortunes above five million to fund every family",
@@ -8995,9 +8995,9 @@ window.unitData = {
           "question": "How did Father Charles Coughlin reach roughly thirty million Americans each week?",
           "options": [
             "As a Detroit radio priest attacking bankers",
-            "By publishing Hollywood comic strips",
-            "Inside Supreme Court rulings",
-            "As head of the WPA"
+            "Via weekly newsreels shown inside theatres",
+            "Through nationwide newspaper opinion columns",
+            "As a spokesman touring industrial town halls"
           ],
           "a": "As a Detroit radio priest attacking bankers",
           "answer": "As a Detroit radio priest attacking bankers",
@@ -9010,9 +9010,9 @@ window.unitData = {
           "question": "Why did wealthy business leaders fund the American Liberty League in 1934?",
           "options": [
             "Attacked the TVA, union laws, and national debt as socialism",
-            "To help Huey Long pass wealth taxes",
-            "To fund CCC tree planting",
-            "To increase Social Security pensions"
+            "Pushed Congress to back Huey Long’s steeper inheritance taxes",
+            "Financed CCC forest planting and rural road-building schemes",
+            "Lobbied Washington to expand federal old-age pension levels"
           ],
           "a": "Attacked the TVA, union laws, and national debt as socialism",
           "answer": "Attacked the TVA, union laws, and national debt as socialism",
@@ -9055,9 +9055,9 @@ window.unitData = {
           "question": "How did FDR try to overcome Supreme Court opposition in February 1937?",
           "options": [
             "Proposed adding up to six extra, younger justices to outvote conservative judges",
-            "Abolished the Supreme Court building",
-            "Arrested the nine justices under the Volstead Act",
-            "Handed judicial power to the WPA"
+            "Demanded a constitutional amendment capping all judicial terms at twelve years",
+            "Threatened to withhold federal salaries from sitting judges who blocked reform",
+            "Proposed replacing justices who reached seventy through mandatory public ballots"
           ],
           "a": "Proposed adding up to six extra, younger justices to outvote conservative judges",
           "answer": "Proposed adding up to six extra, younger justices to outvote conservative judges",
@@ -9070,9 +9070,9 @@ window.unitData = {
           "question": "What happened to FDR’s 1937 \"court-packing\" bill in Congress?",
           "options": [
             "Rejected by Congress after both Republicans and Democrats opposed meddling with the Court",
-            "Passed unanimously within three days",
-            "Signed by Herbert Hoover",
-            "Turned into the 22nd Amendment"
+            "Passed narrowly by the Senate before being overturned by Chief Justice Hughes weeks later",
+            "Withdrawn voluntarily after southern governors threatened to boycott New Deal relief grants",
+            "Enacted as the Twenty-Second Amendment limiting future presidential terms to two elections"
           ],
           "a": "Rejected by Congress after both Republicans and Democrats opposed meddling with the Court",
           "answer": "Rejected by Congress after both Republicans and Democrats opposed meddling with the Court",
@@ -10299,9 +10299,9 @@ window.unitData = {
           "question": "Which 1938 radio drama famously frightened listeners into believing Martians had invaded New Jersey?",
           "options": [
             "Orson Welles’s \"The War of the Worlds\"",
-            "FDR’s Fireside Chat",
-            "Father Coughlin’s sermon",
-            "Benny Goodman’s concert"
+            "Clifford Odets’s \"Waiting for Lefty\"",
+            "John Steinbeck’s \"Of Mice and Men\"",
+            "Sinclair Lewis’s \"It Can’t Happen Here\""
           ],
           "a": "Orson Welles’s \"The War of the Worlds\"",
           "answer": "Orson Welles’s \"The War of the Worlds\"",
@@ -10314,9 +10314,9 @@ window.unitData = {
           "question": "How did Benny Goodman break racial boundaries inside 1930s swing music?",
           "options": [
             "Put Black and white musicians together onstage",
-            "Banned jazz on all radio stations",
-            "Played only Hoover campaign songs",
-            "Closed Harlem ballrooms"
+            "Convinced Congress to fund Harlem swing halls",
+            "Ended radio bans on late-night jazz broadcasts",
+            "Persuaded southern theatres to end seating rules"
           ],
           "a": "Put Black and white musicians together onstage",
           "answer": "Put Black and white musicians together onstage",
@@ -10344,9 +10344,9 @@ window.unitData = {
           "question": "What did the March 1941 Lend-Lease Act enable the United States to do?",
           "options": [
             "Sent fifty billion dollars of tanks, planes, and food to Britain and Russia",
-            "Lend spare farmland to Wall Street bankers",
-            "Send US troops immediately into Berlin in 1940",
-            "Cut defence spending to zero"
+            "Deployed regular army infantry divisions directly to defend southern England",
+            "Extended low-interest Treasury war loans exclusively to neutral Latin states",
+            "Placed Atlantic merchant shipping fleets under direct Royal Navy command"
           ],
           "a": "Sent fifty billion dollars of tanks, planes, and food to Britain and Russia",
           "answer": "Sent fifty billion dollars of tanks, planes, and food to Britain and Russia",
@@ -10359,9 +10359,9 @@ window.unitData = {
           "question": "Which event in December 1941 pulled the United States fully into the Second World War?",
           "options": [
             "Japan’s surprise attack on the US fleet at Pearl Harbor",
-            "The Wall Street Crash",
-            "The Bonus Army march",
-            "The St Valentine’s Day Massacre"
+            "German U-boat sinkings of American cargo ships off Maine",
+            "Britain’s urgent evacuation of Allied troops at Dunkirk",
+            "Italy’s sudden declaration of naval war in the Atlantic"
           ],
           "a": "Japan’s surprise attack on the US fleet at Pearl Harbor",
           "answer": "Japan’s surprise attack on the US fleet at Pearl Harbor",
@@ -10374,9 +10374,9 @@ window.unitData = {
           "question": "How low did US unemployment fall by 1944 thanks to wartime production?",
           "options": [
             "To around 1.2 per cent (full employment)",
-            "Still above fifteen per cent",
-            "Ten per cent",
-            "Twenty-five per cent"
+            "Down to 8.5 per cent (lingering slack)",
+            "Still at 14.2 per cent (sharp slowdown)",
+            "Around 19.6 per cent (severe depression)"
           ],
           "a": "To around 1.2 per cent (full employment)",
           "answer": "To around 1.2 per cent (full employment)",
@@ -10419,9 +10419,9 @@ window.unitData = {
           "question": "What gap persisted in wages for \"Rosie the Riveter\" female factory workers?",
           "options": [
             "Most employers paid women around sixty per cent of male hourly rates",
-            "Women earned twice as much as male engineers",
-            "Women received free homes automatically",
-            "Women were paid solely in ration coupons"
+            "Wartime boards capped female overtime pay at half of standard wages",
+            "Shipyard contracts issued half of women’s wages solely in war bonds",
+            "Federal directives paid married women thirty per cent less than men"
           ],
           "a": "Most employers paid women around sixty per cent of male hourly rates",
           "answer": "Most employers paid women around sixty per cent of male hourly rates",
@@ -10453,9 +10453,9 @@ window.unitData = {
           "question": "What happened to many female shipyard and factory workers when soldiers came home in 1945?",
           "options": [
             "Employers laid off women first to restore male jobs, though 75% wanted to keep working",
-            "Every woman kept her welder post forever",
-            "Congress banned women from voting",
-            "Equal pay became mandatory nationwide in 1945"
+            "Federal legislation barred married women permanently from holding heavy factory posts",
+            "Trade unions won mandatory equal pay clauses protecting women inside aircraft plants",
+            "Over four-fifths left voluntarily before V-J Day to return to full-time home duties"
           ],
           "a": "Employers laid off women first to restore male jobs, though 75% wanted to keep working",
           "answer": "Employers laid off women first to restore male jobs, though 75% wanted to keep working",
@@ -10468,9 +10468,9 @@ window.unitData = {
           "question": "How did union leader A. Philip Randolph win Executive Order 8802 in June 1941?",
           "options": [
             "By threatening a 100,000-strong Black march on Washington unless defence bias was banned",
-            "By running for President against FDR",
-            "By closing Detroit shipyards",
-            "By joining the Supreme Court"
+            "By calling a nationwide rail strike halting freight bound for Atlantic munitions ports",
+            "By pressing the Supreme Court to outlaw segregated hiring inside federal defence plants",
+            "By warning Democratic leaders he would launch an independent third-party labour ticket"
           ],
           "a": "By threatening a 100,000-strong Black march on Washington unless defence bias was banned",
           "answer": "By threatening a 100,000-strong Black march on Washington unless defence bias was banned",
@@ -10483,9 +10483,9 @@ window.unitData = {
           "question": "What did the \"Double V\" campaign launched by Black newspapers in 1942 stand for?",
           "options": [
             "Victory over fascism abroad and victory over racism at home",
-            "Two victories in Europe and Asia only",
-            "Doubling federal tariffs twice",
-            "Voting twice in southern primaries"
+            "Victory in the European theatre and victory across the East",
+            "Voting rights in southern states and veterans’ pension parity",
+            "Volunteers entering officer ranks and veteran housing loans"
           ],
           "a": "Victory over fascism abroad and victory over racism at home",
           "answer": "Victory over fascism abroad and victory over racism at home",
@@ -10516,9 +10516,9 @@ window.unitData = {
           "question": "What terrible event in June 1943 revealed ongoing racial tension in wartime northern cities?",
           "options": [
             "Deadly housing and job competition sparked race riots in Detroit killing thirty-four people",
-            "Southern governors banned all radio broadcasts",
-            "Chicago’s soup kitchens reopened",
-            "Congress cancelled Social Security"
+            "Segregated munitions barracks sparked riots across Chicago leaving fourteen guards wounded",
+            "Armed mobs attacked Black families moving into Newark’s public projects over three nights",
+            "Bitter wage disputes shut Detroit’s Willow Run bomber plant during a tense ten-day lockout"
           ],
           "a": "Deadly housing and job competition sparked race riots in Detroit killing thirty-four people",
           "answer": "Deadly housing and job competition sparked race riots in Detroit killing thirty-four people",
@@ -11452,9 +11452,9 @@ window.unitData = {
           "question": "How did the 1944 GI Bill help spark America’s post-war economic boom?",
           "options": [
             "College tuition and cheap mortgages for eight million veterans",
-            "Raised tariffs on all suburban homes",
-            "Closed down television factories",
-            "Paid farmers to leave land empty"
+            "Tariff exemptions and cash bonuses for private car exporters",
+            "Public-works highway contracts hiring six million factory hands",
+            "Guaranteed lifetime pensions for retired industrial machinists"
           ],
           "a": "College tuition and cheap mortgages for eight million veterans",
           "answer": "College tuition and cheap mortgages for eight million veterans",
@@ -11516,9 +11516,9 @@ window.unitData = {
           "question": "How did builder William Levitt make suburban houses in Levittown affordable?",
           "options": [
             "Applied Henry Ford’s assembly-line division of labour to finish thirty houses a day",
-            "Built homes from recycled tin Hooverville scraps",
-            "Made buyers assemble roofs themselves without pay",
-            "Used forced prison gangs"
+            "Relied on interest-free federal construction grants tied to post-war tax refunds",
+            "Purchased leftover war-surplus Quonset steel frames shipped directly from Europe",
+            "Sold unfinished timber frames so buyers installed their own interior plumbing works"
           ],
           "a": "Applied Henry Ford’s assembly-line division of labour to finish thirty houses a day",
           "answer": "Applied Henry Ford’s assembly-line division of labour to finish thirty houses a day",
@@ -11546,9 +11546,9 @@ window.unitData = {
           "question": "What did the 1950s ‘American Dream’ promise middle-class families?",
           "options": [
             "A modern suburban home, manicured lawn, family car, and modern appliances",
-            "Joining the Communist Party peacefully",
-            "Moving back to Depression wheat farms",
-            "Sharing tiny city tenements forever"
+            "A city apartment, reliable streetcar commute, and union-guaranteed savings",
+            "A small rural homestead, low crop taxes, and direct federal parity payments",
+            "A cooperative factory stake, shorter hours, and free municipal healthcare"
           ],
           "a": "A modern suburban home, manicured lawn, family car, and modern appliances",
           "answer": "A modern suburban home, manicured lawn, family car, and modern appliances",
@@ -11640,9 +11640,9 @@ window.unitData = {
           "question": "Which 1949 global shocks suddenly intensified America’s Second Red Scare?",
           "options": [
             "The Soviet atomic bomb test and Mao’s Communist victory in China",
-            "The Wall Street Crash and Dust Bowl",
-            "Prohibition ending in Texas",
-            "The birth of the TVA"
+            "The Berlin Blockade crisis and Communist takeover in Czechoslovakia",
+            "The Communist takeover in North Korea and Warsaw Pact military bloc",
+            "The Marshall Plan rejection and Soviet split with Tito’s Yugoslavia"
           ],
           "a": "The Soviet atomic bomb test and Mao’s Communist victory in China",
           "answer": "The Soviet atomic bomb test and Mao’s Communist victory in China",
@@ -11655,9 +11655,9 @@ window.unitData = {
           "question": "What did HUAC do to suspected left-wing film artists from 1947?",
           "options": [
             "Jailed the Hollywood Ten and blacklisted hundreds",
-            "Gave them Oscars for anti-Soviet films",
-            "Made them Levittown mayors",
-            "Sent them to run CCC camps"
+            "Deported foreign directors and shuttered five firms",
+            "Ordered studio chiefs to submit scripts to courts",
+            "Banned left-wing actors from joining federal guilds"
           ],
           "a": "Jailed the Hollywood Ten and blacklisted hundreds",
           "answer": "Jailed the Hollywood Ten and blacklisted hundreds",
@@ -11685,9 +11685,9 @@ window.unitData = {
           "question": "What happened to Julius and Ethel Rosenberg in June 1953?",
           "options": [
             "Executed in the electric chair after conviction for passing atomic secrets to Moscow",
-            "Elected to the US Senate",
-            "Cleared completely by HUAC",
-            "Sent to manage the TVA"
+            "Sentenced to life imprisonment in Atlanta after pleading guilty to embassy espionage",
+            "Deported to East Germany in exchange for captured American pilots from the Korean War",
+            "Acquitted by the Supreme Court after HUAC investigators failed to verify wiretap logs"
           ],
           "a": "Executed in the electric chair after conviction for passing atomic secrets to Moscow",
           "answer": "Executed in the electric chair after conviction for passing atomic secrets to Moscow",
@@ -11700,9 +11700,9 @@ window.unitData = {
           "question": "How did Senator Joseph McCarthy launch his anti-Communist crusade in February 1950?",
           "options": [
             "Waved paper claiming he held a list of 205 secret Communists inside the State Department",
-            "Arrested President Truman personally",
-            "Shut down Hollywood radio stations",
-            "Published New Deal tax returns"
+            "Presented a leaked Treasury report accusing eighty diplomats of leaking NATO documents",
+            "Subpoenaed senior Pentagon generals to testify under oath about overseas radio stations",
+            "Published an FBI dossier accusing forty Hollywood producers of funding peace petitions"
           ],
           "a": "Waved paper claiming he held a list of 205 secret Communists inside the State Department",
           "answer": "Waved paper claiming he held a list of 205 secret Communists inside the State Department",
@@ -11715,9 +11715,9 @@ window.unitData = {
           "question": "Who bravely challenged McCarthyism inside the US Senate as early as June 1950?",
           "options": [
             "Republican Senator Margaret Chase Smith in her \"Declaration of Conscience\"",
-            "Roy Cohn",
-            "Al Capone",
-            "Herbert Hoover"
+            "Democratic Senator Estes Kefauver in his televised crime inquiry report",
+            "Vice President Richard Nixon in his \"Checkers\" evening television address",
+            "Attorney Joseph Welch during his tense confrontation inside Senate hearings"
           ],
           "a": "Republican Senator Margaret Chase Smith in her \"Declaration of Conscience\"",
           "answer": "Republican Senator Margaret Chase Smith in her \"Declaration of Conscience\"",
@@ -11730,9 +11730,9 @@ window.unitData = {
           "question": "Which event in spring 1954 finally destroyed Senator McCarthy’s public reputation?",
           "options": [
             "Live televised Army-McCarthy hearings showing his bullying tactics in twenty million homes",
-            "His landslide defeat in Levittown",
-            "The arrest of Elvis Presley",
-            "Repeal of the GI Bill"
+            "His narrow primary defeat after Wisconsin farmers rejected accusations against local unions",
+            "Edward R. Murrow’s surprise court victory ending federal defamation protections for senators",
+            "The Supreme Court ruling overturning Senate contempt citations issued by his subcommittee"
           ],
           "a": "Live televised Army-McCarthy hearings showing his bullying tactics in twenty million homes",
           "answer": "Live televised Army-McCarthy hearings showing his bullying tactics in twenty million homes",
@@ -12712,9 +12712,9 @@ window.unitData = {
           "question": "What did the 1954 Brown v. Board of Education judgment declare?",
           "options": [
             "Segregated public schools were \"inherently unequal\" and unconstitutional",
-            "Segregated buses were legal everywhere",
-            "Only high schools needed to integrate",
-            "Federal troops could never enter southern states"
+            "Segregated interstate buses violated the Fourteenth Amendment immediately",
+            "Southern districts had to reach full racial balance by September of 1955",
+            "All private religious academies were required to accept federal monitors"
           ],
           "a": "Segregated public schools were \"inherently unequal\" and unconstitutional",
           "answer": "Segregated public schools were \"inherently unequal\" and unconstitutional",
@@ -12727,9 +12727,9 @@ window.unitData = {
           "question": "Why did Mamie Till-Mobley insist on an open-casket funeral for her fourteen-year-old son Emmett Till in 1955?",
           "options": [
             "So the nation could confront the reality of racial violence after Mississippi acquitted his killers",
-            "To hide the crime from reporters",
-            "Because Chicago law banned closed coffins",
-            "To win white Citizens’ Council support"
+            "To comply with Illinois state burial regulations for citizens transported from southern counties",
+            "To allow northern civil rights leaders to record medical evidence for an immediate Senate appeal",
+            "So reporters could document her son’s injuries before local officials ordered an unscheduled burial"
           ],
           "a": "So the nation could confront the reality of racial violence after Mississippi acquitted his killers",
           "answer": "So the nation could confront the reality of racial violence after Mississippi acquitted his killers",
@@ -12742,9 +12742,9 @@ window.unitData = {
           "question": "How did white southern politicians respond immediately to Brown v. Board?",
           "options": [
             "Vowed \"massive resistance\", firing Black teachers and forming Citizens’ Councils to delay integration",
-            "Integrated every school within six months",
-            "Elected Thurgood Marshall governor",
-            "Closed private academies permanently"
+            "Agreed to integrate primary classrooms swiftly while keeping southern high schools segregated by law",
+            "Called a joint constitutional convention in Atlanta requesting Congress repeal the Fourteenth Amendment",
+            "Transferred state education budgets directly to northern school boards refusing federal oversight rules"
           ],
           "a": "Vowed \"massive resistance\", firing Black teachers and forming Citizens’ Councils to delay integration",
           "answer": "Vowed \"massive resistance\", firing Black teachers and forming Citizens’ Councils to delay integration",
@@ -12787,9 +12787,9 @@ window.unitData = {
           "question": "Why did President Eisenhower send 101st Airborne paratroopers to Little Rock in 1957?",
           "options": [
             "Orval Faubus used state troops to block Black teenagers",
-            "Arkansas miners went on strike",
-            "Soviet agents landed in Little Rock",
-            "Supreme Court judges visited for a speech"
+            "Local rioters burned down Little Rock’s federal courthouse",
+            "Arkansas mayors suspended city police during bus strikes",
+            "State legislators voted to close all public high schools"
           ],
           "a": "Orval Faubus used state troops to block Black teenagers",
           "answer": "Orval Faubus used state troops to block Black teenagers",
@@ -12836,9 +12836,9 @@ window.unitData = {
           "question": "Which student civil rights organisation grew out of the 1960 Sit-Ins?",
           "options": [
             "SNCC (Student Nonviolent Coordinating Committee)",
-            "The Liberty League",
-            "The Blue Eagles",
-            "HUAC"
+            "SCLC (Southern Christian Leadership Conference)",
+            "CORE (Congress of Racial Equality, formed 1942)",
+            "UNIA (Universal Negro Improvement Association)"
           ],
           "a": "SNCC (Student Nonviolent Coordinating Committee)",
           "answer": "SNCC (Student Nonviolent Coordinating Committee)",
@@ -12885,9 +12885,9 @@ window.unitData = {
           "question": "Why did television footage from Birmingham in May 1963 shock the nation?",
           "options": [
             "Bull Connor blasted youngsters with water cannons and police dogs",
-            "Strikers occupied General Motors factories",
-            "Senators fought inside Congress",
-            "Birmingham buses ran on time"
+            "State troopers halted city buses carrying workers to steel plants",
+            "Protesters occupied federal offices during a tense three-day sit-in",
+            "Mayor Albert Boutwell closed city libraries across Jefferson County"
           ],
           "a": "Bull Connor blasted youngsters with water cannons and police dogs",
           "answer": "Bull Connor blasted youngsters with water cannons and police dogs",
@@ -12900,9 +12900,9 @@ window.unitData = {
           "question": "How many people gathered for the August 1963 March on Washington?",
           "options": [
             "Around two hundred and fifty thousand citizens",
-            "Five thousand citizens",
-            "Two million citizens",
-            "Only southern politicians"
+            "Close to five hundred thousand southern voters",
+            "Nearly one hundred thousand northern delegates",
+            "Almost forty-five thousand student supporters"
           ],
           "a": "Around two hundred and fifty thousand citizens",
           "answer": "Around two hundred and fifty thousand citizens",
@@ -12945,9 +12945,9 @@ window.unitData = {
           "question": "What did President Johnson’s July 1964 Civil Rights Act ban?",
           "options": [
             "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
-            "All trade unions in northern cities",
-            "Teenage rock ’n’ roll concerts",
-            "State income taxes"
+            "Poll taxes and literacy tests used across state elections for federal Congressional candidates",
+            "Redlining practices restricting home mortgage approvals inside northern metropolitan districts",
+            "Mandatory school busing across state lines and separate pay scales inside private universities"
           ],
           "a": "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
           "answer": "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
@@ -12960,9 +12960,9 @@ window.unitData = {
           "question": "What tragic attack on Edmund Pettus Bridge in March 1965 became known as \"Bloody Sunday\"?",
           "options": [
             "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
-            "A bridge collapsed during wartime truck convoys",
-            "Ku Klux Klansmen burned Chicago banks",
-            "Students set fire to Hoovervilles"
+            "Segregationist mobs bombed a Sunday church service in downtown Birmingham killing four girls",
+            "City police turned fire hoses on student demonstrators entering Montgomery’s Capitol square",
+            "National Guardsmen cleared a peaceful sit-in camp outside the Jackson state voter office"
           ],
           "a": "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
           "answer": "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
@@ -12975,9 +12975,9 @@ window.unitData = {
           "question": "How did the August 1965 Voting Rights Act break white southern control of elections?",
           "options": [
             "Outlawed rigged literacy tests and sent federal registrars to enrol Black voters",
-            "Made voting optional only for homeowners",
-            "Cut the voting age to fourteen",
-            "Allowed only Democrats to register"
+            "Lowered the federal voting age to eighteen and mandated Sunday polling booth hours",
+            "Replaced state election boards with permanent Supreme Court district supervisors",
+            "Gave Congress power to appoint governors directly inside former Confederate states"
           ],
           "a": "Outlawed rigged literacy tests and sent federal registrars to enrol Black voters",
           "answer": "Outlawed rigged literacy tests and sent federal registrars to enrol Black voters",
@@ -14165,9 +14165,9 @@ window.unitData = {
           "question": "What sparked the August 1965 Watts urban riots in Los Angeles?",
           "options": [
             "Police arrest amid unemployment and tension",
-            "Governor Faubus closing high schools",
-            "The death of Al Capone",
-            "Supreme Court bans on radios"
+            "Housing eviction notice at a downtown block",
+            "School board order halting busing transfers",
+            "Fatal shooting during a factory picket clash"
           ],
           "a": "Police arrest amid unemployment and tension",
           "answer": "Police arrest amid unemployment and tension",
@@ -14214,9 +14214,9 @@ window.unitData = {
           "question": "What famous warning did the 1968 Kerner Report give about America’s racial divide?",
           "options": [
             "Two societies, one black, one white—separate and unequal",
-            "All urban ghettos had disappeared",
-            "Sent paratroopers to arrest mayors",
-            "Repealed the 1964 Civil Rights Act"
+            "A nation unified by law—slowly erasing every urban ghetto",
+            "One divided economy—prosperous suburbs beside rural farms",
+            "Two regional cultures—industrial north against rural south"
           ],
           "a": "Two societies, one black, one white—separate and unequal",
           "answer": "Two societies, one black, one white—separate and unequal",
@@ -14244,9 +14244,9 @@ window.unitData = {
           "question": "What did Stokely Carmichael mean by \"Black Power\"?",
           "options": [
             "African Americans controlling their own schools, businesses, and politics",
-            "Returning to southern plantations",
-            "Joining white suburban councils silently",
-            "Banning African American newspapers"
+            "Abandoning urban neighbourhoods to rebuild collective farms in Mississippi",
+            "Seeking direct military intervention from newly independent African states",
+            "Supporting southern governors who endorsed voluntary separate-but-equal law"
           ],
           "a": "African Americans controlling their own schools, businesses, and politics",
           "answer": "African Americans controlling their own schools, businesses, and politics",
@@ -14308,9 +14308,9 @@ window.unitData = {
           "question": "Which practical community \"survival programme\" did the Black Panthers famously run for poor city families?",
           "options": [
             "Free hot breakfasts for twenty thousand children plus neighbourhood health clinics",
-            "Cheap Levittown mortgage loans",
-            "Hollywood cinema tickets",
-            "TVA rural dams"
+            "Federally guaranteed mortgage loans for first-time buyers inside northern suburbs",
+            "Tuition grants sending working-class graduates to overseas technical universities",
+            "Emergency crop insurance payouts aiding displaced tenant farmers in southern deltas"
           ],
           "a": "Free hot breakfasts for twenty thousand children plus neighbourhood health clinics",
           "answer": "Free hot breakfasts for twenty thousand children plus neighbourhood health clinics",
@@ -14371,9 +14371,9 @@ window.unitData = {
           "question": "How did white Australian silver medallist Peter Norman show solidarity at the 1968 Mexico Olympics?",
           "options": [
             "Wore an Olympic Project for Human Rights badge on the podium beside Smith and Carlos",
-            "Walked off the stadium track",
-            "Reported them to FBI agents",
-            "Refused his silver medal"
+            "Refused to stand on the medal podium and handed his silver ribbon directly to officials",
+            "Led an immediate boycott of the 400-metre relay alongside British and Jamaican runners",
+            "Raised his own black-gloved fist while speaking against apartheid during the press call"
           ],
           "a": "Wore an Olympic Project for Human Rights badge on the podium beside Smith and Carlos",
           "answer": "Wore an Olympic Project for Human Rights badge on the podium beside Smith and Carlos",
@@ -14386,9 +14386,9 @@ window.unitData = {
           "question": "What event in April 1968 sparked riots across more than one hundred US cities?",
           "options": [
             "The assassination of Martin Luther King Jr. in Memphis",
-            "The conviction of Alger Hiss",
-            "Passage of the 1964 Civil Rights Act",
-            "Rosa Parks’s bus arrest"
+            "The shooting of Senator Robert Kennedy in Los Angeles",
+            "The release of the federal Kerner Commission findings",
+            "The arrest of Huey Newton following an Oakland shooting"
           ],
           "a": "The assassination of Martin Luther King Jr. in Memphis",
           "answer": "The assassination of Martin Luther King Jr. in Memphis",
@@ -15337,9 +15337,9 @@ window.unitData = {
           "question": "What did John F. Kennedy’s \"New Frontier\" raise in 1961 to assist low-paid workers?",
           "options": [
             "The federal minimum wage from $1.00 to $1.25 an hour",
-            "High import tariffs on cars",
-            "Tuition costs for all colleges",
-            "Suburban taxes on Levittown"
+            "The maximum federal farm subsidy by fifty cents a bale",
+            "The corporate tax floor to twenty per cent on profits",
+            "The monthly Social Security payout for single retirees"
           ],
           "a": "The federal minimum wage from $1.00 to $1.25 an hour",
           "answer": "The federal minimum wage from $1.00 to $1.25 an hour",
@@ -15367,9 +15367,9 @@ window.unitData = {
           "question": "Why did many key New Frontier bills on healthcare and civil rights stall between 1961 and 1963?",
           "options": [
             "A coalition of conservative Republicans and southern Democrats blocked them in Congress",
-            "Kennedy vetoed his own bills",
-            "The Supreme Court abolished Congress",
-            "Americans had zero poverty left"
+            "The Supreme Court struck down each federal welfare bill under interstate commerce clauses",
+            "Northern trade unions opposed healthcare bills for threatening private company plans first",
+            "President Kennedy vetoed his own housing proposals after unexpected budget shortfalls hit"
           ],
           "a": "A coalition of conservative Republicans and southern Democrats blocked them in Congress",
           "answer": "A coalition of conservative Republicans and southern Democrats blocked them in Congress",
@@ -15401,9 +15401,9 @@ window.unitData = {
           "question": "What did Lyndon B. Johnson’s 1965 Medicare Act provide?",
           "options": [
             "Federal hospital and medical insurance for Americans aged sixty-five and over",
-            "Free cars for retired farmers",
-            "Pensions exclusively for Congressmen",
-            "Private loans for stockbrokers"
+            "State-funded dental coverage and free housing vouchers for low-income families",
+            "Guaranteed prescription medicine grants for unemployed veterans under forty-five",
+            "Subsidised private accident insurance covering industrial workers inside mines"
           ],
           "a": "Federal hospital and medical insurance for Americans aged sixty-five and over",
           "answer": "Federal hospital and medical insurance for Americans aged sixty-five and over",
@@ -15416,9 +15416,9 @@ window.unitData = {
           "question": "Who was helped specifically by Johnson’s 1965 Medicaid programme?",
           "options": [
             "Poorest families and disabled citizens",
-            "Only retired senators",
-            "Millionaire industrialists",
-            "Wall Street bankers"
+            "Retired executives and private doctors",
+            "Suburban homeowners and career soldiers",
+            "University scholars and federal interns"
           ],
           "a": "Poorest families and disabled citizens",
           "answer": "Poorest families and disabled citizens",
@@ -15431,9 +15431,9 @@ window.unitData = {
           "question": "By roughly how much did the share of Americans living below the poverty line drop between 1960 and 1973?",
           "options": [
             "Nearly halved, from around 22 per cent down to 12 per cent",
-            "Increased to 40 per cent",
-            "Stayed unchanged at 30 per cent",
-            "Dropped to zero per cent"
+            "Edged downward slightly, from 22 per cent to 19 per cent",
+            "Rose steadily upward, from 20 per cent up to 31 per cent",
+            "Dropped sharply by three-quarters, from 24 down to 6 per cent"
           ],
           "a": "Nearly halved, from around 22 per cent down to 12 per cent",
           "answer": "Nearly halved, from around 22 per cent down to 12 per cent",
@@ -15446,9 +15446,9 @@ window.unitData = {
           "question": "What did the 1964 Economic Opportunity Act fund at the start of the War on Poverty?",
           "options": [
             "Job Corps skills and community action grants",
-            "The Bonus Army",
-            "The NRA Blue Eagle",
-            "HUAC hearings"
+            "Suburban highway bonds and farm price floors",
+            "Low-interest home loans and VA college stipends",
+            "Federal hospital wards and senior drug rebates"
           ],
           "a": "Job Corps skills and community action grants",
           "answer": "Job Corps skills and community action grants",
@@ -15461,9 +15461,9 @@ window.unitData = {
           "question": "Who did Project Head Start assist beginning in 1965?",
           "options": [
             "Deprived four-year-olds with early reading, nutritious meals, and medical check-ups before school",
-            "Retired coal miners in Appalachia",
-            "Hollywood actors under HUAC bans",
-            "Automobile assemblers in Detroit"
+            "Appalachian coal miners seeking vocational retraining after regional mine closures cut local payrolls",
+            "Disabled wartime veterans requiring prosthetic rehabilitation and outpatient therapy in VA clinics",
+            "First-generation college entrants needing subsidised dormitories and interest-free tuition loans"
           ],
           "a": "Deprived four-year-olds with early reading, nutritious meals, and medical check-ups before school",
           "answer": "Deprived four-year-olds with early reading, nutritious meals, and medical check-ups before school",
@@ -15476,9 +15476,9 @@ window.unitData = {
           "question": "How did the 1965 Education Act enforce school desegregation?",
           "options": [
             "Stripped funds from schools resisting integration",
-            "Closed every private college",
-            "Sent US soldiers to teach history",
-            "Banned all school libraries"
+            "Closed private academies refusing federal monitors",
+            "Replaced county boards with Washington appointees",
+            "Suspended diplomas issued inside segregated towns"
           ],
           "a": "Stripped funds from schools resisting integration",
           "answer": "Stripped funds from schools resisting integration",
@@ -15570,9 +15570,9 @@ window.unitData = {
           "question": "How much did working women earn on average per male dollar during the 1950s?",
           "options": [
             "Fifty-nine cents for every male dollar",
-            "Ninety-five cents per dollar",
-            "Double male wages",
-            "Nothing before 1966"
+            "Roughly eighty-four cents on average",
+            "About thirty-two cents per hour worked",
+            "Nearly ninety-one cents compared to men"
           ],
           "a": "Fifty-nine cents for every male dollar",
           "answer": "Fifty-nine cents for every male dollar",
@@ -15634,9 +15634,9 @@ window.unitData = {
           "question": "What landmark decision did the Supreme Court make in Roe v. Wade in January 1973?",
           "options": [
             "Struck down state bans to protect early-pregnancy abortion",
-            "Ratified the Equal Rights Amendment automatically",
-            "Outlawed equal pay lawsuits",
-            "Ended Medicaid for mothers"
+            "Ratified the Equal Rights Amendment across all fifty states",
+            "Guaranteed federally funded childcare for working mothers",
+            "Outlawed gender pay gaps across private executive salaries"
           ],
           "a": "Struck down state bans to protect early-pregnancy abortion",
           "answer": "Struck down state bans to protect early-pregnancy abortion",

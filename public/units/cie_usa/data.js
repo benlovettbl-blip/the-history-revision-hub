@@ -889,9 +889,9 @@ window.unitData = {
           "question": "Which 1922 tariff taxed foreign imports heavily?",
           "options": [
             "Fordney-McCumber tariff",
-            "Hoover tariff",
-            "Smoot-Hawley tariff",
-            "Dawes tariff"
+            "Smoot-Hawley 1930 tariff",
+            "Underwood-Simmons duty",
+            "Payne-Aldrich import tax"
           ],
           "correct": 0,
           "answer": "Fordney-McCumber tariff",
@@ -917,9 +917,9 @@ window.unitData = {
           "question": "Who served alongside Harding and Coolidge as Republican leader?",
           "options": [
             "Herbert Hoover",
-            "Al Capone",
-            "Huey Long",
-            "John Scopes"
+            "Clarence Darrow",
+            "William J. Bryan",
+            "Mitchell Palmer"
           ],
           "correct": 0,
           "answer": "Herbert Hoover",
@@ -930,9 +930,9 @@ window.unitData = {
           "stage": 3,
           "question": "What belief stressed hard work without state handouts?",
           "options": [
-            "Socialism",
-            "State welfare",
-            "Collective farming",
+            "Collectivist planning",
+            "Municipal socialism",
+            "Direct federal welfare",
             "Rugged individualism"
           ],
           "correct": 3,
@@ -959,9 +959,9 @@ window.unitData = {
           "question": "What did companies use to turn luxuries into urgent needs?",
           "options": [
             "Mass advertising",
-            "Ration cards",
-            "Secret police",
-            "Import bans"
+            "Wartime rationing",
+            "Federal price caps",
+            "Strict import bans"
           ],
           "correct": 0,
           "answer": "Mass advertising",
@@ -2287,9 +2287,9 @@ window.unitData = {
           "stage": 3,
           "question": "Which two states saw booming oil towns?",
           "options": [
-            "Alaska and Hawaii",
-            "Ohio and Iowa",
             "Maine and Vermont",
+            "Iowa and Wisconsin",
+            "Nebraska and Montana",
             "Texas and California"
           ],
           "correct": 3,
@@ -3598,10 +3598,10 @@ window.unitData = {
           "stage": 2,
           "question": "How many Americans abandoned the countryside in the 1920s?",
           "options": [
-            "About 500,000",
-            "Around 200,000",
+            "Nearly twenty million",
+            "Under half a million",
             "Roughly six million",
-            "Over 25 million"
+            "Around one million"
           ],
           "correct": 2,
           "answer": "Roughly six million",
@@ -3781,9 +3781,9 @@ window.unitData = {
           "question": "What did federal boarding schools try to erase?",
           "options": [
             "Indigenous languages, cultures",
-            "Basic maths lessons",
-            "English spelling rules",
-            "American sports"
+            "English grammar, spelling rules",
+            "Industrial trades, farm skills",
+            "Church hymns, sporting contests"
           ],
           "correct": 0,
           "answer": "Indigenous languages, cultures",
@@ -4904,9 +4904,9 @@ window.unitData = {
           "stage": 1,
           "question": "What dance craze filled 1920s jazz halls?",
           "options": [
-            "The Waltz",
-            "The Tango",
-            "The Polka",
+            "The Viennese Waltz",
+            "The Argentine Tango",
+            "The Bohemian Polka",
             "The Charleston"
           ],
           "correct": 3,
@@ -4932,10 +4932,10 @@ window.unitData = {
           "stage": 2,
           "question": "Which 1927 hit launched Hollywood sound talkies?",
           "options": [
-            "Stagecoach",
+            "The King of Kings",
             "The Jazz Singer",
-            "Modern Times",
-            "Citizen Kane"
+            "The Great Gatsby",
+            "The Big Parade"
           ],
           "correct": 1,
           "answer": "The Jazz Singer",
@@ -4988,10 +4988,10 @@ window.unitData = {
           "stage": 3,
           "question": "Where did millions of new women’s jobs open?",
           "options": [
-            "Deep coal mines",
+            "Deep coal mines, steel foundries, and rail shipyards",
             "Offices, department stores, and telephone exchanges",
-            "High court benches",
-            "Heavy blast furnaces"
+            "Federal courts, Senate benches, and bank boardrooms",
+            "Heavy blast furnaces, oil rigs, and timber mills"
           ],
           "correct": 1,
           "answer": "Offices, department stores, and telephone exchanges",
@@ -5100,10 +5100,10 @@ window.unitData = {
           "stage": 5,
           "question": "What modern basics did most farm wives lack?",
           "options": [
-            "Long wool skirts",
-            "Wooden buckets, wells",
+            "Wooden buckets, hand pumps",
+            "Heavy wool skirts, work boots",
             "Electricity, running water",
-            "Sunday church seats"
+            "Oil lanterns, iron washboards"
           ],
           "correct": 2,
           "answer": "Electricity, running water",
@@ -6300,10 +6300,10 @@ window.unitData = {
           "stage": 2,
           "question": "What danger lurked inside cheap homemade moonshine?",
           "options": [
-            "Cold storage frost",
+            "Excessive cold brine salt",
             "Toxic industrial poisons",
-            "Excess clean water",
-            "High fruit sugar"
+            "High refined cane sugar",
+            "Over-filtered spring water"
           ],
           "correct": 1,
           "answer": "Toxic industrial poisons",
@@ -6343,9 +6343,9 @@ window.unitData = {
           "question": "How did smugglers outrun older police patrol boats?",
           "options": [
             "Faster cars, speedboats",
-            "Hot air balloons",
-            "Heavy farm tractors",
-            "Steam locomotives"
+            "Steam trains, coal barges",
+            "Heavy tractors, tugboats",
+            "Cargo gliders, biplanes"
           ],
           "correct": 0,
           "answer": "Faster cars, speedboats",
@@ -6454,9 +6454,9 @@ window.unitData = {
           "stage": 5,
           "question": "Which crisis pushed demand for alcohol tax revenue?",
           "options": [
-            "First World War",
-            "Jazz Age",
-            "Red Scare",
+            "1921 Farm Slump",
+            "Post-war Red Scare",
+            "Spanish Flu outbreak",
             "Great Depression"
           ],
           "correct": 3,
@@ -6469,9 +6469,9 @@ window.unitData = {
           "question": "Which president signed Prohibition’s repeal in 1933?",
           "options": [
             "Franklin D. Roosevelt",
-            "Calvin Coolidge",
-            "Warren Harding",
-            "Herbert Hoover"
+            "Warren Gamaliel Harding",
+            "Herbert Clark Hoover",
+            "Alfred Emanuel Smith"
           ],
           "correct": 0,
           "answer": "Franklin D. Roosevelt",
@@ -7661,10 +7661,10 @@ window.unitData = {
           "stage": 2,
           "question": "Which regions were sharply cut by 1924 quotas?",
           "options": [
-            "Norway and Sweden",
-            "Canada and Ireland",
+            "Northern, western Europe",
+            "Canada, Britain, Ireland",
             "Southern, eastern Europe",
-            "Britain and Germany"
+            "Scotland, Norway, Sweden"
           ],
           "correct": 2,
           "answer": "Southern, eastern Europe",
@@ -7690,9 +7690,9 @@ window.unitData = {
           "question": "How large did the revived KKK grow by 1925?",
           "options": [
             "Four to five million",
-            "Under 200,000",
-            "About 500,000",
-            "Over twenty million"
+            "About half a million",
+            "Over twenty million",
+            "Roughly twelve million"
           ],
           "correct": 0,
           "answer": "Four to five million",
@@ -9004,9 +9004,9 @@ window.unitData = {
           "stage": 2,
           "question": "Why were share prices called inflated by 1929?",
           "options": [
-            "Fixed low by Congress",
-            "Priced below costs",
-            "Backed by gold coins",
+            "Capped low by federal rules",
+            "Below factory production cost",
+            "Tied strictly to gold bullion",
             "Above true company earnings"
           ],
           "correct": 3,
@@ -9187,8 +9187,8 @@ window.unitData = {
           "question": "Which crisis followed the instant collapse of fortunes?",
           "options": [
             "The Roaring Twenties",
-            "The Cold War",
             "The Progressive Era",
+            "The 1919 Red Scare",
             "The Great Depression"
           ],
           "correct": 3,
@@ -10280,9 +10280,9 @@ window.unitData = {
           "question": "How many banks collapsed between 1929 and 1933?",
           "options": [
             "Over five thousand banks",
-            "About 500 banks",
-            "Over 50,000 banks",
-            "Around 200 banks"
+            "Roughly fifteen thousand",
+            "Around five hundred total",
+            "Under two hundred in total"
           ],
           "correct": 0,
           "answer": "Over five thousand banks",
@@ -10322,8 +10322,8 @@ window.unitData = {
           "question": "How much did US car output tumble during the slump?",
           "options": [
             "Roughly one-quarter",
-            "It doubled",
-            "Under one-tenth",
+            "Just under one-tenth",
+            "Slightly over one-half",
             "Nearly three-quarters"
           ],
           "correct": 3,
@@ -10434,9 +10434,9 @@ window.unitData = {
           "question": "What were towering dust storms nicknamed?",
           "options": [
             "Black blizzards",
-            "Red scares",
-            "Dust lines",
-            "Grey tides"
+            "Prairie cyclones",
+            "Golden squalls",
+            "Grey windstorms"
           ],
           "correct": 0,
           "answer": "Black blizzards",
@@ -10447,9 +10447,9 @@ window.unitData = {
           "stage": 4,
           "question": "Which three states lay at the heart of the Dust Bowl?",
           "options": [
-            "Maine, Ohio, Oregon",
+            "Maine, Vermont, New York",
             "Oklahoma, Kansas, Texas",
-            "Idaho, Alaska, Nevada",
+            "Idaho, Montana, Nevada",
             "Florida, Georgia, Utah"
           ],
           "correct": 1,
@@ -10490,9 +10490,9 @@ window.unitData = {
           "question": "What met most migrant families inside California?",
           "options": [
             "Leaky tents, starvation wages",
-            "Government pensions",
-            "Steady factory pay",
-            "Free brick houses"
+            "Federal pensions, brick homes",
+            "Steady factory work, fair pay",
+            "Free farmland, cheap credit"
           ],
           "correct": 0,
           "answer": "Leaky tents, starvation wages",
@@ -11627,9 +11627,9 @@ window.unitData = {
           "stage": 1,
           "question": "What belief stopped Hoover paying direct federal welfare?",
           "options": [
-            "New Deal reform",
-            "State planning",
-            "Social security",
+            "Keynesian deficit aid",
+            "Nationalised banking",
+            "Federal pump-priming",
             "Rugged individualism"
           ],
           "correct": 3,
@@ -11698,9 +11698,9 @@ window.unitData = {
           "question": "What happened because of the Smoot-Hawley backlash?",
           "options": [
             "World trade shrank sharply",
-            "Taxes vanished",
-            "Banks reopened fast",
-            "US exports tripled"
+            "US farm exports doubled fast",
+            "Foreign rivals cut duties",
+            "Global shipping orders rose"
           ],
           "correct": 0,
           "answer": "World trade shrank sharply",
@@ -11739,9 +11739,9 @@ window.unitData = {
           "stage": 4,
           "question": "Who marched to Washington in summer 1932?",
           "options": [
-            "Southern planters",
-            "California okies",
-            "Detroit car bosses",
+            "Southern cotton planters",
+            "Displaced Dust Bowl tenants",
+            "Detroit car assembly men",
             "Twenty thousand veterans"
           ],
           "correct": 3,
@@ -11754,9 +11754,9 @@ window.unitData = {
           "question": "Where did Bonus Army families build tent camps?",
           "options": [
             "Anacostia Flats",
-            "Pearl Harbor",
-            "Ellis Island",
-            "Central Park"
+            "Ellis Island Bay",
+            "Central Park West",
+            "Coney Island Pier"
           ],
           "correct": 0,
           "answer": "Anacostia Flats",
@@ -11795,10 +11795,10 @@ window.unitData = {
           "stage": 5,
           "question": "Who won the November 1932 presidential election?",
           "options": [
-            "Huey Long",
-            "Herbert Hoover",
+            "Senator Huey P. Long",
+            "President Herbert Hoover",
             "Franklin D. Roosevelt",
-            "Calvin Coolidge"
+            "Governor Alfred E. Smith"
           ],
           "correct": 2,
           "answer": "Franklin D. Roosevelt",
@@ -11809,9 +11809,9 @@ window.unitData = {
           "stage": 5,
           "question": "How many states did FDR carry in 1932?",
           "options": [
-            "25 of 48 states",
-            "30 of 48 states",
-            "All 48 states",
+            "Twenty-five of forty-eight",
+            "Thirty-four of forty-eight",
+            "Every state in the Union",
             "Forty-two of forty-eight"
           ],
           "correct": 3,
@@ -12973,10 +12973,10 @@ window.unitData = {
           "stage": 1,
           "question": "What four-day closure halted bank panic in March 1933?",
           "options": [
-            "New Frontier",
+            "Black Tuesday crash",
             "The Bank Holiday",
-            "Black Tuesday",
-            "Hundred Days"
+            "First Hundred Days",
+            "Panic of 1907 pause"
           ],
           "correct": 1,
           "answer": "The Bank Holiday",
@@ -12988,9 +12988,9 @@ window.unitData = {
           "question": "Which law let inspectors reopen only safe banks?",
           "options": [
             "Emergency Banking Act",
-            "Wagner Act",
-            "Volstead Act",
-            "Smoot-Hawley Act"
+            "National Industrial Act",
+            "Smoot-Hawley Tariff Act",
+            "Federal Securities Act"
           ],
           "correct": 0,
           "answer": "Emergency Banking Act",
@@ -13155,10 +13155,10 @@ window.unitData = {
           "stage": 5,
           "question": "What slogan summarised the First New Deal’s three goals?",
           "options": [
-            "Work, wait, save",
+            "Tariffs, taxes, normalcy",
             "Relief, recovery, reform",
-            "Taxes, tariffs, trade",
-            "Cash, carry, lend"
+            "Peace, prosperity, thrift",
+            "Labour, industry, exports"
           ],
           "correct": 1,
           "answer": "Relief, recovery, reform",
@@ -13198,9 +13198,9 @@ window.unitData = {
           "question": "What did critics attack about the 1933 AAA?",
           "options": [
             "Destroying food in hunger",
-            "Ending bank loans",
-            "Raising worker wages",
-            "Closing city parks"
+            "Nationalising private farms",
+            "Ending rural electrification",
+            "Cutting urban factory wages"
           ],
           "correct": 0,
           "answer": "Destroying food in hunger",
@@ -13225,10 +13225,10 @@ window.unitData = {
           "stage": 4,
           "question": "What did the TVA bring to rural cabins for the first time?",
           "options": [
-            "Private airlines",
-            "Free cars",
+            "Central steam heat",
+            "Free motor vehicles",
             "Cheap electricity",
-            "Steam heating"
+            "Natural gas piping"
           ],
           "correct": 2,
           "answer": "Cheap electricity",
@@ -13239,9 +13239,9 @@ window.unitData = {
           "stage": 1,
           "question": "What famous phrase opened FDR’s 1933 inauguration?",
           "options": [
-            "Return to normalcy",
-            "Prosperity is near",
-            "Keep cool with Coolidge",
+            "A steady return to normalcy",
+            "Prosperity waits at the door",
+            "Keep cool with Calvin Coolidge",
             "Fear nothing but fear itself"
           ],
           "correct": 3,
@@ -14348,10 +14348,10 @@ window.unitData = {
           "stage": 1,
           "question": "What types of public projects did the WPA hire eight million workers to build?",
           "options": [
-            "Wall Street brokers",
-            "Army generals",
+            "Private mines, oil wells",
+            "Luxury hotels, golf resorts",
             "Roads, schools, and arts",
-            "Foreign ship captains"
+            "Private banks, stock floors"
           ],
           "correct": 2,
           "answer": "Roads, schools, and arts",
@@ -14376,9 +14376,9 @@ window.unitData = {
           "stage": 2,
           "question": "What famous 1937 strike hit General Motors?",
           "options": [
-            "Bonus Army march",
-            "Palmer Raid",
-            "Scopes Monkey Trial",
+            "Great Railroad walkout",
+            "Boston Police walkout",
+            "Seattle General strike",
             "Flint sit-down strike"
           ],
           "correct": 3,
@@ -14390,10 +14390,10 @@ window.unitData = {
           "stage": 1,
           "question": "What did the 1935 Social Security Act introduce?",
           "options": [
-            "High import duties",
-            "Alcohol bans",
+            "Protective tariff rates",
+            "Bank deposit guarantees",
             "Federal pensions & aid",
-            "Free cars & radios"
+            "Mandatory farm cutbacks"
           ],
           "correct": 2,
           "answer": "Federal pensions & aid",
@@ -14419,9 +14419,9 @@ window.unitData = {
           "question": "Which wealthy group attacked FDR over taxes and debt?",
           "options": [
             "American Liberty League",
-            "Share Our Wealth",
-            "Civilian Corps",
-            "Bonus Army"
+            "Share Our Wealth Society",
+            "National Townsend Movement",
+            "Bonus Expeditionary Force"
           ],
           "correct": 0,
           "answer": "American Liberty League",
@@ -14489,9 +14489,9 @@ window.unitData = {
           "question": "Why did judges strike down the NRA in 1935?",
           "options": [
             "Overstepped states’ rights",
-            "Favoured trade unions",
-            "Banned farm exports",
-            "Too low a tax rate"
+            "Imposed illegal income taxes",
+            "Banned southern farm exports",
+            "Violated free-speech clauses"
           ],
           "correct": 0,
           "answer": "Overstepped states’ rights",
@@ -14558,10 +14558,10 @@ window.unitData = {
           "stage": 3,
           "question": "Who won the 1936 presidential election?",
           "options": [
-            "Herbert Hoover",
+            "Alf Landon in close race",
             "FDR in bigger landslide",
-            "Republican nominee",
-            "Huey Long"
+            "Herbert Hoover re-elected",
+            "Huey Long as third party"
           ],
           "correct": 1,
           "answer": "FDR in bigger landslide",
@@ -15701,9 +15701,9 @@ window.unitData = {
           "question": "What triggered the sharp 1937 recession?",
           "options": [
             "Roosevelt cut spending",
-            "Dust Bowl return",
-            "New Hoover tariff",
-            "Pearl Harbor attack"
+            "New Smoot-Hawley tariff",
+            "Severe Dust Bowl return",
+            "Bank Holiday restarted"
           ],
           "correct": 0,
           "answer": "Roosevelt cut spending",
@@ -15796,11 +15796,11 @@ window.unitData = {
         {
           "id": "cie_usa_l12_mcq_9",
           "stage": 2,
-          "question": "What key office did Eleanor Roosevelt back?",
+          "question": "What key principle did Eleanor Roosevelt champion?",
           "options": [
-            "Lower NRA wages",
-            "Segregated CCC camps",
-            "Banning trade unions",
+            "Lower wage codes for women",
+            "Segregated relief housing",
+            "Banning industrial unions",
             "Equal dignity nationwide"
           ],
           "correct": 3,
@@ -15938,10 +15938,10 @@ window.unitData = {
           "stage": 5,
           "question": "What lasting change did the New Deal leave behind?",
           "options": [
-            "Ended all unions",
-            "Banned income tax",
+            "Permanent bank closures",
+            "End of federal income tax",
             "Social Security pensions",
-            "Zero government rules"
+            "Repeal of all farm tariffs"
           ],
           "correct": 2,
           "answer": "Social Security pensions",
@@ -15952,10 +15952,10 @@ window.unitData = {
           "stage": 5,
           "question": "Why did some critics still praise the New Deal despite 1939?",
           "options": [
-            "Cut debt to zero",
+            "Balanced the federal budget",
             "Cushioned ordinary families",
-            "Solved racism fully",
-            "Ended war in Europe"
+            "Ended southern segregation law",
+            "Restored full pre-1929 growth"
           ],
           "correct": 1,
           "answer": "Cushioned ordinary families",

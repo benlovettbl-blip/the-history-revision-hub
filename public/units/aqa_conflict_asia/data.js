@@ -1106,9 +1106,9 @@ window.unitData = {
           "q": "Why did two separate Korean states emerge in Pyongyang and Seoul by 1948?",
           "options": [
             "Cold War mistrust blocked joint UN elections",
-            "Korean voters asked to stay divided forever",
-            "Britain took control of Seoul as a base",
-            "China invaded Korea in 1946"
+            "US and Soviet leaders agreed to separate permanently",
+            "Syngman Rhee expelled all UN observers from Korea",
+            "Kim Il Sung refused aid from both Moscow and China"
           ],
           "answer": "Cold War mistrust blocked joint UN elections",
           "a": "Cold War mistrust blocked joint UN elections",
@@ -1154,9 +1154,9 @@ window.unitData = {
           "q": "Why did deadly border raids flare along the 38th parallel before June 1950?",
           "options": [
             "Both leaders vowed to unite Korea by force",
-            "UN forces refused to leave Seoul",
-            "Japan demanded Pusan back",
-            "Mao sent armies to Inchon"
+            "Soviet troops launched repeated raids south of Seoul",
+            "UN peacekeepers shelled northern border guard posts",
+            "Japanese forces attempted to reclaim Korean ports"
           ],
           "answer": "Both leaders vowed to unite Korea by force",
           "a": "Both leaders vowed to unite Korea by force",
@@ -1174,9 +1174,9 @@ window.unitData = {
           "q": "How did the 1945 occupation line harden into an armed crisis by 1950?",
           "options": [
             "Rival states in Pyongyang and Seoul armed for forced unity",
-            "Voters signed a peace pact in 1948",
-            "The UN united Korea in 1947",
-            "Soviet troops armed Seoul"
+            "Rival states signed a temporary truce while cutting troop numbers",
+            "The United Nations imposed a strict arms embargo on both capitals",
+            "Soviet forces withdrew after handing Seoul to the British Empire"
           ],
           "answer": "Rival states in Pyongyang and Seoul armed for forced unity",
           "a": "Rival states in Pyongyang and Seoul armed for forced unity",
@@ -1190,9 +1190,9 @@ window.unitData = {
           "q": "Which 1949 event in China deeply alarmed US leaders?",
           "options": [
             "Mao Zedong’s Communist Revolution",
-            "The fall of Saigon",
-            "Ho Chi Minh’s win at Dien Bien Phu",
-            "The Berlin Airlift"
+            "Ho Chi Minh’s victory at Dien Bien Phu",
+            "North Korea’s capture of Pusan harbour",
+            "Stalin’s blockade of West Berlin zones"
           ],
           "answer": "Mao Zedong’s Communist Revolution",
           "a": "Mao Zedong’s Communist Revolution",
@@ -1206,9 +1206,9 @@ window.unitData = {
           "q": "What did the US “Domino Theory” warn about communism in Asia?",
           "options": [
             "If one Asian nation fell, neighbours would topple next",
-            "Soviet ships would blockade New York",
-            "NATO would break up in Europe",
-            "Japan would attack China again"
+            "US bases in Japan would force China to surrender quickly",
+            "Soviet fleets would immediately blockade American harbours",
+            "NATO allies in Europe would withdraw from mutual defence"
           ],
           "answer": "If one Asian nation fell, neighbours would topple next",
           "a": "If one Asian nation fell, neighbours would topple next",
@@ -1222,9 +1222,9 @@ window.unitData = {
           "q": "Why did secret US paper NSC-68 urge steep arms spending in 1950?",
           "options": [
             "Mao’s win and the Soviet atomic bomb shocked Washington",
-            "South Korea had captured Pyongyang",
-            "Britain refused to join NATO",
-            "North Korea tested an atomic bomb"
+            "South Korean divisions had crossed the Yalu into Manchuria",
+            "North Korea had already tested a hydrogen bomb at sea",
+            "France demanded immediate US troops for Indochina war"
           ],
           "answer": "Mao’s win and the Soviet atomic bomb shocked Washington",
           "a": "Mao’s win and the Soviet atomic bomb shocked Washington",
@@ -1242,9 +1242,9 @@ window.unitData = {
           "q": "Why did Dean Acheson’s 1950 speech increase danger along the 38th parallel?",
           "options": [
             "It omitted Korea from America’s named defence line",
-            "It promised US atomic strikes on Beijing",
-            "It ordered Rhee to attack Manchuria",
-            "It gave Pyongyang to Japan"
+            "It promised immediate US atomic strikes on Beijing",
+            "It pledged US garrisons along the Korean border",
+            "It ordered Syngman Rhee to unite Korea by invasion"
           ],
           "answer": "It omitted Korea from America’s named defence line",
           "a": "It omitted Korea from America’s named defence line",
@@ -1290,9 +1290,9 @@ window.unitData = {
           "q": "Why did Stalin ask Kim Il Sung to win Mao Zedong’s backing in 1950?",
           "options": [
             "Stalin avoided risking direct Soviet troops against America",
-            "Because China controlled Soviet railways",
-            "Because Mao ruled Seoul",
-            "So Stalin could cut aid to Moscow"
+            "China controlled the main Soviet supply railways across Asia",
+            "Stalin wanted Chinese armies to occupy southern Japan first",
+            "Soviet generals refused to fight alongside North Koreans"
           ],
           "answer": "Stalin avoided risking direct Soviet troops against America",
           "a": "In case trouble arose without risking Soviet troops",
@@ -1310,9 +1310,9 @@ window.unitData = {
           "q": "Why did Stalin reverse his caution and back Kim Il Sung in early 1950?",
           "options": [
             "China’s pact with Moscow and Acheson’s speech lowered perceived US risk",
-            "MacArthur promised not to fight",
-            "Rhee offered to resign in Seoul",
-            "Stalin moved to Beijing"
+            "Truman’s promise of non-intervention and British cuts reduced US strength",
+            "MacArthur’s early dismissal and Rhee’s resignation weakened South Korea",
+            "Stalin’s treaty with Japan and UN vetoes prevented any Western reaction"
           ],
           "answer": "China’s pact with Moscow and Acheson’s speech lowered perceived US risk",
           "a": "China’s pact with Moscow and Acheson’s speech lowered perceived US risk",
@@ -1342,9 +1342,9 @@ window.unitData = {
           "q": "How many North Korean troops smashed across the border on 25 June 1950?",
           "options": [
             "90,000 soldiers",
-            "9,000 soldiers",
-            "500,000 soldiers",
-            "2,000 soldiers"
+            "30,000 soldiers",
+            "180,000 soldiers",
+            "300,000 soldiers"
           ],
           "answer": "90,000 soldiers",
           "a": "90,000 soldiers",
@@ -1374,9 +1374,9 @@ window.unitData = {
           "q": "Why did South Korean forces fall back so fast in late June 1950?",
           "options": [
             "They were outnumbered and lacked heavy anti-tank guns",
-            "UN troops ordered them to abandon Seoul",
-            "Floods destroyed all southern roads",
-            "MacArthur stopped all aid"
+            "US advisers ordered an immediate retreat south to Pusan",
+            "Heavy monsoon floods swept away every bridge near Seoul",
+            "Rhee disbanded his frontline brigades just before the attack"
           ],
           "answer": "They were outnumbered and lacked heavy anti-tank guns",
           "a": "They were outnumbered and lacked heavy anti-tank guns",
@@ -1394,9 +1394,9 @@ window.unitData = {
           "q": "How did Moscow and Beijing’s support change Korea by late June 1950?",
           "options": [
             "Soviet T-34 tanks let Kim take Seoul and turn partition into Cold War battle",
-            "Chinese armies landed at Pusan in June",
-            "Britain partitioned Seoul into four zones",
-            "Truman closed the UN"
+            "Chinese volunteer divisions landed at Pusan to cut off South Korean troops",
+            "British naval landings divided Seoul into four temporary occupation sectors",
+            "Truman withdrew all US advisers from Japan to avoid a wider Asian conflict"
           ],
           "answer": "Soviet T-34 tanks let Kim take Seoul and turn partition into Cold War battle",
           "a": "Soviet T-34 tanks let Kim take Seoul and turn partition into Cold War battle",
@@ -2601,9 +2601,9 @@ window.unitData = {
           "q": "Why could the USSR not veto UN Resolution 83 in June 1950?",
           "options": [
             "Soviet envoys were boycotting the UN over China’s seat",
-            "The USSR had not joined the UN yet",
-            "Stalin backed sending US troops",
-            "Veto rules did not exist in 1950"
+            "The Soviet Union had not yet joined the Security Council",
+            "Stalin secretly approved sending UN troops into Korea",
+            "Security Council vetoes only applied to European crises"
           ],
           "answer": "Soviet envoys were boycotting the UN over China’s seat",
           "a": "Soviet envoys were boycotting the UN over China’s seat",
@@ -2681,9 +2681,9 @@ window.unitData = {
           "q": "How did the US-led coalition survive inside the Pusan Perimeter?",
           "options": [
             "Pusan port ships rushed tanks while US warplanes ruled the skies",
-            "Chinese soldiers defended Pusan harbour",
-            "North Korea halted attacks for talks",
-            "Snowstorms froze northern tanks"
+            "Chinese divisions defended the harbour against northern attacks",
+            "North Korean commanders halted their offensive for summer talks",
+            "Heavy autumn snowstorms froze northern tanks outside the hills"
           ],
           "answer": "Pusan port ships rushed tanks while US warplanes ruled the skies",
           "a": "Pusan port ships rushed tanks while US warplanes ruled the skies",
@@ -2701,9 +2701,9 @@ window.unitData = {
           "q": "How did Resolution 83 shape the fighting around Pusan in summer 1950?",
           "options": [
             "UN backing let the USA lead a sixteen-state coalition defending Pusan",
-            "It banned US planes from bombing",
-            "It forced Kim to quit Seoul in July",
-            "It handed Pusan to Japan"
+            "UN backing restricted US forces strictly to naval supply deliveries",
+            "UN sanctions forced Kim Il Sung to withdraw from Seoul before August",
+            "UN troops operated solely under British command across the peninsula"
           ],
           "answer": "UN backing let the USA lead a sixteen-state coalition defending Pusan",
           "a": "UN backing let the USA lead a sixteen-state coalition defending Pusan",
@@ -2733,9 +2733,9 @@ window.unitData = {
           "q": "What made Inchon such a risky sea landing site?",
           "options": [
             "Thirty-foot tides, deep mudflats and high stone seawalls",
-            "Thick harbour sea ice in September",
-            "Chinese coastal forts",
-            "Rhee’s naval blockade"
+            "Sub-zero blizzards, frozen harbours and drifting sea ice",
+            "Heavy Chinese coastal batteries and Soviet submarine packs",
+            "Steep jungle cliffs, dense swamps and monsoon river floods"
           ],
           "answer": "Thirty-foot tides, deep mudflats and high stone seawalls",
           "a": "Thirty-foot tides, deep mudflats and high stone seawalls",
@@ -2749,9 +2749,9 @@ window.unitData = {
           "q": "How did the Inchon landing change the war in September 1950?",
           "options": [
             "Allied forces broke out in a pincer movement and Seoul fell",
-            "Peace talks opened at Panmunjom next day",
-            "Truman dismissed MacArthur immediately",
-            "Soviet ships sank the UN fleet"
+            "Armistice talks opened at Panmunjom the very next morning",
+            "Truman dismissed General MacArthur over the landing risk",
+            "Soviet submarines sank half the US amphibious landing fleet"
           ],
           "answer": "Allied forces broke out in a pincer movement and Seoul fell",
           "a": "Allies trapped northern armies in a pincer and freed Seoul",
@@ -2769,9 +2769,9 @@ window.unitData = {
           "q": "Why did holding Pusan allow the Inchon counter-stroke to work?",
           "options": [
             "Northern forces had stretched south against Pusan, exposing Seoul",
-            "Pusan lay only five miles from Inchon",
-            "Kim pulled troops out of Seoul early",
-            "Russia guarded Inchon for the UN"
+            "Pusan lay just ten miles south of Inchon harbour along the coast",
+            "Kim Il Sung voluntarily withdrew his garrison from Seoul in August",
+            "Soviet commanders left northern ports open to avoid a sea battle"
           ],
           "answer": "Northern forces had stretched south against Pusan, exposing Seoul",
           "a": "Northern forces had stretched south against Pusan, exposing Seoul",
@@ -2785,9 +2785,9 @@ window.unitData = {
           "q": "What policy shift occurred after Seoul was freed in 1950?",
           "options": [
             "Truman switched from containment to rollback across North Korea",
-            "US forces sailed home to California",
-            "The UN ceded Seoul to China",
-            "Truman sacked Syngman Rhee"
+            "Truman ordered US forces to halt permanently along the border",
+            "The United Nations negotiated a quick handover of Seoul to China",
+            "Truman replaced Syngman Rhee with a coalition civilian council"
           ],
           "answer": "Truman switched from containment to rollback across North Korea",
           "a": "Truman switched from containment to rollback across North Korea",
@@ -2801,9 +2801,9 @@ window.unitData = {
           "q": "Which northern city did UN troops seize in October 1950?",
           "options": [
             "Pyongyang",
-            "Inchon",
-            "Chosin",
-            "Hue"
+            "Panmunjom",
+            "Kaesong",
+            "Wonsan"
           ],
           "answer": "Pyongyang",
           "a": "Pyongyang",
@@ -2817,9 +2817,9 @@ window.unitData = {
           "q": "Why did 1950 fighting bring severe hardship to Korean civilians?",
           "options": [
             "Executions, warplanes hitting refugee roads, and millions fleeing south",
-            "All civilians sailed to Hawaii",
-            "UN forces banned farm harvests",
-            "Both armies fought only in empty deserts"
+            "All southern civilians were evacuated safely to US bases inside Japan",
+            "UN commanders confined all major battles strictly to offshore islands",
+            "Both armies protected farmland closely while suspending all air raids"
           ],
           "answer": "Executions, warplanes hitting refugee roads, and millions fleeing south",
           "a": "Executions by both sides, bombed roads and millions fleeing homes",
@@ -2837,9 +2837,9 @@ window.unitData = {
           "q": "How did victory at Inchon indirectly worsen hardship for Koreans?",
           "options": [
             "Triumph led Truman to switch to rollback and cross the 38th parallel",
-            "Inchon floods ruined southern farms",
-            "MacArthur ordered Seoul evacuated",
-            "UN aid stopped in October"
+            "Heavy tidal flooding destroyed the main rice harvests south of Inchon",
+            "MacArthur ordered the permanent evacuation of every Korean city port",
+            "UN humanitarian food convoys stopped arriving immediately in October"
           ],
           "answer": "Triumph led Truman to switch to rollback and cross the 38th parallel",
           "a": "Triumph led Truman to switch to rollback and cross the 38th parallel",
@@ -2885,9 +2885,9 @@ window.unitData = {
           "q": "Why were UN columns vulnerable near the Yalu River in October 1950?",
           "options": [
             "MacArthur split UN forces across snowy ridges with stretched supplies",
-            "Soviet tanks landed at Inchon",
-            "US carriers sailed back to Guam",
-            "South Korea joined Beijing"
+            "MacArthur left all UN artillery units back inside the Pusan harbour",
+            "Soviet armoured divisions pushed south along the coast from Wonsan",
+            "British brigades withdrew early to guard Hong Kong from any attack"
           ],
           "answer": "MacArthur split UN forces across snowy ridges with stretched supplies",
           "a": "MacArthur split UN forces across snowy ridges with stretched supplies",
@@ -2905,9 +2905,9 @@ window.unitData = {
           "q": "Why was Truman’s rollback drive to the Yalu so perilous by late October?",
           "options": [
             "300,000 Chinese soldiers had already crossed secretly into the hills",
-            "Britain quit the UN coalition",
-            "North Korea captured Tokyo",
-            "Pyongyang signed a pact with France"
+            "Britain announced it would withdraw all troops from the UN coalition",
+            "North Korean planes had bombed US supply airfields across Okinawa",
+            "Pyongyang signed a mutual defence pact with France and Indo-China"
           ],
           "answer": "300,000 Chinese soldiers had already crossed secretly into the hills",
           "a": "300,000 Chinese soldiers had already crossed secretly into the hills",
@@ -2921,9 +2921,9 @@ window.unitData = {
           "q": "How many UN nations sent troops to the US-led coalition in 1950?",
           "options": [
             "Sixteen nations",
-            "Two nations",
-            "Fifty nations",
-            "Five nations"
+            "Twelve nations",
+            "Twenty-five nations",
+            "Thirty-two nations"
           ],
           "answer": "Sixteen nations",
           "a": "Sixteen nations",
@@ -4155,9 +4155,9 @@ window.unitData = {
           "q": "Why did Mao name Chinese troops the “People’s Volunteer Army”?",
           "options": [
             "To avoid formal war with the USA",
-            "Because the UN banned armies",
-            "To make Moscow pay uniforms",
-            "To hide from Syngman Rhee"
+            "Because UN rules banned regular armies",
+            "To shift supply bills onto Soviet funds",
+            "To hide troop movements from Syngman Rhee"
           ],
           "answer": "To avoid formal war with the USA",
           "a": "To avoid formal war with the USA",
@@ -4171,9 +4171,9 @@ window.unitData = {
           "q": "Why did Mao fear US forces controlling all of Korea up to the Yalu?",
           "options": [
             "US bases would threaten China’s industrial belt in Manchuria",
-            "China wanted to annex South Japan",
-            "Seoul owed tax money to Beijing",
-            "Stalin ordered Mao to capture Pusan"
+            "China planned to seize southern Japan after securing Korea",
+            "Beijing sought immediate control over the docks at Pusan",
+            "Stalin ordered Mao to annex Pyongyang into Soviet territory"
           ],
           "answer": "US bases would threaten China’s industrial belt in Manchuria",
           "a": "US bases would threaten China’s industrial belt in Manchuria",
@@ -4203,9 +4203,9 @@ window.unitData = {
           "q": "Where were US Marines surrounded by Chinese troops in November 1950?",
           "options": [
             "Chosin Reservoir",
-            "Dien Bien Phu",
-            "Pusan Perimeter",
-            "Panmunjom"
+            "Naktong Perimeter",
+            "Inchon Causeway",
+            "Kaesong Corridor"
           ],
           "answer": "Chosin Reservoir",
           "a": "Chosin Reservoir",
@@ -4219,9 +4219,9 @@ window.unitData = {
           "q": "How did 300,000 Chinese soldiers avoid US planes as they encircled UN lines?",
           "options": [
             "Marching only at night and hiding under snow sheets by day",
-            "Sailing submarines up the Han",
-            "Flying borrowed US helicopters",
-            "Hiding inside Cu Chi tunnels"
+            "Advancing along coastal tunnels carved underneath the sea",
+            "Travelling south inside disguised UN medical supply convoys",
+            "Moving rapidly through vast underground river bunker networks"
           ],
           "answer": "Marching only at night and hiding under snow sheets by day",
           "a": "Marching only at night and hiding under snow sheets by day",
@@ -4255,9 +4255,9 @@ window.unitData = {
           "q": "How did Mao’s October entry transform the Korean War by January 1951?",
           "options": [
             "Surrounded US Marines retreated from Chosin Reservoir before Chinese troops retook Seoul",
-            "UN troops marched into Beijing",
-            "North Korea surrendered at Pusan",
-            "Soviet forces took Tokyo"
+            "UN divisions broke through Manchurian defences and captured China’s northern rail hubs",
+            "North Korean armies forced an immediate UN surrender inside the fortified Pusan Pocket",
+            "Soviet armoured columns crossed the 38th parallel and opened truce talks inside Tokyo"
           ],
           "answer": "Surrounded US Marines retreated from Chosin Reservoir before Chinese troops retook Seoul",
           "a": "Surrounded US Marines retreated from Chosin Reservoir before Chinese troops retook Seoul",
@@ -4287,9 +4287,9 @@ window.unitData = {
           "q": "What did Truman’s policy of “limited war” require?",
           "options": [
             "Keeping fighting inside Korea without attacking China",
-            "Using ships with no land troops",
-            "Ending all aid to Seoul",
-            "Handing command to British officers"
+            "Using only US naval and air forces without land troops",
+            "Fighting strictly defensively inside the Pusan Perimeter",
+            "Handing frontline ground command to British UN officers"
           ],
           "answer": "Keeping fighting inside Korea without attacking China",
           "a": "Keeping fighting inside Korea without attacking China",
@@ -4303,9 +4303,9 @@ window.unitData = {
           "q": "Why did Truman reject MacArthur’s calls to bomb China and use atomic weapons?",
           "options": [
             "Striking China risked pulling the Soviet Union into World War Three",
-            "The USA had no planes left",
-            "Stalin had surrendered Manchuria",
-            "Congress banned all air raids"
+            "US factories had run dangerously low on long-range bomber fuel",
+            "Stalin had already promised to withdraw all support from Beijing",
+            "The United Nations had revoked America’s right to fly air sorties"
           ],
           "answer": "Striking China risked pulling the Soviet Union into World War Three",
           "a": "Attacking China risked pulling the nuclear Soviet Union into WW3",
@@ -4323,9 +4323,9 @@ window.unitData = {
           "q": "Why did the Chosin retreat sharpen disagreements between Truman and MacArthur?",
           "options": [
             "Truman returned to limited war while MacArthur urged bombing China",
-            "Truman ordered another Inchon raid",
-            "MacArthur asked to cede Taiwan",
-            "Both agreed to leave Seoul"
+            "Truman pushed for a new landing while MacArthur favoured retreat",
+            "MacArthur offered to withdraw troops while Truman ordered bombing",
+            "Both men agreed to abandon Seoul while expanding raids on Taiwan"
           ],
           "answer": "Truman returned to limited war while MacArthur urged bombing China",
           "a": "Truman returned to limited war while MacArthur urged bombing China",
@@ -4339,9 +4339,9 @@ window.unitData = {
           "q": "Where had MacArthur promised Truman in October 1950 that China would stay out?",
           "options": [
             "Wake Island",
-            "Panmunjom",
-            "Camp David",
-            "Geneva"
+            "Guam Island",
+            "Okinawa Base",
+            "Midway Atoll"
           ],
           "answer": "Wake Island",
           "a": "Wake Island",
@@ -4355,9 +4355,9 @@ window.unitData = {
           "q": "What line in MacArthur’s leaked letter defied White House caution?",
           "options": [
             "“There is no substitute for victory”",
-            "“Peace with honour”",
-            "“Hold the 17th parallel”",
-            "“Dominoes will fall”"
+            "“We must seek peace with full honour”",
+            "“Hold fast above the seventeenth line”",
+            "“Never yield another inch of Asia now”"
           ],
           "answer": "“There is no substitute for victory”",
           "a": "“There is no substitute for victory”",
@@ -4371,9 +4371,9 @@ window.unitData = {
           "q": "Why did MacArthur’s March 1951 remarks break government rules?",
           "options": [
             "He ignored White House bans and wrecked Truman’s truce plan",
-            "He sold secrets to Beijing",
-            "He arrested Rhee without permission",
-            "He burned UN Resolution 83"
+            "He leaked classified radar codes directly to Soviet envoys",
+            "He detained Syngman Rhee without permission from Washington",
+            "He withdrew American Marines from Seoul against UN orders"
           ],
           "answer": "He ignored White House bans and wrecked Truman’s truce plan",
           "a": "He ignored White House bans and wrecked Truman’s truce plan",
@@ -4391,9 +4391,9 @@ window.unitData = {
           "q": "How did MacArthur act after Ridgway held near the 38th parallel in March 1951?",
           "options": [
             "He issued threats against Beijing and wrote public letters slamming Truman",
-            "He retired quietly to support talks",
-            "He moved UN troops back to Pusan",
-            "He flew to Moscow"
+            "He resigned quietly from command to support Truman’s ceasefire negotiations",
+            "He withdrew UN brigades to Pusan without informing the Joint Chiefs of Staff",
+            "He launched unauthorised atomic air strikes against northern rail crossings"
           ],
           "answer": "He issued threats against Beijing and wrote public letters slamming Truman",
           "a": "He issued threats against Beijing and wrote public letters slamming Truman",
@@ -4439,9 +4439,9 @@ window.unitData = {
           "q": "Why did voters initially rage when Truman fired MacArthur?",
           "options": [
             "Voters saw MacArthur as a war hero returning to huge parades",
-            "Voters wanted to dissolve NATO",
-            "Truman gave Seoul to Kim",
-            "Britain asked to run the war"
+            "Voters believed Truman wanted to surrender Seoul to Beijing",
+            "Congress accused Truman of dissolving NATO during a crisis",
+            "Press reports claimed Britain had demanded MacArthur’s exile"
           ],
           "answer": "Voters saw MacArthur as a war hero returning to huge parades",
           "a": "Voters saw MacArthur as a war hero returning to huge parades",
@@ -4459,9 +4459,9 @@ window.unitData = {
           "q": "What vital principle did Truman’s April 1951 sacking protect?",
           "options": [
             "US civilian supremacy over generals and avoiding nuclear world war",
-            "Immediate exit from Asia",
-            "Letting generals fire atomic bombs",
-            "Ending the Truman Doctrine"
+            "Giving field commanders full authority over atomic bomb decisions",
+            "Ending the Truman Doctrine and pulling all US troops from Asia",
+            "Transferring supreme UN military command to the British Cabinet"
           ],
           "answer": "US civilian supremacy over generals and avoiding nuclear world war",
           "a": "US civilian supremacy over generals and avoiding nuclear world war",
@@ -5630,9 +5630,9 @@ window.unitData = {
           "q": "Roughly how many tons of bombs did US planes drop on North Korea?",
           "options": [
             "Over 600,000 tons",
-            "About 5,000 tons",
-            "None after 1951",
-            "Only paper leaflets"
+            "About 50,000 tons",
+            "Roughly 150,000 tons",
+            "Over 2 million tons"
           ],
           "answer": "Over 600,000 tons",
           "a": "Over 600,000 tons",
@@ -5646,9 +5646,9 @@ window.unitData = {
           "q": "How did North Korean and Chinese troops survive heavy US bombing?",
           "options": [
             "They held out inside deep tunnels",
-            "Soviet ships sank US carriers",
-            "Truman banned air raids in 1952",
-            "Stalin sent 500 nuclear planes"
+            "Soviet jets cleared the northern sky",
+            "Truman halted all air raids in 1952",
+            "They retreated deep into Manchuria"
           ],
           "answer": "They held out inside deep tunnels",
           "a": "They held out inside deep tunnels",
@@ -5662,9 +5662,9 @@ window.unitData = {
           "q": "Why did fighting freeze into stalemate near the 38th parallel from July 1951?",
           "options": [
             "Deep bunkers, sandbag trenches and minefields stopped armies breaking through",
-            "Floods blocked Pusan docks",
-            "China pulled all troops home in 1951",
-            "Rhee signed peace with Mao"
+            "Monsoon floods washed out every major supply road between Pusan and Inchon",
+            "China withdrew most volunteer divisions home after recapturing northern Seoul",
+            "Syngman Rhee signed a secret local ceasefire directly with Peng Dehuai’s camp"
           ],
           "answer": "Deep bunkers, sandbag trenches and minefields stopped armies breaking through",
           "a": "Deep bunkers, sandbag trenches and minefields stopped armies breaking through",
@@ -5694,9 +5694,9 @@ window.unitData = {
           "q": "What issue blocked Panmunjom talks for two years?",
           "options": [
             "Disputes over prisoners of war (voluntary repatriation)",
-            "Who should own Guam island",
-            "Whether Japan ruled Seoul",
-            "French aid at Pusan"
+            "Control of offshore sea islands (naval exclusion zones)",
+            "Border access to the Yalu dam (hydroelectric power rights)",
+            "Reconstruction aid for Seoul (unconditional Western loans)"
           ],
           "answer": "Disputes over prisoners of war (voluntary repatriation)",
           "a": "Disputes over prisoners of war (voluntary repatriation)",
@@ -5714,9 +5714,9 @@ window.unitData = {
           "q": "How did the POW deadlock affect troops near the 38th parallel?",
           "options": [
             "Soldiers kept fighting in stalemate while peace talks dragged on",
-            "Both armies held all fire until 1953",
-            "China bombed Panmunjom in 1952",
-            "Truman shut down the UN"
+            "Both sides observed an unbroken ceasefire until July 1953 talks",
+            "Chinese forces bombed the truce tents at Panmunjom twice in 1952",
+            "Truman suspended all UN troop deployments pending Senate elections"
           ],
           "answer": "Soldiers kept fighting in stalemate while peace talks dragged on",
           "a": "Soldiers kept fighting in stalemate while peace talks dragged on",
@@ -5730,9 +5730,9 @@ window.unitData = {
           "q": "Which US war hero won the November 1952 presidential election?",
           "options": [
             "Dwight D. Eisenhower",
-            "Harry S. Truman",
-            "Lyndon B. Johnson",
-            "Richard Nixon"
+            "Adlai E. Stevenson",
+            "Douglas MacArthur",
+            "Harry S. Truman"
           ],
           "answer": "Dwight D. Eisenhower",
           "a": "Dwight D. Eisenhower",
@@ -5746,9 +5746,9 @@ window.unitData = {
           "q": "Whose death on 5 March 1953 broke the Korean deadlock?",
           "options": [
             "Joseph Stalin",
+            "Vyacheslav Molotov",
             "Mao Zedong",
-            "Kim Il Sung",
-            "Ho Chi Minh"
+            "Chiang Kai-shek"
           ],
           "answer": "Joseph Stalin",
           "a": "Joseph Stalin",
@@ -5762,9 +5762,9 @@ window.unitData = {
           "q": "Why did the death of Stalin unlock Panmunjom talks in 1953?",
           "options": [
             "New collective leaders in Moscow sought calmer Cold War relations",
-            "Stalin left North Korea to Britain",
-            "China broke ties with Russia immediately",
-            "Truman landed at Chosin again"
+            "China severed all diplomatic ties with the Soviet Union overnight",
+            "Soviet advisers handed full command of North Korea to UN envoys",
+            "Eisenhower launched a fresh amphibious assault at Chosin harbour"
           ],
           "answer": "New collective leaders in Moscow sought calmer Cold War relations",
           "a": "Moscow’s new leaders wanted calmer Cold War ties and told allies to settle",
@@ -5782,9 +5782,9 @@ window.unitData = {
           "q": "How did Eisenhower and Stalin’s death end the Panmunjom deadlock?",
           "options": [
             "Eisenhower hinted at atomic options while Stalin’s death made Moscow tell allies to settle",
-            "Eisenhower gave Seoul to Kim",
-            "Moscow paid US war debts",
-            "Rhee sent all UN troops home"
+            "Eisenhower promised to hand Seoul to Kim Il Sung while China stopped funding all border war",
+            "Truman ordered a massive new landing at Inchon while Moscow offered reparations for lost troops",
+            "Rhee sent UN brigades home early while Beijing demanded immediate control of Japanese harbours"
           ],
           "answer": "Eisenhower hinted at atomic options while Stalin’s death made Moscow tell allies to settle",
           "a": "Eisenhower hinted at atomic options while Stalin’s death made Moscow tell allies to settle",
@@ -5814,9 +5814,9 @@ window.unitData = {
           "q": "Why did South Korea’s Syngman Rhee refuse to sign the July 1953 Armistice?",
           "options": [
             "Korea stayed split instead of unified",
-            "He wanted Soviet troops in Seoul",
-            "He lost the 1952 vote",
-            "China barred him from talks"
+            "The truce gave Seoul to Soviet control",
+            "He lost his presidency in the 1952 vote",
+            "China barred him from signing the text"
           ],
           "answer": "Korea stayed split instead of unified",
           "a": "Korea stayed split instead of unified",
@@ -5830,9 +5830,9 @@ window.unitData = {
           "q": "Why did North and South Korea stay technically at war after 1953?",
           "options": [
             "The Armistice brought a DMZ truce with no formal peace treaty",
-            "Fighting broke out the next day",
-            "UN troops stayed in Pyongyang",
-            "Congress rejected the truce"
+            "Heavy fighting resumed along the border the very next morning",
+            "US divisions refused to leave occupied territory near Pyongyang",
+            "The US Congress voted down the ceasefire agreement during August"
           ],
           "answer": "The Armistice brought a DMZ truce with no formal peace treaty",
           "a": "The Armistice brought a DMZ truce with no formal peace treaty",
@@ -5866,9 +5866,9 @@ window.unitData = {
           "q": "How close was the 1953 DMZ to the pre-war 1945 border?",
           "options": [
             "The DMZ ran close to the 38th parallel once the July 1953 Armistice stopped fighting",
-            "North Korea kept Pusan and Inchon",
-            "UN troops kept Pyongyang",
-            "Korea united as one neutral nation"
+            "North Korea gained permanent control of both Pusan and Inchon after the July truce",
+            "United Nations forces retained Pyongyang as a neutral buffer zone north of the border",
+            "Both states merged under a joint international trusteeship along the Yalu frontier"
           ],
           "answer": "The DMZ ran close to the 38th parallel once the July 1953 Armistice stopped fighting",
           "a": "The DMZ ran close to the 38th parallel once the July 1953 Armistice stopped fighting",
@@ -5882,9 +5882,9 @@ window.unitData = {
           "q": "Roughly how many Koreans died during the 1950–1953 war?",
           "options": [
             "Three million",
-            "Thirty thousand",
-            "Two hundred",
-            "Fifty million"
+            "Three hundred thousand",
+            "One million people",
+            "Ten million people"
           ],
           "answer": "Three million",
           "a": "Three million",
@@ -5898,9 +5898,9 @@ window.unitData = {
           "q": "Roughly how many US troops were killed in the Korean War?",
           "options": [
             "36,000",
-            "500",
-            "500,000",
-            "2 million"
+            "12,000",
+            "58,000",
+            "120,000"
           ],
           "answer": "36,000",
           "a": "36,000",
@@ -5930,9 +5930,9 @@ window.unitData = {
           "q": "Why was Korea only a mixed result for UN prestige?",
           "options": [
             "It saved South Korea, yet the USA still drove UN policy",
-            "The UN refused to pass votes",
-            "China replaced the USA at the UN",
-            "Britain quit the UN in 1953"
+            "It failed to halt communism while Britain left the council",
+            "It forced the USSR out of the UN for the next ten years",
+            "It blocked every Security Council vote on Asian conflicts"
           ],
           "answer": "It saved South Korea, yet the USA still drove UN policy",
           "a": "It saved South Korea, yet the USA still drove UN policy",
@@ -5950,9 +5950,9 @@ window.unitData = {
           "q": "How did Korea’s outcome pull the USA closer to war in Vietnam?",
           "options": [
             "Quadrupled US defence budgets funded French troops in Vietnam",
-            "MacArthur took charge in Saigon",
-            "South Korea attacked North Vietnam",
-            "Eisenhower allied with Ho Chi Minh"
+            "MacArthur took direct command of allied divisions in Saigon",
+            "South Korean brigades sailed straight south to attack Hanoi",
+            "Eisenhower formed a joint military pact with Ho Chi Minh"
           ],
           "answer": "Quadrupled US defence budgets funded French troops in Vietnam",
           "a": "Quadrupled US defence budgets funded French troops in Vietnam",
@@ -7167,8 +7167,8 @@ window.unitData = {
           "q": "Which Viet Minh general won at Dien Bien Phu on 7 May 1954?",
           "options": [
             "Vo Nguyen Giap",
-            "Le Duc Tho",
-            "Peng Dehuai",
+            "Nguyen Van Thieu",
+            "Hoang Van Thai",
             "Ngo Dinh Nhu"
           ],
           "answer": "Vo Nguyen Giap",
@@ -7183,9 +7183,9 @@ window.unitData = {
           "q": "How did the Viet Minh force France to surrender at Dien Bien Phu?",
           "options": [
             "Porters hauled heavy guns up steep hills to shell the fort",
-            "US planes bombed French units",
-            "Soviet warships shelled the coast",
-            "France left without fighting"
+            "US bombers accidentally destroyed the main French supply base",
+            "Soviet warships steamed up river to shell the French garrison",
+            "French generals evacuated the valley without firing a shot"
           ],
           "answer": "Porters hauled heavy guns up steep hills to shell the fort",
           "a": "Porters hauled heavy guns up steep hills to shell the fort",
@@ -7251,9 +7251,9 @@ window.unitData = {
           "q": "Why did Ho Chi Minh accept temporary division at Geneva after winning Dien Bien Phu?",
           "options": [
             "China and the USSR urged compromise ahead of promised 1956 votes",
-            "France still held Hanoi",
-            "US Marines held Saigon",
-            "Ho wanted two states forever"
+            "French garrisons still controlled Hanoi and northern port towns",
+            "US Marine divisions had already landed inside Saigon to defend it",
+            "Ho Chi Minh favoured permanent partition into two separate nations"
           ],
           "answer": "China and the USSR urged compromise ahead of promised 1956 votes",
           "a": "China and the USSR urged compromise ahead of promised 1956 votes",
@@ -7283,9 +7283,9 @@ window.unitData = {
           "q": "Why did Eisenhower back Diem in cancelling the 1956 national vote?",
           "options": [
             "Eighty per cent of voters would pick Ho Chi Minh",
-            "Hanoi refused to vote",
-            "South Vietnam had no voters",
-            "The UN banned Asian polls"
+            "North Vietnam refused to allow any UN observers",
+            "Saigon insisted elections occur in late 1959",
+            "SEATO treaties prohibited national unity polls"
           ],
           "answer": "Eighty per cent of voters would pick Ho Chi Minh",
           "a": "Eighty per cent of voters would pick Ho Chi Minh",
@@ -7319,9 +7319,9 @@ window.unitData = {
           "q": "How did Domino Theory break the 1954 Geneva Accords?",
           "options": [
             "Eisenhower backed Diem cancelling 1956 votes to block communism",
-            "Eisenhower funded Ho Chi Minh’s poll",
-            "SEATO gave Hanoi to Japan",
-            "Diem held free elections early"
+            "Eisenhower funded neutral monitors to run an early unity poll",
+            "SEATO commanders handed Hanoi temporarily to Japanese troops",
+            "Diem held free regional elections across northern rice valleys"
           ],
           "answer": "Eisenhower backed Diem cancelling 1956 votes to block communism",
           "a": "Eisenhower backed Diem cancelling 1956 votes to block communism",
@@ -7335,9 +7335,9 @@ window.unitData = {
           "q": "How much US financial aid and how many US advisers backed Diem in Saigon?",
           "options": [
             "One billion dollars and nine hundred advisers",
-            "Zero aid before 1965",
-            "Half a million troops",
-            "Medical kits with no cash"
+            "Five million dollars and fifty doctors",
+            "Half a million combat ground soldiers",
+            "Medical aid kits with no weapons cash"
           ],
           "answer": "One billion dollars and nine hundred advisers",
           "a": "One billion dollars and nine hundred advisers",
@@ -7351,9 +7351,9 @@ window.unitData = {
           "q": "Which religious group suffered discrimination under Diem’s Catholic elite?",
           "options": [
             "Seventy per cent Buddhist majority",
-            "French settlers",
-            "Christian converts",
-            "Confucian scholars only"
+            "Rural French plantation owners",
+            "Northern Catholic refugee groups",
+            "Local Confucian town magistrates"
           ],
           "answer": "Seventy per cent Buddhist majority",
           "a": "Seventy per cent Buddhist majority",
@@ -7383,9 +7383,9 @@ window.unitData = {
           "q": "Why did Diem’s land rules push rural farmers towards revolt?",
           "options": [
             "He returned village farms from Viet Minh reforms to rich landlords",
-            "He sold all farms to France",
-            "He gave farmers rifles",
-            "US advisers banned rice planting"
+            "He transferred all village rice fields back to French trading firms",
+            "He ordered farmers to abandon rice crops for rubber exports only",
+            "US agricultural advisers confiscated every family’s private tools"
           ],
           "answer": "He returned village farms from Viet Minh reforms to rich landlords",
           "a": "He returned village farms from Viet Minh reforms to rich landlords",
@@ -7403,9 +7403,9 @@ window.unitData = {
           "q": "Why did US cash fail to secure popularity for Diem’s government?",
           "options": [
             "Rigged votes, secret police arrests, religious bias and landlordism bred hatred",
-            "Diem refused every US dollar",
-            "North Korea funded Saigon",
-            "Buddhists backed Diem’s brothers"
+            "Diem rejected every dollar of US military aid while cutting army officer salaries",
+            "Chinese divisions funded rival Buddhist councils throughout southern delta cities",
+            "French colonists secretly armed southern peasants against American advisory camps"
           ],
           "answer": "Rigged votes, secret police arrests, religious bias and landlordism bred hatred",
           "a": "Rigged votes, secret police arrests, religious bias and landlordism bred hatred",
@@ -7420,8 +7420,8 @@ window.unitData = {
           "options": [
             "National Liberation Front (NLF)",
             "People’s Volunteer Army (PVA)",
-            "SEATO Guard",
-            "ARVN"
+            "People’s Armed Forces (PAF)",
+            "South Vietnamese Army (ARVN)"
           ],
           "answer": "National Liberation Front (NLF)",
           "a": "National Liberation Front (NLF)",
@@ -7451,9 +7451,9 @@ window.unitData = {
           "q": "Why did villagers support the Vietcong in South Vietnam after 1960?",
           "options": [
             "NLF fighters promised land reform and fair rules",
-            "They paid peasants in gold coins",
-            "They allied with French planters",
-            "They promised Japanese rule"
+            "NLF commanders paid every peasant in gold bars",
+            "NLF leaders formed pacts with wealthy landlords",
+            "NLF patrols promised a return to French rule"
           ],
           "answer": "NLF fighters promised land reform and fair rules",
           "a": "NLF fighters promised land reform and fair rules",
@@ -7471,9 +7471,9 @@ window.unitData = {
           "q": "How did Diem’s crackdown fuel the 1960 birth of the Vietcong?",
           "options": [
             "Jailing critics pushed survivors underground onto northern trails into NLF ranks",
-            "Diem resigned peacefully in 1959",
-            "Monks voted Diem out of office",
-            "Soviet tanks took Saigon in 1960"
+            "Holding free village votes allowed rural reformers to remove Diem legally in 1960",
+            "Buddhist protest marches convinced Diem to resign peacefully and leave for France",
+            "Soviet armoured brigades crossed the 17th parallel and seized Saigon before winter"
           ],
           "answer": "Jailing critics pushed survivors underground onto northern trails into NLF ranks",
           "a": "Jailing critics pushed survivors underground onto northern trails into NLF ranks",
@@ -8712,9 +8712,9 @@ window.unitData = {
           "q": "What did the 1962 Strategic Hamlet Program force farmers to do?",
           "options": [
             "Move into fenced, barbed-wire camps",
-            "Build shelters in Saigon",
-            "Quit Vietnam before 1964",
-            "Sell crops to Japan"
+            "Build underground tunnels near Saigon",
+            "Relocate permanently north of the DMZ",
+            "Sell surplus rice crops to US bases"
           ],
           "answer": "Move into fenced, barbed-wire camps",
           "a": "Move into fenced, barbed-wire camps",
@@ -8728,9 +8728,9 @@ window.unitData = {
           "q": "Why did the Strategic Hamlet Program help Vietcong recruitment?",
           "options": [
             "Tearing families from ancestral village graves angered peasants",
-            "The Vietcong built taller fences",
-            "North Korea funded every camp",
-            "France owned every hamlet"
+            "Vietcong fighters built much better defended hamlets nearby",
+            "Saigon collected double taxes from families inside cities",
+            "French plantation bosses still claimed ownership of each camp"
           ],
           "answer": "Tearing families from ancestral village graves angered peasants",
           "a": "Tearing families from ancestral village graves angered peasants",
@@ -8744,9 +8744,9 @@ window.unitData = {
           "q": "Which 1963 protest by monk Thich Quang Duc shocked US voters?",
           "options": [
             "He burned himself to death in Saigon",
-            "He visited Washington",
-            "Soviet tanks entered Hue",
-            "Diem resigned peacefully"
+            "He marched to Washington for US aid",
+            "He led monks to storm the Hue palace",
+            "He signed a truce with the Vietcong"
           ],
           "answer": "He burned himself to death in Saigon",
           "a": "He burned himself to death in Saigon",
@@ -8760,9 +8760,9 @@ window.unitData = {
           "q": "What did US telegram Cable 243 tell Saigon generals in August 1963?",
           "options": [
             "Washington backed plotters if Diem kept Nhu",
-            "All US advisers were leaving",
-            "America planned to bomb Beijing",
-            "JFK wanted temples shut"
+            "All US military advisers would exit in 1963",
+            "America planned heavy air strikes on Hanoi",
+            "Kennedy urged Diem to reopen Buddhist sites"
           ],
           "answer": "Washington backed plotters if Diem kept Nhu",
           "a": "Washington backed plotters if Diem kept Nhu",
@@ -8776,9 +8776,9 @@ window.unitData = {
           "q": "What happened to Ngo Dinh Diem and his brother on 2 November 1963?",
           "options": [
             "Saigon generals overthrew and killed both brothers",
-            "Operation Rolling Thunder started",
-            "USS Maddox entered Tonkin",
-            "Peace talks opened in Paris"
+            "Operation Rolling Thunder struck northern targets",
+            "USS Maddox clashed with boats inside Tonkin Gulf",
+            "Secret peace negotiations opened in Paris hotels"
           ],
           "answer": "Saigon generals overthrew and killed both brothers",
           "a": "Saigon generals overthrew and killed both brothers",
@@ -8796,9 +8796,9 @@ window.unitData = {
           "q": "How did Diem’s overthrow in 1963 deepen US involvement?",
           "options": [
             "Endless coups in Saigon left Washington tied to weak generals",
-            "Diem’s replacement united Vietnam",
-            "The Vietcong surrendered",
-            "Britain took over Saigon"
+            "Diem’s successor swiftly united both halves of Vietnam peacefully",
+            "Vietcong units surrendered quickly after losing their main enemy",
+            "British troops stepped in to supervise Saigon government offices"
           ],
           "answer": "Endless coups in Saigon left Washington tied to weak generals",
           "a": "Endless coups in Saigon left Washington tied to weak generals",
@@ -8813,7 +8813,7 @@ window.unitData = {
           "options": [
             "USS Maddox",
             "USS Midway",
-            "HMS Dreadnought",
+            "USS Pueblo",
             "USS Mount McKinley"
           ],
           "answer": "USS Maddox",
@@ -8828,9 +8828,9 @@ window.unitData = {
           "q": "What did secret files prove about the second Tonkin report on 4 August 1964?",
           "options": [
             "The second strike never took place",
-            "Soviet subs sank three ships",
-            "Chinese jets bombed Da Nang",
-            "Eisenhower ordered the fight"
+            "Soviet subs attacked three US ships",
+            "Chinese jets bombed Da Nang harbour",
+            "Eisenhower approved secret gunboats"
           ],
           "answer": "The second strike never took place",
           "a": "The second strike never took place",
@@ -8844,9 +8844,9 @@ window.unitData = {
           "q": "Why did North Vietnamese boats fire on USS Maddox on 2 August 1964?",
           "options": [
             "USS Maddox backed secret coastal raids in the Gulf",
-            "Hanoi planned to invade Guam",
-            "China seized US cruisers",
-            "Maddox carried Saigon rice"
+            "Hanoi planned an invasion of US bases in Guam",
+            "China seized US cruisers near Haiphong port",
+            "USS Maddox escorted French ships northwards"
           ],
           "answer": "USS Maddox backed secret coastal raids in the Gulf",
           "a": "USS Maddox backed secret coastal raids in the Gulf",
@@ -8864,9 +8864,9 @@ window.unitData = {
           "q": "Why did Lyndon B. Johnson escalate after Kennedy died in late 1963?",
           "options": [
             "Johnson vowed not to lose Vietnam amid Saigon coups and sea clashes",
-            "Johnson picked Diem’s brother",
-            "Johnson backed Ho Chi Minh",
-            "Congress ended aid in 1963"
+            "Johnson replaced Saigon’s generals with Diem’s surviving brother",
+            "Johnson opened urgent talks to recognise Ho Chi Minh’s government",
+            "Congress slashed all military aid to Southeast Asia after 1963"
           ],
           "answer": "Johnson vowed not to lose Vietnam amid Saigon coups and sea clashes",
           "a": "Johnson vowed not to lose Vietnam amid Saigon coups and sea clashes",
@@ -8880,9 +8880,9 @@ window.unitData = {
           "q": "What power did the August 1964 Gulf of Tonkin Resolution grant Johnson?",
           "options": [
             "“All necessary measures” to repel attacks without declaring war",
-            "Power to abolish Congress",
-            "Orders to exit in 30 days",
-            "Right to annex Hanoi"
+            "“Immediate withdrawal” of every US adviser within ninety days",
+            "“Formal declaration” of total war against China and the USSR",
+            "“Temporary authority” to suspend Congress during foreign raids"
           ],
           "answer": "“All necessary measures” to repel attacks without declaring war",
           "a": "“All necessary measures” to repel attacks without declaring war",
@@ -8896,9 +8896,9 @@ window.unitData = {
           "q": "How many Senators opposed the Gulf of Tonkin Resolution in August 1964?",
           "options": [
             "2 Senators (passing 88 to 2)",
-            "Half the Senate",
-            "Zero Senators",
-            "Forty-five"
+            "45 Senators (passing 45 to 45)",
+            "18 Senators (passing 72 to 18)",
+            "0 Senators (unanimous 90 to 0)"
           ],
           "answer": "2 Senators (passing 88 to 2)",
           "a": "2 Senators (passing 88 to 2)",
@@ -8928,9 +8928,9 @@ window.unitData = {
           "q": "Why did Congress grant Johnson a blank cheque in August 1964?",
           "options": [
             "Running against Barry Goldwater, Johnson sought broad war powers without declaring war",
-            "Politicians thought it meant exit",
-            "Ho Chi Minh requested it",
-            "It halved income taxes"
+            "Lawmakers believed the wording promised a swift withdrawal of advisers before November",
+            "Hanoi secretly requested US patrols to curb border smuggling along the 17th parallel",
+            "Johnson promised voters it would cut federal defence spending by half inside a year"
           ],
           "answer": "Running against Barry Goldwater, Johnson sought broad war powers without declaring war",
           "a": "Running against Barry Goldwater, Johnson sought broad war powers without declaring war",
@@ -8948,9 +8948,9 @@ window.unitData = {
           "q": "How did events of 2–7 August 1964 reshape US war power?",
           "options": [
             "Stormy radar confusion led Congress to hand Johnson blank-cheque power",
-            "Congress banned air strikes",
-            "The UN took Da Nang",
-            "Hanoi kept the 17th parallel"
+            "Proven torpedo damage caused Congress to limit all future US air raids",
+            "United Nations mediators placed Da Nang harbour under international law",
+            "Peace treaties confirmed permanent division across the 17th parallel"
           ],
           "answer": "Stormy radar confusion led Congress to hand Johnson blank-cheque power",
           "a": "Stormy radar confusion led Congress to hand Johnson blank-cheque power",
@@ -8964,9 +8964,9 @@ window.unitData = {
           "q": "What was Operation Rolling Thunder, started in March 1965?",
           "options": [
             "Three and a half years of heavy air raids on North Vietnam",
-            "A helicopter rescue from Saigon",
-            "MacArthur’s Inchon landing",
-            "Building Cu Chi tunnels"
+            "A dramatic final helicopter evacuation from Saigon rooftops",
+            "MacArthur’s surprise amphibious assault behind enemy lines",
+            "A secret campaign to seal underground tunnels near Saigon"
           ],
           "answer": "Three and a half years of heavy air raids on North Vietnam",
           "a": "Three and a half years of heavy air raids on North Vietnam",
@@ -8980,9 +8980,9 @@ window.unitData = {
           "q": "Where did 3,500 US combat Marines wade ashore on 8 March 1965?",
           "options": [
             "Da Nang",
-            "Saigon",
-            "Hanoi",
-            "Pusan"
+            "Cam Ranh",
+            "Haiphong",
+            "Khe Sanh"
           ],
           "answer": "Da Nang",
           "a": "Da Nang",
@@ -8996,9 +8996,9 @@ window.unitData = {
           "q": "Why did Johnson commit combat troops and bombing in March 1965?",
           "options": [
             "Vietcong strikes like Pleiku hit US bases as Saigon neared collapse",
-            "Hanoi held free elections",
-            "Britain ordered Marines in",
-            "Advisers had already won"
+            "North Vietnam prepared free unity elections for late summer 1965",
+            "Britain requested US Marine landings to defend its trade convoys",
+            "American advisers reported southern forces had already won the war"
           ],
           "answer": "Vietcong strikes like Pleiku hit US bases as Saigon neared collapse",
           "a": "Vietcong strikes like Pleiku hit US bases as Saigon neared collapse",
@@ -9016,9 +9016,9 @@ window.unitData = {
           "q": "How far did US troop levels climb after the 1964 Tonkin Resolution?",
           "options": [
             "From 16,000 advisers to 184,000 in 1965 and 536,000 in 1968",
-            "They fell after Tonkin",
-            "They stayed at 3,500 Marines",
-            "They hit 2 million in Hanoi"
+            "They dropped steadily from 16,000 down to 3,500 by late 1967",
+            "They stayed capped at 25,000 advisers without any ground units",
+            "They climbed past 1.5 million troops occupying Hanoi by 1968"
           ],
           "answer": "From 16,000 advisers to 184,000 in 1965 and 536,000 in 1968",
           "a": "From 16,000 advisers to 184,000 in 1965 and 536,000 in 1968",
@@ -10258,9 +10258,9 @@ window.unitData = {
           "q": "How did Vietcong fighters dress to blend into southern fields?",
           "options": [
             "Peasant black clothes without uniforms",
-            "Green steel helmets",
-            "French tropical coats",
-            "Soviet tank suits"
+            "Standard olive-green combat fatigues",
+            "Captured French colonial bush jackets",
+            "Heavy Soviet-issue armoured coveralls"
           ],
           "answer": "Peasant black clothes without uniforms",
           "a": "Peasant black clothes without uniforms",
@@ -10274,9 +10274,9 @@ window.unitData = {
           "q": "Why did hidden booby traps like punji stakes damage US morale?",
           "options": [
             "They maimed US patrols and eroded morale",
-            "They shot down B-52 jets",
-            "They flooded Da Nang docks",
-            "They only worked in Hanoi"
+            "They shot down low-flying US helicopters",
+            "They flooded supply docks around Da Nang",
+            "They blocked every bridge north of Hue"
           ],
           "answer": "They maimed US patrols and eroded morale",
           "a": "They maimed patrols and bred constant fear",
@@ -10322,9 +10322,9 @@ window.unitData = {
           "q": "Why did US bombers fail to seal the Ho Chi Minh Trail?",
           "options": [
             "Young crews fixed bombed roads every night under thick trees",
-            "Bombers had no night radars",
-            "France protected the trail",
-            "Rain washed all bombs away"
+            "American bombers lacked navigation systems for night flights",
+            "French engineers maintained steel bridges along every ridge",
+            "Heavy monsoon rains stopped almost every US bombing mission"
           ],
           "answer": "Young crews fixed bombed roads every night under thick trees",
           "a": "Young crews fixed bombed roads every night under thick trees",
@@ -10342,9 +10342,9 @@ window.unitData = {
           "q": "How did peasant support and the Ho Chi Minh Trail sustain NLF guerrillas?",
           "options": [
             "Trail bikes brought guns while villagers gave food, scouts and shelter",
-            "US planes dropped NLF supplies",
-            "Peasants blocked mountain passes",
-            "Saigon mayors protected the trail"
+            "Air drops supplied NLF bases while southern towns hired local guards",
+            "River barges moved heavy tanks while border troops closed mountain roads",
+            "Corrupt Saigon mayors sold ammunition while US pilots skipped rural tracks"
           ],
           "answer": "Trail bikes brought guns while villagers gave food, scouts and shelter",
           "a": "Trail bikes brought guns while villagers gave food, scouts and shelter",
@@ -10359,8 +10359,8 @@ window.unitData = {
           "options": [
             "William Westmoreland",
             "Douglas MacArthur",
-            "Warren Austin",
-            "Vo Nguyen Giap"
+            "Robert McNamara",
+            "Creighton Abrams"
           ],
           "answer": "William Westmoreland",
           "a": "William Westmoreland",
@@ -10374,9 +10374,9 @@ window.unitData = {
           "q": "What happened during US “Zippo raids” in rural hamlets?",
           "options": [
             "Anxious troops burned thatched huts with petrol lighters",
-            "US boats raided Hanoi harbours",
-            "Medics opened village clinics",
-            "Planes dropped truce leaflets"
+            "US river boats raided northern coastal fuel depots daily",
+            "American medics built fortified clinics inside rural huts",
+            "Cargo planes dropped surrender leaflets over jungle camps"
           ],
           "answer": "Anxious troops burned thatched huts with petrol lighters",
           "a": "Anxious troops burned thatched huts with petrol lighters",
@@ -10390,9 +10390,9 @@ window.unitData = {
           "q": "Roughly how many South Vietnamese civilians died yearly during peak sweeps?",
           "options": [
             "Twenty-five thousand",
-            "Under one hundred",
-            "Zero outside Hanoi",
-            "Two million yearly"
+            "Five thousand yearly",
+            "Two thousand a month",
+            "Two hundred thousand"
           ],
           "answer": "Twenty-five thousand",
           "a": "Twenty-five thousand",
@@ -10406,9 +10406,9 @@ window.unitData = {
           "q": "Why did Search and Destroy sweeps backfire politically in villages?",
           "options": [
             "Burned huts and civilian deaths pushed villagers straight to the Vietcong",
-            "Saigon banned all choppers in 1966",
-            "Body counts scared North Korea",
-            "Hanoi paid US patrols"
+            "Saigon officials banned all US helicopter sweeps across southern provinces",
+            "Rising body counts convinced North Korea to enter the war during 1966",
+            "High US cash payments persuaded Vietcong fighters to abandon the tunnels"
           ],
           "answer": "Burned huts and civilian deaths pushed villagers straight to the Vietcong",
           "a": "Burned huts and civilian deaths pushed villagers straight to the Vietcong",
@@ -10426,9 +10426,9 @@ window.unitData = {
           "q": "Why could chopper sweeps not defeat fighters backed by villagers and the Trail?",
           "options": [
             "Guerrillas vanished or resupplied while Zippo raids angered farmers",
-            "Huey choppers could not cross rice fields",
-            "Vietcong troops fought in steel tanks",
-            "US troops ran low on bullets"
+            "Huey helicopters could not fly safely over flooded delta rice fields",
+            "Vietcong battalions defeated US infantry using heavy Soviet tanks",
+            "American patrol units ran out of rifle ammunition during dry weather"
           ],
           "answer": "Guerrillas vanished or resupplied while Zippo raids angered farmers",
           "a": "Guerrillas vanished or resupplied while Zippo raids angered farmers",
@@ -10442,9 +10442,9 @@ window.unitData = {
           "q": "What toxic spray did US aircraft drop across twenty million gallons to strip forest leaves?",
           "options": [
             "Agent Orange",
-            "Napalm",
-            "Sarine gas",
-            "Chlorine"
+            "Mustard gas",
+            "Chlorine gas",
+            "Napalm jelly"
           ],
           "answer": "Agent Orange",
           "a": "Agent Orange",
@@ -10458,9 +10458,9 @@ window.unitData = {
           "q": "How did US Vietnam bomb loads compare with World War Two?",
           "options": [
             "More explosive tonnage than Allies dropped in all of WWII",
-            "Far less than in Korea",
-            "Only leaflets until 1972",
-            "South Vietnamese planes flew alone"
+            "Far smaller tonnage than US planes dropped during Korea",
+            "Almost entirely paper leaflets before December 1972 raids",
+            "Strictly coastal strikes flown by South Vietnamese pilots"
           ],
           "answer": "More explosive tonnage than Allies dropped in all of WWII",
           "a": "More explosive tonnage than Allies dropped in all of WWII",
@@ -10474,9 +10474,9 @@ window.unitData = {
           "q": "Why did Rolling Thunder fail to crush North Vietnam like industrial cities?",
           "options": [
             "Rural North Vietnam had few factories and raids stiffened defiance",
-            "North Vietnam built atomic shelters",
-            "US jets skipped bridges",
-            "Ho Chi Minh surrendered early"
+            "North Vietnam protected every city with deep nuclear bunker rings",
+            "American pilots avoided hitting bridges, railways or harbour docks",
+            "Ho Chi Minh nearly surrendered after the first six weeks of raids"
           ],
           "answer": "Rural North Vietnam had few factories and raids stiffened defiance",
           "a": "Rural North Vietnam had few factories and raids stiffened defiance",
@@ -10494,9 +10494,9 @@ window.unitData = {
           "q": "Why did napalm, Agent Orange and Zippo raids fail to beat the NLF?",
           "options": [
             "Poisons ruined farmland and drove angry villagers towards the Vietcong",
-            "Chemicals wrecked Da Nang airfield",
-            "China invaded in 1966",
-            "Napalm never burned jungle thatch"
+            "Chemical sprays crippled Da Nang airfield for almost two full seasons",
+            "Chinese border divisions intervened inside South Vietnam during 1966",
+            "Napalm proved completely unable to ignite dry village bamboo roofs"
           ],
           "answer": "Poisons ruined farmland and drove angry villagers towards the Vietcong",
           "a": "Chemicals ruined crops while Zippo raids pushed villagers to the NLF",
@@ -10510,9 +10510,9 @@ window.unitData = {
           "q": "Who kept a moving wartime diary while running a hidden clinic in Quang Ngai?",
           "options": [
             "Dr Đặng Thùy Trâm",
-            "Nguyễn Thị Bình",
-            "Nguyen Thi Dinh",
-            "Thich Quang Duc"
+            "Madame Ngô Đình Nhu",
+            "Nguyễn Thị Định",
+            "Nguyễn Thị Bình"
           ],
           "answer": "Dr Đặng Thùy Trâm",
           "a": "Dr Đặng Thùy Trâm",
@@ -10526,9 +10526,9 @@ window.unitData = {
           "q": "What does Dr Đặng Thùy Trâm’s diary prove about US bombing?",
           "options": [
             "Bombs failed to break Vietnamese medical and civilian resolve",
-            "Doctors urged surrender in 1968",
-            "Foreigners staffed every clinic",
-            "Villagers backed Saigon rule"
+            "Local doctors quietly urged villagers to accept Saigon’s rule",
+            "Foreign volunteer crews staffed nearly every rural hospital",
+            "Peasant families blamed Vietcong patrols for all air strikes"
           ],
           "answer": "Bombs failed to break Vietnamese medical and civilian resolve",
           "a": "Bombs failed to break Vietnamese medical and civilian resolve",
@@ -10562,9 +10562,9 @@ window.unitData = {
           "q": "Why did heavy air power and chemicals miss Vietnam’s real strength?",
           "options": [
             "Bombs could never break deep courage kept in her wartime notebooks",
-            "Jets ran out of fuel in 1967",
-            "Saigon fired Westmoreland",
-            "Japan entered to defend Hanoi"
+            "US jet squadrons suffered crippling fuel shortages throughout 1967",
+            "Saigon officials forced Westmoreland to cancel chemical crop raids",
+            "Japanese naval forces secretly escorted supply ships into Haiphong"
           ],
           "answer": "Bombs could never break deep courage kept in her wartime notebooks",
           "a": "Bombs could never break deep courage kept in her wartime notebooks",
@@ -11758,9 +11758,9 @@ window.unitData = {
           "q": "How many fighters launched the Tet Offensive on 31 January 1968?",
           "options": [
             "70,000 fighters",
-            "5,000 fighters",
-            "500,000 fighters",
-            "1,200 fighters"
+            "15,000 fighters",
+            "150,000 fighters",
+            "300,000 fighters"
           ],
           "answer": "70,000 fighters",
           "a": "70,000 fighters",
@@ -11806,9 +11806,9 @@ window.unitData = {
           "q": "Roughly how many fighters did the Vietcong lose during Tet?",
           "options": [
             "40,000 fighters",
-            "500 fighters",
-            "Zero fighters",
-            "500,000 fighters"
+            "4,000 fighters",
+            "12,000 fighters",
+            "120,000 fighters"
           ],
           "answer": "40,000 fighters",
           "a": "40,000 fighters",
@@ -11822,9 +11822,9 @@ window.unitData = {
           "q": "What was the US “credibility gap” in 1968?",
           "options": [
             "The gulf between official boasts and bloody TV news film",
-            "Missing spare parts in Hue",
-            "A China–Korea border dispute",
-            "Distance across the 17th parallel"
+            "A supply shortage separating Da Nang from inland bases",
+            "A diplomatic rift between Beijing and Hanoi commanders",
+            "The unguarded border zone crossing the 17th parallel"
           ],
           "answer": "The gulf between official boasts and bloody TV news film",
           "a": "The gulf between official boasts and bloody TV news film",
@@ -11858,9 +11858,9 @@ window.unitData = {
           "q": "Why was Tet a US media shock even though the NLF suffered heavy losses?",
           "options": [
             "Live attacks on Saigon’s Embassy shattered official victory boasts",
-            "NLF tanks took Washington",
-            "Ho Chi Minh quit Hanoi",
-            "Congress doubled war taxes"
+            "NLF divisions captured Hue permanently and installed a new capital",
+            "Heavy US defeats forced Johnson to evacuate Da Nang before March",
+            "Congress doubled federal income taxes immediately to cover Tet aid"
           ],
           "answer": "Live attacks on Saigon’s Embassy shattered official victory boasts",
           "a": "Live attacks on Saigon’s Embassy shattered official victory boasts",
@@ -11874,9 +11874,9 @@ window.unitData = {
           "q": "What did trusted CBS anchor Walter Cronkite say in February 1968?",
           "options": [
             "The war was mired in stalemate",
-            "Send 500,000 more troops",
-            "Hanoi had collapsed",
-            "Drop atomic bombs"
+            "America needed 500,000 more men",
+            "Hanoi faced imminent collapse",
+            "Saigon had won a decisive blow"
           ],
           "answer": "The war was mired in stalemate",
           "a": "The war was mired in stalemate",
@@ -11890,9 +11890,9 @@ window.unitData = {
           "q": "What did President Johnson announce on TV on 31 March 1968?",
           "options": [
             "Peace talks and his decision not to seek re-election",
-            "Full war on China",
-            "Total exit in one week",
-            "Cronkite’s arrest"
+            "Immediate US troop exit within thirty days flat",
+            "Formal declaration of total war against China",
+            "New call-up sending 206,000 troops by summer"
           ],
           "answer": "Peace talks and his decision not to seek re-election",
           "a": "Peace talks and his decision not to seek re-election",
@@ -11922,9 +11922,9 @@ window.unitData = {
           "q": "Why did Walter Cronkite’s verdict alarm Johnson so deeply?",
           "options": [
             "If Johnson lost Cronkite, he lost Middle America",
-            "Cronkite led US divisions",
-            "Johnson feared French cuts",
-            "Cronkite ran for Saigon mayor"
+            "Cronkite led an anti-war group inside Congress",
+            "Johnson feared Cronkite would run for President",
+            "CBS threatened to stop filming US troop rallies"
           ],
           "answer": "If Johnson lost Cronkite, he lost Middle America",
           "a": "If Johnson lost Cronkite, he lost Middle America",
@@ -11942,9 +11942,9 @@ window.unitData = {
           "q": "How did Tet and Cronkite trigger Johnson’s March 1968 decision?",
           "options": [
             "Credibility loss plus requests for 206,000 more troops ended his re-election bid",
-            "Johnson won Hue easily",
-            "Westmoreland beat McCarthy",
-            "Congress sent 206,000 troops fast"
+            "Swift defeat inside Hue forced Johnson to dissolve Saigon’s government by Easter",
+            "Anti-war senators impeached Johnson immediately after Eugene McCarthy’s speech",
+            "Congress happily authorised 206,000 fresh draftees to expand the war into Laos"
           ],
           "answer": "Credibility loss plus requests for 206,000 more troops ended his re-election bid",
           "a": "Credibility loss plus requests for 206,000 more troops ended his re-election bid",
@@ -11958,9 +11958,9 @@ window.unitData = {
           "q": "Roughly how many unarmed villagers died at My Lai on 16 March 1968?",
           "options": [
             "500 unarmed civilians",
-            "15 armed soldiers",
-            "5,000 NVA troops",
-            "Zero civilians"
+            "50 armed NLF fighters",
+            "2,500 NVA regulars",
+            "120 unarmed civilians"
           ],
           "answer": "500 unarmed civilians",
           "a": "500 unarmed civilians",
@@ -11974,8 +11974,8 @@ window.unitData = {
           "q": "Which platoon leader ordered troops forward to kill villagers at My Lai?",
           "options": [
             "Lieutenant William Calley",
-            "William Westmoreland",
-            "Hugh Thompson",
+            "General Westmoreland",
+            "Officer Hugh Thompson",
             "Ronald Ridenhour"
           ],
           "answer": "Lieutenant William Calley",
@@ -11990,9 +11990,9 @@ window.unitData = {
           "q": "Why did Charlie Company soldiers attack families at My Lai?",
           "options": [
             "Exhausted by deadly mines and told every resident backed the Vietcong",
-            "Armed Vietcong fired from huts",
-            "Hanoi sent food traps",
-            "Orders from Walter Cronkite"
+            "Heavy Vietcong machine-gun fire poured from fortified concrete bunkers",
+            "North Vietnamese armoured units had occupied the village before dawn",
+            "Saigon commanders explicitly requested harsh raids against local monks"
           ],
           "answer": "Exhausted by deadly mines and told every resident backed the Vietcong",
           "a": "Exhausted by hidden mines and told everyone was an enemy",
@@ -12006,9 +12006,9 @@ window.unitData = {
           "q": "How did Warrant Officer Hugh Thompson halt killing at My Lai?",
           "options": [
             "He landed his chopper between US troops and villagers in rescue",
-            "He arrested Westmoreland",
-            "He phoned Hersh at once",
-            "He bombed Da Nang"
+            "He arrested Westmoreland directly at Saigon’s central command",
+            "He phoned Seymour Hersh straight from the village landing zone",
+            "He diverted bombing raids away from Da Nang toward the valley"
           ],
           "answer": "He landed his chopper between US troops and villagers in rescue",
           "a": "He landed his chopper between US troops and villagers in rescue",
@@ -12022,9 +12022,9 @@ window.unitData = {
           "q": "Who alerted Congress and broke the My Lai cover-up exposure in 1969?",
           "options": [
             "Ronald Ridenhour and journalist Seymour Hersh",
-            "Richard Nixon on TV",
-            "Saigon radio stations",
-            "UN observers"
+            "Walter Cronkite and William Fulbright",
+            "Hugh Thompson and President Nixon",
+            "Daniel Ellsberg and William Calley"
           ],
           "answer": "Ronald Ridenhour and journalist Seymour Hersh",
           "a": "Ronald Ridenhour and journalist Seymour Hersh",
@@ -12058,9 +12058,9 @@ window.unitData = {
           "q": "How did Thompson’s rescue and Hersh’s 1969 report expose My Lai?",
           "options": [
             "Thompson saved survivors while 1969 reports broke Army officers’ cover-up",
-            "Army generals punished Calley immediately",
-            "Saigon trials cleared Calley",
-            "Chopper crews hid the ditches"
+            "Army commanders court-martialled Calley within forty-eight hours of My Lai",
+            "Saigon courts quietly fined Calley while clearing every officer involved",
+            "Helicopter crews concealed evidence until Congress reopened files in 1975"
           ],
           "answer": "Thompson saved survivors while 1969 reports broke Army officers’ cover-up",
           "a": "Thompson saved survivors while 1969 reports broke Army officers’ cover-up",
@@ -13360,9 +13360,9 @@ window.unitData = {
           "q": "What did the Nixon Doctrine expect future Asian allies to supply?",
           "options": [
             "Their own foot soldiers while Washington sent cash and air cover",
-            "US Marine infantry for civil wars",
-            "UN control over the Pacific",
-            "Direct aid to Hanoi"
+            "Regular US Marine infantry divisions for every regional dispute",
+            "Full United Nations peacekeepers stationed across Asian capitals",
+            "Direct naval transport fleets paid for by Allied European states"
           ],
           "answer": "Their own foot soldiers while Washington sent cash and air cover",
           "a": "Their own foot soldiers while Washington sent cash and air cover",
@@ -13376,9 +13376,9 @@ window.unitData = {
           "q": "What did Nixon’s policy of Vietnamisation aim to achieve?",
           "options": [
             "Pull US troops home while training ARVN to fight alone",
-            "Build new Strategic Hamlets up north",
-            "Send more draftees to Da Nang",
-            "Hand Saigon to the UN"
+            "Build fortified Strategic Hamlets across North Vietnam",
+            "Deploy extra draftees to guard ports around Da Nang",
+            "Transfer full political control of Saigon to the UN"
           ],
           "answer": "Pull US troops home while training ARVN to fight alone",
           "a": "Pull US troops home while training ARVN to fight alone",
@@ -13412,9 +13412,9 @@ window.unitData = {
           "q": "Why could US tanks and choppers not cure ARVN under Vietnamisation?",
           "options": [
             "Corrupt officers, low pay and high desertion rates crippled ARVN",
-            "NVA sank all supply ships",
-            "ARVN refused choppers",
-            "Saigon banned recruits under thirty"
+            "North Vietnamese submarines sank US cargo ships offshore",
+            "ARVN generals refused American helicopters or heavy tanks",
+            "Saigon laws banned drafting any recruit under age thirty"
           ],
           "answer": "Corrupt officers, low pay and high desertion rates crippled ARVN",
           "a": "Corrupt officers, low pay and high desertion rates crippled ARVN",
@@ -13428,9 +13428,9 @@ window.unitData = {
           "q": "What was Operation Menu, launched secretly in March 1969?",
           "options": [
             "Secret US B-52 bombing raids on Cambodia",
-            "Aid sending rice to Hue",
-            "A truce signed by Le Duc Tho",
-            "Saigon evacuation in 1975"
+            "Covert rice convoys flown into Hue city",
+            "A secret truce drafted with Le Duc Tho",
+            "Helicopter evacuation plans for Saigon"
           ],
           "answer": "Secret US B-52 bombing raids on Cambodia",
           "a": "Secret US B-52 bombing raids on Cambodia",
@@ -13444,8 +13444,8 @@ window.unitData = {
           "q": "How did US officers hide Operation Menu raids from Congress?",
           "options": [
             "Officers faked flight logs",
-            "Jets flew without engines",
-            "UN pilots flew B-52s",
+            "Pilots flew unmarked jets",
+            "Allied crews flew sorties",
             "Congress voted in secret"
           ],
           "answer": "Officers faked flight logs",
@@ -13460,9 +13460,9 @@ window.unitData = {
           "q": "How did secret US bombing affect Cambodia?",
           "options": [
             "It tore Cambodia apart and drove peasants towards the Khmer Rouge",
-            "US troops armed Pol Pot in 1969",
-            "Khmer Rouge ruled Saigon",
-            "Britain joined Khmer Rouge"
+            "It permanently sealed the Ho Chi Minh Trail before November 1970",
+            "It persuaded China to sever all supply routes crossing Cambodia",
+            "It strengthened neutral Cambodian leaders against local rebels"
           ],
           "answer": "It tore Cambodia apart and drove peasants towards the Khmer Rouge",
           "a": "It tore Cambodia apart and drove peasants towards the Khmer Rouge",
@@ -13480,9 +13480,9 @@ window.unitData = {
           "q": "Why did Nixon keep Operation Menu secret while pulling ground troops home?",
           "options": [
             "To scare Hanoi without letting voters and Congress stop wider bombing",
-            "He forgot to tell the Pentagon",
-            "Congress was closed in 1969",
-            "Cambodia requested the raids"
+            "Pentagon staff misplaced exact coordinates along the border",
+            "Congress had adjourned for the whole year after elections",
+            "Cambodia’s king requested silent raids near jungle tracks"
           ],
           "answer": "To scare Hanoi without letting voters and Congress stop wider bombing",
           "a": "To scare Hanoi without letting voters and Congress stop wider bombing",
@@ -13496,9 +13496,9 @@ window.unitData = {
           "q": "How did the 1971 Laos incursions (Lam Son 719) turn out for ARVN?",
           "options": [
             "ARVN divisions suffered heavy losses and fled in panic",
-            "Marines captured Hanoi fast",
-            "North Vietnam surrendered at Panmunjom",
-            "South Korea occupied Laos"
+            "ARVN troops permanently cut the Trail into South Vietnam",
+            "North Vietnamese leaders signed an early Paris ceasefire",
+            "South Korean brigades stayed behind to occupy Laos hubs"
           ],
           "answer": "ARVN divisions suffered heavy losses and fled in panic",
           "a": "ARVN divisions suffered heavy losses and fled in panic",
@@ -13512,9 +13512,9 @@ window.unitData = {
           "q": "How did Nixon’s April 1970 Cambodia raid spark crisis at home?",
           "options": [
             "Furious strikes erupted at US colleges, ending in shootings at Kent State",
-            "Universities backed Nixon’s war",
-            "Congress sent 200,000 new troops",
-            "Hanoi quit Laos immediately"
+            "Most American universities rallied behind Nixon’s tough border strategy",
+            "Congress responded by authorising 200,000 fresh draftees for Cambodia",
+            "Hanoi withdrew its regular divisions out of Laos within fourteen days"
           ],
           "answer": "Furious strikes erupted at US colleges, ending in shootings at Kent State",
           "a": "Furious strikes erupted at US colleges, ending in shootings at Kent State",
@@ -13532,9 +13532,9 @@ window.unitData = {
           "q": "Why did 1970 Cambodia and 1971 Laos raids expose limits in Nixon’s policy?",
           "options": [
             "Border raids failed to seal the Trail and proved ARVN fragile without US troops",
-            "They ended fighting two years early",
-            "Soviet forces entered Bangkok",
-            "Hanoi left South Vietnam permanently"
+            "Border raids cut enemy supply routes cleanly and sped US exit by two years",
+            "Cross-border sweeps convinced Soviet advisers to send troops to Bangkok",
+            "Joint attacks forced Hanoi to drop claims south of the 17th parallel"
           ],
           "answer": "Border raids failed to seal the Trail and proved ARVN fragile without US troops",
           "a": "Border raids failed to seal the Trail and proved ARVN fragile without US troops",
@@ -13548,9 +13548,9 @@ window.unitData = {
           "q": "What was Nixon’s “Madman Theory” in 1969–1972?",
           "options": [
             "Making Hanoi wonder if Nixon might strike with extreme force",
-            "Quitting Asia without warning Saigon",
-            "Leaking secret Pentagon papers",
-            "Invading North Korea in 1972"
+            "Promising immediate US exit from Asia without telling Saigon",
+            "Leaking classified Pentagon files to alarm Western European allies",
+            "Threatening a fresh amphibious landing against North Korea"
           ],
           "answer": "Making Hanoi wonder if Nixon might strike with extreme force",
           "a": "Making Hanoi wonder if Nixon might strike with extreme force",
@@ -13564,9 +13564,9 @@ window.unitData = {
           "q": "Which two communist capitals did Nixon use diplomacy with in 1972?",
           "options": [
             "Beijing (China) and Moscow (USSR)",
-            "Pyongyang and Hanoi",
-            "Prague and Warsaw",
-            "Saigon and Phnom Penh"
+            "Pyongyang (North Korea) and Hanoi (Vietnam)",
+            "Saigon (South Vietnam) and Phnom Penh (Cambodia)",
+            "Warsaw (Poland) and Bucharest (Romania)"
           ],
           "answer": "Beijing (China) and Moscow (USSR)",
           "a": "Beijing (China) and Moscow (USSR)",
@@ -13580,9 +13580,9 @@ window.unitData = {
           "q": "What was Operation Linebacker II in December 1972?",
           "options": [
             "Eleven days of fierce Christmas Bombing on Hanoi",
-            "A student march in Washington",
-            "Saigon airlift in April 1975",
-            "Diem’s 1963 temple raids"
+            "A massive anti-war student march in Washington",
+            "The final helicopter airlift out of Saigon city",
+            "A surprise joint tank assault across the Mekong"
           ],
           "answer": "Eleven days of fierce Christmas Bombing on Hanoi",
           "a": "Eleven days of fierce Christmas Bombing on Hanoi",
@@ -13596,9 +13596,9 @@ window.unitData = {
           "q": "Why did 1972 diplomacy with China and the USSR squeeze North Vietnam?",
           "options": [
             "Nixon used the Beijing–Moscow split to urge both to press Hanoi",
-            "China sent armies against Hanoi",
-            "Stalin ordered surrender",
-            "Moscow stopped all oil exports"
+            "China moved regular army divisions south toward Hanoi’s border",
+            "Soviet leaders cut off every single oil shipment to Europe",
+            "Beijing signed a formal mutual defence treaty directly with Saigon"
           ],
           "answer": "Nixon used the Beijing–Moscow split to urge both to press Hanoi",
           "a": "Nixon used the Beijing–Moscow split to urge both to press Hanoi",
@@ -13616,9 +13616,9 @@ window.unitData = {
           "q": "How did Nixon break 1972 deadlock after ARVN stalled and talks collapsed?",
           "options": [
             "Diplomacy with China/USSR plus heavy Linebacker I and Christmas Bombing",
-            "Zero bombs over North Vietnam",
-            "UN ships captured Haiphong",
-            "China bombed Hanoi alongside US jets"
+            "Total bombing halts alongside unilateral troop cuts near the DMZ",
+            "UN naval blockades seizing Haiphong harbour from North Vietnam",
+            "Direct Chinese air raids hitting North Vietnamese supply depots"
           ],
           "answer": "Diplomacy with China/USSR plus heavy Linebacker I and Christmas Bombing",
           "a": "Diplomacy with China/USSR plus heavy Linebacker I and Christmas Bombing",
@@ -13632,9 +13632,9 @@ window.unitData = {
           "q": "How did remaining US troops react while waiting for withdrawal by 1972?",
           "options": [
             "Bitter soldiers refused risky patrols so nobody died last",
-            "Soldiers asked to stay longer",
-            "Troops volunteered to march north",
-            "Units struck for faster choppers"
+            "Frontline units petitioned Congress to extend tours again",
+            "Drafted troops volunteered eagerly for fresh northern raids",
+            "Platoon leaders requested permanent garrisons near Saigon"
           ],
           "answer": "Bitter soldiers refused risky patrols so nobody died last",
           "a": "Bitter soldiers refused risky patrols so nobody died last",
@@ -13650,7 +13650,7 @@ window.unitData = {
             "1972 Easter Offensive",
             "1968 Tet Offensive",
             "1954 Dien Bien Phu",
-            "1975 Fall of Saigon"
+            "1975 Spring Offensive"
           ],
           "answer": "1972 Easter Offensive",
           "a": "1972 Easter Offensive",
@@ -14849,9 +14849,9 @@ window.unitData = {
           "q": "Why was Vietnam called America’s first “living-room war”?",
           "options": [
             "Uncensored reporters filmed burning huts and wounded troops for nightly television",
-            "Nixon aired Sunday talks from Hue",
-            "Draft draws ran in living rooms",
-            "Radio banned news until 1972"
+            "President Nixon broadcast weekly live press briefings directly from Hue bunkers",
+            "Local radio networks banned war news completely until the 1972 election season",
+            "Government film crews screened censored victory reels in every living room"
           ],
           "answer": "Uncensored reporters filmed burning huts and wounded troops for nightly television",
           "a": "Uncensored reporters filmed burning huts and wounded troops for nightly television",
@@ -14867,7 +14867,7 @@ window.unitData = {
             "J. William Fulbright",
             "Barry Goldwater",
             "Lyndon Johnson",
-            "William Westmoreland"
+            "Eugene McCarthy"
           ],
           "answer": "J. William Fulbright",
           "a": "J. William Fulbright",
@@ -14881,9 +14881,9 @@ window.unitData = {
           "q": "Why did Vietnam Veterans Against the War shake public trust?",
           "options": [
             "Scarred veterans threw back medals on Capitol steps",
-            "They ordered jets home from Hanoi",
-            "They helped Nixon win 49 states",
-            "They shut down CBS News"
+            "Former generals ordered jets back from Hanoi bases",
+            "Returning soldiers backed Nixon across 49 states",
+            "Veterans shut down CBS News broadcasts in protest"
           ],
           "answer": "Scarred veterans threw back medals on Capitol steps",
           "a": "Scarred veterans threw back medals on Capitol steps",
@@ -14897,9 +14897,9 @@ window.unitData = {
           "q": "Who suffered most under US draft inequality before 1970?",
           "options": [
             "Working-class and Black youth",
-            "Wealthy college youths",
-            "Every man over 45",
-            "Only volunteers from Saigon"
+            "Wealthy college undergraduates",
+            "Married businessmen aged forty",
+            "Suburban engineering students"
           ],
           "answer": "Working-class and Black youth",
           "a": "Working-class and Black youth",
@@ -14913,9 +14913,9 @@ window.unitData = {
           "q": "Why did boxing champion Muhammad Ali lose his world title in 1967?",
           "options": [
             "He refused army call-up on moral grounds",
-            "He marched with Hard Hat workers",
-            "He leaked the Pentagon Papers",
-            "He spoke at the Fulbright Hearings"
+            "He marched alongside Hard Hat union men",
+            "He leaked the classified Pentagon Papers",
+            "He testified before Fulbright’s hearings"
           ],
           "answer": "He refused army call-up on moral grounds",
           "a": "He refused army call-up on moral grounds",
@@ -14933,9 +14933,9 @@ window.unitData = {
           "q": "Why did Martin Luther King Jr oppose the war alongside youth and TV critics?",
           "options": [
             "Billions spent on war starved poor towns while Black youth died in Vietnam",
-            "King backed Nixon’s Silent Majority",
-            "Hanoi paid civil rights marches",
-            "China demanded a US truce"
+            "King urged Nixon to double bombing raids to end foreign fighting swiftly",
+            "Civil rights marches received direct financial backing from North Vietnam",
+            "Federal courts ordered Black Americans to serve double-length overseas tours"
           ],
           "answer": "Billions spent on war starved poor towns while Black youth died in Vietnam",
           "a": "Billions spent on war starved poor towns while Black youth died in Vietnam",
@@ -14949,9 +14949,9 @@ window.unitData = {
           "q": "How many unarmed students died in the Kent State shootings on 4 May 1970?",
           "options": [
             "Four unarmed students",
-            "Forty students",
-            "One Guardsman",
-            "Two hundred students"
+            "Fourteen armed marchers",
+            "Two National Guardsmen",
+            "Forty unarmed students"
           ],
           "answer": "Four unarmed students",
           "a": "Four unarmed students",
@@ -14965,9 +14965,9 @@ window.unitData = {
           "q": "What event sparked the student strikes leading to Kent State?",
           "options": [
             "Nixon’s April 1970 Cambodia raid",
-            "1973 Paris Peace Accords",
-            "1964 Gulf of Tonkin vote",
-            "Mao’s visit with Nixon"
+            "The 1973 Paris Peace Agreements",
+            "The 1964 Gulf of Tonkin debate",
+            "Nixon’s 1972 diplomatic trip"
           ],
           "answer": "Nixon’s April 1970 Cambodia raid",
           "a": "Nixon’s April 1970 Cambodia raid",
@@ -14981,9 +14981,9 @@ window.unitData = {
           "q": "How did US colleges react to the Cambodia raid and Kent State?",
           "options": [
             "Student strikes closed four hundred colleges across the USA",
-            "Schools brought back army drills",
-            "Campuses praised Operation Menu",
-            "Congress lowered draft age to 16"
+            "Most college boards restored compulsory army drill classes",
+            "Campus leaders voted formally to endorse Operation Menu",
+            "Congress lowered the national military draft age to sixteen"
           ],
           "answer": "Student strikes closed four hundred colleges across the USA",
           "a": "Student strikes closed four hundred colleges across the USA",
@@ -15001,9 +15001,9 @@ window.unitData = {
           "q": "Why did Kent State University turn anti-war anger into national shock?",
           "options": [
             "US National Guard troops fired 67 rifle rounds on unarmed students",
-            "Guard rifles shot only blanks",
-            "Nixon condemned the Ohio Guard",
-            "Students fired heavy weapons"
+            "Guardsmen fired rubber blanks that accidentally sparked panic",
+            "President Nixon publicly condemned the Ohio National Guard",
+            "Protesting students exchanged heavy rifle fire with police"
           ],
           "answer": "US National Guard troops fired 67 rifle rounds on unarmed students",
           "a": "US National Guard troops fired 67 rifle rounds on unarmed students",
@@ -15033,9 +15033,9 @@ window.unitData = {
           "q": "What damaging secret did the 1971 Pentagon Papers expose?",
           "options": [
             "Four presidents planned wider war while promising peace to voters",
-            "Hanoi built atomic bombs",
-            "Saigon held free 1956 votes",
-            "China funded Rolling Thunder"
+            "North Vietnam had already built two crude atomic bombs in secret",
+            "South Vietnam held fair democratic unity elections back in 1956",
+            "Chinese advisers secretly approved Operation Rolling Thunder raids"
           ],
           "answer": "Four presidents planned wider war while promising peace to voters",
           "a": "Four presidents planned wider war while promising peace to voters",
@@ -15049,9 +15049,9 @@ window.unitData = {
           "q": "How did Congress respond in 1971 after the Pentagon Papers broke?",
           "options": [
             "Congress scrapped the 1964 Gulf of Tonkin Resolution",
-            "Congress declared full war on Hanoi",
-            "Congress banned newspapers",
-            "Congress founded SEATO"
+            "Congress issued a formal declaration of war on Hanoi",
+            "Congress banned newspapers from printing war stories",
+            "Congress doubled funding for the Vietnamisation plan"
           ],
           "answer": "Congress scrapped the 1964 Gulf of Tonkin Resolution",
           "a": "Congress scrapped the 1964 Gulf of Tonkin Resolution",
@@ -15069,9 +15069,9 @@ window.unitData = {
           "q": "How did Kent State (1970) and the Pentagon Papers (1971) work together?",
           "options": [
             "Campus shootings and leaked official lies shattered congressional trust in presidents",
-            "They got Johnson re-elected",
-            "ARVN conquered Hanoi soon after",
-            "Troops doubled to one million"
+            "Campus rallies and leaked reports persuaded Johnson to re-enter the presidential race",
+            "Public outrage pushed Congress to send one million more ground troops across the DMZ",
+            "Media coverage convinced South Vietnamese generals to invade North Vietnam immediately"
           ],
           "answer": "Campus shootings and leaked official lies shattered congressional trust in presidents",
           "a": "Campus shootings and leaked official lies shattered congressional trust in presidents",
@@ -15085,9 +15085,9 @@ window.unitData = {
           "q": "Who made up Nixon’s “Silent Majority” in 1969?",
           "options": [
             "Blue-collar families and Hard Hat workers angered when groups insulted drafted soldiers",
-            "South Vietnamese monks",
-            "Veterans throwing medals",
-            "Soviet diplomats in Moscow"
+            "University professors and student marchers demanding instant withdrawal from Indochina",
+            "Decorated combat veterans throwing their service medals onto the US Capitol stone steps",
+            "Southern Catholic elites and generals opposing peace negotiations inside Paris hotels"
           ],
           "answer": "Blue-collar families and Hard Hat workers angered when groups insulted drafted soldiers",
           "a": "Blue-collar families and Hard Hat workers angered when groups insulted drafted soldiers",
@@ -15101,9 +15101,9 @@ window.unitData = {
           "q": "What proved in November 1972 that anti-war critics did not control most votes?",
           "options": [
             "Nixon’s landslide 1972 re-election",
-            "Students winning Congress in 1972",
-            "Ali winning a Senate seat",
-            "Congress cancelling the 1972 vote"
+            "Anti-war senators winning in 1972",
+            "Congress cancelling the 1972 race",
+            "McGovern carrying northern cities"
           ],
           "answer": "Nixon’s landslide 1972 re-election",
           "a": "Nixon’s landslide 1972 re-election",
@@ -15133,9 +15133,9 @@ window.unitData = {
           "q": "Why could anti-war protesters lose the 1972 election yet still cap US war?",
           "options": [
             "Opposition to the war split Americans deeply without forcing surrender",
-            "Protesters captured army bases",
-            "Marches halted Christmas Bombing",
-            "McGovern entered office in 1973"
+            "Campus protesters forcibly seized major US military bases at home",
+            "Street marches stopped the Christmas Bombing within forty-eight hours",
+            "Anti-war candidate George McGovern won a narrow victory during 1972"
           ],
           "answer": "Opposition to the war split Americans deeply without forcing surrender",
           "a": "Opposition to the war split Americans deeply without forcing surrender",
@@ -15149,9 +15149,9 @@ window.unitData = {
           "q": "How many young Americans fled to Canada to escape the draft?",
           "options": [
             "Over 50,000",
-            "Under 200",
-            "Five million",
-            "Zero after 1968"
+            "Under 2,000",
+            "Over 500,000",
+            "Around 10,000"
           ],
           "answer": "Over 50,000",
           "a": "Over 50,000",
@@ -15165,9 +15165,9 @@ window.unitData = {
           "q": "Which top court backed press freedom to print the Pentagon Papers in 1971?",
           "options": [
             "The US Supreme Court",
-            "The UN Court",
-            "The Ohio Governor",
-            "The Joint Chiefs"
+            "The Ohio State Court",
+            "The US Senate Panel",
+            "The Joint Chiefs Board"
           ],
           "answer": "The US Supreme Court",
           "a": "The US Supreme Court",
@@ -16344,9 +16344,9 @@ window.unitData = {
           "q": "Who negotiated the Paris deal for the USA and North Vietnam?",
           "options": [
             "Henry Kissinger and Le Duc Tho",
-            "Nixon and Ho Chi Minh",
-            "MacArthur and Peng Dehuai",
-            "Westmoreland and Giap"
+            "Richard Nixon and Ho Chi Minh",
+            "William Westmoreland and Giap",
+            "Robert McNamara and Ngo Diem"
           ],
           "answer": "Henry Kissinger and Le Duc Tho",
           "a": "Henry Kissinger and Le Duc Tho",
@@ -16360,9 +16360,9 @@ window.unitData = {
           "q": "What serious flaw inside the 1973 Paris Peace Accords threatened Saigon?",
           "options": [
             "Over 100,000 North Vietnamese soldiers stayed inside South Vietnam",
-            "US troops joined Hanoi’s army",
-            "ARVN disarmed in six weeks",
-            "China took Saigon docks"
+            "American Marine battalions joined Hanoi’s regular army command",
+            "ARVN divisions had to disarm completely within six short weeks",
+            "Chinese peacekeepers gained control of Saigon’s shipping docks"
           ],
           "answer": "Over 100,000 North Vietnamese soldiers stayed inside South Vietnam",
           "a": "Over 100,000 North Vietnamese soldiers stayed inside South Vietnam",
@@ -16376,9 +16376,9 @@ window.unitData = {
           "q": "What was Operation Homecoming in early 1973?",
           "options": [
             "Hanoi freeing 591 US prisoners of war",
-            "Bombing Cambodia in 1969",
-            "Saigon airlift in 1975",
-            "Nixon’s trip to Beijing"
+            "Heavy US bombing inside Cambodia",
+            "Final helicopter lift from Saigon",
+            "Nixon’s historic visit to Beijing"
           ],
           "answer": "Hanoi freeing 591 US prisoners of war",
           "a": "Hanoi freeing 591 US prisoners of war",
@@ -16412,9 +16412,9 @@ window.unitData = {
           "q": "How did Operation Homecoming reduce US interest in guarding Saigon?",
           "options": [
             "Once 591 POWs and US troops left by March, war seemed finished",
-            "Freed POWs urged attacking China",
-            "Homecoming cost too much",
-            "Saigon barred US reporters"
+            "Returned prisoners immediately urged bombing raids on China",
+            "Operation Homecoming drained the entire US defence budget",
+            "Saigon officials expelled every US television crew in March"
           ],
           "answer": "Once 591 POWs and US troops left by March, war seemed finished",
           "a": "Once 591 POWs and US troops left by March, war seemed finished",
@@ -16428,9 +16428,9 @@ window.unitData = {
           "q": "What did the November 1973 War Powers Act require?",
           "options": [
             "Congress approval within sixty days of US troop moves",
-            "Automatic bombing of Cambodia",
-            "Unlimited cash for Saigon",
-            "UN votes before treaties"
+            "Automatic renewed bombing across Cambodia and Laos",
+            "Guaranteed annual weapons funding for Saigon bases",
+            "United Nations votes before any overseas deployment"
           ],
           "answer": "Congress approval within sixty days of US troop moves",
           "a": "Congress approval within sixty days of US troop moves",
@@ -16476,9 +16476,9 @@ window.unitData = {
           "q": "Why did cutting US aid in 1973–1975 weaken ARVN badly?",
           "options": [
             "It starved ARVN of fuel, shells and chopper parts",
-            "ARVN switched to horse teams",
-            "France bought Saigon planes",
-            "Ho Chi Minh stopped Mekong rice"
+            "ARVN soldiers abandoned tanks for horse wagons",
+            "France bought back Saigon’s surplus jet squadrons",
+            "Hanoi halted all southern Mekong rice shipments"
           ],
           "answer": "It starved ARVN of fuel, shells and chopper parts",
           "a": "It starved ARVN of fuel, shells and chopper parts",
@@ -16496,9 +16496,9 @@ window.unitData = {
           "q": "How did Watergate and the War Powers Act break Nixon’s promise to Saigon?",
           "options": [
             "With Nixon gone and funds cut, Ford could not return US air support",
-            "Ford signed a pact with Hanoi",
-            "Congress shut NATO down",
-            "Nixon took ARVN choppers home"
+            "Ford signed a fresh peace pact directly with Hanoi’s leaders",
+            "Congress dismantled NATO across Western Europe during 1974",
+            "Nixon withdrew South Vietnamese helicopters before resigning"
           ],
           "answer": "With Nixon gone and funds cut, Ford could not return US air support",
           "a": "With Nixon gone and funds cut, Ford could not return US air support",
@@ -16512,9 +16512,9 @@ window.unitData = {
           "q": "How fast did Hanoi’s 1975 Spring Offensive reach Saigon?",
           "options": [
             "Fifty-five days (March–April)",
-            "Five full years",
-            "Eighteen months",
-            "Six days in 1973"
+            "Eighteen months (1974–1975)",
+            "Six full years (1969–1975)",
+            "Seven days (April–May 1975)"
           ],
           "answer": "Fifty-five days (March–April)",
           "a": "Fifty-five days (March–April)",
@@ -16528,9 +16528,9 @@ window.unitData = {
           "q": "Why did capturing Phuoc Long in January 1975 embolden Hanoi?",
           "options": [
             "Seizing Phuoc Long drew no US bomb, proving Washington would stay out",
-            "US Marines surrendered it personally",
-            "Chinese troops took Hue",
-            "Thieu resigned in January"
+            "American Marines surrendered the base directly without firing a shot",
+            "Chinese volunteer divisions entered Hue alongside northern regulars",
+            "President Thieu resigned immediately before the January assault ended"
           ],
           "answer": "Seizing Phuoc Long drew no US bomb, proving Washington would stay out",
           "a": "Seizing Phuoc Long drew no US bomb, proving Washington would stay out",
@@ -16548,9 +16548,9 @@ window.unitData = {
           "q": "Why did Hue and Da Nang fall so fast in March 1975?",
           "options": [
             "Short of fuel and parts, ARVN fled under panicked retreat orders",
-            "North Korea sent atomic guns",
-            "Floods broke every bridge",
-            "Soviet ships blockaded Saigon"
+            "Hanoi deployed atomic shells along central coastal roads",
+            "Severe spring floods broke every highway bridge south",
+            "Soviet warships blockaded cargo ships entering Saigon"
           ],
           "answer": "Short of fuel and parts, ARVN fled under panicked retreat orders",
           "a": "Short of fuel and parts, ARVN fled under panicked retreat orders",
@@ -16564,9 +16564,9 @@ window.unitData = {
           "q": "What was Operation Frequent Wind in April 1975?",
           "options": [
             "US choppers lifting seven thousand evacuees out to ships",
-            "1972 Christmas Bombing on Hanoi",
-            "1970 Cambodia raid",
-            "Kissinger’s secret flight"
+            "Eleven days of Christmas B-52 bombing across Hanoi sites",
+            "A covert helicopter assault crossing Cambodia’s frontier",
+            "Kissinger’s secret flight back from Paris peace meetings"
           ],
           "answer": "US choppers lifting seven thousand evacuees out to ships",
           "a": "US choppers lifting seven thousand evacuees out to ships",
@@ -16596,9 +16596,9 @@ window.unitData = {
           "q": "What was Saigon renamed after Vietnam united in 1975?",
           "options": [
             "Ho Chi Minh City",
-            "Pyongyang South",
-            "Dien Bien City",
-            "Hue Capital"
+            "Le Duc Tho City",
+            "Dien Bien Capital",
+            "Giap Harbour City"
           ],
           "answer": "Ho Chi Minh City",
           "a": "Ho Chi Minh City",
@@ -16613,7 +16613,7 @@ window.unitData = {
           "options": [
             "USS Midway",
             "USS Maddox",
-            "HMS Dreadnought",
+            "USS Pueblo",
             "USS Mount McKinley"
           ],
           "answer": "USS Midway",
@@ -16632,9 +16632,9 @@ window.unitData = {
           "q": "Why did Saigon fall in April 1975 despite the 1973 Paris Peace Accords?",
           "options": [
             "Hanoi’s 1975 Spring Offensive broke ARVN before tanks smashed Saigon’s Palace gates",
-            "Hanoi used atomic weapons",
-            "The UN forced Saigon to yield",
-            "France invaded Vietnam in 1974"
+            "Hanoi used atomic weapons near Hue while US jets guarded Saigon’s airport",
+            "UN mediators ordered South Vietnam to disband its army before summer",
+            "French garrisons returned to Indochina to control Saigon’s port docks"
           ],
           "answer": "Hanoi’s 1975 Spring Offensive broke ARVN before tanks smashed Saigon’s Palace gates",
           "a": "Hanoi’s 1975 Spring Offensive broke ARVN before tanks smashed Saigon’s Palace gates",
@@ -16648,9 +16648,9 @@ window.unitData = {
           "q": "What secret promise persuaded Thieu to sign the 1973 Paris Accords?",
           "options": [
             "Nixon promised renewed US bombing if Hanoi broke the truce",
-            "Kissinger promised infinite US infantry",
-            "China promised to stay neutral",
-            "Thieu was handed North Vietnam"
+            "Kissinger promised unlimited US infantry for ten more years",
+            "China promised to withdraw all weapons from northern camps",
+            "Thieu received full joint control over territory in Hanoi"
           ],
           "answer": "Nixon promised renewed US bombing if Hanoi broke the truce",
           "a": "Nixon promised renewed US bombing if Hanoi broke the truce",
@@ -17898,9 +17898,9 @@ window.unitData = {
           "q": "How long did a standard US soldier’s tour in Vietnam last?",
           "options": [
             "Twelve-month tours",
-            "Ten years",
-            "Six weeks",
-            "Until Saigon surrendered"
+            "Eighteen-month tours",
+            "Six-week rotations",
+            "Until war victory"
           ],
           "answer": "Twelve-month tours",
           "a": "Twelve-month tours",
@@ -17914,9 +17914,9 @@ window.unitData = {
           "q": "Which two communist powers sent North Vietnam missiles, rifles and rice?",
           "options": [
             "Soviet Union and China",
-            "North Korea and Cuba",
-            "France and Yugoslavia",
-            "India and Cambodia"
+            "North Korea and Poland",
+            "Cuba and Czechoslovakia",
+            "India and North Korea"
           ],
           "answer": "Soviet Union and China",
           "a": "Soviet Union and China",
@@ -17930,9 +17930,9 @@ window.unitData = {
           "q": "How did Vietcong guerrilla tactics outlast US power?",
           "options": [
             "Thirty-year fight for unity plus Soviet and Chinese aid recovered from bombing",
-            "US generals forgot choppers",
-            "ARVN barred US troops from Hue",
-            "South Vietnam had fewer guns"
+            "American generals avoided helicopter assaults while fighting near major towns",
+            "ARVN officers banned all US troops from defending coastal bases around Hue",
+            "Superior southern tank forces outnumbered every northern battalion three to one"
           ],
           "answer": "Thirty-year fight for unity plus Soviet and Chinese aid recovered from bombing",
           "a": "Thirty-year fight for unity plus Soviet and Chinese aid recovered from bombing",
@@ -17946,9 +17946,9 @@ window.unitData = {
           "q": "What hurt South Vietnamese regimes from Diem to Thieu?",
           "options": [
             "Corruption, nepotism and high ARVN desertion",
-            "Giving banks to Hanoi",
-            "Refusing US aid after 1960",
-            "Free summer elections"
+            "Handing central Saigon banks straight to Hanoi",
+            "Rejecting American cash shipments after 1960",
+            "Holding overly frequent rural unity elections"
           ],
           "answer": "Corruption, nepotism and high ARVN desertion",
           "a": "Corruption, nepotism and high ARVN desertion",
@@ -17962,9 +17962,9 @@ window.unitData = {
           "q": "Why did Search and Destroy, napalm, Agent Orange and My Lai backfire?",
           "options": [
             "Violent tactics terrified villagers and drove civilians towards the Vietcong",
-            "They thickened jungle cover",
-            "They halted monsoon choppers",
-            "They broke Korea’s truce"
+            "Heavy chemical spraying accidentally thickened jungle foliage along the Trail",
+            "Excessive monsoon rains grounded US helicopter fleets throughout every summer",
+            "Violent coastal raids broke the 1953 Korean Armistice along the 38th parallel"
           ],
           "answer": "Violent tactics terrified villagers and drove civilians towards the Vietcong",
           "a": "They shocked villages and undercut US efforts to win rural trust",
@@ -17982,9 +17982,9 @@ window.unitData = {
           "q": "How did US tactical weaknesses and Saigon corruption help guerrilla tactics?",
           "options": [
             "Bombs angered villagers while corrupt Saigon allies failed without air cover",
-            "Vietnam lacked borders",
-            "Korea had thicker rainforests",
-            "Saigon bordered China directly"
+            "Vietnam possessed no land borders to shelter hidden guerrilla supply columns",
+            "Korea contained much denser tropical rainforests than southern Vietnam’s delta",
+            "Saigon shared a direct northern land frontier with China’s industrial heartland"
           ],
           "answer": "Bombs angered villagers while corrupt Saigon allies failed without air cover",
           "a": "Bombs angered villagers while corrupt Saigon allies failed without air cover",
@@ -18014,9 +18014,9 @@ window.unitData = {
           "q": "What shattered congressional willingness to fund Vietnam by 1973?",
           "options": [
             "TV scenes of Tet, Kent State, My Lai and Pentagon Papers deceit",
-            "Newspapers shut munitions plants",
-            "TV broadcast from Ho Chi Minh’s desk",
-            "Congress gave Nixon unlimited 1974 cash"
+            "Newspaper strikes shut down major American munitions factories",
+            "Television crews aired daily press speeches from Hanoi’s offices",
+            "Congress agreed to double Nixon’s 1974 secret Cambodia war funds"
           ],
           "answer": "TV scenes of Tet, Kent State, My Lai and Pentagon Papers deceit",
           "a": "TV scenes of Tet, Kent State, My Lai and Pentagon Papers deceit",
@@ -18034,9 +18034,9 @@ window.unitData = {
           "q": "Why did domestic opposition force Congress to strip war funding by 1973?",
           "options": [
             "Corrupt Saigon and tactical setbacks made $168 billion and TV shocks unbearable",
-            "Protesters captured Washington in 1969",
-            "Only twelve students opposed war",
-            "CBS News praised every raid"
+            "Student marchers occupied Washington government buildings during autumn 1969",
+            "Only a tiny handful of campus critics objected to heavy bombing across Laos",
+            "Major CBS evening broadcasts praised official body counts right through 1973"
           ],
           "answer": "Corrupt Saigon and tactical setbacks made $168 billion and TV shocks unbearable",
           "a": "Corrupt Saigon and tactical setbacks made $168 billion and TV shocks unbearable",
@@ -18050,9 +18050,9 @@ window.unitData = {
           "q": "What error did Robert McNamara later own up to making in Vietnam?",
           "options": [
             "Misreading a Vietnamese nationalist revolution purely as Cold War Domino spread",
-            "Sending zero choppers to Saigon",
-            "Dropping too few bombs up north",
-            "Trusting MacArthur too long"
+            "Sending far too few transport helicopters to back up South Vietnamese brigades",
+            "Refusing to approve enough heavy B-52 air raids across North Vietnamese ports",
+            "Trusting General Douglas MacArthur’s ambitious invasion plan too far in 1950"
           ],
           "answer": "Misreading a Vietnamese nationalist revolution purely as Cold War Domino spread",
           "a": "Misreading a Vietnamese nationalist revolution purely as Cold War Domino spread",
@@ -18066,9 +18066,9 @@ window.unitData = {
           "q": "Why did backing corrupt regimes with bombs favour Ho Chi Minh’s patient strategy?",
           "options": [
             "Heavy bombs alienated villagers and handed victory to Ho Chi Minh’s patient strategy",
-            "Hanoi invited US senators into Cu Chi",
-            "Le Duc Tho helped Watergate",
-            "Saigon banned reporters"
+            "North Vietnam invited US senators inside Cu Chi tunnels to verify peaceful supplies",
+            "Le Duc Tho coordinated the Watergate break-in directly with anti-war US journalists",
+            "Saigon commanders banned all television cameras permanently before the 1968 Tet raid"
           ],
           "answer": "Heavy bombs alienated villagers and handed victory to Ho Chi Minh’s patient strategy",
           "a": "Heavy bombs alienated villagers and handed victory to Ho Chi Minh’s patient strategy",
@@ -18086,9 +18086,9 @@ window.unitData = {
           "q": "How did battlefield failure and US democracy lock together to end US war?",
           "options": [
             "Home protests gained force from battlefield setbacks until Congress cut funds",
-            "Protests happened only in Europe",
-            "ARVN rejected US tanks",
-            "Nixon lost 1972 in a landslide"
+            "Anti-war marches occurred solely inside European capitals rather than America",
+            "ARVN divisions rejected US tanks and ammunition before the 1972 Easter attack",
+            "Nixon suffered a devastating landslide defeat in November 1972 over Cambodia"
           ],
           "answer": "Home protests gained force from battlefield setbacks until Congress cut funds",
           "a": "Home protests gained force from battlefield setbacks until Congress cut funds",
@@ -18102,9 +18102,9 @@ window.unitData = {
           "q": "What made Ho Chi Minh’s strategy work better than Cold War Domino assumptions?",
           "options": [
             "Patient nationalist revolution fighting for home and unity",
-            "Using French coastal forts",
-            "Paying Saigon elites",
-            "Waiting for 1975 Soviet ships"
+            "Defending fortified French coastal bases against US fleets",
+            "Bribing senior Saigon cabinet ministers with Soviet gold",
+            "Waiting safely for direct Soviet naval landings near Hue"
           ],
           "answer": "Patient nationalist revolution fighting for home and unity",
           "a": "Patient nationalist revolution fighting for home and unity",
@@ -18119,8 +18119,8 @@ window.unitData = {
           "options": [
             "58,000",
             "36,000",
-            "5,000",
-            "2 million"
+            "18,000",
+            "120,000"
           ],
           "answer": "58,000",
           "a": "58,000",
@@ -18134,9 +18134,9 @@ window.unitData = {
           "q": "How many people died across Vietnam, Cambodia and Laos combined?",
           "options": [
             "2–3 million Indochinese",
-            "Around 58,000",
-            "Under 100,000",
-            "Around 20,000"
+            "Around 250,000 civilians",
+            "Under 600,000 casualties",
+            "Over 12 million soldiers"
           ],
           "answer": "2–3 million Indochinese",
           "a": "2–3 million Indochinese",
@@ -18150,9 +18150,9 @@ window.unitData = {
           "q": "What was the “Vietnam Syndrome” after 1975?",
           "options": [
             "Decades of US caution against entering complex foreign ground wars",
-            "Illness from Korean cold",
-            "Eagerness for fresh Asian invasions",
-            "A Saigon trade deal"
+            "A tropical fever afflicting returning troops after monsoon combat",
+            "Eagerness among US presidents to launch fresh Asian ground wars",
+            "A formal bilateral trade treaty signed with Saigon in late 1975"
           ],
           "answer": "Decades of US caution against entering complex foreign ground wars",
           "a": "Decades of US caution against entering complex foreign ground wars",
@@ -18166,9 +18166,9 @@ window.unitData = {
           "q": "What lasting harm did Agent Orange devastation leave inside Vietnam?",
           "options": [
             "Poisoned forests, farms and newborn health for generations",
-            "Harmless fallen leaves for two months",
-            "Rich rice harvests around Hue",
-            "Clean water across Saigon"
+            "Harmless temporary leaf loss clearing after two brief weeks",
+            "Richer rice harvests across damaged deltas surrounding Hue",
+            "Pure drinking water supplies around former Saigon airfields"
           ],
           "answer": "Poisoned forests, farms and newborn health for generations",
           "a": "Poisoned forests, farms and newborn health for generations",
@@ -18182,9 +18182,9 @@ window.unitData = {
           "q": "Who were the “boat people” after the 1975 Fall of Saigon?",
           "options": [
             "Millions of refugees fleeing Indochina by sea",
-            "Marines landing at Da Nang",
-            "North Vietnamese torpedo crews",
-            "Cambodian UN observers"
+            "US Marines wading ashore near Da Nang beaches",
+            "North Vietnamese coastal torpedo boat sailors",
+            "United Nations truce monitors crossing canals"
           ],
           "answer": "Millions of refugees fleeing Indochina by sea",
           "a": "Millions of refugees fleeing Indochina by sea",
@@ -18198,9 +18198,9 @@ window.unitData = {
           "q": "Why did Vietnamese fighters outlast 12-month US troop tours?",
           "options": [
             "Vietnamese fighters stayed for decades powered by nationalist commitment",
-            "US officers left every two weeks",
-            "Hanoi recruited European volunteers",
-            "ARVN barred US tours from Saigon"
+            "American commanders rotated home every fortnight during intense fighting",
+            "Hanoi relied mainly on foreign volunteer brigades flown from East Europe",
+            "Saigon officials prohibited US combat tours inside southern rural zones"
           ],
           "answer": "Vietnamese fighters stayed for decades powered by nationalist commitment",
           "a": "Vietnamese fighters stayed for decades powered by nationalist commitment",
@@ -18218,9 +18218,9 @@ window.unitData = {
           "q": "How did Vietnam’s outcome reshape US foreign policy after 1975?",
           "options": [
             "Nationalist victory plus 58,000 dead forged deep Vietnam Syndrome caution",
-            "Every Asian state fell to Hanoi",
-            "Vietnam joined SEATO in 1975",
-            "US immediately entered Cambodia"
+            "Every Asian neighbour fell swiftly to communism before 1976 ended",
+            "United Vietnam formally joined the SEATO alliance in late 1975",
+            "Washington launched a fresh ground invasion into northern Laos"
           ],
           "answer": "Nationalist victory plus 58,000 dead forged deep Vietnam Syndrome caution",
           "a": "Nationalist victory plus 58,000 dead forged deep Vietnam Syndrome caution",

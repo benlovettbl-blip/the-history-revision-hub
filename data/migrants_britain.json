@@ -1189,10 +1189,10 @@
           "question": "Whose childless death in January 1066 triggered the succession crisis that brought the Normans to England?",
           "q": "Whose childless death in January 1066 triggered the succession crisis that brought the Normans to England?",
           "options": [
-            "King Alfred",
-            "King Cnut",
+            "King Sweyn Forkbeard of York",
+            "King Cnut the Great of Denmark",
             "King Edward the Confessor",
-            "King Henry I"
+            "King Harthacnut of Wessex"
           ],
           "answer": "King Edward the Confessor",
           "a": "King Edward the Confessor",
@@ -2481,9 +2481,9 @@
           "q": "Which thirteenth-century businesswoman in Winchester lent thousands of pounds to King Henry III toward Westminster Abbey?",
           "options": [
             "Licoricia of Winchester",
-            "Anna Maria Garthwaite",
-            "Mary Seacole",
-            "Claudia Jones"
+            "Eleanor of Castile, consort",
+            "Baroness Nicholaa de la Haye",
+            "Dowager Queen Isabella"
           ],
           "answer": "Licoricia of Winchester",
           "a": "Licoricia of Winchester",
@@ -2514,9 +2514,9 @@
           "q": "Before the 1330s, where was most raw English wool shipped to be woven into high-quality cloth?",
           "options": [
             "Flanders (Bruges, Ghent, and Ypres)",
-            "Norway and Iceland",
-            "Northern Castile and Aragon",
-            "Tsarist Russia and Muscovy"
+            "Northern Italy (Venice and Genoa)",
+            "Castile and León (Burgos and Toledo)",
+            "Norway and Sweden (Bergen and Visby)"
           ],
           "answer": "Flanders (Bruges, Ghent, and Ypres)",
           "a": "Flanders (Bruges, Ghent, and Ypres)",
@@ -2560,9 +2560,9 @@
           "q": "In which English towns and regions did fourteenth-century Flemish and Brabant weavers settle in notable numbers?",
           "options": [
             "Norwich, Colchester, London, and York",
-            "Cardiff, Swansea, and Newport",
-            "Bristol, Exeter, and Plymouth",
-            "Carlisle, Durham, and Berwick"
+            "Cardiff, Swansea, and Newport ports",
+            "Bristol, Exeter, and Plymouth quays",
+            "Carlisle, Durham, and Berwick towns"
           ],
           "answer": "Norwich, Colchester, London, and York",
           "a": "Norwich, Colchester, London, and York",
@@ -2718,9 +2718,9 @@
           "q": "Which specialist Italian artisans did King Henry III hire to lay the mosaic pavement before the shrine in Westminster Abbey?",
           "options": [
             "Roman Cosmati marble-workers",
-            "Venetian glass-blowers",
-            "Genoese crossbowmen",
-            "Sicilian silk-dyers"
+            "Florentine cloth-dyers and weavers",
+            "Venetian glass-blowers from Murano",
+            "Genoese crossbowmen and engineers"
           ],
           "answer": "Roman Cosmati marble-workers",
           "a": "Roman Cosmati marble-workers",
@@ -3881,9 +3881,9 @@
           "q": "Where did around 150 Jewish men, women, and children perish in March 1190 when besieged by indebted nobles and a crusading mob?",
           "options": [
             "Clifford’s Tower (York Castle)",
-            "The London Steelyard",
-            "Dover Castle",
-            "Canterbury Cathedral"
+            "The Steelyard (London riverside)",
+            "White Tower (Royal Mint site)",
+            "Jewry Gate (Winchester Castle)"
           ],
           "answer": "Clifford’s Tower (York Castle)",
           "a": "Clifford’s Tower (York Castle)",
@@ -3973,9 +3973,9 @@
           "q": "How did England differ from several continental regions during the 1348–50 Black Death?",
           "options": [
             "England saw no mass scapegoating of foreigners for spreading pestilence",
-            "England suffered zero deaths from bubonic plague",
-            "England expelled all Italian and German merchants in 1349",
-            "England closed every port on the east coast until 1400"
+            "England recorded almost no deaths from bubonic plague outside coastal ports",
+            "England immediately banished every Italian and German banker during summer 1349",
+            "England shut every trading harbour along the eastern coast until after 1400"
           ],
           "answer": "England saw no mass scapegoating of foreigners for spreading pestilence",
           "a": "England saw no mass scapegoating of foreigners for spreading pestilence",
@@ -4131,9 +4131,9 @@
           "q": "Which monumental architectural style did Norman bishops and builders introduce at Durham Cathedral and the White Tower?",
           "options": [
             "Romanesque (Norman round-arched stonework)",
-            "Tudor half-timbered gable",
-            "Perpendicular fan-vaulted glass",
-            "Gothic pointed flying buttress"
+            "Perpendicular Gothic (tall fan-vaulted roofs)",
+            "Decorated Gothic (pointed traceried arches)",
+            "Early Tudor (half-timbered brickwork)"
           ],
           "answer": "Romanesque (Norman round-arched stonework)",
           "a": "Romanesque (Norman round-arched stonework)",
@@ -5290,9 +5290,9 @@
           "q": "What political weakness inside Northumbria helped Ivar and Halfdan capture York easily on 1 November 866?",
           "options": [
             "A civil war between rival Northumbrian kings Osberht and Aella",
-            "The sudden death of King William the Conqueror",
-            "A strike by Flemish weavers inside York Minster",
-            "The signing of the 1303 Carta Mercatoria"
+            "A sudden disputed succession following the death of William of Normandy",
+            "A prolonged wage strike by Flemish weavers inside York Minster workshops",
+            "Rebellion among merchants protesting Edward I’s Carta Mercatoria charter"
           ],
           "answer": "A civil war between rival Northumbrian kings Osberht and Aella",
           "a": "A civil war between rival Northumbrian kings Osberht and Aella",
@@ -5337,9 +5337,9 @@
           "q": "What does the Old Norse street-name ending ‘-gate’ (as in Coppergate and Micklegate) actually mean?",
           "options": [
             "Street (from Old Norse ‘gata’)",
-            "Fortified drawbridge",
-            "Royal tax barrier",
-            "Monastery garden"
+            "Drawbridge (from Norse ‘brú’)",
+            "Market square (from Norse ‘torg’)",
+            "Harbour dock (from Norse ‘bryggja’)"
           ],
           "answer": "Street (from Old Norse ‘gata’)",
           "a": "Street (from Old Norse ‘gata’)",
@@ -5351,9 +5351,9 @@
           "q": "What craft gave Coppergate its Old Norse name?",
           "options": [
             "Wooden-cup turners (‘street of the wooden-cup turners’)",
-            "Copper miners digging seams beneath Anglian York",
-            "Royal moneyers striking pennies inside the mint",
-            "Scandinavian guards patrolling gates along the Foss"
+            "Copper-ore miners (‘street of the deep-seam copper diggers’)",
+            "Silver moneyers (‘street of the royal penny coin-strikers’)",
+            "Gatehouse guards (‘street of the Foss-bridge watchmen’)"
           ],
           "answer": "Wooden-cup turners (‘street of the wooden-cup turners’)",
           "a": "Wooden-cup turners (‘street of the wooden-cup turners’)",
@@ -5398,9 +5398,9 @@
           "q": "From which European region did Jorvik import red-painted Pingsdorf wine jars and basalt lava grindstones?",
           "options": [
             "The German Rhineland",
-            "Southern Spain",
-            "Northern Scotland",
-            "Western Ireland"
+            "Southern Islamic Spain",
+            "Northern Pictish Scotland",
+            "Western Gaelic Ireland"
           ],
           "answer": "The German Rhineland",
           "a": "The German Rhineland",
@@ -5454,9 +5454,9 @@
           "q": "What combination of symbols appeared on early tenth-century ‘St Peter’ silver pennies minted in Jorvik?",
           "options": [
             "Christian Latin text (‘St Peter’s Money’) alongside a Viking sword and Thor’s hammer",
-            "King Alfred’s royal portrait alongside a Wessex crown and Latin cross",
-            "A Roman emperor’s head beside the Latin title of Eoforwic’s old garrison",
-            "A Latin prayer to St Olaf flanked by a Norman castle tower and King Cnut’s royal seal"
+            "King Alfred’s crowned bust (‘Rex Anglorum’) paired with a Wessex cross and royal orb",
+            "An emperor’s profile (‘Eboracum’) beside a Roman eagle standard and garrison shield",
+            "A Norse longship prow (‘Eric Rex’) alongside an oak wreath and Latin abbey inscription"
           ],
           "answer": "Christian Latin text (‘St Peter’s Money’) alongside a Viking sword and Thor’s hammer",
           "a": "Christian Latin text (‘St Peter’s Money’) alongside a Viking sword and Thor’s hammer",
@@ -6881,9 +6881,9 @@
           "q": "Which violent event in Paris in August 1572 drove thousands of French Huguenots to flee to England?",
           "options": [
             "The St Bartholomew’s Day Massacre",
-            "The Peasants’ Revolt",
-            "The Battle of Hastings",
-            "The Harrying of the North"
+            "The French Wars of Religion siege",
+            "The Peasants’ Revolt of Wat Tyler",
+            "The Harrying of the North campaign"
           ],
           "answer": "The St Bartholomew’s Day Massacre",
           "a": "The St Bartholomew’s Day Massacre",
@@ -6895,9 +6895,9 @@
           "q": "Who were the ‘Walloons’ who migrated to sixteenth-century England alongside Flemish Protestants?",
           "options": [
             "French-speaking Protestants from the southern Low Countries (modern southern Belgium and northern France)",
-            "Dutch-speaking Catholic merchants fleeing Protestant taxes across northern Holland and Zeeland",
-            "German-speaking Lutheran miners invited from Saxony to open copper smelters in Cumberland",
-            "Norwegian and Danish Lutheran fishermen who settled inside East Anglian ports to cure salted herring"
+            "Dutch-speaking Catholic merchants leaving northern Holland (modern western Netherlands and Zeeland coast)",
+            "German-speaking Lutheran miners invited from Saxony (modern eastern Germany near the Ore Mountains)",
+            "Scandinavian Lutheran fishermen migrating from Bergen (modern western Norway and coastal Jutland)"
           ],
           "answer": "French-speaking Protestants from the southern Low Countries (modern southern Belgium and northern France)",
           "a": "French-speaking Protestants from the southern Low Countries (modern southern Belgium and northern France)",
@@ -7016,9 +7016,9 @@
           "q": "Who were the ‘ayahs’ and ‘lascars’ who began arriving in seventeenth-century London ports?",
           "options": [
             "South Asian nannies/servants (‘ayahs’) and sailors (‘lascars’) travelling on East India Company ships",
-            "French Huguenot silk-weavers and lace-makers arriving from Lyon after the 1685 revocation",
-            "German copper-miners and metalworkers recruited in Augsburg to work Keswick mines",
-            "West African dockworkers and sugar refiners hired in Bristol by merchants of the Royal African Company"
+            "French Protestant weavers (‘strangers’) and dyers (‘teinturiers’) arriving after the 1685 revocation",
+            "Venetian glassblowers (‘vetrai’) and silk-dyers (‘tintori’) arriving from northern Italian city-states",
+            "West African sailors (‘kroomen’) and dockers (‘porters’) contracted on Royal African Company voyages"
           ],
           "answer": "South Asian nannies/servants (‘ayahs’) and sailors (‘lascars’) travelling on East India Company ships",
           "a": "South Asian nannies/servants (‘ayahs’) and sailors (‘lascars’) travelling on East India Company ships",
@@ -8386,9 +8386,9 @@
           "q": "Which Dutch engineer was hired from 1626 to drain Hatfield Chase and the East Anglian Fens?",
           "options": [
             "Cornelius Vermuyden",
-            "John Kempe",
-            "Wynkyn de Worde",
-            "Daniel Höchstetter"
+            "John Kempe of Flanders",
+            "Wynkyn de Worde, printer",
+            "Daniel Höchstetter, miner"
           ],
           "answer": "Cornelius Vermuyden",
           "a": "Cornelius Vermuyden",
@@ -8418,9 +8418,9 @@
           "q": "Which everyday market-garden vegetables and crops did Low Countries migrants popularise on south-eastern farms?",
           "options": [
             "Carrots, celery, cabbages, turnips, and hops",
-            "Sugar cane, cocoa beans, and bananas",
-            "Spiced tea, rice, and black pepper",
-            "Sweet maize, tobacco, and avocados"
+            "Sugar cane, cocoa beans, and sweet bananas",
+            "Spiced tea leaves, rice, and black pepper",
+            "Sweet maize cobs, tobacco, and avocados"
           ],
           "answer": "Carrots, celery, cabbages, turnips, and hops",
           "a": "Carrots, celery, cabbages, turnips, and hops",
@@ -8432,9 +8432,9 @@
           "q": "Approximately how many acres of wet Fenland were turned into productive arable farmland through seventeenth-century drainage?",
           "options": [
             "Over 40,000 acres (and eventually hundreds of thousands across the Great Level)",
-            "Barely 500 acres of coastal grazing land near Boston before drainage collapsed",
-            "Zero acres because Fen Tiger sabotage stopped every drainage channel in 1630",
-            "Only 2,000 acres of marshy Yorkshire grazing before Parliament halted all canals"
+            "Barely 500 acres (confined to salt marshes beside Boston before work halted)",
+            "Around 12,000 acres (limited to coastal pastures across northern Norfolk only)",
+            "Fewer than 2,500 acres (abandoned after Fen Tigers smashed every sluice in 1630)"
           ],
           "answer": "Over 40,000 acres (and eventually hundreds of thousands across the Great Level)",
           "a": "Over 40,000 acres (and eventually hundreds of thousands across the Great Level)",
@@ -8474,9 +8474,9 @@
           "q": "Which vital military industry in the Kent and Sussex Weald relied heavily on 500 skilled French migrant workers?",
           "options": [
             "Charcoal blast furnaces casting iron ordnance (cannon)",
-            "Water-powered cotton spinning mills in Lancashire",
-            "Woollen fulling mills operated by northern monks",
-            "Silver-refining mints established inside York Castle"
+            "Water-powered fulling mills producing wool cloth (bays)",
+            "Royal shipyards constructing pine-masted warships (frigates)",
+            "Iron mills hammering knightly plate armour (cuirasses)"
           ],
           "answer": "Charcoal blast furnaces casting iron ordnance (cannon)",
           "a": "Charcoal blast furnaces casting iron ordnance (cannon)",
@@ -8488,9 +8488,9 @@
           "q": "What prestigious contract did Huguenot papermaker Henri de Portal win in 1724 at Bere Mill in Hampshire?",
           "options": [
             "Manufacturing watermarked paper for Bank of England banknotes",
-            "Printing Latin Bibles for Catholic bishops",
-            "Supplying sailcloth for the Hanseatic Steelyard",
-            "Designing velvet court gowns for Elizabeth I"
+            "Printing Latin service books for exiled French Catholic bishops",
+            "Supplying waterproof sailcloth to Hanseatic Steelyard merchants",
+            "Designing velvet ceremonial robes for Queen Elizabeth I’s court"
           ],
           "answer": "Manufacturing watermarked paper for Bank of England banknotes",
           "a": "Manufacturing watermarked paper for Bank of England banknotes",
@@ -9695,9 +9695,9 @@
           "q": "On 6 July 1561, how many Stranger households did Elizabeth I’s initial Letters Patent license to settle in Sandwich?",
           "options": [
             "20 to 25 households (around 400 people including servants)",
-            "Exactly 2 master households (around 20 people)",
-            "Around 5,000 households from across Flanders",
-            "Over 100,000 weavers from Antwerp and Ghent"
+            "Exactly two master households (barely twenty settlers total)",
+            "Around five thousand households recruited directly from Antwerp",
+            "Over one hundred thousand weavers arriving from Ghent and Bruges"
           ],
           "answer": "20 to 25 households (around 400 people including servants)",
           "a": "20 to 25 households (around 400 people including servants)",
@@ -9709,9 +9709,9 @@
           "q": "Why did Flemish Protestant weavers flee Spanish-ruled Flanders for Sandwich in the 1560s?",
           "options": [
             "Protestant weavers faced arrest and execution in Spanish-ruled Flanders",
-            "King Edward I’s 1290 Edict of Expulsion banished merchants",
-            "Severe harvest failure struck rural farms in Scotland",
-            "Heavy denization fees drove Dutch artisans out of London"
+            "King Edward I’s 1290 Edict of Expulsion banished foreign woollen merchants",
+            "Severe consecutive harvest failures devastated lowland farms across Scotland",
+            "Heavy Tudor denization duties drove Dutch artisans out of London’s guilds"
           ],
           "answer": "Protestant weavers faced arrest and execution in Spanish-ruled Flanders",
           "a": "Protestant weavers faced arrest and execution in Spanish-ruled Flanders",
@@ -9737,9 +9737,9 @@
           "q": "By the 1570s, roughly how large had Sandwich’s Stranger community grown?",
           "options": [
             "Around 2,400–2,900 people (over one-third of Sandwich’s population)",
-            "Fewer than 150 weavers across two small parishes",
-            "Around 80,000 Strangers—nearly every resident in Kent",
-            "Zero—nearly every refugee returned home in 1562"
+            "Fewer than 150 weavers (confined within two small riverside parishes)",
+            "Around 80,000 Strangers (nearly every household across eastern Kent)",
+            "Only 30–40 master dyers (most refugees returned to Flanders by 1565)"
           ],
           "answer": "Around 2,400–2,900 people (over one-third of Sandwich’s population)",
           "a": "Around 2,400–2,900 people (over one-third of Sandwich’s population)",
@@ -9830,9 +9830,9 @@
           "q": "Where did several Sandwich Flemish and Walloon families relocate after the 1581–82 trade restrictions?",
           "options": [
             "Canterbury, Colchester, Maidstone, Norwich, and London",
-            "Bristol, Exeter, and Plymouth sea ports",
-            "York, Durham, and Carlisle walled towns",
-            "Dublin, Cork, and Waterford harbour quays"
+            "Bristol, Exeter, and Plymouth western harbour towns",
+            "York, Durham, and Carlisle northern cathedral cities",
+            "Dublin, Cork, and Waterford Irish trading seaports"
           ],
           "answer": "Canterbury, Colchester, Maidstone, Norwich, and London",
           "a": "Canterbury, Colchester, Maidstone, Norwich, and London",
@@ -9872,9 +9872,9 @@
           "q": "Which historic space was granted to Canterbury’s French-speaking Walloons from 1575–76 for worship and schooling?",
           "options": [
             "The western crypt (undercroft) of Canterbury Cathedral",
-            "The Great Hall inside Westminster Palace, London",
-            "Clifford’s Tower beside York Castle walls",
-            "Austin Friars Church near Bishopsgate, London"
+            "The Great Hall (banqueting chamber) at Westminster Palace",
+            "Austin Friars Church (Dutch nave) beside Bishopsgate",
+            "St Clement’s Priory (chapter house) along Sandwich quay"
           ],
           "answer": "The western crypt (undercroft) of Canterbury Cathedral",
           "a": "The western crypt (undercroft) of Canterbury Cathedral",
@@ -11244,9 +11244,9 @@
           "q": "What famous export product did Huguenot refugees along the River Wandle in Wandsworth capture even from Catholic Rome?",
           "options": [
             "Fine beaver-felt hats (including red hats worn by Catholic cardinals)",
-            "Salted Baltic herring packed in pine barrels for winter",
-            "Unspun Yorkshire raw sheep fleeces bound for Bruges looms",
-            "Fine Welsh slate roof tiles quarried in Gwynedd valleys"
+            "Salted Baltic herring (packed in pine barrels for English winter fairs)",
+            "Unspun Yorkshire fleeces (shipped raw toward Flemish looms at Bruges)",
+            "Fine Welsh roof slate (quarried and split across coastal Gwynedd hills)"
           ],
           "answer": "Fine beaver-felt hats (including red hats worn by Catholic cardinals)",
           "a": "Fine beaver-felt hats (including red hats worn by Catholic cardinals)",
@@ -11258,9 +11258,9 @@
           "q": "By what factor did English silk exports multiply within thirty years of the 1685 Huguenot arrival?",
           "options": [
             "Roughly twentyfold (20×)",
-            "They fell by half",
-            "Zero change",
-            "Roughly twofold (2×)"
+            "Roughly twofold (2× only)",
+            "They halved by fifty per cent",
+            "Little change (under 10%)"
           ],
           "answer": "Roughly twentyfold (20×)",
           "a": "Roughly twentyfold (20×)",
@@ -11347,9 +11347,9 @@
           "q": "What does translating surnames such as ‘Le Blanc’ to White and ‘Chevalier’ to Knight show about eighteenth-century Huguenots?",
           "options": [
             "Grandchildren spoke English, intermarried, and translated surnames within three generations",
-            "Parliament passed a law banning French surnames across London parishes",
-            "Second-generation French speakers were deported to Ireland in 1750",
-            "Second-generation families refused to mix or worship with English neighbours"
+            "Parliament enacted legislation forbidding French surnames across every London parish register",
+            "Second-generation French-speaking Huguenots were resettled forcefully in Ireland after 1750",
+            "Second-generation refugee households refused to mix, trade, or worship with English peers"
           ],
           "answer": "Grandchildren spoke English, intermarried, and translated surnames within three generations",
           "a": "Grandchildren spoke English, intermarried, and translated surnames within three generations",
@@ -11366,9 +11366,9 @@
           "q": "Why did Huguenot families assimilate smoothly into British life within three generations?",
           "options": [
             "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
-            "Every Huguenot family remained hidden inside walled royal fortresses outside London",
-            "Parliament barred English artisans from competing with French luxury crafts in Soho",
-            "Charles II stationed armed cavalry along Bishopsgate to crush apprentice strikes"
+            "Every Huguenot household stayed permanently inside walled royal fortresses outside central London",
+            "Parliament formally barred native English artisans from learning French luxury crafts in Soho rooms",
+            "King Charles II stationed armed cavalry along Bishopsgate continuously to suppress apprentice unrest"
           ],
           "answer": "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
           "a": "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
@@ -12836,9 +12836,9 @@
           "q": "Who became the first woman to study law at a British university (Somerville College, Oxford, 1889–92)?",
           "options": [
             "Cornelia Sorabji from India",
-            "Licoricia of Winchester",
-            "Claudia Jones",
-            "Jayaben Desai"
+            "Mary Seacole from Jamaica",
+            "Sophia Duleep Singh, activist",
+            "Sarah Parker Remond, lecturer"
           ],
           "answer": "Cornelia Sorabji from India",
           "a": "Cornelia Sorabji from India",
@@ -12957,9 +12957,9 @@
           "q": "Alongside London’s East End, which two northern cities attracted major late-nineteenth-century Eastern European Jewish tailoring communities?",
           "options": [
             "Manchester (Cheetham Hill) and Leeds (Leylands)",
-            "Exeter and Truro across Devon",
-            "Carlisle and Durham in the North",
-            "Dover and Sandwich in eastern Kent"
+            "Bradford (Little Germany) and Sheffield (Attercliffe)",
+            "Liverpool (Vauxhall) and Hull (Beverley Road)",
+            "Newcastle (Westgate) and Preston (Fishergate)"
           ],
           "answer": "Manchester (Cheetham Hill) and Leeds (Leylands)",
           "a": "Manchester (Cheetham Hill) and Leeds (Leylands)",
@@ -14186,9 +14186,9 @@
           "q": "Roughly what proportion of Britain’s nineteenth-century railway construction ‘navvies’ were Irish migrants?",
           "options": [
             "Around one-third (30%+)",
-            "Under 1 per cent",
-            "100 per cent",
-            "Zero—migrants were barred from railway work"
+            "Under one per cent (1%)",
+            "Roughly three-quarters (75%)",
+            "Virtually every worker (95%+)"
           ],
           "answer": "Around one-third (30%+)",
           "a": "Around one-third (30%+)",
@@ -14228,9 +14228,9 @@
           "q": "Which Frankfurt-born Jewish financier settled in Manchester and London, helping fund Wellington’s 1815 campaign against Napoleon?",
           "options": [
             "Nathan Mayer Rothschild",
-            "Aaron of Lincoln",
-            "Israel Zangwill",
-            "Lionel de Rothschild"
+            "Aaron of Lincoln, lender",
+            "Israel Zangwill, novelist",
+            "Lionel de Rothschild, MP"
           ],
           "answer": "Nathan Mayer Rothschild",
           "a": "Nathan Mayer Rothschild",
@@ -14316,9 +14316,9 @@
           "q": "Which two famous Scottish football clubs were founded in 1875 and 1887 by Irish Catholic communities to raise charity funds for the poor?",
           "options": [
             "Hibernian FC (Edinburgh) and Celtic FC (Glasgow)",
-            "Liverpool FC and Everton FC on Merseyside",
-            "Arsenal FC and Chelsea FC in West London",
-            "Bradford City and Leeds United in Yorkshire"
+            "Rangers FC (Govan) and Heart of Midlothian (Tynecastle)",
+            "Aberdeen FC (Pittodrie) and Dundee FC (Dens Park)",
+            "Queen’s Park (Hampden) and Motherwell FC (Fir Park)"
           ],
           "answer": "Hibernian FC (Edinburgh) and Celtic FC (Glasgow)",
           "a": "Hibernian FC (Edinburgh) and Celtic FC (Glasgow)",
@@ -15486,9 +15486,9 @@
           "q": "Roughly how many European emigrants passed through Liverpool as a ‘transshipment port’ en route to North America and Australasia between 1830 and 1930?",
           "options": [
             "Around nine million",
-            "Around 50,000",
-            "Under 5,000",
-            "Over 100 million"
+            "Around fifty thousand",
+            "Fewer than five million",
+            "Over one hundred million"
           ],
           "answer": "Around nine million",
           "a": "Around nine million",
@@ -15519,9 +15519,9 @@
           "q": "After Britain abolished the slave trade in 1807, which two raw commodities dominated Liverpool’s nineteenth-century Atlantic and West African trade?",
           "options": [
             "American raw cotton and West African palm oil",
-            "Yorkshire raw wool and Cornish tin",
-            "Spitalfields silk and Baltic timber",
-            "Scottish coal and Welsh copper ore"
+            "Yorkshire raw fleece wool and Cornish tin ingots",
+            "Spitalfields woven silk and Baltic pine timbers",
+            "Scottish anthracite coal and Welsh copper sheets"
           ],
           "answer": "American raw cotton and West African palm oil",
           "a": "American raw cotton and West African palm oil",
@@ -15603,9 +15603,9 @@
           "q": "Who was appointed by Liverpool in January 1847 as Britain’s very first Medical Officer of Health?",
           "options": [
             "Dr William Henry Duncan",
-            "Father James Nugent",
-            "Edward Rushton",
-            "Dr John Snow"
+            "Dr John Snow of Broad Street",
+            "Reverend Father James Nugent",
+            "Magistrate Edward Rushton"
           ],
           "answer": "Dr William Henry Duncan",
           "a": "Dr William Henry Duncan",
@@ -15617,9 +15617,9 @@
           "q": "Roughly how many destitute Irish paupers did Liverpool authorities deport back to Ireland under Poor Law removal powers in 1847?",
           "options": [
             "15,000 destitute Irish claimants",
-            "None at all",
-            "250,000 Irish claimants",
-            "Exactly 100 claimants"
+            "Around 250,000 famine refugees",
+            "Fewer than 150 parish paupers",
+            "Over 120,000 non-settled residents"
           ],
           "answer": "15,000 destitute Irish claimants",
           "a": "15,000 destitute Irish claimants",
@@ -15677,9 +15677,9 @@
           "q": "Around which Liverpool street did Alfred Holt’s Blue Funnel Line seamen establish Europe’s oldest Chinatown from the 1860s?",
           "options": [
             "Pitt Street (and Cleveland Square)",
-            "Brick Lane, Whitechapel",
-            "Saffron Hill in Clerkenwell, London",
-            "Lombard Street, London"
+            "Scotland Road (and Vauxhall Docks)",
+            "Brick Lane (and Spitalfields Market)",
+            "Limehouse Causeway (and West India)"
           ],
           "answer": "Pitt Street (and Cleveland Square)",
           "a": "Pitt Street (and Cleveland Square)",
@@ -15705,9 +15705,9 @@
           "q": "Who opened Britain’s first mosque institute on Brougham Terrace in Liverpool in 1889, serving Muslim lascars and converts?",
           "options": [
             "William Abdullah Quilliam",
-            "Menasseh ben Israel",
-            "Sake Dean Mahomed",
-            "Feargus O’Connor"
+            "Menasseh ben Israel, rabbi",
+            "Sake Dean Mahomed, surgeon",
+            "Feargus O’Connor, Chartist"
           ],
           "answer": "William Abdullah Quilliam",
           "a": "William Abdullah Quilliam",
@@ -15719,9 +15719,9 @@
           "q": "Which Londonderry-born Irish migrant pioneered public laundry hygiene during Liverpool’s 1832 cholera outbreak, inspiring Britain’s first public wash-house in 1842?",
           "options": [
             "Kitty Wilkinson (‘Saint of the Slums’)",
-            "Mary Seacole",
-            "Licoricia of Winchester",
-            "Elizabeth Fry, Quaker prison reformer"
+            "Elizabeth Fry (‘Angel of the Prisons’)",
+            "Florence Nightingale (‘Lady with the Lamp’)",
+            "Mary Seacole (‘Mother Seacole of Jamaica’)"
           ],
           "answer": "Kitty Wilkinson (‘Saint of the Slums’)",
           "a": "Kitty Wilkinson (‘Saint of the Slums’)",
@@ -15733,9 +15733,9 @@
           "q": "What European housing milestone did Liverpool Corporation open at St Martin’s Cottages in Vauxhall in 1869?",
           "options": [
             "The very first municipal council housing flats in Europe",
-            "Britain’s tallest medieval stone castle keep",
-            "Peabody Trust flats in Spitalfields",
-            "Rothschild’s Four Per Cent Dwellings"
+            "Britain’s tallest municipal sandstone watchtower above the Mersey",
+            "Peabody Trust charitable flats beside Spitalfields silk workshops",
+            "Rothschild’s Four Per Cent Dwellings around Whitechapel tenement rows"
           ],
           "answer": "The very first municipal council housing flats in Europe",
           "a": "The very first municipal council housing flats in Europe",
@@ -17130,9 +17130,9 @@
           "q": "Which Stepney Conservative MP helped lead anti-alien agitation alongside the British Brothers’ League from 1901?",
           "options": [
             "Major William Evans-Gordon",
-            "T.P. O’Connor",
-            "Dadabhai Naoroji",
-            "Sir Charles Dilke"
+            "Dadabhai Naoroji, Finsbury MP",
+            "T.P. O’Connor, Liverpool MP",
+            "Sir Charles Dilke, Liberal MP"
           ],
           "answer": "Major William Evans-Gordon",
           "a": "Major William Evans-Gordon",
@@ -18528,9 +18528,9 @@
           "q": "Which celebrated Polish RAF fighter unit shot down the highest number of German aircraft of any Allied squadron during the 1940 Battle of Britain?",
           "options": [
             "No. 303 (Kościuszko) Polish Squadron",
-            "The Merchant Adventurers",
-            "The Ironsides",
-            "No. 1 Belgian Balloon Unit"
+            "No. 310 (Czechoslovak) Fighter Squadron",
+            "No. 609 (West Riding) Auxiliary Unit",
+            "No. 340 (Free French) Fighter Squadron"
           ],
           "answer": "No. 303 (Kościuszko) Polish Squadron",
           "a": "No. 303 (Kościuszko) Polish Squadron",
@@ -18634,9 +18634,9 @@
           "q": "Which single national group actually formed the largest number of migrants living and working in post-war Britain in the 1950s–60s?",
           "options": [
             "Irish migrants (over half a million working in construction, nursing, and manufacturing)",
-            "French Huguenot silk weavers settling around Spitalfields",
-            "Chilean political refugees fleeing military rule in the 1970s",
-            "Eastern European Jewish garment workers settling around Whitechapel and Leeds"
+            "Jamaican migrants (arriving in large numbers for London Transport and NHS hospital posts)",
+            "Polish refugees (resettled after 1945 from army camps into Midlands engineering factories)",
+            "Pakistani migrants (entering mainly during the 1960s for Yorkshire woollen textile mills)"
           ],
           "answer": "Irish migrants (over half a million working in construction, nursing, and manufacturing)",
           "a": "Irish migrants (over half a million working in construction, nursing, and manufacturing)",
@@ -18648,9 +18648,9 @@
           "q": "What two major South Asian events in 1947 and the early 1960s drove migration from Punjab, Gujarat, Mirpur, and Sylhet to Britain?",
           "options": [
             "The 1947 Indian Partition and 1960s Mangla Dam displacement",
-            "The 1882 Russian May Laws and Irish Famine",
-            "The 2004 EU enlargement and 2016 Brexit vote",
-            "Opening the Stockton and Darlington Railway in 1825"
+            "The 1882 Russian May Laws and the Irish Great Famine",
+            "The 2004 European Union enlargement and 2016 Brexit vote",
+            "Opening the Stockton and Darlington Railway line in 1825"
           ],
           "answer": "The 1947 Indian Partition and 1960s Mangla Dam displacement",
           "a": "The 1947 Indian Partition and 1960s Mangla Dam displacement",
@@ -18723,9 +18723,9 @@
           "q": "Which international agreement signed after the Second World War legally obliged Britain not to return genuine ‘refugees and asylum seekers’ to danger?",
           "options": [
             "The 1951 United Nations Refugee Convention",
-            "The 1303 Carta Mercatoria charter",
-            "The 1823 Merchant Shipping Act",
-            "The 1957 Conservative Rent Act"
+            "The 1949 North Atlantic Treaty Organisation pact",
+            "The 1947 General Agreement on Tariffs and Trade",
+            "The 1957 Treaty of Rome economic market accord"
           ],
           "answer": "The 1951 United Nations Refugee Convention",
           "a": "The 1951 United Nations Refugee Convention",
@@ -19838,9 +19838,9 @@
           "q": "How many days after ‘HMT Empire Windrush’ docked at Tilbury (22 June 1948) did the National Health Service launch?",
           "options": [
             "13 days later, on 5 July 1948",
-            "10 years later, in 1958",
-            "40 years earlier, in 1908",
-            "In January 1973"
+            "Ten full years later, in July 1958",
+            "Four decades earlier, in July 1908",
+            "Twenty-five years later, in May 1973"
           ],
           "answer": "13 days later, on 5 July 1948",
           "a": "13 days later, on 5 July 1948",
@@ -19852,9 +19852,9 @@
           "q": "By the 1970s, roughly what proportion of all NHS hospital doctors had qualified overseas (especially in India, Pakistan, Sri Lanka, and Bangladesh)?",
           "options": [
             "Over 30 per cent (around one-third)",
-            "Under 2 per cent across England",
-            "Exactly 90 per cent of all staff",
-            "Over 75 per cent of NHS general practitioners"
+            "Under 5 per cent (around one in twenty)",
+            "Almost 75 per cent (three-quarters total)",
+            "Nearly 50 per cent (almost half overall)"
           ],
           "answer": "Over 30 per cent (around one-third)",
           "a": "Over 30 per cent (around one-third)",
@@ -19866,9 +19866,9 @@
           "q": "Where did London Transport open a direct overseas recruitment office in 1956, lending fares to over 4,500 bus and Tube staff?",
           "options": [
             "Bridgetown, Barbados",
-            "Warsaw, Poland",
-            "Bruges, Flanders",
-            "Oslo, Norway"
+            "Warsaw, central Poland",
+            "Lisbon, central Portugal",
+            "Stockholm, central Sweden"
           ],
           "answer": "Bridgetown, Barbados",
           "a": "Bridgetown, Barbados",
@@ -19922,9 +19922,9 @@
           "q": "What historic concept did Sir William Macpherson’s 1999 inquiry into the racist murder of Black teenager Stephen Lawrence define across British policing?",
           "options": [
             "Institutional racism",
-            "Mercantilism",
-            "Anglicisation",
-            "Denization"
+            "Passive discrimination",
+            "Colour-bar segregation",
+            "Municipal assimilation"
           ],
           "answer": "Institutional racism",
           "a": "Institutional racism",
@@ -21233,9 +21233,9 @@
           "q": "Roughly how many Caribbean migrants lived in Bristol by 1962, and which island did around 90 per cent come from?",
           "options": [
             "Around 3,000 residents, roughly 90 per cent from Jamaica",
-            "Over 150,000 residents, mostly from Bermuda",
-            "Fewer than 80 residents, all from Cuba",
-            "Around 50,000 residents from Guyana"
+            "Over 150,000 residents, mostly recruited from Bermuda",
+            "Fewer than 80 residents, nearly all arriving from Cuba",
+            "Around 50,000 residents, mainly from British Guiana"
           ],
           "answer": "Around 3,000 residents, roughly 90 per cent from Jamaica",
           "a": "Around 3,000 residents, roughly 90 per cent from Jamaica",
@@ -21261,9 +21261,9 @@
           "q": "Which Bristol employers actively depended on Caribbean workers during post-war reconstruction?",
           "options": [
             "NHS hospitals (such as Bristol Royal Infirmary), British Rail, Avonmouth docks, and local factories",
-            "Exclusively medieval West Country woollen guilds",
-            "Only deep-sea North Atlantic fishing trawler fleets",
-            "Only City of London merchant banks, stockbroking houses, and Fleet Street newspaper printing presses"
+            "West Country wool guilds (such as Merchant Venturers), coastal fishing fleets, and handloom cottages",
+            "City of London merchant banks (such as Barings), shipping insurers, and Fleet Street newspaper presses",
+            "South Wales coal boards (such as Rhondda collieries), tinplate works, and Cardiff iron foundries"
           ],
           "answer": "NHS hospitals (such as Bristol Royal Infirmary), British Rail, Avonmouth docks, and local factories",
           "a": "NHS hospitals (such as Bristol Royal Infirmary), British Rail, Avonmouth docks, and local factories",
@@ -21322,9 +21322,9 @@
           "q": "Which trade union’s local Bristol passenger branch had passed a 1955 resolution threatening to strike if a ‘coloured’ conductor was hired?",
           "options": [
             "The Transport and General Workers’ Union (TGWU)",
-            "The National Union of Mineworkers (NUM)",
-            "The Royal College of Nursing",
-            "The Weavers’ Company of London"
+            "The National Union of Mineworkers (NUM) branch",
+            "The Royal College of Nursing (RCN) committee",
+            "The Associated Society of Locomotive Engineers"
           ],
           "answer": "The Transport and General Workers’ Union (TGWU)",
           "a": "The Transport and General Workers’ Union (TGWU)",
@@ -21364,9 +21364,9 @@
           "q": "Which 1955–56 American civil-rights protest directly inspired Paul Stephenson and WIDC to boycott Bristol’s buses?",
           "options": [
             "Rosa Parks and the Montgomery Bus Boycott in Alabama",
-            "The Boston Tea Party tax protest of 1773",
-            "The 1889 East End Jewish Tailors’ Strike",
-            "The 1936 Jarrow Unemployment Crusade"
+            "The Greensboro lunch-counter sit-ins across North Carolina",
+            "The 1957 Little Rock Nine school integration crisis",
+            "The 1936 Jarrow Unemployment Crusade reaching central London"
           ],
           "answer": "Rosa Parks and the Montgomery Bus Boycott in Alabama",
           "a": "Rosa Parks and the Montgomery Bus Boycott in Alabama",
@@ -21392,9 +21392,9 @@
           "q": "Which Trinidadian former Test cricketer and High Commissioner spoke out in Bristol against the bus colour bar, drawing major diplomatic headlines?",
           "options": [
             "Sir Learie Constantine",
-            "C.L.R. James",
-            "Viv Richards",
-            "Lord Kitchener"
+            "Trinidadian C.L.R. James",
+            "West Indies captain Worrell",
+            "Jamaican cricketer Headley"
           ],
           "answer": "Sir Learie Constantine",
           "a": "Sir Learie Constantine",
@@ -21434,9 +21434,9 @@
           "q": "Which national trade-union leader intervened behind the scenes to persuade Bristol’s local TGWU branch to drop its racial ban?",
           "options": [
             "TGWU General Secretary Frank Cousins",
-            "NUM President Arthur Scargill",
-            "Ben Tillett",
-            "William Cuffay"
+            "TUC General Secretary George Woodcock",
+            "AEU President William Carron",
+            "NUR General Secretary Sidney Greene"
           ],
           "answer": "TGWU General Secretary Frank Cousins",
           "a": "TGWU General Secretary Frank Cousins",
@@ -22623,9 +22623,9 @@
           "q": "Which traditional Leicester industries first attracted Punjabi, Gujarati, and Kashmiri workers between 1945 and 1967?",
           "options": [
             "Hosiery, knitwear, boot-and-shoe manufacturing, and light engineering",
-            "Deep-sea North Sea whaling and Atlantic shipbuilding",
-            "South Wales coal mining and Avonmouth cotton docks",
-            "Cambridgeshire fen drainage and Cumberland copper mining"
+            "Deep-sea North Sea trawling and coastal steel-hull shipbuilding",
+            "South Wales steam-coal mining and Avonmouth raw-cotton unloading",
+            "Cambridgeshire fen drainage and Cumberland copper-ore smelting"
           ],
           "answer": "Hosiery, knitwear, boot-and-shoe manufacturing, and light engineering",
           "a": "Hosiery, knitwear, boot-and-shoe manufacturing, and light engineering",
@@ -22637,9 +22637,9 @@
           "q": "In which inner-city Leicester district did early post-1945 South Asian factory workers settle first?",
           "options": [
             "Highfields (and Spinney Hills)",
-            "St Paul’s in Bristol",
-            "Whitechapel, London",
-            "Clerkenwell, London"
+            "St Paul’s (and Easton terraces)",
+            "Handsworth (and Lozells Avenue)",
+            "Brixton (and Loughborough Park)"
           ],
           "answer": "Highfields (and Spinney Hills)",
           "a": "Highfields (and Spinney Hills)",
@@ -22801,9 +22801,9 @@
           "q": "What invisible advantages helped Ugandan and Kenyan Asian families launch businesses rapidly despite arriving with £55?",
           "options": [
             "Fluent English, higher education, accounting skill, and retail experience",
-            "£10,000 cash resettlement grants paid by Idi Amin",
-            "Free freehold corner shops gifted by the National Front",
-            "Exclusive royal monopolies on East Midlands wool exports"
+            "Generous £10,000 resettlement grants deposited into London banks by Idi Amin",
+            "Free freehold corner shops transferred directly by Leicester City councillors",
+            "Exclusive royal trade charters monopolising East Midlands woollen knitwear"
           ],
           "answer": "Fluent English, higher education, accounting skill, and retail experience",
           "a": "Fluent English, higher education, accounting skill, and retail experience",
@@ -22829,9 +22829,9 @@
           "q": "Why did ‘Belgrave Road’ earn the famous nickname the ‘Golden Mile’?",
           "options": [
             "22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants",
-            "Hoards of Roman gold coins found beneath pavements",
-            "Cast-iron streetlamps gilded in gold leaf for Victoria",
-            "Bank of England vaults built beneath Belgrave terraces"
+            "Hoards of Roman gold coins discovered beneath Victorian pavements in 1968",
+            "Cast-iron streetlamps gilded in gold leaf for Queen Victoria’s jubilee",
+            "Bank of England gold coin reserves stored in Belgrave terrace cellars"
           ],
           "answer": "22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants",
           "a": "22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants",
@@ -22885,9 +22885,9 @@
           "q": "Opened in a converted former school/building on Oxford Street in 1988, what Western religious first does Leicester house?",
           "options": [
             "The Jain Centre—the first consecrated Jain temple in the Western world",
-            "Britain’s first Roman Catholic cathedral built after 1829",
-            "Europe’s oldest surviving medieval stone synagogue building",
-            "England’s first French Huguenot chapel in a crypt"
+            "Britain’s first Roman Catholic cathedral consecrated after 1829",
+            "The oldest surviving medieval stone synagogue inside Britain",
+            "England’s first French Huguenot chapel founded beneath a crypt"
           ],
           "answer": "The Jain Centre—the first consecrated Jain temple in the Western world",
           "a": "The Jain Centre—the first consecrated Jain temple in the Western world",
@@ -24260,9 +24260,9 @@
           "q": "Alongside Jamaica, which Caribbean island sent a particularly large community to Notting Hill—shaping its steel-pan and Carnival traditions?",
           "options": [
             "Trinidad (and Tobago, plus Eastern Caribbean islands like Antigua and Dominica)",
-            "Bermuda and the Cayman Islands across the western Atlantic Ocean",
-            "Iceland and coastal Norway in northern Europe",
-            "Madagascar and Mauritius in the Indian Ocean"
+            "Barbados (plus coastal British Guiana and southern islands like Grenada and St Lucia)",
+            "Bermuda (and the Cayman Islands across the distant western Atlantic Ocean)",
+            "Mauritius (and Seychelles across the distant southern Indian Ocean basin)"
           ],
           "answer": "Trinidad (and Tobago, plus Eastern Caribbean islands like Antigua and Dominica)",
           "a": "Trinidad (and Tobago, plus Eastern Caribbean islands like Antigua and Dominica)",
@@ -24288,9 +24288,9 @@
           "q": "What does the housing abbreviation ‘HMO’ stand for in Notting Hill?",
           "options": [
             "House in Multiple Occupation (or house of multiple occupation)",
-            "Her Majesty’s Overseas Migration Office in Whitehall",
-            "Housing Mortgage Organisation for West London",
-            "Home Ministry Clearance Order of 1957"
+            "Housing Management Order (issued by Kensington Borough Council)",
+            "Home Mortgage Office (handling post-war tenant purchase loans)",
+            "Hostel Maintenance Operation (for temporary dockland lodgings)"
           ],
           "answer": "House in Multiple Occupation (or house of multiple occupation)",
           "a": "House in Multiple Occupation (or house of multiple occupation)",
@@ -24405,9 +24405,9 @@
           "q": "Who founded the charitable ‘Notting Hill Housing Trust (NHHT)’ in late 1963 to buy and renovate multi-occupied slum houses?",
           "options": [
             "Reverend Bruce Kenrick",
-            "Peter Rachman",
-            "Frank Crichlow",
-            "Enoch Powell"
+            "Alderman Donald Chesworth",
+            "Organiser Rhaune Laslett",
+            "Labour MP Ben Parkin"
           ],
           "answer": "Reverend Bruce Kenrick",
           "a": "Reverend Bruce Kenrick",
@@ -24419,9 +24419,9 @@
           "q": "How did the Notting Hill Housing Trust turn £500 donations into renovated family homes?",
           "options": [
             "Public donations and council mortgage loans renovated decaying houses into fair-rent flats",
-            "It demolished Portobello Road terraces to construct motorway flyovers",
-            "It paid single air fares for tenants returning to Trinidad",
-            "It campaigned in Westminster to repeal the 1965 Rent Act"
+            "It demolished Portobello Road terraces to make way for urban motorway flyovers and car parks",
+            "It paid single air fares for tenants wishing to resettle voluntarily in Trinidad or Jamaica",
+            "It funded legal challenges in Westminster seeking total repeal of the 1965 Rent Act provisions"
           ],
           "answer": "Public donations and council mortgage loans renovated decaying houses into fair-rent flats",
           "a": "Public donations and council mortgage loans renovated decaying houses into fair-rent flats",
@@ -25923,9 +25923,9 @@
           "q": "At what address did Frank Crichlow open the famous ‘Mangrove Restaurant’ in March 1968?",
           "options": [
             "8 All Saints Road, Notting Hill (W11)",
-            "28 Dean Street, Soho",
-            "59 Brick Lane, Spitalfields",
-            "26 King Edward’s Road, Hackney"
+            "28 Dean Street, Soho Square (W1)",
+            "59 Brick Lane, Spitalfields (E1)",
+            "124 Portobello Road, Kensington (W11)"
           ],
           "answer": "8 All Saints Road, Notting Hill (W11)",
           "a": "8 All Saints Road, Notting Hill (W11)",
@@ -25998,9 +25998,9 @@
           "q": "Which Jamaican selector launched Britain’s very first custom-built sound system in Ladbroke Grove in 1955?",
           "options": [
             "Duke Vin (Vincent Forbes)",
-            "Lord Kitchener",
-            "Paul Stephenson",
-            "Bruce Kenrick"
+            "Count Suckle (Wilbert Campbell)",
+            "Lord Kitchener (Aldwyn Roberts)",
+            "Coxsone Dodd (Clement Seymour)"
           ],
           "answer": "Duke Vin (Vincent Forbes)",
           "a": "Duke Vin (Vincent Forbes)",
@@ -26012,9 +26012,9 @@
           "q": "Which Jamaican Notting Hill sound-system DJ went on to open the famous Roaring Twenties (Carnaby St) and Cue Club (Paddington), drawing Swinging Sixties Mods and musicians?",
           "options": [
             "Count Suckle (Wilbert Campbell)",
-            "Landlord Peter Rachman",
-            "Author Israel Zangwill",
-            "Organiser Rhaune Laslett"
+            "Duke Vin (Vincent Forbes)",
+            "Lord Kitchener (Aldwyn Roberts)",
+            "Russ Henderson (Trinidad trio)"
           ],
           "answer": "Count Suckle (Wilbert Campbell)",
           "a": "Count Suckle (Wilbert Campbell)",
@@ -26044,9 +26044,9 @@
           "q": "Which Trinidadian calypso star arrived on ‘Empire Windrush’ in 1948 singing ‘London Is the Place for Me’ and chronicled Notting Hill life in 1950s records?",
           "options": [
             "Lord Kitchener (Aldwyn Roberts)",
-            "Musician Russ Henderson",
-            "Guitarist Jimi Hendrix",
-            "Selector Duke Vin"
+            "Lord Beginner (Egbert Moore)",
+            "Mighty Sparrow (Slinger Francisco)",
+            "Duke Vin (Vincent Forbes)"
           ],
           "answer": "Lord Kitchener (Aldwyn Roberts)",
           "a": "Lord Kitchener (Aldwyn Roberts)",
@@ -26068,13 +26068,13 @@
         },
         {
           "stage": 4,
-          "question": "What happened in September 1966 when Trinidadian musician ‘Russ Henderson’’s steelband trio played at Rhaune Laslett’s Notting Hill Fayre?",
+          "question": "What happened in September 1966 when Trinidadian musician Russ Henderson’s steelband trio played at Rhaune Laslett’s Notting Hill Fayre?",
           "q": "What happened in September 1966 when Trinidadian musician ‘Russ Henderson’’s steelband trio played at Rhaune Laslett’s Notting Hill Fayre?",
           "options": [
             "Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road",
-            "Metropolitan Police immediately banned steelpan music for ten years",
-            "They played strictly indoors at St Pancras Town Hall",
-            "Heavy storms forced police to barricade Portobello Road"
+            "Metropolitan Police halted the street parade immediately and outlawed steelpan music for ten years",
+            "Performers stayed strictly indoors inside St Pancras Town Hall for the entire winter weekend",
+            "Severe autumn storms flooded the market, forcing officers to barricade Portobello Road completely"
           ],
           "answer": "Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road",
           "a": "Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road",
@@ -26128,9 +26128,9 @@
           "q": "What was the Trinidadian and Eastern Caribbean name for the exact same rotating-savings tradition Jamaicans called ‘pardner’?",
           "options": [
             "Sou-sou (from West African Yoruba ‘esusu’)",
-            "Royal feudal tallage tax",
-            "Unlawful landlord key-money",
-            "Medieval town murage toll on wool carts entering Norwich"
+            "Key-money (from post-war landlord deposits)",
+            "Tallage pot (from medieval royal tax rolls)",
+            "Tontine bill (from French annuity schemes)"
           ],
           "answer": "Sou-sou (from West African Yoruba ‘esusu’)",
           "a": "Sou-sou (from West African Yoruba ‘esusu’)",
@@ -27565,9 +27565,9 @@
           "q": "Which couple’s harassment outside Latimer Road Station on 29–30 August 1958 sparked the week-long ‘Notting Hill Riots’?",
           "options": [
             "Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison",
-            "Bristol club owners Tony and Lalel Bullimore",
-            "Panther leaders Darcus Howe and Altheia Jones-LeCointe",
-            "Bristol boycott leaders Guy Bailey and Carmen Beckford MBE"
+            "Bristol club owners Tony and Lalel Bullimore from St Paul’s neighbourhood",
+            "Black Panther leaders Darcus Howe and Altheia Jones-LeCointe of Mangrove",
+            "Bristol bus boycott organisers Guy Bailey and Carmen Beckford of Jamaica"
           ],
           "answer": "Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison",
           "a": "Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison",
@@ -27640,9 +27640,9 @@
           "q": "Which senior Caribbean political leader flew immediately to London in September 1958 to visit Notting Hill residents and demand British government protection?",
           "options": [
             "Jamaican Chief Minister Norman Manley (joined by Barbadian Premier Grantley Adams)",
-            "Ugandan dictator Idi Amin",
-            "US civil rights leader Martin Luther King Jr",
-            "South African anti-apartheid campaigner Nelson Mandela (later President)"
+            "Trinidadian Chief Minister Eric Williams (joined by Jamaican rival Alexander Bustamante)",
+            "British Guiana leader Cheddi Jagan (accompanied by Antiguan unionist Vere Cornwall Bird)",
+            "Dominican Premier Franklyn Baron (accompanied by Bermudian civic leader Edgar Gordon)"
           ],
           "answer": "Jamaican Chief Minister Norman Manley (joined by Barbadian Premier Grantley Adams)",
           "a": "Jamaican Chief Minister Norman Manley (joined by Barbadian Premier Grantley Adams)",
@@ -27668,9 +27668,9 @@
           "q": "What perverse political conclusion did anti-immigration MPs and newspapers draw from the 1958 Notting Hill Riots?",
           "options": [
             "They blamed Black migration numbers, building pressure for the 1962 Immigrants Act",
-            "They immediately repealed the 1905 Aliens Act",
-            "They banned Oswald Mosley’s Union Movement before 1959",
-            "They awarded Kensington £10 million to rebuild Colville terraces"
+            "They demanded immediate repeal of the 1905 Aliens Act to protect Commonwealth kin",
+            "They passed an emergency ban outlawing Oswald Mosley’s Union Movement before 1959",
+            "They granted Kensington Council £10 million to replace overcrowded Colville terraces"
           ],
           "answer": "They blamed Black migration numbers, building pressure for the 1962 Immigrants Act",
           "a": "They blamed Black migration numbers, building pressure for the 1962 Immigrants Act",
@@ -27742,9 +27742,9 @@
           "q": "Who led the ‘Union Movement’ and stood as parliamentary candidate in North Kensington in the October 1959 General Election?",
           "options": [
             "Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)",
-            "Conservative Shadow Cabinet MP Enoch Powell (1968 speaker)",
-            "White Defence League organiser Colin Jordan",
-            "Stepney Conservative MP Major Evans-Gordon"
+            "Colin Jordan (organiser of the rival White Defence League in Notting Hill)",
+            "John Bean (editor of the anti-immigration British National Party newspaper)",
+            "A.K. Chesterton (former BUF journalist and League of Empire Loyalists head)"
           ],
           "answer": "Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)",
           "a": "Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)",
@@ -29133,9 +29133,9 @@
           "q": "Which groundbreaking monthly newspaper did Trinidad-born activist ‘Claudia Jones’ launch in March 1958?",
           "options": [
             "The West Indian Gazette (and Afro-Asian Caribbean News)",
-            "The Kensington and West London Observer",
-            "The Northern Star Chartist Weekly Press",
-            "The Commonwealth Migrant Weekly Herald"
+            "The Kensington Post (and West London Weekly Observer)",
+            "The British Caribbean Times (and Commonwealth Review)",
+            "The Notting Hill Herald (and Ladbroke Grove Advertiser)"
           ],
           "answer": "The West Indian Gazette (and Afro-Asian Caribbean News)",
           "a": "The West Indian Gazette (and Afro-Asian Caribbean News)",
@@ -29161,9 +29161,9 @@
           "q": "How did the ‘West Indian Gazette’ strengthen Black activism in Notting Hill during 1958–62?",
           "options": [
             "United Caribbean islands, led community defence, and opposed the 1962 Immigration Bill",
-            "Urged Caribbean tenants in 1959 to back Mosley’s repatriation proposals",
-            "Printed exclusively West Indies cricket scores and Sunday recipes",
-            "Campaigned in 1965 to defend slum landlords against Rent Acts"
+            "Urged Caribbean tenants during 1959 to support Oswald Mosley’s repatriation proposals",
+            "Published strictly West Indies Test cricket reports alongside Sunday recipe columns",
+            "Lobbied Parliament during 1965 to shield abusive landlords from Rent Act tribunals"
           ],
           "answer": "United Caribbean islands, led community defence, and opposed the 1962 Immigration Bill",
           "a": "United Caribbean islands, led community defence, and opposed the 1962 Immigration Bill",
@@ -29189,9 +29189,9 @@
           "q": "Where and when did Claudia Jones stage the first ‘1959 Caribbean Carnival’, broadcast partly on BBC Television?",
           "options": [
             "Indoors at St Pancras Town Hall on 30 January 1959",
-            "Outdoors along Brick Lane in August 1948",
-            "Inside the Old Bailey in December 1971",
-            "At Kensal Green Cemetery in June 1959"
+            "Outdoors along Brick Lane during August 1948",
+            "Inside the Old Bailey courts in December 1971",
+            "At Kensal Green Cemetery gates during June 1959"
           ],
           "answer": "Indoors at St Pancras Town Hall on 30 January 1959",
           "a": "Indoors at St Pancras Town Hall on 30 January 1959",
@@ -29203,9 +29203,9 @@
           "q": "What famous sentence did Claudia Jones write in the 1959 Carnival souvenir brochure explaining cultural resistance?",
           "options": [
             "“A people’s art is the genesis of their freedom.”",
-            "“Don’t ask the price, it’s a penny.”",
-            "“England for the native English.”",
-            "“We are the hidden shadows.”"
+            "“We are the builders of Britain’s proud new dawn.”",
+            "“One island, one voice, rising above the cold rain.”",
+            "“Our drums speak louder than any politician’s speech.”"
           ],
           "answer": "“A people’s art is the genesis of their freedom.”",
           "a": "“A people’s art is the genesis of their freedom.”",
@@ -29217,9 +29217,9 @@
           "q": "Who organised the outdoor September 1966 ‘Notting Hill Fayre’ that—joined by Russ Henderson’s steelband—brought Carnival onto W11’s streets?",
           "options": [
             "Community worker Rhaune Laslett",
-            "Slum landlord Peter Rachman",
-            "Bus manager Ian Patey",
-            "Stepney MP Evans-Gordon"
+            "Slum landlord Peter Rachman, W11",
+            "Bus company manager Ian Patey",
+            "Stepney MP William Evans-Gordon"
           ],
           "answer": "Community worker Rhaune Laslett",
           "a": "Community worker Rhaune Laslett",
@@ -29277,9 +29277,9 @@
           "q": "What happened on Sunday 9 August 1970 when 150 ‘Hands Off the Mangrove’ protesters marched to Notting Hill, Notting Dale, and Harrow Road police stations?",
           "options": [
             "Over 500 officers surrounded 150 marchers, violent clashes erupted, and nine faced charges",
-            "Senior officers apologised publicly and restored Crichlow’s catering licence",
-            "Heavy August rainstorms discouraged protesters so nobody turned up",
-            "Union Movement supporters escorted all 150 protesters safely home"
+            "Senior officers apologised publicly and promptly restored Frank Crichlow’s catering licence",
+            "Heavy August thunderstorms dispersed marchers early so nobody reached any police station",
+            "Union Movement counter-protesters escorted all 150 demonstrators safely to Ladbroke Grove"
           ],
           "answer": "Over 500 officers surrounded 150 marchers, violent clashes erupted, and nine faced charges",
           "a": "Over 500 officers surrounded 150 marchers, violent clashes erupted, and nine faced charges",
@@ -29376,13 +29376,13 @@
         },
         {
           "stage": 5,
-          "question": "Which specific local archive would best follow up a source claim about overcrowded rooms lacking baths on Colville Terrace in 1960?",
+          "question": "Which combination of local archives would best follow up claims about housing, policing, and employment in 1960 Notting Hill?",
           "q": "Which specific local archive would best follow up a source claim about overcrowded rooms lacking baths on Colville Terrace in 1960?",
           "options": [
             "Local council and police records alongside Housing Trust and bus garage records",
-            "1905 Aliens Act port inspection books from Harwich harbour",
-            "Canterbury Cathedral western crypt Walloon baptism registers",
-            "Gallup opinion polls on joining the European Economic Community"
+            "Early 1905 Aliens Act port inspection registers compiled at Harwich harbour",
+            "Canterbury Cathedral western crypt Walloon church baptism and marriage books",
+            "National Gallup opinion polls tracking British entry into the Common Market"
           ],
           "answer": "Local council and police records alongside Housing Trust and bus garage records",
           "a": "Local council and police records alongside Housing Trust and bus garage records",

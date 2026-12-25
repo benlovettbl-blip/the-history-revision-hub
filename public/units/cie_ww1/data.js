@@ -1025,10 +1025,10 @@ export default {
           "stage": 5,
           "question": "Where did the Western Front trench line run by late 1914?",
           "options": [
-            "Paris to Berlin",
+            "Channel coast to River Elbe",
             "Swiss border to North Sea",
-            "London to Calais",
-            "Rome to Vienna"
+            "Paris suburbs to East Prussia",
+            "Belgian forts to Alpine peaks"
           ],
           "correct": 1,
           "answer": "Swiss border to North Sea",
@@ -1068,9 +1068,9 @@ export default {
           "question": "What early 1914 promise proved completely wrong?",
           "options": [
             "Home by Christmas",
-            "Zero taxes",
-            "No trenches",
-            "Peace in Asia"
+            "Victory in one week",
+            "Total naval triumph",
+            "Peace across Europe"
           ],
           "correct": 0,
           "answer": "Home by Christmas",
@@ -1096,9 +1096,9 @@ export default {
           "question": "What protected German riflemen dug in along the Aisne ridge?",
           "options": [
             "Deep trenches and wire",
-            "Shallow mud pits",
-            "Wooden forts only",
-            "Open grass banks"
+            "Concrete coastal forts",
+            "Stone farmhouse cellars",
+            "Shallow riverside banks"
           ],
           "correct": 0,
           "answer": "Deep trenches and wire",
@@ -2296,9 +2296,9 @@ export default {
           "stage": 3,
           "question": "Which weapon caused the highest share of trench deaths?",
           "options": [
-            "Bayonets",
-            "Flamethrowers",
-            "Cavalry swords",
+            "Chlorine gas clouds",
+            "Rifle bayonet charges",
+            "Mounted cavalry raids",
             "Heavy artillery"
           ],
           "correct": 3,
@@ -2310,10 +2310,10 @@ export default {
           "stage": 3,
           "question": "How did long artillery barrages hurt attackers too?",
           "options": [
-            "Silenced radios",
-            "Broke tanks",
+            "Exposed reserve gun crews",
+            "Blocked coastal supply ports",
             "Ruined surprise and ground",
-            "Froze water pipes"
+            "Drained front-line hospitals"
           ],
           "correct": 2,
           "answer": "Ruined surprise and ground",
@@ -2324,10 +2324,10 @@ export default {
           "stage": 4,
           "question": "Which weapon debuted at Ypres in April 1915?",
           "options": [
-            "British tanks",
-            "Jet bombers",
+            "Mark I armoured tank",
+            "Trench mortar shells",
             "Chlorine poison gas",
-            "Radar dishes"
+            "Heavy railway cannon"
           ],
           "correct": 2,
           "answer": "Chlorine poison gas",
@@ -2366,10 +2366,10 @@ export default {
           "stage": 4,
           "question": "What limited flamethrowers in open assaults?",
           "options": [
-            "Zero flame",
+            "Fragile glass fuel canisters",
             "Short range and heavy tanks",
-            "High flight altitude",
-            "Weak water pumps"
+            "Slow reloading between shots",
+            "Dependence on bright daylight"
           ],
           "correct": 1,
           "answer": "Short range and heavy tanks",
@@ -2409,9 +2409,9 @@ export default {
           "question": "What main job did aircraft perform in 1915–1917?",
           "options": [
             "Scouting and spotting guns",
-            "Carrying armies",
-            "Dropping tanks",
-            "Sinking battleships"
+            "Carrying assault divisions",
+            "Raiding enemy capital cities",
+            "Escorting Atlantic convoys"
           ],
           "correct": 0,
           "answer": "Scouting and spotting guns",
@@ -2422,10 +2422,10 @@ export default {
           "stage": 5,
           "question": "Why did biplanes deliver few strategic knockouts?",
           "options": [
-            "Zero fuel tanks",
+            "Short range and heavy frames",
             "Light bombs and poor radios",
-            "Too many seats",
-            "Steel wings"
+            "Weak engines and cloth wings",
+            "Small crews and scarce petrol"
           ],
           "correct": 1,
           "answer": "Light bombs and poor radios",
@@ -2436,10 +2436,10 @@ export default {
           "stage": 3,
           "question": "What slowed soldiers trying to cross barbed wire?",
           "options": [
-            "Missing boots",
-            "Fresh snowdrifts",
+            "Flooded drainage ditches",
+            "Steep defensive earthworks",
             "Entangled killing zones",
-            "Locked gates"
+            "Dense smokescreens ahead"
           ],
           "correct": 2,
           "answer": "Entangled killing zones",
@@ -3686,10 +3686,10 @@ export default {
           "stage": 4,
           "question": "What was Passchendaele officially called?",
           "options": [
-            "Battle of Amiens",
-            "Gallipoli",
+            "Second Battle of Arras",
+            "First Battle of Cambrai",
             "Third Battle of Ypres",
-            "First Marne"
+            "Fourth Battle of Loos"
           ],
           "correct": 2,
           "answer": "Third Battle of Ypres",
@@ -3728,9 +3728,9 @@ export default {
           "stage": 4,
           "question": "Roughly how many casualties fell at Passchendaele?",
           "options": [
-            "Under 20,000",
-            "Zero",
-            "Five thousand",
+            "Around forty thousand",
+            "Nearly eighty thousand",
+            "Close to two million",
             "Over half a million"
           ],
           "correct": 3,
@@ -3771,9 +3771,9 @@ export default {
           "question": "What key resource protected German defenders on 1 July 1916?",
           "options": [
             "Deep chalk dugouts",
-            "Wooden huts",
-            "Concrete ships",
-            "Sand dunes"
+            "Thick timber shields",
+            "Flooded canal moats",
+            "Steep granite ridges"
           ],
           "correct": 0,
           "answer": "Deep chalk dugouts",
@@ -3784,9 +3784,9 @@ export default {
           "stage": 5,
           "question": "What shook French army morale during 1917?",
           "options": [
-            "Naval blockade",
-            "New tanks",
-            "Peace treaties",
+            "Collapse of rail links",
+            "Loss of Channel ports",
+            "Failure of conscription",
             "Wave of mutinies"
           ],
           "correct": 3,
@@ -3799,9 +3799,9 @@ export default {
           "question": "Which unit stacked shells in the Somme camp photograph?",
           "options": [
             "British West Indies Regiment",
-            "French Sailors",
-            "ANZAC Pilots",
-            "German Stormtroopers"
+            "Canadian Expeditionary Force",
+            "Royal Newfoundland Regiment",
+            "South African Infantry Corps"
           ],
           "correct": 0,
           "answer": "British West Indies Regiment",
@@ -4878,9 +4878,9 @@ export default {
           "question": "How did the Eastern Front differ from Western trenches?",
           "options": [
             "Fluid war of movement",
-            "Naval battles only",
-            "Ten miles long",
-            "Mostly desert"
+            "Continuous coastal siege",
+            "Static mountain blockade",
+            "Short river-crossing duel"
           ],
           "correct": 0,
           "answer": "Fluid war of movement",
@@ -4906,9 +4906,9 @@ export default {
           "question": "Which pair of German generals won at Tannenberg?",
           "options": [
             "Hindenburg & Ludendorff",
-            "Haig & Foch",
-            "Tirpitz & Fisher",
-            "Falkenhayn & Moltke"
+            "Von Falkenhayn & Mackensen",
+            "Von Moltke & von Bülow",
+            "Von Tirpitz & von Scheer"
           ],
           "correct": 0,
           "answer": "Hindenburg & Ludendorff",
@@ -5003,9 +5003,9 @@ export default {
           "stage": 4,
           "question": "What did the Provisional Government unwisely do in 1917?",
           "options": [
-            "Crowned Rasputin",
-            "Closed schools",
-            "Freed Germany",
+            "Abandoned major cities",
+            "Restored the monarchy",
+            "Halted grain deliveries",
             "Kept fighting the war"
           ],
           "correct": 3,
@@ -5088,9 +5088,9 @@ export default {
           "question": "How many German troops could now move west?",
           "options": [
             "Roughly one million",
-            "Fifty million",
-            "Ten thousand",
-            "None"
+            "About 200,000 troops",
+            "Nearly three million",
+            "Around 80,000 troops"
           ],
           "correct": 0,
           "answer": "Roughly one million",
@@ -5101,9 +5101,9 @@ export default {
           "stage": 2,
           "question": "What did unarmed Russian conscripts sometimes do in 1915?",
           "options": [
-            "Flew biplanes",
-            "Built tanks",
-            "Sailed U-boats",
+            "Surrendered without fighting",
+            "Retreated to Siberian camps",
+            "Waited in fortified bunkers",
             "Took fallen comrades’ rifles"
           ],
           "correct": 3,
@@ -5115,10 +5115,10 @@ export default {
           "stage": 1,
           "question": "Which country did Russia defeat more easily early on?",
           "options": [
-            "Germany",
-            "Japan",
+            "Imperial Germany",
+            "Ottoman Empire",
             "Austria-Hungary",
-            "Britain"
+            "Kingdom of Italy"
           ],
           "correct": 2,
           "answer": "Austria-Hungary",
@@ -5129,10 +5129,10 @@ export default {
           "stage": 3,
           "question": "What were Russia’s rough military deaths by 1917?",
           "options": [
-            "Zero",
+            "Around 250,000 men",
             "Over 1.7 million",
-            "Under 100,000",
-            "Ten thousand"
+            "Close to 600,000",
+            "Under 120,000 dead"
           ],
           "correct": 1,
           "answer": "Over 1.7 million",
@@ -6227,10 +6227,10 @@ export default {
           "stage": 1,
           "question": "Why did Churchill target the Dardanelles strait in 1915?",
           "options": [
-            "Block US trade",
+            "Seize German Pacific islands",
             "Open supply routes to Russia",
-            "Invade Spain",
-            "Bomb Berlin"
+            "Cut off Austrian alpine rail",
+            "Blockade neutral Spanish ports"
           ],
           "correct": 1,
           "answer": "Open supply routes to Russia",
@@ -6242,9 +6242,9 @@ export default {
           "question": "What sank three Allied battleships in March 1915?",
           "options": [
             "Hidden sea mines and forts",
-            "German tanks",
-            "U-boats in snow",
-            "Air raids"
+            "Ottoman destroyer torpedoes",
+            "Heavy coastal storm surges",
+            "German cruisers from Trieste"
           ],
           "correct": 0,
           "answer": "Hidden sea mines and forts",
@@ -6255,9 +6255,9 @@ export default {
           "stage": 1,
           "question": "Where did Australian and New Zealand units land in April 1915?",
           "options": [
-            "Ostend",
-            "Calais",
-            "Amiens",
+            "Suvla Cove",
+            "Cape Helles",
+            "Smyrna Quay",
             "Anzac Cove"
           ],
           "correct": 3,
@@ -6313,7 +6313,7 @@ export default {
           "options": [
             "The Kiel Mutiny",
             "The Easter Rising",
-            "The Red Scare",
+            "The Young Turk Coup",
             "The Arab Revolt"
           ],
           "correct": 3,
@@ -6339,10 +6339,10 @@ export default {
           "stage": 3,
           "question": "Which two cities fell to Allied forces in 1917 and 1918?",
           "options": [
-            "Berlin and Kiel",
+            "Constantinople and Izmir",
             "Jerusalem and Damascus",
-            "Moscow and Kiev",
-            "Paris and Lyon"
+            "Alexandria and Khartoum",
+            "Tehran and Samarkand"
           ],
           "correct": 1,
           "answer": "Jerusalem and Damascus",
@@ -6367,10 +6367,10 @@ export default {
           "stage": 4,
           "question": "Who waged guerrilla war in German East Africa until 1918?",
           "options": [
-            "Ludendorff",
-            "Falkenhayn",
+            "Erich Ludendorff",
+            "Aleksei Brusilov",
             "Lettow-Vorbeck",
-            "Brusilov"
+            "Helmuth von Moltke"
           ],
           "correct": 2,
           "answer": "Lettow-Vorbeck",
@@ -6381,9 +6381,9 @@ export default {
           "stage": 4,
           "question": "Roughly how many African porters hauled supplies in East Africa?",
           "options": [
-            "Five hundred",
-            "None",
-            "Ten thousand",
+            "Around 120,000 men",
+            "Nearly forty thousand",
+            "About three million",
             "Over one million"
           ],
           "correct": 3,
@@ -6409,10 +6409,10 @@ export default {
           "stage": 5,
           "question": "How many Victoria Crosses did Indian soldiers win in WW1?",
           "options": [
-            "Two",
-            "One",
+            "Thirty",
+            "Seven",
             "Eleven",
-            "Fifty"
+            "Twenty"
           ],
           "correct": 2,
           "answer": "Eleven",
@@ -6424,9 +6424,9 @@ export default {
           "question": "What non-combat force hauled shells from East Asia?",
           "options": [
             "Chinese Labour Corps",
-            "Royal Navy",
-            "Red Guards",
-            "Tank Corps"
+            "Indian Cavalry Corps",
+            "African Carrier Corps",
+            "Egyptian Transport Unit"
           ],
           "correct": 0,
           "answer": "Chinese Labour Corps",
@@ -6437,9 +6437,9 @@ export default {
           "stage": 5,
           "question": "Roughly how many Caribbean volunteers served Britain?",
           "options": [
-            "100",
-            "None",
-            "Two million",
+            "Around 150,000",
+            "Nearly 500,000",
+            "Under 1,200",
             "Around 15,000"
           ],
           "correct": 3,
@@ -6451,10 +6451,10 @@ export default {
           "stage": 5,
           "question": "Which ridge did Canadian troops capture in flooded mud in autumn 1917?",
           "options": [
-            "Vimy plateau",
-            "Messines bluff",
+            "Messines chalk ridge",
+            "Vimy escarpment line",
             "Passchendaele ridge",
-            "Verdun citadel"
+            "Gallipoli Sari Bair"
           ],
           "correct": 2,
           "answer": "Passchendaele ridge",
@@ -6465,10 +6465,10 @@ export default {
           "stage": 2,
           "question": "What health crises plagued soldiers at Gallipoli?",
           "options": [
-            "Deep frostbite only",
-            "Radiation",
+            "Blistering mustard gas burns",
+            "Alpine altitude sickness",
             "Heat, flies, and dysentery",
-            "Trench gas only"
+            "Dense chlorine cloud choking"
           ],
           "correct": 2,
           "answer": "Heat, flies, and dysentery",
@@ -7568,10 +7568,10 @@ export default {
           "stage": 1,
           "question": "What did the British naval blockade stop entering Germany?",
           "options": [
-            "News broadcasts",
-            "Troop uniforms only",
+            "Ironclads, rifles, timber",
+            "Coins, paper, postal mail",
             "Food, fuel, raw materials",
-            "Tanks and aircraft"
+            "Medicines, boots, horses"
           ],
           "correct": 2,
           "answer": "Food, fuel, raw materials",
@@ -7597,9 +7597,9 @@ export default {
           "question": "When was the Battle of Jutland fought?",
           "options": [
             "31 May–1 June 1916",
-            "April 1917",
-            "August 1914",
-            "November 1918"
+            "12–15 August 1914",
+            "9–11 November 1918",
+            "21–24 October 1915"
           ],
           "correct": 0,
           "answer": "31 May–1 June 1916",
@@ -7610,9 +7610,9 @@ export default {
           "stage": 1,
           "question": "How many British ships were lost at Jutland vs German?",
           "options": [
-            "2 British vs 20 German",
-            "50 vs 50",
-            "None",
+            "20 British vs 4 German",
+            "6 British vs 18 German",
+            "10 British vs 15 German",
             "14 British vs 11 German"
           ],
           "correct": 3,
@@ -7624,10 +7624,10 @@ export default {
           "stage": 1,
           "question": "Why did Britain win strategically at Jutland?",
           "options": [
-            "Invaded Kiel",
-            "Captured Berlin",
+            "Britain seized Kiel canal",
+            "German U-boats surrendered",
             "Germany stayed in port",
-            "Sank every U-boat"
+            "French fleet sank raiders"
           ],
           "correct": 2,
           "answer": "Germany stayed in port",
@@ -7736,10 +7736,10 @@ export default {
           "stage": 3,
           "question": "How did the Allied convoy system work?",
           "options": [
-            "Sailing faster alone",
+            "Unarmed liners sailing solo",
             "Merchant ships with escorts",
-            "Canal barges",
-            "Submarine ferries"
+            "Submarine cargo transports",
+            "Coastal rail freight barges"
           ],
           "correct": 1,
           "answer": "Merchant ships with escorts",
@@ -7820,9 +7820,9 @@ export default {
           "stage": 5,
           "question": "How many US troops later crossed Atlantic safely via convoys?",
           "options": [
-            "Ten thousand",
-            "None",
-            "Fifty million",
+            "About five million",
+            "Under 350,000 men",
+            "Nearly half a million",
             "Around two million"
           ],
           "correct": 3,
@@ -8924,9 +8924,9 @@ export default {
           "question": "Which enemy aircraft bombed London during WW1?",
           "options": [
             "Zeppelin airships & Gothas",
-            "Biplane gliders",
-            "US bombers",
-            "British Spitfires"
+            "Sopwith Camels & Bristol F2",
+            "Fokker triplanes & Albatros",
+            "Handley Page heavy biplanes"
           ],
           "correct": 0,
           "answer": "Zeppelin airships & Gothas",
@@ -8937,10 +8937,10 @@ export default {
           "stage": 2,
           "question": "What food shortages forced 1918 rationing in Britain?",
           "options": [
-            "Cold snow storms",
-            "Strike bans",
+            "Severe drought & blight",
+            "Rail strikes & bad harvests",
             "U-boat attacks & hoarding",
-            "Too many shops"
+            "Army mutinies & export bans"
           ],
           "correct": 2,
           "answer": "U-boat attacks & hoarding",
@@ -8965,9 +8965,9 @@ export default {
           "stage": 3,
           "question": "What were hometown volunteer units called in 1914–1915?",
           "options": [
-            "Stormtroopers",
-            "Land Army",
-            "Red Guards",
+            "Territorial Force",
+            "Home Guard units",
+            "Volunteer Rifles",
             "Pals battalions"
           ],
           "correct": 3,
@@ -9021,9 +9021,9 @@ export default {
           "stage": 4,
           "question": "Why were female shell workers nicknamed “canaries”?",
           "options": [
-            "Wore bright coats",
-            "Sang loudly",
-            "Fed farm birds",
+            "Wore bright ochre aprons",
+            "Worked near brass furnaces",
+            "Signalled shifts by whistle",
             "TNT turned skin yellow"
           ],
           "correct": 3,
@@ -9036,9 +9036,9 @@ export default {
           "question": "Roughly how many British women worked in munitions?",
           "options": [
             "Nearly one million",
-            "Five million",
-            "Fifty thousand",
-            "Ten thousand"
+            "Almost five million",
+            "Around 150,000 women",
+            "About a quarter million"
           ],
           "correct": 0,
           "answer": "Nearly one million",
@@ -9049,10 +9049,10 @@ export default {
           "stage": 5,
           "question": "What group helped women run British farms during WW1?",
           "options": [
-            "Red Guards",
-            "DORA Police",
+            "Queen Mary’s Corps",
+            "Auxiliary Farm Aid",
             "Women’s Land Army",
-            "Pals battalions"
+            "Royal Labour Corps"
           ],
           "correct": 2,
           "answer": "Women’s Land Army",
@@ -9078,9 +9078,9 @@ export default {
           "question": "Which painting honoured women inside shell factories in 1918?",
           "options": [
             "The Munition Girls",
-            "Gassed",
-            "The Somme",
-            "Jutland Night"
+            "A Battery Shelled",
+            "Over the Top, 1918",
+            "Paths of Glory 1917"
           ],
           "correct": 0,
           "answer": "The Munition Girls",
@@ -9119,10 +9119,10 @@ export default {
           "stage": 1,
           "question": "Which wartime rule hid high battlefield casualty lists?",
           "options": [
-            "Land reform",
+            "Emergency food levy",
             "Newspaper censorship",
-            "Convoy law",
-            "Free press"
+            "Coastal blackout law",
+            "Compulsory war bonds"
           ],
           "correct": 1,
           "answer": "Newspaper censorship",
@@ -9147,9 +9147,9 @@ export default {
           "stage": 5,
           "question": "How did employers treat women’s pay compared to men?",
           "options": [
-            "Always equal",
-            "Unpaid always",
-            "Paid double",
+            "Paid strictly equal",
+            "Paid slightly higher",
+            "Paid in ration stamps",
             "Paid noticeably less"
           ],
           "correct": 3,
@@ -9162,9 +9162,9 @@ export default {
           "question": "What caused angry British queues before dawn in 1917?",
           "options": [
             "U-boat grain sinkings",
-            "Harvest frost",
-            "Factory closures",
-            "Rail strike bans"
+            "Heavy winter rail ice",
+            "Sudden bakers’ strikes",
+            "Collapsed dockside cranes"
           ],
           "correct": 0,
           "answer": "U-boat grain sinkings",
@@ -10251,10 +10251,10 @@ export default {
           "stage": 1,
           "question": "What share of food did Germany import before 1914?",
           "options": [
-            "All food",
-            "Zero",
+            "Nearly four-fifths",
+            "Under one-twentieth",
             "Roughly one-third",
-            "One-hundredth"
+            "Close to two-thirds"
           ],
           "correct": 2,
           "answer": "Roughly one-third",
@@ -10293,10 +10293,10 @@ export default {
           "stage": 2,
           "question": "What did German urban rations fall near by 1916–17?",
           "options": [
-            "4,000 calories",
-            "200 calories",
+            "2,800 calories daily",
+            "4,200 calories daily",
             "1,000 calories daily",
-            "3,000 calories"
+            "3,400 calories daily"
           ],
           "correct": 2,
           "answer": "1,000 calories daily",
@@ -10321,9 +10321,9 @@ export default {
           "stage": 3,
           "question": "Roughly how many excess German civilian deaths occurred?",
           "options": [
-            "5,000",
-            "Zero",
-            "Ten million",
+            "20,000 to 45,000",
+            "1.5 to 2.2 million",
+            "85,000 to 140,000",
             "420,000 to 760,000"
           ],
           "correct": 3,
@@ -10335,10 +10335,10 @@ export default {
           "stage": 1,
           "question": "Who took priority for meat and flour over German cities?",
           "options": [
-            "Prison camps",
-            "Schools",
+            "Industrial magnates",
+            "Munitions inspectors",
             "Front-line armies",
-            "Wealthy tourists"
+            "Imperial naval crews"
           ],
           "correct": 2,
           "answer": "Front-line armies",
@@ -10364,9 +10364,9 @@ export default {
           "question": "How many workers joined Germany’s January 1918 strikes?",
           "options": [
             "Roughly one million",
-            "Ten thousand",
-            "Five million",
-            "None"
+            "About 60,000 workers",
+            "Nearly five million",
+            "Around 250,000 men"
           ],
           "correct": 0,
           "answer": "Roughly one million",
@@ -10406,9 +10406,9 @@ export default {
           "question": "Which two generals virtually governed Germany by 1917?",
           "options": [
             "Hindenburg & Ludendorff",
-            "Tirpitz & Moltke",
-            "Haig & Foch",
-            "Wilson & Clemenceau"
+            "Falkenhayn & von Moltke",
+            "Tirpitz & von Bethmann",
+            "Mackensen & von Bülow"
           ],
           "correct": 0,
           "answer": "Hindenburg & Ludendorff",
@@ -10419,9 +10419,9 @@ export default {
           "stage": 5,
           "question": "What clashed sharply with Germany’s censored victory headlines?",
           "options": [
-            "Radio ads",
-            "Schoolbooks",
-            "Foreign posters",
+            "Imperial press posters",
+            "Official Reichstag logs",
+            "Church parish bulletins",
             "Soldiers’ letters home"
           ],
           "correct": 3,
@@ -10447,10 +10447,10 @@ export default {
           "stage": 2,
           "question": "What bitter substitute replaced real coffee beans?",
           "options": [
-            "Cocoa beans",
+            "Steamed nettle infusions",
             "Roasted acorns / turnips",
-            "Tea leaves",
-            "Milk powder"
+            "Pressed potato starch cakes",
+            "Dried sugar-beet shavings"
           ],
           "correct": 1,
           "answer": "Roasted acorns / turnips",
@@ -10517,10 +10517,10 @@ export default {
           "stage": 1,
           "question": "What stopped German ports importing wheat and fertiliser across 1914–1918?",
           "options": [
-            "Zeppelin raids",
-            "DORA controls",
+            "Continuous Zeppelin raids",
+            "Domestic railway lockouts",
             "The Allied naval blockade",
-            "Conscription"
+            "German port-worker strikes"
           ],
           "correct": 2,
           "answer": "The Allied naval blockade",
@@ -11685,10 +11685,10 @@ export default {
           "stage": 3,
           "question": "What happened to German-named shops in Britain during WW1?",
           "options": [
-            "Protected free",
-            "Opened branches",
+            "Seized by trade unions",
+            "Bought out by councils",
             "Smashed during riots",
-            "Given tax cuts"
+            "Protected by army posts"
           ],
           "correct": 2,
           "answer": "Smashed during riots",
@@ -11714,9 +11714,9 @@ export default {
           "question": "What did officers black out inside soldiers’ letters?",
           "options": [
             "Place names and faults",
-            "Sender surnames",
-            "Family birthdays",
-            "Friendly jokes"
+            "Family home addresses",
+            "Pay and leave requests",
+            "Religious hymn verses"
           ],
           "correct": 0,
           "answer": "Place names and faults",
@@ -11728,9 +11728,9 @@ export default {
           "question": "What did military censors black out in soldiers’ letters?",
           "options": [
             "Place names & complaints",
-            "Birthday dates",
-            "Family greetings",
-            "Handwriting"
+            "Regiment numbers & poems",
+            "Dates of family weddings",
+            "Descriptions of uniforms"
           ],
           "correct": 0,
           "answer": "Place names & complaints",
@@ -11741,9 +11741,9 @@ export default {
           "stage": 5,
           "question": "What happened to imprisoned COs’ voting rights after the war?",
           "options": [
-            "Lost permanently",
-            "Doubled",
-            "Never affected",
+            "Removed permanently",
+            "Suspended for one year",
+            "Transferred to spouses",
             "Lost for five years"
           ],
           "correct": 3,
@@ -11755,10 +11755,10 @@ export default {
           "stage": 3,
           "question": "What 1915 poster urged women to send men to fight?",
           "options": [
-            "Buy More Sugar",
-            "Vote Now",
+            "Your Country Needs You Now",
+            "Britons, Join Your Country",
             "Women of Britain Say— Go!",
-            "Stay Home Safely"
+            "Remember Belgium and Enlist"
           ],
           "correct": 2,
           "answer": "Women of Britain Say— Go!",
@@ -11769,10 +11769,10 @@ export default {
           "stage": 5,
           "question": "What happened to the Richmond Sixteen’s death sentences?",
           "options": [
-            "Carried out immediately",
-            "Sent to Russia",
+            "Executed at dawn in France",
+            "Exiled to colonial farm camps",
             "Changed to 10 yrs hard labour",
-            "Released same day"
+            "Quashed immediately on appeal"
           ],
           "correct": 2,
           "answer": "Changed to 10 yrs hard labour",
@@ -11784,9 +11784,9 @@ export default {
           "question": "What leaked true war horror despite strict censorship?",
           "options": [
             "Wounded veterans & grief",
-            "German radio",
-            "TV news clips",
-            "School books"
+            "Neutral Dutch newsreels",
+            "Uncensored official films",
+            "Public Parliament debates"
           ],
           "correct": 0,
           "answer": "Wounded veterans & grief",
@@ -11811,10 +11811,10 @@ export default {
           "stage": 1,
           "question": "What did propaganda posters and newspapers try to build?",
           "options": [
-            "Immediate peace talks",
-            "Secret army strikes",
+            "Calls for immediate armistice",
+            "Pressure to lower income tax",
             "Public support and patriotism",
-            "Lower war taxes"
+            "Demand for neutral diplomacy"
           ],
           "correct": 2,
           "answer": "Public support and patriotism",
@@ -11825,10 +11825,10 @@ export default {
           "stage": 4,
           "question": "What job did “alternativist” objectors accept willingly?",
           "options": [
-            "Sinking ships",
+            "Coastal mine-laying patrols",
             "Ambulance driving / farming",
-            "Firing machine guns",
-            "Making shells"
+            "Front-line ammunition hauling",
+            "Heavy artillery gun loading"
           ],
           "correct": 1,
           "answer": "Ambulance driving / farming",
@@ -12941,10 +12941,10 @@ export default {
           "stage": 1,
           "question": "How much had US banks lent to Allies vs Germany by 1917?",
           "options": [
-            "$20M vs $2B",
-            "Zero",
+            "$1.5B vs $1.4B",
+            "$250M vs $2.1B",
             "$2.3B vs $27M",
-            "Equal sums"
+            "$900M vs $880M"
           ],
           "correct": 2,
           "answer": "$2.3B vs $27M",
@@ -12969,9 +12969,9 @@ export default {
           "stage": 2,
           "question": "Which German policy returned on 1 February 1917?",
           "options": [
-            "DORA controls",
-            "Treaty of Brest",
-            "Schlieffen Plan",
+            "Emergency food confiscation",
+            "Eastern Front trench freeze",
+            "Universal army conscription",
             "Unrestricted U-boat warfare"
           ],
           "correct": 3,
@@ -13067,10 +13067,10 @@ export default {
           "stage": 4,
           "question": "What immediate financial rescue did US entry provide?",
           "options": [
-            "Gold bars",
-            "Tax refunds",
+            "Cancelled debts",
+            "Gold bullion aid",
             "Emergency loans",
-            "Free houses"
+            "Free wheat ships"
           ],
           "correct": 2,
           "answer": "Emergency loans",
@@ -13082,9 +13082,9 @@ export default {
           "question": "How did the US Navy immediately help Atlantic warfare?",
           "options": [
             "Escorted Allied convoys",
-            "Bombed Verdun",
-            "Attacked Russia",
-            "Built trenches"
+            "Shelled Kiel dockyards",
+            "Blockaded Baltic ports",
+            "Patrolled Suez shipping"
           ],
           "correct": 0,
           "answer": "Escorted Allied convoys",
@@ -13109,10 +13109,10 @@ export default {
           "stage": 5,
           "question": "Which European exit did US arrival offset by 1918?",
           "options": [
-            "Serbia fighting",
-            "Spain neutral",
+            "Italy signing a truce",
+            "Serbia leaving the east",
             "Russia leaving the war",
-            "Italy joining"
+            "Greece closing Salonica"
           ],
           "correct": 2,
           "answer": "Russia leaving the war",
@@ -13151,9 +13151,9 @@ export default {
           "stage": 2,
           "question": "What broke off diplomatic ties even before March release?",
           "options": [
-            "Burning Leuven",
-            "Jutland draw",
-            "Verdun shells",
+            "Shelling of Reims cathedral",
+            "Seizure of Belgian gold",
+            "Zeppelin raids on London",
             "Sinking US merchant ships"
           ],
           "correct": 3,
@@ -14270,7 +14270,7 @@ export default {
           "options": [
             "Third Ypres",
             "Plan XVII",
-            "Operation Barbarossa",
+            "Brusilov Offensive",
             "Operation Michael"
           ],
           "correct": 3,
@@ -14310,10 +14310,10 @@ export default {
           "stage": 3,
           "question": "Why did hungry German soldiers lose time inside captured depots?",
           "options": [
-            "Waited for ships",
-            "Built schools",
+            "Waited for heavy siege guns",
+            "Rebuilt shattered rail lines",
             "Stopped to loot food & boots",
-            "Held parades"
+            "Paused to treat gas victims"
           ],
           "correct": 2,
           "answer": "Stopped to loot food & boots",
@@ -14324,9 +14324,9 @@ export default {
           "stage": 3,
           "question": "Who became unified Supreme Allied Commander in spring 1918?",
           "options": [
-            "Arthur Zimmermann",
-            "Mustafa Kemal",
-            "Douglas Haig",
+            "General Henri Pétain",
+            "General John Pershing",
+            "Field Marshal Kitchener",
             "Marshal Ferdinand Foch"
           ],
           "correct": 3,
@@ -14339,9 +14339,9 @@ export default {
           "question": "Which July 1918 battle halted Germany’s final drive?",
           "options": [
             "Second Battle of the Marne",
-            "Battle of Mons",
-            "Battle of Verdun",
-            "Battle of Tannenberg"
+            "First Battle of the Somme",
+            "Second Battle of the Aisne",
+            "Battle of Masurian Lakes"
           ],
           "correct": 0,
           "answer": "Second Battle of the Marne",
@@ -14380,9 +14380,9 @@ export default {
           "stage": 4,
           "question": "Roughly how many Allied tanks attacked at Amiens?",
           "options": [
-            "Twelve tanks",
-            "Zero",
-            "Five thousand",
+            "About 80 tanks",
+            "Over 2,000 tanks",
+            "Under 30 tanks",
             "Over 500 tanks"
           ],
           "correct": 3,
@@ -14394,10 +14394,10 @@ export default {
           "stage": 5,
           "question": "What major fortified German line fell in late September 1918?",
           "options": [
-            "Maginot Line",
+            "Aisne Ridge Line",
             "Hindenburg Line",
-            "Dardanelles",
-            "Swiss border"
+            "Ypres Salient",
+            "Dardanelles Line"
           ],
           "correct": 1,
           "answer": "Hindenburg Line",
@@ -14408,10 +14408,10 @@ export default {
           "stage": 5,
           "question": "What non-combat force kept tracks repaired behind Allied lines?",
           "options": [
-            "Russian Guard",
-            "Imperial Navy",
+            "Royal Engineer Guard",
+            "British Railway Corps",
             "Chinese Labour Corps",
-            "Pals battalions"
+            "Indian Transport Corps"
           ],
           "correct": 2,
           "answer": "Chinese Labour Corps",
@@ -14437,9 +14437,9 @@ export default {
           "question": "How did exhausted German troops respond after Hindenburg Line broke?",
           "options": [
             "Surrendered in tens of thousands",
-            "Sailed back to Kiel",
-            "Marched on to Paris",
-            "Launched new spring pushes"
+            "Retreated cleanly behind Berlin",
+            "Launched fresh counter-attacks",
+            "Rebuilt new concrete river walls"
           ],
           "correct": 0,
           "answer": "Surrendered in tens of thousands",
@@ -14450,10 +14450,10 @@ export default {
           "stage": 2,
           "question": "What 1914 plan’s flaw did Operation Michael repeat?",
           "options": [
-            "Brest-Litovsk",
-            "Arab Revolt",
+            "Gallipoli Plan",
+            "Plan XVII Assault",
             "Schlieffen Plan",
-            "DORA"
+            "Zimmermann Plan"
           ],
           "correct": 2,
           "answer": "Schlieffen Plan",
@@ -14465,9 +14465,9 @@ export default {
           "question": "What did Ludendorff advise the Kaiser by late September 1918?",
           "options": [
             "Ask for an armistice",
-            "Fight ten years",
-            "Invade Britain",
-            "Attack Spain"
+            "Launch a Baltic raid",
+            "Shift troops to Italy",
+            "Fortify East Prussia"
           ],
           "correct": 0,
           "answer": "Ask for an armistice",
@@ -14478,9 +14478,9 @@ export default {
           "stage": 4,
           "question": "What replaced week-long noisy barrages during 1918?",
           "options": [
-            "Silent cavalry",
-            "Gas balloons",
-            "Zero guns",
+            "Mounted cavalry probes",
+            "Nightly mining tunnels",
+            "Dense poison gas clouds",
             "Short surprise strikes"
           ],
           "correct": 3,
@@ -15655,10 +15655,10 @@ export default {
           "stage": 2,
           "question": "Where did sailors spread red flags within seventy-two hours?",
           "options": [
-            "Paris & London",
+            "Vienna, Prague, Budapest",
             "Hamburg, Munich, Berlin",
-            "Vienna only",
-            "Rome & Madrid"
+            "Brest, Calais, Marseille",
+            "Dresden, Cologne, Warsaw"
           ],
           "correct": 1,
           "answer": "Hamburg, Munich, Berlin",
@@ -15683,9 +15683,9 @@ export default {
           "stage": 3,
           "question": "Where did Kaiser Wilhelm II flee into exile?",
           "options": [
-            "Britain",
-            "Austria",
-            "Switzerland",
+            "Imperial Austria",
+            "Neutral Switzerland",
+            "Kingdom of Denmark",
             "Neutral Netherlands"
           ],
           "correct": 3,
@@ -15711,10 +15711,10 @@ export default {
           "stage": 4,
           "question": "Where was the 11 November 1918 Armistice signed?",
           "options": [
-            "Berlin Palace",
-            "London Palace",
+            "Palace of Versailles hall",
+            "Berlin Reichstag chamber",
             "Compiègne forest carriage",
-            "Berlin Reichstag"
+            "London Whitehall offices"
           ],
           "correct": 2,
           "answer": "Compiègne forest carriage",
@@ -15739,8 +15739,8 @@ export default {
           "stage": 4,
           "question": "How many artillery guns did Germany surrender under the Armistice?",
           "options": [
-            "Zero",
-            "50 guns",
+            "1,200 guns",
+            "8,500 guns",
             "5,000 guns",
             "500 guns"
           ],
@@ -15768,9 +15768,9 @@ export default {
           "question": "How many military personnel perished globally in WW1?",
           "options": [
             "Roughly ten million",
-            "Fifty million",
-            "500,000",
-            "One million"
+            "About three million",
+            "Nearly fifty million",
+            "Around two million"
           ],
           "correct": 0,
           "answer": "Roughly ten million",
@@ -15781,10 +15781,10 @@ export default {
           "stage": 5,
           "question": "Which four ancient empires collapsed by November 1918?",
           "options": [
-            "British, French, US, Japanese",
+            "British, French, Italian, and Japanese",
             "German, Austro-Hungarian, Russian, Ottoman",
-            "Only German",
-            "Spanish, Dutch, Swiss, Danish"
+            "Spanish, Portuguese, Dutch, and Belgian",
+            "British, French, Portuguese, and Danish"
           ],
           "correct": 1,
           "answer": "German, Austro-Hungarian, Russian, Ottoman",
@@ -15824,9 +15824,9 @@ export default {
           "question": "Which German coalition partner surrendered first in September 1918?",
           "options": [
             "Bulgaria",
-            "Spain",
-            "Sweden",
-            "Italy"
+            "Ottomans",
+            "Austria",
+            "Hungary"
           ],
           "correct": 0,
           "answer": "Bulgaria",
@@ -15837,10 +15837,10 @@ export default {
           "stage": 5,
           "question": "Why did Allied troops sometimes feel stunned silence at 11 a.m.?",
           "options": [
-            "Expected new attacks",
-            "Hated peace",
+            "Fearing fresh gas raids",
+            "Awaiting evening orders",
             "Numb from years of grief",
-            "Lacked watches"
+            "Expecting enemy artillery"
           ],
           "correct": 2,
           "answer": "Numb from years of grief",
@@ -15852,9 +15852,9 @@ export default {
           "question": "What remained partly active against Germany after 11 November?",
           "options": [
             "Allied naval blockade",
-            "Gallipoli landing",
-            "Spring Offensive",
-            "Schlieffen Plan"
+            "Western artillery fire",
+            "Dardanelles naval raid",
+            "Eastern tank offensive"
           ],
           "correct": 0,
           "answer": "Allied naval blockade",

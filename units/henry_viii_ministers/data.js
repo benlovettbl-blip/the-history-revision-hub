@@ -1126,10 +1126,10 @@ window.unitData = {
           "question": "Whom did Henry VIII marry in June 1509 shortly before his Westminster coronation?",
           "q": "Whom did Henry VIII marry in June 1509 shortly before his Westminster coronation?",
           "options": [
-            "Anne Boleyn",
+            "Eleanor of Austria",
             "Catherine of Aragon",
-            "Jane Seymour",
-            "Anne of Cleves"
+            "Joanna of Castile",
+            "Claude of France"
           ],
           "answer": "Catherine of Aragon",
           "a": "Catherine of Aragon",
@@ -1249,9 +1249,9 @@ window.unitData = {
           "q": "What symbol on Henry VIII’s coins visually proclaimed his imperial sovereignty?",
           "options": [
             "An arched, closed imperial crown",
-            "A plain iron helmet",
-            "The papal triple tiara",
-            "A woollen merchant sack"
+            "An open medieval baron’s coronet",
+            "The papal triple tiara and keys",
+            "A Habsburg double-headed eagle"
           ],
           "answer": "An arched, closed imperial crown",
           "a": "An arched, closed imperial crown",
@@ -2342,10 +2342,10 @@ window.unitData = {
           "question": "What was Thomas Wolsey’s family background in Ipswich?",
           "q": "What was Thomas Wolsey’s family background in Ipswich?",
           "options": [
-            "Eldest son of the Duke of Norfolk",
+            "Younger son of the wealthy Duke of Norfolk",
             "Son of an Ipswich butcher and cattle dealer",
-            "Nephew of King Ferdinand of Spain",
-            "Venetian wool banker"
+            "Nephew of Cardinal Archbishop John Morton",
+            "Son of a prominent Flemish wool merchant"
           ],
           "answer": "Son of an Ipswich butcher and cattle dealer",
           "a": "Son of an Ipswich butcher and cattle dealer",
@@ -2418,9 +2418,9 @@ window.unitData = {
           "q": "How did Wolsey’s new Tudor subsidy calculate what taxpayers owed?",
           "options": [
             "Royal commissioners assessed each person’s current annual income or goods",
-            "Every villager paid an identical flat poll tax of ten shillings",
-            "Only monasteries paid taxation",
-            "Taxpayers chose voluntarily whatever sum they wished"
+            "Every villager paid an identical flat poll tax of ten shillings per head",
+            "Sheriffs levied a fixed customary quota copied from medieval fifteenth rolls",
+            "Taxpayers declared a voluntary loan pledged against future wool exports"
           ],
           "answer": "Royal commissioners assessed each person’s current annual income or goods",
           "a": "Royal commissioners assessed each person’s current annual income or goods",
@@ -3844,9 +3844,9 @@ window.unitData = {
           "q": "Where and when did the eighteen-day ‘Field of the Cloth of Gold’ summit take place?",
           "options": [
             "June 1520 near Calais (between English Guînes and French Ardres)",
-            "October 1518 inside Westminster Hall during the Treaty of London",
-            "August 1521 outside Bruges during secret Habsburg negotiations",
-            "February 1525 near Pavia during Francis I's northern Italian campaign"
+            "October 1518 at Westminster (linking twenty-four European crowns)",
+            "August 1521 near Bruges (between Habsburg Flanders and Calais)",
+            "February 1525 near Pavia (during Francis I’s Italian campaign)"
           ],
           "answer": "June 1520 near Calais (between English Guînes and French Ardres)",
           "a": "June 1520 near Calais (between English Guînes and French Ardres)",
@@ -3904,10 +3904,10 @@ window.unitData = {
           "question": "Roughly how much did England’s 1522–23 invasions of France cost for zero territorial gain?",
           "q": "Roughly how much did England’s 1522–23 invasions of France cost for zero territorial gain?",
           "options": [
-            "One thousand pounds",
-            "Ten thousand pounds",
+            "One hundred and twenty thousand pounds",
+            "Six hundred and forty thousand pounds",
             "Four hundred and thirty thousand pounds",
-            "Fifty thousand pounds"
+            "Ninety-five thousand pounds in silver"
           ],
           "answer": "Four hundred and thirty thousand pounds",
           "a": "Four hundred and thirty thousand pounds",
@@ -6708,9 +6708,9 @@ window.unitData = {
           "q": "Where was Thomas Cromwell born around 1485, and what trades did his father Walter practise?",
           "options": [
             "Putney; blacksmith, fuller, and brewer",
-            "Ipswich; royal goldsmith",
-            "Norwich; cathedral bishop",
-            "York; peer of the realm"
+            "Ipswich; butcher, grazier, and innkeeper",
+            "Norwich; weaver, dyer, and cloth factor",
+            "Bristol; cooper, shipwright, and chandler"
           ],
           "answer": "Putney; blacksmith, fuller, and brewer",
           "a": "Putney; blacksmith, fuller, and brewer",
@@ -6797,9 +6797,9 @@ window.unitData = {
           "q": "Around when did Cromwell gain membership of the Royal Council?",
           "options": [
             "Late 1530 / early 1531",
-            "April 1509",
-            "June 1520",
-            "January 1540"
+            "Late 1525 / early 1526",
+            "Late 1528 / early 1529",
+            "Late 1534 / early 1535"
           ],
           "answer": "Late 1530 / early 1531",
           "a": "Late 1530 / early 1531",
@@ -8090,9 +8090,9 @@ window.unitData = {
           "q": "What did Anne Boleyn miscarry on 29 January 1536—the very day of Catherine of Aragon’s funeral?",
           "options": [
             "A male foetus five days after Henry’s jousting fall",
-            "Twin daughters",
-            "Nothing; it was a false rumour",
-            "A healthy baby girl"
+            "A female infant born six weeks before full term",
+            "A stillborn daughter during a summer hunting tour",
+            "Twin girls shortly after the coronation banquet"
           ],
           "answer": "A male foetus five days after Henry’s jousting fall",
           "a": "A male foetus five days after Henry’s jousting fall",
@@ -8314,13 +8314,13 @@ window.unitData = {
           "question": "Which artist painted the monumental 1537 Whitehall Privy Chamber mural celebrating Henry VII, Elizabeth of York, Henry VIII, and Jane Seymour?",
           "q": "Which artist painted the monumental 1537 Whitehall Privy Chamber mural celebrating Henry VII, Elizabeth of York, Henry VIII, and Jane Seymour?",
           "options": [
-            "Holbein’s giant Whitehall mural",
-            "Lucas Cranach",
-            "Sebastiano del Piombo",
-            "Jean Clouet"
+            "Hans Holbein the Younger",
+            "Lucas Cranach the Elder",
+            "Jean Clouet of France",
+            "Gerard Horenbout of Ghent"
           ],
-          "answer": "Holbein’s giant Whitehall mural",
-          "a": "Holbein’s giant Whitehall mural",
+          "answer": "Hans Holbein the Younger",
+          "a": "Hans Holbein the Younger",
           "explanation": "Holbein’s Whitehall mural immortalised Jane beside Henry VIII as mother of the Tudor male heir."
         },
         {
@@ -9457,9 +9457,9 @@ window.unitData = {
           "q": "Roughly what was the Tudor Crown’s ordinary annual income before Cromwell’s 1530s financial reforms?",
           "options": [
             "Around one hundred thousand pounds a year",
-            "Around £2 million a year",
-            "Around £5,000 a year",
-            "Zero ordinary income"
+            "Around twenty-five thousand pounds a year",
+            "Around two hundred thousand pounds a year",
+            "Around five hundred thousand pounds a year"
           ],
           "answer": "Around one hundred thousand pounds a year",
           "a": "Around one hundred thousand pounds a year",
@@ -9690,13 +9690,13 @@ window.unitData = {
           "question": "Which twentieth-century historian famously argued that Cromwell carried out a ‘Tudor Revolution in Government’?",
           "q": "Which twentieth-century historian famously argued that Cromwell carried out a ‘Tudor Revolution in Government’?",
           "options": [
-            "Traditional View of a constitutional revolution in Tudor government",
-            "Edward Hall",
-            "George Cavendish",
-            "Desiderius Erasmus"
+            "Geoffrey Elton",
+            "David Starkey",
+            "John Guy",
+            "Christopher Haigh"
           ],
-          "answer": "Traditional View of a constitutional revolution in Tudor government",
-          "a": "Traditional View of a constitutional revolution in Tudor government",
+          "answer": "Geoffrey Elton",
+          "a": "Geoffrey Elton",
           "explanation": "Geoffrey Elton (1953) argued Cromwell transformed personal medieval kingship into modern bureaucratic, parliamentary government."
         },
         {
@@ -10839,9 +10839,9 @@ window.unitData = {
           "q": "Which court painter did Cromwell send to Düren Castle in summer 1539 to paint Anne and Amelia of Cleves?",
           "options": [
             "Hans Holbein the Younger",
-            "Titian",
-            "Jean Clouet",
-            "Wenceslaus Hollar"
+            "Lucas Cranach the Elder",
+            "Barthel Bruyn the Elder",
+            "Jean Clouet of Brussels"
           ],
           "answer": "Hans Holbein the Younger",
           "a": "Hans Holbein the Younger",
@@ -10886,9 +10886,9 @@ window.unitData = {
           "q": "What penalty did the June 1539 Act of Six Articles impose on anyone denying transubstantiation in the Mass?",
           "options": [
             "Execution by burning as a heretic (with no chance to recant)",
-            "Confiscation of half their property and lifelong exile abroad",
-            "Trial by Star Chamber followed by a heavy royal silver fine",
-            "Automatic dismissal from parish office without pension pay"
+            "Forfeiture of goods and imprisonment (for a first offence)",
+            "Deprivation of clerical office (with loss of parish tithes)",
+            "Attainder before Parliament (with exile from royal lands)"
           ],
           "answer": "Execution by burning as a heretic (with no chance to recant)",
           "a": "Execution by burning as a heretic (with no chance to recant)",
@@ -11017,9 +11017,9 @@ window.unitData = {
           "q": "Where and when was Thomas Cromwell dramatically arrested?",
           "options": [
             "10 June 1540 at the Privy Council table at Westminster",
-            "29 November 1530 at Leicester Abbey",
-            "19 May 1536 at Greenwich",
-            "21 June 1529 at Blackfriars"
+            "29 November 1530 inside the infirmary at Leicester Abbey",
+            "19 May 1536 near the scaffold inside the Tower of London",
+            "21 June 1529 at the legatine court inside Blackfriars Hall"
           ],
           "answer": "10 June 1540 at the Privy Council table at Westminster",
           "a": "10 June 1540 at the Privy Council table at Westminster",
@@ -12502,9 +12502,9 @@ window.unitData = {
           "q": "Whose mysterious 1514 death inside the Bishop of London’s prison remained a famous anticlerical grievance in London?",
           "options": [
             "London merchant Richard Hunne",
-            "John Blanke",
-            "Mark Smeaton",
-            "Arthur, Prince of Wales"
+            "Royal trumpeter John Blanke",
+            "Court musician Mark Smeaton",
+            "Archbishop William Warham"
           ],
           "answer": "London merchant Richard Hunne",
           "a": "London merchant Richard Hunne",
@@ -13838,9 +13838,9 @@ window.unitData = {
           "q": "Out of all twenty-six bishops in England, how many refused to swear the 1534 Oath of Succession/Supremacy?",
           "options": [
             "Only one: Bishop John Fisher of Rochester",
-            "Every single bishop refused",
-            "Twelve northern bishops",
-            "Zero bishops refused"
+            "Three: Bishops Tunstall, Gardiner, and Stokesley",
+            "Nine: the northern bishops backing Robert Aske",
+            "None: every bishop swore after royal threats"
           ],
           "answer": "Only one: Bishop John Fisher of Rochester",
           "a": "Only one: Bishop John Fisher of Rochester",
@@ -13900,9 +13900,9 @@ window.unitData = {
           "q": "Whose disputed courtroom testimony about a conversation inside More’s Tower cell enabled the jury to convict More in July 1535?",
           "options": [
             "Solicitor-General Sir Richard Rich",
-            "Archbishop Thomas Cranmer",
-            "Duke of Norfolk",
-            "George Cavendish"
+            "Lord Chancellor Sir Thomas Audley",
+            "Thomas Howard, 3rd Duke of Norfolk",
+            "Principal Secretary Thomas Cromwell"
           ],
           "answer": "Solicitor-General Sir Richard Rich",
           "a": "Solicitor-General Sir Richard Rich",
@@ -13914,9 +13914,9 @@ window.unitData = {
           "q": "What famous final words did Sir Thomas More declare on the Tower Hill scaffold on 6 July 1535?",
           "options": [
             "That he died ‘the King’s good servant, and God’s first’",
-            "‘Mercy, mercy, mercy!’",
-            "‘I have a little neck’",
-            "‘Had I served God as diligently as the King’"
+            "That he begged mercy as ‘a poor sinner before Almighty God’",
+            "That he died ‘in true loyalty to Rome and Catherine’s line’",
+            "That had he served God ‘as faithfully, He would not forsake him’"
           ],
           "answer": "That he died ‘the King’s good servant, and God’s first’",
           "a": "That he died ‘the King’s good servant, and God’s first’",
@@ -15364,9 +15364,9 @@ window.unitData = {
           "q": "Which three wealthy Benedictine abbots were hanged, drawn, and quartered for treason in autumn 1539 when they refused to surrender their houses?",
           "options": [
             "The Abbots of Glastonbury (Richard Whiting), Reading, and Colchester",
-            "The Abbots of Westminster, St Albans, and Canterbury Cathedral",
-            "The Priors of Louth, Beverley, and Pontefract across Yorkshire",
-            "Bishops John Fisher, Cuthbert Tunstall, and Stephen Gardiner"
+            "The Abbots of Westminster (William Benson), St Albans, and Battle",
+            "The Abbots of Barlings (Matthew Mackerell), Jervaulx, and Whalley",
+            "The Bishops of Rochester (John Fisher), Durham, and Winchester"
           ],
           "answer": "The Abbots of Glastonbury (Richard Whiting), Reading, and Colchester",
           "a": "The Abbots of Glastonbury (Richard Whiting), Reading, and Colchester",
@@ -15420,9 +15420,9 @@ window.unitData = {
           "q": "Which courtier paid £783 for Lacock Abbey and converted it into a Tudor manor?",
           "options": [
             "Sir William Sharington",
-            "Sir Richard Rich",
-            "Thomas Legh",
-            "Duke of Suffolk"
+            "Sir Thomas Wriothesley",
+            "Sir William Fitzwilliam",
+            "Sir Humphrey Wingfield"
           ],
           "answer": "Sir William Sharington",
           "a": "Sir William Sharington",
@@ -16844,9 +16844,9 @@ window.unitData = {
           "q": "Which permanent royal institution based at York did Cromwell reorganise in 1537 to govern northern England directly?",
           "options": [
             "The Council of the North",
-            "The Court of Wards",
-            "The Legatine Court",
-            "The Witan"
+            "The Court of Augmentations",
+            "The Court of Star Chamber",
+            "The Council of the Marches"
           ],
           "answer": "The Council of the North",
           "a": "The Council of the North",

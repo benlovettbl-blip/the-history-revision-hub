@@ -934,9 +934,9 @@ export default {
           "question": "Why did Spain face restless trained soldiers in early 1492?",
           "options": [
             "The war against Granada had just ended",
-            "Portugal had invaded Castile",
-            "Spain sold all its ships",
-            "Gold ran out in Mexico"
+            "War against Portugal had paused briefly",
+            "Campaigns in southern Italy had halted",
+            "Forces in Navarre had been sent home"
           ],
           "answer": "The war against Granada had just ended",
           "explanation": "Thousands of experienced fighters suddenly had no crusade left inside Spain.",
@@ -962,9 +962,9 @@ export default {
           "question": "What did Portuguese sailor Bartolomeu Dias achieve in 1488?",
           "options": [
             "He rounded the southern tip of Africa",
-            "He landed in the Bahamas",
-            "He reached Tenochtitlan",
-            "He crossed Panama"
+            "He charted the northern coast of Brazil",
+            "He reached the spice port of Malacca",
+            "He crossed the narrow Isthmus of Panama"
           ],
           "answer": "He rounded the southern tip of Africa",
           "explanation": "Dias proved European ships could sail around Africa toward the Indian Ocean.",
@@ -990,9 +990,9 @@ export default {
           "question": "Why did Castile have little spare money in early 1492?",
           "options": [
             "Ten years of war against Granada drained the purse",
-            "England fined Spain for piracy",
-            "Silver mines in Bolivia flooded",
-            "Portugal stole Spain’s fleet"
+            "Naval conflict against Portugal emptied the royal docks",
+            "Storms destroyed the main fleet sailing from Seville",
+            "Heavy tribute payments to France broke the treasury"
           ],
           "answer": "Ten years of war against Granada drained the purse",
           "explanation": "The Granada campaign had emptied Castile’s royal treasury.",
@@ -1089,8 +1089,8 @@ export default {
           "options": [
             "Capitulations of Santa Fe",
             "Treaty of Tordesillas",
-            "Laws of Burgos",
-            "New Laws"
+            "Capitulations of Toledo",
+            "Charter of Salamanca"
           ],
           "answer": "Capitulations of Santa Fe",
           "explanation": "The contract named Columbus Admiral, Viceroy, and Governor with a tenth of profits.",
@@ -1130,9 +1130,9 @@ export default {
           "question": "Which of Columbus’s three ships was the largest flagship?",
           "options": [
             "Santa María",
-            "Niña",
-            "Pinta",
-            "Victoria"
+            "La Pinta",
+            "La Niña",
+            "San Antonio"
           ],
           "answer": "Santa María",
           "explanation": "The Santa María was a larger cargo vessel hired with backing from Italian bankers.",
@@ -2007,9 +2007,9 @@ export default {
           "question": "Where did Columbus repair his ships and change sails before crossing the Atlantic?",
           "options": [
             "The Canary Islands",
-            "The Bahamas",
-            "Lisbon",
-            "Santo Domingo"
+            "The Azores Islands",
+            "Cape Verde Islands",
+            "The Balearic Isles"
           ],
           "answer": "The Canary Islands",
           "explanation": "Spanish-held Canary Islands were the last stop before the open crossing.",
@@ -2077,9 +2077,9 @@ export default {
           "question": "What promise did Columbus make on 10 October 1492 to stop a mutiny?",
           "options": [
             "To turn back if no land appeared in three days",
-            "To pay every sailor in silver bars",
-            "To sail straight to Portugal",
-            "To abandon the Santa María"
+            "To double the wages paid out on reaching Palos",
+            "To steer straight toward the Azores for water",
+            "To hand command of the flagship to Martín Pinzón"
           ],
           "answer": "To turn back if no land appeared in three days",
           "explanation": "His three-day bargain calmed the crew just long enough to spot land.",
@@ -2091,9 +2091,9 @@ export default {
           "question": "What was growing scarce by early October 1492?",
           "options": [
             "Fresh food and clean drinking water",
-            "Wooden planks and nails",
-            "Cannonballs and swords",
-            "Extra sails for the masts"
+            "Dry timber and iron nails for repairs",
+            "Round shot and powder for the cannons",
+            "Spare hemp rigging and canvas sheets"
           ],
           "answer": "Fresh food and clean drinking water",
           "explanation": "Weeks past Columbus’s forecast drained supplies sharply.",
@@ -2147,9 +2147,9 @@ export default {
           "question": "Which large Caribbean island did Columbus name Hispaniola?",
           "options": [
             "The larger island called Hispaniola",
-            "Modern Jamaica",
-            "Modern Puerto Rico",
-            "Modern Trinidad"
+            "The island known today as Puerto Rico",
+            "The smaller island called San Salvador",
+            "The southern island named Trinidad"
           ],
           "answer": "The larger island called Hispaniola",
           "explanation": "Hispaniola became Spain’s earliest colonial base.",
@@ -2245,9 +2245,9 @@ export default {
           "question": "What items did Columbus carry back to Ferdinand and Isabella in 1493?",
           "options": [
             "Parrots, cotton, gold items, and Taino captives",
-            "Silver bars from Bolivia",
-            "Chinese silk rolls and spices",
-            "Potato plants from Peru"
+            "Silver bars, raw mercury, and Andean wool cloaks",
+            "Cinnamon bark, nutmeg sacks, and Chinese porcelain",
+            "Dried maize, tobacco leaves, and Inca pottery"
           ],
           "answer": "Parrots, cotton, gold items, and Taino captives",
           "explanation": "He brought Caribbean goods and Indigenous captives as proof of his voyage.",
@@ -3133,9 +3133,9 @@ export default {
           "question": "What skilled transport did Taino and Carib communities build for sea travel?",
           "options": [
             "Large dugout canoes",
-            "Iron steamships",
-            "Stone bridges",
-            "Wheeled wagons"
+            "Oak-planked caravels",
+            "Tall lateen galleys",
+            "Flat-bottomed barges"
           ],
           "answer": "Large dugout canoes",
           "explanation": "They crossed wide Caribbean channels easily in carved canoes.",
@@ -3203,9 +3203,9 @@ export default {
           "question": "What gold quota did Columbus impose on every Taino over fourteen?",
           "options": [
             "A hawk’s bell full every three months",
-            "A wooden barrel each year",
-            "Ten gold coins a week",
-            "One silver bar every winter"
+            "A stamped silver bar each harvest season",
+            "Ten cast gold doubloons every fortnight",
+            "A sealed leather pouch every six months"
           ],
           "answer": "A hawk’s bell full every three months",
           "explanation": "Those who paid wore a stamped copper tag around their necks.",
@@ -3301,9 +3301,9 @@ export default {
           "question": "What did the Pope hope to prevent by dividing the Atlantic?",
           "options": [
             "War between two Catholic kingdoms",
-            "Trade with China",
-            "The fall of Granada",
-            "Mining in Bolivia"
+            "Conflict with Ottoman naval fleets",
+            "A blockade of the spice port at Goa",
+            "Rebellion among Castilian noblemen"
           ],
           "answer": "War between two Catholic kingdoms",
           "explanation": "He feared Spain and Portugal would fight openly over new colonies.",
@@ -3315,9 +3315,9 @@ export default {
           "question": "Where did Spanish and Portuguese diplomats sign the June 1494 treaty?",
           "options": [
             "Tordesillas",
-            "Seville",
-            "Lisbon",
-            "Granada"
+            "Valladolid",
+            "Salamanca",
+            "Saragossa"
           ],
           "answer": "Tordesillas",
           "explanation": "The Treaty of Tordesillas replaced the Pope’s 1493 line.",
@@ -4219,9 +4219,9 @@ export default {
           "question": "What major geographic fact did Columbus still deny at his death in 1506?",
           "options": [
             "That he had found a new continent, not Asia",
-            "That Portugal existed",
-            "That ships needed sails",
-            "That Granada had surrendered"
+            "That Portugal held legal claims east of Brazil",
+            "That Hispaniola lacked rich alluvial gold dust",
+            "That the Pacific lay west beyond Darién’s coast"
           ],
           "answer": "That he had found a new continent, not Asia",
           "explanation": "He insisted until death that he had reached islands off Asia.",
@@ -4275,9 +4275,9 @@ export default {
           "question": "What role did Santo Domingo play for Spain’s wider conquest?",
           "options": [
             "Launchpad for voyages to Cuba, Panama, and Mexico",
-            "Only a prison for pirates",
-            "Capital of the Inca Empire",
-            "Border market with France"
+            "Main royal silver mint serving Peru and Zacatecas",
+            "Sole Atlantic market trading directly with Lisbon",
+            "Primary fortress guarding the Strait of Magellan"
           ],
           "answer": "Launchpad for voyages to Cuba, Panama, and Mexico",
           "explanation": "Almost every early conquistador expedition started from Santo Domingo.",
@@ -4303,9 +4303,9 @@ export default {
           "question": "What were encomiendas on Hispaniola?",
           "options": [
             "Grants giving settlers forced Indigenous labour",
-            "Large stone ships used for gold",
-            "Church bells ringing at sunset",
-            "Royal treaties with Portugal"
+            "Royal charters letting merchants trade in spices",
+            "Legal contracts dividing sea lanes with Portugal",
+            "Church taxes funding new missions near the coast"
           ],
           "answer": "Grants giving settlers forced Indigenous labour",
           "explanation": "Set up to reward settlers, encomiendas drove brutal gold mining.",
@@ -5303,9 +5303,9 @@ export default {
           "question": "Which future conqueror of Mexico served as Velázquez’s clerk in Cuba?",
           "options": [
             "Hernán Cortés",
-            "Balboa",
-            "Magellan",
-            "Elcano"
+            "Pedro Alvarado",
+            "Vasco de Balboa",
+            "Diego Almagro"
           ],
           "answer": "Hernán Cortés",
           "explanation": "Cortés sailed to Cuba as clerk under Velázquez.",
@@ -5317,9 +5317,9 @@ export default {
           "question": "Why did Chief Hatuey flee from Hispaniola to Cuba?",
           "options": [
             "To warn Cuban Tainos against Spanish cruelty",
-            "To trade silver coins",
-            "To join Columbus in Spain",
-            "To map the Pacific"
+            "To trade cassava flour for Spanish steel knives",
+            "To pledge loyalty directly to Governor Velázquez",
+            "To seek gold deposits along the northern beaches"
           ],
           "answer": "To warn Cuban Tainos against Spanish cruelty",
           "explanation": "Hatuey warned gold was the Spaniards’ real god.",
@@ -5331,9 +5331,9 @@ export default {
           "question": "How did Hatuey fight the advancing Spaniards in Cuba?",
           "options": [
             "Hit-and-run raids from forest hideouts",
-            "Stone castle sieges",
-            "Heavy iron cannons",
-            "Ocean warships"
+            "Pitched field battles along open plains",
+            "Fortified stone walls guarding each bay",
+            "Night raids launched from large war canoes"
           ],
           "answer": "Hit-and-run raids from forest hideouts",
           "explanation": "Hatuey avoided open pitch battles.",
@@ -5415,9 +5415,9 @@ export default {
           "question": "By 1517, what key strategic role did Cuba play for Spain?",
           "options": [
             "Main launchpad for Mexico expeditions",
-            "Capital of Peru",
-            "Home of the House of Trade",
-            "Base for Portugal"
+            "Principal shipyard for Peruvian silver",
+            "Seat of the royal Council of the Indies",
+            "Base for expeditions toward the Moluccas"
           ],
           "answer": "Main launchpad for Mexico expeditions",
           "explanation": "Cuba supplied ships, horses, and men sailing west.",
@@ -5429,9 +5429,9 @@ export default {
           "question": "How did Balboa escape his debts on Hispaniola in 1510?",
           "options": [
             "Hiding inside a barrel bound for Darién",
-            "Borrowing from Portugal",
-            "Swimming to Cuba",
-            "Joining Columbus’s fourth voyage"
+            "Bribing a captain sailing east to Lisbon",
+            "Joining Velázquez’s conquest fleet for Cuba",
+            "Appealing directly to the House of Trade"
           ],
           "answer": "Hiding inside a barrel bound for Darién",
           "explanation": "He stowed away to Panama’s Caribbean coast.",
@@ -5443,9 +5443,9 @@ export default {
           "question": "Who helped guide Balboa’s 190 Spaniards across Panama’s jungle?",
           "options": [
             "Hundreds of Indigenous guides",
-            "Portuguese sailors",
-            "Royal judges from Seville",
-            "Aztec traders"
+            "Experienced Portuguese pilots",
+            "Veterans of the Granada Siege",
+            "Royal scouts sent from Seville"
           ],
           "answer": "Hundreds of Indigenous guides",
           "explanation": "Local allies knew the mountain trails.",
@@ -5471,9 +5471,9 @@ export default {
           "question": "What did Balboa do four days after sighting the Pacific Ocean?",
           "options": [
             "Waded into the surf claiming it for Spain",
-            "Returned straight to Seville",
-            "Conquered Cuzco",
-            "Signed the Treaty of Tordesillas"
+            "Ordered his men back to the Caribbean shore",
+            "Sent a messenger northward toward Tenochtitlan",
+            "Signed a trade pact with Portuguese captains"
           ],
           "answer": "Waded into the surf claiming it for Spain",
           "explanation": "He held a legal act of possession on the beach.",
@@ -5499,9 +5499,9 @@ export default {
           "question": "What project did Balboa start on Panama’s Pacific shore?",
           "options": [
             "Building ships to search south for Peru",
-            "Building a stone cathedral",
-            "Opening silver mines",
-            "Writing the New Laws"
+            "Raising stone ramparts against French raiders",
+            "Digging deep silver shafts along the ridges",
+            "Paving a wide mule road north toward Havana"
           ],
           "answer": "Building ships to search south for Peru",
           "explanation": "He hauled timber over jungle ridges.",
@@ -5527,9 +5527,9 @@ export default {
           "question": "What did Spain realise it now needed in order to reach Asian spices?",
           "options": [
             "Sail around America or cross Panama",
-            "More forts in Granada",
-            "Fewer caravels",
-            "A treaty with the Aztecs"
+            "Follow Portuguese ships around Africa",
+            "Dig a water channel through Hispaniola",
+            "March armies overland north of Mexico"
           ],
           "answer": "Sail around America or cross Panama",
           "explanation": "That pushed Spain to back Magellan in 1519.",
@@ -6349,9 +6349,9 @@ export default {
           "question": "Why did King Charles I back Magellan’s western route in 1519?",
           "options": [
             "Tordesillas blocked eastern African routes",
-            "France paid half the cost",
-            "Balboa mapped China",
-            "Portugal gifted Spain five ships"
+            "Venice had shut down all Atlantic harbours",
+            "Balboa promised a short strait past Mexico",
+            "Portugal offered five armed ships on credit"
           ],
           "answer": "Tordesillas blocked eastern African routes",
           "explanation": "Spain wanted spices inside its Tordesillas half.",
@@ -6363,9 +6363,9 @@ export default {
           "question": "What nationality was Ferdinand Magellan?",
           "options": [
             "Portuguese",
-            "Italian",
-            "English",
-            "French"
+            "Castilian",
+            "Florentine",
+            "Venetian"
           ],
           "answer": "Portuguese",
           "explanation": "Portugal’s king had rejected his western plan.",
@@ -6405,9 +6405,9 @@ export default {
           "question": "Where did Spanish captains launch a mutiny in March 1520?",
           "options": [
             "Port San Julián",
-            "Havana",
-            "Santo Domingo",
-            "Veracruz"
+            "Rio de la Plata",
+            "Puerto de Palos",
+            "Cape Verde Bay"
           ],
           "answer": "Port San Julián",
           "explanation": "Magellan crushed the revolt during Patagonia’s winter.",
@@ -6419,9 +6419,9 @@ export default {
           "question": "What happened to two ships before entering the Pacific?",
           "options": [
             "One wrecked and one deserted home",
-            "Both reached Guam",
-            "Portugal captured both",
-            "Aztecs burned them"
+            "Both turned back from Cape Verde",
+            "Both were seized by rival pirates",
+            "One sank and one stayed at Brazil"
           ],
           "answer": "One wrecked and one deserted home",
           "explanation": "Only three ships entered the strait.",
@@ -6447,9 +6447,9 @@ export default {
           "question": "Why did Spanish captains distrust Magellan during winter 1520?",
           "options": [
             "He was Portuguese during icy storms",
-            "He refused to carry gold",
-            "He surrendered to Tainos",
-            "He burned the sails"
+            "He hid sea charts showing the strait",
+            "He cut bread rations below half-share",
+            "He planned to surrender to Lisbon"
           ],
           "answer": "He was Portuguese during icy storms",
           "explanation": "Freezing conditions inflamed national tension.",
@@ -6461,9 +6461,9 @@ export default {
           "question": "Why did Magellan name the ocean he entered the Pacific?",
           "options": [
             "Calm ocean expecting Asian spice ports",
-            "It was shallow",
-            "It bordered Spain",
-            "It had zero wind"
+            "Gentle currents pointing toward Panama",
+            "Shallow coastal waters rich in pearls",
+            "Steady eastern winds driving back home"
           ],
           "answer": "Calm ocean expecting Asian spice ports",
           "explanation": "Calm waters hid its enormous width.",
@@ -6475,9 +6475,9 @@ export default {
           "question": "How many days did the fleet sail before reaching Guam?",
           "options": [
             "Ninety-eight days",
-            "Thirty days",
-            "Twelve days",
-            "Two years"
+            "Forty-five days",
+            "Sixty-two days",
+            "One hundred days"
           ],
           "answer": "Ninety-eight days",
           "explanation": "Nearly four months with zero fresh food.",
@@ -6517,9 +6517,9 @@ export default {
           "question": "Which island ruler did Magellan baptise in April 1521?",
           "options": [
             "Raja Humabon of Cebu",
-            "Chief Hatuey",
-            "Emperor Montezuma",
-            "Manco Inca"
+            "Lapulapu of Mactan",
+            "Sultan of Tidore",
+            "Raja of Ternate"
           ],
           "answer": "Raja Humabon of Cebu",
           "explanation": "Magellan allied with Cebu against rival Mactan.",
@@ -6559,9 +6559,9 @@ export default {
           "question": "What territory did Magellan claim for King Charles I in 1521?",
           "options": [
             "The Philippines",
-            "Brazil",
-            "Peru",
-            "Honduras"
+            "The Spice Isles",
+            "Lower Panama",
+            "Eastern Brazil"
           ],
           "answer": "The Philippines",
           "explanation": "Later became Spain’s Pacific trading colony.",
@@ -7582,9 +7582,9 @@ export default {
           "question": "What happened when Cortés first met Tlaxcalan warriors in 1519?",
           "options": [
             "They fought fiercely before making an alliance",
-            "They surrendered without firing an arrow",
-            "They sailed away to Cuba",
-            "They captured Malintzin"
+            "They surrendered at once without losing a man",
+            "They sent him northward to fight the Chichimeca",
+            "They warned Montezuma and blocked the valleys"
           ],
           "answer": "They fought fiercely before making an alliance",
           "explanation": "Once Tlaxcala judged Spain useful against Montezuma, it became Cortés’s key army.",
@@ -7596,9 +7596,9 @@ export default {
           "question": "Why were Tlaxcalan allies decisive for the Spanish conquest of Mexico?",
           "options": [
             "Thousands of Tlaxcalan fighters and porters",
-            "They lent Cortés iron cannons",
-            "They brought smallpox vaccines",
-            "They built Spanish sailing ships"
+            "Squadrons of steel-armoured cavalry lancers",
+            "Large fleets of ocean-going timber galleons",
+            "Carts loaded with forged bronze siege guns"
           ],
           "answer": "Thousands of Tlaxcalan fighters and porters",
           "explanation": "Five hundred Spaniards could never have defeated the Aztec Empire alone.",
@@ -7609,15 +7609,15 @@ export default {
           "stage": 3,
           "question": "Which historical error do students often make about Cortés?",
           "options": [
-            "Fighting Tlaxcala first before forming an alliance",
-            "Knowing he left Cuba in 1519",
-            "Naming Malintzin as translator",
-            "Saying Tlaxcala opposed Aztecs"
+            "Confusing Cortés with Pizarro and linking him to Peru’s Incas",
+            "Believing Cortés built a vital alliance with Tlaxcalan warriors",
+            "Stating Cortés founded Veracruz to break free of Velázquez’s orders",
+            "Noting Cortés marched inland from the Gulf coast toward Tenochtitlan"
           ],
-          "answer": "Fighting Tlaxcala first before forming an alliance",
+          "answer": "Confusing Cortés with Pizarro and linking him to Peru’s Incas",
           "explanation": "Remember: Cortés = Aztecs = Mexico; Pizarro = Incas = Peru.",
           "q": "Which historical error do students often make about Cortés?",
-          "a": "Fighting Tlaxcala first before forming an alliance"
+          "a": "Confusing Cortés with Pizarro and linking him to Peru’s Incas"
         },
         {
           "stage": 4,
@@ -7666,9 +7666,9 @@ export default {
           "question": "Who alerted Cortés to rumours of a possible plot at Cholula?",
           "options": [
             "Malintzin and Tlaxcalan scouts",
-            "King John II of Portugal",
-            "Governor Velázquez",
-            "Chief Hatuey"
+            "Cuban sailors loyal to Narváez",
+            "Spanish friars sent from Seville",
+            "Aztec tribute clerks in Veracruz"
           ],
           "answer": "Malintzin and Tlaxcalan scouts",
           "explanation": "Intelligence from Indigenous allies protected Cortés repeatedly.",
@@ -7708,9 +7708,9 @@ export default {
           "question": "How did Montezuma first treat Cortés inside Tenochtitlan?",
           "options": [
             "He greeted him with gifts and palace housing",
-            "He sank his boats in the lake",
-            "He executed Malintzin at once",
-            "He surrendered Cuba to him"
+            "He locked him inside a guarded lake fortress",
+            "He refused to speak and sent warriors to attack",
+            "He demanded gold tribute before any conference"
           ],
           "answer": "He greeted him with gifts and palace housing",
           "explanation": "Montezuma pursued cautious diplomacy, hoping to manage the strangers.",
@@ -8556,9 +8556,9 @@ export default {
           "question": "Why did Cortés seize Emperor Montezuma as a hostage in November 1519?",
           "options": [
             "To control the city indirectly and prevent attacks",
-            "To take him straight to Portugal",
-            "To make him governor of Cuba",
-            "To teach him to build ships"
+            "To force the emperor to hand over his lake fleet",
+            "To swap the ruler for captured Cuban seamen",
+            "To carry the captive swiftly back to Santo Domingo"
           ],
           "answer": "To control the city indirectly and prevent attacks",
           "explanation": "Holding the emperor kept Aztec armies from attacking 500 Spaniards.",
@@ -8570,9 +8570,9 @@ export default {
           "question": "Who sailed from Cuba with 900 men in 1520 to arrest Cortés?",
           "options": [
             "Pánfilo de Narváez",
-            "Francisco Pizarro",
-            "Balboa",
-            "Magellan"
+            "Pedro de Alvarado",
+            "Diego de Almagro",
+            "Francisco Pizarro"
           ],
           "answer": "Pánfilo de Narváez",
           "explanation": "Governor Velázquez sent Narváez to punish Cortés for sailing illegally.",
@@ -8584,9 +8584,9 @@ export default {
           "question": "How did Cortés deal with Narváez’s army?",
           "options": [
             "Defeated him at night and recruited his men",
-            "He surrendered and went back to Cuba",
-            "He sailed away to Peru",
-            "He gave him Tenochtitlan"
+            "Surrendered command and returned to Santiago",
+            "Bribed him with gold to sail back to Havana",
+            "Trapped his men inside Tenochtitlan’s palace"
           ],
           "answer": "Defeated him at night and recruited his men",
           "explanation": "Cortés actually grew stronger by recruiting Narváez’s troops.",
@@ -8612,9 +8612,9 @@ export default {
           "question": "What sparked the Aztec uprising inside Tenochtitlan in May 1520?",
           "options": [
             "Alvarado’s slaughter of unarmed nobles at Toxcatl",
-            "Cortés flooding the lake",
-            "Portugal arriving at Veracruz",
-            "A tax on silver"
+            "Cortés’s execution of Aztec envoys on the causeway",
+            "Narváez’s artillery bombardment of lake bridges",
+            "Spanish destruction of the main freshwater pipe"
           ],
           "answer": "Alvarado’s slaughter of unarmed nobles at Toxcatl",
           "explanation": "Attacking sacred festival dancers united the whole city against Spain.",
@@ -8626,9 +8626,9 @@ export default {
           "question": "What is meant by La Noche Triste (30 June 1520)?",
           "options": [
             "The Night of Sorrows when Spaniards were driven out",
-            "The night Tenochtitlan surrendered",
-            "The night Columbus reached Cuba",
-            "The night Panama was founded"
+            "The Night of Victory when the capital surrendered",
+            "The Night of Fire when brigantines burned at anchor",
+            "The Night of Peace when Montezuma signed a treaty"
           ],
           "answer": "The Night of Sorrows when Spaniards were driven out",
           "explanation": "Over 600 Spaniards and thousands of allies died on the broken causeways.",
@@ -8668,9 +8668,9 @@ export default {
           "question": "How did smallpox first enter central Mexico in 1520?",
           "options": [
             "An enslaved African travelling with Narváez",
-            "By swimming across the Pacific",
-            "From Tlaxcalan mountain mines",
-            "Inside Aztec gold temples"
+            "A wounded soldier marching north from Panama",
+            "A cargo vessel arriving straight from Lisbon",
+            "A merchant caravan crossing from northern lands"
           ],
           "answer": "An enslaved African travelling with Narváez",
           "explanation": "An infected enslaved man on Narváez’s fleet sparked the outbreak.",
@@ -8724,9 +8724,9 @@ export default {
           "question": "What were the thirteen brigantines Cortés used in 1521?",
           "options": [
             "Gunboats carried in pieces over the mountains",
-            "Aztec trading canoes",
-            "Portuguese slave ships",
-            "Heavy siege cannons"
+            "Large cedar canoes captured from lake fishers",
+            "Ocean caravels dragged inland from Veracruz",
+            "Heavy siege towers rolled along the causeways"
           ],
           "answer": "Gunboats carried in pieces over the mountains",
           "explanation": "Rebuilt on Lake Texcoco, they beat Aztec canoes and cut off food.",
@@ -9641,9 +9641,9 @@ export default {
           "question": "What title did King Charles I give Cortés in 1522?",
           "options": [
             "Governor and Captain-General of New Spain",
-            "Viceroy of Peru",
-            "Pope of Mexico",
-            "Admiral of Portugal"
+            "Viceroy and Chief Admiral of the New World",
+            "Royal Judge and Treasurer of Santo Domingo",
+            "Grand Chancellor of the House of Trade"
           ],
           "answer": "Governor and Captain-General of New Spain",
           "explanation": "Victory and treasure earned Cortés a royal pardon.",
@@ -9655,9 +9655,9 @@ export default {
           "question": "Where did Cortés build the new capital Mexico City?",
           "options": [
             "Directly on the ruins of Tenochtitlan",
-            "On the island of Cuba",
-            "Inside Panama City",
-            "Next to Seville"
+            "Beside the deep harbour at Veracruz bay",
+            "Inside the mountain stronghold of Tlaxcala",
+            "Across the sandy coast near Campeche"
           ],
           "answer": "Directly on the ruins of Tenochtitlan",
           "explanation": "Reusing Tenochtitlan’s site proved Spanish dominance.",
@@ -9669,9 +9669,9 @@ export default {
           "question": "What did Cortés hand out to keep Spanish soldiers loyal in New Spain?",
           "options": [
             "Encomiendas (grants of Indigenous labour)",
-            "Free ships back to France",
-            "Seats in the English Parliament",
-            "Portuguese forts"
+            "Asiento patents (licences to trade enslaved labour)",
+            "Audiencia posts (seats on royal appeal courts)",
+            "Corregidor titles (paid offices over royal towns)"
           ],
           "answer": "Encomiendas (grants of Indigenous labour)",
           "explanation": "Soldiers demanded steady income and land after fighting.",
@@ -9753,9 +9753,9 @@ export default {
           "question": "Which disease continued killing millions across central Mexico after 1521?",
           "options": [
             "Smallpox and Old World fevers",
-            "Only battle wounds",
-            "Scurvy from sea travel",
-            "Frostbite"
+            "Scurvy from salted sea rations",
+            "Wounds from ongoing border wars",
+            "Exposure in high mountain passes"
           ],
           "answer": "Smallpox and Old World fevers",
           "explanation": "Indigenous peoples had zero inherited immunity.",
@@ -9767,9 +9767,9 @@ export default {
           "question": "How did many Aztec families preserve parts of their identity after 1521?",
           "options": [
             "They kept speaking Nahuatl and blended traditions",
-            "They stopped talking completely",
-            "They moved back to Europe",
-            "They sailed to the Philippines"
+            "They abandoned towns to live deep inside forests",
+            "They refused all trade inside Spanish marketplaces",
+            "They petitioned Rome for separate Aztec parishes"
           ],
           "answer": "They kept speaking Nahuatl and blended traditions",
           "explanation": "Culture survived through language, crafts, and legal petitions.",
@@ -9781,9 +9781,9 @@ export default {
           "question": "How did some Indigenous councils fight abusive landlords in New Spain?",
           "options": [
             "Used Spanish courts to fight landlords",
-            "By hiring English pirates",
-            "By blocking Seville harbour",
-            "By invading Portugal"
+            "Sent tribute fleets straight to Lisbon",
+            "Refused to pay royal taxes in protest",
+            "Closed local mountain roads to wagons"
           ],
           "answer": "Used Spanish courts to fight landlords",
           "explanation": "The Codex Osuna and Codex Kingsborough record legal protests.",
@@ -9795,9 +9795,9 @@ export default {
           "question": "What stayed the same for ordinary farmers before and after 1521?",
           "options": [
             "Worked harder under Spanish encomiendas",
-            "They stopped growing maize",
-            "They owned Spanish castles",
-            "They chose the Pope"
+            "Kept tribute payments solely in feathers",
+            "Served directly as royal Aztec soldiers",
+            "Paid no taxes to either Crown or Church"
           ],
           "answer": "Worked harder under Spanish encomiendas",
           "explanation": "Spanish encomiendas replaced Aztec tribute collectors.",
@@ -9823,9 +9823,9 @@ export default {
           "question": "Which Caribbean port connected directly to Panama City by jungle mule trail?",
           "options": [
             "Nombre de Dios",
-            "Havana",
-            "Santo Domingo",
-            "Veracruz"
+            "Cartagena Bay",
+            "Veracruz Port",
+            "Santo Domingo"
           ],
           "answer": "Nombre de Dios",
           "explanation": "Treasure crossed the isthmus from Panama to Nombre de Dios.",
@@ -9851,9 +9851,9 @@ export default {
           "question": "Who built and hauled loads across the paved Panama jungle trail?",
           "options": [
             "Indigenous and enslaved African labour",
-            "Spanish kings personally",
-            "Tlaxcalan generals",
-            "English merchants"
+            "Hired muleteers recruited from Seville",
+            "Discharged soldiers awaiting Peru ships",
+            "Tlaxcalan porters sent south by Cortés"
           ],
           "answer": "Indigenous and enslaved African labour",
           "explanation": "Forced labour sustained the vital treasure link.",
@@ -9879,9 +9879,9 @@ export default {
           "question": "What role did Panama play for Spanish silver and gold after 1532?",
           "options": [
             "Silver and gold crossed by mule train for Seville",
-            "Secret hiding place for French kings",
-            "Only a farm for wheat",
-            "Capital of Brazil"
+            "Crown silver remained locked in stone vaults there",
+            "Royal mints turned raw ore into local copper coin",
+            "Merchant fleets carried bullion directly to Lisbon"
           ],
           "answer": "Silver and gold crossed by mule train for Seville",
           "explanation": "Mule trains carried treasure to ships bound for Seville.",
@@ -9907,12 +9907,12 @@ export default {
           "question": "What strategic advantage did Spain hold by 1528 thanks to New Spain and Panama?",
           "options": [
             "Keys to both Mexico and the Pacific",
-            "Palos (fined in 1492)",
-            "Lisbon (stop in 1493)",
-            "Mactan (1521)"
+            "Full control of the Brazilian coast",
+            "Direct spice trade past Cape Verde",
+            "Unchallenged command of Asian ports"
           ],
           "answer": "Keys to both Mexico and the Pacific",
-          "explanation": "Spain repeatedly replaced ambitious conquistadors with crown judges.",
+          "explanation": "Controlling New Spain and the Isthmus of Panama gave Spain vital harbours linking Atlantic fleets to Pacific expeditions toward Peru.",
           "q": "What strategic advantage did Spain hold by 1528 thanks to New Spain and Panama?",
           "a": "Keys to both Mexico and the Pacific"
         }
@@ -10768,9 +10768,9 @@ export default {
           "question": "How did Inca officials track taxes and harvests without written books?",
           "options": [
             "Knotted coloured wool cords called quipu",
-            "Printed Spanish ledgers",
-            "Wax seals from Rome",
-            "Silver coins only"
+            "Painted bark sheets stored in temple halls",
+            "Carved stone tallies laid inside grain pits",
+            "Wax-stamped parchment rolls held in Cuzco"
           ],
           "answer": "Knotted coloured wool cords called quipu",
           "explanation": "Quipu kept exact records across 25,000 miles of stone roads.",
@@ -10824,9 +10824,9 @@ export default {
           "question": "What proof did Pizarro carry back to Spain after 1528?",
           "options": [
             "Llamas, gold items, and young interpreters",
-            "Silver bars from Bolivia",
-            "Chinese silk rolls",
-            "Captured Aztec nobles"
+            "Smelted silver bars from Cerro Rico shafts",
+            "Detailed charts drawn by royal Inca nobles",
+            "Captive Aztec traders seized near Tumbes"
           ],
           "answer": "Llamas, gold items, and young interpreters",
           "explanation": "Physical evidence persuaded the Spanish crown to back him.",
@@ -10866,9 +10866,9 @@ export default {
           "question": "Why was the death of Huayna Capac doubly dangerous for Inca peace?",
           "options": [
             "His chosen heir also died, leaving no clear successor",
-            "He burned Cuzco himself",
-            "He surrendered to Portugal",
-            "He destroyed all quipu cords"
+            "His royal treasury flooded before reaching high ground",
+            "His northern generals refused to guard mountain roads",
+            "His trusted priests surrendered Cuzco without a fight"
           ],
           "answer": "His chosen heir also died, leaving no clear successor",
           "explanation": "Without a clear heir, rival brothers fought for the throne.",
@@ -10936,9 +10936,9 @@ export default {
           "question": "Why did winning the civil war still leave Atahuallpa vulnerable?",
           "options": [
             "Exhausted, deeply divided, and full of bitter enemies",
-            "He lost all his mountain roads",
-            "He had zero soldiers left",
-            "He gave his gold to France"
+            "Stripped of all coastal harbours along northern Peru",
+            "Cut off from llama herds after losing Quito’s valleys",
+            "Lacking any stone roads linking his highland armies"
           ],
           "answer": "Exhausted, deeply divided, and full of bitter enemies",
           "explanation": "Huascar’s bitter loyalists later sided with Spain.",
@@ -11841,9 +11841,9 @@ export default {
           "question": "Why did Pizarro win so easily at Cajamarca with only 168 men?",
           "options": [
             "It was a surprise trap using hidden horses and cannons",
-            "Incas had no leaders present",
-            "He brought 50,000 Tlaxcalans from Mexico",
-            "He flooded the town with a lake"
+            "He fielded thousands of Tlaxcalan allies from New Spain",
+            "Atahuallpa had already sent his army north to Panama",
+            "He bribed royal guards to unlock the fortress gates"
           ],
           "answer": "It was a surprise trap using hidden horses and cannons",
           "explanation": "Atahuallpa entered with mostly unarmed ceremonial followers.",
@@ -11883,9 +11883,9 @@ export default {
           "question": "What ransom did Atahuallpa offer for his freedom?",
           "options": [
             "One room filled with gold and two with silver",
-            "Ten ships from Panama",
-            "Control of Mexico City",
-            "Five hundred llamas"
+            "Twenty coastal galleons loaded with fine wool",
+            "Safe passage back to Panama with all his men",
+            "Royal title over Cuzco and every coastal port"
           ],
           "answer": "One room filled with gold and two with silver",
           "explanation": "Over six tons of gold and eleven tons of silver were gathered.",
@@ -11911,9 +11911,9 @@ export default {
           "question": "Why did Pizarro execute Atahuallpa in July 1533 despite receiving the ransom?",
           "options": [
             "He feared rumours of an approaching Inca rescue army",
-            "Atahuallpa refused to hand over any gold",
-            "Spain ordered him to sail home",
-            "Almagro poisoned him"
+            "He received direct royal orders from Charles I to act",
+            "He discovered the gold ingots were mixed with copper",
+            "He sought to appease Almagro by seizing the throne"
           ],
           "answer": "He feared rumours of an approaching Inca rescue army",
           "explanation": "Spaniards staged a mock trial and killed him by garrotte.",
@@ -11953,9 +11953,9 @@ export default {
           "question": "Why did Manco Inca turn fiercely against the Spaniards?",
           "options": [
             "Pizarro’s brothers chained, mocked, and spat on him",
-            "He wanted to move to Spain",
-            "He was allied with Cortés",
-            "He hated Cuzco’s roads"
+            "Crown judges refused to recognise his royal lineage",
+            "Spanish troops stripped gold plates from Quito first",
+            "Almagro offered him command of a rebel rival army"
           ],
           "answer": "Pizarro’s brothers chained, mocked, and spat on him",
           "explanation": "Spanish disrespect pushed him straight into open rebellion.",
@@ -11981,9 +11981,9 @@ export default {
           "question": "How did Manco escape Cuzco to launch his revolt?",
           "options": [
             "He claimed he was fetching golden statues",
-            "He sailed out on a galleon",
-            "He dug a tunnel to Panama",
-            "He bribed King Charles I"
+            "He slipped out disguised as a wool trader",
+            "He bribed night sentries along the rampart",
+            "He promised to escort friars to Cajamarca"
           ],
           "answer": "He claimed he was fetching golden statues",
           "explanation": "Spanish greed blinded them to his real plan.",
@@ -11995,9 +11995,9 @@ export default {
           "question": "How long did the 1536–37 siege of Cuzco last?",
           "options": [
             "Roughly ten months",
-            "One afternoon",
-            "Ten years",
-            "Six weeks"
+            "About three weeks",
+            "Nearly four years",
+            "Almost six months"
           ],
           "answer": "Roughly ten months",
           "explanation": "Only 190 Spaniards and local allies were trapped inside.",
@@ -12009,9 +12009,9 @@ export default {
           "question": "What clever tactic did Inca warriors use against Cuzco’s buildings?",
           "options": [
             "Hurled red-hot stones to burn thatched roofs",
-            "Fired iron cannons from ships",
-            "Flooded Cuzco from the sea",
-            "Built wooden brigantines"
+            "Diverted mountain rivers to flood stone walls",
+            "Used captured bronze cannons from open ridges",
+            "Dug deep mine tunnels beneath Spanish quarters"
           ],
           "answer": "Hurled red-hot stones to burn thatched roofs",
           "explanation": "They also dug pits against Spanish cavalry.",
@@ -12023,9 +12023,9 @@ export default {
           "question": "Who marched back to break the siege of Cuzco in 1537?",
           "options": [
             "Diego de Almagro’s returning army",
-            "Hernán Cortés",
-            "Ferdinand Magellan",
-            "Nicolás de Ovando"
+            "Pedro de Alvarado’s coastal force",
+            "Nicolás de Ovando’s island garrison",
+            "Hernán Cortés’s veteran expedition"
           ],
           "answer": "Diego de Almagro’s returning army",
           "explanation": "Almagro’s arrival saved the city—before sparking civil war with Pizarro.",
@@ -12037,9 +12037,9 @@ export default {
           "question": "Where did Manco Inca retreat to keep resisting after 1537?",
           "options": [
             "Vilcabamba in the mountain jungle",
-            "Hispaniola",
-            "Mexico City",
-            "Bolivia’s silver coast"
+            "Cajamarca along the northern road",
+            "Tumbes near the Pacific shoreline",
+            "Potosí high on the silver plateau"
           ],
           "answer": "Vilcabamba in the mountain jungle",
           "explanation": "A small free Inca state survived there for decades.",
@@ -12065,9 +12065,9 @@ export default {
           "question": "What happened between Spanish leaders Almagro and Pizarro after 1537?",
           "options": [
             "They fought a civil war; both ended up dead by 1541",
-            "They sailed happily home together",
-            "They joined Manco Inca",
-            "They handed Peru to Portugal"
+            "They divided Peru peacefully and retired to Seville",
+            "They united armies to conquer Brazil from Portugal",
+            "They handed Cuzco to Viceroy Mendoza under orders"
           ],
           "answer": "They fought a civil war; both ended up dead by 1541",
           "explanation": "Unequal rewards from Toledo (1529) tore Spain’s conquerors apart.",
@@ -12079,9 +12079,9 @@ export default {
           "question": "How did conquest change power geography inside Peru?",
           "options": [
             "Shifted wealth away from mountain Cuzco",
-            "Moved the capital to Cuba",
-            "Closed all Pacific harbours",
-            "Ended trade with Panama"
+            "Moved royal rule inland toward Vilcabamba",
+            "Turned Tumbes into Spain’s sole treasury",
+            "Ended mule shipments over Panama’s trail"
           ],
           "answer": "Shifted wealth away from mountain Cuzco",
           "explanation": "Spain wanted easy sea access for treasure ships.",
@@ -12901,9 +12901,9 @@ export default {
           "question": "Why did King Charles I appoint Viceroys in the 1530s and 1540s?",
           "options": [
             "To replace private conquistador power with direct royal rule",
-            "To surrender Mexico to Portugal",
-            "To end all silver mining",
-            "To elect local Aztec kings"
+            "To transfer authority over silver mines to Portuguese bankers",
+            "To establish elected settler councils across every province",
+            "To organise armed trading posts along the coast of New Spain"
           ],
           "answer": "To replace private conquistador power with direct royal rule",
           "explanation": "Charles feared conquerors growing too independent.",
@@ -12929,9 +12929,9 @@ export default {
           "question": "What role did royal Audiencias play in the colonies?",
           "options": [
             "Royal courts of judges called Audiencias",
-            "Silver mints in Seville",
-            "Warship fleets crossing Panama",
-            "Schools for navigators"
+            "Armed treasury fleets guarding sea lanes",
+            "Local councils running silver smelters",
+            "Church colleges training new missionaries"
           ],
           "answer": "Royal courts of judges called Audiencias",
           "explanation": "Judges ensured Crown law stood above private settlers.",
@@ -12957,9 +12957,9 @@ export default {
           "question": "What were encomenderos supposed to give Indigenous villages in theory?",
           "options": [
             "Protection and Catholic teaching",
-            "Gold coins and horses",
-            "Free passage to Spain",
-            "Silver mines"
+            "Daily wages paid in silver coin",
+            "Plots of fertile freehold land",
+            "Free passage aboard royal ships"
           ],
           "answer": "Protection and Catholic teaching",
           "explanation": "In exchange for tribute and labour.",
@@ -12971,9 +12971,9 @@ export default {
           "question": "How did encomiendas work in harsh colonial reality?",
           "options": [
             "Forced deadly labour in mines and farms with little rest",
-            "Equal land sharing",
-            "Paid wages every Friday",
-            "Full self-government"
+            "Equal village plots shared fairly among Spanish families",
+            "Paid seasonal contracts reviewed closely by royal clerks",
+            "Short weekly tribute shifts overseen by Catholic priests"
           ],
           "answer": "Forced deadly labour in mines and farms with little rest",
           "explanation": "Abuse drove severe population decline.",
@@ -12999,9 +12999,9 @@ export default {
           "question": "Did an encomienda grant legal ownership of Indigenous land?",
           "options": [
             "No, only rights to tribute and labour",
-            "Yes, forever",
-            "Only inside Seville",
-            "Only for silver mines"
+            "Yes, permanent deeds to every village",
+            "Yes, full title to royal silver veins",
+            "No, only permits to trade coastal salt"
           ],
           "answer": "No, only rights to tribute and labour",
           "explanation": "Crown technically kept title to the land.",
@@ -13013,9 +13013,9 @@ export default {
           "question": "What happened to Bartolomé de las Casas earlier in his life?",
           "options": [
             "He held a Cuban encomienda before becoming a friar",
-            "He commanded Cajamarca",
-            "He sailed with Magellan",
-            "He founded La Paz"
+            "He led Spanish troops during the siege of Cuzco",
+            "He served as royal treasurer inside Santo Domingo",
+            "He sailed around South America with Magellan’s men"
           ],
           "answer": "He held a Cuban encomienda before becoming a friar",
           "explanation": "Witnessing Caonao helped transform him.",
@@ -13027,9 +13027,9 @@ export default {
           "question": "What famous book did Las Casas bring to Charles I’s court in 1542?",
           "options": [
             "A Short Account of the Destruction of the Indies",
-            "Letters from Panama",
-            "Chronicles of Cuzco",
-            "The Price Revolution"
+            "A General Chronicle of the Wars Against Portugal",
+            "True History of the Royal Silver Fleet at Seville",
+            "A Brief Manual on Law and Trade in the New World"
           ],
           "answer": "A Short Account of the Destruction of the Indies",
           "explanation": "It exposed massacres and forced labour vividly.",
@@ -13041,9 +13041,9 @@ export default {
           "question": "What legal status did Las Casas argue Indigenous peoples deserved?",
           "options": [
             "Free subjects of the Spanish Crown equal in soul",
-            "Property of conquerors",
-            "Enemies outside the law",
-            "Soldiers for Portugal"
+            "Bonded labourers placed under private landowners",
+            "Independent kingdoms outside Castilian authority",
+            "Mercenary troops serving beneath royal Viceroys"
           ],
           "answer": "Free subjects of the Spanish Crown equal in soul",
           "explanation": "He argued brutality broke Christian teaching.",
@@ -13083,9 +13083,9 @@ export default {
           "question": "Which rule banned settlers passing encomiendas to their children?",
           "options": [
             "No longer pass from parent to child",
-            "Closing the House of Trade",
-            "Banning cattle farms",
-            "Closing Lima’s port"
+            "Double the royal fifth owed on gold",
+            "Close coastal ports to private ships",
+            "Remove Audiencia judges from service"
           ],
           "answer": "No longer pass from parent to child",
           "explanation": "Villages were to revert straight to the Crown.",
@@ -13111,9 +13111,9 @@ export default {
           "question": "Who stood to lose huge fortunes from the 1542 New Laws?",
           "options": [
             "Furious settlers and encomendero families",
-            "Portuguese clove traders",
-            "Seville shipbuilders",
-            "Taino farmers"
+            "Shipbuilders working inside Seville docks",
+            "Portuguese spice merchants at the Azores",
+            "Franciscan friars preaching in New Spain"
           ],
           "answer": "Furious settlers and encomendero families",
           "explanation": "Their labour-free income faced collapse.",
@@ -13125,9 +13125,9 @@ export default {
           "question": "How did Viceroy Mendoza handle the New Laws in Mexico?",
           "options": [
             "Paused the harshest rule calmly and sent talks to Spain",
-            "Declared independence",
-            "Executed every settler",
-            "Joined Gonzalo Pizarro"
+            "Enforced every clause at once and arrested top nobles",
+            "Joined rebellious encomenderos to defy royal authority",
+            "Abandoned Mexico City and sailed home to seek a pardon"
           ],
           "answer": "Paused the harshest rule calmly and sent talks to Spain",
           "explanation": "His diplomacy prevented civil war in Mexico.",
@@ -13167,9 +13167,9 @@ export default {
           "question": "What colonial saying summed up weak enforcement far from Madrid?",
           "options": [
             "I obey the King’s law, yet I do not carry it out",
-            "Gold is our true king",
-            "Westward to Asia",
-            "Silver rules Seville"
+            "Gold belongs to whoever first raises the banner",
+            "No crown ship enters harbour without local leave",
+            "What Seville decrees, the Indies quietly refunds"
           ],
           "answer": "I obey the King’s law, yet I do not carry it out",
           "explanation": "Atlantic distance limited royal control.",
@@ -14072,9 +14072,9 @@ export default {
           "question": "How did Zacatecas change northern New Spain?",
           "options": [
             "Brought guarded wagon roads, ranches, and towns",
-            "Closed all ports",
-            "Ended cattle farming",
-            "Gave land back to Portugal"
+            "Forced settlers back southward to coastal ports",
+            "Ended royal mining monopolies across New Spain",
+            "Replaced silver extraction with pearl fisheries"
           ],
           "answer": "Brought guarded wagon roads, ranches, and towns",
           "explanation": "Farms expanded just to feed mining towns.",
@@ -14100,9 +14100,9 @@ export default {
           "question": "How did Zacatecas and Potosí taxes help Spain’s capital Madrid?",
           "options": [
             "Funded Madrid’s global power via royal fifth",
-            "Closed all ports",
-            "Paid off France",
-            "Built Lisbon docks"
+            "Repaid Portugal for claims along Brazil’s bay",
+            "Built a standing navy based inside Havana bay",
+            "Replaced domestic food taxes across Old Castile"
           ],
           "answer": "Funded Madrid’s global power via royal fifth",
           "explanation": "Mints ensured purity and royal tax stamps.",
@@ -14128,9 +14128,9 @@ export default {
           "question": "What toxic liquid metal helped pull pure silver from crushed ore?",
           "options": [
             "Mercury",
-            "Lead",
-            "Copper",
-            "Iron"
+            "Sulphur",
+            "Arsenic",
+            "Bismuth"
           ],
           "answer": "Mercury",
           "explanation": "Mercury fumes slowly poisoned workers.",
@@ -14142,9 +14142,9 @@ export default {
           "question": "What killed many Andean miners inside Cerro Rico?",
           "options": [
             "Tunnel collapses, dust, cold, and mercury fumes",
-            "Sea storms and scurvy",
-            "Aztec ambushes",
-            "Portuguese warships"
+            "Sea storms, scurvy, and rotten salted ship meat",
+            "Armed raids launched by rival Portuguese fleets",
+            "Sudden river floods tearing through coastal pits"
           ],
           "answer": "Tunnel collapses, dust, cold, and mercury fumes",
           "explanation": "Spaniards called it the mouth of hell.",
@@ -14156,12 +14156,12 @@ export default {
           "question": "What grim nickname did Spaniards themselves give to Potosí’s deadly mines?",
           "options": [
             "Spaniards called it the mouth of hell",
-            "Rich Silver Valley",
-            "Our Lady of Peace",
-            "Golden Gate"
+            "Miners called it the crown of silver",
+            "Settlers called it the ridge of peace",
+            "Clerks called it the gate to the sea"
           ],
           "answer": "Spaniards called it the mouth of hell",
-          "explanation": "He protested colonial cruelty to Spain’s king.",
+          "explanation": "Spaniards nicknamed Potosí’s silver mountain ‘the mouth of hell’ because rockfalls, freezing altitude, and mercury poisoning killed thousands of Indigenous miners.",
           "q": "What grim nickname did Spaniards themselves give to Potosí’s deadly mines?",
           "a": "Spaniards called it the mouth of hell"
         },
@@ -14184,9 +14184,9 @@ export default {
           "question": "Why was the city named Our Lady of Peace (La Paz)?",
           "options": [
             "To celebrate ending Spanish civil war in Peru",
-            "To honour Columbus’s first voyage",
-            "To mark the Treaty of Zaragoza",
-            "To praise Taino farmers"
+            "To mark the signing of the Tordesillas Treaty",
+            "To honour the founding of Mexico City in 1521",
+            "To celebrate the surrender of Cuzco in 1533"
           ],
           "answer": "To celebrate ending Spanish civil war in Peru",
           "explanation": "Built right after Gonzalo Pizarro’s defeat.",
@@ -14198,9 +14198,9 @@ export default {
           "question": "Why was La Paz’s canyon location better than Potosí’s peak for living?",
           "options": [
             "Milder weather, fresh water, and valley crops",
-            "Close to Havana",
-            "Below sea level",
-            "Surrounded by jungles"
+            "Direct sea access, deep bays, and safe docks",
+            "Dense coastal timber, calm tides, and salt pans",
+            "Rich alluvial gold, wide plains, and cool winds"
           ],
           "answer": "Milder weather, fresh water, and valley crops",
           "explanation": "Ideal base for royal law offices and inns.",
@@ -14212,9 +14212,9 @@ export default {
           "question": "Which rebel had just been crushed in 1548 before La Paz was founded?",
           "options": [
             "Gonzalo Pizarro",
-            "Manco Inca",
-            "Atahuallpa",
-            "Huascar"
+            "Diego de Almagro",
+            "Pánfilo Narváez",
+            "Hernando Pizarro"
           ],
           "answer": "Gonzalo Pizarro",
           "explanation": "Spain sought loyal towns to hold Upper Peru.",
@@ -14254,9 +14254,9 @@ export default {
           "question": "Why was La Paz vital to Spain’s control of Bolivia?",
           "options": [
             "It guarded the main silver road and royal authority",
-            "It replaced Seville’s House of Trade",
-            "It ended Portugal’s rule in Brazil",
-            "It stopped smallpox"
+            "It replaced Seville as the centre for Atlantic trade",
+            "It housed the main shipyard serving Pacific voyages",
+            "It blocked Portuguese settlers from entering Panama"
           ],
           "answer": "It guarded the main silver road and royal authority",
           "explanation": "Kept treasure moving safely toward coastal ships.",
@@ -14268,9 +14268,9 @@ export default {
           "question": "By 1550, what had become the main engine powering Spain’s empire?",
           "options": [
             "Wealthiest and harshest global silver empire",
-            "Caribbean pearls",
-            "Cloves from Tidore",
-            "Fur trading"
+            "Richest coastal plantation network for sugar",
+            "Largest spice monopoly across the Moluccas",
+            "Leading Atlantic trade in dyes, hides, and wood"
           ],
           "answer": "Wealthiest and harshest global silver empire",
           "explanation": "Far outstripping earlier gold finds.",
@@ -15087,9 +15087,9 @@ export default {
           "question": "What economic problem hit Spain as floods of silver arrived?",
           "options": [
             "Severe inflation (rising prices)",
-            "Prices fell to zero",
-            "Gold disappeared globally",
-            "Wages tripled for farmers"
+            "Sharp deflation (falling prices)",
+            "Heavy stagnation (halted wages)",
+            "Total insolvency (closed banks)"
           ],
           "answer": "Severe inflation (rising prices)",
           "explanation": "Too much silver chasing scarce goods triggered the Price Revolution.",
@@ -15101,9 +15101,9 @@ export default {
           "question": "Why did Spanish workshops shrink during the 1500s?",
           "options": [
             "Rich Spaniards bought cloth from England, France, and Holland",
-            "England bombed Seville",
-            "Spain banned cloth weaving",
-            "Mines closed in 1546"
+            "Crown decrees shut down wool looms inside Segovia and Toledo",
+            "French raids blockaded Seville and burned Castilian dockyards",
+            "Rich landowners invested solely in Caribbean pepper estates"
           ],
           "answer": "Rich Spaniards bought cloth from England, France, and Holland",
           "explanation": "Silver flowed straight out to England, France, and Holland.",
@@ -15129,12 +15129,12 @@ export default {
           "question": "What caused prices to double and triple in Seville?",
           "options": [
             "Coins chased the same goods in Seville",
-            "Roman denarius",
-            "Portuguese florin",
-            "Aztec cocoa coins"
+            "Harvests collapsed across every valley",
+            "Foreign fleets halted all grain imports",
+            "Royal taxes trebled on basic town bread"
           ],
           "answer": "Coins chased the same goods in Seville",
-          "explanation": "Traded worldwide across Europe, Africa, and Asia.",
+          "explanation": "Vast American silver imports flooded Spain faster than farms and workshops could raise output, driving severe price inflation across Seville.",
           "q": "What caused prices to double and triple in Seville?",
           "a": "Coins chased the same goods in Seville"
         },
@@ -15143,9 +15143,9 @@ export default {
           "question": "Who ruled Spain AND the Holy Roman Empire from 1519 to 1556?",
           "options": [
             "Charles I of Spain (Emperor Charles V)",
-            "King Ferdinand alone",
-            "Philip II in 1500",
-            "Christopher Columbus"
+            "Ferdinand of Aragon (Regent of Castile)",
+            "Philip II of Spain (King of Naples)",
+            "Henry VIII of England (King of Ireland)"
           ],
           "answer": "Charles I of Spain (Emperor Charles V)",
           "explanation": "His wars across Europe drained American treasure rapidly.",
@@ -15157,9 +15157,9 @@ export default {
           "question": "Which rivals did Charles V spend American silver fighting?",
           "options": [
             "France, Ottoman Turks, and Protestant princes",
-            "Aztecs in Madrid",
-            "Portugal over Cuba",
-            "Japan and Russia"
+            "Portugal, Venice, and North African corsairs",
+            "England, Scotland, and northern Swiss cantons",
+            "Muscovy, Poland, and the Danish royal navy"
           ],
           "answer": "France, Ottoman Turks, and Protestant princes",
           "explanation": "Endless wars kept Spain deeply in debt.",
@@ -15171,9 +15171,9 @@ export default {
           "question": "What did regular silver fleets guarantee for Spain’s king?",
           "options": [
             "Bank credit and loans from foreign bankers",
-            "Free ships from England",
-            "Peace with France forever",
-            "Zero taxes inside Spain"
+            "Lasting peace treaties with French monarchs",
+            "Lower food prices for Castilian townspeople",
+            "Full control over Portuguese African ports"
           ],
           "answer": "Bank credit and loans from foreign bankers",
           "explanation": "Bankers lent huge sums trusting future Potosí silver.",
@@ -15199,9 +15199,9 @@ export default {
           "question": "What was an asiento licence?",
           "options": [
             "A royal licence to ship enslaved Africans to America",
-            "A treaty with Portugal",
-            "A map of Lake Texcoco",
-            "A gold coin from Mexico"
+            "A royal charter letting captains settle inside Peru",
+            "A trade treaty fixing spice borders with Portugal",
+            "A legal warrant freeing indebted sailors at Seville"
           ],
           "answer": "A royal licence to ship enslaved Africans to America",
           "explanation": "Sold by the Spanish crown to replace dying Indigenous labour.",
@@ -15213,9 +15213,9 @@ export default {
           "question": "Which crops arrived in Spain from the Americas?",
           "options": [
             "Potatoes, maize, tomatoes, cocoa, and tobacco",
-            "Wheat, olives, and grapes",
-            "Tea, silk, and pepper",
-            "Coffee from England"
+            "Wheat, barley, olives, grapes, and sugar cane",
+            "Pepper, cloves, nutmeg, cinnamon, and ginger",
+            "Oranges, lemons, almonds, rice, and saffron"
           ],
           "answer": "Potatoes, maize, tomatoes, cocoa, and tobacco",
           "explanation": "These permanently reshaped European food and medicine.",
@@ -15241,9 +15241,9 @@ export default {
           "question": "Why did Spain expand the African slave trade during the 1500s?",
           "options": [
             "Indigenous populations crashed from smallpox and overwork",
-            "New Laws forced Africans onto ships",
-            "No Spaniards wanted gold",
-            "Portugal banned sugar"
+            "Royal bans stopped all Spanish farmers moving to colonies",
+            "Treaties with Lisbon ordered silver shipped through Africa",
+            "Wealthy miners left Peru to pursue Asian spice expeditions"
           ],
           "answer": "Indigenous populations crashed from smallpox and overwork",
           "explanation": "Labour shortages fuelled the transatlantic slave trade.",
@@ -15269,9 +15269,9 @@ export default {
           "question": "What tax did the House of Trade collect on American precious metal?",
           "options": [
             "The royal fifth (20 per cent)",
-            "One half (50 per cent)",
-            "One per cent",
-            "Zero tax"
+            "The crown tenth (10 per cent)",
+            "The port levy (33 per cent)",
+            "The trade half (50 per cent)"
           ],
           "answer": "The royal fifth (20 per cent)",
           "explanation": "It funded royal fleets and Charles V’s wars.",
@@ -15283,9 +15283,9 @@ export default {
           "question": "Why did Spain force treasure ships to sail in armed convoys?",
           "options": [
             "Pirates and rivals hunted lone treasure ships",
-            "To save wood on anchors",
-            "Because captains hated sailing alone",
-            "To carry wheat to Africa"
+            "Heavy Atlantic storms wrecked unescorted ships",
+            "Portuguese forts blocked every solo crossing",
+            "Shallow Caribbean reefs trapped heavy galleons"
           ],
           "answer": "Pirates and rivals hunted lone treasure ships",
           "explanation": "Lone treasure ships were easy targets on the Atlantic.",
@@ -15325,9 +15325,9 @@ export default {
           "question": "What main role did the Council of the Indies play from 1524?",
           "options": [
             "It made laws, picked Viceroys, and judged appeals",
-            "Both only mined silver in Bolivia",
-            "Council built ships in Palos",
-            "They were run by Portugal"
+            "It weighed silver bars, taxed crews, and logged maps",
+            "It ran Caribbean ports, trained pilots, and built guns",
+            "It managed Lisbon loans, sold spice, and leased fleets"
           ],
           "answer": "It made laws, picked Viceroys, and judged appeals",
           "explanation": "Keep those two bodies crystal clear in GCSE answers!",
@@ -15353,9 +15353,9 @@ export default {
           "question": "What natural barrier weakened Spanish government control by 1555?",
           "options": [
             "Messages took months to cross the Atlantic by sail",
-            "Mountains surrounded Seville",
-            "No one could write in Spanish",
-            "Panama had no water"
+            "Steep mountain ranges split Castile from Seville",
+            "Uncharted reefs closed off Nombre de Dios all year",
+            "Thick river fog stopped ships departing Hispaniola"
           ],
           "answer": "Messages took months to cross the Atlantic by sail",
           "explanation": "Distance gave local settlers room to stall royal laws.",

@@ -1041,9 +1041,9 @@ export default {
           "q": "Which French province had Germany seized in 1871, fuelling French desire for revenge?",
           "options": [
             "Alsace-Lorraine",
-            "Normandy",
-            "Provence",
-            "Brittany"
+            "Nord-Pas-de-Calais",
+            "Franche-Comté",
+            "Haute-Savoie"
           ],
           "answer": "Alsace-Lorraine",
           "a": "Alsace-Lorraine",
@@ -1092,8 +1092,8 @@ export default {
           "options": [
             "Splendid Isolation",
             "Weltpolitik",
-            "Appeasement",
-            "Collective Security"
+            "Continental Balance",
+            "Collective Defence"
           ],
           "answer": "Splendid Isolation",
           "a": "Splendid Isolation",
@@ -1203,7 +1203,7 @@ export default {
             "The Triple Entente",
             "The Triple Alliance",
             "The Central Powers",
-            "The League of Nations"
+            "The Concert of Europe"
           ],
           "answer": "The Triple Entente",
           "a": "The Triple Entente",
@@ -1246,9 +1246,9 @@ export default {
           "q": "What did army commanders build across Europe between 1907 and 1914 that made crises hard to pause?",
           "options": [
             "Strict railway timetables for mobilisation",
-            "Concrete trenches along Belgium",
-            "Nuclear submarines",
-            "League peace courts"
+            "Permanent trench networks along frontiers",
+            "Shared telegraph lines between rival capitals",
+            "Standby naval treaties governing Baltic trade"
           ],
           "answer": "Strict railway timetables for mobilisation",
           "a": "Strict railway timetables for mobilisation",
@@ -1261,9 +1261,9 @@ export default {
           "q": "Why did German commanders insist any delay in a crisis was fatal?",
           "options": [
             "France and Russia would crush Germany in a two-front war",
-            "Britain would invade Berlin first",
-            "Italy would attack Vienna",
-            "America would block German trade"
+            "Britain and Italy would seize German Baltic ports first",
+            "Russian fleets would blockade Hamburg within three days",
+            "France would fortify the Rhineland before autumn"
           ],
           "answer": "France and Russia would crush Germany in a two-front war",
           "a": "France and Russia would crush Germany in a two-front war",
@@ -1311,9 +1311,9 @@ export default {
           "q": "What 1912 arrangement quietly committed Britain closer to France without a formal treaty?",
           "options": [
             "A naval agreement guarding France’s Atlantic coast",
-            "A joint invasion of Austria",
-            "A shared German railway",
-            "A peace treaty with Russia"
+            "A mutual tariff deal lowering colonial customs duties",
+            "A joint defence plan securing Egypt and Suez together",
+            "A diplomatic pledge dividing Ottoman railway concessions"
           ],
           "answer": "A naval agreement guarding France’s Atlantic coast",
           "a": "A naval agreement guarding France’s Atlantic coast",
@@ -2622,9 +2622,9 @@ export default {
           "q": "What famous phrase did Kaiser Wilhelm II use to demand overseas territory for Germany?",
           "options": [
             "A place in the sun",
-            "Peace in our time",
-            "Splendid Isolation",
-            "Rule Britannia"
+            "Rule Britannia",
+            "Gunboat Diplomacy",
+            "Iron and Blood"
           ],
           "answer": "A place in the sun",
           "a": "A place in the sun",
@@ -2637,9 +2637,9 @@ export default {
           "q": "Which 1896 event soured British opinion of Kaiser Wilhelm II?",
           "options": [
             "His telegram congratulating Boer rebels",
-            "His invasion of Belgium",
-            "His sinking of the Lusitania",
-            "His treaty with Russia"
+            "His speech backing French control of Morocco",
+            "His announcement of the First Naval Law",
+            "His secret alliance with the Ottoman Sultan"
           ],
           "answer": "His telegram congratulating Boer rebels",
           "a": "His telegram congratulating Boer rebels",
@@ -2667,9 +2667,9 @@ export default {
           "q": "In which regions did Germany hold smaller colonies before 1914?",
           "options": [
             "East Africa, South-West Africa, and the Pacific",
-            "India, Canada, and Australia",
-            "Egypt, Morocco, and Tunisia",
-            "Brazil, Mexico, and Peru"
+            "West Africa, British Malaya, and the Caribbean",
+            "North Africa, Syria, and parts of Mesopotamia",
+            "Southern India, Ceylon, and the Dutch East Indies"
           ],
           "answer": "East Africa, South-West Africa, and the Pacific",
           "a": "East Africa, South-West Africa, and the Pacific",
@@ -2727,9 +2727,9 @@ export default {
           "q": "What did Tirpitz argue a strong German battle fleet would force Britain to do?",
           "options": [
             "Yield to German demands rather than risk battle",
-            "Give Gibraltar to France",
-            "Abolish the Royal Navy completely",
-            "Join the Franco-Russian Alliance"
+            "Surrender Gibraltar and Malta to Berlin",
+            "Abandon its defensive pact with Tsarist Russia",
+            "Withdraw all Royal Navy squadrons from Suez"
           ],
           "answer": "Yield to German demands rather than risk battle",
           "a": "Yield to German demands rather than risk battle",
@@ -2742,9 +2742,9 @@ export default {
           "q": "Why did Britain view a German fleet in the North Sea as an existential threat?",
           "options": [
             "Britain relied on sea imports for food and raw materials",
-            "Germany bordered Scotland directly",
-            "Britain had no land army at all",
-            "British ports were frozen all winter"
+            "Germany aimed to seize Scottish coalfields by amphibious raid",
+            "Britain lacked coastal forts guarding Portsmouth and Dover",
+            "Ireland was exposed to regular Austrian cruiser patrols"
           ],
           "answer": "Britain relied on sea imports for food and raw materials",
           "a": "Britain relied on sea imports for food and raw materials",
@@ -2757,9 +2757,9 @@ export default {
           "q": "Who reorganised Royal Navy squadrons into home waters to face Germany?",
           "options": [
             "First Sea Lord Jackie Fisher",
-            "Sir Edward Grey",
-            "Georges Clemenceau",
-            "Woodrow Wilson"
+            "Foreign Secretary Edward Grey",
+            "First Lord Winston Churchill",
+            "Field Marshal Sir John French"
           ],
           "answer": "First Sea Lord Jackie Fisher",
           "a": "First Sea Lord Jackie Fisher",
@@ -2802,9 +2802,9 @@ export default {
           "q": "What slogan did British crowds chant during the 1909 naval scare?",
           "options": [
             "We want eight, and we won’t wait!",
-            "Hang the Kaiser!",
-            "No taxation without representation!",
-            "Homes fit for heroes!"
+            "Two keels to one, build them!",
+            "Keep the empire free and united!",
+            "Rule the waves, fear no rival!"
           ],
           "answer": "We want eight, and we won’t wait!",
           "a": "We want eight, and we won’t wait!",
@@ -2852,9 +2852,9 @@ export default {
           "q": "How did France expand its army in 1913 to match Germany’s larger population?",
           "options": [
             "Extended military service from two years to three",
-            "Conscripted British teenagers",
-            "Recruited German deserters",
-            "Halved its artillery batteries"
+            "Recruited reservists from Britain into French corps",
+            "Doubled permanent garrisons along the Spanish border",
+            "Introduced compulsory conscription for colonial subjects"
           ],
           "answer": "Extended military service from two years to three",
           "a": "Extended military service from two years to three",
@@ -2868,8 +2868,8 @@ export default {
           "options": [
             "Krupp",
             "Siemens",
-            "Mercedes",
-            "IG Farben"
+            "Borsig",
+            "Daimler"
           ],
           "answer": "Krupp",
           "a": "Krupp",
@@ -4227,9 +4227,9 @@ export default {
           "q": "Why did London panic over Germany sending a warship to Agadir?",
           "options": [
             "Britain feared a German Atlantic naval base",
-            "Morocco bordered Scotland",
-            "Agadir held British coal mines",
-            "France declared war on Britain"
+            "Britain worried Germany would close the Suez Canal",
+            "Britain expected Germany to annex Gibraltar next",
+            "Britain believed Spain would cede Malta to Berlin"
           ],
           "answer": "Britain feared a German Atlantic naval base",
           "a": "Britain feared a German Atlantic naval base",
@@ -4272,9 +4272,9 @@ export default {
           "q": "Which Balkan region did Austria-Hungary formally annex in October 1908?",
           "options": [
             "Bosnia-Herzegovina",
-            "Serbia",
-            "Bulgaria",
-            "Greece"
+            "Eastern Macedonia",
+            "North Bessarabia",
+            "West Montenegro"
           ],
           "answer": "Bosnia-Herzegovina",
           "a": "Bosnia-Herzegovina",
@@ -4302,9 +4302,9 @@ export default {
           "q": "Why was Russia forced to back down during the 1908–09 Bosnian Crisis?",
           "options": [
             "Germany threatened war alongside Vienna while Russia was still weak",
-            "Britain invaded Moscow",
-            "France ordered Russia to surrender",
-            "Serbia joined Austria-Hungary"
+            "France withdrew its loan guarantees unless St Petersburg kept neutral",
+            "Britain sent warships into the Baltic to enforce Austrian annexation",
+            "Serbia signed a separate customs pact accepting Habsburg rule over Bosnia"
           ],
           "answer": "Germany threatened war alongside Vienna while Russia was still weak",
           "a": "Germany threatened war alongside Vienna while Russia was still weak",
@@ -4317,9 +4317,9 @@ export default {
           "q": "What did humiliated Russia resolve after the Bosnian Crisis?",
           "options": [
             "Never to retreat before Vienna and Berlin again",
-            "To leave the Triple Entente",
-            "To abolish Slav nationalism",
-            "To sign the Triple Alliance"
+            "To abandon Serbia and focus solely on Asian trade",
+            "To negotiate a neutral zone across the Black Sea",
+            "To dismantle its Baltic fleet and reduce conscription"
           ],
           "answer": "Never to retreat before Vienna and Berlin again",
           "a": "Never to retreat before Vienna and Berlin again",
@@ -4362,9 +4362,9 @@ export default {
           "q": "How did the two Balkan Wars change Serbia’s position?",
           "options": [
             "Serbia’s territory and population nearly doubled",
-            "Serbia lost Belgrade to Austria",
-            "Serbia became an Austrian province",
-            "Serbia disbanded its army"
+            "Serbia surrendered its southern border to Bulgaria",
+            "Serbia agreed to join the Austrian customs union",
+            "Serbia lost access to Allied ammunition shipments"
           ],
           "answer": "Serbia’s territory and population nearly doubled",
           "a": "Serbia’s territory and population nearly doubled",
@@ -4397,9 +4397,9 @@ export default {
           "q": "What overall effect did the 1905 and 1911 Moroccan Crises have on the Entente?",
           "options": [
             "They tightened Anglo-French army and navy planning",
-            "They broke the Entente Cordiale",
-            "They ended British fear of Germany",
-            "They united Britain and Berlin"
+            "They pushed London back toward neutral isolation",
+            "They forced France to surrender Morocco to Germany",
+            "They strained Franco-Russian railway talks permanently"
           ],
           "answer": "They tightened Anglo-French army and navy planning",
           "a": "They tightened Anglo-French army and navy planning",
@@ -4447,9 +4447,9 @@ export default {
           "q": "Why did diplomats by late 1913 view European peace as hanging on a knife-edge?",
           "options": [
             "Openly wondered where the next fatal spark would fall",
-            "All alliances had expired",
-            "Britain had disbanded the Royal Navy",
-            "Germany had annexed Belgium"
+            "Believed colonial treaties had ended all Balkan unrest",
+            "Assumed railway networks prevented swift mobilisation",
+            "Expected Ottoman victories to calm nationalist rivalries"
           ],
           "answer": "Openly wondered where the next fatal spark would fall",
           "a": "Openly wondered where the next fatal spark would fall",
@@ -5748,9 +5748,9 @@ export default {
           "q": "What was Germany’s 5 July 1914 \"Blank Cheque\" to Austria-Hungary?",
           "options": [
             "Promise of full military support for whatever Austria did",
-            "A loan to pay French reparations",
-            "An offer to buy Bosnia",
-            "A pledge to stay neutral"
+            "Loan agreement covering Austrian railway expansion in Bosnia",
+            "Guarantee of German neutrality if Russia invaded Galicia",
+            "Secret proposal dividing northern Serbia with neighbouring powers"
           ],
           "answer": "Promise of full military support for whatever Austria did",
           "a": "Promise of full military support for whatever Austria did",
@@ -5763,9 +5763,9 @@ export default {
           "q": "What did Austria’s 23 July ultimatum demand that Serbia refused to accept?",
           "options": [
             "Austrian police operating inside Serbian courts",
-            "Serbia disarming its navy",
-            "Serbia giving Belgrade to Bulgaria",
-            "Serbia joining the Triple Entente"
+            "Serbian troops withdrawing from Belgrade to Niš",
+            "Austrian control over every Serbian grain export",
+            "Serbian ministers swearing oaths to Emperor Franz Joseph"
           ],
           "answer": "Austrian police operating inside Serbian courts",
           "a": "Austrian police operating inside Serbian courts",
@@ -5793,9 +5793,9 @@ export default {
           "q": "Why did Austria-Hungary wait nearly a month after Sarajevo before sending its ultimatum?",
           "options": [
             "To secure German backing first",
-            "To wait for winter snow",
-            "To consult the League of Nations",
-            "To ask Britain’s permission"
+            "To consult a Hague peace court",
+            "To wait for the harvest to end",
+            "To win British approval in London"
           ],
           "answer": "To secure German backing first",
           "a": "To secure German backing first",
@@ -5823,9 +5823,9 @@ export default {
           "q": "Why did Russian mobilisation panic German army commanders?",
           "options": [
             "Germany needed to beat France before slow Russian railways gathered troops",
-            "Russia already held Berlin",
-            "France had already invaded Munich",
-            "Italy attacked Austria"
+            "Russia held superior siege artillery ready to shell Berlin within forty-eight hours",
+            "French armies planned to cross the Rhine while Germany fought alone in East Prussia",
+            "British naval squadrons had already landed reserve divisions across Baltic harbours"
           ],
           "answer": "Germany needed to beat France before slow Russian railways gathered troops",
           "a": "Germany needed to beat France before slow Russian railways gathered troops",
@@ -5873,9 +5873,9 @@ export default {
           "q": "Why did Germany’s Schlieffen Plan send troops through neutral Belgium?",
           "options": [
             "To bypass heavy French border forts and encircle Paris",
-            "To capture London first",
-            "To attack Italy from the north",
-            "To avoid the Alps"
+            "To link up with Austrian armies near the Italian Alps",
+            "To seize Channel harbours before Britain declared war",
+            "To cut Russian ships reaching Antwerp dockyards"
           ],
           "answer": "To bypass heavy French border forts and encircle Paris",
           "a": "To bypass heavy French border forts and encircle Paris",
@@ -5954,9 +5954,9 @@ export default {
           "q": "What metaphor do historians use when arguing all great powers stumbled into war together?",
           "options": [
             "Sleepwalking into war",
-            "Building a bridge",
+            "Balanced deterrence",
             "Splendid Isolation",
-            "Peace in our time"
+            "Defensive encirclement"
           ],
           "answer": "Sleepwalking into war",
           "a": "Sleepwalking into war",
@@ -7237,9 +7237,9 @@ export default {
           "q": "Why did Count Schlieffen avoid attacking directly across the French-German border?",
           "options": [
             "France’s eastern border was guarded by strong forts",
-            "France had no army there",
-            "Switzerland forbade crossings",
-            "Italy controlled Alsace-Lorraine"
+            "Belgium offered railway lines straight into eastern Paris",
+            "Alpine mountain passes blocked heavy German siege trains",
+            "French fleets controlled the River Rhine crossing points"
           ],
           "answer": "France’s eastern border was guarded by strong forts",
           "a": "France’s eastern border was guarded by strong forts",
@@ -7282,9 +7282,9 @@ export default {
           "q": "What did Germany plan to do once Paris fell?",
           "options": [
             "Move troops east by rail to defeat Russia",
-            "Invade Spain",
-            "Disband the High Seas Fleet",
-            "Hand Alsace to France"
+            "Advance south to cut off Italian supply lines",
+            "Hold northern ports until Britain asked for peace",
+            "Shift reserve corps north to occupy Antwerp"
           ],
           "answer": "Move troops east by rail to defeat Russia",
           "a": "Move troops east by rail to defeat Russia",
@@ -7297,9 +7297,9 @@ export default {
           "q": "How did General Helmuth von Moltke alter the Schlieffen Plan before 1914?",
           "options": [
             "Weakened the Belgian right wing by shifting divisions away",
-            "Invaded Switzerland instead",
-            "Doubled troops through Holland",
-            "Cancelled all railways"
+            "Sent three extra army corps through neutral Switzerland instead",
+            "Reduced eastern Prussian garrisons to zero reserve strength",
+            "Abandoned railway timetables in favour of coastal sea landings"
           ],
           "answer": "Weakened the Belgian right wing by shifting divisions away",
           "a": "Weakened the Belgian right wing by shifting divisions away",
@@ -7377,9 +7377,9 @@ export default {
           "q": "Why did German officers at Mons mistakenly think they faced British machine guns?",
           "options": [
             "BEF soldiers fired fifteen aimed rifle rounds per minute",
-            "Britain had deployed 500 tanks",
-            "Indian troops used poison gas",
-            "London sent aircraft carriers"
+            "British troops manned hidden Maxim nests inside coal tips",
+            "French artillery batteries masked the rifle fire with smoke",
+            "Indian rifle corps attacked with rapid-firing carbines"
           ],
           "answer": "BEF soldiers fired fifteen aimed rifle rounds per minute",
           "a": "BEF soldiers fired fifteen aimed rifle rounds per minute",
@@ -7427,9 +7427,9 @@ export default {
           "q": "What fatal mistake did German General Kluck make outside Paris in September 1914?",
           "options": [
             "Turned east of Paris, opening a 30-mile gap between German armies",
-            "Marched into Spain",
-            "Parked his troops in Brussels",
-            "Destroyed his own artillery"
+            "Marched west of Paris, stranding wagons near Lille",
+            "Halted ten days waiting for heavy siege guns from Liège",
+            "Retreated south across the Somme without alerting General Bülow"
           ],
           "answer": "Turned east of Paris, opening a 30-mile gap between German armies",
           "a": "Turned east of Paris, opening a 30-mile gap between German armies",
@@ -7477,9 +7477,9 @@ export default {
           "q": "Where did retreating German armies dig their first deep trenches after the Marne?",
           "options": [
             "High ridges above the River Aisne",
-            "The Swiss Alps",
-            "Outside London",
-            "Along the Danube"
+            "Low marshland beside the Yser Canal",
+            "Wooded hills south of Verdun forts",
+            "Open plains east of the Rhine valley"
           ],
           "answer": "High ridges above the River Aisne",
           "a": "High ridges above the River Aisne",
@@ -7492,9 +7492,9 @@ export default {
           "q": "What were both sides trying to capture during the autumn 1914 \"Race to the Sea\"?",
           "options": [
             "Vital Channel ports like Calais and Boulogne",
-            "Berlin and Vienna",
-            "Rome and Naples",
-            "Moscow and Kiev"
+            "Industrial coalfields around Lille and Arras",
+            "Strategic railway bridges near Liège and Namur",
+            "Deepwater shipyards along the Belgian coast"
           ],
           "answer": "Vital Channel ports like Calais and Boulogne",
           "a": "Vital Channel ports like Calais and Boulogne",
@@ -8755,9 +8755,9 @@ export default {
           "q": "Why were front-line trenches dug in zig-zags rather than straight lines?",
           "options": [
             "To limit shell blasts and stop raiders firing down a whole row",
-            "To store more bicycles",
-            "To confuse aircraft photographers",
-            "To drain seawater faster"
+            "To create wider storage bays for extra ammunition crates",
+            "To hide troop movements from enemy observation balloons",
+            "To drain rainwater steadily downhill toward reserve lines"
           ],
           "answer": "To limit shell blasts and stop raiders firing down a whole row",
           "a": "To limit shell blasts and stop raiders firing down a whole row",
@@ -8880,9 +8880,9 @@ export default {
           "q": "How many rounds per minute could a water-cooled Vickers machine gun fire?",
           "options": [
             "500 to 600 rounds",
-            "10 rounds",
-            "50 rounds",
-            "2,000 rounds"
+            "60 to 80 rounds",
+            "120 to 150 rounds",
+            "1,200 to 1,500 rounds"
           ],
           "answer": "500 to 600 rounds",
           "a": "500 to 600 rounds",
@@ -8895,9 +8895,9 @@ export default {
           "q": "How did belts of barbed wire help defending trench crews?",
           "options": [
             "Slowed advancing soldiers into easy targets",
-            "Hid tanks from pilots",
-            "Stopped artillery shells",
-            "Kept rain out of trenches"
+            "Deflected incoming shrapnel away from dugouts",
+            "Concealed front-line periscopes from snipers",
+            "Prevented enemy sappers digging shallow mines"
           ],
           "answer": "Slowed advancing soldiers into easy targets",
           "a": "Slowed advancing soldiers into easy targets",
@@ -8910,9 +8910,9 @@ export default {
           "q": "Why did attacking commanders lose touch with infantry once troops went \"over the top\"?",
           "options": [
             "Shellfire snapped telephone wires and portable radios did not exist",
-            "Commanders refused to use maps",
-            "Carrier pigeons flew backwards",
-            "Trench walls blocked whistles"
+            "Field telephones required dry weather and failed in Flanders mud",
+            "Senior officers remained miles behind lines without runner teams",
+            "Signal flags and flares were forbidden after the Battle of Mons"
           ],
           "answer": "Shellfire snapped telephone wires and portable radios did not exist",
           "a": "Shellfire snapped telephone wires and portable radios did not exist",
@@ -8960,9 +8960,9 @@ export default {
           "q": "How did a \"creeping barrage\" improve infantry attacks by 1916–17?",
           "options": [
             "Fired a moving curtain of shells just ahead of walking troops",
-            "Shelled only enemy ships",
-            "Stopped firing a week before attacks",
-            "Replaced rifles with gas"
+            "Concentrated heavy bombardment exclusively on distant rail hubs",
+            "Ended all artillery fire twenty-four hours before zero hour",
+            "Directed gas shells behind reserve trenches to cut off retreats"
           ],
           "answer": "Fired a moving curtain of shells just ahead of walking troops",
           "a": "Fired a moving curtain of shells just ahead of walking troops",
@@ -9010,9 +9010,9 @@ export default {
           "q": "When and where were armoured tanks first used in combat?",
           "options": [
             "At the Somme in September 1916",
-            "At Mons in August 1914",
-            "At Gallipoli in 1915",
-            "At Jutland in 1916"
+            "At Loos in September 1915",
+            "At Verdun in February 1916",
+            "At Cambrai in November 1917"
           ],
           "answer": "At the Somme in September 1916",
           "a": "At the Somme in September 1916",
@@ -9025,9 +9025,9 @@ export default {
           "q": "What major problem crippled early Mark I tanks in 1916?",
           "options": [
             "Moved at walking pace, overheated crews, and broke down in mud",
-            "They flew too high",
-            "They fired backwards",
-            "They ran on sails"
+            "Lacked steel armour thick enough to stop standard rifle bullets",
+            "Carried too little fuel to cross no man’s land under shellfire",
+            "Fired only smoke grenades because gun turrets jammed in rain"
           ],
           "answer": "Moved at walking pace, overheated crews, and broke down in mud",
           "a": "Moved at walking pace, overheated crews, and broke down in mud",
@@ -9055,9 +9055,9 @@ export default {
           "q": "What vital job did reconnaissance aircraft perform above the Western Front?",
           "options": [
             "Photographed trenches and spotted hidden enemy artillery",
-            "Carried entire divisions",
-            "Sank dreadnoughts",
-            "Cleared barbed wire"
+            "Dropped heavy armour-piercing bombs on concrete forts",
+            "Escorted supply trains along rear railway junctions",
+            "Relaid live speech updates directly to walking squads"
           ],
           "answer": "Photographed trenches and spotted hidden enemy artillery",
           "a": "Photographed trenches and spotted hidden enemy artillery",
@@ -10389,9 +10389,9 @@ export default {
           "q": "Why did Britain’s seven-day bombardment fail to clear German defences before 1 July?",
           "options": [
             "Many shells were duds and failed to cut wire or smash deep dugouts",
-            "Guns fired backwards",
-            "Germany had evacuated the Somme",
-            "Heavy rain put shells out"
+            "German troops evacuated the front sector before artillery fire began",
+            "Heavy rain silenced British batteries for the final forty-eight hours",
+            "Gunners aimed solely at reserve towns and ignored front-line trenches"
           ],
           "answer": "Many shells were duds and failed to cut wire or smash deep dugouts",
           "a": "Many shells were duds and failed to cut wire or smash deep dugouts",
@@ -10404,9 +10404,9 @@ export default {
           "q": "What were the local British volunteer units raised from the same towns called?",
           "options": [
             "Pals Battalions",
-            "Stormtroopers",
-            "Red Guards",
-            "ANZACs"
+            "Kitchener Regiments",
+            "County Yeomanry",
+            "Territorial Brigades"
           ],
           "answer": "Pals Battalions",
           "a": "Pals Battalions",
@@ -10449,9 +10449,9 @@ export default {
           "q": "How do defenders of General Haig argue the Somme helped win the war?",
           "options": [
             "Saved France at Verdun and introduced creeping barrages and tanks",
-            "Captured Berlin in November 1916",
-            "Had zero British casualties",
-            "Forced Russia to re-enter the war"
+            "Shattered the Hindenburg Line and forced German retreat to Belgium",
+            "Cut vital coastal railways linking Ostend with the German frontier",
+            "Persuaded neutral America to declare war against Berlin in August"
           ],
           "answer": "Saved France at Verdun and introduced creeping barrages and tanks",
           "a": "Saved France at Verdun and introduced creeping barrages and tanks",
@@ -10464,9 +10464,9 @@ export default {
           "q": "Which tactical improvements did British armies adopt during the Somme campaign?",
           "options": [
             "Creeping barrages, light machine guns, and Mark I tanks",
-            "Cavalry charges with lances",
-            "Hot-air balloons only",
-            "Wooden shields"
+            "Massed cavalry breakthroughs, poison gas, and bayonets",
+            "Seven-day preliminary barrages and close-order marches",
+            "Night trench raids, deep mining, and wooden siege shields"
           ],
           "answer": "Creeping barrages, light machine guns, and Mark I tanks",
           "a": "Creeping barrages, light machine guns, and Mark I tanks",
@@ -10514,9 +10514,9 @@ export default {
           "q": "What Belgian coastal targets did Haig hope to capture at Third Ypres?",
           "options": [
             "German U-boat ports at Ostend and Zeebrugge",
-            "Brussels train stations",
-            "Luxembourg iron mines",
-            "Dutch canals"
+            "Coal depots supplying Ghent and Brussels",
+            "Heavy steel foundries outside Liège forts",
+            "Channel ferry docks near Calais"
           ],
           "answer": "German U-boat ports at Ostend and Zeebrugge",
           "a": "German U-boat ports at Ostend and Zeebrugge",
@@ -10529,9 +10529,9 @@ export default {
           "q": "Why did the Passchendaele battlefield turn into lethal liquid mud in August 1917?",
           "options": [
             "Four million shells shattered drainage pipes during heavy rain",
-            "A dam broke in France",
-            "Tanks dug deep canals",
-            "Sea tides flooded Paris"
+            "Retreating German pioneers opened coastal sluice gates in July",
+            "Unusually fierce autumn storms flooded the Belgian river deltas",
+            "Broken underground water mains burst beneath concrete bunkers"
           ],
           "answer": "Four million shells shattered drainage pipes during heavy rain",
           "a": "Four million shells shattered drainage pipes during heavy rain",
@@ -10574,9 +10574,9 @@ export default {
           "q": "What crucial battlefield job did soldiers of the British West Indies Regiment perform at the Somme?",
           "options": [
             "Hauled tons of heavy shells along exposed Somme tracks",
-            "Flew Sopwith Camels",
-            "Commanded U-boats",
-            "Signed the Armistice"
+            "Crewed Vickers machine-gun posts inside front trenches",
+            "Flew reconnaissance sorties over German artillery lines",
+            "Escorted wounded infantry across Channel hospital ships"
           ],
           "answer": "Hauled tons of heavy shells along exposed Somme tracks",
           "a": "Hauled tons of heavy shells along exposed Somme tracks",
@@ -11838,9 +11838,9 @@ export default {
           "q": "Why did Winston Churchill back the 1915 Gallipoli Campaign?",
           "options": [
             "To knock out Turkey and open a sea supply route to Russia",
-            "To capture Berlin by boat",
-            "To defend Belgium",
-            "To invade Egypt"
+            "To relieve besieged French forts along the Verdun sector",
+            "To defend British oilfields in southern Persia",
+            "To divert German fleets away from North Sea patrols"
           ],
           "answer": "To knock out Turkey and open a sea supply route to Russia",
           "a": "To knock out Turkey and open a sea supply route to Russia",
@@ -11853,9 +11853,9 @@ export default {
           "q": "Why had Ottoman forces strengthened Gallipoli’s cliffs before troops landed in April 1915?",
           "options": [
             "Fleets hit mines in March 1915 and gave Turkish troops weeks to dig in",
-            "Germany gave away British maps",
-            "Churchill announced the landing date in newspapers",
-            "ANZAC ships anchored for three months"
+            "Bad winter fog kept ANZAC transports anchored outside Malta for six weeks",
+            "British diplomats warned Constantinople before sending the naval squadron",
+            "Russian battleships failed to shell the Bosphorus from the Black Sea coast"
           ],
           "answer": "Fleets hit mines in March 1915 and gave Turkish troops weeks to dig in",
           "a": "Fleets hit mines in March 1915 and gave Turkish troops weeks to dig in",
@@ -11948,9 +11948,9 @@ export default {
           "q": "What tragic toll did the African campaigns inflict on local communities?",
           "options": [
             "Over a million African porters hauled supplies through deadly disease",
-            "African cities were spared completely",
-            "Only naval ships fought in Africa",
-            "Germany conquered South Africa"
+            "Naval blockades destroyed every major trading port across West Africa",
+            "Rival armies levelled colonial capitals throughout East and South Africa",
+            "Forced evacuation emptied coastal towns across northern Egypt and Sudan"
           ],
           "answer": "Over a million African porters hauled supplies through deadly disease",
           "a": "Over a million African porters hauled supplies through deadly disease",
@@ -11963,9 +11963,9 @@ export default {
           "q": "What vital goods did Britain’s North Sea naval blockade cut off from Germany?",
           "options": [
             "Food, nitrates for shells, oil, and rubber",
-            "Coal and iron mines inside Berlin",
-            "Wooden ships from Austria",
-            "Swiss watches"
+            "Coal, iron ore, and heavy Krupp steel ingots",
+            "Railway timber, river barges, and canal locks",
+            "Alpine wool, copper ore, and Silesian grain"
           ],
           "answer": "Food, nitrates for shells, oil, and rubber",
           "a": "Food, nitrates for shells, oil, and rubber",
@@ -11993,9 +11993,9 @@ export default {
           "q": "Why can Britain claim strategic victory at Jutland despite losing 14 ships to Germany’s 11?",
           "options": [
             "Germany’s High Seas Fleet retreated and never risked battle again",
-            "Britain captured Berlin by sea",
-            "All German U-boats surrendered",
-            "Germany lost all 17 dreadnoughts"
+            "Royal Navy cruisers seized every German port along the Baltic Sea",
+            "Admiral Scheer surrendered half his dreadnoughts off Norway’s coast",
+            "British mines closed the Kiel Canal permanently from June 1916 onward"
           ],
           "answer": "Germany’s High Seas Fleet retreated and never risked battle again",
           "a": "Germany’s High Seas Fleet retreated and never risked battle again",
@@ -12043,9 +12043,9 @@ export default {
           "q": "Why did Germany briefly halt sinking neutral ships without warning after May 1915?",
           "options": [
             "Outrage forced Germany to pause sinking neutral ships",
-            "U-boats ran out of torpedoes",
-            "Britain ended its blockade",
-            "Russia surrendered in 1915"
+            "U-boat fuel reserves dropped critically low during 1915",
+            "Allied destroyers cleared the North Sea with depth charges",
+            "Admiral Tirpitz favoured dreadnought duels over submarine raids"
           ],
           "answer": "Outrage forced Germany to pause sinking neutral ships",
           "a": "Outrage forced Germany to pause sinking neutral ships",
@@ -12073,9 +12073,9 @@ export default {
           "q": "How close did U-boats push Britain to starvation in April 1917?",
           "options": [
             "Down to barely six weeks of wheat supplies",
-            "Down to five years of food",
-            "Zero impact on food",
-            "Britain had surplus exports"
+            "Down to roughly three months of sugar rations",
+            "Down to less than ten days of winter coal oil",
+            "Down to barely nine weeks of imported butter"
           ],
           "answer": "Down to barely six weeks of wheat supplies",
           "a": "Down to barely six weeks of wheat supplies",
@@ -12088,9 +12088,9 @@ export default {
           "q": "Who overruled cautious admirals to introduce protected merchant convoys in May 1917?",
           "options": [
             "Prime Minister David Lloyd George",
-            "Admiral Tirpitz",
-            "General Haig",
-            "Kaiser Wilhelm II"
+            "First Sea Lord Admiral Jellicoe",
+            "Commander-in-Chief Douglas Haig",
+            "Former First Lord Winston Churchill"
           ],
           "answer": "Prime Minister David Lloyd George",
           "a": "Prime Minister David Lloyd George",
@@ -12103,9 +12103,9 @@ export default {
           "q": "How did the Allied convoy system work?",
           "options": [
             "Grouped 30–40 merchant ships with armed destroyer escorts",
-            "Used unarmed passenger ferries",
-            "Sent ships one by one at night",
-            "Moved cargo only by air"
+            "Dispatched fast cargo liners alone on unlit northern routes",
+            "Stationed submarine nets across the entire Atlantic corridor",
+            "Relied on battleships to shell coastal U-boat docks weekly"
           ],
           "answer": "Grouped 30–40 merchant ships with armed destroyer escorts",
           "a": "Grouped 30–40 merchant ships with armed destroyer escorts",
@@ -13424,9 +13424,9 @@ export default {
           "q": "How did Russia’s ceasefire affect Germany’s two-front war?",
           "options": [
             "Ended Eastern fighting and freed troops for the West",
-            "Forced Germany to surrender in 1917",
-            "Brought Japan into Berlin",
-            "Closed the Kiel Canal"
+            "Forced Berlin to shift divisions to the Balkans",
+            "Cut German access to vital Ukrainian grain reserves",
+            "Triggered an immediate naval blockade in the Baltic"
           ],
           "answer": "Ended Eastern fighting and freed troops for the West",
           "a": "Ended Eastern fighting and freed troops for the West",
@@ -13439,9 +13439,9 @@ export default {
           "q": "Why had Tsarist Russia collapsed into revolution by 1917?",
           "options": [
             "Staggering casualties, hunger, and broken transport",
-            "A British naval blockade of Moscow",
-            "American invasion of Siberia",
-            "Victory at Tannenberg"
+            "Foreign invasion through Arctic ports and bad credit",
+            "Refusal of Allied navies to enter Baltic supply lanes",
+            "Sudden Austrian breakthrough into central Moscow in 1916"
           ],
           "answer": "Staggering casualties, hunger, and broken transport",
           "a": "Staggering casualties, hunger, and broken transport",
@@ -13469,9 +13469,9 @@ export default {
           "q": "Which territories did Russia lose under the Treaty of Brest-Litovsk?",
           "options": [
             "Ukraine, Poland, Finland, and the Baltic states",
-            "Siberia and Alaska",
-            "Austria and Bosnia",
-            "Alsace-Lorraine and Belgium"
+            "Georgia, Armenia, Crimea, and the northern Caucasus",
+            "Silesia, Galicia, Bohemia, and northern Moravia",
+            "Siberia, Manchuria, Sakhalin, and eastern Kamchatka"
           ],
           "answer": "Ukraine, Poland, Finland, and the Baltic states",
           "a": "Ukraine, Poland, Finland, and the Baltic states",
@@ -13499,9 +13499,9 @@ export default {
           "q": "How did Brest-Litovsk affect British and French resolve?",
           "options": [
             "Convinced them Germany sought total domination and must be beaten",
-            "Persuaded them to surrender",
-            "Ended US loans",
-            "Made France join Germany"
+            "Persuaded cabinets to seek a negotiated compromise peace by summer",
+            "Prompted Paris to withdraw divisions toward the Mediterranean front",
+            "Weakened public backing for American war loans across Allied cities"
           ],
           "answer": "Convinced them Germany sought total domination and must be beaten",
           "a": "Convinced them Germany sought total domination and must be beaten",
@@ -13529,9 +13529,9 @@ export default {
           "q": "Which German U-boat policy resumed in February 1917, angering the USA?",
           "options": [
             "Unrestricted submarine warfare",
-            "The Convoy System",
-            "The Jutland Blockade",
-            "Naval disarmament"
+            "Armed merchant cruiser raiding",
+            "North Sea defensive mining",
+            "Commerce-raider prize regulations"
           ],
           "answer": "Unrestricted submarine warfare",
           "a": "Unrestricted submarine warfare",
@@ -13544,9 +13544,9 @@ export default {
           "q": "What did the decoded January 1917 Zimmermann Telegram propose to Mexico?",
           "options": [
             "German backing for Mexico to attack the USA and reclaim lost states",
-            "A Mexican trade treaty with Britain",
-            "Surrendering German ships to Mexico",
-            "Sending Mexican troops to Gallipoli"
+            "Secret Mexican naval bases for U-boats patrolling the Gulf of Mexico",
+            "German loans to purchase British oilfields along the Mexican coast",
+            "Joint alliance sending Mexican troops to reinforce the Western Front"
           ],
           "answer": "German backing for Mexico to attack the USA and reclaim lost states",
           "a": "German backing for Mexico to attack the USA and reclaim lost states",
@@ -13579,9 +13579,9 @@ export default {
           "q": "What immediate economic crisis did US entry rescue Britain and France from in spring 1917?",
           "options": [
             "Running out of money to buy American shells and wheat",
-            "German occupation of London",
-            "Loss of India",
-            "Flooded coalmines in Wales"
+            "Losing coal output because miners struck across Wales",
+            "Running short of merchant ships to carry Indian cotton",
+            "Facing sudden grain embargoes from neutral Argentina"
           ],
           "answer": "Running out of money to buy American shells and wheat",
           "a": "Running out of money to buy American shells and wheat",
@@ -13594,9 +13594,9 @@ export default {
           "q": "How did the US Navy immediately help Britain defeat German U-boats in 1917?",
           "options": [
             "Sent destroyers to escort Atlantic convoys",
-            "Built the Kiel Canal",
-            "Captured Constantinople",
-            "Abolished merchant ships"
+            "Laid deep mines right across the Kiel Canal",
+            "Blockaded Ottoman straits beside Gallipoli",
+            "Shelled German submarine pens near Zeebrugge"
           ],
           "answer": "Sent destroyers to escort Atlantic convoys",
           "a": "Sent destroyers to escort Atlantic convoys",
@@ -13624,9 +13624,9 @@ export default {
           "q": "How did President Woodrow Wilson’s Fourteen Points boost Allied morale?",
           "options": [
             "Fair post-war world ideal electrified Allied morale",
-            "Promised to annex Europe",
-            "Ended convoy escorts",
-            "Backed Brest-Litovsk"
+            "Guarantee of immediate German reparations cheered crowds",
+            "Pledge to double American troop shipments calmed leaders",
+            "Offer to hand colonies to France steadied war cabinets"
           ],
           "answer": "Fair post-war world ideal electrified Allied morale",
           "a": "Fair post-war world ideal electrified Allied morale",
@@ -13639,9 +13639,9 @@ export default {
           "q": "What temporary advantage did Russia’s exit give Germany in early 1918?",
           "options": [
             "192 German divisions faced 178 Allied divisions",
-            "Control of the Atlantic Ocean",
-            "Peace with the United States",
-            "Extra oil from Britain"
+            "Uncontested naval dominance in the North Sea",
+            "Unlimited grain shipments from neutral Denmark",
+            "Double the heavy tank count held by the Allies"
           ],
           "answer": "192 German divisions faced 178 Allied divisions",
           "a": "192 German divisions faced 178 Allied divisions",
@@ -13654,9 +13654,9 @@ export default {
           "q": "How did US entry affect civilian morale inside blockaded Germany?",
           "options": [
             "Crushed hope because U-boats failed and brought in America",
-            "Made German civilians celebrate",
-            "Ended the Turnip Winter",
-            "Doubled German bread rations"
+            "Rallied citizens behind the Kaiser to resist foreign threats",
+            "Ended industrial strikes as factory workers backed the fleet",
+            "Convinced families that Russian grain would end all shortages"
           ],
           "answer": "Crushed hope because U-boats failed and brought in America",
           "a": "Crushed hope because U-boats failed and brought in America",
@@ -14922,9 +14922,9 @@ export default {
           "q": "Where did Germany get the fifty+ extra divisions needed for its 1918 Spring Offensive?",
           "options": [
             "Over fifty divisions freed from the Eastern Front",
-            "Sent by Italy",
-            "Raised in Belgium",
-            "Captured from Gallipoli"
+            "Freshly conscripted regiments from occupied Belgium",
+            "Reserve battalions transferred from the Italian front",
+            "New colonial garrisons raised from Ottoman territories"
           ],
           "answer": "Over fifty divisions freed from the Eastern Front",
           "a": "Over fifty divisions freed from the Eastern Front",
@@ -14952,9 +14952,9 @@ export default {
           "q": "What was Ludendorff’s strategic goal on the Somme sector?",
           "options": [
             "Drive a wedge between British and French forces",
-            "March into Switzerland",
-            "Capture Rome",
-            "Defend Antwerp only"
+            "Encircle Verdun forts from the northern Argonne",
+            "Capture Channel oil depots along the Belgian Yser",
+            "Cut American training camps off near Bordeaux"
           ],
           "answer": "Drive a wedge between British and French forces",
           "a": "Drive a wedge between British and French forces",
@@ -14967,9 +14967,9 @@ export default {
           "q": "What was the opening assault of the Spring Offensive (21 March 1918) codenamed?",
           "options": [
             "Operation Michael",
-            "Operation Barbarossa",
-            "Plan XVII",
-            "Operation Overlord"
+            "Operation Alberich",
+            "Operation Blücher",
+            "Operation Georgette"
           ],
           "answer": "Operation Michael",
           "a": "Operation Michael",
@@ -14982,9 +14982,9 @@ export default {
           "q": "How long was the German hurricane artillery barrage opening Operation Michael?",
           "options": [
             "Five-hour hurricane storm",
-            "Seven days",
-            "Three weeks",
-            "Thirty seconds"
+            "Seven-day preliminary shelling",
+            "Twenty-four-hour gas barrage",
+            "Forty-eight-hour creeping fire"
           ],
           "answer": "Five-hour hurricane storm",
           "a": "Five-hour hurricane storm",
@@ -14997,9 +14997,9 @@ export default {
           "q": "How did German stormtrooper squads advance so rapidly in the morning fog?",
           "options": [
             "Cut phone lines and overran artillery guns from behind",
-            "Rode armoured horses",
-            "Used 500 British tanks",
-            "Marched slowly in straight lines"
+            "Rode armoured lorries directly across intact barbed wire",
+            "Moved slowly in dense waves behind seven-day barrages",
+            "Waited for heavy tanks to clear every concrete bunker"
           ],
           "answer": "Cut phone lines and overran artillery guns from behind",
           "a": "Cut phone lines and overran artillery guns from behind",
@@ -15032,9 +15032,9 @@ export default {
           "q": "Why could heavy German artillery and bread wagons not keep pace with advancing stormtroopers?",
           "options": [
             "No petrol lorries or horses across churned-up Somme craters",
-            "British tanks blocked the Rhine",
-            "German generals banned food carts",
-            "Heavy snow buried Belgium in July"
+            "Allied reconnaissance planes destroyed every bridge behind Lille",
+            "Senior commanders halted supply columns to protect reserve lines",
+            "Deep snowstorms closed railway junctions north of the River Aisne"
           ],
           "answer": "No petrol lorries or horses across churned-up Somme craters",
           "a": "No petrol lorries or horses across churned-up Somme craters",
@@ -15047,9 +15047,9 @@ export default {
           "q": "What stunned hungry German troops when they broke into captured British supply depots?",
           "options": [
             "White bread, jam, and boots shattering German claims",
-            "Empty shelves and turnips",
-            "Russian flags",
-            "Locked gold vaults"
+            "Bare shelves proving the blockade starved Britain too",
+            "Rows of Russian artillery captured back at Tannenberg",
+            "Abandoned tanks packed with scarce rubber and nitrates"
           ],
           "answer": "White bread, jam, and boots shattering German claims",
           "a": "White bread, jam, and boots shattering German claims",
@@ -15077,9 +15077,9 @@ export default {
           "q": "What tactical danger did Germany’s rapid advances create?",
           "options": [
             "Exhausted stormtroopers far ahead of artillery and ammunition",
-            "Unbreakable concrete forts",
-            "Safe ports on the Channel",
-            "Shortened trench lines"
+            "Overstretched lines exposing heavy guns inside deep concrete forts",
+            "Lengthened supply routes leading safely back to captured Channel ports",
+            "Concentrated reserve corps trapped behind neutral Belgian frontier lines"
           ],
           "answer": "Exhausted stormtroopers far ahead of artillery and ammunition",
           "a": "Exhausted stormtroopers far ahead of artillery and ammunition",
@@ -15142,9 +15142,9 @@ export default {
           "q": "Who replaced fallen veteran German stormtroopers by summer 1918?",
           "options": [
             "Tired teenagers and elderly reservists",
-            "Fresh American marines",
-            "Spanish volunteers",
-            "Ottoman cavalry"
+            "Seasoned Austrian mountain divisions",
+            "Fresh volunteers from occupied Poland",
+            "Disbanded High Seas Fleet crews"
           ],
           "answer": "Tired teenagers and elderly reservists",
           "a": "Tired teenagers and elderly reservists",
@@ -15157,9 +15157,9 @@ export default {
           "q": "At which July–August 1918 battle was Germany’s final offensive shattered?",
           "options": [
             "Second Battle of the Marne",
-            "Battle of Verdun",
-            "Battle of Jutland",
-            "Battle of Mons"
+            "Third Battle of the Somme",
+            "First Battle of Ypres",
+            "Battle of the Aisne"
           ],
           "answer": "Second Battle of the Marne",
           "a": "Second Battle of the Marne",
@@ -15172,9 +15172,9 @@ export default {
           "q": "Which fresh Allied nation contributed over 250,000 troops to the Second Marne counter-attack?",
           "options": [
             "Over 250,000 fresh American soldiers",
-            "Russia",
-            "Japan",
-            "Brazil"
+            "Over 250,000 fresh Japanese soldiers",
+            "Over 250,000 fresh Canadian soldiers",
+            "Over 250,000 fresh Russian soldiers"
           ],
           "answer": "Over 250,000 fresh American soldiers",
           "a": "Over 250,000 fresh American soldiers",
@@ -16513,9 +16513,9 @@ export default {
           "q": "How did 1918 Allied artillery destroy 95% of German guns without warning barrages?",
           "options": [
             "Scientific sound-ranging from aircraft and listening posts",
-            "Seven-day bombardments",
-            "Balloon bombs",
-            "Secret tunnels only"
+            "Seven-day preliminary bombardments across every front sector",
+            "Balloon-borne flares exposing German gunners during dawn fog",
+            "Underground listening tunnels dug beneath enemy battery pits"
           ],
           "answer": "Scientific sound-ranging from aircraft and listening posts",
           "a": "Scientific sound-ranging from aircraft and listening posts",
@@ -16528,9 +16528,9 @@ export default {
           "q": "Which two British tank models spearheaded 1918 combined-arms advances?",
           "options": [
             "Mark V and fast Whippet tanks",
-            "Dicke Bertha and Krupp",
-            "Tiger and Sherman",
-            "Dreadnought and U-boat"
+            "Renault FT and St-Chamond tanks",
+            "German A7V and captured lorries",
+            "Early Mark I and armoured cars"
           ],
           "answer": "Mark V and fast Whippet tanks",
           "a": "Mark V and fast Whippet tanks",
@@ -16543,9 +16543,9 @@ export default {
           "q": "What vital support did Royal Air Force (RAF) aircraft provide during 1918 advances?",
           "options": [
             "Bombed retreats, spotted guns, and dropped ammunition by parachute",
-            "Carried heavy tanks across canals",
-            "Sank U-boats in Berlin",
-            "Replaced all infantry"
+            "Airlifted heavy field artillery directly across flooded canal lines",
+            "Ferried reserve infantry battalions behind the enemy Hindenburg Line",
+            "Landed cavalry scouts safely inside unguarded German rail junctions"
           ],
           "answer": "Bombed retreats, spotted guns, and dropped ammunition by parachute",
           "a": "Bombed retreats, spotted guns, and dropped ammunition by parachute",
@@ -16558,9 +16558,9 @@ export default {
           "q": "What portable weapon made small 1918 infantry platoons far deadlier?",
           "options": [
             "Portable Lewis machine guns and rifle grenades",
-            "Wooden spears",
-            "Six-pound pikes",
-            "Horse sabres"
+            "Heavy water-cooled Vickers guns on tripod mounts",
+            "Short-range brass mortars carried by pack mules",
+            "Long-barrelled anti-tank rifles issued to scouts"
           ],
           "answer": "Portable Lewis machine guns and rifle grenades",
           "a": "Portable Lewis machine guns and rifle grenades",
@@ -16588,9 +16588,9 @@ export default {
           "q": "What major defensive fortress belt did Allied troops smash in late September 1918?",
           "options": [
             "The Hindenburg Line",
-            "The Maginot Line",
-            "Hadrian’s Wall",
-            "The Alps"
+            "The Ypres Salient",
+            "The Verdun Ring Forts",
+            "The Metz Fortifications"
           ],
           "answer": "The Hindenburg Line",
           "a": "The Hindenburg Line",
@@ -16603,9 +16603,9 @@ export default {
           "q": "How did British 46th Division troops cross the steep St Quentin Canal on 29 September 1918?",
           "options": [
             "Swam the canal wearing lifebelts under smoke and heavy fire",
-            "Flew over in passenger planes",
-            "Drove submarines up the canal",
-            "Walked over frozen ice"
+            "Crossed sturdy steel pontoon bridges built overnight in silence",
+            "Captured an intact stone railway viaduct using Whippet tanks",
+            "Tunnelled beneath the concrete canal bank behind heavy barrages"
           ],
           "answer": "Swam the canal wearing lifebelts under smoke and heavy fire",
           "a": "Swam the canal wearing lifebelts under smoke and heavy fire",
@@ -16638,9 +16638,9 @@ export default {
           "q": "What crucial industrial advantage kept Allied 1918 advances moving nonstop?",
           "options": [
             "Laid fresh railways and fuelled petrol lorries with US oil",
-            "Captured German horses",
-            "Swiss coal shipments",
-            "Russian grain trains"
+            "Replaced mechanised transport with healthy draught-horse teams",
+            "Relied strictly on captured German coal and narrow-gauge lines",
+            "Moved ammunition forward by coastal steamers along the Somme"
           ],
           "answer": "Laid fresh railways and fuelled petrol lorries with US oil",
           "a": "Laid fresh railways and fuelled petrol lorries with US oil",
@@ -16653,9 +16653,9 @@ export default {
           "q": "How many Chinese Labour Corps workers supported Allied docks, railways, and depots?",
           "options": [
             "140,000 Chinese Labour Corps workers",
-            "Around 1,000 workers",
-            "Five million workers",
-            "Two hundred workers"
+            "14,000 Chinese Labour Corps workers",
+            "400,000 Chinese Labour Corps workers",
+            "40,000 Chinese Labour Corps workers"
           ],
           "answer": "140,000 Chinese Labour Corps workers",
           "a": "140,000 Chinese Labour Corps workers",
@@ -16668,9 +16668,9 @@ export default {
           "q": "What severe shortages crippled Germany’s ability to hold lines by autumn 1918?",
           "options": [
             "Short of shell brass, lorry tyres, and horses",
-            "Too many tanks",
-            "Surplus steel",
-            "Excess winter coal"
+            "Short of infantry rifles, maps, and railway coal",
+            "Short of steel helmets, boots, and barbed wire",
+            "Short of wooden sleepers, shovels, and sandbags"
           ],
           "answer": "Short of shell brass, lorry tyres, and horses",
           "a": "Short of shell brass, lorry tyres, and horses",
@@ -16683,9 +16683,9 @@ export default {
           "q": "Why did Allied armies avoid outrunning their artillery in autumn 1918 unlike Germany in spring?",
           "options": [
             "Royal Engineers laid railways and lorries kept shells flowing",
-            "Armies used no artillery",
-            "Battles stayed in one trench",
-            "War ended in August"
+            "Allied infantry abandoned heavy guns to rely solely on grenades",
+            "Captured German supply dumps held months of spare British shells",
+            "Advances halted every forty-eight hours to dig new front trenches"
           ],
           "answer": "Royal Engineers laid railways and lorries kept shells flowing",
           "a": "Royal Engineers laid railways and lorries kept shells flowing",
@@ -16713,9 +16713,9 @@ export default {
           "q": "Which empire surrendered on 30 October 1918 after General Allenby’s Syria victories?",
           "options": [
             "Ottoman armies (Turkey)",
-            "Russia",
-            "Japan",
-            "Belgium"
+            "Habsburg armies (Austria)",
+            "Tsarist armies (Russia)",
+            "Imperial armies (Germany)"
           ],
           "answer": "Ottoman armies (Turkey)",
           "a": "Ottoman armies (Turkey)",
@@ -16728,9 +16728,9 @@ export default {
           "q": "After which Italian-front battle did Austria-Hungary surrender on 3 November 1918?",
           "options": [
             "Vittorio Veneto",
-            "Verdun",
-            "Tannenberg",
-            "Mons"
+            "Battle of Caporetto",
+            "Asiago Plateau",
+            "Piave River"
           ],
           "answer": "Vittorio Veneto",
           "a": "Vittorio Veneto",
@@ -18014,9 +18014,9 @@ export default {
           "q": "What happened across Berlin and German munitions towns in January 1918?",
           "options": [
             "Over a million angry workers went on strike",
-            "Civilians celebrated extra rations",
-            "Russian armies entered Berlin",
-            "The blockade was lifted"
+            "Factory councils welcomed higher bread rations",
+            "Army regiments deposed the Kaiser in Berlin",
+            "Dockworkers demanded unrestricted U-boat raids"
           ],
           "answer": "Over a million angry workers went on strike",
           "a": "Over a million angry workers went on strike",
@@ -18029,9 +18029,9 @@ export default {
           "q": "Why did the 1918 British blockade damage Germany’s army as well as civilians?",
           "options": [
             "Choked off nitrates for shells, oil, and rubber",
-            "Flooded German dugouts",
-            "Sank all German railways",
-            "Armed French pilots"
+            "Halted Ruhr coal trains heading toward the Rhine",
+            "Prevented Bavarian timber reaching trench builders",
+            "Cut iron ore arriving from Austrian border mines"
           ],
           "answer": "Choked off nitrates for shells, oil, and rubber",
           "a": "Choked off nitrates for shells, oil, and rubber",
@@ -18044,9 +18044,9 @@ export default {
           "q": "Why did German High Seas Fleet sailors mutiny at Wilhelmshaven and Kiel in late October–November 1918?",
           "options": [
             "Ordered to sail into destruction against the Royal Navy",
-            "Britain invaded Kiel",
-            "Peace had already lasted a year",
-            "Soldiers wanted longer rations of cabbage"
+            "Ordered to sail every ship into British ports",
+            "Cut off from pay after munition strikes hit Berlin",
+            "Told to send ship guns to Western Front units"
           ],
           "answer": "Ordered to sail into destruction against the Royal Navy",
           "a": "Ordered to sail into destruction against the Royal Navy",
@@ -18059,9 +18059,9 @@ export default {
           "q": "What did mutinous sailors and workers set up across German cities in early November 1918?",
           "options": [
             "Revolutionary councils alongside dockworkers",
-            "Prussian royal palaces",
-            "British naval bases",
-            "League offices"
+            "Monarchist committees backing the High Seas Fleet",
+            "Military tribunals loyal to Hindenburg’s staff",
+            "Regional coalitions begging Allied troops to enter"
           ],
           "answer": "Revolutionary councils alongside dockworkers",
           "a": "Revolutionary councils alongside dockworkers",
@@ -18089,9 +18089,9 @@ export default {
           "q": "Why did Ludendorff urge civilian politicians to ask Wilson for peace in October 1918?",
           "options": [
             "Hoping civilian ministers would take the blame for surrender",
-            "Because Germany had conquered Paris",
-            "To join the Bolsheviks",
-            "Because Austria invaded Germany"
+            "Expecting Wilson to grant Germany full control over Alsace",
+            "Believing parliamentary talks would stall British attacks for months",
+            "Hoping Allied fleets would lift the blockade before Christmas arrived"
           ],
           "answer": "Hoping civilian ministers would take the blame for surrender",
           "a": "Hoping civilian ministers would take the blame for surrender",
@@ -18124,9 +18124,9 @@ export default {
           "q": "What did army commanders tell Kaiser Wilhelm II when he considered crushing Berlin protests?",
           "options": [
             "Regiments would no longer shoot German citizens to save his throne",
-            "Two million soldiers were marching to save his throne",
-            "Britain would protect his palace",
-            "Russia sent reinforcements"
+            "Two loyal corps awaited his order to retake the Reichstag building",
+            "Allied troops had already crossed the Rhine near Cologne by dusk",
+            "Bavarian garrisons stood ready to march north against the socialists"
           ],
           "answer": "Regiments would no longer shoot German citizens to save his throne",
           "a": "Regiments would no longer shoot German citizens to save his throne",
@@ -18184,9 +18184,9 @@ export default {
           "q": "Where was the 11 November 1918 Armistice signed?",
           "options": [
             "Marshal Foch’s railway carriage in Compiègne Forest",
-            "Buckingham Palace",
-            "The Reichstag in Berlin",
-            "The Palace of Versailles"
+            "The Hall of Mirrors inside the Palace of Versailles",
+            "British Army headquarters outside Amiens cathedral",
+            "The chancellery cabinet room beside Berlin’s Reichstag"
           ],
           "answer": "Marshal Foch’s railway carriage in Compiègne Forest",
           "a": "Marshal Foch’s railway carriage in Compiègne Forest",
@@ -18219,9 +18219,9 @@ export default {
           "q": "What did Germany have to surrender immediately under the Armistice terms?",
           "options": [
             "Evacuate France and hand over 5,000 heavy guns, 1,700 aircraft, and fleet",
-            "Only twenty rifles",
-            "Berlin and Munich",
-            "All German railways"
+            "Demilitarise East Prussia and yield all Ruhr coalfields to Allied control",
+            "Disband the entire home army and hand Berlin forts over to French troops",
+            "Cede all southern Bavaria and dissolve the German Reichstag until June 1919"
           ],
           "answer": "Evacuate France and hand over 5,000 heavy guns, 1,700 aircraft, and fleet",
           "a": "Evacuate France and hand over 5,000 heavy guns, 1,700 aircraft, and fleet",
@@ -18234,9 +18234,9 @@ export default {
           "q": "What false myth did right-wing nationalists later invent to blame 1918 revolutionaries for defeat?",
           "options": [
             "The \"stab in the back\" myth",
-            "Splendid Isolation",
-            "Weltpolitik",
-            "Risk Theory"
+            "The \"scrap of paper\" legend",
+            "The \"blank cheque\" doctrine",
+            "The \"place in the sun\" slogan"
           ],
           "answer": "The \"stab in the back\" myth",
           "a": "The \"stab in the back\" myth",
@@ -18249,9 +18249,9 @@ export default {
           "q": "How did Hindenburg’s October 1918 letter prove Germany lost militarily?",
           "options": [
             "Foch’s Hundred Days smashed the Hindenburg Line while allies surrendered",
-            "Claimed German armies were marching on London",
-            "Blamed Berlin strikers before Amiens",
-            "Denied the Hindenburg Line fell"
+            "Demanded factory strikes to stop the Allied spring push",
+            "Insisted front-line armies remained unbroken while politicians panicked",
+            "Claimed American troops could not land until the summer of 1919 arrived"
           ],
           "answer": "Foch’s Hundred Days smashed the Hindenburg Line while allies surrendered",
           "a": "Foch’s Hundred Days smashed the Hindenburg Line while allies surrendered",
@@ -18264,9 +18264,9 @@ export default {
           "q": "Which three linked factors together caused Germany’s defeat in 1918?",
           "options": [
             "Naval blockade, US finance, and combined-arms tactics",
-            "Belgian neutrality alone",
-            "Gallipoli victory",
-            "Russian victory in 1918"
+            "Gallipoli defeat, Treaty of London, and trench fever",
+            "Russian victory, Austrian neutrality, and Belgian forts",
+            "Zeppelin losses, Battle of Mons, and the Marne retreat"
           ],
           "answer": "Naval blockade, US finance, and combined-arms tactics",
           "a": "Naval blockade, US finance, and combined-arms tactics",
@@ -18279,9 +18279,9 @@ export default {
           "q": "Why did Britain keep its naval blockade active even after 11 November 1918?",
           "options": [
             "Kept the blockade until final peace",
-            "Because radios broke",
-            "To stop US food reaching France",
-            "Because Japan attacked Kiel"
+            "To blockade neutral American shipments",
+            "To protect German ports from Bolsheviks",
+            "To stop Allied troops leaving Antwerp"
           ],
           "answer": "Kept the blockade until final peace",
           "a": "Kept the blockade until final peace",

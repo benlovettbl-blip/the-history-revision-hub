@@ -1048,10 +1048,10 @@ const unitData = {
           "q": "What was royal patronage in Elizabethan court life?",
           "question": "What was royal patronage in Elizabethan court life?",
           "options": [
-            "Selling church bells to Spain",
+            "Exclusive parliamentary taxes collected from merchants",
             "Valuable royal jobs, land grants, and knighthoods",
-            "Paying parish taxes to the poor",
-            "Electing members of the Privy Council"
+            "Mandatory parish poor rates charged on wealthy estates",
+            "Hereditary bishoprics awarded by the House of Lords"
           ],
           "a": "Valuable royal jobs, land grants, and knighthoods",
           "answer": "Valuable royal jobs, land grants, and knighthoods",
@@ -1063,10 +1063,10 @@ const unitData = {
           "q": "Why did Queen Elizabeth I undertake summer royal progresses into southern and Midland counties?",
           "question": "Why did Queen Elizabeth I undertake summer royal progresses into southern and Midland counties?",
           "options": [
-            "To collect ship taxes personally",
+            "To inspect county poorhouses and personally audit parish rates",
             "To escape London plague and make noble hosts pay her bills",
-            "To lead armies into France",
-            "To close down country mansions"
+            "To negotiate trade treaties with Flemish merchants at coastal ports",
+            "To suppress Catholic uprisings across Yorkshire and Lancashire"
           ],
           "a": "To escape London plague and make noble hosts pay her bills",
           "answer": "To escape London plague and make noble hosts pay her bills",
@@ -1173,9 +1173,9 @@ const unitData = {
           "question": "How did Sir Francis Walsingham protect Queen Elizabeth I from Catholic assassins?",
           "options": [
             "He built a permanent spy network intercepting coded letters",
-            "He hired Spanish galleons to patrol Dover",
-            "He banished all MPs from Whitehall",
-            "He cancelled royal progresses permanently"
+            "He expelled every foreign ambassador from the royal court at Whitehall",
+            "He stationed salaried royal garrison troops inside every English county",
+            "He required Catholic gentlemen to swear weekly oaths in Parliament"
           ],
           "a": "He built a permanent spy network intercepting coded letters",
           "answer": "He built a permanent spy network intercepting coded letters",
@@ -1233,9 +1233,9 @@ const unitData = {
           "question": "Why did Elizabeth send angry warning letters to Robert Dudley in 1586?",
           "options": [
             "He accepted command in the Netherlands without permission",
-            "He sold Nonsuch Palace to France",
-            "He refused to attend Whitehall",
-            "He joined the Papal conspiracy"
+            "He secretly opened marriage talks with a French Catholic princess",
+            "He refused to release parliamentary subsidy funds for the fleet",
+            "He privately questioned the validity of the Act of Supremacy"
           ],
           "a": "He accepted command in the Netherlands without permission",
           "answer": "He accepted command in the Netherlands without permission",
@@ -1266,10 +1266,10 @@ const unitData = {
           "q": "Why did Elizabeth’s balanced circle of ministers work well until around 1590?",
           "question": "Why did Elizabeth’s balanced circle of ministers work well until around 1590?",
           "options": [
-            "England had no Parliament before 1590",
+            "Senior ministers rarely held conflicting views on English foreign policy",
             "Cautious Burghley balanced bold Leicester and Walsingham until they died",
-            "Foreign monarchs paid all court costs",
-            "Elizabeth retired to Kenilworth Castle"
+            "Elizabeth delegated all domestic decisions to Robert Cecil after 1572",
+            "Parliament assumed full oversight of royal patronage and military funding"
           ],
           "a": "Cautious Burghley balanced bold Leicester and Walsingham until they died",
           "answer": "Cautious Burghley balanced bold Leicester and Walsingham until they died",
@@ -2330,9 +2330,9 @@ const unitData = {
           "question": "What did Elizabeth mean by her \"royal prerogative\"?",
           "options": [
             "Exclusive royal authority over marriage, religion, and war",
-            "The right of JPs to set county taxes",
-            "The Commons’ right to elect Privy Councillors",
-            "Free trade for London merchants"
+            "The traditional power of nobles to veto parliamentary subsidy bills",
+            "The customary right of Commons MPs to debate church doctrine freely",
+            "The legal authority of county gentry to alter royal succession laws"
           ],
           "a": "Exclusive royal authority over marriage, religion, and war",
           "answer": "Exclusive royal authority over marriage, religion, and war",
@@ -2488,9 +2488,9 @@ const unitData = {
           "question": "Why did Elizabeth grant courtiers royal monopolies during the 1590s?",
           "options": [
             "Unable to afford cash rewards, she gave exclusive licences",
-            "Parliament banned Crown customs duties",
-            "London merchants requested higher prices",
-            "Spain demanded free English trade"
+            "Parliament restricted her right to collect traditional customs duties",
+            "English guild masters petitioned for stricter price caps on goods",
+            "Spanish privateers disrupted direct wool exports out of Antwerp"
           ],
           "a": "Unable to afford cash rewards, she gave exclusive licences",
           "answer": "Unable to afford cash rewards, she gave exclusive licences",
@@ -2503,9 +2503,9 @@ const unitData = {
           "question": "Which everyday household goods soared in price due to 1590s monopolies?",
           "options": [
             "Salt, starch, iron, glass, and vinegar",
-            "Tea, coffee, and porcelain",
-            "Coal and steam engines",
-            "Silk stockings from China"
+            "Woollen cloth, pewter, timber, and wax",
+            "Barley malt, linen yarn, leather, and lead",
+            "Silver plate, velvet, spices, and nutmeg"
           ],
           "a": "Salt, starch, iron, glass, and vinegar",
           "answer": "Salt, starch, iron, glass, and vinegar",
@@ -2518,9 +2518,9 @@ const unitData = {
           "question": "How did Elizabeth settle the furious 1601 Parliament row over monopolies?",
           "options": [
             "She cancelled the worst monopolies and gave her Golden Speech",
-            "She arrested all 400 MPs",
-            "She refused to summon Parliament ever again",
-            "She handed monopolies to the Earl of Essex"
+            "She suspended the Commons until MPs withdrew all formal grievances",
+            "She transferred licensing powers permanently to the Lord Mayor of London",
+            "She replaced courtiers’ patents with a higher peacetime land subsidy"
           ],
           "a": "She cancelled the worst monopolies and gave her Golden Speech",
           "answer": "She cancelled the worst monopolies and gave her Golden Speech",
@@ -2552,9 +2552,9 @@ const unitData = {
           "question": "What was the main duty of a county Lord Lieutenant in Elizabethan local government?",
           "options": [
             "Commanding county trained-band militias and warning beacons",
-            "Fixing bread prices at Quarter Sessions",
-            "Collecting parliamentary subsidies in London",
-            "Teaching Cambridge Latin"
+            "Enforcing royal statutes and licensing alehouses at Quarter Sessions",
+            "Collecting extraordinary customs duties from southern harbour towns",
+            "Examining parish clergy on conformity to the 1559 Prayer Book"
           ],
           "a": "Commanding county trained-band militias and warning beacons",
           "answer": "Commanding county trained-band militias and warning beacons",
@@ -2566,10 +2566,10 @@ const unitData = {
           "q": "Who carried out daily judicial and administrative duties in counties as Justices of the Peace (JPs)?",
           "question": "Who carried out daily judicial and administrative duties in counties as Justices of the Peace (JPs)?",
           "options": [
-            "Salaried royal soldiers",
+            "Salaried officers appointed by Whitehall",
             "Unpaid wealthy county gentlemen",
-            "Spanish diplomats",
-            "Parish apprentices"
+            "Parish wardens elected by local tenants",
+            "Cathedral deans nominated by the bishops"
           ],
           "a": "Unpaid wealthy county gentlemen",
           "answer": "Unpaid wealthy county gentlemen",
@@ -3688,9 +3688,9 @@ const unitData = {
           "question": "Why did King Philip II of Spain propose marriage to Elizabeth I in 1559?",
           "options": [
             "To keep England Catholic and allied against France",
-            "To restore Calais to English soldiers",
-            "To convert Spain to Protestantism",
-            "To reward Sir Francis Drake"
+            "To secure English naval backing against Dutch Protestant rebels",
+            "To obtain parliamentary consent for uniting Spain with Scotland",
+            "To halt English privateers raiding Spanish ports in the Caribbean"
           ],
           "a": "To keep England Catholic and allied against France",
           "answer": "To keep England Catholic and allied against France",
@@ -3703,9 +3703,9 @@ const unitData = {
           "question": "Why did English subjects strongly oppose any marriage to King Philip II?",
           "options": [
             "They blamed Spain for Mary I’s burnings and the loss of Calais",
-            "Philip II had no royal army",
-            "He spoke only Latin",
-            "He wanted to abolish Parliament"
+            "They feared Philip would disband the navy and abandon Ireland to France",
+            "They suspected Spain would impose a Puritan settlement on English churches",
+            "They worried merchants would lose direct access to Muscovy timber markets"
           ],
           "a": "They blamed Spain for Mary I’s burnings and the loss of Calais",
           "answer": "They blamed Spain for Mary I’s burnings and the loss of Calais",
@@ -3718,9 +3718,9 @@ const unitData = {
           "question": "What scandal in 1560 helped block Elizabeth from marrying her favourite Robert Dudley?",
           "options": [
             "His wife Amy Robsart was found dead at the foot of a staircase",
-            "Dudley invaded Scotland without orders",
-            "He converted openly to Catholicism",
-            "He stole taxes from Whitehall"
+            "Dudley was accused of plotting to overturn the 1559 religious settlement",
+            "Elizabeth learned he had secretly negotiated a separate treaty with Spain",
+            "His family refused to accept any marriage without parliamentary succession"
           ],
           "a": "His wife Amy Robsart was found dead at the foot of a staircase",
           "answer": "His wife Amy Robsart was found dead at the foot of a staircase",
@@ -3767,9 +3767,9 @@ const unitData = {
           "question": "Why did Elizabeth’s 1578–81 courtship with the Duke of Anjou alarm English Protestants?",
           "options": [
             "Anjou was a French Catholic linked to the house behind the 1572 massacre",
-            "Anjou demanded to close the Globe Theatre",
-            "He refused to visit Greenwich",
-            "He wanted England to conquer Ireland"
+            "Anjou demanded immediate toleration for Jesuit missionaries across England",
+            "English merchants feared the match would block wool shipments into Calais",
+            "Privy Councillors worried he would transfer royal estates to his brother"
           ],
           "a": "Anjou was a French Catholic linked to the house behind the 1572 massacre",
           "answer": "Anjou was a French Catholic linked to the house behind the 1572 massacre",
@@ -3842,9 +3842,9 @@ const unitData = {
           "question": "What did the Privy Council do to unflattering likenesses of Elizabeth I?",
           "options": [
             "Destroyed unflattering likenesses and issued approved court patterns",
-            "Hung them inside Parliament",
-            "Sent them as gifts to Philip II",
-            "Printed them in textbooks"
+            "Replaced them with foreign engravings imported from workshops in Antwerp",
+            "Exhibited only childhood miniatures painted during Edward VI’s short reign",
+            "Restricted every royal likeness strictly to private palace bedchambers"
           ],
           "a": "Destroyed unflattering likenesses and issued approved court patterns",
           "answer": "Destroyed unflattering likenesses and issued approved court patterns",
@@ -3872,9 +3872,9 @@ const unitData = {
           "question": "How did twenty-three years of courtship diplomacy protect England before 1581?",
           "options": [
             "Stopped France and Spain forming a united Catholic crusade",
-            "It ended all piracy in the Atlantic",
-            "It forced the Pope to crown Elizabeth",
-            "It united Scotland and Spain"
+            "It secured formal Spanish recognition of Elizabeth’s religious settlement",
+            "It persuaded Parliament to drop every demand regarding the succession",
+            "It ended French backing for Mary, Queen of Scots inside northern Europe"
           ],
           "a": "Stopped France and Spain forming a united Catholic crusade",
           "answer": "Stopped France and Spain forming a united Catholic crusade",
@@ -5015,9 +5015,9 @@ const unitData = {
           "question": "Which two ongoing conflicts drained royal money during the 1590s?",
           "options": [
             "War with Spain and Hugh O’Neill’s Irish rebellion",
-            "Civil war in Scotland and war with France",
-            "Crusades and German wars",
-            "Dutch invasion of Kent"
+            "Scottish border raids and a naval war with France",
+            "Dutch trade embargoes and northern Catholic revolts",
+            "Welsh tenant unrest and piracy along the Baltic Sea"
           ],
           "a": "War with Spain and Hugh O’Neill’s Irish rebellion",
           "answer": "War with Spain and Hugh O’Neill’s Irish rebellion",
@@ -5030,9 +5030,9 @@ const unitData = {
           "question": "Why did court competition grow sharper in the 1590s than in earlier decades?",
           "options": [
             "Hungry younger courtiers fought over dwindling offices as the Queen aged",
-            "Elizabeth stopped calling the Privy Council",
-            "Parliament banned all noble titles",
-            "Spain captured Whitehall Palace"
+            "Senior church bishops gained full voting control inside the royal Council",
+            "Parliament assumed direct authority to appoint every royal household officer",
+            "Wealthy London guilds began buying up hereditary peerages from the Crown"
           ],
           "a": "Hungry younger courtiers fought over dwindling offices as the Queen aged",
           "answer": "Hungry younger courtiers fought over dwindling offices as the Queen aged",
@@ -5075,9 +5075,9 @@ const unitData = {
           "question": "What happened during the famous 1598 Privy Council argument over Ireland?",
           "options": [
             "Elizabeth boxed Essex’s ears and he half-drew his sword",
-            "Cecil resigned as Secretary",
-            "Parliament arrested both men",
-            "Essex sailed to Virginia"
+            "Essex stormed out of Whitehall and summoned MPs to his house",
+            "Robert Cecil accused Essex of plotting secretly with Hugh O’Neill",
+            "Elizabeth stripped Essex of his knighthood and called the guard"
           ],
           "a": "Elizabeth boxed Essex’s ears and he half-drew his sword",
           "answer": "Elizabeth boxed Essex’s ears and he half-drew his sword",
@@ -5168,10 +5168,10 @@ const unitData = {
           "q": "Which Shakespeare play did Essex’s supporters pay the Globe Theatre to perform on the eve of the 1601 rising?",
           "question": "Which Shakespeare play did Essex’s supporters pay the Globe Theatre to perform on the eve of the 1601 rising?",
           "options": [
-            "Hamlet",
+            "King Lear",
             "Richard II",
-            "Henry V",
-            "Macbeth"
+            "Henry IV",
+            "Julius Caesar"
           ],
           "a": "Richard II",
           "answer": "Richard II",
@@ -5217,10 +5217,10 @@ const unitData = {
           "q": "What happened to the Earl of Essex on 25 February 1601?",
           "question": "What happened to the Earl of Essex on 25 February 1601?",
           "options": [
-            "He escaped to Scotland",
+            "He was stripped of titles and sent into exile abroad",
             "He surrendered and died on the Tower scaffold",
-            "He became Lord Treasurer",
-            "He was pardoned by Parliament"
+            "He regained royal favour after apologising in writing",
+            "He remained imprisoned inside the Tower until 1603"
           ],
           "a": "He surrendered and died on the Tower scaffold",
           "answer": "He surrendered and died on the Tower scaffold",
@@ -5248,9 +5248,9 @@ const unitData = {
           "question": "What immediate policy concession did Elizabeth promise in her 1601 Golden Speech?",
           "options": [
             "Immediate cancellation of hated patents",
-            "Naming Robert Cecil as king",
-            "Ending all taxes forever",
-            "Invading Ireland personally"
+            "Formal appointment of James VI as her heir",
+            "Full suspension of Irish military spending",
+            "Permanent exemption from customs subsidies"
           ],
           "a": "Immediate cancellation of hated patents",
           "answer": "Immediate cancellation of hated patents",
@@ -5278,9 +5278,9 @@ const unitData = {
           "question": "What does the rapid failure of Essex’s 1601 rebellion prove about Elizabeth’s authority?",
           "options": [
             "Essex failed to win a single London street and Parliament cheered her",
-            "Her Privy Council no longer obeyed her",
-            "London supported Cecil’s overthrow",
-            "Spain controlled the Thames"
+            "Leading Privy Councillors had secretly promised support to Essex’s faction",
+            "Parliament demanded immediate abolition of royal monopolies and patronage",
+            "London apprentices sided with rebellious nobles whenever taxes increased"
           ],
           "a": "Essex failed to win a single London street and Parliament cheered her",
           "answer": "Essex failed to win a single London street and Parliament cheered her",
@@ -6399,9 +6399,9 @@ const unitData = {
           "question": "What formed the daily staple food of the Elizabethan labouring poor?",
           "options": [
             "Coarse rye or barley bread and vegetable pottage",
-            "Imported sugar marzipan and venison",
-            "French wine and roast swan",
-            "Spiced oranges and white cake"
+            "Roasted venison, wheaten white loaves, and sweet wine",
+            "Imported sugar comfits, almonds, and saffron pastry",
+            "Salted ocean salmon, fine butter, and French claret"
           ],
           "a": "Coarse rye or barley bread and vegetable pottage",
           "answer": "Coarse rye or barley bread and vegetable pottage",
@@ -6414,9 +6414,9 @@ const unitData = {
           "question": "Which middling groups stood between nobles and the labouring poor?",
           "options": [
             "Country gentlemen, yeomen farmers, and craftsmen",
-            "Homeless vagabonds",
-            "Monks and nuns",
-            "Spanish sailors"
+            "Titled dukes, earls, and royal household peers",
+            "Vagrant rogues, masterless men, and parish paupers",
+            "Unemployed labourers, cottagers, and wandering pedlars"
           ],
           "a": "Country gentlemen, yeomen farmers, and craftsmen",
           "answer": "Country gentlemen, yeomen farmers, and craftsmen",
@@ -6429,9 +6429,9 @@ const unitData = {
           "question": "What former property helped spark the rise of the gentry?",
           "options": [
             "Former church estates sold after Henry VIII closed monasteries",
-            "William the Conqueror’s Doomsday gifts",
-            "Selling royal palaces in Westminster",
-            "Importing Irish farmland"
+            "Royal hunting forests leased out to courtiers following the Armada",
+            "Common fields seized immediately after the 1549 Kett’s Rebellion",
+            "Abandoned wool ports sold off by merchants in Antwerp and Calais"
           ],
           "a": "Former church estates sold after Henry VIII closed monasteries",
           "answer": "Former church estates sold after Henry VIII closed monasteries",
@@ -6444,9 +6444,9 @@ const unitData = {
           "question": "What did Elizabethan sumptuary laws control?",
           "options": [
             "Which rank could wear purple silk, cloth of gold, or sable fur",
-            "How many plays Shakespeare wrote yearly",
-            "When parishes held church bells",
-            "How wide ships could sail across the Channel"
+            "How much rent landlords could legally charge yeoman tenant farmers",
+            "Which merchants might import foreign wines and spices into London",
+            "How many hours apprentices were obliged to labour inside workshops"
           ],
           "a": "Which rank could wear purple silk, cloth of gold, or sable fur",
           "answer": "Which rank could wear purple silk, cloth of gold, or sable fur",
@@ -6474,9 +6474,9 @@ const unitData = {
           "question": "Apart from estate rents, where did smart gentry sons seek profitable new careers?",
           "options": [
             "Law, Parliament, and overseas trading ventures",
-            "Building medieval castles",
-            "Serving Catholic monasteries",
-            "Working as farm day-labourers"
+            "Cathedral monasteries, chantries, and guild halls",
+            "Royal naval dockyards and Spanish silver fleets",
+            "Town workhouses, almshouses, and village parishes"
           ],
           "a": "Law, Parliament, and overseas trading ventures",
           "answer": "Law, Parliament, and overseas trading ventures",
@@ -6489,9 +6489,9 @@ const unitData = {
           "question": "What architectural change defined the Elizabethan Great Rebuilding?",
           "options": [
             "Replacing grim castles with bright symmetrical glass-windowed houses",
-            "Building stone forts along the Scottish border",
-            "Pulling down London’s bridges",
-            "Forbidding brick chimneys in villages"
+            "Raising taller curtain walls and wide moats around noble country estates",
+            "Rebuilding timber guildhalls strictly inside the old London city walls",
+            "Constructing stone garrison forts along the coastline of Devon and Kent"
           ],
           "a": "Replacing grim castles with bright symmetrical glass-windowed houses",
           "answer": "Replacing grim castles with bright symmetrical glass-windowed houses",
@@ -6598,9 +6598,9 @@ const unitData = {
           "question": "Who remained largely excluded from grammar schools and universities?",
           "options": [
             "Labouring poor children and almost all girls",
-            "Sons of wealthy town merchants",
-            "Younger sons of knights",
-            "Future Anglican clergy"
+            "Younger sons of prosperous yeoman farmers",
+            "Boys from established London merchant guilds",
+            "Children of minor country gentlemen and JPs"
           ],
           "a": "Labouring poor children and almost all girls",
           "answer": "Labouring poor children and almost all girls",
@@ -6612,10 +6612,10 @@ const unitData = {
           "q": "What happened to the real purchasing power of farm workers’ wages between 1550 and 1600?",
           "question": "What happened to the real purchasing power of farm workers’ wages between 1550 and 1600?",
           "options": [
-            "It roughly doubled",
-            "It stayed unchanged",
+            "It rose steadily alongside expanding wool trade",
+            "It remained broadly flat after 1560 coin reforms",
             "It roughly halved due to food inflation",
-            "It disappeared completely in 1559"
+            "It climbed sharply during the 1590s bad harvests"
           ],
           "a": "It roughly halved due to food inflation",
           "answer": "It roughly halved due to food inflation",
@@ -6628,9 +6628,9 @@ const unitData = {
           "question": "Why did poets like Edmund Spenser describe Elizabeth I as \"Gloriana\"?",
           "options": [
             "To view Elizabeth as bringing harmony after Mary I’s burnings",
-            "Because she conquered northern Spain",
-            "Because she abolished all taxes",
-            "To mock Robert Dudley in 1588"
+            "To praise her military conquest of northern territories in Ireland",
+            "To signal Parliament’s approval of her match with the Duke of Anjou",
+            "To commemorate the destruction of Spanish ports during the 1587 raid"
           ],
           "a": "To view Elizabeth as bringing harmony after Mary I’s burnings",
           "answer": "To view Elizabeth as bringing harmony after Mary I’s burnings",
@@ -6643,9 +6643,9 @@ const unitData = {
           "question": "Which economic shift between 1550 and 1600 challenges the Golden Age claim?",
           "options": [
             "Inflation halved the spending power of farm wages while plague hit London",
-            "A French conquest of Kent",
-            "Complete collapse of grammar schools",
-            "Elizabeth banning all sheep farming"
+            "Sharp declines in wool exports crippled gentry incomes across the Midlands",
+            "Widespread enclosure ended all English grain production before the 1570s",
+            "Costly wars halted every grammar school foundation between 1560 and 1595"
           ],
           "a": "Inflation halved the spending power of farm wages while plague hit London",
           "answer": "Inflation halved the spending power of farm wages while plague hit London",
@@ -7753,9 +7753,9 @@ const unitData = {
           "question": "Which blood sport drew loud Bankside crowds outside London’s walls?",
           "options": [
             "Mastiff dogs attacking chained bears, bulls, and fighting cocks",
-            "Chariot racing",
-            "Jousting on barges",
-            "Golf matches"
+            "Open-air archery contests and royal deer hunts inside Hyde Park",
+            "Elaborate pageant processions featuring musicians along Cheapside",
+            "Scheduled indoor tennis tournaments hosted for City apprentices"
           ],
           "a": "Mastiff dogs attacking chained bears, bulls, and fighting cocks",
           "answer": "Mastiff dogs attacking chained bears, bulls, and fighting cocks",
@@ -7768,9 +7768,9 @@ const unitData = {
           "question": "Which leisure pastimes belonged chiefly to wealthy nobles and gentry?",
           "options": [
             "Hunting deer, hawking, real tennis, and lute music",
-            "Village field football and morris dancing",
-            "Cockfighting inside taverns",
-            "Unlicensed cart drama"
+            "Rowdy street football, tavern dice, and ballad singing",
+            "Bull-baiting arenas, cockfights, and country maypoles",
+            "Standing among noisy apprentices in the open playhouse pit"
           ],
           "a": "Hunting deer, hawking, real tennis, and lute music",
           "answer": "Hunting deer, hawking, real tennis, and lute music",
@@ -7783,9 +7783,9 @@ const unitData = {
           "question": "Why did Southwark’s Bankside grow into a booming leisure zone?",
           "options": [
             "It lay outside City magistrates’ reach across the River Thames",
-            "Elizabeth owned the Bear Garden personally",
-            "No poor people were allowed across London Bridge",
-            "Spain financed its stone arenas"
+            "Elizabeth financed every Bankside playhouse directly from royal funds",
+            "Landlords there offered free wooden stages and cheap seating to guilds",
+            "City charters banned theatres anywhere except south of the Thames"
           ],
           "a": "It lay outside City magistrates’ reach across the River Thames",
           "answer": "It lay outside City magistrates’ reach across the River Thames",
@@ -7798,9 +7798,9 @@ const unitData = {
           "question": "Before purpose-built playhouses opened, what rough games and tavern fun did apprentices enjoy?",
           "options": [
             "Chaotic village football, maypoles, and street ballads in taverns",
-            "Stone castles only",
-            "Inside St Paul’s Choir",
-            "Royal navy galleons"
+            "Elaborate masked court dances staged inside noble long galleries",
+            "Private hawking expeditions and formal lute concerts at Whitehall",
+            "Multi-day real tennis matches between rival gentry households"
           ],
           "a": "Chaotic village football, maypoles, and street ballads in taverns",
           "answer": "Chaotic village football, maypoles, and street ballads in taverns",
@@ -7828,9 +7828,9 @@ const unitData = {
           "question": "Why did London’s City Council ban inn-yard plays inside the walls in 1574?",
           "options": [
             "Worried by rowdy crowds and plague spread",
-            "Lack of oak wood in Kent",
-            "Orders from King Philip II",
-            "Because no one bought tickets"
+            "Actors refused to pay municipal licence fees",
+            "Guild masters feared competition from printers",
+            "Bishops banned secular performances on weekdays"
           ],
           "a": "Worried by rowdy crowds and plague spread",
           "answer": "Worried by rowdy crowds and plague spread",
@@ -7843,9 +7843,9 @@ const unitData = {
           "question": "How did actors obtain oak timbers to build the Globe in Southwark in 1599?",
           "options": [
             "They dismantled The Theatre overnight and carried beams across the Thames",
-            "Elizabeth gifted trees from Kenilworth Castle",
-            "Lord Burghley imported timber from Muscovy",
-            "They bought Westminster Hall roof"
+            "They received oak beams confiscated from royal hunting forests around Greenwich",
+            "They purchased seasoned timber shipped downriver by Midlands ironmasters",
+            "They leased an existing coaching inn yard and enclosed its upper balcony"
           ],
           "a": "They dismantled The Theatre overnight and carried beams across the Thames",
           "answer": "They dismantled The Theatre overnight and carried beams across the Thames",
@@ -7907,9 +7907,9 @@ const unitData = {
           "question": "How did playhouses create dramatic spectacle without painted scenery backdrops?",
           "options": [
             "Costly noble costumes, trapdoors, flying harnesses, and cannon blasts",
-            "Candlelight projectors from Venice",
-            "Painted stone statues on every seat",
-            "Performances only at midnight"
+            "Realistic painted canvas backdrops changed rapidly between every short scene",
+            "Indoor chandeliers and coloured glass lanterns lit every afternoon show",
+            "Printed playbooks distributed beforehand described each battlefield setting"
           ],
           "a": "Costly noble costumes, trapdoors, flying harnesses, and cannon blasts",
           "answer": "Costly noble costumes, trapdoors, flying harnesses, and cannon blasts",
@@ -7941,9 +7941,9 @@ const unitData = {
           "question": "Why did Elizabethan acting companies urgently need wealthy noble patrons after 1572?",
           "options": [
             "Without a lord’s licence, players risked whipping as illegal vagabonds",
-            "Only nobles knew how to read plays",
-            "Patrons paid every penny ticket",
-            "Puritans could not enter noble houses"
+            "Only titled peers possessed the legal right to compose English tragedies",
+            "Privy Councillors required every script to glorify a lord’s own family",
+            "Patrons funded every groundling’s penny entry fee out of private rents"
           ],
           "a": "Without a lord’s licence, players risked whipping as illegal vagabonds",
           "answer": "Without a lord’s licence, players risked whipping as illegal vagabonds",
@@ -7971,9 +7971,9 @@ const unitData = {
           "question": "Why did playwright Christopher Marlowe also matter to Elizabethan theatre?",
           "options": [
             "The Admiral’s Men starred Christopher Marlowe’s tragedies",
-            "He served as Archbishop of Canterbury",
-            "He built Hardwick Hall",
-            "He commanded Drake’s flagship"
+            "He composed royal masques solely for Whitehall court guests",
+            "He managed the Globe’s finances alongside Richard Burbage",
+            "He led the Privy Council’s censorship of all stage scripts"
           ],
           "a": "The Admiral’s Men starred Christopher Marlowe’s tragedies",
           "answer": "The Admiral’s Men starred Christopher Marlowe’s tragedies",
@@ -8034,9 +8034,9 @@ const unitData = {
           "question": "Why did Puritan preachers attack the Elizabethan theatre?",
           "options": [
             "Condemned stages as dens of sin promoting Sabbath-breaking",
-            "Plays were far too quiet and short",
-            "Actors refused to charge enough money",
-            "Theatres taught Latin theology"
+            "Claimed playhouses drained royal funds away from county poor relief",
+            "Argued admission prices kept ordinary labourers outside the galleries",
+            "Insisted actors performed too many Latin sermons rather than comedies"
           ],
           "a": "Condemned stages as dens of sin promoting Sabbath-breaking",
           "answer": "Condemned stages as dens of sin promoting Sabbath-breaking",
@@ -8049,9 +8049,9 @@ const unitData = {
           "question": "What practical dangers made London’s Lord Mayor oppose theatres?",
           "options": [
             "Apprentices skipping workshops, pickpockets, and bubonic plague",
-            "Lack of ferry boats on the Thames",
-            "Shortage of bear food",
-            "Complaints from Scottish sheep farmers"
+            "Fear that noble patrons might turn Bankside arenas into private forts",
+            "Concern that ticket sales reduced collections for St Paul’s rebuilding",
+            "Anger that Spanish merchants bought up every covered gallery bench"
           ],
           "a": "Apprentices skipping workshops, pickpockets, and bubonic plague",
           "answer": "Apprentices skipping workshops, pickpockets, and bubonic plague",
@@ -9174,9 +9174,9 @@ const unitData = {
           "question": "How did bad harvests between 1594 and 1597 directly increase poverty?",
           "options": [
             "Four harvest failures sent grain and bread prices soaring beyond labourers’ wages",
-            "Spanish fleets burned Kent cornfields",
-            "Farmers stopped growing wheat by royal order",
-            "Plague wiped out every sheep"
+            "Export bans stopped Midlands landlords from selling English raw wool to Antwerp",
+            "Royal grain taxes doubled the price of every loaf baked inside London municipal ovens",
+            "Heavy frosts destroyed timber bridges needed to haul flour between southern counties"
           ],
           "a": "Four harvest failures sent grain and bread prices soaring beyond labourers’ wages",
           "answer": "Four harvest failures sent grain and bread prices soaring beyond labourers’ wages",
@@ -9189,9 +9189,9 @@ const unitData = {
           "question": "Why did everyday prices rise so sharply across sixteenth-century England?",
           "options": [
             "Inflation from rising demand, earlier coin debasement, and imported silver",
-            "Elizabeth raised income tax to 50%",
-            "Merchants burned gold coins",
-            "Parliament abolished silver shillings"
+            "Monarch-imposed poll taxes levied evenly on every unmarried adult labourer",
+            "Sudden closures of coastal customs houses across Southampton and Bristol",
+            "Guild monopolies doubling the fixed wages paid to unskilled farm workers"
           ],
           "a": "Inflation from rising demand, earlier coin debasement, and imported silver",
           "answer": "Inflation from rising demand, earlier coin debasement, and imported silver",
@@ -9204,9 +9204,9 @@ const unitData = {
           "question": "Why did landless teenagers leave Tudor villages in large numbers?",
           "options": [
             "Lack of village work pushed them toward towns in search of wages",
-            "Grammar schools recruited them all",
-            "Every village was walled off",
-            "Elizabeth ordered youths to move to York"
+            "Apprenticeship rules forced young men to relocate after turning fourteen",
+            "Royal proclamations cleared rural parishes to expand coastal dockyards",
+            "Parish wardens fined tenant families who housed unmarried adult sons"
           ],
           "a": "Lack of village work pushed them toward towns in search of wages",
           "answer": "Lack of village work pushed them toward towns in search of wages",
@@ -9219,9 +9219,9 @@ const unitData = {
           "question": "How did enclosure by landlords throw village ploughmen out of work?",
           "options": [
             "A single shepherd and dog replaced a dozen ploughmen",
-            "Landlords flooded fields to build canals",
-            "Enclosure doubled wheat wages",
-            "Sheep ate village houses"
+            "Landlords required tenant farmers to pay triple rent",
+            "Ploughmen were forced to rebuild stone manor fences",
+            "New royal statutes forbade sowing wheat in dry years"
           ],
           "a": "A single shepherd and dog replaced a dozen ploughmen",
           "answer": "A single shepherd and dog replaced a dozen ploughmen",
@@ -9234,9 +9234,9 @@ const unitData = {
           "question": "Why did the 1530s dissolution of monasteries still deepen Elizabethan poverty decades later?",
           "options": [
             "Abbeys had fed travellers, nursed elderly villagers, and handed bread",
-            "Monks taxed poor farmers in 1580",
-            "Monasteries owned the Globe Theatre",
-            "Elizabeth rebuilt forty abbeys"
+            "Monastic lands reverted solely to Catholic lords who refused to hire locals",
+            "Dissolved priories had previously supplied fixed annual wages to ploughmen",
+            "Closed abbeys stopped paying mandatory poor rates into every county chest"
           ],
           "a": "Abbeys had fed travellers, nursed elderly villagers, and handed bread",
           "answer": "Abbeys had fed travellers, nursed elderly villagers, and handed bread",
@@ -9268,9 +9268,9 @@ const unitData = {
           "question": "Why did disbanded Tudor soldiers add to roadside poverty in the 1580s–90s?",
           "options": [
             "Unpaid wounded soldiers drifted home from European wars",
-            "Soldiers refused all pay",
-            "Spain hired English soldiers",
-            "Elizabeth banned soldiers from farming"
+            "Crown pensions lapsed automatically once troops crossed Dover",
+            "Town guilds barred returning veterans from all market streets",
+            "Spanish captains detained English crews until families paid"
           ],
           "a": "Unpaid wounded soldiers drifted home from European wars",
           "answer": "Unpaid wounded soldiers drifted home from European wars",
@@ -9283,9 +9283,9 @@ const unitData = {
           "question": "Which group did Tudors regard sympathetically as the \"deserving\" or impotent poor?",
           "options": [
             "Elderly widows, sick neighbours, orphans, and blind villagers",
-            "Travelling soldiers with weapons",
-            "Young apprentices skipping work",
-            "Rich merchants wearing velvet"
+            "Unemployed young men roaming roads seeking higher day wages",
+            "Disbanded soldiers begging outside market towns after campaigns",
+            "Sturdy rogues counterfeiting injury sores to evade parish work"
           ],
           "a": "Elderly widows, sick neighbours, orphans, and blind villagers",
           "answer": "Elderly widows, sick neighbours, orphans, and blind villagers",
@@ -9328,9 +9328,9 @@ const unitData = {
           "question": "Why did gentry JPs fear wandering vagabonds so intensely?",
           "options": [
             "Fearing rising mobs like 1549’s Kett’s Rebellion",
-            "Vagrants controlled the House of Lords",
-            "Beggars owned sheep farms",
-            "Vagabonds ran the Globe Theatre"
+            "Suspecting vagrants acted as paid agents for Antwerp traders",
+            "Worrying beggars would drain funds set aside for ship repair",
+            "Believing parish constables sympathised with wandering rogues"
           ],
           "a": "Fearing rising mobs like 1549’s Kett’s Rebellion",
           "answer": "Fearing rising mobs like 1549’s Kett’s Rebellion",
@@ -9343,9 +9343,9 @@ const unitData = {
           "question": "What did the groundbreaking 1570 Norwich Census of the Poor discover?",
           "options": [
             "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
-            "All poor people in Norwich were actors",
-            "Only five beggars lived in the city",
-            "Wool workers were wealthier than knights"
+            "Almost all needy residents were sturdy outsiders arriving from London seeking cheap charity handouts",
+            "Roughly half the city’s beggars had grown wealthy pretending to suffer crippling wartime injuries",
+            "Only a tiny handful of elderly widows needed help once guild masters raised textile day wages"
           ],
           "a": "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
           "answer": "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
@@ -9358,9 +9358,9 @@ const unitData = {
           "question": "How did Norwich finance its 1570s local poor relief and spinning jobs?",
           "options": [
             "By taxing wealthy citizens with compulsory weekly poor rates",
-            "By raiding Spanish silver ships",
-            "By selling Norwich Guildhall",
-            "By charging admission to cathedral prayers"
+            "By petitioning Parliament for a special royal grant from Crown lands",
+            "By confiscating estates belonging to convicted Catholic recusant gentry",
+            "By imposing steep customs tolls on every foreign wool vessel in port"
           ],
           "a": "By taxing wealthy citizens with compulsory weekly poor rates",
           "answer": "By taxing wealthy citizens with compulsory weekly poor rates",
@@ -9392,9 +9392,9 @@ const unitData = {
           "question": "What did Lord Burghley’s 1597 Almshouses in Stamford shelter?",
           "options": [
             "Brick refuges sheltering twelve elderly men free",
-            "A punishment prison for vagabonds",
-            "A royal theatre complex",
-            "A wool factory for Drake’s sailors"
+            "Workrooms spinning wool and hemp for sturdy youths",
+            "Secure detention cells for repeat wandering rogues",
+            "Grammar classrooms educating poor orphaned scholars"
           ],
           "a": "Brick refuges sheltering twelve elderly men free",
           "answer": "Brick refuges sheltering twelve elderly men free",
@@ -9441,9 +9441,9 @@ const unitData = {
           "question": "How did the 1601 Poor Law treat fit, able-bodied people who genuinely wanted work?",
           "options": [
             "Supplied parish wool, flax, or hemp so they could earn wages",
-            "Hung them immediately",
-            "Sent them to Oxford colleges",
-            "Forced them into Bear Gardens"
+            "Branded them on the ear and whipped them out of the parish",
+            "Transported them overseas to labour on newly chartered estates",
+            "Conscripted them permanently into county trained-band militias"
           ],
           "a": "Supplied parish wool, flax, or hemp so they could earn wages",
           "answer": "Supplied parish wool, flax, or hemp so they could earn wages",
@@ -10563,9 +10563,9 @@ const unitData = {
           "question": "Why did London merchants seek brand-new overseas voyages in the 1560s?",
           "options": [
             "Disputes with Catholic Spain disrupted Netherlands ports",
-            "England ran out of oak ships",
-            "Spain invited England to share Peru’s mines",
-            "Elizabeth closed London Bridge"
+            "English guild charters banned wool cloth sales across Europe",
+            "French corsairs seized every merchant vessel leaving Southampton",
+            "Rising English grain exports required new southern wheat markets"
           ],
           "a": "Disputes with Catholic Spain disrupted Netherlands ports",
           "answer": "Disputes with Catholic Spain disrupted Netherlands ports",
@@ -10593,9 +10593,9 @@ const unitData = {
           "question": "Who designed nimble \"race-built\" galleons for Elizabeth’s navy?",
           "options": [
             "Master shipwright Matthew Baker",
-            "Architect Robert Smythson",
-            "Archbishop John Whitgift",
-            "Thomas Harman"
+            "Royal architect Robert Smythson",
+            "Privy Councillor William Cecil",
+            "Merchant adventurer John Hawkins"
           ],
           "a": "Master shipwright Matthew Baker",
           "answer": "Master shipwright Matthew Baker",
@@ -10608,9 +10608,9 @@ const unitData = {
           "question": "How did joint-stock partnerships allow risky voyages to go ahead?",
           "options": [
             "English gentlemen pooled risks inside joint-stock partnerships",
-            "The Pope paid their shipwrights",
-            "Ordinary farm labourers paid an overseas tax",
-            "Only the Queen funded every ship alone"
+            "The Crown guaranteed full repayment whenever ships sank at sea",
+            "Parliament levied special customs duties to finance explorations",
+            "Guild masters funded entire voyages through parish church rates"
           ],
           "a": "English gentlemen pooled risks inside joint-stock partnerships",
           "answer": "English gentlemen pooled risks inside joint-stock partnerships",
@@ -10638,9 +10638,9 @@ const unitData = {
           "question": "Where did Hawkins trade enslaved African captives illegally despite Philip II’s ban?",
           "options": [
             "Spanish Caribbean colonies",
-            "Scottish Highlands",
-            "Arctic Russia",
-            "Southwark Bankside"
+            "Portuguese forts in Brazil",
+            "French fur posts in Quebec",
+            "Ottoman ports in Alexandria"
           ],
           "a": "Spanish Caribbean colonies",
           "answer": "Spanish Caribbean colonies",
@@ -10653,9 +10653,9 @@ const unitData = {
           "question": "What happened to Hawkins and young Drake at San Juan de Ulúa in Mexico in 1568?",
           "options": [
             "A Spanish fleet ambushed their ships, leaving only two vessels surviving",
-            "Philip II awarded Hawkins a castle",
-            "They settled the Roanoke colony",
-            "They captured Lisbon peacefully"
+            "Storms wrecked their cargo off Cuba before any trade could begin",
+            "Local settlers refused to trade provisions without royal Spanish licence",
+            "A mutiny split the crew and forced Hawkins back toward Plymouth early"
           ],
           "a": "A Spanish fleet ambushed their ships, leaving only two vessels surviving",
           "answer": "A Spanish fleet ambushed their ships, leaving only two vessels surviving",
@@ -10717,9 +10717,9 @@ const unitData = {
           "question": "What prize vessel did Drake capture off Peru carrying massive Spanish silver?",
           "options": [
             "The Cacafuego (Nuestra Señora de la Concepción)",
-            "The San Martin",
-            "The Great Harry",
-            "The Santa Maria"
+            "The San Martín (Spanish Armada flagship of 1588)",
+            "The Great Harry (Henry VIII’s flagship warship)",
+            "The Santa María (famous carrack of Columbus)"
           ],
           "a": "The Cacafuego (Nuestra Señora de la Concepción)",
           "answer": "The Cacafuego (Nuestra Señora de la Concepción)",
@@ -10766,9 +10766,9 @@ const unitData = {
           "question": "Why did relations break down fatally between Roanoke settlers and local Secotan peoples in 1585–86?",
           "options": [
             "Soldiers stole corn supplies and killed Secotan leader Wingina",
-            "Secotan warriors invaded Plymouth",
-            "Spanish ships landed at Roanoke first",
-            "Settlers refused to carry metal tools"
+            "Spanish patrols captured the English supply ship off Virginia",
+            "Secotan chiefs demanded silver bullion instead of copper tools",
+            "Settlers refused to plant crops inside coastal sandy islands"
           ],
           "a": "Soldiers stole corn supplies and killed Secotan leader Wingina",
           "answer": "Soldiers stole corn supplies and killed Secotan leader Wingina",
@@ -10860,9 +10860,9 @@ const unitData = {
           "question": "What long-term impact did Elizabethan voyages and trading companies achieve?",
           "options": [
             "Broke Portuguese spice monopolies, laying roots for global empire",
-            "Ended all conflict with Spain immediately",
-            "Made Roanoke England’s biggest city",
-            "Stopped all wool farming in England"
+            "Established permanent English towns across every Caribbean island",
+            "Ended all foreign reliance on imported European timber and hemp",
+            "Persuaded Philip II to recognise open trade in Spanish silver ports"
           ],
           "a": "Broke Portuguese spice monopolies, laying roots for global empire",
           "answer": "Broke Portuguese spice monopolies, laying roots for global empire",
@@ -11955,9 +11955,9 @@ const unitData = {
           "question": "What title did Elizabeth I take in her 1559 Act of Supremacy instead of \"Supreme Head\"?",
           "options": [
             "Supreme Governor of the Church of England",
-            "Archbishop of London",
-            "Catholic Defender",
-            "Holy Vicar"
+            "Supreme Head of the Reformed Kirk",
+            "Supreme Spiritual Head of the English Realm",
+            "Chief Defender of the Catholic Faith"
           ],
           "a": "Supreme Governor of the Church of England",
           "answer": "Supreme Governor of the Church of England",
@@ -11970,9 +11970,9 @@ const unitData = {
           "question": "Why is Elizabeth’s 1559 religious settlement often called the ‘Middle Way’?",
           "options": [
             "It blended Protestant English services with traditional bishops, cathedrals, and robes",
-            "It stayed completely loyal to Rome",
-            "It banned all churches across England",
-            "It let each county pick its own king"
+            "It allowed Catholics to celebrate Latin Mass legally inside private manor houses",
+            "It abolished bishops and replaced parishes with elected elders drawn from congregations",
+            "It left Henry VIII’s six religious articles untouched while ending ties with Geneva"
           ],
           "a": "It blended Protestant English services with traditional bishops, cathedrals, and robes",
           "answer": "It blended Protestant English services with traditional bishops, cathedrals, and robes",
@@ -12004,9 +12004,9 @@ const unitData = {
           "question": "How did most English Catholics respond to Elizabeth’s settlement in the 1560s?",
           "options": [
             "Conformed quietly at parish church while praying at home",
-            "Pope Pius V praised Elizabeth in 1560",
-            "Latin Mass was made compulsory",
-            "Puritans abolished the Prayer Book"
+            "Immediately launched armed rebellions across southern ports",
+            "Emigrated in huge numbers to Catholic seminaries in Flanders",
+            "Openly boycotted every Sunday service despite weekly fines"
           ],
           "a": "Conformed quietly at parish church while praying at home",
           "answer": "Conformed quietly at parish church while praying at home",
@@ -12049,9 +12049,9 @@ const unitData = {
           "question": "Why did the 1569 Northern Rebellion collapse quickly?",
           "options": [
             "Southern Catholics stayed loyal, Spanish troops never landed, and royal armies approached",
-            "Rebels ran out of Latin books",
-            "Queen Elizabeth converted to Catholicism",
-            "Parliament abolished Yorkshire taxes"
+            "Leading northern peers disagreed fiercely over restoring Latin services inside Durham Cathedral",
+            "Mary, Queen of Scots publicly condemned the earls and pledged loyalty to Whitehall",
+            "Elizabeth immediately abolished the harsh Act of Uniformity to divide rebel leaders"
           ],
           "a": "Southern Catholics stayed loyal, Spanish troops never landed, and royal armies approached",
           "answer": "Southern Catholics stayed loyal, Spanish troops never landed, and royal armies approached",
@@ -12128,9 +12128,9 @@ const unitData = {
           "question": "How did Parliament respond immediately to the 1570 Papal Bull in 1571?",
           "options": [
             "Made calling Elizabeth a heretic or importing papal decrees high treason",
-            "Legalised Latin Mass nationwide",
-            "Ended the Act of Supremacy",
-            "Closed Oxford University"
+            "Banned all English Catholics from inheriting freehold property or holding land",
+            "Ordered county sheriffs to arrest every parish priest ordained before 1558",
+            "Required every landowner to surrender weapons directly to county Lords Lieutenant"
           ],
           "a": "Made calling Elizabeth a heretic or importing papal decrees high treason",
           "answer": "Made calling Elizabeth a heretic or importing papal decrees high treason",
@@ -12143,9 +12143,9 @@ const unitData = {
           "question": "Where did exiled English scholar William Allen open a college in 1568 to train English priests?",
           "options": [
             "Douai (in the Spanish Netherlands)",
-            "Madrid",
-            "Edinburgh",
-            "Geneva"
+            "Madrid (in the Castilian heartland)",
+            "Geneva (in the Swiss Confederation)",
+            "Edinburgh (in the Scottish lowlands)"
           ],
           "a": "Douai (in the Spanish Netherlands)",
           "answer": "Douai (in the Spanish Netherlands)",
@@ -12173,9 +12173,9 @@ const unitData = {
           "question": "How did Nicholas Owen help English Catholic gentry protect hunted priests?",
           "options": [
             "Sheltered them inside clever secret wall priest holes",
-            "Forged Anglican passports in Seville",
-            "Led armed militias around Whitehall",
-            "Rebuilt Durham Cathedral"
+            "Printed illegal Latin catechisms inside mobile farm carts",
+            "Bribed coastal wardens around Dover to ignore incoming ships",
+            "Drafted forged travel licences under Burghley’s seal"
           ],
           "a": "Sheltered them inside clever secret wall priest holes",
           "answer": "Sheltered them inside clever secret wall priest holes",
@@ -12188,9 +12188,9 @@ const unitData = {
           "question": "What happened to Edmund Campion after his capture in Berkshire in July 1581?",
           "options": [
             "Tortured in the Tower and executed at Tyburn for treason",
-            "Appointed Archbishop of York",
-            "Fined twenty pounds and freed",
-            "Deported to Roanoke Island"
+            "Banished back to Douai on pain of immediate execution if found",
+            "Imprisoned indefinitely in Wisbech Castle without formal trial",
+            "Forced to recant publicly inside St Paul’s Cross pulpit"
           ],
           "a": "Tortured in the Tower and executed at Tyburn for treason",
           "answer": "Tortured in the Tower and executed at Tyburn for treason",
@@ -12203,9 +12203,9 @@ const unitData = {
           "question": "How sharply did the 1581 Recusancy Act raise the monthly fine for missing Anglican church?",
           "options": [
             "From 4 shillings a month up to £20 a month",
-            "Down to one penny yearly",
-            "Up to five shillings yearly",
-            "No fine was collected"
+            "From 1 shilling every week up to £40 yearly",
+            "From 12 pence a month up to £5 a year",
+            "From 2 shillings a Sunday up to £10 yearly"
           ],
           "a": "From 4 shillings a month up to £20 a month",
           "answer": "From 4 shillings a month up to £20 a month",
@@ -12218,9 +12218,9 @@ const unitData = {
           "question": "What did the harsh 1585 Priests Act declare?",
           "options": [
             "Simply being an overseas priest in England high treason",
-            "All Catholic gentry must serve in the navy",
-            "Jesuits could preach openly in Norwich",
-            "Church bells must ring hourly"
+            "Catholic laymen could no longer purchase inherited estates",
+            "Attendance at Latin Mass incurred a fixed £20 monthly fine",
+            "Suspicious recusants had to report weekly to county sheriffs"
           ],
           "a": "Simply being an overseas priest in England high treason",
           "answer": "Simply being an overseas priest in England high treason",
@@ -13344,9 +13344,9 @@ const unitData = {
           "question": "Which features of Elizabeth’s 1559 Church angered Puritans most?",
           "options": [
             "Saints’ holidays, organ music, kneeling, and chapel crucifixes",
-            "Using the English Bible",
-            "Refusing to accept Pope Pius V",
-            "Banning Latin parish Mass"
+            "Translating the Bible into English for parish church pulpits",
+            "Rejecting papal supremacy over English church governance and law",
+            "Abolishing mandatory Latin Mass in favour of Prayer Books"
           ],
           "a": "Saints’ holidays, organ music, kneeling, and chapel crucifixes",
           "answer": "Saints’ holidays, organ music, kneeling, and chapel crucifixes",
@@ -13359,9 +13359,9 @@ const unitData = {
           "question": "What did strict Presbyterians led by Thomas Cartwright demand?",
           "options": [
             "Replacing bishops with elected elders",
-            "Sunday church attendance",
-            "Latin grammar schools",
-            "English Prayer altogether"
+            "Restoring Latin Mass inside cathedrals",
+            "Granting Elizabeth absolute veto power",
+            "Retaining colourful clerical vestments"
           ],
           "a": "Replacing bishops with elected elders",
           "answer": "Replacing bishops with elected elders",
@@ -13374,9 +13374,9 @@ const unitData = {
           "question": "How did most moderate English Puritans act under Elizabeth’s rule?",
           "options": [
             "Accepted Elizabeth as Supreme Governor while urging plainer services",
-            "Allied with King Philip II",
-            "Plotted to crown Mary Stuart",
-            "Left England in 1559"
+            "Left parish churches altogether to establish secret rival meetings",
+            "Backed parliamentary plots to place Mary Stuart upon the throne",
+            "Joined armed resistance alongside discontented northern gentry peers"
           ],
           "a": "Accepted Elizabeth as Supreme Governor while urging plainer services",
           "answer": "Accepted Elizabeth as Supreme Governor while urging plainer services",
@@ -13389,9 +13389,9 @@ const unitData = {
           "question": "What caused the 1560s Vestments Controversy?",
           "options": [
             "Puritan clergy refused to wear the white linen surplice robes required by royal rules",
-            "Puritans wanted golden robes embroidered with pearls",
-            "Bishops refused to wear square caps",
-            "Spain banned woollen cloth exports"
+            "Bishops refused to accept royal authority over appointments to wealthy cathedral sees",
+            "Moderate ministers demanded mandatory Latin sermons inside every village parish church",
+            "Parliament attempted to abolish the Thirty-Nine Articles without Elizabeth’s approval"
           ],
           "a": "Puritan clergy refused to wear the white linen surplice robes required by royal rules",
           "answer": "Puritan clergy refused to wear the white linen surplice robes required by royal rules",
@@ -13438,9 +13438,9 @@ const unitData = {
           "question": "How did Elizabeth treat Puritan MPs who tried changing the Prayer Book in 1571?",
           "options": [
             "Elizabeth swiftly silenced them to guard her royal control",
-            "Passed every Puritan reform willingly",
-            "Resigned as Supreme Governor",
-            "Arrested Archbishop Parker"
+            "She appointed a committee of bishops to adopt their proposals",
+            "She allowed Commons debates as long as MPs avoided foreign policy",
+            "She referred every doctrinal change directly to the House of Lords"
           ],
           "a": "Elizabeth swiftly silenced them to guard her royal control",
           "answer": "Elizabeth swiftly silenced them to guard her royal control",
@@ -13453,9 +13453,9 @@ const unitData = {
           "question": "What were Elizabethan clergy ‘prophesyings’?",
           "options": [
             "Regional meetings where ministers practised sermons and discussed Bible passages",
-            "Fortune-telling fairs outside London",
-            "Secret Jesuit plots in Durham",
-            "Crown naval inspections"
+            "Private gatherings where Catholic recusants debated banned pamphlets sent from Douai",
+            "Quarterly inspections where archdeacons fined parishes lacking English Bibles",
+            "Secret parliamentary committees planning to replace bishops with elected elders"
           ],
           "a": "Regional meetings where ministers practised sermons and discussed Bible passages",
           "answer": "Regional meetings where ministers practised sermons and discussed Bible passages",
@@ -13468,9 +13468,9 @@ const unitData = {
           "question": "Why did Queen Elizabeth order prophesyings banned in 1576?",
           "options": [
             "She feared noisy gatherings bred dangerous Puritan criticism of bishops and monarchy",
-            "Poor harvests interrupted road travel",
-            "Puritans charged entry pennies",
-            "Philip II threatened invasion over sermons"
+            "She believed bishops were secretly using meetings to restore older Catholic ceremonies",
+            "She feared poor rural clergy could not afford travel expenses between parishes",
+            "She worried foreign diplomats might mistake lectures for open rebellion in London"
           ],
           "a": "She feared noisy gatherings bred dangerous Puritan criticism of bishops and monarchy",
           "answer": "She feared noisy gatherings bred dangerous Puritan criticism of bishops and monarchy",
@@ -13483,9 +13483,9 @@ const unitData = {
           "question": "How did Archbishop Edmund Grindal respond when Elizabeth commanded him to stop prophesyings?",
           "options": [
             "He bravely refused in a personal letter citing safe conscience and God’s Word",
-            "He sacked all Puritan clergy within one week",
-            "He fled to Geneva permanently",
-            "He joined the Northern Rebellion"
+            "He suspended every offending minister immediately under Archbishop Parker’s rules",
+            "He appealed over the Queen’s head directly to a sympathetic House of Commons vote",
+            "He resigned his see voluntarily and withdrew to his former parish in northern England"
           ],
           "a": "He bravely refused in a personal letter citing safe conscience and God’s Word",
           "answer": "He bravely refused in a personal letter citing safe conscience and God’s Word",
@@ -13498,9 +13498,9 @@ const unitData = {
           "question": "What punishment did Elizabeth impose on Archbishop Grindal in 1577?",
           "options": [
             "Suspended him from his official duties under house arrest until his death in 1583",
-            "Executed him at Tyburn",
-            "Fined him £20 a month",
-            "Exiled him to Roanoke"
+            "Deprived him of his peerage and imprisoned him permanently in the Tower of London",
+            "Exiled him to Geneva and confiscated all estates attached to Canterbury Cathedral",
+            "Fined him £20 each month under the harsh 1581 Recusancy Act until he conformed"
           ],
           "a": "Suspended him from his official duties under house arrest until his death in 1583",
           "answer": "Suspended him from his official duties under house arrest until his death in 1583",
@@ -13532,9 +13532,9 @@ const unitData = {
           "question": "What did Archbishop Whitgift’s 1583 Three Articles require every clergyman to swear?",
           "options": [
             "Full support for royal supremacy, the Prayer Book, and the Thirty-Nine Articles",
-            "Loyalty to Pope Pius V",
-            "Abolition of English bishops",
-            "Obedience to Puritan elders"
+            "Obedience to elected parish elders, plain services, and the Genevan Bible version",
+            "Rejection of clerical vestments, saints’ days, and the authority of cathedral bishops",
+            "Loyalty to the 1570 Papal Bull, Latin Mass, and the supremacy of the Bishop of Rome"
           ],
           "a": "Full support for royal supremacy, the Prayer Book, and the Thirty-Nine Articles",
           "answer": "Full support for royal supremacy, the Prayer Book, and the Thirty-Nine Articles",
@@ -13547,9 +13547,9 @@ const unitData = {
           "question": "Roughly how many ministers initially hesitated under Whitgift’s Three Articles?",
           "options": [
             "Three to four hundred ministers",
-            "Only 5",
-            "Over 10,000",
-            "None"
+            "Around thirty to forty senior bishops",
+            "Over two thousand parish schoolmasters",
+            "Only twelve radical London lecturers"
           ],
           "a": "Three to four hundred ministers",
           "answer": "Three to four hundred ministers",
@@ -13562,9 +13562,9 @@ const unitData = {
           "question": "Why did Privy Councillor Lord Burghley briefly criticise Whitgift’s High Commission interrogations?",
           "options": [
             "Warned against sounding like the Spanish Inquisition",
-            "He wanted even harsher executions",
-            "Burghley converted to Rome",
-            "Whitgift threatened Hardwick Hall"
+            "Feared Whitgift would weaken royal control over the Church",
+            "Believed High Commission fines were far too gentle on dissent",
+            "Objected to bishops debating parliamentary subsidy bills"
           ],
           "a": "Warned against sounding like the Spanish Inquisition",
           "answer": "Warned against sounding like the Spanish Inquisition",
@@ -13577,9 +13577,9 @@ const unitData = {
           "question": "Who were the ‘Separatists’ (like Robert Browne and Henry Barrow)?",
           "options": [
             "Radicals who left parishes to build independent congregations",
-            "Puritan Privy Councillors in Whitehall",
-            "Moderate bishops defending prophesyings",
-            "Catholic recusants in York"
+            "Moderate clergy urging plainer robes within the national Church",
+            "Catholic laymen attending parish services solely to avoid fines",
+            "Puritan MPs pressing for Prayer Book reform inside the Commons"
           ],
           "a": "Radicals who left parishes to build independent congregations",
           "answer": "Radicals who left parishes to build independent congregations",
@@ -13592,9 +13592,9 @@ const unitData = {
           "question": "Why did the illegal 1588–89 \"Martin Marprelate\" tracts actually weaken Puritan support?",
           "options": [
             "Their vulgar mocking of bishops disgusted respectable Puritan gentry during Armada unity",
-            "They praised Philip II openly",
-            "Nobody could read English",
-            "Elizabeth secretly paid for them"
+            "They urged Parliament to sign an immediate peace treaty with King Philip II",
+            "They exposed senior Privy Councillors as secret sympathisers with Jesuit invasion plots",
+            "They defended ornate clerical vestments and praised the Archbishop of Canterbury"
           ],
           "a": "Their vulgar mocking of bishops disgusted respectable Puritan gentry during Armada unity",
           "answer": "Their vulgar mocking of bishops disgusted respectable Puritan gentry during Armada unity",
@@ -13607,9 +13607,9 @@ const unitData = {
           "question": "Which deaths between 1588 and 1590 robbed Puritans of their strongest court protectors?",
           "options": [
             "Robert Dudley (Earl of Leicester) and Sir Francis Walsingham",
-            "John Hawkins and Francis Drake",
-            "William Shakespeare and James Burbage",
-            "Edmund Campion and Mary Stuart"
+            "William Cecil (Lord Burghley) and Robert Devereux (Earl of Essex)",
+            "John Hawkins (Navy Treasurer) and Sir Francis Drake",
+            "Walter Mildmay (Chancellor) and Sir Christopher Hatton"
           ],
           "a": "Robert Dudley (Earl of Leicester) and Sir Francis Walsingham",
           "answer": "Robert Dudley (Earl of Leicester) and Sir Francis Walsingham",
@@ -14728,9 +14728,9 @@ const unitData = {
           "question": "Why did many European Catholics consider Mary, Queen of Scots England’s rightful heir?",
           "options": [
             "She was Henry VII’s great-granddaughter and Catholic, unlike Henry VIII’s \"illegitimate\" daughter Elizabeth",
-            "Parliament elected Mary in 1559",
-            "Mary conquered Dover in 1568",
-            "Elizabeth named Mary heir in her will"
+            "Parliament had formally recognised her succession claim through the 1559 Act of Supremacy",
+            "Henry VIII’s final written will placed Scottish monarchs ahead of Anne Boleyn’s daughter",
+            "Pope Pius V declared her ruler of both England and Ireland immediately after she crossed the border in 1568"
           ],
           "a": "She was Henry VII’s great-granddaughter and Catholic, unlike Henry VIII’s \"illegitimate\" daughter Elizabeth",
           "answer": "She was Henry VII’s great-granddaughter and Catholic, unlike Henry VIII’s \"illegitimate\" daughter Elizabeth",
@@ -14762,9 +14762,9 @@ const unitData = {
           "question": "How did Parliament’s desired treatment of Mary differ sharply from Queen Elizabeth’s?",
           "options": [
             "MPs urged quick execution while Elizabeth refused to execute a fellow anointed queen",
-            "MPs wanted to crown Mary immediately",
-            "Elizabeth wanted Mary freed in France",
-            "Parliament demanded Mary move to Whitehall"
+            "MPs wanted Mary returned to Scotland while Elizabeth favoured permanent exile in France",
+            "Parliament sought to marry Mary to Norfolk while Elizabeth demanded an immediate trial",
+            "Commons MPs proposed naming Mary heir while Elizabeth pushed for her speedy execution"
           ],
           "a": "MPs urged quick execution while Elizabeth refused to execute a fellow anointed queen",
           "answer": "MPs urged quick execution while Elizabeth refused to execute a fellow anointed queen",
@@ -14777,9 +14777,9 @@ const unitData = {
           "question": "How did Elizabeth solve the problem immediately after Mary arrived in 1568?",
           "options": [
             "Confined her in Midlands castles for nineteen years",
-            "Handed her straight to Philip II",
-            "Executed her at Fotheringhay in 1569",
-            "Restored her to Edinburgh by force"
+            "Ordered a full treason trial before London peers in 1569",
+            "Arranged her safe passage back to French kinsmen at Calais",
+            "Recognised her formally as Elizabeth’s designated successor"
           ],
           "a": "Confined her in Midlands castles for nineteen years",
           "answer": "Confined her in Midlands castles for nineteen years",
@@ -14807,9 +14807,9 @@ const unitData = {
           "question": "What was the main plan of the 1571 Ridolfi Plot?",
           "options": [
             "Spanish troops from the Netherlands would invade, assassinate Elizabeth, and marry Mary to Norfolk",
-            "Protestants would invade Rome",
-            "Puritans would burn Hardwick Hall",
-            "Elizabeth would marry Philip II"
+            "Scottish clans would seize Carlisle, free Mary, and restore Latin Mass across northern shires",
+            "French warships would land in Sussex, capture Whitehall Palace, and imprison senior Privy Councillors",
+            "English Catholic gentry would march on London, dismiss Parliament, and crown Philip II"
           ],
           "a": "Spanish troops from the Netherlands would invade, assassinate Elizabeth, and marry Mary to Norfolk",
           "answer": "Spanish troops from the Netherlands would invade, assassinate Elizabeth, and marry Mary to Norfolk",
@@ -14822,9 +14822,9 @@ const unitData = {
           "question": "What happened after Burghley’s men exposed the Ridolfi Plot?",
           "options": [
             "The Duke of Norfolk was executed in 1572, while Elizabeth once again spared Mary",
-            "Both Mary and Norfolk were pardoned",
-            "Spain invaded Plymouth in 1572",
-            "Norfolk fled to Virginia"
+            "Both Norfolk and Mary were found guilty and executed together on Tower Hill in 1572",
+            "Norfolk was stripped of his titles and freed, while Mary moved under guard to London",
+            "Parliament arrested Roberto Ridolfi and expelled the French ambassador from Whitehall"
           ],
           "a": "The Duke of Norfolk was executed in 1572, while Elizabeth once again spared Mary",
           "answer": "The Duke of Norfolk was executed in 1572, while Elizabeth once again spared Mary",
@@ -14837,9 +14837,9 @@ const unitData = {
           "question": "Why did the 1571 Ridolfi Plot alarm Protestant MPs even though it failed?",
           "options": [
             "Linked Spanish invasion plans with England’s premier nobleman Norfolk",
-            "It destroyed London Bridge",
-            "It cut off Antwerp wool ships",
-            "It ended Parliament forever"
+            "It revealed senior bishops secretly backed the papal decree of 1570",
+            "It sparked an immediate trade embargo closing every wool port in Flanders",
+            "It convinced James VI of Scotland to assemble troops along the borders"
           ],
           "a": "Linked Spanish invasion plans with England’s premier nobleman Norfolk",
           "answer": "Linked Spanish invasion plans with England’s premier nobleman Norfolk",
@@ -14852,9 +14852,9 @@ const unitData = {
           "question": "Which foreign Catholic army planned to land in Sussex under the 1583 Throckmorton Plot?",
           "options": [
             "A French army led by Mary’s cousin, the Duke of Guise",
-            "A Scottish clan army",
-            "An Ottoman fleet",
-            "Dutch rebels from Antwerp"
+            "Spanish tercios shipped directly from Parma’s Antwerp camp",
+            "Irish rebel kern troops led by Catholic Ulster chieftains",
+            "Scottish border raiders loyal to Mary’s deposed ministers"
           ],
           "a": "A French army led by Mary’s cousin, the Duke of Guise",
           "answer": "A French army led by Mary’s cousin, the Duke of Guise",
@@ -14867,9 +14867,9 @@ const unitData = {
           "question": "How did the 1583 Throckmorton Plot damage Spanish-English relations directly?",
           "options": [
             "Walsingham expelled Spanish Ambassador Mendoza from London after proving his plot links",
-            "Elizabeth gifted Dover Castle to Philip II",
-            "Drake lost the Golden Hind",
-            "Pope Pius V pardoned Elizabeth"
+            "Elizabeth immediately signed the Treaty of Nonsuch sending English troops into Flanders",
+            "Philip II withdrew every Spanish warship stationed inside the ports of Lisbon and Cadiz",
+            "Parliament banned English merchant ships from trading directly with Spanish wool buyers"
           ],
           "a": "Walsingham expelled Spanish Ambassador Mendoza from London after proving his plot links",
           "answer": "Walsingham expelled Spanish Ambassador Mendoza from London after proving his plot links",
@@ -14882,9 +14882,9 @@ const unitData = {
           "question": "Which shocking 1584 assassination overseas terrified Elizabeth’s Privy Council?",
           "options": [
             "The murder of Protestant Dutch leader William of Orange",
-            "The death of Lord Burghley",
-            "The execution of Henry Barrow",
-            "The burning of Calais"
+            "The execution of Catholic missionary Edmund Campion at Tyburn",
+            "The sudden death of Elizabeth’s French suitor the Duke of Anjou",
+            "The fall of English trading posts inside the Spanish Netherlands"
           ],
           "a": "The murder of Protestant Dutch leader William of Orange",
           "answer": "The murder of Protestant Dutch leader William of Orange",
@@ -14897,9 +14897,9 @@ const unitData = {
           "question": "What crucial legal change did Parliament’s 1584–85 Bond of Association enact?",
           "options": [
             "Anyone on whose behalf a plot aimed at Elizabeth faced death",
-            "Pardoned all Catholic prisoners",
-            "Abolished secret beer deliveries",
-            "Named Anthony Babington Lord Treasurer"
+            "Transferred authority for Mary’s custody from gentry to MPs",
+            "Imposed mandatory £20 monthly fines on absent Catholic laymen",
+            "Declared every Jesuit priest entering coastal ports a traitor"
           ],
           "a": "Anyone on whose behalf a plot aimed at Elizabeth faced death",
           "answer": "Anyone on whose behalf a plot aimed at Elizabeth faced death",
@@ -14912,9 +14912,9 @@ const unitData = {
           "question": "How did Walsingham secretly read Mary’s letters at Chartley Hall in 1586?",
           "options": [
             "Gilbert Gifford smuggled mail in beer barrels to Thomas Phelippes",
-            "Carrier pigeons landed at Whitehall",
-            "Mary sent plain uncoded English scrolls",
-            "Guards stole Mary’s diaries nightly"
+            "Mary’s servants bribed London clerks to copy outgoing dispatches",
+            "Triple agents intercepted courier boats crossing from Calais ports",
+            "Walsingham forged royal seals to inspect every diplomatic pouch"
           ],
           "a": "Gilbert Gifford smuggled mail in beer barrels to Thomas Phelippes",
           "answer": "Gilbert Gifford smuggled mail in beer barrels to Thomas Phelippes",
@@ -14961,9 +14961,9 @@ const unitData = {
           "question": "Why did Walsingham allow the Babington Plot to run briefly before arresting the plotters?",
           "options": [
             "Until Phelippes decoded Mary’s sheet, leaving signed proof of treason",
-            "He forgot Babington’s London address",
-            "Elizabeth ordered him to help Babington",
-            "Chartley ran out of beer"
+            "He wanted Parliament in session first to approve a fresh wartime subsidy",
+            "Elizabeth refused to authorise any arrests before Mary left Chartley",
+            "He needed time to raise coastal trained-band militias across Sussex"
           ],
           "a": "Until Phelippes decoded Mary’s sheet, leaving signed proof of treason",
           "answer": "Until Phelippes decoded Mary’s sheet, leaving signed proof of treason",
@@ -14994,9 +14994,9 @@ const unitData = {
           "question": "How did Elizabeth attempt to dodge European blame immediately after Mary’s execution on 8 February 1587?",
           "options": [
             "Claimed Burghley and clerk William Davison sent the signed warrant without her permission",
-            "Declared a three-day street festival",
-            "Invaded Scotland the next morning",
-            "Blamed Francis Drake for forged seals"
+            "Insisted Mary’s own Scottish ministers had demanded an immediate private execution order",
+            "Announced public mourning across London while pardoning every imprisoned Catholic noble",
+            "Ordered Lord Howard to sail directly to Madrid bearing an urgent apology letter"
           ],
           "a": "Claimed Burghley and clerk William Davison sent the signed warrant without her permission",
           "answer": "Claimed Burghley and clerk William Davison sent the signed warrant without her permission",
@@ -15024,9 +15024,9 @@ const unitData = {
           "question": "What was the main long-term impact of Mary’s execution at home and in Spain?",
           "options": [
             "English Catholics lost any native figurehead while Philip II launched the Armada",
-            "Made England Catholic again",
-            "Sparked a northern rebellion in Norwich",
-            "Prevented the Spanish Armada completely"
+            "James VI broke off all diplomatic ties and armed northern border castles",
+            "French Catholic armies seized Channel ports to avenge Mary’s death quickly",
+            "English Catholics rallied around Norfolk’s son in a fresh Yorkshire uprising soon after"
           ],
           "a": "English Catholics lost any native figurehead while Philip II launched the Armada",
           "answer": "English Catholics lost any native figurehead while Philip II launched the Armada",
@@ -16099,9 +16099,9 @@ const unitData = {
           "question": "Which August 1585 English treaty led King Philip II to regard England as openly at war with Spain?",
           "options": [
             "Treaty of Nonsuch (backing Dutch Protestant rebels with troops)",
-            "Act of Uniformity",
-            "Bond of Association",
-            "1601 Poor Law"
+            "Bond of Association (making heirs liable for royal treason plots)",
+            "Act of Uniformity (enforcing the 1559 English Prayer Book)",
+            "Statute of Artificers (fixing wages and seven-year guilds)"
           ],
           "a": "Treaty of Nonsuch (backing Dutch Protestant rebels with troops)",
           "answer": "Treaty of Nonsuch (backing Dutch Protestant rebels with troops)",
@@ -16133,9 +16133,9 @@ const unitData = {
           "question": "Which long-running maritime actions angered King Philip II before 1585?",
           "options": [
             "English mariners shattered Spain’s monopoly and raided silver fleets",
-            "Building Hardwick Hall",
-            "The 1566 Vestments Controversy",
-            "Founding Oxford colleges"
+            "Parliament passed strict sumptuary laws restricting foreign silks",
+            "English bishops enforced the 1566 Book of Advertisements strictly",
+            "Privy Councillors cancelled commercial charters for Levant merchants"
           ],
           "a": "English mariners shattered Spain’s monopoly and raided silver fleets",
           "answer": "English mariners shattered Spain’s monopoly and raided silver fleets",
@@ -16148,9 +16148,9 @@ const unitData = {
           "question": "Why did King Philip II resent Elizabeth’s religious policies inside England?",
           "options": [
             "England persecuted priests while backing Dutch rebels",
-            "Suspension of Archbishop Grindal",
-            "Opening of the Globe Theatre",
-            "Norwich Census of the Poor"
+            "Parliament cancelled ancient wool duties owed to Antwerp",
+            "Bishops banned English merchants from visiting Lisbon ports",
+            "Privy Councillors imprisoned Archbishop Grindal for sermons"
           ],
           "a": "England persecuted priests while backing Dutch rebels",
           "answer": "England persecuted priests while backing Dutch rebels",
@@ -16163,9 +16163,9 @@ const unitData = {
           "question": "What did Francis Drake destroy during his April 1587 raid on Cadiz (\"singeing the King’s beard\")?",
           "options": [
             "Thirty Spanish ships and heaps of seasoned barrel timber",
-            "Parma’s army inside Antwerp",
-            "Medina Sidonia’s Palace in Madrid",
-            "Twenty English galleons"
+            "Fifteen Dutch merchant barges anchored near Dunkirk harbour",
+            "Main troop barracks held by the Duke of Parma near Antwerp",
+            "Royal naval headquarters overseen by Medina Sidonia in Lisbon"
           ],
           "a": "Thirty Spanish ships and heaps of seasoned barrel timber",
           "answer": "Thirty Spanish ships and heaps of seasoned barrel timber",
@@ -16178,9 +16178,9 @@ const unitData = {
           "question": "Why did Spanish food and drinking water go rotten so rapidly aboard the 1588 Armada?",
           "options": [
             "Destroyed seasoned barrel timber left water casks green and rotten",
-            "Drake poisoned Calais harbour",
-            "Spanish sailors threw wine overboard",
-            "Atlantic ice froze every cask"
+            "Storms off Lisbon soaked flour sacks before the fleet set sail",
+            "English privateers had intercepted Spain’s main grain fleet earlier",
+            "Crew commanders cut daily water rations to shorten loading times"
           ],
           "a": "Destroyed seasoned barrel timber left water casks green and rotten",
           "answer": "Destroyed seasoned barrel timber left water casks green and rotten",
@@ -16193,9 +16193,9 @@ const unitData = {
           "question": "How did Spanish warship tactics differ sharply from English tactics in 1588?",
           "options": [
             "Tall boarding Spanish galleons faced nimble English race-built galleons",
-            "Spain used submarines",
-            "England tried boarding tall Spanish decks with pikes",
-            "Neither fleet carried artillery"
+            "English vessels relied on slow boarding bridges and heavy oars",
+            "Spanish ships kept low profiles designed to fight smoothly from long range",
+            "English crews depended mainly on short-range arquebus volley fire"
           ],
           "a": "Tall boarding Spanish galleons faced nimble English race-built galleons",
           "answer": "Tall boarding Spanish galleons faced nimble English race-built galleons",
@@ -16208,9 +16208,9 @@ const unitData = {
           "question": "Why did Matthew Baker design low, swift English race-built galleons?",
           "options": [
             "For fast naval warfare against tall boarding galleons",
-            "They fired steam shells",
-            "Spanish cannons used wooden balls",
-            "English crews had ten times more sailors"
+            "To carry larger holds of silver bullion home safely",
+            "To accommodate extra infantry soldiers for land raids",
+            "To tow flat-bottomed barges across deep Channel waves"
           ],
           "a": "For fast naval warfare against tall boarding galleons",
           "answer": "For fast naval warfare against tall boarding galleons",
@@ -16223,9 +16223,9 @@ const unitData = {
           "question": "Why did the Spanish Channel crescent prove tough to break between Plymouth and Portland?",
           "options": [
             "Heavy front-line ships shielded transports along the course",
-            "English beacons failed to warn Plymouth",
-            "Queen Elizabeth forbade Howard to fire guns",
-            "Only ten English ships existed"
+            "Coastal fog hid the Spanish fleet until it passed Dover",
+            "English broadsides could not penetrate thick Spanish oak hulls",
+            "Howard lacked sufficient gunpowder until reaching Calais"
           ],
           "a": "Heavy front-line ships shielded transports along the course",
           "answer": "Heavy front-line ships shielded transports along the course",
@@ -16253,9 +16253,9 @@ const unitData = {
           "question": "What prevented Parma’s soldiers from boarding the Armada off Calais on 6 August?",
           "options": [
             "Flat barges lay trapped behind Dutch gunboats without a deep port",
-            "Parma marched south to Paris instead",
-            "Elizabeth arrested Parma in Kent",
-            "The barges caught fire at Lisbon"
+            "Northern gales drove Parma’s transport ships back toward Antwerp docks",
+            "Mutinying soldiers refused to march west until wages arrived",
+            "English cavalry secured every sandy beach east of Gravelines"
           ],
           "a": "Flat barges lay trapped behind Dutch gunboats without a deep port",
           "answer": "Flat barges lay trapped behind Dutch gunboats without a deep port",
@@ -16268,9 +16268,9 @@ const unitData = {
           "question": "What decisive stroke broke the Spanish crescent at midnight on 7 August 1588?",
           "options": [
             "Eight blazing English fireships floated downwind into crowded Calais anchorage",
-            "A secret Dutch spy cut every Spanish sail",
-            "Queen Elizabeth led cavalry onto Dover beach",
-            "A volcano erupted near Dunkirk"
+            "Lord Howard’s flagship led an aggressive boarding assault against the Spanish rear",
+            "Dutch naval gunboats breached the outer crescent wall with heated iron shot",
+            "Sudden shifting tides swept twenty Spanish supply hulks straight onto sandbanks"
           ],
           "a": "Eight blazing English fireships floated downwind into crowded Calais anchorage",
           "answer": "Eight blazing English fireships floated downwind into crowded Calais anchorage",
@@ -16302,9 +16302,9 @@ const unitData = {
           "question": "Where did Queen Elizabeth I review English land soldiers declaring she had \"the heart and stomach of a king\"?",
           "options": [
             "Tilbury Camp (Essex)",
-            "Hardwick Hall",
-            "Kenilworth Castle",
-            "York Guildhall"
+            "Plymouth Hoe (Devon)",
+            "Dover Castle (Kent)",
+            "Berwick Fort (Northumberland)"
           ],
           "a": "Tilbury Camp (Essex)",
           "answer": "Tilbury Camp (Essex)",
@@ -16317,9 +16317,9 @@ const unitData = {
           "question": "Why could the beaten Armada not turn south back down the Channel after Gravelines?",
           "options": [
             "Blocking gales forced crews northward round Scotland and Ireland",
-            "London Bridge barred the sea",
-            "Medina Sidonia planned to conquer Norway",
-            "Scottish rebels invited them to Edinburgh"
+            "Howard’s ships formed a solid blockade stretching past Dunkirk",
+            "Medina Sidonia hoped to land reinforcements in Scottish ports",
+            "Fresh orders from Philip II commanded an immediate Irish landing"
           ],
           "a": "Blocking gales forced crews northward round Scotland and Ireland",
           "answer": "Blocking gales forced crews northward round Scotland and Ireland",
@@ -16332,9 +16332,9 @@ const unitData = {
           "question": "Why did so many surviving Spanish ships smash onto Irish rocks during retreat?",
           "options": [
             "Anchors cut at Calais and inaccurate charts left hulls battering storms",
-            "English cannons fired from Donegal hills",
-            "Spanish sailors mutinied in Cork",
-            "Icebergs filled the North Sea"
+            "Irish coastal chieftains lit misleading beacons to lure ships ashore",
+            "English pursuers chased battered hulls directly into shallow reefs",
+            "Spanish captains deliberately ran leaking vessels onto sandy coastal bays"
           ],
           "a": "Anchors cut at Calais and inaccurate charts left hulls battering storms",
           "answer": "Anchors cut at Calais and inaccurate charts left hulls battering storms",
@@ -16347,9 +16347,9 @@ const unitData = {
           "question": "Roughly how many of Spain’s 130 Armada vessels failed to make it home safely?",
           "options": [
             "Around half (roughly 60–65 ships lost)",
-            "All 130 sank at Plymouth",
-            "Only 2 ships sank",
-            "Zero ships were lost"
+            "Nearly all (over 115 ships lost in battle)",
+            "Around a fifth (roughly 20–25 ships lost)",
+            "Almost none (fewer than 5 ships wrecked)"
           ],
           "a": "Around half (roughly 60–65 ships lost)",
           "answer": "Around half (roughly 60–65 ships lost)",
@@ -17496,9 +17496,9 @@ const unitData = {
           "question": "How many marks is AQA Paper 2B Question 4 worth?",
           "options": [
             "Sixteen marks with zero extra SPaG marks",
-            "20 marks including 4 SPaG",
-            "8 marks only",
-            "40 marks"
+            "12 marks with 4 additional SPaG marks",
+            "20 marks including 4 separate SPaG marks",
+            "8 marks focused strictly on provenance"
           ],
           "a": "Sixteen marks with zero extra SPaG marks",
           "answer": "Sixteen marks with zero extra SPaG marks",
@@ -17511,9 +17511,9 @@ const unitData = {
           "question": "Which core lenses must every strong Historic Environment essay examine?",
           "options": [
             "Location, function, layout, people connected with the site, and context",
-            "Memorised dates with zero mention of physical structure",
-            "Only modern tourist ticket prices",
-            "Other exam boards like Nazi Germany"
+            "Detailed chronological timelines with no reference to physical layout",
+            "Personal biographies of minor figures unconnected to the specific site",
+            "Broad European comparisons omitting specific Elizabethan building features"
           ],
           "a": "Location, function, layout, people connected with the site, and context",
           "answer": "Location, function, layout, people connected with the site, and context",
@@ -17541,9 +17541,9 @@ const unitData = {
           "question": "What social themes can architectural and terrain features reveal about Elizabethan England?",
           "options": [
             "Politics, wealth, religion, poverty, and warfare",
-            "Only one factor repeated three times",
-            "Ten unlinked sentences",
-            "Only weather alone"
+            "Narrative description repeating one architectural point",
+            "General European context without linking to the site",
+            "Extended source provenance covering author bias alone"
           ],
           "a": "Politics, wealth, religion, poverty, and warfare",
           "answer": "Politics, wealth, religion, poverty, and warfare",
@@ -17571,9 +17571,9 @@ const unitData = {
           "question": "How did Channel location and terrain favour England in 1588?",
           "options": [
             "English ports gave fast resupply while Parma sat trapped behind sandbanks",
-            "The Channel froze solid in August",
-            "Plymouth sat closer to Madrid than Lisbon",
-            "Calais was owned by England in 1588"
+            "Deep Dunkirk harbours sheltered Parma’s flat barges from Dutch blockade raids",
+            "Spanish ships could easily resupply fresh water inside Calais ports",
+            "Channel tides prevented English fleets from sailing east past Dover"
           ],
           "a": "English ports gave fast resupply while Parma sat trapped behind sandbanks",
           "answer": "English ports gave fast resupply while Parma sat trapped behind sandbanks",
@@ -17586,9 +17586,9 @@ const unitData = {
           "question": "Which contrast in warship structure shaped 1588 naval warfare?",
           "options": [
             "Tall medieval boarding transports vs sleek race-built galleons",
-            "Steam warships vs sailing rafts",
-            "Wooden English barges vs iron Spanish hulls",
-            "Smaller Spanish boats vs massive oar-galleys"
+            "Low Spanish rowing galleys vs massive English merchant hulks",
+            "Flat Dutch invasion barges vs heavy Spanish treasure carracks",
+            "Tall English boarding castles vs sleek Spanish racing frigates"
           ],
           "a": "Tall medieval boarding transports vs sleek race-built galleons",
           "answer": "Tall medieval boarding transports vs sleek race-built galleons",
@@ -17601,9 +17601,9 @@ const unitData = {
           "question": "What combined after Calais fireships to defend England’s religion and independence?",
           "options": [
             "Fireships at Calais, Gravelines guns, and northern storms",
-            "Sank 100 ships instantly inside Calais",
-            "Killed King Philip II aboard ship",
-            "Drained the English Channel"
+            "English infantry repulsed Parma’s troops on Kent beaches",
+            "Fresh Plymouth supplies let Howard board forty Spanish ships",
+            "Dutch armies captured Dunkirk before the Armada arrived"
           ],
           "a": "Fireships at Calais, Gravelines guns, and northern storms",
           "answer": "Fireships at Calais, Gravelines guns, and northern storms",
@@ -17631,9 +17631,9 @@ const unitData = {
           "question": "Which royal favourite spent years transforming Kenilworth Castle to impress Queen Elizabeth I?",
           "options": [
             "Robert Dudley, Earl of Leicester",
-            "Sir Robert Cecil",
-            "Sir Francis Drake",
-            "John Whitgift"
+            "William Cecil, 1st Baron Burghley",
+            "Sir Robert Cecil, Secretary",
+            "Sir Walter Raleigh, explorer"
           ],
           "a": "Robert Dudley, Earl of Leicester",
           "answer": "Robert Dudley, Earl of Leicester",
@@ -17646,9 +17646,9 @@ const unitData = {
           "question": "What fashion did four-storey Leicester’s Building reflect?",
           "options": [
             "Huge clear-glass windows reflecting peaceful Great Rebuilding fashions",
-            "Medieval arrow-slit fortification against cannons",
-            "Scottish stone barracks",
-            "Poor almshouse architecture"
+            "Thick curtain walls built to defend against Tudor artillery sieges and blasts",
+            "Traditional timber-framed halls built around dark courtyards",
+            "Austere stone almshouses housing local elderly townspeople"
           ],
           "a": "Huge clear-glass windows reflecting peaceful Great Rebuilding fashions",
           "answer": "Huge clear-glass windows reflecting peaceful Great Rebuilding fashions",
@@ -17710,9 +17710,9 @@ const unitData = {
           "question": "How many elderly local \"bedesmen\" lived inside Lord Burghley’s Almshouses?",
           "options": [
             "Twelve plus a warden",
-            "Two hundred",
-            "Only two",
-            "Fifty-five"
+            "Twenty-four plus a clerk",
+            "Six elders and a chaplain",
+            "Forty residents in total"
           ],
           "a": "Twelve plus a warden",
           "answer": "Twelve plus a warden",
@@ -17759,9 +17759,9 @@ const unitData = {
           "question": "How must strong Q4 paragraphs use physical details like glass, stones, or ship hulls?",
           "options": [
             "Test historical statements using site-specific physical evidence",
-            "Only clothing marks exist",
-            "Dates never count on Paper 2B",
-            "Parliament banned site descriptions"
+            "Summarise narrative dates before mentioning any building layout",
+            "Reserve every architectural feature strictly for the conclusion",
+            "Copy broad national background without linking to physical stone"
           ],
           "a": "Test historical statements using site-specific physical evidence",
           "answer": "Test historical statements using site-specific physical evidence",
@@ -17774,9 +17774,9 @@ const unitData = {
           "question": "To reach Level 4 on Paper 2B Question 4, how should you organise your comparison?",
           "options": [
             "Evaluate the stated factor first, then compare two alternatives",
-            "Writing an irrelevant provenance paragraph",
-            "Comparing three poems only",
-            "Repeating one point"
+            "Describe every room chronologically from entrance to roof first",
+            "Assess provenance and utility of a single written source extract",
+            "Write solely about the stated factor to keep focus unmistakable"
           ],
           "a": "Evaluate the stated factor first, then compare two alternatives",
           "answer": "Evaluate the stated factor first, then compare two alternatives",

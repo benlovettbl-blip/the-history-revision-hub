@@ -3917,6 +3917,20 @@ export default {
           "answer": "Clearing street dung and burning fragrant tar barrels",
           "a": "Clearing street dung and burning fragrant tar barrels",
           "explanation": "Municipal councils ordered street dung cleared and burned fragrant tar barrels to purify corrupt epidemic air."
+        },
+        {
+          "stage": 2,
+          "question": "Which ancient Greek physician originated the Theory of the Four Humours and clinical observation?",
+          "q": "Which ancient Greek physician originated the Theory of the Four Humours and clinical observation?",
+          "options": [
+            "Hippocrates",
+            "Claudius Galen",
+            "Andreas Vesalius",
+            "William Harvey"
+          ],
+          "answer": "Hippocrates",
+          "a": "Hippocrates",
+          "explanation": "Hippocrates developed the Theory of the Four Humours and bedside observation in ancient Greece; Claudius Galen later expanded his ideas in Rome."
         }
       ],
       "period": "Medieval England (c.1250–c.1500)",
@@ -5541,9 +5555,9 @@ export default {
           "question": "What was the most widespread rational physical treatment in medieval medicine to remove excess blood?",
           "q": "What was the most widespread rational physical treatment in medieval medicine to remove excess blood?",
           "options": [
-            "Aseptic steam surgery",
-            "Cinchona bark therapy",
-            "Tubed pedicle grafting",
+            "Herbal purging",
+            "Starvation",
+            "Sweat baths",
             "Bloodletting"
           ],
           "answer": "Bloodletting",
@@ -7500,9 +7514,9 @@ export default {
           "q": "How did medieval barber-surgeons seal bleeding amputation stumps without antiseptics?",
           "options": [
             "Boiling elderberry oil or red-hot cautery irons",
-            "Sterile silk ligatures and penicillin powder",
-            "Ice packs and sodium citrate dressings",
-            "Carrel-Dakin rubber irrigation tubes"
+            "Cold vinegar washes and tightly bound linen strips",
+            "Crushed willow bark poultices and oak-ash bandages",
+            "Warm wine dressings and prayer charms over the wound"
           ],
           "answer": "Boiling elderberry oil or red-hot cautery irons",
           "a": "Boiling elderberry oil or red-hot cautery irons",
@@ -12387,10 +12401,10 @@ export default {
           "question": "Which physical signs did Sydenham monitor and log across hundreds of clinical cases?",
           "q": "Which physical signs did Sydenham monitor and log across hundreds of clinical cases?",
           "options": [
-            "Astrological birth signs and palm lines",
+            "Astrological birth signs and palm-reading lines",
             "Pulse, skin tone, breathing, and fever patterns",
-            "ABO blood groups and X-ray shadows",
-            "Bacterial stains on agar jelly plates"
+            "Urine chart colours and zodiac body positions",
+            "Heredity charts and planetary alignment tables"
           ],
           "answer": "Pulse, skin tone, breathing, and fever patterns",
           "a": "Pulse, skin tone, breathing, and fever patterns",
@@ -12415,9 +12429,9 @@ export default {
           "question": "What everyday model did Sydenham copy when grouping illnesses into families?",
           "q": "What everyday model did Sydenham copy when grouping illnesses into families?",
           "options": [
-            "Planetary astrology",
-            "Medieval alchemy",
-            "X-ray crystallography",
+            "Astrological star charts and signs",
+            "Medieval humoral balance tables",
+            "Galen’s classical anatomy books",
             "Grouping plants in a garden book"
           ],
           "answer": "Grouping plants in a garden book",
@@ -20723,10 +20737,10 @@ export default {
           "question": "What heating process did Pasteur develop to kill spoilage bacteria in liquids?",
           "q": "What heating process did Pasteur develop to kill spoilage bacteria in liquids?",
           "options": [
-            "steam steriliser steam sterilisation",
+            "Distillation",
             "Pasteurisation",
-            "X-ray crystallography",
-            "Carrel-Dakin irrigation"
+            "Vaccination",
+            "Sterilisation"
           ],
           "answer": "Pasteurisation",
           "a": "Pasteurisation",
@@ -24612,10 +24626,10 @@ export default {
           "question": "How did graduates of the 1860 Nightingale Training School change hospitals across Britain?",
           "q": "How did graduates of the 1860 Nightingale Training School change hospitals across Britain?",
           "options": [
-            "By performing complex brain surgeries instead of doctors",
+            "By performing complex surgical amputations instead of male hospital doctors",
             "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals",
-            "By lobbying Parliament to close voluntary hospitals altogether",
-            "By inventing glass X-ray photography inside Poor Law wards"
+            "By lobbying Parliament to close all voluntary town hospitals altogether",
+            "By replacing trained physicians with religious sisters inside workhouse wards"
           ],
           "answer": "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals",
           "a": "Trained Nightingale matrons carried strict hygiene into town and workhouse hospitals",
@@ -33870,8 +33884,8 @@ export default {
           "options": [
             "Prontosil, which cured smallpox",
             "Salvarsan 606, which cured syphilis",
-            "Penicillin, which cured cholera",
-            "Laudanum, which cured malaria"
+            "Quinine, which cured tuberculosis",
+            "Aspirin, which cured typhoid fever"
           ],
           "answer": "Salvarsan 606, which cured syphilis",
           "a": "Salvarsan 606, which cured syphilis",
@@ -37211,7 +37225,7 @@ export default {
           "dates": "The Smoking Epidemic",
           "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
           "questionHeading": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
-          "prose_hash": "473bd3766f",
+          "prose_hash": "68f0b0dd13",
           "theme": "The Smoking Epidemic"
         },
         {
@@ -37361,7 +37375,7 @@ export default {
             "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
             "trigger": "Because the lungs contain few pain-sensing nerves, early tumours rarely cause symptoms until cancer has metastasised, while standard 2D chest X-rays often missed small nodules.",
             "desc": "Because the lungs contain few pain-sensing nerves, early tumours rarely cause symptoms until cancer has metastasised, while standard 2D chest X-rays often missed small nodules.",
-            "prose_hash": "473bd3766f",
+            "prose_hash": "68f0b0dd13",
             "theme": "The Smoking Epidemic",
             "dates": "The Smoking Epidemic"
           },
@@ -38211,8 +38225,8 @@ export default {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) communication trenches [2m]; (b) underground hospital at Arras / Thompson’s Cave [2m]) and Q2(a) How useful are Sources A and B for an enquiry into the problems of evacuating wounded soldiers in the Ypres Salient? [8m].",
-                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) communication trenches [2m]; (b) underground hospital at Arras / Thompson’s Cave [2m]) and Q2(a) How useful are Sources A and B for an enquiry into the problems of evacuating wounded soldiers in the Ypres Salient? [8m]."
+                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) communication trenches [2m]; (b) underground hospital at Arras / Thompson’s Cave [2m]) and Q2(a) How useful are Sources A and B for an enquiry into the problems of evacuating wounded soldiers in the Ypres Salient? [8m].",
+                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) communication trenches [2m]; (b) underground hospital at Arras / Thompson’s Cave [2m]) and Q2(a) How useful are Sources A and B for an enquiry into the problems of evacuating wounded soldiers in the Ypres Salient? [8m]."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
@@ -39912,10 +39926,10 @@ export default {
           "question": "What pioneering medical resource was deployed ahead of the November 1917 Battle of Cambrai?",
           "q": "What pioneering medical resource was deployed ahead of the November 1917 Battle of Cambrai?",
           "options": [
-            "The first penicillin fermentation tank",
-            "The first MRI scanner",
+            "The first mobile field hospital train",
+            "The first pavilion tented ward",
             "The world's first stored blood depot",
-            "The first pavilion hospital"
+            "The first horse-drawn surgical van"
           ],
           "answer": "The world's first stored blood depot",
           "a": "The world's first stored blood depot",
@@ -40313,8 +40327,8 @@ export default {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) methods used to prevent trench foot [2m]; (b) causes of trench fever [2m]) and Q2(b) Study Source B: How could you follow up Source B to find out more about the effectiveness of army preventative measures against trench foot? [4m].",
-                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) methods used to prevent trench foot [2m]; (b) causes of trench fever [2m]) and Q2(b) Study Source B: How could you follow up Source B to find out more about the effectiveness of army preventative measures against trench foot? [4m]."
+                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) methods used to prevent trench foot [2m]; (b) causes of trench fever [2m]) and Q2(b) Study Source B: How could you follow up Source B to find out more about the effectiveness of army preventative measures against trench foot? [4m].",
+                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) methods used to prevent trench foot [2m]; (b) causes of trench fever [2m]) and Q2(b) Study Source B: How could you follow up Source B to find out more about the effectiveness of army preventative measures against trench foot? [4m]."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
@@ -41731,16 +41745,16 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
-          "q": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
+          "question": "How did body lice living in uniform seams transmit trench fever to frontline soldiers?",
+          "q": "How did body lice living in uniform seams transmit trench fever to frontline soldiers?",
           "options": [
-            "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
-            "Inside wheeled drinking water carts, spreading bacteria when troops drank unfiltered water",
-            "Inside damp leather boot soles, burrowing directly through swollen frostbitten toenails",
-            "Inside heavily manured Flanders soil, entering torn thigh muscles alongside shell splinters"
+            "Scratching infected lice droppings into broken skin spread bacteria",
+            "Drinking rainwater collected in rusty helmets spread fever bacteria",
+            "Inhaling damp chalk dust inside dugouts triggered high fevers",
+            "Standing barefoot in flooded Flanders clay infected swollen ankles"
           ],
-          "answer": "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
-          "a": "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
+          "answer": "Scratching infected lice droppings into broken skin spread bacteria",
+          "a": "Scratching infected lice droppings into broken skin spread bacteria",
           "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice droppings into skin abrasions."
         },
         {
@@ -42272,8 +42286,8 @@ export default {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) effects of poison gas attacks [2m]; (b) design of the British Brodie steel helmet [2m]) and Q2(a) How useful are Sources C and E for an enquiry into the impact of poison gas attacks and the development of gas protection on the Western Front? [8m].",
-                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) effects of poison gas attacks [2m]; (b) design of the British Brodie steel helmet [2m]) and Q2(a) How useful are Sources C and E for an enquiry into the impact of poison gas attacks and the development of gas protection on the Western Front? [8m]."
+                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) effects of poison gas attacks [2m]; (b) design of the British Brodie steel helmet [2m]) and Q2(a) How useful are Sources C and E for an enquiry into the impact of poison gas attacks and the development of gas protection on the Western Front? [8m].",
+                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) effects of poison gas attacks [2m]; (b) design of the British Brodie steel helmet [2m]) and Q2(a) How useful are Sources C and E for an enquiry into the impact of poison gas attacks and the development of gas protection on the Western Front? [8m]."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
@@ -42340,16 +42354,16 @@ export default {
             "explanation": "Daily whale-oil foot rubs formed a protective water-repellent barrier over soldiers' skin."
           },
           {
-            "stage": 3,
-            "question": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
-            "answer": "In warm woollen uniform seams, spreading bacteria when lice droppings were scratched into skin",
-            "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice droppings into skin abrasions."
-          },
-          {
             "stage": 5,
             "question": "Over how many British soldiers were formally diagnosed with psychological shell shock during the war?",
             "answer": "Over eighty thousand British soldiers",
             "explanation": "Relentless artillery blasts and trauma left over 80,000 British troops formally diagnosed with shell shock."
+          },
+          {
+            "stage": 3,
+            "question": "How did body lice living in uniform seams transmit trench fever to frontline soldiers?",
+            "answer": "Scratching infected lice droppings into broken skin spread bacteria",
+            "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice droppings into skin abrasions."
           },
           {
             "stage": 4,
@@ -44307,8 +44321,8 @@ export default {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) triage system at Casualty Clearing Stations [2m]; (b) work of the First Aid Nursing Yeomanry / QAIMNS and VAD nurses [2m]) and Q2(b) Study Source A: How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties? [4m].",
-                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) triage system at Casualty Clearing Stations [2m]; (b) work of the First Aid Nursing Yeomanry / QAIMNS and VAD nurses [2m]) and Q2(b) Study Source A: How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties? [4m]."
+                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) triage system at Casualty Clearing Stations [2m]; (b) work of the First Aid Nursing Yeomanry / QAIMNS and VAD nurses [2m]) and Q2(b) Study Source A: How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties? [4m].",
+                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) triage system at Casualty Clearing Stations [2m]; (b) work of the First Aid Nursing Yeomanry / QAIMNS and VAD nurses [2m]) and Q2(b) Study Source A: How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties? [4m]."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
@@ -45842,9 +45856,9 @@ export default {
           "q": "What immediate first aid did stretcher bearers give before carrying men 200 yards back to the RAP?",
           "options": [
             "Morphine for pain and basic bandages",
-            "Performing deep wound debridement under chloroform",
-            "Taking mobile X-ray shadow plates",
-            "Injecting penicillin into muscles"
+            "Splinting broken legs and applying pressure pads",
+            "Giving hot soup and dry socks inside shell holes",
+            "Stitching torn uniforms over open shrapnel cuts"
           ],
           "answer": "Morphine for pain and basic bandages",
           "a": "Morphine for pain and basic bandages",
@@ -46486,8 +46500,8 @@ export default {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) Thomas Splint [2m]; (b) Carrel-Dakin method [2m]) and Q2(a) How useful are Sources B and C for an enquiry into how new surgical and orthopaedic techniques improved survival rates on the Western Front? [8m].",
-                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) Thomas Splint [2m]; (b) Carrel-Dakin method [2m]) and Q2(a) How useful are Sources B and C for an enquiry into how new surgical and orthopaedic techniques improved survival rates on the Western Front? [8m]."
+                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) Thomas Splint [2m]; (b) Carrel-Dakin method [2m]) and Q2(a) How useful are Sources B and C for an enquiry into how new surgical and orthopaedic techniques improved survival rates on the Western Front? [8m].",
+                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) Thomas Splint [2m]; (b) Carrel-Dakin method [2m]) and Q2(a) How useful are Sources B and C for an enquiry into how new surgical and orthopaedic techniques improved survival rates on the Western Front? [8m]."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
@@ -48519,8 +48533,8 @@ export default {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) Harvey Cushing’s head-wound techniques [2m]; (b) Harold Gillies’s surgical methods at Sidcup [2m]) and Q2(b) Study Source C: How could you follow up Source C to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4m].",
-                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1 Describe two features ((a) Harvey Cushing’s head-wound techniques [2m]; (b) Harold Gillies’s surgical methods at Sidcup [2m]) and Q2(b) Study Source C: How could you follow up Source C to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4m]."
+                "activity": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) Harvey Cushing’s head-wound techniques [2m]; (b) Harold Gillies’s surgical methods at Sidcup [2m]) and Q2(b) Study Source C: How could you follow up Source C to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4m].",
+                "instruction": "Timed Edexcel Paper 1 Section A practice: complete Q1(a) & Q1(b) Describe one feature ((a) Harvey Cushing’s head-wound techniques [2m]; (b) Harold Gillies’s surgical methods at Sidcup [2m]) and Q2(b) Study Source C: How could you follow up Source C to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4m]."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
@@ -49288,7 +49302,7 @@ export default {
           "questionHeading": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
           "para_ref": "[1.1–1.2]",
           "paraRef": "[1.1–1.2]",
-          "prose_hash": "c0802fb2bb"
+          "prose_hash": "cc5a9b39f0"
         },
         {
           "step": 2,
@@ -49434,7 +49448,7 @@ export default {
             "desc": "Before 1914, blood transfusions required connecting donor and patient arm-to-arm with rubber tubes because blood coagulated into solid clots within minutes of leaving the human body.",
             "connective": "Belgian doctor Albert Hustin discovered that adding non-toxic sodium citrate prevented clotting, allowing blood to be collected in advance and administered indirectly via glass funnels.",
             "question": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
-            "prose_hash": "c0802fb2bb"
+            "prose_hash": "cc5a9b39f0"
           },
           {
             "step": 2,
@@ -51886,7 +51900,7 @@ export default {
   "cover_caption": "Albert Edelfelt’s Louis Pasteur in his Laboratory (1885), depicting the French microbiologist examining dried spinal cord tissue in a glass flask while developing his pioneering vaccine against rabies.",
   "teacher_guidance_overview": {
     "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 1 Option 11: Medicine in Britain, c1250–present and The British Sector of the Western Front, 1914–18: injuries, treatment and the trenches.",
-    "disciplinary_threads": "Section A Historic Environment: Describe Two Features (4m), Source Utility (8m), Follow-Up Enquiry (4m). Section B Thematic: Similarity/Difference Across Periods (4m), Causation 'Explain why' (12m), and Evaluative Judgement 'How far do you agree' (16m + 4 SPaG).",
+    "disciplinary_threads": "Section A Historic Environment: Describe One Feature ×2 (Q1a + Q1b, 2+2m), Source Utility (8m), Follow-Up Enquiry (4m). Section B Thematic: Similarity/Difference Across Periods (4m), Causation 'Explain why' (12m), and Evaluative Judgement 'How far do you agree' (16m + 4 SPaG).",
     "non_specialist_summary": "This unit pairs a thousand-year thematic sweep across four strict chronological eras—Medieval (c1250–c1500), Medical Renaissance (c1500–c1700), 18th and 19th Century (c1700–c1900), and Modern Britain (c1900–present)—with a primary-source depth study on medical care on the Western Front (1914–18). Across Lessons 1.1–4.5, pupils track change and continuity across three recurring strands (ideas about causes, prevention and treatment, and hospital/public health care) driven by factors such as religion, individuals, science and technology, war, and government. Lessons 5.1–5.6 shift to Section A source-enquiry skills, training pupils to pair precise battlefield medicine knowledge with provenance evaluation and archival follow-up on RAMC records."
   },
   "cover_image_position": "center 42%"

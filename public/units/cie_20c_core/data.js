@@ -1003,9 +1003,9 @@ export default {
           "stage": 3,
           "question": "What did France receive in place of an independent Rhineland?",
           "options": [
-            "Permanent annexation of Berlin",
-            "Control of the Royal Navy",
-            "Ownership of all US factories",
+            "Full annexation of the left bank of the Rhine by France",
+            "A permanent British military garrison guarding Berlin",
+            "Complete dismantling of German factories inside Saxony",
             "A demilitarised zone and 15-year Allied occupation"
           ],
           "correct": 3,
@@ -1045,10 +1045,10 @@ export default {
           "stage": 4,
           "question": "Which border province was returned to France in 1919?",
           "options": [
-            "East Prussia",
-            "Bavaria",
+            "Upper Silesia",
+            "Schleswig-Holstein",
             "Alsace-Lorraine",
-            "Saxony"
+            "The Saar Coalfield"
           ],
           "correct": 2,
           "answer": "Alsace-Lorraine",
@@ -1073,9 +1073,9 @@ export default {
           "stage": 4,
           "question": "What did Versailles forbid between Germany and Austria?",
           "options": [
-            "Postal deliveries",
-            "Railway travel",
-            "Food imports",
+            "Zollverein (customs union)",
+            "Entente (military alliance)",
+            "Concordat (church agreement)",
             "Anschluss (political union)"
           ],
           "correct": 3,
@@ -1116,9 +1116,9 @@ export default {
           "question": "Which weapons were completely banned for Germany under Versailles?",
           "options": [
             "Tanks, submarines, and an air force",
-            "Horses and wagons",
-            "Rifles and bayonets",
-            "Wooden training boats"
+            "Battleships, cruisers, and field guns",
+            "Rifles, machine guns, and ammunition",
+            "Coastal forts, railcars, and warships"
           ],
           "correct": 0,
           "answer": "Tanks, submarines, and an air force",
@@ -2286,10 +2286,10 @@ export default {
           "stage": 1,
           "question": "What did right-wing Germans falsely claim about the 1918 defeat?",
           "options": [
-            "Britain surrendered in October 1918",
-            "France lost Alsace-Lorraine in 1919",
+            "Britain had begged Germany for an immediate truce in October",
+            "President Wilson promised Germany could keep Alsace-Lorraine",
             "Weimar politicians betrayed the army by signing Versailles",
-            "Germany never entered the war"
+            "The Kaiser secretly defeated France before abdication day"
           ],
           "correct": 2,
           "answer": "Weimar politicians betrayed the army by signing Versailles",
@@ -2300,10 +2300,10 @@ export default {
           "stage": 1,
           "question": "What triggered the Kapp Putsch in March 1920?",
           "options": [
-            "An order to join the League of Nations",
+            "Protests by dockers against joining the League Council",
             "Anger among Freikorps soldiers over Versailles army cuts",
-            "Support for hyperinflation",
-            "A French invasion of Berlin"
+            "Furious reaction to the sudden outbreak of hyperinflation",
+            "Panic sparked by rumours of a French landing in Hamburg"
           ],
           "correct": 1,
           "answer": "Anger among Freikorps soldiers over Versailles army cuts",
@@ -2315,9 +2315,9 @@ export default {
           "question": "How was the Kapp Putsch defeated?",
           "options": [
             "A workers’ general strike paralysed Berlin",
-            "The League sent troops",
-            "The US Army invaded Germany",
-            "The Kaiser arrested Kapp"
+            "Allied League troops marched into Potsdam",
+            "Regular army generals crushed the rebel units",
+            "French cavalry cleared the Berlin government"
           ],
           "correct": 0,
           "answer": "A workers’ general strike paralysed Berlin",
@@ -2328,9 +2328,9 @@ export default {
           "stage": 2,
           "question": "Why did French and Belgian troops enter the Ruhr in January 1923?",
           "options": [
-            "Germany invaded France",
-            "Britain ordered an invasion of Berlin",
-            "Germany joined NATO",
+            "Weimar troops crossed back into the demilitarised Saarland",
+            "Britain ordered France to disarm Berlin factories by force",
+            "Germany signed a secret mutual defence pact with Austria",
             "Germany missed reparations deliveries of coal and timber"
           ],
           "correct": 3,
@@ -2342,10 +2342,10 @@ export default {
           "stage": 2,
           "question": "What tactic did the German government order Ruhr workers to use?",
           "options": [
-            "Joining the French army",
-            "Leaving Germany forever",
+            "Armed sabotage (blowing up French rail bridges)",
+            "Mass emigration (fleeing across the Dutch border)",
             "Passive resistance (striking without violence)",
-            "Full-scale invasion of Belgium"
+            "Boycott tactics (blocking exports from Bavaria)"
           ],
           "correct": 2,
           "answer": "Passive resistance (striking without violence)",
@@ -2356,10 +2356,10 @@ export default {
           "stage": 3,
           "question": "What directly triggered runaway hyperinflation in 1923?",
           "options": [
-            "Cancelling all taxes permanently",
+            "Borrowing massive gold reserves from American banks",
             "Printing billions of paper marks to pay striking workers",
-            "Finding gold in the Rhineland",
-            "Joining the gold standard"
+            "Cancelling every federal income tax across the Reich",
+            "Returning Weimar Germany to the pre-war gold standard"
           ],
           "correct": 1,
           "answer": "Printing billions of paper marks to pay striking workers",
@@ -2384,9 +2384,9 @@ export default {
           "stage": 3,
           "question": "Which new currency ended hyperinflation in late 1923?",
           "options": [
-            "The Euro",
+            "The Paper Mark",
             "The Gold Franc",
-            "The Imperial Pound",
+            "The Silver Mark",
             "The Rentenmark"
           ],
           "correct": 3,
@@ -2412,10 +2412,10 @@ export default {
           "stage": 4,
           "question": "Why did Germans say Versailles violated Wilson’s self-determination?",
           "options": [
-            "Every German city joined France",
+            "Every German port city was placed under French control",
             "Millions of Germans ended up living under foreign rule",
-            "Germany gained Polish territory",
-            "Austria annexed Britain"
+            "Germany was forced to absorb millions of Polish citizens",
+            "Austria was forbidden from electing its own parliament"
           ],
           "correct": 1,
           "answer": "Millions of Germans ended up living under foreign rule",
@@ -2441,9 +2441,9 @@ export default {
           "question": "How did industrial damage differ between Germany and France in 1919?",
           "options": [
             "German factories remained intact while France lay ruined",
-            "Berlin had been levelled by trenches",
-            "Both nations avoided all fighting",
-            "France had no damage at all"
+            "Berlin had been flattened by four years of trench shelling",
+            "Both economies escaped any serious wartime infrastructure loss",
+            "French mines recovered faster than undamaged Ruhr steelworks"
           ],
           "correct": 0,
           "answer": "German factories remained intact while France lay ruined",
@@ -2454,10 +2454,10 @@ export default {
           "stage": 1,
           "question": "Why did anger over Versailles destabilise Weimar politics?",
           "options": [
-            "It increased foreign investment immediately",
+            "Foreign investors poured emergency capital into German banks",
             "Right-wing extremists carried out over 350 political murders",
-            "It united communists and nationalists",
-            "It helped pass laws without protest"
+            "Communists and nationalists formed a loyal coalition cabinet",
+            "Moderate parties easily won huge majorities without opposition"
           ],
           "correct": 1,
           "answer": "Right-wing extremists carried out over 350 political murders",
@@ -2482,9 +2482,9 @@ export default {
           "stage": 2,
           "question": "Which country’s troops joined France in occupying the Ruhr in 1923?",
           "options": [
-            "The USA",
-            "Spain",
-            "Britain",
+            "American troops",
+            "Italian troops",
+            "British troops",
             "Belgian troops"
           ],
           "correct": 3,
@@ -2553,9 +2553,9 @@ export default {
           "question": "Why do historians still debate whether Versailles was fair?",
           "options": [
             "It looked harsh to Germans yet mild compared with Brest-Litovsk and Allied ruin",
-            "Germany actually wrote the treaty",
-            "Everyone agreed in 1919 it was perfect",
-            "No primary sources survive from 1919"
+            "German delegates wrote most clauses yet refused to pay anything after signing",
+            "Historians unanimously agree in every country that every term was entirely fair",
+            "Almost no official records or speeches from the Paris negotiations still survive"
           ],
           "correct": 0,
           "answer": "It looked harsh to Germans yet mild compared with Brest-Litovsk and Allied ruin",
@@ -3710,10 +3710,10 @@ export default {
           "stage": 1,
           "question": "What military force did the League command on its own?",
           "options": [
-            "The entire Royal Navy",
-            "Fifty US bomber squadrons",
+            "A volunteer European brigade",
+            "Ten shared naval battlefleets",
             "No standing army of its own",
-            "One million blue-helmet soldiers"
+            "Half the British home command"
           ],
           "correct": 2,
           "answer": "No standing army of its own",
@@ -3724,10 +3724,10 @@ export default {
           "stage": 2,
           "question": "Why did the League fail over Vilna in 1920?",
           "options": [
-            "The USA vetoed Poland’s removal",
+            "The United States vetoed any intervention inside Poland",
             "France backed Poland and Britain refused to send troops",
-            "Lithuania was not in Europe",
-            "Germany invaded Switzerland"
+            "Lithuania rejected League membership over border tariffs",
+            "Germany threatened to invade Geneva if Poland withdrew"
           ],
           "correct": 1,
           "answer": "France backed Poland and Britain refused to send troops",
@@ -3767,9 +3767,9 @@ export default {
           "question": "Which body bypassed the League to settle the Corfu crisis in Italy’s favour?",
           "options": [
             "The Conference of Ambassadors",
-            "The Permanent Court",
-            "The UN Security Council",
-            "The World Bank"
+            "The Permanent Court of Justice",
+            "The International Labour Office",
+            "The League Disarmament Bureau"
           ],
           "correct": 0,
           "answer": "The Conference of Ambassadors",
@@ -3780,10 +3780,10 @@ export default {
           "stage": 4,
           "question": "How did Bulgaria react when Greece invaded in October 1925?",
           "options": [
-            "It marched into Athens",
-            "It left the League",
+            "It ordered a full counter-invasion toward Thessaloniki and Athens",
+            "It walked out of the League Assembly and halted all reparations",
             "It refused to fight back and appealed immediately to the League",
-            "It declared war on Italy"
+            "It appealed to Mussolini for naval raids on the Greek coastline"
           ],
           "correct": 2,
           "answer": "It refused to fight back and appealed immediately to the League",
@@ -3809,9 +3809,9 @@ export default {
           "question": "Why did Greeks call the 1925 Bulgaria ruling unfair?",
           "options": [
             "Clear double standard compared with Italy at Corfu",
-            "Greece had not crossed any border",
-            "Bulgaria was not in Europe",
-            "The League rewarded Greece with land"
+            "Greek patrols had never stepped onto Bulgarian land",
+            "Bulgaria was not a recognised European member state",
+            "British judges refused to inspect the border clash"
           ],
           "correct": 0,
           "answer": "Clear double standard compared with Italy at Corfu",
@@ -3878,9 +3878,9 @@ export default {
           "stage": 5,
           "question": "Where did the Slavery Commission help free 200,000 people?",
           "options": [
-            "Sweden",
-            "Belgium",
-            "Canada",
+            "Belgian Congo",
+            "Portuguese Goa",
+            "French Tunisia",
             "Sierra Leone"
           ],
           "correct": 3,
@@ -3906,10 +3906,10 @@ export default {
           "stage": 2,
           "question": "How did the League’s record in Vilna compare with the Aaland Islands?",
           "options": [
-            "Failed in both without mediation",
-            "Handed both territories to Germany",
+            "Both disputes ended in full-scale war after League talks broke down",
+            "Allied armies removed Polish soldiers from Vilna while keeping Aaland",
             "Swedes and Finns obeyed mediation, whereas Polish troops seized Vilna",
-            "Sent troops to crush Poland in 1920"
+            "Neither country accepted League rulings until Germany entered Geneva"
           ],
           "correct": 2,
           "answer": "Swedes and Finns obeyed mediation, whereas Polish troops seized Vilna",
@@ -5008,9 +5008,9 @@ export default {
           "stage": 1,
           "question": "Why did the Depression hurt League economic sanctions?",
           "options": [
-            "All tariffs were abolished",
-            "The League banned all ships",
-            "Countries had too much surplus cash",
+            "League members abolished all customs duties overnight",
+            "The Council voted to ban every merchant ship from port",
+            "Most nations held too much surplus cash to care about trade",
             "Britain and France refused to cut precious exports"
           ],
           "correct": 3,
@@ -5023,9 +5023,9 @@ export default {
           "question": "Which region of north-east China did Japan invade in 1931?",
           "options": [
             "Manchuria",
-            "Vietnam",
-            "Korea",
-            "Tibet"
+            "Shandong",
+            "Indochina",
+            "Mongolia"
           ],
           "correct": 0,
           "answer": "Manchuria",
@@ -5092,10 +5092,10 @@ export default {
           "stage": 3,
           "question": "Why did Britain and France refuse war against Japan over Manchuria?",
           "options": [
-            "Hitler stopped them",
+            "German diplomats threatened naval war over the Pacific trade",
             "Britain and France refused costly sanctions without the USA",
-            "They were allied with China against Britain",
-            "Japan owned the Suez Canal"
+            "Both empires had signed a secret alliance defending Manchukuo",
+            "Japan controlled the Suez Canal and cut Allied shipping routes"
           ],
           "correct": 1,
           "answer": "Britain and France refused costly sanctions without the USA",
@@ -5107,9 +5107,9 @@ export default {
           "question": "Which African kingdom did Mussolini invade in October 1935?",
           "options": [
             "Abyssinia (Ethiopia)",
-            "Kenya",
-            "Egypt",
-            "Morocco"
+            "Rhodesia (Zimbabwe)",
+            "Somaliland (Somalia)",
+            "Tanganyika (Tanzania)"
           ],
           "correct": 0,
           "answer": "Abyssinia (Ethiopia)",
@@ -5149,9 +5149,9 @@ export default {
           "question": "Why did Britain and France avoid angering Mussolini in 1935?",
           "options": [
             "They feared pushing Mussolini closer to Hitler",
-            "They had signed over Kenya to Rome",
-            "They supported fascism in Africa",
-            "Italy owned the Royal Navy"
+            "They had quietly promised Kenya to Rome already",
+            "They hoped Italian rule would strengthen Geneva",
+            "They needed Italian fleets to guard the Atlantic"
           ],
           "correct": 0,
           "answer": "They feared pushing Mussolini closer to Hitler",
@@ -5176,10 +5176,10 @@ export default {
           "stage": 5,
           "question": "What happened to Samuel Hoare and Pierre Laval after the leak?",
           "options": [
-            "They moved to Geneva",
-            "They declared war on Italy",
+            "Both leaders were recalled straight to Geneva",
+            "Their cabinets voted immediately to fight Italy",
             "Public outrage forced both ministers to resign",
-            "They won the Nobel Peace Prize"
+            "The secret deal was ratified despite press anger"
           ],
           "correct": 2,
           "answer": "Public outrage forced both ministers to resign",
@@ -5190,10 +5190,10 @@ export default {
           "stage": 5,
           "question": "Who warned the League: \"It is us today. It will be you tomorrow\"?",
           "options": [
-            "Gustav Stresemann",
+            "Chancellor Adolf Hitler",
             "Emperor Haile Selassie",
-            "Woodrow Wilson",
-            "Lord Lytton"
+            "Prime Minister Laval",
+            "Foreign Secretary Eden"
           ],
           "correct": 1,
           "answer": "Emperor Haile Selassie",
@@ -5205,9 +5205,9 @@ export default {
           "question": "What alliance did Mussolini sign with Hitler in 1936?",
           "options": [
             "The Rome-Berlin Axis",
-            "The Triple Entente",
-            "NATO",
-            "The Warsaw Pact"
+            "The Stresa Front Pact",
+            "The Locarno Agreement",
+            "The Munich Agreement"
           ],
           "correct": 0,
           "answer": "The Rome-Berlin Axis",
@@ -5218,9 +5218,9 @@ export default {
           "stage": 4,
           "question": "Which weapon did Italy use illegally against Abyssinian forces?",
           "options": [
-            "Nuclear bombs",
-            "Submarines",
-            "Ballistic missiles",
+            "Cluster mines",
+            "Naval torpedoes",
+            "Firebombing",
             "Poison gas"
           ],
           "correct": 3,
@@ -6343,10 +6343,10 @@ export default {
           "stage": 1,
           "question": "What does the German word Lebensraum mean?",
           "options": [
-            "Peace treaty",
+            "Unified command (one supreme army chief)",
             "Living space (eastern land for Germans)",
-            "Free trade",
-            "Naval fleet"
+            "Self-sufficiency (producing food at home)",
+            "War settlement (cancelling Versailles debt)"
           ],
           "correct": 1,
           "answer": "Living space (eastern land for Germans)",
@@ -6357,10 +6357,10 @@ export default {
           "stage": 1,
           "question": "Which earlier League failure encouraged Hitler to take risks?",
           "options": [
-            "Bulgaria",
-            "Aaland Islands",
+            "The Corfu indemnity dispute",
+            "The Aaland Islands mediation",
             "Weak Allied action in Manchuria",
-            "The ILO"
+            "The Bulgaria border arbitration"
           ],
           "correct": 2,
           "answer": "Weak Allied action in Manchuria",
@@ -6386,9 +6386,9 @@ export default {
           "question": "What military force did Hitler unveil openly in March 1935?",
           "options": [
             "The Luftwaffe air force and conscription",
-            "A space rocket fleet",
-            "Aircraft carriers only",
-            "Nuclear submarines"
+            "A fleet of heavy aircraft carriers only",
+            "An armoured tank corps stationed in Paris",
+            "A massive battlecruiser squadron in Kiel"
           ],
           "correct": 0,
           "answer": "The Luftwaffe air force and conscription",
@@ -6441,10 +6441,10 @@ export default {
           "stage": 3,
           "question": "What secret orders did German troops carry entering the Rhineland?",
           "options": [
-            "Sail to London",
-            "Bomb Geneva",
+            "Hold Cologne until Britain sued for peace",
+            "Advance straight into northern Luxembourg",
             "Retreat immediately if France resisted",
-            "Invade Paris at once"
+            "Seize the Saar coalfields from French guards"
           ],
           "correct": 2,
           "answer": "Retreat immediately if France resisted",
@@ -6470,9 +6470,9 @@ export default {
           "question": "Why did France fail to march into the Rhineland alone in 1936?",
           "options": [
             "France was divided and refused to act without Britain",
-            "France backed Hitler’s rearmament",
-            "France had no army",
-            "Italy occupied Paris"
+            "French politicians secretly welcomed German rearmament",
+            "The French army had disbanded following the Wall Street crash",
+            "Italian divisions threatened to cross the Alps into Provence"
           ],
           "correct": 0,
           "answer": "France was divided and refused to act without Britain",
@@ -6484,9 +6484,9 @@ export default {
           "question": "Where did Germany test dive-bombing tactics in April 1937?",
           "options": [
             "Guernica, during the Spanish Civil War",
-            "Warsaw",
-            "London",
-            "Moscow"
+            "Warsaw, during the border raids of 1937",
+            "Vienna, prior to the Austrian plebiscite",
+            "Prague, during the Sudetenland protests"
           ],
           "correct": 0,
           "answer": "Guernica, during the Spanish Civil War",
@@ -6512,9 +6512,9 @@ export default {
           "question": "Why had Hitler failed to seize Austria in 1934?",
           "options": [
             "Mussolini had opposed Hitler earlier in 1934",
-            "Hitler lacked an army",
-            "The League banned oil",
-            "The USA sent troops to Vienna"
+            "British warships blockaded the Danube river ports",
+            "The League enforced a total embargo on oil sales",
+            "French troops occupied the Austrian railway hubs"
           ],
           "correct": 0,
           "answer": "Mussolini had opposed Hitler earlier in 1934",
@@ -6540,9 +6540,9 @@ export default {
           "question": "What happened on 12 March 1938?",
           "options": [
             "German troops marched into Austria completing Anschluss",
-            "Munich Agreement was signed",
-            "Germany invaded Poland",
-            "Britain declared war"
+            "The Munich Agreement handed the Sudetenland to Germany",
+            "Nazi forces launched a surprise invasion of western Poland",
+            "Britain and France declared war on Italy over Abyssinia"
           ],
           "correct": 0,
           "answer": "German troops marched into Austria completing Anschluss",
@@ -6553,9 +6553,9 @@ export default {
           "stage": 5,
           "question": "Why was the April 1938 Austrian ballot unreliable?",
           "options": [
-            "No German names appeared",
-            "Only children voted",
-            "It was held in London",
+            "Austrian opposition names were left off ballots",
+            "Only citizens under twenty-five were allowed in",
+            "Ballot boxes were counted privately inside Berlin",
             "German troops occupied Vienna during the vote"
           ],
           "correct": 3,
@@ -6567,10 +6567,10 @@ export default {
           "stage": 5,
           "question": "Which country became surrounded on three sides after Anschluss?",
           "options": [
-            "Britain",
-            "Spain",
+            "The Netherlands",
+            "Yugoslavia",
             "Czechoslovakia",
-            "France"
+            "Luxembourg"
           ],
           "correct": 2,
           "answer": "Czechoslovakia",
@@ -6581,10 +6581,10 @@ export default {
           "stage": 4,
           "question": "How did the Rome-Berlin Axis and Anti-Comintern Pact threaten the democracies?",
           "options": [
-            "They restored the League of Nations",
+            "They restored the authority of the League Council over border disputes",
             "Three aggressive dictatorships worked together across Europe and Asia",
-            "They ended all German rearmament",
-            "They brought the USSR into NATO"
+            "They limited German battleship construction to pre-1914 Treaty levels",
+            "They pushed Stalin into signing an immediate pact with Western Europe"
           ],
           "correct": 1,
           "answer": "Three aggressive dictatorships worked together across Europe and Asia",
@@ -6609,9 +6609,9 @@ export default {
           "stage": 1,
           "question": "Which core aim explains Hitler’s hatred of the Soviet Union?",
           "options": [
-            "Returning to Versailles limits",
-            "Joining the League Assembly",
-            "Ending German rearmament",
+            "Restoring Germany to strict Versailles limits",
+            "Securing a permanent seat on the League board",
+            "Handing East Prussia over to Russian control",
             "Destroying communism and seizing Lebensraum"
           ],
           "correct": 3,
@@ -7695,9 +7695,9 @@ export default {
           "question": "What was the policy of appeasement?",
           "options": [
             "Granting dictators’ seemingly reasonable demands to avoid war",
-            "Isolating Britain from trade",
-            "Joining the Soviet Union",
-            "Immediately bombing aggressors"
+            "Cutting all British diplomatic and trade ties with foreign states",
+            "Building a permanent military alliance with Stalin before 1937",
+            "Sending immediate bombing raids against any aggressive dictator"
           ],
           "correct": 0,
           "answer": "Granting dictators’ seemingly reasonable demands to avoid war",
@@ -7708,10 +7708,10 @@ export default {
           "stage": 1,
           "question": "Give one military argument used to justify appeasement in 1938.",
           "options": [
-            "Britain already had nuclear weapons",
+            "Britain had already finished building modern radar defences",
             "Britain was not yet ready to fight and feared another war",
-            "France refused to build forts",
-            "Germany had no air force"
+            "France refused to man its heavy fortifications on the border",
+            "Germany still possessed no military aircraft or army tanks"
           ],
           "correct": 1,
           "answer": "Britain was not yet ready to fight and feared another war",
@@ -7751,9 +7751,9 @@ export default {
           "question": "Which two key countries were shut out of the 1938 Munich Conference?",
           "options": [
             "Czechoslovakia and the Soviet Union",
-            "Poland and Spain",
-            "Britain and France",
-            "Germany and Italy"
+            "Poland and the Kingdom of Hungary",
+            "Great Britain and the French Republic",
+            "Fascist Italy and Nazi Germany"
           ],
           "correct": 0,
           "answer": "Czechoslovakia and the Soviet Union",
@@ -7820,10 +7820,10 @@ export default {
           "stage": 4,
           "question": "What was the secret clause inside the Nazi–Soviet Pact?",
           "options": [
-            "To unite Germany with Britain",
-            "To abolish the Red Army",
+            "Handing the British colony of India to Soviet control",
+            "Disbanding the Red Army across the western frontier",
             "Secretly dividing Poland between Germany and the USSR",
-            "To restore the Russian Tsar"
+            "Pledging full German help to crush Japanese Manchuria"
           ],
           "correct": 2,
           "answer": "Secretly dividing Poland between Germany and the USSR",
@@ -7849,9 +7849,9 @@ export default {
           "question": "Why did Stalin distrust Britain and France in summer 1939?",
           "options": [
             "Stalin distrusted Britain and France after Munich",
-            "Churchill signed with Hitler",
-            "France gave Siberia to Japan",
-            "Britain invaded Moscow in 1938"
+            "Churchill had quietly signed a pact with Hitler",
+            "France traded parts of Siberia to placate Japan",
+            "Britain refused to recognise Soviet borders in 1936"
           ],
           "correct": 0,
           "answer": "Stalin distrusted Britain and France after Munich",
@@ -7877,9 +7877,9 @@ export default {
           "question": "What vital defences did Czechoslovakia lose under the 1938 Munich Agreement?",
           "options": [
             "Mountain forts and Skoda arms factories",
-            "Colonial bases in Africa",
-            "Its entire Baltic navy",
-            "Oil fields near Moscow"
+            "Its main naval bases on the Baltic coast",
+            "Over half its merchant shipping fleet",
+            "Its richest oilfields along the Danube"
           ],
           "correct": 0,
           "answer": "Mountain forts and Skoda arms factories",
@@ -7890,9 +7890,9 @@ export default {
           "stage": 5,
           "question": "Why was Hitler convinced Britain and France would not fight for Poland?",
           "options": [
-            "Poland bordered the USA",
-            "Chamberlain had resigned in 1936",
-            "Britain had no navy left",
+            "Poland shared a long land frontier directly with the Soviet coast",
+            "Chamberlain had promised Parliament never to declare war on Europe",
+            "The Royal Navy had been reduced to coastal patrol boats by 1938",
             "He thought Britain and France would back down again after Munich"
           ],
           "correct": 3,
@@ -7905,9 +7905,9 @@ export default {
           "question": "What key military advantage did the Nazi–Soviet Pact give Hitler in 1939?",
           "options": [
             "Invading Poland without fighting a two-front war against the USSR",
-            "Italian control over the Atlantic",
-            "American loans to rebuild Germany",
-            "Instant British surrender in Paris"
+            "Gaining Italian submarine control over the North Atlantic routes",
+            "Securing huge American loans to finance German munitions factories",
+            "Forcing an immediate French surrender before September had begun"
           ],
           "correct": 0,
           "answer": "Invading Poland without fighting a two-front war against the USSR",
@@ -7933,9 +7933,9 @@ export default {
           "question": "Which memory made ordinary British people fear war so deeply in 1938?",
           "options": [
             "Horrors of 1914–18 and fear of heavy bombing",
-            "The American Revolution",
-            "The Crimean War",
-            "The Berlin Airlift"
+            "Losses sustained during the Boer War campaigns",
+            "Disasters from the nineteenth-century Crimea",
+            "Hardships remembered from the Spanish Civil War"
           ],
           "correct": 0,
           "answer": "Horrors of 1914–18 and fear of heavy bombing",
@@ -7946,9 +7946,9 @@ export default {
           "stage": 2,
           "question": "How did Munich damage Britain and France strategically?",
           "options": [
-            "Lost the Royal Navy",
-            "Ended German rearmament",
-            "Gained the Soviet alliance",
+            "Cut off the Royal Navy from the North Sea shipping lane",
+            "Ended all German rearmament inside the Ruhr factories",
+            "Gained a reliable Soviet military alliance against Berlin",
             "Stripped Czech mountain forts and Skoda arms factories"
           ],
           "correct": 3,
@@ -9071,10 +9071,10 @@ export default {
           "stage": 1,
           "question": "Which world organisation did the Big Three agree to create at Yalta?",
           "options": [
-            "The League of Nations",
+            "The League Council",
             "The United Nations",
-            "Comecon",
-            "NATO"
+            "The European Union",
+            "The Atlantic Charter"
           ],
           "correct": 1,
           "answer": "The United Nations",
@@ -9085,10 +9085,10 @@ export default {
           "stage": 1,
           "question": "Which promise at Yalta later sparked furious arguments over Poland?",
           "options": [
-            "Disbanding the US Navy",
-            "Banning all trade",
+            "Immediate disarmament of the USA",
+            "Total ban on Atlantic sea trading",
             "Vague promises of free elections",
-            "Rebuilding Hitler’s army"
+            "Shared control of the Ruhr mines"
           ],
           "correct": 2,
           "answer": "Vague promises of free elections",
@@ -9127,10 +9127,10 @@ export default {
           "stage": 2,
           "question": "What secret weapon changed the mood at Potsdam in July 1945?",
           "options": [
-            "Radar",
+            "The new jet fighter wing",
             "The US atomic bomb test",
-            "Trench gas",
-            "Submarines"
+            "Long-range radar arrays",
+            "Heavy rocket submarines"
           ],
           "correct": 1,
           "answer": "The US atomic bomb test",
@@ -9170,9 +9170,9 @@ export default {
           "question": "Which Eastern European democracy fell to a communist coup in February 1948?",
           "options": [
             "Czechoslovakia",
-            "Norway",
-            "Spain",
-            "Sweden"
+            "West Germany",
+            "Switzerland",
+            "The Netherlands"
           ],
           "correct": 0,
           "answer": "Czechoslovakia",
@@ -9197,10 +9197,10 @@ export default {
           "stage": 4,
           "question": "Who sent the answering telegram accusing the USA of chasing world power?",
           "options": [
-            "Nikita Khrushchev",
+            "Foreign minister Vyacheslav Molotov",
             "Soviet ambassador Nikolai Novikov",
-            "Mikhail Gorbachev",
-            "Leonid Brezhnev"
+            "Party secretary Nikita Khrushchev",
+            "Marshal Georgy Zhukov of the Army"
           ],
           "correct": 1,
           "answer": "Soviet ambassador Nikolai Novikov",
@@ -9211,10 +9211,10 @@ export default {
           "stage": 4,
           "question": "Where did Churchill deliver his famous \"Iron Curtain\" speech in 1946?",
           "options": [
-            "Geneva",
-            "Berlin, Germany",
+            "Potsdam, near Berlin",
+            "Geneva, Switzerland",
             "Fulton, Missouri, USA",
-            "Moscow, USSR"
+            "Yalta, Soviet Crimea"
           ],
           "correct": 2,
           "answer": "Fulton, Missouri, USA",
@@ -9225,9 +9225,9 @@ export default {
           "stage": 5,
           "question": "What 1947 organisation let Moscow control foreign communist parties?",
           "options": [
-            "The ILO",
-            "The UN",
-            "NATO",
+            "Politburo",
+            "Panslavism",
+            "Gosplan",
             "Cominform"
           ],
           "correct": 3,
@@ -9240,9 +9240,9 @@ export default {
           "question": "Which communist leader defied Stalin and avoided Red Army control in 1948?",
           "options": [
             "Marshal Tito of Yugoslavia",
-            "Kim Il Sung",
-            "Walter Ulbricht",
-            "Klement Gottwald"
+            "Władysław Gomułka of Poland",
+            "Klement Gottwald of Prague",
+            "Walter Ulbricht of Berlin"
           ],
           "correct": 0,
           "answer": "Marshal Tito of Yugoslavia",
@@ -9253,10 +9253,10 @@ export default {
           "stage": 3,
           "question": "What were countries under tight Soviet control after 1945 called?",
           "options": [
-            "Mandates",
-            "Neutral zones",
+            "League mandates",
+            "Buffer dominions",
             "Satellite states",
-            "Dominions"
+            "Allied colonies"
           ],
           "correct": 2,
           "answer": "Satellite states",
@@ -9267,10 +9267,10 @@ export default {
           "stage": 2,
           "question": "Why did victory in 1945 weaken the Grand Alliance?",
           "options": [
-            "The USA joined communism",
-            "Japan surrendered in 1940",
+            "Britain left the Allied occupation of Europe",
+            "America signed a separate treaty with Moscow",
             "Germany was defeated and the Alliance cracked",
-            "Britain left Europe"
+            "Stalin handed eastern Poland back to Berlin"
           ],
           "correct": 2,
           "answer": "Germany was defeated and the Alliance cracked",
@@ -9281,9 +9281,9 @@ export default {
           "stage": 1,
           "question": "What ideological divide split America and the USSR?",
           "options": [
-            "Isolationism versus empires",
-            "Fascism versus monarchism",
-            "Monarchy versus feudalism",
+            "Colonial empires versus strict global neutrality",
+            "Fascist nationalism versus constitutional monarchy",
+            "Absolute monarchy versus industrial trade unions",
             "Capitalist democracy versus communist dictatorship"
           ],
           "correct": 3,
@@ -9296,9 +9296,9 @@ export default {
           "question": "Which country caused bitter arguments between Churchill and Stalin at Yalta?",
           "options": [
             "Poland",
-            "Japan joining NATO",
-            "Control of the Suez Canal",
-            "Ownership of Australia and Canada"
+            "Hungary",
+            "Greece",
+            "Turkey"
           ],
           "correct": 0,
           "answer": "Poland",
@@ -10470,8 +10470,8 @@ export default {
           "question": "What new 1948 Western currency sparked the Berlin Blockade?",
           "options": [
             "The Rentenmark",
-            "The Rouble",
-            "The Euro",
+            "The Reichsmark",
+            "The Ostmark",
             "The Deutschmark"
           ],
           "correct": 3,
@@ -10497,10 +10497,10 @@ export default {
           "stage": 5,
           "question": "How many West Berliners were trapped by the blockade?",
           "options": [
-            "50,000",
+            "Roughly 250,000",
             "Around 2.2 million",
-            "100,000",
-            "20 million"
+            "About 5.4 million",
+            "Almost 8.5 million"
           ],
           "correct": 1,
           "answer": "Around 2.2 million",
@@ -10511,10 +10511,10 @@ export default {
           "stage": 3,
           "question": "How many tons of supplies did the Berlin Airlift deliver?",
           "options": [
-            "50 million tons",
-            "10,000 tons",
+            "Around 450,000 tons",
+            "Nearly 15 million tons",
             "Over 2.3 million tons",
-            "500 tons"
+            "About 90,000 tons"
           ],
           "correct": 2,
           "answer": "Over 2.3 million tons",
@@ -10554,9 +10554,9 @@ export default {
           "question": "What were the two German states created in 1949 called?",
           "options": [
             "West Germany (FRG) and East Germany (GDR)",
-            "Prussia and Bavaria",
-            "North and South Germany",
-            "Austria and Reich"
+            "Federal Prussia (FP) and New Bavaria (NB)",
+            "Western Reich (WR) and Eastern Reich (ER)",
+            "United Bizonia (UB) and Free Saxony (FS)"
           ],
           "correct": 0,
           "answer": "West Germany (FRG) and East Germany (GDR)",
@@ -10582,9 +10582,9 @@ export default {
           "question": "Which event directly prompted Moscow to create the Warsaw Pact in 1955?",
           "options": [
             "West Germany joining NATO",
-            "The Yalta summit",
-            "The Cuban crisis",
-            "The Marshall Plan"
+            "The Marshall Plan launch",
+            "The Berlin Airlift crisis",
+            "The Truman Doctrine speech"
           ],
           "correct": 0,
           "answer": "West Germany joining NATO",
@@ -10609,10 +10609,10 @@ export default {
           "stage": 3,
           "question": "Why did Truman avoid pushing tanks down blocked roads into Berlin?",
           "options": [
-            "Roads were washed away by floods",
-            "America had no tanks",
+            "Roads across the zone were washed out by floods",
+            "British troops controlled every Berlin rail line",
             "Air supplies kept West Berlin alive without war",
-            "Britain controlled the roads"
+            "American tanks were still fighting inside Korea"
           ],
           "correct": 2,
           "answer": "Air supplies kept West Berlin alive without war",
@@ -10623,9 +10623,9 @@ export default {
           "stage": 5,
           "question": "What do historians blaming the USSR most point to?",
           "options": [
-            "The Treaty of Versailles",
-            "The Saar plebiscite",
-            "The US atomic bomb",
+            "The US monopoly over atomic weapons development",
+            "Marshall Plan loans tied to open trade access",
+            "Launching the new western Deutschmark currency",
             "The Berlin Blockade and forced satellite states"
           ],
           "correct": 3,
@@ -10638,9 +10638,9 @@ export default {
           "question": "What do historians blaming the USA point to?",
           "options": [
             "Atomic secrecy, Marshall Plan pressure, and the Deutschmark",
-            "The Nazi–Soviet Pact",
-            "The Czech coup",
-            "The Hungarian Uprising"
+            "Stalin seizing control of Eastern Europe through rigged votes",
+            "The Berlin Blockade cutting off rail and road access to food",
+            "The communist coup overthrowing democratic rule in Prague"
           ],
           "correct": 0,
           "answer": "Atomic secrecy, Marshall Plan pressure, and the Deutschmark",
@@ -10651,10 +10651,10 @@ export default {
           "stage": 4,
           "question": "Which key phrase captures how both superpowers slid into Cold War?",
           "options": [
-            "Identical economic systems",
+            "Shared economic policies united both trading blocs",
             "Mutual suspicion locked Europe in armed alliances",
-            "Lack of nuclear weapons",
-            "Peaceful cooperation"
+            "Strict disarmament deals prevented every arms race",
+            "Warm personal trust stopped all border disputes"
           ],
           "correct": 1,
           "answer": "Mutual suspicion locked Europe in armed alliances",
@@ -11776,9 +11776,9 @@ export default {
           "question": "Why couldn’t the USSR veto UN intervention in Korea in June 1950?",
           "options": [
             "Moscow was boycotting the UN Security Council",
-            "The USA banned Stalin from voting",
-            "Russia was not in the UN",
-            "Britain ended the veto"
+            "The USA had stripped Soviet voting rights away",
+            "China cast the sole deciding vote for invasion",
+            "Britain overruled the veto using majority rule"
           ],
           "correct": 0,
           "answer": "Moscow was boycotting the UN Security Council",
@@ -11789,9 +11789,9 @@ export default {
           "stage": 1,
           "question": "Who commanded the UN forces in Korea until April 1951?",
           "options": [
-            "Dwight Eisenhower",
-            "A U-2 spy plane photograph",
-            "George Marshall",
+            "General Dwight Eisenhower",
+            "Admiral Chester Nimitz",
+            "General George Marshall",
             "General Douglas MacArthur"
           ],
           "correct": 3,
@@ -11817,10 +11817,10 @@ export default {
           "stage": 2,
           "question": "Why did Truman fire General MacArthur in April 1951?",
           "options": [
-            "He joined the UN boycott",
+            "He withdrew UN troops without holding the Inchon bridgehead",
             "MacArthur pushed publicly to bomb China and use atomic weapons",
-            "He lost the Inchon landing",
-            "He surrendered to North Korea"
+            "He secretly negotiated a ceasefire deal with Mao Zedong alone",
+            "He refused to defend Seoul when communist armies pushed south"
           ],
           "correct": 1,
           "answer": "MacArthur pushed publicly to bomb China and use atomic weapons",
@@ -11832,9 +11832,9 @@ export default {
           "question": "What was the outcome of the July 1953 Korean armistice?",
           "options": [
             "Korea stayed divided near the 38th Parallel after 2m+ deaths",
-            "South Korea conquered China",
-            "Korea united under one king",
-            "Japan annexed Korea"
+            "South Korean armies united the peninsula under Syngman Rhee",
+            "North Korea annexed southern ports while keeping US advisors",
+            "Japan regained temporary trusteeship over the whole country"
           ],
           "correct": 0,
           "answer": "Korea stayed divided near the 38th Parallel after 2m+ deaths",
@@ -11915,9 +11915,9 @@ export default {
           "stage": 4,
           "question": "What secret concession did Kennedy make to end the Cuban crisis?",
           "options": [
-            "Handed Florida to Cuba",
-            "Gave West Berlin to Stalin",
-            "Withdrew from NATO",
+            "Withdrew American troops from West Berlin",
+            "Pulled every US warship out of Japan",
+            "Cancelled NATO patrols across the sea",
             "Removed US Jupiter missiles from Turkey"
           ],
           "correct": 3,
@@ -11929,10 +11929,10 @@ export default {
           "stage": 5,
           "question": "What direct communication link was built after the Cuban Missile Crisis?",
           "options": [
-            "The Iron Curtain",
-            "The Berlin Wall",
+            "The Geneva nuclear treaty desk",
+            "The United Nations radio tower",
             "The Washington–Moscow hotline",
-            "The Suez Canal"
+            "The Atlantic undersea telegraph"
           ],
           "correct": 2,
           "answer": "The Washington–Moscow hotline",
@@ -11943,10 +11943,10 @@ export default {
           "stage": 5,
           "question": "Which 1963 arms treaty followed the Cuban crisis?",
           "options": [
-            "The Kellogg-Briand Pact",
+            "The Strategic Arms Treaty I",
             "The Limited Test Ban Treaty",
-            "The Treaty of Versailles",
-            "SALT 2"
+            "The Open Skies Arms Proposal",
+            "The Helsinki Human Rights Pact"
           ],
           "correct": 1,
           "answer": "The Limited Test Ban Treaty",
@@ -11958,9 +11958,9 @@ export default {
           "question": "How did the Cuban crisis affect Khrushchev’s political career?",
           "options": [
             "Looked humiliated, helping trigger his removal in 1964",
-            "Made him US President",
-            "Kept him in power until 1995",
-            "Won him a Nobel Prize"
+            "Secured total Politburo loyalty until his retirement",
+            "Ended all Soviet backing for Castro’s rule in Havana",
+            "Won the Nobel Peace Prize for averting nuclear conflict"
           ],
           "correct": 0,
           "answer": "Looked humiliated, helping trigger his removal in 1964",
@@ -12027,9 +12027,9 @@ export default {
           "stage": 5,
           "question": "How did containment differ between Korea and Cuba?",
           "options": [
-            "Both used nuclear bombs",
-            "Cuba lasted ten years",
-            "Neither involved the USSR",
+            "Korea ended in direct nuclear war; Cuba led to a decade of siege",
+            "Korea left China defeated; Cuba forced Castro out of power quickly",
+            "Korea excluded Soviet weapons; Cuba relied solely on UN troops",
             "Korea saved the South; Cuba removed Soviet missiles without war"
           ],
           "correct": 3,
@@ -13138,9 +13138,9 @@ export default {
           "question": "Where were French forces defeated in 1954 before Vietnam was split?",
           "options": [
             "Dien Bien Phu",
-            "Berlin",
-            "Inchon",
-            "Saigon"
+            "Khe Sanh Base",
+            "Da Nang Shore",
+            "Hue Citadel"
           ],
           "correct": 0,
           "answer": "Dien Bien Phu",
@@ -13151,10 +13151,10 @@ export default {
           "stage": 1,
           "question": "What 1964 vote gave President Johnson power to escalate in Vietnam?",
           "options": [
-            "The Marshall Plan",
-            "The War Powers Act",
+            "The War Powers Act of Congress",
+            "The Southeast Asia Treaty Pact",
             "The Gulf of Tonkin Resolution",
-            "The Treaty of Rome"
+            "The Geneva Partition Agreement"
           ],
           "correct": 2,
           "answer": "The Gulf of Tonkin Resolution",
@@ -13166,9 +13166,9 @@ export default {
           "question": "Roughly how many US troops were in Vietnam at the 1968 peak?",
           "options": [
             "500,000 combat troops",
-            "Five million",
-            "25,000",
-            "5,000"
+            "150,000 combat troops",
+            "1.2 million US troops",
+            "85,000 combat troops"
           ],
           "correct": 0,
           "answer": "500,000 combat troops",
@@ -13222,9 +13222,9 @@ export default {
           "question": "Why did US firepower often backfire politically?",
           "options": [
             "Civilian deaths and ruined farms drove villagers to back the Vietcong",
-            "It made South Vietnam rich overnight",
-            "It stopped TV reporters filming",
-            "It defeated China in 1965"
+            "Heavy bombing quickly convinced northern leaders to abandon the trail",
+            "Chemical spraying stopped American journalists filming combat patrols",
+            "South Vietnamese peasants rapidly gained wealth from US farm programs"
           ],
           "correct": 0,
           "answer": "Civilian deaths and ruined farms drove villagers to back the Vietcong",
@@ -13235,9 +13235,9 @@ export default {
           "stage": 3,
           "question": "Why was the January 1968 Tet Offensive a political shock for the USA?",
           "options": [
-            "The USA lost Florida",
-            "Moscow invaded Japan",
-            "The war ended in one week",
+            "Communist forces crossed the Pacific to threaten US bases",
+            "American generals lost control of every southern city forever",
+            "Congress signed an instant surrender treaty within two weeks",
             "Television footage exposed claims of imminent victory as false"
           ],
           "correct": 3,
@@ -13277,10 +13277,10 @@ export default {
           "stage": 4,
           "question": "What made the military draft especially controversial inside the USA?",
           "options": [
-            "Nobody was exempt",
+            "College students faced mandatory combat service",
             "It sent working-class and Black youth to fight",
-            "Only women were drafted",
-            "It applied only to Europe"
+            "Women formed the majority of drafted infantry",
+            "Wealthy families received zero deferment rights"
           ],
           "correct": 1,
           "answer": "It sent working-class and Black youth to fight",
@@ -13389,10 +13389,10 @@ export default {
           "stage": 5,
           "question": "Why did US technology fail to defeat Vietnam?",
           "options": [
-            "America ran out of aircraft",
+            "Soviet naval blockades cut off every American cargo ship entering South ports",
             "Guerrilla warfare, local determination, media scrutiny, and lost will at home",
-            "Zero media covered the war",
-            "Japan backed the USA in 1972"
+            "Chinese infantry armies outnumbered US soldiers by twenty to one near Saigon",
+            "Congress blocked military aircraft funding before American troops even arrived"
           ],
           "correct": 1,
           "answer": "Guerrilla warfare, local determination, media scrutiny, and lost will at home",
@@ -14481,9 +14481,9 @@ export default {
           "stage": 3,
           "question": "What single announcement pushed Khrushchev to crush Hungary in November 1956?",
           "options": [
-            "Joining the UN",
-            "Replacing flags",
-            "Lowering bread prices",
+            "Legalising trade unions at home",
+            "Lowering basic food prices swiftly",
+            "Releasing political prisoners early",
             "Hungary leaving the Warsaw Pact"
           ],
           "correct": 3,
@@ -14496,9 +14496,9 @@ export default {
           "question": "About how many Hungarians died when Soviet tanks entered Budapest?",
           "options": [
             "Around 2,500",
-            "Zero",
-            "Fifty thousand",
-            "Ten"
+            "Almost 25,000",
+            "About 250,000",
+            "Only around 50"
           ],
           "correct": 0,
           "answer": "Around 2,500",
@@ -14509,10 +14509,10 @@ export default {
           "stage": 1,
           "question": "Why did Western powers fail to help Hungary militarily in 1956?",
           "options": [
-            "They supported Soviet tanks",
-            "The USA disbanded NATO",
+            "Western leaders actively backed Khrushchev’s crackdown",
+            "NATO had been disbanded after the Berlin Airlift",
             "Nuclear war fear and distraction by the Suez Crisis",
-            "Hungary had no border"
+            "Hungary refused all offers of Western diplomacy"
           ],
           "correct": 2,
           "answer": "Nuclear war fear and distraction by the Suez Crisis",
@@ -14524,9 +14524,9 @@ export default {
           "question": "Roughly how many East Germans fled west before August 1961?",
           "options": [
             "Around 2.7 million",
-            "20 million",
-            "10,000",
-            "500"
+            "Around 270,000",
+            "Around 8.5 million",
+            "Roughly 14 million"
           ],
           "correct": 0,
           "answer": "Around 2.7 million",
@@ -14565,10 +14565,10 @@ export default {
           "stage": 3,
           "question": "What was Alexander Dubček’s 1968 reform slogan?",
           "options": [
-            "Dollar imperialism",
+            "Peaceful change by consent",
             "Socialism with a human face",
-            "Peace for our time",
-            "Back to Stalin"
+            "A new path toward democracy",
+            "Reform without party limits"
           ],
           "correct": 1,
           "answer": "Socialism with a human face",
@@ -14580,9 +14580,9 @@ export default {
           "question": "How did Dubček try to avoid Hungary’s 1956 fate?",
           "options": [
             "Promised loyalty to communism and stayed in the Warsaw Pact",
-            "Declared war on Moscow",
-            "Joined NATO immediately",
-            "Built a Berlin Wall"
+            "Asked NATO for immediate air cover against Soviet divisions",
+            "Dissolved the Communist Party and held royalist elections",
+            "Sealed the Austrian border to halt protesters leaving town"
           ],
           "correct": 0,
           "answer": "Promised loyalty to communism and stayed in the Warsaw Pact",
@@ -14593,9 +14593,9 @@ export default {
           "stage": 4,
           "question": "About how many Warsaw Pact troops invaded Czechoslovakia in August 1968?",
           "options": [
-            "5,000",
-            "500",
-            "Five million",
+            "Around 50,000",
+            "About 5 million",
+            "Roughly 25,000",
             "Around 500,000"
           ],
           "correct": 3,
@@ -14607,10 +14607,10 @@ export default {
           "stage": 5,
           "question": "How did Czechoslovak resistance differ from Hungary in 1956?",
           "options": [
-            "Heavy tank warfare",
-            "Immediate naval battle",
+            "Czech units launched armoured battles along the border",
+            "Prague volunteers built barricades using Soviet rifles",
             "Czechs resisted peacefully rather than fighting tanks",
-            "Air raids on Moscow"
+            "Air squadrons bombed neighbouring Warsaw Pact bases"
           ],
           "correct": 2,
           "answer": "Czechs resisted peacefully rather than fighting tanks",
@@ -14678,9 +14678,9 @@ export default {
           "question": "Why did the Berlin Wall damage Soviet propaganda so badly?",
           "options": [
             "Devastating propaganda defeat worldwide",
-            "It fell down after one week",
-            "West Berliners rushed east",
-            "It had zero guards"
+            "West Berliners climbed east to escape poverty",
+            "Guards abandoned the checkpoint within a week",
+            "The wall proved Soviet economies thrived freely"
           ],
           "correct": 0,
           "answer": "Devastating propaganda defeat worldwide",
@@ -14691,9 +14691,9 @@ export default {
           "stage": 5,
           "question": "What shared cause sparked both Hungary (1956) and Prague (1968)?",
           "options": [
-            "Desire to invade France",
-            "US military occupation",
-            "Joy at Warsaw Pact taxes",
+            "Rivalry over joining western naval treaties",
+            "Border disputes with neighbouring Yugoslavia",
+            "Anger at high taxes paid to fund space races",
             "Economic hardship and hatred of censorship"
           ],
           "correct": 3,
@@ -14705,10 +14705,10 @@ export default {
           "stage": 5,
           "question": "What did Hungary (1956) and Prague (1968) both prove about Soviet rule?",
           "options": [
-            "Reforms were welcomed",
-            "The USA always intervened",
+            "Local reforms were welcomed inside the Kremlin",
+            "American armies always marched in to defend allies",
             "Soviet control rested on tanks, not popularity",
-            "People loved Moscow freely"
+            "Warsaw Pact citizens freely backed party leaders"
           ],
           "correct": 2,
           "answer": "Soviet control rested on tanks, not popularity",
@@ -15902,9 +15902,9 @@ export default {
           "stage": 2,
           "question": "What did Gorbachev’s policy of Perestroika mean?",
           "options": [
-            "Open press censorship",
-            "Nuclear testing",
-            "Military invasion",
+            "Stricter press censorship and tighter secret police controls",
+            "Expanding tank output and higher quotas for heavy steelworks",
+            "Closing foreign trade ties and banning private farm markets",
             "Small private businesses, competition, and realistic pricing"
           ],
           "correct": 3,
@@ -15945,9 +15945,9 @@ export default {
           "question": "What happened in Poland’s semi-free elections in June 1989?",
           "options": [
             "Solidarity won nearly every contested seat",
-            "NATO invaded Gdańsk",
-            "Communists won 100%",
-            "Voting was cancelled"
+            "Communists won every single contested seat",
+            "Jaruzelski cancelled ballots before morning",
+            "NATO observers halted voting near Gdańsk"
           ],
           "correct": 0,
           "answer": "Solidarity won nearly every contested seat",
@@ -16043,9 +16043,9 @@ export default {
           "question": "Which draining foreign war strained the Soviet economy in the 1980s?",
           "options": [
             "The draining Afghanistan war",
-            "Abyssinia (1935–36)",
-            "Vietnam (1955–75)",
-            "Korea (1950–53)"
+            "The lengthy Angolan campaign",
+            "The costly Suez intervention",
+            "The prolonged Korean conflict"
           ],
           "correct": 0,
           "answer": "The draining Afghanistan war",
@@ -16084,9 +16084,9 @@ export default {
           "stage": 5,
           "question": "What best explains why 1989 succeeded peacefully unlike 1956 and 1968?",
           "options": [
-            "The USA bombed Berlin",
-            "Nobody protested in 1989",
-            "Solidarity had nuclear arms",
+            "American bombers threatened Moscow while Polish unions built secret weapon stockpiles",
+            "Hardline party leaders freely retired after rapid growth lifted living standards high",
+            "European protests faded quickly once Soviet generals tightened border travel controls",
             "Gorbachev refused to send tanks while economic rot and Solidarity eroded regimes"
           ],
           "correct": 3,
