@@ -1,15 +1,15 @@
 /**
  * scripts/lib/kdp_book_cold_war.mjs
  *
- * Unit-specific data, 96-page even map, 6-map Natural Earth monochrome atlas prep,
+ * Unit-specific data, 92-page even map, 6-map Natural Earth monochrome atlas prep,
  * Superpower Summits/Treaties/Doctrines reference matrix, US Presidents vs Soviet Leaders
  * alignment + Cold War Tension Wave vector graph, Examiner Trap Buster & Spec Firewall,
  * Q2/Q3 Active Recall Drill Lab, 120-question retrieval selector, Who's Who dossier
  * (20 key figures + 15 anchor dates), 2025/2026+ Paper 2 Period Study (Option P4)
  * Exam Technique (1h 50m / 55m, Q1a/1b split, Q2 3-aspect rule, 0 SPaG), 4 Annotated
  * Grade 9 Models, TWO Full Unseen Practice Papers (32 marks each, 55 mins each) +
- * 8 Ruled Writing Pages apiece + Complete Grade 9 Worked Answers + Self-Marking Guides
- * with live 1-Click Mock Review Studio QRs, 2-Page Exam-Week Countdown, and KDP Listing
+ * 6 Ruled Writing Pages apiece + Complete Grade 9 Worked Answers + Self-Marking Guides
+ * with live 1-Click Mock Review Studio QRs, 2-Page Exam-Week Countdown & 18-Fact Night-Before Sheet, and KDP Listing
  * Sheet for:
  *
  *   Edexcel GCSE (9–1) History Paper 2 Period Study (Option P4):
@@ -37,7 +37,7 @@ function renderExamLines(count, cls = '') {
 }
 
 // =========================================================================
-// BOOK METADATA (EXACT 96-PAGE EVEN LAYOUT · SPINE 5.49 mm · £2.15 UK TIER)
+// BOOK METADATA (EXACT 92-PAGE EVEN LAYOUT · SPINE 5.26 mm · £2.15 UK TIER)
 // =========================================================================
 
 export const COLD_WAR_META = {
@@ -108,7 +108,7 @@ export const COLD_WAR_META = {
   practiceFullBlurb:
     '6-Map Cold War Atlas, Summits & Leaders Guide, Trap Buster, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
   backCoverLead:
-    'Everything you need for <b>Edexcel Paper 2 (Option P4)</b> in one calm 96-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option P4)</b> in one calm 92-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, 18-fact night-before sheet, and free audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P4, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine archives &mdash; cover: Reagan &amp; Gorbachev signing the INF Treaty, White House (8 Dec 1987), White House Photographic Office / U.S. National Archives NAID 198588, Public Domain.',
   backCoverKts: [
@@ -154,10 +154,10 @@ export const COLD_WAR_META = {
     <div><b>pp. 40&ndash;41</b> &mdash; Q2 Chain &amp; Q3 Link Recall Lab</div>
     <div><b>pp. 42&ndash;53</b> &mdash; 120 Quick-Fire Quiz Questions</div>
     <div><b>pp. 54&ndash;59</b> &mdash; Technique, Caps &amp; 4 Models</div>
-    <div><b>pp. 60&ndash;73</b> &mdash; Unseen Paper 2A, Key &amp; QR</div>
-    <div><b>pp. 74&ndash;87</b> &mdash; Unseen Paper 2B, Key &amp; QR</div>
-    <div><b>pp. 88&ndash;89</b> &mdash; 7-Day Exam Countdown &amp; Audit</div>
-    <div><b>pp. 90&ndash;96</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
+    <div><b>pp. 60&ndash;71</b> &mdash; Unseen Paper 2A, Key &amp; QR</div>
+    <div><b>pp. 72&ndash;83</b> &mdash; Unseen Paper 2B, Key &amp; QR</div>
+    <div><b>pp. 84&ndash;85</b> &mdash; 7-Day Countdown &amp; 18 Killer Facts</div>
+    <div><b>pp. 86&ndash;92</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
@@ -218,11 +218,11 @@ export const COLD_WAR_META = {
 };
 
 // =========================================================================
-// 96-PAGE EVEN MAP (EXACT L/R PARITY · 12 SPREADS + 6 MAPS + 2 UNSEEN MOCKS)
+// 92-PAGE EVEN MAP (EXACT L/R PARITY · 12 SPREADS + 6 MAPS + 2 UNSEEN MOCKS)
 // =========================================================================
 
 export function buildColdWarPageMap(lessonCount) {
-  // Expected lessonCount = 12 -> totalPages = 96
+  // Expected lessonCount = 12 -> totalPages = 92
   const spreadStart = 6;
   const spreadEnd = 5 + lessonCount * 2; // 29
   const bigPicture = spreadEnd + 1; // 30 (L)
@@ -246,27 +246,27 @@ export function buildColdWarPageMap(lessonCount) {
   const capsGloss = quizEnd + 2; // 55 (R)
   const modelsStart = quizEnd + 3; // 56 (L)
   const modelsEnd = modelsStart + 3; // 59 (R)
-  // Unseen Practice Paper 2A (14p: 60–73)
+  // Unseen Practice Paper 2A (12p: 60–71 — 6p proportional writing booklet)
   const practiceASec = modelsEnd + 1; // 60 (L)
   const practiceAWriteStart = practiceASec + 1; // 61 (R)
-  const practiceAWriteEnd = practiceAWriteStart + 7; // 68 (L)
-  const practiceAModelsStart = practiceAWriteEnd + 1; // 69 (R)
-  const practiceAModelsEnd = practiceAModelsStart + 3; // 72 (L)
-  const practiceASelfMark = practiceAModelsEnd + 1; // 73 (R)
-  // Unseen Practice Paper 2B (14p: 74–87)
-  const practiceBSec = practiceASelfMark + 1; // 74 (L)
-  const practiceBWriteStart = practiceBSec + 1; // 75 (R)
-  const practiceBWriteEnd = practiceBWriteStart + 7; // 82 (L)
-  const practiceBModelsStart = practiceBWriteEnd + 1; // 83 (R)
-  const practiceBModelsEnd = practiceBModelsStart + 3; // 86 (L)
-  const practiceBSelfMark = practiceBModelsEnd + 1; // 87 (R)
-  // Exam-Week Countdown & Confidence Audit (2p: 88–89)
-  const countdown1 = practiceBSelfMark + 1; // 88 (L)
-  const countdown2 = countdown1 + 1; // 89 (R)
-  // Complete Quiz Answer Key (6p: 90–95) + Back Inside (96)
-  const quizAnsStart = countdown2 + 1; // 90 (L)
-  const quizAnsEnd = quizAnsStart + 5; // 95 (R)
-  const backInside = quizAnsEnd + 1; // 96 (L)
+  const practiceAWriteEnd = practiceAWriteStart + 5; // 66 (L)
+  const practiceAModelsStart = practiceAWriteEnd + 1; // 67 (R)
+  const practiceAModelsEnd = practiceAModelsStart + 3; // 70 (L)
+  const practiceASelfMark = practiceAModelsEnd + 1; // 71 (R)
+  // Unseen Practice Paper 2B (12p: 72–83 — 6p proportional writing booklet)
+  const practiceBSec = practiceASelfMark + 1; // 72 (L)
+  const practiceBWriteStart = practiceBSec + 1; // 73 (R)
+  const practiceBWriteEnd = practiceBWriteStart + 5; // 78 (L)
+  const practiceBModelsStart = practiceBWriteEnd + 1; // 79 (R)
+  const practiceBModelsEnd = practiceBModelsStart + 3; // 82 (L)
+  const practiceBSelfMark = practiceBModelsEnd + 1; // 83 (R)
+  // Exam-Week Countdown & 18-Fact Night-Before Sheet (2p: 84–85)
+  const countdown1 = practiceBSelfMark + 1; // 84 (L)
+  const countdown2 = countdown1 + 1; // 85 (R)
+  // Complete Quiz Answer Key (6p: 86–91) + Back Inside (92)
+  const quizAnsStart = countdown2 + 1; // 86 (L)
+  const quizAnsEnd = quizAnsStart + 5; // 91 (R)
+  const backInside = quizAnsEnd + 1; // 92 (L)
 
   return {
     lessonCount,
@@ -1964,7 +1964,7 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 6)</div>
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -1991,7 +1991,7 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
   pages.push(`
   <section class="page verso info-page exw-page" data-page="${p + 1}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 6)</div>
       <div class="mini-right">Q2 Plan &amp; Start &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -2014,7 +2014,7 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p + 2}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (3 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (3 of 6)</div>
       <div class="mini-right">Q2 (continued)</div>
     </header>
     <div class="exw-qhead">
@@ -2025,7 +2025,7 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
     <div class="exw-mini-bar"><b>Q2 CHECK:</b> <span class="chk-sq"></span> Chronological order &nbsp; <span class="chk-sq"></span> 3+ aspects (not just 2 bullets) &nbsp; <span class="chk-sq"></span> Zero diary / first-person style</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Next: Q3 First Chosen Option on pp. ${p + 3}&ndash;${p + 4}</span>
+      <span>HistoryStep &middot; Next: Q3 First Chosen Option on p. ${p + 3}</span>
       <span>Page ${p + 2} of ${totalPages}</span>
     </footer>
   </section>`);
@@ -2033,8 +2033,8 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
   pages.push(`
   <section class="page verso info-page exw-page" data-page="${p + 3}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (4 of 8)</div>
-      <div class="mini-right">Q3 First Choice (1 of 2) &middot; p. ${promptPage}</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (4 of 6)</div>
+      <div class="mini-right">Q3 First Choice &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">Q3 #1</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
@@ -2042,9 +2042,9 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
     </div>
     <div class="exw-tip">${esc(q3Hint)}</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q3 REMINDER:</b> Explain <b>what difference X made for Y</b> &mdash; avoid retelling X as a flat story.</div>
+    <div class="exw-mini-bar"><b>Q3 #1 CHECK:</b> <span class="chk-sq"></span> 2 distinct themes &nbsp; <span class="chk-sq"></span> Exact dates &amp; leaders &nbsp; <span class="chk-sq"></span> Every paragraph ends echoing Y</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Q3 Choice 1 continues on p. ${p + 4}</span>
+      <span>HistoryStep &middot; Next: Q3 Second Chosen Option on p. ${p + 4}</span>
       <span>Page ${p + 3} of ${totalPages}</span>
     </footer>
   </section>`);
@@ -2052,17 +2052,18 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p + 4}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (5 of 8)</div>
-      <div class="mini-right">Q3 First Choice (2 of 2)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (5 of 6)</div>
+      <div class="mini-right">Q3 Second Choice &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
-      <div><span class="exw-qnum">Q3 #1 (cont.)</span><span class="exw-qtitle">First Chosen Option &mdash; Second Analytical Theme &amp; Link to Y</span></div>
-      <div class="exw-meta"><span>Echo Y!</span></div>
+      <div><span class="exw-qnum">Q3 #2</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
+      <div class="exw-meta"><span>13.5 mins</span><b>___ / 8</b></div>
     </div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q3 #1 CHECK:</b> <span class="chk-sq"></span> 2 distinct themes &nbsp; <span class="chk-sq"></span> Exact dates &amp; leaders &nbsp; <span class="chk-sq"></span> Every paragraph ends echoing Y</div>
+    <div class="exw-tip">${esc(q3Hint)}</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
+    <div class="exw-mini-bar"><b>Q3 #2 CHECK:</b> <span class="chk-sq"></span> Exact focus on Y &nbsp; <span class="chk-sq"></span> Dated proof &nbsp; <span class="chk-sq"></span> Extra continuation space on p. ${p + 5} if needed</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Next: Q3 Second Chosen Option on pp. ${p + 5}&ndash;${p + 6}</span>
+      <span>HistoryStep &middot; Next: Extra Continuation Space on p. ${p + 5}</span>
       <span>Page ${p + 4} of ${totalPages}</span>
     </footer>
   </section>`);
@@ -2070,55 +2071,18 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
   pages.push(`
   <section class="page verso info-page exw-page" data-page="${p + 5}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (6 of 8)</div>
-      <div class="mini-right">Q3 Second Choice (1 of 2) &middot; p. ${promptPage}</div>
-    </header>
-    <div class="exw-qhead">
-      <div><span class="exw-qnum">Q3 #2</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
-      <div class="exw-meta"><span>13.5 mins</span><b>___ / 8</b></div>
-    </div>
-    <div class="exw-tip">${esc(q3Hint)}</div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q3 REMINDER:</b> Stay locked onto the exact focus Y &mdash; avoid generic &ldquo;increased tension&rdquo; claims!</div>
-    <footer class="footer">
-      <span>HistoryStep &middot; Q3 Choice 2 continues on p. ${p + 6}</span>
-      <span>Page ${p + 5} of ${totalPages}</span>
-    </footer>
-  </section>`);
-
-  pages.push(`
-  <section class="page recto info-page exw-page" data-page="${p + 6}" data-kind="exam-write">
-    <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (7 of 8)</div>
-      <div class="mini-right">Q3 Second Choice (2 of 2)</div>
-    </header>
-    <div class="exw-qhead">
-      <div><span class="exw-qnum">Q3 #2 (cont.)</span><span class="exw-qtitle">Second Chosen Option &mdash; Final Link &amp; Check</span></div>
-      <div class="exw-meta"><span>Echo Y!</span></div>
-    </div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>FINISHED?</b> Check your dates and leader names, then turn to <b>pp. ${modelsRange}</b> for full Grade 9 answers!</div>
-    <footer class="footer">
-      <span>HistoryStep &middot; Extra continuation space on p. ${p + 7} if needed</span>
-      <span>Page ${p + 6} of ${totalPages}</span>
-    </footer>
-  </section>`);
-
-  pages.push(`
-  <section class="page verso info-page exw-page" data-page="${p + 7}" data-kind="exam-write">
-    <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (8 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (6 of 6)</div>
       <div class="mini-right">Additional Answer Space</div>
     </header>
     <div class="exw-qhead">
-      <div><span class="exw-qnum">EXTRA</span><span class="exw-qtitle">Continuation Space &mdash; Label Question Number Clearly in the Margin</span></div>
+      <div><span class="exw-qnum">EXTRA</span><span class="exw-qtitle">Continuation Space (Q2 / Q3) &mdash; Label Question Number Clearly in the Margin</span></div>
       <div class="exw-meta"><span>Optional</span></div>
     </div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
     <div class="exw-mini-bar"><b>STOP!</b> Finish writing under 55-minute timing before turning to <b>pp. ${modelsRange}</b> for Grade 9 Answers!</div>
     <footer class="footer">
       <span>HistoryStep &middot; ${esc(label)} Complete &middot; Turn over for Grade 9 Answers</span>
-      <span>Page ${p + 7} of ${totalPages}</span>
+      <span>Page ${p + 5} of ${totalPages}</span>
     </footer>
   </section>`);
 
@@ -2126,7 +2090,7 @@ function renderColdWarWritingBooklet({ label, promptPage, startPage, modelsRange
 }
 
 // =========================================================================
-// UNSEEN PRACTICE PAPER 2A (pp. 60–73)
+// UNSEEN PRACTICE PAPER 2A (pp. 60–71)
 // =========================================================================
 
 export function renderColdWarPracticeAPrompt({ pm, totalPages }) {
@@ -2475,7 +2439,7 @@ export function renderColdWarPracticeASelfMark({ meta, pm, qrSvg, pageNo, totalP
 }
 
 // =========================================================================
-// UNSEEN PRACTICE PAPER 2B (pp. 74–87)
+// UNSEEN PRACTICE PAPER 2B (pp. 72–83)
 // =========================================================================
 
 export function renderColdWarPracticeBPrompt({ pm, totalPages }) {
@@ -2839,7 +2803,7 @@ export function renderColdWarPracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalP
 }
 
 // =========================================================================
-// EXAM-WEEK COUNTDOWN & SPEC CONFIDENCE AUDIT (pp. 88–89)
+// EXAM-WEEK COUNTDOWN & 18-FACT NIGHT-BEFORE SHEET (pp. 84–85)
 // =========================================================================
 
 export function renderColdWarCountdownPage1({ pm, pageNo, totalPages }) {
@@ -2850,7 +2814,7 @@ export function renderColdWarCountdownPage1({ pm, pageNo, totalPages }) {
     ['Day 4 (Thu)', 'Leaders, Treaties & Traps', 'Cover & self-test Summits (p. 37), Leaders Wave (p. 38) & Trap Buster (p. 39).'],
     ['Day 3 (Fri)', 'Mixed Quiz Sprint', 'Sit Mixed Challenges A, B & C (pp. 48–53) under 20-min timer; fix gaps in green.'],
     ['Day 2 (Sat)', 'Timed Paper 2P Practice', 'Re-read Models (pp. 56–59) & re-sit your 2 weakest questions from Paper 2A/2B.'],
-    ['Day 1 (Eve)', 'Calm 20-Min Audio Blitz', 'Scan QR on p. 96, listen to 1-Min Studio Audio on weak spreads & check p. 31 Re-Test List.'],
+    ['Day 1 (Eve)', 'Calm 20-Min Audio Blitz', `Scan QR on p. ${pm.backInside}, listen to 1-Min Studio Audio on weak spreads & check p. 31 Re-Test List.`],
   ];
 
   const instantChecks = [
@@ -2900,7 +2864,7 @@ export function renderColdWarCountdownPage1({ pm, pageNo, totalPages }) {
       <div class="cw-rt-h">NIGHT-BEFORE 10-MINUTE CALM ROUTINE</div>
       <div class="cw-rt-grid">
         <div><b>1. Trap Buster Scan (4 mins):</b> Re-read p. 39 (Berlin &times;3, Hungary vs Prague, 5 Leader Pairs, Zero Korea).</div>
-        <div><b>2. Weakest 3 Audio Clips (4 mins):</b> Scan p. 96 QR for 1-Min Studio Audio on any red/amber spread.</div>
+        <div><b>2. Weakest 3 Audio Clips (4 mins):</b> Scan p. ${pm.backInside} QR for 1-Min Studio Audio on any red/amber spread.</div>
         <div><b>3. Pack &amp; Sleep (2 mins):</b> Black pens, watch, water &amp; 8 hours sleep &mdash; tired brains mix up dates!</div>
       </div>
     </div>
@@ -2917,55 +2881,68 @@ export function renderColdWarCountdownPage1({ pm, pageNo, totalPages }) {
 }
 
 export function renderColdWarCountdownPage2({ pm, pageNo, totalPages }) {
-  const specTopics = [
-    ['KT 1.1', 'Early tension: Grand Alliance, Tehran/Yalta/Potsdam, ideology, A-bomb, Telegrams & satellites', 'pp. 6–9'],
-    ['KT 1.2', 'Development: Truman Doctrine, Marshall Plan, Cominform, Comecon, Berlin 1948–49, FRG/GDR & NATO', 'pp. 8–11'],
-    ['KT 1.3', 'Intensifies: Nuclear arms race, Warsaw Pact (1955), Hungarian Uprising (1956) & international reaction', 'pp. 10–13'],
-    ['KT 2.1', 'Increased tension: Berlin refugees, 1958 Ultimatum, 1959–61 summits, Cuba (59–61) & Prague Spring', 'pp. 14–19'],
-    ['KT 2.2', 'Cold War crises: Berlin Wall (1961), Cuban Missile Crisis (1962), Brezhnev Doctrine & Prague invasion', 'pp. 14–21'],
-    ['KT 2.3', 'Reaction to crisis: JFK 1963 visit, Hotline, Test Ban/Space/NPT (1963–68) & reaction to Prague', 'pp. 14–21'],
-    ['KT 3.1', '1970s Détente: Reasons for thaw, SALT 1 & ABM (1972), Helsinki Accords (1975) & SALT 2 (1979)', 'pp. 22–23'],
-    ['KT 3.2', 'Second Cold War: Afghanistan (1979), Carter Doctrine, Olympic boycotts, Reagan, SDI & summits', 'pp. 24–27'],
-    ['KT 3.3', 'Collapse (1985–91): Gorbachev new thinking, Eastern Europe, Fall of Berlin Wall, collapse of the Soviet Union & Warsaw Pact', 'pp. 26–29'],
+  const killerStats = [
+    ['Feb & Jul 1945', 'Yalta (FDR/Churchill/Stalin, 4 zones, free votes) vs Potsdam (Truman/Attlee, Trinity A-bomb clash).'],
+    ['Feb / Sept 1946', 'Kennan’s Long Telegram sparked US containment; Novikov’s warned Moscow of US world dominance.'],
+    ['$400m / $13bn+', 'Truman Doctrine (Mar 1947, Greece & Turkey) and Marshall Plan (Jun 1947, “dollar imperialism”).'],
+    ['1947 vs 1949', 'Cominform (Sept 1947) = political control of bloc parties. Comecon (Jan 1949) = Eastern trade bloc.'],
+    ['318 days / 275k', 'Berlin Airlift (Jun 1948–May 1949) defeated Stalin’s blockade; triggered FRG/GDR split.'],
+    ['1949 vs 1955', 'NATO (Apr 1949, Article 5 defence) vs Warsaw Pact (May 1955, Soviet reply after West Germany joined).'],
+    ['1 Nov / 4 Nov 1956', 'Nagy vowed Warsaw Pact exit; Khrushchev’s Operation Whirlwind killed ~2,500 & sent 200k fleeing.'],
+    ['2.7m / 13 Aug 1961', 'East German refugee drain pushed Khrushchev to seal West Berlin inside a 155 km concrete Wall.'],
+    ['16–28 Oct 1962', '13 Days Cuba: U-2 photos, 500-mi naval quarantine & secret US swap of Jupiter missiles in Turkey.'],
+    ['1963 / 1967 / 1968', 'Post-Cuba safety pacts: Hotline & Test Ban (63), Outer Space (67), Non-Proliferation Treaty (68).'],
+    ['500,000 troops', 'Aug 1968 Prague invasion crushed Dubček’s “human face” reforms & cemented the Brezhnev Doctrine.'],
+    ['May 1972 · SALT 1', 'Capped ICBM/SLBM launchers & 2 ABM sites each, yet left multi-warhead MIRVs unchecked.'],
+    ['Aug 1975 · Helsinki', '3 Baskets: borders fixed, trade/science, and human rights (armed Charter 77 & Helsinki Watch).'],
+    ['Dec 1979 / Jan 1980', 'Soviet Kabul invasion killed Détente; Carter Doctrine, SALT 2 pulled & 60+ nation Olympic boycott.'],
+    ['$1tn / Mar 1983', 'Reagan’s arms build-up & SDI “Star Wars” missile shield pushed Moscow into economic overstretch.'],
+    ['Dec 1987 · INF', 'First treaty destroying a whole missile class (500–5,500 km): 2,600+ warheads scrapped with checks.'],
+    ['9 Nov 1989', 'Gorbachev’s Sinatra Doctrine abandoned tank rule; Schabowski’s press slip opened the Berlin Wall.'],
+    ['Jul / 25 Dec 1991', 'Warsaw Pact dissolved (Jul); Belarus/Russia/Ukraine signed Belavezha & USSR ended (25 Dec 1991).'],
   ];
 
   return `
-  <section class="page recto pad-page cw-audit-page" data-page="${pageNo}" data-kind="cw-countdown-2">
+  <section class="page recto info-page cw-ev-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-countdown-2">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; Official Spec Confidence Audit (2 of 2)</div>
-      <div class="mini-right">All 9 Edexcel P4 Sub-Topics</div>
+      <div class="brand">HistoryStep &middot; Night-Before Killer Evidence Sheet (2 of 2)</div>
+      <div class="mini-right">18 Grade-9 Facts &middot; Paper 2 Pacing</div>
     </header>
 
-    <div class="pad-intro" style="margin-bottom:2.4mm;">
-      <h1>Edexcel Option P4 Specification Checklist</h1>
-      <p>Tick <b>R</b> (Red &mdash; shaky), <b>A</b> (Amber &mdash; mostly there), or <b>G</b> (Green &mdash; can blurt dates &amp; links cold) across all 9 Pearson Edexcel sub-topics before exam day.</p>
+    <div class="htu-head" style="margin-bottom:2.2mm;">
+      <h1>Night-Before Sheet: 18 Killer Facts, Stats &amp; Phrases</h1>
+      <p>Read this single page the night before Paper 2 &mdash; every figure below drops straight into Q1, Q2, and Q3 answers for Grade 8&ndash;9 precision.</p>
     </div>
 
-    <table class="cme-ref-tbl cw-spec-tbl">
-      <thead><tr><th style="width:11%;">Spec</th><th>Mandatory Option P4 Syllabus Coverage (1941&ndash;91)</th><th style="width:12%;">Spreads</th><th style="width:6%;text-align:center;">R</th><th style="width:6%;text-align:center;">A</th><th style="width:6%;text-align:center;">G</th></tr></thead>
-      <tbody>
-        ${specTopics
-          .map(
-            ([code, desc, pg]) =>
-              `<tr><td><b>${esc(code)}</b></td><td>${esc(desc)}</td><td><b>${esc(pg)}</b></td><td style="text-align:center;"><span class="chk-sq"></span></td><td style="text-align:center;"><span class="chk-sq"></span></td><td style="text-align:center;"><span class="chk-sq"></span></td></tr>`,
-          )
-          .join('')}
-      </tbody>
-    </table>
-
-    <div class="sm-targets-wrap" style="margin-top:3.2mm;">
-      <div class="sec-h">My Final 48-Hour Exam-Room Notes <span>Keep this crisp and calm</span></div>
-      <div class="sm-target-box"><div class="sm-t-lbl">1. Any RED or AMBER sub-topic above I will re-blurt and listen to on audio tonight:</div><div class="line"></div><div class="line"></div></div>
-      <div class="sm-target-box"><div class="sm-t-lbl">2. My 5 strongest Q3 &ldquo;importance&rdquo; facts (dates, treaties &amp; leaders I refuse to forget):</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-      <div class="sm-target-box"><div class="sm-t-lbl">3. My personal exam-room mantra (e.g. &ldquo;55-min cutoff &bull; 3+ aspects on Q2 &bull; Echo Y on Q3&rdquo;):</div><div class="line"></div><div class="line"></div></div>
+    <div class="cw-ev-grid">
+      ${killerStats
+        .map(
+          ([stat, desc]) => `
+        <div class="cw-ev-card">
+          <b>${esc(stat)}</b>
+          <span>${esc(desc)}</span>
+        </div>`,
+        )
+        .join('')}
     </div>
 
-    <div class="sm-retest-strip">
-      <b>QUIZ ANSWER KEY NEXT:</b> Turn straight over to <b>pages ${pm.quizAnsStart}&ndash;${pm.quizAnsEnd}</b> for the complete <b>Q1&ndash;Q120 Retrieval Answer Key</b> &mdash; then p. ${pm.backInside} for free British Studio audio!
+    <div class="md-compare-card" style="margin-top:auto;margin-bottom:2.2mm;">
+      <div class="md-compare-h">COMBINED PAPER 2 EXAM-ROOM CLOCK (2025/2026+ &middot; 1 HR 50 MINS TOTAL = 110 MINS)</div>
+      <table class="md-diag-tbl">
+        <thead><tr><th>Booklet</th><th>Marks</th><th>Time Budget</th><th>Hard Stop Rule</th></tr></thead>
+        <tbody>
+          <tr><td><b>Booklet P: Cold War (P4)</b></td><td>32 marks</td><td><b>55 mins</b></td><td>Q1a/b (12m) &rarr; Q2 (16m, 3+ aspects) &rarr; Q3 #1 (13.5m) &rarr; Q3 #2 (13.5m). Move on at 55m!</td></tr>
+          <tr><td><b>Booklet B: British Depth</b></td><td>32 marks</td><td><b>55 mins</b></td><td>Give your British Depth study its full 55 mins &mdash; never steal essay minutes!</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ex-check-strip" style="margin-bottom:2.2mm;">
+      <b>FINAL 3-SECOND MANTRA IN THE EXAM HALL:</b> <b>55-Min Cutoff</b> &middot; <b>Strictly Post-Event on Q1</b> &middot; <b>3+ Aspects on Q2</b> &middot; <b>Echo Y on Q3</b> &middot; <b>Zero Korean War!</b>
     </div>
 
     <footer class="footer">
-      <span>HistoryStep &middot; Independent Study Guide &middot; historystep.co.uk</span>
+      <span>HistoryStep &middot; Complete Q1&ndash;Q120 Quiz Answer Key starts on p. ${pm.quizAnsStart} &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -3344,13 +3321,41 @@ export const COLD_WAR_EXTRA_CSS = `
     .cw-q3-dh span { color: #374151; font-size: 8pt; }
     .cw-q3-drill .line { height: 8.2mm; }
 
-    /* Spec Audit table (p. 89) */
-    .cw-spec-tbl td { padding: 2.05mm 2mm; font-size: 7.55pt; line-height: 1.32; }
-    .cw-audit-page .sm-target-box .line { height: 7.8mm; }
+    /* Night-Before Killer Evidence Sheet (p. 85) */
+    .cw-ev-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.3mm;
+      flex: 1;
+      margin-bottom: 2.8mm;
+    }
+    .cw-ev-card {
+      border: 0.9pt solid #000000;
+      border-top: 2pt solid #000000;
+      border-radius: 1mm;
+      padding: 2mm 2.4mm;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .cw-ev-card b {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9pt;
+      color: #000000;
+      margin-bottom: 0.8mm;
+      display: block;
+    }
+    .cw-ev-card span {
+      font-size: 7.25pt;
+      line-height: 1.33;
+      color: #1f2937;
+      display: block;
+    }
 `;
 
 // =========================================================================
-// KDP UPLOAD LISTING SHEET (Superpower Relations & Cold War, 96p)
+// KDP UPLOAD LISTING SHEET (Superpower Relations & Cold War, 92p)
 // =========================================================================
 
 export function buildColdWarListingSheetMd({ meta, data, dims, interiorFile, coverFile }) {
@@ -3392,8 +3397,8 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>${data.lessons.length} facing blurt spreads</b> (${data.lessons.length * 9} explained facts + causal links), Spaced-Recall Tracker, <b>Targets &amp; Scoreboard</b>, 50-Year Roadmap, 25-Row Re-Test List &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
   <li><b>6-Map Full-Width Cold War Crisis Atlas</b> (1945 Four Zones, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuba, 1979 Afghanistan &amp; 1989–91 Collapse), <b>Summits &amp; Doctrines Matrix</b>, <b>US Presidents vs Soviet Leaders Alignment + Tension Wave</b>, <b>5-Trap Examiner Buster</b> (curing Hungary 1956 vs Prague 1968, 5 Leader Pairs &amp; Korea/Vietnam traps), and <b>Q2/Q3 Active Recall Drills</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (KT 1, KT 2, KT 3 + three Mixed-KT Challenges) with a <b>complete 6-page Answer Key</b> at the back.</li>
-  <li><b>2025/2026+ Paper 2P Exam Technique</b> (updated 1h 50m / 55-min timing, split Q1a/1b format &amp; Q2 3-aspect rule), Top 8 Mark Caps, <b>4 Annotated Grade 9 Models</b>, <b>10 Grade 5 &rarr; Grade 9 Examiner Upgrade Labs</b>, and <b>TWO Full Unseen 32-Mark Practice Papers</b> + 16 ruled writing pages, complete Grade 9 answers, Self-Marking Guides &amp; <b>free 1-Click Mock Feedback QRs</b>.</li>
-  <li><b>7-Day Exam Countdown &amp; Official Spec Audit</b> + <b>Free QR Digital Companion</b> (12 British Studio 1-Min Audio Recaps &amp; Interactive Hide &amp; Blurt at historystep.co.uk — zero logins).</li>
+  <li><b>2025/2026+ Paper 2P Exam Technique</b> (updated 1h 50m / 55-min timing, split Q1a/1b format &amp; Q2 3-aspect rule), Top 8 Mark Caps, <b>4 Annotated Grade 9 Models</b>, <b>10 Grade 5 &rarr; Grade 9 Examiner Upgrade Labs</b>, and <b>TWO Full Unseen 32-Mark Practice Papers</b> + 12 ruled writing pages, complete Grade 9 answers, Self-Marking Guides &amp; <b>free 1-Click Mock Feedback QRs</b>.</li>
+  <li><b>7-Day Exam Countdown &amp; 18-Fact Night-Before Sheet</b> + <b>Free QR Digital Companion</b> (12 British Studio 1-Min Audio Recaps &amp; Interactive Hide &amp; Blurt at historystep.co.uk — zero logins).</li>
 </ul>
 <p><b>100% genuine archives &amp; cartography — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
 \`\`\`

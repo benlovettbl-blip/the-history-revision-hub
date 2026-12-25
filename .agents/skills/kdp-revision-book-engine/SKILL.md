@@ -76,6 +76,9 @@ Give every exam board an unmistakable cover badge, spine prefix, and accent trim
 
 ## 4. Standing Tone & Editorial Guardrails (Books 6–17)
 
+- **Page-Budget & Proportional Writing-Booklet Law (`88–104p`, `>= 79p` spine, `<= 110p` £2.15 flat tier):** Never pad books with excess blank lines to chase a round page count. Allocate **`8` ruled writing pages** for full `52m` Paper 1/3 mocks and **`6` ruled writing pages per mock (`12p` total for 2 mocks)** for `32m` Paper 2P/2B half-paper mocks (`1p` Q1a+b, `2p` Q2, `1p` Q3 #1, `1p` Q3 #2, `1p` Extra Continuation — maintaining even L/R parity).
+- **Night-Before 18 Killer Facts Sheet:** On Paper 2 books with a 2-page Exam-Week Countdown spread, pair Day 7→1 Countdown (left) with a **Night-Before Sheet: 18 Killer Facts, Stats & Phrases** + Combined Paper 2 Exam-Room Clock (right) instead of duplicating the p. 3 RAG mastery tracker.
+- **Zero `"Official"` Exam-Board Branding:** Ban `"Official Edexcel"` / `"Official Spec Audit"` across all book headers, interiors, and listing sheets; always use nominative `"for Edexcel"` / `"Aligned to Pearson Edexcel"`.
 - **Nominative Board Phrasing (Titles & Subtitles):** Always write **`"for Edexcel GCSE..."` / `"for AQA GCSE..."`** (never bare `"Edexcel..."` or `"AQA..."` leading a title/subtitle) for clean trademark separation.
 - **Kindle eBook Defaults:** Keep GCSE & Museum eBooks whose prose overlaps `historystep.co.uk` **Wide / Non-Select** (full 70% royalty on `£1.77–£12.99`, zero KDP Select exclusivity conflict; reserve KDP Select strictly for book-only titles). Keep **AI-Generated Content** answers consistent across linked Paperback and Kindle editions (`Images: None`).
 - Keep dry, syllabus-accurate British wit on playful cover stamps, owner lines, and side-effects strips (e.g., teasing Edexcel vs AQA boundaries, spelling, or pre-modern tropes).
