@@ -3,67 +3,67 @@
   "voiceKey": "female_historian",
   "clips": {
     "master_guide": {
-      "hash": "3f75f79d1d2725e8",
-      "bytes": 802316,
+      "hash": "ec9b90fa52806e28",
+      "bytes": 889869,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:13.325Z"
+      "updatedAt": "2026-12-25T20:03:05.381Z"
     },
     "stop_plymouth_breakout": {
       "hash": "f96550307915e1e3",
-      "bytes": 119468,
+      "bytes": 122829,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:13.682Z"
+      "updatedAt": "2026-12-25T20:03:05.685Z"
     },
     "stop_crescent_formation": {
       "hash": "a9e803a07c8892dd",
-      "bytes": 114284,
+      "bytes": 111501,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:14.004Z"
+      "updatedAt": "2026-12-25T20:03:05.969Z"
     },
     "stop_isle_of_wight": {
       "hash": "f71fa3a12da08902",
-      "bytes": 101804,
+      "bytes": 109485,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:14.589Z"
+      "updatedAt": "2026-12-25T20:03:06.211Z"
     },
     "stop_calais_fireships": {
       "hash": "bc62854948019ed2",
-      "bytes": 113228,
+      "bytes": 116109,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:15.013Z"
+      "updatedAt": "2026-12-25T20:03:06.419Z"
     },
     "stop_dutch_blockade": {
-      "hash": "a47e0d6ab1916cba",
-      "bytes": 115436,
+      "hash": "69335674761d65d2",
+      "bytes": 128493,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:15.475Z"
+      "updatedAt": "2026-12-25T20:03:06.771Z"
     },
     "stop_gravelines_broadsides": {
       "hash": "f933ec1d19baad02",
-      "bytes": 114668,
+      "bytes": 110445,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:15.783Z"
+      "updatedAt": "2026-12-25T20:03:07.009Z"
     },
     "stop_tilbury_militia": {
-      "hash": "0818d0a1a20ebb86",
-      "bytes": 107372,
+      "hash": "91d532afe7b90eaa",
+      "bytes": 114573,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:16.043Z"
+      "updatedAt": "2026-12-25T20:03:07.237Z"
     },
     "stop_irish_storm_wrecks": {
-      "hash": "8599c59bdb87792a",
-      "bytes": 98636,
+      "hash": "20ac35f812fbf10a",
+      "bytes": 119373,
       "voiceKey": "female_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:33:16.305Z"
+      "updatedAt": "2026-12-25T20:03:07.451Z"
     }
   }
 }

@@ -29,6 +29,13 @@ function collectReferencedSvgs() {
     }
   }
 
+  const aqaHeDir = path.join(PUB, 'data', 'aqa_historic_environments');
+  if (fs.existsSync(aqaHeDir)) {
+    for (const f of fs.readdirSync(aqaHeDir).filter((x) => x.endsWith('.json'))) {
+      scanText(fs.readFileSync(path.join(aqaHeDir, f), 'utf8'));
+    }
+  }
+
   for (const dir of ['src', 'src/data', 'src/engine']) {
     const fullDir = path.join(ROOT, dir);
     if (!fs.existsSync(fullDir)) continue;

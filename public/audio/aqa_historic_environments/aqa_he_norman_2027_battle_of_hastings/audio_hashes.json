@@ -3,74 +3,74 @@
   "voiceKey": "male_historian",
   "clips": {
     "master_guide": {
-      "hash": "52c92840654bc83c",
-      "bytes": 670028,
+      "hash": "77617ebe36103c9c",
+      "bytes": 867501,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:13.860Z"
+      "updatedAt": "2026-12-25T20:05:46.823Z"
     },
     "stop_pevensey_landing": {
       "hash": "02320508e23a1aad",
-      "bytes": 109196,
+      "bytes": 106509,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:14.137Z"
+      "updatedAt": "2026-12-25T20:05:47.018Z"
     },
     "stop_stamford_march": {
       "hash": "8af7f7e8bb7f2ed3",
-      "bytes": 110636,
+      "bytes": 117837,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:14.412Z"
+      "updatedAt": "2026-12-25T20:05:47.224Z"
     },
     "stop_senlac_bottleneck": {
       "hash": "32bf7c3d5ec27cb6",
-      "bytes": 97388,
+      "bytes": 96045,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:14.677Z"
+      "updatedAt": "2026-12-25T20:05:47.428Z"
     },
     "stop_senlac_shieldwall": {
-      "hash": "96b0daa7a0700ea4",
-      "bytes": 97580,
+      "hash": "4bf77c75a212632f",
+      "bytes": 120717,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:14.942Z"
+      "updatedAt": "2026-12-25T20:05:47.658Z"
     },
     "stop_marshy_flanks": {
       "hash": "7c39fba7f13cd2ee",
-      "bytes": 105548,
+      "bytes": 104301,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:15.228Z"
+      "updatedAt": "2026-12-25T20:05:47.854Z"
     },
     "stop_breton_rumour": {
       "hash": "b423a8b1d2620d4e",
-      "bytes": 96908,
+      "bytes": 102189,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:15.498Z"
+      "updatedAt": "2026-12-25T20:05:48.055Z"
     },
     "stop_feigned_retreats": {
       "hash": "f93f81ae4ea9cee7",
-      "bytes": 94508,
+      "bytes": 93261,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:15.767Z"
+      "updatedAt": "2026-12-25T20:05:48.269Z"
     },
     "stop_battle_abbey_altar": {
-      "hash": "1948834d0ce1809d",
-      "bytes": 97388,
+      "hash": "b31e51038c940ecd",
+      "bytes": 102669,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:16.013Z"
+      "updatedAt": "2026-12-25T20:05:48.487Z"
     },
     "stop_berkhamsted_coronation": {
       "hash": "3f6aaeca2215ce11",
-      "bytes": 97868,
+      "bytes": 95757,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:39:16.272Z"
+      "updatedAt": "2026-12-25T20:05:48.688Z"
     }
   }
 }

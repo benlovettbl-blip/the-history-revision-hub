@@ -483,8 +483,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:8, AO2:8 — 0 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 265, "max": 355, "note": "4 paragraphs integrating specific Historic Environment site details (design, location, function, people, culture) into each factor + substantiated judgement." },
-        "mid_tier": { "min": 175, "max": 265 },
+        "top_tier": { "min": 350, "max": 435, "note": "4 developed paragraphs calibrated to official AQA G00574 marked scripts (L3 = 268–335w, L4 = 452–466w), integrating specific Historic Environment site details (location, function, structure, design, people, culture/fashions) into each factor + substantiated judgement." },
+        "mid_tier": { "min": 185, "max": 335 },
         "low_tier": { "min": 90, "max": 180 }
       },
       "examiner_rules": [

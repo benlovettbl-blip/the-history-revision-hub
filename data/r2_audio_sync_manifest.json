@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-25T00:25:45.152Z",
+  "updatedAt": "2026-12-25T20:05:56.818Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -195479,25 +195479,25 @@
       "uploadedAt": "2026-12-15T13:29:51.203Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_irish_storm_wrecks.mp3": {
-      "sha256": "20083be0573abd8294a742486191f9569454cc0533389baea8b27ab49ea0489e",
-      "md5": "ea8e18b4c0718d7acfce0c49b42fb1ea",
-      "bytes": 98636,
-      "mtimeMs": 1797341596294,
-      "uploadedAt": "2026-12-15T13:41:38.958Z"
+      "sha256": "f9c8334cd434599c45d064af7243c6bc95d77883a25348d6de2d1b3e8f3a3f24",
+      "md5": "6baeed6715757bfbcd95af47403a9192",
+      "bytes": 119373,
+      "mtimeMs": 1798228987439,
+      "uploadedAt": "2026-12-25T20:05:56.542Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_calais_fireships.mp3": {
-      "sha256": "a5a3bcd79868801bac6661df4a344dd78045ba918f25400adbee0bfecdf4bada",
-      "md5": "ae17f58221c929ed32c1dcc43ac32d32",
-      "bytes": 113228,
-      "mtimeMs": 1797341594986,
-      "uploadedAt": "2026-12-15T13:41:38.969Z"
+      "sha256": "60604315ebb9b663e0b9818b0ab43d1d1d02273b18d8b4a8a850c75f7770fcd9",
+      "md5": "cc63166c4eed32704805993e8a20ee7e",
+      "bytes": 116109,
+      "mtimeMs": 1798228986411,
+      "uploadedAt": "2026-12-25T20:05:56.552Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/master_guide.mp3": {
-      "sha256": "865ecefbb1944d9620c4d493b57eb61961b280abd4c20d84e99bf4e08c717c37",
-      "md5": "58397fa3ce760010a20c0bbc233b6a13",
-      "bytes": 802316,
-      "mtimeMs": 1797341593313,
-      "uploadedAt": "2026-12-15T13:41:38.978Z"
+      "sha256": "d28257c0eb78d058eacf3d79b49df08e5b6d71073884d35408408daa83080728",
+      "md5": "0418cc9044116c8e14804c998e352e14",
+      "bytes": 889869,
+      "mtimeMs": 1798228985335,
+      "uploadedAt": "2026-12-25T20:05:56.818Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_privy_garden.mp3": {
       "sha256": "a8adcf0019771e903e8e86da16e23a45a5518b0dbe759d18fd6cd63f31021ae1",
@@ -195514,18 +195514,18 @@
       "uploadedAt": "2026-12-15T13:41:38.999Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_crescent_formation.mp3": {
-      "sha256": "c0629fdbfff0548ac05670a60ebfa636d4ba7f035f82c9165c6ca476359421a9",
-      "md5": "9bb671a433acf4fcfef6e0d886155e64",
-      "bytes": 114284,
-      "mtimeMs": 1797341593994,
-      "uploadedAt": "2026-12-15T13:41:39.012Z"
+      "sha256": "7bfbe3cfe35e5efb5b3e6f386da6bf6ffed7658e793c0e8e28ce96976c64e460",
+      "md5": "5b896bab77c36ecdc4c556c49e1c666d",
+      "bytes": 111501,
+      "mtimeMs": 1798228985956,
+      "uploadedAt": "2026-12-25T20:05:56.554Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_dutch_blockade.mp3": {
-      "sha256": "72e1f57e4284242b5c26c7edd31bf308a33e937aef56cc91c75ee62149c98bb3",
-      "md5": "0e4f29fc0da9249859ace1ea5c68061d",
-      "bytes": 115436,
-      "mtimeMs": 1797341595459,
-      "uploadedAt": "2026-12-15T13:41:39.015Z"
+      "sha256": "9dc708354633b8dc3bc72e8a1fea5c4cdb91db4804274d12e9e12c5da07a6126",
+      "md5": "b18e9b5f2ed3412518f8032d835be629",
+      "bytes": 128493,
+      "mtimeMs": 1798228986750,
+      "uploadedAt": "2026-12-25T20:05:56.555Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_great_hall.mp3": {
       "sha256": "70fc032f136bc31a8265c263aad4238d3e1cb7fd5b58a91d70f88fac3d294b62",
@@ -195535,18 +195535,18 @@
       "uploadedAt": "2026-12-15T13:41:39.018Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_tilbury_militia.mp3": {
-      "sha256": "e0141537f4535494356853ed4e5e134d203a071af5b26574c3a836338daa65f6",
-      "md5": "e85e71f73966c1b7dedf86f446dd2710",
-      "bytes": 107372,
-      "mtimeMs": 1797341596028,
-      "uploadedAt": "2026-12-15T13:41:39.031Z"
+      "sha256": "39ebd4c89c712b49b7a95a08b1556e7a3ca00be60b495cc2fdbeb95d6550a969",
+      "md5": "d92276b522963cee7cc3de1e8710ff75",
+      "bytes": 114573,
+      "mtimeMs": 1798228987226,
+      "uploadedAt": "2026-12-25T20:05:56.553Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_isle_of_wight.mp3": {
-      "sha256": "f38f5cd773d0231ed68710361fd3731fcfdb6de683c962ea91802095335a13ff",
-      "md5": "94eb66724dc0ec300fd11dcb3ea34c12",
-      "bytes": 101804,
-      "mtimeMs": 1797341594576,
-      "uploadedAt": "2026-12-15T13:41:39.034Z"
+      "sha256": "d5ca72610c20e0c33a55208113f954032c2e8c36b6a2401af8214af1b1ff9070",
+      "md5": "14d827068c843869c57fb3996e5fddc7",
+      "bytes": 109485,
+      "mtimeMs": 1798228986196,
+      "uploadedAt": "2026-12-25T20:05:56.556Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/master_guide.mp3": {
       "sha256": "1955f25a69495975e666dfcbcf6b8cac194ddc91249c1bdc7485fef4b14345da",
@@ -195556,11 +195556,11 @@
       "uploadedAt": "2026-12-15T13:41:39.038Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_plymouth_breakout.mp3": {
-      "sha256": "d9df4030274ce3d5354c99bdd4db277f7099fe9b931464e21204898967aa0e5f",
-      "md5": "34489590e9e8ffec6c872666948eb176",
-      "bytes": 119468,
-      "mtimeMs": 1797341593653,
-      "uploadedAt": "2026-12-15T13:41:39.040Z"
+      "sha256": "96e22ab5c86b9fddae2d519ac4f240144234aaba0d76385e4ba25ea7e09086b1",
+      "md5": "14c3f82b69e68883ef4e2d782cf76345",
+      "bytes": 122829,
+      "mtimeMs": 1798228985675,
+      "uploadedAt": "2026-12-25T20:05:56.545Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_great_mere.mp3": {
       "sha256": "da411592eee06363245c01d63989a8fde0108083017bde440d6741222ae86a26",
@@ -195570,11 +195570,11 @@
       "uploadedAt": "2026-12-15T13:41:39.050Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_gravelines_broadsides.mp3": {
-      "sha256": "1d8f534624dd0702ba93031f410b967a18ec66b6e620e2ed9be60f69568b4a68",
-      "md5": "3f95fb4a2d67b49813e9330afc2ad101",
-      "bytes": 114668,
-      "mtimeMs": 1797341595772,
-      "uploadedAt": "2026-12-15T13:41:39.063Z"
+      "sha256": "ae50f752891c0d7553c63adee030a5db4e4e33efae89da2adc7221b1fea0c4e7",
+      "md5": "31e7259457e7e61437d38a40401472e3",
+      "bytes": 110445,
+      "mtimeMs": 1798228987001,
+      "uploadedAt": "2026-12-25T20:05:56.548Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_leicesters_building.mp3": {
       "sha256": "acf2040dd4e0b24bab2614d5210dd02ab377942e03cd97f14b4d1ce2b68d04c3",
@@ -195626,11 +195626,11 @@
       "uploadedAt": "2026-12-15T13:41:39.219Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_marshy_flanks.mp3": {
-      "sha256": "230467c1459326e353dcc9e60a2aefb3c87f7d643560b964811c03ee4a2b07f1",
-      "md5": "4f64ce8d3015b9eb0e9788ebf2e347d1",
-      "bytes": 105548,
-      "mtimeMs": 1797341955206,
-      "uploadedAt": "2026-12-15T13:41:39.226Z"
+      "sha256": "305be26d005f7170f5fb5d4115b1ffab4fc3d2bebc128d92e93623123683de3b",
+      "md5": "af7fa68e45733fa5bef53f6746eec901",
+      "bytes": 104301,
+      "mtimeMs": 1798229147847,
+      "uploadedAt": "2026-12-25T20:05:56.569Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/stop_tall_stone_chimneys.mp3": {
       "sha256": "a637b92edfe57d86eb4d87cabe56f174c3897a70e8a7a3c77fd6b5c96824a8a2",
@@ -195640,46 +195640,46 @@
       "uploadedAt": "2026-12-15T13:41:39.236Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_breton_rumour.mp3": {
-      "sha256": "e35fe7b4881ba8b2e91c5b53e9e4886dff3ba28f6d9a5d31696d54f3f76f33e4",
-      "md5": "314ecf90778c8ab7835a576eebea5abd",
-      "bytes": 96908,
-      "mtimeMs": 1797341955474,
-      "uploadedAt": "2026-12-15T13:41:39.239Z"
+      "sha256": "cd4fec3b614e35f4137978f4b082148a09f0791c4dcd3e7a8705e7118bdcaa0f",
+      "md5": "ce2a85d1d5baa753e50cb7884aac5fb5",
+      "bytes": 102189,
+      "mtimeMs": 1798229148043,
+      "uploadedAt": "2026-12-25T20:05:56.562Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/master_guide.mp3": {
-      "sha256": "287095a3b4dcda7a020f0368dacab364740bc9bbd0fa75dc124069648e4c58f2",
-      "md5": "7d5ff6e73bfac42b3efde1372b664420",
-      "bytes": 670028,
-      "mtimeMs": 1797341953841,
-      "uploadedAt": "2026-12-15T13:41:39.245Z"
+      "sha256": "6c611d9756b025c4cf895419120490769814bb57fe8200ee3aa5080e51921af8",
+      "md5": "c3f0406ee115ac757ae3279fed76c3e9",
+      "bytes": 867501,
+      "mtimeMs": 1798229146813,
+      "uploadedAt": "2026-12-25T20:05:56.596Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_battle_abbey_altar.mp3": {
-      "sha256": "6a84f9cedf6cea417485c1abc5d27796c05bfc911c0bc559f02f41cc74339deb",
-      "md5": "2810421c9f40507440e25b8fd4a9b4e9",
-      "bytes": 97388,
-      "mtimeMs": 1797341956000,
-      "uploadedAt": "2026-12-15T13:41:39.256Z"
+      "sha256": "353527bb7b485e337b48877f14b0230281cc39f598c5dd49911e0ddc8556dc9e",
+      "md5": "4db7bd47b097b4a3a6c8ddf7ed844b1d",
+      "bytes": 102669,
+      "mtimeMs": 1798229148476,
+      "uploadedAt": "2026-12-25T20:05:56.555Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_feigned_retreats.mp3": {
-      "sha256": "466ea4365aac1abc18531c1aa992ab6d25d6589703f59c47129663b5fd8b2603",
-      "md5": "f833d7a65f7cdd6b7c54a8c35365e246",
-      "bytes": 94508,
-      "mtimeMs": 1797341955749,
-      "uploadedAt": "2026-12-15T13:41:39.259Z"
+      "sha256": "65f25fae63b8f2061708a3ce5b360772e62e44ee1ed979ba89bd1e2a51786165",
+      "md5": "0d5f8bd68dceca50406dc236a89da85f",
+      "bytes": 93261,
+      "mtimeMs": 1798229148255,
+      "uploadedAt": "2026-12-25T20:05:56.605Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_pevensey_landing.mp3": {
-      "sha256": "e629969930919a6da504cd1d340da27fd63794ee85260b3d98b14e15baec9874",
-      "md5": "8ef9a4d53d32d55db9b9df9a9b9ab81b",
-      "bytes": 109196,
-      "mtimeMs": 1797341954121,
-      "uploadedAt": "2026-12-15T13:41:39.263Z"
+      "sha256": "69c5e6304b3d268014676da9fb7167dc50a27c0d78856a3ef539f696eae9675f",
+      "md5": "9d93e206c1c4020a375604cc7a873980",
+      "bytes": 106509,
+      "mtimeMs": 1798229147011,
+      "uploadedAt": "2026-12-25T20:05:56.574Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_bottleneck.mp3": {
-      "sha256": "0e6a3b01568e86a29b35f2106ec744f35519b642a3cd261e286c887ad8d4d9b4",
-      "md5": "0af8dc08e9f44eeabecd7f104ca0713d",
-      "bytes": 97388,
-      "mtimeMs": 1797341954661,
-      "uploadedAt": "2026-12-15T13:41:39.266Z"
+      "sha256": "ae217a1cf0c48895adba6df091d4ab191d5e14d636e4b36aa6b38e6b5b7494e3",
+      "md5": "b466901f2a3c36f19ebf212fe593e608",
+      "bytes": 96045,
+      "mtimeMs": 1798229147412,
+      "uploadedAt": "2026-12-25T20:05:56.714Z"
     },
     "audio/aqa_historic_environments/aqa_he_elizabeth_2029_burghleys_almshouses/master_guide.mp3": {
       "sha256": "d7632e7ddc68f81b27425e180bfc1d9a1a2cd4a9a26959fc034d851dce0fc9bb",
@@ -195689,25 +195689,25 @@
       "uploadedAt": "2026-12-15T13:41:39.269Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_stamford_march.mp3": {
-      "sha256": "d11a71791279a1fab051dc7f6eb780dcfb4f09670b49a68332bf94544dfa3a8d",
-      "md5": "ae47a2ca65832f83f8410b87be598d8a",
-      "bytes": 110636,
-      "mtimeMs": 1797341954395,
-      "uploadedAt": "2026-12-15T13:41:39.301Z"
+      "sha256": "ce1db610f64e8855247ca274b78a8afc75174b2707cec5509bcd4a9f04046452",
+      "md5": "07cbb415106bb7a176200cfd0aa6a066",
+      "bytes": 117837,
+      "mtimeMs": 1798229147205,
+      "uploadedAt": "2026-12-25T20:05:56.726Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_shieldwall.mp3": {
-      "sha256": "da555c92b262045221a5ef128f95f75d07796b506eed13866378d581573876c7",
-      "md5": "b099b8a1a0a31fe29ef24c934ad3b1c3",
-      "bytes": 97580,
-      "mtimeMs": 1797341954924,
-      "uploadedAt": "2026-12-15T13:41:39.307Z"
+      "sha256": "b5b20b146b9b4e20301f328f698713f6b9e6dc47a09ae2d44026c3cf3f6d8baf",
+      "md5": "8d6faac046937db021738f39d5c97f0e",
+      "bytes": 120717,
+      "mtimeMs": 1798229147649,
+      "uploadedAt": "2026-12-25T20:05:56.689Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_berkhamsted_coronation.mp3": {
-      "sha256": "b4f9d21a33982817623c4157ea6c8f3d0336523fd70a8f28ae1baebd145518c1",
-      "md5": "67df50fdae86dbfb00d38c66315be8e9",
-      "bytes": 97868,
-      "mtimeMs": 1797341956246,
-      "uploadedAt": "2026-12-15T13:41:39.330Z"
+      "sha256": "5e8be5c85068b9e460bffeccfe7e665cecef59dac663fdbbdf8e22251ee5a0de",
+      "md5": "ed88415469f56d6caa7184ffb10e58c9",
+      "bytes": 95757,
+      "mtimeMs": 1798229148679,
+      "uploadedAt": "2026-12-25T20:05:56.551Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_council_chamber.mp3": {
       "sha256": "e9982cfd6e3c0937d8e2eb1abf6588d931bd9f686a66c7b73c90180f55045eb6",

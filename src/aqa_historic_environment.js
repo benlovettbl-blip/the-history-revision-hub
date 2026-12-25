@@ -202,6 +202,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     selectedStatementIdx: 0,
     sortPicks: {}, // cardIdx -> 'supports' | 'other'
     sandboxChecked: false,
+    sandboxIncomplete: false,
     showWagoll: false,
   };
 
@@ -217,6 +218,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       return {
         phase,
         imageUrl: phase.imageUrl || data.visual?.imageUrl || '',
+        quizImageUrl: phase.quizImageUrl || phase.imageUrl || data.visual?.imageUrl || '',
         imageAlt: phase.imageAlt || phase.label || data.siteName || 'Tactical map',
         hotspots: Array.isArray(phase.hotspots) ? phase.hotspots : data.hotspots || [],
       };
@@ -224,6 +226,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     return {
       phase: null,
       imageUrl: data.visual?.imageUrl || '',
+      quizImageUrl: data.visual?.quizImageUrl || data.visual?.imageUrl || '',
       imageAlt: data.visual?.imageAlt || data.siteName || 'Historic site plan',
       hotspots: Array.isArray(data.hotspots) ? data.hotspots : [],
     };
@@ -546,8 +549,9 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       ? data.visual?.caption || phase?.summary || active.closeupCaption || ''
       : active.closeupCaption || data.visual?.caption || '';
     const isDiagramOrMap = /\.(svg|webp|png)$/i.test(String(displayImgUrl || ''));
-    const useContain = studioState.showOverviewMap || isDiagramOrMap;
-    const isLightDrawing = /\.png$/i.test(String(displayImgUrl || '')) && !studioState.showOverviewMap;
+    const isPortraitPlate = /l12_elizabeth_tilbury_speech/i.test(String(displayImgUrl || ''));
+    const useContain = studioState.showOverviewMap || isDiagramOrMap || isPortraitPlate;
+    const isLightDrawing = (/\.png$/i.test(String(displayImgUrl || '')) || isPortraitPlate) && !studioState.showOverviewMap;
     const useKenBurns = studioState.autoTourRunning && !studioState.showOverviewMap && !useContain;
 
     const progressBarsHtml = seq
@@ -589,6 +593,20 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     return `
       <div class="aqa-he-cinema-shell">
         <div class="aqa-he-cinema-stage">
+          <div class="aqa-he-cinema-top">
+            <span class="aqa-he-cinema-counter">
+              <span class="aqa-he-cinema-dot ${studioState.autoTourRunning ? 'is-live' : ''}"></span>
+              <span>Stop ${activeStopNum} of ${totalTourStops}${activePhaseLabel ? ` &middot; ${esc(activePhaseLabel)}` : ''}</span>
+            </span>
+            ${
+              imageUrl
+                ? `<button type="button" class="aqa-he-cinema-map-btn ${studioState.showOverviewMap ? 'is-active' : ''}" data-he-action="toggle-overview-map">
+                    <i class="fa-solid ${studioState.showOverviewMap ? 'fa-camera' : 'fa-map'}"></i>
+                    <span>${studioState.showOverviewMap ? 'Back to Photo' : 'Overview Map'}</span>
+                  </button>`
+                : ''
+            }
+          </div>
           <div class="aqa-he-cinema-media">
             ${
               displayImgUrl
@@ -602,20 +620,6 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                     <strong>${esc(active.label)}</strong>
                   </div>`
             }
-            <div class="aqa-he-cinema-top">
-              <span class="aqa-he-cinema-counter">
-                <span class="aqa-he-cinema-dot ${studioState.autoTourRunning ? 'is-live' : ''}"></span>
-                <span>Stop ${activeStopNum} of ${totalTourStops}${activePhaseLabel ? ` &middot; ${esc(activePhaseLabel)}` : ''}</span>
-              </span>
-              ${
-                imageUrl
-                  ? `<button type="button" class="aqa-he-cinema-map-btn ${studioState.showOverviewMap ? 'is-active' : ''}" data-he-action="toggle-overview-map">
-                      <i class="fa-solid ${studioState.showOverviewMap ? 'fa-camera' : 'fa-map'}"></i>
-                      <span>${studioState.showOverviewMap ? 'Back to Photo' : 'Overview Map'}</span>
-                    </button>`
-                  : ''
-              }
-            </div>
           </div>
 
           <div class="aqa-he-cinema-footer">
@@ -770,9 +774,9 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       <div class="aqa-he-workbench">
         <div class="aqa-he-lens-stepper">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-            <strong style="font-size:0.9rem;color:#2e1065;">1. AQA 5 Core Criteria for Historic Environment Essays</strong>
+            <strong style="font-size:0.9rem;color:#2e1065;">1. All 7 AQA Criteria for Historic Environment Essays</strong>
             <button type="button" class="aqa-he-btn-secondary" style="padding:5px 10px;font-size:0.78rem;" data-he-action="toggle-all-lenses">
-              ${studioState.showAllLenses ? 'Single-Card View' : 'Show All 5 Lenses'}
+              ${studioState.showAllLenses ? 'Single-Card View' : 'Show All Lenses'}
             </button>
           </div>
           ${
@@ -810,6 +814,27 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                     : ''
                 }
               `
+          }
+          ${
+            Array.isArray(data.keyEventsStrip) && data.keyEventsStrip.length > 0
+              ? `
+            <div class="aqa-he-events-wrap">
+              <div class="aqa-he-events-label"><i class="fa-solid fa-timeline"></i> Criterion 7: Wider Period Connections</div>
+              <div class="aqa-he-events-grid">
+                ${data.keyEventsStrip
+                  .map(
+                    (ev) => `
+                  <div class="aqa-he-event-card">
+                    <div class="aqa-he-event-date">${esc(ev.date)}</div>
+                    <div class="aqa-he-event-text">${esc(ev.event)}</div>
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </div>
+          `
+              : ''
           }
         </div>
 
@@ -879,8 +904,13 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       return `<div class="aqa-he-workbench"><p style="color:#64748b;">Essay statements are being prepared for this site.</p></div>`;
     }
     const cards = Array.isArray(stmt.cards) ? stmt.cards : [];
+    const shuffledCards = cards
+      .map((c, origIdx) => ({ c, origIdx }))
+      .sort((a, b) => ((a.origIdx * 5 + 3) % Math.max(1, cards.length)) - ((b.origIdx * 5 + 3) % Math.max(1, cards.length)));
     let correctCount = 0;
+    let pickedCount = 0;
     cards.forEach((c, idx) => {
+      if (studioState.sortPicks[idx]) pickedCount += 1;
       if (studioState.sortPicks[idx] === c.bucket) correctCount += 1;
     });
 
@@ -906,8 +936,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         <div class="aqa-he-statement-prompt">${esc(stmt.statement)}</div>
 
         <div class="aqa-he-sort-list">
-          ${cards
-            .map((c, idx) => {
+          ${shuffledCards
+            .map(({ c, origIdx: idx }) => {
               const pick = studioState.sortPicks[idx];
               const isRight = studioState.sandboxChecked && pick === c.bucket;
               const isWrong = studioState.sandboxChecked && pick && pick !== c.bucket;
@@ -943,11 +973,15 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         </div>
 
         ${
-          studioState.sandboxChecked
-            ? `<div class="aqa-he-feedback-banner ${correctCount === cards.length ? 'is-ok' : 'is-err'}" style="margin-top:12px;">
-                Plan Score: ${correctCount} / ${cards.length} evidence cards sorted accurately into balanced paragraphs.
+          studioState.sandboxIncomplete && !studioState.sandboxChecked
+            ? `<div class="aqa-he-feedback-banner is-warn" style="margin-top:12px;">
+                Please sort all ${cards.length} evidence cards before checking your essay plan (${pickedCount}/${cards.length} sorted).
               </div>`
-            : ''
+            : studioState.sandboxChecked
+              ? `<div class="aqa-he-feedback-banner ${correctCount === cards.length ? 'is-ok' : 'is-err'}" style="margin-top:12px;">
+                  Plan Score: ${correctCount} / ${cards.length} evidence cards sorted accurately into balanced paragraphs.
+                </div>`
+              : ''
         }
 
         ${
@@ -995,9 +1029,20 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
   function render() {
     const meta = getActiveSiteMeta();
     const data = studioState.siteData;
-    const { phase, imageUrl, imageAlt, hotspots } = getActivePhaseAndHotspots();
+    const { phase, imageUrl, quizImageUrl, imageAlt, hotspots } = getActivePhaseAndHotspots();
     const rawPackPdfUrl = data?.packPdfUrl || (meta?.siteId ? `/pdfs/${unitId}/${meta.siteId}_pack.pdf` : '');
     const packPdfUrl = rawPackPdfUrl ? resolvePdfUrl(rawPackPdfUrl) : '';
+
+    const mobileSiteShortName = (s) => {
+      const id = String(s.siteId || '');
+      if (id.includes('spanish_armada')) return 'Armada';
+      if (id.includes('kenilworth')) return 'Kenilworth';
+      if (id.includes('burghley')) return 'Burghley';
+      if (id.includes('hastings')) return 'Hastings';
+      if (id.includes('white_tower')) return 'White Tower';
+      if (id.includes('castle_acre')) return 'Castle Acre';
+      return s.shortLabel || s.label;
+    };
 
     const yearPillsHtml = sites
       .map(
@@ -1005,6 +1050,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       <button type="button" class="aqa-he-year-btn ${String(s.year) === String(studioState.selectedYear) ? 'is-active' : ''}" data-he-action="select-year" data-year="${esc(s.year)}">
         <span class="aqa-he-year-num">${esc(s.year)}</span>
         <span class="aqa-he-year-name">${esc(s.shortLabel || s.label)}</span>
+        <span class="aqa-he-year-name-short">${esc(mobileSiteShortName(s))}</span>
       </button>
     `
       )
@@ -1038,7 +1084,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Site Quiz (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})</span>
             </button>
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'context' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="context">
-              <i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span>5 Lenses &amp; Linker</span>
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span>7 Criteria &amp; Linker</span>
             </button>
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'exam' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="exam">
               <i class="fa-solid fa-pen-nib" aria-hidden="true"></i> <span>16-Mark Q4 Lab</span>
@@ -1121,8 +1167,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               <div class="aqa-he-stage-wrap">
                 <div class="aqa-he-canvas-inner">
                   ${
-                    imageUrl
-                      ? `<img class="aqa-he-visual-img" src="${esc(imageUrl)}" alt="${esc(imageAlt)}" loading="lazy" />`
+                    quizImageUrl || imageUrl
+                      ? `<img class="aqa-he-visual-img" src="${esc(quizImageUrl || imageUrl)}" alt="${esc(imageAlt)}" loading="lazy" />`
                       : `<div class="aqa-he-svg-fallback">
                           <i class="fa-solid fa-map-location-dot" style="font-size:2rem;margin-bottom:8px;"></i>
                           <strong>${esc(data.siteName)}</strong>
@@ -1659,6 +1705,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           studioState.selectedStatementIdx = nextIdx;
           studioState.sortPicks = {};
           studioState.sandboxChecked = false;
+          studioState.sandboxIncomplete = false;
           studioState.showWagoll = false;
           render();
           return;
@@ -1668,11 +1715,22 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           const bucket = el.getAttribute('data-bucket');
           studioState.sortPicks[cIdx] = bucket;
           studioState.sandboxChecked = false;
+          studioState.sandboxIncomplete = false;
           render();
           return;
         }
         if (action === 'check-sandbox') {
-          studioState.sandboxChecked = true;
+          const stmts = Array.isArray(data?.essay_sandbox?.statements) ? data.essay_sandbox.statements : [];
+          const curStmt = stmts[studioState.selectedStatementIdx] || stmts[0];
+          const totalCards = Array.isArray(curStmt?.cards) ? curStmt.cards.length : 0;
+          const pickedTotal = Object.values(studioState.sortPicks).filter(Boolean).length;
+          if (totalCards > 0 && pickedTotal < totalCards) {
+            studioState.sandboxChecked = false;
+            studioState.sandboxIncomplete = true;
+          } else {
+            studioState.sandboxIncomplete = false;
+            studioState.sandboxChecked = true;
+          }
           render();
           return;
         }

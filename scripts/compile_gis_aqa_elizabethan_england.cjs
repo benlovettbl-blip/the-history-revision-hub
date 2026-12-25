@@ -24,7 +24,7 @@ const { ROOT, d3Geo, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
 const OUT_MAIN_DIR = path.join(ROOT, 'public', 'images', 'aqa_elizabethan_england');
 const OUT_ATLAS_DIR = path.join(OUT_MAIN_DIR, 'atlas');
 const RENDERS_DIR = path.join(
-  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\696a1b13-cefc-4888-ba93-7eddd2d0f21f\\scratch',
+  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\fef07e9f-cfb0-4b45-99db-c157474b25c8\\scratch',
   'gis_renders_aqa_elizabethan',
 );
 
@@ -210,27 +210,58 @@ async function buildArmadaPhase1() {
   const [fx, fy] = proj([-2.2, 48.62]);
   const [cx, cy] = proj([-2.7, 49.55]);
 
-  const body = `
+  const sharedBase = `
     ${renderPolyLine(proj, armadaPath, '#b91c1c', 3.4, '', 'arr_red_arm1')}
     ${renderPolyLine(proj, englishPath, '#1d4ed8', 2.8, '7,4', 'arr_blue_arm1')}
     <text x="${ex.toFixed(1)}" y="${ey.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">KINGDOM OF ENGLAND</text>
     <text x="${fx.toFixed(1)}" y="${fy.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">FRANCE (NORMANDY &amp; BRITTANY)</text>
-    <text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>
+    <text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>`;
+
+  const pins = [
+    { id: 'plymouth_breakout', num: '1', lon: -4.4, lat: 49.88, boxX: 28, boxY: 110, boxW: 325, color: '#1d4ed8', title: '1. Plymouth Breakout & Weather Gauge (30 Jul)', sub: 'Howard and Drake warped out at night to stay upwind.' },
+    { id: 'crescent_formation', num: '2', lon: -2.5, lat: 50.25, boxX: 465, boxY: 205, boxW: 335, color: '#b91c1c', title: '2. Tight Crescent Formation (31 Jul – 4 Aug)', sub: '130 Spanish ships placed slow supply hulks inside the horns.' },
+    { id: 'isle_of_wight', num: '3', lon: -1.1, lat: 50.4, boxX: 980, boxY: 85, boxW: 365, color: '#b45309', title: '3. Isle of Wight Repulse (3–4 Aug)', sub: 'English gunfire denied Medina Sidonia a deep Solent anchorage.' },
+  ];
+  console.log('PIN_COORDS armada_phase1:', pins.map((p) => { const [px, py] = proj([p.lon, p.lat]); return { id: p.id, xPct: Number(((px / W) * 100).toFixed(1)), yPct: Number(((py / H) * 100).toFixed(1)) }; }));
+
+  const body = `
+    ${sharedBase}
     ${renderCityDot(proj, -5.2, 49.96, 'The Lizard', -10, -8, 'end')}
-    ${renderCityDot(proj, -4.14, 50.37, 'Plymouth', -10, -10, 'end')}
+    ${renderCityDot(proj, -4.14, 50.37, 'Plymouth', -14, -12, 'end')}
     ${renderCityDot(proj, -2.45, 50.56, 'Portland Bill', 0, -11, 'middle')}
     ${renderCityDot(proj, -1.3, 50.68, 'Isle of Wight', 0, -11, 'middle')}
     ${renderCityDot(proj, 1.31, 51.13, 'Dover', -10, -10, 'end')}
     ${renderCityDot(proj, 1.85, 50.95, 'Calais', 10, 14, 'start')}
-    ${renderPinAndCallout(proj, { num: '1', lon: -4.4, lat: 49.88, boxX: 28, boxY: 110, boxW: 325, color: '#1d4ed8', title: '1. Plymouth Breakout & Weather Gauge (30 Jul)', sub: 'Howard and Drake warped out at night to stay upwind.' })}
-    ${renderPinAndCallout(proj, { num: '2', lon: -2.5, lat: 50.25, boxX: 465, boxY: 205, boxW: 335, color: '#b91c1c', title: '2. Tight Crescent Formation (31 Jul – 4 Aug)', sub: '130 Spanish ships placed slow supply hulks inside the horns.' })}
-    ${renderPinAndCallout(proj, { num: '3', lon: -1.1, lat: 50.4, boxX: 980, boxY: 85, boxW: 365, color: '#b45309', title: '3. Isle of Wight Repulse (3–4 Aug)', sub: 'English gunfire denied Medina Sidonia a deep Solent anchorage.' })}
+    ${pins.map((p) => renderPinAndCallout(proj, p)).join('')}
   `;
 
+  const quizBase = renderBaseCanvas({
+    mapId: 'arm1q',
+    proj,
+    eyebrow: 'AQA 2027 Historic Environment • Site Quiz Map',
+    title: 'Phase 1: English Channel (29 Jul – 4 Aug 1588) — Locate Each Feature',
+    pillText: 'QUIZ MODE',
+    footerLeft: 'Spanish Crescent Formation vs English Weather Gauge',
+    footerSub: 'Tap the numbered pin on the map that matches the Inspector Clue.',
+    legendHtml,
+  });
+  const quizBody = `
+    ${sharedBase}
+    ${renderCityDot(proj, -5.2, 49.96, '', 0, 0, 'start')}
+    ${renderCityDot(proj, -4.14, 50.37, '', 0, 0, 'start')}
+    ${renderCityDot(proj, -2.45, 50.56, '', 0, 0, 'start')}
+    ${renderCityDot(proj, -1.3, 50.68, '', 0, 0, 'start')}
+    ${renderCityDot(proj, 1.31, 51.13, '', 0, 0, 'start')}
+    ${renderCityDot(proj, 1.85, 50.95, '', 0, 0, 'start')}
+  `.replace(/<text[^>]*data-check-box="1"><\/text>/g, '');
+
   const svgPath = path.join(OUT_MAIN_DIR, 'armada_phase1_channel_crescent.svg');
+  const quizSvgPath = path.join(OUT_MAIN_DIR, 'armada_phase1_channel_crescent_quiz.svg');
   fs.writeFileSync(svgPath, base.openSvg + body + base.closeSvg, 'utf8');
+  fs.writeFileSync(quizSvgPath, quizBase.openSvg + quizBody + quizBase.closeSvg, 'utf8');
   await verifyAndScreenshotSvg(svgPath, path.join(RENDERS_DIR, 'armada_phase1_channel_crescent.png'), W);
-  console.log('✅ Compiled & verified armada_phase1_channel_crescent.svg');
+  await verifyAndScreenshotSvg(quizSvgPath, path.join(RENDERS_DIR, 'armada_phase1_channel_crescent_quiz.png'), W);
+  console.log('✅ Compiled & verified armada_phase1_channel_crescent.svg (+ quiz variant)');
 }
 
 // ----------------------------------------------------------------------------
@@ -269,26 +300,54 @@ async function buildArmadaPhase2() {
   const [kx, ky] = proj([0.95, 51.2]);
   const [fx, fy] = proj([1.85, 50.65]);
 
-  const body = `
+  const sharedBase = `
     ${renderPolyLine(proj, fireshipPath, '#b45309', 3.4, '5,3', 'arr_amber_arm2')}
     ${renderPolyLine(proj, scatterPath, '#b91c1c', 3.4, '', 'arr_red_arm2')}
     ${renderPolyLine(proj, dutchBlockade, '#1d4ed8', 3.0, '4,3')}
     <text x="${sx.toFixed(1)}" y="${sy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">STRAIT OF DOVER / NORTH SEA</text>
     <text x="${kx.toFixed(1)}" y="${ky.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">KENT (ENGLAND)</text>
-    <text x="${fx.toFixed(1)}" y="${fy.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">NORTHERN FRANCE &amp; SPANISH NETHERLANDS</text>
+    <text x="${fx.toFixed(1)}" y="${fy.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">NORTHERN FRANCE &amp; SPANISH NETHERLANDS</text>`;
+
+  const pins = [
+    { id: 'calais_fireships', num: '1', lon: 1.84, lat: 50.97, boxX: 28, boxY: 100, boxW: 390, color: '#b45309', title: '1. Midnight Fireships & Cut Anchors (7–8 Aug)', sub: 'Eight blazing hulks broke the crescent as captains cut cables.' },
+    { id: 'dutch_blockade', num: '2', lon: 2.37, lat: 51.12, boxX: 950, boxY: 105, boxW: 400, color: '#1d4ed8', title: '2. Shallow Shoals & Dutch Blockade', sub: 'Justin of Nassau’s flat-bottomed flyboats penned Parma in.' },
+  ];
+  console.log('PIN_COORDS armada_phase2:', pins.map((p) => { const [px, py] = proj([p.lon, p.lat]); return { id: p.id, xPct: Number(((px / W) * 100).toFixed(1)), yPct: Number(((py / H) * 100).toFixed(1)) }; }));
+
+  const body = `
+    ${sharedBase}
     ${renderCityDot(proj, 1.31, 51.13, 'Dover', -10, -8, 'end')}
     ${renderCityDot(proj, 1.85, 50.95, 'Calais', -8, 16, 'end')}
     ${renderCityDot(proj, 2.13, 50.99, 'Gravelines', 10, 14, 'start')}
     ${renderCityDot(proj, 2.38, 51.03, 'Dunkirk (Parma)', 10, 14, 'start')}
-    ${renderPinAndCallout(proj, { num: '1', lon: 1.84, lat: 50.97, boxX: 28, boxY: 100, boxW: 345, color: '#b45309', title: '1. Midnight Fireships (7–8 Aug)', sub: 'Eight blazing hulks sent downwind scattered panicked ships.' })}
-    ${renderPinAndCallout(proj, { num: '2', lon: 2.37, lat: 51.12, boxX: 980, boxY: 110, boxW: 370, color: '#1d4ed8', title: '2. Shallow Shoals & Dutch Blockade', sub: 'Justin of Nassau’s flat-bottomed boats penned Parma in.' })}
-    ${renderPinAndCallout(proj, { num: '3', lon: 2.02, lat: 51.04, boxX: 600, boxY: 100, boxW: 340, color: '#b91c1c', title: '3. Anchors Cut & Crescent Broken', sub: 'Losing anchors ended Spain’s disciplined crescent shield.' })}
+    ${pins.map((p) => renderPinAndCallout(proj, p)).join('')}
   `;
 
+  const quizBase = renderBaseCanvas({
+    mapId: 'arm2q',
+    proj,
+    eyebrow: 'AQA 2027 Historic Environment • Site Quiz Map',
+    title: 'Phase 2: Strait of Dover (6–8 Aug 1588) — Locate Each Feature',
+    pillText: 'QUIZ MODE',
+    footerLeft: 'Breaking the Crescent: Fireships & Dutch Blockade',
+    footerSub: 'Tap the numbered pin on the map that matches the Inspector Clue.',
+    legendHtml,
+  });
+  const quizBody = `
+    ${sharedBase}
+    ${renderCityDot(proj, 1.31, 51.13, 'Dover', -10, -8, 'end')}
+    ${renderCityDot(proj, 1.85, 50.95, '', 0, 0, 'start')}
+    ${renderCityDot(proj, 2.13, 50.99, '', 0, 0, 'start')}
+    ${renderCityDot(proj, 2.38, 51.03, '', 0, 0, 'start')}
+  `.replace(/<text[^>]*data-check-box="1"><\/text>/g, '');
+
   const svgPath = path.join(OUT_MAIN_DIR, 'armada_phase2_calais_fireships.svg');
+  const quizSvgPath = path.join(OUT_MAIN_DIR, 'armada_phase2_calais_fireships_quiz.svg');
   fs.writeFileSync(svgPath, base.openSvg + body + base.closeSvg, 'utf8');
+  fs.writeFileSync(quizSvgPath, quizBase.openSvg + quizBody + quizBase.closeSvg, 'utf8');
   await verifyAndScreenshotSvg(svgPath, path.join(RENDERS_DIR, 'armada_phase2_calais_fireships.png'), W);
-  console.log('✅ Compiled & verified armada_phase2_calais_fireships.svg');
+  await verifyAndScreenshotSvg(quizSvgPath, path.join(RENDERS_DIR, 'armada_phase2_calais_fireships_quiz.png'), W);
+  console.log('✅ Compiled & verified armada_phase2_calais_fireships.svg (+ quiz variant)');
 }
 
 // ----------------------------------------------------------------------------
@@ -315,7 +374,7 @@ async function buildArmadaPhase3() {
     title: 'Battle of Gravelines, Atlantic Storms & Wrecks (8 Aug – Sept 1588)',
     pillText: 'GRAVELINES & STORMS',
     footerLeft: 'Close-Range Broadsides & Atlantic Shipwrecks',
-    footerSub: 'Low-riding English race-built galleons sank or damaged key Spanish ships at Gravelines before gales wrecked 24+ along Ireland.',
+    footerSub: 'Low-riding English race-built galleons sank or grounded key Spanish ships at Gravelines before gales wrecked 24+ off Scotland & Ireland.',
     legendHtml,
   });
 
@@ -326,25 +385,54 @@ async function buildArmadaPhase3() {
   const [ax, ay] = proj([-10.2, 57.5]);
   const [ex, ey] = proj([-1.5, 52.6]);
 
-  const body = `
+  const sharedBase = `
     ${renderPolyLine(proj, retreatRoute, '#b91c1c', 3.4, '7,4', 'arr_red_arm3')}
     ${renderPolyLine(proj, chaseRoute, '#1d4ed8', 2.8, '', 'arr_blue_arm3')}
     <text x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">NORTH SEA</text>
     <text x="${ax.toFixed(1)}" y="${ay.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">NORTH ATLANTIC</text>
-    <text x="${ex.toFixed(1)}" y="${ey.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">ENGLAND</text>
+    <text x="${ex.toFixed(1)}" y="${ey.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">ENGLAND</text>`;
+
+  const pins = [
+    { id: 'gravelines_broadsides', num: '1', lon: 2.13, lat: 51.04, boxX: 965, boxY: 360, boxW: 385, color: '#1d4ed8', title: '1. Battle of Gravelines (8 Aug NS)', sub: 'English rapid-fire broadsides pierced Spanish hulls at close range.' },
+    { id: 'tilbury_militia', num: '2', lon: 0.45, lat: 51.55, boxX: 965, boxY: 440, boxW: 385, color: '#059669', title: '2. Tilbury Speech (9 Aug OS / 19 Aug NS)', sub: 'Elizabeth rallied 16,000 militia guarding the Thames estuary.' },
+    { id: 'irish_storm_wrecks', num: '3', lon: -10.1, lat: 53.95, boxX: 28, boxY: 220, boxW: 375, color: '#b45309', title: '3. Scottish & Irish Shipwrecks (Sept)', sub: 'Without spare anchors, gales shattered 24+ ships off Scotland & Ireland.' },
+  ];
+  console.log('PIN_COORDS armada_phase3:', pins.map((p) => { const [px, py] = proj([p.lon, p.lat]); return { id: p.id, xPct: Number(((px / W) * 100).toFixed(1)), yPct: Number(((py / H) * 100).toFixed(1)) }; }));
+
+  const body = `
+    ${sharedBase}
     ${renderCityDot(proj, 2.13, 50.99, 'Gravelines', 14, 4, 'start')}
     ${renderCityDot(proj, 0.37, 51.45, 'Tilbury', -18, -12, 'end')}
     ${renderCityDot(proj, -3.19, 55.95, 'Firth of Forth', -10, -8, 'end')}
-    ${renderCityDot(proj, -8.5, 54.3, 'Sligo Coast', 12, 4, 'start')}
-    ${renderPinAndCallout(proj, { num: '1', lon: 2.13, lat: 51.04, boxX: 980, boxY: 360, boxW: 365, color: '#1d4ed8', title: '1. Battle of Gravelines (8 Aug)', sub: 'English rapid-fire broadsides pierced Spanish hulls at close range.' })}
-    ${renderPinAndCallout(proj, { num: '2', lon: 0.45, lat: 51.55, boxX: 980, boxY: 440, boxW: 365, color: '#059669', title: '2. Tilbury Speech (9 Aug 1588)', sub: 'Elizabeth rallied 16,000 militia guarding the Thames estuary.' })}
-    ${renderPinAndCallout(proj, { num: '3', lon: -10.1, lat: 53.95, boxX: 28, boxY: 220, boxW: 350, color: '#b45309', title: '3. Irish Coast Shipwrecks (Sept)', sub: 'Without spare anchors, September gales shattered 24+ vessels.' })}
+    ${renderCityDot(proj, -8.65, 54.28, 'Sligo Coast', 12, 4, 'start')}
+    ${pins.map((p) => renderPinAndCallout(proj, p)).join('')}
   `;
 
+  const quizBase = renderBaseCanvas({
+    mapId: 'arm3q',
+    proj,
+    eyebrow: 'AQA 2027 Historic Environment • Site Quiz Map',
+    title: 'Phase 3: North Sea & Atlantic (Aug–Sept 1588) — Locate Each Feature',
+    pillText: 'QUIZ MODE',
+    footerLeft: 'Close-Range Broadsides & Atlantic Shipwrecks',
+    footerSub: 'Tap the numbered pin on the map that matches the Inspector Clue.',
+    legendHtml,
+  });
+  const quizBody = `
+    ${sharedBase}
+    ${renderCityDot(proj, 2.13, 50.99, '', 0, 0, 'start')}
+    ${renderCityDot(proj, 0.37, 51.45, '', 0, 0, 'start')}
+    ${renderCityDot(proj, -3.19, 55.95, 'Firth of Forth', -10, -8, 'end')}
+    ${renderCityDot(proj, -8.65, 54.28, '', 0, 0, 'start')}
+  `.replace(/<text[^>]*data-check-box="1"><\/text>/g, '');
+
   const svgPath = path.join(OUT_MAIN_DIR, 'armada_phase3_gravelines_storm_route.svg');
+  const quizSvgPath = path.join(OUT_MAIN_DIR, 'armada_phase3_gravelines_storm_route_quiz.svg');
   fs.writeFileSync(svgPath, base.openSvg + body + base.closeSvg, 'utf8');
+  fs.writeFileSync(quizSvgPath, quizBase.openSvg + quizBody + quizBase.closeSvg, 'utf8');
   await verifyAndScreenshotSvg(svgPath, path.join(RENDERS_DIR, 'armada_phase3_gravelines_storm_route.png'), W);
-  console.log('✅ Compiled & verified armada_phase3_gravelines_storm_route.svg');
+  await verifyAndScreenshotSvg(quizSvgPath, path.join(RENDERS_DIR, 'armada_phase3_gravelines_storm_route_quiz.png'), W);
+  console.log('✅ Compiled & verified armada_phase3_gravelines_storm_route.svg (+ quiz variant)');
 }
 
 // ----------------------------------------------------------------------------

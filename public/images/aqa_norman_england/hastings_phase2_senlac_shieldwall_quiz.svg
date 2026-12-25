@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="840" viewBox="0 0 1400 840" role="img">
+  <defs>
+    <style type="text/css"><![CDATA[
+      svg, svg g { opacity: 1 !important; }
+      .hdr-eyebrow { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #fbbf24; letter-spacing: 1.4px; text-transform: uppercase; }
+      .hdr-title { font-family: Georgia, 'Times New Roman', serif; font-size: 20.5px; font-weight: 700; fill: #ffffff; }
+      .hdr-pill { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 800; fill: #fef3c7; letter-spacing: 1px; }
+      .topo-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; fill: #365314; letter-spacing: 0.7px; }
+      .elev-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 700; fill: #4d7c0f; }
+      .pol-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 900; fill: #1e293b; letter-spacing: 1.2px; }
+      .water-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; font-style: italic; font-weight: 700; fill: #0369a1; }
+      .unit-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; }
+      .callout-title { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.2px; font-weight: 900; }
+      .callout-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 600; fill: #1e293b; }
+      .pin-num { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 900; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .ftr-badge { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 900; fill: #0f172a; letter-spacing: 1.1px; }
+      .ftr-main { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.1px; font-weight: 700; fill: #f8fafc; }
+      .ftr-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.6px; font-weight: 500; fill: #cbd5e1; }
+      .leg-hdr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.4px; font-weight: 900; fill: #0f172a; letter-spacing: 0.9px; text-transform: uppercase; }
+      .leg-item { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #1e293b; }
+    ]]></style>
+    <clipPath id="clip_has2q"><rect x="0" y="64" width="1400" height="708"/></clipPath>
+    <marker id="arr_red_has2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr_blue_has2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="64" width="1400" height="708" fill="#f1efe6"/>
+  <g clip-path="url(#clip_has2q)">
+    <!-- Subtle topographic grid -->
+    <g stroke="#e0dccf" stroke-width="0.8">
+      <line x1="0" y1="220" x2="1400" y2="220"/><line x1="0" y1="360" x2="1400" y2="360"/>
+      <line x1="0" y1="500" x2="1400" y2="500"/><line x1="0" y1="640" x2="1400" y2="640"/>
+      <line x1="350" y1="64" x2="350" y2="772"/><line x1="700" y1="64" x2="700" y2="772"/><line x1="1050" y1="64" x2="1050" y2="772"/>
+    </g>
+
+    <!-- Anderida Weald Woodland Band (Harold's Rear) -->
+    <rect x="0" y="64" width="1400" height="145" fill="#d9e4d1"/>
+    <circle cx="120" cy="120" r="22" fill="#86a678" opacity="0.55"/><circle cx="136" cy="126" r="16" fill="#6f9160" opacity="0.55"/><circle cx="220" cy="108" r="22" fill="#86a678" opacity="0.55"/><circle cx="236" cy="114" r="16" fill="#6f9160" opacity="0.55"/><circle cx="320" cy="134" r="22" fill="#86a678" opacity="0.55"/><circle cx="336" cy="140" r="16" fill="#6f9160" opacity="0.55"/><circle cx="430" cy="114" r="22" fill="#86a678" opacity="0.55"/><circle cx="446" cy="120" r="16" fill="#6f9160" opacity="0.55"/><circle cx="540" cy="128" r="22" fill="#86a678" opacity="0.55"/><circle cx="556" cy="134" r="16" fill="#6f9160" opacity="0.55"/><circle cx="650" cy="110" r="22" fill="#86a678" opacity="0.55"/><circle cx="666" cy="116" r="16" fill="#6f9160" opacity="0.55"/><circle cx="760" cy="130" r="22" fill="#86a678" opacity="0.55"/><circle cx="776" cy="136" r="16" fill="#6f9160" opacity="0.55"/><circle cx="870" cy="112" r="22" fill="#86a678" opacity="0.55"/><circle cx="886" cy="118" r="16" fill="#6f9160" opacity="0.55"/><circle cx="980" cy="128" r="22" fill="#86a678" opacity="0.55"/><circle cx="996" cy="134" r="16" fill="#6f9160" opacity="0.55"/><circle cx="1090" cy="114" r="22" fill="#86a678" opacity="0.55"/><circle cx="1106" cy="120" r="16" fill="#6f9160" opacity="0.55"/><circle cx="1210" cy="124" r="22" fill="#86a678" opacity="0.55"/><circle cx="1226" cy="130" r="16" fill="#6f9160" opacity="0.55"/><circle cx="1310" cy="110" r="22" fill="#86a678" opacity="0.55"/><circle cx="1326" cy="116" r="16" fill="#6f9160" opacity="0.55"/><circle cx="180" cy="178" r="22" fill="#86a678" opacity="0.55"/><circle cx="196" cy="184" r="16" fill="#6f9160" opacity="0.55"/><circle cx="380" cy="172" r="22" fill="#86a678" opacity="0.55"/><circle cx="396" cy="178" r="16" fill="#6f9160" opacity="0.55"/><circle cx="600" cy="174" r="22" fill="#86a678" opacity="0.55"/><circle cx="616" cy="180" r="16" fill="#6f9160" opacity="0.55"/><circle cx="810" cy="170" r="22" fill="#86a678" opacity="0.55"/><circle cx="826" cy="176" r="16" fill="#6f9160" opacity="0.55"/><circle cx="1040" cy="174" r="22" fill="#86a678" opacity="0.55"/><circle cx="1056" cy="180" r="16" fill="#6f9160" opacity="0.55"/><circle cx="1260" cy="176" r="22" fill="#86a678" opacity="0.55"/><circle cx="1276" cy="182" r="16" fill="#6f9160" opacity="0.55"/>
+    <text x="700" y="106" text-anchor="middle" class="pol-lbl" data-check-box="1">ANDERIDA WEALD WOODLAND</text>
+
+    <!-- Valley floor contour -->
+    <rect x="0" y="209" width="1400" height="563" fill="#eae5d5"/>
+
+    <!-- West & East Marshy Stream Valleys (Flanking Senlac Ridge) -->
+    <path d="M 330 209 C 345 310, 395 360, 415 440 C 435 520, 360 560, 325 650 L 395 655 C 430 565, 505 525, 480 430 C 455 345, 415 295, 405 209 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.3" opacity="0.82"/>
+    <path d="M 1015 209 C 995 300, 960 355, 935 440 C 910 520, 975 565, 1020 650 L 950 655 C 905 570, 840 520, 868 430 C 895 340, 925 295, 945 209 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.3" opacity="0.82"/>
+    
+
+    <!-- Senlac Ridge Layered Topographic Contours (~275 ft ASL) -->
+    <ellipse cx="700" cy="318" rx="285" ry="96" fill="#d9ead3" stroke="#84a98c" stroke-width="1.5"/>
+    <ellipse cx="700" cy="310" rx="235" ry="70" fill="#c7e1be" stroke="#6a994e" stroke-width="1.4"/>
+    <ellipse cx="700" cy="304" rx="180" ry="44" fill="#b4d5a7" stroke="#52796f" stroke-width="1.4"/>
+
+    <!-- Telham Hill Contours (~360 ft ASL) -->
+    <ellipse cx="700" cy="610" rx="270" ry="95" fill="#e5d8c3" stroke="#b08968" stroke-width="1.5"/>
+    <ellipse cx="700" cy="612" rx="205" ry="64" fill="#dbc8ad" stroke="#9c6644" stroke-width="1.4"/>
+    <ellipse cx="700" cy="614" rx="135" ry="36" fill="#cfb490" stroke="#7f5539" stroke-width="1.4"/>
+
+    <!-- London–Hastings Ridgeway Road (drawn behind elevation labels for crisp legibility) -->
+    <path d="M 678 64 L 686 210 L 696 300 L 716 490 L 758 650 L 820 772" fill="none" stroke="#78716c" stroke-width="3.2" stroke-dasharray="7,5"/>
+    <text x="670" y="198" text-anchor="end" class="elev-lbl" fill="#57534e">London Road &#8593;</text>
+    <text x="832" y="756" text-anchor="start" class="elev-lbl" fill="#57534e">To Hastings (7 mi) &#8595;</text>
+
+    <!-- Contour labels -->
+    <text x="895" y="256" class="elev-lbl">~220 ft</text>
+    <text x="838" y="278" class="elev-lbl">~250 ft</text>
+    <text x="700" y="280" text-anchor="middle" class="topo-lbl" data-check-box="1" style="paint-order:stroke;stroke:#b4d5a7;stroke-width:4px;">SENLAC RIDGE (~275 ft ASL)</text>
+    <text x="700" y="476" text-anchor="middle" class="topo-lbl" fill="#64748b" style="paint-order:stroke;stroke:#eae5d5;stroke-width:4px;">LOWER SLOPE &amp; STREAM SADDLE</text>
+    <text x="700" y="620" text-anchor="middle" class="topo-lbl" fill="#582f0e" data-check-box="1" style="paint-order:stroke;stroke:#cfb490;stroke-width:4px;">TELHAM HILL (~360 ft ASL)</text>
+
+    <!-- Compass Rose -->
+    <g transform="translate(1322, 694)">
+      <circle cx="0" cy="0" r="24" fill="rgba(255,255,255,0.9)" stroke="#334155" stroke-width="1.4"/>
+      <polygon points="0,-16 5,0 0,-3 -5,0" fill="#0f172a"/>
+      <polygon points="0,16 5,0 0,3 -5,0" fill="#94a3b8"/>
+      <text x="0" y="-29" text-anchor="middle" class="topo-lbl" font-size="11">N</text>
+    </g>
+
+    <!-- Anglo-Saxon Shieldwall (Crest of Senlac Ridge) -->
+    <path d="M 526 318 C 600 310, 800 310, 874 318" fill="none" stroke="#1e3a8a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 526 318 C 600 310, 800 310, 874 318" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-dasharray="10,6" stroke-linecap="round"/>
+    
+
+    <!-- 3 Separated Norman Uphill Assaults -->
+    <path d="M 548 565 C 538 500, 540 435, 558 360" fill="none" stroke="#b91c1c" stroke-width="3.4" marker-end="url(#arr_red_has2)"/>
+    <path d="M 700 558 C 700 495, 700 435, 700 364" fill="none" stroke="#b91c1c" stroke-width="4.0" marker-end="url(#arr_red_has2)"/>
+    <path d="M 852 565 C 860 500, 858 435, 840 360" fill="none" stroke="#b91c1c" stroke-width="3.4" marker-end="url(#arr_red_has2)"/>
+    
+  
+    
+    <g data-check-box="1" transform="translate(24, 630)">
+      <rect x="0" y="0" width="388" height="122" rx="8" fill="rgba(255,255,255,0.97)" stroke="#0f172a" stroke-width="1.6"/>
+      <text x="14" y="21" class="leg-hdr">Phase 2 Battlefield Key (14 Oct, c9:00–14:00)</text>
+      <line x1="14" y1="42" x2="48" y2="42" stroke="#1d4ed8" stroke-width="5.5"/>
+      <text x="58" y="46" class="leg-item">Anglo-Saxon shieldwall along Senlac (~275 ft ASL)</text>
+      <line x1="14" y1="67" x2="48" y2="67" stroke="#b91c1c" stroke-width="3.2" marker-end="url(#arr_red_has2)"/>
+      <text x="58" y="71" class="leg-item">Norman uphill assaults (Breton / Norman / Flemish)</text>
+      <rect x="14" y="83" width="34" height="12" rx="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1"/>
+      <text x="58" y="93" class="leg-item">Marshy stream valleys blocking cavalry flanks</text>
+      <line x1="14" y1="110" x2="48" y2="110" stroke="#78716c" stroke-width="2.5" stroke-dasharray="6,4"/>
+      <text x="58" y="114" class="leg-item">London–Hastings ridgeway (sole dry track north)</text>
+    </g>
+  </g>
+  <rect x="0" y="0" width="1400" height="64" fill="#0f172a"/>
+  <line x1="0" y1="64" x2="1400" y2="64" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="26" y="23" class="hdr-eyebrow">AQA 2027 Historic Environment • Site Quiz Map</text>
+  <text x="26" y="49" class="hdr-title">Phase 2: Senlac Ridge Terrain — Locate Each Feature</text>
+  <rect x="1130" y="16" width="244" height="32" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="1252" y="36" text-anchor="middle" class="hdr-pill">QUIZ MODE</text>
+  <rect x="0" y="772" width="1400" height="68" fill="#0f172a"/>
+  <line x1="0" y1="772" x2="1400" y2="772" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="24" y="786" width="144" height="24" rx="4" fill="#fbbf24"/>
+  <text x="96" y="802" text-anchor="middle" class="ftr-badge">AQA 8145/2B/A</text>
+  <text x="184" y="800" class="ftr-main">Battlefield Contours: Senlac Ridge, Boggy Flanking Valleys &amp; Telham Hill</text>
+  <text x="184" y="821" class="ftr-sub">Tap the numbered pin on the map that matches the Inspector Clue.</text>
+</svg>

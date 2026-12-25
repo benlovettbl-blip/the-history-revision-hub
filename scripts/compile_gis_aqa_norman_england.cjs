@@ -24,7 +24,7 @@ const { ROOT, d3Geo, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
 const OUT_MAIN_DIR = path.join(ROOT, 'public', 'images', 'aqa_norman_england');
 const OUT_ATLAS_DIR = path.join(OUT_MAIN_DIR, 'atlas');
 const RENDERS_DIR = path.join(
-  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\af555b65-e764-4e7f-bf24-18e930dbf7bc\\scratch',
+  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\fef07e9f-cfb0-4b45-99db-c157474b25c8\\scratch',
   'gis_renders_aqa_norman',
 );
 
@@ -214,86 +214,244 @@ async function buildHastingsPhase1() {
   const [fx, fy] = proj([0.5, 49.45]);
   const [cx, cy] = proj([-1.3, 50.1]);
 
-  const body = `
+  const sharedBase = `
     ${renderPolyLine(proj, haroldNorth, '#1d4ed8', 2.6, '6,3', 'arr_blue_has1')}
     ${renderPolyLine(proj, haroldSouth, '#1d4ed8', 3.2, '', 'arr_blue_has1')}
     ${renderPolyLine(proj, williamCross, '#b91c1c', 3.4, '', 'arr_red_has1')}
     <text x="${ex.toFixed(1)}" y="${ey.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">KINGDOM OF ENGLAND</text>
     <text x="${fx.toFixed(1)}" y="${fy.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">DUCHY OF NORMANDY</text>
-    <text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>
+    <text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>`;
+
+  // Numbering strictly matches aqa_he_norman_2027_battle_of_hastings.json hotspot order!
+  const pins = [
+    { id: 'pevensey_landing', num: '1', lon: 0.25, lat: 50.76, boxX: 28, boxY: 225, boxW: 395, color: '#b91c1c', title: '1. Unopposed Pevensey Landing (28 Sept)', sub: 'Saxon fleet stood down; William fortified Pevensey & Hastings.' },
+    { id: 'stamford_march', num: '2', lon: -0.95, lat: 53.99, boxX: 920, boxY: 115, boxW: 415, color: '#1d4ed8', title: '2. Stamford Bridge Victory (25 Sept 1066)', sub: 'Harold crushed Hardrada and Tostig, draining key housecarls.' },
+    { id: 'senlac_bottleneck', num: '3', lon: 0.62, lat: 50.97, boxX: 920, boxY: 345, boxW: 415, color: '#b45309', title: '3. Race to Senlac Ridge (13 Oct 1066)', sub: 'Harold blocked the London road atop a steep Weald bottleneck.' },
+  ];
+  console.log('PIN_COORDS hastings_phase1:', pins.map((p) => { const [px, py] = proj([p.lon, p.lat]); return { id: p.id, xPct: Number(((px / W) * 100).toFixed(1)), yPct: Number(((py / H) * 100).toFixed(1)) }; }));
+
+  const body = `
+    ${sharedBase}
     ${renderCityDot(proj, -0.95, 53.99, 'Stamford Bridge (25 Sept)', 10, 4, 'start', 5.0, '#1d4ed8')}
     ${renderCityDot(proj, -0.12, 51.5, 'London (6–11 Oct)', -12, 4, 'end', 5.0, '#0f172a')}
-    ${renderCityDot(proj, 0.33, 50.82, 'Pevensey Landing (28 Sept)', -12, -8, 'end', 5.0, '#b91c1c')}
-    ${renderCityDot(proj, 0.48, 50.91, 'Senlac Ridge (Hastings)', 12, -8, 'start', 5.2, '#b45309')}
+    ${renderCityDot(proj, 0.33, 50.82, 'Pevensey (28 Sept)', -12, 14, 'end', 4.6, '#b91c1c')}
+    ${renderCityDot(proj, 0.48, 50.91, 'Senlac Ridge', 12, -12, 'start', 4.8, '#b45309')}
     ${renderCityDot(proj, 1.64, 50.19, 'St-Valery-sur-Somme', 10, 8, 'start', 4.6, '#b91c1c')}
-    ${renderPinAndCallout(proj, { num: '1', lon: -0.95, lat: 53.99, boxX: 930, boxY: 115, boxW: 410, color: '#1d4ed8', title: '1. Stamford Bridge Victory (25 Sept 1066)', sub: 'Harold crushed Hardrada and Tostig, draining key housecarls.' })}
-    ${renderPinAndCallout(proj, { num: '2', lon: 0.33, lat: 50.82, boxX: 28, boxY: 225, boxW: 390, color: '#b91c1c', title: '2. Unopposed Pevensey Landing (28 Sept)', sub: 'Saxon fleet stood down; William fortified Pevensey & Hastings.' })}
-    ${renderPinAndCallout(proj, { num: '3', lon: 0.48, lat: 50.91, boxX: 930, boxY: 345, boxW: 410, color: '#b45309', title: '3. Race to Senlac Ridge (13 Oct 1066)', sub: 'Harold blocked the London road atop a steep Weald bottleneck.' })}
+    ${pins.map((p) => renderPinAndCallout(proj, p)).join('')}
+  `;
+
+  const quizBase = renderBaseCanvas({
+    mapId: 'has1q',
+    proj,
+    eyebrow: 'AQA 2027 Historic Environment • Site Quiz Map',
+    title: 'Phase 1: Approach & Landing (Sept–13 Oct 1066) — Locate Each Feature',
+    pillText: 'QUIZ MODE',
+    footerLeft: 'Stamford Bridge (25 Sept) to Pevensey & Hastings (28 Sept – 13 Oct)',
+    footerSub: 'Tap the numbered pin on the map that matches the Inspector Clue.',
+    legendHtml,
+  });
+  const quizBody = `
+    ${sharedBase}
+    ${renderCityDot(proj, -0.12, 51.5, 'London (6–11 Oct)', -12, 4, 'end', 5.0, '#0f172a')}
+    ${renderCityDot(proj, 1.64, 50.19, 'St-Valery-sur-Somme', 10, 8, 'start', 4.6, '#b91c1c')}
   `;
 
   const svgPath = path.join(OUT_MAIN_DIR, 'hastings_phase1_landing_march.svg');
+  const quizSvgPath = path.join(OUT_MAIN_DIR, 'hastings_phase1_landing_march_quiz.svg');
   fs.writeFileSync(svgPath, base.openSvg + body + base.closeSvg, 'utf8');
+  fs.writeFileSync(quizSvgPath, quizBase.openSvg + quizBody + quizBase.closeSvg, 'utf8');
   await verifyAndScreenshotSvg(svgPath, path.join(RENDERS_DIR, 'hastings_phase1_landing_march.png'), W);
-  console.log('✅ Compiled & verified hastings_phase1_landing_march.svg');
+  await verifyAndScreenshotSvg(quizSvgPath, path.join(RENDERS_DIR, 'hastings_phase1_landing_march_quiz.png'), W);
+  console.log('✅ Compiled & verified hastings_phase1_landing_march.svg (+ quiz variant)');
 }
 
 // ----------------------------------------------------------------------------
-// 2. HASTINGS PHASE 2: SENLAC RIDGE, SHIELDWALL & CALDECOT HILL (14 Oct Morning-Midday)
+// 2. HASTINGS PHASE 2: TOPOGRAPHIC BATTLEFIELD DIAGRAM — SENLAC RIDGE & TELHAM HILL
 // ----------------------------------------------------------------------------
 async function buildHastingsPhase2() {
-  const proj = makeProjection(0.32, 50.82, 0.64, 50.98, 0.48, [50.84, 50.96]);
   const legendHtml = `
-    <g data-check-box="1" transform="translate(24, ${MAP_BOT - 134})">
-      <rect x="0" y="0" width="375" height="112" rx="8" fill="rgba(255,255,255,0.96)" stroke="#0f172a" stroke-width="1.6"/>
-      <text x="14" y="21" class="leg-hdr">Phase 2 Ridge &amp; Shieldwall Key (14 Oct, 9am–2pm)</text>
-      <line x1="14" y1="42" x2="48" y2="42" stroke="#1d4ed8" stroke-width="4.2"/>
-      <text x="58" y="46" class="leg-item">Anglo-Saxon shieldwall along Senlac Ridge (~200ft)</text>
-      <line x1="14" y1="67" x2="48" y2="67" stroke="#b91c1c" stroke-width="3.0" marker-end="url(#arr_red_has2)"/>
-      <text x="58" y="71" class="leg-item">Norman archers, infantry &amp; uphill cavalry charges</text>
-      <circle cx="31" cy="92" r="6" fill="#047857" stroke="#fff" stroke-width="1.5"/>
-      <text x="58" y="96" class="leg-item">Boggy flanks, Weald woodland &amp; Telham Hill</text>
+    <g data-check-box="1" transform="translate(24, ${MAP_BOT - 142})">
+      <rect x="0" y="0" width="388" height="122" rx="8" fill="rgba(255,255,255,0.97)" stroke="#0f172a" stroke-width="1.6"/>
+      <text x="14" y="21" class="leg-hdr">Phase 2 Battlefield Key (14 Oct, c9:00–14:00)</text>
+      <line x1="14" y1="42" x2="48" y2="42" stroke="#1d4ed8" stroke-width="5.5"/>
+      <text x="58" y="46" class="leg-item">Anglo-Saxon shieldwall along Senlac (~275 ft ASL)</text>
+      <line x1="14" y1="67" x2="48" y2="67" stroke="#b91c1c" stroke-width="3.2" marker-end="url(#arr_red_has2)"/>
+      <text x="58" y="71" class="leg-item">Norman uphill assaults (Breton / Norman / Flemish)</text>
+      <rect x="14" y="83" width="34" height="12" rx="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1"/>
+      <text x="58" y="93" class="leg-item">Marshy stream valleys blocking cavalry flanks</text>
+      <line x1="14" y1="110" x2="48" y2="110" stroke="#78716c" stroke-width="2.5" stroke-dasharray="6,4"/>
+      <text x="58" y="114" class="leg-item">London–Hastings ridgeway (sole dry track north)</text>
     </g>`;
 
-  const base = renderBaseCanvas({
-    mapId: 'has2',
-    proj,
-    eyebrow: 'AQA 2027 Historic Environment • Battle of Hastings Phase 2',
-    title: 'Senlac Ridge: The Anglo-Saxon Shieldwall vs Norman Uphill Assaults',
-    pillText: 'TERRAIN & SHIELDWALL',
-    footerLeft: 'Geography of the Battlefield: Ridge Crest, Boggy Stream & Telham Hill',
-    footerSub: 'Marshy streams hemmed both flanks, forcing Bretons, Normans, and Franco-Flemish divisions to attack steep uphill into iron axes.',
-    legendHtml,
-  });
+  const openCanvas = (id, eyebrow, title, pill) => `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <defs>
+    <style type="text/css"><![CDATA[
+      svg, svg g { opacity: 1 !important; }
+      .hdr-eyebrow { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #fbbf24; letter-spacing: 1.4px; text-transform: uppercase; }
+      .hdr-title { font-family: Georgia, 'Times New Roman', serif; font-size: 20.5px; font-weight: 700; fill: #ffffff; }
+      .hdr-pill { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 800; fill: #fef3c7; letter-spacing: 1px; }
+      .topo-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; fill: #365314; letter-spacing: 0.7px; }
+      .elev-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 700; fill: #4d7c0f; }
+      .pol-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 900; fill: #1e293b; letter-spacing: 1.2px; }
+      .water-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; font-style: italic; font-weight: 700; fill: #0369a1; }
+      .unit-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; }
+      .callout-title { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.2px; font-weight: 900; }
+      .callout-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 600; fill: #1e293b; }
+      .pin-num { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 900; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .ftr-badge { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 900; fill: #0f172a; letter-spacing: 1.1px; }
+      .ftr-main { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.1px; font-weight: 700; fill: #f8fafc; }
+      .ftr-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.6px; font-weight: 500; fill: #cbd5e1; }
+      .leg-hdr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.4px; font-weight: 900; fill: #0f172a; letter-spacing: 0.9px; text-transform: uppercase; }
+      .leg-item { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #1e293b; }
+    ]]></style>
+    <clipPath id="clip_${id}"><rect x="0" y="${MAP_TOP}" width="${W}" height="${MAP_BOT - MAP_TOP}"/></clipPath>
+    <marker id="arr_red_has2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr_blue_has2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="${MAP_TOP}" width="${W}" height="${MAP_BOT - MAP_TOP}" fill="#f1efe6"/>
+  <g clip-path="url(#clip_${id})">`;
 
-  // Schematic tactical terrain over coastal Sussex d3-geo base
-  const ridgeLine = [[0.468, 50.9105], [0.479, 50.9112], [0.491, 50.9108], [0.502, 50.9098]];
-  const leftAttack = [[0.466, 50.896], [0.471, 50.902], [0.474, 50.908]];
-  const centerAttack = [[0.483, 50.894], [0.484, 50.901], [0.484, 50.908]];
-  const rightAttack = [[0.502, 50.897], [0.498, 50.902], [0.496, 50.907]];
+  const closeCanvas = (eyebrow, title, pill, footerLeft, footerSub) => `
+    ${legendHtml}
+  </g>
+  <rect x="0" y="0" width="${W}" height="${MAP_TOP}" fill="#0f172a"/>
+  <line x1="0" y1="${MAP_TOP}" x2="${W}" y2="${MAP_TOP}" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="26" y="23" class="hdr-eyebrow">${esc(eyebrow)}</text>
+  <text x="26" y="49" class="hdr-title">${esc(title)}</text>
+  <rect x="${W - 270}" y="16" width="244" height="32" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="${W - 148}" y="36" text-anchor="middle" class="hdr-pill">${esc(pill)}</text>
+  <rect x="0" y="${MAP_BOT}" width="${W}" height="${FOOTER_H}" fill="#0f172a"/>
+  <line x1="0" y1="${MAP_BOT}" x2="${W}" y2="${MAP_BOT}" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="24" y="${MAP_BOT + 14}" width="144" height="24" rx="4" fill="#fbbf24"/>
+  <text x="96" y="${MAP_BOT + 30}" text-anchor="middle" class="ftr-badge">AQA 8145/2B/A</text>
+  <text x="184" y="${MAP_BOT + 28}" class="ftr-main">${esc(footerLeft)}</text>
+  <text x="184" y="${MAP_BOT + 49}" class="ftr-sub">${esc(footerSub)}</text>
+</svg>`;
 
-  const [sx, sy] = proj([0.485, 50.945]);
-  const [wx, wy] = proj([0.485, 50.865]);
+  // Schematic topographic battlefield terrain (North at top, London Road running NW-SE)
+  const treeClusters = [
+    [120, 120], [220, 108], [320, 134], [430, 114], [540, 128], [650, 110],
+    [760, 130], [870, 112], [980, 128], [1090, 114], [1210, 124], [1310, 110],
+    [180, 178], [380, 172], [600, 174], [810, 170], [1040, 174], [1260, 176],
+  ].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="22" fill="#86a678" opacity="0.55"/><circle cx="${x+16}" cy="${y+6}" r="16" fill="#6f9160" opacity="0.55"/>`).join('');
 
-  const body = `
-    <ellipse cx="${proj([0.485, 50.9105])[0].toFixed(1)}" cy="${proj([0.485, 50.9105])[1].toFixed(1)}" rx="260" ry="44" fill="#d9ead3" stroke="#65a30d" stroke-width="1.5" stroke-dasharray="4,3"/>
-    ${renderPolyLine(proj, ridgeLine, '#1d4ed8', 6.0)}
-    ${renderPolyLine(proj, leftAttack, '#b91c1c', 3.0, '', 'arr_red_has2')}
-    ${renderPolyLine(proj, centerAttack, '#b91c1c', 3.4, '', 'arr_red_has2')}
-    ${renderPolyLine(proj, rightAttack, '#b91c1c', 3.0, '', 'arr_red_has2')}
-    <text x="${sx.toFixed(1)}" y="${sy.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">ANDERIDA WEALD WOODLAND (HAROLD’S REAR)</text>
-    <text x="${wx.toFixed(1)}" y="${wy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">HASTINGS &amp; PEVENSEY COASTAL PLAIN</text>
-    ${renderCityDot(proj, 0.485, 50.9112, 'Senlac Ridge (Battle Abbey)', 12, -10, 'start', 5.2, '#1d4ed8')}
-    ${renderCityDot(proj, 0.484, 50.892, 'Telham Hill (Norman Muster)', 12, 10, 'start', 4.8, '#b91c1c')}
-    ${renderCityDot(proj, 0.573, 50.855, 'Hastings Castle Base', -12, -8, 'end', 4.8, '#0f172a')}
-    ${renderPinAndCallout(proj, { num: '1', lon: 0.486, lat: 50.9112, boxX: 28, boxY: 96, boxW: 410, color: '#1d4ed8', title: '1. Tight Housecarl Shieldwall (c9:00–12:30)', sub: 'Interlocked kite shields and battle-axes repelled uphill charges.' })}
-    ${renderPinAndCallout(proj, { num: '2', lon: 0.471, lat: 50.903, boxX: 930, boxY: 135, boxW: 410, color: '#b91c1c', title: '2. Breton Left-Flank Break & Rumour', sub: 'William lifted his helmet to rally panicking cavalry.' })}
-    ${renderPinAndCallout(proj, { num: '3', lon: 0.484, lat: 50.896, boxX: 930, boxY: 365, boxW: 410, color: '#047857', title: '3. Marshy Streams & Bottleneck Slope', sub: 'Boggy ground forced all Norman units into steep frontal climbs.' })}
+  const buildTerrain = (quizMode) => `
+    <!-- Subtle topographic grid -->
+    <g stroke="#e0dccf" stroke-width="0.8">
+      <line x1="0" y1="220" x2="1400" y2="220"/><line x1="0" y1="360" x2="1400" y2="360"/>
+      <line x1="0" y1="500" x2="1400" y2="500"/><line x1="0" y1="640" x2="1400" y2="640"/>
+      <line x1="350" y1="64" x2="350" y2="772"/><line x1="700" y1="64" x2="700" y2="772"/><line x1="1050" y1="64" x2="1050" y2="772"/>
+    </g>
+
+    <!-- Anderida Weald Woodland Band (Harold's Rear) -->
+    <rect x="0" y="64" width="1400" height="145" fill="#d9e4d1"/>
+    ${treeClusters}
+    <text x="700" y="106" text-anchor="middle" class="pol-lbl" data-check-box="1">ANDERIDA WEALD WOODLAND${quizMode ? '' : ' (DENSE FOREST AT HAROLD’S REAR)'}</text>
+
+    <!-- Valley floor contour -->
+    <rect x="0" y="209" width="1400" height="563" fill="#eae5d5"/>
+
+    <!-- West & East Marshy Stream Valleys (Flanking Senlac Ridge) -->
+    <path d="M 330 209 C 345 310, 395 360, 415 440 C 435 520, 360 560, 325 650 L 395 655 C 430 565, 505 525, 480 430 C 455 345, 415 295, 405 209 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.3" opacity="0.82"/>
+    <path d="M 1015 209 C 995 300, 960 355, 935 440 C 910 520, 975 565, 1020 650 L 950 655 C 905 570, 840 520, 868 430 C 895 340, 925 295, 945 209 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.3" opacity="0.82"/>
+    ${quizMode ? '' : `
+    <text x="358" y="425" text-anchor="end" class="water-lbl" data-check-box="1">Western</text>
+    <text x="358" y="440" text-anchor="end" class="water-lbl" data-check-box="1">Boggy Valley</text>
+    <text x="980" y="425" text-anchor="start" class="water-lbl" data-check-box="1">Eastern</text>
+    <text x="980" y="440" text-anchor="start" class="water-lbl" data-check-box="1">Marshy Stream</text>`}
+
+    <!-- Senlac Ridge Layered Topographic Contours (~275 ft ASL) -->
+    <ellipse cx="700" cy="318" rx="285" ry="96" fill="#d9ead3" stroke="#84a98c" stroke-width="1.5"/>
+    <ellipse cx="700" cy="310" rx="235" ry="70" fill="#c7e1be" stroke="#6a994e" stroke-width="1.4"/>
+    <ellipse cx="700" cy="304" rx="180" ry="44" fill="#b4d5a7" stroke="#52796f" stroke-width="1.4"/>
+
+    <!-- Telham Hill Contours (~360 ft ASL) -->
+    <ellipse cx="700" cy="610" rx="270" ry="95" fill="#e5d8c3" stroke="#b08968" stroke-width="1.5"/>
+    <ellipse cx="700" cy="612" rx="205" ry="64" fill="#dbc8ad" stroke="#9c6644" stroke-width="1.4"/>
+    <ellipse cx="700" cy="614" rx="135" ry="36" fill="#cfb490" stroke="#7f5539" stroke-width="1.4"/>
+
+    <!-- London–Hastings Ridgeway Road (drawn behind elevation labels for crisp legibility) -->
+    <path d="M 678 64 L 686 210 L 696 300 L 716 490 L 758 650 L 820 772" fill="none" stroke="#78716c" stroke-width="3.2" stroke-dasharray="7,5"/>
+    <text x="670" y="198" text-anchor="end" class="elev-lbl" fill="#57534e">London Road &#8593;</text>
+    <text x="832" y="756" text-anchor="start" class="elev-lbl" fill="#57534e">To Hastings (7 mi) &#8595;</text>
+
+    <!-- Contour labels -->
+    <text x="895" y="256" class="elev-lbl">~220 ft</text>
+    <text x="838" y="278" class="elev-lbl">~250 ft</text>
+    <text x="700" y="280" text-anchor="middle" class="topo-lbl" data-check-box="1" style="paint-order:stroke;stroke:#b4d5a7;stroke-width:4px;">SENLAC RIDGE (~275 ft ASL${quizMode ? '' : ' · 750m CREST'})</text>
+    <text x="700" y="476" text-anchor="middle" class="topo-lbl" fill="#64748b" style="paint-order:stroke;stroke:#eae5d5;stroke-width:4px;">LOWER SLOPE &amp; STREAM SADDLE</text>
+    <text x="700" y="620" text-anchor="middle" class="topo-lbl" fill="#582f0e" data-check-box="1" style="paint-order:stroke;stroke:#cfb490;stroke-width:4px;">TELHAM HILL (~360 ft ASL${quizMode ? '' : ' · NORMAN MUSTER'})</text>
+
+    <!-- Compass Rose -->
+    <g transform="translate(1322, 694)">
+      <circle cx="0" cy="0" r="24" fill="rgba(255,255,255,0.9)" stroke="#334155" stroke-width="1.4"/>
+      <polygon points="0,-16 5,0 0,-3 -5,0" fill="#0f172a"/>
+      <polygon points="0,16 5,0 0,3 -5,0" fill="#94a3b8"/>
+      <text x="0" y="-29" text-anchor="middle" class="topo-lbl" font-size="11">N</text>
+    </g>
+
+    <!-- Anglo-Saxon Shieldwall (Crest of Senlac Ridge) -->
+    <path d="M 526 318 C 600 310, 800 310, 874 318" fill="none" stroke="#1e3a8a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 526 318 C 600 310, 800 310, 874 318" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-dasharray="10,6" stroke-linecap="round"/>
+    ${quizMode ? '' : '<text x="700" y="346" text-anchor="middle" class="unit-lbl" fill="#1e3a8a" data-check-box="1">Housecarls (Centre) &amp; Fyrd (Flanks)</text>'}
+
+    <!-- 3 Separated Norman Uphill Assaults -->
+    <path d="M 548 565 C 538 500, 540 435, 558 360" fill="none" stroke="#b91c1c" stroke-width="3.4" marker-end="url(#arr_red_has2)"/>
+    <path d="M 700 558 C 700 495, 700 435, 700 364" fill="none" stroke="#b91c1c" stroke-width="4.0" marker-end="url(#arr_red_has2)"/>
+    <path d="M 852 565 C 860 500, 858 435, 840 360" fill="none" stroke="#b91c1c" stroke-width="3.4" marker-end="url(#arr_red_has2)"/>
+    ${quizMode ? '' : `
+    <text x="530" y="544" text-anchor="end" class="unit-lbl" fill="#991b1b">Breton Left</text>
+    <text x="716" y="546" text-anchor="start" class="unit-lbl" fill="#991b1b">Norman Centre</text>
+    <text x="868" y="544" text-anchor="start" class="unit-lbl" fill="#991b1b">Franco-Flemish</text>`}
   `;
 
+  // Pin positions strictly match aqa_he_norman_2027_battle_of_hastings.json Phase 2 order:
+  // 1 = senlac_shieldwall, 2 = marshy_flanks, 3 = breton_rumour
+  const p2Pins = [
+    { id: 'senlac_shieldwall', num: '1', x: 700, y: 314, boxX: 28, boxY: 222, boxW: 360, color: '#1d4ed8', title: '1. Housecarl Shieldwall (c9:00–12:30)', sub: 'Locked kite shields & Danish axes held the steep ridge crest.' },
+    { id: 'marshy_flanks', num: '2', x: 902, y: 428, boxX: 1005, boxY: 290, boxW: 368, color: '#047857', title: '2. Marshy Streams & Flank Bottleneck', sub: 'Boggy valleys forced Normans into costly uphill frontal waves.' },
+    { id: 'breton_rumour', num: '3', x: 544, y: 448, boxX: 28, boxY: 478, boxW: 360, color: '#b91c1c', title: '3. Breton Left-Flank Break & Helmet Rally', sub: 'William lifted his nasal helmet to stop panic & trap pursuers.' },
+  ];
+  console.log('PIN_COORDS hastings_phase2:', p2Pins.map((p) => ({ id: p.id, xPct: Number(((p.x / W) * 100).toFixed(1)), yPct: Number(((p.y / H) * 100).toFixed(1)) })));
+
+  const calloutsHtml = p2Pins.map((p) => {
+    const nearX = Math.max(p.boxX, Math.min(p.boxX + p.boxW, p.x));
+    const nearY = Math.max(p.boxY, Math.min(p.boxY + 46, p.y));
+    return `
+      <line x1="${p.x}" y1="${p.y}" x2="${nearX}" y2="${nearY}" stroke="${p.color}" stroke-width="1.8" stroke-dasharray="3,2"/>
+      <circle cx="${p.x}" cy="${p.y}" r="11" fill="${p.color}" stroke="#ffffff" stroke-width="2"/>
+      <text x="${p.x}" y="${p.y}" class="pin-num">${p.num}</text>
+      <g data-check-box="1">
+        <rect x="${p.boxX}" y="${p.boxY}" width="${p.boxW}" height="46" rx="6" fill="rgba(255,255,255,0.97)" stroke="${p.color}" stroke-width="1.7"/>
+        <text x="${p.boxX + 10}" y="${p.boxY + 18}" class="callout-title" fill="${p.color}">${esc(p.title)}</text>
+        <text x="${p.boxX + 10}" y="${p.boxY + 34}" class="callout-sub">${esc(p.sub)}</text>
+      </g>`;
+  }).join('');
+
   const svgPath = path.join(OUT_MAIN_DIR, 'hastings_phase2_senlac_shieldwall.svg');
-  fs.writeFileSync(svgPath, base.openSvg + body + base.closeSvg, 'utf8');
+  const quizSvgPath = path.join(OUT_MAIN_DIR, 'hastings_phase2_senlac_shieldwall_quiz.svg');
+  fs.writeFileSync(
+    svgPath,
+    openCanvas('has2')
+      + buildTerrain(false) + calloutsHtml
+      + closeCanvas('AQA 2027 Historic Environment • Battle of Hastings Phase 2', 'Senlac Ridge: Topographic Battlefield Plan (14 October 1066)', 'TERRAIN & SHIELDWALL', 'Battlefield Contours: Senlac Ridge, Boggy Flanking Valleys & Telham Hill', 'Marshy streams hemmed both flanks, forcing Bretons, Normans, and Franco-Flemish divisions uphill into locked housecarl shields.'),
+    'utf8',
+  );
+  fs.writeFileSync(
+    quizSvgPath,
+    openCanvas('has2q')
+      + buildTerrain(true)
+      + closeCanvas('AQA 2027 Historic Environment • Site Quiz Map', 'Phase 2: Senlac Ridge Terrain — Locate Each Feature', 'QUIZ MODE', 'Battlefield Contours: Senlac Ridge, Boggy Flanking Valleys & Telham Hill', 'Tap the numbered pin on the map that matches the Inspector Clue.'),
+    'utf8',
+  );
   await verifyAndScreenshotSvg(svgPath, path.join(RENDERS_DIR, 'hastings_phase2_senlac_shieldwall.png'), W);
-  console.log('✅ Compiled & verified hastings_phase2_senlac_shieldwall.svg');
+  await verifyAndScreenshotSvg(quizSvgPath, path.join(RENDERS_DIR, 'hastings_phase2_senlac_shieldwall_quiz.png'), W);
+  console.log('✅ Compiled & verified hastings_phase2_senlac_shieldwall.svg (+ quiz variant)');
 }
 
 // ----------------------------------------------------------------------------
@@ -329,34 +487,70 @@ async function buildHastingsPhase3() {
     [1.08, 51.0],
     [1.31, 51.13],
     [1.08, 51.28],
-    [-0.08, 51.5],
+    [0.4, 51.39],
+    [-0.12, 51.48],
+    [-0.7, 51.47],
     [-1.12, 51.6],
+    [-0.9, 51.72],
     [-0.56, 51.76],
     [-0.12, 51.5],
   ];
+  const winchesterSpur = [[-1.12, 51.6], [-1.31, 51.06]];
 
   const [ex, ey] = proj([-1.2, 52.05]);
   const [cx, cy] = proj([0.5, 50.65]);
 
-  const body = `
+  const sharedBase = `
+    ${renderPolyLine(proj, winchesterSpur, '#047857', 2.4, '5,4', 'arr_green_has3')}
     ${renderPolyLine(proj, marchPath, '#b91c1c', 3.4, '', 'arr_red_has3')}
     <text x="${ex.toFixed(1)}" y="${ey.toFixed(1)}" text-anchor="middle" class="pol-lbl" data-check-box="1">SOUTHERN ENGLAND</text>
-    <text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>
-    ${renderCityDot(proj, 0.48, 50.91, 'Hastings / Battle Abbey', 10, -8, 'start', 5.2, '#b45309')}
-    ${renderCityDot(proj, 1.31, 51.13, 'Dover (Burned & Fortified)', 10, 4, 'start', 4.8, '#b91c1c')}
-    ${renderCityDot(proj, 1.08, 51.28, 'Canterbury', -12, -8, 'end', 4.8, '#0f172a')}
-    ${renderCityDot(proj, -1.31, 51.06, 'Winchester (Treasury Yields)', 10, 4, 'start', 4.8, '#047857')}
-    ${renderCityDot(proj, -0.56, 51.76, 'Berkhamsted (Surrender)', -12, -8, 'end', 5.2, '#047857')}
-    ${renderCityDot(proj, -0.12, 51.5, 'Westminster (25 Dec 1066)', 12, 10, 'start', 5.4, '#1d4ed8')}
-    ${renderPinAndCallout(proj, { num: '1', lon: 0.48, lat: 50.91, boxX: 28, boxY: 110, boxW: 400, color: '#b45309', title: '1. Feigned Retreats & High-Angle Arrows', sub: 'Normans lured fyrd troops downhill; Harold fell late afternoon.' })}
-    ${renderPinAndCallout(proj, { num: '2', lon: 1.31, lat: 51.13, boxX: 960, boxY: 165, boxW: 390, color: '#b91c1c', title: '2. Coastal Supply Ports Secured', sub: 'Romney, Dover & Canterbury protected William’s Channel lifeline.' })}
-    ${renderPinAndCallout(proj, { num: '3', lon: -0.56, lat: 51.76, boxX: 28, boxY: 290, boxW: 400, color: '#047857', title: '3. Berkhamsted & Coronation (Dec 1066)', sub: 'Edgar Ætheling, Stigand & earls submitted; crowned Christmas Day.' })}
+    <text x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>`;
+
+  // Numbering strictly matches aqa_he_norman_2027_battle_of_hastings.json Phase 3 order:
+  // 1 = feigned_retreats, 2 = battle_abbey_altar, 3 = berkhamsted_coronation
+  const p3Pins = [
+    { id: 'feigned_retreats', num: '1', lon: 0.34, lat: 50.87, boxX: 28, boxY: 115, boxW: 390, color: '#b91c1c', title: '1. Feigned Retreats & Combined Arms', sub: 'Cavalry lured fyrd downhill below Senlac Ridge.' },
+    { id: 'battle_abbey_altar', num: '2', lon: 0.56, lat: 50.94, boxX: 950, boxY: 175, boxW: 400, color: '#b45309', title: '2. Harold’s Death & Battle Abbey Altar', sub: 'High altar vowed over the ridge spot where Harold fell.' },
+    { id: 'berkhamsted_coronation', num: '3', lon: -0.56, lat: 51.76, boxX: 28, boxY: 245, boxW: 390, color: '#047857', title: '3. Berkhamsted Surrender & Coronation', sub: 'Edgar Ætheling & earls submitted; crowned 25 Dec 1066.' },
+  ];
+  console.log('PIN_COORDS hastings_phase3:', p3Pins.map((p) => { const [px, py] = proj([p.lon, p.lat]); return { id: p.id, xPct: Number(((px / W) * 100).toFixed(1)), yPct: Number(((py / H) * 100).toFixed(1)) }; }));
+
+  const body = `
+    ${sharedBase}
+    ${renderCityDot(proj, 1.31, 51.13, 'Dover (Fortified)', 10, 4, 'start', 4.8, '#b91c1c')}
+    ${renderCityDot(proj, 1.08, 51.28, 'Canterbury', 10, -8, 'start', 4.6, '#0f172a')}
+    ${renderCityDot(proj, -1.12, 51.6, 'Wallingford (Thames Crossing)', -12, 4, 'end', 4.8, '#b91c1c')}
+    ${renderCityDot(proj, -1.31, 51.06, 'Winchester (Royal Treasury)', -12, 6, 'end', 4.8, '#047857')}
+    ${renderCityDot(proj, -0.56, 51.76, 'Berkhamsted', -14, -12, 'end', 4.8, '#047857')}
+    ${renderCityDot(proj, -0.12, 51.5, 'Westminster (25 Dec)', 12, -10, 'start', 5.4, '#1d4ed8')}
+    ${p3Pins.map((p) => renderPinAndCallout(proj, p)).join('')}
+  `;
+
+  const quizBase = renderBaseCanvas({
+    mapId: 'has3q',
+    proj,
+    eyebrow: 'AQA 2027 Historic Environment • Site Quiz Map',
+    title: 'Phase 3: Aftermath & Coronation (Oct–Dec 1066) — Locate Each Feature',
+    pillText: 'QUIZ MODE',
+    footerLeft: 'From Senlac Ridge to Dover, Wallingford, Berkhamsted & Westminster',
+    footerSub: 'Tap the numbered pin on the map that matches the Inspector Clue.',
+    legendHtml,
+  });
+  const quizBody = `
+    ${sharedBase}
+    ${renderCityDot(proj, 1.31, 51.13, 'Dover', 10, 4, 'start', 4.8, '#b91c1c')}
+    ${renderCityDot(proj, -1.12, 51.6, 'Wallingford', -12, 4, 'end', 4.8, '#b91c1c')}
+    ${renderCityDot(proj, -1.31, 51.06, 'Winchester', -12, 6, 'end', 4.8, '#047857')}
+    ${renderCityDot(proj, -0.12, 51.5, 'Westminster', 12, -10, 'start', 5.4, '#1d4ed8')}
   `;
 
   const svgPath = path.join(OUT_MAIN_DIR, 'hastings_phase3_feigned_retreat_victory.svg');
+  const quizSvgPath = path.join(OUT_MAIN_DIR, 'hastings_phase3_feigned_retreat_victory_quiz.svg');
   fs.writeFileSync(svgPath, base.openSvg + body + base.closeSvg, 'utf8');
+  fs.writeFileSync(quizSvgPath, quizBase.openSvg + quizBody + quizBase.closeSvg, 'utf8');
   await verifyAndScreenshotSvg(svgPath, path.join(RENDERS_DIR, 'hastings_phase3_feigned_retreat_victory.png'), W);
-  console.log('✅ Compiled & verified hastings_phase3_feigned_retreat_victory.svg');
+  await verifyAndScreenshotSvg(quizSvgPath, path.join(RENDERS_DIR, 'hastings_phase3_feigned_retreat_victory_quiz.png'), W);
+  console.log('✅ Compiled & verified hastings_phase3_feigned_retreat_victory.svg (+ quiz variant)');
 }
 
 // ----------------------------------------------------------------------------

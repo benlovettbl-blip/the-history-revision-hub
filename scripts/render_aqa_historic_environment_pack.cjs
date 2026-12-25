@@ -89,7 +89,7 @@ const PUBLISHER_COVER_CONFIG = {
     accentSoft: '#faf5ff',
     coverImage: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
     coverPos: 'center 45%',
-    coverCaption: 'Sixteenth-century naval painting of the Spanish Armada in the English Channel, 1588 (Public Domain).',
+    coverCaption: 'Early 17th-century Dutch marine painting by Cornelis Claesz van Wieringen depicting the Spanish Armada in the English Channel, 1588 (Rijksmuseum, Public Domain).',
   },
   aqa_he_elizabeth_2028_kenilworth_castle: {
     courseLabel: 'AQA GCSE History (8145) · Paper 2B: Elizabethan England, c1568–1603',
@@ -238,7 +238,8 @@ async function generateBookletHtml(site) {
   })().map(({ num, hotspot }) => ({
     num,
     label: String(hotspot.label || '').replace(/\s*\([^)]*\)\s*$/, ''),
-    isContain: /\.(svg|webp|png)$/i.test(String(hotspot.closeupImage || '')),
+    isContain: /\.(svg|webp|png)$/i.test(String(hotspot.closeupImage || '')) || /l12_elizabeth_tilbury_speech/i.test(String(hotspot.closeupImage || '')),
+    isBayeuxTop: /l02_bayeux_harold_death/i.test(String(hotspot.closeupImage || '')),
     isPineCrop: /l12_pine_armada_/i.test(String(hotspot.closeupImage || '')),
     dataUri: resolveLocalImageDataUri(hotspot.closeupImage || site.visual?.imageUrl || ''),
   }));
@@ -651,7 +652,7 @@ async function generateBookletHtml(site) {
   }
   .mono-photo-frame {
     position: relative;
-    height: ${hotspots.length >= 9 ? '29mm' : hotspots.length === 8 ? '31mm' : '29mm'};
+    height: ${hotspots.length >= 9 ? '26mm' : hotspots.length === 8 ? '28.5mm' : '28mm'};
     background: #ffffff;
     overflow: hidden;
     border-bottom: 0.7pt solid #000000;
@@ -670,7 +671,16 @@ async function generateBookletHtml(site) {
   }
   .mono-photo-frame img.is-pine-crop {
     transform: scale(1.28);
-    filter: contrast(1.16) brightness(0.98);
+    filter: contrast(1.24) brightness(0.95);
+  }
+  .mono-photo-frame img.is-bayeux-top {
+    object-position: center 15%;
+  }
+  .mono-photo-note {
+    margin: -1.2mm 0 2mm 0;
+    font-size: 6.7pt;
+    font-style: italic;
+    color: #374151;
   }
   .mono-photo-badge {
     position: absolute;
@@ -695,13 +705,13 @@ async function generateBookletHtml(site) {
   .data-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: ${hotspots.length >= 9 ? '8pt' : isDenseTable ? '8.2pt' : '8.05pt'};
-    line-height: ${isDenseTable ? '1.35' : '1.34'};
+    font-size: ${hotspots.length >= 9 ? '7.8pt' : isDenseTable ? '8.05pt' : '8.05pt'};
+    line-height: ${hotspots.length >= 9 ? '1.30' : isDenseTable ? '1.32' : '1.34'};
   }
   .data-table th,
   .data-table td {
     border: 0.8pt solid #000000;
-    padding: ${hotspots.length >= 9 ? '1.6mm 1.85mm' : isDenseTable ? '1.8mm 2mm' : '1.7mm 2mm'};
+    padding: ${hotspots.length >= 9 ? '1.35mm 1.75mm' : isDenseTable ? '1.6mm 1.9mm' : '1.7mm 2mm'};
     vertical-align: top;
     text-align: left;
   }
@@ -738,34 +748,34 @@ async function generateBookletHtml(site) {
   }
   .lens-box {
     border: 0.9pt solid #000000;
-    padding: 2.7mm 3.2mm;
-    margin-bottom: 2.7mm;
+    padding: 2.15mm 3mm;
+    margin-bottom: 2.1mm;
     page-break-inside: avoid;
     break-inside: avoid;
   }
   .lens-box h4 {
-    margin: 0 0 1mm 0;
-    font-size: 9pt;
+    margin: 0 0 0.8mm 0;
+    font-size: 8.65pt;
     font-weight: 800;
     text-transform: uppercase;
   }
   .lens-box p {
     margin: 0;
-    font-size: 8.75pt;
-    line-height: 1.42;
+    font-size: 8.3pt;
+    line-height: 1.36;
   }
   .recall-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2.4mm 4.5mm;
-    margin-top: 1.8mm;
+    gap: 1.8mm 4.5mm;
+    margin-top: 1.4mm;
   }
   .recall-item {
-    font-size: 8.15pt;
-    line-height: 1.32;
+    font-size: 7.95pt;
+    line-height: 1.28;
   }
   .recall-item .ruled-line {
-    height: 9.8mm;
+    height: 8.8mm;
   }
 
   /* Page 4: Task A & Task B Fix the Tour-Guide Trap */
@@ -1010,7 +1020,7 @@ async function generateBookletHtml(site) {
           <div class="mono-photo-frame">
             ${
               g.dataUri
-                ? `<img src="${g.dataUri}" alt="${esc(g.label)}" class="${[g.isContain ? 'is-contain' : '', g.isPineCrop ? 'is-pine-crop' : ''].filter(Boolean).join(' ')}" />`
+                ? `<img src="${g.dataUri}" alt="${esc(g.label)}" class="${[g.isContain ? 'is-contain' : '', g.isPineCrop ? 'is-pine-crop' : '', g.isBayeuxTop ? 'is-bayeux-top' : ''].filter(Boolean).join(' ')}" />`
                 : `<div style="height:100%;display:flex;align-items:center;justify-content:center;font-size:7pt;font-weight:700;">Feature ${g.num}</div>`
             }
             <span class="mono-photo-badge">${g.num}</span>
@@ -1021,6 +1031,13 @@ async function generateBookletHtml(site) {
         )
         .join('')}
     </div>
+    ${
+      hotspots.length === 8
+        ? `<div class="mono-photo-note">Showing the 6 historical artworks &amp; engravings above (map-only stops 3 &amp; 8 appear in the online interactive tour &amp; table below).</div>`
+        : hotspots.length === 9
+          ? `<div class="mono-photo-note">Showing the 6 key museum/Bayeux plates above (map-only stops 3, 5 &amp; 9 appear in the online interactive tour &amp; table below).</div>`
+          : ''
+    }
 
     <table class="data-table">
       <thead>
