@@ -16155,7 +16155,7 @@ export default {
           ],
           "correct": 0,
           "answer": "General Government",
-          "explanation": "Lasting from 1933 to May 1945, it ended in total defeat, division, and ruin."
+          "explanation": "Hans Frank's General Government ruled occupied central Poland from 1939 through brutal terror, forced labour, and mass extermination."
         }
       ],
       "exam_practice": {

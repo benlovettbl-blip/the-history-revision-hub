@@ -5769,18 +5769,17 @@ export function renderLesson(lesson) {
                     <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
                     ${rawSource.evidential_move ? `<span class="hh-evidential-move-pill">${escHtmlSafe(rawSource.evidential_move)}</span>` : ''}
                     ${rawDrawerTourPill}
-                    ${rawDrawerFuntleyPill}
                   </div>
                 </div>
                 <div style="display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;">
                   ${studioSrcVoicePill}
-                  ${sourceAudioBtnHtml}
                   <span class="drawer-toggle-indicator" style="cursor: pointer;">
                     <span class="drawer-state-expand">View Source</span><span class="drawer-state-collapse">Close</span> <span class="drawer-caret">&#9660;</span>
                   </span>
                 </div>
               </summary>
               <div class="cme-source-content" style="padding: 10px 14px; background: #ffffff; border-top: 1px solid #e2e8f0;">
+                ${(sourceAudioBtnHtml || rawDrawerFuntleyPill) ? `<div class="no-print hh-source-drawer-actions" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 8px;">${rawDrawerFuntleyPill}${sourceAudioBtnHtml}</div>` : ''}
                 ${rawSource.story_bridge ? `<p class="hh-story-bridge-lead"><i class="fa-solid fa-link" aria-hidden="true"></i> ${escHtmlSafe(rawSource.story_bridge)}</p>` : ''}
                 ${sourceBodyHtml}
                 ${
@@ -9356,7 +9355,7 @@ export function renderLesson(lesson) {
       ? 'HistoryStep &bull; Key Stage 3'
       : 'GCSE History Hub';
   html += `
-    <div class="lesson-footer-meta" style="text-align: center; margin-top: 50px; padding: 16px; font-size: 0.8rem; color: #94a3b8; border-top: 1px solid #e2e8f0; font-family: 'Inter', sans-serif;">
+    <div class="lesson-footer-meta" style="text-align: center; margin-top: 50px; padding: 16px; font-size: 0.8rem; color: #475569; border-top: 1px solid #e2e8f0; font-family: 'Inter', sans-serif;">
       ${hubPrefix} &bull; Unit: ${activeUnit?.shortTitle || activeUnit?.title || unitId} &bull; Edition ${activeUnitEdition}
     </div>
   `;

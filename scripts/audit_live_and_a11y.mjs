@@ -376,6 +376,11 @@ async function main() {
     let totalCritSerious = 0;
     for (const target of a11yTargets) {
       await aPage.goto(`${SITE_ORIGIN}${target.path}`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await aPage.evaluate(() => {
+        try { localStorage.clear(); } catch (_) {}
+        document.documentElement.setAttribute('data-theme', 'primary');
+        document.body.classList.remove('sen-mode', 'overlay-blue', 'overlay-yellow', 'overlay-green', 'overlay-rose', 'dark-mode');
+      });
       await wait(350);
       if (target.setup) await target.setup(aPage);
       await aPage.addScriptTag({ path: axePath });

@@ -38,7 +38,7 @@ const KEYWORD_STOP = new Set([
 ]);
 
 const KNOWN_KEY_TERMS_RE =
-  /\b(?:Proportional Representation|Article 48|Article 231|Diktat|Treaty of Versailles|Passive Resistance|Rentenmark|Dawes Plan|Young Plan|Locarno Pact|League of Nations|Kellogg[–-]Briand|Unemployment Insurance Act|New Woman|Neue Frau|Bauhaus|New Objectivity|German Workers' Party|DAP|25-Point Programme|Sturmabteilung|SA|Brownshirts|Munich Putsch|Mein Kampf|Lebensraum|Bamberg Conference|Führerprinzip|Wall Street Crash|KPD|Communist Party|Cabinet of Barons|Reichstag Fire|Enabling Act|Night of the Long Knives|Führer|Army Oath|SS|Gestapo|SD|Dachau|People's Court|Protective custody|Volksempfänger|Nuremberg Rallies|Berlin Olympics|Reich Chamber of Culture|Degenerate Art|Concordat|Reichskonkordat|Reich Church|Confessional Church|Confessing Church|Edelweiss Pirates|Swing Youth|Block Wardens|Kinder, Küche, Kirche|Law for the Encouragement of Marriage|Mother's Cross|Mutterkreuz|Hereditary Health Law|Four-Year Plan|Four Year Plan|Hitler Youth|Bund Deutscher Mädel|BDM|League of German Maidens|Rassenkunde|NSLB|Civil Service Law|National Labour Service|Reich Labour Service|RAD|Autobahn|Invisible Unemployment|German Labour Front|DAF|Strength Through Joy|KdF|Beauty of Labour|Volkswagen|Untermenschen|Nuremberg Laws|Kristallnacht|Night of Broken Glass|Aryanisation|Social Darwinism|Freikorps|Spartacist|Kapp Putsch|November Criminals|Four Humours|Theory of Opposites|Zodiac Man|Regimen Sanitatis|Black Death|Great Plague|Bills of Mortality|Humanism|Royal Society|De Humani Corporis Fabrica|De Motu Cordis|Germ Theory|Pasteurisation|swan-neck flasks?|spontaneous generation|agar jelly|methyl violet|antiseptic surgery|aseptic surgery|carbolic acid|chloroform|ether|variolation|vaccination|cowpox|smallpox|Notes on Nursing|Broad Street|Public Health Act|laissez-faire|National Insurance Act|Emergency Medical Service|National Health Service|NHS|magic bullet|Salvarsan 606|Prontosil|sulphonamide|penicillin|CT scanner|MRI scanner|endoscopes?|keyhole surgery|CyberKnife|immunotherapy|human genome|Ypres Salient|Passchendaele|Somme|Arras|Cambrai|trench foot|trench fever|gas gangrene|tetanus|Brodie helmet|chlorine gas|phosgene gas|mustard gas|Small Box Respirator|RAMC|FANY|Field Ambulances?|Regimental Aid Post|RAP|Dressing Stations?|Casualty Clearing Stations?|CCS|Base Hospitals?|Thomas splint|Carrel[–-]Dakin|wound debridement|mobile X-ray vans?|sodium citrate|blood bank|blood depot|tubed pedicle|bad air|yellow bile|black bile|phlegm|communist uprisings?|public panic|rapid strike|German sailors|Roger Bacon|God’s judgment|earthly cures|Tehran|Yalta|Potsdam|Long Telegram|Novikov Telegram|Truman Doctrine|Marshall Plan|Dollar imperialism|Cominform|Comecon|NATO|Berlin Blockade|Berlin Airlift|FRG|GDR|Warsaw Pact|Imre Nagy|Berlin Wall|Checkpoint Charlie|Ich bin ein Berliner|Bay of Pigs|Cuban Missile Crisis|hotline|Limited Test Ban Treaty|Outer Space Treaty|Nuclear Non-Proliferation Treaty|Prague Spring|Dubček|Brezhnev Doctrine|SALT 1|SALT 2|Helsinki Accords|Carter Doctrine|SDI|Star Wars|Perestroika|Glasnost|Sinatra Doctrine|INF Treaty|Solidarity|Boris Yeltsin|Privy Council|William Cecil|Act of Supremacy|Act of Uniformity|Royal Injunctions|Supreme Governor|Via Media|Papal Bull|Northern Earls|Ridolfi Plot|Throckmorton Plot|Babington Plot|Francis Walsingham|Bond of Association|Fotheringhay|Francis Drake|Treaty of Nonsuch|Robert Dudley|Cadiz|Spanish Armada|Gravelines|fireships|Petty schools|grammar schools|The Theatre|Groundlings|Bear-baiting|1572 Vagabonds Act|compulsory poor rate|Golden Hind|Walter Raleigh|Roanoke|Virginia|Balfour Declaration|White Paper|King David Hotel|UN Resolution 181|UNSCOP|Nakba|IDF|Law of Return|Gamal Abdel Nasser|Operation Black Arrow|Aswan High Dam|Suez Crisis|Sèvres Protocol|United Arab Republic|UAR|Cairo Conference|Fatah|Samu|Six-Day War|UN Resolution 242|Golan Heights|West Bank|East Jerusalem|Sinai|PFLP|Dawson's Field|Black September|Munich|Yom Kippur War|Bar-Lev Line|OPEC|Shuttle Diplomacy|Camp David|Treaty of Washington|UN observer status|Peace for Galilee|Sabra and Shatila|First Intifada|Iron Fist|UNLU|Hamas|Gulf War|Madrid Peace Conference|Oslo Accords|Oslo II|Palestinian National Authority|PNA)\b/gi;
+  /\b(?:Proportional Representation|Article 48|Article 231|Diktat|Treaty of Versailles|Passive Resistance|Rentenmark|Dawes Plan|Young Plan|Locarno Pact|League of Nations|Kellogg[–-]Briand|Unemployment Insurance Act|New Woman|Neue Frau|Bauhaus|New Objectivity|German Workers' Party|DAP|25-Point Programme|Sturmabteilung|SA|Brownshirts|Munich Putsch|Mein Kampf|Lebensraum|Bamberg Conference|Führerprinzip|Wall Street Crash|KPD|Communist Party|Cabinet of Barons|Reichstag Fire|Enabling Act|Night of the Long Knives|Führer|Army Oath|SS|Gestapo|SD|Dachau|People's Court|Protective custody|Volksempfänger|Nuremberg Rallies|Berlin Olympics|Reich Chamber of Culture|Degenerate Art|Concordat|Reichskonkordat|Reich Church|Confessional Church|Confessing Church|Edelweiss Pirates|Swing Youth|Block Wardens|Kinder, Küche, Kirche|Law for the Encouragement of Marriage|Mother's Cross|Mutterkreuz|Hereditary Health Law|Four-Year Plan|Four Year Plan|Hitler Youth|Bund Deutscher Mädel|BDM|League of German Maidens|Rassenkunde|NSLB|Civil Service Law|National Labour Service|Reich Labour Service|RAD|Autobahn|Invisible Unemployment|German Labour Front|DAF|Strength Through Joy|KdF|Beauty of Labour|Volkswagen|Untermenschen|Nuremberg Laws|Kristallnacht|Night of Broken Glass|Aryanisation|Social Darwinism|Freikorps|Spartacist|Kapp Putsch|November Criminals|Four Humours|Theory of Opposites|Zodiac Man|Regimen Sanitatis|Black Death|Great Plague|Bills of Mortality|Humanism|Royal Society|De Humani Corporis Fabrica|De Motu Cordis|Germ Theory|Pasteurisation|swan-neck flasks?|spontaneous generation|agar jelly|methyl violet|antiseptic surgery|aseptic surgery|carbolic acid|chloroform|ether|variolation|vaccination|cowpox|smallpox|Notes on Nursing|Broad Street|Public Health Act|laissez-faire|National Insurance Act|Emergency Medical Service|National Health Service|NHS|magic bullet|Salvarsan 606|Prontosil|sulphonamide|penicillin|CT scanner|MRI scanner|endoscopes?|keyhole surgery|CyberKnife|immunotherapy|human genome|Ypres Salient|Passchendaele|Somme|Arras|Cambrai|trench foot|trench fever|gas gangrene|tetanus|Brodie helmet|chlorine gas|phosgene gas|mustard gas|Small Box Respirator|RAMC|FANY|Field Ambulances?|Regimental Aid Post|RAP|Dressing Stations?|Casualty Clearing Stations?|CCS|Base Hospitals?|Thomas splint|Carrel[–-]Dakin|wound debridement|mobile X-ray vans?|sodium citrate|blood bank|blood depot|tubed pedicle|bad air|yellow bile|black bile|phlegm|communist uprisings?|public panic|rapid strike|German sailors|Roger Bacon|God’s judgment|earthly cures|Tehran|Yalta|Potsdam|Long Telegram|Novikov Telegram|Truman Doctrine|Marshall Plan|Dollar imperialism|Cominform|Comecon|NATO|Berlin Blockade|Berlin Airlift|FRG|GDR|Warsaw Pact|Imre Nagy|Berlin Wall|Checkpoint Charlie|Ich bin ein Berliner|Bay of Pigs|Cuban Missile Crisis|hotline|Limited Test Ban Treaty|Outer Space Treaty|Nuclear Non-Proliferation Treaty|Prague Spring|Dubček|Brezhnev Doctrine|SALT 1|SALT 2|Helsinki Accords|Carter Doctrine|SDI|Star Wars|Perestroika|Glasnost|Sinatra Doctrine|INF Treaty|Solidarity|Boris Yeltsin|Privy Council|William Cecil|Act of Supremacy|Act of Uniformity|Royal Injunctions|Supreme Governor|Via Media|Papal Bull|Northern Earls|Ridolfi Plot|Throckmorton Plot|Babington Plot|Francis Walsingham|Bond of Association|Fotheringhay|Francis Drake|Treaty of Nonsuch|Robert Dudley|Cadiz|Spanish Armada|Gravelines|fireships|Petty schools|grammar schools|The Theatre|Groundlings|Bear-baiting|1572 Vagabonds Act|compulsory poor rate|Golden Hind|Walter Raleigh|Roanoke|Virginia|Balfour Declaration|White Paper|King David Hotel|UN Resolution 181|UNSCOP|Nakba|IDF|Law of Return|Gamal Abdel Nasser|Operation Black Arrow|Aswan High Dam|Suez Crisis|Sèvres Protocol|United Arab Republic|UAR|Cairo Conference|Fatah|Samu|Six-Day War|UN Resolution 242|Golan Heights|West Bank|East Jerusalem|Sinai|PFLP|Dawson's Field|Black September|Munich|Yom Kippur War|Bar-Lev Line|OPEC|Shuttle Diplomacy|Camp David|Treaty of Washington|UN observer status|Peace for Galilee|Sabra and Shatila|First Intifada|Iron Fist|UNLU|Hamas|Gulf War|Madrid Peace Conference|Oslo Accords|Oslo II|Palestinian National Authority|PNA|Tithings?|Hue and Cry|Wergild|Trial by Ordeal|Forest Laws?|Murdrum|Assize of Clarendon|Sanctuary|Benefit of Clergy|Heresy|Treason|Vagabondage|Gunpowder Plot|Matthew Hopkins|Town Watchmen|Thief[\s-]Takers?|Jonathan Wild|Bloody Code|Transportation|Highway Robbery|Black Act|Tolpuddle Martyrs|Bow Street Runners|Metropolitan Police|Robert Peel|CID|John Howard|Elizabeth Fry|Pentonville|Separate System|Silent System|Conscientious Objectors?|Derek Bentley|Borstals?|Neighbourhood Watch|Alec Jeffreys|DNA profiling|Peabody Estate|Artisans[’'] Dwellings Act|H Division|Charles Warren|Whitechapel Vigilance Committee|MEPO 3)\b/gi;
 
 const YEAR_RE = /\b(1[0-9]{3}|20[0-9]{2}(?:[–-][0-9]{2,4})?)\b/g;
 const NUM_METRIC_RE =
@@ -1044,8 +1044,98 @@ export const CME_QUIZ_CURATION = {
   },
 };
 
+export const CRIME_QUIZ_CURATION = {
+  priorityByLesson: {
+    lesson_1_1: [/tithing/i, /hue and cry/i, /wergild/i, /ordeal/i],
+    lesson_1_2: [/murdrum/i, /forest law/i, /1066|norman/i],
+    lesson_1_3: [/assize of clarendon|henry ii/i],
+    lesson_1_4: [/sanctuary/i, /benefit of clergy/i, /1215|innocent/i],
+    lesson_2_1: [/heresy|heretic/i, /treason|gunpowder/i, /vagabond|vagrancy/i],
+    lesson_2_2: [/town watchmen/i, /thief[- ]?taker/i, /jonathan wild/i],
+    lesson_2_3: [/bloody code/i, /transportation/i],
+    lesson_2_4: [/matthew hopkins|hopkins/i, /witchcraft|1604|hanged/i],
+    lesson_3_1: [/highway/i, /poach|black act/i, /smuggl/i],
+    lesson_3_2: [/tolpuddle/i, /1736/i],
+    lesson_3_3: [/bow street/i, /robert peel|metropolitan police|1829/i, /\bcid\b|1878/i],
+    lesson_3_4: [/elizabeth fry|\bfry\b/i, /john howard|\bhoward\b/i, /pentonville|separate system/i, /silent system|1865/i],
+    lesson_4_1: [/hate crime|race relations/i],
+    lesson_4_2: [/alec jeffreys|\bdna\b/i, /cyber|e-crime/i, /neighbourhood watch/i],
+    lesson_4_3: [/conscientious objector/i],
+    lesson_4_4: [/derek bentley|\bbentley\b/i, /1965|abolition/i, /borstal|open prison/i],
+    lesson_5_1: [/peabody|rookeries|rookery|artisans/i, /workhouse|charles booth|\bbooth\b/i],
+    lesson_5_2: [/lodging house|doss-house/i, /irish|jewish|immigra/i],
+    lesson_5_3: [/h division|warren|abberline/i],
+    lesson_5_4: [/vigilance committee/i, /double event|mitre square/i, /mepo 3/i],
+  },
+  excludePatterns: [
+    // Prevent cross-section echo on generic "Church courts" / "Home Secretary" / "crimes against authority"
+    /which courts handled minor magic leniently in medieval england before tudor statutes/i,
+    /under which historical category of crime does modern terrorism/i,
+    /what cabinet post did sir robert peel take up in 1822/i,
+  ],
+  itemPolishes: {
+    'why was the night of 30 september 1888 ("the double event") a jurisdictional crisis for london policing?': {
+      a: 'Stride died in Met territory; Eddowes died in City Police Mitre Square',
+      keywords: ['Met territory', 'City Police', 'Mitre Square'],
+    },
+    'which british statute barred courts from hanging anyone aged under eighteen?': {
+      a: 'The 1933 Children and Young Persons Act (under-18s exempt from hanging)',
+      keywords: ['1933', 'Children and Young Persons Act', 'under-18s'],
+    },
+    'how old were derek bentley and christopher craig on the croydon warehouse roof on 2 november 1952?': {
+      a: 'Bentley was nineteen (mental age around ten); Craig was sixteen',
+      keywords: ['nineteen', 'sixteen'],
+    },
+    'why did britain switch convict transportation from north america to australia in may 1787?': {
+      a: 'The 1776 American Revolution closed colonies and Thames hulks overflowed',
+      keywords: ['1776', 'American Revolution', 'Thames hulks'],
+    },
+  },
+};
+
 // Shared mandatory spec-entity checklists for audit_kdp_exam_authenticity.cjs
 export const SPEC_QUIZ_CONCEPTS = {
+  crime_punishment: [
+    ['Tithings', /tithing/i],
+    ['Hue and Cry', /hue and cry/i],
+    ['Wergild', /wergild/i],
+    ['Trial by Ordeal', /ordeal/i],
+    ['Forest Laws', /forest law/i],
+    ['Murdrum', /murdrum/i],
+    ['Sanctuary', /sanctuary/i],
+    ['Benefit of Clergy', /benefit of clergy/i],
+    ['Heresy', /heresy|heretic/i],
+    ['Treason / Gunpowder Plot', /treason|gunpowder/i],
+    ['Vagabondage / Vagrancy', /vagabond|vagrancy|vagrant/i],
+    ['Witchcraft / Matthew Hopkins', /witchcraft|hopkins/i],
+    ['Town Watchmen', /watchm[ae]n/i],
+    ['Thief-Takers', /thief[- ]?taker/i],
+    ['Transportation', /transportation|australia/i],
+    ['Bloody Code', /bloody code/i],
+    ['Highway Robbery', /highway/i],
+    ['Poaching / Black Act', /poach|black act/i],
+    ['Smuggling', /smuggl/i],
+    ['Tolpuddle Martyrs', /tolpuddle/i],
+    ['Bow Street Runners', /bow street/i],
+    ['Robert Peel / Met Police', /peel|metropolitan police/i],
+    ['CID (1878)', /\bcid\b|criminal investigation/i],
+    ['John Howard', /\bhoward\b/i],
+    ['Elizabeth Fry', /\bfry\b/i],
+    ['Pentonville / Separate System', /pentonville|separate system/i],
+    ['Silent System / 1865 Act', /silent system|1865/i],
+    ['Conscientious Objectors', /conscientious objector/i],
+    ['Derek Bentley', /\bbentley\b/i],
+    ['1965 Abolition', /1965|abolition/i],
+    ['Borstals / Open Prisons', /borstal|open prison|young offender/i],
+    ['Neighbourhood Watch', /neighbourhood watch/i],
+    ['DNA / Cyber / Hate Crime', /\bdna\b|cctv|cyber|hate crime|race relations/i],
+    ['Whitechapel Housing / Peabody / Rookeries', /peabody|rookery|rookeries|lodging house/i],
+    ['Workhouse / Charles Booth', /workhouse|casual ward|booth/i],
+    ['Migration (Irish / Jewish)', /irish|jewish|immigra|fenian|anarchist/i],
+    ['H Division / Charles Warren', /h division|warren/i],
+    ['Whitechapel Vigilance Committee', /vigilance committee/i],
+    ['Whitechapel Murders / Press / Sources', /ripper|whitechapel murders|double event|mepo 3|coroner/i],
+  ],
   edexcel_medicine: [
     ['Hippocrates', /\bhippocrates\b/i],
     ['Galen', /\bgalen\b/i],

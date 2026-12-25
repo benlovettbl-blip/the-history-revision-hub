@@ -743,7 +743,7 @@
           ],
           "answer": "The November Criminals",
           "a": "The November Criminals",
-          "explanation": "The rebellion exploded into the historic Kiel naval mutiny on 3 November 1918, where forty thousand armed sailors and dockworkers seized control of naval bases and raised socialist red banners."
+          "explanation": "Right-wing nationalists used the 'November Criminals' slur to brand democratic leaders as traitors for signing the 11 November 1918 Armistice."
         },
         {
           "stage": 5,
@@ -757,7 +757,7 @@
           ],
           "answer": "Every 7 years",
           "a": "Every 7 years",
-          "explanation": "Four gruelling years of the British Allied naval blockade had strangled civilian supply lines, causing catastrophic food deprivation remembered as the Turnip Winter starvation that killed over 750,000 civilians."
+          "explanation": "Under Article 41 of the Weimar Constitution, the President was directly elected by citizens every seven years to act as a strong head of state."
         },
         {
           "stage": 2,
@@ -2118,7 +2118,7 @@
             "stage": 5,
             "question": "How frequently was the President of the Weimar Republic elected?",
             "answer": "Every 7 years",
-            "explanation": "Four gruelling years of the British Allied naval blockade had strangled civilian supply lines, causing catastrophic food deprivation remembered as the Turnip Winter starvation that killed over 750,000 civilians."
+            "explanation": "Under Article 41 of the Weimar Constitution, the President was directly elected by citizens every seven years to act as a strong head of state."
           },
           {
             "stage": 2,
@@ -5139,7 +5139,7 @@
           ],
           "answer": "\"Germany is dancing on a volcano.\"",
           "a": "\"Germany is dancing on a volcano.\"",
-          "explanation": "In August 1928, Germany proudly signed the Kellogg-Briand Pact (1928) alongside sixty-four nations, officially renouncing war as an instrument of national policy."
+          "explanation": "Stresemann warned in 1929 that Germany's prosperity depended dangerously on short-term American loans that could be recalled overnight."
         }
       ],
       "vocab_cloze_text": "Under Stresemann’s leadership, Germany recovered from economic disaster by scrapping the worthless currency and replacing it temporarily with the [Rentenmark], before permanently introducing the stable [Reichsmark]. To ease the burden of Versailles, he negotiated the [Dawes Plan (1924)] to receive US loans, and later the [Young Plan (1929)] to significantly reduce the total debt. To restore Germany's international reputation, Stresemann signed the [Locarno Pact (1925)] to agree on western borders, successfully led Germany into the international peacekeeping body the [League of Nations], and signed the [Kellogg-Briand Pact (1928)] alongside 61 other countries promising not to use war to resolve disputes.",
@@ -12560,7 +12560,7 @@
           ],
           "answer": "The 'Hunger Chancellor'",
           "a": "The 'Hunger Chancellor'",
-          "explanation": "When Hitler demanded the Chancellorship, President Hindenburg bluntly refused, privately dismissing him as a vulgar corporal."
+          "explanation": "Chancellor Heinrich Brüning earned the bitter nickname 'Hunger Chancellor' after cutting welfare benefits and raising taxes via Article 48 decrees during the Depression."
         },
         {
           "stage": 5,
@@ -14666,7 +14666,7 @@
             "stage": 5,
             "question": "What bitter nickname was given to Chancellor Brüning by the German public?",
             "answer": "The 'Hunger Chancellor'",
-            "explanation": "When Hitler demanded the Chancellorship, President Hindenburg bluntly refused, privately dismissing him as a vulgar corporal."
+            "explanation": "Chancellor Heinrich Brüning earned the bitter nickname 'Hunger Chancellor' after cutting welfare benefits and raising taxes via Article 48 decrees during the Depression."
           },
           {
             "stage": 2,
@@ -17082,7 +17082,7 @@
           ],
           "answer": "May 1933",
           "a": "May 1933",
-          "explanation": "Left-wing newspapers were shut down, effectively paralysing opposition campaigning mere days before the critical March 1933 Reichstag election."
+          "explanation": "On 2 May 1933, SA and SS squads raided union offices nationwide, arrested leaders, seized funds, and replaced trade unions with the Nazi Labour Front."
         },
         {
           "stage": 2,
@@ -17096,7 +17096,7 @@
           ],
           "answer": "It banned all other political parties, making Germany a one-party state",
           "a": "It banned all other political parties, making Germany a one-party state",
-          "explanation": "Most crucially, fundamental habeas corpus suspended overnight, empowering police authorities to detain political suspects indefinitely without charge or legal representation."
+          "explanation": "The July 1933 Law Against the Formation of Parties outlawed all rival political parties, formally turning Germany into a one-party Nazi dictatorship."
         },
         {
           "stage": 2,
@@ -17138,7 +17138,7 @@
           ],
           "answer": "3 million",
           "a": "3 million",
-          "explanation": "After the March election failed to give the Nazis a parliamentary majority, Hitler moved to destroy constitutional democracy permanently through the 1933 Enabling Act."
+          "explanation": "By 1934 Ernst Röhm's SA militia had swelled to around three million men, worrying both conservative army generals and Adolf Hitler."
         },
         {
           "stage": 3,
@@ -17180,7 +17180,7 @@
           ],
           "answer": "The Länder",
           "a": "The Länder",
-          "explanation": "Defence Minister Werner von Blomberg and President Hindenburg warned Hitler that the military would take control unless the disorderly, violent brownshirts were brought under control immediately."
+          "explanation": "The January 1934 Law for the Reconstruction of the Reich abolished the Länder regional state parliaments, placing all regions under Nazi Reich governors."
         },
         {
           "stage": 4,
@@ -17238,7 +17238,7 @@
           ],
           "answer": "The Enabling Act",
           "a": "The Enabling Act",
-          "explanation": "Within hours, Hitler acted swiftly, passing a law that saw the prestigious offices of Führer and Chancellor combined into his single person."
+          "explanation": "Passed in March 1933 at the Kroll Opera House, the Enabling Act let Hitler's cabinet pass laws for four years without Reichstag approval."
         },
         {
           "stage": 5,
@@ -18933,7 +18933,7 @@
             "stage": 2,
             "question": "In what month and year did Hitler ban all Trade Unions?",
             "answer": "May 1933",
-            "explanation": "Left-wing newspapers were shut down, effectively paralysing opposition campaigning mere days before the critical March 1933 Reichstag election."
+            "explanation": "On 2 May 1933, SA and SS squads raided union offices nationwide, arrested leaders, seized funds, and replaced trade unions with the Nazi Labour Front."
           },
           {
             "stage": 3,
@@ -18951,13 +18951,13 @@
             "stage": 4,
             "question": "By 1934, how many men were in the SA?",
             "answer": "3 million",
-            "explanation": "After the March election failed to give the Nazis a parliamentary majority, Hitler moved to destroy constitutional democracy permanently through the 1933 Enabling Act."
+            "explanation": "By 1934 Ernst Röhm's SA militia had swelled to around three million men, worrying both conservative army generals and Adolf Hitler."
           },
           {
             "stage": 4,
             "question": "What was the name of the regional state governments that Hitler abolished in January 1934?",
             "answer": "The Länder",
-            "explanation": "Defence Minister Werner von Blomberg and President Hindenburg warned Hitler that the military would take control unless the disorderly, violent brownshirts were brought under control immediately."
+            "explanation": "The January 1934 Law for the Reconstruction of the Reich abolished the Länder regional state parliaments, placing all regions under Nazi Reich governors."
           },
           {
             "stage": 1,
@@ -25675,7 +25675,7 @@
           ],
           "answer": "Eight or more children",
           "a": "Eight or more children",
-          "explanation": "Having four children completely cancelled the initial debt, effectively paying couples to produce Aryan offspring."
+          "explanation": "The Gold Mother's Cross rewarded mothers who raised eight or more children, while four earned bronze and six earned silver."
         },
         {
           "stage": 2,
@@ -25779,7 +25779,7 @@
           ],
           "answer": "Salute her",
           "a": "Salute her",
-          "explanation": "In July 1933, the regime enacted the sweeping 1933 Hereditary Health Act, formally known as the Law for the Prevention of Hereditarily Diseased Offspring."
+          "explanation": "Hitler Youth members were ordered to salute any mother wearing a Gold Mother's Cross to glorify prolific motherhood publicly."
         },
         {
           "stage": 4,
@@ -25807,7 +25807,7 @@
           ],
           "answer": "A policy forcing young women to work on farms or in factories",
           "a": "A policy forcing young women to work on farms or in factories",
-          "explanation": "The overwhelming majority of victims were young working-class women."
+          "explanation": "Introduced in 1937, the Compulsory Duty Year required young women to work on farms or in homes before entering paid employment."
         },
         {
           "stage": 4,
@@ -27004,7 +27004,7 @@
             "stage": 3,
             "question": "How many children did a mother need to have to receive the Gold Cross of Honour of the German Mother?",
             "answer": "Eight or more children",
-            "explanation": "Having four children completely cancelled the initial debt, effectively paying couples to produce Aryan offspring."
+            "explanation": "The Gold Mother's Cross rewarded mothers who raised eight or more children, while four earned bronze and six earned silver."
           },
           {
             "stage": 4,
@@ -27022,7 +27022,7 @@
             "stage": 5,
             "question": "What was the 'Compulsory Duty Year' introduced in 1937?",
             "answer": "A policy forcing young women to work on farms or in factories",
-            "explanation": "The overwhelming majority of victims were young working-class women."
+            "explanation": "Introduced in 1937, the Compulsory Duty Year required young women to work on farms or in homes before entering paid employment."
           },
           {
             "stage": 2,
@@ -27397,7 +27397,7 @@
           ],
           "answer": "The Law for the Hitler Youth",
           "a": "The Law for the Hitler Youth",
-          "explanation": "Through rigorous preparation for armed forces, boys passed demanding physical fitness tests before receiving an engraved Hitler Youth dagger bearing the motto *Blood and Honour*, instilling unquestioning personal devotion to Adolf Hitler."
+          "explanation": "Passed in December 1936, the Law for the Hitler Youth made it the sole official youth movement in Germany, sidelining rival clubs."
         },
         {
           "stage": 1,
@@ -27411,7 +27411,7 @@
           ],
           "answer": "8 million",
           "a": "8 million",
-          "explanation": "For German adolescent boys aged fourteen to eighteen, social life was dominated by the Hitlerjugend for boys."
+          "explanation": "By 1939 roughly eight million young Germans belonged to the Hitler Youth and its sister organisation, the League of German Maidens (BDM)."
         },
         {
           "stage": 1,
@@ -27615,7 +27615,7 @@
           ],
           "answer": "1939",
           "a": "1939",
-          "explanation": "The academic curriculum was thoroughly reconstructed to serve military preparation and racial fanaticism."
+          "explanation": "In March 1939, the regime enforced strict compulsion across all eligible adolescents, ending voluntary choice for German youth."
         },
         {
           "stage": 5,
@@ -28799,7 +28799,7 @@
             "stage": 1,
             "question": "Roughly how many members were in the Nazi youth movements by 1939?",
             "answer": "8 million",
-            "explanation": "For German adolescent boys aged fourteen to eighteen, social life was dominated by the Hitlerjugend for boys."
+            "explanation": "By 1939 roughly eight million young Germans belonged to the Hitler Youth and its sister organisation, the League of German Maidens (BDM)."
           },
           {
             "stage": 2,
@@ -28817,7 +28817,7 @@
             "stage": 3,
             "question": "What law passed in December 1936 declared the Hitler Youth the sole youth movement in Germany?",
             "answer": "The Law for the Hitler Youth",
-            "explanation": "Through rigorous preparation for armed forces, boys passed demanding physical fitness tests before receiving an engraved Hitler Youth dagger bearing the motto *Blood and Honour*, instilling unquestioning personal devotion to Adolf Hitler."
+            "explanation": "Passed in December 1936, the Law for the Hitler Youth made it the sole official youth movement in Germany, sidelining rival clubs."
           },
           {
             "stage": 4,
@@ -29241,7 +29241,7 @@
           ],
           "answer": "National Labour Service",
           "a": "National Labour Service",
-          "explanation": "On 2 May 1933, the day after celebrating May Day as a national holiday, SA and SS stormtroopers raided union offices nationwide, arresting officials and confiscating bank assets."
+          "explanation": "RAD stood for the Reichsarbeitsdienst (National Labour Service), which put unemployed young men to work draining marshes, planting forests, and building roads."
         },
         {
           "stage": 1,
@@ -29283,7 +29283,7 @@
           ],
           "answer": "5 marks",
           "a": "5 marks",
-          "explanation": "In 1935, the DAF introduced compulsory workbooks (*Arbeitsbuch*), preventing workers from changing jobs without written permission and binding labourers directly to armaments factories."
+          "explanation": "Workers paid five marks a week into the KdF Volkswagen savings scheme, yet wartime rearmament meant no ordinary saver ever received a car."
         },
         {
           "stage": 2,
@@ -29297,7 +29297,7 @@
           ],
           "answer": "Over six million registered unemployed workers",
           "a": "Over six million registered unemployed workers",
-          "explanation": "Converted into a compulsory state programme in July 1935, the law mandated six months compulsory labour for all unmarried young men aged eighteen to twenty-five prior to their military conscription, removing hundreds of thousands of men from unemployment figures."
+          "explanation": "When Hitler took office in January 1933 amid the Great Depression, over six million Germans were officially registered as unemployed."
         },
         {
           "stage": 2,
@@ -29311,7 +29311,7 @@
           ],
           "answer": "Under 300,000 unemployed workers",
           "a": "Under 300,000 unemployed workers",
-          "explanation": "To combat massive youth unemployment and foster national solidarity, the regime established the Reich Labour Service (RAD) under Konstantin Hierl."
+          "explanation": "By 1939 official unemployment fell under 300,000, heavily aided by rearmament, conscription, and 'invisible unemployment' exclusions."
         },
         {
           "stage": 2,
@@ -29353,7 +29353,7 @@
           ],
           "answer": "1935",
           "a": "1935",
-          "explanation": "This dramatic recovery was heavily driven when military conscription reintroduced in March 1935, drafting five hundred thousand young men into the Wehrmacht and stimulating massive heavy industrial orders for aircraft, tanks, artillery, and synthetic petroleum fuel."
+          "explanation": "In July 1935, the Reich Labour Service became compulsory for all unmarried men aged 18–25 for six months before military service."
         },
         {
           "stage": 3,
@@ -29426,7 +29426,7 @@
           ],
           "answer": "Trade Unions",
           "a": "Trade Unions",
-          "explanation": "To reconcile workers to lost trade union rights and long hours, Robert Ley established Kraft durch Freude (KdF), or Strength Through Joy."
+          "explanation": "On 2 May 1933 Hitler banned all independent trade unions, confiscating their funds and replacing them with the compulsory German Labour Front (DAF)."
         },
         {
           "stage": 4,
@@ -29471,7 +29471,7 @@
           ],
           "answer": "6 months",
           "a": "6 months",
-          "explanation": "In 1936, Hermann Göring took control of the economy under the ambitious Four-Year Plan (1936), designed to prepare the military and economy for total European war within four years."
+          "explanation": "Young men had to complete six months of compulsory spade-drilling, land drainage, or road building inside the RAD."
         },
         {
           "stage": 5,
@@ -31071,25 +31071,25 @@
             "stage": 1,
             "question": "How much did workers pay per week into the Volkswagen savings scheme?",
             "answer": "5 marks",
-            "explanation": "In 1935, the DAF introduced compulsory workbooks (*Arbeitsbuch*), preventing workers from changing jobs without written permission and binding labourers directly to armaments factories."
+            "explanation": "Workers paid five marks a week into the KdF Volkswagen savings scheme, yet wartime rearmament meant no ordinary saver ever received a car."
           },
           {
             "stage": 2,
             "question": "What do the initials RAD stand for in English?",
             "answer": "National Labour Service",
-            "explanation": "On 2 May 1933, the day after celebrating May Day as a national holiday, SA and SS stormtroopers raided union offices nationwide, arresting officials and confiscating bank assets."
+            "explanation": "RAD stood for the Reichsarbeitsdienst (National Labour Service), which put unemployed young men to work draining marshes, planting forests, and building roads."
           },
           {
             "stage": 2,
             "question": "How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?",
             "answer": "Over six million registered unemployed workers",
-            "explanation": "Converted into a compulsory state programme in July 1935, the law mandated six months compulsory labour for all unmarried young men aged eighteen to twenty-five prior to their military conscription, removing hundreds of thousands of men from unemployment figures."
+            "explanation": "When Hitler took office in January 1933 amid the Great Depression, over six million Germans were officially registered as unemployed."
           },
           {
             "stage": 3,
             "question": "In what year did the RAD become compulsory for all young men aged 18–25?",
             "answer": "1935",
-            "explanation": "This dramatic recovery was heavily driven when military conscription reintroduced in March 1935, drafting five hundred thousand young men into the Wehrmacht and stimulating massive heavy industrial orders for aircraft, tanks, artillery, and synthetic petroleum fuel."
+            "explanation": "In July 1935, the Reich Labour Service became compulsory for all unmarried men aged 18–25 for six months before military service."
           },
           {
             "stage": 3,

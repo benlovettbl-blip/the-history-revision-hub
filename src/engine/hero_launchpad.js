@@ -356,7 +356,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         if (!isNaN(idx) && idx >= 0 && idx < lessons.length) {
           const numLabel = hasL0 ? (idx === 0 ? 'Intro' : `Lesson ${idx}`) : `Lesson ${idx + 1}`;
           resumePillHtml = `
-            <button type="button" onclick="window.viewLessonDetail && window.viewLessonDetail(${idx})" style="background: #059669; color: #ffffff; border: 1px solid #34d399; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Continue where you left off (${(lessons[idx].title || '').replace(/"/g, '&quot;')})">
+            <button type="button" onclick="window.viewLessonDetail && window.viewLessonDetail(${idx})" style="background: #047857; color: #ffffff; border: 1px solid #34d399; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Continue where you left off (${(lessons[idx].title || '').replace(/"/g, '&quot;')})">
               <i class="fa-solid fa-play" style="font-size: 0.68rem;"></i>
               <span>Resume: ${numLabel}</span>
             </button>
@@ -367,7 +367,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     if (!resumePillHtml) {
       const startLabel = hasL0 ? 'Start Intro' : 'Start Lesson 1';
       resumePillHtml = `
-        <button type="button" onclick="window.viewLessonDetail && window.viewLessonDetail(0)" style="background: #059669; color: #ffffff; border: 1px solid #34d399; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open ${startLabel} (${(lessons[0].title || '').replace(/"/g, '&quot;')})">
+        <button type="button" onclick="window.viewLessonDetail && window.viewLessonDetail(0)" style="background: #047857; color: #ffffff; border: 1px solid #34d399; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open ${startLabel} (${(lessons[0].title || '').replace(/"/g, '&quot;')})">
           <i class="fa-solid fa-play" style="font-size: 0.68rem;"></i>
           <span>${startLabel}</span>
         </button>

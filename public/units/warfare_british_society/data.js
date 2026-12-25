@@ -19864,7 +19864,7 @@ window.unitData = {
           ],
           "answer": "He relieved Verdun pressure, bled 450,000 irreplaceable German veterans, and adapted modern 1918 tactics",
           "a": "He relieved Verdun pressure, bled 450,000 irreplaceable German veterans, and adapted modern 1918 tactics",
-          "explanation": "Attritional attrition weakened Germany permanently and forced 1917 retreats."
+          "explanation": "Sustained attrition weakened Germany permanently and forced 1917 retreats."
         },
         {
           "stage": 4,

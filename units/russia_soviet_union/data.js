@@ -7350,13 +7350,13 @@ window.unitData = {
           "q": "When did Bolshevik guards shut the Constituent Assembly doors after its first day?",
           "question": "When did Bolshevik guards shut the Constituent Assembly doors after its first day?",
           "options": [
-            "Locked palace doors the next morning",
+            "The next morning (6 Jan 1918)",
             "Four full years later in 1922",
             "Six months later under Kerensky",
             "Two weeks later in Siberia"
           ],
-          "answer": "Locked palace doors the next morning",
-          "a": "Locked palace doors the next morning",
+          "answer": "The next morning (6 Jan 1918)",
+          "a": "The next morning (6 Jan 1918)",
           "explanation": "Red Guards locked the Tauride Palace doors the very next morning on 6 January 1918."
         },
         {
@@ -26531,4 +26531,4 @@ window.unitData = {
     "assessment_focus": "Paper 3 (30% of GCSE): Q1 Inference (4m), Q2 Explain Why (12m), Q3a Utility (8m), Q3b–c Interpretations Difference & Why (4m + 4m), Q3d Evaluation (16m + 4 SPaG).",
     "chronology_fence": "Strictly aligned to Edexcel 1917–1941 period limits (no pre-1914 detail except brief background; no 1941–45 WWII battlefield narrative)."
   }
-}
+};

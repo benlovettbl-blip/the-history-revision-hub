@@ -450,9 +450,14 @@ export function bindEvents() {
     if (triggerBtn) triggerBtn.classList.toggle('is-has-active', anyActive);
     if (dotEl) dotEl.style.display = anyActive ? 'inline-block' : 'none';
     if (lblEl) {
-      lblEl.textContent = document.body.classList.contains('ks2-mode-active')
-        ? 'Reading Help'
-        : 'Display & Access';
+      const isKs2Mode = document.body.classList.contains('ks2-mode-active');
+      lblEl.textContent = isKs2Mode ? 'Reading Help' : 'Display & Access';
+      if (triggerBtn) {
+        triggerBtn.setAttribute(
+          'aria-label',
+          isKs2Mode ? 'Reading Help settings' : 'Display & Access settings',
+        );
+      }
     }
   };
   if (typeof window !== 'undefined') {

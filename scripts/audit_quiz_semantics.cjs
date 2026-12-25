@@ -53,7 +53,7 @@ const STOPWORDS = new Set([
 
 const TEMPORAL_RE = /\b(\d{1,4}|january|february|march|april|may|june|july|august|september|october|november|december|spring|summer|autumn|winter|century|decade|era|period|age|bc|bce|ad|ce|medieval|tudor|stuart|victorian|norman|elizabethan|wartime|post-war|pre-war|overnight|immediately|initially|annually|monthly|weekly|daily|later|earlier|during|before|after|until|since|once|twice|midnight|dawn|dusk|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i;
 
-const NUMBER_WORD_RE = /(\d|%|£|\$|€|zero|none|no\s+one|half|quarter|third|few|dozens?|hundreds?|thousands?|millions?|billions?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|both|every|all|several|many|single|double|triple|pair|majority|minority|vast|most|barely|almost|nearly|roughly|around|over|under|countless|unknown|nobody|nothing|entire)/i;
+const NUMBER_WORD_RE = /(\d|%|£|\$|€|zero|none|no\s+one|\bno\s+[a-z]+\b|half|quarter|third|few|dozens?|hundreds?|thousands?|millions?|billions?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|both|every|all|several|many|single|double|triple|pair|majority|minority|vast|most|barely|almost|nearly|roughly|around|over|under|countless|unknown|nobody|nothing|entire)/i;
 
 const NARRATIVE_VERB_RE = /\b(formed|urged|sparked|reconvened|recorded|signed|launched|created|built|forced|passed|ordered|destroyed|burned|killed|murdered|banned|started|ended|agreed|refused|decided|argued|claimed|believed|invaded|declared|introduced|established|abolished|surrendered|captured|defeated)\b/i;
 
@@ -195,11 +195,13 @@ function auditUnit(uid, isExam) {
           if (srcName === 'quiz') {
             const ansWords = ans.split(/\s+/).filter(Boolean).length;
             const isConditionalWhen = /^when\b[^?]*,\s*(what|which|who|why|how|did|does|was|were|is|are)\b/i.test(qt);
-            if (!isConditionalWhen && /^(when\b|in which year\b|on what date\b|what year\b|by what month\b)/i.test(qt) && ansWords >= 6 && !TEMPORAL_RE.test(ans)) {
+            const isConditionalWhenAns = /^(?:when\b|only\s+(?:as|when|if|after|once)\b|whenever\b)/i.test(ans);
+            const isNounPhraseRole = /^(?:conquered|enslaved|freed|local|foreign|elected|appointed|wealthy|poor|medieval|ancient|ordinary|young|old|rival|former|first|last)\b/i.test(ans);
+            if (!isConditionalWhen && !isConditionalWhenAns && /^(when\b|in which year\b|on what date\b|what year\b|by what month\b)/i.test(qt) && ansWords >= 6 && !TEMPORAL_RE.test(ans)) {
               stemShapeFlags.push({ uid, lid, idx, kind: 'WHEN_NO_DATE', q: qt, ans });
             } else if (/^(how many\b|roughly how many\b|about how many\b)/i.test(qt) && !NUMBER_WORD_RE.test(ans)) {
               stemShapeFlags.push({ uid, lid, idx, kind: 'HOW_MANY_NO_NUM', q: qt, ans });
-            } else if (/^(who\b|which\s+(?:famous\s+|individual\s+|specific\s+)?(?:person|leader|king|queen|ruler|artist|surgeon|doctor|scientist|historian|delegate|commander|general|minister|writer|poet|author|architect|inventor|explorer|reformer|activist|preacher|bishop|archbishop|pope|monarch|emperor|tsar|chancellor|president)\b)/i.test(qt) && !/\band why\b/i.test(qt) && ansWords >= 8 && NARRATIVE_VERB_RE.test(ans) && !/\([^)]+\)/.test(ans)) {
+            } else if (/^(who\b|which\s+(?:famous\s+|individual\s+|specific\s+)?(?:person|leader|king|queen|ruler|artist|surgeon|doctor|scientist|historian|delegate|commander|general|minister|writer|poet|author|architect|inventor|explorer|reformer|activist|preacher|bishop|archbishop|pope|monarch|emperor|tsar|chancellor|president)\b)/i.test(qt) && !/\band why\b/i.test(qt) && !isNounPhraseRole && ansWords >= 8 && NARRATIVE_VERB_RE.test(ans) && !/\([^)]+\)/.test(ans)) {
               stemShapeFlags.push({ uid, lid, idx, kind: 'WHO_NARRATIVE', q: qt, ans });
             }
           }

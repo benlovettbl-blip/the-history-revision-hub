@@ -20,9 +20,50 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { hasRetrievalCollision } = require('./lib/retrieval_selector.cjs');
 
-const CURATED_QUIZ_UNITS = new Set(['edexcel_medicine', 'weimar_nazi_germany', 'gcse_cold_war', 'eee', 'cme_new']);
+const CURATED_QUIZ_UNITS = new Set(['edexcel_medicine', 'weimar_nazi_germany', 'gcse_cold_war', 'eee', 'cme_new', 'crime_punishment']);
 
 const QUIZ_SPEC_CONCEPTS = {
+  crime_punishment: [
+    ['Tithings', /tithing/i],
+    ['Hue and Cry', /hue and cry/i],
+    ['Wergild', /wergild/i],
+    ['Trial by Ordeal', /ordeal/i],
+    ['Forest Laws', /forest law/i],
+    ['Murdrum', /murdrum/i],
+    ['Sanctuary', /sanctuary/i],
+    ['Benefit of Clergy', /benefit of clergy/i],
+    ['Heresy', /heresy|heretic/i],
+    ['Treason / Gunpowder Plot', /treason|gunpowder/i],
+    ['Vagabondage / Vagrancy', /vagabond|vagrancy|vagrant/i],
+    ['Witchcraft / Matthew Hopkins', /witchcraft|hopkins/i],
+    ['Town Watchmen', /watchm[ae]n/i],
+    ['Thief-Takers', /thief[- ]?taker/i],
+    ['Transportation', /transportation|australia/i],
+    ['Bloody Code', /bloody code/i],
+    ['Highway Robbery', /highway/i],
+    ['Poaching / Black Act', /poach|black act/i],
+    ['Smuggling', /smuggl/i],
+    ['Tolpuddle Martyrs', /tolpuddle/i],
+    ['Bow Street Runners', /bow street/i],
+    ['Robert Peel / Met Police', /peel|metropolitan police/i],
+    ['CID (1878)', /\bcid\b|criminal investigation/i],
+    ['John Howard', /\bhoward\b/i],
+    ['Elizabeth Fry', /\bfry\b/i],
+    ['Pentonville / Separate System', /pentonville|separate system/i],
+    ['Silent System / 1865 Act', /silent system|1865/i],
+    ['Conscientious Objectors', /conscientious objector/i],
+    ['Derek Bentley', /\bbentley\b/i],
+    ['1965 Abolition', /1965|abolition/i],
+    ['Borstals / Open Prisons', /borstal|open prison|young offender/i],
+    ['Neighbourhood Watch', /neighbourhood watch/i],
+    ['DNA / Cyber / Hate Crime', /\bdna\b|cctv|cyber|hate crime|race relations/i],
+    ['Whitechapel Housing / Peabody / Rookeries', /peabody|rookery|rookeries|lodging house/i],
+    ['Workhouse / Charles Booth', /workhouse|casual ward|booth/i],
+    ['Migration (Irish / Jewish)', /irish|jewish|immigra|fenian|anarchist/i],
+    ['H Division / Charles Warren', /h division|warren/i],
+    ['Whitechapel Vigilance Committee', /vigilance committee/i],
+    ['Whitechapel Murders / Press / Sources', /ripper|whitechapel murders|double event|mepo 3|coroner/i],
+  ],
   edexcel_medicine: [
     ['Hippocrates', /\bhippocrates\b/i],
     ['Galen', /\bgalen\b/i],
@@ -1186,7 +1227,7 @@ function runCli() {
   const runAll = args.includes('--all');
   const unitArg = args.find((a) => a.startsWith('--unit='));
   const units = runAll
-    ? ['edexcel_medicine', 'weimar_nazi_germany', 'cme_new', 'gcse_cold_war', 'eee']
+    ? ['edexcel_medicine', 'weimar_nazi_germany', 'cme_new', 'gcse_cold_war', 'eee', 'crime_punishment']
     : unitArg
       ? [unitArg.split('=')[1]]
       : [];

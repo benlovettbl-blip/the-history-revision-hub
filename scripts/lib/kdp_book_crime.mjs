@@ -28,6 +28,11 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
+import { CRIME_QUIZ_CURATION, selectCuratedKdpQuizSections } from './kdp_quiz_curation.mjs';
+
+const require = createRequire(import.meta.url);
+const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
 
 function esc(s) {
   return String(s ?? '')
@@ -132,7 +137,7 @@ export const CRIME_META = {
   howToUseLadderPreExam:
     'Jump between KT 1–KT 5 randomly to practise comparisons, causation, utility, and 16+4 SPaG essays.',
   backCoverQuizBlurb:
-    'Tiered recall questions across KT 1–KT 5 plus a 20-question Mixed-Era Synoptic Challenge with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
+    '120 quick-fire recall questions across KT 1–KT 5 plus a 20-question Mixed-Era Synoptic Challenge with a keyword-bolded Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
     '<p><b>Specification Accuracy Notice:</b> Written strictly from Pearson Edexcel&rsquo;s <b>c1000</b> starting point (including Anglo-Saxon tithings, hue and cry, Wergild, and the 1066 Norman Conquest &mdash; zero OCR c1250 drift). English witchcraft sentences under the 1542, 1563, and 1604 Acts are accurately stated as <b>hanging</b>, never burning. Aligned to the June 2024+ mark scheme (3-aspect rule for Level 4; 4 SPaG marks on Q5/Q6 only).</p><p><b>Archival &amp; Cartographic Provenance:</b> Cover plate (<i>Bow Street Office</i>, 1808), Worked Models Source A (Gustave Dor&eacute;, <i>Wentworth Street</i>, 1872), Unseen Source A (<i>Punch</i>, 22 Sep 1888), and Unseen Source B (Metropolitan Police Notice, 30 Sep 1888, TNA MEPO 3/140) are 100% genuine Public Domain / expired Crown Copyright archives. The Whitechapel precinct schematic on page 52 is original HistoryStep IP (zero AI artwork).</p>',
   backInsideMockBullet:
@@ -305,46 +310,10 @@ export function buildCrimePageMap(lessonCount) {
 // 120-QUESTION RETRIEVAL SELECTOR (6 × 20 = 120 UNIQUE QUESTIONS)
 // =========================================================================
 
-export function buildCrimeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip) {
+export function buildCrimeQuizSections(ROOT, selectLessonRetrievalQuestions, _getQuizPip) {
   const unitData = JSON.parse(
     fs.readFileSync(path.join(ROOT, 'data', 'crime_punishment.json'), 'utf8'),
   );
-  const byId = new Map(unitData.lessons.map((l) => [l.id, l]));
-  const usedQuestions = new Set();
-
-  function pickFresh(lessonId, count, ktTag) {
-    const lesson = byId.get(lessonId);
-    if (!lesson) throw new Error(`Missing crime_punishment lesson: ${lessonId}`);
-    const rawPool = Array.isArray(lesson.quiz) ? lesson.quiz : [];
-    const clean = rawPool
-      .map((x) => {
-        const qt = String(x.question || x.q || '').trim();
-        const at = Array.isArray(x.options) && typeof x.correct === 'number'
-          ? String(x.options[x.correct] || '').trim()
-          : String(x.answer || x.correctAnswer || x.a || '').trim();
-        return { ...x, question: qt, answer: at };
-      })
-      .filter((x) => x.question && x.answer && !usedQuestions.has(x.question.toLowerCase()));
-
-    const selected = selectLessonRetrievalQuestions(clean, Math.min(count, clean.length));
-    const picked = [];
-    for (const item of [...selected, ...clean]) {
-      const key = item.question.toLowerCase();
-      if (usedQuestions.has(key)) continue;
-      usedQuestions.add(key);
-      const q = item.question;
-      const a = item.answer;
-      const { pips, level } = getQuizPip(item, a);
-      picked.push({ lessonId, ktTag, q, a, pips, level });
-      if (picked.length >= count) break;
-    }
-    if (picked.length < count) {
-      throw new Error(`Insufficient unique quiz Qs for ${lessonId}: got ${picked.length}/${count}`);
-    }
-    return picked;
-  }
-
-  let nextNum = 1;
   const groups = [
     { key: 'kt1', badge: 'KT 1', title: 'Medieval England, c1000–c1500', subtitle: 'Anglo-Saxon justice, Forest Laws, Henry II, Sanctuary & 1215 Ordeal', ids: ['lesson_1_1', 'lesson_1_2', 'lesson_1_3', 'lesson_1_4'] },
     { key: 'kt2', badge: 'KT 2', title: 'Early Modern England, c1500–c1700', subtitle: 'Heresy, treason, vagabondage, 1605 Plot & Matthew Hopkins (1645–47)', ids: ['lesson_2_1', 'lesson_2_2', 'lesson_2_3', 'lesson_2_4'] },
@@ -353,38 +322,30 @@ export function buildCrimeQuizSections(ROOT, selectLessonRetrievalQuestions, get
     { key: 'kt5', badge: 'KT 5', title: 'Whitechapel, c1870–c1900', subtitle: 'Rookeries, Peabody, workhouse, migration, H Division & 1888 sources', ids: ['lesson_5_1', 'lesson_5_2', 'lesson_5_3', 'lesson_5_4'] },
   ];
 
-  const sections = groups.map((g, sIdx) => {
-    const qs = g.ids.flatMap((id) => pickFresh(id, 5, g.badge.replace(/\s+/g, '')));
-    const numbered = qs.map((item) => ({ ...item, num: nextNum++ }));
-    return {
+  const specs = [
+    ...groups.map((g) => ({
       key: g.key,
       badge: g.badge,
       title: g.title,
       subtitle: g.subtitle,
-      sectionIndex: sIdx,
-      questions: numbered,
-      startNum: numbered[0].num,
-      endNum: numbered[numbered.length - 1].num,
-    };
-  });
+      entries: g.ids.map((id) => [id, 5]),
+    })),
+    {
+      key: 'synoptic',
+      badge: 'SYNOPTIC',
+      title: 'Mixed-Era Synoptic Challenge (KT 1–KT 5)',
+      subtitle: 'All 4 Eras + Whitechapel scrambled together for exam readiness',
+      entries: groups.flatMap((g) => g.ids.map((id) => [id, 1, g.badge.replace(/\s+/g, '')])),
+    },
+  ];
 
-  // Section 6: Mixed-Era Synoptic Challenge (1 fresh unused Q from each of the 20 lessons)
-  const synQs = groups.flatMap((g) =>
-    g.ids.map((id) => pickFresh(id, 1, g.badge.replace(/\s+/g, ''))[0]),
-  );
-  const synNumbered = synQs.map((item) => ({ ...item, num: nextNum++ }));
-  sections.push({
-    key: 'synoptic',
-    badge: 'SYNOPTIC',
-    title: 'Mixed-Era Synoptic Challenge (KT 1–KT 5)',
-    subtitle: 'All 4 Eras + Whitechapel scrambled together for exam readiness',
-    sectionIndex: sections.length,
-    questions: synNumbered,
-    startNum: synNumbered[0].num,
-    endNum: synNumbered[synNumbered.length - 1].num,
+  return selectCuratedKdpQuizSections({
+    unitData,
+    specs,
+    selectLessonRetrievalQuestions,
+    hasRetrievalCollision,
+    ...CRIME_QUIZ_CURATION,
   });
-
-  return sections;
 }
 
 // =========================================================================

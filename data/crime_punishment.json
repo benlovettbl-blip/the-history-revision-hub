@@ -5646,13 +5646,13 @@
           "question": "Which two crimes were excluded from claiming medieval Church Sanctuary?",
           "q": "Which two crimes were excluded from claiming medieval Church Sanctuary?",
           "options": [
-            "High traitors against the monarch",
+            "High treason and church robbery",
             "Petty theft and tavern brawling",
             "Accidental manslaughter and debt",
             "Breaking post-plague wage caps"
           ],
-          "answer": "High traitors against the monarch",
-          "a": "High traitors against the monarch",
+          "answer": "High treason and church robbery",
+          "a": "High treason and church robbery",
           "explanation": "Traitors against the monarch and robbers of churches could not claim Sanctuary."
         },
         {
@@ -29116,7 +29116,7 @@
           ],
           "answer": "Cross-referencing press claims against MEPO 3 CID files or Leman Street books",
           "a": "Cross-referencing press claims against MEPO 3 CID files or Leman Street books",
-          "explanation": "Resigned right as Mary Jane Kelly was murdered on 9 November 1888."
+          "explanation": "Cross-referencing sensational press claims against official MEPO 3 CID files or Leman Street station books tests reliability directly for Paper 1 Q2(b)."
         }
       ],
       "exam_practice": {

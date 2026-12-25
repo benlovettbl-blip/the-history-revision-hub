@@ -697,12 +697,11 @@
             role="button"
             tabindex="0"
             title="Search keywords, definitions, or lessons (Ctrl+K)"
-            aria-label="Search courses &amp; lessons"
             onclick="window.openKeywordSearch && window.openKeywordSearch()"
           >
-            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
             <span class="search-placeholder">Search courses &amp; lessons...</span>
-            <kbd class="search-kbd-shortcut">Ctrl K</kbd>
+            <kbd class="search-kbd-shortcut" aria-hidden="true">Ctrl K</kbd>
           </div>
           <!-- Accessibility & Theme Controls Toolbar -->
           <div
@@ -872,7 +871,7 @@
               onclick="window.copyStaffClassLink && window.copyStaffClassLink(this)"
               title="Share or copy direct link to this page"
               aria-label="Share or copy direct link to this page"
-              style="display: inline-flex; border-color: rgba(16, 185, 129, 0.45); color: #059669;"
+              style="display: inline-flex; border-color: rgba(16, 185, 129, 0.45); color: #047857;"
             >
               <i class="fa-solid fa-share-nodes"></i>
               <span class="btn-text" id="copy-class-link-label">Share</span>

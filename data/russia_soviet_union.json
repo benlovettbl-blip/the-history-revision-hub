@@ -7350,13 +7350,13 @@
           "q": "When did Bolshevik guards shut the Constituent Assembly doors after its first day?",
           "question": "When did Bolshevik guards shut the Constituent Assembly doors after its first day?",
           "options": [
-            "Locked palace doors the next morning",
+            "The next morning (6 Jan 1918)",
             "Four full years later in 1922",
             "Six months later under Kerensky",
             "Two weeks later in Siberia"
           ],
-          "answer": "Locked palace doors the next morning",
-          "a": "Locked palace doors the next morning",
+          "answer": "The next morning (6 Jan 1918)",
+          "a": "The next morning (6 Jan 1918)",
           "explanation": "Red Guards locked the Tauride Palace doors the very next morning on 6 January 1918."
         },
         {
