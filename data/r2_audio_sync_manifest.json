@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-24T23:52:07.628Z",
+  "updatedAt": "2026-12-24T23:57:16.026Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -280032,116 +280032,116 @@
       "uploadedAt": "2026-12-24T15:48:39.149Z"
     },
     "audio/visual_sheets/british_america/l04_cinema.mp3": {
-      "sha256": "07ab35c8f3e59c377e579e7c99a4f0d65a84bcf5387b293bbe6eacfd5e016872",
-      "md5": "e4645f58d79156c2bb62589dc3910666",
-      "bytes": 1778445,
-      "mtimeMs": 1798127224776,
-      "uploadedAt": "2026-12-24T15:48:39.224Z"
+      "sha256": "c94191fdef2f51d26249a20917d607f01ec72c211267293efb3b614c5f58366e",
+      "md5": "4e69ff3de9c2843a8599f9a2ad530209",
+      "bytes": 1828557,
+      "mtimeMs": 1798156456549,
+      "uploadedAt": "2026-12-24T23:55:33.106Z"
     },
     "audio/visual_sheets/british_america/l05_cinema.mp3": {
-      "sha256": "cae7b2814f6e3efc8ec3af913fa8052ec7b3e0dcbbe6991b10c5b76ff88fca08",
-      "md5": "c87403aa23e3e414de38a069a7f809d9",
-      "bytes": 1660653,
-      "mtimeMs": 1798127230717,
-      "uploadedAt": "2026-12-24T15:48:39.247Z"
+      "sha256": "eb066e8ecbefbc8b0bc2066a8cad7356bca71c1ee9ec8432414c0e51652c7ea3",
+      "md5": "c86dbd3b31549df51c0792d307be2bfd",
+      "bytes": 1699821,
+      "mtimeMs": 1798156461918,
+      "uploadedAt": "2026-12-24T23:55:32.934Z"
     },
     "audio/visual_sheets/british_america/l01_cinema.mp3": {
-      "sha256": "3746fc03fdd6fd7a934895d0fe9bf23db4e00ad7361a725499dcff00f33ee747",
-      "md5": "d196ad9f6cb406972c035ea61f43e73d",
-      "bytes": 1731501,
-      "mtimeMs": 1798127210168,
-      "uploadedAt": "2026-12-24T15:48:39.307Z"
+      "sha256": "365762dff9f98b5b7181ca3ca105882a485936b373f272124a1e29367e24208c",
+      "md5": "0e5096777548590c676ca3abd92ac126",
+      "bytes": 1756557,
+      "mtimeMs": 1798156441431,
+      "uploadedAt": "2026-12-24T23:55:33.183Z"
     },
     "audio/visual_sheets/british_america/l09_cinema.mp3": {
-      "sha256": "40c6a82eb9a86d8599832a8e8db967459d4fcf90d5b57983b77dabd4959097e8",
-      "md5": "ffbb5fda5e0c58cebcf24446772c2ffe",
-      "bytes": 1798605,
-      "mtimeMs": 1798127254570,
-      "uploadedAt": "2026-12-24T15:48:39.308Z"
+      "sha256": "acb1cbfc0c950b8e49dc704d3e7192103a5a387135513d7faa855c061c73771b",
+      "md5": "bce4a0381e87eb4ab3a1bf21d73947ad",
+      "bytes": 1760589,
+      "mtimeMs": 1798156482637,
+      "uploadedAt": "2026-12-24T23:55:33.121Z"
     },
     "audio/visual_sheets/british_america/l07_cinema.mp3": {
-      "sha256": "6ab84bbc32d82999e009f3900babe7ee45abab1a45ebd3b029517c20e63c9d17",
-      "md5": "b98340cd790e2d475fcfa651853f1bef",
-      "bytes": 1800045,
-      "mtimeMs": 1798127244324,
-      "uploadedAt": "2026-12-24T15:48:39.308Z"
+      "sha256": "6c959f55b1c6c76f47d64c6a81673cc68de3d26614ac554e5b9e8601d39da3f2",
+      "md5": "50c975044ecf116f3cae1f3b33810ca1",
+      "bytes": 1849293,
+      "mtimeMs": 1798156472236,
+      "uploadedAt": "2026-12-24T23:55:32.948Z"
     },
     "audio/visual_sheets/british_america/l06_cinema.mp3": {
-      "sha256": "87677c3180106a3ae464acdad1ab12565e13404165388740fcbf3fc9012ebf95",
-      "md5": "d69dbc3f0639ee37c7ad66420a2c66c4",
-      "bytes": 1674765,
-      "mtimeMs": 1798127237286,
-      "uploadedAt": "2026-12-24T15:48:39.348Z"
+      "sha256": "0da6b4015f289e9106e2a9762fd472e11d2a45c701502e420b620fb92a1c3278",
+      "md5": "a6bebd19d8b32154504d99c731d1bc2e",
+      "bytes": 1709901,
+      "mtimeMs": 1798156466893,
+      "uploadedAt": "2026-12-24T23:55:32.819Z"
     },
     "audio/visual_sheets/british_america/l08_cinema.mp3": {
-      "sha256": "ef3b0a842e61577454b0ac9aa0f8c4bf84ec039ed40d80c22f959d0243ad7dc2",
-      "md5": "87407b89dc9de9eb8395cf02e71f352d",
-      "bytes": 1713069,
-      "mtimeMs": 1798127249568,
-      "uploadedAt": "2026-12-24T15:48:39.379Z"
+      "sha256": "e0243005526c2aef1079866273d9a556008daf75a5d4b2c64dfad041c4abc243",
+      "md5": "d8798b0b40be8de765d4a3e081016dd8",
+      "bytes": 1796589,
+      "mtimeMs": 1798156477570,
+      "uploadedAt": "2026-12-24T23:55:32.930Z"
     },
     "audio/visual_sheets/british_america/l02_cinema.mp3": {
-      "sha256": "7bf644d352eef221e9be91d4ebe5f1ebf9e4d6f5192276658d480ac23ee0c3b2",
-      "md5": "ae8c03d44f25549ceed54796e9e79c4e",
-      "bytes": 1740141,
-      "mtimeMs": 1798127215083,
-      "uploadedAt": "2026-12-24T15:48:39.427Z"
+      "sha256": "499db8310e82f108889f0cc93ea93e35e61faa1f13446ac3ba2aaec53da0abba",
+      "md5": "eb112cfcf0aaf6d13eaa15f604e651fb",
+      "bytes": 1758861,
+      "mtimeMs": 1798156446597,
+      "uploadedAt": "2026-12-24T23:55:33.108Z"
     },
     "audio/visual_sheets/british_america/l13_cinema.mp3": {
-      "sha256": "b5c76213458c00f403b8fa85802366b45951d6036b86b78fa82fc14adc7f7656",
-      "md5": "c84ad1fa6d0f190998223e179da09b4a",
-      "bytes": 1780749,
-      "mtimeMs": 1798127287260,
-      "uploadedAt": "2026-12-24T15:48:39.507Z"
+      "sha256": "32dda36f4c50f19c8e384f70daa4d989022f59bfb5958c7f7f050a83339c4d84",
+      "md5": "1585e6b7c789911c186ba59f6ce5eca6",
+      "bytes": 1812141,
+      "mtimeMs": 1798156635038,
+      "uploadedAt": "2026-12-24T23:57:16.026Z"
     },
     "audio/visual_sheets/british_america/l11_cinema.mp3": {
-      "sha256": "3e9f7ee42435ec864bab2fdeb2d75b61ab72ea969bcda1837637c493ff4f3dff",
-      "md5": "a80ab82512acaa8486b241414939281b",
-      "bytes": 1755693,
-      "mtimeMs": 1798127268720,
-      "uploadedAt": "2026-12-24T15:48:39.507Z"
+      "sha256": "104a1fa8a2e34e6b0643e72ba3e7631e3ff667b2536b7d6dcf84f2518b40558e",
+      "md5": "8b62e650d8bbdd53d80ac1b0f51948f4",
+      "bytes": 1702413,
+      "mtimeMs": 1798156493845,
+      "uploadedAt": "2026-12-24T23:55:33.428Z"
     },
     "audio/visual_sheets/british_america/l14_cinema.mp3": {
-      "sha256": "df8a0c542c968767f82db6e6b0bca99b0cdcd3de3def889a4f90ad89666947be",
-      "md5": "c8b136fab7812cf215e0fafc65317231",
-      "bytes": 1772973,
-      "mtimeMs": 1798127296672,
-      "uploadedAt": "2026-12-24T15:48:39.510Z"
+      "sha256": "2f8a751bae07d11474146c3c3f1c5386606fc13ddbf9b6dcb106ed679173c9a9",
+      "md5": "f5e67eb1fd2d20833178362651ef2934",
+      "bytes": 1780749,
+      "mtimeMs": 1798156516069,
+      "uploadedAt": "2026-12-24T23:55:32.991Z"
     },
     "audio/visual_sheets/british_america/l10_cinema.mp3": {
-      "sha256": "c38db716c980d1fec07864484587baf2bf751c1d75d649af12fb8d2fec036d3d",
-      "md5": "8481c08fde834ccf7e1a6c2d1e1eaaa9",
-      "bytes": 1788813,
-      "mtimeMs": 1798127260251,
-      "uploadedAt": "2026-12-24T15:48:39.537Z"
+      "sha256": "36bbd734bbc170d629beddbdf60e0bf1506d256336fe42a413f19cf4ad89cd9b",
+      "md5": "66a72b0641ef18ee70b8c68c37e8315b",
+      "bytes": 1792557,
+      "mtimeMs": 1798156488381,
+      "uploadedAt": "2026-12-24T23:55:33.170Z"
     },
     "audio/visual_sheets/british_america/l12_cinema.mp3": {
-      "sha256": "d06f02ad0d8a5eeec3f6b75d678976b9cf94645d4e828c6490b9863f8697686d",
-      "md5": "801e8526585abb681940ea5af95c3cd1",
-      "bytes": 1806669,
-      "mtimeMs": 1798127278071,
-      "uploadedAt": "2026-12-24T15:48:39.556Z"
+      "sha256": "9bf66d6d1d9efb5fdcfceffcd4456d3b6fd2a26242db34d86cc77ef717d18aa5",
+      "md5": "a0fe38aacd1baf169d5586ae4b36d141",
+      "bytes": 1836333,
+      "mtimeMs": 1798156500787,
+      "uploadedAt": "2026-12-24T23:55:33.061Z"
     },
     "audio/visual_sheets/british_america/l15_cinema.mp3": {
-      "sha256": "b7d5f94d44819fc17fa122d1cb8e82f413ce7dd3e9db075328ef1abf1b0f2141",
-      "md5": "7dd1ecba42e308eeeabd57a5f3aff71a",
-      "bytes": 1763757,
-      "mtimeMs": 1798127306456,
-      "uploadedAt": "2026-12-24T15:48:39.622Z"
+      "sha256": "05ef8bc75eb4545b665e0d84a9f5d2f289ee68345ca7cbf25554a8c113c01c82",
+      "md5": "09c589ffd709c28171b41398d77e7480",
+      "bytes": 1763181,
+      "mtimeMs": 1798156523569,
+      "uploadedAt": "2026-12-24T23:55:33.128Z"
     },
     "audio/visual_sheets/british_america/l16_cinema.mp3": {
-      "sha256": "a8eb1393d6249b0c0e0480010d74695d4d8543cc8f1bebd80f3a15eb62e355f0",
-      "md5": "169dbffeeee317b34c3877df23b1e880",
-      "bytes": 1763181,
-      "mtimeMs": 1798127316507,
-      "uploadedAt": "2026-12-24T15:48:39.654Z"
+      "sha256": "17f5f7b0854b08f8f2aa60e07fbb2a4cb5bd065b4528e38420a0bc2205d24303",
+      "md5": "2382fe8c8d82a63f11fa293decc93e63",
+      "bytes": 1785069,
+      "mtimeMs": 1798156531112,
+      "uploadedAt": "2026-12-24T23:55:33.104Z"
     },
     "audio/visual_sheets/british_america/l03_cinema.mp3": {
-      "sha256": "1d153c26c9ad3df5a86f74cc21102e22628cca2d38b5a00b505d7be813e47b08",
-      "md5": "19c90fa674069fcfe2ca611100a248d4",
-      "bytes": 1668717,
-      "mtimeMs": 1798127219798,
-      "uploadedAt": "2026-12-24T15:48:39.690Z"
+      "sha256": "805691bf47c397d347148e5333d9c69d0bb708fc89783d2215e5a33e8c8762e2",
+      "md5": "6e3444915b64accbc460c1bae526b079",
+      "bytes": 1694061,
+      "mtimeMs": 1798156451485,
+      "uploadedAt": "2026-12-24T23:55:32.931Z"
     },
     "audio/rapid_recap/british_america/rapid_map_lesson_15.mp3": {
       "sha256": "7af7d063568600473f9f0e0e23496dbb0e5eab875583c1675ce4664d4cd264c3",

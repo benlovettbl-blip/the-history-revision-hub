@@ -81,12 +81,49 @@ const expectedVoiceLabel = isKs2 ? 'ks2_storyteller_*' : 'rev_* Cast A/B';
 const errors = [];
 const warnings = [];
 const allTexts = [];
+const b7FinalSentCounts = new Map();
+
+function walkGraphicStrings(node, pathStr, cb) {
+  if (!node) return;
+  if (typeof node === 'string') cb(node, pathStr);
+  else if (Array.isArray(node)) node.forEach((item, i) => walkGraphicStrings(item, `${pathStr}[${i}]`, cb));
+  else if (typeof node === 'object') {
+    for (const [k, v] of Object.entries(node)) {
+      walkGraphicStrings(v, pathStr ? `${pathStr}.${k}` : k, cb);
+    }
+  }
+}
+
+const danglingEndRe = /\s+(of|the|a|an|and|&|because\s+[A-Za-z]{1,4})$/i;
+const unclosedDateRangeRe = /\(\d{4}\s*[–-]\s*\d{1,3}$/;
+const strayDotRe = /\s\.\s/;
+const lowerAfterDotRe = /\b([a-z]{3,})\.\s+([a-z]{3,})/;
+const dotAbbrevIgnore = new Set(['etc', 'vol', 'nos', 'fig', 'approx', 'esp', 'incl', 'est']);
 
 lessons.forEach((lesson, lIdx) => {
   const beats = Array.isArray(lesson.beats) ? lesson.beats : [];
   const graphics = Array.isArray(lesson.graphics) ? lesson.graphics : [];
   const lTexts = [];
   const graphicNumsMap = new Map();
+
+  // Hard truncation checks on graphics[]
+  graphics.forEach((g, gIdx) => {
+    walkGraphicStrings(g, `g${gIdx}`, (val, fld) => {
+      if (fld.endsWith('.pill') || fld.endsWith('.tone') || fld.endsWith('.type') || fld.endsWith('.date') || fld.endsWith('.kicker') || fld.endsWith('.variant')) return;
+      if (val.length >= 10 && /\s$/.test(val)) {
+        errors.push(`${lesson.lessonId}/${fld}: trailing whitespace (likely truncated) -> ${JSON.stringify(val)}`);
+      }
+      if (unclosedDateRangeRe.test(val)) {
+        errors.push(`${lesson.lessonId}/${fld}: unclosed date range (truncated) -> ${JSON.stringify(val)}`);
+      }
+      if (danglingEndRe.test(val.trim())) {
+        errors.push(`${lesson.lessonId}/${fld}: dangling ending (likely truncated) -> ${JSON.stringify(val)}`);
+      }
+      if (/cards\[1\]\.sub$/.test(fld) && val.length === 72 && !/[.!?]$/.test(val) && !/\*\*[^*]+$/.test(val) && /\s[A-Za-z]{1,3}$/.test(val)) {
+        errors.push(`${lesson.lessonId}/${fld}: hard 72-char mid-word cut -> ${JSON.stringify(val)}`);
+      }
+    });
+  });
 
   beats.forEach((b, bIdx) => {
     const t = String(b.text || '');
@@ -99,6 +136,30 @@ lessons.forEach((lesson, lIdx) => {
     if (bannedRe.test(t) || bannedRe.test(tts)) errors.push(`${lesson.lessonId}/b${bIdx}: banned brand/school token`);
     if (!allowedVoices.has(String(b.voiceKey || ''))) {
       errors.push(`${lesson.lessonId}/b${bIdx}: invalid voiceKey "${b.voiceKey}" (expected ${expectedVoiceLabel})`);
+    }
+    if (b.sourceMeta && !/^Source\s+[A-F]$/i.test(String(b.sourceMeta).trim()) && danglingEndRe.test(String(b.sourceMeta).trim())) {
+      errors.push(`${lesson.lessonId}/b${bIdx}.sourceMeta: dangling ending (likely truncated) -> ${JSON.stringify(b.sourceMeta)}`);
+    }
+
+    // Spoken punctuation hygiene
+    const tPlain = t.replace(/<[^>]+>/g, ' ');
+    const ttsPlain = tts.replace(/<[^>]+>/g, ' ');
+    if (strayDotRe.test(tPlain) || strayDotRe.test(ttsPlain)) {
+      errors.push(`${lesson.lessonId}/b${bIdx}: stray " . " splice artifact -> "${t}"`);
+    }
+    const ladMatch = tPlain.match(lowerAfterDotRe);
+    if (ladMatch && !dotAbbrevIgnore.has(ladMatch[1].toLowerCase())) {
+      errors.push(`${lesson.lessonId}/b${bIdx}: lowercase continuation after full stop ("${ladMatch[0]}")`);
+    }
+
+    // Track b7 closing sentence for boilerplate detection
+    if (b.id === 'b7') {
+      const sents = tPlain.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+      const last = sents[sents.length - 1] || '';
+      if (last.length >= 20) {
+        const key = last.toLowerCase();
+        b7FinalSentCounts.set(key, (b7FinalSentCounts.get(key) || 0) + 1);
+      }
     }
 
     const gIdx = Number(b.graphicIdx);
@@ -126,6 +187,12 @@ lessons.forEach((lesson, lIdx) => {
     errors.push(`${lesson.lessonId}: maxSentWords=${ls.maxSentWords} (>${maxSentLimit})`);
   }
 });
+
+for (const [sent, count] of b7FinalSentCounts.entries()) {
+  if (count >= 4) {
+    errors.push(`Boilerplate b7 closing sentence repeated ${count} times -> "${sent}"`);
+  }
+}
 
 const unitStats = measureReadability(allTexts.join(' '));
 if (unitStats.avgWps > maxAvgWps) errors.push(`Unit avgWps=${unitStats.avgWps} (>${maxAvgWps})`);

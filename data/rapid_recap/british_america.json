@@ -30,9 +30,9 @@
           "judgementLine": "Crowded coasts pushed settlers inland",
           "judgementSpoken": "Rising land costs pushed newcomers straight onto the Appalachian frontier.",
           "boost": [
-            "Colonial Population Doubled",
-            "Philadelphia Became the",
-            "Great Wagon Road Opened the"
+            "Colonial Population Doubled After 1713",
+            "Philadelphia Became the Migrant Gateway",
+            "Great Wagon Road Opened the Backcountry"
           ],
           "boostDetails": [
             {
@@ -65,9 +65,9 @@
           "judgementLine": "East–west class friction grew sharper",
           "judgementSpoken": "Unequal representation bred resentment between coastal elites and inland settlers.",
           "boost": [
-            "Eastern Elites Controlled",
-            "Lack of Forts and Courts",
-            "White Labourers Squeezed by"
+            "Eastern Elites Controlled Lawmaking",
+            "Lack of Forts and Courts Inland",
+            "White Labourers Squeezed by Slavery"
           ],
           "boostDetails": [
             {
@@ -100,9 +100,9 @@
           "judgementLine": "Local voters guarded tax power early",
           "judgementSpoken": "Colonial assemblies built habits of self-rule long before the 1760s.",
           "boost": [
-            "Elected Assemblies",
-            "White Male Property Owners",
-            "Still Proudly British in"
+            "Elected Assemblies Controlled Governors’ Pay",
+            "White Male Property Owners Voted",
+            "Still Proudly British in 1741"
           ],
           "boostDetails": [
             {
@@ -155,9 +155,9 @@
           "judgementLine": "Charleston blockade forced urgent action",
           "judgementSpoken": "Pirates threatened imperial profits and colonial ports alike.",
           "boost": [
-            "Peace Left Thousands of",
-            "Black Sam Bellamy Seized the",
-            "Blackbeard Blockaded"
+            "Peace Left Thousands of Sailors Idle",
+            "Black Sam Bellamy Seized the Whydah",
+            "Blackbeard Blockaded Charleston (May 1718)"
           ],
           "boostDetails": [
             {
@@ -190,9 +190,9 @@
           "judgementLine": "New courts broke pirate legal shields",
           "judgementSpoken": "Removing local juries closed the loophole that protected pirate allies.",
           "boost": [
-            "Act of Grace Divided Pirate",
-            "Local Juries Often Acquitted",
-            "Special Vice-Admiralty"
+            "Act of Grace Divided Pirate Crews",
+            "Local Juries Often Acquitted Pirates",
+            "Special Vice-Admiralty Courts Enforced Death"
           ],
           "boostDetails": [
             {
@@ -225,9 +225,9 @@
           "judgementLine": "Decisive action secured Atlantic wealth",
           "judgementSpoken": "Killing Blackbeard broke pirate confidence and cut shipping insurance rates.",
           "boost": [
-            "Spotswood Suspected North",
-            "Maynard Fought on Deck at",
-            "Atlantic Freight Costs Fell"
+            "Spotswood Suspected North Carolina Shelter",
+            "Maynard Fought on Deck at Ocracoke",
+            "Atlantic Freight Costs Fell After 1722"
           ],
           "boostDetails": [
             {
@@ -280,9 +280,9 @@
           "judgementLine": "Human suffering powered Atlantic wealth",
           "judgementSpoken": "Port cities like Bristol and Liverpool grew rich from forced labour.",
           "boost": [
-            "Three-Legged Trade Enriched",
-            "Brutal Middle Passage",
-            "Plantations Drove Demand for"
+            "Three-Legged Trade Enriched British Ports",
+            "Brutal Middle Passage Crossing",
+            "Plantations Drove Demand for Labour"
           ],
           "boostDetails": [
             {
@@ -315,9 +315,9 @@
           "judgementLine": "Planters relied on stolen African skill",
           "judgementSpoken": "Enslaved workers brought vital agricultural knowledge to coastal swamps.",
           "boost": [
-            "Tobacco Plantations in the",
-            "West African Skills Built",
-            "White Minority Feared"
+            "Tobacco Plantations in the Chesapeake",
+            "West African Skills Built Carolina Rice",
+            "White Minority Feared Rebellion Daily"
           ],
           "boostDetails": [
             {
@@ -350,9 +350,9 @@
           "judgementLine": "Law enforced control and racial hierarchy",
           "judgementSpoken": "Slave codes stripped legal rights to protect plantation profits.",
           "boost": [
-            "Slave Codes Removed Basic",
-            "Brutal Treatment of",
-            "Georgia’s 1735 Ban Ended in"
+            "Slave Codes Removed Basic Rights",
+            "Brutal Treatment of Fugitives",
+            "Georgia’s 1735 Ban Ended in 1751"
           ],
           "boostDetails": [
             {
@@ -405,9 +405,9 @@
           "judgementLine": "Armed revolt proved real threat to slavery",
           "judgementSpoken": "Stono became the largest armed slave uprising in British North America.",
           "boost": [
-            "Fort Mose Offered Legal",
-            "Jemmy Led Trained Kongolese",
-            "Militia Crushed the March by"
+            "Fort Mose Offered Legal Freedom (1738)",
+            "Jemmy Led Trained Kongolese Fighters",
+            "Militia Crushed the March by Nightfall"
           ],
           "boostDetails": [
             {
@@ -441,8 +441,8 @@
           "judgementSpoken": "The Negro Act stripped away cultural freedoms to prevent future plots.",
           "boost": [
             "Drums and Literacy Outlawed",
-            "Heavy Tax Aimed to Slow",
-            "Model for Harsh Southern"
+            "Heavy Tax Aimed to Slow Black Majority",
+            "Model for Harsh Southern Laws"
           ],
           "boostDetails": [
             {
@@ -475,9 +475,9 @@
           "judgementLine": "Panic exposed fragile colonial justice",
           "judgementSpoken": "Fear of Spain and arson turned weak testimony into mass executions.",
           "boost": [
-            "Hard Winter & Fires Ignited",
-            "Pressured Witness Named",
-            "Trials Halted When Wealthy"
+            "Hard Winter & Fires Ignited City Panic",
+            "Pressured Witness Named Tavern & Priest",
+            "Trials Halted When Wealthy Named"
           ],
           "boostDetails": [
             {
@@ -530,8 +530,8 @@
           "judgementLine": "Strict trade laws encouraged lawbreaking",
           "judgementSpoken": "Unrealistic British tariffs turned respected colonial merchants into smugglers.",
           "boost": [
-            "Mercantilism Put Britain’s",
-            "1733 Molasses Act Favoured",
+            "Mercantilism Put Britain’s Wealth First",
+            "1733 Molasses Act Favoured British Islands",
             "Decades of Light Enforcement"
           ],
           "boostDetails": [
@@ -565,9 +565,9 @@
           "judgementLine": "Weak customs bled Britain’s authority",
           "judgementSpoken": "America became used to ignoring London’s trade officials safely.",
           "boost": [
-            "Absentee Collectors Sent",
-            "Customs Offices Lost £5,000",
-            "Merchants Sat on Colonial"
+            "Absentee Collectors Sent Poor Deputies",
+            "Customs Offices Lost £5,000 Every Year",
+            "Merchants Sat on Colonial Assemblies"
           ],
           "boostDetails": [
             {
@@ -600,9 +600,9 @@
           "judgementLine": "Indigenous diplomacy checked British power",
           "judgementSpoken": "Britain could not dictate western trade terms while France competed.",
           "boost": [
-            "Prized Beaver Pelts and",
-            "Indigenous Nations",
-            "Rising Friction With French"
+            "Prized Beaver Pelts and Southern Deerskins",
+            "Indigenous Nations Controlled Access",
+            "Rising Friction With French Posts"
           ],
           "boostDetails": [
             {
@@ -655,9 +655,9 @@
           "judgementLine": "Revivals crossed old colonial borders fast",
           "judgementSpoken": "Mass outdoor preaching linked separate colonies into one shared audience.",
           "boost": [
-            "Jonathan Edwards Sparked New",
-            "Whitefield Preached Without",
-            "First Shared Colonial"
+            "Jonathan Edwards Sparked New England",
+            "Whitefield Preached Without Parish Walls",
+            "First Shared Colonial Experience"
           ],
           "boostDetails": [
             {
@@ -690,9 +690,9 @@
           "judgementLine": "Splits broke monopolies of elite churches",
           "judgementSpoken": "Ordinary worshippers claimed the right to leave cold established pulpits.",
           "boost": [
-            "Old Light Ministers Resisted",
-            "New Light Colleges Trained",
-            "Growth of Baptist &"
+            "Old Light Ministers Resisted Revival Chaos",
+            "New Light Colleges Trained Ministers",
+            "Growth of Baptist & Methodist Churches"
           ],
           "boostDetails": [
             {
@@ -725,9 +725,9 @@
           "judgementLine": "Equality stayed spiritual, not yet legal",
           "judgementSpoken": "Revivals challenged elites while leaving slavery painfully intact.",
           "boost": [
-            "Weakened Deference to Rich",
-            "Enslaved Africans Built",
-            "Whitefield’s Stark"
+            "Weakened Deference to Rich Elites",
+            "Enslaved Africans Built Shared Faith",
+            "Whitefield’s Stark Contradiction"
           ],
           "boostDetails": [
             {
@@ -780,9 +780,9 @@
           "judgementLine": "Print spread new political thinking fast",
           "judgementSpoken": "Rising literacy let colonists debate rights long before the Stamp Act.",
           "boost": [
-            "John Locke Shaped Colonial",
-            "Nine Colonial Colleges",
-            "Subscription Libraries"
+            "John Locke Shaped Colonial Rights Talk",
+            "Nine Colonial Colleges Taught Science",
+            "Subscription Libraries Opened Knowledge"
           ],
           "boostDetails": [
             {
@@ -815,9 +815,9 @@
           "judgementLine": "Practical ideas improved everyday city life",
           "judgementSpoken": "Franklin proved reason could solve fires, sickness, and ignorance.",
           "boost": [
-            "Poor Richard’s Almanack",
-            "Civic Institutions Without",
-            "Pennsylvania Hospital"
+            "Poor Richard’s Almanack Reached Homes",
+            "Civic Institutions Without London Help",
+            "Pennsylvania Hospital Treated the Poor"
           ],
           "boostDetails": [
             {
@@ -850,9 +850,9 @@
           "judgementLine": "Unity failed in 1754, yet planted seeds",
           "judgementSpoken": "Colonies refused shared government in 1754, guarding local tax power.",
           "boost": [
-            "Global Scientific Fame in",
-            "Join, or Die Cartoon Urged",
-            "Albany Plan Rejected by Both"
+            "Global Scientific Fame in London & Paris",
+            "Join, or Die Cartoon Urged Cooperation",
+            "Albany Plan Rejected by Both Sides"
           ],
           "boostDetails": [
             {
@@ -905,9 +905,9 @@
           "judgementLine": "Returning Louisbourg soured colonial trust",
           "judgementSpoken": "Giving back a hard-won fort proved London valued European peace above colonists.",
           "boost": [
-            "Colonists Seized Louisbourg",
-            "1748 Peace Returned It to",
-            "France Fortified the Ohio"
+            "Colonists Seized Louisbourg in 1745",
+            "1748 Peace Returned It to France",
+            "France Fortified the Ohio River Valley"
           ],
           "boostDetails": [
             {
@@ -940,9 +940,9 @@
           "judgementLine": "European tactics failed in dense forests",
           "judgementSpoken": "Redcoat formations stood helpless against mobile woodland fighters.",
           "boost": [
-            "Washington Triggered",
-            "Braddock Ignored Frontier",
-            "Over 900 Killed or Wounded"
+            "Washington Triggered Fighting in 1754",
+            "Braddock Ignored Frontier Warnings",
+            "Over 900 Killed or Wounded (July 1755)"
           ],
           "boostDetails": [
             {
@@ -975,9 +975,9 @@
           "judgementLine": "Weak leadership invited disaster by 1757",
           "judgementSpoken": "Without bold London funding and strategy, British America looked doomed.",
           "boost": [
-            "Colonies Refused to Share",
-            "Frontier Settlements Endured",
-            "Fort William Henry Fell"
+            "Colonies Refused to Share War Costs",
+            "Frontier Settlements Endured Constant Raids",
+            "Fort William Henry Fell (August 1757)"
           ],
           "boostDetails": [
             {
@@ -1030,9 +1030,9 @@
           "judgementLine": "Funding and diplomacy flipped momentum fast",
           "judgementSpoken": "Pitt turned colonial suspicion into enthusiastic teamwork within twelve months.",
           "boost": [
-            "Pitt Repaid Colonial War",
-            "Royal Navy Cut Off French",
-            "Treaty of Easton Won Key"
+            "Pitt Repaid Colonial War Costs",
+            "Royal Navy Cut Off French Supplies",
+            "Treaty of Easton Won Key Peace (1758)"
           ],
           "boostDetails": [
             {
@@ -1065,9 +1065,9 @@
           "judgementLine": "Quebec broke France’s grip on Canada",
           "judgementSpoken": "Taking Quebec ended French power across the St. Lawrence corridor.",
           "boost": [
-            "Wolfe Scaled Steep Cliffs",
-            "Two Crushing Volleys Decided",
-            "Montreal Surrendered in"
+            "Wolfe Scaled Steep Cliffs Overnight",
+            "Two Crushing Volleys Decided Quebec",
+            "Montreal Surrendered in September 1760"
           ],
           "boostDetails": [
             {
@@ -1101,8 +1101,8 @@
           "judgementSpoken": "Without the French threat, Britain and America began drifting apart fast.",
           "boost": [
             "Massive Map Shift in 1763",
-            "Roughly £130 Million Debt",
-            "Indigenous Nations Rejected"
+            "Roughly £130 Million Debt Crippled Britain",
+            "Indigenous Nations Rejected Conquest"
           ],
           "boostDetails": [
             {
@@ -1155,9 +1155,9 @@
           "judgementLine": "War proved Britain could not cheap out west",
           "judgementSpoken": "Pan-tribal unity stunned redcoats and crippled frontier trade.",
           "boost": [
-            "Amherst Treated Allies Like",
-            "Neolin Supplied Spiritual",
-            "Pontiac Captured Eight"
+            "Amherst Treated Allies Like Conquered Subjects",
+            "Neolin Supplied Spiritual Call to Unity",
+            "Pontiac Captured Eight Smaller Forts"
           ],
           "boostDetails": [
             {
@@ -1190,8 +1190,8 @@
           "judgementLine": "Line enraged colonists hoping for war spoils",
           "judgementSpoken": "Veterans and rich planters felt London cheated them out of Ohio land.",
           "boost": [
-            "Line Halted Westward Farm",
-            "Colonists Felt Robbed of",
+            "Line Halted Westward Farm Claims",
+            "Colonists Felt Robbed of Victory Prize",
             "Almost Impossible to Enforce"
           ],
           "boostDetails": [
@@ -1225,9 +1225,9 @@
           "judgementLine": "Exposed savage frontier–elite splits",
           "judgementSpoken": "Not one killer was ever convicted, shattering rule of law inland.",
           "boost": [
-            "Murder of Peaceful Conestoga",
-            "March on Philadelphia Halted",
-            "Crisis Exposed Weak Imperial"
+            "Murder of Peaceful Conestoga People",
+            "March on Philadelphia Halted by Franklin",
+            "Crisis Exposed Weak Imperial Control"
           ],
           "boostDetails": [
             {
@@ -1280,9 +1280,9 @@
           "judgementLine": "Peacetime troops stirred deep suspicion",
           "judgementSpoken": "Colonists asked why soldiers stayed once French armies had vanished.",
           "boost": [
-            "British Taxpayers Paid Far",
-            "Ten Thousand Redcoats",
-            "Salutary Neglect Ended"
+            "British Taxpayers Paid Far More",
+            "Ten Thousand Redcoats Remained West",
+            "Salutary Neglect Ended Permanently"
           ],
           "boostDetails": [
             {
@@ -1315,8 +1315,8 @@
           "judgementLine": "Revenue aim crossed a constitutional line",
           "judgementSpoken": "For the first time, Parliament taxed colonies specifically to raise cash.",
           "boost": [
-            "Lower Rate, Strict",
-            "Paired With 1764 Currency",
+            "Lower Rate, Strict Enforcement",
+            "Paired With 1764 Currency Act",
             "Openly Declared Revenue Goal"
           ],
           "boostDetails": [
@@ -1350,9 +1350,9 @@
           "judgementLine": "Rights argument united future rebels",
           "judgementSpoken": "The Sugar Act turned money worries into a fierce battle over liberty.",
           "boost": [
-            "Vice-Admiralty Courts",
-            "Early Boston Non-Importation",
-            "James Otis Named the Core"
+            "Vice-Admiralty Courts Removed Juries",
+            "Early Boston Non-Importation Boycott",
+            "James Otis Named the Core Dispute"
           ],
           "boostDetails": [
             {
@@ -1405,9 +1405,9 @@
           "judgementLine": "First broad tax united colonial resistance",
           "judgementSpoken": "Repealing the Stamp Act taught colonists that pressure worked.",
           "boost": [
-            "Hit Lawyers, Printers &",
-            "Congress & Sons of Liberty",
-            "Declaratory Act Claimed Full"
+            "Hit Lawyers, Printers & Ordinary People",
+            "Congress & Sons of Liberty Fought Back",
+            "Declaratory Act Claimed Full Power"
           ],
           "boostDetails": [
             {
@@ -1440,9 +1440,9 @@
           "judgementLine": "Paying governors broke colonial checks",
           "judgementSpoken": "Women’s everyday boycotts hit British manufacturers directly.",
           "boost": [
-            "Townshend Targeted Royal",
-            "Daughters of Liberty Powered",
-            "Four Thousand Troops Sent to"
+            "Townshend Targeted Royal Salaries",
+            "Daughters of Liberty Powered Boycotts",
+            "Four Thousand Troops Sent to Boston"
           ],
           "boostDetails": [
             {
@@ -1475,9 +1475,9 @@
           "judgementLine": "Five deaths became an American symbol",
           "judgementSpoken": "Propaganda magnified a local clash into a continental rallying cry.",
           "boost": [
-            "Job Rivalry Poisoned Street",
+            "Job Rivalry Poisoned Street Mood",
             "Crispus Attucks Fell First",
-            "Revere’s Print vs. Adams’s"
+            "Revere’s Print vs. Adams’s Trial"
           ],
           "boostDetails": [
             {
@@ -1530,9 +1530,9 @@
           "judgementLine": "Harsh punishment united all colonies together",
           "judgementSpoken": "Trying to isolate Massachusetts made every colony fear it was next.",
           "boost": [
-            "Tea Act Kept the Symbolic 3d",
-            "Intolerable Acts Punished",
-            "Quebec Act Angered Settlers"
+            "Tea Act Kept the Symbolic 3d Tax",
+            "Intolerable Acts Punished Massachusetts",
+            "Quebec Act Angered Settlers Inland"
           ],
           "boostDetails": [
             {
@@ -1565,9 +1565,9 @@
           "judgementLine": "Protest crossed irreversibly into gunfire",
           "judgementSpoken": "Lexington and Concord ended hope of easy peaceful return.",
           "boost": [
-            "First Continental Congress",
-            "General Gage Sent Troops to",
-            "Ambushed Back Down Country"
+            "First Continental Congress (September 1774)",
+            "General Gage Sent Troops to Concord",
+            "Ambushed Back Down Country Roads"
           ],
           "boostDetails": [
             {
@@ -1600,9 +1600,9 @@
           "judgementLine": "Colonies built a real national army",
           "judgementSpoken": "Choosing Washington welded North and South into one cause.",
           "boost": [
-            "Emergency Government in",
-            "George Washington Bridged",
-            "King George Rejected"
+            "Emergency Government in Philadelphia",
+            "George Washington Bridged Regions",
+            "King George Rejected Reconciliation"
           ],
           "boostDetails": [
             {
@@ -1655,9 +1655,9 @@
           "judgementLine": "Ideas turned rebels into a new nation",
           "judgementSpoken": "Clear prose persuaded ordinary Americans to reject monarchy forever.",
           "boost": [
-            "Paine Reached Ordinary",
-            "Declaration Adopted 4 July",
-            "Anti-Slave-Trade Line"
+            "Paine Reached Ordinary Farmers & Sailors",
+            "Declaration Adopted 4 July 1776",
+            "Anti-Slave-Trade Line Deleted"
           ],
           "boostDetails": [
             {
@@ -1690,9 +1690,9 @@
           "judgementLine": "Survival denied Britain a quick victory",
           "judgementSpoken": "Keeping an army in the field kept independence alive.",
           "boost": [
-            "Trenton Saved Collapsing",
-            "Harsh Winter at Valley Forge",
-            "Von Steuben Built"
+            "Trenton Saved Collapsing Morale (1776)",
+            "Harsh Winter at Valley Forge (1777–78)",
+            "Von Steuben Built Disciplined Infantry"
           ],
           "boostDetails": [
             {
@@ -1725,9 +1725,9 @@
           "judgementLine": "Foreign fleets & gold tipped the balance",
           "judgementSpoken": "France turned an uneven rebellion into a worldwide clash.",
           "boost": [
-            "Burgoyne Surrendered at",
-            "France Signed February 1778",
-            "Spain & Dutch Stretched"
+            "Burgoyne Surrendered at Saratoga (1777)",
+            "France Signed February 1778 Alliance",
+            "Spain & Dutch Stretched Britain Thin"
           ],
           "boostDetails": [
             {
@@ -1780,9 +1780,9 @@
           "judgementLine": "Holding cities could not beat countryside",
           "judgementSpoken": "Patriots regained control whenever British troops marched elsewhere.",
           "boost": [
-            "Three-Month Atlantic Supply",
-            "German Hessians Backfired",
-            "Southern Strategy"
+            "Three-Month Atlantic Supply Lag",
+            "German Hessians Backfired Politically",
+            "Southern Strategy Overestimated Loyalists"
           ],
           "boostDetails": [
             {
@@ -1815,9 +1815,9 @@
           "judgementLine": "French sea power sealed British defeat",
           "judgementSpoken": "Yorktown crushed London’s will to keep funding a global war.",
           "boost": [
-            "French Fleet Won Chesapeake",
-            "Joint Franco-American Land",
-            "Cornwallis Surrendered 8,000"
+            "French Fleet Won Chesapeake Bay",
+            "Joint Franco-American Land Siege",
+            "Cornwallis Surrendered 8,000 Men"
           ],
           "boostDetails": [
             {
@@ -1850,9 +1850,9 @@
           "judgementLine": "Generous border betrayed Indigenous allies",
           "judgementSpoken": "Britain traded away interior lands without consulting Indigenous nations.",
           "boost": [
-            "Parliament Refused Further",
-            "Franklin Won Mississippi",
-            "Allies & Loyalists Paid the"
+            "Parliament Refused Further Taxes",
+            "Franklin Won Mississippi Border",
+            "Allies & Loyalists Paid the Price"
           ],
           "boostDetails": [
             {
@@ -1905,9 +1905,9 @@
           "judgementLine": "Liberty arrived unevenly across North America",
           "judgementSpoken": "Black Loyalists won freedom yet met bitter racism and poverty.",
           "boost": [
-            "North Gradual End vs. South",
-            "Book of Negroes Protected",
-            "Birchtown Hardship & Sierra"
+            "North Gradual End vs. South Expansion",
+            "Book of Negroes Protected 3,000+ Freed",
+            "Birchtown Hardship & Sierra Leone (1792)"
           ],
           "boostDetails": [
             {
@@ -1940,9 +1940,9 @@
           "judgementLine": "1783 treaty betrayed Britain’s fiercest allies",
           "judgementSpoken": "Independence shattered Indigenous power east of the Mississippi.",
           "boost": [
-            "Civil War Inside the",
-            "Sullivan Expedition Burned",
-            "Exile West to Grand River"
+            "Civil War Inside the Confederacy",
+            "Sullivan Expedition Burned 40 Towns (1779)",
+            "Exile West to Grand River, Canada"
           ],
           "boostDetails": [
             {
@@ -1975,9 +1975,9 @@
           "judgementLine": "Exile created a second North American nation",
           "judgementSpoken": "One revolution birthed both a republic and loyal British Canada.",
           "boost": [
-            "Persecution & Confiscated",
+            "Persecution & Confiscated Estates",
             "Largest Exile of the War Era",
-            "Resettlement Built British"
+            "Resettlement Built British Canada"
           ],
           "boostDetails": [
             {

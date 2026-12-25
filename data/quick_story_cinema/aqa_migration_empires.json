@@ -63,7 +63,7 @@
           "date": "c790–954",
           "top": {
             "kicker": "PRESSURE",
-            "num": "The Danelaw and Burh",
+            "num": "Danelaw & Burhs",
             "sub": "The creation of the Danelaw split England along Watling Street from London toward Chester.",
             "tone": "gold"
           },
@@ -455,7 +455,7 @@
           "date": "1002–1087",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Norman Conquest and ",
+            "num": "Norman Conquest",
             "sub": "Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal Harrying of the North (1069–70).",
             "tone": "gold"
           },
@@ -847,7 +847,7 @@
           "date": "1154–1216",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Loss of Normandy and",
+            "num": "Loss of Normandy",
             "sub": "Angevin power fell apart fast after Henry died.",
             "tone": "gold"
           },
@@ -1239,7 +1239,7 @@
           "date": "1337–1453",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Parliament and Engli",
+            "num": "Parliament & Identity",
             "sub": "Funding 116 years of conflict forced big shifts inside Britain.",
             "tone": "gold"
           },
@@ -1631,7 +1631,7 @@
           "date": "c1550–1750",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Economic Impact on B",
+            "num": "Impact on Britain",
             "sub": "The economic and social impact of the slave trade on Britain changed towns far from the tropics.",
             "tone": "gold"
           },
@@ -2023,7 +2023,7 @@
           "date": "1584–c1750",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Pilgrim Fathers and ",
+            "num": "Pilgrims & Faith",
             "sub": "Profitable crops were joined in 1620 by fierce religious faith when 102 settlers aboard the Mayflower landed at Cape Cod.",
             "tone": "gold"
           },
@@ -2415,7 +2415,7 @@
           "date": "1754–1783",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Loyalists and Yorkto",
+            "num": "Loyalists & Yorktown",
             "sub": "War split North American peoples sharply.",
             "tone": "gold"
           },
@@ -2807,7 +2807,7 @@
           "date": "c1600–c1815",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Culloden Breaks High",
+            "num": "Culloden (1746)",
             "sub": "A century later, Scottish Highlanders faced sharp upheaval at home.",
             "tone": "gold"
           },
@@ -3199,8 +3199,8 @@
           "date": "1600–1856",
           "top": {
             "kicker": "PRESSURE",
-            "num": "India Act and Subsid",
-            "sub": "Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the 1784 India Act .",
+            "num": "1784 India Act",
+            "sub": "Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the 1784 India Act.",
             "tone": "gold"
           },
           "pill": "TURNING POINT",
@@ -3591,7 +3591,7 @@
           "date": "1848–1900",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Queen Victoria’s 185",
+            "num": "1858 Crown Rule",
             "sub": "Shocked at nearly losing its greatest possession, Westminster passed the 1858 Government of India Act , ending East India Company rule forever.",
             "tone": "gold"
           },
@@ -3983,8 +3983,8 @@
           "date": "c1800–1902",
           "top": {
             "kicker": "PRESSURE",
-            "num": "The Boer War (1899–1",
-            "sub": "After Rhodes’s 1895 Jameson Raid failed, crisis broke into the Boer War (1899–1902) .",
+            "num": "Boer War (1899–1902)",
+            "sub": "After Rhodes’s 1895 Jameson Raid failed, crisis broke into the Boer War (1899–1902).",
             "tone": "gold"
           },
           "pill": "TURNING POINT",
@@ -4375,7 +4375,7 @@
           "date": "c1800–1905",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Transportation to Bo",
+            "num": "Convict Voyages",
             "sub": "Meanwhile, expanding empire drove forced transportation and settler growth.",
             "tone": "gold"
           },
@@ -4767,7 +4767,7 @@
           "date": "1914–1965",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Kwame Nkrumah Wins F",
+            "num": "Ghana Free (1957)",
             "sub": "After India and Suez, Prime Minister Harold Macmillan accepted a rising Wind of Change blowing across Africa.",
             "tone": "gold"
           },
@@ -5159,8 +5159,8 @@
           "date": "1948–1979",
           "top": {
             "kicker": "PRESSURE",
-            "num": "South Asians & Idi A",
-            "sub": "Alongside Caribbean settlers came vital migration from Asia and Africa .",
+            "num": "Asian & African Ties",
+            "sub": "Alongside Caribbean settlers came vital migration from Asia and Africa.",
             "tone": "gold"
           },
           "pill": "TURNING POINT",
@@ -5551,8 +5551,8 @@
           "date": "1949–1999",
           "top": {
             "kicker": "PRESSURE",
-            "num": "High-Cost Victory at",
-            "sub": "Ten fierce weeks of sea and land combat followed across the Falklands .",
+            "num": "Falklands Victory",
+            "sub": "Ten fierce weeks of sea and land combat followed across the Falklands.",
             "tone": "gold"
           },
           "pill": "TURNING POINT",
@@ -5943,8 +5943,8 @@
           "date": "1945–Present",
           "top": {
             "kicker": "PRESSURE",
-            "num": "Non-European Migrant",
-            "sub": "Meanwhile, Britain remained tied tightly to nations outside Europe through continuous non-European migration .",
+            "num": "Global Migration",
+            "sub": "Meanwhile, Britain remained tied tightly to nations outside Europe through continuous non-European migration.",
             "tone": "gold"
           },
           "pill": "TURNING POINT",
