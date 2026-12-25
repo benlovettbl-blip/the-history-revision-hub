@@ -90,6 +90,84 @@ import {
   renderWeimarPracticeSelfMarkPage,
 } from './lib/kdp_book_weimar.mjs';
 
+import {
+  EEE_META,
+  buildEeePageMap,
+  buildEeeQuizSections,
+  EEE_WHOS_WHO_P1,
+  EEE_WHOS_WHO_P2,
+  EEE_ANCHOR_DATES,
+  renderEeeRoadmapPage,
+  renderEeeBigPicturePage,
+  renderEeeMatrixPage1,
+  renderEeeMatrixPage2,
+  renderEeeTurningPointsPage,
+  renderEeeEssayLabPage,
+  renderEeeExamTechniquePage,
+  renderEeeCapsGlossaryPage,
+  renderEeeModelsPage1,
+  renderEeeModelsPage2,
+  renderEeeModelsPage3,
+  renderEeeModelsPage4,
+  renderEeeModelsPage5,
+  renderEeeModelsPage6,
+  renderEeePracticeAPrompt,
+  renderEeePracticeAModels1,
+  renderEeePracticeAModels2,
+  renderEeePracticeAModels3,
+  renderEeePracticeAModels4,
+  renderEeePracticeASelfMark,
+  renderEeePracticeBPrompt,
+  renderEeePracticeBModels1,
+  renderEeePracticeBModels2,
+  renderEeePracticeBModels3,
+  renderEeePracticeBModels4,
+  renderEeePracticeBSelfMark,
+} from './lib/kdp_book_eee.mjs';
+
+import {
+  COLD_WAR_META,
+  buildColdWarPageMap,
+  buildColdWarQuizSections,
+  COLD_WAR_WHOS_WHO_P1,
+  COLD_WAR_WHOS_WHO_P2,
+  COLD_WAR_ANCHOR_DATES,
+  renderColdWarRoadmapPage,
+  renderColdWarBigPicturePage,
+  renderColdWarSummitsPage,
+  renderColdWarLeadersWavePage,
+  renderColdWarTrapBusterPage,
+  renderColdWarRecallLab1,
+  renderColdWarRecallLab2,
+  renderColdWarExamTechniquePage,
+  renderColdWarCapsGlossaryPage,
+  renderColdWarModelsPage1,
+  renderColdWarModelsPage2,
+  renderColdWarModelsPage3,
+  renderColdWarModelsPage4,
+  renderColdWarPracticeAPrompt,
+  renderColdWarPracticeAModels1,
+  renderColdWarPracticeAModels2,
+  renderColdWarPracticeAModels3,
+  renderColdWarPracticeAModels4,
+  renderColdWarPracticeASelfMark,
+  renderColdWarPracticeBPrompt,
+  renderColdWarPracticeBModels1,
+  renderColdWarPracticeBModels2,
+  renderColdWarPracticeBModels3,
+  renderColdWarPracticeBModels4,
+  renderColdWarPracticeBSelfMark,
+  renderColdWarCountdownPage1,
+  renderColdWarCountdownPage2,
+} from './lib/kdp_book_cold_war.mjs';
+
+function resolveAssetAbs(assetPath) {
+  const rel = String(assetPath || '').replace(/^\/+/, '');
+  const direct = path.join(ROOT, rel);
+  if (fs.existsSync(direct)) return direct;
+  return path.join(ROOT, 'public', rel);
+}
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const CHROME_PATH = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
@@ -380,8 +458,221 @@ function getUnitConfig(unitId) {
     };
   }
 
+  if (unitId === 'eee') {
+    const meta = EEE_META;
+    return {
+      unitId,
+      meta,
+      ebookFileBase: 'HistoryStep-GCSE-Early-Elizabethan-England-Kindle',
+      boardBadge: 'EDX · P2 · B4',
+      boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 2 (1HI0/B4)',
+      ebookTitle: 'Early Elizabethan England: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/B4): 1558–88, Audio Links & 2 Unseen Papers',
+      shortKindleSub: '1558–1588\nReflowable Phone, Tablet & Kindle Edition',
+      coverPillars: ['12 TOPICS', '120 QUIZZES', '2 UNSEEN MOCKS'],
+      coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
+      footerCol3Sub: '+ Grade 9 Answers',
+      paperDuration: '55 mins (Paper 2B)',
+      paperMarks: '32 marks (0 SPaG)',
+      mockLabel: 'Unseen Practice Paper 2B — Mock 1',
+      mockLabel2: 'Unseen Practice Paper 2B — Mock 2',
+      practicePaperSummaryBullet:
+        '<b>TWO complete Unseen Practice Papers (32 marks each, 55 mins)</b> with full Grade 9 answers and Self-Mark Checklists.',
+      coverPlateAlt: 'Queen Elizabeth I, the Armada Portrait (c. 1588), Woburn Abbey version, English School',
+      coverCaptionShort: 'Armada Portrait of Elizabeth I, c. 1588 (Woburn / PD)',
+      images: [
+        {
+          id: 'cover',
+          zipPath: 'OEBPS/images/cover.jpg',
+          assetPath: meta.coverImage,
+          role: 'Front Cover Plate (Elizabeth I, Armada Portrait c. 1588)',
+          grayscale: false,
+          maxWidth: 1600,
+        },
+      ],
+      primarySourcesAudit: [
+        {
+          location: 'Matrices, Essay Labs, Worked Models & 2 Unseen Mocks',
+          title: 'Original HistoryStep Paper 2B exam questions, matrices, turning-point tables & Grade 9 answers',
+          date: '2026',
+          creator: 'HistoryStep',
+          repository: 'HistoryStep original editorial content',
+          rightsClass: 'HistoryStep IP',
+          legalBasis: '100% original HistoryStep prose and exam-style prompts; strictly within the 1558–1588 Edexcel window.',
+        },
+      ],
+      usesOgl: false,
+      kdpKeywords: [
+        'for edexcel gcse early elizabethan england kindle',
+        'gcse history early elizabethan england 1558 88',
+        'edexcel 1hi0 paper 2 option b4 digital guide',
+        'elizabethan england grade 9 model answers',
+        'gcse history 120 quiz questions active recall',
+        'year 10 year 11 edexcel paper 2 revision guide',
+        'gcse history 3 aspect rule 16 mark essay 2026',
+      ],
+      buildQuiz: () => buildEeeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip),
+      buildPageMap: (lessonCount) => buildEeePageMap(lessonCount),
+      whosWho1: EEE_WHOS_WHO_P1,
+      whosWho2: EEE_WHOS_WHO_P2,
+      whosWhoTitle1: meta.whosWhoTitle1,
+      whosWhoTitle2: meta.whosWhoTitle2,
+      anchorDates: EEE_ANCHOR_DATES,
+      buildSections: ({ meta: m, pm }) => ({
+        roadmapHtml: renderEeeRoadmapPage({ meta: m, totalPages: 1 }),
+        bigPictureHtml: renderEeeBigPicturePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        extraReferenceChapters: [
+          {
+            id: 'matrices_essay_lab',
+            file: '05b_matrices_essay_lab.xhtml',
+            title: 'Plots, Religion & Society Matrices + 16m Essay Lab',
+            bodyHtml:
+              `<div class="k-banner"><p class="k-eyebrow">Quick-Check Reference</p><h1>Plots, Religion &amp; Society Matrices</h1><p>Compare Catholic plots, religious statutes, turning points, and 16-mark essay angles side by side.</p></div>` +
+              convertPaperPageHtmlToKindleFragment(renderEeeMatrixPage1({ meta: m, pageNo: 1, totalPages: 1 })) +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderEeeMatrixPage2({ meta: m, pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderEeeTurningPointsPage({ meta: m, pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderEeeEssayLabPage({ meta: m, pageNo: 1, totalPages: 1 }))}</div>`,
+          },
+        ],
+        examTechHtml: renderEeeExamTechniquePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        capsGlossHtml: renderEeeCapsGlossaryPage({ meta: m, pageNo: 1, totalPages: 1 }),
+        workedModelsHtml: [
+          renderEeeModelsPage1({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderEeeModelsPage2({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderEeeModelsPage3({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderEeeModelsPage4({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderEeeModelsPage5({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderEeeModelsPage6({ meta: m, pageNo: 1, totalPages: 1 }),
+        ],
+        practicePaperHtml: [renderEeePracticeAPrompt({ pm, totalPages: 1 })],
+        practiceModelsHtml: [
+          renderEeePracticeAModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderEeePracticeAModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderEeePracticeAModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderEeePracticeAModels4({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMarkHtml: renderEeePracticeASelfMark({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+        practicePaper2Html: [renderEeePracticeBPrompt({ pm, totalPages: 1 })],
+        practiceModels2Html: [
+          renderEeePracticeBModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderEeePracticeBModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderEeePracticeBModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderEeePracticeBModels4({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMark2Html: renderEeePracticeBSelfMark({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+      }),
+    };
+  }
+
+  if (unitId === 'gcse_cold_war') {
+    const meta = COLD_WAR_META;
+    return {
+      unitId,
+      meta,
+      ebookFileBase: 'HistoryStep-GCSE-Cold-War-Kindle',
+      boardBadge: 'EDX · P2 · P4',
+      boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 2 (1HI0/P4)',
+      ebookTitle: 'The Cold War: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/P4): Superpower Relations 1941–91, Audio & 2 Mocks',
+      shortKindleSub: 'Superpower Relations, 1941–1991\nReflowable Phone, Tablet & Kindle Edition',
+      coverPillars: ['12 TOPICS', '120 QUIZZES', '2 UNSEEN MOCKS'],
+      coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
+      footerCol3Sub: '+ Grade 9 Answers',
+      paperDuration: '55 mins (Paper 2P)',
+      paperMarks: '32 marks (0 SPaG)',
+      mockLabel: 'Unseen Practice Paper 2A',
+      mockLabel2: 'Unseen Practice Paper 2B',
+      practicePaperSummaryBullet:
+        '<b>TWO complete Unseen Practice Papers (32 marks each, 55 mins)</b> with full Grade 9 answers and Self-Mark Checklists.',
+      coverPlateAlt: 'Mikhail Gorbachev and Ronald Reagan signing the INF Treaty, White House, 8 December 1987',
+      coverCaptionShort: 'INF Treaty Signing, 8 Dec 1987 (US NARA 198588 / PD)',
+      images: [
+        {
+          id: 'cover',
+          zipPath: 'OEBPS/images/cover.jpg',
+          assetPath: meta.coverImage,
+          role: 'Front Cover Plate (Reagan & Gorbachev INF Treaty, 8 Dec 1987)',
+          grayscale: false,
+          maxWidth: 1600,
+        },
+      ],
+      primarySourcesAudit: [
+        {
+          location: 'Summits, Trap Buster, Recall Labs, Models & 2 Unseen Mocks',
+          title: 'Original HistoryStep Paper 2P exam questions, summit matrices, trap busters & Grade 9 answers',
+          date: '2026',
+          creator: 'HistoryStep',
+          repository: 'HistoryStep original editorial content',
+          rightsClass: 'HistoryStep IP',
+          legalBasis: '100% original HistoryStep prose and exam-style prompts; strictly within the 1941–1991 Edexcel window.',
+        },
+      ],
+      usesOgl: false,
+      kdpKeywords: [
+        'for edexcel gcse cold war 1941 91 kindle ebook',
+        'superpower relations cold war digital guide',
+        'edexcel 1hi0 paper 2 option p4 revision',
+        'cold war grade 9 model answers unseen mocks',
+        'gcse history 120 quiz questions active recall',
+        'year 10 year 11 edexcel paper 2 cold war',
+        'gcse history period study exam technique 2026',
+      ],
+      buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip),
+      buildPageMap: (lessonCount) => buildColdWarPageMap(lessonCount),
+      whosWho1: COLD_WAR_WHOS_WHO_P1,
+      whosWho2: COLD_WAR_WHOS_WHO_P2,
+      whosWhoTitle1: meta.whosWhoTitle1,
+      whosWhoTitle2: meta.whosWhoTitle2,
+      anchorDates: COLD_WAR_ANCHOR_DATES,
+      buildSections: ({ meta: m, pm }) => ({
+        roadmapHtml: renderColdWarRoadmapPage({ meta: m, totalPages: 1 }),
+        bigPictureHtml: renderColdWarBigPicturePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        extraReferenceChapters: [
+          {
+            id: 'summits_traps_labs',
+            file: '05b_summits_traps_labs.xhtml',
+            title: 'Summits, Leaders, Trap Buster & Recall Labs',
+            bodyHtml:
+              `<div class="k-banner"><p class="k-eyebrow">Quick-Check Reference</p><h1>Summits, Leaders, Trap Buster &amp; Recall Labs</h1><p>Keep US–Soviet leaders aligned, dodge classic Paper 2P traps, and practise Q2/Q3 cause-and-effect chains.</p></div>` +
+              convertPaperPageHtmlToKindleFragment(renderColdWarSummitsPage({ pageNo: 1, totalPages: 1 })) +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderColdWarLeadersWavePage({ pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderColdWarTrapBusterPage({ pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderColdWarRecallLab1({ pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderColdWarRecallLab2({ pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderColdWarCountdownPage1({ pm, pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderColdWarCountdownPage2({ pm, pageNo: 1, totalPages: 1 }))}</div>`,
+          },
+        ],
+        examTechHtml: renderColdWarExamTechniquePage({ pageNo: 1, totalPages: 1 }),
+        capsGlossHtml: renderColdWarCapsGlossaryPage({ meta: m, pageNo: 1, totalPages: 1 }),
+        workedModelsHtml: [
+          renderColdWarModelsPage1({ pageNo: 1, totalPages: 1 }),
+          renderColdWarModelsPage2({ pageNo: 1, totalPages: 1 }),
+          renderColdWarModelsPage3({ pageNo: 1, totalPages: 1 }),
+          renderColdWarModelsPage4({ pageNo: 1, totalPages: 1 }),
+        ],
+        practicePaperHtml: [renderColdWarPracticeAPrompt({ pm, totalPages: 1 })],
+        practiceModelsHtml: [
+          renderColdWarPracticeAModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderColdWarPracticeAModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderColdWarPracticeAModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderColdWarPracticeAModels4({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMarkHtml: renderColdWarPracticeASelfMark({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+        practicePaper2Html: [renderColdWarPracticeBPrompt({ pm, totalPages: 1 })],
+        practiceModels2Html: [
+          renderColdWarPracticeBModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderColdWarPracticeBModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderColdWarPracticeBModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderColdWarPracticeBModels4({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMark2Html: renderColdWarPracticeBSelfMark({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+      }),
+    };
+  }
+
   throw new Error(
-    `Unit "${unitId}" is not yet configured in scripts/generate_kdp_ebook.mjs. Currently supported: edexcel_medicine, weimar_nazi_germany.`,
+    `Unit "${unitId}" is not yet configured in scripts/generate_kdp_ebook.mjs. Currently supported: edexcel_medicine, weimar_nazi_germany, eee, gcse_cold_war.`,
   );
 }
 
@@ -554,7 +845,7 @@ function convertPaperPageHtmlToKindleFragment(pageHtml) {
   // Remove print-only chrome & blank writing lines
   root
     .querySelectorAll(
-      'header.mini-bar, header.top-bar, footer.footer, .eq-qr-box, .sm-qr-box, .exw-line, .blurt-line, .retest-row, .rm-track, .chk-sq, svg',
+      'header.mini-bar, header.top-bar, footer.footer, .eq-qr-box, .sm-qr-box, .exw-lines, .exw-line, .blurt-line, .line, .retest-row, .rm-track, .chk-sq, svg',
     )
     .forEach((el) => el.remove());
 
@@ -1333,7 +1624,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
     margin-bottom: 20px;
   }
   .plate-mat {
-    background: #ffffff;
+    background: ${cfg.meta.coverImgContain ? '#0b1626' : '#ffffff'};
     border: 4px solid ${navy};
     padding: 18px;
     box-shadow: 0 12px 28px rgba(15, 36, 62, 0.14);
@@ -1346,7 +1637,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
   .plate-mat img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: ${cfg.meta.coverImgContain ? 'contain' : 'cover'};
     object-position: center;
     display: block;
   }
@@ -1472,7 +1763,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
       </div>
       <div class="foot-col">
         <b>${htmlEsc(cfg.coverPillars[2])}</b>
-        <span>+ Unseen Practice Paper</span>
+        <span>${htmlEsc(cfg.footerCol3Sub || '+ Unseen Practice Paper')}</span>
       </div>
     </div>
   </div>
@@ -1505,7 +1796,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
 }
 
 async function prepareInteriorJpeg(imgCfg) {
-  const abs = path.join(ROOT, 'public', imgCfg.assetPath.replace(/^\/+/, ''));
+  const abs = resolveAssetAbs(imgCfg.assetPath);
   let pipeline = sharp(abs).rotate();
   if (imgCfg.cropRect) {
     const meta = await sharp(abs).rotate().metadata();
@@ -2093,7 +2384,7 @@ function buildEbookListingSheetMd({ cfg, stats, auditReport, epubFile, coverFile
   <li><b>Direct Clickable Audio Links</b> — tap straight from any topic card to its free British Studio 1-Min Audio Recap at historystep.co.uk (zero logins, zero ads).</li>
   <li><b>Who&rsquo;s Who Dossier + 15 Must-Know Anchor Dates</b> &amp; Big Picture Topic Roadmap.</li>
   <li><b>Interactive 120-Question Quick-Fire Quiz</b> — hyperlinked tap-to-answer jump links (Question &rarr; Answer &rarr; Back to Question) across every Key Topic plus a Mixed Challenge.</li>
-  <li><b>2026+ Exam Technique &amp; Grade 9 Worked Models</b> — paper timings, Top 8 Examiner Cap-Busters, Command-Word Glossary, full annotated models, and a complete <b>Unseen Practice Paper (52 marks)</b> with full Grade 9 answers and Self-Mark Checklist.</li>
+  <li><b>2026+ Exam Technique &amp; Grade 9 Worked Models</b> — paper timings, Top 8 Examiner Cap-Busters, Command-Word Glossary, full annotated models, and ${cfg.practicePaperSummaryBullet || 'a complete <b>Unseen Practice Paper (52 marks)</b> with full Grade 9 answers and Self-Mark Checklist.'}</li>
   <li><b>100% genuine museum &amp; archive plates — zero AI-generated artwork.</b> Full Picture &amp; Source Credits included.</li>
 </ul>
 <p>Independent study guide by <b>HistoryStep</b> — not affiliated with or endorsed by Pearson Edexcel.</p>`;
@@ -2135,7 +2426,7 @@ ${descHtml}
 | **DRM** | **No** (Do not enable DRM) |
 | **Manuscript** | \`${epubFile}\` (**${stats.mb} MB**, EPUB 3.0 reflowable, **0 errors** verified) |
 | **Cover** | \`${coverFile}\` (**1600 × 2560 px** RGB JPEG, 1:1.6 ratio) |
-| **AI-Generated Content** | **No** |
+| **AI-Generated Content** | **Yes** — Texts: *Some sections, with extensive editing* (\`Gemini\`); Images: **None** (100% genuine museum archives & Hub vector diagrams); Translations: **None** |
 | **Internal Links Checked** | **${stats.quizQtoALinks}** Question→Answer + **${stats.quizAtoQLinks}** Answer→Question + **${stats.lessonAudioLinks}** unique lesson audio links |
 
 ---
@@ -2144,7 +2435,7 @@ ${descHtml}
 
 | Setting | Value |
 | :--- | :--- |
-| **KDP Select / Kindle Unlimited** | **YES** (Enrol) |
+| **KDP Select / Kindle Unlimited** | **NO (Wide / Non-Select)** — preserves full 70% royalty with zero \`historystep.co.uk\` exclusivity risk |
 | **Territories** | All territories (worldwide rights) |
 | **Primary Marketplace List Price** | **£3.99 GBP** (Amazon.co.uk, auto-convert all other marketplaces) |
 | **Royalty Option** | **70%** |
@@ -2239,7 +2530,7 @@ async function compileEbook(args) {
   // 3. Render 1600×2560 RGB JPEG Cover
   const coverFile = `${cfg.ebookFileBase}-Cover-1600x2560.jpg`;
   const coverOutPath = path.join(outDir, coverFile);
-  const coverSourceAbs = path.join(ROOT, 'public', cfg.meta.coverImage.replace(/^\/+/, ''));
+  const coverSourceAbs = resolveAssetAbs(cfg.meta.coverImage);
   const coverBuf = await renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath: coverOutPath });
   const coverMeta = await sharp(coverBuf).metadata();
   if (coverMeta.width !== 1600 || coverMeta.height !== 2560 || coverMeta.channels !== 3) {
@@ -2261,18 +2552,20 @@ async function compileEbook(args) {
   // 5. Build XHTML5 chapters
   const lessons = recapData.lessons || [];
   const totalFacts = lessons.length * 9;
-  const dummyPm = {
-    lessonCount: lessons.length,
-    spreadStart: 6,
-    spreadEnd: 5 + lessons.length * 2,
-    practiceSecA: 1,
-    practiceSecB: 2,
-    examWriteStart: 3,
-    examWriteEnd: 10,
-    practiceModelsStart: 11,
-    selfMark: 16,
-    quizAnsStart: 17,
-  };
+  const dummyPm = cfg.buildPageMap
+    ? cfg.buildPageMap(lessons.length)
+    : {
+        lessonCount: lessons.length,
+        spreadStart: 6,
+        spreadEnd: 5 + lessons.length * 2,
+        practiceSecA: 1,
+        practiceSecB: 2,
+        examWriteStart: 3,
+        examWriteEnd: 10,
+        practiceModelsStart: 11,
+        selfMark: 16,
+        quizAnsStart: 17,
+      };
   const secs = cfg.buildSections({ meta: cfg.meta, pm: dummyPm });
 
   // Group lessons by KT (preserving order)
@@ -2327,6 +2620,12 @@ async function compileEbook(args) {
     });
   });
 
+  if (Array.isArray(secs.extraReferenceChapters)) {
+    for (const ch of secs.extraReferenceChapters) {
+      pushChap(ch.id, ch.file, ch.title, ch.bodyHtml);
+    }
+  }
+
   pushChap(
     'exam_technique',
     '06_exam_technique.xhtml',
@@ -2344,22 +2643,56 @@ async function compileEbook(args) {
       secs.workedModelsHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n'),
   );
 
-  pushChap(
-    'practice_paper',
-    '08_practice_paper.xhtml',
-    `${cfg.mockLabel} (${cfg.paperDuration})`,
-    `<div class="k-banner"><p class="k-eyebrow">${xmlEscText(cfg.paperDuration)} &middot; ${xmlEscText(cfg.paperMarks)}</p><h1>${xmlEscText(cfg.mockLabel)}</h1><p>Write your timed answers on lined paper or in a notebook, then mark them using the next chapter.</p></div>` +
-      secs.practicePaperHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n'),
-  );
+  if (Array.isArray(secs.practicePaper2Html) && secs.practicePaper2Html.length) {
+    pushChap(
+      'practice_paper',
+      '08a_practice_paper_1.xhtml',
+      `${cfg.mockLabel} (${cfg.paperDuration})`,
+      `<div class="k-banner"><p class="k-eyebrow">${xmlEscText(cfg.paperDuration)} &middot; ${xmlEscText(cfg.paperMarks)}</p><h1>${xmlEscText(cfg.mockLabel)}</h1><p>Write your timed answers on lined paper or in a notebook, then mark them using the next chapter.</p></div>` +
+        secs.practicePaperHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n'),
+    );
+    pushChap(
+      'practice_models',
+      '09a_practice_models_1.xhtml',
+      `${cfg.mockLabel} — Grade 9 Models & Self-Mark`,
+      `<div class="k-banner"><p class="k-eyebrow">Full Worked Answers &amp; Checklist</p><h1>${xmlEscText(cfg.mockLabel)} Models &amp; Self-Mark</h1><p>Check every question against Grade 9 answers, then tick your targets below.</p></div>` +
+        secs.practiceModelsHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n') +
+        `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(secs.selfMarkHtml)}</div>`,
+    );
+    const label2 = cfg.mockLabel2 || `${cfg.mockLabel} (Set 2)`;
+    pushChap(
+      'practice_paper_2',
+      '08b_practice_paper_2.xhtml',
+      `${label2} (${cfg.paperDuration})`,
+      `<div class="k-banner"><p class="k-eyebrow">${xmlEscText(cfg.paperDuration)} &middot; ${xmlEscText(cfg.paperMarks)}</p><h1>${xmlEscText(label2)}</h1><p>Write your timed answers on lined paper or in a notebook, then mark them using the next chapter.</p></div>` +
+        secs.practicePaper2Html.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n'),
+    );
+    pushChap(
+      'practice_models_2',
+      '09b_practice_models_2.xhtml',
+      `${label2} — Grade 9 Models & Self-Mark`,
+      `<div class="k-banner"><p class="k-eyebrow">Full Worked Answers &amp; Checklist</p><h1>${xmlEscText(label2)} Models &amp; Self-Mark</h1><p>Check every question against Grade 9 answers, then tick your targets below.</p></div>` +
+        secs.practiceModels2Html.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n') +
+        `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(secs.selfMark2Html)}</div>`,
+    );
+  } else {
+    pushChap(
+      'practice_paper',
+      '08_practice_paper.xhtml',
+      `${cfg.mockLabel} (${cfg.paperDuration})`,
+      `<div class="k-banner"><p class="k-eyebrow">${xmlEscText(cfg.paperDuration)} &middot; ${xmlEscText(cfg.paperMarks)}</p><h1>${xmlEscText(cfg.mockLabel)}</h1><p>Write your timed answers on lined paper or in a notebook, then mark them using the next chapter.</p></div>` +
+        secs.practicePaperHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n'),
+    );
 
-  pushChap(
-    'practice_models',
-    '09_practice_models.xhtml',
-    'Practice Paper Grade 9 Models & Self-Mark',
-    `<div class="k-banner"><p class="k-eyebrow">Full Worked Answers &amp; Checklist</p><h1>Practice Paper Models &amp; Self-Mark Guide</h1><p>Check every question against Grade 9 answers, then tick your targets below.</p></div>` +
-      secs.practiceModelsHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n') +
-      `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(secs.selfMarkHtml)}</div>`,
-  );
+    pushChap(
+      'practice_models',
+      '09_practice_models.xhtml',
+      'Practice Paper Grade 9 Models & Self-Mark',
+      `<div class="k-banner"><p class="k-eyebrow">Full Worked Answers &amp; Checklist</p><h1>Practice Paper Models &amp; Self-Mark Guide</h1><p>Check every question against Grade 9 answers, then tick your targets below.</p></div>` +
+        secs.practiceModelsHtml.map((h) => `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(h)}</div>`).join('\n') +
+        `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(secs.selfMarkHtml)}</div>`,
+    );
+  }
 
   pushChap('quiz_questions', '10_quiz_questions.xhtml', '120-Question Quick-Fire Quiz', buildQuizQuestionsBody(cfg, quizSections));
   pushChap('quiz_answers', '11_quiz_answers.xhtml', '120-Question Answer Key', buildQuizAnswersBody(cfg, quizSections));

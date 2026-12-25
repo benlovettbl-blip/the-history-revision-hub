@@ -2937,8 +2937,8 @@ export function renderColdWarCountdownPage2({ pm, pageNo, totalPages }) {
     </header>
 
     <div class="pad-intro" style="margin-bottom:2.4mm;">
-      <h1>Official Edexcel Option P4 Specification Checklist</h1>
-      <p>Tick <b>R</b> (Red &mdash; shaky), <b>A</b> (Amber &mdash; mostly there), or <b>G</b> (Green &mdash; can blurt dates &amp; links cold) across all 9 official Edexcel sub-topics before exam day.</p>
+      <h1>Edexcel Option P4 Specification Checklist</h1>
+      <p>Tick <b>R</b> (Red &mdash; shaky), <b>A</b> (Amber &mdash; mostly there), or <b>G</b> (Green &mdash; can blurt dates &amp; links cold) across all 9 Pearson Edexcel sub-topics before exam day.</p>
     </div>
 
     <table class="cme-ref-tbl cw-spec-tbl">

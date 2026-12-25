@@ -50,7 +50,7 @@ const UNITS = {
       model: 'p78_models_1.png',
       cover: 'cover_front.png',
     },
-    altPrefix: 'Edexcel GCSE History Medicine Through Time 1-Min Knowledge and Blurt Revision Book',
+    altPrefix: 'For Edexcel GCSE Medicine Through Time 1-Min Blurt Book',
   },
   weimar_nazi_germany: {
     unitId: 'weimar_nazi_germany',
@@ -74,7 +74,7 @@ const UNITS = {
       model: 'p73_models_4.png',
       cover: 'cover_front.png',
     },
-    altPrefix: 'Edexcel GCSE History Weimar and Nazi Germany 1918-39 1-Min Knowledge and Blurt Revision Book',
+    altPrefix: 'For Edexcel GCSE Weimar and Nazi Germany 1-Min Blurt Book',
   },
   cme_new: {
     unitId: 'cme_new',
@@ -109,7 +109,7 @@ const UNITS = {
     modelFeatureRow: 'Annotated Level 3 / Grade 9 models + Grade 5→9 Labs & Feedback QRs',
     archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
     seriesNote: '<b>Complete Your Edexcel Course:</b> Medicine Through Time (P1), Weimar &amp; Nazi Germany (P3), Cold War (P2P), Early Elizabethan England (P2B) &amp; Conflict in the Middle East (P2P) — Crime &amp; Punishment next.',
-    altPrefix: 'Edexcel GCSE Middle East 1945-95 1-Min Knowledge & Blurt Book',
+    altPrefix: 'For Edexcel GCSE Middle East 1945-95 1-Min Blurt Book',
     module3Alt: '4-Map Middle East atlas, 120 quiz questions, 2 unseen Paper 2P mocks and Grade 9 models',
   },
   gcse_cold_war: {
@@ -146,7 +146,7 @@ const UNITS = {
     modelFeatureRow: 'Annotated Level 3 / Grade 9 models + Grade 5→9 Labs & Feedback QRs',
     archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
     seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Cold War (P2P) with Early Elizabethan England (P2B), Medicine Through Time (P1), Weimar &amp; Nazi Germany (P3) &amp; Conflict in the Middle East (P2P).',
-    altPrefix: 'Edexcel GCSE Cold War 1941-91 1-Min Knowledge & Blurt Book',
+    altPrefix: 'For Edexcel GCSE Cold War 1941-91 1-Min Blurt Book',
     module3Alt: '6-Map Cold War atlas, 120 quiz questions, 2 unseen Paper 2P mocks and Grade 9 models',
   },
   eee: {
@@ -182,7 +182,7 @@ const UNITS = {
     modelFeatureRow: 'Annotated Level 4 / Grade 9 models + 3-Aspect Labs & Feedback QRs',
     archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
     seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Early Elizabethan England (P2B) with Cold War (P2P) or Middle East (P2P), plus Medicine Through Time (P1) &amp; Weimar &amp; Nazi Germany (P3).',
-    altPrefix: 'Edexcel GCSE Early Elizabethan England 1-Min Knowledge & Blurt',
+    altPrefix: 'For Edexcel GCSE Early Elizabethan England 1-Min Blurt',
     module3Alt: '4-Map Elizabethan atlas, 120 quiz questions, 2 unseen Paper 2B mocks and Grade 9 models',
   },
 };

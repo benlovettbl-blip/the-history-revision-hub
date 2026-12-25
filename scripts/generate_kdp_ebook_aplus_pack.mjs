@@ -83,6 +83,60 @@ const UNITS = {
     alt4: 'Kindle Digital Guide vs A4 Blurt Paperback comparison chart for Edexcel GCSE History',
     creditsNote: 'US NARA 1918, Rijksmuseum CC0 & NAC 1933 — all commercial PD with full credits.',
   },
+  eee: {
+    unitId: 'eee',
+    slug: 'early-elizabethan-england',
+    boardBadge: 'EDX · P2 · B4',
+    paperShort: 'Paper 2 (1HI0/B4)',
+    pillTitle: 'Early Elizabethan England',
+    shortTitle: 'Early Elizabethan England',
+    subtitle: '1558–1588 · Option B4',
+    topics: 12,
+    facts: 108,
+    audioLinksLabel: '12 1-Tap Audio Links',
+    ktSpan: 'KT 1–KT 3',
+    coverFile: 'HistoryStep-GCSE-Early-Elizabethan-England-Kindle-Cover-1600x2560.jpg',
+    otherUnitId: 'gcse_cold_war',
+    otherTitle: 'The Cold War (1941–91)',
+    otherMeta: 'Paper 2P · 12 Topics · 2 Mocks',
+    otherCoverFile: 'HistoryStep-GCSE-Cold-War-Kindle-Cover-1600x2560.jpg',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'eee'),
+    alt1: 'For Edexcel GCSE Early Elizabethan England Kindle digital guide topic card and 120-quiz screen',
+    alt2: 'For Edexcel Elizabethan England free 1-minute British Studio audio recap links on mobile',
+    alt3: 'For Edexcel Elizabethan England Kindle guide notes, 120 quizzes, 2 mocks and credits',
+    alt4: 'For Edexcel GCSE Kindle Digital Guide vs A4 Blurt Paperback comparison chart',
+    creditsNote: 'Woburn Armada Portrait (c. 1588, PD) & 100% original HistoryStep prose and prompts.',
+    mockTag: 'MODELS + 2 × 32M MOCKS',
+    mockSub: '2026+ Exam Technique, Cap-Busters, worked models & TWO Unseen Paper 2B Mocks + Self-Mark.',
+    mockTableLabel: 'Grade 9 Models + 2 Unseen Papers (32m)',
+  },
+  gcse_cold_war: {
+    unitId: 'gcse_cold_war',
+    slug: 'superpower-relations-and-the-cold-war',
+    boardBadge: 'EDX · P2 · P4',
+    paperShort: 'Paper 2 (1HI0/P4)',
+    pillTitle: 'The Cold War (1941–91)',
+    shortTitle: 'The Cold War',
+    subtitle: '1941–1991 · Option P4',
+    topics: 12,
+    facts: 108,
+    audioLinksLabel: '12 1-Tap Audio Links',
+    ktSpan: 'KT 1–KT 3',
+    coverFile: 'HistoryStep-GCSE-Cold-War-Kindle-Cover-1600x2560.jpg',
+    otherUnitId: 'eee',
+    otherTitle: 'Early Elizabethan England',
+    otherMeta: 'Paper 2B · 12 Topics · 2 Mocks',
+    otherCoverFile: 'HistoryStep-GCSE-Early-Elizabethan-England-Kindle-Cover-1600x2560.jpg',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_ebook_previews', 'gcse_cold_war'),
+    alt1: 'For Edexcel GCSE Cold War 1941-91 Kindle digital guide topic card and 120-quiz screen',
+    alt2: 'For Edexcel Cold War free 1-minute British Studio audio recap links on mobile',
+    alt3: 'For Edexcel Cold War Kindle guide notes, 120 quizzes, 2 mocks and credits',
+    alt4: 'For Edexcel GCSE Kindle Digital Guide vs A4 Blurt Paperback comparison chart',
+    creditsNote: 'US NARA 198588 INF Treaty (1987, PD) & 100% original HistoryStep prose and prompts.',
+    mockTag: 'MODELS + 2 × 32M MOCKS',
+    mockSub: '2026+ Exam Technique, Cap-Busters, worked models & TWO Unseen Paper 2P Mocks + Self-Mark.',
+    mockTableLabel: 'Grade 9 Models + 2 Unseen Papers (32m)',
+  },
 };
 
 function esc(s) {
@@ -305,7 +359,7 @@ function htmlModule1({ cfg, logoUri, loraUri, interUri, ktUri, quizUri }) {
     <footer class="foot">
       <span><b>${cfg.topics} Topic Cards</b> &middot; ${cfg.facts} Explained Facts</span>
       <span><b>120 Hyperlinked</b> Quiz Q&harr;A</span>
-      <span><b>Included in Kindle Unlimited</b></span>
+      <span><b>Wide Digital Edition &middot; Free Audio</b></span>
     </footer>
   </div>
   </body></html>`;
@@ -460,9 +514,9 @@ function htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri
     },
     {
       img: modelUri,
-      tag: 'MODELS + 52M UNSEEN PAPER',
+      tag: cfg.mockTag || 'MODELS + 52M UNSEEN PAPER',
       title: 'Grade 9 Answers & Checklist',
-      sub: '2026+ Exam Technique, Cap-Busters, worked models & full Unseen Practice Paper + Self-Mark.',
+      sub: cfg.mockSub || '2026+ Exam Technique, Cap-Busters, worked models & full Unseen Practice Paper + Self-Mark.',
     },
     {
       img: creditsUri,
@@ -555,7 +609,7 @@ function htmlModule4({ cfg, logoUri, loraUri, interUri, coverUri, otherCoverUri 
     [`All ${cfg.topics} Topic Cards (${cfg.facts} explained specifics)`, '&#x2713;', '&#x2713;'],
     ['Free British Studio 1-Min Audio Recaps', '1-Tap Link', 'Scan QR'],
     ['120 Quick-Fire Quiz Qs + Full Answers', 'Tap-to-Answer', 'Printed Key'],
-    ['Grade 9 Models + Full Unseen Paper (52m)', '&#x2713;', '&#x2713;'],
+    [cfg.mockTableLabel || 'Grade 9 Models + Full Unseen Paper (52m)', '&#x2713;', '&#x2713;'],
     ['100% Museum Archives (Zero AI Artwork)', '&#x2713;', '&#x2713;'],
     ['Write-in 8.5 mm blank blurt pages (A4)', '<span class="no">&times; Digital</span>', '<span class="yes-txt">&#x2713; 8.5 mm A4</span>'],
     ['Reflowable Phone / Tablet / Kindle + Dark Mode', '<span class="yes-txt">&#x2713; Reflowable</span>', '<span class="no">&times; Print only</span>'],
@@ -688,7 +742,7 @@ function htmlModule4({ cfg, logoUri, loraUri, interUri, coverUri, otherCoverUri 
       </div>
       <div class="col-right">
         <h2>Kindle Digital Guide Series</h2>
-        <div class="sub">Also available on Kindle &amp; Kindle Unlimited:</div>
+        <div class="sub">Also available as Kindle Digital Guides:</div>
         <div class="series-covers">
           <div class="scard">
             <div class="simg"><img src="${coverUri}" alt="${esc(cfg.shortTitle)} Kindle Cover"></div>
