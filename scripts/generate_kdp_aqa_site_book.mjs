@@ -468,144 +468,183 @@ h1.pg-h1 {
 }
 
 /* PAGE 2: COPYRIGHT + CONTENTS */
-.toc-table { width: 100%; border-collapse: collapse; font-size: 7.5pt; }
+.toc-table { width: 100%; border-collapse: collapse; font-size: 8.45pt; }
 .toc-table th {
   background: #000000;
   color: #ffffff;
   text-align: left;
-  padding: 1.3mm 2mm;
-  font-size: 6.9pt;
+  padding: 2mm 2.5mm;
+  font-size: 7.4pt;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .toc-table td {
   border-bottom: 0.5pt solid #888888;
-  padding: 1.25mm 2mm;
+  padding: 2.35mm 2.5mm;
   vertical-align: top;
 }
-.toc-table td.tp-pg { text-align: right; font-weight: 700; white-space: nowrap; width: 18mm; }
-.copy-box p { font-size: 7.15pt; line-height: 1.38; margin-bottom: 1.4mm; }
+.toc-table td.tp-pg { text-align: right; font-weight: 700; white-space: nowrap; width: 20mm; }
+.spec-glance-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4mm; }
+.spec-glance-card {
+  border: 0.9pt solid #000000;
+  border-top: 2.8pt solid #000000;
+  padding: 3mm 2.5mm;
+  background: #f7f7f7;
+  text-align: center;
+}
+.spec-glance-card span { display: block; font-size: 6.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #333333; margin-bottom: 0.9mm; }
+.spec-glance-card b { display: block; font-size: 8.5pt; font-weight: 800; line-height: 1.26; }
+.copy-box { padding: 3.8mm 4.2mm; }
+.copy-box p { font-size: 8.2pt; line-height: 1.48; margin-bottom: 2.1mm; }
 .copy-box p:last-child { margin-bottom: 0; }
 
 /* PAGE 3: OWNER + HOW TO USE + PARENT GUIDE */
 .owner-box {
   border: 1.2pt solid #000000;
-  padding: 3.2mm 4mm;
+  padding: 5mm 4.8mm;
   background: #f7f7f7;
 }
 .owner-line {
   border-bottom: 0.8pt solid #000000;
-  height: 7mm;
-  margin-top: 1.2mm;
+  height: 9.8mm;
+  margin-top: 1.9mm;
   display: flex;
   align-items: flex-end;
-  font-size: 7.2pt;
+  font-size: 8.3pt;
   font-weight: 700;
-  padding-bottom: 0.8mm;
+  padding-bottom: 1.1mm;
 }
-.htu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; }
+.htu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm; }
 .htu-card {
   border: 0.9pt solid #000000;
-  padding: 2.8mm 3.2mm;
+  padding: 5mm 4.2mm;
   display: flex;
-  gap: 2.4mm;
+  gap: 3mm;
 }
 .htu-num {
-  width: 6.8mm;
-  height: 6.8mm;
+  width: 8.2mm;
+  height: 8.2mm;
   border-radius: 50%;
   background: #000000;
   color: #ffffff;
-  font-size: 9pt;
+  font-size: 10.5pt;
   font-weight: 800;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
-.htu-card h3 { font-size: 8.4pt; font-weight: 800; margin-bottom: 0.9mm; }
-.htu-card p { font-size: 7.5pt; line-height: 1.36; color: #222222; }
+.htu-card h3 { font-size: 9.7pt; font-weight: 800; margin-bottom: 1.2mm; }
+.htu-card p { font-size: 8.65pt; line-height: 1.48; color: #222222; }
+.recall-ladder {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.4mm;
+}
+.rl-step {
+  border: 0.85pt solid #000000;
+  border-top: 2.8pt solid #000000;
+  padding: 3.5mm 2.5mm;
+  background: #fafafa;
+  text-align: center;
+}
+.rl-step b { display: block; font-size: 8.4pt; font-weight: 800; margin-bottom: 0.8mm; }
+.rl-step span { display: block; font-size: 7.6pt; line-height: 1.36; color: #222222; }
 .parent-guide {
   border: 1.1pt solid #000000;
   border-left: 4pt solid #000000;
-  padding: 3mm 3.8mm;
+  padding: 5.2mm 4.8mm;
   background: #f6f6f6;
 }
 .parent-guide h2 {
   font-family: 'Lora', Georgia, serif;
-  font-size: 10.5pt;
-  margin-bottom: 1.4mm;
+  font-size: 12pt;
+  margin-bottom: 2.2mm;
 }
-.parent-guide ul { padding-left: 4.2mm; }
-.parent-guide li { font-size: 7.55pt; line-height: 1.38; margin-bottom: 1.1mm; }
+.parent-guide ul { padding-left: 4.5mm; }
+.parent-guide li { font-size: 8.85pt; line-height: 1.54; margin-bottom: 2.4mm; }
+.parent-guide li:last-child { margin-bottom: 0; }
 .pen-key {
   display: flex;
   justify-content: space-around;
   border: 0.9pt dashed #000000;
-  padding: 2mm 3mm;
-  font-size: 7.5pt;
+  padding: 3.4mm 3.6mm;
+  font-size: 8.4pt;
   font-weight: 700;
 }
 
 /* PAGE 4: ROADMAP + RAG */
-.rm-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; }
+.rm-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.8mm; }
 .rm-step {
   border: 0.9pt solid #000000;
-  padding: 2.2mm;
+  border-top: 3pt solid #000000;
+  padding: 4.2mm 2.8mm;
   text-align: center;
+  background: #fafafa;
 }
-.rm-step b { display: block; font-size: 8pt; margin-bottom: 0.7mm; }
-.rm-step span { font-size: 6.9pt; color: #222222; line-height: 1.28; display: block; }
-.rag-table { width: 100%; border-collapse: collapse; font-size: 7.5pt; }
+.rm-step b { display: block; font-size: 9.4pt; margin-bottom: 1mm; }
+.rm-step span { font-size: 8pt; color: #222222; line-height: 1.4; display: block; }
+.rag-table { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
 .rag-table th {
   background: #000000;
   color: #ffffff;
-  padding: 1.5mm 2mm;
-  font-size: 6.9pt;
+  padding: 2.4mm 2.4mm;
+  font-size: 7.4pt;
   text-align: left;
   text-transform: uppercase;
 }
-.rag-table th.c, .rag-table td.c { text-align: center; width: 16mm; }
-.rag-table td { border-bottom: 0.6pt solid #777777; padding: 1.8mm 2mm; }
+.rag-table th.pg-col, .rag-table td.pg-col { text-align: center; width: 24mm; white-space: nowrap; }
+.rag-table th.c, .rag-table td.c { text-align: center; width: 15mm; }
+.rag-table td { border-bottom: 0.6pt solid #777777; padding: 3.65mm 2.4mm; }
+.score-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8.4pt;
+  font-weight: 700;
+  padding: 3.8mm 4mm;
+  background: #f7f7f7;
+}
 
 /* PAGE 5: QR STUDIO + 7 CRITERIA + TIMELINE */
 .qr-hero {
   border: 1.3pt solid #000000;
-  padding: 3.5mm 4mm;
+  padding: 5.4mm 5.2mm;
   display: flex;
   align-items: center;
-  gap: 4mm;
+  gap: 5.2mm;
   background: #f6f6f6;
 }
 .qr-box {
-  width: 29mm;
-  height: 29mm;
+  width: 37mm;
+  height: 37mm;
   border: 1pt solid #000000;
-  padding: 1.4mm;
+  padding: 1.6mm;
   background: #ffffff;
   flex-shrink: 0;
 }
 .qr-box svg { width: 100%; height: 100%; display: block; }
-.qr-txt h2 { font-family: 'Lora', Georgia, serif; font-size: 12pt; margin-bottom: 1.2mm; }
-.qr-txt p { font-size: 7.8pt; line-height: 1.38; margin-bottom: 1mm; }
-.qr-url { font-size: 7pt; font-weight: 800; color: #111111; }
-.crit7-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
-.crit7-item { border: 0.85pt solid #000000; padding: 2mm 2.5mm; display: flex; gap: 2mm; align-items: flex-start; }
+.qr-txt h2 { font-family: 'Lora', Georgia, serif; font-size: 13.6pt; margin-bottom: 1.5mm; }
+.qr-txt p { font-size: 8.75pt; line-height: 1.48; margin-bottom: 1.4mm; }
+.qr-url { font-size: 7.9pt; font-weight: 800; color: #111111; word-break: break-all; }
+.crit7-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.crit7-item { border: 0.85pt solid #000000; padding: 4.1mm 3.4mm; display: flex; gap: 2.4mm; align-items: flex-start; }
+.crit7-body { flex: 1; min-width: 0; }
 .crit7-item b.cnum {
-  width: 5.5mm; height: 5.5mm; background: #000000; color: #ffffff;
-  font-size: 7.8pt; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 6.4mm; height: 6.4mm; background: #000000; color: #ffffff;
+  font-size: 8.8pt; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
 }
-.crit7-item h4 { font-size: 7.7pt; font-weight: 800; margin-bottom: 0.4mm; }
-.crit7-item p { font-size: 6.95pt; line-height: 1.28; color: #222222; }
-.tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
-.tl-card { border: 0.85pt solid #000000; padding: 2.1mm 2.6mm; border-left: 3pt solid #000000; }
-.tl-date { font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.5mm; }
-.tl-txt { font-size: 7.15pt; line-height: 1.32; color: #222222; }
+.crit7-item h4 { font-size: 8.65pt; font-weight: 800; margin-bottom: 0.7mm; }
+.crit7-item p { font-size: 8pt; line-height: 1.4; color: #222222; }
+.tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.tl-card { border: 0.85pt solid #000000; padding: 4.2mm 3.6mm; border-left: 3.6pt solid #000000; background: #fafafa; }
+.tl-date { font-size: 8.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.8mm; }
+.tl-txt { font-size: 8.2pt; line-height: 1.44; color: #222222; }
 
 /* CRITERIA SPREADS (pp. 6–19): LEFT KNOWLEDGE / RIGHT 8.5mm BLURT */
 .eq-box {
   border-left: 3.5pt solid #000000;
-  padding: 1.4mm 3mm;
+  padding: 2mm 3.2mm;
   background: #f5f5f5;
   display: flex;
   justify-content: space-between;
@@ -613,74 +652,94 @@ h1.pg-h1 {
   gap: 3mm;
   flex-shrink: 0;
 }
-.eq-kicker { font-size: 6.6pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
-.eq-title { font-family: 'Lora', Georgia, serif; font-size: 13pt; font-weight: 700; line-height: 1.12; margin: 0.5mm 0; }
-.eq-hook { font-size: 7.4pt; color: #222222; font-style: italic; }
-.eq-qr { width: 15mm; height: 15mm; border: 0.8pt solid #000000; padding: 0.8mm; background: #fff; flex-shrink: 0; }
+.eq-kicker { font-size: 6.7pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.eq-title { font-family: 'Lora', Georgia, serif; font-size: 13.6pt; font-weight: 700; line-height: 1.12; margin: 0.5mm 0; }
+.eq-hook { font-size: 7.85pt; color: #222222; font-style: italic; }
+.eq-qr { width: 16mm; height: 16mm; border: 0.8pt solid #000000; padding: 0.8mm; background: #fff; flex-shrink: 0; }
 .eq-qr svg { width: 100%; height: 100%; display: block; }
 .eq-qr-lbl { font-size: 5.5pt; font-weight: 800; text-align: center; letter-spacing: 0.04em; margin-top: 0.4mm; }
 
-.ks-pillars { display: flex; flex-direction: column; gap: 2.8mm; flex: 1; }
+.ks-pillars { display: flex; flex-direction: column; gap: 2.6mm; flex: 1; }
 .ks-pillar { border: 0.9pt solid #000000; display: flex; flex-direction: column; flex: 1; }
 .ks-phead {
   background: #000000;
   color: #ffffff;
-  padding: 1.7mm 2.8mm;
+  padding: 2mm 3mm;
   display: flex;
   align-items: center;
   gap: 2mm;
 }
-.ks-num { font-size: 9pt; font-weight: 800; }
-.ks-tag { font-size: 6.4pt; font-weight: 800; letter-spacing: 0.06em; border: 0.6pt solid #ffffff; padding: 0.35mm 1.5mm; }
-.ks-ptitle { font-size: 9.2pt; font-weight: 800; }
+.ks-num { font-size: 9.2pt; font-weight: 800; }
+.ks-tag { font-size: 6.5pt; font-weight: 800; letter-spacing: 0.06em; border: 0.6pt solid #ffffff; padding: 0.35mm 1.5mm; }
+.ks-ptitle { font-size: 9.6pt; font-weight: 800; }
 .ks-cards { display: grid; grid-template-columns: repeat(3, 1fr); flex: 1; }
 .ks-card {
-  padding: 3.1mm 2.8mm;
+  padding: 3.3mm 2.9mm;
   border-right: 0.6pt solid #999999;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 .ks-card:last-child { border-right: none; }
-.ks-ct { font-size: 8.3pt; font-weight: 800; margin-bottom: 1.5mm; line-height: 1.22; }
-.ks-cd { font-size: 7.9pt; line-height: 1.44; color: #111111; margin-bottom: 1.6mm; }
-.ks-cl { font-size: 7.45pt; line-height: 1.36; font-weight: 700; border-top: 0.5pt dashed #888888; padding-top: 1.4mm; }
+.ks-ct { font-size: 9pt; font-weight: 800; margin-bottom: 1.7mm; line-height: 1.22; }
+.ks-cd { font-size: 8.6pt; line-height: 1.48; color: #111111; margin-bottom: 1.8mm; }
+.ks-cl {
+  font-size: 8.1pt;
+  line-height: 1.4;
+  font-weight: 700;
+  background: #f5f5f5;
+  padding: 1.6mm 2mm;
+  border-top: 0.75pt solid #666666;
+  border-radius: 0.5mm;
+}
 
 .ks-bottom { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2.8mm; }
 .ks-verdict {
   border: 1pt solid #000000;
   border-left: 3.5pt solid #000000;
-  padding: 3mm 3.4mm;
+  padding: 3.6mm 3.8mm;
   background: #f5f5f5;
 }
-.ks-v-lbl { font-size: 6.6pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.9mm; }
-.ks-v-head { font-family: 'Lora', Georgia, serif; font-size: 10pt; font-weight: 700; margin-bottom: 1mm; }
-.ks-v-sub { font-size: 7.8pt; line-height: 1.38; margin-bottom: 1.3mm; }
-.ks-v-arg { font-size: 7.55pt; line-height: 1.36; border-top: 0.5pt solid #777777; padding-top: 1.1mm; }
-.ks-gd { border: 0.9pt solid #000000; padding: 3mm 3.2mm; }
-.ks-gd-h { font-size: 6.7pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.6pt solid #000000; padding-bottom: 0.9mm; margin-bottom: 1.4mm; }
-.ks-gd-it { font-size: 7.55pt; line-height: 1.38; margin-bottom: 1.5mm; }
+.ks-v-lbl { font-size: 6.8pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1mm; }
+.ks-v-head { font-family: 'Lora', Georgia, serif; font-size: 10.6pt; font-weight: 700; margin-bottom: 1.2mm; }
+.ks-v-sub { font-size: 8.35pt; line-height: 1.44; margin-bottom: 1.4mm; }
+.ks-v-arg { font-size: 8.05pt; line-height: 1.42; border-top: 0.5pt solid #777777; padding-top: 1.2mm; }
+.ks-gd { border: 0.9pt solid #000000; padding: 3.6mm 3.8mm; }
+.ks-gd-h { font-size: 6.8pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.6pt solid #000000; padding-bottom: 1mm; margin-bottom: 1.5mm; }
+.ks-gd-it { font-size: 8.1pt; line-height: 1.43; margin-bottom: 1.8mm; }
 .ks-gd-it:last-child { margin-bottom: 0; }
 
 /* BLURT RIGHT PAGE (EXACT 8.5mm LINES!) */
-.blurt-row { border: 0.85pt solid #000000; padding: 1.6mm 2.6mm 2mm; }
+.blurt-row { border: 0.85pt solid #000000; padding: 1.4mm 2.5mm 1.7mm; }
 .blurt-rh {
   display: flex; align-items: center; gap: 1.8mm;
   border-bottom: 0.8pt solid #000000;
-  padding-bottom: 1mm; margin-bottom: 1mm;
+  padding-bottom: 0.9mm; margin-bottom: 0.8mm;
 }
 .blurt-rh b.bn {
   width: 5mm; height: 5mm; background: #000000; color: #ffffff;
   font-size: 7.6pt; display: inline-flex; align-items: center; justify-content: center;
 }
-.blurt-rh span { font-size: 8.1pt; font-weight: 800; }
+.blurt-rh span { font-size: 8.2pt; font-weight: 800; }
 .blurt-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
-.blurt-lbl { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.05em; color: #333333; margin-top: 0.4mm; }
+.blurt-lbl { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.05em; color: #333333; margin-top: 0.3mm; }
 .blurt-line { height: 8.5mm; border-bottom: 0.5pt solid #808080; }
 .blurt-bot { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.6mm; }
-.blurt-panel { border: 0.9pt solid #000000; padding: 2mm 2.6mm; }
-.blurt-panel h4 { font-size: 6.9pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.7pt solid #000000; padding-bottom: 0.8mm; margin-bottom: 0.8mm; }
-.blurt-prompt { font-size: 7pt; color: #222222; line-height: 1.28; }
+.blurt-panel { border: 0.9pt solid #000000; padding: 1.7mm 2.5mm 1.8mm; }
+.blurt-panel h4 { font-size: 7pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.7pt solid #000000; padding-bottom: 0.7mm; margin-bottom: 0.7mm; }
+.blurt-prompt { font-size: 7pt; color: #222222; line-height: 1.26; }
+.blurt-conf {
+  border: 0.85pt dashed #000000;
+  background: #f7f7f7;
+  padding: 1.5mm 3mm;
+  font-size: 7.3pt;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3mm;
+}
+.blurt-conf-opts { display: flex; align-items: center; gap: 3mm; flex-wrap: nowrap; }
 
 /* PHASE MAP SPREADS (pp. 20–25) */
 .map-frame {
@@ -692,7 +751,7 @@ h1.pg-h1 {
 .map-frame img {
   width: 100%;
   height: auto;
-  max-height: 142mm;
+  max-height: 148mm;
   object-fit: contain;
   display: block;
   filter: grayscale(100%) contrast(1.14);
@@ -700,221 +759,246 @@ h1.pg-h1 {
 .map-cap {
   font-family: 'Lora', Georgia, serif;
   font-style: italic;
-  font-size: 7.3pt;
-  margin-top: 1.4mm;
+  font-size: 7.8pt;
+  margin-top: 1.6mm;
   color: #222222;
   text-align: center;
 }
-.hs-guide-grid { display: flex; flex-direction: column; gap: 2.6mm; }
+.hs-guide-grid { display: flex; flex-direction: column; gap: 3.8mm; }
 .hs-guide-card {
   border: 0.85pt solid #000000;
-  border-left: 3.4pt solid #000000;
-  padding: 3.2mm 3.4mm;
+  border-left: 3.6pt solid #000000;
+  padding: 4.9mm 4.4mm;
   background: #f7f7f7;
 }
-.hs-guide-card b { font-size: 8.5pt; display: block; margin-bottom: 0.8mm; }
-.hs-guide-card span { font-size: 7.75pt; line-height: 1.38; color: #222222; }
-.phase-blurt-box { border: 0.9pt solid #000000; padding: 2mm 2.8mm 2.2mm; }
-.phase-blurt-h { font-size: 7.9pt; font-weight: 800; border-bottom: 0.8pt solid #000000; padding-bottom: 0.8mm; margin-bottom: 0.8mm; }
-.phase-blurt-p { font-size: 7.1pt; font-style: italic; color: #222222; margin-bottom: 0.5mm; }
+.hs-guide-card b { font-size: 9.2pt; display: block; margin-bottom: 1mm; }
+.hs-guide-card span { font-size: 8.45pt; line-height: 1.44; color: #222222; }
+.phase-blurt-box { border: 0.9pt solid #000000; padding: 1.6mm 2.6mm 1.8mm; }
+.phase-blurt-h { font-size: 8.1pt; font-weight: 800; border-bottom: 0.8pt solid #000000; padding-bottom: 0.7mm; margin-bottom: 0.6mm; }
+.phase-blurt-p { font-size: 7.2pt; font-style: italic; color: #222222; margin-bottom: 0.4mm; }
 
 /* ARCHIVAL PLATE GALLERY (p. 26) */
-.gal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.8mm; }
-.gal-card { border: 0.9pt solid #000000; padding: 1.6mm; display: flex; flex-direction: column; background: #fff; }
+.gal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.3mm; }
+.gal-card { border: 0.9pt solid #000000; padding: 1.55mm; display: flex; flex-direction: column; background: #fff; }
 .gal-card.wide-span { grid-column: 1 / -1; }
-.gal-card img { width: 100%; height: 42mm; object-fit: cover; display: block; border: 0.5pt solid #666666; }
+.gal-card img { width: 100%; height: 42.5mm; object-fit: cover; display: block; border: 0.5pt solid #666666; }
 .gal-card.contain-img img { object-fit: contain; background: #f4f4f4; }
-.gal-card.cameo-tall img { height: 42mm; max-width: 48mm; object-fit: contain; margin: 0 auto; }
-.gal-card.cameo-wide img { height: 42mm; max-width: 62mm; object-fit: contain; margin: 0 auto; }
-.gal-card.wide-span img { height: 48mm; object-fit: cover; object-position: center 45%; }
-.gal-card b { font-size: 7.3pt; margin-top: 1.1mm; display: block; }
-.gal-card p { font-size: 6.45pt; line-height: 1.28; color: #222222; margin-top: 0.4mm; }
+.gal-card.cameo-tall img { height: 42.5mm; max-width: 48mm; object-fit: contain; margin: 0 auto; }
+.gal-card.cameo-wide img { height: 42.5mm; max-width: 62mm; object-fit: contain; margin: 0 auto; }
+.gal-card.wide-span img { height: 49mm; object-fit: cover; object-position: center 45%; }
+.gal-card > b { font-size: 7.7pt; margin-top: 1.1mm; display: block; }
+.gal-card > p { font-size: 6.8pt; line-height: 1.3; color: #222222; margin-top: 0.4mm; }
 
 /* LINKER & RE-TEST (p. 27) */
-.link-table { width: 100%; border-collapse: collapse; font-size: 7.3pt; }
-.link-table th { background: #000000; color: #ffffff; padding: 1.3mm 2mm; font-size: 6.7pt; text-transform: uppercase; text-align: left; }
-.link-table td { border: 0.6pt solid #777777; padding: 1.6mm 2mm; vertical-align: top; line-height: 1.3; }
-.retest-table { width: 100%; border-collapse: collapse; font-size: 7.1pt; }
-.retest-table th { background: #222222; color: #ffffff; padding: 1.2mm 1.8mm; font-size: 6.5pt; text-transform: uppercase; text-align: left; }
-.retest-table td { border: 0.5pt solid #888888; height: 7.4mm; padding: 0.4mm 1.6mm; }
+.link-table { width: 100%; border-collapse: collapse; font-size: 7.55pt; }
+.link-table th { background: #000000; color: #ffffff; padding: 1.45mm 2.1mm; font-size: 6.85pt; text-transform: uppercase; text-align: left; }
+.link-table td { border: 0.6pt solid #777777; padding: 1.9mm 2.1mm; vertical-align: top; line-height: 1.32; }
+.retest-table { width: 100%; border-collapse: collapse; font-size: 7.4pt; }
+.retest-table th { background: #222222; color: #ffffff; padding: 1.25mm 1.8mm; font-size: 6.6pt; text-transform: uppercase; text-align: left; }
+.retest-table tbody td { border: 0.5pt solid #888888; height: 8.5mm; padding: 0.35mm 1.8mm; }
 
 /* WHO'S WHO (p. 28) & DATES / MYTHS (p. 29) */
-.ww-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.3mm; }
-.ww-card { border: 0.85pt solid #000000; padding: 2.3mm 2.7mm; }
-.ww-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 0.5pt solid #888888; padding-bottom: 0.7mm; margin-bottom: 0.8mm; }
-.ww-top b { font-size: 8.1pt; }
-.ww-era { font-size: 6.2pt; font-weight: 800; border: 0.6pt solid #000000; padding: 0.25mm 1.2mm; text-transform: uppercase; }
-.ww-role { font-size: 6.8pt; font-style: italic; color: #333333; margin-bottom: 0.7mm; }
-.ww-det { font-size: 7.15pt; line-height: 1.32; margin-bottom: 0.8mm; }
-.ww-lnk { font-size: 6.8pt; font-weight: 700; }
+.ww-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.ww-card { border: 0.85pt solid #000000; padding: 4.35mm 3.8mm; }
+.ww-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 0.5pt solid #888888; padding-bottom: 0.9mm; margin-bottom: 1mm; }
+.ww-top b { font-size: 9.35pt; }
+.ww-era { font-size: 6.9pt; font-weight: 800; border: 0.6pt solid #000000; padding: 0.3mm 1.4mm; text-transform: uppercase; }
+.ww-role { font-size: 7.75pt; font-style: italic; color: #333333; margin-bottom: 0.9mm; }
+.ww-det { font-size: 8.25pt; line-height: 1.44; margin-bottom: 1mm; }
+.ww-lnk { font-size: 7.85pt; font-weight: 700; }
 
-.dates-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; }
-.date-cell { border: 0.85pt solid #000000; padding: 2.2mm 2.4mm; border-top: 2.5pt solid #000000; }
-.date-cell b { font-size: 8.5pt; display: block; margin-bottom: 0.6mm; }
-.date-cell span { font-size: 7.1pt; line-height: 1.3; color: #222222; }
-.myth-card { border: 0.85pt solid #000000; padding: 2.5mm 3mm; display: grid; grid-template-columns: 1fr 1.4fr; gap: 3mm; align-items: center; }
-.myth-bad { font-size: 7.6pt; font-style: italic; border-right: 0.8pt dashed #666666; padding-right: 2.5mm; }
-.myth-good { font-size: 7.5pt; line-height: 1.34; }
+.dates-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.9mm; }
+.date-cell { border: 0.85pt solid #000000; padding: 3.9mm 3mm; border-top: 3pt solid #000000; min-height: 20.5mm; display: flex; flex-direction: column; justify-content: center; }
+.date-cell b { font-size: 9.8pt; display: block; margin-bottom: 0.8mm; }
+.date-cell span { font-size: 8pt; line-height: 1.36; color: #222222; }
+.myth-card { border: 0.85pt solid #000000; padding: 4.1mm 3.8mm; min-height: 19.5mm; display: grid; grid-template-columns: 1fr 1.4fr; gap: 3.4mm; align-items: center; }
+.myth-bad { font-size: 8.35pt; font-style: italic; line-height: 1.38; border-right: 0.8pt dashed #666666; padding-right: 3mm; }
+.myth-good { font-size: 8.3pt; line-height: 1.4; }
 
 /* TECHNIQUE & UPGRADE LAB (pp. 30–31) */
-.ms-table { width: 100%; border-collapse: collapse; font-size: 7.25pt; }
-.ms-table th { background: #000000; color: #ffffff; padding: 1.4mm 2mm; font-size: 6.7pt; text-transform: uppercase; text-align: left; }
-.ms-table td { border: 0.65pt solid #777777; padding: 2mm 2.2mm; vertical-align: top; line-height: 1.34; }
-.trap-box { border: 1pt solid #000000; padding: 2.6mm 3mm; }
+.ao-split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6mm; }
+.ao-split-card { border: 0.9pt solid #000000; border-top: 3pt solid #000000; padding: 3.4mm 3mm; background: #f7f7f7; }
+.ao-split-card b { display: block; font-size: 8.8pt; margin-bottom: 0.8mm; }
+.ao-split-card span { display: block; font-size: 7.9pt; line-height: 1.36; color: #222222; }
+.ms-table { width: 100%; border-collapse: collapse; font-size: 8.3pt; }
+.ms-table th { background: #000000; color: #ffffff; padding: 2.2mm 2.5mm; font-size: 7.3pt; text-transform: uppercase; text-align: left; }
+.ms-table td { border: 0.65pt solid #777777; padding: 3.9mm 2.8mm; vertical-align: top; line-height: 1.44; }
+.trap-box { border: 1pt solid #000000; padding: 4.8mm 4.4mm; }
 .trap-box.good { border-left: 4pt solid #000000; background: #f6f6f6; }
-.trap-box h4 { font-size: 8pt; font-weight: 800; text-transform: uppercase; margin-bottom: 1mm; }
-.trap-box p { font-size: 7.65pt; line-height: 1.4; margin-bottom: 1mm; }
-.trap-why { font-size: 7.05pt; font-style: italic; border-top: 0.5pt dashed #777777; padding-top: 0.9mm; }
-.upg-card { border: 0.85pt solid #000000; padding: 2.5mm 3mm; }
-.upg-weak { font-size: 7.5pt; color: #333333; margin-bottom: 1.3mm; }
-.upg-strong { font-size: 7.6pt; font-weight: 600; line-height: 1.36; border-top: 0.6pt dashed #666666; padding-top: 1.2mm; }
-.cmd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
-.cmd-card { border: 0.85pt solid #000000; padding: 2.2mm 2.6mm; background: #f7f7f7; }
-.cmd-card b { font-size: 7.6pt; display: block; margin-bottom: 0.5mm; }
-.cmd-card span { font-size: 7.1pt; line-height: 1.32; }
+.trap-box h4 { font-size: 9.1pt; font-weight: 800; text-transform: uppercase; margin-bottom: 1.4mm; }
+.trap-box p { font-size: 8.7pt; line-height: 1.5; margin-bottom: 1.4mm; }
+.trap-why { font-size: 8.1pt; font-style: italic; border-top: 0.5pt dashed #777777; padding-top: 1.2mm; }
+.upg-card { border: 0.85pt solid #000000; padding: 4.15mm 4mm; }
+.upg-weak { font-size: 8.3pt; line-height: 1.38; color: #333333; margin-bottom: 1.5mm; }
+.upg-strong { font-size: 8.45pt; font-weight: 600; line-height: 1.42; border-top: 0.6pt dashed #666666; padding-top: 1.4mm; }
+.cmd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.8mm; }
+.cmd-card { border: 0.85pt solid #000000; padding: 3.3mm 3.4mm; background: #f7f7f7; }
+.cmd-card b { font-size: 8.5pt; display: block; margin-bottom: 0.8mm; }
+.cmd-card span { font-size: 8pt; line-height: 1.4; }
 
 /* QUIZ PAGES (pp. 32–37) */
-.qz-list { display: flex; flex-direction: column; gap: 2.1mm; flex: 1; }
-.qz-item { border: 0.75pt solid #000000; padding: 1.9mm 2.6mm 1.5mm; }
-.qz-head { display: flex; align-items: baseline; gap: 2mm; margin-bottom: 0.6mm; }
-.qz-num { font-size: 7.6pt; font-weight: 800; background: #000000; color: #ffffff; padding: 0.3mm 1.5mm; }
-.qz-q { font-size: 7.9pt; font-weight: 600; line-height: 1.3; flex: 1; }
-.qz-era-tag { font-size: 6pt; font-weight: 800; border: 0.5pt solid #555555; padding: 0.2mm 1mm; margin-left: 1.5mm; }
+.qz-meta-bar {
+  border: 0.85pt dashed #000000;
+  background: #f7f7f7;
+  padding: 2.9mm 3.4mm;
+  font-size: 8pt;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+.qz-list { display: flex; flex-direction: column; gap: 3.45mm; flex: 1; }
+.qz-item { border: 0.75pt solid #000000; padding: 3.35mm 3.2mm 2.65mm; }
+.qz-head { display: flex; align-items: baseline; gap: 2.2mm; margin-bottom: 0.9mm; }
+.qz-num { font-size: 8.2pt; font-weight: 800; background: #000000; color: #ffffff; padding: 0.45mm 1.8mm; }
+.qz-q { font-size: 8.8pt; font-weight: 600; line-height: 1.36; flex: 1; }
+.qz-era-tag { font-size: 6.5pt; font-weight: 800; border: 0.5pt solid #555555; padding: 0.25mm 1.2mm; margin-left: 1.6mm; }
 .qz-write { height: 8.5mm; border-bottom: 0.5pt solid #888888; }
 
 /* WORKED MODELS & UNSEEN EXEMPLARS */
 .md-bhead {
   background: #000000;
   color: #ffffff;
-  padding: 1.8mm 3mm;
+  padding: 2.4mm 3.6mm;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-.ex-qnum { font-size: 8.6pt; font-weight: 800; letter-spacing: 0.04em; margin-right: 2mm; }
-.ex-marks { font-size: 7.5pt; font-weight: 800; border: 0.7pt solid #ffffff; padding: 0.5mm 1.8mm; }
+.ex-qnum { font-size: 9pt; font-weight: 800; letter-spacing: 0.04em; margin-right: 2.2mm; }
+.ex-marks { font-size: 7.9pt; font-weight: 800; border: 0.7pt solid #ffffff; padding: 0.55mm 2mm; white-space: nowrap; }
 .md-stem {
   border: 1pt solid #000000;
   background: #f5f5f5;
-  padding: 2.6mm 3.2mm;
+  padding: 3.4mm 3.8mm;
   font-family: 'Lora', Georgia, serif;
-  font-size: 9.1pt;
+  font-size: 9.9pt;
   font-weight: 700;
-  line-height: 1.36;
+  line-height: 1.4;
 }
 .md-answer {
   border: 0.85pt solid #000000;
-  padding: 3.4mm 4mm;
+  padding: 4.5mm 4.8mm;
   font-family: 'Lora', Georgia, serif;
-  font-size: 9.15pt;
-  line-height: 1.52;
+  font-size: 10.1pt;
+  line-height: 1.62;
   background: #ffffff;
 }
-.md-answer.compact { font-size: 8.65pt; line-height: 1.44; padding: 2.8mm 3.4mm; }
-.md-answer p { margin-bottom: 3mm; }
-.md-answer.compact p { margin-bottom: 2.3mm; }
+.md-answer.compact { font-size: 9.75pt; line-height: 1.56; padding: 4.6mm 4.6mm; }
+.md-answer p { margin-bottom: 3.6mm; }
+.md-answer.compact p { margin-bottom: 3.1mm; }
 .md-answer p:last-child { margin-bottom: 0; }
 .md-tag-inline {
   display: inline-block;
   font-family: 'Inter', sans-serif;
-  font-size: 6.1pt;
+  font-size: 6.3pt;
   font-weight: 800;
   letter-spacing: 0.05em;
   background: #000000;
   color: #ffffff;
-  padding: 0.35mm 1.4mm;
-  margin-right: 1.4mm;
+  padding: 0.35mm 1.5mm;
+  margin-right: 1.5mm;
   vertical-align: middle;
   text-transform: uppercase;
 }
-.md-why-box { border: 0.9pt solid #000000; padding: 2.8mm 3.4mm; }
-.md-why-box h3 { font-size: 8pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.7pt solid #000000; padding-bottom: 0.9mm; margin-bottom: 1.5mm; }
-.md-why-box li { font-size: 7.9pt; line-height: 1.42; margin-bottom: 1.3mm; }
-.md-why-box ul { padding-left: 4.2mm; }
-.md-annot-card { border: 0.9pt solid #000000; border-left: 3.2pt solid #000000; padding: 2.6mm 3.2mm; background: #f7f7f7; }
-.md-annot-card b { font-size: 7.9pt; display: block; margin-bottom: 0.8mm; }
-.md-annot-card p { font-size: 7.65pt; line-height: 1.4; }
+.md-why-box { border: 0.9pt solid #000000; padding: 4.6mm 4.4mm; }
+.md-why-box h3 { font-size: 8.8pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.7pt solid #000000; padding-bottom: 1.1mm; margin-bottom: 1.8mm; }
+.md-why-box li { font-size: 8.6pt; line-height: 1.48; margin-bottom: 1.9mm; }
+.md-why-box li:last-child { margin-bottom: 0; }
+.md-why-box ul { padding-left: 4.5mm; }
+.md-annot-card { border: 0.9pt solid #000000; border-left: 3.4pt solid #000000; padding: 4.4mm 4.2mm; background: #f7f7f7; }
+.md-annot-card b { font-size: 8.8pt; display: block; margin-bottom: 1mm; }
+.md-annot-card p { font-size: 8.5pt; line-height: 1.48; }
+.hl-check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3.4mm; }
+.hl-check-it { display: flex; align-items: flex-start; gap: 1.8mm; font-size: 8pt; line-height: 1.36; }
 
 /* UNSEEN PRACTICE PROMPT + 2 FULL 8.5mm WRITING PAGES */
-.plan-card { border: 0.9pt solid #000000; padding: 2.2mm 3mm; }
-.plan-card b { font-size: 7.6pt; display: block; margin-bottom: 0.5mm; }
-.plan-card span { font-size: 7pt; color: #333333; display: block; margin-bottom: 0.4mm; }
+.plan-stack { display: flex; flex-direction: column; gap: 2.6mm; flex: 1; }
+.plan-card { border: 0.9pt solid #000000; padding: 2.55mm 3.2mm; }
+.plan-card b { font-size: 8.1pt; display: block; margin-bottom: 0.5mm; }
+.plan-card span { font-size: 7.55pt; color: #333333; display: block; margin-bottom: 0.4mm; }
 .exw-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-start; }
 .exw-line { height: 8.5mm; border-bottom: 0.5pt solid #808080; }
-.sm-mini-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 3mm; }
-.sm-mini-it { display: flex; align-items: flex-start; gap: 1.5mm; font-size: 7.2pt; line-height: 1.28; }
+.sm-mini-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 3.4mm; }
+.sm-mini-it { display: flex; align-items: flex-start; gap: 1.7mm; font-size: 8pt; line-height: 1.38; }
 
 /* QUIZ ANSWER KEY (pp. 56–57 — 30 answers per page in 2 crisp columns) */
-.qa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 3mm; flex: 1; align-content: start; }
-.qa-item { border: 0.65pt solid #666666; padding: 1.35mm 2mm; }
-.qa-top { display: flex; gap: 1.3mm; align-items: baseline; margin-bottom: 0.4mm; }
-.qa-num { font-size: 6.5pt; font-weight: 800; background: #000000; color: #ffffff; padding: 0.2mm 1.1mm; flex-shrink: 0; }
-.qa-q { font-size: 6.45pt; color: #333333; line-height: 1.22; }
-.qa-a { font-size: 7.1pt; line-height: 1.25; color: #000000; }
+.qa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.1mm 3mm; flex: 1; align-content: start; }
+.qa-item { border: 0.65pt solid #666666; padding: 1.65mm 2.2mm; min-height: 14.5mm; display: flex; flex-direction: column; justify-content: center; }
+.qa-top { display: flex; gap: 1.4mm; align-items: baseline; margin-bottom: 0.45mm; }
+.qa-num { font-size: 6.9pt; font-weight: 800; background: #000000; color: #ffffff; padding: 0.25mm 1.2mm; flex-shrink: 0; }
+.qa-q { font-size: 6.9pt; color: #333333; line-height: 1.24; }
+.qa-a { font-size: 7.75pt; line-height: 1.28; color: #000000; }
 
 /* NIGHT-BEFORE 18 KILLER FACTS (p. 58) */
-.nb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2mm; }
-.nb-card { border: 0.9pt solid #000000; border-top: 2.8pt solid #000000; padding: 2.4mm 2.6mm; }
-.nb-stat { font-family: 'Lora', Georgia, serif; font-size: 11.2pt; font-weight: 700; margin-bottom: 0.7mm; }
-.nb-desc { font-size: 7.2pt; line-height: 1.32; color: #222222; }
-.clock-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; }
-.clock-cell { border: 0.9pt solid #000000; padding: 2.5mm 2mm; text-align: center; background: #f6f6f6; }
-.clock-cell b { font-size: 9pt; display: block; margin-bottom: 0.5mm; }
-.clock-cell span { font-size: 7pt; line-height: 1.28; display: block; }
+.nb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+.nb-card { border: 0.9pt solid #000000; border-top: 3.2pt solid #000000; padding: 4.05mm 3.2mm; }
+.nb-stat { font-family: 'Lora', Georgia, serif; font-size: 13pt; font-weight: 700; margin-bottom: 0.9mm; }
+.nb-desc { font-size: 8.05pt; line-height: 1.38; color: #222222; }
+.clock-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.6mm; }
+.clock-cell { border: 0.9pt solid #000000; padding: 3.7mm 2.6mm; text-align: center; background: #f6f6f6; }
+.clock-cell b { font-size: 10.3pt; display: block; margin-bottom: 0.8mm; }
+.clock-cell span { font-size: 8pt; line-height: 1.38; display: block; }
+.morning-chk { display: flex; flex-direction: column; gap: 1.7mm; font-size: 8.15pt; font-weight: 600; }
+.morning-chk-row { display: flex; align-items: center; gap: 2mm; }
 
 /* PICTURE CREDITS (p. 59) */
 .kdp-picture-credits h2 {
   font-family: 'Lora', Georgia, serif;
-  font-size: 14pt;
+  font-size: 15.5pt;
   border-bottom: 1.2pt solid #000000;
-  padding-bottom: 1.2mm;
-  margin-bottom: 2mm;
+  padding-bottom: 1.4mm;
+  margin-bottom: 2.2mm;
 }
 .kdp-picture-credits h3 {
-  font-size: 8.2pt;
+  font-size: 8.8pt;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  margin: 2.4mm 0 1.4mm;
+  margin: 3mm 0 1.8mm;
 }
-.kdp-credits-intro { font-size: 7.4pt; line-height: 1.38; margin-bottom: 1.6mm; color: #222222; }
-.kdp-picture-credits ul { padding-left: 4mm; }
-.kdp-picture-credits li { font-size: 6.95pt; line-height: 1.38; margin-bottom: 1.6mm; }
+.kdp-credits-intro { font-size: 8.2pt; line-height: 1.46; margin-bottom: 2mm; color: #222222; }
+.kdp-picture-credits ul { padding-left: 4.4mm; }
+.kdp-picture-credits li { font-size: 7.65pt; line-height: 1.44; margin-bottom: 2.1mm; }
 .kdp-credits-notice {
-  border: 0.8pt solid #000000;
+  border: 0.85pt solid #000000;
   background: #f5f5f5;
-  padding: 2mm 2.8mm;
-  font-size: 7pt;
-  line-height: 1.36;
-  margin-top: 2.2mm;
+  padding: 2.8mm 3.2mm;
+  font-size: 7.75pt;
+  line-height: 1.42;
+  margin-top: 2.6mm;
 }
 
 /* INSIDE BACK COVER (p. 60) */
+.bi-free-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.2mm; }
+.bi-free-card { border: 0.9pt solid #000000; border-top: 3pt solid #000000; padding: 4.8mm 3.4mm; background: #fafafa; }
+.bi-free-card b { display: block; font-size: 9.2pt; margin-bottom: 1.1mm; }
+.bi-free-card span { display: block; font-size: 8.25pt; line-height: 1.44; color: #222222; }
 .bi-b2b {
   border: 1.2pt solid #000000;
   border-left: 4pt solid #000000;
   background: #f5f5f5;
-  padding: 3mm 3.6mm;
+  padding: 6.2mm 5.2mm;
 }
-.bi-b2b h3 { font-family: 'Lora', Georgia, serif; font-size: 10.5pt; margin-bottom: 1mm; }
-.bi-b2b p { font-size: 7.6pt; line-height: 1.38; }
-.bi-cross { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm; }
-.bi-ccard { border: 0.9pt solid #000000; padding: 2.5mm 3mm; }
-.bi-ccard b { font-size: 8pt; display: block; margin-bottom: 0.6mm; }
-.bi-ccard span { font-size: 7.1pt; color: #222222; }
+.bi-b2b h3 { font-family: 'Lora', Georgia, serif; font-size: 13pt; margin-bottom: 1.8mm; }
+.bi-b2b p { font-size: 9.2pt; line-height: 1.54; }
+.bi-cross { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm; }
+.bi-ccard { border: 0.9pt solid #000000; padding: 5.4mm 4.4mm; }
+.bi-ccard b { font-size: 9.6pt; display: block; margin-bottom: 1mm; }
+.bi-ccard span { font-size: 8.3pt; color: #222222; line-height: 1.4; }
 .bi-review {
   border: 1pt dashed #000000;
-  padding: 3mm 3.8mm;
+  padding: 6mm 5.2mm;
   background: #fafafa;
-  font-size: 7.65pt;
-  line-height: 1.42;
+  font-size: 9.2pt;
+  line-height: 1.56;
 }
 .bi-signoff {
   font-family: 'Lora', Georgia, serif;
   font-style: italic;
-  font-size: 8.6pt;
+  font-size: 11.2pt;
   text-align: center;
-  padding-top: 2mm;
+  padding-top: 5mm;
 }
 `;
 
@@ -987,22 +1071,31 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page verso" data-page="2" data-kind="copyright">
     ${renderPageHeader('HistoryStep &middot; Copyright &amp; Contents', meta.specCode)}
-    <div class="body-fill">
+    <div class="body-fill" style="gap:3.8mm;">
       <div>
-        <h1 class="pg-h1">Contents &amp; Publication Details</h1>
-        <p class="pg-lead">First Edition &mdash; <b>FOR 2027 EXAMS</b> (${esc(meta.examDateHint)}). Every blank writing line matches authentic <b>8.5 mm</b> pitch.</p>
+        <h1 class="pg-h1" style="font-size:17pt;">Contents &amp; Publication Details</h1>
+        <p class="pg-lead" style="font-size:8.6pt;">First Edition &mdash; <b>FOR 2027 EXAMS</b> (${esc(meta.examDateHint)}). Every blank writing line matches authentic <b>8.5 mm</b> pitch.</p>
       </div>
       <table class="toc-table">
         <thead><tr><th>Section</th><th style="text-align:right;">Pages</th></tr></thead>
         <tbody>${tocRows.map(([t, p]) => `<tr><td>${t}</td><td class="tp-pg">${p}</td></tr>`).join('')}</tbody>
       </table>
+      <div>
+        <div class="sec-h">2027 Exam Specification At-a-Glance<span>For AQA GCSE (9&ndash;1) History</span></div>
+        <div class="spec-glance-grid">
+          <div class="spec-glance-card"><span>Board &amp; Code</span><b>AQA ${esc(meta.specCode)}</b></div>
+          <div class="spec-glance-card"><span>Paper 2B Timing</span><b>60 mins<br>(24 mins on Q4)</b></div>
+          <div class="spec-glance-card"><span>Q4 Weighting</span><b>16 Marks &middot; 0 SPaG<br>(10% of GCSE)</b></div>
+          <div class="spec-glance-card"><span>Exam Date</span><b>${esc(meta.examDateHint)}</b></div>
+        </div>
+      </div>
       <div class="box copy-box">
         <p><b>Independent Publication Notice:</b> Published independently by <b>HistoryStep</b> (<code>historystep.co.uk</code> &middot; <code>contact@historystep.co.uk</code>). Text and original vector diagrams &copy; 2026 HistoryStep. All rights reserved.</p>
         <p><b>Exam-Board Non-Affiliation:</b> Written for students sitting <b>AQA GCSE (9&ndash;1) History (${esc(meta.specCode)})</b> in 2027. This guide is <b>not endorsed by, sponsored by, approved by, or affiliated with AQA</b>. Exam questions are original HistoryStep practice prompts written in AQA style (16 marks &middot; 0 SPaG).</p>
         <p><b>Commercial Image Provenance:</b> Every archival plate in this book is verified Public Domain, CC0 1.0, or original HistoryStep Natural Earth / cartographic IP. Zero CC BY-SA, non-commercial, or AI-generated imagery is included. See the full register on <b>page 59</b>.</p>
       </div>
-      <div class="box-tint">
-        <p style="font-size:7.6pt;line-height:1.4;"><b>Why AQA 2027 Has Its Own Book:</b> AQA&rsquo;s 16-mark Historic Environment essay rotates every single summer. This edition is locked exclusively to the <b>2027 specified site (${esc(meta.shortTitle)})</b> &mdash; zero filler from 2028 or 2029 sites, zero wasted pages, and 100% focused exam payoff.</p>
+      <div class="box-tint" style="padding:3.4mm 4.2mm;">
+        <p style="font-size:8.2pt;line-height:1.46;"><b>Why AQA 2027 Has Its Own Book:</b> AQA&rsquo;s 16-mark Historic Environment essay rotates every single summer. This edition is locked exclusively to the <b>2027 specified site (${esc(meta.shortTitle)})</b> &mdash; zero filler from 2028 or 2029 sites, zero wasted pages, and 100% focused exam payoff.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 2)}
@@ -1012,16 +1105,16 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page recto" data-page="3" data-kind="how-to-use">
     ${renderPageHeader('HistoryStep &middot; Owner &amp; Quick Start', meta.shortTitle)}
-    <div class="body-fill" style="gap:3.4mm;">
+    <div class="body-fill" style="gap:6mm;">
       <div class="owner-box">
-        <div class="sec-h" style="margin-bottom:1.2mm;">This Revision Book Belongs To<span>${esc(meta.archiveStampRef)}</span></div>
+        <div class="sec-h" style="margin-bottom:1.4mm;">This Revision Book Belongs To<span>${esc(meta.archiveStampRef)}</span></div>
         <div class="owner-line">NAME:</div>
         <div class="owner-line">CLASS / EXAM DATE: ${esc(meta.examDateHint)}</div>
-        <p style="font-size:7.3pt;font-style:italic;margin-top:1.8mm;color:#222222;">${esc(meta.ownerLostLine)}</p>
+        <p style="font-size:8pt;font-style:italic;margin-top:2mm;color:#222222;">${esc(meta.ownerLostLine)}</p>
       </div>
       <div>
-        <h1 class="pg-h1">How to Turn 10 Minutes a Night Into 16/16</h1>
-        <p class="pg-lead">Passive highlighting fades fast. Follow these 4 steps on every facing spread (pp. 6&ndash;25) to beat the Tour-Guide Trap:</p>
+        <h1 class="pg-h1" style="font-size:17.2pt;">How to Turn 10 Minutes a Night Into 16/16</h1>
+        <p class="pg-lead" style="font-size:8.6pt;">Passive highlighting fades fast. Follow these 4 steps on every facing spread (pp. 6&ndash;25) to beat the Tour-Guide Trap:</p>
       </div>
       <div class="htu-grid">
         <div class="htu-card"><div class="htu-num">1</div><div><h3>Read or Listen (Left Page)</h3><p>Study the 3 pillars, bolded specifics, and <b>&rarr;</b> wider-context links &mdash; or scan the QR for narrated British Studio audio.</p></div></div>
@@ -1033,6 +1126,15 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <span>&#x25A0; <b>Black / Blue Pen</b> = From Memory</span>
         <span>&#x25A1; <b>Green Pen</b> = Checked &amp; Fixed</span>
         <span>&#x2605; <b>Re-test</b> = Park Weak Terms on p. 27</span>
+      </div>
+      <div class="box" style="padding:3mm 3.4mm;">
+        <div class="sec-h" style="margin-bottom:2mm;">4-Step Spaced Recall Ladder<span>How to make facts stick until May 2027</span></div>
+        <div class="recall-ladder">
+          <div class="rl-step"><b>First Go</b><span>Blurt right after reading or listening to Left Page.</span></div>
+          <div class="rl-step"><b>3 Days Later</b><span>Cover &amp; re-test every missed row on p. 27.</span></div>
+          <div class="rl-step"><b>2 Weeks Later</b><span>Run one 10-Q rapid-recall quiz set (pp. 32&ndash;37).</span></div>
+          <div class="rl-step"><b>Exam Week</b><span>Skim Night-Before Sheet (p. 58) &amp; sleep calm.</span></div>
+        </div>
       </div>
       <div class="parent-guide">
         <h2>2-Minute Parent Quick Guide (No History Degree Needed)</h2>
@@ -1058,10 +1160,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page verso" data-page="4" data-kind="roadmap">
     ${renderPageHeader(`HistoryStep &middot; AQA ${meta.specCode} Q4 Roadmap`, '16 Marks · 0 SPaG')}
-    <div class="body-fill" style="gap:3mm;">
+    <div class="body-fill" style="gap:5mm;">
       <div>
-        <h1 class="pg-h1">Your 24-Minute Exam-Room Strategy</h1>
-        <p class="pg-lead">AQA Paper 2B Question 4 carries <b>16 marks (AO1: 8 &middot; AO2: 8 &middot; 0 SPaG)</b> inside a 60-minute British Depth Study. Never retell the story like a tourist leaflet &mdash; bridge every physical site feature to wider context and reach a weighed judgement.</p>
+        <h1 class="pg-h1" style="font-size:17.2pt;">Your 24-Minute Exam-Room Strategy</h1>
+        <p class="pg-lead" style="font-size:8.6pt;line-height:1.42;">AQA Paper 2B Question 4 carries <b>16 marks (AO1: 8 &middot; AO2: 8 &middot; 0 SPaG)</b> inside a 60-minute British Depth Study. Never retell the story like a tourist leaflet &mdash; bridge every physical site feature to wider context and reach a weighed judgement.</p>
       </div>
       <div class="rm-steps">
         <div class="rm-step"><b>0–3 mins</b><span>Plan 3 factor paragraphs + site facts + 1-line judgement.</span></div>
@@ -1069,17 +1171,25 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <div class="rm-step"><b>17–22 mins</b><span>Write a sustained conclusion weighing why one drove the rest.</span></div>
         <div class="rm-step"><b>22–24 mins</b><span>Check dates, site details &amp; exact wording of the question.</span></div>
       </div>
-      <div class="box-tint">
-        <p style="font-size:7.6pt;line-height:1.38;"><b>Beat the Tour-Guide Trap:</b> Listing dimensions, weapons, or dates without explaining <i>how they reflect or caused wider events</i> caps answers in <b>Level 1–2 (1–8/16)</b>. Always tie <b>Site Detail &rarr; Wider Period Context &rarr; Judgement</b> in every paragraph.</p>
+      <div class="box-tint" style="padding:3.4mm 4mm;">
+        <p style="font-size:8.3pt;line-height:1.46;margin-bottom:1.2mm;"><b>Beat the Tour-Guide Trap:</b> Listing dimensions, weapons, or dates without explaining <i>how they reflect or caused wider events</i> caps answers in <b>Level 1&ndash;2 (1&ndash;8/16)</b>.</p>
+        <p style="font-size:8.1pt;line-height:1.44;"><b>&times; Weak L2 habit:</b> Retelling the event step-by-step from start to finish.<br><b>&check; Strong L4 habit:</b> Tying <b>Site Detail &rarr; Wider Period Context &rarr; Judgement</b> in every paragraph.</p>
       </div>
       <div>
         <div class="sec-h">RAG Mastery Tracker<span>Tick honestly after green-pen checks</span></div>
         <table class="rag-table">
-          <thead><tr><th>Topic / Task</th><th class="c">Pages</th><th class="c">Red</th><th class="c">Amber</th><th class="c">Green</th></tr></thead>
+          <thead><tr><th>Topic / Task</th><th class="pg-col">Pages</th><th class="c">Red</th><th class="c">Amber</th><th class="c">Green</th></tr></thead>
           <tbody>
-            ${ragRows.map(([lbl, pg]) => `<tr><td>${esc(lbl)}</td><td class="c">${esc(pg)}</td><td class="c"><span class="chk-sq"></span></td><td class="c"><span class="chk-sq"></span></td><td class="c"><span class="chk-sq"></span></td></tr>`).join('')}
+            ${ragRows.map(([lbl, pg]) => `<tr><td>${esc(lbl)}</td><td class="pg-col">${esc(pg)}</td><td class="c"><span class="chk-sq"></span></td><td class="c"><span class="chk-sq"></span></td><td class="c"><span class="chk-sq"></span></td></tr>`).join('')}
           </tbody>
         </table>
+      </div>
+      <div class="box score-strip">
+        <span>Target Grade: _____</span>
+        <span>U1: _____ / 16</span>
+        <span>U2: _____ / 16</span>
+        <span>U3: _____ / 16</span>
+        <span>Quiz Best: _____ / 60</span>
       </div>
     </div>
     ${renderPageFooter(meta, 4)}
@@ -1089,7 +1199,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page recto" data-page="5" data-kind="audio-criteria">
     ${renderPageHeader('HistoryStep &middot; Free Studio Audio &amp; 7 Criteria', 'FOR 2027 EXAMS')}
-    <div class="body-fill" style="gap:3.2mm;">
+    <div class="body-fill" style="gap:5.6mm;">
       <div class="qr-hero">
         <div class="qr-box">${qrSvg(meta.studioQrUrl)}</div>
         <div class="qr-txt">
@@ -1104,11 +1214,13 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           ${criteria.map((c) => `
             <div class="crit7-item">
               <b class="cnum">${c.num}</b>
-              <div><h4>${esc(c.tag.replace(/^CRITERION \d+ · /, ''))}</h4><p>${esc(c.hook)}</p></div>
+              <div class="crit7-body"><h4>${esc(c.tag.replace(/^CRITERION \d+ · /, ''))}</h4><p>${esc(c.hook)}</p></div>
+              <span class="chk-sq" style="margin-top:0.5mm;"></span>
             </div>`).join('')}
           <div class="crit7-item" style="background:#f5f5f5;">
             <b class="cnum">&#x2713;</b>
-            <div><h4>AO1 + AO2 · 0 SPaG</h4><p>Combine accurate site details (AO1) with weighed causal links (AO2). Save SPaG worry for Papers 1 &amp; 2A.</p></div>
+            <div class="crit7-body"><h4>AO1 + AO2 · 0 SPaG</h4><p>Combine accurate site details (AO1) with weighed causal links (AO2). Save SPaG worry for Papers 1 &amp; 2A.</p></div>
+            <span class="chk-sq" style="margin-top:0.5mm;"></span>
           </div>
         </div>
       </div>
@@ -1117,6 +1229,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <div class="tl-grid">
           ${timeline.map(([d, t]) => `<div class="tl-card"><div class="tl-date">${esc(d)}</div><div class="tl-txt">${esc(t)}</div></div>`).join('')}
         </div>
+      </div>
+      <div class="box-tint" style="padding:4.2mm 4.2mm;">
+        <p style="font-size:8.4pt;line-height:1.48;"><b>How to Pair Audio + Blurt:</b> Press play on the matching Studio MP3 while following the Left Knowledge Sheet once with your eyes &mdash; then lock your phone, cover the Left Page, and write everything you can remember on the Right 8.5 mm blurt lines.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 5)}
@@ -1186,7 +1301,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <span class="chk-grp"><span class="chk-sq"></span>Ready</span>
         </div>
       </header>
-      <div class="body-fill" style="gap:2.6mm;">
+      <div class="body-fill" style="gap:2.1mm;">
         <div class="eq-box">
           <div>
             <div class="eq-kicker">Right Page &middot; Cover p. ${lp} &amp; Write From Memory</div>
@@ -1199,21 +1314,30 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <div class="blurt-row">
             <div class="blurt-rh"><b class="bn">${pi + 1}</b><span>${esc(p.headline)}</span></div>
             <div class="blurt-cols">
-              <div><div class="blurt-lbl">KEY SITE FACTS (NAMES, DATES, STATS)</div>${ruledLines(4, 'blurt-line')}</div>
-              <div><div class="blurt-lbl">SO WHAT? LINK TO WIDER CONTEXT</div>${ruledLines(4, 'blurt-line')}</div>
+              <div><div class="blurt-lbl">KEY SITE FACTS (NAMES, DATES, STATS)</div>${ruledLines(5, 'blurt-line')}</div>
+              <div><div class="blurt-lbl">SO WHAT? LINK TO WIDER CONTEXT</div>${ruledLines(5, 'blurt-line')}</div>
             </div>
           </div>`).join('')}
         <div class="blurt-bot">
           <div class="blurt-panel">
             <h4>My Judgement + Or Argue</h4>
             <div class="blurt-prompt">Which pillar mattered most here? Give one counter-argument.</div>
-            ${ruledLines(4, 'blurt-line')}
+            ${ruledLines(5, 'blurt-line')}
           </div>
           <div class="blurt-panel">
             <h4>Top Green-Pen Gap (Copy to p. 27)</h4>
             <div class="blurt-prompt">What fact, date, or link did you miss? Test it again in 3 days.</div>
-            ${ruledLines(4, 'blurt-line')}
+            ${ruledLines(5, 'blurt-line')}
           </div>
+        </div>
+        <div class="blurt-conf">
+          <div class="blurt-conf-opts">
+            <span>After green pen:</span>
+            <span class="chk-grp"><span class="chk-sq"></span>Shaky &mdash; re-test p. 27</span>
+            <span class="chk-grp"><span class="chk-sq"></span>Getting there</span>
+            <span class="chk-grp"><span class="chk-sq"></span>Ready for 16/16!</span>
+          </div>
+          <span>Date checked: ____________</span>
         </div>
       </div>
       ${renderPageFooter(meta, rp)}
@@ -1227,21 +1351,27 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     pages.push(`
     <section class="page verso" data-page="${lp}" data-kind="phase-map">
       ${renderPageHeader(`HistoryStep &middot; Tactical Map <span class="kt-pill">PHASE ${ph.num} OF 3</span>`, ph.dates)}
-      <div class="body-fill" style="gap:3mm;">
+      <div class="body-fill" style="gap:4.6mm;">
         <div>
-          <h1 class="pg-h1">${esc(ph.title)}</h1>
-          <p class="pg-lead">${esc(ph.summary)}</p>
+          <h1 class="pg-h1" style="font-size:17.5pt;">${esc(ph.title)}</h1>
+          <p class="pg-lead" style="font-size:8.6pt;line-height:1.42;">${esc(ph.summary)}</p>
         </div>
         <figure class="map-frame">
           <img src="${mapUris[idx]}" alt="${esc(ph.title)} tactical map">
           <figcaption class="map-cap">HistoryStep Natural Earth Cartography (Hub IP &middot; Monochrome Print Edition). Scan p. 5 QR for interactive colour map &amp; audio.</figcaption>
         </figure>
-        <div class="sec-h" style="margin-top:1mm;">Key Map Stops to Master (Audio Guide Stops)<span>Cover &amp; explain each &ldquo;so what?&rdquo;</span></div>
+        <div class="sec-h" style="margin-top:0.5mm;">Key Map Stops to Master (Audio Guide Stops)<span>Cover &amp; explain each &ldquo;so what?&rdquo;</span></div>
         <div class="hs-guide-grid">
           ${ph.hotspots.map((hs) => `<div class="hs-guide-card"><b>${esc(hs.label)}</b><span>${esc(hs.hint)}</span></div>`).join('')}
         </div>
-        <div class="box-tint" style="margin-top:1.5mm;">
-          <p style="font-size:7.6pt;line-height:1.4;"><b>Exam-Room Map Habit:</b> Never write &ldquo;on the map it shows&hellip;&rdquo; like a tourist. Turn each numbered stop above into one <b>Location / Terrain &rarr; Military Outcome &rarr; Wider Context</b> sentence on the facing blurt sheet (<b>p. ${rp}</b>).</p>
+        <div class="blurt-conf" style="padding:2.2mm 3.4mm;font-size:7.6pt;">
+          <span>Before turning to p. ${rp}:</span>
+          <span class="chk-grp"><span class="chk-sq"></span>Located every numbered stop</span>
+          <span class="chk-grp"><span class="chk-sq"></span>Linked terrain/position to outcome</span>
+          <span class="chk-grp"><span class="chk-sq"></span>Ready to blurt</span>
+        </div>
+        <div class="box-tint" style="padding:3.4mm 4mm;">
+          <p style="font-size:8.2pt;line-height:1.45;"><b>Exam-Room Map Habit:</b> Never write &ldquo;on the map it shows&hellip;&rdquo; like a tourist. Turn each numbered stop above into one <b>Location / Terrain &rarr; Military Outcome &rarr; Wider Context</b> sentence on the facing blurt sheet (<b>p. ${rp}</b>).</p>
         </div>
       </div>
       ${renderPageFooter(meta, lp)}
@@ -1256,21 +1386,30 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <span class="chk-grp"><span class="chk-sq"></span>Green Pen</span>
         </div>
       </header>
-      <div class="body-fill" style="gap:2.8mm;">
+      <div class="body-fill" style="gap:2.1mm;">
         <div>
-          <h1 class="pg-h1">${esc(ph.title)}: Explain Each Stop</h1>
+          <h1 class="pg-h1" style="font-size:15.8pt;">${esc(ph.title)}: Explain Each Stop</h1>
           <p class="pg-lead">Look at the monochrome map on page ${lp} (or cover the hints) and write <b>what happened</b> plus <b>why it matters for wider context</b>.</p>
         </div>
         ${ph.hotspots.map((hs) => `
           <div class="phase-blurt-box">
             <div class="phase-blurt-h">${esc(hs.label)}</div>
             <div class="phase-blurt-p">${esc(hs.hint)}</div>
-            ${ruledLines(5, 'blurt-line')}
+            ${ruledLines(6, 'blurt-line')}
           </div>`).join('')}
         <div class="phase-blurt-box" style="background:#f7f7f7;">
           <div class="phase-blurt-h">Phase ${ph.num} Big-Picture Link</div>
           <div class="phase-blurt-p">${esc(ph.bigQuestion)}</div>
-          ${ruledLines(3, 'blurt-line')}
+          ${ruledLines(4, 'blurt-line')}
+        </div>
+        <div class="blurt-conf">
+          <div class="blurt-conf-opts">
+            <span>After green pen:</span>
+            <span class="chk-grp"><span class="chk-sq"></span>Shaky</span>
+            <span class="chk-grp"><span class="chk-sq"></span>Getting there</span>
+            <span class="chk-grp"><span class="chk-sq"></span>Phase ${ph.num} mastered!</span>
+          </div>
+          <span>Audio stops heard: ___ / ${ph.hotspots.length}</span>
         </div>
       </div>
       ${renderPageFooter(meta, rp)}
@@ -1309,10 +1448,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         ${gallery.length % 2 === 1 && !gallery.some((g) => g.size === 'wide-span')
           ? `<div class="gal-card" style="justify-content:space-between;padding:2.8mm 3mm;background:#f7f7f7;">
               <div>
-                <b style="margin-top:0;font-size:8pt;border-bottom:0.7pt solid #000;padding-bottom:0.8mm;">Visual Clue Quick-Check (AO1 &rarr; AO2)</b>
-                <p style="font-size:7pt;margin-top:1mm;line-height:1.34;">Pick one plate on this page. Note <b>two concrete physical details</b> and link them to wider context:</p>
+                <b style="margin-top:0;font-size:8.2pt;border-bottom:0.7pt solid #000;padding-bottom:0.8mm;display:block;">Visual Clue Quick-Check (AO1 &rarr; AO2)</b>
+                <p style="font-size:7.6pt;margin-top:1.1mm;line-height:1.38;">Pick one plate on this page. Note <b>two concrete physical details</b> and link them to wider context:</p>
               </div>
-              <div>${ruledLines(3, 'blurt-line')}</div>
+              <div>${ruledLines(4, 'blurt-line')}</div>
             </div>`
           : ''}
       </div>
@@ -1326,19 +1465,22 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     ${renderPageHeader('HistoryStep &middot; Linker Drill &amp; Re-Test List', meta.shortTitle)}
     <div class="body-fill" style="gap:3mm;">
       <div>
-        <div class="sec-h">Feature-to-Wider-Context Linker (Cover Right Column!)<span>AO1 &rarr; AO2 bridge drill</span></div>
+        <div class="sec-h" style="margin-bottom:1.3mm;">Feature-to-Wider-Context Linker (Cover Right Column!)<span>AO1 &rarr; AO2 bridge drill</span></div>
         <table class="link-table">
           <thead><tr><th style="width:43%;">Physical / Site Feature (AO1)</th><th>Wider Historical Context &amp; Significance (AO2)</th></tr></thead>
           <tbody>${linker.map(([f, w]) => `<tr><td><b>${esc(f)}</b></td><td>${esc(w)}</td></tr>`).join('')}</tbody>
         </table>
       </div>
       <div>
-        <div class="sec-h">My Re-Test List (18 Rows)<span>Write missed facts from blurts &amp; quizzes</span></div>
-        <p style="font-size:7.1pt;font-style:italic;margin-bottom:1.6mm;color:#222222;">${esc(meta.retestCuratorNote)}</p>
+        <div class="sec-h" style="margin-bottom:1.2mm;">My Re-Test List (18 Rows)<span>Write missed facts from blurts &amp; quizzes</span></div>
+        <p style="font-size:7.2pt;font-style:italic;margin-bottom:1.2mm;color:#222222;">${esc(meta.retestCuratorNote)}</p>
         <table class="retest-table">
           <thead><tr><th style="width:8%;">#</th><th style="width:38%;">Date / Person / Site Feature</th><th style="width:42%;">Why It Matters (&ldquo;So What?&rdquo;)</th><th style="width:12%;">Fixed?</th></tr></thead>
           <tbody>${Array.from({ length: 18 }, (_, i) => `<tr><td>${i + 1}</td><td></td><td></td><td style="text-align:center;"><span class="chk-sq"></span></td></tr>`).join('')}</tbody>
         </table>
+      </div>
+      <div class="box-tint" style="padding:3mm 3.2mm;">
+        <p style="font-size:7.45pt;line-height:1.36;"><b>3-Step Spaced Re-Test Routine:</b> <b>1.</b> Park any missed date, person, or &ldquo;so what?&rdquo; link from blurts or quizzes above. &middot; <b>2.</b> Cover the right column 3 days later and speak each wider-context link aloud. &middot; <b>3.</b> Tick <b>Fixed?</b> only after two clean hits in a row.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 27)}
@@ -1348,10 +1490,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page verso" data-page="28" data-kind="whos-who">
     ${renderPageHeader('HistoryStep &middot; Who&rsquo;s Who Dossier', '10 Key Figures')}
-    <div class="body-fill" style="gap:2.6mm;">
+    <div class="body-fill" style="gap:4.2mm;">
       <div>
-        <h1 class="pg-h1">10 Key Figures Connected to the Site</h1>
-        <p class="pg-lead">Cover the notes below each name to recall exact roles, actions, and exam significance for Criterion 5.</p>
+        <h1 class="pg-h1" style="font-size:17.2pt;">10 Key Figures Connected to the Site</h1>
+        <p class="pg-lead" style="font-size:8.6pt;">Cover the notes below each name to recall exact roles, actions, and exam significance for Criterion 5.</p>
       </div>
       <div class="ww-grid">
         ${whosWho.map((w) => `
@@ -1362,8 +1504,13 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
             <div class="ww-lnk"><b>EXAM VALUE:</b> ${esc(w.link)}</div>
           </div>`).join('')}
       </div>
-      <div class="box-tint">
-        <p style="font-size:7.5pt;line-height:1.36;"><b>Examiner Tip:</b> Naming individuals is never enough on its own. Always pair a name with a <b>specific action or decision</b> and explain how it interacted with physical site features (terrain, shoals, forts, or weather).</p>
+      <div class="box" style="padding:2.6mm 3.4mm;">
+        <div class="sec-h" style="margin-bottom:1.1mm;">Quick-Compare Blurt (AO2 Link)<span>Pick 2 rival or allied figures above</span></div>
+        <p style="font-size:7.6pt;color:#222222;margin-bottom:0.8mm;">Explain in 3 lines how their decisions clashed or interacted at the site:</p>
+        ${ruledLines(3, 'blurt-line')}
+      </div>
+      <div class="box-tint" style="padding:3.2mm 3.8mm;">
+        <p style="font-size:8.2pt;line-height:1.42;"><b>Examiner Tip:</b> Naming individuals is never enough on its own. Always pair a name with a <b>specific action or decision</b> and explain how it interacted with physical site features (terrain, shoals, forts, or weather).</p>
       </div>
     </div>
     ${renderPageFooter(meta, 28)}
@@ -1373,7 +1520,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page recto" data-page="29" data-kind="dates-myths">
     ${renderPageHeader('HistoryStep &middot; Anchor Dates &amp; Myth Buster', meta.shortTitle)}
-    <div class="body-fill" style="gap:3.2mm;">
+    <div class="body-fill" style="gap:4.4mm;">
       <div>
         <div class="sec-h">12 Must-Know Anchor Dates<span>Cover descriptions &amp; test out of order</span></div>
         <div class="dates-grid">
@@ -1382,7 +1529,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       </div>
       <div>
         <div class="sec-h">4 Exam Myths vs Historical Reality<span>Stop repeating popular misconceptions!</span></div>
-        <div style="display:flex;flex-direction:column;gap:2.2mm;">
+        <div style="display:flex;flex-direction:column;gap:2.8mm;">
           ${myths.map(([bad, good]) => `
             <div class="myth-card">
               <div class="myth-bad"><b>MYTH:</b> ${esc(bad)}</div>
@@ -1390,8 +1537,13 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
             </div>`).join('')}
         </div>
       </div>
-      <div class="box-tint">
-        <p style="font-size:7.45pt;line-height:1.38;"><b>Precision Rule:</b> Examiners reward exact dates and honest nuance — e.g., distinguishing what caused tactical breakdown from what delivered total destruction or later propaganda.</p>
+      <div class="box" style="padding:2.8mm 3.6mm;">
+        <div class="sec-h" style="margin-bottom:1.1mm;">Causal Chain Quick-Drill<span>Build chronology into analysis</span></div>
+        <p style="font-size:7.6pt;color:#222222;margin-bottom:0.8mm;">Pick <b>3 dates</b> above and write one joined-up cause-and-effect sentence linking them to the final outcome:</p>
+        ${ruledLines(3, 'blurt-line')}
+      </div>
+      <div class="box-tint" style="padding:3.2mm 3.8mm;">
+        <p style="font-size:8.2pt;line-height:1.42;"><b>Precision Rule:</b> Examiners reward exact dates and honest nuance &mdash; e.g., distinguishing what caused tactical breakdown from what delivered total destruction or later propaganda.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 29)}
@@ -1401,10 +1553,15 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page verso" data-page="30" data-kind="exam-technique">
     ${renderPageHeader(`HistoryStep &middot; AQA ${meta.specCode} Q4 Mark Matrix`, '16 Marks · 0 SPaG')}
-    <div class="body-fill" style="gap:2.8mm;">
+    <div class="body-fill" style="gap:4.4mm;">
       <div>
-        <h1 class="pg-h1">How Examiners Mark Question 4 (16m &middot; 0 SPaG)</h1>
-        <p class="pg-lead">AQA awards <b>8 marks AO1</b> (knowledge &amp; understanding of site/period) and <b>8 marks AO2</b> (explanation, analysis &amp; judgement). <b>Zero SPaG marks</b> apply on Paper 2B.</p>
+        <h1 class="pg-h1" style="font-size:17.5pt;">How Examiners Mark Question 4 (16m &middot; 0 SPaG)</h1>
+        <p class="pg-lead" style="font-size:8.8pt;line-height:1.42;">AQA awards <b>8 marks AO1</b> (knowledge &amp; understanding of site/period) and <b>8 marks AO2</b> (explanation, analysis &amp; judgement). <b>Zero SPaG marks</b> apply on Paper 2B.</p>
+      </div>
+      <div class="ao-split-grid">
+        <div class="ao-split-card"><b>AO1 &middot; 8 Marks</b><span>Site specifics, dates, terrain, people &amp; wider period context.</span></div>
+        <div class="ao-split-card"><b>AO2 &middot; 8 Marks</b><span>Cause, consequence, significance &amp; weighed judgement.</span></div>
+        <div class="ao-split-card"><b>0 SPaG Marks</b><span>Plain clear English wins; never waste time hunting fancy words.</span></div>
       </div>
       <table class="ms-table">
         <thead><tr><th style="width:18%;">Level / Marks</th><th style="width:41%;">What It Looks Like</th><th>How to Climb Higher</th></tr></thead>
@@ -1415,7 +1572,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <tr><td><b>Level 1</b><br>1–4 / 16</td><td>Basic assertions or isolated site description with minimal historical context.</td><td>Pair every feature directly with wider unit developments &amp; dates.</td></tr>
         </tbody>
       </table>
-      <div class="sec-h" style="margin-top:1mm;">Live Comparison: ${esc(trapCompare.focus)}</div>
+      <div class="sec-h" style="margin-top:0.5mm;">Live Comparison: ${esc(trapCompare.focus)}</div>
       <div class="trap-box">
         <h4>&#x2717; ${esc(trapCompare.l2Title)}</h4>
         <p>${esc(trapCompare.l2Text)}</p>
@@ -1426,6 +1583,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         <p>${esc(trapCompare.l4Text)}</p>
         <div class="trap-why">${esc(trapCompare.l4Why)}</div>
       </div>
+      <div class="box-tint" style="padding:3mm 3.8mm;">
+        <p style="font-size:8.1pt;line-height:1.42;"><b>Spot the 3 Level 4 Upgrades Above:</b> <b>1.</b> Underline the exact physical site fact &middot; <b>2.</b> Circle the &ldquo;so what?&rdquo; link to wider context &middot; <b>3.</b> Star where rival factors are weighed against each other.</p>
+      </div>
     </div>
     ${renderPageFooter(meta, 30)}
   </section>`);
@@ -1434,12 +1594,12 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page recto" data-page="31" data-kind="upgrade-lab">
     ${renderPageHeader('HistoryStep &middot; Weak-to-Strong Upgrade Lab', 'Beat the Tour-Guide Trap')}
-    <div class="body-fill" style="gap:3mm;">
+    <div class="body-fill" style="gap:4.2mm;">
       <div>
-        <h1 class="pg-h1">4 Instant Upgrades From Level 2 to Level 4</h1>
-        <p class="pg-lead">Read each weak descriptive line, try upgrading it aloud first, then check the analytical Level 4 version below.</p>
+        <h1 class="pg-h1" style="font-size:17.2pt;">4 Instant Upgrades From Level 2 to Level 4</h1>
+        <p class="pg-lead" style="font-size:8.6pt;">Read each weak descriptive line, try upgrading it aloud first, then check the analytical Level 4 version below.</p>
       </div>
-      <div style="display:flex;flex-direction:column;gap:2.4mm;">
+      <div style="display:flex;flex-direction:column;gap:2.8mm;">
         ${upgrades.map(([w, s], i) => `
           <div class="upg-card">
             <div class="upg-weak"><b>WEAK #${i + 1} (Level 2 Description):</b> ${esc(w)}</div>
@@ -1453,9 +1613,14 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <div class="cmd-card"><b>&ldquo;Site-specific evidence&rdquo;</b><span>Physical place, layout, terrain, structure, design, named people, or period values &mdash; not generic textbook summaries.</span></div>
           <div class="cmd-card"><b>&ldquo;Contextual knowledge&rdquo;</b><span>Wider unit events, treaties, beliefs, politics, and aftermath that explain why the site mattered.</span></div>
           <div class="cmd-card"><b>&ldquo;Sustained judgement&rdquo;</b><span>One consistent line of argument running from your opening line through the body into your conclusion.</span></div>
-          <div class="cmd-card"><b>&ldquo;0 SPaG Marks&rdquo;</b><span>Write clearly in full paragraphs, but spend zero minutes stressing over fancy thesaurus words — clarity wins.</span></div>
-          <div class="cmd-card"><b>&ldquo;Target Length: 350–435w&rdquo;</b><span>Roughly 1.5–2 sides of A4 handwriting in 24 minutes — 4 tight paragraphs beat a rushed 4-page waffle.</span></div>
+          <div class="cmd-card"><b>&ldquo;0 SPaG Marks&rdquo;</b><span>Write clearly in full paragraphs, but spend zero minutes stressing over fancy thesaurus words &mdash; clarity wins.</span></div>
+          <div class="cmd-card"><b>&ldquo;Target Length: 350–435w&rdquo;</b><span>Roughly 1.5–2 sides of A4 handwriting in 24 minutes &mdash; 4 tight paragraphs beat a rushed 4-page waffle.</span></div>
         </div>
+      </div>
+      <div class="box" style="padding:2.8mm 3.6mm;">
+        <div class="sec-h" style="margin-bottom:1.1mm;">Try Your Own Level 4 Upgrade<span>Practise the winning sentence shape</span></div>
+        <p style="font-size:7.6pt;color:#222222;margin-bottom:0.8mm;">Turn one descriptive &ldquo;Tour-Guide&rdquo; fact from this book into a sharp <b>Site Detail &rarr; Wider Context &rarr; Judgement</b> sentence:</p>
+        ${ruledLines(3, 'blurt-line')}
       </div>
     </div>
     ${renderPageFooter(meta, 31)}
@@ -1469,10 +1634,16 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     pages.push(`
     <section class="page ${side}" data-page="${pNo}" data-kind="quiz-bank">
       ${renderPageHeader(`HistoryStep &middot; Rapid-Recall Quiz (${si + 1} of 6) <span class="kt-pill">${esc(sec.badge)}</span>`, meta.shortTitle)}
-      <div class="body-fill" style="gap:2.2mm;">
+      <div class="body-fill" style="gap:3.1mm;">
         <div>
-          <h1 class="pg-h1" style="font-size:14.2pt;">${esc(sec.title)}</h1>
-          <p class="pg-lead">${esc(sec.subtitle)} &mdash; <b>Check answers on pp. 56&ndash;57</b>.</p>
+          <h1 class="pg-h1" style="font-size:15pt;">${esc(sec.title)}</h1>
+          <p class="pg-lead" style="font-size:8.3pt;">${esc(sec.subtitle)} &mdash; <b>Check answers on pp. 56&ndash;57</b>.</p>
+        </div>
+        <div class="qz-meta-bar">
+          <span>Score: ____ / 10</span>
+          <span>Date: ___________</span>
+          <span>Target: 8+ / 10</span>
+          <span>Missed Qs copied to p. 27: ________________</span>
         </div>
         <div class="qz-list">
           ${sec.questions.map((it) => {
@@ -1500,17 +1671,26 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     pages.push(`
     <section class="page verso" data-page="${lp}" data-kind="models-q4-${mi + 1}">
       ${renderPageHeader(`HistoryStep &middot; Worked Model ${m.code} (${mi + 1} of 3)`, '16 Marks · 0 SPaG')}
-      <div class="body-fill" style="gap:2.8mm;">
+      <div class="body-fill" style="gap:3.2mm;">
         <div class="md-bhead">
-          <div><span class="ex-qnum">MODEL ${m.code}</span><span style="font-size:8.6pt;font-weight:700;">${esc(m.title)}</span></div>
+          <div><span class="ex-qnum">MODEL ${m.code}</span><span style="font-size:9pt;font-weight:700;">${esc(m.title)}</span></div>
           <span class="ex-marks">${esc(m.verdictLabel)} &middot; ${wc}w</span>
         </div>
         <div class="md-stem">${esc(m.stem)}</div>
         <div class="md-answer">
           ${m.paragraphs.map((p, pi) => `<p><span class="md-tag-inline">${pi === 0 ? 'Factor 1' : pi === 1 ? 'Factor 2' : pi === 2 ? 'Factor 3' : 'Verdict'}</span>${esc(p)}</p>`).join('')}
         </div>
-        <div class="box-tint">
-          <p style="font-size:7.35pt;line-height:1.36;"><b>Real AQA Timed-Exam Envelope:</b> Written in plain, clear Year 11 English at <b>${wc} words</b> (inside the calibrated 350&ndash;435w top-tier range) &mdash; zero parentheses, zero thesaurus waffle, zero SPaG marks needed.</p>
+        <div class="box" style="padding:2.8mm 3.6mm;">
+          <div class="sec-h" style="margin-bottom:1.4mm;">4-Move Highlighter Check<span>Read actively with two colours</span></div>
+          <div class="hl-check-grid">
+            <div class="hl-check-it"><span class="chk-sq" style="margin-top:0.4mm;"></span><span>Highlight <b>2 exact physical site features</b> (AO1).</span></div>
+            <div class="hl-check-it"><span class="chk-sq" style="margin-top:0.4mm;"></span><span>Underline <b>2 links to wider period context</b> (AO2).</span></div>
+            <div class="hl-check-it"><span class="chk-sq" style="margin-top:0.4mm;"></span><span>Circle <b>1 phrase weighing</b> one factor over another.</span></div>
+            <div class="hl-check-it"><span class="chk-sq" style="margin-top:0.4mm;"></span><span>Check opening &amp; <b>Verdict</b> match cleanly.</span></div>
+          </div>
+        </div>
+        <div class="box-tint" style="padding:3mm 3.6mm;">
+          <p style="font-size:8.2pt;line-height:1.42;"><b>Real AQA Timed-Exam Envelope:</b> Written in plain, clear Year 11 English at <b>${wc} words</b> (inside the calibrated 350&ndash;435w top-tier range) &mdash; zero parentheses, zero thesaurus waffle, zero SPaG marks needed.</p>
         </div>
       </div>
       ${renderPageFooter(meta, lp)}
@@ -1519,10 +1699,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     pages.push(`
     <section class="page recto" data-page="${rp}" data-kind="models-q4-notes-${mi + 1}">
       ${renderPageHeader(`HistoryStep &middot; Model ${m.code} Examiner Breakdown`, meta.shortTitle)}
-      <div class="body-fill" style="gap:3.2mm;">
+      <div class="body-fill" style="gap:4.6mm;">
         <div>
-          <h1 class="pg-h1">Why Model ${m.code} Hits Level 4 (16/16 &middot; 0 SPaG)</h1>
-          <p class="pg-lead">Study how site-specific details connect straight to wider context and judgement &mdash; then practise recalling this plan below.</p>
+          <h1 class="pg-h1" style="font-size:16.8pt;">Why Model ${m.code} Hits Level 4 (16/16 &middot; 0 SPaG)</h1>
+          <p class="pg-lead" style="font-size:8.5pt;">Study how site-specific details connect straight to wider context and judgement &mdash; then practise recalling this plan below.</p>
         </div>
         <div class="md-why-box">
           <h3>AQA Criteria Covered Inside This Essay</h3>
@@ -1532,17 +1712,17 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <b>Level 3 &rarr; Level 4 Upgrade Secret</b>
           <p>${esc(m.l3ToL4Note)}</p>
         </div>
-        <div class="box">
-          <div class="sec-h">Cover p. ${lp} &amp; Reconstruct This 4-Paragraph Plan<span>Test before turning page</span></div>
+        <div class="box" style="padding:3.8mm 4mm;">
+          <div class="sec-h" style="margin-bottom:1.8mm;">Cover p. ${lp} &amp; Reconstruct This 4-Paragraph Plan<span>Test before turning page</span></div>
           <div class="plan-card" style="border:none;padding:0;">
-            <b>Paragraph 1 &mdash; Named Factor + Site Evidence:</b>
+            <b style="font-size:8.2pt;">Paragraph 1 &mdash; Named Factor + Site Evidence:</b>
+            ${ruledLines(4, 'blurt-line')}
+            <b style="font-size:8.2pt;margin-top:2.2mm;">Paragraph 2 &mdash; Rival Factor 1 + Wider Context:</b>
+            ${ruledLines(4, 'blurt-line')}
+            <b style="font-size:8.2pt;margin-top:2.2mm;">Paragraph 3 &mdash; Rival Factor 2 / Limits:</b>
+            ${ruledLines(4, 'blurt-line')}
+            <b style="font-size:8.2pt;margin-top:2.2mm;">Paragraph 4 &mdash; 1-Sentence Sustained Judgement:</b>
             ${ruledLines(3, 'blurt-line')}
-            <b style="margin-top:2mm;">Paragraph 2 &mdash; Rival Factor 1 + Wider Context:</b>
-            ${ruledLines(3, 'blurt-line')}
-            <b style="margin-top:2mm;">Paragraph 3 &mdash; Rival Factor 2 / Limits:</b>
-            ${ruledLines(3, 'blurt-line')}
-            <b style="margin-top:2mm;">Paragraph 4 &mdash; 1-Sentence Sustained Judgement:</b>
-            ${ruledLines(2, 'blurt-line')}
           </div>
         </div>
       </div>
@@ -1563,19 +1743,19 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       ${renderPageHeader(`HistoryStep &middot; Unseen Practice ${u.code} (${u.num} of 3)`, '24 Mins · 16m · 0 SPaG')}
       <div class="body-fill" style="gap:3mm;">
         <div class="md-bhead">
-          <div><span class="ex-qnum">UNSEEN ${u.code}</span><span style="font-size:8.6pt;font-weight:700;">${esc(u.title)}</span></div>
+          <div><span class="ex-qnum">UNSEEN ${u.code}</span><span style="font-size:9pt;font-weight:700;">${esc(u.title)}</span></div>
           <span class="ex-marks">16 Marks &middot; 0 SPaG &middot; 24 Mins</span>
         </div>
         <div class="md-stem">${esc(u.stem)}</div>
-        <div class="box-tint">
-          <p style="font-size:7.4pt;line-height:1.35;"><b>Timed Instructions:</b> Set a timer for <b>24 minutes</b>. Spend 3 minutes sketching your 4-paragraph plan below, then write your full answer on the next <b>2 ruled exam pages (pp. ${pWrite1}&ndash;${pWrite2})</b> before checking page ${pModel}.</p>
+        <div class="box-tint" style="padding:2.8mm 3.4mm;">
+          <p style="font-size:8.1pt;line-height:1.4;"><b>Timed Instructions:</b> Set a timer for <b>24 minutes</b>. Spend 3 minutes sketching your 4-paragraph plan below, then write your full answer on the next <b>2 ruled exam pages (pp. ${pWrite1}&ndash;${pWrite2})</b> before checking page ${pModel}.</p>
         </div>
-        <div style="display:flex;flex-direction:column;gap:2.4mm;flex:1;">
+        <div class="plan-stack">
           ${u.planPrompts.map((pp, pi) => `
             <div class="plan-card">
               <b>Box ${pi + 1}:</b>
               <span>${esc(pp)}</span>
-              ${ruledLines(3, 'blurt-line')}
+              ${ruledLines(4, 'blurt-line')}
             </div>`).join('')}
         </div>
       </div>
@@ -1588,7 +1768,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       ${renderPageHeader(`HistoryStep &middot; Unseen ${u.code} Writing Sheet (1 of 2)`, '8.5 mm Exam Lines')}
       <div class="exw-wrap">
         <div style="font-size:7pt;font-weight:700;color:#333333;margin-bottom:1.2mm;">Start your timed Q4 essay here &mdash; target 1.5 to 2 sides (~350–435 words) &middot; Continue on page ${pWrite2}.</div>
-        ${ruledLines(29, 'exw-line')}
+        ${ruledLines(31, 'exw-line')}
       </div>
       ${renderPageFooter(meta, pWrite1)}
     </section>`);
@@ -1598,7 +1778,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       ${renderPageHeader(`HistoryStep &middot; Unseen ${u.code} Writing Sheet (2 of 2)`, 'Stop at 24 Mins')}
       <div class="exw-wrap">
         <div style="font-size:7pt;font-weight:700;color:#333333;margin-bottom:1.2mm;">Continuation for Unseen ${u.code} &mdash; end with a clear sustained judgement tying back to the question statement.</div>
-        ${ruledLines(29, 'exw-line')}
+        ${ruledLines(31, 'exw-line')}
       </div>
       ${renderPageFooter(meta, pWrite2)}
     </section>`);
@@ -1607,23 +1787,28 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     pages.push(`
     <section class="page recto" data-page="${pModel}" data-kind="practice-q4-model-${u.num}">
       ${renderPageHeader(`HistoryStep &middot; Unseen ${u.code} Grade 9 Exemplar`, `Self-Mark · ${wc}w`)}
-      <div class="body-fill" style="gap:2.5mm;">
+      <div class="body-fill" style="gap:4.2mm;">
         <div class="md-bhead">
-          <div><span class="ex-qnum">${u.code} EXEMPLAR</span><span style="font-size:8.4pt;font-weight:700;">${esc(u.title)}</span></div>
+          <div><span class="ex-qnum">${u.code} EXEMPLAR</span><span style="font-size:8.8pt;font-weight:700;">${esc(u.title)}</span></div>
           <span class="ex-marks">Level 4 (16/16 &middot; 0 SPaG)</span>
         </div>
         <div class="md-answer compact">
           ${u.paragraphs.map((p, pi) => `<p><span class="md-tag-inline">${pi === 0 ? 'Factor 1' : pi === 1 ? 'Factor 2' : pi === 2 ? 'Factor 3' : 'Verdict'}</span>${esc(p)}</p>`).join('')}
         </div>
-        <div class="box">
-          <div class="sec-h">Green-Pen Self-Mark Checklist (AO1: 8 &middot; AO2: 8 &middot; 0 SPaG)<span>Tick honestly!</span></div>
+        <div class="box" style="padding:4mm 4mm;">
+          <div class="sec-h" style="margin-bottom:1.8mm;">Green-Pen Self-Mark Checklist (AO1: 8 &middot; AO2: 8 &middot; 0 SPaG)<span>Tick honestly!</span></div>
           <div class="sm-mini-list">
             ${u.selfCheck.map((sc) => `<div class="sm-mini-it"><span class="chk-sq" style="margin-top:0.5mm;"></span><span>${esc(sc)}</span></div>`).join('')}
           </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;border-top:0.7pt dashed #666666;margin-top:2mm;padding-top:1.6mm;font-size:7.6pt;font-weight:700;">
+          <div style="display:flex;justify-content:space-between;align-items:center;border-top:0.7pt dashed #666666;margin-top:2.4mm;padding-top:1.9mm;font-size:8.3pt;font-weight:700;">
             <span>My Self-Marked Score: ______ / 16 (0 SPaG)</span>
             <span>Level Hit: &nbsp; L1 &nbsp; L2 &nbsp; L3 &nbsp; L4</span>
           </div>
+        </div>
+        <div class="box" style="padding:3.4mm 3.8mm;">
+          <div class="sec-h" style="margin-bottom:1.1mm;">My #1 Target Fix Before the Next Timed Essay<span>Copy weak facts to p. 27</span></div>
+          <p style="font-size:7.6pt;color:#222222;margin-bottom:0.8mm;">What one site detail, wider-context link, or judgement move will lift your next Q4 essay?</p>
+          ${ruledLines(3, 'blurt-line')}
         </div>
       </div>
       ${renderPageFooter(meta, pModel)}
@@ -1641,8 +1826,8 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     pages.push(`
     <section class="page ${side}" data-page="${pNo}" data-kind="quiz-answers">
       ${renderPageHeader(`HistoryStep &middot; Complete Quiz Answer Key (${rng})`, meta.shortTitle)}
-      <div class="body-fill" style="gap:2.2mm;">
-        <div style="font-size:7.4pt;color:#222222;"><b>Parent &amp; Solo Check Rule:</b> Listen for the <b>bolded mark-bearing keyword</b> in each answer. Park missed items on page 27.</div>
+      <div class="body-fill" style="gap:2.4mm;">
+        <div style="font-size:8pt;color:#222222;border-left:3pt solid #000;background:#f5f5f5;padding:1.8mm 3mm;"><b>Parent &amp; Solo Check Rule:</b> Listen for the <b>bolded mark-bearing keyword</b> in each answer. Park missed items on page 27.</div>
         <div class="qa-grid">
           ${slice.map((it) => `
             <div class="qa-item">
@@ -1659,10 +1844,10 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page verso" data-page="58" data-kind="night-before">
     ${renderPageHeader('HistoryStep &middot; Night-Before Sheet', meta.examDateHint)}
-    <div class="body-fill" style="gap:3.2mm;">
+    <div class="body-fill" style="gap:4.2mm;">
       <div>
-        <h1 class="pg-h1">18 Killer Facts, Stats &amp; Phrases</h1>
-        <p class="pg-lead">Read this single page calmly the evening before Paper 2. Every item drops straight into a Level 4 paragraph.</p>
+        <h1 class="pg-h1" style="font-size:17.5pt;">18 Killer Facts, Stats &amp; Phrases</h1>
+        <p class="pg-lead" style="font-size:8.6pt;">Read this single page calmly the evening before Paper 2. Every item drops straight into a Level 4 paragraph.</p>
       </div>
       <div class="nb-grid">
         ${nightBefore.map(([st, desc]) => `<div class="nb-card"><div class="nb-stat">${esc(st)}</div><div class="nb-desc">${esc(desc)}</div></div>`).join('')}
@@ -1676,8 +1861,16 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <div class="clock-cell"><b>Min 22–24</b><span>Check exact dates, names &amp; qualification rules.</span></div>
         </div>
       </div>
-      <div class="box-tint">
-        <p style="font-size:7.6pt;line-height:1.4;"><b>Remember Your Golden Rule:</b> You earn <b>0 SPaG marks</b> on Question 4. Spend every spare second tightening causal links and exact site details &mdash; never leave a paragraph ending with bare storytelling.</p>
+      <div class="box-tint" style="padding:2.8mm 3.8mm;">
+        <p style="font-size:8.2pt;line-height:1.44;"><b>Remember Your Golden Rule:</b> You earn <b>0 SPaG marks</b> on Question 4. Spend every spare second tightening causal links and exact site details &mdash; never leave a paragraph ending with bare storytelling.</p>
+      </div>
+      <div class="box" style="padding:2.6mm 3.4mm;">
+        <div class="sec-h" style="margin-bottom:1.8mm;">Exam-Morning 60-Second Deep-Breath Checklist<span>Tick before opening Paper 2</span></div>
+        <div class="morning-chk">
+          <div class="morning-chk-row"><span class="chk-sq"></span><span>Black pen + watch ready &mdash; ring-fence strictly <b>24 minutes</b> for Question 4.</span></div>
+          <div class="morning-chk-row"><span class="chk-sq"></span><span>Plan <b>3 factors + 1 verdict line</b> before writing a single word of the essay.</span></div>
+          <div class="morning-chk-row"><span class="chk-sq"></span><span>Tie every physical site detail directly to <b>&ldquo;so what?&rdquo; wider context</b> &mdash; zero Tour-Guide retelling.</span></div>
+        </div>
       </div>
     </div>
     ${renderPageFooter(meta, 58)}
@@ -1687,8 +1880,16 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page recto" data-page="59" data-kind="picture-credits">
     ${renderPageHeader('HistoryStep &middot; Provenance &amp; Picture Credits', 'Zero AI Artwork')}
-    <div class="body-fill" style="gap:2.6mm;">
+    <div class="body-fill" style="gap:4.8mm;">
       ${creditsHtml}
+      <div class="box" style="padding:3.8mm 3.8mm;background:#f9f9f9;">
+        <div class="sec-h" style="margin-bottom:1.6mm;">HistoryStep Commercial Provenance Standard<span>Verified before press</span></div>
+        <ul style="padding-left:4.4mm;font-size:7.9pt;line-height:1.46;">
+          <li style="margin-bottom:1.2mm;"><b>100% Commercial Clearance:</b> Every archival plate and portrait in this volume is verified Public Domain, CC0 1.0, or expired Crown Copyright &mdash; zero CC BY-SA, non-commercial, or no-derivatives traps.</li>
+          <li style="margin-bottom:1.2mm;"><b>Original Cartography (Hub IP):</b> All tactical phase maps are original HistoryStep vector diagrams built on Natural Earth Public Domain coastline data for sharp monochrome A4 print legibility.</li>
+          <li><b>Zero AI-Generated Artwork:</b> No AI-generated illustrations, fake historical scenes, or synthetic portraits appear on the cover or interior of this book.</li>
+        </ul>
+      </div>
     </div>
     ${renderPageFooter(meta, 59)}
   </section>`);
@@ -1697,13 +1898,21 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page verso" data-page="60" data-kind="back-inside">
     ${renderPageHeader('HistoryStep &middot; Free Audio Hub &amp; Next Steps', 'historystep.co.uk')}
-    <div class="body-fill" style="gap:3.6mm;">
-      <div class="qr-hero">
-        <div class="qr-box">${qrSvg(meta.studioQrUrl)}</div>
+    <div class="body-fill" style="gap:7.2mm;">
+      <div class="qr-hero" style="padding:6.4mm 5.6mm;">
+        <div class="qr-box" style="width:41mm;height:41mm;">${qrSvg(meta.studioQrUrl)}</div>
         <div class="qr-txt">
-          <h2>Keep Revising Free at HistoryStep</h2>
-          <p>Scan to revisit the free online Studio (<b>${esc(meta.voiceMeta)}</b>), interactive clickable maps, Tour-Guide Trap drills, and extra practice tools for Paper 2B &mdash; <b>zero logins, zero subscriptions, 100% browser-private</b>.</p>
-          <div class="qr-url">${esc(meta.studioQrUrl)}</div>
+          <h2 style="font-size:13.5pt;">Keep Revising Free at HistoryStep</h2>
+          <p style="font-size:8.8pt;line-height:1.46;">Scan to revisit the free online Studio (<b>${esc(meta.voiceMeta)}</b>), interactive clickable maps, Tour-Guide Trap drills, and extra practice tools for Paper 2B &mdash; <b>zero logins, zero subscriptions, 100% browser-private</b>.</p>
+          <div class="qr-url" style="font-size:7.8pt;">${esc(meta.studioQrUrl)}</div>
+        </div>
+      </div>
+      <div>
+        <div class="sec-h">What&rsquo;s Free Inside the Online Studio<span>No account or payment needed</span></div>
+        <div class="bi-free-grid">
+          <div class="bi-free-card"><b>Narrated Studio Audio</b><span>Calm British historian audio walkthroughs matching every criterion &amp; map stop in this book.</span></div>
+          <div class="bi-free-card"><b>Interactive Clickable Maps</b><span>Explore full-colour phase maps with clickable hotspots linking physical features to wider context.</span></div>
+          <div class="bi-free-card"><b>Tour-Guide Trap &amp; Essay Lab</b><span>Practise spotting Level 2 description vs Level 4 analysis before sitting Paper 2.</span></div>
         </div>
       </div>
       <div class="bi-b2b">
@@ -2368,11 +2577,35 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       const pages = Array.from(document.querySelectorAll('.page'));
       const overflows = [];
       const badLines = [];
+      const badRetestCells = [];
       const tightFooters = [];
       const largeGaps = [];
+      const sparsePages = [];
+      const slackWarnPages = [];
+      const hollowCards = [];
       let maxGapMm = 0;
       let maxGapPage = 0;
+      let maxBottomSlackMm = 0;
+      let maxBottomSlackPage = 0;
+      let maxCardAirMm = 0;
+      let maxCardAirPage = 0;
       const pxToMm = 25.4 / 96;
+
+      const wrapperClasses = ['body-fill', 'qz-list', 'qa-grid', 'exw-wrap', 'ks-pillars', 'plan-stack'];
+      function lowestVisualBottom(el) {
+        const kids = Array.from(el.children).filter((ch) => {
+          const st = getComputedStyle(ch);
+          return st.display !== 'none' && ch.getBoundingClientRect().height > 1;
+        });
+        if (!kids.length) return el.getBoundingClientRect().bottom;
+        let maxB = 0;
+        for (const ch of kids) {
+          const isWrap = wrapperClasses.some((cls) => ch.classList.contains(cls));
+          const b = isWrap ? lowestVisualBottom(ch) : ch.getBoundingClientRect().bottom;
+          if (b > maxB) maxB = b;
+        }
+        return maxB;
+      }
 
       for (const pg of pages) {
         const pNo = Number(pg.getAttribute('data-page'));
@@ -2380,8 +2613,8 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
         const ov = Math.max(0, pg.scrollHeight - pg.clientHeight);
         if (ov > 1) overflows.push({ page: pNo, kind, ov });
 
+        const footer = pg.querySelector('.footer');
         if (pNo >= 2) {
-          // Check gaps inside .body-fill as well as direct children
           const container = pg.querySelector('.body-fill') || pg;
           const kids = Array.from(container.children).filter((el) => {
             const st = getComputedStyle(el);
@@ -2394,18 +2627,39 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
           }
           if (localMax > maxGapMm) { maxGapMm = localMax; maxGapPage = pNo; }
           if (localMax > 14) largeGaps.push({ page: pNo, kind, gapMm: Number(localMax.toFixed(2)) });
+
+          if (footer) {
+            const contentRoot = pg.querySelector('.body-fill') || pg.querySelector('.exw-wrap') || pg;
+            const lowestB = lowestVisualBottom(contentRoot);
+            const slackMm = Number(((footer.getBoundingClientRect().top - lowestB) * pxToMm).toFixed(2));
+            if (slackMm < 1.5) tightFooters.push({ page: pNo, kind, gapMm: slackMm });
+            if (slackMm > maxBottomSlackMm) { maxBottomSlackMm = slackMm; maxBottomSlackPage = pNo; }
+            if (slackMm > 18) sparsePages.push({ page: pNo, kind, slackMm });
+            else if (slackMm > 14) slackWarnPages.push({ page: pNo, kind, slackMm });
+          }
         }
 
-        pg.querySelectorAll('.blurt-line, .exw-line').forEach((ln) => {
+        if (kind === 'knowledge') {
+          pg.querySelectorAll('.ks-card').forEach((card, ci) => {
+            const cl = card.querySelector('.ks-cl');
+            const top = card.firstElementChild;
+            if (cl && top) {
+              const airMm = Number(((cl.getBoundingClientRect().top - top.getBoundingClientRect().bottom) * pxToMm).toFixed(2));
+              if (airMm > maxCardAirMm) { maxCardAirMm = airMm; maxCardAirPage = pNo; }
+              if (airMm > 16) hollowCards.push({ page: pNo, card: ci + 1, airMm });
+            }
+          });
+        }
+
+        pg.querySelectorAll('.blurt-line, .exw-line, .qz-write').forEach((ln) => {
           const mm = Number(((ln.getBoundingClientRect().height * 25.4) / 96).toFixed(2));
           if (mm < 8.4 || mm > 8.6) badLines.push({ page: pNo, mm });
         });
 
-        const footer = pg.querySelector('.footer');
-        if (footer && footer.previousElementSibling) {
-          const gapMm = Number((((footer.getBoundingClientRect().top - footer.previousElementSibling.getBoundingClientRect().bottom) * 25.4) / 96).toFixed(2));
-          if (gapMm < 1.5) tightFooters.push({ page: pNo, kind, gapMm });
-        }
+        pg.querySelectorAll('.retest-table tbody td').forEach((td) => {
+          const mm = Number(((td.getBoundingClientRect().height * 25.4) / 96).toFixed(2));
+          if (mm < 8.4) badRetestCells.push({ page: pNo, mm });
+        });
       }
 
       const txt = document.body.innerText || '';
@@ -2416,10 +2670,18 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
         overflows,
         badLinesCount: badLines.length,
         badLinesSample: badLines.slice(0, 5),
+        badRetestCount: badRetestCells.length,
         tightFooters,
         maxGapMm: Number(maxGapMm.toFixed(2)),
         maxGapPage,
         largeGaps,
+        maxBottomSlackMm: Number(maxBottomSlackMm.toFixed(2)),
+        maxBottomSlackPage,
+        sparsePages,
+        slackWarnPages,
+        maxCardAirMm: Number(maxCardAirMm.toFixed(2)),
+        maxCardAirPage,
+        hollowCards,
         bannedHits,
         qzCount: document.querySelectorAll('.qz-item').length,
         qaCount: document.querySelectorAll('.qa-item').length,
@@ -2430,8 +2692,11 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
     if (intAudit.totalPages !== TOTAL_PAGES) problems.push(`Interior DOM pages ${intAudit.totalPages} !== ${TOTAL_PAGES}`);
     if (intAudit.overflows.length) problems.push(`Overflows: ${JSON.stringify(intAudit.overflows)}`);
     if (intAudit.badLinesCount) problems.push(`Bad 8.5mm pitches (${intAudit.badLinesCount}): ${JSON.stringify(intAudit.badLinesSample)}`);
+    if (intAudit.badRetestCount) problems.push(`Re-test cells < 8.4mm: ${intAudit.badRetestCount}`);
     if (intAudit.tightFooters.length) problems.push(`Tight footers: ${JSON.stringify(intAudit.tightFooters)}`);
     if (intAudit.largeGaps.length) problems.push(`Whitespace gaps > 14mm: ${JSON.stringify(intAudit.largeGaps)}`);
+    if (intAudit.sparsePages.length) problems.push(`Bottom slack > 18mm: ${JSON.stringify(intAudit.sparsePages)}`);
+    if (intAudit.hollowCards.length) problems.push(`Knowledge card hollow air > 16mm: ${JSON.stringify(intAudit.hollowCards)}`);
     if (intAudit.bannedHits.length) problems.push(`Banned strings: ${intAudit.bannedHits.join(', ')}`);
     if (intAudit.qzCount !== 60 || intAudit.qaCount !== 60) problems.push(`Quiz mismatch: ${intAudit.qzCount}/${intAudit.qaCount}`);
 
@@ -2443,7 +2708,10 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       [5, 'p05_audio_criteria.png'],
       [6, 'p06_crit1_knowledge.png'],
       [7, 'p07_crit1_blurt.png'],
+      [9, 'p09_crit2_blurt.png'],
+      [10, 'p10_crit3_knowledge.png'],
       [20, 'p20_phase1_map.png'],
+      [21, 'p21_phase1_blurt.png'],
       [22, 'p22_phase2_map.png'],
       [24, 'p24_phase3_map.png'],
       [26, 'p26_pd_gallery.png'],
@@ -2451,12 +2719,15 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
       [28, 'p28_whos_who.png'],
       [29, 'p29_dates_myths.png'],
       [30, 'p30_technique.png'],
+      [31, 'p31_upgrade_lab.png'],
       [32, 'p32_quiz_1.png'],
       [38, 'p38_model_1.png'],
+      [39, 'p39_model_1_notes.png'],
       [44, 'p44_unseen_1_prompt.png'],
       [45, 'p45_unseen_1_write.png'],
       [47, 'p47_unseen_1_model.png'],
       [56, 'p56_quiz_key_1.png'],
+      [57, 'p57_quiz_key_2.png'],
       [58, 'p58_night_before.png'],
       [59, 'p59_picture_credits.png'],
       [60, 'p60_back_inside.png'],
