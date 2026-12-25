@@ -53,6 +53,12 @@ Give every exam board an unmistakable cover badge, spine prefix, and accent trim
 - **Cambridge iGCSE (`0470`):** `CIE · 0470 · D-B`
 - **OCR Ancient (`J198`):** `OCR · J198 · 01-A`
 
+## 2D. Exam-Board Trademark & Nominative Compatibility Standard (UK TMA 1994 s.11(2)(c))
+
+- Always prefix exam-board names on covers, subtitles, interior title eyebrows, back mastheads, and A+ Content headers with **`For`** (`FOR EDEXCEL · PAPER 1`, `FOR AQA GCSE...`, `For Edexcel GCSE Paper 1 (1HI0/11): ...`) and display **`INDEPENDENT GCSE (9–1) REVISION GUIDE`** / non-endorsement disclaimers clearly.
+- Keep combined **Title + Subtitle strictly `<= 200` characters** for Amazon KDP (`alt`-text keywords strictly `<= 100` characters).
+- Never use exam-board logos, corporate wordmarks, official endorsement badges, look-alike trade dress, or copied official exam papers/mark schemes.
+
 ---
 
 ## 3. Hard-Fail Automated Gates (Built into `generate_kdp_rapid_revision_book.mjs`)

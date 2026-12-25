@@ -31,7 +31,7 @@ const UNITS = {
   edexcel_medicine: {
     unitId: 'edexcel_medicine',
     slug: 'edexcel-medicine',
-    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 1',
+    paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 1',
     shortTitle: 'Medicine Through Time',
     subtitle: 'c1250–present & The British Sector of the Western Front, 1914–18',
     pages: 104,
@@ -55,7 +55,7 @@ const UNITS = {
   weimar_nazi_germany: {
     unitId: 'weimar_nazi_germany',
     slug: 'weimar-nazi-germany',
-    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 3',
+    paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 3',
     shortTitle: 'Weimar & Nazi Germany',
     subtitle: '1918–1939 · Option 31 (1HI0/31) · Updated for 2026+ Exams',
     pages: 96,
@@ -79,7 +79,7 @@ const UNITS = {
   cme_new: {
     unitId: 'cme_new',
     slug: 'conflict-in-the-middle-east',
-    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 2P',
+    paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P',
     shortTitle: 'Conflict in the Middle East',
     subtitle: '1945–1995 · Option P5 (1HI0/P5) · Updated for 2026+ Exams',
     pages: 96,
@@ -115,7 +115,7 @@ const UNITS = {
   gcse_cold_war: {
     unitId: 'gcse_cold_war',
     slug: 'superpower-relations-and-the-cold-war',
-    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 2P',
+    paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P',
     pillTitle: 'Cold War (1941–91)',
     shortTitle: 'Superpower Relations & the Cold War',
     subtitle: '1941–1991 · Option P4 (1HI0/P4) · Updated for 2026+ Exams',
@@ -152,7 +152,7 @@ const UNITS = {
   eee: {
     unitId: 'eee',
     slug: 'early-elizabethan-england',
-    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 2B',
+    paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2B',
     shortTitle: 'Early Elizabethan England',
     subtitle: '1558–1588 · Option B4 (1HI0/B4) · Updated for 2026+ Exams',
     pages: 96,

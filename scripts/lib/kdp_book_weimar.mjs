@@ -41,7 +41,7 @@ export const WEIMAR_META = {
   coverSubFontPt: 15.2,
   coverSubFontWeight: 700,
   coverSubLetterSpacing: '0.12em',
-  coverPaperPill: 'EDEXCEL · PAPER 3',
+  coverPaperPill: 'FOR EDEXCEL · PAPER 3',
   coverTag: 'FOR EDEXCEL GCSE (9–1) HISTORY · 2026 ONWARDS',
   bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
   specCode: 'Option 31 (1HI0/31)',
@@ -165,7 +165,7 @@ export const WEIMAR_META = {
     { title: 'Warfare & British Society, c1250–present', meta: 'Paper 1 · Option 12' },
   ],
   kdpSubtitle:
-    'Edexcel Paper 3 (1HI0/31): 1918–39 — 23 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models',
+    'For Edexcel Paper 3 (1HI0/31): 1918–39 — 23 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models',
   kdpKeywords: [
     'edexcel gcse history weimar nazi germany blurt',
     'gcse history weimar and nazi germany 1918 39',
@@ -1899,7 +1899,7 @@ export function buildWeimarListingSheetMd({ meta, data, dims, interiorFile, cove
 | :--- | :--- |
 | **Language** | English |
 | **Book Title** | \`Weimar & Nazi Germany: The 1-Min Knowledge & Blurt Revision Book\` |
-| **Subtitle** | \`Edexcel Paper 3 (1HI0/31): 1918–39 — 23 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
+| **Subtitle** | \`For Edexcel Paper 3 (1HI0/31): 1918–39 — 23 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -1938,7 +1938,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 | Setting | Exact Selection |
 | :--- | :--- |
-| **ISBN** | Free KDP ISBN (£0 to test pilot) **OR** your own Nielsen UK ISBN (shows \`HistoryStep\` as publisher) |
+| **ISBN** | **Free KDP ISBN (£0 — Phase 1 locked)** *(leave Expanded Distribution **OFF**; upgrade to Nielsen UK 100-pack after ~150 sales / before Hardcovers & IngramSpark)* |
 | **Low-Content Book?** | **LEAVE UNTICKED!** *(This is a full educational revision book with 50%+ explained content — ticking Low-Content kills Look Inside & free ISBN!)* |
 | **Large-Print Book?** | Leave unticked |
 | **AI-Generated Content Disclosure** | **Yes** — Texts: \`Some sections, with extensive editing\`; Images: \`None\`; Translations: \`None\` |

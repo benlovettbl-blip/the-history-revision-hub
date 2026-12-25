@@ -33,6 +33,7 @@ const puppeteer = require('puppeteer');
 const sharp = require('sharp');
 const { JSDOM } = require('jsdom');
 const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
+const { auditKdpCommercialRights } = require('./audit_kdp_commercial_rights.cjs');
 
 import {
   BOOK_META,
@@ -122,9 +123,9 @@ function getUnitConfig(unitId) {
       meta,
       ebookFileBase: 'HistoryStep-GCSE-Medicine-Through-Time-Kindle',
       boardBadge: 'EDX · P1 · 11',
-      boardBadgeLong: 'EDEXCEL GCSE (9–1) · PAPER 1 (1HI0/11)',
+      boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 1 (1HI0/11)',
       ebookTitle: 'Medicine Through Time: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'Edexcel GCSE Paper 1 (1HI0/11): c1250–present & The British Sector of the Western Front, 1914–18',
+      ebookSubtitle: 'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present & Western Front, 1914–18',
       shortKindleSub: 'c1250–present & Western Front, 1914–18\nReflowable Phone, Tablet & Kindle Edition',
       coverPillars: ['27 TOPICS', '120 QUIZZES', 'GRADE 9 MODELS'],
       coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
@@ -240,9 +241,9 @@ function getUnitConfig(unitId) {
       meta,
       ebookFileBase: 'HistoryStep-GCSE-Weimar-Nazi-Germany-Kindle',
       boardBadge: 'EDX · P3 · 31',
-      boardBadgeLong: 'EDEXCEL GCSE (9–1) · PAPER 3 (1HI0/31)',
+      boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 3 (1HI0/31)',
       ebookTitle: 'Weimar & Nazi Germany: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'Edexcel GCSE Paper 3 (1HI0/31): 1918–39 — Audio Links, Exam Technique & Unseen Practice Paper',
+      ebookSubtitle: 'For Edexcel GCSE Paper 3 (1HI0/31): 1918–39, Audio Links & Unseen Paper',
       shortKindleSub: '1918–1939\nReflowable Phone, Tablet & Kindle Edition',
       coverPillars: ['23 TOPICS', '120 QUIZZES', 'GRADE 9 MODELS'],
       coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
@@ -433,73 +434,37 @@ function findRightsEntry(rightsDb, assetPath) {
 }
 
 function auditCommercialRights(cfg, rightsDb, quizSections) {
-  const errors = [];
-  const verifiedImages = [];
-
-  for (const img of cfg.images) {
-    const abs = path.join(ROOT, 'public', img.assetPath.replace(/^\/+/, ''));
-    if (!fs.existsSync(abs)) {
-      errors.push(`Missing image file on disk: ${abs}`);
-      continue;
-    }
-    const entry = findRightsEntry(rightsDb, img.assetPath);
-    if (!entry) {
-      errors.push(`Image NOT registered in scripts/master_rights_database.json: ${img.assetPath}`);
-      continue;
-    }
-    if (entry.commercial_use_permitted !== true) {
-      errors.push(`commercial_use_permitted !== true for ${img.assetPath} (got ${entry.commercial_use_permitted})`);
-    }
-    const allowedClass = classifyAllowedLicense(entry.rights_status);
-    if (!allowedClass) {
-      errors.push(`HARD-BLOCKED or unapproved licence for ${img.assetPath}: "${entry.rights_status}"`);
-    }
-    verifiedImages.push({
-      id: img.id,
-      role: img.role,
-      assetPath: img.assetPath,
-      artifactTitle: entry.artifact_title || '',
-      date: entry.date || '',
-      creator: entry.creator || 'Unknown creator',
-      repository: entry.repository || '',
-      accessionId: entry.accession_id || '',
-      rightsStatus: entry.rights_status || '',
-      rightsClass: allowedClass || 'BLOCKED',
-      sourceUrl: entry.source_url || '',
-      commercialUsePermitted: entry.commercial_use_permitted === true,
-    });
-  }
-
-  for (const ps of cfg.primarySourcesAudit) {
-    const allowedClass = classifyAllowedLicense(ps.rightsClass);
-    if (!allowedClass) {
-      errors.push(`HARD-BLOCKED primary source rightsClass for "${ps.title}": "${ps.rightsClass}"`);
-    }
-  }
-
-  // Scan quiz Q&As for suspicious modern block-quotes or copyright notices
-  const schoolRe = new RegExp(['meon', 'cross'].join(''), 'i');
+  const quizBlobs = [];
   for (const sec of quizSections) {
     for (const q of sec.questions) {
       const combined = `${q.q} ${q.a}`;
-      if (/©|\bcopyright\b/i.test(combined) || schoolRe.test(combined)) {
-        errors.push(`Forbidden string in Quiz Q${q.num}: ${combined.slice(0, 100)}`);
+      if (/©|\bcopyright\b/i.test(combined)) {
+        throw new Error(`COMMERCIAL COPYRIGHT AUDIT FAILED:\n- Forbidden copyright string in Quiz Q${q.num}: ${combined.slice(0, 100)}`);
       }
+      quizBlobs.push(combined);
     }
   }
-
-  if (errors.length) {
-    throw new Error(`COMMERCIAL COPYRIGHT AUDIT FAILED:\n- ${errors.join('\n- ')}`);
-  }
-
-  return {
+  const report = auditKdpCommercialRights({
     unitId: cfg.unitId,
-    auditedAt: new Date().toISOString(),
-    status: 'PASS',
-    images: verifiedImages,
+    format: 'ebook',
+    market: 'WORLD',
+    images: cfg.images,
     primarySources: cfg.primarySourcesAudit,
-    allowedPolicy: ['Public Domain', 'CC0', 'US Federal Government PD', 'OGL v3.0', 'CC BY (non-SA, non-NC)', 'HistoryStep IP'],
-    blockedPolicy: ['CC BY-NC', 'CC BY-SA', 'CDPA s.32 classroom-only', 'In-copyright modern text/historian quote'],
+    textBlobs: quizBlobs,
+    rightsDb,
+    strictPaths: true,
+  });
+  if (!report.ok) {
+    throw new Error(`COMMERCIAL COPYRIGHT AUDIT FAILED:\n- ${report.errors.join('\n- ')}`);
+  }
+  return {
+    unitId: report.unitId,
+    auditedAt: report.auditedAt,
+    status: report.status,
+    images: report.images,
+    primarySources: report.primarySources,
+    allowedPolicy: report.allowedPolicy,
+    blockedPolicy: report.blockedPolicy,
   };
 }
 
@@ -1472,7 +1437,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
     <div class="body">
       <div class="inner-frame">
         <div class="digital-badge">${htmlEsc(cfg.coverBadgeText)}</div>
-        <div class="exam-line">EDEXCEL GCSE (9&ndash;1) HISTORY &middot; 2026+ EDITION</div>
+        <div class="exam-line">FOR EDEXCEL GCSE (9&ndash;1) HISTORY &middot; 2026+ EDITION</div>
         <h1 class="title">${htmlEsc(cfg.meta.displayTitle)}</h1>
         <p class="sub">${htmlEsc(cfg.shortKindleSub).replace(/\n/g, '<br />')}</p>
 

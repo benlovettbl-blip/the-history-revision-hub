@@ -65,7 +65,7 @@ export const EEE_META = {
   coverSubFontWeight: 700,
   coverSubLetterSpacing: '0.12em',
   coverImgContain: true,
-  coverPaperPill: 'EDEXCEL · PAPER 2',
+  coverPaperPill: 'FOR EDEXCEL · PAPER 2',
   coverTag: 'FOR EDEXCEL GCSE (9–1) HISTORY · 2026 ONWARDS',
   bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
   specCode: 'Option B4 (1HI0/B4)',
@@ -195,7 +195,7 @@ export const EEE_META = {
     { title: 'Migrants in Britain, c800–present', meta: 'Paper 1 · Option 13' },
   ],
   kdpSubtitle:
-    'Edexcel Paper 2 (1HI0/B4): 1558–88 — 12 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
+    'For Edexcel Paper 2 (1HI0/B4): 1558–88 — 12 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
   kdpKeywords: [
     'edexcel gcse history early elizabethan england blurt',
     'early elizabethan england 1558 88 revision book',
@@ -2995,7 +2995,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 | Setting | Exact Selection |
 | :--- | :--- |
-| **ISBN** | Free KDP ISBN (£0 to test pilot) **OR** your own Nielsen UK ISBN (shows \`HistoryStep\` as publisher) |
+| **ISBN** | **Free KDP ISBN (£0 — Phase 1 locked)** *(leave Expanded Distribution **OFF**; upgrade to Nielsen UK 100-pack after ~150 sales / before Hardcovers & IngramSpark)* |
 | **Low-Content Book?** | **LEAVE UNTICKED!** *(Full educational textbook/revision book with 50%+ explained content.)* |
 | **Large-Print Book?** | Leave unticked |
 | **AI-Generated Content Disclosure** | **Yes** — Texts: \`Some sections, with extensive editing\` (\`Gemini\`); Images: \`None\`; Translations: \`None\` |

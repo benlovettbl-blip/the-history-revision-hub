@@ -58,7 +58,7 @@ export const CME_META = {
   coverSubFontPt: 15.2,
   coverSubFontWeight: 700,
   coverSubLetterSpacing: '0.12em',
-  coverPaperPill: 'EDEXCEL · PAPER 2',
+  coverPaperPill: 'FOR EDEXCEL · PAPER 2',
   coverTag: 'FOR EDEXCEL GCSE (9–1) HISTORY · 2026 ONWARDS',
   bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
   specCode: 'Option P5 (1HI0/P5)',
@@ -204,7 +204,7 @@ export const CME_META = {
     { title: 'Migrants in Britain, c800–present', meta: 'Paper 1 · Option 13' },
   ],
   kdpSubtitle:
-    'Edexcel Paper 2 (1HI0/P5): 1945–95 — 16 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
+    'For Edexcel Paper 2 (1HI0/P5): 1945–95 — 16 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
   kdpKeywords: [
     'edexcel gcse history middle east blurt book',
     'conflict in the middle east 1945 95 revision',
@@ -2634,7 +2634,7 @@ export function buildCmeListingSheetMd({ meta, data, dims, interiorFile, coverFi
 | :--- | :--- |
 | **Language** | English |
 | **Book Title** | \`Conflict in the Middle East: The 1-Min Knowledge & Blurt Revision Book\` |
-| **Subtitle** | \`Edexcel Paper 2 (1HI0/P5): 1945–95 — 16 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers\` |
+| **Subtitle** | \`For Edexcel Paper 2 (1HI0/P5): 1945–95 — 16 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -2674,7 +2674,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 | Setting | Exact Selection |
 | :--- | :--- |
-| **ISBN** | Free KDP ISBN (£0 to test pilot) **OR** your own Nielsen UK ISBN (shows \`HistoryStep\` as publisher) |
+| **ISBN** | **Free KDP ISBN (£0 — Phase 1 locked)** *(leave Expanded Distribution **OFF**; upgrade to Nielsen UK 100-pack after ~150 sales / before Hardcovers & IngramSpark)* |
 | **Low-Content Book?** | **LEAVE UNTICKED!** *(This is a full educational revision book with 50%+ explained content — ticking Low-Content kills Look Inside & free ISBN!)* |
 | **Large-Print Book?** | Leave unticked |
 | **AI-Generated Content Disclosure** | **Yes** — Texts: \`Some sections, with extensive editing\`; Images: \`None\`; Translations: \`None\` |

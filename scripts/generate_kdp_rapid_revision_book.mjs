@@ -29,6 +29,7 @@ const sharp = require('sharp');
 const { PDFDocument } = require('pdf-lib');
 const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
 const { auditKdpInteriorHtml } = require('./audit_kdp_exam_authenticity.cjs');
+const { auditKdpCommercialRights } = require('./audit_kdp_commercial_rights.cjs');
 import {
   WEIMAR_META,
   buildWeimarQuizSections,
@@ -273,7 +274,7 @@ const BOOK_META = {
     sourceAImage: '/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg',
     practiceSourceAImage: '/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg',
     kdpSubtitle:
-      'Edexcel Paper 1 (1HI0/11): 27 Knowledge & Blurt Spreads, Exam Technique, Unseen Practice Paper & Grade 9 Models',
+      'For Edexcel Paper 1 (1HI0/11): 27 Knowledge & Blurt Spreads, Exam Technique, Unseen Practice Paper & Grade 9 Models',
     kdpKeywords: [
       'edexcel gcse history medicine blurt book',
       'gcse history medicine in britain western front',
@@ -996,7 +997,7 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
     </div>
 
     <div class="tp-main">
-      <div class="tp-eyebrow">EDEXCEL GCSE (9–1) HISTORY &middot; ${esc(meta.specCode)}</div>
+      <div class="tp-eyebrow">FOR EDEXCEL GCSE (9–1) HISTORY &middot; ${esc(meta.specCode)}</div>
       <h1 class="tp-title">${esc(meta.displayTitle)}</h1>
       <p class="tp-sub">${esc(meta.subtitle)}</p>
       <div class="tp-strap">${esc(meta.bookStrap)}</div>
@@ -6519,7 +6520,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
           <img class="hs-brand-icon hs-brand-icon-sm" src="${logoSvgUri}" alt="HistoryStep">
           <span class="hs-brand-word hs-brand-word-sm">History<b>Step</b></span>
         </span>
-        <span class="bk-mast-series">EDEXCEL GCSE (9&ndash;1) &middot; ${esc((meta.paperShort || 'PAPER 1').toUpperCase())}</span>
+        <span class="bk-mast-series">FOR EDEXCEL GCSE (9&ndash;1) &middot; ${esc((meta.paperShort || 'PAPER 1').toUpperCase())}</span>
       </div>
       <div class="bk-inner">
         <h2 class="bk-hook">Stop highlighting.<br>Start remembering.</h2>
@@ -6636,12 +6637,12 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
           <img class="hs-brand-icon" src="${logoSvgUri}" alt="HistoryStep">
           <span class="hs-brand-word">History<b>Step</b></span>
         </span>
-        <span class="fr-pill">${esc(meta.coverPaperPill || 'EDEXCEL · PAPER 1')}</span>
+        <span class="fr-pill">${esc(meta.coverPaperPill || 'FOR EDEXCEL · PAPER 1')}</span>
       </div>
       <div class="fr-body">
         <div class="fr-inner-frame">
           <div class="fr-top-block">
-            <div class="fr-exam-bar">GCSE (9&ndash;1) HISTORY &middot; 2026+ EDITION</div>
+            <div class="fr-exam-bar">INDEPENDENT GCSE (9&ndash;1) REVISION GUIDE &middot; 2026+ EDITION</div>
             <h1 class="fr-title">${esc(meta.displayTitle)}</h1>
             <p class="fr-sub">${esc(meta.coverSubline || 'c1250–present & The Western Front, 1914–18')}</p>
             <div class="fr-strap">
@@ -6721,7 +6722,7 @@ function buildListingSheetMd({ meta, data, dims, interiorFile, coverFile }) {
 | :--- | :--- |
 | **Language** | English |
 | **Book Title** | \`Medicine Through Time: The 1-Min Knowledge & Blurt Revision Book\` |
-| **Subtitle** | \`Edexcel Paper 1 (1HI0/11): c1250–present & Western Front — 27 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
+| **Subtitle** | \`For Edexcel Paper 1 (1HI0/11): c1250–present & Western Front — 27 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -6760,7 +6761,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 | Setting | Exact Selection |
 | :--- | :--- |
-| **ISBN** | Free KDP ISBN (£0 to test pilot) **OR** your own Nielsen UK ISBN (shows \`HistoryStep\` as publisher) |
+| **ISBN** | **Free KDP ISBN (£0 — Phase 1 locked)** *(leave Expanded Distribution **OFF**; upgrade to Nielsen UK 100-pack after ~150 sales / before Hardcovers & IngramSpark)* |
 | **Low-Content Book?** | **LEAVE UNTICKED!** *(This is a full educational textbook/revision book with 50%+ explained content — ticking Low-Content kills Look Inside & free ISBN!)* |
 | **Large-Print Book?** | Leave unticked |
 | **AI-Generated Content Disclosure** | **Yes** — Texts: \`Some sections, with extensive editing\` (\`Gemini\`); Images: \`None\`; Translations: \`None\` |
@@ -7005,7 +7006,7 @@ function buildPromoQrGraphicHtml({ meta, mobileColorUri, lessonCount }) {
       <img src="${logoSvgUri}" alt="HistoryStep">
       <div class="brand-word">History<span>Step</span></div>
     </div>
-    <div class="pill">${esc(meta.coverPaperPill || 'EDEXCEL · GCSE')} &middot; ${esc(meta.shortTitle)}</div>
+    <div class="pill">${esc(meta.coverPaperPill || 'FOR EDEXCEL · GCSE')} &middot; ${esc(meta.shortTitle)}</div>
   </header>
 
   <div class="hero">
@@ -7169,6 +7170,37 @@ async function compileBook(args) {
     );
   }
   console.log(`[KDP] ✅ Exam-authenticity gate PASSED (${examAuth.paper}, ${examAuth.practiceCount} mock(s), ${examAuth.modelSectionCount} model section(s))`);
+
+  // HARD COMMERCIAL COPYRIGHT GATE — blocks CC BY-SA, NC/ND, unverified 3D BM photos, unregistered paths & bad disclaimers
+  const kdpAuditImages = [];
+  if (meta.coverImage) kdpAuditImages.push({ id: 'cover', role: 'Front Cover Plate', assetPath: meta.coverImage, grayscale: false, cropped: true });
+  if (meta.sourceAImage) kdpAuditImages.push({ id: 'source_a', role: 'Worked Models — Source A', assetPath: meta.sourceAImage, grayscale: true });
+  if (meta.practiceSourceAImage) {
+    kdpAuditImages.push({
+      id: 'practice_source_a',
+      role: 'Unseen Practice Paper — Source A',
+      assetPath: meta.practiceSourceAImage,
+      grayscale: true,
+      cropped: Boolean(meta.practiceSourceACropRect || meta.practiceSourceACropBottomPx),
+    });
+  }
+  const rightsAudit = auditKdpCommercialRights({
+    unitId: meta.unitId,
+    format: 'paperback',
+    market: 'WORLD',
+    images: kdpAuditImages,
+    disclaimerText: meta.backCoverDisclaimer || '',
+    textBlobs: [interiorHtml],
+    strictPaths: true,
+  });
+  if (!rightsAudit.ok) {
+    throw new Error(
+      `KDP COMMERCIAL COPYRIGHT GATE FAILED for ${meta.unitId} (${rightsAudit.errors.length} error(s)):\n- ${rightsAudit.errors.join('\n- ')}`,
+    );
+  }
+  const { creditsHtml: _creditsHtml, ...rightsSummary } = rightsAudit;
+  fs.writeFileSync(path.join(outDir, 'COMMERCIAL_RIGHTS_AUDIT.json'), JSON.stringify(rightsSummary, null, 2), 'utf8');
+  console.log(`[KDP] ✅ Commercial copyright gate PASSED (${rightsAudit.images.length} image(s), 0 SA/NC/3D blocks)`);
 
   const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ data, meta, colorUri, totalPages });
 
