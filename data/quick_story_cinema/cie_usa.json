@@ -29,7 +29,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Rugged Individualism & Big Business",
+            "title": "Rugged Individualism & Big Business Confidence",
             "sub": "1921–1929 · Confidence",
             "tone": "gold"
           }
@@ -54,7 +54,7 @@
           "date": "KT 1.1",
           "kicker": "TURNING POINT",
           "num": "CONFIDENCE",
-          "sub": "Rugged Individualism & Big Business",
+          "sub": "Rugged Individualism & Big Business Confidence",
           "tone": "gold",
           "bullets": [
             "**Republican Laissez-Faire & Tariffs** — 1921–1929",
@@ -89,13 +89,13 @@
             },
             {
               "label": "STEP 2",
-              "title": "Rugged Individualism & Big",
+              "title": "Rugged Individualism & Big Business Confidence",
               "sub": "1921–1929",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Hire Purchase Credit & Consumer",
+              "title": "Hire Purchase Credit & Consumer Spending",
               "sub": "1922–1929",
               "tone": "red"
             }
@@ -108,19 +108,19 @@
           "cards": [
             {
               "kicker": "1921–1929",
-              "title": "Rugged Individualism & Big",
+              "title": "Rugged Individualism & Big Business Confidence",
               "sub": "Selling millions of goods needed smart new ways to tempt buyers.",
               "tone": "blue"
             },
             {
               "kicker": "1920–1929",
-              "title": "Mass Advertising & Mail-Order",
+              "title": "Mass Advertising & Mail-Order Catalogues",
               "sub": "One final financial tool let families buy before they saved.",
               "tone": "gold"
             },
             {
               "kicker": "1922–1929",
-              "title": "Hire Purchase Credit",
+              "title": "Hire Purchase Credit & Consumer Spending",
               "sub": "No businessman drove this boom faster than Henry Ford.",
               "tone": "red"
             }
@@ -150,7 +150,7 @@
         },
         {
           "id": "b1",
-          "label": "2. War Boost & Rich",
+          "label": "2. War Boost & Rich Raw Materials",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -190,7 +190,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Rugged Individualism & Big",
+          "label": "4. Rugged Individualism & Big Business Confidence",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -210,7 +210,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Mass Advertising & Mail-Order",
+          "label": "5. Mass Advertising & Mail-Order Catalogues",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -230,7 +230,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Hire Purchase Credit &",
+          "label": "6. Hire Purchase Credit & Consumer Spending",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -285,8 +285,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Link all three drivers of the boom. Wartime wealth and raw materials gave America a head start. Republican laissez-faire freed big business. Easy credit then fuelled mass buying. <short pause> Growth soared, yet household debt grew silently.",
+          "ttsText": "Link all three drivers of the boom. Wartime wealth and raw materials gave America a head start. Republican laissez-faire freed big business. Easy credit then fuelled mass buying. <short pause> Growth soared, yet household debt grew silently.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -345,8 +345,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Causes of the 1920s Economic in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Causes of the 1920s Economic in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the causes of the 1920s economic boom in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the causes of the 1920s economic boom in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -410,7 +410,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Spin-Off Boom in Steel, Rubber",
+            "title": "Spin-Off Boom in Steel, Rubber & Roads",
             "sub": "1920–1929 · Spin-off Boom",
             "tone": "gold"
           }
@@ -435,7 +435,7 @@
           "date": "KT 1.2",
           "kicker": "TURNING POINT",
           "num": "SPIN-OFF BOOM",
-          "sub": "Spin-Off Boom in Steel, Rubber",
+          "sub": "Spin-Off Boom in Steel, Rubber & Roads",
           "tone": "gold",
           "bullets": [
             "**The Moving Assembly Line** — 1913–1925",
@@ -470,13 +470,13 @@
             },
             {
               "label": "STEP 2",
-              "title": "Spin-Off Boom in Steel, Rubber",
+              "title": "Spin-Off Boom in Steel, Rubber & Roads",
               "sub": "1920–1929",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Five-Dollar Day vs Strict",
+              "title": "Five-Dollar Day vs Strict Anti-Union Control",
               "sub": "1914–1929",
               "tone": "red"
             }
@@ -495,13 +495,13 @@
             },
             {
               "kicker": "1920–1929",
-              "title": "Road Building & Growing",
+              "title": "Road Building & Growing Suburbs",
               "sub": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
               "tone": "gold"
             },
             {
               "kicker": "1914–1929",
-              "title": "Five-Dollar Day vs Strict",
+              "title": "Five-Dollar Day vs Strict Anti-Union Control",
               "sub": "Even beyond Detroit, millions of Americans never saw a penny of the boom.",
               "tone": "red"
             }
@@ -531,7 +531,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Henry Ford & the",
+          "label": "2. Henry Ford & the Model T Car",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -591,7 +591,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Road Building & Growing",
+          "label": "5. Road Building & Growing Suburbs",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -611,7 +611,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Five-Dollar Day vs Strict",
+          "label": "6. Five-Dollar Day vs Strict Anti-Union Control",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -666,8 +666,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Trace Ford’s ripple across America. His moving assembly line made the Model T cheap. Car demand then boomed steel, rubber, glass, and road building. Inside plants, high pay sat beside strict anti-union rules. <short pause> Speed reshaped work and travel alike.",
+          "ttsText": "Trace Ford’s ripple across America. His moving assembly line made the Model T cheap. Car demand then boomed steel, rubber, glass, and road building. Inside plants, high pay sat beside strict anti-union rules. <short pause> Speed reshaped work and travel alike.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
@@ -726,8 +726,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Henry Ford, Assembly Line & in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Henry Ford, Assembly Line & in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is Henry Ford, the assembly line, and mass production in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is Henry Ford, the assembly line, and mass production in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -845,7 +845,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Overproduction & Falling Crop",
+              "title": "Overproduction & Falling Crop Prices",
               "sub": "1919–1929",
               "tone": "blue"
             },
@@ -857,7 +857,7 @@
             },
             {
               "label": "STEP 3",
-              "title": "Native Americans & Forgotten",
+              "title": "Native Americans & Forgotten Communities",
               "sub": "1920–1929",
               "tone": "red"
             }
@@ -876,13 +876,13 @@
             },
             {
               "kicker": "1920–1929",
-              "title": "Unequal Wealth & Excluded",
+              "title": "Unequal Wealth & Excluded Workers",
               "sub": "One other group faced centuries of forced poverty on reservations.",
               "tone": "gold"
             },
             {
               "kicker": "1920–1929",
-              "title": "Native Americans & Forgotten",
+              "title": "Native Americans & Forgotten Communities",
               "sub": "Yet inside booming cities, popular culture roared louder than ever.",
               "tone": "red"
             }
@@ -912,7 +912,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling Crop",
+          "label": "2. Overproduction & Falling Crop Prices",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -932,7 +932,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Farm Bankruptcies & Rural",
+          "label": "3. Farm Bankruptcies & Rural Exodus",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -952,7 +952,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Decline of Coal, Textiles",
+          "label": "4. Decline of Coal, Textiles & Railways",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -972,7 +972,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Unequal Wealth & Excluded",
+          "label": "5. Unequal Wealth & Excluded Workers",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -992,7 +992,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Native Americans & Forgotten",
+          "label": "6. Native Americans & Forgotten Communities",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1047,8 +1047,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "See who the boom left behind. Overproduction crashed farm prices across the Midwest. Oil and electricity squeezed coal and older mills. Native Americans faced poverty and lost land on reservations. <short pause> Not every American shared the roaring decade.",
+          "ttsText": "See who the boom left behind. Overproduction crashed farm prices across the Midwest. Oil and electricity squeezed coal and older mills. Native Americans faced poverty and lost land on reservations. <short pause> Not every American shared the roaring decade.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -1107,8 +1107,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Farmers, Old Industries & Uneven in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Farmers, Old Industries & Uneven in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is farmers, old industries, and uneven prosperity in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is farmers, old industries, and uneven prosperity in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1232,7 +1232,7 @@
             },
             {
               "label": "STEP 2",
-              "title": "Women’s Vote, Jobs & Modern",
+              "title": "Women’s Vote, Jobs & Modern Appliances",
               "sub": "1920–1929",
               "tone": "gold"
             },
@@ -1251,7 +1251,7 @@
           "cards": [
             {
               "kicker": "1920–1929",
-              "title": "Women’s Vote, Jobs & Modern",
+              "title": "Women’s Vote, Jobs & Modern Appliances",
               "sub": "Bold young women soon shocked parents with a daring new style.",
               "tone": "blue"
             },
@@ -1293,7 +1293,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Jazz Age &",
+          "label": "2. The Jazz Age & Radio Revolution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1313,7 +1313,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Hollywood Cinema, Talkies &",
+          "label": "3. Hollywood Cinema, Talkies & Sport Heroes",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -1333,7 +1333,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Women’s Vote, Jobs &",
+          "label": "4. Women’s Vote, Jobs & Modern Appliances",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1353,7 +1353,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Flappers & Defying Old",
+          "label": "5. Flappers & Defying Old Rules",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -1373,7 +1373,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Limits of Change: Rural",
+          "label": "6. Limits of Change: Rural Views & Lower Pay",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1428,8 +1428,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Weigh how far life truly changed. Radio and jazz knitted a shared pop culture. Votes, jobs, and new appliances expanded choices for some women. Yet rural tradition and lower pay kept firm limits. <short pause> Freedom moved unevenly across America.",
+          "ttsText": "Weigh how far life truly changed. Radio and jazz knitted a shared pop culture. Votes, jobs, and new appliances expanded choices for some women. Yet rural tradition and lower pay kept firm limits. <short pause> Freedom moved unevenly across America.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
@@ -1488,8 +1488,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Roaring Twenties, Popular Culture & in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Roaring Twenties, Popular Culture & in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the Roaring Twenties, popular culture, and women in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the Roaring Twenties, popular culture, and women in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1607,7 +1607,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Eighteenth Amendment & Volstead",
+              "title": "Eighteenth Amendment & Volstead Act",
               "sub": "1917–1920",
               "tone": "blue"
             },
@@ -1632,7 +1632,7 @@
           "cards": [
             {
               "kicker": "1920–1929",
-              "title": "Corrupt Police & Failure",
+              "title": "Corrupt Police & Failure of Agents",
               "sub": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
               "tone": "blue"
             },
@@ -1674,7 +1674,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Eighteenth Amendment & Volstead",
+          "label": "2. Eighteenth Amendment & Volstead Act",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1714,7 +1714,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Corrupt Police & Failure",
+          "label": "4. Corrupt Police & Failure of Agents",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1734,7 +1734,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Al Capone & Gang",
+          "label": "5. Al Capone & Gang Warfare",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -1754,7 +1754,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Capone Jailed & 1933",
+          "label": "6. Capone Jailed & 1933 Repeal",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1809,14 +1809,15 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Follow why Prohibition unravelled. The Volstead Act banned alcohol nationwide in 1920. Too few agents and corrupt police could not stop bootleggers or speakeasies. By 1933, Depression tax needs ended the experiment. <short pause> Law failed once public demand stayed strong.",
+          "ttsText": "Follow why Prohibition unravelled. The Volstead Act banned alcohol nationwide in 1920. Too few agents and corrupt police could not stop bootleggers or speakeasies. By 1933, Depression tax needs ended the experiment. <short pause> Law failed once public demand stayed strong.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
               "label": "DRY LAW",
               "sub": "1917–1920",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
@@ -1869,8 +1870,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Prohibition, Speakeasies & Organised Crime in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Prohibition, Speakeasies & Organised Crime in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is Prohibition, speakeasies, and organised crime in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is Prohibition, speakeasies, and organised crime in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1927,7 +1928,7 @@
           "date": "1919–1927",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Red Scare, Palmer Raids & Sacco",
+            "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
             "sub": "1919–1927 · Red Scare",
             "tone": "blue"
           },
@@ -1945,7 +1946,7 @@
           "date": "KT 2.3",
           "kicker": "STAGE 2",
           "num": "QUOTAS",
-          "sub": "Closing the Doors: 1921–24 Immigration",
+          "sub": "Closing the Doors: 1921–24 Immigration Quotas",
           "tone": "blue",
           "bullets": [
             "**Red Scare, Palmer Raids & Sacco** — 1919–1927",
@@ -1973,7 +1974,7 @@
           "date": "KT 2.3",
           "kicker": "CONSEQUENCE",
           "num": "JIM CROW",
-          "sub": "Jim Crow, Lynching & the Great Migration",
+          "sub": "Jim Crow, Lynching & the Great Migration North",
           "tone": "red",
           "bullets": [
             "**Ku Klux Klan Revival** — 1920–1925",
@@ -1988,7 +1989,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Red Scare, Palmer Raids & Sacco",
+              "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
               "sub": "1919–1927",
               "tone": "blue"
             },
@@ -2019,7 +2020,7 @@
             },
             {
               "kicker": "1919–1929",
-              "title": "Jim Crow, Lynching",
+              "title": "Jim Crow, Lynching & the Great Migration North",
               "sub": "Faith and modern science collided sharply in one small southern town.",
               "tone": "gold"
             },
@@ -2055,7 +2056,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Red Scare, Palmer Raids",
+          "label": "2. Red Scare, Palmer Raids & Sacco and Vanzetti",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2075,7 +2076,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Closing the Doors: 1921–24",
+          "label": "3. Closing the Doors: 1921–24 Immigration Quotas",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2115,7 +2116,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Jim Crow, Lynching &",
+          "label": "5. Jim Crow, Lynching & the Great Migration North",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2135,7 +2136,7 @@
         },
         {
           "id": "b5",
-          "label": "6. The Monkey Trial (Scopes",
+          "label": "6. The Monkey Trial (Scopes 1925)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2190,14 +2191,15 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Link fear and prejudice across the decade. The Red Scare and Sacco-Vanzetti case targeted immigrants and radicals. The revived Ku Klux Klan spread terror far beyond the South. Then the 1925 Scopes Trial split science and faith. <short pause> Prosperity hid sharp social anger.",
+          "ttsText": "Link fear and prejudice across the decade. The Red Scare and Sacco-Vanzetti case targeted immigrants and radicals. The revived Ku Klux Klan spread terror far beyond the South. Then the 1925 Scopes Trial split science and faith. <short pause> Prosperity hid sharp social anger.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
               "label": "RED SCARE",
               "sub": "1919–1927",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
@@ -2250,8 +2252,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Intolerance, Ku Klux Klan, Red in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Intolerance, Ku Klux Klan, Red in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is intolerance, the Ku Klux Klan, and the Red Scare in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is intolerance, the Ku Klux Klan, and the Red Scare in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -2369,13 +2371,13 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Overproduction & Falling Farm",
+              "title": "Overproduction & Falling Farm Incomes",
               "sub": "1925–1929",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Uneven Trade & Global Warning",
+              "title": "Uneven Trade & Global Warning Signs",
               "sub": "Summer–Oct 1929",
               "tone": "gold"
             },
@@ -2394,7 +2396,7 @@
           "cards": [
             {
               "kicker": "Summer–Oct 1929",
-              "title": "Uneven Trade & Global Warning",
+              "title": "Uneven Trade & Global Warning Signs",
               "sub": "Then confidence snapped in a single terrifying week.",
               "tone": "blue"
             },
@@ -2436,7 +2438,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling Farm",
+          "label": "2. Overproduction & Falling Farm Incomes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2456,7 +2458,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Speculation Fever & Buying",
+          "label": "3. Speculation Fever & Buying on the Margin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -2476,7 +2478,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Uneven Trade & Global",
+          "label": "4. Uneven Trade & Global Warning Signs",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2496,7 +2498,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Black Thursday & Black",
+          "label": "5. Black Thursday & Black Tuesday",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -2571,8 +2573,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Step back from Wall Street’s panic. Farm hardship and overproduction weakened demand beneath rising shares. Falling trade and foreign warning signs rattled confidence. Speculation on borrowed cash then turned doubt into instant ruin. <short pause> Paper wealth vanished in days.",
+          "ttsText": "Step back from Wall Street’s panic. Farm hardship and overproduction weakened demand beneath rising shares. Falling trade and foreign warning signs rattled confidence. Speculation on borrowed cash then turned doubt into instant ruin. <short pause> Paper wealth vanished in days.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -2631,8 +2633,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Causes & Events of the in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Causes & Events of the in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the causes and events of the Wall Street Crash in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the causes and events of the Wall Street Crash in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -2775,13 +2777,13 @@
           "cards": [
             {
               "kicker": "1931–1935",
-              "title": "Hardship for Black Workers",
+              "title": "Hardship for Black Workers & Women",
               "sub": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
               "tone": "blue"
             },
             {
               "kicker": "1931–1936",
-              "title": "Dust Bowl Drought",
+              "title": "Dust Bowl Drought on the Great Plains",
               "sub": "With land lost, hundreds of thousands packed worn cars heading west.",
               "tone": "gold"
             },
@@ -2817,7 +2819,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Bank Collapses & Wiped-Out",
+          "label": "2. Bank Collapses & Wiped-Out Savings",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2837,7 +2839,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Breadlines, Hoovervilles & Rising",
+          "label": "3. Breadlines, Hoovervilles & Rising Poverty",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2857,7 +2859,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Hardship for Black Workers",
+          "label": "4. Hardship for Black Workers & Women",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2877,7 +2879,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Dust Bowl Drought on",
+          "label": "5. Dust Bowl Drought on the Great Plains",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2952,8 +2954,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Follow how the crash hit ordinary homes. Bank failures wiped out life savings overnight. Black workers and women often faced job cuts first. Dust Bowl drought then forced ruined Okie families west to California. <short pause> Economic ruin became a human crisis.",
+          "ttsText": "Follow how the crash hit ordinary homes. Bank failures wiped out life savings overnight. Black workers and women often faced job cuts first. Dust Bowl drought then forced ruined Okie families west to California. <short pause> Economic ruin became a human crisis.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
@@ -3012,8 +3014,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Human Impact of the Great in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Human Impact of the Great in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the human impact of the Great Depression in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the human impact of the Great Depression in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3070,7 +3072,7 @@
           "date": "1929–1931",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Rugged Individualism & Voluntary",
+            "title": "Rugged Individualism & Voluntary Relief",
             "sub": "1929–1931 · Voluntarism",
             "tone": "blue"
           },
@@ -3131,7 +3133,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Rugged Individualism & Voluntary",
+              "title": "Rugged Individualism & Voluntary Relief",
               "sub": "1929–1931",
               "tone": "blue"
             },
@@ -3162,13 +3164,13 @@
             },
             {
               "kicker": "Summer 1932",
-              "title": "Bonus Army March & MacArthur",
+              "title": "Bonus Army March & MacArthur Crackdown",
               "sub": "That November, voters delivered an unmistakable verdict.",
               "tone": "gold"
             },
             {
               "kicker": "November 1932",
-              "title": "FDR’s Landslide Election",
+              "title": "FDR’s Landslide Election Victory",
               "sub": "On 4 March 1933, a hundred frantic days reshaped Washington forever.",
               "tone": "red"
             }
@@ -3198,7 +3200,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Rugged Individualism & Voluntary",
+          "label": "2. Rugged Individualism & Voluntary Relief",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -3238,7 +3240,7 @@
         },
         {
           "id": "b3",
-          "label": "4. RFC Loans & the",
+          "label": "4. RFC Loans & the Hoover Dam",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -3258,7 +3260,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Bonus Army March &",
+          "label": "5. Bonus Army March & MacArthur Crackdown",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -3333,8 +3335,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "See why Hoover lost the country. His belief in rugged individualism slowed direct federal aid. Late RFC loans and the Hoover Dam arrived too late to stop misery. In 1932, voters handed Roosevelt a sweeping victory. <short pause> Patience ran out with cautious government.",
+          "ttsText": "See why Hoover lost the country. His belief in rugged individualism slowed direct federal aid. Late RFC loans and the Hoover Dam arrived too late to stop misery. In 1932, voters handed Roosevelt a sweeping victory. <short pause> Patience ran out with cautious government.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
@@ -3393,8 +3395,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is President Hoover’s Response, Bonus Army in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is President Hoover’s Response, Bonus Army in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is President Hoover’s response and the Bonus Army in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is President Hoover’s response and the Bonus Army in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3512,7 +3514,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Fireside Chats & Emergency",
+              "title": "Fireside Chats & Emergency Banking Act",
               "sub": "March 1933",
               "tone": "blue"
             },
@@ -3537,13 +3539,13 @@
           "cards": [
             {
               "kicker": "1933–1935",
-              "title": "NRA Codes & PWA Public",
+              "title": "NRA Codes & PWA Public Building",
               "sub": "One bold regional scheme transformed America’s poorest river valley.",
               "tone": "blue"
             },
             {
               "kicker": "May 1933",
-              "title": "The Tennessee Valley",
+              "title": "The Tennessee Valley Authority (TVA)",
               "sub": "Every agency targeted three linked New Deal goals.",
               "tone": "gold"
             },
@@ -3579,7 +3581,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Fireside Chats & Emergency",
+          "label": "2. Fireside Chats & Emergency Banking Act",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3599,7 +3601,7 @@
         },
         {
           "id": "b2",
-          "label": "3. CCC & AAA: Work",
+          "label": "3. CCC & AAA: Work & Farm Rescue",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -3619,7 +3621,7 @@
         },
         {
           "id": "b3",
-          "label": "4. NRA Codes & PWA",
+          "label": "4. NRA Codes & PWA Public Building",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3639,7 +3641,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Tennessee Valley Authority",
+          "label": "5. The Tennessee Valley Authority (TVA)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -3659,7 +3661,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Relief, Recovery & Reform",
+          "label": "6. Relief, Recovery & Reform Aims",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3714,8 +3716,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Connect Roosevelt’s first hundred days. Fireside chats and bank closures calmed raw panic. New agencies like the NRA and PWA pushed jobs and building projects. Relief, recovery, and reform turned despair into cautious hope. <short pause> Government had stepped onto the centre stage.",
+          "ttsText": "Connect Roosevelt’s first hundred days. Fireside chats and bank closures calmed raw panic. New agencies like the NRA and PWA pushed jobs and building projects. Relief, recovery, and reform turned despair into cautious hope. <short pause> Government had stepped onto the centre stage.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
@@ -3774,8 +3776,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Franklin D. Roosevelt, Hundred Days in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Franklin D. Roosevelt, Hundred Days in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is Roosevelt, the Hundred Days, and the First New Deal in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is Roosevelt, the Hundred Days, and the First New Deal in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3839,7 +3841,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Opposition from Republicans & Big",
+            "title": "Opposition from Republicans & Big Business",
             "sub": "1934–1936 · Right Critics",
             "tone": "gold"
           }
@@ -3893,13 +3895,13 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "WPA Jobs, Wagner Act & Social",
+              "title": "WPA Jobs, Wagner Act & Social Security",
               "sub": "1935–1936",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Opposition from Republicans & Big",
+              "title": "Opposition from Republicans & Big Business",
               "sub": "1934–1936",
               "tone": "gold"
             },
@@ -3918,7 +3920,7 @@
           "cards": [
             {
               "kicker": "1934–1936",
-              "title": "Opposition from Republicans",
+              "title": "Opposition from Republicans & Big Business",
               "sub": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
               "tone": "blue"
             },
@@ -3930,7 +3932,7 @@
             },
             {
               "kicker": "1935–1937",
-              "title": "Supreme Court & Court-Packing",
+              "title": "Supreme Court & Court-Packing Plan",
               "sub": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
               "tone": "red"
             }
@@ -3960,7 +3962,7 @@
         },
         {
           "id": "b1",
-          "label": "2. WPA Jobs, Wagner Act",
+          "label": "2. WPA Jobs, Wagner Act & Social Security",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3980,7 +3982,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Trade Unions & the",
+          "label": "3. Trade Unions & the Flint Sit-Down Strike",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -4000,7 +4002,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Opposition from Republicans &",
+          "label": "4. Opposition from Republicans & Big Business",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4020,7 +4022,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Huey Long & Father",
+          "label": "5. Huey Long & Father Coughlin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -4040,7 +4042,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Supreme Court & Court-Packing",
+          "label": "6. Supreme Court & Court-Packing Plan",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4095,20 +4097,22 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Trace the clash over the Second New Deal. The WPA, Wagner Act, and Social Security widened federal help. Big business and Republicans attacked spending as too radical. Roosevelt’s court-packing plan then alarmed even loyal backers. <short pause> Bold reform sparked fierce constitutional pushback.",
+          "ttsText": "Trace the clash over the Second New Deal. The WPA, Wagner Act, and Social Security widened federal help. Big business and Republicans attacked spending as too radical. Roosevelt’s court-packing plan then alarmed even loyal backers. <short pause> Bold reform sparked fierce constitutional pushback.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
               "label": "WELFARE &",
               "sub": "1935–1936",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
               "label": "RIGHT CRITICS",
               "sub": "1934–1936",
-              "tone": "gold"
+              "tone": "gold",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
@@ -4155,8 +4159,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Second New Deal & Opposition in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Second New Deal & Opposition in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the Second New Deal and its opposition in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the Second New Deal and its opposition in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -4213,7 +4217,7 @@
           "date": "1933–1939",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Job Gains vs 1937 Recession & Slow",
+            "title": "Job Gains vs 1937 Recession & Slow Farms",
             "sub": "1933–1939 · 1937 Setback",
             "tone": "blue"
           },
@@ -4274,19 +4278,19 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Job Gains vs 1937 Recession",
+              "title": "Job Gains vs 1937 Recession & Slow Farms",
               "sub": "1933–1939",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Native Americans & Industrial",
+              "title": "Native Americans & Industrial Unions",
               "sub": "1934–1940",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Second World War Ends",
+              "title": "Second World War Ends the Slump",
               "sub": "December 1941",
               "tone": "red"
             }
@@ -4299,19 +4303,19 @@
           "cards": [
             {
               "kicker": "1934–1940",
-              "title": "Native Americans & Industrial",
+              "title": "Native Americans & Industrial Unions",
               "sub": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
               "tone": "blue"
             },
             {
               "kicker": "1939–1941",
-              "title": "Lend-Lease & Wartime Factory",
+              "title": "Lend-Lease & Wartime Factory Orders",
               "sub": "Attack at Pearl Harbor brought America completely into global conflict.",
               "tone": "gold"
             },
             {
               "kicker": "December 1941",
-              "title": "Second World War Ends",
+              "title": "Second World War Ends the Slump",
               "sub": "America stepped from Depression straight into superpower leadership.",
               "tone": "red"
             }
@@ -4341,7 +4345,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Job Gains vs 1937",
+          "label": "2. Job Gains vs 1937 Recession & Slow Farms",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4381,7 +4385,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Native Americans & Industrial",
+          "label": "4. Native Americans & Industrial Unions",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4401,7 +4405,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Lend-Lease & Wartime Factory",
+          "label": "5. Lend-Lease & Wartime Factory Orders",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -4421,7 +4425,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Second World War Ends",
+          "label": "6. Second World War Ends the Slump",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4476,8 +4480,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
-          "ttsText": "Put those three steps side by side. <short pause> Each decision drove the next turning point across the United States.",
+          "text": "Judge the New Deal as a whole. Millions regained jobs and hope, though the 1937 downturn showed recovery stayed fragile. Gains missed many Black and Native workers equally. Full employment arrived only with war factories in 1941. <short pause> Reform softened crisis; war ended it.",
+          "ttsText": "Judge the New Deal as a whole. Millions regained jobs and hope, though the 1937 downturn showed recovery stayed fragile. Gains missed many Black and Native workers equally. Full employment arrived only with war factories in 1941. <short pause> Reform softened crisis; war ended it.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -4536,8 +4540,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Overall Success & Impact on in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Overall Success & Impact on in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the success and impact of the New Deal in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the success and impact of the New Deal in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [

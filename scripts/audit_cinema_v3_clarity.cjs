@@ -99,6 +99,28 @@ const unclosedDateRangeRe = /\(\d{4}\s*[–-]\s*\d{1,3}$/;
 const strayDotRe = /\s\.\s/;
 const lowerAfterDotRe = /\b([a-z]{3,})\.\s+([a-z]{3,})/;
 const dotAbbrevIgnore = new Set(['etc', 'vol', 'nos', 'fig', 'approx', 'esp', 'incl', 'est']);
+const truncMinuteOutroRe = /That is .+\b(?:of|the|a|an|and|&|in|to|for|with|on|by|from|vs\.?|Turnip|Great|Uneven|Allied|Red)\s+in (?:two|three) minutes/i;
+
+// Load narrative_blocks/workbook_stages titles from data/<unit_id>.json for sliced-title detection
+const unitNbTitles = new Set();
+const unitDataPath = path.join(ROOT, 'data', `${unitId}.json`);
+if (fs.existsSync(unitDataPath)) {
+  try {
+    const ud = JSON.parse(fs.readFileSync(unitDataPath, 'utf8'));
+    for (const ul of (ud.lessons || [])) {
+      for (const nb of (ul.narrative_blocks || [])) if (nb.title) unitNbTitles.add(nb.title.trim());
+      for (const ws of (ul.workbook_stages || [])) if (ws.title) unitNbTitles.add(ws.title.trim());
+    }
+  } catch (_) {}
+}
+const slicedTailRe = /\b(of|the|a|an|and|&|in|to|for|with|by|from|vs\.?|as|at|on|into|over|under|using|early|big|modern|strict|heavy|limited|severe|western|eastern|social|consumer|american|allied|rising|falling|civilian|official|forgotten|voluntary|emergency|industrial|anti-german|pre-modern|anti-union|permanent|total|triple|local|pre-1914|t\.\s*e\.)$/i;
+function isSlicedNbTitle(s) {
+  if (!unitNbTitles.size || !s || s.length < 14 || !slicedTailRe.test(s)) return null;
+  for (const full of unitNbTitles) {
+    if (full !== s && full.startsWith(s + ' ')) return full;
+  }
+  return null;
+}
 
 lessons.forEach((lesson, lIdx) => {
   const beats = Array.isArray(lesson.beats) ? lesson.beats : [];
@@ -121,6 +143,10 @@ lessons.forEach((lesson, lIdx) => {
       }
       if (/cards\[1\]\.sub$/.test(fld) && val.length === 72 && !/[.!?]$/.test(val) && !/\*\*[^*]+$/.test(val) && /\s[A-Za-z]{1,3}$/.test(val)) {
         errors.push(`${lesson.lessonId}/${fld}: hard 72-char mid-word cut -> ${JSON.stringify(val)}`);
+      }
+      const slicedFull = isSlicedNbTitle(val.trim());
+      if (slicedFull) {
+        errors.push(`${lesson.lessonId}/${fld}: sliced title ${JSON.stringify(val)} (full: ${JSON.stringify(slicedFull)})`);
       }
     });
   });
@@ -146,6 +172,9 @@ lessons.forEach((lesson, lIdx) => {
     const ttsPlain = tts.replace(/<[^>]+>/g, ' ');
     if (strayDotRe.test(tPlain) || strayDotRe.test(ttsPlain)) {
       errors.push(`${lesson.lessonId}/b${bIdx}: stray " . " splice artifact -> "${t}"`);
+    }
+    if (truncMinuteOutroRe.test(tPlain)) {
+      errors.push(`${lesson.lessonId}/b${bIdx}: truncated spoken outro title -> "${t}"`);
     }
     const ladMatch = tPlain.match(lowerAfterDotRe);
     if (ladMatch && !dotAbbrevIgnore.has(ladMatch[1].toLowerCase())) {

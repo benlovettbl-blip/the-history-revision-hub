@@ -48,7 +48,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Socialism in One Country vs Permanent",
+            "title": "Socialism in One Country vs Permanent Revolution",
             "sub": "Next, Stalin turned ideology into a sharp weapon against Trotsky.",
             "tone": "gold"
           }
@@ -59,7 +59,7 @@
           "date": "1924–1927",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Socialism in One Country vs Permanent",
+            "title": "Socialism in One Country vs Permanent Revolution",
             "sub": "Why did ‘Socialism in One Country’ beat ‘Permanent Revolution’?",
             "tone": "gold"
           },
@@ -84,7 +84,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Removing Bukharin & Total Politburo",
+            "title": "Removing Bukharin & Total Politburo Control",
             "sub": "Only one final obstacle separated Stalin from supreme dictatorship.",
             "tone": "blue"
           }
@@ -95,7 +95,7 @@
           "date": "1928–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Removing Bukharin & Total Politburo",
+            "title": "Removing Bukharin & Total Politburo Control",
             "sub": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
             "tone": "blue"
           },
@@ -114,19 +114,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Lenin’s Testament & the Funeral",
+              "title": "Lenin’s Testament & the Funeral Trick",
               "sub": "Even more powerful than appearances was Stalin’s quiet desk job.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Socialism in One Country",
+              "title": "Socialism in One Country vs Permanent Revolution",
               "sub": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Removing Bukharin & Total",
+              "title": "Removing Bukharin & Total Politburo Control",
               "sub": "Lenin’s death left rival Bolsheviks divided, opening the path for Stalin’s quiet patronage machine.",
               "tone": "gold"
             }
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Lenin’s Testament & the Funeral",
+          "label": "2. Lenin’s Testament & the Funeral Trick",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/ki_lenin.jpg",
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Socialism in One Country vs",
+          "label": "5. Socialism in One Country vs Permanent Revolution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
@@ -256,7 +256,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Defeating Trotsky, Zinoviev",
+          "label": "7. Defeating Trotsky, Zinoviev & Kamenev",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Removing Bukharin & Total Politburo",
+          "label": "9. Removing Bukharin & Total Politburo Control",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
@@ -420,7 +420,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Isolating Trotsky: Permanent Revolution",
+            "title": "Isolating Trotsky: Permanent Revolution vs One Country",
             "sub": "Pressure soon deepened further.",
             "tone": "gold"
           }
@@ -431,7 +431,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Isolating Trotsky: Permanent Revolution",
+            "title": "Isolating Trotsky: Permanent Revolution vs One Country",
             "sub": "Why did “Socialism in One Country” defeat Trotsky’s ideas?",
             "tone": "gold"
           },
@@ -456,7 +456,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Defeating Bukharin & Stalin’s Emergence",
+            "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -467,7 +467,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Defeating Bukharin & Stalin’s Emergence",
+            "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
             "sub": "What helped Stalin remove Bukharin by 1929?",
             "tone": "blue"
           },
@@ -486,7 +486,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Lenin’s Death & His Suppressed",
+              "title": "Lenin’s Death & His Suppressed Testament",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -498,7 +498,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Defeating Bukharin & Stalin’s",
+              "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
               "sub": "By 1929, Stalin defeated Trotsky, Zinoviev, Kamenev, and Bukharin to secure personal dictatorship.",
               "tone": "gold"
             }
@@ -528,7 +528,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Lenin’s Death & His Suppressed",
+          "label": "2. Lenin’s Death & His Suppressed Testament",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/ki_lenin.jpg",
@@ -568,7 +568,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Stalin vs His Rivals: Strengths",
+          "label": "4. Stalin vs His Rivals: Strengths & Weaknesses",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
@@ -588,7 +588,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Isolating Trotsky: Permanent",
+          "label": "5. Isolating Trotsky: Permanent Revolution vs One Country",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
@@ -604,7 +604,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "To block Trotsky first, Stalin formed the \"Triumvirate\"with Kamenev and Zinoviev. While Trotsky demanded\"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled \"Socialism in One Country\" in late 1924."
+          "subtitle": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev. While Trotsky demanded \"Permanent Revolution\". Trotsky argued Russia needed revolutions abroad. Stalin instead unveiled \"Socialism in One Country\" in late 1924."
         },
         {
           "id": "b5",
@@ -668,7 +668,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Defeating Bukharin & Stalin’s",
+          "label": "9. Defeating Bukharin & Stalin’s Emergence as Leader",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
@@ -792,7 +792,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Kolkhoz Collective Farms & Peasant",
+            "title": "Kolkhoz Collective Farms & Peasant Resistance",
             "sub": "Ordinary villagers responded with desperate defiance.",
             "tone": "gold"
           }
@@ -803,7 +803,7 @@
           "date": "1929–1932",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Kolkhoz Collective Farms & Peasant",
+            "title": "Kolkhoz Collective Farms & Peasant Resistance",
             "sub": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
             "tone": "gold"
           },
@@ -858,19 +858,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Why Stalin Forced",
+              "title": "Why Stalin Forced Collectivisation",
               "sub": "Turning propaganda paintings into reality unleashed brutal war on the countryside.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Kolkhoz Collective Farms",
+              "title": "Kolkhoz Collective Farms & Peasant Resistance",
               "sub": "When Stalin refused to lower impossible grain targets, catastrophe struck.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Collectivisation’s Economic",
+              "title": "Collectivisation’s Economic & Human Legacy",
               "sub": "Collectivisation crushed kulaks, built Kolkhoz farms.",
               "tone": "gold"
             }
@@ -940,7 +940,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Dekulakisation & Terror in",
+          "label": "4. Dekulakisation & Terror in the Villages",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
@@ -960,7 +960,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Kolkhoz Collective Farms &",
+          "label": "5. Kolkhoz Collective Farms & Peasant Resistance",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
@@ -1000,7 +1000,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Holodomor & Catastrophic Soviet",
+          "label": "7. The Holodomor & Catastrophic Soviet Famine",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Collectivisation’s Economic & Human",
+          "label": "9. Collectivisation’s Economic & Human Legacy",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
@@ -1139,7 +1139,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Reasons for Stalin’s Rapid",
+            "title": "Reasons for Stalin’s Rapid Industrialisation Drive",
             "sub": "Why did Stalin push rapid industrialisation from 1928?",
             "tone": "red"
           },
@@ -1200,7 +1200,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Stakhanovite Movement & Piece-Rate",
+            "title": "The Stakhanovite Movement & Piece-Rate Pressure",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -1211,7 +1211,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "The Stakhanovite Movement & Piece-Rate",
+            "title": "The Stakhanovite Movement & Piece-Rate Pressure",
             "sub": "How did the Stakhanovite campaign increase pressure on workers?",
             "tone": "blue"
           },
@@ -1230,7 +1230,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Reasons for Stalin’s Rapid",
+              "title": "Reasons for Stalin’s Rapid Industrialisation Drive",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -1242,7 +1242,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Stakhanovite Movement",
+              "title": "The Stakhanovite Movement & Piece-Rate Pressure",
               "sub": "Gosplan’s Five-Year Plans transformed heavy industry at brutal human cost to urban workers.",
               "tone": "gold"
             }
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Reasons for Stalin’s Rapid",
+          "label": "2. Reasons for Stalin’s Rapid Industrialisation Drive",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
@@ -1372,7 +1372,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Failures, Botched Quality & Forced",
+          "label": "7. Failures, Botched Quality & Forced Labour",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
@@ -1412,7 +1412,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The Stakhanovite Movement",
+          "label": "9. The Stakhanovite Movement & Piece-Rate Pressure",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
@@ -1511,7 +1511,7 @@
           "date": "Dec 1934–1936",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Kirov’s Assassination & the Great Terror",
+            "title": "Kirov’s Assassination & the Great Terror Begins",
             "sub": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?",
             "tone": "red"
           },
@@ -1602,7 +1602,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Kirov’s Assassination",
+              "title": "Kirov’s Assassination & the Great Terror Begins",
               "sub": "Next, Stalin put Lenin’s oldest comrades on trial before the world.",
               "tone": "blue"
             },
@@ -1614,7 +1614,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Forced Labour Inside the Gulag",
+              "title": "Forced Labour Inside the Gulag System",
               "sub": "Kirov’s 1934 murder sparked the Great Purges, Moscow Show Trials, NKVD terror, and Gulag expansion.",
               "tone": "gold"
             }
@@ -1644,7 +1644,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Kirov’s Assassination & the Great",
+          "label": "2. Kirov’s Assassination & the Great Terror Begins",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/ki_kirov.jpg",
@@ -1744,7 +1744,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Yezhov, NKVD Arrests & Everyday",
+          "label": "7. Yezhov, NKVD Arrests & Everyday Suspicion",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
@@ -1784,7 +1784,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Forced Labour Inside the Gulag",
+          "label": "9. Forced Labour Inside the Gulag System",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
@@ -1883,7 +1883,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Propaganda, Censorship & Control",
+            "title": "Propaganda, Censorship & Control of the Media",
             "sub": "How did propaganda and censorship shape Soviet culture?",
             "tone": "red"
           },
@@ -1974,7 +1974,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Propaganda, Censorship",
+              "title": "Propaganda, Censorship & Control of the Media",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -2016,7 +2016,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Propaganda, Censorship & Control of",
+          "label": "2. Propaganda, Censorship & Control of the Media",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
@@ -2116,7 +2116,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The New Constitution of 1936: Paper",
+          "label": "7. The New Constitution of 1936: Paper Democracy",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
@@ -2156,7 +2156,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The Cult of Stalin: Building a",
+          "label": "9. The Cult of Stalin: Building a Secular God",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
@@ -2172,7 +2172,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "The Cult of Stalin turned one dictator into an infallible father figure. He was hailed as “Great Leader” and “Best Friend of Children.” Reasons for its introduction centred on unifying the nation: cities like Stalingrad bore his name while nobody dared stop applauding first."
+          "subtitle": "The Cult of Stalin turned one dictator into an infallible father figure. He was hailed as “Great Leader” and “Best Friend of Children.” Unity was the main goal. Cities like Stalingrad bore his name while nobody dared stop applauding first."
         },
         {
           "id": "b9",
@@ -2280,7 +2280,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Living & Working Conditions",
+            "title": "Living & Working Conditions in the Countryside",
             "sub": "Pressure soon deepened further.",
             "tone": "gold"
           }
@@ -2291,14 +2291,14 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Living & Working Conditions",
+            "title": "Living & Working Conditions in the Countryside",
             "sub": "Why was village life harsh on collective farms?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Sharp Inequality Among Soviet Social",
+            "title": "Sharp Inequality Among Soviet Social Groups",
             "sub": "Pressure soon deepened further.",
             "tone": "red"
           }
@@ -2309,7 +2309,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Sharp Inequality Among Soviet Social",
+            "title": "Sharp Inequality Among Soviet Social Groups",
             "sub": "How did privileges divide party elites from ordinary workers?",
             "tone": "red"
           },
@@ -2346,13 +2346,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Living Conditions in Booming",
+              "title": "Living Conditions in Booming Soviet Towns",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Living & Working Conditions",
+              "title": "Living & Working Conditions in the Countryside",
               "sub": "Pressure soon deepened further.",
               "tone": "red"
             },
@@ -2388,7 +2388,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Living Conditions in Booming Soviet",
+          "label": "2. Living Conditions in Booming Soviet Towns",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
@@ -2428,7 +2428,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Working Conditions, Discipline",
+          "label": "4. Working Conditions, Discipline & Internal Passports",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
@@ -2488,7 +2488,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Sharp Inequality Among Soviet",
+          "label": "7. Sharp Inequality Among Soviet Social Groups",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
@@ -2627,7 +2627,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Strict Discipline, Exams & Political",
+            "title": "Strict Discipline, Exams & Political Schools",
             "sub": "How did Stalin tighten discipline and exams in Soviet schools?",
             "tone": "red"
           },
@@ -2688,7 +2688,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Synthesis: How Stalin’s Dictatorship Held",
+            "title": "Synthesis: How Stalin’s Dictatorship Held Together",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -2699,7 +2699,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Synthesis: How Stalin’s Dictatorship Held",
+            "title": "Synthesis: How Stalin’s Dictatorship Held Together",
             "sub": "What bound Soviet society together under Stalin by 1941?",
             "tone": "blue"
           },
@@ -2724,13 +2724,13 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Rewriting History & the 1938",
+              "title": "Rewriting History & the 1938 Short Course",
               "sub": "Pressure soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Synthesis: How Stalin’s",
+              "title": "Synthesis: How Stalin’s Dictatorship Held Together",
               "sub": "Schools and the Komsomol lifted literacy sharply while drilling unwavering loyalty to Stalin.",
               "tone": "gold"
             }
@@ -2760,7 +2760,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Strict Discipline, Exams &",
+          "label": "2. Strict Discipline, Exams & Political Schools",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
@@ -2820,7 +2820,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Rewriting History & the 1938 Short",
+          "label": "5. Rewriting History & the 1938 Short Course",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
@@ -2860,7 +2860,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Everyday Conformity, Private Doubts",
+          "label": "7. Everyday Conformity, Private Doubts & Survival",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
@@ -2900,7 +2900,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Synthesis: How Stalin’s",
+          "label": "9. Synthesis: How Stalin’s Dictatorship Held Together",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
@@ -3042,7 +3042,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "From National Tolerance to Russification",
+            "title": "From National Tolerance to Russification & Purges",
             "sub": "Pressure soon deepened further.",
             "tone": "red"
           }
@@ -3053,14 +3053,14 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "From National Tolerance to Russification",
+            "title": "From National Tolerance to Russification & Purges",
             "sub": "How did Stalin replace local languages with Russian rule?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Ethnic Operations & Mass Borderland",
+            "title": "Ethnic Operations & Mass Borderland Deportations",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -3071,7 +3071,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Ethnic Operations & Mass Borderland",
+            "title": "Ethnic Operations & Mass Borderland Deportations",
             "sub": "Why did Stalin deport borderland ethnic groups before 1941?",
             "tone": "blue"
           },
@@ -3090,7 +3090,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The “Great Retreat” & 1936",
+              "title": "The “Great Retreat” & 1936 Family Code",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -3102,7 +3102,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Ethnic Operations & Mass",
+              "title": "Ethnic Operations & Mass Borderland Deportations",
               "sub": "Women bore the double burden under the 1936 Family Code while faith and minorities faced persecution.",
               "tone": "gold"
             }
@@ -3132,7 +3132,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The “Great Retreat” & 1936",
+          "label": "2. The “Great Retreat” & 1936 Family Code",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
@@ -3172,7 +3172,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Women’s Employment & the “Double",
+          "label": "4. Women’s Employment & the “Double Burden”",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
@@ -3232,7 +3232,7 @@
         },
         {
           "id": "b6",
-          "label": "7. From National Tolerance to",
+          "label": "7. From National Tolerance to Russification & Purges",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
@@ -3272,7 +3272,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Ethnic Operations & Mass Borderland",
+          "label": "9. Ethnic Operations & Mass Borderland Deportations",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
@@ -3371,14 +3371,14 @@
           "date": "1939–Jun 1941",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "From the Nazi–Soviet Pact to Surprise",
+            "title": "From the Nazi–Soviet Pact to Surprise Attack",
             "sub": "Why did the German invasion catch Stalin unprepared in June 1941?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Territorial Losses & the Siege",
+            "title": "Territorial Losses & the Siege of Leningrad",
             "sub": "Within weeks, Axis armies drove deep inside Soviet territory.",
             "tone": "blue"
           }
@@ -3389,7 +3389,7 @@
           "date": "Summer–Autumn 1941",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Territorial Losses & the Siege",
+            "title": "Territorial Losses & the Siege of Leningrad",
             "sub": "What devastating losses hit Soviet forces during summer 1941?",
             "tone": "blue"
           },
@@ -3462,19 +3462,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "From the Nazi–Soviet Pact",
+              "title": "From the Nazi–Soviet Pact to Surprise Attack",
               "sub": "Within weeks, Axis armies drove deep inside Soviet territory.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Evacuating Factories East",
+              "title": "Evacuating Factories East of the Urals",
               "sub": "Meanwhile, German tanks closed within sight of Moscow.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Patriotism & the Great",
+              "title": "Patriotism & the Great Patriotic War",
               "sub": "Operation Barbarossa shattered unprepared Soviet defences, forcing massive evacuation of factories east.",
               "tone": "gold"
             }
@@ -3504,7 +3504,7 @@
         },
         {
           "id": "b1",
-          "label": "2. From the Nazi–Soviet Pact to",
+          "label": "2. From the Nazi–Soviet Pact to Surprise Attack",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
@@ -3544,7 +3544,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Territorial Losses & the Siege of",
+          "label": "4. Territorial Losses & the Siege of Leningrad",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
@@ -3564,7 +3564,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Evacuating Factories East of the",
+          "label": "5. Evacuating Factories East of the Urals",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
@@ -3604,7 +3604,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Russian Winter & the Defence of",
+          "label": "7. Russian Winter & the Defence of Moscow",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
@@ -3840,7 +3840,7 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Allied Lend-Lease & the Western",
+              "title": "Allied Lend-Lease & the Western Front",
               "sub": "By July 1943, Soviet armies never stopped advancing west.",
               "tone": "red"
             },
@@ -3936,7 +3936,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Allied Lend-Lease & the Western",
+          "label": "5. Allied Lend-Lease & the Western Front",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
@@ -4206,13 +4206,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The Fourth Five-Year Plan",
+              "title": "The Fourth Five-Year Plan & Heavy Recovery",
               "sub": "Meanwhile, Soviet scientists raced desperately for nuclear parity.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Returning Prisoners & Gulag",
+              "title": "Returning Prisoners & Gulag Expansion",
               "sub": "Cultural control tightened just as savagely under Andrei Zhdanov.",
               "tone": "red"
             },
@@ -4248,7 +4248,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Fourth Five-Year Plan & Heavy",
+          "label": "2. The Fourth Five-Year Plan & Heavy Recovery",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/cold_war/soviet_election_poster_1946.jpg",
@@ -4288,7 +4288,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Superpower Security & the Atomic",
+          "label": "4. Superpower Security & the Atomic Bomb",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
@@ -4308,7 +4308,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Returning Prisoners & Gulag",
+          "label": "5. Returning Prisoners & Gulag Expansion",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",

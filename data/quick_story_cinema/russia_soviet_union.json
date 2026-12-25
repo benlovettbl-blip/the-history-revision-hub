@@ -243,7 +243,7 @@
         },
         {
           "id": "b3",
-          "label": "3. Rural Strain and Growing Peasant",
+          "label": "3. Rural Strain and Growing Peasant Discontent",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -264,7 +264,7 @@
         },
         {
           "id": "b4",
-          "label": "4. Economic Crisis and Town Worker ",
+          "label": "4. Economic Crisis and Town Worker Strikes",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -546,7 +546,7 @@
           "date": "2–3 MAR 1917",
           "top": {
             "kicker": "2–3 Mar 1917: Dynasty Ends",
-            "title": "Abdication at Pskov",
+            "title": "Abdication at Pskov and End of the Romanovs",
             "sub": "Generals & Duma envoys urged Nicholas out",
             "tone": "red"
           },
@@ -577,7 +577,7 @@
             },
             {
               "kicker": "2–3 MAR 1917",
-              "title": "Abdication at Pskov",
+              "title": "Abdication at Pskov and End of the Romanovs",
               "sub": "Generals abandoned Nicholas; Mikhail refused the crown",
               "tone": "gold"
             }
@@ -1096,7 +1096,7 @@
         },
         {
           "id": "b2",
-          "label": "2. Establishment of the Provisional",
+          "label": "2. Establishment of the Provisional Government",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -1138,7 +1138,7 @@
         },
         {
           "id": "b4",
-          "label": "4. Weaknesses Over War and the Land",
+          "label": "4. Weaknesses Over War and the Land Question",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -1159,7 +1159,7 @@
         },
         {
           "id": "b5",
-          "label": "5. Kerensky and the Disastrous June",
+          "label": "5. Kerensky and the Disastrous June Offensive",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1420,7 +1420,7 @@
           "date": "25–26 OCT 1917",
           "top": {
             "kicker": "26 Oct: New Soviet Regime",
-            "title": "Reasons for Bolshevik Victory",
+            "title": "Reasons for Bolshevik Victory in October",
             "sub": "Weak foes, clear slogans & rival walkout",
             "tone": "red"
           },
@@ -1554,7 +1554,7 @@
         },
         {
           "id": "b3",
-          "label": "3. The July Days Setback and Autumn",
+          "label": "3. The July Days Setback and Autumn Soviet Surge",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1617,7 +1617,7 @@
         },
         {
           "id": "b6",
-          "label": "6. Reasons for Bolshevik Victory in",
+          "label": "6. Reasons for Bolshevik Victory in October",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -2033,7 +2033,7 @@
         },
         {
           "id": "b5",
-          "label": "5. Treaty of Brest-Litovsk: Reasons",
+          "label": "5. Treaty of Brest-Litovsk: Reasons & Terms",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -2054,7 +2054,7 @@
         },
         {
           "id": "b6",
-          "label": "6. Significance & Hostile Reactions",
+          "label": "6. Significance & Hostile Reactions to the Treaty",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -2222,7 +2222,7 @@
           "date": "Summer 1918",
           "top": {
             "kicker": "40,000 Czech Legion Revolt",
-            "title": "Causes & Rival Factions",
+            "title": "Causes & Rival Factions of the Civil War",
             "sub": "Reds vs Whites, peasant Greens & nationalists",
             "tone": "red"
           },
@@ -2313,7 +2313,7 @@
           "rows": [
             {
               "kicker": "SUMMER 1918",
-              "title": "Causes & Rival Factions",
+              "title": "Causes & Rival Factions of the Civil War",
               "sub": "Czech Legion sparked war between Reds, Whites & Greens",
               "tone": "red"
             },
@@ -2928,7 +2928,7 @@
         },
         {
           "id": "b6",
-          "label": "6. Centralisation, the Politburo & ",
+          "label": "6. Centralisation, the Politburo & Creation of the USSR",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -3132,7 +3132,7 @@
           "date": "1921 – 1924",
           "top": {
             "kicker": "1920: Legal Abortion & Divorce",
-            "title": "Social Changes for Women",
+            "title": "Social Changes for Women & Family Life",
             "sub": "Zhenotdel campaigned under Kollontai",
             "tone": "blue"
           },
@@ -3281,7 +3281,7 @@
         },
         {
           "id": "b2",
-          "label": "2. The New Economic Policy: Reasons",
+          "label": "2. The New Economic Policy: Reasons & Terms",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -3365,7 +3365,7 @@
         },
         {
           "id": "b6",
-          "label": "6. Agitprop, Cinema & Experimental ",
+          "label": "6. Agitprop, Cinema & Experimental Culture",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -3739,7 +3739,7 @@
         },
         {
           "id": "b3",
-          "label": "3. Stalin vs His Rivals: Strengths ",
+          "label": "3. Stalin vs His Rivals: Strengths & Weaknesses",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4155,7 +4155,7 @@
         },
         {
           "id": "b2",
-          "label": "2. Reasons for the Purges & Kirov’s",
+          "label": "2. Reasons for the Purges & Kirov’s Murder",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -4592,7 +4592,7 @@
         },
         {
           "id": "b2",
-          "label": "2. Propaganda, Censorship & Control",
+          "label": "2. Propaganda, Censorship & Control of the Media",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -4634,7 +4634,7 @@
         },
         {
           "id": "b4",
-          "label": "4. Control over Religion: Churches,",
+          "label": "4. Control over Religion: Churches, Mosques & Atheism",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -4862,7 +4862,7 @@
           "date": "1930s",
           "top": {
             "kicker": "10 Million+ Komsomol Members",
-            "title": "Pioneers, Komsomol & Pavlik",
+            "title": "Pioneers, Komsomol & Pavlik Morozov",
             "sub": "Party duty placed above family ties",
             "tone": "gold"
           },
@@ -5508,7 +5508,7 @@
         },
         {
           "id": "b4",
-          "label": "4. “Liquidation of the Kulaks as a ",
+          "label": "4. “Liquidation of the Kulaks as a Class”",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -6361,7 +6361,7 @@
         },
         {
           "id": "b3",
-          "label": "3. Working Conditions, Discipline &",
+          "label": "3. Working Conditions, Discipline & Internal Passports",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -6798,7 +6798,7 @@
         },
         {
           "id": "b3",
-          "label": "3. Women’s Employment & the “Double",
+          "label": "3. Women’s Employment & the “Double Burden”",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",

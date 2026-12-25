@@ -114,7 +114,7 @@
             },
             {
               "kicker": "September 1914",
-              "title": "Battle of the Marne & Retreat",
+              "title": "Battle of the Marne & Retreat to the Aisne",
               "sub": "Both armies then tried turning north toward the open sea.",
               "tone": "gold"
             },
@@ -170,7 +170,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Belgian Resistance & the",
+          "label": "3. Belgian Resistance & the BEF",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -210,7 +210,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Battle of the Marne",
+          "label": "5. Battle of the Marne & Retreat to the Aisne",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -230,7 +230,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Race to the Sea",
+          "label": "6. Race to the Sea & Stalemate",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -285,14 +285,15 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Link why Germany’s gamble stalled in 1914. The Schlieffen Plan relied on speed and weak resistance. Belgian grit and Russia’s fast call-up broke that timetable. The Race to the Sea then locked armies into trenches. <short pause> A six-week war became four grim years.",
+          "ttsText": "Link why Germany’s gamble stalled in 1914. The Schlieffen Plan relied on speed and weak resistance. Belgian grit and Russia’s fast call-up broke that timetable. The Race to the Sea then locked armies into trenches. <short pause> A six-week war became four grim years.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
               "label": "WAR PLAN",
               "sub": "1905–1914",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
@@ -345,8 +346,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Schlieffen Plan, Battle of the in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Shlee-fen Plan, Battle of the in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the Schlieffen Plan and Battle of the Marne in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the Schlieffen Plan and Battle of the Marne in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -464,19 +465,19 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Trench System Design",
+              "title": "Trench System Design & No-Man’s-Land",
               "sub": "1914–1917",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Machine Guns, Wire & Heavy",
+              "title": "Machine Guns, Wire & Heavy Artillery",
               "sub": "1914–1917",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Tanks, Aircraft & Limited",
+              "title": "Tanks, Aircraft & Limited Breakthroughs",
               "sub": "1916–1917",
               "tone": "red"
             }
@@ -489,7 +490,7 @@
           "cards": [
             {
               "kicker": "1914–1917",
-              "title": "Machine Guns, Wire & Heavy",
+              "title": "Machine Guns, Wire & Heavy Artillery",
               "sub": "Desperate commanders introduced terrifying new inventions to break the deadlock.",
               "tone": "blue"
             },
@@ -501,7 +502,7 @@
             },
             {
               "kicker": "1916–1917",
-              "title": "Tanks, Aircraft & Limited",
+              "title": "Tanks, Aircraft & Limited Breakthroughs",
               "sub": "With no miracle weapon available, generals turned to brutal battles of attrition.",
               "tone": "red"
             }
@@ -531,7 +532,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Trench System Design &",
+          "label": "2. Trench System Design & No-Man’s-Land",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -551,7 +552,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Mud, Rats, Lice &",
+          "label": "3. Mud, Rats, Lice & Trench Foot",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -571,7 +572,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Machine Guns, Wire &",
+          "label": "4. Machine Guns, Wire & Heavy Artillery",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -611,7 +612,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Tanks, Aircraft & Limited",
+          "label": "6. Tanks, Aircraft & Limited Breakthroughs",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -666,14 +667,15 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "See why defenders ruled the Western Front. Deep layered trenches gave troops cover from fire. Machine guns, barbed wire, and heavy shells shredded open attacks. Early tanks and aircraft still struggled to break through. <short pause> Every small gain carried huge human cost.",
+          "ttsText": "See why defenders ruled the Western Front. Deep layered trenches gave troops cover from fire. Machine guns, barbed wire, and heavy shells shredded open attacks. Early tanks and aircraft still struggled to break through. <short pause> Every small gain carried huge human cost.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
               "label": "TRENCH DESIGN",
               "sub": "1914–1917",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
@@ -726,8 +728,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Trench Warfare, Daily Life & in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Trench Warfare, Daily Life & in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is trench warfare, daily life, and weapons in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is trench warfare, daily life, and weapons in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -791,7 +793,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Creeping Barrage, Tanks & Somme",
+            "title": "Creeping Barrage, Tanks & Somme Verdict",
             "sub": "July–Nov 1916 · Adaptation",
             "tone": "gold"
           }
@@ -857,7 +859,7 @@
             },
             {
               "label": "STEP 3",
-              "title": "Price of Attrition & Remembering",
+              "title": "Price of Attrition & Remembering the Dead",
               "sub": "1916–1917",
               "tone": "red"
             }
@@ -882,7 +884,7 @@
             },
             {
               "kicker": "1916–1917",
-              "title": "Price of Attrition",
+              "title": "Price of Attrition & Remembering the Dead",
               "sub": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
               "tone": "red"
             }
@@ -932,7 +934,7 @@
         },
         {
           "id": "b2",
-          "label": "3. The Battle of the",
+          "label": "3. The Battle of the Somme: Haig & First Day",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -952,7 +954,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Creeping Barrage, Tanks &",
+          "label": "4. Creeping Barrage, Tanks & Somme Verdict",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -972,7 +974,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Passchendaele: Third Ypres in",
+          "label": "5. Passchendaele: Third Ypres in Flooded Mud",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -992,7 +994,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Price of Attrition &",
+          "label": "6. Price of Attrition & Remembering the Dead",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -1047,8 +1049,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Compare Verdun, the Somme, and Passchendaele. At Verdun, Germany sought to bleed France white. British commanders tested creeping barrages to protect charging troops. Mud, wire, and shells turned each offensive into grinding attrition. <short pause> Losses eclipsed modest shifts on the map.",
+          "ttsText": "Compare Verdun, the Somme, and Passchendaele. At Verdun, Germany sought to bleed France white. British commanders tested creeping barrages to protect charging troops. Mud, wire, and shells turned each offensive into grinding attrition. <short pause> Losses eclipsed modest shifts on the map.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
@@ -1107,8 +1109,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Battles of Attrition: Verdun, the in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Battles of Attrition: Verdun, the in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the battles of attrition in 1916 and 1917 in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the battles of attrition in 1916 and 1917 in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1165,7 +1167,7 @@
           "date": "1914–1915",
           "top": {
             "kicker": "STAGE 1",
-            "title": "War of Movement: Tannenberg",
+            "title": "War of Movement: Tannenberg & Masurian Lakes",
             "sub": "1914–1915 · Eastern Disaster",
             "tone": "blue"
           },
@@ -1238,7 +1240,7 @@
             },
             {
               "label": "STEP 3",
-              "title": "Treaty of Brest-Litovsk & Western",
+              "title": "Treaty of Brest-Litovsk & Western Consequences",
               "sub": "March 1918",
               "tone": "red"
             }
@@ -1263,7 +1265,7 @@
             },
             {
               "kicker": "March 1918",
-              "title": "Treaty of Brest-Litovsk",
+              "title": "Treaty of Brest-Litovsk & Western Consequences",
               "sub": "Yet war was never confined to Europe’s eastern and western plains.",
               "tone": "red"
             }
@@ -1293,7 +1295,7 @@
         },
         {
           "id": "b1",
-          "label": "2. War of Movement: Tannenberg",
+          "label": "2. War of Movement: Tannenberg & Masurian Lakes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1313,7 +1315,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Supply Collapse & the",
+          "label": "3. Supply Collapse & the Brusilov Offensive",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -1373,7 +1375,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Treaty of Brest-Litovsk &",
+          "label": "6. Treaty of Brest-Litovsk & Western Consequences",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -1428,8 +1430,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Follow Russia’s collapse on the Eastern Front. Brutal defeats drained supplies and faith in the Tsar. Revolution toppled Nicholas II and wrecked army morale. Brest-Litovsk then freed German divisions for France. <short pause> Russia’s exit raised the stakes in the west.",
+          "ttsText": "Follow Russia’s collapse on the Eastern Front. Brutal defeats drained supplies and faith in the Tsar. Revolution toppled Nicholas II and wrecked army morale. Brest-Litovsk then freed German divisions for France. <short pause> Russia’s exit raised the stakes in the west.",
           "compareImages": [
             {
               "src": "/images/cie_ww1/atlas/cie_ww1_era_2_global_fronts_sea_1914_1917.svg",
@@ -1488,8 +1490,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Eastern Front, Russian Collapse & in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Eastern Front, Russian Collapse & in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the Eastern Front and Russia’s collapse in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the Eastern Front and Russia’s collapse in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1553,7 +1555,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Middle East, Arab Revolt & T. E.",
+            "title": "Middle East, Arab Revolt & T. E. Lawrence",
             "sub": "1916–1918 · Middle East",
             "tone": "gold"
           }
@@ -1613,13 +1615,13 @@
             },
             {
               "label": "STEP 2",
-              "title": "Middle East, Arab Revolt & T. E.",
+              "title": "Middle East, Arab Revolt & T. E. Lawrence",
               "sub": "1916–1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Indian, African, Canadian",
+              "title": "Indian, African & Imperial Troops",
               "sub": "1914–1918",
               "tone": "red"
             }
@@ -1632,19 +1634,19 @@
           "cards": [
             {
               "kicker": "1916–1918",
-              "title": "Middle East, Arab Revolt & T.",
+              "title": "Middle East, Arab Revolt & T. E. Lawrence",
               "sub": "Meanwhile, fierce campaigns raged across Germany’s distant African and Pacific colonies.",
               "tone": "blue"
             },
             {
               "kicker": "1914–1918",
-              "title": "Fighting Across German",
+              "title": "Fighting Across German Colonies",
               "sub": "Millions more imperial soldiers and labourers sustained the main European fronts too.",
               "tone": "gold"
             },
             {
               "kicker": "1914–1918",
-              "title": "Indian, African, Canadian",
+              "title": "Indian, African & Imperial Troops",
               "sub": "Far from dry land, a silent naval war slowly strangled Germany at sea.",
               "tone": "red"
             }
@@ -1674,7 +1676,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Dardanelles Failure & Anzac",
+          "label": "2. Dardanelles Failure & Anzac Cove",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -1714,7 +1716,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Middle East, Arab Revolt",
+          "label": "4. Middle East, Arab Revolt & T. E. Lawrence",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -1754,7 +1756,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Indian, African, Canadian, ANZAC",
+          "label": "6. Indian, African, Canadian, ANZAC & Caribbean Troops",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -1809,8 +1811,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Step back and see a truly global war. Gallipoli stalled on the rocky cliffs of Anzac Cove. In the Middle East, Arab fighters backed Allied advances against Ottoman rule. Troops from India, Africa, Canada, and the Caribbean fought across continents. <short pause> Empire powered the war effort.",
+          "ttsText": "Step back and see a truly global war. Gallipoli stalled on the rocky cliffs of Anzac Cove. In the Middle East, Arab fighters backed Allied advances against Ottoman rule. Troops from India, Africa, Canada, and the Caribbean fought across continents. <short pause> Empire powered the war effort.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
@@ -1869,8 +1871,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Gallipoli, Middle East, Colonies & in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Gal-lip-o-li, Middle East, Colonies & in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is Gallipoli, the Middle East, and imperial troops in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is Gallipoli, the Middle East, and imperial troops in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1934,7 +1936,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "German U-Boats & Sinking",
+            "title": "German U-Boats & Sinking of the Lusitania",
             "sub": "1915 · Lusitania",
             "tone": "gold"
           }
@@ -1945,7 +1947,7 @@
           "date": "KT 2.3",
           "kicker": "STAGE 2",
           "num": "JUTLAND 1916",
-          "sub": "Battle of Jutland: Tactical Draw",
+          "sub": "Battle of Jutland: Tactical Draw vs Strategic Control",
           "tone": "blue",
           "bullets": [
             "**The British Naval Blockade** — 1914–1918",
@@ -1994,7 +1996,7 @@
             },
             {
               "label": "STEP 2",
-              "title": "German U-Boats & Sinking",
+              "title": "German U-Boats & Sinking of the Lusitania",
               "sub": "1915",
               "tone": "gold"
             },
@@ -2013,7 +2015,7 @@
           "cards": [
             {
               "kicker": "1915",
-              "title": "German U-Boats & Sinking",
+              "title": "German U-Boats & Sinking of the Lusitania",
               "sub": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
               "tone": "blue"
             },
@@ -2075,7 +2077,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Battle of Jutland: Tactical",
+          "label": "3. Battle of Jutland: Tactical Draw vs Strategic Control",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -2095,7 +2097,7 @@
         },
         {
           "id": "b3",
-          "label": "4. German U-Boats & Sinking",
+          "label": "4. German U-Boats & Sinking of the Lusitania",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -2190,8 +2192,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Weigh sea power beyond one battle. Britain’s distant blockade slowly starved Germany of vital imports. German U-boats struck back and sank the Lusitania. Armed Allied convoys then cut losses and kept supply lines alive. <short pause> Controlling sea lanes won the long war.",
+          "ttsText": "Weigh sea power beyond one battle. Britain’s distant blockade slowly starved Germany of vital imports. German U-boats struck back and sank the Lusitania. Armed Allied convoys then cut losses and kept supply lines alive. <short pause> Controlling sea lanes won the long war.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
@@ -2250,8 +2252,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is War at Sea: Jutland, Blockade in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is War at Sea: Jutland, Blockade in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the war at sea, Jutland, and the blockade in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the war at sea, Jutland, and the blockade in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -2308,14 +2310,14 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "DORA Controls, Censorship & Zeppelin",
+            "title": "DORA Controls, Censorship & Zeppelin Raids",
             "sub": "1914–1918 · DORA Controls",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Recruitment, Pals Battalions & 1916",
+            "title": "Recruitment, Pals Battalions & 1916 Conscription",
             "sub": "1914–1916 · Conscription",
             "tone": "gold"
           }
@@ -2340,7 +2342,7 @@
           "date": "KT 3.1",
           "kicker": "TURNING POINT",
           "num": "CONSCRIPTION",
-          "sub": "Recruitment, Pals Battalions & 1916",
+          "sub": "Recruitment, Pals Battalions & 1916 Conscription",
           "tone": "gold",
           "bullets": [
             "**Food Queues & Compulsory Rationing** — 1917–1918",
@@ -2369,19 +2371,19 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "DORA Controls, Censorship",
+              "title": "DORA Controls, Censorship & Zeppelin Raids",
               "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Recruitment, Pals Battalions",
+              "title": "Recruitment, Pals Battalions & 1916 Conscription",
               "sub": "1914–1916",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Women in Transport, Farming",
+              "title": "Women in Transport, Farming & Munitions",
               "sub": "1915–1918",
               "tone": "red"
             }
@@ -2394,19 +2396,19 @@
           "cards": [
             {
               "kicker": "1914–1916",
-              "title": "Recruitment, Pals Battalions",
+              "title": "Recruitment, Pals Battalions & 1916 Conscription",
               "sub": "Millions of men marching away triggered a dangerous shortage of shells at home.",
               "tone": "blue"
             },
             {
               "kicker": "1915–1917",
-              "title": "The Shell Crisis & Munitions",
+              "title": "The Shell Crisis & Munitions Factories",
               "sub": "Women’s essential war service transformed jobs far beyond factory benches.",
               "tone": "gold"
             },
             {
               "kicker": "1915–1918",
-              "title": "Women in Transport, Farming",
+              "title": "Women in Transport, Farming & Munitions",
               "sub": "Across the North Sea, civilians faced far crueller hunger on the German Home Front.",
               "tone": "red"
             }
@@ -2436,7 +2438,7 @@
         },
         {
           "id": "b1",
-          "label": "2. DORA Controls, Censorship &",
+          "label": "2. DORA Controls, Censorship & Zeppelin Raids",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2456,7 +2458,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Food Queues & Compulsory",
+          "label": "3. Food Queues & Compulsory Rationing",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -2476,7 +2478,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Recruitment, Pals Battalions &",
+          "label": "4. Recruitment, Pals Battalions & 1916 Conscription",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2496,7 +2498,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Shell Crisis &",
+          "label": "5. The Shell Crisis & Munitions Factories",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
@@ -2516,7 +2518,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Women in Transport, Farming",
+          "label": "6. Women in Transport, Farming & Munitions",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2571,14 +2573,15 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Connect total war to everyday British life. DORA brought censorship, rationing, and Zeppelin blackouts. Pals Battalions turned volunteer pride into 1916 conscription. Women stepped into munitions, farming, transport, and nursing. <short pause> The war transformed home society as deeply as the front.",
+          "ttsText": "Connect total war to everyday British life. DORA brought censorship, rationing, and Zeppelin blackouts. Pals Battalions turned volunteer pride into 1916 conscription. Women stepped into munitions, farming, transport, and nursing. <short pause> The war transformed home society as deeply as the front.",
           "compareImages": [
             {
               "src": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
               "label": "DORA CONTROLS",
               "sub": "1914–1918",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
@@ -2631,8 +2634,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is British Home Front: DORA, Conscription in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is British Home Front: Do-rah, Conscription in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the British Home Front, DORA, and conscription in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the British Home Front, DORA, and conscription in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -2689,14 +2692,14 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Allied Naval Blockade & Severe",
+            "title": "Allied Naval Blockade & Severe Civilian Hunger",
             "sub": "1914–1918 · Blockade Hunger",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Coal Shortages & Rising Civilian",
+            "title": "Coal Shortages & Rising Civilian Deaths",
             "sub": "1916–1918 · Cold & Death",
             "tone": "gold"
           }
@@ -2750,19 +2753,19 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Allied Naval Blockade & Severe",
+              "title": "Allied Naval Blockade & Severe Civilian Hunger",
               "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Coal Shortages & Rising Civilian",
+              "title": "Coal Shortages & Rising Civilian Deaths",
               "sub": "1916–1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Crumbling Trust in Kaiser Wilhelm",
+              "title": "Crumbling Trust in Kaiser Wilhelm II",
               "sub": "1917–1918",
               "tone": "red"
             }
@@ -2775,7 +2778,7 @@
           "cards": [
             {
               "kicker": "1916–1918",
-              "title": "Coal Shortages & Rising",
+              "title": "Coal Shortages & Rising Civilian Deaths",
               "sub": "Desperate workers finally stopped trusting generals and walked out of factories.",
               "tone": "blue"
             },
@@ -2787,7 +2790,7 @@
             },
             {
               "kicker": "1917–1918",
-              "title": "Crumbling Trust in Kaiser",
+              "title": "Crumbling Trust in Kaiser Wilhelm II",
               "sub": "Across every nation, governments relied heavily on propaganda and censorship to hide strain.",
               "tone": "red"
             }
@@ -2817,7 +2820,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Allied Naval Blockade &",
+          "label": "2. Allied Naval Blockade & Severe Civilian Hunger",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2837,7 +2840,7 @@
         },
         {
           "id": "b2",
-          "label": "3. The Turnip Winter &",
+          "label": "3. The Turnip Winter & Ersatz Food",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2857,7 +2860,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Coal Shortages & Rising",
+          "label": "4. Coal Shortages & Rising Civilian Deaths",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2877,7 +2880,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Wartime Strikes & Spanish",
+          "label": "5. Wartime Strikes & Spanish Flu",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2897,7 +2900,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Crumbling Trust in Kaiser",
+          "label": "6. Crumbling Trust in Kaiser Wilhelm II",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
@@ -2952,8 +2955,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Trace how blockade broke Germany at home. Missing imports brought harsh hunger during the Turnip Winter. Coal shortages left homes freezing as civilian deaths rose. Anger and distrust steadily stripped Kaiser Wilhelm II of support. <short pause> Starvation cracked Germany from the inside.",
+          "ttsText": "Trace how blockade broke Germany at home. Missing imports brought harsh hunger during the Turnip Winter. Coal shortages left homes freezing as civilian deaths rose. Anger and distrust steadily stripped Kaiser Wilhelm II of support. <short pause> Starvation cracked Germany from the inside.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
@@ -3012,8 +3015,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is German Home Front: Blockade, Turnip in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is German Home Front: Blockade, Turnip in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the German Home Front and the blockade in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the German Home Front and the blockade in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3070,7 +3073,7 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Posters, Newspapers & Official War",
+            "title": "Posters, Newspapers & Official War Films",
             "sub": "1914–1918 · Propaganda",
             "tone": "blue"
           },
@@ -3131,19 +3134,19 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Posters, Newspapers & Official",
+              "title": "Posters, Newspapers & Official War Films",
               "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "White Feathers & Anti-German",
+              "title": "White Feathers & Anti-German Hostility",
               "sub": "1914–1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Prison & Resistance to Military",
+              "title": "Prison & Resistance to Military Service",
               "sub": "1916–1918",
               "tone": "red"
             }
@@ -3156,19 +3159,19 @@
           "cards": [
             {
               "kicker": "1914–1918",
-              "title": "White Feathers & Anti-German",
+              "title": "White Feathers & Anti-German Hostility",
               "sub": "When conscription began in 1916, refusing to fight brought even harsher punishment.",
               "tone": "blue"
             },
             {
               "kicker": "1916–1918",
-              "title": "Conscientious Objectors",
+              "title": "Conscientious Objectors & Tribunals",
               "sub": "Absolutists paid dearly inside stone cells and even military firing lines.",
               "tone": "gold"
             },
             {
               "kicker": "1916–1918",
-              "title": "Prison & Resistance",
+              "title": "Prison & Resistance to Military Service",
               "sub": "By 1917, two giant shifts on land and sea set up the final dramatic act of the war.",
               "tone": "red"
             }
@@ -3198,7 +3201,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Posters, Newspapers & Official",
+          "label": "2. Posters, Newspapers & Official War Films",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3238,7 +3241,7 @@
         },
         {
           "id": "b3",
-          "label": "4. White Feathers & Anti-German",
+          "label": "4. White Feathers & Anti-German Hostility",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3278,7 +3281,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Prison & Resistance to",
+          "label": "6. Prison & Resistance to Military Service",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3333,8 +3336,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "See how states controlled minds in wartime. Posters, press rules, and official films painted enemies as monsters. White feathers and anti-German riots policed dissent on the streets. Objectors faced harsh jail terms for refusing to fight. <short pause> Truth became an early casualty of war.",
+          "ttsText": "See how states controlled minds in wartime. Posters, press rules, and official films painted enemies as monsters. White feathers and anti-German riots policed dissent on the streets. Objectors faced harsh jail terms for refusing to fight. <short pause> Truth became an early casualty of war.",
           "compareImages": [
             {
               "src": "/images/great_war_part2/gw2_l1_b1_louvain_library_ruins_1914.jpg",
@@ -3393,8 +3396,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Propaganda, Censorship & Conscientious Objectors in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Propaganda, Censorship & Conscientious Objectors in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is propaganda, censorship, and conscientious objectors in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is propaganda, censorship, and conscientious objectors in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3451,7 +3454,7 @@
           "date": "1914–1917",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Neutrality, Lusitania Outrage & Trade",
+            "title": "Neutrality, Lusitania Outrage & Trade Ties",
             "sub": "1914–1917 · US Neutrality",
             "tone": "blue"
           },
@@ -3512,7 +3515,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Neutrality, Lusitania Outrage",
+              "title": "Neutrality, Lusitania Outrage & Trade Ties",
               "sub": "1914–1917",
               "tone": "blue"
             },
@@ -3524,7 +3527,7 @@
             },
             {
               "label": "STEP 3",
-              "title": "Fresh American Troops & Allied",
+              "title": "Fresh American Troops & Allied Morale",
               "sub": "1917–1918",
               "tone": "red"
             }
@@ -3549,7 +3552,7 @@
             },
             {
               "kicker": "1917–1918",
-              "title": "Fresh American Troops",
+              "title": "Fresh American Troops & Allied Morale",
               "sub": "Realising time was running out fast, Ludendorff gambled everything in spring 1918.",
               "tone": "red"
             }
@@ -3579,7 +3582,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Neutrality, Lusitania Outrage &",
+          "label": "2. Neutrality, Lusitania Outrage & Trade Ties",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3639,7 +3642,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Declaration of War, Loans",
+          "label": "5. Declaration of War, Loans & Ships",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -3659,7 +3662,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Fresh American Troops &",
+          "label": "6. Fresh American Troops & Allied Morale",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3714,8 +3717,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Follow America’s path into the war. U-boat attacks like the Lusitania angered neutral Americans. The Zimmermann Telegram then pushed Washington past patience. Fresh US troops lifted tired Allies and crushed German hopes. <short pause> American entry tipped the balance decisively.",
+          "ttsText": "Follow America’s path into the war. U-boat attacks like the Lusitania angered neutral Americans. The Zimmermann Telegram then pushed Washington past patience. Fresh US troops lifted tired Allies and crushed German hopes. <short pause> American entry tipped the balance decisively.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/ki_woodrow_wilson.jpg",
@@ -3774,8 +3777,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Entry of the United States in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Entry of the United States in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the entry of the United States in 1917 in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the entry of the United States in 1917 in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3839,7 +3842,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Exhausted Supplies & American",
+            "title": "Exhausted Supplies & American Reinforcements",
             "sub": "June–July 1918 · Offensive Halted",
             "tone": "gold"
           }
@@ -3864,7 +3867,7 @@
           "date": "KT 4.2",
           "kicker": "TURNING POINT",
           "num": "OFFENSIVE HALTED",
-          "sub": "Exhausted Supplies & American",
+          "sub": "Exhausted Supplies & American Reinforcements",
           "tone": "gold",
           "bullets": [
             "**Early Breakthroughs & Overstretched** — March–June 1918",
@@ -3893,13 +3896,13 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Germany’s Gamble Using Eastern",
+              "title": "Germany’s Gamble Using Eastern Troops",
               "sub": "March 1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Exhausted Supplies & American",
+              "title": "Exhausted Supplies & American Reinforcements",
               "sub": "June–July 1918",
               "tone": "gold"
             },
@@ -3918,7 +3921,7 @@
           "cards": [
             {
               "kicker": "June–July 1918",
-              "title": "Exhausted Supplies & American",
+              "title": "Exhausted Supplies & American Reinforcements",
               "sub": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
               "tone": "blue"
             },
@@ -3960,7 +3963,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Germany’s Gamble Using Eastern",
+          "label": "2. Germany’s Gamble Using Eastern Troops",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -3980,7 +3983,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Early Breakthroughs & Overstretched",
+          "label": "3. Early Breakthroughs & Overstretched Bulges",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -4000,7 +4003,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Exhausted Supplies & American",
+          "label": "4. Exhausted Supplies & American Reinforcements",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4095,8 +4098,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Trace 1918’s dramatic swing. Germany gambled on eastern troops in the Spring Offensive. Stretched supply lines and fresh US arrivals stalled the push. Allied armies then breached the Hindenburg Line in force. <short pause> Momentum flipped from near defeat to victory.",
+          "ttsText": "Trace 1918’s dramatic swing. Germany gambled on eastern troops in the Spring Offensive. Stretched supply lines and fresh US arrivals stalled the push. Allied armies then breached the Hindenburg Line in force. <short pause> Momentum flipped from near defeat to victory.",
           "compareImages": [
             {
               "src": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
@@ -4155,8 +4158,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is Ludendorff Spring Offensive & Allied in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is Loo-den-dorf Spring Offensive & Allied in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is the 1918 Spring Offensive and Allied victory in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is the 1918 Spring Offensive and Allied victory in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -4286,7 +4289,7 @@
             },
             {
               "label": "STEP 3",
-              "title": "Silence, Grief & the End",
+              "title": "Silence, Grief & the End of the First World War",
               "sub": "November 1918",
               "tone": "red"
             }
@@ -4299,7 +4302,7 @@
           "cards": [
             {
               "kicker": "9 November 1918",
-              "title": "Abdication of Kaiser Wilhelm",
+              "title": "Abdication of Kaiser Wilhelm II",
               "sub": "Two days later, German delegates climbed aboard a silent train carriage in France.",
               "tone": "blue"
             },
@@ -4311,7 +4314,7 @@
             },
             {
               "kicker": "November 1918",
-              "title": "Silence, Grief & the End",
+              "title": "Silence, Grief & the End of the First World War",
               "sub": "The First World War ended on 11 November 1918—shaping the entire twentieth century.",
               "tone": "red"
             }
@@ -4341,7 +4344,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Collapse of Bulgaria, Ottomans",
+          "label": "2. Collapse of Bulgaria, Ottomans & Austria-Hungary",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4361,7 +4364,7 @@
         },
         {
           "id": "b2",
-          "label": "3. The Kiel Mutiny &",
+          "label": "3. The Kiel Mutiny & Nationwide Revolution",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
@@ -4381,7 +4384,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Abdication of Kaiser Wilhelm",
+          "label": "4. Abdication of Kaiser Wilhelm II",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4421,7 +4424,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Silence, Grief & the",
+          "label": "6. Silence, Grief & the End of the First World War",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
@@ -4476,8 +4479,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
-          "ttsText": "Put those three steps side by side. <short pause> Each step drove the next turning point between 1914 and 1918.",
+          "text": "Link the final pieces of collapse in autumn 1918. Germany’s allies fell one by one across Europe. Strikes, mutiny at Kiel, and the Kaiser’s abdication forced peace. The Armistice halted the guns amid grief and fragile hope. <short pause> Four empires had vanished forever.",
+          "ttsText": "Link the final pieces of collapse in autumn 1918. Germany’s allies fell one by one across Europe. Strikes, mutiny at Kiel, and the Kaiser’s abdication forced peace. The Armistice halted the guns amid grief and fragile hope. <short pause> Four empires had vanished forever.",
           "compareImages": [
             {
               "src": "/images/cie_ww1/atlas/cie_ww1_era_3_collapse_armistice_1917_1918.svg",
@@ -4536,8 +4539,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 1.5,
-          "text": "That is German Collapse, Kiel Mutiny & in three minutes. <short pause> Next, try the Quick Check to lock in the facts.",
-          "ttsText": "That is German Collapse, Kiel Mutiny & in three minutes. <short pause> Next, try the Quick Check to lock in the facts."
+          "text": "That is German collapse, Kiel Mutiny, and the Armistice in three minutes. <short pause> Next, try the Quick Check to lock in the key facts.",
+          "ttsText": "That is German collapse, Kiel Mutiny, and the Armistice in three minutes. <short pause> Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [

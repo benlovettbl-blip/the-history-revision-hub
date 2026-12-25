@@ -23,7 +23,7 @@
           "date": "Jun 1941",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Ideological Rivals in a Marriage",
+            "title": "Ideological Rivals in a Marriage of Convenience",
             "sub": "Why did capitalism and communism clash even during wartime?",
             "tone": "red"
           },
@@ -114,19 +114,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Ideological Rivals",
+              "title": "Ideological Rivals in a Marriage of Convenience",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Yalta Conference",
+              "title": "The Yalta Conference at the Peak of Unity",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Atomic Diplomacy & The End",
+              "title": "Atomic Diplomacy & The End of Trust",
               "sub": "Capitalism and communism divided the Grand Alliance even as Roosevelt, Churchill.",
               "tone": "gold"
             }
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Ideological Rivals in a Marriage of",
+          "label": "2. Ideological Rivals in a Marriage of Convenience",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
@@ -196,7 +196,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Tehran Conference & Early",
+          "label": "4. The Tehran Conference & Early Compromises",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Yalta Conference at the Peak of",
+          "label": "5. The Yalta Conference at the Peak of Unity",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/potsdam_conference_1945.jpg",
@@ -272,7 +272,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference. The faces around the table had changed."
+          "subtitle": "Five months later, delegates picked through bombed-out Berlin for July 1945’s Potsdam Conference. The faces around the table had changed."
         },
         {
           "id": "b7",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Atomic Diplomacy & The End",
+          "label": "9. Atomic Diplomacy & The End of Trust",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/berlin_ruins_brandenburg_gate_1945.jpg",
@@ -395,7 +395,7 @@
           "date": "Spring 1945",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Ideological Differences & the Grand",
+            "title": "Ideological Differences & the Grand Alliance",
             "sub": "Why was the wartime Grand Alliance built on fragile foundations?",
             "tone": "red"
           },
@@ -486,7 +486,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Ideological Differences",
+              "title": "Ideological Differences & the Grand Alliance",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
@@ -498,7 +498,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Hiroshima, Nagasaki & Atomic",
+              "title": "Hiroshima, Nagasaki & Atomic Mistrust",
               "sub": "Yalta and Potsdam exposed bitter clashes over Poland, Germany, reparations.",
               "tone": "gold"
             }
@@ -528,7 +528,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Ideological Differences & the Grand",
+          "label": "2. Ideological Differences & the Grand Alliance",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l01_b1_elbe_day_torgau_1945.jpg",
@@ -568,7 +568,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Yalta Conference & Allied",
+          "label": "4. The Yalta Conference & Allied Agreements",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/potsdam_terrace_allies_1945.jpg",
@@ -588,7 +588,7 @@
         },
         {
           "id": "b4",
-          "label": "5. From Yalta to Potsdam: Changing",
+          "label": "5. From Yalta to Potsdam: Changing Faces",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l01_b3_potsdam_terrace_1945.jpg",
@@ -628,7 +628,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Potsdam Disputes Over Germany",
+          "label": "7. Potsdam Disputes Over Germany & Poland",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
@@ -668,7 +668,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Hiroshima, Nagasaki & Atomic",
+          "label": "9. Hiroshima, Nagasaki & Atomic Mistrust",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
@@ -864,7 +864,7 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Czechoslovak Coup Completes",
+              "title": "The Czechoslovak Coup Completes the Bloc",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
@@ -936,7 +936,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power."
+          "subtitle": "He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals: Warsaw, Berlin, Prague, and Budapest. He urged an Anglo-American alliance to halt Soviet power."
         },
         {
           "id": "b3",
@@ -960,7 +960,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Czechoslovak Coup Completes the",
+          "label": "5. The Czechoslovak Coup Completes the Bloc",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_1_divided_europe_1945_1949.svg",
@@ -1230,19 +1230,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Kennan’s Long Telegram",
+              "title": "Kennan’s Long Telegram & Britain’s Crisis",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Marshall Plan Rebuilds",
+              "title": "The Marshall Plan Rebuilds Western Europe",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact on Berlin & Divided",
+              "title": "Impact on Berlin & Divided Europe",
               "sub": "The Truman Doctrine pledged containment while $13 billion in Marshall Aid rebuilt Western Europe and angered Stalin.",
               "tone": "gold"
             }
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Kennan’s Long Telegram & Britain’s",
+          "label": "2. Kennan’s Long Telegram & Britain’s Crisis",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/ki_george_kennan.jpg",
@@ -1312,7 +1312,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Truman Doctrine & Global",
+          "label": "4. The Truman Doctrine & Global Containment",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
@@ -1328,11 +1328,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine. He framed the world as a stark choice between \"free peoples\"and\"totalitarian regimes\"."
+          "subtitle": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine. He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\"."
         },
         {
           "id": "b4",
-          "label": "5. The Marshall Plan Rebuilds",
+          "label": "5. The Marshall Plan Rebuilds Western Europe",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/ks3_cold_war/cw_l3_b2_gottwald_prague_1948.jpg",
@@ -1372,7 +1372,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Soviet Retaliation: Cominform",
+          "label": "7. Soviet Retaliation: Cominform & Comecon",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
@@ -1412,7 +1412,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Impact on Berlin & Divided",
+          "label": "9. Impact on Berlin & Divided Europe",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_2_alliances_1949_1956.svg",
@@ -1511,7 +1511,7 @@
           "date": "Jan–Jun 1948",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Bizonia, the Deutschmark & Stalin’s",
+            "title": "Bizonia, the Deutschmark & Stalin’s Blockade",
             "sub": "Why did Stalin launch the Berlin Blockade in June 1948?",
             "tone": "red"
           },
@@ -1602,19 +1602,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Bizonia, the Deutschmark",
+              "title": "Bizonia, the Deutschmark & Stalin’s Blockade",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Why Stalin Could Not Break",
+              "title": "Why Stalin Could Not Break the Airlift",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Formation of NATO & Armed",
+              "title": "Formation of NATO & Armed Containment",
               "sub": "Stalin’s Berlin Blockade failed before the Allied Airlift, splitting Germany into two states and forging NATO in 1949.",
               "tone": "gold"
             }
@@ -1644,7 +1644,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Bizonia, the Deutschmark &",
+          "label": "2. Bizonia, the Deutschmark & Stalin’s Blockade",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l04_b1_deutschmark_essen_1948.jpg",
@@ -1684,7 +1684,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Allied Berlin Airlift Defies",
+          "label": "4. The Allied Berlin Airlift Defies the Siege",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
@@ -1704,7 +1704,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Why Stalin Could Not Break",
+          "label": "5. Why Stalin Could Not Break the Airlift",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg",
@@ -1784,7 +1784,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Formation of NATO & Armed",
+          "label": "9. Formation of NATO & Armed Containment",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
@@ -1908,7 +1908,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "ICBMs, Polaris & Mutually Assured",
+            "title": "ICBMs, Polaris & Mutually Assured Destruction",
             "sub": "Tensions soon deepened further.",
             "tone": "gold"
           }
@@ -1919,7 +1919,7 @@
           "date": "1957–1960s",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "ICBMs, Polaris & Mutually Assured",
+            "title": "ICBMs, Polaris & Mutually Assured Destruction",
             "sub": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
             "tone": "gold"
           },
@@ -1974,19 +1974,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Escalation of the Nuclear Arms",
+              "title": "Escalation of the Nuclear Arms Race",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "ICBMs, Polaris & Mutually",
+              "title": "ICBMs, Polaris & Mutually Assured Destruction",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Kennedy’s Challenge",
+              "title": "Kennedy’s Challenge & the Apollo Programme",
               "sub": "Hydrogen bombs, ICBMs, and Sputnik pushed the arms race higher, yet Mutually Assured Destruction encouraged peaceful coexistence.",
               "tone": "gold"
             }
@@ -2056,7 +2056,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Formation of the Warsaw Pact",
+          "label": "4. Formation of the Warsaw Pact (1955)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l07_b3_polaris_missile_launch.jpg",
@@ -2076,7 +2076,7 @@
         },
         {
           "id": "b4",
-          "label": "5. ICBMs, Polaris & Mutually Assured",
+          "label": "5. ICBMs, Polaris & Mutually Assured Destruction",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
@@ -2116,7 +2116,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Space Race: Sputnik & Yuri",
+          "label": "7. The Space Race: Sputnik & Yuri Gagarin",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
@@ -2156,7 +2156,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Kennedy’s Challenge & the Apollo",
+          "label": "9. Kennedy’s Challenge & the Apollo Programme",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l07_s3_yuri_gagarin_vostok_1961.jpg",
@@ -2255,14 +2255,14 @@
           "date": "May 1955",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Rákosi’s Terror & Khrushchev’s \"Secret",
+            "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
             "sub": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Imre Nagy’s Reforms & Leaving the Warsaw",
+            "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -2273,7 +2273,7 @@
           "date": "Feb 1956",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Imre Nagy’s Reforms & Leaving the Warsaw",
+            "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "sub": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
             "tone": "blue"
           },
@@ -2298,7 +2298,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Western Inaction, Suez & Cold War",
+            "title": "Western Inaction, Suez & Cold War Consequences",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -2309,14 +2309,14 @@
           "date": "Nov 1956",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Western Inaction, Suez & Cold War",
+            "title": "Western Inaction, Suez & Cold War Consequences",
             "sub": "Why did Western powers fail to intervene during Hungary’s uprising?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "János Kádár’s Repression & Nagy’s",
+            "title": "János Kádár’s Repression & Nagy’s Execution",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -2327,7 +2327,7 @@
           "date": "Late 1956",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "János Kádár’s Repression & Nagy’s",
+            "title": "János Kádár’s Repression & Nagy’s Execution",
             "sub": "How did János Kádár restore Soviet control after November 1956?",
             "tone": "blue"
           },
@@ -2346,7 +2346,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Rákosi’s Terror & Khrushchev’s",
+              "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
@@ -2358,7 +2358,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "János Kádár’s Repression",
+              "title": "János Kádár’s Repression & Nagy’s Execution",
               "sub": "Khrushchev answered Imre Nagy’s Warsaw Pact withdrawal with tanks in Budapest, confirming rigid limits on satellite freedom.",
               "tone": "gold"
             }
@@ -2388,7 +2388,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Rákosi’s Terror & Khrushchev’s",
+          "label": "2. Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/gcse_cold_war/kt1/cw_l4_b0_toppled_stalin_statue_budapest_1956.jpg",
@@ -2428,7 +2428,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Imre Nagy’s Reforms & Leaving the",
+          "label": "4. Imre Nagy’s Reforms & Leaving the Warsaw Pact",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/gcse_cold_war/soviet_tank_budapest_1956.jpg",
@@ -2448,7 +2448,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Operation Whirlwind: Khrushchev’s",
+          "label": "5. Operation Whirlwind: Khrushchev’s Tank Invasion",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
@@ -2488,7 +2488,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Western Inaction, Suez & Cold War",
+          "label": "7. Western Inaction, Suez & Cold War Consequences",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/gcse_cold_war/kt1/cw_l4_src_b_fortepan_holed_flag_1956.jpg",
@@ -2528,7 +2528,7 @@
         },
         {
           "id": "b8",
-          "label": "9. János Kádár’s Repression &",
+          "label": "9. János Kádár’s Repression & Nagy’s Execution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/sputnik_1_satellite_1957.jpg",
@@ -2627,7 +2627,7 @@
           "date": "Nov 1958",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "The East German Refugee Crisis & Brain",
+            "title": "The East German Refugee Crisis & Brain Drain",
             "sub": "Why did millions of East Germans flee through Berlin before 1961?",
             "tone": "red"
           },
@@ -2670,7 +2670,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Construction of the Berlin Wall",
+            "title": "Construction of the Berlin Wall & Checkpoint Charlie",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -2681,14 +2681,14 @@
           "date": "13 Aug 1961",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Construction of the Berlin Wall",
+            "title": "Construction of the Berlin Wall & Checkpoint Charlie",
             "sub": "Why did East Germany build the Berlin Wall in August 1961?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Impact on Superpower Relations & Kennedy",
+            "title": "Impact on Superpower Relations & Kennedy in Berlin",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -2699,7 +2699,7 @@
           "date": "1961–63",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Impact on Superpower Relations & Kennedy",
+            "title": "Impact on Superpower Relations & Kennedy in Berlin",
             "sub": "How did Kennedy respond to the Berlin Wall in 1963?",
             "tone": "blue"
           },
@@ -2718,19 +2718,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The East German Refugee Crisis",
+              "title": "The East German Refugee Crisis & Brain Drain",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Kennedy & Khrushchev",
+              "title": "Kennedy & Khrushchev at the Vienna Summit",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact on Superpower Relations",
+              "title": "Impact on Superpower Relations & Kennedy in Berlin",
               "sub": "To plug East Germany’s crippling brain drain, Khrushchev ordered the Berlin Wall built overnight in August 1961.",
               "tone": "gold"
             }
@@ -2760,7 +2760,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The East German Refugee Crisis",
+          "label": "2. The East German Refugee Crisis & Brain Drain",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg",
@@ -2820,7 +2820,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Kennedy & Khrushchev at the Vienna",
+          "label": "5. Kennedy & Khrushchev at the Vienna Summit",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
@@ -2860,7 +2860,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Construction of the Berlin",
+          "label": "7. Construction of the Berlin Wall & Checkpoint Charlie",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/checkpoint_charlie_tanks_1961.jpg",
@@ -2900,7 +2900,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Impact on Superpower Relations",
+          "label": "9. Impact on Superpower Relations & Kennedy in Berlin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
@@ -2999,7 +2999,7 @@
           "date": "Apr 1961",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "The Cuban Revolution & Castro’s Shift",
+            "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
             "sub": "Why did Castro turn from Washington toward the Soviet Union?",
             "tone": "red"
           },
@@ -3042,7 +3042,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Thirteen Days Climax & Secret Turkey",
+            "title": "The Thirteen Days Climax & Secret Turkey Deal",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -3053,14 +3053,14 @@
           "date": "28 Oct 1962",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "The Thirteen Days Climax & Secret Turkey",
+            "title": "The Thirteen Days Climax & Secret Turkey Deal",
             "sub": "Why did the crisis end peacefully on 28 October 1962?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Hotline, Nuclear Treaties & Long-Term",
+            "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -3071,7 +3071,7 @@
           "date": "1962–63",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "The Hotline, Nuclear Treaties & Long-Term",
+            "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
             "sub": "What new nuclear safeguards followed the Cuban Missile Crisis?",
             "tone": "blue"
           },
@@ -3090,19 +3090,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The Cuban Revolution & Castro’s",
+              "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "U-2 Discovery & Kennedy’s Naval",
+              "title": "U-2 Discovery & Kennedy’s Naval Quarantine",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Hotline, Nuclear Treaties",
+              "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
               "sub": "After the failed Bay of Pigs invasion, Soviet missiles in Cuba brought humanity to the brink before secret diplomacy held.",
               "tone": "gold"
             }
@@ -3132,7 +3132,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Cuban Revolution & Castro’s",
+          "label": "2. The Cuban Revolution & Castro’s Shift Toward Moscow",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg",
@@ -3172,7 +3172,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Bay of Pigs Invasion &",
+          "label": "4. The Bay of Pigs Invasion & Soviet Missiles",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
@@ -3192,7 +3192,7 @@
         },
         {
           "id": "b4",
-          "label": "5. U-2 Discovery & Kennedy’s Naval",
+          "label": "5. U-2 Discovery & Kennedy’s Naval Quarantine",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
@@ -3232,7 +3232,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Thirteen Days Climax &",
+          "label": "7. The Thirteen Days Climax & Secret Turkey Deal",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/portraits/fidel_castro_1959.jpg",
@@ -3268,11 +3268,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Next morning came a stiffer letter demanding removal of US Jupiter missiles from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson. Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert Kennedy ’s back-channel rescue."
+          "subtitle": "Next morning came a stiffer letter demanding removal of US Jupiter missiles from Turkey. Just as Soviet fire shot down U-2 pilot Major Rudolf Anderson. Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert Kennedy ’s back-channel rescue."
         },
         {
           "id": "b8",
-          "label": "9. The Hotline, Nuclear Treaties",
+          "label": "9. The Hotline, Nuclear Treaties & Long-Term Consequences",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
@@ -3371,14 +3371,14 @@
           "date": "1967–Jan 1968",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Economic Failure & Rise of Alexander",
+            "title": "Economic Failure & Rise of Alexander Dubček",
             "sub": "Why was Alexander Dubček chosen to replace Antonín Novotný in January 1968?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "‘Socialism with a Human Face’",
+            "title": "‘Socialism with a Human Face’ & the Prague Spring",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -3389,7 +3389,7 @@
           "date": "Apr–Jul 1968",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "‘Socialism with a Human Face’",
+            "title": "‘Socialism with a Human Face’ & the Prague Spring",
             "sub": "What were Dubček’s 1968 reforms (‘socialism with a human face’)?",
             "tone": "blue"
           },
@@ -3432,7 +3432,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Impact of the Invasion on Global Cold War",
+            "title": "Impact of the Invasion on Global Cold War Relations",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -3443,7 +3443,7 @@
           "date": "1968–1972",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Impact of the Invasion on Global Cold War",
+            "title": "Impact of the Invasion on Global Cold War Relations",
             "sub": "How did the August 1968 invasion affect global Cold War relations?",
             "tone": "blue"
           },
@@ -3462,19 +3462,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Economic Failure & Rise",
+              "title": "Economic Failure & Rise of Alexander Dubček",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Warsaw Pact Invasion",
+              "title": "The Warsaw Pact Invasion (August 1968)",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact of the Invasion",
+              "title": "Impact of the Invasion on Global Cold War Relations",
               "sub": "Warsaw Pact troops crushed Dubček’s Prague Spring in August 1968 and imposed the harsh Brezhnev Doctrine.",
               "tone": "gold"
             }
@@ -3504,7 +3504,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Economic Failure & Rise of",
+          "label": "2. Economic Failure & Rise of Alexander Dubček",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l11_b1_alexander_dubcek_1968.jpg",
@@ -3544,7 +3544,7 @@
         },
         {
           "id": "b3",
-          "label": "4. ‘Socialism with a Human Face’ & the",
+          "label": "4. ‘Socialism with a Human Face’ & the Prague Spring",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l11_b3_soviet_tanks_prague_1968.jpg",
@@ -3564,7 +3564,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Warsaw Pact Invasion",
+          "label": "5. The Warsaw Pact Invasion (August 1968)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l11_b4_brezhnev_ulbricht_1971.jpg",
@@ -3604,7 +3604,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Brezhnev Doctrine",
+          "label": "7. The Brezhnev Doctrine & \"Normalisation\"",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
@@ -3644,7 +3644,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Impact of the Invasion on Global",
+          "label": "9. Impact of the Invasion on Global Cold War Relations",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
@@ -3786,7 +3786,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Ostpolitik & the Logic of Superpower",
+            "title": "Ostpolitik & the Logic of Superpower Parity",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -3797,7 +3797,7 @@
           "date": "1969–1972",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Ostpolitik & the Logic of Superpower",
+            "title": "Ostpolitik & the Logic of Superpower Parity",
             "sub": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
             "tone": "red"
           },
@@ -3834,7 +3834,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Hotline, Test Ban Treaty",
+              "title": "Hotline, Test Ban Treaty & Early Thaw",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
@@ -3846,7 +3846,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "SALT I & the May 1972 Moscow",
+              "title": "SALT I & the May 1972 Moscow Summit",
               "sub": "Shocked by Cuba, the Hotline, 1963 Test Ban Treaty.",
               "tone": "gold"
             }
@@ -3876,7 +3876,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Hotline, Test Ban Treaty &",
+          "label": "2. Hotline, Test Ban Treaty & Early Thaw",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_3_cuba_prague_detente_1961_1972.svg",
@@ -3916,7 +3916,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Nuclear Non-Proliferation Treaty",
+          "label": "4. Nuclear Non-Proliferation Treaty (1968)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
@@ -3936,7 +3936,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Reasons for Détente: Economic",
+          "label": "5. Reasons for Détente: Economic Strain, Vietnam & China",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
@@ -3976,7 +3976,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Ostpolitik & the Logic of",
+          "label": "7. Ostpolitik & the Logic of Superpower Parity",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l12_s2_solzhenitsyn_1970.jpg",
@@ -4206,19 +4206,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Superpower Pressures Behind",
+              "title": "Superpower Pressures Behind Détente",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Ostpolitik & European",
+              "title": "Ostpolitik & European Relaxation (1969–72)",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Limits & Significance",
+              "title": "Limits & Significance of Détente by 1972",
               "sub": "Nixon’s historic 1972 Beijing visit and SALT 1 caps in Moscow inaugurated pragmatic Détente between rival empires.",
               "tone": "gold"
             }
@@ -4288,7 +4288,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Moscow Summit & SALT 1",
+          "label": "4. The Moscow Summit & SALT 1 Agreements",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
@@ -4308,7 +4308,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Ostpolitik & European Relaxation",
+          "label": "5. Ostpolitik & European Relaxation (1969–72)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
@@ -4348,7 +4348,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Nixon’s Visit to China",
+          "label": "7. Nixon’s Visit to China (February 1972)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/units/usa/assets/sources/portraits/nixon.jpg",
@@ -4384,11 +4384,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Terrified of facing a hostile US–China partnership along its Asian border, Soviet leader Leonid Brezhnev rushed to protect ties with Washington through arms talks."
+          "subtitle": "Terrified of facing a hostile US–China partnership along its Asian border. Soviet leader Leonid Brezhnev rushed to protect ties with Washington through arms talks."
         },
         {
           "id": "b8",
-          "label": "9. Limits & Significance of Détente by",
+          "label": "9. Limits & Significance of Détente by 1972",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_2_alliances_1949_1956.svg",
@@ -4404,7 +4404,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente. The five-year Interim Agreement froze strategic missile launchers, yet left total warheads and multiple-warhead MIRVs unrestricted—so nuclear stockpiles kept expanding rapidly on both sides."
+          "subtitle": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente. The five-year Interim Agreement froze strategic missile launchers, yet left total warheads and multiple-warhead MIRVs unrestricted. So nuclear stockpiles kept expanding rapidly on both sides."
         },
         {
           "id": "b9",

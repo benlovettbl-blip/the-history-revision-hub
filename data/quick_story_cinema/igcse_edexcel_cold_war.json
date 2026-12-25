@@ -23,7 +23,7 @@
           "date": "Jun 1941",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Ideological Rivals in a Marriage",
+            "title": "Ideological Rivals in a Marriage of Convenience",
             "sub": "Why did capitalism and communism clash even during wartime?",
             "tone": "red"
           },
@@ -114,19 +114,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Ideological Rivals",
+              "title": "Ideological Rivals in a Marriage of Convenience",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Yalta Conference",
+              "title": "The Yalta Conference at the Peak of Unity",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Atomic Diplomacy & The End",
+              "title": "Atomic Diplomacy & The End of Trust",
               "sub": "Capitalism and communism divided the Grand Alliance even as Roosevelt, Churchill.",
               "tone": "gold"
             }
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Ideological Rivals in a Marriage of",
+          "label": "2. Ideological Rivals in a Marriage of Convenience",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -196,7 +196,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Tehran Conference & Early",
+          "label": "4. The Tehran Conference & Early Compromises",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Yalta Conference at the Peak of",
+          "label": "5. The Yalta Conference at the Peak of Unity",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -252,7 +252,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Germany also faced $20 billion in reparations, half going to Moscow. Stalin signed the Declaration on Liberated Europe, promising free elections across freed nations, and confirmed Soviet entry against Japan.",
-          "ttsText": "Germany also faced $20 billion in reparations, half going to Moscow. Stalin signed the Declaration on Liberated Europe , promising free elections across freed nations, and confirmed Soviet entry against Japan."
+          "ttsText": "Germany also faced $20 billion in reparations, half going to Moscow. Stalin signed the Declaration on Liberated Europe, promising free elections across freed nations, and confirmed Soviet entry against Japan."
         },
         {
           "id": "b6",
@@ -271,8 +271,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference. The faces around the table had changed.",
-          "ttsText": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference . The faces around the table had changed."
+          "text": "Five months later, delegates picked through bombed-out Berlin for July 1945’s Potsdam Conference. The faces around the table had changed.",
+          "ttsText": "Five months later, delegates picked through bombed-out Berlin for July 1945’s Potsdam Conference. The faces around the table had changed."
         },
         {
           "id": "b7",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Atomic Diplomacy & The End",
+          "label": "9. Atomic Diplomacy & The End of Trust",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -393,7 +393,7 @@
           "date": "Spring 1945",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Ideological Differences & the Grand",
+            "title": "Ideological Differences & the Grand Alliance",
             "sub": "Why was the wartime Grand Alliance built on fragile foundations?",
             "tone": "red"
           },
@@ -484,7 +484,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Ideological Differences",
+              "title": "Ideological Differences & the Grand Alliance",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
@@ -496,7 +496,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Hiroshima, Nagasaki & Atomic",
+              "title": "Hiroshima, Nagasaki & Atomic Mistrust",
               "sub": "Yalta and Potsdam exposed bitter clashes over Poland, Germany, reparations.",
               "tone": "gold"
             }
@@ -526,7 +526,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Ideological Differences & the Grand",
+          "label": "2. Ideological Differences & the Grand Alliance",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -542,7 +542,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe. Since 1941, Britain, the United States, and the Soviet Union had fought Nazi Germany together as the Grand Alliance.",
-          "ttsText": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe. Since 1941, Britain, the United States, and the Soviet Union had fought Nazi Germany together as the Grand Alliance ."
+          "ttsText": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe. Since 1941, Britain, the United States, and the Soviet Union had fought Nazi Germany together as the Grand Alliance."
         },
         {
           "id": "b2",
@@ -562,11 +562,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Yet their partnership was a marriage of convenience forced solely by Adolf Hitler’s aggression. Beneath the handshakes lay fierce ideological differences.",
-          "ttsText": "Yet their partnership was a marriage of convenience forced solely by Adolf Hitler’s aggression. Beneath the handshakes lay fierce ideological differences ."
+          "ttsText": "Yet their partnership was a marriage of convenience forced solely by Adolf Hitler’s aggression. Beneath the handshakes lay fierce ideological differences."
         },
         {
           "id": "b3",
-          "label": "4. The Yalta Conference & Allied",
+          "label": "4. The Yalta Conference & Allied Agreements",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -586,7 +586,7 @@
         },
         {
           "id": "b4",
-          "label": "5. From Yalta to Potsdam: Changing",
+          "label": "5. From Yalta to Potsdam: Changing Faces",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -602,7 +602,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945. Germany surrendered on 8 May 1945, removing the shared Nazi enemy that had kept the allies together.",
-          "ttsText": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945 . Germany surrendered on 8 May 1945, removing the shared Nazi enemy that had kept the allies together."
+          "ttsText": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945. Germany surrendered on 8 May 1945, removing the shared Nazi enemy that had kept the allies together."
         },
         {
           "id": "b5",
@@ -626,7 +626,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Potsdam Disputes Over Germany",
+          "label": "7. Potsdam Disputes Over Germany & Poland",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -666,7 +666,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Hiroshima, Nagasaki & Atomic",
+          "label": "9. Hiroshima, Nagasaki & Atomic Mistrust",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -860,7 +860,7 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Czechoslovak Coup Completes",
+              "title": "The Czechoslovak Coup Completes the Bloc",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
@@ -931,7 +931,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power.",
+          "text": "He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals: Warsaw, Berlin, Prague, and Budapest. He urged an Anglo-American alliance to halt Soviet power.",
           "ttsText": "He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power."
         },
         {
@@ -952,11 +952,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe. Determined never again to let invaders cross Soviet borders, Stalin used the occupying Red Army to build a buffer zone of obedient satellite states.",
-          "ttsText": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe . Determined never again to let invaders cross Soviet borders, Stalin used the occupying Red Army to build a buffer zone of obedient satellite states."
+          "ttsText": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe. Determined never again to let invaders cross Soviet borders, Stalin used the occupying Red Army to build a buffer zone of obedient satellite states."
         },
         {
           "id": "b4",
-          "label": "5. The Czechoslovak Coup Completes the",
+          "label": "5. The Czechoslovak Coup Completes the Bloc",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1052,7 +1052,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia. During the Second World War, Tito’s Partisan guerrillas had defeated German occupiers largely themselves, winning huge popular backing without relying on the Red Army.",
-          "ttsText": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia . During the Second World War, Tito’s Partisan guerrillas had defeated German occupiers largely themselves, winning huge popular backing without relying on the Red Army."
+          "ttsText": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia. During the Second World War, Tito’s Partisan guerrillas had defeated German occupiers largely themselves, winning huge popular backing without relying on the Red Army."
         },
         {
           "id": "b9",
@@ -1224,19 +1224,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Kennan’s Long Telegram",
+              "title": "Kennan’s Long Telegram & Britain’s Crisis",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Marshall Plan Rebuilds",
+              "title": "The Marshall Plan Rebuilds Western Europe",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact on Berlin & Divided",
+              "title": "Impact on Berlin & Divided Europe",
               "sub": "The Truman Doctrine pledged containment while $13 billion in Marshall Aid rebuilt Western Europe and angered Stalin.",
               "tone": "gold"
             }
@@ -1266,7 +1266,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Kennan’s Long Telegram & Britain’s",
+          "label": "2. Kennan’s Long Telegram & Britain’s Crisis",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1302,11 +1302,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Kennan warned that Stalin’s regime sought endless expansion yet would back down whenever met with patient, firm Western resistance—the birth of US containment. Crisis struck in February 1947.",
-          "ttsText": "Kennan warned that Stalin’s regime sought endless expansion yet would back down whenever met with patient, firm Western resistance—the birth of US containment . Crisis struck in February 1947."
+          "ttsText": "Kennan warned that Stalin’s regime sought endless expansion yet would back down whenever met with patient, firm Western resistance—the birth of US containment. Crisis struck in February 1947."
         },
         {
           "id": "b3",
-          "label": "4. The Truman Doctrine & Global",
+          "label": "4. The Truman Doctrine & Global Containment",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1321,12 +1321,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine. He framed the world as a stark choice between \"free peoples\"and\"totalitarian regimes\".",
-          "ttsText": "On 12 March 1947 , President Truman addressed Congress to unveil the Truman Doctrine . He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\"."
+          "text": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine. He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\".",
+          "ttsText": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine. He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\"."
         },
         {
           "id": "b4",
-          "label": "5. The Marshall Plan Rebuilds",
+          "label": "5. The Marshall Plan Rebuilds Western Europe",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1362,11 +1362,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "US Secretary of State George Marshall warned that \"starvation and chaos\" invited Soviet takeover. In June 1947, the United States announced the Marshall Plan —providing $13.",
-          "ttsText": "US Secretary of State George Marshall warned that \"starvation and chaos\" invited Soviet takeover. In June 1947 , the United States announced the Marshall Plan —providing $13."
+          "ttsText": "US Secretary of State George Marshall warned that \"starvation and chaos\" invited Soviet takeover. In June 1947, the United States announced the Marshall Plan —providing $13."
         },
         {
           "id": "b6",
-          "label": "7. Soviet Retaliation: Cominform",
+          "label": "7. Soviet Retaliation: Cominform & Comecon",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1406,7 +1406,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Impact on Berlin & Divided",
+          "label": "9. Impact on Berlin & Divided Europe",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1503,7 +1503,7 @@
           "date": "Jan–Jun 1948",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Bizonia, the Deutschmark & Stalin’s",
+            "title": "Bizonia, the Deutschmark & Stalin’s Blockade",
             "sub": "Why did Stalin launch the Berlin Blockade in June 1948?",
             "tone": "red"
           },
@@ -1594,19 +1594,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Bizonia, the Deutschmark",
+              "title": "Bizonia, the Deutschmark & Stalin’s Blockade",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Why Stalin Could Not Break",
+              "title": "Why Stalin Could Not Break the Airlift",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Formation of NATO & Armed",
+              "title": "Formation of NATO & Armed Containment",
               "sub": "Stalin’s Berlin Blockade failed before the Allied Airlift, splitting Germany into two states and forging NATO in 1949.",
               "tone": "gold"
             }
@@ -1636,7 +1636,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Bizonia, the Deutschmark &",
+          "label": "2. Bizonia, the Deutschmark & Stalin’s Blockade",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1672,11 +1672,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "On 20 June 1948, they introduced a strong new currency, the Deutschmark, without consulting Moscow. Stalin reacted furiously.",
-          "ttsText": "On 20 June 1948, they introduced a strong new currency, the Deutschmark , without consulting Moscow. Stalin reacted furiously."
+          "ttsText": "On 20 June 1948, they introduced a strong new currency, the Deutschmark, without consulting Moscow. Stalin reacted furiously."
         },
         {
           "id": "b3",
-          "label": "4. The Allied Berlin Airlift Defies",
+          "label": "4. The Allied Berlin Airlift Defies the Siege",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1696,7 +1696,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Why Stalin Could Not Break",
+          "label": "5. Why Stalin Could Not Break the Airlift",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1776,7 +1776,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Formation of NATO & Armed",
+          "label": "9. Formation of NATO & Armed Containment",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1792,7 +1792,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Even while cargo planes still roared over Berlin, Western leaders forged a permanent shield against Soviet power. On 4 April 1949, twelve nations—including the United States, Canada, Britain, and France—signed the North Atlantic Treaty in Washington.",
-          "ttsText": "Even while cargo planes still roared over Berlin, Western leaders forged a permanent shield against Soviet power. On 4 April 1949 , twelve nations—including the United States, Canada, Britain, and France—signed the North Atlantic Treaty in Washington."
+          "ttsText": "Even while cargo planes still roared over Berlin, Western leaders forged a permanent shield against Soviet power. On 4 April 1949, twelve nations—including the United States, Canada, Britain, and France—signed the North Atlantic Treaty in Washington."
         },
         {
           "id": "b9",
@@ -1898,7 +1898,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "ICBMs, Polaris & Mutually Assured",
+            "title": "ICBMs, Polaris & Mutually Assured Destruction",
             "sub": "Tensions soon deepened further.",
             "tone": "gold"
           }
@@ -1909,7 +1909,7 @@
           "date": "1957–1960s",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "ICBMs, Polaris & Mutually Assured",
+            "title": "ICBMs, Polaris & Mutually Assured Destruction",
             "sub": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
             "tone": "gold"
           },
@@ -1964,19 +1964,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Escalation of the Nuclear Arms",
+              "title": "Escalation of the Nuclear Arms Race",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "ICBMs, Polaris & Mutually",
+              "title": "ICBMs, Polaris & Mutually Assured Destruction",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Kennedy’s Challenge",
+              "title": "Kennedy’s Challenge & the Apollo Programme",
               "sub": "Hydrogen bombs, ICBMs, and Sputnik pushed the arms race higher, yet Mutually Assured Destruction encouraged peaceful coexistence.",
               "tone": "gold"
             }
@@ -2046,7 +2046,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Formation of the Warsaw Pact",
+          "label": "4. Formation of the Warsaw Pact (1955)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2066,7 +2066,7 @@
         },
         {
           "id": "b4",
-          "label": "5. ICBMs, Polaris & Mutually Assured",
+          "label": "5. ICBMs, Polaris & Mutually Assured Destruction",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2102,11 +2102,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Warning times shrank overnight inside the nuclear Arms Race. Washington fielded Minuteman land rockets alongside Polaris missiles launched from submerged nuclear submarines in 1960.",
-          "ttsText": "Warning times shrank overnight inside the nuclear Arms Race . Washington fielded Minuteman land rockets alongside Polaris missiles launched from submerged nuclear submarines in 1960."
+          "ttsText": "Warning times shrank overnight inside the nuclear Arms Race. Washington fielded Minuteman land rockets alongside Polaris missiles launched from submerged nuclear submarines in 1960."
         },
         {
           "id": "b6",
-          "label": "7. The Space Race: Sputnik & Yuri",
+          "label": "7. The Space Race: Sputnik & Yuri Gagarin",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2122,7 +2122,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race. On 4 October 1957, Soviet designer Sergei Korolev launched Sputnik, a metal sphere broadcasting radio beeps every ninety-six minutes.",
-          "ttsText": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race . On 4 October 1957 , Soviet designer Sergei Korolev launched Sputnik , a metal sphere broadcasting radio beeps every ninety-six minutes."
+          "ttsText": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race. On 4 October 1957, Soviet designer Sergei Korolev launched Sputnik, a metal sphere broadcasting radio beeps every ninety-six minutes."
         },
         {
           "id": "b7",
@@ -2146,7 +2146,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Kennedy’s Challenge & the Apollo",
+          "label": "9. Kennedy’s Challenge & the Apollo Programme",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2243,14 +2243,14 @@
           "date": "May 1955",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Rákosi’s Terror & Khrushchev’s \"Secret",
+            "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
             "sub": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Imre Nagy’s Reforms & Leaving the Warsaw",
+            "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -2261,7 +2261,7 @@
           "date": "Feb 1956",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Imre Nagy’s Reforms & Leaving the Warsaw",
+            "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "sub": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
             "tone": "blue"
           },
@@ -2286,7 +2286,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Western Inaction, Suez & Cold War",
+            "title": "Western Inaction, Suez & Cold War Consequences",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -2297,14 +2297,14 @@
           "date": "Nov 1956",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Western Inaction, Suez & Cold War",
+            "title": "Western Inaction, Suez & Cold War Consequences",
             "sub": "Why did Western powers fail to intervene during Hungary’s uprising?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "János Kádár’s Repression & Nagy’s",
+            "title": "János Kádár’s Repression & Nagy’s Execution",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -2315,7 +2315,7 @@
           "date": "Late 1956",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "János Kádár’s Repression & Nagy’s",
+            "title": "János Kádár’s Repression & Nagy’s Execution",
             "sub": "How did János Kádár restore Soviet control after November 1956?",
             "tone": "blue"
           },
@@ -2334,7 +2334,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Rákosi’s Terror & Khrushchev’s",
+              "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
@@ -2346,7 +2346,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "János Kádár’s Repression",
+              "title": "János Kádár’s Repression & Nagy’s Execution",
               "sub": "Khrushchev answered Imre Nagy’s Warsaw Pact withdrawal with tanks in Budapest, confirming rigid limits on satellite freedom.",
               "tone": "gold"
             }
@@ -2376,7 +2376,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Rákosi’s Terror & Khrushchev’s",
+          "label": "2. Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2416,7 +2416,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Imre Nagy’s Reforms & Leaving the",
+          "label": "4. Imre Nagy’s Reforms & Leaving the Warsaw Pact",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2436,7 +2436,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Operation Whirlwind: Khrushchev’s",
+          "label": "5. Operation Whirlwind: Khrushchev’s Tank Invasion",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2476,7 +2476,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Western Inaction, Suez & Cold War",
+          "label": "7. Western Inaction, Suez & Cold War Consequences",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2492,7 +2492,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe, trusting Western talk of rolling back communism. Rescue never arrived from the USA or Britain.",
-          "ttsText": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe , trusting Western talk of rolling back communism. Rescue never arrived from the USA or Britain."
+          "ttsText": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe, trusting Western talk of rolling back communism. Rescue never arrived from the USA or Britain."
         },
         {
           "id": "b7",
@@ -2512,11 +2512,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war. At the same hour, Britain, France, and Israel invaded Egypt in the Suez Crisis, splitting NATO and stalling the UN.",
-          "ttsText": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war. At the same hour, Britain, France, and Israel invaded Egypt in the Suez Crisis , splitting NATO and stalling the UN."
+          "ttsText": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war. At the same hour, Britain, France, and Israel invaded Egypt in the Suez Crisis, splitting NATO and stalling the UN."
         },
         {
           "id": "b8",
-          "label": "9. János Kádár’s Repression &",
+          "label": "9. János Kádár’s Repression & Nagy’s Execution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2532,7 +2532,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the Warsaw Pact.",
-          "ttsText": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the Warsaw Pact ."
+          "ttsText": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the Warsaw Pact."
         },
         {
           "id": "b9",
@@ -2613,7 +2613,7 @@
           "date": "Nov 1958",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "The East German Refugee Crisis & Brain",
+            "title": "The East German Refugee Crisis & Brain Drain",
             "sub": "Why did millions of East Germans flee through Berlin before 1961?",
             "tone": "red"
           },
@@ -2656,7 +2656,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Construction of the Berlin Wall",
+            "title": "Construction of the Berlin Wall & Checkpoint Charlie",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -2667,14 +2667,14 @@
           "date": "13 Aug 1961",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Construction of the Berlin Wall",
+            "title": "Construction of the Berlin Wall & Checkpoint Charlie",
             "sub": "Why did East Germany build the Berlin Wall in August 1961?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Impact on Superpower Relations & Kennedy",
+            "title": "Impact on Superpower Relations & Kennedy in Berlin",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -2685,7 +2685,7 @@
           "date": "1961–63",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Impact on Superpower Relations & Kennedy",
+            "title": "Impact on Superpower Relations & Kennedy in Berlin",
             "sub": "How did Kennedy respond to the Berlin Wall in 1963?",
             "tone": "blue"
           },
@@ -2704,19 +2704,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The East German Refugee Crisis",
+              "title": "The East German Refugee Crisis & Brain Drain",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Kennedy & Khrushchev",
+              "title": "Kennedy & Khrushchev at the Vienna Summit",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact on Superpower Relations",
+              "title": "Impact on Superpower Relations & Kennedy in Berlin",
               "sub": "To plug East Germany’s crippling brain drain, Khrushchev ordered the Berlin Wall built overnight in August 1961.",
               "tone": "gold"
             }
@@ -2746,7 +2746,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The East German Refugee Crisis",
+          "label": "2. The East German Refugee Crisis & Brain Drain",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2806,7 +2806,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Kennedy & Khrushchev at the Vienna",
+          "label": "5. Kennedy & Khrushchev at the Vienna Summit",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2846,7 +2846,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Construction of the Berlin",
+          "label": "7. Construction of the Berlin Wall & Checkpoint Charlie",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2882,11 +2882,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Past midnight on 13 August 1961, searchlights flickered on. East German troops began the construction of the Berlin Wall, raising wire, concrete slabs, towers, and a mined \"Death Strip\".",
-          "ttsText": "Past midnight on 13 August 1961, searchlights flickered on. East German troops began the construction of the Berlin Wall , raising wire, concrete slabs, towers, and a mined \"Death Strip\"."
+          "ttsText": "Past midnight on 13 August 1961, searchlights flickered on. East German troops began the construction of the Berlin Wall, raising wire, concrete slabs, towers, and a mined \"Death Strip\"."
         },
         {
           "id": "b8",
-          "label": "9. Impact on Superpower Relations",
+          "label": "9. Impact on Superpower Relations & Kennedy in Berlin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2983,7 +2983,7 @@
           "date": "Apr 1961",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "The Cuban Revolution & Castro’s Shift",
+            "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
             "sub": "Why did Castro turn from Washington toward the Soviet Union?",
             "tone": "red"
           },
@@ -3026,7 +3026,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Thirteen Days Climax & Secret Turkey",
+            "title": "The Thirteen Days Climax & Secret Turkey Deal",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -3037,14 +3037,14 @@
           "date": "28 Oct 1962",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "The Thirteen Days Climax & Secret Turkey",
+            "title": "The Thirteen Days Climax & Secret Turkey Deal",
             "sub": "Why did the crisis end peacefully on 28 October 1962?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Hotline, Nuclear Treaties & Long-Term",
+            "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -3055,7 +3055,7 @@
           "date": "1962–63",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "The Hotline, Nuclear Treaties & Long-Term",
+            "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
             "sub": "What new nuclear safeguards followed the Cuban Missile Crisis?",
             "tone": "blue"
           },
@@ -3074,19 +3074,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The Cuban Revolution & Castro’s",
+              "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "U-2 Discovery & Kennedy’s Naval",
+              "title": "U-2 Discovery & Kennedy’s Naval Quarantine",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Hotline, Nuclear Treaties",
+              "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
               "sub": "After the failed Bay of Pigs invasion, Soviet missiles in Cuba brought humanity to the brink before secret diplomacy held.",
               "tone": "gold"
             }
@@ -3116,7 +3116,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Cuban Revolution & Castro’s",
+          "label": "2. The Cuban Revolution & Castro’s Shift Toward Moscow",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3132,7 +3132,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista. That ended in January 1959.",
-          "ttsText": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista . That ended in January 1959."
+          "ttsText": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista. That ended in January 1959."
         },
         {
           "id": "b2",
@@ -3156,7 +3156,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Bay of Pigs Invasion &",
+          "label": "4. The Bay of Pigs Invasion & Soviet Missiles",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3176,7 +3176,7 @@
         },
         {
           "id": "b4",
-          "label": "5. U-2 Discovery & Kennedy’s Naval",
+          "label": "5. U-2 Discovery & Kennedy’s Naval Quarantine",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3192,7 +3192,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the Cuban Missile Crisis.",
-          "ttsText": "Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the Cuban Missile Crisis ."
+          "ttsText": "Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the Cuban Missile Crisis."
         },
         {
           "id": "b5",
@@ -3216,7 +3216,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Thirteen Days Climax &",
+          "label": "7. The Thirteen Days Climax & Secret Turkey Deal",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3251,12 +3251,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Next morning came a stiffer letter demanding removal of US Jupiter missiles from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson. Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert Kennedy ’s back-channel rescue.",
+          "text": "Next morning came a stiffer letter demanding removal of US Jupiter missiles from Turkey. Just as Soviet fire shot down U-2 pilot Major Rudolf Anderson. Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert Kennedy ’s back-channel rescue.",
           "ttsText": "Next morning came a stiffer letter demanding removal of US Jupiter missiles from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson. Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert Kennedy ’s back-channel rescue."
         },
         {
           "id": "b8",
-          "label": "9. The Hotline, Nuclear Treaties",
+          "label": "9. The Hotline, Nuclear Treaties & Long-Term Consequences",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3353,14 +3353,14 @@
           "date": "1967–Jan 1968",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Economic Failure & Rise of Alexander",
+            "title": "Economic Failure & Rise of Alexander Dubček",
             "sub": "Why was Alexander Dubček chosen to replace Antonín Novotný in January 1968?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "‘Socialism with a Human Face’",
+            "title": "‘Socialism with a Human Face’ & the Prague Spring",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -3371,7 +3371,7 @@
           "date": "Apr–Jul 1968",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "‘Socialism with a Human Face’",
+            "title": "‘Socialism with a Human Face’ & the Prague Spring",
             "sub": "What were Dubček’s 1968 reforms (‘socialism with a human face’)?",
             "tone": "blue"
           },
@@ -3414,7 +3414,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Impact of the Invasion on Global Cold War",
+            "title": "Impact of the Invasion on Global Cold War Relations",
             "sub": "Tensions soon deepened further.",
             "tone": "blue"
           }
@@ -3425,7 +3425,7 @@
           "date": "1968–1972",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Impact of the Invasion on Global Cold War",
+            "title": "Impact of the Invasion on Global Cold War Relations",
             "sub": "How did the August 1968 invasion affect global Cold War relations?",
             "tone": "blue"
           },
@@ -3444,19 +3444,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Economic Failure & Rise",
+              "title": "Economic Failure & Rise of Alexander Dubček",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Warsaw Pact Invasion",
+              "title": "The Warsaw Pact Invasion (August 1968)",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact of the Invasion",
+              "title": "Impact of the Invasion on Global Cold War Relations",
               "sub": "Warsaw Pact troops crushed Dubček’s Prague Spring in August 1968 and imposed the harsh Brezhnev Doctrine.",
               "tone": "gold"
             }
@@ -3486,7 +3486,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Economic Failure & Rise of",
+          "label": "2. Economic Failure & Rise of Alexander Dubček",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3522,11 +3522,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Wages stagnated, shops ran short of everyday goods, and students protesting darkness in Prague dormitories were beaten by police in October 1967. Alarmed by spreading strikes, the Czechoslovak Communist Party removed Novotný in January 1968 and elected Slovak reformer Alexander Dubček.",
-          "ttsText": "Wages stagnated, shops ran short of everyday goods, and students protesting darkness in Prague dormitories were beaten by police in October 1967. Alarmed by spreading strikes, the Czechoslovak Communist Party removed Novotný in January 1968 and elected Slovak reformer Alexander Dubček ."
+          "ttsText": "Wages stagnated, shops ran short of everyday goods, and students protesting darkness in Prague dormitories were beaten by police in October 1967. Alarmed by spreading strikes, the Czechoslovak Communist Party removed Novotný in January 1968 and elected Slovak reformer Alexander Dubček."
         },
         {
           "id": "b3",
-          "label": "4. ‘Socialism with a Human Face’ & the",
+          "label": "4. ‘Socialism with a Human Face’ & the Prague Spring",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3542,11 +3542,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Careful not to repeat Hungary’s 1956 walkout, Dubček stressed Czechoslovakia would stay inside the Warsaw Pact. Yet his April 1968 Prague Spring reforms promised ‘socialism with a human face’, ending state censorship so newspapers exposed Stalinist crimes openly.",
-          "ttsText": "Careful not to repeat Hungary’s 1956 walkout, Dubček stressed Czechoslovakia would stay inside the Warsaw Pact. Yet his April 1968 Prague Spring reforms promised ‘socialism with a human face’ , ending state censorship so newspapers exposed Stalinist crimes openly."
+          "ttsText": "Careful not to repeat Hungary’s 1956 walkout, Dubček stressed Czechoslovakia would stay inside the Warsaw Pact. Yet his April 1968 Prague Spring reforms promised ‘socialism with a human face’, ending state censorship so newspapers exposed Stalinist crimes openly."
         },
         {
           "id": "b4",
-          "label": "5. The Warsaw Pact Invasion",
+          "label": "5. The Warsaw Pact Invasion (August 1968)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3586,7 +3586,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Brezhnev Doctrine",
+          "label": "7. The Brezhnev Doctrine & \"Normalisation\"",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3602,7 +3602,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine. Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation.",
-          "ttsText": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine . Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation."
+          "ttsText": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine. Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation."
         },
         {
           "id": "b7",
@@ -3626,7 +3626,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Impact of the Invasion on Global",
+          "label": "9. Impact of the Invasion on Global Cold War Relations",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3766,7 +3766,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Ostpolitik & the Logic of Superpower",
+            "title": "Ostpolitik & the Logic of Superpower Parity",
             "sub": "Tensions soon deepened further.",
             "tone": "red"
           }
@@ -3777,7 +3777,7 @@
           "date": "1969–1972",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Ostpolitik & the Logic of Superpower",
+            "title": "Ostpolitik & the Logic of Superpower Parity",
             "sub": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
             "tone": "red"
           },
@@ -3814,7 +3814,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Hotline, Test Ban Treaty",
+              "title": "Hotline, Test Ban Treaty & Early Thaw",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
@@ -3826,7 +3826,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "SALT I & the May 1972 Moscow",
+              "title": "SALT I & the May 1972 Moscow Summit",
               "sub": "Shocked by Cuba, the Hotline, 1963 Test Ban Treaty.",
               "tone": "gold"
             }
@@ -3856,7 +3856,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Hotline, Test Ban Treaty &",
+          "label": "2. Hotline, Test Ban Treaty & Early Thaw",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3872,7 +3872,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly. In August 1963, they signed the Test Ban Treaty, prohibiting atmospheric, underwater, and space nuclear explosions to cut toxic fallout.",
-          "ttsText": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly. In August 1963, they signed the Test Ban Treaty , prohibiting atmospheric, underwater, and space nuclear explosions to cut toxic fallout."
+          "ttsText": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly. In August 1963, they signed the Test Ban Treaty, prohibiting atmospheric, underwater, and space nuclear explosions to cut toxic fallout."
         },
         {
           "id": "b2",
@@ -3896,7 +3896,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Nuclear Non-Proliferation Treaty",
+          "label": "4. Nuclear Non-Proliferation Treaty (1968)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3916,7 +3916,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Reasons for Détente: Economic",
+          "label": "5. Reasons for Détente: Economic Strain, Vietnam & China",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3956,7 +3956,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Ostpolitik & the Logic of",
+          "label": "7. Ostpolitik & the Logic of Superpower Parity",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4184,19 +4184,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Superpower Pressures Behind",
+              "title": "Superpower Pressures Behind Détente",
               "sub": "Tensions soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Ostpolitik & European",
+              "title": "Ostpolitik & European Relaxation (1969–72)",
               "sub": "Tensions soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Limits & Significance",
+              "title": "Limits & Significance of Détente by 1972",
               "sub": "Nixon’s historic 1972 Beijing visit and SALT 1 caps in Moscow inaugurated pragmatic Détente between rival empires.",
               "tone": "gold"
             }
@@ -4242,7 +4242,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA. Both sides also dreaded Mutually Assured Destruction (MAD).",
-          "ttsText": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA . Both sides also dreaded Mutually Assured Destruction (MAD)."
+          "ttsText": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA. Both sides also dreaded Mutually Assured Destruction (MAD)."
         },
         {
           "id": "b2",
@@ -4262,11 +4262,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Together, rising costs pushed the USA and USSR toward Détente, meaning steady attempts to reduce tensions in the 1970s through talks. Soviet boss Leonid Brezhnev faced empty shops and bleak farms at home that badly needed Western grain and industrial tools.",
-          "ttsText": "Together, rising costs pushed the USA and USSR toward Détente , meaning steady attempts to reduce tensions in the 1970s through talks. Soviet boss Leonid Brezhnev faced empty shops and bleak farms at home that badly needed Western grain and industrial tools."
+          "ttsText": "Together, rising costs pushed the USA and USSR toward Détente, meaning steady attempts to reduce tensions in the 1970s through talks. Soviet boss Leonid Brezhnev faced empty shops and bleak farms at home that badly needed Western grain and industrial tools."
         },
         {
           "id": "b3",
-          "label": "4. The Moscow Summit & SALT 1",
+          "label": "4. The Moscow Summit & SALT 1 Agreements",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4282,11 +4282,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1, their first nuclear arms cap. Under the Anti-Ballistic Missile (ABM) Treaty, each power kept just two missile shields guarding one city and one base.",
-          "ttsText": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap. Under the Anti-Ballistic Missile (ABM) Treaty , each power kept just two missile shields guarding one city and one base."
+          "ttsText": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1, their first nuclear arms cap. Under the Anti-Ballistic Missile (ABM) Treaty, each power kept just two missile shields guarding one city and one base."
         },
         {
           "id": "b4",
-          "label": "5. Ostpolitik & European Relaxation",
+          "label": "5. Ostpolitik & European Relaxation (1969–72)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4326,7 +4326,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Nixon’s Visit to China",
+          "label": "7. Nixon’s Visit to China (February 1972)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4361,12 +4361,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Terrified of facing a hostile US–China partnership along its Asian border, Soviet leader Leonid Brezhnev rushed to protect ties with Washington through arms talks.",
+          "text": "Terrified of facing a hostile US–China partnership along its Asian border. Soviet leader Leonid Brezhnev rushed to protect ties with Washington through arms talks.",
           "ttsText": "Terrified of facing a hostile US–China partnership along its Asian border, Soviet leader Leonid Brezhnev rushed to protect ties with Washington through arms talks."
         },
         {
           "id": "b8",
-          "label": "9. Limits & Significance of Détente by",
+          "label": "9. Limits & Significance of Détente by 1972",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4381,7 +4381,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente. The five-year Interim Agreement froze strategic missile launchers, yet left total warheads and multiple-warhead MIRVs unrestricted—so nuclear stockpiles kept expanding rapidly on both sides.",
+          "text": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente. The five-year Interim Agreement froze strategic missile launchers, yet left total warheads and multiple-warhead MIRVs unrestricted. So nuclear stockpiles kept expanding rapidly on both sides.",
           "ttsText": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente. The five-year Interim Agreement froze strategic missile launchers, yet left total warheads and multiple-warhead MIRVs unrestricted—so nuclear stockpiles kept expanding rapidly on both sides."
         },
         {

@@ -48,7 +48,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Rugged Individualism & Big Business",
+            "title": "Rugged Individualism & Big Business Confidence",
             "sub": "Ministers preached one core belief about personal effort.",
             "tone": "gold"
           }
@@ -59,7 +59,7 @@
           "date": "1921–1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Rugged Individualism & Big Business",
+            "title": "Rugged Individualism & Big Business Confidence",
             "sub": "Why did rugged individualism boost big business confidence?",
             "tone": "gold"
           },
@@ -120,13 +120,13 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Rugged Individualism & Big",
+              "title": "Rugged Individualism & Big Business Confidence",
               "sub": "Selling millions of goods needed smart new ways to tempt buyers.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Hire Purchase Credit & Consumer",
+              "title": "Hire Purchase Credit & Consumer Spending",
               "sub": "Republican tariffs, low taxes, and consumer confidence powered America’s 1920s industrial boom.",
               "tone": "gold"
             }
@@ -152,7 +152,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "After 1918, the United States emerged richer than battered Europe, stocked with coal, oil, and iron. Republican presidents cut taxes, raised tariffs, and stepped aside—while bold advertising, easy credit, and mail-order catalogues drove a wave of consumer spending."
+          "subtitle": "After 1918, the United States emerged richer than battered Europe, stocked with coal, oil, and iron. Republican presidents cut taxes, raised tariffs, and stepped aside. Bold advertising, easy credit, and mail-order catalogues drove a wave of consumer spending."
         },
         {
           "id": "b1",
@@ -196,7 +196,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Republican Laissez-Faire &",
+          "label": "4. Republican Laissez-Faire & Tariffs",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Rugged Individualism & Big",
+          "label": "5. Rugged Individualism & Big Business Confidence",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
@@ -256,7 +256,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Mass Advertising & Mail-Order",
+          "label": "7. Mass Advertising & Mail-Order Catalogues",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Hire Purchase Credit & Consumer",
+          "label": "9. Hire Purchase Credit & Consumer Spending",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
@@ -312,7 +312,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Shoppers no longer waited years to save full cash. Hire purchase credit let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929."
+          "subtitle": "Shoppers no longer waited years to save full cash. Hire purchase credit let families “buy now and pay later” in small monthly chunks. That funded nearly three-quarters of all cars and radios sold by 1929."
         },
         {
           "id": "b9",
@@ -456,7 +456,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Five-Dollar Day vs Strict Anti-Union",
+            "title": "Five-Dollar Day vs Strict Anti-Union Control",
             "sub": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
             "tone": "blue"
           }
@@ -467,7 +467,7 @@
           "date": "1914–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Five-Dollar Day vs Strict Anti-Union",
+            "title": "Five-Dollar Day vs Strict Anti-Union Control",
             "sub": "Why was Ford’s five-dollar day balanced by harsh factory rules?",
             "tone": "blue"
           },
@@ -498,7 +498,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Five-Dollar Day vs Strict",
+              "title": "Five-Dollar Day vs Strict Anti-Union Control",
               "sub": "Henry Ford’s moving assembly line, cheap credit, and mass advertising fuelled car ownership nationwide.",
               "tone": "gold"
             }
@@ -664,11 +664,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green suburbs lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers."
+          "subtitle": "Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green suburbs lined with lawns, garages, and drive-in diners. While boosting house builders and brickmakers."
         },
         {
           "id": "b8",
-          "label": "9. Five-Dollar Day vs Strict",
+          "label": "9. Five-Dollar Day vs Strict Anti-Union Control",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
@@ -684,7 +684,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Staring at the endless belt drove exhausted staff to quit quickly. In 1914, Ford shocked rivals by doubling pay to the famous five-dollar day —letting workers buy the very cars they built and slashing turnover."
+          "subtitle": "Staring at the endless belt drove exhausted staff to quit quickly. In 1914, Ford shocked rivals by doubling pay to the famous five-dollar day. That let workers buy the very cars they built and slashing turnover."
         },
         {
           "id": "b9",
@@ -864,7 +864,7 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Women’s Vote, Jobs & Modern",
+              "title": "Women’s Vote, Jobs & Modern Appliances",
               "sub": "Bold young women soon shocked parents with a daring new style.",
               "tone": "red"
             },
@@ -896,7 +896,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Radios crackled inside living rooms, Hollywood invented “talkies”, and crowds cheered baseball star Babe Ruth while jazz swept dance halls. Women won the vote in 1920 and flappers defied old rules—yet rural traditions and lower pay kept real limits firmly in place."
+          "subtitle": "Radios crackled inside living rooms, Hollywood invented “talkies”, and crowds cheered baseball star Babe Ruth while jazz swept dance halls. Women won the vote in 1920 and flappers defied old rules. Yet rural traditions and lower pay kept real limits firmly in place."
         },
         {
           "id": "b1",
@@ -936,11 +936,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Cheap home radio spread that music nationwide overnight. Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture."
+          "subtitle": "Cheap home radio spread that music nationwide overnight. Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts. Together they built America’s first shared national culture."
         },
         {
           "id": "b3",
-          "label": "4. Hollywood Cinema, Talkies & Sport",
+          "label": "4. Hollywood Cinema, Talkies & Sport Heroes",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
@@ -960,7 +960,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Women’s Vote, Jobs & Modern",
+          "label": "5. Women’s Vote, Jobs & Modern Appliances",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Limits of Change: Rural Views",
+          "label": "9. Limits of Change: Rural Views & Lower Pay",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l02_ex_jazz_broadcast_1924.jpg",
@@ -1230,7 +1230,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Overproduction & Falling Crop",
+              "title": "Overproduction & Falling Crop Prices",
               "sub": "Unpaid loans soon cost hundreds of thousands their homes.",
               "tone": "blue"
             },
@@ -1242,7 +1242,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Native Americans & Forgotten",
+              "title": "Native Americans & Forgotten Communities",
               "sub": "Farmers, textile workers.",
               "tone": "gold"
             }
@@ -1412,7 +1412,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Native Americans & Forgotten",
+          "label": "9. Native Americans & Forgotten Communities",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
@@ -1602,13 +1602,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Eighteenth Amendment & Volstead",
+              "title": "Eighteenth Amendment & Volstead Act",
               "sub": "Turning millions of drinkers sober overnight proved impossible.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Corrupt Police & Failure",
+              "title": "Corrupt Police & Failure of Agents",
               "sub": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
               "tone": "red"
             },
@@ -1684,7 +1684,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Bootleggers, Speakeasies &",
+          "label": "4. Bootleggers, Speakeasies & Moonshine",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
@@ -1883,14 +1883,14 @@
           "date": "1919–1927",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Red Scare, Palmer Raids & Sacco",
+            "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
             "sub": "How did the Red Scare and Palmer Raids lead to injustice?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Closing the Doors: 1921–24 Immigration",
+            "title": "Closing the Doors: 1921–24 Immigration Quotas",
             "sub": "Congress soon slammed the gates against newcomers.",
             "tone": "blue"
           }
@@ -1901,7 +1901,7 @@
           "date": "1921–1924",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Closing the Doors: 1921–24 Immigration",
+            "title": "Closing the Doors: 1921–24 Immigration Quotas",
             "sub": "How did the 1921–24 immigration quotas reshape who could enter America?",
             "tone": "blue"
           },
@@ -1926,7 +1926,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Jim Crow, Lynching & the Great Migration",
+            "title": "Jim Crow, Lynching & the Great Migration North",
             "sub": "Across the South, laws enforced brutal everyday inequality.",
             "tone": "red"
           }
@@ -1937,7 +1937,7 @@
           "date": "1919–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Jim Crow, Lynching & the Great Migration",
+            "title": "Jim Crow, Lynching & the Great Migration North",
             "sub": "Why did Jim Crow and lynching push the Great Migration north?",
             "tone": "red"
           },
@@ -1974,7 +1974,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Red Scare, Palmer Raids & Sacco",
+              "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
               "sub": "Congress soon slammed the gates against newcomers.",
               "tone": "blue"
             },
@@ -2016,7 +2016,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Red Scare, Palmer Raids & Sacco and",
+          "label": "2. Red Scare, Palmer Raids & Sacco and Vanzetti",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
@@ -2056,7 +2056,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Closing the Doors: 1921–24",
+          "label": "4. Closing the Doors: 1921–24 Immigration Quotas",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
@@ -2116,7 +2116,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Jim Crow, Lynching & the Great",
+          "label": "7. Jim Crow, Lynching & the Great Migration North",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
@@ -2156,7 +2156,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The Monkey Trial",
+          "label": "9. The Monkey Trial (Scopes 1925)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
@@ -2346,13 +2346,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Overproduction & Falling Farm",
+              "title": "Overproduction & Falling Farm Incomes",
               "sub": "Yet stock prices kept climbing far above real company profits.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Uneven Trade & Global Warning",
+              "title": "Uneven Trade & Global Warning Signs",
               "sub": "Then confidence snapped in a single terrifying week.",
               "tone": "red"
             },
@@ -2388,7 +2388,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling Farm",
+          "label": "2. Overproduction & Falling Farm Incomes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -2428,7 +2428,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Speculation Fever & Buying",
+          "label": "4. Speculation Fever & Buying on the Margin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
@@ -2718,13 +2718,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Bank Collapses & Wiped-Out",
+              "title": "Bank Collapses & Wiped-Out Savings",
               "sub": "Without national unemployment benefits, charity faced crushing crowds.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Hardship for Black Workers",
+              "title": "Hardship for Black Workers & Women",
               "sub": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
               "tone": "red"
             },
@@ -2760,7 +2760,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Bank Collapses & Wiped-Out",
+          "label": "2. Bank Collapses & Wiped-Out Savings",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
@@ -2800,7 +2800,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Breadlines, Hoovervilles &",
+          "label": "4. Breadlines, Hoovervilles & Rising Poverty",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
@@ -2820,7 +2820,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Hardship for Black Workers",
+          "label": "5. Hardship for Black Workers & Women",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
@@ -2860,7 +2860,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Dust Bowl Drought on the Great",
+          "label": "7. Dust Bowl Drought on the Great Plains",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
@@ -3090,7 +3090,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Rugged Individualism",
+              "title": "Rugged Individualism & Big Business Confidence",
               "sub": "Desperate, Hoover quietly tried bigger tools in 1930–32.",
               "tone": "blue"
             },
@@ -3132,7 +3132,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Rugged Individualism & Voluntary",
+          "label": "2. Rugged Individualism & Voluntary Relief",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
@@ -3232,7 +3232,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Bonus Army March & MacArthur",
+          "label": "7. Bonus Army March & MacArthur Crackdown",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
@@ -3462,7 +3462,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Fireside Chats & Emergency",
+              "title": "Fireside Chats & Emergency Banking Act",
               "sub": "Next, fifteen bold laws flew through Congress in one hundred days.",
               "tone": "blue"
             },
@@ -3504,7 +3504,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Fireside Chats & Emergency",
+          "label": "2. Fireside Chats & Emergency Banking Act",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
@@ -3604,7 +3604,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Tennessee Valley Authority",
+          "label": "7. The Tennessee Valley Authority (TVA)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
@@ -3834,19 +3834,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Job Gains vs 1937 Recession",
+              "title": "Job Gains vs 1937 Recession & Slow Farms",
               "sub": "Social groups experienced equally mixed gains across the 1930s.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Native Americans & Industrial",
+              "title": "Native Americans & Industrial Unions",
               "sub": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Second World War Ends",
+              "title": "Second World War Ends the Depression",
               "sub": "The Second New Deal added WPA jobs and Social Security before wartime factory orders finally cut joblessness.",
               "tone": "gold"
             }
@@ -3876,7 +3876,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Job Gains vs 1937 Recession & Slow",
+          "label": "2. Job Gains vs 1937 Recession & Slow Farms",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -3916,7 +3916,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Women & African Americans:",
+          "label": "4. Women & African Americans: Mixed Impact",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_b3_indigenous_new_deal.jpg",
@@ -4206,19 +4206,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "WPA Jobs, Wagner Act & Social",
+              "title": "WPA Jobs, Wagner Act & Social Security",
               "sub": "Energised workers soon tested those brand-new union powers inside factories.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Opposition from Republicans",
+              "title": "Opposition from Republicans & Big Business",
               "sub": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Supreme Court & Court-Packing",
+              "title": "Supreme Court & Court-Packing Plan",
               "sub": "The Supreme Court, Liberty League, Huey Long, Father Coughlin.",
               "tone": "gold"
             }
@@ -4248,7 +4248,7 @@
         },
         {
           "id": "b1",
-          "label": "2. WPA Jobs, Wagner Act & Social",
+          "label": "2. WPA Jobs, Wagner Act & Social Security",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
@@ -4288,7 +4288,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Trade Unions & the Flint Sit-Down",
+          "label": "4. Trade Unions & the Flint Sit-Down Strike",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
@@ -4308,7 +4308,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Opposition from Republicans & Big",
+          "label": "5. Opposition from Republicans & Big Business",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",

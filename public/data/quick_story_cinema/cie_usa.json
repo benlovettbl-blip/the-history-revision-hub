@@ -30,7 +30,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Rugged Individualism & Big Business",
+            "title": "Rugged Individualism & Big Business Confidence",
             "sub": "1921–1929 · Confidence",
             "tone": "gold"
           }
@@ -55,7 +55,7 @@
           "date": "KT 1.1",
           "kicker": "TURNING POINT",
           "num": "CONFIDENCE",
-          "sub": "Rugged Individualism & Big Business",
+          "sub": "Rugged Individualism & Big Business Confidence",
           "tone": "gold",
           "bullets": [
             "**Republican Laissez-Faire & Tariffs** — 1921–1929",
@@ -90,13 +90,13 @@
             },
             {
               "label": "STEP 2",
-              "title": "Rugged Individualism & Big",
+              "title": "Rugged Individualism & Big Business Confidence",
               "sub": "1921–1929",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Hire Purchase Credit & Consumer",
+              "title": "Hire Purchase Credit & Consumer Spending",
               "sub": "1922–1929",
               "tone": "red"
             }
@@ -109,19 +109,19 @@
           "cards": [
             {
               "kicker": "1921–1929",
-              "title": "Rugged Individualism & Big",
+              "title": "Rugged Individualism & Big Business Confidence",
               "sub": "Selling millions of goods needed smart new ways to tempt buyers.",
               "tone": "blue"
             },
             {
               "kicker": "1920–1929",
-              "title": "Mass Advertising & Mail-Order",
+              "title": "Mass Advertising & Mail-Order Catalogues",
               "sub": "One final financial tool let families buy before they saved.",
               "tone": "gold"
             },
             {
               "kicker": "1922–1929",
-              "title": "Hire Purchase Credit",
+              "title": "Hire Purchase Credit & Consumer Spending",
               "sub": "No businessman drove this boom faster than Henry Ford.",
               "tone": "red"
             }
@@ -141,7 +141,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 9.46,
+          "durSec": 10.04,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -151,7 +151,7 @@
         },
         {
           "id": "b1",
-          "label": "2. War Boost & Rich",
+          "label": "2. War Boost & Rich Raw Materials",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -160,8 +160,8 @@
           "sourceMeta": "1914–1922",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 9.46,
-          "durSec": 11.18,
+          "startSec": 10.04,
+          "durSec": 11.66,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -180,8 +180,8 @@
           "sourceMeta": "1921–1929 · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 20.64,
-          "durSec": 16.3,
+          "startSec": 21.7,
+          "durSec": 15.63,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -191,7 +191,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Rugged Individualism & Big",
+          "label": "4. Rugged Individualism & Big Business Confidence",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
@@ -200,8 +200,8 @@
           "sourceMeta": "1921–1929",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 36.94,
-          "durSec": 15.02,
+          "startSec": 37.33,
+          "durSec": 14.92,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -211,7 +211,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Mass Advertising & Mail-Order",
+          "label": "5. Mass Advertising & Mail-Order Catalogues",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
@@ -220,8 +220,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 51.96,
-          "durSec": 15.05,
+          "startSec": 52.25,
+          "durSec": 13.66,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -231,7 +231,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Hire Purchase Credit &",
+          "label": "6. Hire Purchase Credit & Consumer Spending",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
@@ -240,8 +240,8 @@
           "sourceMeta": "1922–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 67.01,
-          "durSec": 12.34,
+          "startSec": 65.91,
+          "durSec": 12.29,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -260,8 +260,8 @@
           "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 79.35,
-          "durSec": 8.84,
+          "startSec": 78.2,
+          "durSec": 9.34,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -280,14 +280,14 @@
           "sourceMeta": "KT 1.1 · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 88.19,
-          "durSec": 5.99,
+          "startSec": 87.54,
+          "durSec": 14.22,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Link all three drivers of the boom. Wartime wealth and raw materials gave America a head start. Republican laissez-faire freed big business. Easy credit then fuelled mass buying. Growth soared, yet household debt grew silently.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -320,8 +320,8 @@
           "sourceMeta": "KT 1.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 94.19,
-          "durSec": 11.2,
+          "startSec": 101.76,
+          "durSec": 9.96,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -340,14 +340,14 @@
           "sourceMeta": "KT 1.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 105.39,
-          "durSec": 8.35,
+          "startSec": 111.72,
+          "durSec": 8.43,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Causes of the 1920s Economic in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is the causes of the 1920s economic boom in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -382,8 +382,8 @@
           "fb": "Domestic raw materials kept manufacturing costs low."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l01_cinema.mp3?v=64ad356d",
-      "durationSec": 113.7
+      "audio": "/audio/visual_sheets/cie_usa/l01_cinema.mp3?v=ca6dfbf6",
+      "durationSec": 120.2
     },
     {
       "lessonId": "lesson_2",
@@ -413,7 +413,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Spin-Off Boom in Steel, Rubber",
+            "title": "Spin-Off Boom in Steel, Rubber & Roads",
             "sub": "1920–1929 · Spin-off Boom",
             "tone": "gold"
           }
@@ -438,7 +438,7 @@
           "date": "KT 1.2",
           "kicker": "TURNING POINT",
           "num": "SPIN-OFF BOOM",
-          "sub": "Spin-Off Boom in Steel, Rubber",
+          "sub": "Spin-Off Boom in Steel, Rubber & Roads",
           "tone": "gold",
           "bullets": [
             "**The Moving Assembly Line** — 1913–1925",
@@ -473,13 +473,13 @@
             },
             {
               "label": "STEP 2",
-              "title": "Spin-Off Boom in Steel, Rubber",
+              "title": "Spin-Off Boom in Steel, Rubber & Roads",
               "sub": "1920–1929",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Five-Dollar Day vs Strict",
+              "title": "Five-Dollar Day vs Strict Anti-Union Control",
               "sub": "1914–1929",
               "tone": "red"
             }
@@ -498,13 +498,13 @@
             },
             {
               "kicker": "1920–1929",
-              "title": "Road Building & Growing",
+              "title": "Road Building & Growing Suburbs",
               "sub": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
               "tone": "gold"
             },
             {
               "kicker": "1914–1929",
-              "title": "Five-Dollar Day vs Strict",
+              "title": "Five-Dollar Day vs Strict Anti-Union Control",
               "sub": "Even beyond Detroit, millions of Americans never saw a penny of the boom.",
               "tone": "red"
             }
@@ -524,7 +524,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 10.72,
+          "durSec": 9.62,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -534,7 +534,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Henry Ford & the",
+          "label": "2. Henry Ford & the Model T Car",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
@@ -543,8 +543,8 @@
           "sourceMeta": "1908–1927",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 10.72,
-          "durSec": 11.96,
+          "startSec": 9.62,
+          "durSec": 12.42,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -563,8 +563,8 @@
           "sourceMeta": "1913–1925 · CC BY-SA 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 22.68,
-          "durSec": 12.32,
+          "startSec": 22.04,
+          "durSec": 12.12,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -583,8 +583,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 35,
-          "durSec": 12.72,
+          "startSec": 34.16,
+          "durSec": 12.62,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -594,7 +594,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Road Building & Growing",
+          "label": "5. Road Building & Growing Suburbs",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
@@ -603,8 +603,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 47.72,
-          "durSec": 14.68,
+          "startSec": 46.78,
+          "durSec": 14.43,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -614,7 +614,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Five-Dollar Day vs Strict",
+          "label": "6. Five-Dollar Day vs Strict Anti-Union Control",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
@@ -623,8 +623,8 @@
           "sourceMeta": "1914–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 62.4,
-          "durSec": 11.93,
+          "startSec": 61.21,
+          "durSec": 11.95,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -643,8 +643,8 @@
           "sourceMeta": "Source E",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 74.33,
-          "durSec": 10.12,
+          "startSec": 73.16,
+          "durSec": 11.43,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -663,14 +663,14 @@
           "sourceMeta": "KT 1.2",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 84.45,
-          "durSec": 5.99,
+          "startSec": 84.59,
+          "durSec": 16.05,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Trace Ford’s ripple across America. His moving assembly line made the Model T cheap. Car demand then boomed steel, rubber, glass, and road building. Inside plants, high pay sat beside strict anti-union rules. Speed reshaped work and travel alike.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
@@ -703,8 +703,8 @@
           "sourceMeta": "KT 1.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 90.44,
-          "durSec": 12.13,
+          "startSec": 100.64,
+          "durSec": 11.98,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -723,14 +723,14 @@
           "sourceMeta": "KT 1.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 102.58,
-          "durSec": 7.28,
+          "startSec": 112.62,
+          "durSec": 8.5,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Henry Ford, Assembly Line & in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is Henry Ford, the assembly line, and mass production in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -765,8 +765,8 @@
           "fb": "Cheap mass output put America on wheels."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l02_cinema.mp3?v=be661e48",
-      "durationSec": 109.9
+      "audio": "/audio/visual_sheets/cie_usa/l02_cinema.mp3?v=b76def9e",
+      "durationSec": 121.1
     },
     {
       "lessonId": "lesson_3",
@@ -850,7 +850,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Overproduction & Falling Crop",
+              "title": "Overproduction & Falling Crop Prices",
               "sub": "1919–1929",
               "tone": "blue"
             },
@@ -862,7 +862,7 @@
             },
             {
               "label": "STEP 3",
-              "title": "Native Americans & Forgotten",
+              "title": "Native Americans & Forgotten Communities",
               "sub": "1920–1929",
               "tone": "red"
             }
@@ -881,13 +881,13 @@
             },
             {
               "kicker": "1920–1929",
-              "title": "Unequal Wealth & Excluded",
+              "title": "Unequal Wealth & Excluded Workers",
               "sub": "One other group faced centuries of forced poverty on reservations.",
               "tone": "gold"
             },
             {
               "kicker": "1920–1929",
-              "title": "Native Americans & Forgotten",
+              "title": "Native Americans & Forgotten Communities",
               "sub": "Yet inside booming cities, popular culture roared louder than ever.",
               "tone": "red"
             }
@@ -907,7 +907,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 7.84,
+          "durSec": 8.28,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -917,7 +917,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling Crop",
+          "label": "2. Overproduction & Falling Crop Prices",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -926,8 +926,8 @@
           "sourceMeta": "1919–1929",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 7.84,
-          "durSec": 12.25,
+          "startSec": 8.28,
+          "durSec": 11.65,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -937,7 +937,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Farm Bankruptcies & Rural",
+          "label": "3. Farm Bankruptcies & Rural Exodus",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
@@ -946,8 +946,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 20.09,
-          "durSec": 12.66,
+          "startSec": 19.93,
+          "durSec": 12.8,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -957,7 +957,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Decline of Coal, Textiles",
+          "label": "4. Decline of Coal, Textiles & Railways",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
@@ -966,8 +966,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 32.75,
-          "durSec": 13.1,
+          "startSec": 32.73,
+          "durSec": 13.24,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -977,7 +977,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Unequal Wealth & Excluded",
+          "label": "5. Unequal Wealth & Excluded Workers",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
@@ -986,8 +986,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 45.85,
-          "durSec": 16.89,
+          "startSec": 45.97,
+          "durSec": 15.89,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -997,7 +997,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Native Americans & Forgotten",
+          "label": "6. Native Americans & Forgotten Communities",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/ki_zitkala_sa.jpg",
@@ -1006,7 +1006,7 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 62.74,
+          "startSec": 61.86,
           "durSec": 15.3,
           "isPullBack": false,
           "scale": 1.12,
@@ -1026,8 +1026,8 @@
           "sourceMeta": "Source C",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 78.04,
-          "durSec": 11.02,
+          "startSec": 77.16,
+          "durSec": 9.66,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1046,14 +1046,14 @@
           "sourceMeta": "KT 1.3",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 89.06,
-          "durSec": 5.99,
+          "startSec": 86.82,
+          "durSec": 15.41,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "See who the boom left behind. Overproduction crashed farm prices across the Midwest. Oil and electricity squeezed coal and older mills. Native Americans faced poverty and lost land on reservations. Not every American shared the roaring decade.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -1086,8 +1086,8 @@
           "sourceMeta": "KT 1.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 95.05,
-          "durSec": 11.22,
+          "startSec": 102.23,
+          "durSec": 11.69,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -1106,14 +1106,14 @@
           "sourceMeta": "KT 1.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 106.27,
-          "durSec": 8.47,
+          "startSec": 113.92,
+          "durSec": 9.23,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Farmers, Old Industries & Uneven in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is farmers, old industries, and uneven prosperity in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1148,8 +1148,8 @@
           "fb": "Matching tariffs blocked US wheat and cotton."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l03_cinema.mp3?v=82a1a7a0",
-      "durationSec": 114.7
+      "audio": "/audio/visual_sheets/cie_usa/l03_cinema.mp3?v=9f954098",
+      "durationSec": 123.2
     },
     {
       "lessonId": "lesson_4",
@@ -1239,7 +1239,7 @@
             },
             {
               "label": "STEP 2",
-              "title": "Women’s Vote, Jobs & Modern",
+              "title": "Women’s Vote, Jobs & Modern Appliances",
               "sub": "1920–1929",
               "tone": "gold"
             },
@@ -1258,7 +1258,7 @@
           "cards": [
             {
               "kicker": "1920–1929",
-              "title": "Women’s Vote, Jobs & Modern",
+              "title": "Women’s Vote, Jobs & Modern Appliances",
               "sub": "Bold young women soon shocked parents with a daring new style.",
               "tone": "blue"
             },
@@ -1290,7 +1290,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 12.85,
+          "durSec": 13.08,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -1300,7 +1300,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Jazz Age &",
+          "label": "2. The Jazz Age & Radio Revolution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
@@ -1309,8 +1309,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 12.85,
-          "durSec": 12.94,
+          "startSec": 13.08,
+          "durSec": 13.45,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -1320,7 +1320,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Hollywood Cinema, Talkies &",
+          "label": "3. Hollywood Cinema, Talkies & Sport Heroes",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l02_b2_babe_ruth_baseball.jpg",
@@ -1329,8 +1329,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 25.79,
-          "durSec": 14.23,
+          "startSec": 26.53,
+          "durSec": 13.56,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1340,7 +1340,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Women’s Vote, Jobs &",
+          "label": "4. Women’s Vote, Jobs & Modern Appliances",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
@@ -1349,8 +1349,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 40.02,
-          "durSec": 13.18,
+          "startSec": 40.09,
+          "durSec": 13.72,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1360,7 +1360,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Flappers & Defying Old",
+          "label": "5. Flappers & Defying Old Rules",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
@@ -1369,8 +1369,8 @@
           "sourceMeta": "1922–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 53.2,
-          "durSec": 12.87,
+          "startSec": 53.81,
+          "durSec": 13.34,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1380,7 +1380,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Limits of Change: Rural",
+          "label": "6. Limits of Change: Rural Views & Lower Pay",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/ki_bessie_smith.jpg",
@@ -1389,8 +1389,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 66.07,
-          "durSec": 16.75,
+          "startSec": 67.15,
+          "durSec": 16.32,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1409,8 +1409,8 @@
           "sourceMeta": "Source A",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 82.82,
-          "durSec": 9.28,
+          "startSec": 83.47,
+          "durSec": 8.7,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1429,14 +1429,14 @@
           "sourceMeta": "KT 2.1",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 92.1,
-          "durSec": 5.98,
+          "startSec": 92.17,
+          "durSec": 16.48,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Weigh how far life truly changed. Radio and jazz knitted a shared pop culture. Votes, jobs, and new appliances expanded choices for some women. Yet rural tradition and lower pay kept firm limits. Freedom moved unevenly across America.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
@@ -1469,8 +1469,8 @@
           "sourceMeta": "KT 2.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 98.08,
-          "durSec": 10.3,
+          "startSec": 108.65,
+          "durSec": 11.13,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -1489,14 +1489,14 @@
           "sourceMeta": "KT 2.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 108.38,
-          "durSec": 8.4,
+          "startSec": 119.78,
+          "durSec": 9.13,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Roaring Twenties, Popular Culture & in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is the Roaring Twenties, popular culture, and women in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1531,8 +1531,8 @@
           "fb": "Radio created a shared national culture."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l04_cinema.mp3?v=155d21fb",
-      "durationSec": 116.8
+      "audio": "/audio/visual_sheets/cie_usa/l04_cinema.mp3?v=ce1ecfe9",
+      "durationSec": 128.9
     },
     {
       "lessonId": "lesson_5",
@@ -1616,7 +1616,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Eighteenth Amendment & Volstead",
+              "title": "Eighteenth Amendment & Volstead Act",
               "sub": "1917–1920",
               "tone": "blue"
             },
@@ -1641,7 +1641,7 @@
           "cards": [
             {
               "kicker": "1920–1929",
-              "title": "Corrupt Police & Failure",
+              "title": "Corrupt Police & Failure of Agents",
               "sub": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
               "tone": "blue"
             },
@@ -1673,7 +1673,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 9.65,
+          "durSec": 9.53,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -1683,7 +1683,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Eighteenth Amendment & Volstead",
+          "label": "2. Eighteenth Amendment & Volstead Act",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
@@ -1692,8 +1692,8 @@
           "sourceMeta": "1917–1920",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 9.65,
-          "durSec": 16.5,
+          "startSec": 9.53,
+          "durSec": 15.34,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -1712,8 +1712,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 26.15,
-          "durSec": 11.62,
+          "startSec": 24.87,
+          "durSec": 11.89,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1723,7 +1723,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Corrupt Police & Failure",
+          "label": "4. Corrupt Police & Failure of Agents",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
@@ -1732,8 +1732,8 @@
           "sourceMeta": "1920–1929",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 37.77,
-          "durSec": 13.7,
+          "startSec": 36.76,
+          "durSec": 14.49,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1743,7 +1743,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Al Capone & Gang",
+          "label": "5. Al Capone & Gang Warfare",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l03_b4_st_valentines_day_1929.jpg",
@@ -1752,8 +1752,8 @@
           "sourceMeta": "1925–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 51.47,
-          "durSec": 13.11,
+          "startSec": 51.25,
+          "durSec": 13.32,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1763,7 +1763,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Capone Jailed & 1933",
+          "label": "6. Capone Jailed & 1933 Repeal",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l03_src_e_repeal_prohibition_1933.jpg",
@@ -1772,8 +1772,8 @@
           "sourceMeta": "1931–1933",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 64.58,
-          "durSec": 13.44,
+          "startSec": 64.57,
+          "durSec": 13.56,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -1792,7 +1792,7 @@
           "sourceMeta": "Source A",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 78.02,
+          "startSec": 78.13,
           "durSec": 9.71,
           "isPullBack": false,
           "scale": 1.12,
@@ -1812,20 +1812,21 @@
           "sourceMeta": "KT 2.2",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 87.73,
-          "durSec": 5.98,
+          "startSec": 87.84,
+          "durSec": 18.21,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Follow why Prohibition unravelled. The Volstead Act banned alcohol nationwide in 1920. Too few agents and corrupt police could not stop bootleggers or speakeasies. By 1933, Depression tax needs ended the experiment. Law failed once public demand stayed strong.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
               "label": "DRY LAW",
               "sub": "1917–1920",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
@@ -1852,8 +1853,8 @@
           "sourceMeta": "KT 2.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 93.71,
-          "durSec": 10.76,
+          "startSec": 106.05,
+          "durSec": 10.07,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -1872,14 +1873,14 @@
           "sourceMeta": "KT 2.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 104.47,
-          "durSec": 8.98,
+          "startSec": 116.12,
+          "durSec": 9.43,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Prohibition, Speakeasies & Organised Crime in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is Prohibition, speakeasies, and organised crime in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -1914,8 +1915,8 @@
           "fb": "It launched the dry era from January 1920."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l05_cinema.mp3?v=778e9b8a",
-      "durationSec": 113.5
+      "audio": "/audio/visual_sheets/cie_usa/l05_cinema.mp3?v=10e9c4a5",
+      "durationSec": 125.6
     },
     {
       "lessonId": "lesson_6",
@@ -1938,7 +1939,7 @@
           "date": "1919–1927",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Red Scare, Palmer Raids & Sacco",
+            "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
             "sub": "1919–1927 · Red Scare",
             "tone": "blue"
           },
@@ -1956,7 +1957,7 @@
           "date": "KT 2.3",
           "kicker": "STAGE 2",
           "num": "QUOTAS",
-          "sub": "Closing the Doors: 1921–24 Immigration",
+          "sub": "Closing the Doors: 1921–24 Immigration Quotas",
           "tone": "blue",
           "bullets": [
             "**Red Scare, Palmer Raids & Sacco** — 1919–1927",
@@ -1984,7 +1985,7 @@
           "date": "KT 2.3",
           "kicker": "CONSEQUENCE",
           "num": "JIM CROW",
-          "sub": "Jim Crow, Lynching & the Great Migration",
+          "sub": "Jim Crow, Lynching & the Great Migration North",
           "tone": "red",
           "bullets": [
             "**Ku Klux Klan Revival** — 1920–1925",
@@ -1999,7 +2000,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Red Scare, Palmer Raids & Sacco",
+              "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
               "sub": "1919–1927",
               "tone": "blue"
             },
@@ -2030,7 +2031,7 @@
             },
             {
               "kicker": "1919–1929",
-              "title": "Jim Crow, Lynching",
+              "title": "Jim Crow, Lynching & the Great Migration North",
               "sub": "Faith and modern science collided sharply in one small southern town.",
               "tone": "gold"
             },
@@ -2056,7 +2057,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 11.43,
+          "durSec": 11.64,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -2066,7 +2067,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Red Scare, Palmer Raids",
+          "label": "2. Red Scare, Palmer Raids & Sacco and Vanzetti",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
@@ -2075,8 +2076,8 @@
           "sourceMeta": "1919–1927",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 11.43,
-          "durSec": 22.21,
+          "startSec": 11.64,
+          "durSec": 22.87,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -2086,7 +2087,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Closing the Doors: 1921–24",
+          "label": "3. Closing the Doors: 1921–24 Immigration Quotas",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
@@ -2095,8 +2096,8 @@
           "sourceMeta": "1921–1924",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 33.64,
-          "durSec": 18.51,
+          "startSec": 34.51,
+          "durSec": 17.02,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2115,8 +2116,8 @@
           "sourceMeta": "1920–1925",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 52.15,
-          "durSec": 17.11,
+          "startSec": 51.53,
+          "durSec": 16.3,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2126,7 +2127,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Jim Crow, Lynching &",
+          "label": "5. Jim Crow, Lynching & the Great Migration North",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
@@ -2135,8 +2136,8 @@
           "sourceMeta": "1919–1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 69.26,
-          "durSec": 18.6,
+          "startSec": 67.83,
+          "durSec": 19.46,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2146,7 +2147,7 @@
         },
         {
           "id": "b5",
-          "label": "6. The Monkey Trial (Scopes",
+          "label": "6. The Monkey Trial (Scopes 1925)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg",
@@ -2155,8 +2156,8 @@
           "sourceMeta": "Jul 1925",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 87.86,
-          "durSec": 17.94,
+          "startSec": 87.29,
+          "durSec": 19.77,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2175,8 +2176,8 @@
           "sourceMeta": "Source A",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 105.8,
-          "durSec": 13.92,
+          "startSec": 107.06,
+          "durSec": 13.81,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2195,20 +2196,21 @@
           "sourceMeta": "KT 2.3",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 119.72,
-          "durSec": 8.99,
+          "startSec": 120.87,
+          "durSec": 25.26,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Link fear and prejudice across the decade. The Red Scare and Sacco-Vanzetti case targeted immigrants and radicals. The revived Ku Klux Klan spread terror far beyond the South. Then the 1925 Scopes Trial split science and faith. Prosperity hid sharp social anger.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
               "label": "RED SCARE",
               "sub": "1919–1927",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
@@ -2235,8 +2237,8 @@
           "sourceMeta": "KT 2.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 128.71,
-          "durSec": 14.37,
+          "startSec": 146.13,
+          "durSec": 14.04,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -2255,14 +2257,14 @@
           "sourceMeta": "KT 2.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 143.09,
-          "durSec": 11.84,
+          "startSec": 160.17,
+          "durSec": 12.1,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Intolerance, Ku Klux Klan, Red in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is intolerance, the Ku Klux Klan, and the Red Scare in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -2297,8 +2299,8 @@
           "fb": "Weak evidence faced a prejudiced judge."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l06_cinema.mp3?v=b4a3a231",
-      "durationSec": 154.9
+      "audio": "/audio/visual_sheets/cie_usa/l06_cinema.mp3?v=eea26955",
+      "durationSec": 172.3
     },
     {
       "lessonId": "lesson_7",
@@ -2382,13 +2384,13 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Overproduction & Falling Farm",
+              "title": "Overproduction & Falling Farm Incomes",
               "sub": "1925–1929",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Uneven Trade & Global Warning",
+              "title": "Uneven Trade & Global Warning Signs",
               "sub": "Summer–Oct 1929",
               "tone": "gold"
             },
@@ -2407,7 +2409,7 @@
           "cards": [
             {
               "kicker": "Summer–Oct 1929",
-              "title": "Uneven Trade & Global Warning",
+              "title": "Uneven Trade & Global Warning Signs",
               "sub": "Then confidence snapped in a single terrifying week.",
               "tone": "blue"
             },
@@ -2439,7 +2441,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 10.4,
+          "durSec": 10.6,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -2449,7 +2451,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling Farm",
+          "label": "2. Overproduction & Falling Farm Incomes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -2458,8 +2460,8 @@
           "sourceMeta": "1925–1929",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 10.4,
-          "durSec": 12.49,
+          "startSec": 10.6,
+          "durSec": 12.18,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -2469,7 +2471,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Speculation Fever & Buying",
+          "label": "3. Speculation Fever & Buying on the Margin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
@@ -2478,8 +2480,8 @@
           "sourceMeta": "1927–1929",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 22.89,
-          "durSec": 16.19,
+          "startSec": 22.78,
+          "durSec": 15.73,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2489,7 +2491,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Uneven Trade & Global",
+          "label": "4. Uneven Trade & Global Warning Signs",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
@@ -2498,8 +2500,8 @@
           "sourceMeta": "Summer–Oct 1929",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 39.08,
-          "durSec": 12.34,
+          "startSec": 38.51,
+          "durSec": 12.88,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2509,7 +2511,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Black Thursday & Black",
+          "label": "5. Black Thursday & Black Tuesday",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
@@ -2518,8 +2520,8 @@
           "sourceMeta": "24–29 Oct 1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 51.42,
-          "durSec": 16.36,
+          "startSec": 51.39,
+          "durSec": 14.96,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2538,8 +2540,8 @@
           "sourceMeta": "Nov–Dec 1929",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 67.79,
-          "durSec": 15.45,
+          "startSec": 66.35,
+          "durSec": 14.47,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2558,8 +2560,8 @@
           "sourceMeta": "Source E",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 83.24,
-          "durSec": 10.91,
+          "startSec": 80.82,
+          "durSec": 10.33,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2578,14 +2580,14 @@
           "sourceMeta": "KT 3.1",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 94.14,
-          "durSec": 5.99,
+          "startSec": 91.15,
+          "durSec": 17.33,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Step back from Wall Street’s panic. Farm hardship and overproduction weakened demand beneath rising shares. Falling trade and foreign warning signs rattled confidence. Speculation on borrowed cash then turned doubt into instant ruin. Paper wealth vanished in days.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
@@ -2618,8 +2620,8 @@
           "sourceMeta": "KT 3.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 100.13,
-          "durSec": 9.63,
+          "startSec": 108.48,
+          "durSec": 10.36,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -2638,14 +2640,14 @@
           "sourceMeta": "KT 3.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 109.76,
-          "durSec": 7.44,
+          "startSec": 118.84,
+          "durSec": 8.54,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Causes & Events of the in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is the causes and events of the Wall Street Crash in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -2680,8 +2682,8 @@
           "fb": "Foreign nations retaliated against US tariffs."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l07_cinema.mp3?v=6d04d26c",
-      "durationSec": 117.2
+      "audio": "/audio/visual_sheets/cie_usa/l07_cinema.mp3?v=0ecc1ea4",
+      "durationSec": 127.4
     },
     {
       "lessonId": "lesson_8",
@@ -2790,13 +2792,13 @@
           "cards": [
             {
               "kicker": "1931–1935",
-              "title": "Hardship for Black Workers",
+              "title": "Hardship for Black Workers & Women",
               "sub": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
               "tone": "blue"
             },
             {
               "kicker": "1931–1936",
-              "title": "Dust Bowl Drought",
+              "title": "Dust Bowl Drought on the Great Plains",
               "sub": "With land lost, hundreds of thousands packed worn cars heading west.",
               "tone": "gold"
             },
@@ -2822,7 +2824,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.86,
+          "durSec": 13.82,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -2832,7 +2834,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Bank Collapses & Wiped-Out",
+          "label": "2. Bank Collapses & Wiped-Out Savings",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
@@ -2841,8 +2843,8 @@
           "sourceMeta": "1929–1933",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.86,
-          "durSec": 19.63,
+          "startSec": 13.82,
+          "durSec": 18.08,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -2852,7 +2854,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Breadlines, Hoovervilles & Rising",
+          "label": "3. Breadlines, Hoovervilles & Rising Poverty",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
@@ -2861,8 +2863,8 @@
           "sourceMeta": "1930–1933 · CC BY 2.0",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 34.49,
-          "durSec": 18.42,
+          "startSec": 31.9,
+          "durSec": 19.22,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2872,7 +2874,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Hardship for Black Workers",
+          "label": "4. Hardship for Black Workers & Women",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
@@ -2881,8 +2883,8 @@
           "sourceMeta": "1931–1935",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 52.91,
-          "durSec": 12.02,
+          "startSec": 51.12,
+          "durSec": 12.96,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2892,7 +2894,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Dust Bowl Drought on",
+          "label": "5. Dust Bowl Drought on the Great Plains",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
@@ -2901,8 +2903,8 @@
           "sourceMeta": "1931–1936",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 64.93,
-          "durSec": 20.81,
+          "startSec": 64.08,
+          "durSec": 19.48,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2921,8 +2923,8 @@
           "sourceMeta": "1934–1939",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 85.74,
-          "durSec": 21.1,
+          "startSec": 83.56,
+          "durSec": 20.81,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2941,8 +2943,8 @@
           "sourceMeta": "Source D",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 106.84,
-          "durSec": 14.91,
+          "startSec": 104.37,
+          "durSec": 14.11,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -2961,14 +2963,14 @@
           "sourceMeta": "KT 3.2",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 121.75,
-          "durSec": 8.51,
+          "startSec": 118.49,
+          "durSec": 22.22,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Follow how the crash hit ordinary homes. Bank failures wiped out life savings overnight. Black workers and women often faced job cuts first. Dust Bowl drought then forced ruined Okie families west to California. Economic ruin became a human crisis.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
@@ -3001,8 +3003,8 @@
           "sourceMeta": "KT 3.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 130.26,
-          "durSec": 14.65,
+          "startSec": 140.71,
+          "durSec": 14.66,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -3021,14 +3023,14 @@
           "sourceMeta": "KT 3.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 144.91,
-          "durSec": 10.35,
+          "startSec": 155.37,
+          "durSec": 11.25,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Human Impact of the Great in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is the human impact of the Great Depression in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3063,8 +3065,8 @@
           "fb": "Roughly one worker in four lacked a job."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l08_cinema.mp3?v=a0a17599",
-      "durationSec": 155.3
+      "audio": "/audio/visual_sheets/cie_usa/l08_cinema.mp3?v=9243f3c0",
+      "durationSec": 166.6
     },
     {
       "lessonId": "lesson_9",
@@ -3087,7 +3089,7 @@
           "date": "1929–1931",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Rugged Individualism & Voluntary",
+            "title": "Rugged Individualism & Voluntary Relief",
             "sub": "1929–1931 · Voluntarism",
             "tone": "blue"
           },
@@ -3148,7 +3150,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Rugged Individualism & Voluntary",
+              "title": "Rugged Individualism & Voluntary Relief",
               "sub": "1929–1931",
               "tone": "blue"
             },
@@ -3179,13 +3181,13 @@
             },
             {
               "kicker": "Summer 1932",
-              "title": "Bonus Army March & MacArthur",
+              "title": "Bonus Army March & MacArthur Crackdown",
               "sub": "That November, voters delivered an unmistakable verdict.",
               "tone": "gold"
             },
             {
               "kicker": "November 1932",
-              "title": "FDR’s Landslide Election",
+              "title": "FDR’s Landslide Election Victory",
               "sub": "On 4 March 1933, a hundred frantic days reshaped Washington forever.",
               "tone": "red"
             }
@@ -3205,7 +3207,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.51,
+          "durSec": 14.32,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -3215,7 +3217,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Rugged Individualism & Voluntary",
+          "label": "2. Rugged Individualism & Voluntary Relief",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
@@ -3224,8 +3226,8 @@
           "sourceMeta": "1929–1931 · CC BY-SA 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.51,
-          "durSec": 20.1,
+          "startSec": 14.32,
+          "durSec": 18.92,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -3244,8 +3246,8 @@
           "sourceMeta": "1930–1932",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 34.61,
-          "durSec": 14.97,
+          "startSec": 33.24,
+          "durSec": 16.32,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3255,7 +3257,7 @@
         },
         {
           "id": "b3",
-          "label": "4. RFC Loans & the",
+          "label": "4. RFC Loans & the Hoover Dam",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
@@ -3264,8 +3266,8 @@
           "sourceMeta": "1931–1932 · CC BY 2.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 49.58,
-          "durSec": 14.81,
+          "startSec": 49.56,
+          "durSec": 15.22,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3275,7 +3277,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Bonus Army March &",
+          "label": "5. Bonus Army March & MacArthur Crackdown",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
@@ -3284,8 +3286,8 @@
           "sourceMeta": "Summer 1932",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 64.39,
-          "durSec": 18.02,
+          "startSec": 64.78,
+          "durSec": 19.09,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3304,8 +3306,8 @@
           "sourceMeta": "November 1932",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 82.41,
-          "durSec": 12.22,
+          "startSec": 83.87,
+          "durSec": 12.9,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3324,8 +3326,8 @@
           "sourceMeta": "Source E",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 94.63,
-          "durSec": 14.76,
+          "startSec": 96.77,
+          "durSec": 14.46,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3344,14 +3346,14 @@
           "sourceMeta": "KT 3.3",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 109.39,
-          "durSec": 8.51,
+          "startSec": 111.23,
+          "durSec": 22.05,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "See why Hoover lost the country. His belief in rugged individualism slowed direct federal aid. Late RFC loans and the Hoover Dam arrived too late to stop misery. In 1932, voters handed Roosevelt a sweeping victory. Patience ran out with cautious government.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
@@ -3384,8 +3386,8 @@
           "sourceMeta": "KT 3.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 117.9,
-          "durSec": 16.06,
+          "startSec": 133.28,
+          "durSec": 15.51,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -3404,14 +3406,14 @@
           "sourceMeta": "KT 3.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 133.96,
-          "durSec": 11.73,
+          "startSec": 148.79,
+          "durSec": 11.65,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is President Hoover’s Response, Bonus Army in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is President Hoover’s response and the Bonus Army in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3446,8 +3448,8 @@
           "fb": "Voters grew bitter as breadlines stretched."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l09_cinema.mp3?v=3350f245",
-      "durationSec": 145.7
+      "audio": "/audio/visual_sheets/cie_usa/l09_cinema.mp3?v=e71ab4c9",
+      "durationSec": 160.5
     },
     {
       "lessonId": "lesson_10",
@@ -3531,7 +3533,7 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Fireside Chats & Emergency",
+              "title": "Fireside Chats & Emergency Banking Act",
               "sub": "March 1933",
               "tone": "blue"
             },
@@ -3556,13 +3558,13 @@
           "cards": [
             {
               "kicker": "1933–1935",
-              "title": "NRA Codes & PWA Public",
+              "title": "NRA Codes & PWA Public Building",
               "sub": "One bold regional scheme transformed America’s poorest river valley.",
               "tone": "blue"
             },
             {
               "kicker": "May 1933",
-              "title": "The Tennessee Valley",
+              "title": "The Tennessee Valley Authority (TVA)",
               "sub": "Every agency targeted three linked New Deal goals.",
               "tone": "gold"
             },
@@ -3588,7 +3590,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 8.99,
+          "durSec": 9.5,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -3598,7 +3600,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Fireside Chats & Emergency",
+          "label": "2. Fireside Chats & Emergency Banking Act",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
@@ -3607,8 +3609,8 @@
           "sourceMeta": "March 1933",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 8.99,
-          "durSec": 9.66,
+          "startSec": 9.5,
+          "durSec": 9.81,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -3618,7 +3620,7 @@
         },
         {
           "id": "b2",
-          "label": "3. CCC & AAA: Work",
+          "label": "3. CCC & AAA: Work & Farm Rescue",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
@@ -3627,8 +3629,8 @@
           "sourceMeta": "Spring 1933",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 18.65,
-          "durSec": 13.34,
+          "startSec": 19.31,
+          "durSec": 13.2,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3638,7 +3640,7 @@
         },
         {
           "id": "b3",
-          "label": "4. NRA Codes & PWA",
+          "label": "4. NRA Codes & PWA Public Building",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
@@ -3647,8 +3649,8 @@
           "sourceMeta": "1933–1935",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 31.99,
-          "durSec": 15.41,
+          "startSec": 32.51,
+          "durSec": 13.94,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3658,7 +3660,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Tennessee Valley Authority",
+          "label": "5. The Tennessee Valley Authority (TVA)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
@@ -3667,8 +3669,8 @@
           "sourceMeta": "May 1933",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 47.4,
-          "durSec": 13.01,
+          "startSec": 46.45,
+          "durSec": 13.59,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3678,7 +3680,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Relief, Recovery & Reform",
+          "label": "6. Relief, Recovery & Reform Aims",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
@@ -3687,8 +3689,8 @@
           "sourceMeta": "1933–1934",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 60.41,
-          "durSec": 10.55,
+          "startSec": 60.04,
+          "durSec": 10.34,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3707,8 +3709,8 @@
           "sourceMeta": "Source C · CC BY 2.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 70.96,
-          "durSec": 10.8,
+          "startSec": 70.38,
+          "durSec": 9.04,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -3727,14 +3729,14 @@
           "sourceMeta": "KT 4.1",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 81.76,
-          "durSec": 5.98,
+          "startSec": 79.42,
+          "durSec": 19.33,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Connect Roosevelt’s first hundred days. Fireside chats and bank closures calmed raw panic. New agencies like the NRA and PWA pushed jobs and building projects. Relief, recovery, and reform turned despair into cautious hope. Government had stepped onto the centre stage.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
@@ -3767,8 +3769,8 @@
           "sourceMeta": "KT 4.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 87.74,
-          "durSec": 9.3,
+          "startSec": 98.75,
+          "durSec": 9.07,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -3787,14 +3789,14 @@
           "sourceMeta": "KT 4.1",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 97.04,
-          "durSec": 8.24,
+          "startSec": 107.82,
+          "durSec": 9,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Franklin D. Roosevelt, Hundred Days in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is Roosevelt, the Hundred Days, and the First New Deal in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -3829,8 +3831,8 @@
           "fb": "Plain English rebuilt ordinary depositors’ trust."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l10_cinema.mp3?v=be12a59f",
-      "durationSec": 105.3
+      "audio": "/audio/visual_sheets/cie_usa/l10_cinema.mp3?v=017b88a2",
+      "durationSec": 116.8
     },
     {
       "lessonId": "lesson_11",
@@ -3860,7 +3862,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Opposition from Republicans & Big",
+            "title": "Opposition from Republicans & Big Business",
             "sub": "1934–1936 · Right Critics",
             "tone": "gold"
           }
@@ -3914,13 +3916,13 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "WPA Jobs, Wagner Act & Social",
+              "title": "WPA Jobs, Wagner Act & Social Security",
               "sub": "1935–1936",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Opposition from Republicans & Big",
+              "title": "Opposition from Republicans & Big Business",
               "sub": "1934–1936",
               "tone": "gold"
             },
@@ -3939,7 +3941,7 @@
           "cards": [
             {
               "kicker": "1934–1936",
-              "title": "Opposition from Republicans",
+              "title": "Opposition from Republicans & Big Business",
               "sub": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
               "tone": "blue"
             },
@@ -3951,7 +3953,7 @@
             },
             {
               "kicker": "1935–1937",
-              "title": "Supreme Court & Court-Packing",
+              "title": "Supreme Court & Court-Packing Plan",
               "sub": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
               "tone": "red"
             }
@@ -3971,7 +3973,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 10.94,
+          "durSec": 11.64,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -3981,7 +3983,7 @@
         },
         {
           "id": "b1",
-          "label": "2. WPA Jobs, Wagner Act",
+          "label": "2. WPA Jobs, Wagner Act & Social Security",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
@@ -3990,8 +3992,8 @@
           "sourceMeta": "1935–1936",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 10.94,
-          "durSec": 14.34,
+          "startSec": 11.64,
+          "durSec": 14.61,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -4001,7 +4003,7 @@
         },
         {
           "id": "b2",
-          "label": "3. Trade Unions & the",
+          "label": "3. Trade Unions & the Flint Sit-Down Strike",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",
@@ -4010,8 +4012,8 @@
           "sourceMeta": "1936–1937",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 25.28,
-          "durSec": 10.92,
+          "startSec": 26.25,
+          "durSec": 11.01,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4021,7 +4023,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Opposition from Republicans &",
+          "label": "4. Opposition from Republicans & Big Business",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
@@ -4030,8 +4032,8 @@
           "sourceMeta": "1934–1936",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 36.2,
-          "durSec": 15.48,
+          "startSec": 37.26,
+          "durSec": 15.36,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4041,7 +4043,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Huey Long & Father",
+          "label": "5. Huey Long & Father Coughlin",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
@@ -4050,8 +4052,8 @@
           "sourceMeta": "1934–1936",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 51.68,
-          "durSec": 14.02,
+          "startSec": 52.62,
+          "durSec": 15.35,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4061,7 +4063,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Supreme Court & Court-Packing",
+          "label": "6. Supreme Court & Court-Packing Plan",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
@@ -4070,8 +4072,8 @@
           "sourceMeta": "1935–1937",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 65.7,
-          "durSec": 13.28,
+          "startSec": 67.97,
+          "durSec": 13.6,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4090,8 +4092,8 @@
           "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 78.98,
-          "durSec": 10.79,
+          "startSec": 81.57,
+          "durSec": 10.15,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4110,26 +4112,28 @@
           "sourceMeta": "KT 4.2",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 89.77,
-          "durSec": 5.98,
+          "startSec": 91.72,
+          "durSec": 19.85,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Trace the clash over the Second New Deal. The WPA, Wagner Act, and Social Security widened federal help. Big business and Republicans attacked spending as too radical. Roosevelt’s court-packing plan then alarmed even loyal backers. Bold reform sparked fierce constitutional pushback.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
               "label": "WELFARE &",
               "sub": "1935–1936",
-              "tone": "blue"
+              "tone": "blue",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
               "label": "RIGHT CRITICS",
               "sub": "1934–1936",
-              "tone": "gold"
+              "tone": "gold",
+              "fit": "contain"
             },
             {
               "src": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
@@ -4150,8 +4154,8 @@
           "sourceMeta": "KT 4.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 95.75,
-          "durSec": 9.72,
+          "startSec": 111.57,
+          "durSec": 8.75,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -4170,14 +4174,14 @@
           "sourceMeta": "KT 4.2",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 105.47,
-          "durSec": 8,
+          "startSec": 120.32,
+          "durSec": 8.59,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Second New Deal & Opposition in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is the Second New Deal and its opposition in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -4212,8 +4216,8 @@
           "fb": "Employers could not punish union organising."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l11_cinema.mp3?v=2554ecf4",
-      "durationSec": 113.5
+      "audio": "/audio/visual_sheets/cie_usa/l11_cinema.mp3?v=99c6703a",
+      "durationSec": 128.9
     },
     {
       "lessonId": "lesson_12",
@@ -4236,7 +4240,7 @@
           "date": "1933–1939",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Job Gains vs 1937 Recession & Slow",
+            "title": "Job Gains vs 1937 Recession & Slow Farms",
             "sub": "1933–1939 · 1937 Setback",
             "tone": "blue"
           },
@@ -4297,19 +4301,19 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Job Gains vs 1937 Recession",
+              "title": "Job Gains vs 1937 Recession & Slow Farms",
               "sub": "1933–1939",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Native Americans & Industrial",
+              "title": "Native Americans & Industrial Unions",
               "sub": "1934–1940",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Second World War Ends",
+              "title": "Second World War Ends the Slump",
               "sub": "December 1941",
               "tone": "red"
             }
@@ -4322,19 +4326,19 @@
           "cards": [
             {
               "kicker": "1934–1940",
-              "title": "Native Americans & Industrial",
+              "title": "Native Americans & Industrial Unions",
               "sub": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
               "tone": "blue"
             },
             {
               "kicker": "1939–1941",
-              "title": "Lend-Lease & Wartime Factory",
+              "title": "Lend-Lease & Wartime Factory Orders",
               "sub": "Attack at Pearl Harbor brought America completely into global conflict.",
               "tone": "gold"
             },
             {
               "kicker": "December 1941",
-              "title": "Second World War Ends",
+              "title": "Second World War Ends the Slump",
               "sub": "America stepped from Depression straight into superpower leadership.",
               "tone": "red"
             }
@@ -4354,7 +4358,7 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 10.8,
+          "durSec": 11.4,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
@@ -4364,7 +4368,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Job Gains vs 1937",
+          "label": "2. Job Gains vs 1937 Recession & Slow Farms",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -4373,8 +4377,8 @@
           "sourceMeta": "1933–1939",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 10.8,
-          "durSec": 12.33,
+          "startSec": 11.4,
+          "durSec": 11.22,
           "isPullBack": false,
           "scale": 1.44,
           "driftScale": null,
@@ -4393,8 +4397,8 @@
           "sourceMeta": "1933–1940",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 23.13,
-          "durSec": 10.68,
+          "startSec": 22.62,
+          "durSec": 9.74,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4404,7 +4408,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Native Americans & Industrial",
+          "label": "4. Native Americans & Industrial Unions",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/aqa_america_opportunity/l07_b3_indigenous_new_deal.jpg",
@@ -4413,8 +4417,8 @@
           "sourceMeta": "1934–1940",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 33.81,
-          "durSec": 14.71,
+          "startSec": 32.36,
+          "durSec": 14.97,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4424,7 +4428,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Lend-Lease & Wartime Factory",
+          "label": "5. Lend-Lease & Wartime Factory Orders",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
@@ -4433,8 +4437,8 @@
           "sourceMeta": "1939–1941",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 48.52,
-          "durSec": 13.1,
+          "startSec": 47.33,
+          "durSec": 13.76,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4444,7 +4448,7 @@
         },
         {
           "id": "b5",
-          "label": "6. Second World War Ends",
+          "label": "6. Second World War Ends the Slump",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "image": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
@@ -4453,8 +4457,8 @@
           "sourceMeta": "December 1941",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 61.62,
-          "durSec": 16.03,
+          "startSec": 61.09,
+          "durSec": 16.73,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4473,8 +4477,8 @@
           "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 77.65,
-          "durSec": 10.08,
+          "startSec": 77.82,
+          "durSec": 9.56,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
@@ -4493,14 +4497,14 @@
           "sourceMeta": "KT 4.3",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 87.73,
-          "durSec": 5.98,
+          "startSec": 87.38,
+          "durSec": 19.03,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Put those three steps side by side. Each decision drove the next turning point across the United States.",
+          "subtitle": "Judge the New Deal as a whole. Millions regained jobs and hope, though the 1937 downturn showed recovery stayed fragile. Gains missed many Black and Native workers equally. Full employment arrived only with war factories in 1941. Reform softened crisis; war ended it.",
           "compareImages": [
             {
               "src": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -4533,8 +4537,8 @@
           "sourceMeta": "KT 4.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 93.71,
-          "durSec": 9.78,
+          "startSec": 106.41,
+          "durSec": 9.26,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
@@ -4553,14 +4557,14 @@
           "sourceMeta": "KT 4.3",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 103.49,
-          "durSec": 7.9,
+          "startSec": 115.67,
+          "durSec": 8.68,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 42,
-          "subtitle": "That is Overall Success & Impact on in three minutes. Next, try the Quick Check to lock in the facts."
+          "subtitle": "That is the success and impact of the New Deal in three minutes. Next, try the Quick Check to lock in the key facts."
         }
       ],
       "quickCheck": [
@@ -4595,8 +4599,8 @@
           "fb": "Full recovery remained unfinished before war."
         }
       ],
-      "audio": "/audio/visual_sheets/cie_usa/l12_cinema.mp3?v=6ea84fac",
-      "durationSec": 111.4
+      "audio": "/audio/visual_sheets/cie_usa/l12_cinema.mp3?v=345f90f7",
+      "durationSec": 124.4
     }
   ]
 }

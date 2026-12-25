@@ -23,7 +23,7 @@
           "date": "1846–1848",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Three Surgical Barriers & Early",
+            "title": "Three Surgical Barriers & Early Anaesthetics",
             "sub": "Why did early anaesthetics like nitrous oxide and ether have major flaws?",
             "tone": "red"
           },
@@ -114,19 +114,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Three Surgical Barriers & Early",
+              "title": "Three Surgical Barriers & Early Anaesthetics",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Joseph Lister & Carbolic Acid",
+              "title": "Joseph Lister & Carbolic Acid Antiseptics",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Aseptic Operating Theatres",
+              "title": "Aseptic Operating Theatres & Women Doctors",
               "sub": "In 1848, miasma beliefs, pain, and sepsis blocked progress until Simpson introduced chloroform.",
               "tone": "gold"
             }
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Three Surgical Barriers & Early",
+          "label": "2. Three Surgical Barriers & Early Anaesthetics",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
@@ -196,7 +196,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Simpson, Chloroform, Greener",
+          "label": "4. Simpson, Chloroform, Greener & Victoria",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Joseph Lister & Carbolic Acid",
+          "label": "5. Joseph Lister & Carbolic Acid Antiseptics",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
@@ -256,7 +256,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Opposition to Joseph Lister’s",
+          "label": "7. Opposition to Joseph Lister’s Methods",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l09_s1_queen_victoria.jpg",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Aseptic Operating Theatres",
+          "label": "9. Aseptic Operating Theatres & Women Doctors",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -395,7 +395,7 @@
           "date": "1848–1850",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Pauper Hospital Squalor and Pre-Modern",
+            "title": "Pauper Hospital Squalor and Pre-Modern Nursing",
             "sub": "Why were early Victorian hospital wards notorious death traps?",
             "tone": "red"
           },
@@ -420,7 +420,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Notes on Nursing and Statistical Reform",
+            "title": "Notes on Nursing and Statistical Reform (1859)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -431,14 +431,14 @@
           "date": "1859",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Notes on Nursing and Statistical Reform",
+            "title": "Notes on Nursing and Statistical Reform (1859)",
             "sub": "Why did Nightingale’s belief in miasma still produce effective hygiene?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Pavilion Plan: Revolutionising",
+            "title": "The Pavilion Plan: Revolutionising Hospital Architecture",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -449,14 +449,14 @@
           "date": "1860s",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "The Pavilion Plan: Revolutionising",
+            "title": "The Pavilion Plan: Revolutionising Hospital Architecture",
             "sub": "How did the pavilion plan prevent cross-infection between wards?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Professional Nurse Training and Mary",
+            "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -467,7 +467,7 @@
           "date": "1860–1890s",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Professional Nurse Training and Mary",
+            "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
             "sub": "How did the Nightingale School transform nursing and hospitals across Britain?",
             "tone": "blue"
           },
@@ -486,19 +486,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Pauper Hospital Squalor",
+              "title": "Pauper Hospital Squalor and Pre-Modern Nursing",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Notes on Nursing",
+              "title": "Notes on Nursing and Statistical Reform (1859)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Professional Nurse Training",
+              "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
               "sub": "Florence Nightingale’s clean wards, trained nurses, and Chadwick’s reports sparked early reform.",
               "tone": "gold"
             }
@@ -528,7 +528,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Pauper Hospital Squalor and",
+          "label": "2. Pauper Hospital Squalor and Pre-Modern Nursing",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/pre_nightingale_ward.jpg",
@@ -588,7 +588,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Notes on Nursing and Statistical",
+          "label": "5. Notes on Nursing and Statistical Reform (1859)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l3_b3_st_thomas_pavilion.jpg",
@@ -628,7 +628,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Pavilion Plan: Revolutionising",
+          "label": "7. The Pavilion Plan: Revolutionising Hospital Architecture",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -668,7 +668,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Professional Nurse Training and",
+          "label": "9. Professional Nurse Training and Mary Seacole (1860–1890s)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -774,7 +774,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Cholera Epidemics & Laissez-Faire",
+            "title": "Cholera Epidemics & Laissez-Faire Attitudes",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -785,7 +785,7 @@
           "date": "1848–1854",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Cholera Epidemics & Laissez-Faire",
+            "title": "Cholera Epidemics & Laissez-Faire Attitudes",
             "sub": "Why did laissez-faire attitudes block action against Britain’s cholera epidemics?",
             "tone": "blue"
           },
@@ -858,19 +858,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Overcrowding & Back-to-Back",
+              "title": "Overcrowding & Back-to-Back Housing",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Edwin Chadwick’s 1842 Sanitary",
+              "title": "Edwin Chadwick’s 1842 Sanitary Report",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "John Snow & the Broad Street",
+              "title": "John Snow & the Broad Street Pump (1854)",
               "sub": "John Snow mapped Soho’s 1854 cholera pump, proving contaminated water spread disease.",
               "tone": "gold"
             }
@@ -940,7 +940,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Cholera Epidemics & Laissez-Faire",
+          "label": "4. Cholera Epidemics & Laissez-Faire Attitudes",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l11_b3_chadwick_report_1842.jpg",
@@ -960,7 +960,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Edwin Chadwick’s 1842 Sanitary",
+          "label": "5. Edwin Chadwick’s 1842 Sanitary Report",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -1000,7 +1000,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The 1848 Public Health Act",
+          "label": "7. The 1848 Public Health Act & Its Limits",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "b8",
-          "label": "9. John Snow & the Broad Street Pump",
+          "label": "9. John Snow & the Broad Street Pump (1854)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l11_s4_snow_grand_experiment.jpg",
@@ -1139,14 +1139,14 @@
           "date": "1848–1860",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Spontaneous Generation and Miasma",
+            "title": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
             "sub": "Why did doctors believe disease created germs, rather than vice versa?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Louis Pasteur and the Germ Theory",
+            "title": "Louis Pasteur and the Germ Theory Breakthrough (1861)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -1157,14 +1157,14 @@
           "date": "1861",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Louis Pasteur and the Germ Theory",
+            "title": "Louis Pasteur and the Germ Theory Breakthrough (1861)",
             "sub": "How did the swan-neck flask disprove spontaneous generation?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "British Medical Scepticism and John",
+            "title": "British Medical Scepticism and John Tyndall (1867–1876)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -1175,14 +1175,14 @@
           "date": "1867–1876",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "British Medical Scepticism and John",
+            "title": "British Medical Scepticism and John Tyndall (1867–1876)",
             "sub": "Why did British doctors refuse to believe germs caused human illness?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Robert Koch: The Father of Modern",
+            "title": "Robert Koch: The Father of Modern Bacteriology (1876–1882)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -1193,7 +1193,7 @@
           "date": "1876–1882",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Robert Koch: The Father of Modern",
+            "title": "Robert Koch: The Father of Modern Bacteriology (1876–1882)",
             "sub": "How did Koch’s staining and culture methods prove specificity?",
             "tone": "red"
           },
@@ -1230,13 +1230,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Spontaneous Generation",
+              "title": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "British Medical Scepticism",
+              "title": "British Medical Scepticism and John Tyndall (1867–1876)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
@@ -1252,7 +1252,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Louis Pasteur’s Germ Theory",
+          "label": "1. Louis Pasteur’s Germ Theory (1861)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l1_banner_pasteur_lab.jpg",
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Spontaneous Generation and",
+          "label": "2. Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/pasteur_actual_flask.jpg",
@@ -1312,7 +1312,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Louis Pasteur and the Germ",
+          "label": "4. Louis Pasteur and the Germ Theory Breakthrough (1861)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -1332,7 +1332,7 @@
         },
         {
           "id": "b4",
-          "label": "5. British Medical Scepticism",
+          "label": "5. British Medical Scepticism and John Tyndall (1867–1876)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l1_b4_gummelt_cholera_bacilli.jpg",
@@ -1372,7 +1372,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Robert Koch: The Father of",
+          "label": "7. Robert Koch: The Father of Modern Bacteriology (1876–1882)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/koch_bacteria.jpg",
@@ -1518,7 +1518,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "James Simpson and the Discovery",
+            "title": "James Simpson and the Discovery of Chloroform (1847)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -1529,7 +1529,7 @@
           "date": "1847",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "James Simpson and the Discovery",
+            "title": "James Simpson and the Discovery of Chloroform (1847)",
             "sub": "How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?",
             "tone": "blue"
           },
@@ -1554,7 +1554,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Joseph Lister and the Carbolic Acid Spray",
+            "title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -1565,14 +1565,14 @@
           "date": "1865–1875",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Joseph Lister and the Carbolic Acid Spray",
+            "title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
             "sub": "How did Lister apply Germ Theory to solve hospital gangrene?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "From Antiseptic to Aseptic Surgery",
+            "title": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -1583,7 +1583,7 @@
           "date": "1880s–1890s",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "From Antiseptic to Aseptic Surgery",
+            "title": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
             "sub": "What is the crucial difference between antiseptic and aseptic surgery?",
             "tone": "blue"
           },
@@ -1614,7 +1614,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "From Antiseptic to Aseptic",
+              "title": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
               "sub": "Joseph Lister’s carbolic acid spray slashed surgical infections and paved the way for asepsis.",
               "tone": "gold"
             }
@@ -1644,7 +1644,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Pre-Anaesthetic Surgery: Raw Speed",
+          "label": "2. Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_liston_ether_1846.jpg",
@@ -1684,7 +1684,7 @@
         },
         {
           "id": "b3",
-          "label": "4. James Simpson and the Discovery of",
+          "label": "4. James Simpson and the Discovery of Chloroform (1847)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b2_amputation_saw_case.jpg",
@@ -1704,7 +1704,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Black Period of Surgery: Sepsis",
+          "label": "5. The Black Period of Surgery: Sepsis and Gangrene",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/lister_carbolic_spray_apparatus.jpg",
@@ -1744,7 +1744,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Joseph Lister and the Carbolic Acid",
+          "label": "7. Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_s1_simpson_chloroform_1847.jpg",
@@ -1784,7 +1784,7 @@
         },
         {
           "id": "b8",
-          "label": "9. From Antiseptic to Aseptic",
+          "label": "9. From Antiseptic to Aseptic Surgery (1880s–1890s)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -1944,7 +1944,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Why Germ Theory Was a Turning Point",
+            "title": "Why Germ Theory Was a Turning Point — & Its Limits",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -1955,7 +1955,7 @@
           "date": "1875–1909",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Why Germ Theory Was a Turning Point",
+            "title": "Why Germ Theory Was a Turning Point — & Its Limits",
             "sub": "Why was Germ Theory a major turning point, yet still limited in cures?",
             "tone": "blue"
           },
@@ -1974,19 +1974,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Louis Pasteur’s Germ Theory",
+              "title": "Louis Pasteur’s Germ Theory (1861)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "New Vaccines & Acceptance",
+              "title": "New Vaccines & Acceptance in Britain",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Why Germ Theory Was a Turning",
+              "title": "Why Germ Theory Was a Turning Point — & Its Limits",
               "sub": "Paul Ehrlich’s Salvarsan 606 and new vaccines launched targeted chemical magic bullets.",
               "tone": "gold"
             }
@@ -2016,7 +2016,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Louis Pasteur’s Germ Theory",
+          "label": "2. Louis Pasteur’s Germ Theory (1861)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
@@ -2056,7 +2056,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Robert Koch’s Microbe Hunting",
+          "label": "4. Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_b5_john_tyndall.jpg",
@@ -2116,7 +2116,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Paul Ehrlich & the First Magic",
+          "label": "7. Paul Ehrlich & the First Magic Bullet",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
@@ -2156,7 +2156,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Why Germ Theory Was a Turning Point",
+          "label": "9. Why Germ Theory Was a Turning Point — & Its Limits",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -2352,13 +2352,13 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Germ Theory & the 1867 Reform",
+              "title": "Germ Theory & the 1867 Reform Act",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The End of Laissez-Faire",
+              "title": "The End of Laissez-Faire & Turning Point",
               "sub": "Bazalgette’s London sewers and the 1875 Public Health Act forced councils to clean towns.",
               "tone": "gold"
             }
@@ -2388,7 +2388,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Great Stink of London",
+          "label": "2. The Great Stink of London (1858)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l12_b1_father_thames_1858.jpg",
@@ -2428,7 +2428,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Joseph Bazalgette’s London",
+          "label": "4. Joseph Bazalgette’s London Sewer Network",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l12_b3_abbey_mills_pumping.jpg",
@@ -2488,7 +2488,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Compulsory 1875 Public",
+          "label": "7. The Compulsory 1875 Public Health Act",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l12_s2_crossness_opening_1865.jpg",
@@ -2528,7 +2528,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The End of Laissez-Faire &",
+          "label": "9. The End of Laissez-Faire & Turning Point",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -2652,7 +2652,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The 1911 National Insurance Act & Its",
+            "title": "The 1911 National Insurance Act & Its Limits",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -2663,7 +2663,7 @@
           "date": "1911",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "The 1911 National Insurance Act & Its",
+            "title": "The 1911 National Insurance Act & Its Limits",
             "sub": "What did 1911 National Insurance achieve, and who did it still exclude?",
             "tone": "gold"
           },
@@ -2688,7 +2688,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The 1942 Beveridge Report & the Five",
+            "title": "The 1942 Beveridge Report & the Five Giants",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -2699,7 +2699,7 @@
           "date": "1942",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "The 1942 Beveridge Report & the Five",
+            "title": "The 1942 Beveridge Report & the Five Giants",
             "sub": "What did the 1942 Beveridge Report propose, and why did voters welcome it?",
             "tone": "blue"
           },
@@ -2718,19 +2718,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Booth, Rowntree & the Boer War",
+              "title": "Booth, Rowntree & the Boer War Crisis",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The 1911 National Insurance Act",
+              "title": "The 1911 National Insurance Act & Its Limits",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The 1942 Beveridge Report",
+              "title": "The 1942 Beveridge Report & the Five Giants",
               "sub": "Booth, Rowntree, and Liberal Reforms (1906–14) brought school meals, pensions, and insurance.",
               "tone": "gold"
             }
@@ -2760,7 +2760,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Booth, Rowntree & the Boer",
+          "label": "2. Booth, Rowntree & the Boer War Crisis",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l15_b1_charles_booth_poverty_map.jpg",
@@ -2800,7 +2800,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Liberal Reforms: School Meals",
+          "label": "4. Liberal Reforms: School Meals & Pensions",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l15_b3_national_insurance_1911.jpg",
@@ -2820,7 +2820,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The 1911 National Insurance Act",
+          "label": "5. The 1911 National Insurance Act & Its Limits",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -2860,7 +2860,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Impact of the Second World",
+          "label": "7. Impact of the Second World War on Welfare",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l15_s2_boer_war_recruits.jpg",
@@ -2900,7 +2900,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The 1942 Beveridge Report & the",
+          "label": "9. The 1942 Beveridge Report & the Five Giants",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l15_s4_beveridge_study_1943.jpg",
@@ -2999,14 +2999,14 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Wound Debridement & Surgical Excision",
+            "title": "Wound Debridement & Surgical Excision (1914–1918)",
             "sub": "Why was surgical excision of dead tissue more effective than chemical antiseptics?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Carrel-Dakin Antiseptic Irrigation",
+            "title": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -3017,14 +3017,14 @@
           "date": "1915–1918",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "The Carrel-Dakin Antiseptic Irrigation",
+            "title": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
             "sub": "How did continuous chemical irrigation solve the problem of deep wound infection?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Thomas Splint Revolution (Dec",
+            "title": "The Thomas Splint Revolution (Dec 1915–1916)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -3035,7 +3035,7 @@
           "date": "1915–1916",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "The Thomas Splint Revolution (Dec",
+            "title": "The Thomas Splint Revolution (Dec 1915–1916)",
             "sub": "How did the Thomas splint stop broken thigh bones causing fatal blood loss?",
             "tone": "gold"
           },
@@ -3060,7 +3060,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Tactical Limits of Battlefield X-Rays",
+            "title": "Tactical Limits of Battlefield X-Rays (1914–1918)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -3071,7 +3071,7 @@
           "date": "1916–1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Tactical Limits of Battlefield X-Rays",
+            "title": "Tactical Limits of Battlefield X-Rays (1914–1918)",
             "sub": "Why did undetected cloth fragments remain the primary cause of post-op gangrene?",
             "tone": "blue"
           },
@@ -3090,19 +3090,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Wound Debridement & Surgical",
+              "title": "Wound Debridement & Surgical Excision (1914–1918)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Thomas Splint Revolution",
+              "title": "The Thomas Splint Revolution (Dec 1915–1916)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Tactical Limits of Battlefield",
+              "title": "Tactical Limits of Battlefield X-Rays (1914–1918)",
               "sub": "First World War demands drove mobile X-rays, blood transfusions, and the Thomas splint.",
               "tone": "gold"
             }
@@ -3132,7 +3132,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Wound Debridement & Surgical",
+          "label": "2. Wound Debridement & Surgical Excision (1914–1918)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_ww1_operating_theatre.jpg",
@@ -3172,7 +3172,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Carrel-Dakin Antiseptic",
+          "label": "4. The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/thomas_splint_authentic.jpg",
@@ -3192,7 +3192,7 @@
         },
         {
           "id": "b4",
-          "label": "5. The Thomas Splint Revolution",
+          "label": "5. The Thomas Splint Revolution (Dec 1915–1916)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -3232,7 +3232,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Mobile X-Ray Units & Radiology",
+          "label": "7. Mobile X-Ray Units & Radiology (1914–1918)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/casualty_clearing_station_ww1.jpg",
@@ -3272,7 +3272,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Tactical Limits of Battlefield",
+          "label": "9. Tactical Limits of Battlefield X-Rays (1914–1918)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -3371,14 +3371,14 @@
           "date": "1914–1915",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Haemorrhagic Shock & Sodium Citrate",
+            "title": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
             "sub": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Glucose Refrigeration & Extended Blood",
+            "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -3389,14 +3389,14 @@
           "date": "1916–1917",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Glucose Refrigeration & Extended Blood",
+            "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
             "sub": "Why was glucose addition essential to prevent red blood cell breakdown?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Captain Oswald Robertson & The Cambrai",
+            "title": "Captain Oswald Robertson & The Cambrai Blood Depot",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -3407,14 +3407,14 @@
           "date": "Nov 1917",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Captain Oswald Robertson & The Cambrai",
+            "title": "Captain Oswald Robertson & The Cambrai Blood Depot",
             "sub": "Why did pre-stored blood transform surgical survival during surprise assaults?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Harvey Cushing & Specialised Brain",
+            "title": "Harvey Cushing & Specialised Brain Surgery (1917–1918)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -3425,14 +3425,14 @@
           "date": "1917–1918",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Harvey Cushing & Specialised Brain",
+            "title": "Harvey Cushing & Specialised Brain Surgery (1917–1918)",
             "sub": "Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Harold Gillies & Plastic Reconstruction",
+            "title": "Harold Gillies & Plastic Reconstruction (1917–1918)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -3443,7 +3443,7 @@
           "date": "1917–1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Harold Gillies & Plastic Reconstruction",
+            "title": "Harold Gillies & Plastic Reconstruction (1917–1918)",
             "sub": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
             "tone": "blue"
           },
@@ -3462,19 +3462,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Haemorrhagic Shock & Sodium",
+              "title": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Captain Oswald Robertson",
+              "title": "Captain Oswald Robertson & The Cambrai Blood Depot",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Harold Gillies & Plastic",
+              "title": "Harold Gillies & Plastic Reconstruction (1917–1918)",
               "sub": "Blood banks, brain surgery, and Harold Gillies’s plastic reconstruction saved thousands.",
               "tone": "gold"
             }
@@ -3504,7 +3504,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Haemorrhagic Shock & Sodium Citrate",
+          "label": "2. Haemorrhagic Shock & Sodium Citrate (1914–1915)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_transfusion_bottle_l0058184.jpg",
@@ -3544,7 +3544,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Glucose Refrigeration & Extended",
+          "label": "4. Glucose Refrigeration & Extended Blood Storage (1916–1917)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b2_robertson_transfusion_kit_l0058180.jpg",
@@ -3564,7 +3564,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Captain Oswald Robertson &",
+          "label": "5. Captain Oswald Robertson & The Cambrai Blood Depot",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/med_stage_cushing_neurosurgery.jpg",
@@ -3604,7 +3604,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Harvey Cushing & Specialised Brain",
+          "label": "7. Harvey Cushing & Specialised Brain Surgery (1917–1918)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/gillies_plastic_surgery_titlepage.jpg",
@@ -3644,7 +3644,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Harold Gillies & Plastic",
+          "label": "9. Harold Gillies & Plastic Reconstruction (1917–1918)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -3743,14 +3743,14 @@
           "date": "1928–1929",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Alexander Fleming’s Accidental Discovery",
+            "title": "Alexander Fleming’s Accidental Discovery (1928–1929)",
             "sub": "Why could Fleming not turn mould into a clinical medicine?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Florey, Chain & The Oxford Team",
+            "title": "Florey, Chain & The Oxford Team (1938–1940)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -3761,14 +3761,14 @@
           "date": "1938–1940",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Florey, Chain & The Oxford Team",
+            "title": "Florey, Chain & The Oxford Team (1938–1940)",
             "sub": "How did Norman Heatley solve the purification challenge?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Mice Trials & The Tragic Case of Albert",
+            "title": "Mice Trials & The Tragic Case of Albert Alexander",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -3779,14 +3779,14 @@
           "date": "1940–1941",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Mice Trials & The Tragic Case of Albert",
+            "title": "Mice Trials & The Tragic Case of Albert Alexander",
             "sub": "Why was Alexander’s trial both a success and a tragedy?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Peoria & US Industrial Mass Production",
+            "title": "Peoria & US Industrial Mass Production (1941–1944)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -3797,14 +3797,14 @@
           "date": "1941–1944",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Peoria & US Industrial Mass Production",
+            "title": "Peoria & US Industrial Mass Production (1941–1944)",
             "sub": "How did US industrial fermentation enable mass production?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "D-Day Allied Victory & Post-War",
+            "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -3815,7 +3815,7 @@
           "date": "1944–1948",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "D-Day Allied Victory & Post-War",
+            "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
             "sub": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
             "tone": "blue"
           },
@@ -3834,19 +3834,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Alexander Fleming’s Accidental",
+              "title": "Alexander Fleming’s Accidental Discovery (1928–1929)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Mice Trials & The Tragic Case",
+              "title": "Mice Trials & The Tragic Case of Albert Alexander",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "D-Day Allied Victory & Post-War",
+              "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
               "sub": "Fleming, Florey, Chain, and WWII factories turned penicillin into life-saving mass medicine.",
               "tone": "gold"
             }
@@ -3876,7 +3876,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Alexander Fleming’s Accidental",
+          "label": "2. Alexander Fleming’s Accidental Discovery (1928–1929)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/penicillin_mould.jpg",
@@ -3916,7 +3916,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Florey, Chain & The Oxford",
+          "label": "4. Florey, Chain & The Oxford Team (1938–1940)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/med_stage_oxford_penicillin_apparatus.jpg",
@@ -3936,7 +3936,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Mice Trials & The Tragic Case of",
+          "label": "5. Mice Trials & The Tragic Case of Albert Alexander",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/florey_chain_apparatus.jpg",
@@ -3976,7 +3976,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Peoria & US Industrial Mass",
+          "label": "7. Peoria & US Industrial Mass Production (1941–1944)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/fleming_petri_dish.jpg",
@@ -4016,7 +4016,7 @@
         },
         {
           "id": "b8",
-          "label": "9. D-Day Allied Victory & Post-War",
+          "label": "9. D-Day Allied Victory & Post-War Penicillin (1944–1948)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -4140,7 +4140,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Unequal Access & The Wartime Emergency",
+            "title": "Unequal Access & The Wartime Emergency Medical Service",
             "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
@@ -4151,14 +4151,14 @@
           "date": "1911–1945",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Unequal Access & The Wartime Emergency",
+            "title": "Unequal Access & The Wartime Emergency Medical Service",
             "sub": "How did unequal care before 1948 and WWII boost demand for universal care?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Aneurin Bevan & The Launch of the NHS",
+            "title": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
             "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
@@ -4169,14 +4169,14 @@
           "date": "1945–1948",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Aneurin Bevan & The Launch of the NHS",
+            "title": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
             "sub": "How did Bevan compromise to persuade resistant doctors?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Immunisation Campaigns & Universal Care",
+            "title": "Immunisation Campaigns & Universal Care by 1948",
             "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
@@ -4187,7 +4187,7 @@
           "date": "1920–1948",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Immunisation Campaigns & Universal Care",
+            "title": "Immunisation Campaigns & Universal Care by 1948",
             "sub": "How did immunisation drives and the 1948 NHS transform British health?",
             "tone": "blue"
           },
@@ -4206,19 +4206,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Paul Ehrlich & Salvarsan 606",
+              "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
               "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Unequal Access & The Wartime",
+              "title": "Unequal Access & The Wartime Emergency Medical Service",
               "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Immunisation Campaigns",
+              "title": "Immunisation Campaigns & Universal Care by 1948",
               "sub": "Immunisation drives and Aneurin Bevan’s 1948 NHS delivered free healthcare for every citizen.",
               "tone": "gold"
             }
@@ -4248,7 +4248,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Paul Ehrlich & Salvarsan 606",
+          "label": "2. Paul Ehrlich & Salvarsan 606 (1906–1909)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
@@ -4288,7 +4288,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Gerhard Domagk & Prontosil",
+          "label": "4. Gerhard Domagk & Prontosil (1932–1935)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_beveridge_ems_1942.jpg",
@@ -4308,7 +4308,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Unequal Access & The Wartime",
+          "label": "5. Unequal Access & The Wartime Emergency Medical Service",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -4348,7 +4348,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Aneurin Bevan & The Launch",
+          "label": "7. Aneurin Bevan & The Launch of the NHS (1945–1948)",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_s3_aneurin_bevan_speaking_1949.jpg",
@@ -4388,7 +4388,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Immunisation Campaigns & Universal",
+          "label": "9. Immunisation Campaigns & Universal Care by 1948",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",

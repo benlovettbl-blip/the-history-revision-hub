@@ -48,7 +48,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Socialism in One Country vs Permanent",
+            "title": "Socialism in One Country vs Permanent Revolution",
             "sub": "Next, Stalin turned ideology into a sharp weapon against Trotsky.",
             "tone": "gold"
           }
@@ -59,7 +59,7 @@
           "date": "1924–1927",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Socialism in One Country vs Permanent",
+            "title": "Socialism in One Country vs Permanent Revolution",
             "sub": "Why did ‘Socialism in One Country’ beat ‘Permanent Revolution’?",
             "tone": "gold"
           },
@@ -84,7 +84,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Removing Bukharin & Total Politburo",
+            "title": "Removing Bukharin & Total Politburo Control",
             "sub": "Only one final obstacle separated Stalin from supreme dictatorship.",
             "tone": "blue"
           }
@@ -95,7 +95,7 @@
           "date": "1928–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Removing Bukharin & Total Politburo",
+            "title": "Removing Bukharin & Total Politburo Control",
             "sub": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
             "tone": "blue"
           },
@@ -114,19 +114,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Lenin’s Testament & the Funeral",
+              "title": "Lenin’s Testament & the Funeral Trick",
               "sub": "Even more powerful than appearances was Stalin’s quiet desk job.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Socialism in One Country",
+              "title": "Socialism in One Country vs Permanent Revolution",
               "sub": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Removing Bukharin & Total",
+              "title": "Removing Bukharin & Total Politburo Control",
               "sub": "Lenin’s death left rival Bolsheviks divided, opening the path for Stalin’s quiet patronage machine.",
               "tone": "gold"
             }
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Lenin’s Testament & the Funeral",
+          "label": "2. Lenin’s Testament & the Funeral Trick",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -192,7 +192,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at Lenin’s funeral, he swore a solemn oath to guard Lenin’s teachings.",
-          "ttsText": "Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at Lenin’s funeral , he swore a solemn oath to guard Lenin’s teachings."
+          "ttsText": "Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at Lenin’s funeral, he swore a solemn oath to guard Lenin’s teachings."
         },
         {
           "id": "b3",
@@ -216,7 +216,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Socialism in One Country vs",
+          "label": "5. Socialism in One Country vs Permanent Revolution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -232,7 +232,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Trotsky championed Permanent Revolution, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.",
-          "ttsText": "Trotsky championed Permanent Revolution , arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship."
+          "ttsText": "Trotsky championed Permanent Revolution, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship."
         },
         {
           "id": "b5",
@@ -256,7 +256,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Defeating Trotsky, Zinoviev",
+          "label": "7. Defeating Trotsky, Zinoviev & Kamenev",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Removing Bukharin & Total Politburo",
+          "label": "9. Removing Bukharin & Total Politburo Control",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -418,7 +418,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Isolating Trotsky: Permanent Revolution",
+            "title": "Isolating Trotsky: Permanent Revolution vs One Country",
             "sub": "Pressure soon deepened further.",
             "tone": "gold"
           }
@@ -429,7 +429,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Isolating Trotsky: Permanent Revolution",
+            "title": "Isolating Trotsky: Permanent Revolution vs One Country",
             "sub": "Why did “Socialism in One Country” defeat Trotsky’s ideas?",
             "tone": "gold"
           },
@@ -454,7 +454,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Defeating Bukharin & Stalin’s Emergence",
+            "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -465,7 +465,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Defeating Bukharin & Stalin’s Emergence",
+            "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
             "sub": "What helped Stalin remove Bukharin by 1929?",
             "tone": "blue"
           },
@@ -484,7 +484,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Lenin’s Death & His Suppressed",
+              "title": "Lenin’s Death & His Suppressed Testament",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -496,7 +496,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Defeating Bukharin & Stalin’s",
+              "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
               "sub": "By 1929, Stalin defeated Trotsky, Zinoviev, Kamenev, and Bukharin to secure personal dictatorship.",
               "tone": "gold"
             }
@@ -526,7 +526,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Lenin’s Death & His Suppressed",
+          "label": "2. Lenin’s Death & His Suppressed Testament",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -542,7 +542,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power. Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party General Secretary.",
-          "ttsText": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power . Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party General Secretary ."
+          "ttsText": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power. Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party General Secretary."
         },
         {
           "id": "b2",
@@ -566,7 +566,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Stalin vs His Rivals: Strengths",
+          "label": "4. Stalin vs His Rivals: Strengths & Weaknesses",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -586,7 +586,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Isolating Trotsky: Permanent",
+          "label": "5. Isolating Trotsky: Permanent Revolution vs One Country",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -601,8 +601,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "To block Trotsky first, Stalin formed the \"Triumvirate\"with Kamenev and Zinoviev. While Trotsky demanded\"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled \"Socialism in One Country\" in late 1924.",
-          "ttsText": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev . While Trotsky demanded \"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled \"Socialism in One Country\" in late 1924."
+          "text": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev. While Trotsky demanded \"Permanent Revolution\". Trotsky argued Russia needed revolutions abroad. Stalin instead unveiled \"Socialism in One Country\" in late 1924.",
+          "ttsText": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev. While Trotsky demanded \"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled \"Socialism in One Country\" in late 1924."
         },
         {
           "id": "b5",
@@ -662,11 +662,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Stalin smoothly shifted right, teaming up with Bukharin, Rykov and Tomsky. Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings.",
-          "ttsText": "Stalin smoothly shifted right, teaming up with Bukharin , Rykov and Tomsky. Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings."
+          "ttsText": "Stalin smoothly shifted right, teaming up with Bukharin, Rykov and Tomsky. Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings."
         },
         {
           "id": "b8",
-          "label": "9. Defeating Bukharin & Stalin’s",
+          "label": "9. Defeating Bukharin & Stalin’s Emergence as Leader",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -788,7 +788,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Kolkhoz Collective Farms & Peasant",
+            "title": "Kolkhoz Collective Farms & Peasant Resistance",
             "sub": "Ordinary villagers responded with desperate defiance.",
             "tone": "gold"
           }
@@ -799,7 +799,7 @@
           "date": "1929–1932",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Kolkhoz Collective Farms & Peasant",
+            "title": "Kolkhoz Collective Farms & Peasant Resistance",
             "sub": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
             "tone": "gold"
           },
@@ -854,19 +854,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Why Stalin Forced",
+              "title": "Why Stalin Forced Collectivisation",
               "sub": "Turning propaganda paintings into reality unleashed brutal war on the countryside.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Kolkhoz Collective Farms",
+              "title": "Kolkhoz Collective Farms & Peasant Resistance",
               "sub": "When Stalin refused to lower impossible grain targets, catastrophe struck.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Collectivisation’s Economic",
+              "title": "Collectivisation’s Economic & Human Legacy",
               "sub": "Collectivisation crushed kulaks, built Kolkhoz farms.",
               "tone": "gold"
             }
@@ -936,7 +936,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Dekulakisation & Terror in",
+          "label": "4. Dekulakisation & Terror in the Villages",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -952,11 +952,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation.",
-          "ttsText": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation ."
+          "ttsText": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation."
         },
         {
           "id": "b4",
-          "label": "5. Kolkhoz Collective Farms &",
+          "label": "5. Kolkhoz Collective Farms & Peasant Resistance",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -996,7 +996,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Holodomor & Catastrophic Soviet",
+          "label": "7. The Holodomor & Catastrophic Soviet Famine",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1032,11 +1032,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "A terrible famine swept southern Russia, the Volga, Kazakhstan (losing over a third of its population), and above all Ukraine. Ukrainians remember this man-made disaster as the Holodomor (“death by hunger”).",
-          "ttsText": "A terrible famine swept southern Russia, the Volga, Kazakhstan (losing over a third of its population), and above all Ukraine . Ukrainians remember this man-made disaster as the Holodomor (“death by hunger”)."
+          "ttsText": "A terrible famine swept southern Russia, the Volga, Kazakhstan (losing over a third of its population), and above all Ukraine. Ukrainians remember this man-made disaster as the Holodomor (“death by hunger”)."
         },
         {
           "id": "b8",
-          "label": "9. Collectivisation’s Economic & Human",
+          "label": "9. Collectivisation’s Economic & Human Legacy",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1133,7 +1133,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Reasons for Stalin’s Rapid",
+            "title": "Reasons for Stalin’s Rapid Industrialisation Drive",
             "sub": "Why did Stalin push rapid industrialisation from 1928?",
             "tone": "red"
           },
@@ -1194,7 +1194,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "The Stakhanovite Movement & Piece-Rate",
+            "title": "The Stakhanovite Movement & Piece-Rate Pressure",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -1205,7 +1205,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "The Stakhanovite Movement & Piece-Rate",
+            "title": "The Stakhanovite Movement & Piece-Rate Pressure",
             "sub": "How did the Stakhanovite campaign increase pressure on workers?",
             "tone": "blue"
           },
@@ -1224,7 +1224,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Reasons for Stalin’s Rapid",
+              "title": "Reasons for Stalin’s Rapid Industrialisation Drive",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -1236,7 +1236,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Stakhanovite Movement",
+              "title": "The Stakhanovite Movement & Piece-Rate Pressure",
               "sub": "Gosplan’s Five-Year Plans transformed heavy industry at brutal human cost to urban workers.",
               "tone": "gold"
             }
@@ -1266,7 +1266,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Reasons for Stalin’s Rapid",
+          "label": "2. Reasons for Stalin’s Rapid Industrialisation Drive",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1322,7 +1322,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill.",
-          "ttsText": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans . Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill."
+          "ttsText": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill."
         },
         {
           "id": "b4",
@@ -1342,7 +1342,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "By crude output, the Five-Year Plans achieved remarkable successes. Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes.",
-          "ttsText": "By crude output, the Five-Year Plans achieved remarkable successes . Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes."
+          "ttsText": "By crude output, the Five-Year Plans achieved remarkable successes. Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes."
         },
         {
           "id": "b5",
@@ -1366,7 +1366,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Failures, Botched Quality & Forced",
+          "label": "7. Failures, Botched Quality & Forced Labour",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1382,7 +1382,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Yet behind booming Five-Year Plan totals lay major failures. Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts.",
-          "ttsText": "Yet behind booming Five-Year Plan totals lay major failures . Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
+          "ttsText": "Yet behind booming Five-Year Plan totals lay major failures. Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
         },
         {
           "id": "b7",
@@ -1406,7 +1406,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The Stakhanovite Movement",
+          "label": "9. The Stakhanovite Movement & Piece-Rate Pressure",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1422,7 +1422,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the Stakhanovite Movement.",
-          "ttsText": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the Stakhanovite Movement ."
+          "ttsText": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the Stakhanovite Movement."
         },
         {
           "id": "b9",
@@ -1503,7 +1503,7 @@
           "date": "Dec 1934–1936",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Kirov’s Assassination & the Great Terror",
+            "title": "Kirov’s Assassination & the Great Terror Begins",
             "sub": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?",
             "tone": "red"
           },
@@ -1594,7 +1594,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Kirov’s Assassination",
+              "title": "Kirov’s Assassination & the Great Terror Begins",
               "sub": "Next, Stalin put Lenin’s oldest comrades on trial before the world.",
               "tone": "blue"
             },
@@ -1606,7 +1606,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Forced Labour Inside the Gulag",
+              "title": "Forced Labour Inside the Gulag System",
               "sub": "Kirov’s 1934 murder sparked the Great Purges, Moscow Show Trials, NKVD terror, and Gulag expansion.",
               "tone": "gold"
             }
@@ -1636,7 +1636,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Kirov’s Assassination & the Great",
+          "label": "2. Kirov’s Assassination & the Great Terror Begins",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1736,7 +1736,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Yezhov, NKVD Arrests & Everyday",
+          "label": "7. Yezhov, NKVD Arrests & Everyday Suspicion",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1752,7 +1752,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Under ruthless chief Nikolai Yezhov, the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent. Citizens dreaded the midnight knock on apartment doors.",
-          "ttsText": "Under ruthless chief Nikolai Yezhov , the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent. Citizens dreaded the midnight knock on apartment doors."
+          "ttsText": "Under ruthless chief Nikolai Yezhov, the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent. Citizens dreaded the midnight knock on apartment doors."
         },
         {
           "id": "b7",
@@ -1776,7 +1776,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Forced Labour Inside the Gulag",
+          "label": "9. Forced Labour Inside the Gulag System",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1873,7 +1873,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Propaganda, Censorship & Control",
+            "title": "Propaganda, Censorship & Control of the Media",
             "sub": "How did propaganda and censorship shape Soviet culture?",
             "tone": "red"
           },
@@ -1964,7 +1964,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Propaganda, Censorship",
+              "title": "Propaganda, Censorship & Control of the Media",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -2006,7 +2006,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Propaganda, Censorship & Control of",
+          "label": "2. Propaganda, Censorship & Control of the Media",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2022,7 +2022,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life. State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected books, plays and radio scripts.",
-          "ttsText": "Propaganda , strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life. State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected books, plays and radio scripts."
+          "ttsText": "Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life. State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected books, plays and radio scripts."
         },
         {
           "id": "b2",
@@ -2062,7 +2062,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. Official culture demanded strict obedience to socialist realism.",
-          "ttsText": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. Official culture demanded strict obedience to socialist realism ."
+          "ttsText": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. Official culture demanded strict obedience to socialist realism."
         },
         {
           "id": "b4",
@@ -2106,7 +2106,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The New Constitution of 1936: Paper",
+          "label": "7. The New Constitution of 1936: Paper Democracy",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2122,7 +2122,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber Supreme Soviet.",
-          "ttsText": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber Supreme Soviet ."
+          "ttsText": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber Supreme Soviet."
         },
         {
           "id": "b7",
@@ -2146,7 +2146,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The Cult of Stalin: Building a",
+          "label": "9. The Cult of Stalin: Building a Secular God",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2161,7 +2161,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "The Cult of Stalin turned one dictator into an infallible father figure. He was hailed as “Great Leader” and “Best Friend of Children.” Reasons for its introduction centred on unifying the nation: cities like Stalingrad bore his name while nobody dared stop applauding first.",
+          "text": "The Cult of Stalin turned one dictator into an infallible father figure. He was hailed as “Great Leader” and “Best Friend of Children.” Unity was the main goal. Cities like Stalingrad bore his name while nobody dared stop applauding first.",
           "ttsText": "The Cult of Stalin turned one dictator into an infallible father figure. He was hailed as “Great Leader” and “Best Friend of Children.” Reasons for its introduction centred on unifying the nation: cities like Stalingrad bore his name while nobody dared stop applauding first."
         },
         {
@@ -2268,7 +2268,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Living & Working Conditions",
+            "title": "Living & Working Conditions in the Countryside",
             "sub": "Pressure soon deepened further.",
             "tone": "gold"
           }
@@ -2279,14 +2279,14 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Living & Working Conditions",
+            "title": "Living & Working Conditions in the Countryside",
             "sub": "Why was village life harsh on collective farms?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Sharp Inequality Among Soviet Social",
+            "title": "Sharp Inequality Among Soviet Social Groups",
             "sub": "Pressure soon deepened further.",
             "tone": "red"
           }
@@ -2297,7 +2297,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Sharp Inequality Among Soviet Social",
+            "title": "Sharp Inequality Among Soviet Social Groups",
             "sub": "How did privileges divide party elites from ordinary workers?",
             "tone": "red"
           },
@@ -2334,13 +2334,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Living Conditions in Booming",
+              "title": "Living Conditions in Booming Soviet Towns",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Living & Working Conditions",
+              "title": "Living & Working Conditions in the Countryside",
               "sub": "Pressure soon deepened further.",
               "tone": "red"
             },
@@ -2376,7 +2376,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Living Conditions in Booming Soviet",
+          "label": "2. Living Conditions in Booming Soviet Towns",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2392,7 +2392,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns. Yet Gosplan poured concrete into steel mills rather than flats.",
-          "ttsText": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns . Yet Gosplan poured concrete into steel mills rather than flats."
+          "ttsText": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns. Yet Gosplan poured concrete into steel mills rather than flats."
         },
         {
           "id": "b2",
@@ -2416,7 +2416,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Working Conditions, Discipline",
+          "label": "4. Working Conditions, Discipline & Internal Passports",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2476,7 +2476,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Sharp Inequality Among Soviet",
+          "label": "7. Sharp Inequality Among Soviet Social Groups",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2613,7 +2613,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Strict Discipline, Exams & Political",
+            "title": "Strict Discipline, Exams & Political Schools",
             "sub": "How did Stalin tighten discipline and exams in Soviet schools?",
             "tone": "red"
           },
@@ -2674,7 +2674,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Synthesis: How Stalin’s Dictatorship Held",
+            "title": "Synthesis: How Stalin’s Dictatorship Held Together",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -2685,7 +2685,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Synthesis: How Stalin’s Dictatorship Held",
+            "title": "Synthesis: How Stalin’s Dictatorship Held Together",
             "sub": "What bound Soviet society together under Stalin by 1941?",
             "tone": "blue"
           },
@@ -2710,13 +2710,13 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Rewriting History & the 1938",
+              "title": "Rewriting History & the 1938 Short Course",
               "sub": "Pressure soon deepened further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Synthesis: How Stalin’s",
+              "title": "Synthesis: How Stalin’s Dictatorship Held Together",
               "sub": "Schools and the Komsomol lifted literacy sharply while drilling unwavering loyalty to Stalin.",
               "tone": "gold"
             }
@@ -2746,7 +2746,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Strict Discipline, Exams &",
+          "label": "2. Strict Discipline, Exams & Political Schools",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2762,7 +2762,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework.",
-          "ttsText": "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework."
+          "ttsText": "Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework."
         },
         {
           "id": "b2",
@@ -2782,7 +2782,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Expanding primary schooling pushed adult literacy above 87 per cent by 1939. Yet every subject carried heavy ideological weight and strict censorship.",
-          "ttsText": "Expanding primary schooling pushed adult literacy above 87 per cent by 1939. Yet every subject carried heavy ideological weight and strict censorship ."
+          "ttsText": "Expanding primary schooling pushed adult literacy above 87 per cent by 1939. Yet every subject carried heavy ideological weight and strict censorship."
         },
         {
           "id": "b3",
@@ -2802,11 +2802,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers. Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940.",
-          "ttsText": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers . Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940."
+          "ttsText": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers. Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940."
         },
         {
           "id": "b4",
-          "label": "5. Rewriting History & the 1938 Short",
+          "label": "5. Rewriting History & the 1938 Short Course",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2842,11 +2842,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army. In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party (Short Course), selling forty million copies.",
-          "ttsText": "Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army. In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party (Short Course) , selling forty million copies."
+          "ttsText": "Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army. In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party (Short Course), selling forty million copies."
         },
         {
           "id": "b6",
-          "label": "7. Everyday Conformity, Private Doubts",
+          "label": "7. Everyday Conformity, Private Doubts & Survival",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2886,7 +2886,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Synthesis: How Stalin’s",
+          "label": "9. Synthesis: How Stalin’s Dictatorship Held Together",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2902,7 +2902,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the NKVD police state and Gulag.",
-          "ttsText": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the NKVD police state and Gulag ."
+          "ttsText": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the NKVD police state and Gulag."
         },
         {
           "id": "b9",
@@ -3026,7 +3026,7 @@
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "From National Tolerance to Russification",
+            "title": "From National Tolerance to Russification & Purges",
             "sub": "Pressure soon deepened further.",
             "tone": "red"
           }
@@ -3037,14 +3037,14 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "From National Tolerance to Russification",
+            "title": "From National Tolerance to Russification & Purges",
             "sub": "How did Stalin replace local languages with Russian rule?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Ethnic Operations & Mass Borderland",
+            "title": "Ethnic Operations & Mass Borderland Deportations",
             "sub": "Pressure soon deepened further.",
             "tone": "blue"
           }
@@ -3055,7 +3055,7 @@
           "date": "1924–1953",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Ethnic Operations & Mass Borderland",
+            "title": "Ethnic Operations & Mass Borderland Deportations",
             "sub": "Why did Stalin deport borderland ethnic groups before 1941?",
             "tone": "blue"
           },
@@ -3074,7 +3074,7 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The “Great Retreat” & 1936",
+              "title": "The “Great Retreat” & 1936 Family Code",
               "sub": "Pressure soon deepened further.",
               "tone": "blue"
             },
@@ -3086,7 +3086,7 @@
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Ethnic Operations & Mass",
+              "title": "Ethnic Operations & Mass Borderland Deportations",
               "sub": "Women bore the double burden under the 1936 Family Code while faith and minorities faced persecution.",
               "tone": "gold"
             }
@@ -3116,7 +3116,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The “Great Retreat” & 1936",
+          "label": "2. The “Great Retreat” & 1936 Family Code",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3152,11 +3152,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Policy swung sharply back toward traditional family life. Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger.",
-          "ttsText": "Policy swung sharply back toward traditional family life . Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger."
+          "ttsText": "Policy swung sharply back toward traditional family life. Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger."
         },
         {
           "id": "b3",
-          "label": "4. Women’s Employment & the “Double",
+          "label": "4. Women’s Employment & the “Double Burden”",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3216,7 +3216,7 @@
         },
         {
           "id": "b6",
-          "label": "7. From National Tolerance to",
+          "label": "7. From National Tolerance to Russification & Purges",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3256,7 +3256,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Ethnic Operations & Mass Borderland",
+          "label": "9. Ethnic Operations & Mass Borderland Deportations",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3353,14 +3353,14 @@
           "date": "1939–Jun 1941",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "From the Nazi–Soviet Pact to Surprise",
+            "title": "From the Nazi–Soviet Pact to Surprise Attack",
             "sub": "Why did the German invasion catch Stalin unprepared in June 1941?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
             "kicker": "LEADS TO",
-            "title": "Territorial Losses & the Siege",
+            "title": "Territorial Losses & the Siege of Leningrad",
             "sub": "Within weeks, Axis armies drove deep inside Soviet territory.",
             "tone": "blue"
           }
@@ -3371,7 +3371,7 @@
           "date": "Summer–Autumn 1941",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Territorial Losses & the Siege",
+            "title": "Territorial Losses & the Siege of Leningrad",
             "sub": "What devastating losses hit Soviet forces during summer 1941?",
             "tone": "blue"
           },
@@ -3444,19 +3444,19 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "From the Nazi–Soviet Pact",
+              "title": "From the Nazi–Soviet Pact to Surprise Attack",
               "sub": "Within weeks, Axis armies drove deep inside Soviet territory.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Evacuating Factories East",
+              "title": "Evacuating Factories East of the Urals",
               "sub": "Meanwhile, German tanks closed within sight of Moscow.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Patriotism & the Great",
+              "title": "Patriotism & the Great Patriotic War",
               "sub": "Operation Barbarossa shattered unprepared Soviet defences, forcing massive evacuation of factories east.",
               "tone": "gold"
             }
@@ -3486,7 +3486,7 @@
         },
         {
           "id": "b1",
-          "label": "2. From the Nazi–Soviet Pact to",
+          "label": "2. From the Nazi–Soviet Pact to Surprise Attack",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3502,7 +3502,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war. Yet on 22 June 1941, Germany smashed the pact by launching Operation Barbarossa with over three million Axis troops.",
-          "ttsText": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war. Yet on 22 June 1941 , Germany smashed the pact by launching Operation Barbarossa with over three million Axis troops."
+          "ttsText": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war. Yet on 22 June 1941, Germany smashed the pact by launching Operation Barbarossa with over three million Axis troops."
         },
         {
           "id": "b2",
@@ -3526,7 +3526,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Territorial Losses & the Siege of",
+          "label": "4. Territorial Losses & the Siege of Leningrad",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3546,7 +3546,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Evacuating Factories East of the",
+          "label": "5. Evacuating Factories East of the Urals",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3562,7 +3562,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Determined not to hand steelworks to Hitler, Soviet crews dismantled over 1,500 whole factories. Workers loaded heavy machines, tools, and families onto flatcar trains racing east across the Ural Mountains.",
-          "ttsText": "Determined not to hand steelworks to Hitler, Soviet crews dismantled over 1,500 whole factories . Workers loaded heavy machines, tools, and families onto flatcar trains racing east across the Ural Mountains ."
+          "ttsText": "Determined not to hand steelworks to Hitler, Soviet crews dismantled over 1,500 whole factories. Workers loaded heavy machines, tools, and families onto flatcar trains racing east across the Ural Mountains."
         },
         {
           "id": "b5",
@@ -3582,11 +3582,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Reassembled quickly in freezing snow near cities like Magnitogorsk, these relocated plants sat safely beyond German bomber range. Soon they mass-produced rugged T-34 tanks and fighter aircraft to supply the front.",
-          "ttsText": "Reassembled quickly in freezing snow near cities like Magnitogorsk , these relocated plants sat safely beyond German bomber range. Soon they mass-produced rugged T-34 tanks and fighter aircraft to supply the front."
+          "ttsText": "Reassembled quickly in freezing snow near cities like Magnitogorsk, these relocated plants sat safely beyond German bomber range. Soon they mass-produced rugged T-34 tanks and fighter aircraft to supply the front."
         },
         {
           "id": "b6",
-          "label": "7. Russian Winter & the Defence of",
+          "label": "7. Russian Winter & the Defence of Moscow",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3602,7 +3602,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "By October 1941, German armies pushed within twenty miles of Moscow. Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads into bogs and minus-thirty frost froze engines.",
-          "ttsText": "By October 1941, German armies pushed within twenty miles of Moscow . Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads into bogs and minus-thirty frost froze engines."
+          "ttsText": "By October 1941, German armies pushed within twenty miles of Moscow. Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads into bogs and minus-thirty frost froze engines."
         },
         {
           "id": "b7",
@@ -3642,7 +3642,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Calling the struggle the Great Patriotic War, Stalin appealed to love of Mother Russia rather than communist slogans alone. Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox churches.",
-          "ttsText": "Calling the struggle the Great Patriotic War , Stalin appealed to love of Mother Russia rather than communist slogans alone. Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox churches ."
+          "ttsText": "Calling the struggle the Great Patriotic War, Stalin appealed to love of Mother Russia rather than communist slogans alone. Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox churches."
         },
         {
           "id": "b9",
@@ -3820,7 +3820,7 @@
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Allied Lend-Lease & the Western",
+              "title": "Allied Lend-Lease & the Western Front",
               "sub": "By July 1943, Soviet armies never stopped advancing west.",
               "tone": "red"
             },
@@ -3872,7 +3872,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In summer 1942, Hitler struck south for oil fields and Stalin’s namesake city, Stalingrad. House-to-house combat raged inside blackened factories and cellars, where defenders clung fiercely to narrow strips along the Volga River.",
-          "ttsText": "In summer 1942, Hitler struck south for oil fields and Stalin’s namesake city, Stalingrad . House-to-house combat raged inside blackened factories and cellars, where defenders clung fiercely to narrow strips along the Volga River."
+          "ttsText": "In summer 1942, Hitler struck south for oil fields and Stalin’s namesake city, Stalingrad. House-to-house combat raged inside blackened factories and cellars, where defenders clung fiercely to narrow strips along the Volga River."
         },
         {
           "id": "b2",
@@ -3892,7 +3892,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In November 1942, Zhukov launched Operation Uranus, snapping winter pincers around General Paulus’s Sixth Army. Trapped without fuel or food, nearly 300,000 Axis troops were lost before surrender in February 1943.",
-          "ttsText": "In November 1942, Zhukov launched Operation Uranus , snapping winter pincers around General Paulus’s Sixth Army . Trapped without fuel or food, nearly 300,000 Axis troops were lost before surrender in February 1943."
+          "ttsText": "In November 1942, Zhukov launched Operation Uranus, snapping winter pincers around General Paulus’s Sixth Army. Trapped without fuel or food, nearly 300,000 Axis troops were lost before surrender in February 1943."
         },
         {
           "id": "b3",
@@ -3916,7 +3916,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Allied Lend-Lease & the Western",
+          "label": "5. Allied Lend-Lease & the Western Front",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3952,7 +3952,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "At the same time, Allied bombing hammered German fuel and aircraft plants. Once Western troops landed at D-Day (June 1944), Germany faced crushing two-front warfare it could no longer sustain.",
-          "ttsText": "At the same time, Allied bombing hammered German fuel and aircraft plants. Once Western troops landed at D-Day (June 1944) , Germany faced crushing two-front warfare it could no longer sustain."
+          "ttsText": "At the same time, Allied bombing hammered German fuel and aircraft plants. Once Western troops landed at D-Day (June 1944), Germany faced crushing two-front warfare it could no longer sustain."
         },
         {
           "id": "b6",
@@ -3972,7 +3972,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "In July 1943, Soviet forces smashed Germany’s final major eastern offensive at Kursk, the largest tank battle in history. From that moment, Nazi armies retreated steadily across Belarus, Ukraine, and Poland.",
-          "ttsText": "In July 1943, Soviet forces smashed Germany’s final major eastern offensive at Kursk , the largest tank battle in history. From that moment, Nazi armies retreated steadily across Belarus, Ukraine, and Poland."
+          "ttsText": "In July 1943, Soviet forces smashed Germany’s final major eastern offensive at Kursk, the largest tank battle in history. From that moment, Nazi armies retreated steadily across Belarus, Ukraine, and Poland."
         },
         {
           "id": "b7",
@@ -3992,7 +3992,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Pushing through bitter street battles, Zhukov’s armies stormed Berlin in April 1945. On 8 May 1945, Nazi Germany surrendered unconditionally, leaving Soviet red flags flying atop the ruined Reichstag.",
-          "ttsText": "Pushing through bitter street battles, Zhukov’s armies stormed Berlin in April 1945. On 8 May 1945 , Nazi Germany surrendered unconditionally, leaving Soviet red flags flying atop the ruined Reichstag."
+          "ttsText": "Pushing through bitter street battles, Zhukov’s armies stormed Berlin in April 1945. On 8 May 1945, Nazi Germany surrendered unconditionally, leaving Soviet red flags flying atop the ruined Reichstag."
         },
         {
           "id": "b8",
@@ -4184,13 +4184,13 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The Fourth Five-Year Plan",
+              "title": "The Fourth Five-Year Plan & Heavy Recovery",
               "sub": "Meanwhile, Soviet scientists raced desperately for nuclear parity.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Returning Prisoners & Gulag",
+              "title": "Returning Prisoners & Gulag Expansion",
               "sub": "Cultural control tightened just as savagely under Andrei Zhdanov.",
               "tone": "red"
             },
@@ -4226,7 +4226,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Fourth Five-Year Plan & Heavy",
+          "label": "2. The Fourth Five-Year Plan & Heavy Recovery",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4242,7 +4242,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Launching the Fourth Five-Year Plan (1946–50), Stalin focused on coal, steel, railways, and electricity over consumer comfort. Dismantled factories taken as reparations from eastern Germany joined exhausted citizens and Gulag prisoners rebuilding ruined hubs.",
-          "ttsText": "Launching the Fourth Five-Year Plan (1946–50) , Stalin focused on coal, steel, railways, and electricity over consumer comfort. Dismantled factories taken as reparations from eastern Germany joined exhausted citizens and Gulag prisoners rebuilding ruined hubs."
+          "ttsText": "Launching the Fourth Five-Year Plan (1946–50), Stalin focused on coal, steel, railways, and electricity over consumer comfort. Dismantled factories taken as reparations from eastern Germany joined exhausted citizens and Gulag prisoners rebuilding ruined hubs."
         },
         {
           "id": "b2",
@@ -4266,7 +4266,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Superpower Security & the Atomic",
+          "label": "4. Superpower Security & the Atomic Bomb",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4282,11 +4282,11 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Determined to match American power, Stalin poured vast budgets into nuclear science led by Igor Kurchatov. In August 1949, the USSR detonated its first atomic bomb, ending America’s brief nuclear monopoly.",
-          "ttsText": "Determined to match American power, Stalin poured vast budgets into nuclear science led by Igor Kurchatov. In August 1949 , the USSR detonated its first atomic bomb , ending America’s brief nuclear monopoly."
+          "ttsText": "Determined to match American power, Stalin poured vast budgets into nuclear science led by Igor Kurchatov. In August 1949, the USSR detonated its first atomic bomb, ending America’s brief nuclear monopoly."
         },
         {
           "id": "b4",
-          "label": "5. Returning Prisoners & Gulag",
+          "label": "5. Returning Prisoners & Gulag Expansion",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4322,7 +4322,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Hundreds of thousands of repatriated soldiers and workers faced harsh secret-police screening and long sentences inside Siberian Gulags. By 1950, forced labour camp populations surged above pre-war 1930s levels.",
-          "ttsText": "Hundreds of thousands of repatriated soldiers and workers faced harsh secret-police screening and long sentences inside Siberian Gulags . By 1950, forced labour camp populations surged above pre-war 1930s levels."
+          "ttsText": "Hundreds of thousands of repatriated soldiers and workers faced harsh secret-police screening and long sentences inside Siberian Gulags. By 1950, forced labour camp populations surged above pre-war 1930s levels."
         },
         {
           "id": "b6",
@@ -4382,7 +4382,7 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "On 5 March 1953, Joseph Stalin died after a severe stroke at his Kuntsevo dacha. Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him.",
-          "ttsText": "On 5 March 1953 , Joseph Stalin died after a severe stroke at his Kuntsevo dacha. Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him."
+          "ttsText": "On 5 March 1953, Joseph Stalin died after a severe stroke at his Kuntsevo dacha. Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him."
         },
         {
           "id": "b9",
