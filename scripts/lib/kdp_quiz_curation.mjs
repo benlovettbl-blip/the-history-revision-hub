@@ -38,7 +38,7 @@ const KEYWORD_STOP = new Set([
 ]);
 
 const KNOWN_KEY_TERMS_RE =
-  /\b(?:Proportional Representation|Article 48|Article 231|Diktat|Treaty of Versailles|Passive Resistance|Rentenmark|Dawes Plan|Young Plan|Locarno Pact|League of Nations|Kellogg[–-]Briand|Unemployment Insurance Act|New Woman|Neue Frau|Bauhaus|New Objectivity|German Workers' Party|DAP|25-Point Programme|Sturmabteilung|SA|Brownshirts|Munich Putsch|Mein Kampf|Lebensraum|Bamberg Conference|Führerprinzip|Wall Street Crash|KPD|Communist Party|Cabinet of Barons|Reichstag Fire|Enabling Act|Night of the Long Knives|Führer|Army Oath|SS|Gestapo|SD|Dachau|People's Court|Protective custody|Volksempfänger|Nuremberg Rallies|Berlin Olympics|Reich Chamber of Culture|Degenerate Art|Concordat|Reichskonkordat|Reich Church|Confessional Church|Confessing Church|Edelweiss Pirates|Swing Youth|Block Wardens|Kinder, Küche, Kirche|Law for the Encouragement of Marriage|Mother's Cross|Mutterkreuz|Hereditary Health Law|Four-Year Plan|Four Year Plan|Hitler Youth|Bund Deutscher Mädel|BDM|League of German Maidens|Rassenkunde|NSLB|Civil Service Law|National Labour Service|Reich Labour Service|RAD|Autobahn|Invisible Unemployment|German Labour Front|DAF|Strength Through Joy|KdF|Beauty of Labour|Volkswagen|Untermenschen|Nuremberg Laws|Kristallnacht|Night of Broken Glass|Aryanisation|Social Darwinism|Freikorps|Spartacist|Kapp Putsch|November Criminals|Four Humours|Theory of Opposites|Zodiac Man|Regimen Sanitatis|Black Death|Great Plague|Bills of Mortality|Humanism|Royal Society|De Humani Corporis Fabrica|De Motu Cordis|Germ Theory|Pasteurisation|swan-neck flasks?|spontaneous generation|agar jelly|methyl violet|antiseptic surgery|aseptic surgery|carbolic acid|chloroform|ether|variolation|vaccination|cowpox|smallpox|Notes on Nursing|Broad Street|Public Health Act|laissez-faire|National Insurance Act|Emergency Medical Service|National Health Service|NHS|magic bullet|Salvarsan 606|Prontosil|sulphonamide|penicillin|CT scanner|MRI scanner|endoscopes?|keyhole surgery|CyberKnife|immunotherapy|human genome|Ypres Salient|Passchendaele|Somme|Arras|Cambrai|trench foot|trench fever|gas gangrene|tetanus|Brodie helmet|chlorine gas|phosgene gas|mustard gas|Small Box Respirator|RAMC|FANY|Field Ambulances?|Regimental Aid Post|RAP|Dressing Stations?|Casualty Clearing Stations?|CCS|Base Hospitals?|Thomas splint|Carrel[–-]Dakin|wound debridement|mobile X-ray vans?|sodium citrate|blood bank|blood depot|tubed pedicle|bad air|yellow bile|black bile|phlegm|communist uprisings?|public panic|rapid strike|German sailors|Roger Bacon|God’s judgment|earthly cures)\b/gi;
+  /\b(?:Proportional Representation|Article 48|Article 231|Diktat|Treaty of Versailles|Passive Resistance|Rentenmark|Dawes Plan|Young Plan|Locarno Pact|League of Nations|Kellogg[–-]Briand|Unemployment Insurance Act|New Woman|Neue Frau|Bauhaus|New Objectivity|German Workers' Party|DAP|25-Point Programme|Sturmabteilung|SA|Brownshirts|Munich Putsch|Mein Kampf|Lebensraum|Bamberg Conference|Führerprinzip|Wall Street Crash|KPD|Communist Party|Cabinet of Barons|Reichstag Fire|Enabling Act|Night of the Long Knives|Führer|Army Oath|SS|Gestapo|SD|Dachau|People's Court|Protective custody|Volksempfänger|Nuremberg Rallies|Berlin Olympics|Reich Chamber of Culture|Degenerate Art|Concordat|Reichskonkordat|Reich Church|Confessional Church|Confessing Church|Edelweiss Pirates|Swing Youth|Block Wardens|Kinder, Küche, Kirche|Law for the Encouragement of Marriage|Mother's Cross|Mutterkreuz|Hereditary Health Law|Four-Year Plan|Four Year Plan|Hitler Youth|Bund Deutscher Mädel|BDM|League of German Maidens|Rassenkunde|NSLB|Civil Service Law|National Labour Service|Reich Labour Service|RAD|Autobahn|Invisible Unemployment|German Labour Front|DAF|Strength Through Joy|KdF|Beauty of Labour|Volkswagen|Untermenschen|Nuremberg Laws|Kristallnacht|Night of Broken Glass|Aryanisation|Social Darwinism|Freikorps|Spartacist|Kapp Putsch|November Criminals|Four Humours|Theory of Opposites|Zodiac Man|Regimen Sanitatis|Black Death|Great Plague|Bills of Mortality|Humanism|Royal Society|De Humani Corporis Fabrica|De Motu Cordis|Germ Theory|Pasteurisation|swan-neck flasks?|spontaneous generation|agar jelly|methyl violet|antiseptic surgery|aseptic surgery|carbolic acid|chloroform|ether|variolation|vaccination|cowpox|smallpox|Notes on Nursing|Broad Street|Public Health Act|laissez-faire|National Insurance Act|Emergency Medical Service|National Health Service|NHS|magic bullet|Salvarsan 606|Prontosil|sulphonamide|penicillin|CT scanner|MRI scanner|endoscopes?|keyhole surgery|CyberKnife|immunotherapy|human genome|Ypres Salient|Passchendaele|Somme|Arras|Cambrai|trench foot|trench fever|gas gangrene|tetanus|Brodie helmet|chlorine gas|phosgene gas|mustard gas|Small Box Respirator|RAMC|FANY|Field Ambulances?|Regimental Aid Post|RAP|Dressing Stations?|Casualty Clearing Stations?|CCS|Base Hospitals?|Thomas splint|Carrel[–-]Dakin|wound debridement|mobile X-ray vans?|sodium citrate|blood bank|blood depot|tubed pedicle|bad air|yellow bile|black bile|phlegm|communist uprisings?|public panic|rapid strike|German sailors|Roger Bacon|God’s judgment|earthly cures|Tehran|Yalta|Potsdam|Long Telegram|Novikov Telegram|Truman Doctrine|Marshall Plan|Dollar imperialism|Cominform|Comecon|NATO|Berlin Blockade|Berlin Airlift|FRG|GDR|Warsaw Pact|Imre Nagy|Berlin Wall|Checkpoint Charlie|Ich bin ein Berliner|Bay of Pigs|Cuban Missile Crisis|hotline|Limited Test Ban Treaty|Outer Space Treaty|Nuclear Non-Proliferation Treaty|Prague Spring|Dubček|Brezhnev Doctrine|SALT 1|SALT 2|Helsinki Accords|Carter Doctrine|SDI|Star Wars|Perestroika|Glasnost|Sinatra Doctrine|INF Treaty|Solidarity|Boris Yeltsin|Privy Council|William Cecil|Act of Supremacy|Act of Uniformity|Royal Injunctions|Supreme Governor|Via Media|Papal Bull|Northern Earls|Ridolfi Plot|Throckmorton Plot|Babington Plot|Francis Walsingham|Bond of Association|Fotheringhay|Francis Drake|Treaty of Nonsuch|Robert Dudley|Cadiz|Spanish Armada|Gravelines|fireships|Petty schools|grammar schools|The Theatre|Groundlings|Bear-baiting|1572 Vagabonds Act|compulsory poor rate|Golden Hind|Walter Raleigh|Roanoke|Virginia|Balfour Declaration|White Paper|King David Hotel|UN Resolution 181|UNSCOP|Nakba|IDF|Law of Return|Gamal Abdel Nasser|Operation Black Arrow|Aswan High Dam|Suez Crisis|Sèvres Protocol|United Arab Republic|UAR|Cairo Conference|Fatah|Samu|Six-Day War|UN Resolution 242|Golan Heights|West Bank|East Jerusalem|Sinai|PFLP|Dawson's Field|Black September|Munich|Yom Kippur War|Bar-Lev Line|OPEC|Shuttle Diplomacy|Camp David|Treaty of Washington|UN observer status|Peace for Galilee|Sabra and Shatila|First Intifada|Iron Fist|UNLU|Hamas|Gulf War|Madrid Peace Conference|Oslo Accords|Oslo II|Palestinian National Authority|PNA)\b/gi;
 
 const YEAR_RE = /\b(1[0-9]{3}|20[0-9]{2}(?:[–-][0-9]{2,4})?)\b/g;
 const NUM_METRIC_RE =
@@ -318,6 +318,8 @@ export function selectCuratedKdpQuizSections({
   extraItemsByLesson = {},
   itemPolishes = {},
   excludePatterns = [],
+  transformQuestion = null,
+  transformAnswer = null,
   banRe = BASE_BAD_RE,
 }) {
   const byLesson = new Map((unitData.lessons || []).map((l) => [l.id, l]));
@@ -328,25 +330,36 @@ export function selectCuratedKdpQuizSections({
 
   const combinedExclude = (q, a) => excludePatterns.some((re) => re.test(`${q} || ${a}`));
 
+  const runTransforms = (qRaw, aRaw) => {
+    const q1 = normalizeSpaces(qRaw);
+    const a1 = normalizeSpaces(aRaw);
+    return {
+      q: transformQuestion ? normalizeSpaces(transformQuestion(q1)) : q1,
+      a: transformAnswer ? normalizeSpaces(transformAnswer(a1)) : a1,
+    };
+  };
+
   const applyPolish = (item) => {
-    const key = normalizeSpaces(item.q).toLowerCase();
-    const polish = itemPolishes[key];
-    if (!polish) return item;
+    const tr = runTransforms(item.q, item.a);
+    const keyOrig = normalizeSpaces(item.q).toLowerCase();
+    const keyTr = tr.q.toLowerCase();
+    const polish = itemPolishes[keyOrig] || itemPolishes[keyTr];
+    if (!polish) return { ...item, q: tr.q, a: tr.a };
     return {
       ...item,
-      q: polish.q || item.q,
-      a: polish.a || item.a,
+      q: polish.q || tr.q,
+      a: polish.a || tr.a,
       keywords: polish.keywords || item.keywords || null,
       tier: polish.tier || item.tier,
     };
   };
 
-  const canAccept = (cand, { relaxed = false } = {}) => {
+  const canAccept = (cand, { relaxed = false, allowSemanticOverlap = false } = {}) => {
     const q = normalizeSpaces(cand.q);
     const a = normalizeSpaces(cand.a);
     if (!q || !a) return false;
     if (usedExactQ.has(q.toLowerCase())) return false;
-    if (banRe.test(q) || BASE_BAD_RE.test(q)) return false;
+    if (banRe.test(q) || banRe.test(a) || BASE_BAD_RE.test(q)) return false;
     if (combinedExclude(q, a)) return false;
     if (!relaxed) {
       const collides = globalPicked.some((ex) =>
@@ -354,7 +367,7 @@ export function selectCuratedKdpQuizSections({
       );
       if (collides) return false;
       if (hasAnswerInStemGiveaway(q, a, globalPicked)) return false;
-      if (hasSemanticStemOverlap(q, globalPicked)) return false;
+      if (!allowSemanticOverlap && hasSemanticStemOverlap(q, globalPicked)) return false;
     } else {
       // Even in relaxed fallback, still ban exact duplicate answers or orphan stems
       const normA = normPlain(a);
@@ -405,12 +418,21 @@ export function selectCuratedKdpQuizSections({
       }
     }
 
-    // Build clean raw pool for this lesson
-    const rawPool = (lesson.quiz || []).map((x) => ({
-      ...x,
-      question: normalizeSpaces(x.question || x.q),
-      answer: normalizeSpaces(x.answer || x.a),
-    })).filter((x) => x.question && x.answer && !banRe.test(x.question) && !BASE_BAD_RE.test(x.question) && !combinedExclude(x.question, x.answer));
+    // Build clean raw pool for this lesson (applying optional transforms & polishes before collision checks)
+    const rawPool = (lesson.quiz || []).map((x) => {
+      const baseQ = normalizeSpaces(x.question || x.q);
+      const baseA = normalizeSpaces(x.answer || x.a);
+      const tr = runTransforms(baseQ, baseA);
+      const pol = itemPolishes[baseQ.toLowerCase()] || itemPolishes[tr.q.toLowerCase()];
+      return {
+        ...x,
+        rawQ: baseQ,
+        question: pol?.q || tr.q,
+        answer: pol?.a || tr.a,
+        keywords: pol?.keywords || x.keywords || null,
+        tier: pol?.tier || x.tier || x.cognitive_tier || undefined,
+      };
+    }).filter((x) => x.question && x.answer && !banRe.test(x.question) && !banRe.test(x.answer) && !BASE_BAD_RE.test(x.question) && !combinedExclude(x.question, x.answer));
 
     // 2. Guaranteed spec-entity priority rules (for primary KT sections; MIXED inherits only unused ones)
     const rules = priorityByLesson[lessonId] || [];
@@ -427,6 +449,7 @@ export function selectCuratedKdpQuizSections({
           return re.test(hay);
         });
         const best = candidates.find((c) => canAccept({ q: c.question, a: c.answer }))
+          || candidates.find((c) => canAccept({ q: c.question, a: c.answer }, { allowSemanticOverlap: true }))
           || candidates.find((c) => !usedExactQ.has(c.question.toLowerCase()) && !hasAnswerInStemGiveaway(c.question, c.answer, globalPicked));
         if (best) {
           usedPr.add(i);
@@ -448,6 +471,17 @@ export function selectCuratedKdpQuizSections({
           if (canAccept({ q: item.question, a: item.answer })) {
             picked.push(commitItem(lessonId, ktTag, item));
           }
+        }
+      }
+    }
+
+    // 3b. Intermediate fallback: still strictly zero hasRetrievalCollision & zero giveaways
+    if (picked.length < k) {
+      const remPool = rawPool.filter((c) => canAccept({ q: c.question, a: c.answer }, { allowSemanticOverlap: true }));
+      for (const item of remPool) {
+        if (picked.length >= k) break;
+        if (canAccept({ q: item.question, a: item.answer }, { allowSemanticOverlap: true })) {
+          picked.push(commitItem(lessonId, ktTag, item));
         }
       }
     }
@@ -903,6 +937,113 @@ export const WEIMAR_QUIZ_CURATION = {
   },
 };
 
+// =========================================================================
+// WAVE 2: EDEXCEL 1HI0/P4 COLD WAR, 1HI0/B4 ELIZABETH, 1HI0/P5 MIDDLE EAST
+// =========================================================================
+
+export const COLD_WAR_QUIZ_CURATION = {
+  extraItemsByLesson: {
+    lesson_6: [
+      {
+        sectionKey: 'synoptic',
+        q: 'Which two post-Cuba treaties banned nuclear weapons in orbit (1967) and halted spread to non-nuclear states (1968)?',
+        a: 'The Outer Space Treaty (1967) and Nuclear Non-Proliferation Treaty (1968)',
+        keywords: ['Outer Space Treaty', '1967', 'Non-Proliferation Treaty'],
+        tier: 'schema',
+      },
+    ],
+  },
+  priorityByLesson: {
+    lesson_1: [/Tehran/i, /Yalta/i, /Potsdam/i, /atomic bomb/i],
+    lesson_2: [/Long Telegram|Novikov/i, /Truman Doctrine/i, /Marshall Plan|Dollar imperialism/i, /Cominform|Comecon/i],
+    lesson_3: [/Berlin Blockade|airlift/i, /\bNATO\b/i, /\bFRG\b|\bGDR\b/i, /Warsaw Pact/i],
+    lesson_4: [/Imre Nagy/i, /Hungarian/i],
+    lesson_5: [/Vienna.*1961|brain drain/i, /13 August 1961|Berlin Wall/i, /Ich bin ein Berliner/i, /Checkpoint Charlie/i],
+    lesson_6: [/Bay of Pigs/i, /Cuban Missile|Jupiter/i, /hotline/i, /Limited Test Ban Treaty/i],
+    lesson_7: [/Prague Spring|Dubček/i],
+    lesson_8: [/Brezhnev Doctrine/i],
+    lesson_9: [/SALT 1/i, /Helsinki Accords/i, /SALT 2/i],
+    lesson_10: [/Carter Doctrine/i, /Moscow Summer Olympics|boycott/i, /SDI|Strategic Defence/i],
+    lesson_11: [/Perestroika|Glasnost/i, /INF Treaty/i],
+    lesson_12: [/Sinatra Doctrine/i, /Berlin Wall.*1989|Egon Krenz/i, /August 1991|Boris Yeltsin/i],
+  },
+  itemPolishes: {
+    'how did sporting boycotts and us military expansion reflect the renewed cold war after 1979?': {
+      a: 'Olympic boycotts, harsh rhetoric, and rebel arms deepened Cold War hostility',
+      keywords: ['Olympic boycotts', 'rebel arms', 'Cold War hostility'],
+    },
+    "how did gorbachev's december 1988 united nations announcement alter the survival of eastern european regimes?": {
+      a: 'Red Army troops stayed inside barracks, leaving communist rulers exposed to crowds',
+      keywords: ['Red Army troops', 'communist rulers', 'exposed'],
+    },
+    'how did the failed august 1991 moscow coup accelerate the final breakup of the soviet union?': {
+      a: 'Power shifted to Boris Yeltsin as republics voted for independence',
+      keywords: ['Boris Yeltsin', 'republics', 'independence'],
+    },
+    'why did economic and diplomatic pressures push both superpowers toward negotiation in the early 1970s?': {
+      a: 'Vietnam costs, Soviet grain shortages, and China talks encouraged détente',
+      keywords: ['Vietnam costs', 'grain shortages', 'détente'],
+    },
+  },
+};
+
+export const EEE_QUIZ_CURATION = {
+  banRe:
+    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map|portrait|painting|woodcut)|shown above|above extract|in the box|in the passage|as shown|refer to|1601|1599|globe theatre|essex rebellion|how widespread was illiteracy|quietly give way over the silver crucifix|refused to conform to Parker'?s dress code in 1566|fatal flaw undermined Philip II.?s plan to link Medina Sidonia/i,
+  transformQuestion: (qt) =>
+    qt
+      .replace(/as the head of the Church of England/i, 'as Supreme Governor of the Church of England')
+      .replace(/by the end of Queen Elizabeth'?s reign/i, 'by the 1580s'),
+  transformAnswer: (at) =>
+    at
+      .replace(/^19-Man Council$/i, 'Around 19 members')
+      .replace(/^Twenty-six of Mary I'?s conservative bishops$/i, 'Conservative Catholic bishops appointed by Queen Mary I')
+      .replace(/^All Catholic bishops except one \(26 of 27 bishops\)$/i, 'All Marian Catholic bishops except one')
+      .replace(/^Prince James VI$/i, 'Prince James (later King James VI of Scotland)'),
+  priorityByLesson: {
+    lesson_1_1: [/Privy Council/i, /£300,000|debt/i, /Calais|French threat/i, /legitima|marriage/i],
+    lesson_1_2: [/Act of Supremacy/i, /Act of Uniformity|Royal Injunctions/i],
+    lesson_1_3: [/Puritan/i, /Papal Bull|excommunicat|recusant/i],
+    lesson_1_4: [/Mary, Queen of Scots/i, /1568/i],
+    lesson_2_1: [/Northern Earls/i, /Ridolfi/i, /Walsingham/i, /Babington/i, /execution|1587/i],
+    lesson_2_2: [/privateer|Drake/i, /commercial|rivalry/i],
+    lesson_2_3: [/Treaty of Nonsuch/i, /Robert Dudley/i, /Singeing the King of Spain|Cadiz/i],
+    lesson_2_4: [/Medina Sidonia|crescent/i, /fireship|Gravelines/i],
+    lesson_3_1: [/Petty schools|grammar school/i, /Bear-baiting|Football/i, /The Theatre|Groundlings/i],
+    lesson_3_2: [/1572 Vagabonds Act|compulsory poor rate/i, /enclosure|inflation/i],
+    lesson_3_3: [/astrolabe|galleon|quadrant/i, /circumnavigat|Golden Hind/i],
+    lesson_3_4: [/Raleigh|Virginia/i, /Roanoke/i],
+  },
+};
+
+export const CME_QUIZ_CURATION = {
+  transformAnswer: (at) =>
+    at
+      .replace(/The secret villa plot/i, 'The secret Sèvres Protocol')
+      .replace(/^UNLU$/i, 'UNLU (Unified National Leadership of the Uprising)'),
+  priorityByLesson: {
+    lesson_0: [/Balfour|White Paper|Mandate/i],
+    lesson_1: [/King David Hotel/i, /Resolution 181/i],
+    lesson_2: [/Israeli Defence Forces|IDF/i, /Law of Return/i, /1948|Bernadotte/i],
+    lesson_3: [/Operation Black Arrow|Gaza raid/i, /Suez Canal Company|Aswan/i, /United Arab Republic|UAR/i],
+    lesson_4: [/1964.*Cairo|establish the PLO/i, /Fatah/i, /Samu/i],
+    lesson_5: [/Six-Day|Operation Focus|June 1967/i, /Tiran|UNEF/i],
+    lesson_6: [/Resolution 242/i, /East Jerusalem/i, /Golan Heights/i],
+    lesson_7: [/PFLP|Dawson/i, /Black September|King Hussein/i, /Munich/i],
+    lesson_8: [/Yom Kippur|1973/i, /OPEC|oil/i],
+    lesson_9: [/Shuttle Diplomacy|Kissinger/i, /June 1975.*reopen/i, /Camp David/i, /Treaty of Washington/i],
+    lesson_10: [/UN observer status|1974/i, /1982|Lebanon/i],
+    lesson_11: [/First Intifada|1987/i, /UNLU/i, /1988.*renounc/i],
+    lesson_12: [/Gulf War|Saddam/i, /Madrid Peace Conference/i, /Oslo.*1993|Gaza and Jericho/i, /Palestinian National Authority|Oslo II/i],
+  },
+  itemPolishes: {
+    'what did arafat deliver and accept at the united nations in december 1988?': {
+      a: 'Renounced terrorism and recognised Israel’s right to exist',
+      keywords: ['Renounced terrorism', 'right to exist'],
+    },
+  },
+};
+
 // Shared mandatory spec-entity checklists for audit_kdp_exam_authenticity.cjs
 export const SPEC_QUIZ_CONCEPTS = {
   edexcel_medicine: [
@@ -976,5 +1117,74 @@ export const SPEC_QUIZ_CONCEPTS = {
     ['RAD / Autobahn / DAF / KdF', /\brad\b|autobahn|labour front|\bdaf\b|strength through joy|\bkdf\b|invisible unemployment/i],
     ['Minorities (Slavs/Roma/gay/disabled)', /slavs|roma|homosexual|gay men|disabled|disabilities|hereditary health/i],
     ['Jewish persecution (Boycott / Nuremberg / Kristallnacht)', /boycott|nuremberg law|kristallnacht/i],
+  ],
+  gcse_cold_war: [
+    ['Grand Alliance / Tehran / Yalta / Potsdam', /grand alliance|tehran|yalta|potsdam/i],
+    ['Atomic bomb', /atomic bomb|hiroshima|nagasaki|trinity|nuclear monopoly/i],
+    ['Long & Novikov telegrams', /long telegram|kennan|novikov/i],
+    ['Truman Doctrine (1947)', /truman doctrine/i],
+    ['Marshall Plan (1947)', /marshall plan|marshall aid/i],
+    ['Cominform & Comecon', /cominform|comecon/i],
+    ['NATO (1949)', /\bnato\b/i],
+    ['Berlin Blockade & Airlift / FRG & GDR', /blockade|airlift|\bfrg\b|\bgdr\b|federal republic/i],
+    ['Arms race & Warsaw Pact (1955)', /arms race|warsaw pact|hydrogen bomb|icbm/i],
+    ['Hungarian Uprising (1956)', /hungar|imre nagy|nagy/i],
+    ['Berlin Ultimatum / Vienna Summit (1961)', /ultimatum|vienna|brain drain|refugee/i],
+    ['Berlin Wall (1961) & Kennedy 1963', /berlin wall|13 august 1961|ich bin ein berliner|checkpoint charlie/i],
+    ['Cuban Revolution / Bay of Pigs', /castro|bay of pigs|cuban revolution/i],
+    ['Cuban Missile Crisis (1962) / Hotline', /missile crisis|thirteen days|quarantine|hotline|jupiter/i],
+    ['Test Ban (1963) / Outer Space (1967) / NPT (1968)', /test ban|outer space|non-proliferation|npt/i],
+    ['Prague Spring (1968) / Dubček', /prague spring|dubček|dubcek/i],
+    ['Brezhnev Doctrine (1968)', /brezhnev doctrine|czechoslovakia.*invasion|soviet tanks.*prague/i],
+    ['Détente / SALT 1 / Helsinki / SALT 2', /détente|detente|salt 1|salt i|helsinki|salt 2|salt ii/i],
+    ['Afghanistan / Carter Doctrine / Boycotts', /afghanistan|carter doctrine|olympic|boycott/i],
+    ['Reagan / Second Cold War / SDI', /reagan|second cold war|strategic defence|\bsdi\b|star wars/i],
+    ['Gorbachev new thinking / Summits / INF', /gorbachev|perestroika|glasnost|inf treaty|sinatra/i],
+    ['Fall of Berlin Wall (1989) / USSR Collapse (1991)', /fall of the berlin wall|1989|yeltsin|1991|collapse of the soviet/i],
+  ],
+  eee: [
+    ['1558 Government (Privy Council / JP / Cecil)', /privy council|parliament|cecil|justices? of the peace|lord lieutenant/i],
+    ['Legitimacy, gender & marriage', /legitima|marriage|virgin queen|suitor|anne boleyn|gender/i],
+    ['1558 Challenges (debt / France / Calais)', /£300,000|300,000|debt|calais|french threat|financial/i],
+    ['1559 Religious Settlement', /act of supremacy|act of uniformity|royal injunctions|religious settlement|via media|supreme governor/i],
+    ['Church of England role', /parish|church court|visitation|clergy|church of england/i],
+    ['Puritan challenge', /puritan|vestment|crucifix|parker/i],
+    ['Catholic challenge (Papacy / excommunication)', /papal bull|excommunicat|recusant|catholic.*challenge|pope pius/i],
+    ['Mary, Queen of Scots (1568–69)', /mary, queen of scots|darnley|bothwell|lochleven|1568/i],
+    ['Northern Earls Revolt (1569–70)', /northern earls|northumberland|westmorland|durham cathedral|1569/i],
+    ['Plots & Walsingham', /ridolfi|throckmorton|babington|walsingham|cipher|spies/i],
+    ['Execution of Mary (1587)', /execution|fotheringhay|1587/i],
+    ['Spain rivalry & Drake privateering', /privateer|new world|monopoly|rivalry|drake/i],
+    ['Netherlands / Nonsuch / Dudley', /netherlands|dudley|leicester|nonsuch/i],
+    ['Cadiz Raid (1587)', /cadiz|singeing/i],
+    ['Spanish Armada (1588)', /armada|medina sidonia|parma|fireship|gravelines|1588/i],
+    ['Education', /grammar school|petty school|dame school|oxford|cambridge|education/i],
+    ['Sport, pastimes & theatre', /theatre|bear-baiting|pastime|sport|hawking|football/i],
+    ['Causes of poverty & vagabondage', /vagabond|enclosure|inflation|rack-renting|population|bad harvest/i],
+    ['Poor Laws (1563/1572/1576)', /deserving|impotent|idle|1572|1576|vagabonds act|poor rate/i],
+    ['Exploration & ship/nav tech', /astrolabe|quadrant|mercator|galleon|lateen/i],
+    ['Drake circumnavigation (1577–80)', /circumnavigat|golden hind|1577|1580/i],
+    ['Raleigh & Virginia / Roanoke', /raleigh|virginia|roanoke|wingina|manteo/i],
+  ],
+  cme_new: [
+    ['British Mandate / Balfour / White Paper', /mandate|balfour|mcmahon|peel|white paper|1939/i],
+    ['King David Hotel & UN Res 181', /king david|irgun|resolution 181|unscop|partition/i],
+    ['1948–49 War / Nakba / refugees', /1948|nakba|deir yassin|ben-gurion|refugee|unrwa/i],
+    ['IDF, Law of Return & US aid', /law of return|\bidf\b|israeli defence forces|us aid/i],
+    ['Nasser, Gaza 1955, Suez 1956 & UAR', /nasser|gaza.*1955|suez|aswan|sèvres|sevres|\buar\b/i],
+    ['Cairo Conference / Fatah / Samu / 1967', /cairo conference|fatah|samu|7 april|water/i],
+    ['Tiran / UNEF / May 1967 build-up', /tiran|\bunef\b|may 1967|soviet.*intelligence/i],
+    ['Six-Day War (June 1967)', /six-day|six day|operation focus|june 1967/i],
+    ['UN Res 242 & Occupied Territories', /resolution 242|golan|west bank|east jerusalem|sinai|occupied territor/i],
+    ['PFLP / Black September / Munich 1972', /pflp|dawson|black september|munich|1972/i],
+    ['Yom Kippur War (1973) & Oil Crisis', /yom kippur|october 1973|bar-lev|opec|oil crisis|sadat/i],
+    ['Kissinger Shuttle Diplomacy & Suez 1975', /kissinger|shuttle diplomacy|sinai i|june 1975/i],
+    ['Camp David (1978) & Treaty of Washington (1979)', /camp david|treaty of washington|1979|begin|carter/i],
+    ['Arafat UN 1974 & PLO in Lebanon', /arafat.*1974|olive branch|lebanon|observer status/i],
+    ['1982 Invasion of Lebanon', /1982|peace for galilee|beirut|sabra|shatila/i],
+    ['First Intifada (1987–93) & UNLU', /intifada|1987|hamas|iron fist|unlu/i],
+    ['Arafat 1988 UN renunciation', /1988|renounc/i],
+    ['Gulf War (1991) & Madrid', /gulf war|1991|saddam|madrid/i],
+    ['Oslo Accords (1993), PNA & Oslo II (1995)', /oslo|rabin|palestinian national authority|\bpna\b|oslo ii|1995|jordan.*1994/i],
   ],
 };

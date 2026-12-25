@@ -23,6 +23,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { createRequire } from 'node:module';
+import { selectCuratedKdpQuizSections, COLD_WAR_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+
+const require = createRequire(import.meta.url);
+const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
 
 function esc(s) {
   return String(s ?? '')
@@ -124,7 +129,7 @@ export const COLD_WAR_META = {
   howToUseLadderPreExam:
     'Jump between KT 1–KT 3 randomly to practise consequences, narratives, and importance.',
   backCoverQuizBlurb:
-    'Tiered recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
+    'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
     '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes</b> total exam time (55 minutes for Option P4 Period Study), split <b>Q1(a) &amp; Q1(b)</b> consequence stems (4 + 4 marks), removal of the Q2 Level 2 stimulus cap while enforcing the 3-aspect requirement for Level 3, and zero SPaG marks.</p><p><b>Archival &amp; Cartographic Provenance:</b> All six maps on pages 34&ndash;36 (1945 Four Zones, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuban Missile Crisis, 1979 Afghanistan &amp; Carter Doctrine, and 1989&ndash;91 Collapse) plus the Tension Wave on page 38 are original HistoryStep plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork).</p>',
   backInsideMockBullet:
@@ -540,30 +545,6 @@ export async function prepareColdWarAtlasImages(rootDir) {
 export function buildColdWarQuizSections(rootDir, selectLessonRetrievalQuestions, getQuizPip) {
   const unitPath = path.join(rootDir, 'data', 'gcse_cold_war.json');
   const unitData = JSON.parse(fs.readFileSync(unitPath, 'utf8'));
-  const badRe =
-    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map)|shown above|above extract|in the box|in the passage|as shown|refer to/i;
-  const used = new Set();
-
-  const pickFromLesson = (lessonId, k, ktTag) => {
-    const lesson = unitData.lessons.find((l) => l.id === lessonId);
-    if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/gcse_cold_war.json`);
-    const clean = (lesson.quiz || []).filter((x) => {
-      const qt = String(x.question || x.q || '').trim();
-      const at = String(x.answer || x.a || '').trim();
-      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase());
-    });
-    const picked = selectLessonRetrievalQuestions(clean, k);
-    if (picked.length < k) {
-      throw new Error(`Lesson "${lessonId}" supplied only ${picked.length}/${k} clean quiz questions`);
-    }
-    return picked.map((item) => {
-      const q = String(item.question || item.q || '').trim();
-      const a = String(item.answer || item.a || '').trim();
-      used.add(q.toLowerCase());
-      const { pips, level } = getQuizPip(item, a);
-      return { lessonId, ktTag, q, a, pips, level };
-    });
-  };
 
   const specs = [
     {
@@ -637,19 +618,12 @@ export function buildColdWarQuizSections(rootDir, selectLessonRetrievalQuestions
     },
   ];
 
-  let nextNum = 1;
-  return specs.map((sec, sIdx) => {
-    const questions = sec.entries.flatMap(([id, count, tagOverride]) =>
-      pickFromLesson(id, count, tagOverride || sec.badge.replace(/\s+/g, '')),
-    );
-    const numbered = questions.map((item) => ({ ...item, num: nextNum++ }));
-    return {
-      ...sec,
-      sectionIndex: sIdx,
-      questions: numbered,
-      startNum: numbered[0].num,
-      endNum: numbered[numbered.length - 1].num,
-    };
+  return selectCuratedKdpQuizSections({
+    unitData,
+    specs,
+    selectLessonRetrievalQuestions,
+    hasRetrievalCollision,
+    ...COLD_WAR_QUIZ_CURATION,
   });
 }
 

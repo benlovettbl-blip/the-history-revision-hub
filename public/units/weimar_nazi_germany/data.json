@@ -4898,8 +4898,8 @@
         },
         {
           "stage": 1,
-          "question": "What permanent, gold-backed currency replaced the temporary one in 1924?",
-          "q": "What permanent, gold-backed currency replaced the temporary one in 1924?",
+          "question": "What permanent, gold-backed currency replaced the temporary Rentenmark in 1924?",
+          "q": "What permanent, gold-backed currency replaced the temporary Rentenmark in 1924?",
           "options": [
             "The Reichsmark",
             "The Rentenmark",
@@ -17013,8 +17013,8 @@
         },
         {
           "stage": 1,
-          "question": "What was the name of the young Dutch communist blamed for the fire?",
-          "q": "What was the name of the young Dutch communist blamed for the fire?",
+          "question": "What was the name of the young Dutch communist blamed for the February 1933 Reichstag Fire?",
+          "q": "What was the name of the young Dutch communist blamed for the February 1933 Reichstag Fire?",
           "options": [
             "Marinus van der Lubbe",
             "Ernst Röhm",
@@ -17297,7 +17297,7 @@
           ]
         },
         {
-          "q": "What was the name of the young Dutch communist blamed for the fire?",
+          "q": "What was the name of the young Dutch communist blamed for the February 1933 Reichstag Fire?",
           "a": "Marinus van der Lubbe",
           "distractors": [
             "Ernst Röhm",
@@ -18919,7 +18919,7 @@
         "items": [
           {
             "stage": 1,
-            "question": "What was the name of the young Dutch communist blamed for the fire?",
+            "question": "What was the name of the young Dutch communist blamed for the February 1933 Reichstag Fire?",
             "answer": "Marinus van der Lubbe",
             "explanation": "Inside the burning building, police arrested Marinus van der Lubbe, a young Dutch communist found half-naked carrying fire-lighters, who insisted he acted alone to protest capitalist oppression."
           },
@@ -25609,8 +25609,8 @@
         },
         {
           "stage": 1,
-          "question": "Translate those three words into English.",
-          "q": "Translate those three words into English.",
+          "question": "Translate the Nazi slogan 'Kinder, Küche, Kirche' into English.",
+          "q": "Translate the Nazi slogan 'Kinder, Küche, Kirche' into English.",
           "options": [
             "Children, Kitchen, Church",
             "Sickness, Control, Cross",
@@ -26989,12 +26989,6 @@
             "explanation": "Nazi ideology promoted the famous slogan 'Kinder, Küche, Kirche' (Children, Kitchen, Church), insisting that women should withdraw from professional careers to embrace traditional domestic roles."
           },
           {
-            "stage": 1,
-            "question": "Translate those three words into English.",
-            "answer": "Children, Kitchen, Church",
-            "explanation": "Nazi ideology promoted the famous slogan 'Kinder, Küche, Kirche' (Children, Kitchen, Church), insisting that women should withdraw from professional careers to embrace traditional domestic roles."
-          },
-          {
             "stage": 2,
             "question": "What was the name of the 1933 law that gave couples 1,000 marks to marry?",
             "answer": "The Law for the Encouragement of Marriage",
@@ -27017,6 +27011,12 @@
             "question": "What did the July 1933 Law for the Prevention of Hereditarily Diseased Offspring mandate?",
             "answer": "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
             "explanation": "This statute established specialised Genetic Health Courts empowered to mandate compulsory surgical operations on individuals diagnosed with alleged genetic defects."
+          },
+          {
+            "stage": 4,
+            "question": "Over how many citizens were forcibly sterilised against their will under the July 1933 Hereditary Health Act?",
+            "answer": "Over 400,000 citizens",
+            "explanation": "Specialised Genetic Health Courts ordered compulsory surgical sterilisation for over 400,000 people diagnosed with alleged hereditary illnesses or disabilities."
           },
           {
             "stage": 5,

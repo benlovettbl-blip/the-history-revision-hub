@@ -14,6 +14,11 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
+import { selectCuratedKdpQuizSections, WEIMAR_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+
+const require = createRequire(import.meta.url);
+const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
 
 function esc(s) {
   return String(s ?? '')
@@ -103,7 +108,7 @@ export const WEIMAR_META = {
   howToUseExamText: 'Paper 3 technique, 6 Grade 9 worked models, and a full <b>Unseen Practice Paper 3</b> with 8 ruled exam writing pages.',
   howToUseLadderPreExam: 'Jump between KT 1–KT 4 randomly to practise causation, sources, and interpretations.',
   backCoverQuizBlurb:
-    'Tiered recall questions across every Key Topic plus Mixed-KT Challenges with a full Answer Key — ideal for solo checking or testing with family or friends.',
+    'Quick-fire recall questions across every Key Topic plus Mixed-KT Challenges with a full Answer Key — ideal for solo checking or testing with family or friends.',
   copyrightProvenanceHtml:
     '<p><b>Worked model &amp; practice primary sources:</b> Page {modelsStart} Source A &mdash; adapted from Chancellor Gustav Stresemann&rsquo;s Rentenmark Decree (15 November 1923), <i>Reichsgesetzblatt</i> Part I, official German statute law (Public Domain). Page {modelsStartPlus1} Source B &mdash; adapted from the Reichstag Fire Emergency Decree (28 February 1933), <i>Reichsgesetzblatt</i> Part I, No. 17 (Public Domain). Page {modelsStartPlus1} Source C &mdash; VE 301 <i>Volksempf&auml;nger</i> radio receiver (c. 1938), Rijksmuseum, Amsterdam (NG-2009-110, CC0 1.0 Public Domain Dedication). Page {practiceSecA} Source A &mdash; adapted from the Law for the Encouragement of Marriage (1 June 1933), <i>Reichsgesetzblatt</i> Part I, No. 62 (Public Domain). Page {practiceSecB} Source B &mdash; boycott outside N. Israel department store, Berlin (1 April 1933), Narodowe Archiwum Cyfrowe / National Digital Archives of Poland (NAC 3/1/0/17/12414/34, Public Domain Mark 1.0 / EU Anonymous Expired). Page {practiceSecB} Source C &mdash; adapted from the British Consul-General&rsquo;s report from Frankfurt on <i>Kristallnacht</i> (11 November 1938), The National Archives, Kew (FO 371/21637, Pre-1976 Crown Copyright Expired / Public Domain). Interpretations 1 &amp; 2 are original HistoryStep modern-perspective extracts written without fictional or copyrighted historian attributions.</p>',
   backInsideMockBullet:
@@ -184,30 +189,6 @@ export const WEIMAR_META = {
 export function buildWeimarQuizSections(rootDir, selectLessonRetrievalQuestions, getQuizPip) {
   const unitPath = path.join(rootDir, 'data', 'weimar_nazi_germany.json');
   const unitData = JSON.parse(fs.readFileSync(unitPath, 'utf8'));
-  const badRe =
-    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document)|shown above|above extract|in the box|in the passage|as shown|refer to|the temporary one/i;
-  const used = new Set();
-
-  const pickFromLesson = (lessonId, k, ktTag) => {
-    const lesson = unitData.lessons.find((l) => l.id === lessonId);
-    if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/weimar_nazi_germany.json`);
-    const clean = (lesson.quiz || []).filter((x) => {
-      const qt = String(x.question || x.q || '').trim();
-      const at = String(x.answer || x.a || '').trim();
-      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase());
-    });
-    const picked = selectLessonRetrievalQuestions(clean, k);
-    if (picked.length < k) {
-      throw new Error(`Lesson "${lessonId}" supplied only ${picked.length}/${k} clean quiz questions`);
-    }
-    return picked.map((item) => {
-      const q = String(item.question || item.q || '').trim();
-      const a = String(item.answer || item.a || '').trim();
-      used.add(q.toLowerCase());
-      const { pips, level } = getQuizPip(item, a);
-      return { lessonId, ktTag, q, a, pips, level };
-    });
-  };
 
   const specs = [
     {
@@ -286,19 +267,12 @@ export function buildWeimarQuizSections(rootDir, selectLessonRetrievalQuestions,
     },
   ];
 
-  let nextNum = 1;
-  return specs.map((sec, sIdx) => {
-    const questions = sec.entries.flatMap(([id, count, tagOverride]) =>
-      pickFromLesson(id, count, tagOverride || sec.badge.replace(/\s+/g, '')),
-    );
-    const numbered = questions.map((item) => ({ ...item, num: nextNum++ }));
-    return {
-      ...sec,
-      sectionIndex: sIdx,
-      questions: numbered,
-      startNum: numbered[0].num,
-      endNum: numbered[numbered.length - 1].num,
-    };
+  return selectCuratedKdpQuizSections({
+    unitData,
+    specs,
+    selectLessonRetrievalQuestions,
+    hasRetrievalCollision,
+    ...WEIMAR_QUIZ_CURATION,
   });
 }
 
@@ -1924,7 +1898,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li>All <b>4 Key Topics</b>: The Weimar Republic (1918–29), Hitler’s Rise to Power (1919–33), Nazi Control &amp; Dictatorship (1933–39), and Life in Nazi Germany (1933–39) — including the June 2026 Issue 6 Erratum.</li>
   <li><b>${data.lessons.length} facing spreads</b> (${data.lessons.length * 9} explained facts + causal links).</li>
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>21-Year Big Picture Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
-  <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (tiered across KT 1–KT 4 + two Mixed-KT Challenges) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo checking or quick-fire practice with family or friends.</li>
+  <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (across KT 1–KT 4 + two Mixed-KT Challenges) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo checking or quick-fire practice with family or friends.</li>
   <li><b>2026+ Paper 3 Exam Technique Cheat Sheet</b> (1h 30m, 52 marks), Top 8 Examiner Mark Caps, 10-Term Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1, Q2, Q3a with real VE 301 radio &amp; decree sources, Q3b, Q3c &amp; Q3d + 4 SPaG).</li>
   <li><b>Full Unseen Exam-Style Practice Paper 3 (52 marks, 2025/2026+ Q2a/Q2b choice) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (including BOTH Q2a &amp; Q2b plus an alternative Q3d verdict!), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>

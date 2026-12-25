@@ -18,6 +18,262 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { hasRetrievalCollision } = require('./lib/retrieval_selector.cjs');
+
+const CURATED_QUIZ_UNITS = new Set(['edexcel_medicine', 'weimar_nazi_germany', 'gcse_cold_war', 'eee', 'cme_new']);
+
+const QUIZ_SPEC_CONCEPTS = {
+  edexcel_medicine: [
+    ['Hippocrates', /\bhippocrates\b/i],
+    ['Galen', /\bgalen\b/i],
+    ['Four Humours / Bloodletting', /humours?|bloodletting|purging/i],
+    ['Miasma', /\bmiasma\b/i],
+    ['Barber-surgeons / Apothecaries', /barber[\s-]surgeon|apothecar/i],
+    ['Medieval hospitals / home care', /monastic hospital|wise wom/i],
+    ['Black Death 1348–49', /black death|\b1348\b/i],
+    ['Printing press / Royal Society', /printing press|royal society/i],
+    ['Thomas Sydenham', /\bsydenham\b/i],
+    ['Vesalius', /\bvesalius\b/i],
+    ['Harvey', /\bharvey\b/i],
+    ['Renaissance hospitals continuity', /monastic hospitals.*1536|secular charity hospitals/i],
+    ['Great Plague 1665', /great plague|\b1665\b/i],
+    ['Pasteur / Germ Theory', /\bpasteur\b|germ theory/i],
+    ['Robert Koch', /\bkoch\b/i],
+    ['Nightingale', /\bnightingale\b/i],
+    ['Anaesthetics / Chloroform / Simpson', /chloroform|simpson|anaesthetic/i],
+    ['Joseph Lister / Antiseptics', /\blister\b|carbolic|antiseptic/i],
+    ['Jenner / Smallpox vaccination', /\bjenner\b|cowpox|smallpox/i],
+    ['John Snow / Broad Street', /\bjohn snow\b|broad street/i],
+    ['1875 Public Health Act', /\b1875\b/],
+    ['DNA / Genetics', /\bdna\b|genetic|haemophilia|mendel|franklin/i],
+    ['Lifestyle factors', /lifestyle|smoking/i],
+    ['Blood tests / CT / MRI scans', /blood test|ct scan|ct body|mri|x-ray/i],
+    ['NHS (1948)', /\bnhs\b|national health service|bevan/i],
+    ['Magic bullets / Ehrlich', /magic bullet|ehrlich|salvarsan|prontosil/i],
+    ['Penicillin (Fleming, Florey & Chain)', /penicillin|fleming|florey|chain/i],
+    ['Modern mass vaccinations', /mass.*vaccin|diphtheria and polio/i],
+    ['Lung cancer', /lung cancer|lung tumour/i],
+    ['Western Front battles (Ypres/Somme/Arras/Cambrai)', /\bypres\b|\bsomme\b|\barras\b|\bcambrai\b/i],
+    ['Trench illnesses (foot/fever)', /trench foot|trench fever/i],
+    ['Gas attacks', /chlorine|phosgene|mustard gas|small box respirator/i],
+    ['RAMC / Evacuation Chain', /\bramc\b|casualty clearing|base hospital|field ambulance|aid post/i],
+    ['Thomas splint', /thomas splint/i],
+    ['Mobile X-rays', /mobile x-ray/i],
+    ['Blood bank / Robertson', /blood bank|blood depot|robertson|sodium citrate/i],
+    ['Archival source types', /hospital records|army statistics|personal diaries|medical articles/i],
+  ],
+  weimar_nazi_germany: [
+    ['Kiel / Ebert / Republic', /kiel|ebert|scheidemann/i],
+    ['Weimar Constitution (PR & Article 48)', /proportional representation|article 48/i],
+    ['Treaty of Versailles', /versailles|article 231|diktat/i],
+    ['Spartacists / Freikorps', /spartacist|freikorps|luxemburg/i],
+    ['Kapp Putsch (1920)', /\bkapp\b/i],
+    ['1923 Ruhr & Hyperinflation', /\bruhr\b|hyperinflation/i],
+    ['Stresemann / Rentenmark / Dawes', /stresemann|rentenmark|dawes/i],
+    ['Young Plan (1929)', /young plan/i],
+    ['Locarno Pact', /locarno/i],
+    ['League of Nations (1926)', /league of nations/i],
+    ['Standard of living', /unemployment insurance|housing|modern homes|standard of living/i],
+    ['1920s Women', /new woman|neue frau/i],
+    ['Weimar Culture (Bauhaus/Dix/Grosz)', /bauhaus|grosz|otto dix|metropolis/i],
+    ['DAP / 25-Point Programme / SA', /drexler|25-point|sturmabteilung|\bsa\b/i],
+    ['Munich Putsch / Mein Kampf', /munich putsch|mein kampf|lebensraum/i],
+    ['Bamberg / Lean Years', /bamberg|führerprinzip|2\.6%/i],
+    ['Wall Street Crash / 6 million / KPD', /wall street crash|6 million|\bkpd\b/i],
+    ['1932 Elections / Papen / Schleicher / Hindenburg', /brüning|papen|schleicher|hindenburg|230 seats|november 1932/i],
+    ['Reichstag Fire', /reichstag fire|lubbe|parliament fire/i],
+    ['Enabling Act', /enabling act/i],
+    ['Night of the Long Knives / Führer / Army Oath', /long knives|röhm|führer|army oath/i],
+    ['SS / Gestapo / Dachau / People\'s Court', /himmler|gestapo|dachau|people's court/i],
+    ['Goebbels / Radio / Rallies / Olympics / Chamber', /goebbels|volksempfänger|nuremberg|olympic|chamber of culture/i],
+    ['Concordat & Reich Church (Issue 6)', /concordat|reich church/i],
+    ['Niemöller / Confessional Church', /niemöller|confessional|confessing church/i],
+    ['Conformity / Edelweiss / Swing Youth', /conformity|edelweiss|swing youth/i],
+    ['Nazi Women (KKK / Marriage / Mother\'s Cross)', /kinder, küche|encouragement of marriage|mother's cross|14\.6 million/i],
+    ['Hitler Youth / BDM / Education', /hitler youth|maidens|\bbdm\b|rassenkunde|teachers' league|nslb/i],
+    ['RAD / Autobahn / DAF / KdF', /\brad\b|autobahn|labour front|\bdaf\b|strength through joy|\bkdf\b|invisible unemployment/i],
+    ['Minorities (Slavs/Roma/gay/disabled)', /slavs|roma|homosexual|gay men|disabled|disabilities|hereditary health/i],
+    ['Jewish persecution (Boycott / Nuremberg / Kristallnacht)', /boycott|nuremberg law|kristallnacht/i],
+  ],
+  gcse_cold_war: [
+    ['Grand Alliance / Tehran / Yalta / Potsdam', /grand alliance|tehran|yalta|potsdam/i],
+    ['Atomic bomb', /atomic bomb|hiroshima|nagasaki|trinity|nuclear monopoly/i],
+    ['Long & Novikov telegrams', /long telegram|kennan|novikov/i],
+    ['Truman Doctrine (1947)', /truman doctrine/i],
+    ['Marshall Plan (1947)', /marshall plan|marshall aid/i],
+    ['Cominform & Comecon', /cominform|comecon/i],
+    ['NATO (1949)', /\bnato\b/i],
+    ['Berlin Blockade & Airlift / FRG & GDR', /blockade|airlift|\bfrg\b|\bgdr\b|federal republic/i],
+    ['Arms race & Warsaw Pact (1955)', /arms race|warsaw pact|hydrogen bomb|icbm/i],
+    ['Hungarian Uprising (1956)', /hungar|imre nagy|nagy/i],
+    ['Berlin Ultimatum / Vienna Summit (1961)', /ultimatum|vienna|brain drain|refugee/i],
+    ['Berlin Wall (1961) & Kennedy 1963', /berlin wall|13 august 1961|ich bin ein berliner|checkpoint charlie/i],
+    ['Cuban Revolution / Bay of Pigs', /castro|bay of pigs|cuban revolution/i],
+    ['Cuban Missile Crisis (1962) / Hotline', /missile crisis|thirteen days|quarantine|hotline|jupiter/i],
+    ['Test Ban (1963) / Outer Space (1967) / NPT (1968)', /test ban|outer space|non-proliferation|npt/i],
+    ['Prague Spring (1968) / Dubček', /prague spring|dubček|dubcek/i],
+    ['Brezhnev Doctrine (1968)', /brezhnev doctrine|czechoslovakia.*invasion|soviet tanks.*prague/i],
+    ['Détente / SALT 1 / Helsinki / SALT 2', /détente|detente|salt 1|salt i|helsinki|salt 2|salt ii/i],
+    ['Afghanistan / Carter Doctrine / Boycotts', /afghanistan|carter doctrine|olympic|boycott/i],
+    ['Reagan / Second Cold War / SDI', /reagan|second cold war|strategic defence|\bsdi\b|star wars/i],
+    ['Gorbachev new thinking / Summits / INF', /gorbachev|perestroika|glasnost|inf treaty|sinatra/i],
+    ['Fall of Berlin Wall (1989) / USSR Collapse (1991)', /fall of the berlin wall|1989|yeltsin|1991|collapse of the soviet/i],
+  ],
+  eee: [
+    ['1558 Government (Privy Council / JP / Cecil)', /privy council|parliament|cecil|justices? of the peace|lord lieutenant/i],
+    ['Legitimacy, gender & marriage', /legitima|marriage|virgin queen|suitor|anne boleyn|gender/i],
+    ['1558 Challenges (debt / France / Calais)', /£300,000|300,000|debt|calais|french threat|financial/i],
+    ['1559 Religious Settlement', /act of supremacy|act of uniformity|royal injunctions|religious settlement|via media|supreme governor/i],
+    ['Church of England role', /parish|church court|visitation|clergy|church of england/i],
+    ['Puritan challenge', /puritan|vestment|crucifix|parker/i],
+    ['Catholic challenge (Papacy / excommunication)', /papal bull|excommunicat|recusant|catholic.*challenge|pope pius/i],
+    ['Mary, Queen of Scots (1568–69)', /mary, queen of scots|darnley|bothwell|lochleven|1568/i],
+    ['Northern Earls Revolt (1569–70)', /northern earls|northumberland|westmorland|durham cathedral|1569/i],
+    ['Plots & Walsingham', /ridolfi|throckmorton|babington|walsingham|cipher|spies/i],
+    ['Execution of Mary (1587)', /execution|fotheringhay|1587/i],
+    ['Spain rivalry & Drake privateering', /privateer|new world|monopoly|rivalry|drake/i],
+    ['Netherlands / Nonsuch / Dudley', /netherlands|dudley|leicester|nonsuch/i],
+    ['Cadiz Raid (1587)', /cadiz|singeing/i],
+    ['Spanish Armada (1588)', /armada|medina sidonia|parma|fireship|gravelines|1588/i],
+    ['Education', /grammar school|petty school|dame school|oxford|cambridge|education/i],
+    ['Sport, pastimes & theatre', /theatre|bear-baiting|pastime|sport|hawking|football/i],
+    ['Causes of poverty & vagabondage', /vagabond|enclosure|inflation|rack-renting|population|bad harvest/i],
+    ['Poor Laws (1563/1572/1576)', /deserving|impotent|idle|1572|1576|vagabonds act|poor rate/i],
+    ['Exploration & ship/nav tech', /astrolabe|quadrant|mercator|galleon|lateen/i],
+    ['Drake circumnavigation (1577–80)', /circumnavigat|golden hind|1577|1580/i],
+    ['Raleigh & Virginia / Roanoke', /raleigh|virginia|roanoke|wingina|manteo/i],
+  ],
+  cme_new: [
+    ['British Mandate / Balfour / White Paper', /mandate|balfour|mcmahon|peel|white paper|1939/i],
+    ['King David Hotel & UN Res 181', /king david|irgun|resolution 181|unscop|partition/i],
+    ['1948–49 War / Nakba / refugees', /1948|nakba|deir yassin|ben-gurion|refugee|unrwa/i],
+    ['IDF, Law of Return & US aid', /law of return|\bidf\b|israeli defence forces|us aid/i],
+    ['Nasser, Gaza 1955, Suez 1956 & UAR', /nasser|gaza.*1955|suez|aswan|sèvres|sevres|\buar\b/i],
+    ['Cairo Conference / Fatah / Samu / 1967', /cairo conference|fatah|samu|7 april|water/i],
+    ['Tiran / UNEF / May 1967 build-up', /tiran|\bunef\b|may 1967|soviet.*intelligence/i],
+    ['Six-Day War (June 1967)', /six-day|six day|operation focus|june 1967/i],
+    ['UN Res 242 & Occupied Territories', /resolution 242|golan|west bank|east jerusalem|sinai|occupied territor/i],
+    ['PFLP / Black September / Munich 1972', /pflp|dawson|black september|munich|1972/i],
+    ['Yom Kippur War (1973) & Oil Crisis', /yom kippur|october 1973|bar-lev|opec|oil crisis|sadat/i],
+    ['Kissinger Shuttle Diplomacy & Suez 1975', /kissinger|shuttle diplomacy|sinai i|june 1975/i],
+    ['Camp David (1978) & Treaty of Washington (1979)', /camp david|treaty of washington|1979|begin|carter/i],
+    ['Arafat UN 1974 & PLO in Lebanon', /arafat.*1974|olive branch|lebanon|observer status/i],
+    ['1982 Invasion of Lebanon', /1982|peace for galilee|beirut|sabra|shatila/i],
+    ['First Intifada (1987–93) & UNLU', /intifada|1987|hamas|iron fist|unlu/i],
+    ['Arafat 1988 UN renunciation', /1988|renounc/i],
+    ['Gulf War (1991) & Madrid', /gulf war|1991|saddam|madrid/i],
+    ['Oslo Accords (1993), PNA & Oslo II (1995)', /oslo|rabin|palestinian national authority|\bpna\b|oslo ii|1995|jordan.*1994/i],
+  ],
+};
+
+function auditKdpQuizBank(unitId, html, sections, errors, warnings) {
+  const isStrict = CURATED_QUIZ_UNITS.has(unitId);
+  const pushIssue = (msg) => {
+    if (isStrict) errors.push(`[quiz-gate] ${msg}`);
+    else warnings.push(`[quiz-gate] ${msg}`);
+  };
+
+  // 1. Zero difficulty pips / "difficulty pips" / "tiered recall" copy
+  if (/▸|&#x25b8;|&#9656;|class="qz-pip"|class="qa-pip"|\bdifficulty pips\b/i.test(html)) {
+    errors.push(`[quiz-gate] [${unitId}] Found banned difficulty pip glyph/markup/label in KDP interior HTML.`);
+  }
+  const quizSecs = sections.filter((s) => s.kind === 'quiz-bank');
+  const ansSecs = sections.filter((s) => s.kind === 'quiz-answers');
+  if (/\btiered\b/i.test(quizSecs.map((s) => s.text).join(' ') + ' ' + ansSecs.map((s) => s.text).join(' '))) {
+    errors.push(`[quiz-gate] [${unitId}] Found banned "tiered" wording inside quiz/answer sections.`);
+  }
+
+  // 2. Parse all 120 questions & 120 answers
+  const qItems = [];
+  for (const sec of quizSecs) {
+    const itemRe = /<div class="qz-item">([\s\S]*?)<\/div>\s*(?=<div class="qz-item">|<\/div>\s*<footer)/gi;
+    let m;
+    while ((m = itemRe.exec(sec.inner)) !== null) {
+      const numM = m[1].match(/<span class="qz-num">Q(\d+)<\/span>/i);
+      const qM = m[1].match(/<div class="qz-q">([\s\S]*?)<\/div>/i);
+      if (numM && qM) {
+        const cleanedQ = stripTags(qM[1].replace(/<span class="qz-era-tag">[\s\S]*?<\/span>/gi, '')).replace(/\s+/g, ' ').trim();
+        qItems.push({ num: Number(numM[1]), q: cleanedQ, page: sec.page });
+      }
+    }
+  }
+
+  const aItems = [];
+  for (const sec of ansSecs) {
+    const re = /<div class="qa-item">[\s\S]*?<span class="qa-num">Q(\d+)<\/span>[\s\S]*?<div class="qa-q">([\s\S]*?)<\/div>\s*<div class="qa-a">([\s\S]*?)<\/div>/gi;
+    let m;
+    while ((m = re.exec(sec.inner)) !== null) {
+      aItems.push({
+        num: Number(m[1]),
+        q: stripTags(m[2]).replace(/\s+/g, ' ').trim(),
+        aHtml: m[3].trim(),
+        a: stripTags(m[3]).replace(/\s+/g, ' ').trim(),
+        page: sec.page,
+      });
+    }
+  }
+
+  if (qItems.length !== 120) errors.push(`[quiz-gate] [${unitId}] Expected 120 quiz questions, found ${qItems.length}.`);
+  if (aItems.length !== 120) errors.push(`[quiz-gate] [${unitId}] Expected 120 Answer Key entries, found ${aItems.length}.`);
+
+  const uniqQ = new Set(qItems.map((x) => normText(x.q)));
+  if (uniqQ.size !== qItems.length) {
+    errors.push(`[quiz-gate] [${unitId}] Duplicate quiz question text detected (${uniqQ.size}/${qItems.length} unique).`);
+  }
+
+  // 3. Zero MCQ-only, source-dependent, or orphan-pronoun stems
+  const badStemRe =
+    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|\bsource [a-e]\b|\bthis (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map)\b|shown above|above extract|in the box|in the passage|^translate\s+(?:those|these|them)\b|\b(?:those|these)\s+(?:two|three|four|five)\s+(?:words?|terms?|laws?|groups?|reasons?|factors?)\b/i;
+  for (const item of qItems) {
+    if (badStemRe.test(item.q)) {
+      errors.push(`[quiz-gate] [${unitId}] Q${item.num} (p.${item.page}) contains banned MCQ/source/orphan wording: "${item.q}"`);
+    }
+  }
+
+  // 4. Whole-book cross-section collision check
+  const collisions = [];
+  for (let i = 0; i < aItems.length; i++) {
+    for (let j = i + 1; j < aItems.length; j++) {
+      if (hasRetrievalCollision(
+        { question: aItems[i].q, answer: aItems[i].a },
+        { question: aItems[j].q, answer: aItems[j].a },
+      )) {
+        collisions.push(`Q${aItems[i].num}↔Q${aItems[j].num}`);
+      }
+    }
+  }
+  if (collisions.length > 0) {
+    pushIssue(`[${unitId}] Cross-section quiz collision(s) (${collisions.length}): ${collisions.slice(0, 8).join(', ')}`);
+  }
+
+  // 5. Spec-entity coverage checklist
+  const concepts = QUIZ_SPEC_CONCEPTS[unitId] || [];
+  const missingConcepts = [];
+  for (const [label, re] of concepts) {
+    const hit = aItems.some((item) => re.test(`${item.q} ${item.a}`));
+    if (!hit) missingConcepts.push(label);
+  }
+  if (missingConcepts.length > 0) {
+    pushIssue(`[${unitId}] Zero-hit mandatory spec concept(s) (${missingConcepts.length}): ${missingConcepts.join(', ')}`);
+  }
+
+  // 6. Answer Key clarity: 100% bolded mark-bearing keyword + <= 16 words
+  const unbolded = [];
+  const tooLong = [];
+  for (const item of aItems) {
+    if (!/<b>[\s\S]+?<\/b>/i.test(item.aHtml)) {
+      unbolded.push(`Q${item.num}`);
+    }
+    const wc = item.a.split(/\s+/).filter(Boolean).length;
+    if (wc > 16) tooLong.push(`Q${item.num}(${wc}w)`);
+  }
+  if (unbolded.length > 0) {
+    pushIssue(`[${unitId}] Answer Key entries missing <b> mark-bearing keyword (${unbolded.length}/120): ${unbolded.slice(0, 10).join(', ')}`);
+  }
+  if (tooLong.length > 0) {
+    pushIssue(`[${unitId}] Answer Key entries exceeding 16 words (${tooLong.length}): ${tooLong.join(', ')}`);
+  }
+}
 
 const ROOT = path.resolve(__dirname, '..');
 const DEFAULT_PRESETS_PATH = path.join(ROOT, 'data', 'kdp_book_mock_presets.json');
@@ -909,6 +1165,9 @@ function auditKdpInteriorHtml({
       }
     }
   }
+
+  // 9. KDP 120-Q Quiz Quality Gate (zero pips, uniqueness, spec coverage, Answer Key bolding)
+  auditKdpQuizBank(unitId, html, sections, errors, warnings);
 
   return {
     ok: errors.length === 0,

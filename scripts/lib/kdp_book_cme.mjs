@@ -22,6 +22,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { createRequire } from 'node:module';
+import { selectCuratedKdpQuizSections, CME_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+
+const require = createRequire(import.meta.url);
+const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
 
 function esc(s) {
   return String(s ?? '')
@@ -123,7 +128,7 @@ export const CME_META = {
   howToUseLadderPreExam:
     'Jump between KT 1–KT 3 randomly to practise consequences, narratives, and importance.',
   backCoverQuizBlurb:
-    'Tiered recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
+    'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
     '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes total</b> (55 mins Period Study + 55 mins British Depth Study), split <b>Q1(a) &amp; Q1(b)</b> (4 + 4 marks), <b>Q2</b> 3-aspect Level 3 rule, and zero SPaG marks.</p><p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on page 42 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
   backInsideMockBullet:
@@ -446,42 +451,6 @@ export async function prepareCmeAtlasImages(rootDir) {
 export function buildCmeQuizSections(rootDir, selectLessonRetrievalQuestions, getQuizPip) {
   const unitPath = path.join(rootDir, 'data', 'cme_new.json');
   const unitData = JSON.parse(fs.readFileSync(unitPath, 'utf8'));
-  const badRe =
-    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map)|shown above|above extract|in the box|in the passage|as shown|refer to/i;
-  const used = new Set();
-  const usedAnswers = new Set();
-  const normAns = (s) =>
-    String(s || '')
-      .toLowerCase()
-      .replace(/^the\s+/, '')
-      .replace(/[^a-z0-9]/g, '');
-  const polishAnswer = (at) =>
-    String(at || '')
-      .trim()
-      .replace(/The secret villa plot/i, 'The secret Sèvres Protocol')
-      .replace(/^UNLU$/i, 'UNLU (Unified National Leadership of the Uprising)');
-
-  const pickFromLesson = (lessonId, k, ktTag) => {
-    const lesson = unitData.lessons.find((l) => l.id === lessonId);
-    if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/cme_new.json`);
-    const clean = (lesson.quiz || []).filter((x) => {
-      const qt = String(x.question || x.q || '').trim();
-      const at = polishAnswer(x.answer || x.a || '');
-      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase()) && !usedAnswers.has(normAns(at));
-    });
-    const picked = selectLessonRetrievalQuestions(clean, k);
-    if (picked.length < k) {
-      throw new Error(`Lesson "${lessonId}" supplied only ${picked.length}/${k} clean quiz questions`);
-    }
-    return picked.map((item) => {
-      const q = String(item.question || item.q || '').trim();
-      const a = polishAnswer(item.answer || item.a || '');
-      used.add(q.toLowerCase());
-      usedAnswers.add(normAns(a));
-      const { pips, level } = getQuizPip(item, a);
-      return { lessonId, ktTag, q, a, pips, level };
-    });
-  };
 
   const specs = [
     {
@@ -556,19 +525,12 @@ export function buildCmeQuizSections(rootDir, selectLessonRetrievalQuestions, ge
     },
   ];
 
-  let nextNum = 1;
-  return specs.map((sec, sIdx) => {
-    const questions = sec.entries.flatMap(([id, count, tagOverride]) =>
-      pickFromLesson(id, count, tagOverride || sec.badge.replace(/\s+/g, '')),
-    );
-    const numbered = questions.map((item) => ({ ...item, num: nextNum++ }));
-    return {
-      ...sec,
-      sectionIndex: sIdx,
-      questions: numbered,
-      startNum: numbered[0].num,
-      endNum: numbered[numbered.length - 1].num,
-    };
+  return selectCuratedKdpQuizSections({
+    unitData,
+    specs,
+    selectLessonRetrievalQuestions,
+    hasRetrievalCollision,
+    ...CME_QUIZ_CURATION,
   });
 }
 

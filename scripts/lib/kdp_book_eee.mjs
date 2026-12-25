@@ -28,6 +28,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { createRequire } from 'node:module';
+import { selectCuratedKdpQuizSections, EEE_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+
+const require = createRequire(import.meta.url);
+const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
 
 function esc(s) {
   return String(s ?? '')
@@ -130,7 +135,7 @@ export const EEE_META = {
   howToUseLadderPreExam:
     'Jump between KT 1–KT 3 randomly to practise 4m features, 12m causation, and 16m 3-aspect essays.',
   backCoverQuizBlurb:
-    'Tiered recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
+    'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
     '<p><b>Specification Accuracy Notice:</b> Written strictly within Pearson Edexcel&rsquo;s 1558&ndash;1588 examined window (excluding post-1588 late-Elizabethan content such as the 1601 Poor Law, 1601 Essex Rebellion, or 1599 Globe Theatre) and aligned to the June 2024+ mark scheme (3-aspect threshold for 12&ndash;16/16; zero SPaG marks on Paper 2B).</p><p><b>Archival &amp; Cartographic Provenance:</b> All four historical maps on pages 34&ndash;35 (1558 Foreign Threats, 1569 Northern Earls Revolt, 1588 Spanish Armada Campaign, and 1584&ndash;90 Raleigh &amp; Roanoke) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork).</p>',
   backInsideMockBullet:
@@ -577,43 +582,6 @@ export async function prepareEeeAtlasImages(rootDir) {
 export function buildEeeQuizSections(rootDir, selectLessonRetrievalQuestions, getQuizPip) {
   const unitPath = path.join(rootDir, 'data', 'eee.json');
   const unitData = JSON.parse(fs.readFileSync(unitPath, 'utf8'));
-  const badRe =
-    /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map|portrait|painting|woodcut)|shown above|above extract|in the box|in the passage|as shown|refer to|1601|1599|globe theatre|essex rebellion|how widespread was illiteracy|quietly give way over the silver crucifix|refused to conform to Parker'?s dress code in 1566|fatal flaw undermined Philip II.?s plan to link Medina Sidonia/i;
-  const used = new Set();
-
-  const polishQuestion = (qt) =>
-    qt
-      .replace(/as the head of the Church of England/i, 'as Supreme Governor of the Church of England')
-      .replace(/by the end of Queen Elizabeth'?s reign/i, 'by the 1580s');
-
-  const polishAnswer = (at) =>
-    at
-      .replace(/^19-Man Council$/i, 'Around 19 members')
-      .replace(/^Twenty-six of Mary I'?s conservative bishops$/i, 'Conservative Catholic bishops appointed by Queen Mary I')
-      .replace(/^All Catholic bishops except one \(26 of 27 bishops\)$/i, 'All Marian Catholic bishops except one')
-      .replace(/^Prince James VI$/i, 'Prince James (later King James VI of Scotland)');
-
-  const pickFromLesson = (lessonId, k, ktTag) => {
-    const lesson = unitData.lessons.find((l) => l.id === lessonId);
-    if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/eee.json`);
-    const clean = (lesson.quiz || []).filter((x) => {
-      const qt = String(x.question || x.q || '').trim();
-      const at = String(x.answer || x.a || '').trim();
-      return qt && at && !badRe.test(qt) && !badRe.test(at) && !used.has(qt.toLowerCase());
-    });
-    const picked = selectLessonRetrievalQuestions(clean, k);
-    if (picked.length < k) {
-      throw new Error(`Lesson "${lessonId}" supplied only ${picked.length}/${k} clean quiz questions`);
-    }
-    return picked.map((item) => {
-      const rawQ = String(item.question || item.q || '').trim();
-      const q = polishQuestion(rawQ);
-      const a = polishAnswer(String(item.answer || item.a || '').trim());
-      used.add(rawQ.toLowerCase());
-      const { pips, level } = getQuizPip(item, a);
-      return { lessonId, ktTag, q, a, pips, level };
-    });
-  };
 
   const specs = [
     {
@@ -687,19 +655,12 @@ export function buildEeeQuizSections(rootDir, selectLessonRetrievalQuestions, ge
     },
   ];
 
-  let nextNum = 1;
-  return specs.map((sec, sIdx) => {
-    const questions = sec.entries.flatMap(([id, count, tagOverride]) =>
-      pickFromLesson(id, count, tagOverride || sec.badge.replace(/\s+/g, '')),
-    );
-    const numbered = questions.map((item) => ({ ...item, num: nextNum++ }));
-    return {
-      ...sec,
-      sectionIndex: sIdx,
-      questions: numbered,
-      startNum: numbered[0].num,
-      endNum: numbered[numbered.length - 1].num,
-    };
+  return selectCuratedKdpQuizSections({
+    unitData,
+    specs,
+    selectLessonRetrievalQuestions,
+    hasRetrievalCollision,
+    ...EEE_QUIZ_CURATION,
   });
 }
 
