@@ -5,6 +5,7 @@ import {
   renderSpeakableVocabChipHTML,
 } from './lesson_renderer_helpers.js';
 import { renderStage5ExamSection } from './stage5_exam_renderer.js';
+import { isExerciseBookMode } from './school_config.js';
 
 /**
  * Render the Stage-5 Exam Practice / Workbook Task section for a lesson.
@@ -35,6 +36,7 @@ export function renderLessonPostExamTasksSection(ctx) {
   } = ctx;
 
   let html = '';
+  const exerciseBookOn = isExerciseBookMode(unitId);
 
   if (
     shouldRenderGcseTask ||
@@ -474,7 +476,7 @@ export function renderLessonPostExamTasksSection(ctx) {
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 2px solid #e0f2fe; padding-bottom: 12px; flex-wrap: wrap; gap: 8px;">
               <h4 style="margin: 0; color: #1e3a8a; font-size: 1.18rem; font-weight: 800; display: flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-book-open" style="color: #2563eb;"></i>
-                <span>${qNum}Pupil Workbook &bull; ${isAqaTaskCard ? 'AQA GCSE Exam Practice' : 'Edexcel Exam Practice'}</span>
+                <span>${qNum}${exerciseBookOn ? 'Exercise Book' : 'Pupil Workbook'} &bull; ${isAqaTaskCard ? 'AQA GCSE Exam Practice' : 'Edexcel Exam Practice'}</span>
               </h4>
               <span style="background: #1e3a8a; color: #ffffff; font-size: 0.75rem; font-weight: 800; padding: 4px 12px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-award" style="color: #93c5fd;"></i> ${tariffBadge}
@@ -650,7 +652,7 @@ export function renderLessonPostExamTasksSection(ctx) {
             lesson.gcse_task?.prompt ||
             lesson.gcse_task?.topic ||
             extractedExamTasks[0]?.question ||
-            'Workbook Assessment Practice',
+            (exerciseBookOn ? 'Exam Assessment Practice' : 'Workbook Assessment Practice'),
         ),
         bodyHtml: gcseHtml,
       });
@@ -659,8 +661,12 @@ export function renderLessonPostExamTasksSection(ctx) {
     if (gcseStripItems.length > 0) {
       const stationHeading =
         lesson.extended && lesson.extended.title && /map\s*task/i.test(lesson.extended.title)
-          ? 'Pupil Workbook Activities &bull; Geographical Foundation'
-          : 'Pupil Workbook Activities &bull; Assessment Practice';
+          ? exerciseBookOn
+            ? 'Lesson Activities &bull; Geographical Foundation'
+            : 'Pupil Workbook Activities &bull; Geographical Foundation'
+          : exerciseBookOn
+            ? 'Lesson Activities &bull; Assessment Practice'
+            : 'Pupil Workbook Activities &bull; Assessment Practice';
 
       html += `
         ${emitWbStylesOnce()}
@@ -672,12 +678,12 @@ export function renderLessonPostExamTasksSection(ctx) {
               </div>
               <div style="min-width: 0;">
                 <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${stationHeading}</div>
-                <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">Select any workbook strip below to open interactive maps, writing space &amp; reference keys</div>
+                <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${exerciseBookOn ? 'Select any activity strip below to open interactive maps, writing space &amp; reference keys' : 'Select any workbook strip below to open interactive maps, writing space &amp; reference keys'}</div>
               </div>
             </div>
             <div class="wb-station-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 1; min-width: 0; max-width: 100%;">
               <span class="wb-origin-pill wb-origin-green">
-                <i class="fa-solid fa-book-open"></i> ${gcseStripItems.length} in Workbook
+                <i class="fa-solid fa-book-open"></i> ${gcseStripItems.length} ${exerciseBookOn ? 'Lesson Tasks' : 'in Workbook'}
               </span>
               <button type="button" class="btn btn-pedagogy btn-pedagogy-sm btn-pedagogy-model" data-action="reveal-all-models" style="padding: 5px 10px; font-size: 0.78rem;"><i class="fa-solid fa-magnifying-glass"></i> Reveal Models</button>
               <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
@@ -693,7 +699,7 @@ export function renderLessonPostExamTasksSection(ctx) {
                 <summary>
                   <div class="wb-strip-left">
                     <span class="wb-origin-pill wb-origin-green">
-                      <i class="fa-solid fa-book-open"></i> Workbook
+                      <i class="fa-solid fa-book-open"></i> ${exerciseBookOn ? 'Lesson Task' : 'Workbook'}
                     </span>
                     <span class="wb-tariff-pill">${st.tariffTag}</span>
                     <span class="wb-stem-preview">${st.stemPreview}</span>

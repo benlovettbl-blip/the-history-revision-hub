@@ -31,6 +31,7 @@ import {
 } from './data/seo_routes.js';
 import { getLessonTextbookLocator } from './digital_textbook_reader.js';
 import { getWorkbookPageAnchor } from './engine/workbook_page_map.js';
+import { isExerciseBookMode } from './engine/school_config.js';
 import { buildPublicShareUrl, showShareToast } from './engine/share_utils.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
@@ -824,13 +825,14 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
   const lessonTitle = stripHtmlTags(lesson.title || `Lesson ${safeIdx + 1}`);
   const lessonUrl = buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx });
 
+  const exerciseBookOn = isExerciseBookMode(canonUnitId);
   const tbLoc = getLessonTextbookLocator(canonUnitId, safeIdx, lesson);
   const wbAnchor = getWorkbookPageAnchor(canonUnitId, lesson, safeIdx);
   const textbookRef = tbLoc
     ? (tbLoc.fullLabel ? tbLoc.fullLabel.replace(/:\s*/, ' ') : `Textbook ${tbLoc.pageLabel}`)
     : '';
   let workbookRef = '';
-  if (wbAnchor) {
+  if (!exerciseBookOn && wbAnchor) {
     const ktMatch = String(wbAnchor.booklet || '').match(/Key\s*Topic\s*(\d+)|KT\s*(\d+)/i);
     const ktNum = ktMatch ? ktMatch[1] || ktMatch[2] : '';
     const wbPrefix = ktNum ? `KT${ktNum} Workbook` : 'Workbook';
@@ -1291,8 +1293,11 @@ export function buildHomeworkPackage(hwState) {
             : `Stages ${stageNums.join(', ')}`;
 
       const pageTag = lessonModel.pageRefSummary ? ` (${lessonModel.pageRefSummary})` : '';
+      const exBookNoteSuffix = !lessonModel.workbookRef && isExerciseBookMode(lessonModel.unitId)
+        ? ' in your exercise book'
+        : '';
       const plainLines = [
-        `${stepCounter}. Complete notes on ${stageRangeText}${pageTag}:`,
+        `${stepCounter}. Complete notes on ${stageRangeText}${exBookNoteSuffix}${pageTag}:`,
         ...selectedStages.map((st) => `   - Stage ${st.num}: ${st.title} -> ${st.url}`),
         `   Tip: Use the Audio Read-Aloud button on each stage if you want to listen as you work.`,
       ];
@@ -1305,13 +1310,17 @@ export function buildHomeworkPackage(hwState) {
         )
         .join('');
       stepsHtml.push(
-        `<li><strong>Complete notes on ${escHtml(stageRangeText)}</strong>${pageTag ? ` <em>(${escHtml(lessonModel.pageRefSummary)})</em>` : ''}:<ul>${htmlList}</ul><br><small>Tip: Use the Audio Read-Aloud button on each stage if you want to listen as you work.</small></li>`,
+        `<li><strong>Complete notes on ${escHtml(stageRangeText)}${escHtml(exBookNoteSuffix)}</strong>${pageTag ? ` <em>(${escHtml(lessonModel.pageRefSummary)})</em>` : ''}:<ul>${htmlList}</ul><br><small>Tip: Use the Audio Read-Aloud button on each stage if you want to listen as you work.</small></li>`,
       );
 
       selectedStages.forEach((st) => {
         missionSteps.push({
           l: `Stage ${st.num}: ${st.title}`,
-          d: lessonModel.workbookRef ? `Make notes (${lessonModel.workbookRef})` : 'Read & make notes',
+          d: lessonModel.workbookRef
+            ? `Make notes (${lessonModel.workbookRef})`
+            : isExerciseBookMode(lessonModel.unitId)
+              ? 'Make notes in exercise book'
+              : 'Read & make notes',
           u: toRelativeAppUrl(st.url),
         });
       });
@@ -1323,14 +1332,18 @@ export function buildHomeworkPackage(hwState) {
       hwState.selectedTasks.includes(t.id),
     );
     if (selectedTasks.length > 0) {
-      const taskPageNote = lessonModel.workbookRef ? ` (${lessonModel.workbookRef})` : '';
+      const taskPageNote = lessonModel.workbookRef
+        ? ` (${lessonModel.workbookRef})`
+        : isExerciseBookMode(lessonModel.unitId)
+          ? ' (in your exercise book)'
+          : '';
       if (selectedTasks.length === 1) {
         const t = selectedTasks[0];
         stepsPlain.push(
           `${stepCounter}. Written Task${taskPageNote}: Complete "${t.label}"\n   Open task & support: ${t.url}`,
         );
         stepsHtml.push(
-          `<li><strong>Written Task</strong>${taskPageNote ? ` <em>(${escHtml(lessonModel.workbookRef)})</em>` : ''}: Complete <a href="${escHtml(t.url)}">${escHtml(t.label)}</a></li>`,
+          `<li><strong>Written Task</strong>${taskPageNote ? ` <em>${escHtml(taskPageNote)}</em>` : ''}: Complete <a href="${escHtml(t.url)}">${escHtml(t.label)}</a></li>`,
         );
       } else {
         const plainItems = selectedTasks.map((t) => `   - ${t.label} -> ${t.url}`);
@@ -1341,7 +1354,7 @@ export function buildHomeworkPackage(hwState) {
           .map((t) => `<li><a href="${escHtml(t.url)}">${escHtml(t.label)}</a></li>`)
           .join('');
         stepsHtml.push(
-          `<li><strong>Written Tasks</strong>${taskPageNote ? ` <em>(${escHtml(lessonModel.workbookRef)})</em>` : ''}:<ul>${htmlItems}</ul></li>`,
+          `<li><strong>Written Tasks</strong>${taskPageNote ? ` <em>${escHtml(taskPageNote)}</em>` : ''}:<ul>${htmlItems}</ul></li>`,
         );
       }
       selectedTasks.forEach((t) => {

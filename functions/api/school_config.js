@@ -38,6 +38,7 @@ const VALID_ARCADE_GAME_IDS = new Set([
 ]);
 
 const VALID_LOCAL_HISTORY_PACK_IDS = new Set(['solent_hampshire']);
+const VALID_BOOK_FORMATS = new Set(['workbook', 'exercise_book']);
 
 const RECORD_KEY_PREFIX = 'school_cfg:v1:';
 const INDEX_KEY = 'school_cfg:v1:__index__';
@@ -231,6 +232,7 @@ function buildDefaultConfig(slug) {
       rankingsBannerEnabled: false,
       vivaEnabled: false,
       localHistoryPacks: [],
+      classroomBookFormat: 'workbook',
       requireAccessCode: false,
       accessCodeDigest: '',
       staffKeyDigests: [],
@@ -251,6 +253,7 @@ function buildDefaultConfig(slug) {
     // Main site ('default') enables Solent & South Hampshire until switched off in School Controls;
     // every newly provisioned commercial/pilot school starts 100% national ([]).
     localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
+    classroomBookFormat: 'workbook',
     requireAccessCode: false,
     accessCodeDigest: '',
     staffKeyDigests: [],
@@ -284,6 +287,9 @@ function normalizeRecord(raw, slug) {
           ),
         )
       : [...base.localHistoryPacks],
+    classroomBookFormat: VALID_BOOK_FORMATS.has(raw.classroomBookFormat)
+      ? raw.classroomBookFormat
+      : 'workbook',
     requireAccessCode: Boolean(raw.requireAccessCode && raw.accessCodeDigest),
     accessCodeDigest: typeof raw.accessCodeDigest === 'string' ? raw.accessCodeDigest : '',
     staffKeyDigests: Array.isArray(raw.staffKeyDigests)
@@ -307,6 +313,8 @@ export function toPublicConfig(record) {
     localHistoryPacks: Array.isArray(record.localHistoryPacks)
       ? [...record.localHistoryPacks]
       : [],
+    classroomBookFormat:
+      record.classroomBookFormat === 'exercise_book' ? 'exercise_book' : 'workbook',
     requireAccessCode: Boolean(record.requireAccessCode && record.accessCodeDigest),
     hasCustomStaffKey: Array.isArray(record.staffKeyDigests) && record.staffKeyDigests.length > 0,
     hasAccessCode: Boolean(record.accessCodeDigest),
@@ -431,6 +439,10 @@ async function applyConfigPatch(kv, currentRecord, patch, role) {
       }
     }
     next.localHistoryPacks = deduped;
+  }
+
+  if (typeof patch.classroomBookFormat === 'string' && VALID_BOOK_FORMATS.has(patch.classroomBookFormat)) {
+    next.classroomBookFormat = patch.classroomBookFormat;
   }
 
   if (typeof patch.newStaffKey === 'string' && patch.newStaffKey.trim()) {

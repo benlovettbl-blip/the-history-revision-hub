@@ -12601,6 +12601,99 @@ dialog.search-modal-backdrop::backdrop {
   display: none;
 }
 
+.donow-lesson-start-banner {
+  display: none;
+}
+
+.donow-panel-content.donow-presentation-mode:not(.hide-lesson-start-banner) .donow-lesson-start-banner {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 24px;
+  background: #ffffff;
+  border-bottom: 2px solid #cbd5e1;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+  flex-shrink: 0;
+}
+
+.donow-lsb-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.donow-lsb-meta-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.donow-lsb-date {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.donow-lsb-tb {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #0369a1;
+  background: #e0f2fe;
+  border: 1.2px solid #7dd3fc;
+  padding: 2px 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.donow-lsb-title {
+  font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
+  font-size: clamp(1.22rem, 2.2vw, 1.62rem);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.donow-lsb-enquiry {
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(0.92rem, 1.3vw, 1.06rem);
+  font-style: italic;
+  color: #334155;
+  line-height: 1.35;
+}
+
+.donow-panel-content.donow-presentation-mode .btn-donow-pres-titlebar {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: 999px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.donow-panel-content.donow-presentation-mode .btn-donow-pres-titlebar.is-muted {
+  opacity: 0.6;
+}
+
 .donow-panel-content.donow-presentation-mode {
   position: fixed !important;
   inset: 0 !important;
@@ -12617,11 +12710,15 @@ dialog.search-modal-backdrop::backdrop {
   flex-direction: column !important;
 }
 
+.donow-panel-content.donow-presentation-mode:not(.hide-lesson-start-banner) #donow-pres-subtitle-mirror {
+  display: none;
+}
+
 .donow-panel-content.donow-presentation-mode .donow-presentation-top-bar {
   display: flex !important;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 24px;
+  padding: 9px 20px;
   background: #0f172a;
   color: #ffffff;
   border-bottom: 2px solid #1e293b;
@@ -12629,8 +12726,14 @@ dialog.search-modal-backdrop::backdrop {
   top: 0;
   z-index: 100;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 10px;
+}
+
+@media (max-width: 1120px) {
+  .donow-panel-content.donow-presentation-mode .donow-presentation-top-bar {
+    flex-wrap: wrap;
+  }
 }
 
 .donow-panel-content.donow-presentation-mode .donow-pres-badge {

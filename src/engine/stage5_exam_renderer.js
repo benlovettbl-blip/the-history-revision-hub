@@ -19,6 +19,7 @@
 
 import { getAssetUrl } from './assets.js';
 import { getWorkbookTaskAnchor } from './workbook_page_map.js';
+import { isExerciseBookMode } from './school_config.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderKs3ThinkingLabWorkspaceHTML } from './ks3_thinking_lab_preview.js';
 import {
@@ -704,6 +705,8 @@ function renderSingleQuestionStrip({
         </div>`
       : '';
 
+  const exerciseBookOn = isExerciseBookMode(unitId);
+
   if (isGCSE) {
     registerUnifiedExamQuestion(qUid, {
       id: qUid,
@@ -722,7 +725,9 @@ function renderSingleQuestionStrip({
       paperCode: q.paperCode,
       inWorkbook: q.inWorkbook,
       mockTitle: q.inWorkbook
-        ? q.workbook_badge || 'In Printed Workbook'
+        ? exerciseBookOn
+          ? 'Exercise Book • Exam Practice'
+          : q.workbook_badge || 'In Printed Workbook'
         : q.mockTitle || q.workbook_badge || 'Extra Exam Practice',
       questionText: String(q.question || '').replace(/\n/g, '<br>'),
       stimulus: bulletItems || [],
@@ -792,8 +797,8 @@ function renderSingleQuestionStrip({
           <div class="hh-s5-summary-meta">
             <span class="hh-s5-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></span>
             <span class="wb-tariff-pill">${escHtml(q.pillLabel)}</span>
-            <span class="wb-origin-pill ${legacyPillHook}" title="${escStimAttr(q.workbook_badge || '')}">
-              <i class="fa-solid ${originIcon}" aria-hidden="true"></i> ${escHtml(q.originShort)}
+            <span class="wb-origin-pill ${legacyPillHook}" title="${escStimAttr(isCoreWorkbook && exerciseBookOn ? 'Core Lesson Exam Question' : q.workbook_badge || '')}">
+              <i class="fa-solid ${originIcon}" aria-hidden="true"></i> ${escHtml(isCoreWorkbook && exerciseBookOn ? 'Core Question' : q.originShort)}
             </span>
           </div>
           <span class="wb-stem-preview wb-strip-stem">${stemSummaryHtml}</span>
@@ -896,6 +901,7 @@ export function renderStage5ExamSection(ctx = {}) {
       </div>`
     : '';
 
+  const sectionExerciseBookOn = isExerciseBookMode(unitId);
   const mapStripsHtml = unifiedMapStripItems
     .map(
       (st) => `
@@ -905,8 +911,8 @@ export function renderStage5ExamSection(ctx = {}) {
               <div class="hh-s5-summary-meta">
                 <span class="hh-s5-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></span>
                 <span class="wb-tariff-pill">${st.tariffTag}</span>
-                <span class="wb-origin-pill wb-origin-green" title="In Printed Workbook">
-                  <i class="fa-solid fa-book-open" aria-hidden="true"></i> Workbook
+                <span class="wb-origin-pill wb-origin-green" title="${sectionExerciseBookOn ? 'Exercise Book Activity' : 'In Printed Workbook'}">
+                  <i class="fa-solid fa-book-open" aria-hidden="true"></i> ${sectionExerciseBookOn ? 'Exercise Book' : 'Workbook'}
                 </span>
               </div>
               <span class="wb-stem-preview wb-strip-stem">${st.stemPreview}</span>

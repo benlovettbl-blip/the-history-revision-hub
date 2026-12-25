@@ -174,10 +174,25 @@ export function buildQuestionGroundedStarters(questionText = '', hints = [], isK
     const auxLow = aux.toLowerCase();
     const NOUN_COMPOUND_HEAD_RX =
       /^(?:growth|routes?|rates?|levels?|systems?|polic(?:y|ies)|programmes?|programs?|leadership|rights?|laws?|reforms?|powers?|control|support|cuts?|prices?|taxes?|workers?|earners?|leaders?|forces?|camps?|trials?|acts?|bills?|treat(?:y|ies)|debts?|loans?|banks?|courts?|schools?|churches?|hospitals?|ships?|weapons?|arms|soldiers?|troops?|groups?|parties|classes?|movements?|campaigns?|ideas?|beliefs?|methods?|rules?|orders?|plans?|schemes?|markets?|towns?|cities|villages?|families?|people|men|women|children)$/i;
+    const PREV_NOUN_MODIFIER_RX =
+      /^(?:the|a|an|my|your|his|her|its|our|their|this|that|these|those|of|in|on|at|for|with|from|into|by|to|between|through|under|during|after|before|against)$/i;
     for (let i = 1; i < Math.min(words.length - 1, 13); i++) {
       const cleanW = words[i].replace(/[^a-z]/gi, '').toLowerCase();
+      const prevRaw = words[i - 1] || '';
+      const prevClean = prevRaw.replace(/[^a-z]/gi, '').toLowerCase();
       const nextClean = (words[i + 1] || '').replace(/[^a-z]/gi, '').toLowerCase();
       if (VERB_BASES_RX.test(cleanW) && cleanW === words[i].toLowerCase()) {
+        // Avoid misreading nouns after possessives ("Emmett Till's murder") or determiners/prepositions ("the collapse") as the main verb
+        if (/(?:['’]s|s['’])$/i.test(prevRaw) || PREV_NOUN_MODIFIER_RX.test(prevClean)) {
+          continue;
+        }
+        // Avoid misreading the first noun of a coordinated subject ("murder and trial expose") when a later verb exists
+        if ((nextClean === 'and' || nextClean === 'or') && words.slice(i + 2).some((w) => {
+          const cw = w.replace(/[^a-z]/gi, '').toLowerCase();
+          return cw === w.toLowerCase() && VERB_BASES_RX.test(cw);
+        })) {
+          continue;
+        }
         // Avoid misreading noun modifiers like "real wage growth" or "trade routes" as the main verb
         if (NOUN_COMPOUND_HEAD_RX.test(nextClean) && !/^(?:cause|create|shape|force|make|give|take|bring|build|break|change|close|cut|end|face|fight|find|form|gain|grow|harm|help|hold|hurt|keep|lead|leave|limit|lose|meet|need|open|pass|pay|play|protect|provide|raise|reach|reduce|reject|rely|remove|replace|resist|restore|restrict|save|secure|see|seize|sell|send|set|show|spark|spread|start|stop|strengthen|support|teach|threaten|train|treat|trigger|undermine|use|view|weaken|win)$/i.test(cleanW)) {
           continue;

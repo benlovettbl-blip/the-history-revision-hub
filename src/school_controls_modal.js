@@ -302,6 +302,30 @@ export async function openSchoolControlsModal() {
           <div style="margin-top:5px;font-size:0.74rem;color:#64748b;">Shown in the portal sidebar and printable workbook headers.</div>
         </section>
 
+        <!-- Section A2: Classroom Book Format -->
+        <section style="border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#ffffff;">
+          <h4 style="margin:0 0 6px 0;font-size:0.88rem;font-weight:800;color:#0f172a;">Classroom Book Format</h4>
+          <p style="margin:0 0 10px 0;font-size:0.77rem;color:#64748b;line-height:1.45;">
+            Choose whether pupils write inside printed unit workbooks or standard exercise books alongside paper textbooks. <em>Currently taught frozen KS3 units remain on printed workbooks until lifted.</em>
+          </p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;">
+            <label style="display:flex;align-items:flex-start;gap:9px;padding:10px 12px;border:1.5px solid ${cfg.classroomBookFormat !== 'exercise_book' ? '#2563eb' : '#cbd5e1'};border-radius:10px;background:${cfg.classroomBookFormat !== 'exercise_book' ? '#eff6ff' : '#f8fafc'};cursor:pointer;font-size:0.83rem;">
+              <input type="radio" name="hh-sc-book-format" value="workbook" ${cfg.classroomBookFormat !== 'exercise_book' ? 'checked' : ''} style="margin-top:3px;width:16px;height:16px;accent-color:#2563eb;flex-shrink:0;" />
+              <span>
+                <strong style="display:block;color:#0f172a;">Printed Workbooks (Default)</strong>
+                <span style="display:block;font-size:0.75rem;color:#475569;margin-top:2px;">Shows Workbook page numbers alongside Textbooks across lessons, Cover &amp; Homework Studios.</span>
+              </span>
+            </label>
+            <label style="display:flex;align-items:flex-start;gap:9px;padding:10px 12px;border:1.5px solid ${cfg.classroomBookFormat === 'exercise_book' ? '#059669' : '#cbd5e1'};border-radius:10px;background:${cfg.classroomBookFormat === 'exercise_book' ? '#f0fdf4' : '#f8fafc'};cursor:pointer;font-size:0.83rem;">
+              <input type="radio" name="hh-sc-book-format" value="exercise_book" ${cfg.classroomBookFormat === 'exercise_book' ? 'checked' : ''} style="margin-top:3px;width:16px;height:16px;accent-color:#059669;flex-shrink:0;" />
+              <span>
+                <strong style="display:block;color:#0f172a;">Exercise Books + Paper Textbooks</strong>
+                <span style="display:block;font-size:0.75rem;color:#475569;margin-top:2px;">Hides workbook page badges, switches labels to Exercise Book tasks, and adapts Cover &amp; Homework Studios.</span>
+              </span>
+            </label>
+          </div>
+        </section>
+
         <!-- Section B: Games & Features -->
         <section style="border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#ffffff;">
           <h4 style="margin:0 0 10px 0;font-size:0.88rem;font-weight:800;color:#0f172a;">2. Games Hub &amp; Feature Controls</h4>
@@ -659,8 +683,12 @@ export async function openSchoolControlsModal() {
         overlay.querySelectorAll('.hh-sc-local-pack-cb:checked'),
       ).map((cb) => cb.value);
 
+      const bookFormatEl = overlay.querySelector('input[name="hh-sc-book-format"]:checked');
+      const classroomBookFormat = bookFormatEl?.value === 'exercise_book' ? 'exercise_book' : 'workbook';
+
       const patch = {
         schoolName: overlay.querySelector('#hh-sc-school-name')?.value?.trim() || 'The History Department',
+        classroomBookFormat,
         enabledUnits,
         gamesHubEnabled: Boolean(overlay.querySelector('#hh-sc-games-hub')?.checked),
         allowedGames,

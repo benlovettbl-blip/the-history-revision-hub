@@ -17,6 +17,7 @@ import { getCanonicalGcsePaperCode } from './lesson_exam_practice_panel.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
 import { resolvePdfUrl } from './assets.js';
+import { isExerciseBookMode } from './school_config.js';
 
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
@@ -406,7 +407,7 @@ function renderImpartialityToolkitHTML(toolkit) {
   `;
 }
 
-function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
+function renderDeliveryPlanCardsHTML(dp, isThematic = false, exerciseBookOn = false) {
   const hasStructuredLessons =
     dp &&
     typeof dp === 'object' &&
@@ -427,7 +428,7 @@ function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
           phases: [
             { time: '5m', label: 'Do Now Retrieval', instruction: 'Spaced prior-knowledge starter recalling the previous lesson and earlier unit anchors.' },
             { time: '20m', label: 'Narrative Exposition', instruction: 'Work through Stages 1–5 with Studio audio read-aloud and inline glossary checks.' },
-            { time: '15m', label: isThematic ? 'Enquiry Roadmap' : 'Verso Chronological Spine', instruction: 'Record concise dates, key terms, and causal links on the left-hand workbook page.' },
+            { time: '15m', label: exerciseBookOn ? 'Lesson Notes (Stages 1–5)' : isThematic ? 'Enquiry Roadmap' : 'Verso Chronological Spine', instruction: exerciseBookOn ? 'Record concise dates, key terms, and causal links in exercise books alongside the paper textbook.' : 'Record concise dates, key terms, and causal links on the left-hand workbook page.' },
             { time: '10m', label: 'Class Discussion Check', instruction: 'Targeted oral check addressing misconceptions before closing Lesson 1.' },
           ],
         },
@@ -436,7 +437,7 @@ function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
           phases: [
             { time: '8m', label: 'Quick Story Recall', instruction: '6-card Visual Story Sheet recap and 60-second Quick Check.' },
             { time: '17m', label: 'Primary Sources A–E', instruction: 'Interrogate rotated Layer 3 archival sources with concise model answers and Class Discussion prompts.' },
-            { time: '20m', label: 'Timed Exam Practice', instruction: 'Complete Recto workbook writing and compare against calibrated model answers.' },
+            { time: '20m', label: exerciseBookOn ? 'Main Activity & Writing' : 'Timed Exam Practice', instruction: exerciseBookOn ? 'Complete the Main Activity and extended writing in exercise books and compare against model answers.' : 'Complete Recto workbook writing and compare against calibrated model answers.' },
             { time: '5m', label: 'Plenary Recall', instruction: 'Rapid-fire retrieval or Hot Seat recap locking in key facts and dates.' },
           ],
         },
@@ -774,14 +775,20 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId = '') {
     ? `${spineRows.length}-Stage Enquiry Roadmap`
     : `${spineRows.length}-Stage Chronological Spine`;
 
+  const exerciseBookOn = isExerciseBookMode(unitId);
+
   return `
     <div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a; border-radius: 6px; padding: 13px 18px; margin-bottom: 18px; font-size: 0.85rem; color: #14532d;">
-      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(unitId || '').startsWith('igcse_edexcel_') ? 'Pearson Edexcel International GCSE (4HI1) Exam Practice' : String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(unitId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(unitId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).
+      ${
+        exerciseBookOn
+          ? `<strong>Exercise Book &amp; Writing Key:</strong> Marks both the <strong>Lesson Notes (Stages 1–5)</strong> and the <strong>${isGcse ? (String(unitId || '').startsWith('igcse_edexcel_') ? 'Pearson Edexcel International GCSE (4HI1) Exam Practice' : String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(unitId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(unitId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Main Activity &amp; Extended Writing'}</strong> tasks.`
+          : `<strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(unitId || '').startsWith('igcse_edexcel_') ? 'Pearson Edexcel International GCSE (4HI1) Exam Practice' : String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(unitId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(unitId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).`
+      }
     </div>
 
     <h3 style="font-size: 0.96rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;">
       <i class="fa-solid ${isThematic ? 'fa-layer-group' : 'fa-timeline'}" style="color: #0f766e;"></i>
-      Verso Page: ${spineHeadingLabel} Key (${spineRows.length} Stages)
+      ${exerciseBookOn ? `Lesson Notes (Stages 1–5) Key (${spineRows.length} Stages)` : `Verso Page: ${spineHeadingLabel} Key (${spineRows.length} Stages)`}
     </h3>
     <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px;">
       ${spineRows.join('')}
@@ -789,7 +796,7 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId = '') {
 
     <h3 style="font-size: 0.96rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;">
       <i class="fa-solid fa-pen-nib" style="color: #5b21b6;"></i>
-      Recto Page: ${isGcse ? 'GCSE Exam Practice &amp; Stepped WAGOLLs' : 'Extended Writing Tasks &amp; WAGOLLs'} (${allTasks.length})
+      ${exerciseBookOn ? `Main Activity &amp; Writing Key (${allTasks.length})` : `Recto Page: ${isGcse ? 'GCSE Exam Practice &amp; Stepped WAGOLLs' : 'Extended Writing Tasks &amp; WAGOLLs'} (${allTasks.length})`}
     </h3>
     <div style="display: flex; flex-direction: column; gap: 14px;">
       ${tasksHtml}
@@ -1004,7 +1011,8 @@ function printSecondaryTeacherGuide({ unitId, unitData, lesson, meta, tn, isGcse
   const paperBadge = isGcse ? getCanonicalGcsePaperCode(unitId) : 'Key Stage 3 History';
   const unitTitle = unitData?.title || 'Curriculum Unit';
   const safeguardingHtml = renderSafeguardingCalloutHTML(tn);
-  const deliveryHtml = renderDeliveryPlanCardsHTML(tn.delivery_plan, lesson?.spine_mode === 'thematic');
+  const exerciseBookOn = isExerciseBookMode(unitId);
+  const deliveryHtml = renderDeliveryPlanCardsHTML(tn.delivery_plan, lesson?.spine_mode === 'thematic', exerciseBookOn);
   const objectivesHtml = Array.isArray(tn.objectives) && tn.objectives.length
     ? tn.objectives
         .map(
@@ -1065,7 +1073,7 @@ function printSecondaryTeacherGuide({ unitId, unitData, lesson, meta, tn, isGcse
   <h2>3. Class Discussion &amp; Common Misconceptions</h2>
   ${tn.hinge_question ? `<div class="box" style="background:#eff6ff;border-left:4px solid #2563eb;"><strong>Discussion Question:</strong> ${formatRichText(tn.hinge_question)}${tn.hinge_guidance ? `<br/><strong>What to Listen For:</strong> ${formatRichText(tn.hinge_guidance)}` : ''}</div>` : ''}
   ${miscHtml}
-  <h2>4. Workbook &amp; Exam Answer Key</h2>
+  <h2>${isExerciseBookMode(unitId) ? '4. Main Activity &amp; Writing Key' : '4. Workbook &amp; Exam Answer Key'}</h2>
   ${renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId).replace(/<details\b/g, '<details open')}
   <h2>5. Interactive Whiteboard (IWB) Lesson Answer Key</h2>
   ${renderSecondaryIwbAnswersHTML(lesson, tn)}
@@ -1227,7 +1235,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
           <i class="fa-solid fa-triangle-exclamation"></i> <span>Misconceptions &amp; Discussion</span>
         </button>
         <button type="button" class="tg-tab" data-target="tg-answers" style="background: transparent; border: none; border-bottom: 3px solid transparent; color: #64748b; font-weight: 700; font-size: 0.84rem; padding: 12px 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-          <i class="fa-solid fa-key"></i> <span>Workbook &amp; Exam Key</span>
+          <i class="fa-solid fa-key"></i> <span>${isExerciseBookMode(canonicalId) ? 'Main Activity &amp; Writing Key' : 'Workbook &amp; Exam Key'}</span>
         </button>
         <button type="button" class="tg-tab" data-target="tg-iwb-answers" style="background: transparent; border: none; border-bottom: 3px solid transparent; color: #64748b; font-weight: 700; font-size: 0.84rem; padding: 12px 15px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
           <i class="fa-solid fa-chalkboard"></i> <span>IWB Lesson Answers</span>
@@ -1277,7 +1285,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
             </div>
           </div>
 
-          ${renderDeliveryPlanCardsHTML(tn.delivery_plan, isThematicLesson)}
+          ${renderDeliveryPlanCardsHTML(tn.delivery_plan, isThematicLesson, isExerciseBookMode(canonicalId))}
           ${renderPrintableLinksBarHTML(canonicalId)}
         </div>
 

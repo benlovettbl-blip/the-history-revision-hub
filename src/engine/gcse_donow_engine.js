@@ -32,6 +32,7 @@ import {
 import { selectNonOverlappingRetrieval } from './retrieval_selector.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
 import { getUnitCabinetProgress } from './museum_archive.js';
+import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
@@ -1855,6 +1856,43 @@ export function renderGcseDoNowPanelHTML({
   );
   const defaultPrevTarget = resolveDefaultPreviousTarget(activeUnit, lesson, currentLessonIdx);
 
+  const safeBannerIdx = Math.max(0, currentLessonIdx);
+  const tbLocForBanner = getLessonTextbookLocator(currentUnitId, safeBannerIdx, lesson);
+  const todayDateGb = (() => {
+    try {
+      return new Intl.DateTimeFormat('en-GB', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+      }).format(new Date());
+    } catch (_) {
+      return new Date().toDateString();
+    }
+  })();
+  const bannerLessonTitle = String(lesson?.title || '')
+    .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
+    .trim()
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+  const rawBannerEnq = String(
+    lesson?.enquiry || lesson?.enquiry_question || lesson?.enquiryQuestion || lesson?.inquiry_question || '',
+  ).trim();
+  const showBannerEnq =
+    rawBannerEnq &&
+    rawBannerEnq.toLowerCase() !== String(lesson?.title || '').replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '').trim().toLowerCase();
+  const bannerEnqSafe = rawBannerEnq
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+  const bannerTbLabel = tbLocForBanner?.pageLabel
+    ? String(tbLocForBanner.pageLabel)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+    : '';
+
   // Compute initial questions for active mode
   let result;
   if (activeMode === 'current') {
@@ -1989,12 +2027,27 @@ export function renderGcseDoNowPanelHTML({
           <button type="button" class="btn-donow-speedrun" onclick="event.stopPropagation(); window.startDoNowSpeedRun();" title="Start Rapid-Fire Showdown (Whiteboard Drill)" style="padding: 5px 12px; font-size: 0.78rem; font-weight: 800; border-radius: 999px; border: 1px solid #eab308; background: linear-gradient(135deg, #fef08a 0%, #fde047 100%); color: #713f12; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(234, 179, 8, 0.4);">
             <i class="fa-solid fa-bolt" style="color: #ca8a04;"></i> Rapid Fire
           </button>
+          <button type="button" class="btn-donow-pres-titlebar" id="btn-donow-titlebar-toggle" onclick="event.stopPropagation(); window.toggleDoNowLessonBanner && window.toggleDoNowLessonBanner();" aria-pressed="true" title="Show or hide the Date, Lesson Title &amp; Textbook Page strip">
+            <i class="fa-solid fa-heading"></i> Title Bar
+          </button>
           <button type="button" class="btn-donow-pres-reveal-all" onclick="event.stopPropagation(); window.toggleDoNowAllAnswers();" title="Toggle reveal/hide all answers (Key 'R')">
             <i class="fa-solid fa-eye"></i> Reveal All
           </button>
           <button type="button" class="btn-donow-pres-exit" onclick="event.stopPropagation(); window.toggleDoNowPresentationMode(false);" title="Exit Whiteboard Mode (Esc)">
             <i class="fa-solid fa-compress"></i> Exit (Esc)
           </button>
+        </div>
+      </div>
+
+      <!-- Classroom Lesson-Start Banner (Visible in Whiteboard Mode: Date, Title, Big Enquiry & Textbook Page) -->
+      <div class="donow-lesson-start-banner" id="donow-lesson-start-banner" role="region" aria-label="Lesson title and date for books">
+        <div class="donow-lsb-main">
+          <div class="donow-lsb-meta-row">
+            <span class="donow-lsb-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> ${todayDateGb}</span>
+            ${bannerTbLabel ? `<span class="donow-lsb-tb"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Open Textbook: ${bannerTbLabel}</span>` : ''}
+          </div>
+          ${bannerLessonTitle ? `<div class="donow-lsb-title">${bannerLessonTitle}</div>` : ''}
+          ${showBannerEnq ? `<div class="donow-lsb-enquiry">&ldquo;${bannerEnqSafe}&rdquo;</div>` : ''}
         </div>
       </div>
 
@@ -2765,6 +2818,18 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
       mainRevealBtn.innerHTML = anyUnrevealed
         ? '<i class="fa-solid fa-eye-slash" style="color: #0284c7; font-size: 0.72rem;"></i> <span>Hide All Answers</span>'
         : '<i class="fa-solid fa-eye" style="color: #0284c7; font-size: 0.72rem;"></i> <span>Reveal All Answers</span>';
+    }
+  };
+
+  window.toggleDoNowLessonBanner = function () {
+    if (typeof document === 'undefined') return;
+    const panel = document.querySelector('.donow-panel-content');
+    if (!panel) return;
+    const hidden = panel.classList.toggle('hide-lesson-start-banner');
+    const btn = document.getElementById('btn-donow-titlebar-toggle');
+    if (btn) {
+      btn.setAttribute('aria-pressed', hidden ? 'false' : 'true');
+      btn.classList.toggle('is-muted', hidden);
     }
   };
 

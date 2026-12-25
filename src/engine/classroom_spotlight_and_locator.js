@@ -6,9 +6,10 @@
 import { UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
-import { resolveAqaHistoricEnvironmentPackInfo } from './lesson_pdf_slicer.js';
+import { resolveAqaHistoricEnvironmentPackInfo, resolveTaskPageSliceInfo } from './lesson_pdf_slicer.js';
 import { resolvePdfUrl } from './assets.js';
 import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
+import { isExerciseBookMode, isFrozenClassroomUnit } from './school_config.js';
 
 function escHtml(str) {
   return String(str || '')
@@ -255,6 +256,23 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
   const items = [];
   let hasLessonWorkbookPdf = false;
   let hasFullWorkbookPdf = false;
+  const exerciseBookOn = isExerciseBookMode(unitId);
+  const canSliceTaskSlip =
+    !isKs2 &&
+    !isFrozenClassroomUnit(unitId) &&
+    Boolean(resolveTaskPageSliceInfo(unitId, lesson, safeIdx));
+  const safeUnitAttr = escHtml(unitId);
+  const safeLessonIdJs = String(lesson?.id || `lesson_${safeIdx + 1}`).replace(/'/g, "\\'");
+
+  const pushTaskSlipItems = () => {
+    if (!canSliceTaskSlip) return;
+    items.push(
+      `<button type="button" class="hh-menu-item" onclick="window.openTaskSlipPdf && window.openTaskSlipPdf('${safeUnitAttr}', '${safeLessonIdJs}', ${safeIdx}, 'a5_2up', this)" title="Print 2 copies of the task page side-by-side on landscape A4 to trim &amp; glue into exercise books"><i class="fa-solid fa-scissors" style="color: #16a34a;"></i> <span>Task Slip (A5 2-per-A4 PDF)</span></button>`,
+    );
+    items.push(
+      `<button type="button" class="hh-menu-item" onclick="window.openTaskSlipPdf && window.openTaskSlipPdf('${safeUnitAttr}', '${safeLessonIdJs}', ${safeIdx}, 'task_1p', this)" title="Print the single task page only (no unused ruled notes page)"><i class="fa-solid fa-file" style="color: #0f766e;"></i> <span>Task Page Only (1p A4 PDF)</span></button>`,
+    );
+  };
 
   if (tbLoc) {
     items.push(
@@ -266,6 +284,10 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
         `<a href="${escHtml(tbPdfHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Textbook PDF (${escHtml(tbLoc.pageLabel)})</span></a>`,
       );
     }
+  }
+
+  if (exerciseBookOn) {
+    pushTaskSlipItems();
   }
 
   const wbHref =
@@ -300,6 +322,10 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
         `<a href="${escHtml(wbHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}"><i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> <span>Full Unit Workbook (PDF)</span></a>`,
       );
     }
+
+    if (!exerciseBookOn) {
+      pushTaskSlipItems();
+    }
   }
 
   return { items, hasLessonWorkbookPdf, hasFullWorkbookPdf };
@@ -321,8 +347,9 @@ export function renderClassroomDeskLocatorHTML({
   const wbAnchor = getWorkbookPageAnchor(unitId, lesson, safeIdx);
   const wbTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, safeIdx);
   const wbUrl = resolveWorkbookPdfForLesson(unitId, tbLoc);
+  const exerciseBookOn = isExerciseBookMode(unitId);
 
-  if (!tbLoc && !wbAnchor && !inlineHero) return '';
+  if (!tbLoc && (!wbAnchor || exerciseBookOn) && !inlineHero) return '';
 
   let wbDisplayLabel = '';
   if (wbAnchor) {
@@ -357,7 +384,7 @@ export function renderClassroomDeskLocatorHTML({
     const quietWbHref = hePack
       ? resolvePdfUrl(hePack.packUrl)
       : wbAnchor && (wbTaskAnchor?.lessonPdf ? resolveLocatorPdfHref(wbTaskAnchor.lessonPdf) : wbHref);
-    if (!isKs2 && (hePack || wbAnchor) && quietWbHref) {
+    if (!exerciseBookOn && !isKs2 && (hePack || wbAnchor) && quietWbHref) {
       const compactWbLabel = hePack
         ? `AQA ${hePack.year} Pack (8p)`
         : String(wbDisplayLabel || `Workbook ${wbAnchor.shortLabel}`).replace(/:\s*/, ' ');
@@ -419,7 +446,7 @@ export function renderClassroomDeskLocatorHTML({
       ? Math.max(1, wbTaskAnchor.endPage - wbTaskAnchor.page + 1)
       : 4);
 
-  const wbHtml = isKs2
+  const wbHtml = isKs2 || exerciseBookOn
     ? ''
     : wbAnchor && wbTaskAnchor?.lessonPdf
       ? `

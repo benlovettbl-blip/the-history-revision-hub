@@ -4611,6 +4611,7 @@ export function renderLessonLaunchpad({
   htmlObjectivesInner = '',
   htmlInfographicInner = '',
   defaultTab = '',
+  stageQuestionCount = 0,
 }) {
   const isCme =
     unitId === 'cme_new' ||
@@ -4825,15 +4826,28 @@ export function renderLessonLaunchpad({
           ${groupSepHtml}
           ${overviewTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
         </div>
-        <div class="launchpad-actions-group">
-          <button type="button"
-            class="launchpad-close-btn"
-            data-action="close-launchpad"
-            title="Collapse drawer"
-            aria-label="Close panel"
-            style="${activeTabKey ? 'display: inline-flex;' : 'display: none;'}">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
+        <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
+          ${
+            !isKs2Launchpad && stageQuestionCount > 0
+              ? `<button type="button"
+                  class="hh-sq-board-launch-btn no-print"
+                  onclick="window.openStageQuestionsBoard && window.openStageQuestionsBoard()"
+                  title="Project all ${stageQuestionCount} narrative questions on one calm smartboard screen with Hints, Sentence Starters &amp; Answers">
+                  <i class="fa-solid fa-list-ol" aria-hidden="true"></i>
+                  <span>Project ${stageQuestionCount} Questions</span>
+                </button>`
+              : ''
+          }
+          <div class="launchpad-actions-group">
+            <button type="button"
+              class="launchpad-close-btn"
+              data-action="close-launchpad"
+              title="Collapse drawer"
+              aria-label="Close panel"
+              style="${activeTabKey ? 'display: inline-flex;' : 'display: none;'}">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
         </div>
       </div>
       <div class="lesson-launchpad-drawer" id="launchpad-drawer-${lesson.id || 'current'}" style="${activeTabKey ? 'display: block;' : 'display: none;'}">

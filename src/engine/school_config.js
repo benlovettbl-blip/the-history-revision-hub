@@ -39,6 +39,16 @@ export const LOCAL_HISTORY_PACKS_CATALOG = [
 ];
 
 const VALID_LOCAL_HISTORY_PACK_ID_SET = new Set(LOCAL_HISTORY_PACKS_CATALOG.map((p) => p.id));
+const VALID_BOOK_FORMAT_SET = new Set(['workbook', 'exercise_book']);
+const EXERCISE_BOOK_LOCAL_KEY = 'hh_staff_exercise_book_mode_v1';
+
+// Classroom-frozen KS3 units (actively being taught with printed desk copies).
+// Excluded from Exercise Book Mode overrides until explicitly lifted.
+export const FROZEN_KS3_UNIT_IDS = new Set([
+  'medieval_england',
+  'monarchy_religion_power',
+  'great_war_part2',
+]);
 
 export const SCHOOL_CONFIG_CACHE_PREFIX = 'hh_school_cfg_cache_v1:';
 export const LOCAL_MOCK_STORE_KEY = 'hh_local_school_registry_v1';
@@ -86,6 +96,7 @@ function buildDefaultConfig(slug = 'default') {
       rankingsBannerEnabled: false,
       vivaEnabled: false,
       localHistoryPacks: [],
+      classroomBookFormat: 'workbook',
       requireAccessCode: false,
       hasCustomStaffKey: false,
       hasAccessCode: false,
@@ -104,6 +115,7 @@ function buildDefaultConfig(slug = 'default') {
     rankingsBannerEnabled: false,
     vivaEnabled: false,
     localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
+    classroomBookFormat: 'workbook',
     requireAccessCode: false,
     hasCustomStaffKey: false,
     hasAccessCode: false,
@@ -140,6 +152,9 @@ function sanitizeClientConfig(raw, slug) {
           ),
         )
       : [...base.localHistoryPacks],
+    classroomBookFormat: VALID_BOOK_FORMAT_SET.has(raw.classroomBookFormat)
+      ? raw.classroomBookFormat
+      : 'workbook',
     requireAccessCode: Boolean(raw.requireAccessCode),
     hasCustomStaffKey: Boolean(raw.hasCustomStaffKey),
     hasAccessCode: Boolean(raw.hasAccessCode),
@@ -405,6 +420,57 @@ export function isLocalHistoryPackEnabledForSchool(packId) {
   return cfg.localHistoryPacks.includes(cleanPack);
 }
 
+export function isFrozenClassroomUnit(unitId = '') {
+  const uid = String(unitId || '').trim();
+  return Boolean(uid && FROZEN_KS3_UNIT_IDS.has(uid));
+}
+
+export function getLocalExerciseBookOverride() {
+  if (typeof window === 'undefined') return '';
+  try {
+    const val = String(localStorage.getItem(EXERCISE_BOOK_LOCAL_KEY) || '').trim();
+    return VALID_BOOK_FORMAT_SET.has(val) ? val : '';
+  } catch (_) {
+    return '';
+  }
+}
+
+export function isExerciseBookMode(unitId = '') {
+  const resolvedUid = String(
+    unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '',
+  ).trim();
+  if (isFrozenClassroomUnit(resolvedUid)) return false;
+  if (/^ks[12]_/i.test(resolvedUid)) return false;
+  const localOverride = getLocalExerciseBookOverride();
+  if (localOverride === 'exercise_book') return true;
+  if (localOverride === 'workbook') return false;
+  const cfg = getActiveSchoolConfig();
+  return cfg?.classroomBookFormat === 'exercise_book';
+}
+
+export function setLocalExerciseBookOverride(mode) {
+  if (typeof window === 'undefined') return '';
+  const clean = String(mode || '').trim();
+  try {
+    if (VALID_BOOK_FORMAT_SET.has(clean)) {
+      localStorage.setItem(EXERCISE_BOOK_LOCAL_KEY, clean);
+    } else {
+      localStorage.removeItem(EXERCISE_BOOK_LOCAL_KEY);
+    }
+  } catch (_) {}
+  if (typeof document !== 'undefined' && document.body) {
+    document.body.classList.toggle('hh-exercise-book-mode', isExerciseBookMode());
+  }
+  window.dispatchEvent(new CustomEvent('hh-exercise-book-mode-changed'));
+  return clean;
+}
+
+if (typeof window !== 'undefined') {
+  window.isExerciseBookMode = isExerciseBookMode;
+  window.isFrozenClassroomUnit = isFrozenClassroomUnit;
+  window.setLocalExerciseBookOverride = setLocalExerciseBookOverride;
+}
+
 // ============================================================================
 // DOM Branding & Navigation Guards
 // ============================================================================
@@ -439,6 +505,10 @@ export function applySchoolBrandingAndNavGuards() {
   document.querySelectorAll('.school-brand-target').forEach((el) => {
     el.textContent = cfg?.schoolName || 'The History Department';
   });
+
+  if (document.body) {
+    document.body.classList.toggle('hh-exercise-book-mode', isExerciseBookMode());
+  }
 
   const gamesOn = isGamesHubEnabledForSchool();
   const escapeOn = isEscapeRoomsEnabledForSchool();

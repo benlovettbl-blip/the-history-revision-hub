@@ -8,7 +8,7 @@
 import { getWorkbookTaskAnchor } from './workbook_page_map.js';
 import { getUnitCatalogEntry } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
-import { getActiveSchoolConfig } from './school_config.js';
+import { getActiveSchoolConfig, isFrozenClassroomUnit } from './school_config.js';
 import { resolvePdfUrl } from './assets.js';
 
 const pdfBytesCache = new Map();
@@ -274,6 +274,142 @@ export async function sliceAndStampPdfBytes(sourceBytes, info, schoolName = '') 
   return outDoc.save();
 }
 
+export function resolveTaskPageSliceInfo(unitId, lessonOrId, lessonIndex = 0) {
+  if (!unitId || isFrozenClassroomUnit(unitId)) return null;
+  if (resolveAqaHistoricEnvironmentPackInfo(unitId, lessonOrId, lessonIndex)) return null;
+
+  const anchor = getWorkbookTaskAnchor(unitId, lessonOrId, lessonIndex);
+  const baseInfo = resolveLessonPdfSliceInfo(unitId, lessonOrId, lessonIndex);
+  if (!baseInfo) return null;
+
+  const taskPageNum = anchor?.taskPage
+    ? Number(anchor.taskPage)
+    : anchor?.endPage
+      ? Number(anchor.endPage)
+      : Number(baseInfo.endPage) || 1;
+  const taskPageIndex = baseInfo.isPreSliced
+    ? Math.max(0, taskPageNum - (Number(anchor?.page) || 1))
+    : Math.max(0, taskPageNum - 1);
+
+  return {
+    ...baseInfo,
+    taskPageNum,
+    taskPageIndex,
+  };
+}
+
+export async function sliceTaskPagePdfBytes(
+  sourceBytes,
+  info,
+  { layout = 'a5_2up', schoolName = '' } = {},
+) {
+  const { PDFDocument, StandardFonts, rgb } = await import('pdf-lib');
+  const srcDoc = await PDFDocument.load(sourceBytes, { ignoreEncryption: true });
+  const totalSrcPages = srcDoc.getPageCount();
+  if (totalSrcPages === 0) {
+    throw new Error('Source workbook PDF has 0 pages.');
+  }
+
+  const idx = Math.min(totalSrcPages - 1, Math.max(0, Number(info?.taskPageIndex) || 0));
+  const outDoc = await PDFDocument.create();
+
+  const cleanSchool = toWinAnsiSafeText(schoolName);
+  const shouldStamp =
+    Boolean(cleanSchool) && !DEFAULT_IGNORED_SCHOOL_NAMES.has(cleanSchool.toLowerCase());
+
+  if (layout === 'task_1p') {
+    const [copied] = await outDoc.copyPages(srcDoc, [idx]);
+    outDoc.addPage(copied);
+    if (shouldStamp) {
+      const font = await outDoc.embedFont(StandardFonts.HelveticaBold);
+      const stampText = `${cleanSchool.toUpperCase()}  |  HISTORYSTEP`;
+      const fontSize = 7.2;
+      const { width, height } = copied.getSize();
+      const textWidth = font.widthOfTextAtSize(stampText, fontSize);
+      const padX = 6;
+      const boxW = textWidth + padX * 2;
+      const boxH = 12;
+      const boxX = Math.max(16, width - boxW - 18);
+      const boxY = height - 17;
+      copied.drawRectangle({
+        x: boxX,
+        y: boxY,
+        width: boxW,
+        height: boxH,
+        color: rgb(0.96, 0.97, 0.99),
+        borderColor: rgb(0.82, 0.86, 0.93),
+        borderWidth: 0.5,
+      });
+      copied.drawText(stampText, {
+        x: boxX + padX,
+        y: boxY + 3.2,
+        size: fontSize,
+        font,
+        color: rgb(0.18, 0.26, 0.42),
+      });
+    }
+    return outDoc.save();
+  }
+
+  // Default: A5 2-up glue-in slip on landscape A4 (297mm x 210mm)
+  const pageW = 841.89;
+  const pageH = 595.28;
+  const halfW = pageW / 2;
+  const pad = 8;
+  const page = outDoc.addPage([pageW, pageH]);
+  const [embedded] = await outDoc.embedPdf(srcDoc, [idx]);
+
+  const scale = Math.min((halfW - pad * 2) / embedded.width, (pageH - pad * 2) / embedded.height);
+  const drawW = embedded.width * scale;
+  const drawH = embedded.height * scale;
+  const drawY = (pageH - drawH) / 2;
+  const drawXLeft = (halfW - drawW) / 2;
+  const drawXRight = halfW + (halfW - drawW) / 2;
+
+  page.drawPage(embedded, { x: drawXLeft, y: drawY, width: drawW, height: drawH });
+  page.drawPage(embedded, { x: drawXRight, y: drawY, width: drawW, height: drawH });
+
+  // Subtle dashed center cut guide
+  page.drawLine({
+    start: { x: halfW, y: 14 },
+    end: { x: halfW, y: pageH - 14 },
+    thickness: 0.6,
+    dashArray: [4, 4],
+    color: rgb(0.65, 0.7, 0.78),
+  });
+
+  if (shouldStamp) {
+    const font = await outDoc.embedFont(StandardFonts.HelveticaBold);
+    const stampText = `${cleanSchool.toUpperCase()}  |  HISTORYSTEP`;
+    const fontSize = 5.8;
+    const textWidth = font.widthOfTextAtSize(stampText, fontSize);
+    const padX = 4;
+    const boxW = textWidth + padX * 2;
+    const boxH = 9.5;
+    [halfW - boxW - 10, pageW - boxW - 10].forEach((bx) => {
+      const by = pageH - 13;
+      page.drawRectangle({
+        x: Math.max(8, bx),
+        y: by,
+        width: boxW,
+        height: boxH,
+        color: rgb(0.96, 0.97, 0.99),
+        borderColor: rgb(0.82, 0.86, 0.93),
+        borderWidth: 0.4,
+      });
+      page.drawText(stampText, {
+        x: Math.max(8, bx) + padX,
+        y: by + 2.4,
+        size: fontSize,
+        font,
+        color: rgb(0.18, 0.26, 0.42),
+      });
+    });
+  }
+
+  return outDoc.save();
+}
+
 async function fetchSourcePdfBytes(url) {
   const targetUrl = resolvePdfUrl(url);
   if (pdfBytesCache.has(targetUrl)) {
@@ -340,6 +476,65 @@ export async function openSlicedLessonPdf(unitId, lessonOrId, lessonIndex = 0, t
   }
 }
 
+export async function openTaskSlipPdf(
+  unitId,
+  lessonOrId,
+  lessonIndex = 0,
+  layout = 'a5_2up',
+  triggerBtn = null,
+) {
+  const info = resolveTaskPageSliceInfo(unitId, lessonOrId, lessonIndex);
+  if (!info) return false;
+
+  const prevHtml = triggerBtn ? triggerBtn.innerHTML : '';
+  if (triggerBtn) {
+    triggerBtn.disabled = true;
+    triggerBtn.innerHTML =
+      '<i class="fa-solid fa-spinner fa-spin" style="color:#16a34a;"></i> <span>Preparing Slip...</span>';
+  }
+
+  try {
+    const srcBytes = await fetchSourcePdfBytes(info.sourcePdfUrl);
+    const schoolCfg = getActiveSchoolConfig();
+    const outBytes = await sliceTaskPagePdfBytes(srcBytes, info, {
+      layout,
+      schoolName: schoolCfg?.schoolName || '',
+    });
+    const blob = new Blob([outBytes], { type: 'application/pdf' });
+    const blobUrl = URL.createObjectURL(blob);
+
+    const fileNum = String(Math.max(1, Number(lessonIndex) + 1)).padStart(2, '0');
+    const suffix = layout === 'task_1p' ? 'task_1p' : 'a5_gluein_2up';
+    const filename = `${unitId}_lesson_${fileNum}_${suffix}.pdf`;
+
+    const opened = window.open(blobUrl, '_blank', 'noopener');
+    if (!opened) {
+      const a = document.createElement('a');
+      a.href = blobUrl;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+    setTimeout(() => {
+      try {
+        URL.revokeObjectURL(blobUrl);
+      } catch (_) {}
+    }, 60000);
+    return true;
+  } catch (err) {
+    console.warn('[LessonPdfSlicer] Falling back to full workbook URL for task slip:', err);
+    window.open(resolvePdfUrl(info.sourcePdfUrl), '_blank', 'noopener');
+    return false;
+  } finally {
+    if (triggerBtn) {
+      triggerBtn.disabled = false;
+      triggerBtn.innerHTML = prevHtml;
+    }
+  }
+}
+
 if (typeof window !== 'undefined') {
   window.openSlicedLessonPdf = openSlicedLessonPdf;
+  window.openTaskSlipPdf = openTaskSlipPdf;
 }

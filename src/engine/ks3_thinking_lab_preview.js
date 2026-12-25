@@ -4,6 +4,8 @@
  * scaffolding (zero spoilers by default: Clean/Blank -> Hint -> Check Note).
  */
 
+import { isExerciseBookMode, isFrozenClassroomUnit } from './school_config.js';
+
 const ks3SidecarCache = new Map();
 const ks3CardStateMap = new WeakMap();
 let ks3TlabStylesInjected = false;
@@ -660,6 +662,182 @@ const KS3_TLAB_PREVIEW_CSS = `
           grid-template-columns: 1fr;
         }
       }
+
+      /* Exercise Book Setup Cue & Smartboard Projector Dialog */
+      .ks3-tlab-proj-btn {
+        background: #0f284e;
+        color: #ffffff;
+        border-color: #0f284e;
+      }
+      .ks3-tlab-proj-btn:hover {
+        background: #1e3a8a;
+        border-color: #1e3a8a;
+      }
+      .ks3-tlab-book-setup {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: #ecfdf5;
+        border: 1.2px solid #a7f3d0;
+        border-left: 4px solid #059669;
+        color: #065f46;
+        border-radius: 7px;
+        padding: 7px 11px;
+        font-size: 0.8em;
+        font-weight: 700;
+        line-height: 1.4;
+        margin-bottom: 10px;
+      }
+      dialog.hh-ks3-tlab-projector-dialog {
+        width: 100vw;
+        max-width: 100vw;
+        height: 100dvh;
+        max-height: 100dvh;
+        margin: 0;
+        padding: 0;
+        border: none;
+        background: #f1f5f9;
+        color: #0f172a;
+      }
+      dialog.hh-ks3-tlab-projector-dialog[open] {
+        display: flex;
+        flex-direction: column;
+      }
+      dialog.hh-ks3-tlab-projector-dialog:modal {
+        overscroll-behavior: contain;
+      }
+      dialog.hh-ks3-tlab-projector-dialog::backdrop {
+        background: rgba(15, 23, 42, 0.82);
+        overflow: hidden;
+        overscroll-behavior: contain;
+      }
+      .hh-tlab-proj-topbar {
+        background: #0f172a;
+        color: #ffffff;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        border-bottom: 2px solid #334155;
+        flex-shrink: 0;
+      }
+      .hh-tlab-proj-heading-wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+        flex: 1 1 260px;
+      }
+      .hh-tlab-proj-badge {
+        background: #9a3412;
+        color: #ffffff;
+        font-size: 0.72rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 3px 9px;
+        border-radius: 5px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .hh-tlab-proj-title {
+        margin: 0;
+        font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
+        font-size: 1.05rem;
+        font-weight: 800;
+        color: #f8fafc;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .hh-tlab-proj-controls {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .hh-tlab-proj-group {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        background: #1e293b;
+        border: 1px solid #475569;
+        border-radius: 8px;
+        padding: 4px 8px;
+      }
+      .hh-tlab-proj-timer {
+        font-family: 'Courier New', monospace;
+        font-size: 1.2rem;
+        font-weight: 900;
+        color: #38bdf8;
+        min-width: 58px;
+        text-align: center;
+      }
+      .hh-tlab-proj-btn {
+        background: #334155;
+        color: #f8fafc;
+        border: 1px solid #475569;
+        border-radius: 6px;
+        padding: 5px 10px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-family: 'Inter', sans-serif;
+      }
+      .hh-tlab-proj-btn:hover {
+        background: #475569;
+      }
+      .hh-tlab-proj-btn--primary {
+        background: #2563eb;
+        border-color: #3b82f6;
+      }
+      .hh-tlab-proj-btn--primary:hover {
+        background: #1d4ed8;
+      }
+      .hh-tlab-proj-btn--exit {
+        background: #ffffff;
+        color: #0f172a;
+        border-color: #cbd5e1;
+      }
+      .hh-tlab-proj-btn--exit:hover {
+        background: #e2e8f0;
+      }
+      .hh-tlab-proj-stage {
+        flex: 1;
+        overflow-y: auto;
+        padding: 18px 28px 36px;
+        overscroll-behavior: contain;
+      }
+      .ks3-tlab-card.is-projected {
+        max-width: 1320px;
+        margin: 0 auto;
+        font-size: calc(1rem * var(--tlab-proj-zoom, 1.18));
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+      }
+      .ks3-tlab-card.is-projected .ks3-tlab-live-actions {
+        display: none !important;
+      }
+      .ks3-tlab-card.is-projected .ks3-tlab-title {
+        font-size: 1.32em;
+      }
+      .ks3-tlab-card.is-projected .ks3-tlab-bridge,
+      .ks3-tlab-card.is-projected .ks3-tlab-table,
+      .ks3-tlab-card.is-projected .ks3-tlab-cell-btn,
+      .ks3-tlab-card.is-projected .ks3-tlab-inspector,
+      .ks3-tlab-card.is-projected .ks3-tlab-scaffold-reveal {
+        font-size: 0.94em;
+      }
+      .ks3-tlab-card.is-projected blockquote {
+        font-size: 1.02em !important;
+      }
+      .ks3-tlab-card.is-projected .ks3-tlab-halo-frame img {
+        max-height: 460px;
+      }
 `;
 
 function emitKs3ThinkingLabStylesOnce() {
@@ -683,7 +861,7 @@ function emitKs3ThinkingLabStylesOnce() {
 // LEGACY & SHARED ARCHETYPE RENDERERS
 // =========================================================================
 
-function renderCausalPiePreview(r) {
+function renderCausalPiePreview(r, exerciseBookOn = false) {
   const factors = Array.isArray(r.factors) ? r.factors : [];
   const colors = ['#9a3412', '#0f284e', '#15803d', '#b45309'];
   return `
@@ -699,7 +877,7 @@ function renderCausalPiePreview(r) {
           <text x="90" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#64748b">= 100%</text>
         </svg>
         <div style="font-size: 0.72rem; color: #475569; margin-top: 6px; font-style: italic;">
-          Decide slice sizes (%) in your printed workbook
+          ${exerciseBookOn ? 'Decide slice sizes (%) in your exercise book' : 'Decide slice sizes (%) in your printed workbook'}
         </div>
       </div>
       <div style="display: grid; gap: 8px;">
@@ -718,7 +896,7 @@ function renderCausalPiePreview(r) {
   `;
 }
 
-function renderMapAndSourcePreview(r, unitId) {
+function renderMapAndSourcePreview(r, unitId, exerciseBookOn = false) {
   const mapTask = r.mapTask || {};
   const boxes = Array.isArray(mapTask.boxes) ? mapTask.boxes : [];
   const srcTask = r.sourceTask || {};
@@ -772,7 +950,7 @@ function renderMapAndSourcePreview(r, unitId) {
               ${esc(srcTask.badge || 'Primary Record')}
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: #9a3412;">
-              <i class="fa-solid fa-highlighter"></i> ${esc(srcTask.marginPrompt || 'Annotate Two Phrases in Print')}
+              <i class="fa-solid fa-highlighter"></i> ${esc(srcTask.marginPrompt || (exerciseBookOn ? 'Quote Two Phrases in Your Book' : 'Annotate Two Phrases in Print'))}
             </span>
           </div>
           ${srcTask.attribution ? `<div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 6px;">${esc(srcTask.attribution)}</div>` : ''}
@@ -790,7 +968,7 @@ function renderMapAndSourcePreview(r, unitId) {
               ${esc(srcTask.badge || 'Primary Record')}
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: #9a3412;">
-              <i class="fa-solid fa-highlighter"></i> ${esc(srcTask.highlightPrompt || 'Underline Two Phrases in Print')}
+              <i class="fa-solid fa-highlighter"></i> ${esc(srcTask.highlightPrompt || (exerciseBookOn ? 'Quote Two Phrases in Your Book' : 'Underline Two Phrases in Print'))}
             </span>
           </div>
           ${srcTask.attribution ? `<div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 6px;">${esc(srcTask.attribution)}</div>` : ''}
@@ -1030,7 +1208,7 @@ function renderWeighingPyramidPreview(r) {
   `;
 }
 
-function renderMythRealityPreview(r) {
+function renderMythRealityPreview(r, exerciseBookOn = false) {
   const rows = Array.isArray(r.rows) ? r.rows : [];
   return `
     <div style="display: grid; gap: 8px;">
@@ -1043,9 +1221,9 @@ function renderMythRealityPreview(r) {
             <div style="font-size: 0.83rem; font-weight: 700; color: #0f172a; margin-top: 2px;">${esc(row.myth)}</div>
           </div>
           <div style="border-left: 2px dashed #94a3b8; padding-left: 10px;">
-            <div style="font-size: 0.69rem; font-weight: 800; text-transform: uppercase; color: #0f284e;">Historical Reality (Workbook Notes)</div>
+            <div style="font-size: 0.69rem; font-weight: 800; text-transform: uppercase; color: #0f284e;">${exerciseBookOn ? 'Historical Reality (Lesson Notes)' : 'Historical Reality (Workbook Notes)'}</div>
             <div style="font-size: 0.78rem; color: #64748b; font-style: italic; margin-top: 2px;">
-              ${esc(row.realityHint || 'Refute this claim in your printed booklet using specific lesson evidence.')}
+              ${esc(row.realityHint || (exerciseBookOn ? 'Refute this claim in your exercise book using specific lesson evidence.' : 'Refute this claim in your printed booklet using specific lesson evidence.'))}
             </div>
           </div>
         </div>
@@ -1887,14 +2065,175 @@ function renderConsequenceShockwaveAuditPreview(r) {
   `;
 }
 
-function renderGenericThinkingLabFallback(r) {
+function renderGenericThinkingLabFallback(r, exerciseBookOn = false) {
   return `
     <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-radius: 8px; padding: 12px 14px; font-size: 0.84rem; color: #1e293b; line-height: 1.5;">
       ${r.prompt ? `<div style="font-weight: 700; margin-bottom: 6px;">${esc(r.prompt)}</div>` : ''}
       ${r.question ? `<div style="font-weight: 700; color: #0f284e;">${esc(r.question)}</div>` : ''}
-      ${!r.prompt && !r.question ? '<div>Complete this extended historical thinking exercise in your printed booklet using your Lesson Notes opposite.</div>' : ''}
+      ${!r.prompt && !r.question ? `<div>${exerciseBookOn ? 'Complete this extended historical thinking exercise in your exercise book using your Lesson Notes.' : 'Complete this extended historical thinking exercise in your printed booklet using your Lesson Notes opposite.'}</div>` : ''}
     </div>
   `;
+}
+
+function getExerciseBookSetupCue(archetype) {
+  const matrixSet = new Set([
+    'regime_comparison_matrix',
+    'paradox_comparison_matrix',
+    'summit_shift_matrix',
+    'five_giants_matrix',
+    'custom_decolonisation_matrix',
+  ]);
+  const slipSet = new Set([
+    'd3_geo_significance_matrix',
+    'map_and_source',
+    'centrepiece_source_halo',
+    'primary_extract_margin_audit',
+    'living_graph',
+    'dual_track_living_graph',
+  ]);
+  if (matrixSet.has(archetype)) {
+    return 'Exercise book setup: Copy the table headings below (allow half a page) and fill in using your Lesson Notes.';
+  }
+  if (slipSet.has(archetype)) {
+    return 'Exercise book setup: Work together on the board and record answers in your book, or print the A5 Glue-In Slip.';
+  }
+  return 'Exercise book setup: Write the subheading above and label your answers clearly in your margin.';
+}
+
+function openKs3ThinkingLabProjector(card) {
+  if (!card || typeof document === 'undefined') return;
+  const existing = document.getElementById('hh-ks3-tlab-projector-dialog');
+  if (existing) existing.close();
+
+  const titleText = card.querySelector('.ks3-tlab-title')?.textContent?.trim() || 'KS3 Thinking Lab';
+  const badgeText = card.querySelector('.ks3-tlab-kicker')?.textContent?.trim() || 'Thinking Lab';
+
+  const anchor = document.createComment('ks3-tlab-return-anchor');
+  card.parentNode?.insertBefore(anchor, card);
+
+  const dialog = document.createElement('dialog');
+  dialog.id = 'hh-ks3-tlab-projector-dialog';
+  dialog.className = 'hh-ks3-tlab-projector-dialog hh-projector-dialog no-print';
+  dialog.setAttribute('aria-labelledby', 'hh-tlab-proj-title');
+
+  let zoom = 1.18;
+  let remaining = 600;
+  let running = false;
+  let timerId = null;
+
+  dialog.style.setProperty('--tlab-proj-zoom', String(zoom));
+  dialog.innerHTML = `
+    <div class="hh-tlab-proj-topbar">
+      <div class="hh-tlab-proj-heading-wrap">
+        <span class="hh-tlab-proj-badge">${esc(badgeText)}</span>
+        <h1 id="hh-tlab-proj-title" class="hh-tlab-proj-title">${esc(titleText)}</h1>
+      </div>
+      <div class="hh-tlab-proj-controls">
+        <div class="hh-tlab-proj-group" aria-label="Task countdown timer">
+          <i class="fa-solid fa-stopwatch" style="color:#38bdf8;" aria-hidden="true"></i>
+          <span class="hh-tlab-proj-timer" data-tlab-timer-disp="1">10:00</span>
+          <button type="button" class="hh-tlab-proj-btn" data-tlab-timer-adj="-60" title="Subtract 1 minute">-1m</button>
+          <button type="button" class="hh-tlab-proj-btn" data-tlab-timer-adj="60" title="Add 1 minute">+1m</button>
+          <button type="button" class="hh-tlab-proj-btn" data-tlab-timer-adj="300" title="Add 5 minutes">+5m</button>
+          <button type="button" class="hh-tlab-proj-btn hh-tlab-proj-btn--primary" data-tlab-timer-toggle="1">Start</button>
+          <button type="button" class="hh-tlab-proj-btn" data-tlab-timer-reset="1">Reset</button>
+        </div>
+        <div class="hh-tlab-proj-group" aria-label="Text zoom controls">
+          <button type="button" class="hh-tlab-proj-btn" data-tlab-zoom="-0.1" title="Decrease text size">A-</button>
+          <span style="font-size:0.78rem;font-weight:800;color:#e2e8f0;min-width:44px;text-align:center;" data-tlab-zoom-disp="1">118%</span>
+          <button type="button" class="hh-tlab-proj-btn" data-tlab-zoom="0.1" title="Increase text size">A+</button>
+        </div>
+        <button type="button" class="hh-tlab-proj-btn hh-tlab-proj-btn--exit" data-tlab-proj-close="1" autofocus>
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i> Exit (Esc)
+        </button>
+      </div>
+    </div>
+    <div class="hh-tlab-proj-stage"></div>
+  `;
+
+  const stage = dialog.querySelector('.hh-tlab-proj-stage');
+  const timerDisp = dialog.querySelector('[data-tlab-timer-disp]');
+  const toggleBtn = dialog.querySelector('[data-tlab-timer-toggle]');
+  const zoomDisp = dialog.querySelector('[data-tlab-zoom-disp]');
+
+  const syncTimer = () => {
+    const m = Math.floor(Math.max(0, remaining) / 60);
+    const s = Math.max(0, remaining) % 60;
+    if (timerDisp) {
+      timerDisp.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      timerDisp.style.color = remaining <= 0 ? '#ef4444' : '#38bdf8';
+    }
+    if (toggleBtn) {
+      toggleBtn.textContent = running ? 'Pause' : remaining <= 0 ? 'Done' : 'Start';
+    }
+  };
+
+  dialog.addEventListener('click', (e) => {
+    if (e.target.closest('[data-tlab-proj-close]')) {
+      dialog.close();
+      return;
+    }
+    const adjBtn = e.target.closest('[data-tlab-timer-adj]');
+    if (adjBtn) {
+      remaining = Math.max(30, Math.min(5400, remaining + Number(adjBtn.getAttribute('data-tlab-timer-adj'))));
+      syncTimer();
+      return;
+    }
+    if (e.target.closest('[data-tlab-timer-toggle]')) {
+      if (running) {
+        clearInterval(timerId);
+        timerId = null;
+        running = false;
+      } else {
+        if (remaining <= 0) remaining = 600;
+        running = true;
+        timerId = setInterval(() => {
+          remaining = Math.max(0, remaining - 1);
+          if (remaining === 0) {
+            clearInterval(timerId);
+            timerId = null;
+            running = false;
+          }
+          syncTimer();
+        }, 1000);
+      }
+      syncTimer();
+      return;
+    }
+    if (e.target.closest('[data-tlab-timer-reset]')) {
+      clearInterval(timerId);
+      timerId = null;
+      running = false;
+      remaining = 600;
+      syncTimer();
+      return;
+    }
+    const zoomBtn = e.target.closest('[data-tlab-zoom]');
+    if (zoomBtn) {
+      zoom = Math.max(0.95, Math.min(1.45, Number((zoom + Number(zoomBtn.getAttribute('data-tlab-zoom'))).toFixed(2))));
+      dialog.style.setProperty('--tlab-proj-zoom', String(zoom));
+      if (zoomDisp) zoomDisp.textContent = `${Math.round(zoom * 100)}%`;
+    }
+  });
+
+  dialog.addEventListener('close', () => {
+    if (timerId) clearInterval(timerId);
+    card.classList.remove('is-projected');
+    if (anchor.parentNode) {
+      anchor.parentNode.insertBefore(card, anchor);
+      anchor.remove();
+    }
+    dialog.remove();
+  });
+
+  card.classList.add('is-projected');
+  stage.appendChild(card);
+  document.body.appendChild(dialog);
+  dialog.showModal();
+}
+
+if (typeof window !== 'undefined') {
+  window.openKs3ThinkingLabProjector = openKs3ThinkingLabProjector;
 }
 
 // =========================================================================
@@ -2840,6 +3179,12 @@ function ensureKs3ScaffoldingBindingsOnce() {
   ks3EventsBound = true;
 
   document.addEventListener('click', (e) => {
+    const projBtn = e.target.closest && e.target.closest('[data-ks3-project-open]');
+    if (projBtn) {
+      const card = projBtn.closest('.ks3-tlab-card');
+      if (card) openKs3ThinkingLabProjector(card);
+      return;
+    }
     handleKs3ScaffoldingInteraction(e.target, 'click', e);
   });
   document.addEventListener('change', (e) => {
@@ -2876,6 +3221,9 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
   const r = lesson?.workbook_recto;
   if (!r) return '';
 
+  const exerciseBookOn = isExerciseBookMode(unitId);
+  const canSliceTask = !isFrozenClassroomUnit(unitId) && Boolean(taskAnchor?.lessonPdf || taskAnchor?.unitPdf);
+
   const anchor = taskAnchor || {
     notesPages: 'pp. 2–3',
     taskPage: 4,
@@ -2886,7 +3234,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
   let bodyHtml = '';
   switch (r.archetype) {
     case 'causal_pie':
-      bodyHtml = renderCausalPiePreview(r);
+      bodyHtml = renderCausalPiePreview(r, exerciseBookOn);
       break;
     case 'summit_shift_matrix':
       bodyHtml = renderSummitShiftMatrixPreview(r);
@@ -2898,7 +3246,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
       bodyHtml = renderCustomDecolonisationMatrixPreview(r);
       break;
     case 'map_and_source':
-      bodyHtml = renderMapAndSourcePreview(r, unitId);
+      bodyHtml = renderMapAndSourcePreview(r, unitId, exerciseBookOn);
       break;
     case 'historiography_spectrum':
       bodyHtml = renderHistoriographySpectrumPreview(r);
@@ -2913,7 +3261,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
       bodyHtml = renderWeighingPyramidPreview(r);
       break;
     case 'myth_reality_capstone':
-      bodyHtml = renderMythRealityPreview(r);
+      bodyHtml = renderMythRealityPreview(r, exerciseBookOn);
       break;
     case 'solemn_witness':
       bodyHtml = renderSolemnWitnessPreview(r);
@@ -2953,7 +3301,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
       bodyHtml = renderMythRealitySortPreview(r);
       break;
     default:
-      bodyHtml = renderGenericThinkingLabFallback(r);
+      bodyHtml = renderGenericThinkingLabFallback(r, exerciseBookOn);
       break;
   }
 
@@ -3018,9 +3366,38 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
   const hasPdfLinks = Boolean(anchor.lessonPdf || anchor.unitPdf);
   const pgCount = anchor.lessonPageCount || 4;
 
+  ensureKs3ScaffoldingBindingsOnce();
   if (canScaffold) {
     scheduleKs3ScaffoldingHydration();
   }
+
+  const projectBtnHtml = `<button type="button" class="ks3-tlab-pdf-btn ks3-tlab-proj-btn no-print" data-ks3-project-open="1" title="Open full-screen smartboard projector with timer &amp; zoom"><i class="fa-solid fa-expand"></i><span>Project on Board</span></button>`;
+  const slipBtnHtml =
+    exerciseBookOn && canSliceTask
+      ? `<button type="button" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" onclick="window.openTaskSlipPdf && window.openTaskSlipPdf('${esc(unitId)}', '${esc(lesson?.id || `lesson_${(Number(lessonIndex) || 0) + 1}`)}', ${Number(lessonIndex) || 0}, 'a5_2up', this)" title="Print 2 copies side-by-side on A4 landscape for A5 exercise-book glue-in slips"><i class="fa-solid fa-scissors" style="color: #16a34a;"></i><span>A5 Glue-In Slip</span></button>`
+      : '';
+  const workbookPdfBtnsHtml =
+    !exerciseBookOn && hasPdfLinks
+      ? `${
+          anchor.lessonPdf
+            ? `<a href="${esc(anchor.lessonPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn no-print" title="Print this ${pgCount}-page enquiry (${esc(anchor.spread)})">
+                 <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i>
+                 <span>This Lesson (${pgCount}p PDF)</span>
+               </a>`
+            : ''
+        }
+        ${
+          anchor.unitPdf
+            ? `<a href="${esc(anchor.unitPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" title="Open the full ${anchor.unitPageCount || 32}-page unit pupil workbook PDF">
+                 <i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i>
+                 <span>Full ${anchor.unitPageCount || 32}p Booklet</span>
+               </a>`
+            : ''
+        }`
+      : '';
+  const exBookCueHtml = exerciseBookOn
+    ? `<div class="ks3-tlab-book-setup"><i class="fa-solid fa-book" aria-hidden="true"></i><span>${esc(getExerciseBookSetupCue(r.archetype))}</span></div>`
+    : '';
 
   return `
     ${emitKs3ThinkingLabStylesOnce()}
@@ -3029,39 +3406,23 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
         <div style="flex: 1; min-width: 240px;">
           <div class="ks3-tlab-badges">
             <span class="ks3-tlab-kicker"${isSolemnStyle ? ' style="background: #0f284e;"' : ''}>${esc(r.kicker || 'Thinking Lab')}</span>
-            <span class="ks3-tlab-page-pill"${isSolemnStyle ? ' style="color: #0f284e; border-color: #94a3b8;"' : ''}>Workbook p. ${anchor.taskPage}</span>
+            <span class="ks3-tlab-page-pill"${isSolemnStyle ? ' style="color: #0f284e; border-color: #94a3b8;"' : ''}>${exerciseBookOn ? 'Exercise Book Task' : `Workbook p. ${anchor.taskPage}`}</span>
           </div>
           <h4 class="ks3-tlab-title">${esc(r.title || 'Workbook Deep Thinking Task')}</h4>
           ${
             r.cornellBridge
-              ? `<div class="ks3-tlab-bridge"><i class="fa-solid fa-arrow-right" style="color: ${isSolemnStyle ? '#0f284e' : '#9a3412'}; margin-right: 5px;"></i><strong>From Your Notes (${esc(anchor.notesPages)}):</strong> ${esc(r.cornellBridge)}</div>`
+              ? `<div class="ks3-tlab-bridge"><i class="fa-solid fa-arrow-right" style="color: ${isSolemnStyle ? '#0f284e' : '#9a3412'}; margin-right: 5px;"></i><strong>${exerciseBookOn ? 'From Your Lesson Notes:' : `From Your Notes (${esc(anchor.notesPages)}):`}</strong> ${esc(exerciseBookOn ? String(r.cornellBridge).replace(/\s*\(pp?\.\s*\d+(?:[–-]\d+)?\)/gi, '') : r.cornellBridge)}</div>`
               : ''
           }
         </div>
-        ${
-          hasPdfLinks
-            ? `<div class="ks3-tlab-live-actions no-print">
-                 ${
-                   anchor.lessonPdf
-                     ? `<a href="${esc(anchor.lessonPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn no-print" title="Print this ${pgCount}-page enquiry (${esc(anchor.spread)})">
-                          <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i>
-                          <span>This Lesson (${pgCount}p PDF)</span>
-                        </a>`
-                     : ''
-                 }
-                 ${
-                   anchor.unitPdf
-                     ? `<a href="${esc(anchor.unitPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" title="Open the full ${anchor.unitPageCount || 32}-page unit pupil workbook PDF">
-                          <i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i>
-                          <span>Full ${anchor.unitPageCount || 32}p Booklet</span>
-                        </a>`
-                     : ''
-                 }
-               </div>`
-            : ''
-        }
+        <div class="ks3-tlab-live-actions no-print">
+          ${projectBtnHtml}
+          ${slipBtnHtml}
+          ${workbookPdfBtnsHtml}
+        </div>
       </div>
       <div class="ks3-tlab-body">
+        ${exBookCueHtml}
         ${bodyHtml}
         ${bottomSrcHtml}
         ${bridgeHtml}

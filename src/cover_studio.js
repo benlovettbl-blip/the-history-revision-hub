@@ -25,6 +25,7 @@ import {
 import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './engine/workbook_page_map.js';
 import { getLessonTextbookLocator } from './digital_textbook_reader.js';
 import { resolvePdfUrl } from './engine/assets.js';
+import { isExerciseBookMode } from './engine/school_config.js';
 import { loadClassRoster, loadTeacherHomeworkDiary } from './homework_studio.js';
 import { hasVerifiedStaffSession, verifyStaffPasskeyAsync } from './engine/staff_auth.js';
 import { showShareToast } from './engine/share_utils.js';
@@ -499,7 +500,7 @@ function createPeriodItem(overrides = {}) {
     period: overrides.period || 'Period 1',
     className: overrides.className || '',
     room: overrides.room || '',
-    mode: overrides.mode || 'workbook', // 'workbook' | 'laptops' | 'paper' | 'pack' | 'supervision'
+    mode: overrides.mode || (isExerciseBookMode(defaultUnit) ? 'exercise_book' : 'workbook'), // 'workbook' | 'exercise_book' | 'laptops' | 'paper' | 'pack' | 'supervision'
     unitId: defaultUnit,
     lessonIndex: typeof overrides.lessonIndex === 'number' ? overrides.lessonIndex : 0,
     packId: overrides.packId || STANDALONE_PACKS[0].id,
@@ -513,6 +514,10 @@ function buildResourceInstruction(period, details, defaults) {
 
   if (period.mode === 'pack') {
     return `Resources: Standalone Enquiry Pack ("${details.pack.title}") — pupils complete all tasks on lined A4 paper (or print the Supply Desk Sheet).`;
+  }
+  if (period.mode === 'exercise_book') {
+    const tbLabel = details.textbookLabel || 'unit copies';
+    return `Resources: Hand out paper Textbooks (${tbLabel}) and pupils' exercise books. Display the HistoryStep lesson on the board; pupils complete the Stage Questions and Main Activity in their exercise books.`;
   }
   if (period.mode === 'paper') {
     const refPart = details.textbookLabel ? ` (use ${details.textbookLabel} / HistoryStep screen reading)` : '';
@@ -664,9 +669,11 @@ function buildVlePosts() {
     const workSurface =
       p.mode === 'workbook'
         ? 'Complete all stage questions and the extended writing task in your printed workbook.'
-        : p.mode === 'laptops'
-          ? 'Read the 5 stages (use Audio Read-Aloud if helpful) and complete the lesson tasks & quiz online.'
-          : 'Read the lesson narrative and write full answers to all stage questions on lined A4 paper.';
+        : p.mode === 'exercise_book'
+          ? `Read the lesson narrative${d.textbookLabel ? ` (${d.textbookLabel})` : ''} and write full answers to the Stage Questions and Main Activity in your exercise book.`
+          : p.mode === 'laptops'
+            ? 'Read the 5 stages (use Audio Read-Aloud if helpful) and complete the lesson tasks & quiz online.'
+            : 'Read the lesson narrative and write full answers to all stage questions on lined A4 paper.';
 
     plainBlocks.push(
       [
@@ -871,6 +878,9 @@ function renderPeriodCardHtml(period, index, total, roster, defaults) {
         <button type="button" class="hh-cover-mode-pill ${period.mode === 'workbook' ? 'is-active' : ''}" data-action="set-mode" data-mode="workbook" data-pid="${escHtml(period.id)}">
           <i class="fa-solid fa-book" aria-hidden="true"></i> Workbook
         </button>
+        <button type="button" class="hh-cover-mode-pill ${period.mode === 'exercise_book' ? 'is-active' : ''}" data-action="set-mode" data-mode="exercise_book" data-pid="${escHtml(period.id)}">
+          <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i> Exercise Book + Textbook
+        </button>
         <button type="button" class="hh-cover-mode-pill ${period.mode === 'laptops' ? 'is-active' : ''}" data-action="set-mode" data-mode="laptops" data-pid="${escHtml(period.id)}">
           <i class="fa-solid fa-laptop" aria-hidden="true"></i> Laptops / Digital
         </button>
@@ -913,7 +923,7 @@ function renderPeriodCardHtml(period, index, total, roster, defaults) {
               <div class="hh-cover-locator-strip">
                 <span style="font-weight:700;"><i class="fa-solid fa-bookmark" aria-hidden="true"></i> Desk Copies:</span>
                 ${
-                  details.workbookSpread
+                  period.mode !== 'exercise_book' && details.workbookSpread
                     ? `<span class="hh-cover-locator-pill">${escHtml(details.workbookBooklet !== 'Workbook' ? `${details.workbookBooklet} ` : 'Workbook ')}${escHtml(details.workbookSpread)}</span>`
                     : ''
                 }
@@ -925,7 +935,7 @@ function renderPeriodCardHtml(period, index, total, roster, defaults) {
                     : ''
                 }
                 ${
-                  details.workbookLessonPdf
+                  period.mode !== 'exercise_book' && details.workbookLessonPdf
                     ? `<a href="${escHtml(details.workbookLessonPdf)}" target="_blank" rel="noopener" class="hh-cover-locator-pill" title="Open Single-Lesson Workbook PDF">Lesson PDF <i class="fa-solid fa-file-pdf" style="font-size:0.68rem;"></i></a>`
                     : ''
                 }
