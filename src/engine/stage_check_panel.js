@@ -1342,6 +1342,9 @@ export async function openStageQuestionsBoard(opts = {}) {
 
   document.body.appendChild(dialog);
   dialog.showModal();
+  if (typeof window !== 'undefined' && typeof window.mountTeachFlowBar === 'function') {
+    window.mountTeachFlowBar(dialog, 'questions');
+  }
 
   let currentView = 'all';
   let focusIdx = 0;

@@ -2216,20 +2216,42 @@ function openKs3ThinkingLabProjector(card) {
     }
   });
 
-  dialog.addEventListener('close', () => {
-    if (timerId) clearInterval(timerId);
+  let restored = false;
+  const restoreCardNow = () => {
+    if (restored) return;
+    restored = true;
+    if (timerId) {
+      clearInterval(timerId);
+      timerId = null;
+    }
     card.classList.remove('is-projected');
     if (anchor.parentNode) {
       anchor.parentNode.insertBefore(card, anchor);
       anchor.remove();
     }
-    dialog.remove();
+  };
+
+  dialog._restoreCardAndClose = () => {
+    restoreCardNow();
+    try {
+      if (dialog.open) dialog.close();
+    } catch {}
+    if (dialog.isConnected) dialog.remove();
+  };
+
+  dialog.addEventListener('close', () => {
+    restoreCardNow();
+    dialog.returnValue = '';
+    if (dialog.isConnected) dialog.remove();
   });
 
   card.classList.add('is-projected');
   stage.appendChild(card);
   document.body.appendChild(dialog);
   dialog.showModal();
+  if (typeof window !== 'undefined' && typeof window.mountTeachFlowBar === 'function') {
+    window.mountTeachFlowBar(dialog, 'activity');
+  }
 }
 
 if (typeof window !== 'undefined') {

@@ -1011,6 +1011,9 @@ export function initLessonExamPractice(unitId, lesson) {
     `;
 
     document.body.appendChild(modal);
+    if (typeof window !== 'undefined' && typeof window.mountTeachFlowBar === 'function') {
+      window.mountTeachFlowBar(modal, 'activity', { inset: true });
+    }
 
     let projDefaultMins = targetMins;
     let projRemaining = projDefaultMins * 60;

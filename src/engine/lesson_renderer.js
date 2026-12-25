@@ -24,6 +24,8 @@ import {
   renderStageQuestionBarHTML,
   hydrateStageQuestionBars,
 } from './stage_check_panel.js';
+import './teach_lesson_flow.js';
+import './teacher_classes_strip.js';
 import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
 import { renderAudioPlaybackBar } from './speech.js';
 import { renderColdOpenLede } from './cold_open_engine.js';
@@ -1099,6 +1101,16 @@ export function renderLesson(lesson) {
       </button>
       <div id="hh-lesson-staff-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
         <div class="hh-menu-group-label">Classroom Teaching</div>
+        ${
+          !isKs2 && Array.isArray(lesson.narrative_blocks) && lesson.narrative_blocks.length > 0
+            ? `<button type="button" class="hh-menu-item hh-staff-teach-flow-btn" onclick="const pop=document.getElementById('hh-lesson-staff-popover'); if(pop&&pop.hidePopover) try{pop.hidePopover();}catch{}; window.startTeachLessonFlow && window.startTeachLessonFlow();" title="Run Do Now, Key Words, Stage Questions, Main Activity &amp; Plenary in one seamless board flow">
+                 <i class="fa-solid fa-chalkboard" style="color: #059669;"></i> <span><strong>Teach Lesson</strong> (Board Flow)</span>
+               </button>`
+            : ''
+        }
+        <button type="button" class="hh-menu-item hh-staff-pin-class-btn" onclick="const pop=document.getElementById('hh-lesson-staff-popover'); if(pop&&pop.hidePopover) try{pop.hidePopover();}catch{}; window.openPinCurrentLessonToClassDialog && window.openPinCurrentLessonToClassDialog();" title="Pin this lesson to a class code on your Home Dashboard for 1-click period changeovers">
+          <i class="fa-solid fa-thumbtack" style="color: #1d4ed8;"></i> <span>Pin to My Classes</span>
+        </button>
         <button type="button" class="hh-menu-item btn-teacher-guidance-launcher" style="display: ${staffNow ? 'inline-flex' : 'none'};" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')">
           <i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span>
         </button>
@@ -7567,6 +7579,18 @@ export function renderLesson(lesson) {
     window.postRenderHooks.push(() => {
       const rootEl = document.getElementById('lesson-content-area') || document;
       const tbLocForBoard = getLessonTextbookLocator(unitId, Math.max(0, Number(currentIndex) || 0), lesson);
+      const rawVocabForBoard = Array.isArray(lesson?.vocab)
+        ? lesson.vocab
+        : Array.isArray(lesson?.vocabulary)
+          ? lesson.vocabulary
+          : [];
+      const cleanVocabForBoard = rawVocabForBoard
+        .map((v) => ({
+          term: String(v?.term || v?.word || '').trim(),
+          definition: String(v?.definition || v?.def || '').trim(),
+          phonetic: String(v?.phonetic || v?.pronunciation || '').trim(),
+        }))
+        .filter((v) => v.term && v.definition);
       window.__HH_ACTIVE_STAGE_BOARD_META__ = {
         unitId,
         lessonId: (lesson && lesson.id) || '',
@@ -7575,6 +7599,7 @@ export function renderLesson(lesson) {
         enquiryQuestion: enquiryText || '',
         textbookLabel: tbLocForBoard ? tbLocForBoard.fullLabel || `Textbook ${tbLocForBoard.pageLabel}` : '',
         exerciseBookOn,
+        vocab: cleanVocabForBoard,
       };
       hydrateStageQuestionBars(rootEl, {
         unitId,

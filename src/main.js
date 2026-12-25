@@ -266,6 +266,9 @@ export function syncStaffUiState() {
     document.querySelectorAll('.teacher-only-guidance-drawer').forEach((det) => {
       det.style.display = active ? 'block' : 'none';
     });
+    if (typeof window !== 'undefined' && typeof window.refreshTeacherClassesStrip === 'function') {
+      window.refreshTeacherClassesStrip();
+    }
   }
   try {
     localStorage.removeItem('teacherMode');

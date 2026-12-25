@@ -54,6 +54,10 @@ import {
   startDiagnosticBenchmark,
   sampleDiagnosticQuestions,
 } from './diagnostic_benchmark.js';
+import {
+  renderTeacherClassesStripHTML,
+  hydrateTeacherClassesStrip,
+} from './engine/teacher_classes_strip.js';
 
 export function getUnits({ includeHidden = false } = {}) {
   if (!window.db) return [];
@@ -427,6 +431,7 @@ export function renderDashboard() {
 
   let html = `
     <div class="homepage-dashboard-container ${pinnedFocusClass} ${pinnedList.length > 0 ? 'has-pinned-courses' : ''} ${parts.isReturning ? 'hh-dash-returning' : 'hh-dash-cold'} ${parts.hasColdStarter && !isLockedPrimaryDash ? 'hh-has-cold-starter' : ''} ${initialKs2Calm ? 'hh-dash-ks2-calm' : ''}">
+      ${!isLockedPrimaryDash ? renderTeacherClassesStripHTML() : ''}
       ${schoolBannerHtml}
       <div class="hh-dash-layout">
         <div class="hh-dash-main">
@@ -894,6 +899,7 @@ export function renderDashboard() {
     </div>
   `;
   container.innerHTML = html;
+  hydrateTeacherClassesStrip(container);
 
   const showAllBtn = container.querySelector('#hh-toggle-staff-show-all');
   if (showAllBtn) {
@@ -2043,6 +2049,7 @@ export async function renderInteractiveQuiz(options = {}) {
   `;
 
   container.innerHTML = html;
+  hydrateTeacherClassesStrip(container);
 
   // Bind Keyboard navigation
   if (!window._selfQuizKeyHandlerAttached) {

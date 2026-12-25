@@ -2846,6 +2846,9 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     if (enable) {
       panel.classList.add('donow-presentation-mode');
       document.body?.classList.add('donow-whiteboard-active');
+      if (typeof window !== 'undefined' && typeof window.mountTeachFlowBar === 'function') {
+        window.mountTeachFlowBar(panel, 'donow');
+      }
       if (btn) {
         btn.innerHTML = '<i class="fa-solid fa-compress" style="color: #ffffff;"></i> Exit (Esc)';
         btn.classList.add('active');
@@ -2866,6 +2869,7 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     } else {
       panel.classList.remove('donow-presentation-mode');
       document.body?.classList.remove('donow-whiteboard-active');
+      panel.querySelectorAll('.hh-tf-bar').forEach((el) => el.remove());
       if (btn) {
         btn.innerHTML = '<i class="fa-solid fa-expand" style="color: #0284c7;"></i> <span>Whiteboard</span>';
         btn.classList.remove('active');

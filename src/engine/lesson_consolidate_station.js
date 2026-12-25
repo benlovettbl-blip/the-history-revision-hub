@@ -880,6 +880,9 @@ function renderProjectorPortal(lessonId) {
       </div>
     </div>
   `;
+  if (typeof window !== 'undefined' && typeof window.mountTeachFlowBar === 'function' && portal.firstElementChild) {
+    window.mountTeachFlowBar(portal.firstElementChild, 'plenary', { inset: true });
+  }
 }
 
 function formatSec(sec) {
