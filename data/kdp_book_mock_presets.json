@@ -128,7 +128,7 @@
       "id": "kdp_book_unseen_1",
       "title": "HistoryStep Revision Book: Unseen Practice Paper 2A (p. 62)",
       "bookPages": "p. 62",
-      "selfMarkPage": "p. 75",
+      "selfMarkPage": "p. 73",
       "questions": [
         {
           "slotId": "p2p_q1a",
@@ -175,9 +175,9 @@
     },
     {
       "id": "kdp_book_unseen_2",
-      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B (p. 76)",
-      "bookPages": "p. 76",
-      "selfMarkPage": "p. 89",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B (p. 74)",
+      "bookPages": "p. 74",
+      "selfMarkPage": "p. 85",
       "questions": [
         {
           "slotId": "p2p_q1a",
@@ -328,7 +328,7 @@
       "id": "kdp_book_unseen_1",
       "title": "HistoryStep Revision Book: Unseen Practice Paper 2B — Mock 1 (p. 60)",
       "bookPages": "p. 60",
-      "selfMarkPage": "p. 73",
+      "selfMarkPage": "p. 71",
       "questions": [
         {
           "slotId": "p2b_q1a",
@@ -370,9 +370,9 @@
     },
     {
       "id": "kdp_book_unseen_2",
-      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B — Mock 2 (p. 74)",
-      "bookPages": "p. 74",
-      "selfMarkPage": "p. 87",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B — Mock 2 (p. 72)",
+      "bookPages": "p. 72",
+      "selfMarkPage": "p. 83",
       "questions": [
         {
           "slotId": "p2b_q1a",

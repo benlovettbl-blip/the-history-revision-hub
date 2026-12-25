@@ -1,11 +1,11 @@
 /**
  * scripts/lib/kdp_book_cme.mjs
  *
- * Unit-specific data, 96-page map, 4-map Natural Earth monochrome atlas prep,
+ * Unit-specific data, 92-page map, 4-map Natural Earth monochrome atlas prep,
  * neutral terminology & UN resolutions reference, 120-question retrieval selector,
  * Who's Who dossier (20 balanced figures & institutions + 15 anchor dates),
  * 2026+ Paper 2 Period Study (Option P5) Exam Technique, 4 Annotated Grade 9 Models,
- * TWO Full Unseen Practice Papers (32 marks each, 55 mins each) + 8 Ruled Writing Pages
+ * TWO Full Unseen Practice Papers (32 marks each, 55 mins each) + 6 Ruled Writing Pages
  * apiece + Complete Grade 9 Worked Answers + Self-Marking Guides with live
  * 1-Click Mock Review Studio QRs, and KDP Listing Sheet for:
  *
@@ -36,7 +36,7 @@ function renderExamLines(count, cls = '') {
 }
 
 // =========================================================================
-// BOOK METADATA (EXACT 96-PAGE EVEN LAYOUT · SPINE 5.49 mm · £2.15 UK TIER)
+// BOOK METADATA (EXACT 92-PAGE EVEN LAYOUT · SPINE 5.262 mm · £2.15 UK TIER)
 // =========================================================================
 
 export const CME_META = {
@@ -107,7 +107,7 @@ export const CME_META = {
   practiceFullBlurb:
     '4-Map Territorial Atlas, Dual-Perspective Glossary, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
   backCoverLead:
-    'Everything you need for <b>Edexcel Paper 2 (Option P5)</b> in one calm, balanced 96-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option P5)</b> in one calm, balanced 92-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Impartiality compliant with Education Act 1996 ss.406&ndash;407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393, Public Domain.',
   backCoverKts: [
@@ -152,11 +152,11 @@ export const CME_META = {
     <div><b>pp. 44&ndash;55</b> &mdash; 120 Quick-Fire Quiz Questions</div>
     <div><b>pp. 56&ndash;57</b> &mdash; Technique, Caps &amp; Glossary</div>
     <div><b>pp. 58&ndash;61</b> &mdash; 4 Grade 9 Worked Model Answers</div>
-    <div><b>pp. 62&ndash;70</b> &mdash; Unseen Paper 2A + Writing Pages</div>
-    <div><b>pp. 71&ndash;75</b> &mdash; Paper 2A Answers &amp; Feedback QR</div>
-    <div><b>pp. 76&ndash;84</b> &mdash; Unseen Paper 2B + Writing Pages</div>
-    <div><b>pp. 85&ndash;89</b> &mdash; Paper 2B Answers &amp; Progress QR</div>
-    <div><b>pp. 90&ndash;96</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
+    <div><b>pp. 62&ndash;68</b> &mdash; Unseen Paper 2A + Writing Pages</div>
+    <div><b>pp. 69&ndash;73</b> &mdash; Paper 2A Answers &amp; Feedback QR</div>
+    <div><b>pp. 74&ndash;80</b> &mdash; Unseen Paper 2B + Writing Pages</div>
+    <div><b>pp. 81&ndash;85</b> &mdash; Paper 2B Answers &amp; Progress QR</div>
+    <div><b>pp. 86&ndash;92</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
@@ -217,11 +217,11 @@ export const CME_META = {
 };
 
 // =========================================================================
-// 96-PAGE EVEN MAP (EXACT L/R PARITY)
+// 92-PAGE EVEN MAP (EXACT L/R PARITY)
 // =========================================================================
 
 export function buildCmePageMap(lessonCount) {
-  // Expected lessonCount = 16 -> totalPages = 96
+  // Expected lessonCount = 16 -> totalPages = 92
   const spreadStart = 6;
   const spreadEnd = 5 + lessonCount * 2; // 37
   const bigPicture = spreadEnd + 1; // 38 (L)
@@ -236,24 +236,24 @@ export function buildCmePageMap(lessonCount) {
   const capsGloss = quizEnd + 2; // 57 (R)
   const modelsStart = quizEnd + 3; // 58 (L)
   const modelsEnd = modelsStart + 3; // 61 (R)
-  // Practice Paper 2A (14p: 62-75)
+  // Practice Paper 2A (12p: 62-73)
   const practiceASec = modelsEnd + 1; // 62 (L)
   const practiceAWriteStart = practiceASec + 1; // 63 (R)
-  const practiceAWriteEnd = practiceAWriteStart + 7; // 70 (L)
-  const practiceAModelsStart = practiceAWriteEnd + 1; // 71 (R)
-  const practiceAModelsEnd = practiceAModelsStart + 3; // 74 (L)
-  const practiceASelfMark = practiceAModelsEnd + 1; // 75 (R)
-  // Practice Paper 2B (14p: 76-89)
-  const practiceBSec = practiceASelfMark + 1; // 76 (L)
-  const practiceBWriteStart = practiceBSec + 1; // 77 (R)
-  const practiceBWriteEnd = practiceBWriteStart + 7; // 84 (L)
-  const practiceBModelsStart = practiceBWriteEnd + 1; // 85 (R)
-  const practiceBModelsEnd = practiceBModelsStart + 3; // 88 (L)
-  const practiceBSelfMark = practiceBModelsEnd + 1; // 89 (R)
-  // Answer Key (6p: 90-95) + Back Inside (96)
-  const quizAnsStart = practiceBSelfMark + 1; // 90 (L)
-  const quizAnsEnd = quizAnsStart + 5; // 95 (R)
-  const backInside = quizAnsEnd + 1; // 96 (L)
+  const practiceAWriteEnd = practiceAWriteStart + 5; // 68 (L)
+  const practiceAModelsStart = practiceAWriteEnd + 1; // 69 (R)
+  const practiceAModelsEnd = practiceAModelsStart + 3; // 72 (L)
+  const practiceASelfMark = practiceAModelsEnd + 1; // 73 (R)
+  // Practice Paper 2B (12p: 74-85)
+  const practiceBSec = practiceASelfMark + 1; // 74 (L)
+  const practiceBWriteStart = practiceBSec + 1; // 75 (R)
+  const practiceBWriteEnd = practiceBWriteStart + 5; // 80 (L)
+  const practiceBModelsStart = practiceBWriteEnd + 1; // 81 (R)
+  const practiceBModelsEnd = practiceBModelsStart + 3; // 84 (L)
+  const practiceBSelfMark = practiceBModelsEnd + 1; // 85 (R)
+  // Answer Key (6p: 86-91) + Back Inside (92)
+  const quizAnsStart = practiceBSelfMark + 1; // 86 (L)
+  const quizAnsEnd = quizAnsStart + 5; // 91 (R)
+  const backInside = quizAnsEnd + 1; // 92 (L)
   return {
     lessonCount,
     spreadStart,
@@ -1524,11 +1524,11 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
   const p = startPage;
   const pages = [];
 
-  // p (R): Q1(a) & Q1(b)
+  // p (R): Q1(a) & Q1(b) (1 of 6)
   pages.push(`
   <section class="page recto info-page exw-page cme-exw-page" data-page="${p}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 6)</div>
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -1552,11 +1552,11 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
     </footer>
   </section>`);
 
-  // p+1 (L): Q2 Plan + Start
+  // p+1 (L): Q2 Plan + Start (2 of 6)
   pages.push(`
   <section class="page verso info-page exw-page cme-exw-page" data-page="${p + 1}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 6)</div>
       <div class="mini-right">Q2 Plan &amp; Start &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -1576,11 +1576,11 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
     </footer>
   </section>`);
 
-  // p+2 (R): Q2 Continued
+  // p+2 (R): Q2 Continued (3 of 6)
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p + 2}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (3 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (3 of 6)</div>
       <div class="mini-right">Q2 (continued)</div>
     </header>
     <div class="exw-qhead">
@@ -1591,103 +1591,68 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
     <div class="exw-mini-bar"><b>Q2 CHECK:</b> <span class="chk-sq"></span> In chronological order &nbsp; <span class="chk-sq"></span> 3+ aspects (not just the 2 bullets) &nbsp; <span class="chk-sq"></span> Zero diary / first-person style</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Next: Q3 First Chosen Option on pp. ${p + 3}&ndash;${p + 4}</span>
+      <span>HistoryStep &middot; Next: Q3 First Chosen Option on p. ${p + 3}</span>
       <span>Page ${p + 2} of ${totalPages}</span>
     </footer>
   </section>`);
 
-  // p+3 (L) & p+4 (R): Q3 Choice 1
+  // p+3 (L): Q3 Choice 1 (4 of 6)
   pages.push(`
   <section class="page verso info-page exw-page" data-page="${p + 3}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (4 of 8)</div>
-      <div class="mini-right">Q3 First Choice (1 of 2) &middot; p. ${promptPage}</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (4 of 6)</div>
+      <div class="mini-right">Q3 First Choice &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">Q3 #1</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
       <div class="exw-meta"><span>13.5 mins</span><b>___ / 8</b></div>
     </div>
     <div class="exw-tip">${esc(q3Hint)}</div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q3 REMINDER:</b> Explain <b>what difference X made for Y</b> &mdash; avoid retelling X as a flat story.</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
+    <div class="exw-mini-bar"><b>Q3 #1 CHECK:</b> <span class="chk-sq"></span> 2&ndash;3 distinct points &nbsp; <span class="chk-sq"></span> Exact dates &amp; actors &nbsp; <span class="chk-sq"></span> Every paragraph ends echoing Y</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Q3 Choice 1 continues on p. ${p + 4}</span>
+      <span>HistoryStep &middot; Next: Q3 Second Chosen Option on p. ${p + 4}</span>
       <span>Page ${p + 3} of ${totalPages}</span>
     </footer>
   </section>`);
 
+  // p+4 (R): Q3 Choice 2 (5 of 6)
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p + 4}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (5 of 8)</div>
-      <div class="mini-right">Q3 First Choice (2 of 2)</div>
-    </header>
-    <div class="exw-qhead">
-      <div><span class="exw-qnum">Q3 #1</span><span class="exw-qtitle">First Chosen Option (continued)</span></div>
-      <div class="exw-meta"><span>Link to Y!</span></div>
-    </div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>CHECK:</b> <span class="chk-sq"></span> 2&ndash;3 distinct points &nbsp; <span class="chk-sq"></span> Exact dates &amp; actors &nbsp; <span class="chk-sq"></span> Every paragraph ends echoing Y</div>
-    <footer class="footer">
-      <span>HistoryStep &middot; Next: Q3 Second Chosen Option on pp. ${p + 5}&ndash;${p + 6}</span>
-      <span>Page ${p + 4} of ${totalPages}</span>
-    </footer>
-  </section>`);
-
-  // p+5 (L) & p+6 (R): Q3 Choice 2
-  pages.push(`
-  <section class="page verso info-page exw-page" data-page="${p + 5}" data-kind="exam-write">
-    <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (6 of 8)</div>
-      <div class="mini-right">Q3 Second Choice (1 of 2) &middot; p. ${promptPage}</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (5 of 6)</div>
+      <div class="mini-right">Q3 Second Choice &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">Q3 #2</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
       <div class="exw-meta"><span>13.5 mins</span><b>___ / 8</b></div>
     </div>
     <div class="exw-tip">${esc(q3Hint)}</div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q3 REMINDER:</b> Stay inside your 13.5-minute pace so you finish the whole paper comfortably.</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
+    <div class="exw-mini-bar"><b>Q3 #2 CHECK:</b> <span class="chk-sq"></span> Exact focus on Y &nbsp; <span class="chk-sq"></span> Dated proof &nbsp; <span class="chk-sq"></span> Extra continuation space on p. ${p + 5} if needed</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Q3 Choice 2 continues on p. ${p + 6}</span>
-      <span>Page ${p + 5} of ${totalPages}</span>
+      <span>HistoryStep &middot; Next: Extra Space / Green-Pen Upgrade on p. ${p + 5}</span>
+      <span>Page ${p + 4} of ${totalPages}</span>
     </footer>
   </section>`);
 
+  // p+5 (L): Extra Space / Green-Pen Upgrade Page (6 of 6)
   pages.push(`
-  <section class="page recto info-page exw-page" data-page="${p + 6}" data-kind="exam-write">
+  <section class="page verso info-page exw-page" data-page="${p + 5}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (7 of 8)</div>
-      <div class="mini-right">Q3 Second Choice (2 of 2)</div>
-    </header>
-    <div class="exw-qhead">
-      <div><span class="exw-qnum">Q3 #2</span><span class="exw-qtitle">Second Chosen Option (continued)</span></div>
-      <div class="exw-meta"><span>Link to Y!</span></div>
-    </div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>CHECK:</b> <span class="chk-sq"></span> 2&ndash;3 distinct points &nbsp; <span class="chk-sq"></span> Exact dates &amp; actors &nbsp; <span class="chk-sq"></span> Every paragraph ends echoing Y</div>
-    <footer class="footer">
-      <span>HistoryStep &middot; Extra Space / Redraft page on p. ${p + 7} &middot; Answers on pp. ${modelsRange}</span>
-      <span>Page ${p + 6} of ${totalPages}</span>
-    </footer>
-  </section>`);
-
-  // p+7 (L): Extra Space / Green-Pen Upgrade Page
-  pages.push(`
-  <section class="page verso info-page exw-page" data-page="${p + 7}" data-kind="exam-write">
-    <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (8 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (6 of 6)</div>
       <div class="mini-right">Extra Space &amp; Green-Pen Redraft</div>
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">EXTRA</span><span class="exw-qtitle">Additional Space or Green-Pen Paragraph Upgrade</span></div>
       <div class="exw-meta"><span>Q#: _____</span></div>
     </div>
-    <div class="exw-tip">Use this page if a question ran long &mdash; or after self-marking, re-write your single weakest paragraph cleanly in green pen.</div>
+    <div class="exw-tip">Use this page if a question ran long &mdash; or after self-marking, re-write your weakest paragraph cleanly in green pen.</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
+    <div class="exw-mini-bar"><b>STOP!</b> Finish writing under 55-minute timing before turning to <b>pp. ${modelsRange}</b> for Grade 9 Answers!</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Ready? Turn right to p. ${p + 8} for complete Grade 9 Worked Answers!</span>
-      <span>Page ${p + 7} of ${totalPages}</span>
+      <span>HistoryStep &middot; Ready? Turn right to p. ${p + 6} for complete Grade 9 Worked Answers!</span>
+      <span>Page ${p + 5} of ${totalPages}</span>
     </footer>
   </section>`);
 
@@ -1695,7 +1660,7 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
 }
 
 // =========================================================================
-// UNSEEN PRACTICE PAPER 2A (pp. 62–75)
+// UNSEEN PRACTICE PAPER 2A (pp. 62–73)
 // =========================================================================
 
 export function renderCmePracticeAPrompt({ pm, totalPages }) {
@@ -2044,7 +2009,7 @@ export function renderCmePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages
 }
 
 // =========================================================================
-// UNSEEN PRACTICE PAPER 2B (pp. 76–89)
+// UNSEEN PRACTICE PAPER 2B (pp. 74–85)
 // =========================================================================
 
 export function renderCmePracticeBPrompt({ pm, totalPages }) {
@@ -2618,7 +2583,7 @@ export const CME_EXTRA_CSS = `
 `;
 
 // =========================================================================
-// KDP UPLOAD LISTING SHEET (Conflict in the Middle East, 96p)
+// KDP UPLOAD LISTING SHEET (Conflict in the Middle East, 92p)
 // =========================================================================
 
 export function buildCmeListingSheetMd({ meta, data, dims, interiorFile, coverFile }) {
@@ -2662,7 +2627,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>50-Year Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier (20 balanced figures &amp; institutions) + 15 Anchor Dates</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (KT 1–KT 3 + three Mixed-KT Challenges) with a <b>complete Answer Key at the back</b>.</li>
   <li><b>Paper 2P Exam Technique Cheat Sheet</b> (32 marks, 55 mins — updated 1h 50m Paper 2 timing &amp; 2025/2026+ split Q1(a)/(b) format), Top 8 Mark Caps, 10-Term Glossary &amp; <b>4 Annotated Grade 9 Worked Model Answers</b> (Q1 4+4m, Q2 Narrative 8m, Q3a &amp; Q3b Importance 8m each).</li>
-  <li><b>TWO Full Unseen Exam-Style Practice Papers (Option P5, 32 marks each!)</b>, each with <b>8 ruled timed writing pages</b>, complete Grade 9 worked answers for <b>all</b> Q3 choices, Self-Marking Guides, a Progress Comparison Tracker &amp; <b>free QR Mock Feedback Generators</b> (zero logins, 100% browser-private).</li>
+  <li><b>TWO Full Unseen Exam-Style Practice Papers (Option P5, 32 marks each!)</b>, each with <b>6 ruled timed writing pages</b> (12 total), complete Grade 9 worked answers for <b>all</b> Q3 choices, Self-Marking Guides, a Progress Comparison Tracker &amp; <b>free QR Mock Feedback Generators</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
 </ul>
 <p><b>100% genuine archives &amp; original Natural Earth cartography — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>

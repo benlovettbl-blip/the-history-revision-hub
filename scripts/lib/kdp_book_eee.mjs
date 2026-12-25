@@ -1,17 +1,17 @@
 /**
  * scripts/lib/kdp_book_eee.mjs
  *
- * Unit-specific data, exact 96-page map, 4-map Natural Earth monochrome atlas
+ * Unit-specific data, exact 92-page map, 4-map Natural Earth monochrome atlas
  * rasteriser (2 large crisp landscape maps per page across pp. 34–35),
  * Master Reference Matrices (pp. 36–37), Synoptic Turning Points & 16-Mark
  * Essay Planning Lab (pp. 38–39), 120-question retrieval selector (pp. 40–51),
  * 2024+/2026+ Paper 2 British Depth Study (Option B4) Exam Technique, Top 8
  * Mark Caps & Command-Word Glossary (pp. 52–53), 6-page Grade 9 Worked Model
  * Answers & Examiner Upgrade Labs (pp. 54–59), TWO Full Unseen 32-Mark Practice
- * Paper 2B Mocks (pp. 60–73 & pp. 74–87) with 8 Ruled Writing Pages, Complete
+ * Paper 2B Mocks (pp. 60–71 & pp. 72–83) with 6 Ruled Writing Pages, Complete
  * Grade 9 Answers (covering Q1, Q2, AND BOTH Q3 & Q4), Self-Marking Guides +
  * Live 1-Click Mock Review Studio QRs, Exam-Week Countdown & Night-Before
- * Killer Evidence Sheet (pp. 88–89), and KDP Listing Sheet for:
+ * Killer Evidence Sheet (pp. 84–85), and KDP Listing Sheet for:
  *
  *   Edexcel GCSE (9–1) History Paper 2 British Depth Study (Option B4):
  *   Early Elizabethan England, 1558–88 (`eee`).
@@ -42,7 +42,7 @@ function renderExamLines(count, cls = '') {
 }
 
 // =========================================================================
-// BOOK METADATA (EXACT 96-PAGE EVEN LAYOUT · SPINE 5.49 mm · £2.15 UK TIER)
+// BOOK METADATA (EXACT 92-PAGE EVEN LAYOUT · SPINE 5.262 mm · £2.15 UK TIER)
 // =========================================================================
 
 export const EEE_META = {
@@ -114,7 +114,7 @@ export const EEE_META = {
   practiceFullBlurb:
     '2-Page 4-Map Atlas, Plots & Laws Reference Matrices, 2024+ 3-Aspect Upgrade Labs, TWO full 32-mark Unseen Paper 2B Mocks + Writing Pages & Feedback QRs.',
   backCoverLead:
-    'Everything you need for <b>Edexcel Paper 2 (Option B4)</b> in one calm 96-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option B4)</b> in one calm 92-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option B4, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: Queen Elizabeth I, the Armada Portrait (c. 1588), Woburn Abbey version, English School, Public Domain (PD-Old-100).',
   backCoverKts: [
@@ -145,9 +145,9 @@ export const EEE_META = {
     <div><b>pp. 40&ndash;51</b> &mdash; 120 Quick-Fire Quiz Questions</div>
     <div><b>pp. 52&ndash;53</b> &mdash; Technique, Caps &amp; Glossary</div>
     <div><b>pp. 54&ndash;59</b> &mdash; Grade 9 Models &amp; Upgrade Labs</div>
-    <div><b>pp. 60&ndash;73</b> &mdash; Unseen Mock 1 + Answers &amp; QR</div>
-    <div><b>pp. 74&ndash;87</b> &mdash; Unseen Mock 2 + Answers &amp; QR</div>
-    <div><b>pp. 88&ndash;96</b> &mdash; Exam Countdown, Quiz Key &amp; Hub</div>`,
+    <div><b>pp. 60&ndash;71</b> &mdash; Unseen Mock 1 + Answers &amp; QR</div>
+    <div><b>pp. 72&ndash;83</b> &mdash; Unseen Mock 2 + Answers &amp; QR</div>
+    <div><b>pp. 84&ndash;92</b> &mdash; Exam Countdown, Quiz Key &amp; Hub</div>`,
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
@@ -208,11 +208,11 @@ export const EEE_META = {
 };
 
 // =========================================================================
-// EXACT 96-PAGE EVEN MAP (STRICT L/R PARITY THROUGHOUT)
+// EXACT 92-PAGE EVEN MAP (STRICT L/R PARITY THROUGHOUT)
 // =========================================================================
 
 export function buildEeePageMap(lessonCount) {
-  // Expected lessonCount = 12 -> totalPages = 96
+  // Expected lessonCount = 12 -> totalPages = 92
   const spreadStart = 6;
   const spreadEnd = 5 + lessonCount * 2; // 29 (R)
   const bigPicture = spreadEnd + 1; // 30 (L)
@@ -231,27 +231,27 @@ export function buildEeePageMap(lessonCount) {
   const capsGloss = quizEnd + 2; // 53 (R)
   const modelsStart = quizEnd + 3; // 54 (L)
   const modelsEnd = modelsStart + 5; // 59 (R) — 6 pages of Models & Upgrade Labs
-  // Unseen Practice Paper 2B — Mock 1 (14p: 60–73)
+  // Unseen Practice Paper 2B — Mock 1 (12p: 60–71)
   const practiceASec = modelsEnd + 1; // 60 (L)
   const practiceAWriteStart = practiceASec + 1; // 61 (R)
-  const practiceAWriteEnd = practiceAWriteStart + 7; // 68 (L)
-  const practiceAModelsStart = practiceAWriteEnd + 1; // 69 (R)
-  const practiceAModelsEnd = practiceAModelsStart + 3; // 72 (L)
-  const practiceASelfMark = practiceAModelsEnd + 1; // 73 (R)
-  // Unseen Practice Paper 2B — Mock 2 (14p: 74–87)
-  const practiceBSec = practiceASelfMark + 1; // 74 (L)
-  const practiceBWriteStart = practiceBSec + 1; // 75 (R)
-  const practiceBWriteEnd = practiceBWriteStart + 7; // 82 (L)
-  const practiceBModelsStart = practiceBWriteEnd + 1; // 83 (R)
-  const practiceBModelsEnd = practiceBModelsStart + 3; // 86 (L)
-  const practiceBSelfMark = practiceBModelsEnd + 1; // 87 (R)
-  // Exam-Week Countdown & Night-Before Evidence Sheet (2p: 88–89)
-  const countdownPage = practiceBSelfMark + 1; // 88 (L)
-  const evidenceSheetPage = countdownPage + 1; // 89 (R)
-  // Answer Key (6p: 90–95) + Back Inside (96)
-  const quizAnsStart = evidenceSheetPage + 1; // 90 (L)
-  const quizAnsEnd = quizAnsStart + 5; // 95 (R)
-  const backInside = quizAnsEnd + 1; // 96 (L)
+  const practiceAWriteEnd = practiceAWriteStart + 5; // 66 (L)
+  const practiceAModelsStart = practiceAWriteEnd + 1; // 67 (R)
+  const practiceAModelsEnd = practiceAModelsStart + 3; // 70 (L)
+  const practiceASelfMark = practiceAModelsEnd + 1; // 71 (R)
+  // Unseen Practice Paper 2B — Mock 2 (12p: 72–83)
+  const practiceBSec = practiceASelfMark + 1; // 72 (L)
+  const practiceBWriteStart = practiceBSec + 1; // 73 (R)
+  const practiceBWriteEnd = practiceBWriteStart + 5; // 78 (L)
+  const practiceBModelsStart = practiceBWriteEnd + 1; // 79 (R)
+  const practiceBModelsEnd = practiceBModelsStart + 3; // 82 (L)
+  const practiceBSelfMark = practiceBModelsEnd + 1; // 83 (R)
+  // Exam-Week Countdown & Night-Before Evidence Sheet (2p: 84–85)
+  const countdownPage = practiceBSelfMark + 1; // 84 (L)
+  const evidenceSheetPage = countdownPage + 1; // 85 (R)
+  // Answer Key (6p: 86–91) + Back Inside (92)
+  const quizAnsStart = evidenceSheetPage + 1; // 86 (L)
+  const quizAnsEnd = quizAnsStart + 5; // 91 (R)
+  const backInside = quizAnsEnd + 1; // 92 (L)
 
   return {
     lessonCount,
@@ -1957,11 +1957,11 @@ function renderPaper2BWritingBooklet({ label, promptPage, startPage, modelsRange
   const p = startPage;
   const pages = [];
 
-  // p (R): Q1(a), Q1(b) + Q2 3-Aspect Plan Box
+  // p (R): Q1(a), Q1(b) + Q2 3-Aspect Plan Box (1 of 6)
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 6)</div>
       <div class="mini-right">Q1(a), Q1(b) &amp; Q2 Plan &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -1995,11 +1995,11 @@ function renderPaper2BWritingBooklet({ label, promptPage, startPage, modelsRange
     </footer>
   </section>`);
 
-  // p+1 (L): Q2 Start
+  // p+1 (L): Q2 Start (2 of 6)
   pages.push(`
   <section class="page verso info-page exw-page" data-page="${p + 1}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 6)</div>
       <div class="mini-right">Q2 (12 marks) &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -2014,11 +2014,11 @@ function renderPaper2BWritingBooklet({ label, promptPage, startPage, modelsRange
     </footer>
   </section>`);
 
-  // p+2 (R): Q2 Continued
+  // p+2 (R): Q2 Continued (3 of 6)
   pages.push(`
   <section class="page recto info-page exw-page" data-page="${p + 2}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (3 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (3 of 6)</div>
       <div class="mini-right">Q2 (continued)</div>
     </header>
     <div class="exw-qhead">
@@ -2029,16 +2029,16 @@ function renderPaper2BWritingBooklet({ label, promptPage, startPage, modelsRange
     <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
     <div class="exw-mini-bar"><b>Q2 CHECK:</b> <span class="chk-sq"></span> 3 distinct aspects &nbsp; <span class="chk-sq"></span> Causal analysis (not a narrative dump) &nbsp; <span class="chk-sq"></span> 6 PEEL Bookend echoes</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Next: Q3 or Q4 16-Mark Essay on pp. ${p + 3}&ndash;${p + 6}</span>
+      <span>HistoryStep &middot; Next: Q3 or Q4 16-Mark Essay on pp. ${p + 3}&ndash;${p + 5}</span>
       <span>Page ${p + 2} of ${totalPages}</span>
     </footer>
   </section>`);
 
-  // p+3 (L): Q3/Q4 Plan Box + Start of Essay
+  // p+3 (L): Q3/Q4 Plan Box + Start of Essay (4 of 6)
   pages.push(`
   <section class="page verso info-page exw-page" data-page="${p + 3}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (4 of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (4 of 6)</div>
       <div class="mini-right">Q3 or Q4 Plan &amp; Start &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
@@ -2052,56 +2052,45 @@ function renderPaper2BWritingBooklet({ label, promptPage, startPage, modelsRange
     </div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(25)}</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Essay continues on pp. ${p + 4}&ndash;${p + 6}</span>
+      <span>HistoryStep &middot; Essay continues on pp. ${p + 4}&ndash;${p + 5}</span>
       <span>Page ${p + 3} of ${totalPages}</span>
     </footer>
   </section>`);
 
-  // p+4 (R), p+5 (L), p+6 (R): Q3/Q4 Ruled Essay Pages
-  for (let i = 0; i < 3; i++) {
-    const curP = p + 4 + i;
-    const side = curP % 2 === 0 ? 'verso' : 'recto';
-    const isLastEssay = i === 2;
-    pages.push(`
-  <section class="page ${side} info-page exw-page" data-page="${curP}" data-kind="exam-write">
+  // p+4 (R): Q3/Q4 Essay Continued (5 of 6)
+  pages.push(`
+  <section class="page recto info-page exw-page" data-page="${p + 4}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (${5 + i} of 8)</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (5 of 6)</div>
       <div class="mini-right">Q3 / Q4 Essay (continued)</div>
     </header>
     <div class="exw-qhead">
-      <div><span class="exw-qnum">Q3/Q4 (cont.)</span><span class="exw-qtitle">${isLastEssay ? 'Final Aspect + Sustained Criteria Verdict' : 'Keep each of your 3 aspects in its own PEEL paragraph'}</span></div>
+      <div><span class="exw-qnum">Q3/Q4 (cont.)</span><span class="exw-qtitle">Keep each of your 3 aspects in its own PEEL paragraph</span></div>
       <div class="exw-meta"><span>3+ aspects!</span></div>
     </div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(isLastEssay ? 27 : 29)}</div>
-    ${
-      isLastEssay
-        ? `<div class="exw-mini-bar"><b>2024+ ESSAY CHECK:</b> <span class="chk-sq"></span> 3+ distinct aspects (beats 11/16 cap!) &nbsp; <span class="chk-sq"></span> Sustained criteria &nbsp; <span class="chk-sq"></span> Zero dates past 1588</div>`
-        : ''
-    }
+    <div class="exw-lines exw-lines-margin">${renderExamLines(29)}</div>
     <footer class="footer">
-      <span>HistoryStep &middot; ${isLastEssay ? `Extra Space / Green-Pen Upgrade on p. ${p + 7}` : `Continues on p. ${curP + 1}`}</span>
-      <span>Page ${curP} of ${totalPages}</span>
+      <span>HistoryStep &middot; Continues on p. ${p + 5}</span>
+      <span>Page ${p + 4} of ${totalPages}</span>
     </footer>
   </section>`);
-  }
 
-  // p+7 (L): Extra Space / Green-Pen Upgrade Sheet
+  // p+5 (L): Q3/Q4 Final Aspect, Sustained Criteria Verdict & Extra/Green-Pen Space (6 of 6)
   pages.push(`
-  <section class="page verso info-page exw-page" data-page="${p + 7}" data-kind="exam-write">
+  <section class="page verso info-page exw-page" data-page="${p + 5}" data-kind="exam-write">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (8 of 8)</div>
-      <div class="mini-right">Extra Space &amp; Green-Pen Upgrades</div>
+      <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (6 of 6)</div>
+      <div class="mini-right">Final Aspect, Verdict &amp; Extra Space</div>
     </header>
     <div class="exw-qhead">
-      <div><span class="exw-qnum">EXTRA</span><span class="exw-qtitle">Continuation Lines OR Green-Pen Paragraph Upgrade</span></div>
+      <div><span class="exw-qnum">Q3/Q4 (end)</span><span class="exw-qtitle">Final Aspect, Sustained Verdict &amp; Green-Pen Space</span></div>
       <div class="exw-meta"><span>Answers: pp. ${modelsRange}</span></div>
     </div>
-    <div class="exw-tip">Finished early? Re-read every paragraph for missing dates or weak wrap-up links. After marking, rewrite your weakest paragraph here in green pen!</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
-    <div class="exw-mini-bar"><b>DONE?</b> Turn to <b>pages ${modelsRange}</b> for complete Grade 9 worked answers covering Q1, Q2, AND both Q3 &amp; Q4!</div>
+    <div class="exw-mini-bar"><b>2024+ ESSAY CHECK:</b> <span class="chk-sq"></span> 3+ distinct aspects (beats 11/16 cap!) &nbsp; <span class="chk-sq"></span> Sustained criteria &nbsp; <span class="chk-sq"></span> Zero dates past 1588</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Grade 9 Worked Answers begin on p. ${p + 8}</span>
-      <span>Page ${p + 7} of ${totalPages}</span>
+      <span>HistoryStep &middot; Grade 9 Worked Answers begin on p. ${p + 6}</span>
+      <span>Page ${p + 5} of ${totalPages}</span>
     </footer>
   </section>`);
 
@@ -2109,7 +2098,7 @@ function renderPaper2BWritingBooklet({ label, promptPage, startPage, modelsRange
 }
 
 // =========================================================================
-// UNSEEN PRACTICE PAPER 2B — MOCK 1 (pp. 60–73)
+// UNSEEN PRACTICE PAPER 2B — MOCK 1 (pp. 60–71)
 // =========================================================================
 
 export function renderEeePracticeAPrompt({ pm, totalPages }) {
@@ -2448,7 +2437,7 @@ export function renderEeePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages
 }
 
 // =========================================================================
-// UNSEEN PRACTICE PAPER 2B — MOCK 2 (pp. 74–87)
+// UNSEEN PRACTICE PAPER 2B — MOCK 2 (pp. 72–83)
 // =========================================================================
 
 export function renderEeePracticeBPrompt({ pm, totalPages }) {
@@ -2786,7 +2775,7 @@ export function renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
 }
 
 // =========================================================================
-// EXAM-WEEK COUNTDOWN (p. 88) & NIGHT-BEFORE KILLER EVIDENCE SHEET (p. 89)
+// EXAM-WEEK COUNTDOWN (p. 84) & NIGHT-BEFORE KILLER EVIDENCE SHEET (p. 85)
 // =========================================================================
 
 export function renderEeeCountdownPage({ meta, pm, pageNo, totalPages }) {
@@ -2797,7 +2786,7 @@ export function renderEeeCountdownPage({ meta, pm, pageNo, totalPages }) {
     ['DAY 4 (KT 2)', 'Re-blurt KT 2.3 & 2.4 (pp. 18–21) + trace Map 3 Armada (p. 35). Review Q2 PEEL Bookend Model (p. 55).'],
     ['DAY 3 (KT 3)', 'Re-blurt KT 3.1 & 3.2 (pp. 22–25) + check Poor Laws (1563/72/76) on p. 37. Ban all post-1588 AQA facts!'],
     ['DAY 2 (KT 3)', 'Re-blurt KT 3.3 & 3.4 (pp. 26–29) + trace Map 4 Virginia (p. 35). Practise Mixed-KT Quiz C (pp. 50–51).'],
-    ['NIGHT BEFORE', 'NO CRAMMING! Spend 15 mins scanning Who’s Who (pp. 32–33), 15 Anchor Dates & Killer Evidence Sheet (p. 89). Sleep early!'],
+    ['NIGHT BEFORE', `NO CRAMMING! Spend 15 mins scanning Who’s Who (pp. 32–33), 15 Anchor Dates & Killer Evidence Sheet (p. ${pm.evidenceSheetPage}). Sleep early!`],
   ];
 
   const topics = [
@@ -2940,7 +2929,7 @@ export function renderEeeEvidenceSheetPage({ meta, pm, pageNo, totalPages }) {
 }
 
 // =========================================================================
-// KDP UPLOAD LISTING SHEET (Early Elizabethan England, 96p)
+// KDP UPLOAD LISTING SHEET (Early Elizabethan England, 92p)
 // =========================================================================
 
 export function buildEeeListingSheetMd({ meta, data, dims, interiorFile, coverFile }) {
@@ -2983,7 +2972,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>2-Page 4-Map Elizabethan Historical Atlas</b> (1558 Foreign Threats, 1569 Northern Earls, 1588 Spanish Armada, 1584–90 Raleigh &amp; Roanoke) + <b>2-Page Master Reference Matrices</b> (Government, 1559 Settlement, All 4 Catholic Plots Compared, Poor Laws 1563–76 &amp; Virginia Failure Taxonomy) + <b>Synoptic Turning Points &amp; 16-Mark Essay Planning Lab</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> across KT 1–KT 3 plus three Mixed-KT Challenges with a <b>complete 6-page Answer Key</b> at the back.</li>
   <li><b>2024+/2026+ Paper 2B Exam Technique Cheat Sheet</b> (explicitly teaching the 3-Aspect rule, PEEL Bookends &amp; zero SPaG), Top 8 Mark Caps, 10-Term Glossary &amp; <b>6 Pages of Grade 9 Worked Models + Examiner Upgrade Labs</b>.</li>
-  <li><b>TWO Full Unseen 32-Mark Practice Paper 2B Mocks</b> + 8 ruled timed writing pages apiece + complete Grade 9 worked answers (covering Q1, Q2, AND BOTH Q3 &amp; Q4) + Self-Marking Guides wired to free <b>1-Click Mock Review Studio QRs</b> + 7-Day Exam Countdown &amp; Night-Before Killer Evidence Sheet.</li>
+  <li><b>TWO Full Unseen 32-Mark Practice Paper 2B Mocks</b> + 6 ruled timed writing pages apiece (12 total) + complete Grade 9 worked answers (covering Q1, Q2, AND BOTH Q3 &amp; Q4) + Self-Marking Guides wired to free <b>1-Click Mock Review Studio QRs</b> + 7-Day Exam Countdown &amp; Night-Before Killer Evidence Sheet.</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps and interactive Hide &amp; Blurt mode at historystep.co.uk (zero logins, zero ads — works 100% offline too).</li>
 </ul>
 <p><b>100% genuine museum archives &amp; original cartography — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
@@ -3115,7 +3104,7 @@ export const EEE_EXTRA_CSS = `
     /* Writing Booklet tall Q2 plan strip (pp. 61 & 75) */
     .eee-plan-tall div { height: 48mm; }
 
-    /* Countdown page p. 88 balanced fill + Exam-Day Readiness Log */
+    /* Countdown page p. 84 balanced fill + Exam-Day Readiness Log */
     .eee-cd-page .eee-cd-row { padding: 2.25mm 2.8mm; }
     .eee-cd-page .eee-rag-tbl td { padding: 2.05mm 2.2mm; font-size: 7.95pt; }
     .eee-exam-ready-box {
@@ -3455,7 +3444,7 @@ export const EEE_EXTRA_CSS = `
       color: #000000;
     }
 
-    /* Paper 2B Prompt Sheet Essay Choices (pp. 60 & 74) */
+    /* Paper 2B Prompt Sheet Essay Choices (pp. 60 & 72) */
     .eee-essay-choices {
       display: flex;
       flex-direction: column;
@@ -3482,7 +3471,7 @@ export const EEE_EXTRA_CSS = `
       padding-left: 4.8mm;
     }
 
-    /* 7-Day Exam Countdown & 12-Topic Confidence Check (p. 88) */
+    /* 7-Day Exam Countdown & 12-Topic Confidence Check (p. 84) */
     .eee-cd-list {
       display: flex;
       flex-direction: column;
@@ -3535,7 +3524,7 @@ export const EEE_EXTRA_CSS = `
     }
     .eee-rag-tbl tr:nth-child(even) td { background: #f9fafb; }
 
-    /* Night-Before Killer Evidence Sheet (p. 89) */
+    /* Night-Before Killer Evidence Sheet (p. 85) */
     .eee-ev-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
