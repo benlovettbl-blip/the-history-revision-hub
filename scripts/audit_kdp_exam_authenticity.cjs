@@ -20,7 +20,16 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { hasRetrievalCollision } = require('./lib/retrieval_selector.cjs');
 
-const CURATED_QUIZ_UNITS = new Set(['edexcel_medicine', 'weimar_nazi_germany', 'gcse_cold_war', 'eee', 'cme_new', 'crime_punishment']);
+const CURATED_QUIZ_UNITS = new Set([
+  'edexcel_medicine',
+  'weimar_nazi_germany',
+  'gcse_cold_war',
+  'eee',
+  'cme_new',
+  'crime_punishment',
+  'aqa_he_elizabeth_2027_spanish_armada',
+  'aqa_he_norman_2027_battle_of_hastings',
+]);
 
 const QUIZ_SPEC_CONCEPTS = {
   crime_punishment: [
@@ -205,10 +214,51 @@ const QUIZ_SPEC_CONCEPTS = {
     ['Gulf War (1991) & Madrid', /gulf war|1991|saddam|madrid/i],
     ['Oslo Accords (1993), PNA & Oslo II (1995)', /oslo|rabin|palestinian national authority|\bpna\b|oslo ii|1995|jordan.*1994/i],
   ],
+  aqa_he_elizabeth_2027_spanish_armada: [
+    ['Plymouth / weather gauge', /plymouth|weather gauge/i],
+    ['Crescent formation (130 ships)', /crescent|130\s+ships/i],
+    ['Isle of Wight / Solent', /isle of wight|solent/i],
+    ['Calais fireships (8 hulks)', /calais|fireship/i],
+    ['Dunkirk / Flemish sandbanks', /dunkirk|sandbank|shoal/i],
+    ['Justin of Nassau / Dutch flyboats', /justin of nassau|flyboat/i],
+    ['Treaty of Nonsuch (1585)', /nonsuch|1585/i],
+    ['Duke of Parma / Army of Flanders', /parma|army of flanders/i],
+    ['Gravelines broadsides', /gravelines|broadside/i],
+    ['Race-built galleons / Hawkins / Baker', /race[- ]built|hawkins|matthew baker/i],
+    ['Four-wheeled gun carriages', /four[- ]wheeled|truck carriage/i],
+    ['Charles Howard / Francis Drake', /howard|drake/i],
+    ['Duke of Medina Sidonia', /medina sidonia/i],
+    ['Cadiz raid (1587)', /cadiz|1587/i],
+    ['Tilbury speech (9 Aug OS / 19 Aug NS)', /tilbury|19\s*aug|9\s*aug/i],
+    ['Atlantic storms / Scotland / Ireland wrecks', /scotland|ireland|gale|wreck/i],
+    ['Flavit Jehovah medals', /flavit jehovah|god blew/i],
+    ['Beacon chain / Privy Council', /beacon|privy council|walsingham|burghley/i],
+  ],
+  aqa_he_norman_2027_battle_of_hastings: [
+    ['Pevensey Roman walls (28 Sept)', /pevensey|28\s*sept/i],
+    ['Hastings motte-and-bailey', /motte|hastings.*fort|hastings.*castle/i],
+    ['Stamford Bridge (25 Sept)', /stamford bridge|hardrada|25\s*sept/i],
+    ['Forced march (~250 miles)', /250\s*mile|190\s*mile|forced march/i],
+    ['Edwin and Morcar absent', /edwin|morcar/i],
+    ['Senlac Ridge (750m / 275 ft ASL)', /senlac|750|275/i],
+    ['Telham Hill (~360 ft ASL)', /telham|360/i],
+    ['Marshy flanking streams / Anderida Weald', /marsh|boggy|anderida|weald/i],
+    ['Housecarls / shieldwall / Danish axes', /housecarl|shieldwall|shield wall|danish axe/i],
+    ['Fyrd discipline', /\bfyrd\b/i],
+    ['Breton left flank & helmet rally', /breton|helmet/i],
+    ['Feigned retreats', /feigned retreat/i],
+    ['High-angle archery', /archer|volley|arrow/i],
+    ['Papal banner (Alexander II)', /papal banner|alexander ii|pope/i],
+    ['Nasal helmet / kite shield / hauberk', /nasal helmet|kite shield|hauberk|chainmail/i],
+    ['Battle Abbey Chronicle / high altar', /battle abbey|high altar/i],
+    ['Dover / Winchester / Berkhamsted', /dover|winchester|berkhamsted/i],
+    ['Westminster coronation (25 Dec 1066)', /westminster|christmas|25\s*dec/i],
+  ],
 };
 
-function auditKdpQuizBank(unitId, html, sections, errors, warnings) {
+function auditKdpQuizBank(unitId, html, sections, errors, warnings, expectedCount = null) {
   const isStrict = CURATED_QUIZ_UNITS.has(unitId);
+  const targetCount = expectedCount || PAPER_RULES[unitId]?.quizExpected || 120;
   const pushIssue = (msg) => {
     if (isStrict) errors.push(`[quiz-gate] ${msg}`);
     else warnings.push(`[quiz-gate] ${msg}`);
@@ -254,8 +304,8 @@ function auditKdpQuizBank(unitId, html, sections, errors, warnings) {
     }
   }
 
-  if (qItems.length !== 120) errors.push(`[quiz-gate] [${unitId}] Expected 120 quiz questions, found ${qItems.length}.`);
-  if (aItems.length !== 120) errors.push(`[quiz-gate] [${unitId}] Expected 120 Answer Key entries, found ${aItems.length}.`);
+  if (qItems.length !== targetCount) errors.push(`[quiz-gate] [${unitId}] Expected ${targetCount} quiz questions, found ${qItems.length}.`);
+  if (aItems.length !== targetCount) errors.push(`[quiz-gate] [${unitId}] Expected ${targetCount} Answer Key entries, found ${aItems.length}.`);
 
   const uniqQ = new Set(qItems.map((x) => normText(x.q)));
   if (uniqQ.size !== qItems.length) {
@@ -309,7 +359,7 @@ function auditKdpQuizBank(unitId, html, sections, errors, warnings) {
     if (wc > 16) tooLong.push(`Q${item.num}(${wc}w)`);
   }
   if (unbolded.length > 0) {
-    pushIssue(`[${unitId}] Answer Key entries missing <b> mark-bearing keyword (${unbolded.length}/120): ${unbolded.slice(0, 10).join(', ')}`);
+    pushIssue(`[${unitId}] Answer Key entries missing <b> mark-bearing keyword (${unbolded.length}/${targetCount}): ${unbolded.slice(0, 10).join(', ')}`);
   }
   if (tooLong.length > 0) {
     pushIssue(`[${unitId}] Answer Key entries exceeding 16 words (${tooLong.length}): ${tooLong.join(', ')}`);
@@ -359,6 +409,26 @@ const PAPER_RULES = {
   aqa_migration_empires: { board: 'aqa_8145', specCode: '2A/C', paper: 'aqa_p2a', label: 'AQA 8145/2A/C Migration c790–present', maxYear: 2026 },
   aqa_elizabethan_england: { board: 'aqa_8145', specCode: '2B/C', paper: 'aqa_p2b', label: 'AQA 8145/2B/C Elizabethan c1568–1603', maxYear: 1603, rotatingSite: true },
   aqa_norman_england: { board: 'aqa_8145', specCode: '2B/A', paper: 'aqa_p2b', label: 'AQA 8145/2B/A Norman c1066–c1100', maxYear: 1100, rotatingSite: true },
+  aqa_he_elizabeth_2027_spanish_armada: {
+    board: 'aqa_8145',
+    specCode: '8145/2B/C',
+    paper: 'aqa_he_16',
+    label: 'AQA 8145/2B/C 2027 Spanish Armada (16m, 0 SPaG)',
+    maxYear: 1603,
+    examYear: 2027,
+    quizExpected: 60,
+    rotatingSite: true,
+  },
+  aqa_he_norman_2027_battle_of_hastings: {
+    board: 'aqa_8145',
+    specCode: '8145/2B/A',
+    paper: 'aqa_he_16',
+    label: 'AQA 8145/2B/A 2027 Battle of Hastings (16m, 0 SPaG)',
+    maxYear: 1100,
+    examYear: 2027,
+    quizExpected: 60,
+    rotatingSite: true,
+  },
 
   // ---- Pearson Edexcel International GCSE (4HI1) ----
   igcse_edexcel_germany: { board: 'edexcel_4hi1', specCode: '4HI1/01-3', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 Germany', maxYear: 1945 },
@@ -916,9 +986,118 @@ function auditKdpInteriorHtml({
     if (/\b3-Aspect Rule\b|\bPEEL Bookends?\b/i.test(fullText)) {
       errors.push(`[${unitId}] Edexcel-specific technique jargon leaked into non-Edexcel (${rules.board}) book.`);
     }
+    if (/\bEdexcel\b/i.test(fullText)) {
+      errors.push(`[${unitId}] "Edexcel" leaked into non-Edexcel (${rules.board}) book.`);
+    }
+    if (/\bOfficial\s+AQA\b/i.test(fullText)) {
+      errors.push(`[${unitId}] Banned "Official AQA" wording found in ${unitId}.`);
+    }
     if (rules.rotatingSite && !/\b(?:202[5-9]|annual site supplement|generic site-method|site study lab)\b/i.test(fullText)) {
       errors.push(`[${unitId}] Rotating Historic Environment (${rules.board}) requires either an explicit exam-year edition badge OR generic Site-Method Lab + annual QR supplement.`);
     }
+  }
+
+  // 0B. Dedicated AQA 8145/2B Historic Environment 16-Mark Masterclass path
+  if (rules.paper === 'aqa_he_16') {
+    if (!/\b0\s*SPaG\b/i.test(fullText)) {
+      errors.push(`[${unitId}] Missing explicit "0 SPaG" statement for AQA 8145/2B Q4.`);
+    }
+    if (!/\b2027\b/.test(fullText)) {
+      errors.push(`[${unitId}] Missing explicit "2027" exam-year badge for rotating AQA Historic Environment.`);
+    }
+    if (/\+\s*4\s*SPaG|\b4\s*marks?\s*SPaG\b|\b20\s*marks?\s*\(incl?\.\s*SPaG\)/i.test(fullText)) {
+      errors.push(`[${unitId}] Erroneous +4 SPaG claim found in AQA 8145/2B Q4 book (must be 0 SPaG).`);
+    }
+
+    const workedSecs = sections.filter((s) => /^models-q4-\d+$/i.test(s.kind));
+    const unseenPromptSecs = sections.filter((s) => /^practice-q4-\d+$/i.test(s.kind));
+    const unseenModelSecs = sections.filter((s) => /^practice-q4-model-\d+$/i.test(s.kind));
+
+    if (workedSecs.length !== 3) {
+      errors.push(`[${unitId}] Expected 3 worked Q4 model sections (data-kind="models-q4-*"), found ${workedSecs.length}.`);
+    }
+    if (unseenPromptSecs.length !== 3) {
+      errors.push(`[${unitId}] Expected 3 unseen Q4 practice prompt sections (data-kind="practice-q4-1..3"), found ${unseenPromptSecs.length}.`);
+    }
+    if (unseenModelSecs.length !== 3) {
+      errors.push(`[${unitId}] Expected 3 unseen Q4 exemplar sections (data-kind="practice-q4-model-1..3"), found ${unseenModelSecs.length}.`);
+    }
+
+    const allQ4Prompts = [];
+    for (const sec of [...workedSecs, ...unseenPromptSecs]) {
+      const m = sec.inner.match(/<div class="md-stem[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+      const rawStem = m ? stripTags(m[1]).replace(/\s*\[\d+[\s\S]*?\]\.?$/i, '').replace(/\s+/g, ' ').trim() : '';
+      if (!rawStem) {
+        errors.push(`[p.${sec.page} ${sec.kind}] Missing .md-stem Q4 prompt.`);
+        continue;
+      }
+      // Check year window excluding 2026/2027 edition years
+      const years = extractYears(rawStem).filter((y) => y !== 2026 && y !== 2027);
+      for (const y of years) {
+        if (rules.maxYear && y > rules.maxYear) {
+          errors.push(`[p.${sec.page} ${sec.kind}] Out-of-window year ${y} (> ${rules.maxYear}) in Q4 stem: "${rawStem}"`);
+        }
+      }
+      allQ4Prompts.push({ page: sec.page, kind: sec.kind, stem: rawStem, norm: normText(rawStem) });
+    }
+
+    // Check zero duplicate / high-overlap stems across all 6 Q4 prompts
+    for (let i = 0; i < allQ4Prompts.length; i++) {
+      for (let j = i + 1; j < allQ4Prompts.length; j++) {
+        const a = allQ4Prompts[i];
+        const b = allQ4Prompts[j];
+        if (a.norm === b.norm) {
+          errors.push(`[${unitId}] Duplicate Q4 prompt: ${a.kind} (p.${a.page}) === ${b.kind} (p.${b.page})`);
+        } else {
+          // Compare quoted statement clause before "How far" so shared boilerplate doesn't inflate similarity
+          const sa = a.stem.split(/how far does a study/i)[0] || a.stem;
+          const sb = b.stem.split(/how far does a study/i)[0] || b.stem;
+          const sim = jaccard(contentTokens(sa), contentTokens(sb));
+          if (sim >= 0.5) {
+            errors.push(`[${unitId}] Overlapping Q4 statements (Jaccard=${sim.toFixed(2)} >= 0.50): ${a.kind} "${sa.trim()}" vs ${b.kind} "${sb.trim()}"`);
+          }
+        }
+      }
+    }
+
+    // Validate all 6 Q4 essays: 350–435 words, 0 parentheses, 0 banned AI sheen
+    const allEssaySecs = [...workedSecs, ...unseenModelSecs];
+    for (const sec of allEssaySecs) {
+      const am = sec.inner.match(/<div class="md-answer[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+      if (!am) {
+        errors.push(`[p.${sec.page} ${sec.kind}] Missing .md-answer Q4 essay.`);
+        continue;
+      }
+      const strippedHtml = am[1].replace(/<span class="md-tag-inline"[^>]*>[\s\S]*?<\/span>/gi, ' ');
+      const essayText = stripTags(strippedHtml).replace(/\s+/g, ' ').trim();
+      const wc = essayText.split(/\s+/).filter(Boolean).length;
+      if (wc < 350 || wc > 435) {
+        errors.push(`[p.${sec.page} ${sec.kind}] Q4 essay word count ${wc}w outside calibrated AQA G00574 envelope (350–435w).`);
+      }
+      const parens = essayText.match(/\([^)]{1,100}\)/g) || [];
+      if (parens.length > 0) {
+        errors.push(`[p.${sec.page} ${sec.kind}] Parentheses inside 16m essay prose: ${parens.slice(0, 4).join(', ')}`);
+      }
+      for (const ban of BANNED_AI_SHEEN) {
+        if (ban.re.test(essayText)) {
+          errors.push(`[p.${sec.page} ${sec.kind}] Banned AI-sheen term "${ban.label}" in Q4 essay.`);
+        }
+      }
+    }
+
+    // Quiz bank validation (60 curated items, pip-free, 100% bolded answers)
+    auditKdpQuizBank(unitId, html, sections, errors, warnings, rules.quizExpected || 60);
+
+    return {
+      ok: errors.length === 0,
+      unitId,
+      board: rules.board,
+      paper: rules.paper,
+      errors,
+      warnings,
+      practiceCount: unseenPromptSecs.length,
+      modelSectionCount: allEssaySecs.length,
+    };
   }
 
   // 1. Check stale global wording & exam durations
@@ -1227,7 +1406,16 @@ function runCli() {
   const runAll = args.includes('--all');
   const unitArg = args.find((a) => a.startsWith('--unit='));
   const units = runAll
-    ? ['edexcel_medicine', 'weimar_nazi_germany', 'cme_new', 'gcse_cold_war', 'eee', 'crime_punishment']
+    ? [
+        'edexcel_medicine',
+        'weimar_nazi_germany',
+        'cme_new',
+        'gcse_cold_war',
+        'eee',
+        'crime_punishment',
+        'aqa_he_elizabeth_2027_spanish_armada',
+        'aqa_he_norman_2027_battle_of_hastings',
+      ]
     : unitArg
       ? [unitArg.split('=')[1]]
       : [];

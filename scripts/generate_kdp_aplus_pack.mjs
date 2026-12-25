@@ -221,6 +221,102 @@ const UNITS = {
     altPrefix: 'For Edexcel GCSE Crime and Punishment 1-Min Blurt Book',
     module3Alt: 'Whitechapel map, 120 quiz questions, unseen Paper 1 mock and 18 killer facts sheet',
   },
+  aqa_he_elizabeth_2027_spanish_armada: {
+    isAqaSite: true,
+    unitId: 'aqa_he_elizabeth_2027_spanish_armada',
+    studioUrl: 'https://historystep.co.uk/?unit=aqa_elizabethan_england&lesson=lesson_13&site=2027',
+    paperPill: 'FOR AQA GCSE (8145) · FOR 2027 EXAMS',
+    pillTitle: 'Spanish Armada (1588)',
+    shortTitle: 'The Spanish Armada (1588)',
+    subtitle: 'AQA 8145/2B/C · 2027 Historic Environment · 16 Marks (0 SPaG)',
+    pages: 60,
+    spreads: 7,
+    ktSpan: 'All 7 AQA Criteria',
+    accentPrimary: '#4a154b',
+    accentGold: '#c9973b',
+    accentCream: '#faf6fb',
+    boardLine: 'AQA GCSE History (8145/2B/C) · 2027 Historic Environment',
+    boardShort: 'AQA GCSE History (8145)',
+    nonEndorse: 'Independent study guide aligned to AQA GCSE History (8145/2B/C); not endorsed by or affiliated with AQA.',
+    voiceLine: 'British Female Historian · 9 Free Studio Audio Guides (1 Master + 8 Stops)',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_aqa_2027_armada'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_aqa_2027_hastings'),
+    otherTitle: 'The Battle of Hastings (1066) — 2027',
+    otherMeta: 'AQA 8145/2B/A · 60p · 16m Masterclass',
+    shots: {
+      leftSpread: 'p06_crit1_knowledge.png',
+      rightSpread: 'p07_crit1_blurt.png',
+      map1: 'p20_phase1_map.png',
+      map2: 'p22_phase2_map.png',
+      map3: 'p24_phase3_map.png',
+      card1: 'p26_pd_gallery.png',
+      card2: 'p30_technique.png',
+      card3: 'p32_quiz_1.png',
+      card4: 'p38_model_1.png',
+      cover: 'cover_front.png',
+    },
+    module1Headline: 'All 7 AQA Criteria on Calm 2-Page Facing Blurt Spreads',
+    module1Sub: '60 focused A4 pages locked exclusively to the 2027 Spanish Armada site — zero 2028/2029 filler.',
+    module3Headline: 'PD Plates, Tour-Guide Trap Lab, 60 Quiz Qs & Grade 9 Models',
+    module3Cards: [
+      { tag: '7 PD / CC0 PLATES', title: 'Archival Plate Gallery', sub: 'Pine 1739 engravings, Luyken Antwerp blockade, Gravelines & 1587 Cadiz chart (0 AI art).' },
+      { tag: '16 MARKS · 0 SPaG', title: 'Tour-Guide Trap Lab', sub: 'AQA L1–L4 AO1/AO2 matrix, Level 2 vs Level 4 upgrade & command-word discipline.' },
+      { tag: '60 QUICK-FIRE Qs + KEY', title: 'Open-Ended Recall Quiz', sub: 'Sets 1–6 across all 7 criteria with bolded mark-bearing Answer Key at the back.' },
+      { tag: '6 ESSAYS (350–435w)', title: 'M1–M3 & U1–U3 Models', sub: '3 worked models + 3 unseen Q4 packs with 6 full 8.5 mm ruled writing pages.' },
+    ],
+    altPrefix: 'For AQA 2027 Spanish Armada 16-Mark Masterclass',
+    module2Alt: 'Three Spanish Armada monochrome tactical maps and free 9-stop Studio Audio Guide QR',
+    module3Alt: 'Armada archival plates, AQA Tour-Guide Trap lab, 60 quiz questions and Grade 9 Q4 model',
+    module4Alt: 'HistoryStep AQA 2027 Historic Environment comparison and Hastings companion book',
+  },
+  aqa_he_norman_2027_battle_of_hastings: {
+    isAqaSite: true,
+    unitId: 'aqa_he_norman_2027_battle_of_hastings',
+    studioUrl: 'https://historystep.co.uk/?unit=aqa_norman_england&lesson=lesson_13&site=2027',
+    paperPill: 'FOR AQA GCSE (8145) · FOR 2027 EXAMS',
+    pillTitle: 'Battle of Hastings (1066)',
+    shortTitle: 'The Battle of Hastings (1066)',
+    subtitle: 'AQA 8145/2B/A · 2027 Historic Environment · 16 Marks (0 SPaG)',
+    pages: 60,
+    spreads: 7,
+    ktSpan: 'All 7 AQA Criteria',
+    accentPrimary: '#1a365d',
+    accentGold: '#b58938',
+    accentCream: '#f6f8fc',
+    boardLine: 'AQA GCSE History (8145/2B/A) · 2027 Historic Environment',
+    boardShort: 'AQA GCSE History (8145)',
+    nonEndorse: 'Independent study guide aligned to AQA GCSE History (8145/2B/A); not endorsed by or affiliated with AQA.',
+    voiceLine: 'British Male Historian · 10 Free Studio Audio Guides (1 Master + 9 Stops)',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_aqa_2027_hastings'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_aqa_2027_armada'),
+    otherTitle: 'The Spanish Armada (1588) — 2027',
+    otherMeta: 'AQA 8145/2B/C · 60p · 16m Masterclass',
+    shots: {
+      leftSpread: 'p06_crit1_knowledge.png',
+      rightSpread: 'p07_crit1_blurt.png',
+      map1: 'p20_phase1_map.png',
+      map2: 'p22_phase2_map.png',
+      map3: 'p24_phase3_map.png',
+      card1: 'p26_pd_gallery.png',
+      card2: 'p30_technique.png',
+      card3: 'p32_quiz_1.png',
+      card4: 'p38_model_1.png',
+      cover: 'cover_front.png',
+    },
+    module1Headline: 'All 7 AQA Criteria on Calm 2-Page Facing Blurt Spreads',
+    module1Sub: '60 focused A4 pages locked exclusively to the 2027 Battle of Hastings site — zero 2028/2029 filler.',
+    module3Headline: 'Bayeux Plates, Tour-Guide Trap Lab, 60 Quiz Qs & Grade 9 Models',
+    module3Cards: [
+      { tag: '7 PUBLIC DOMAIN PLATES', title: 'Bayeux & 1865 Abbey Plate', sub: 'Five PD Bayeux scenes, Arbo 1870 Stamford Bridge & 1865 Battle Abbey engraving (0 AI art).' },
+      { tag: '16 MARKS · 0 SPaG', title: 'Tour-Guide Trap Lab', sub: 'AQA L1–L4 AO1/AO2 matrix, Level 2 vs Level 4 upgrade & Chronicle qualification rule.' },
+      { tag: '60 QUICK-FIRE Qs + KEY', title: 'Open-Ended Recall Quiz', sub: 'Sets 1–6 across all 7 criteria with bolded mark-bearing Answer Key at the back.' },
+      { tag: '6 ESSAYS (350–435w)', title: 'M1–M3 & U1–U3 Models', sub: '3 worked models + 3 unseen Q4 packs with 6 full 8.5 mm ruled writing pages.' },
+    ],
+    altPrefix: 'For AQA 2027 Battle of Hastings 16-Mark Masterclass',
+    module2Alt: 'Three Battle of Hastings monochrome tactical maps and free 10-stop Studio Audio Guide QR',
+    module3Alt: 'Bayeux Tapestry plates, AQA Tour-Guide Trap lab, 60 quiz questions and Grade 9 Q4 model',
+    module4Alt: 'HistoryStep AQA 2027 Historic Environment comparison and Armada companion book',
+  },
 };
 
 function esc(s) {
@@ -799,6 +895,209 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
   </body></html>`;
 }
 
+function htmlAqaModule1({ cfg, logoUri, leftUri, rightUri }) {
+  const c1 = cfg.accentPrimary;
+  const c2 = cfg.accentGold;
+  const bg = cfg.accentCream;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${fontFacesCss()}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 970px; height: 600px; overflow: hidden; font-family: 'Inter', sans-serif; background: ${bg}; color: ${c1}; }
+    .canvas { width: 970px; height: 600px; display: flex; flex-direction: column; }
+    .mast { background: ${c1}; color: #fff; height: 52px; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 4px solid ${c2}; }
+    .brand { display: flex; align-items: center; gap: 9px; }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; border: 1px solid ${c2}; }
+    .brand-word { font-family: 'Lora', serif; font-size: 19px; font-weight: 700; }
+    .brand-word span { color: ${c2}; }
+    .pill { background: #4a154b; color: #fde68a; border: 1.5px solid ${c2}; font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em; padding: 5px 12px; border-radius: 5px; }
+    .hero { text-align: center; padding: 14px 30px 10px; }
+    .kicker { display: inline-block; background: ${c1}; color: #fde68a; font-size: 9.8px; font-weight: 800; letter-spacing: 0.09em; padding: 3px 12px; border-radius: 99px; margin-bottom: 6px; }
+    .hero h1 { font-family: 'Lora', serif; font-size: 25px; line-height: 1.12; color: ${c1}; margin-bottom: 4px; }
+    .hero p { font-size: 12.6px; color: #334155; }
+    .book-stage { flex: 1; display: flex; align-items: center; justify-content: center; gap: 20px; padding: 4px 26px 8px; }
+    .open-book { display: flex; background: ${c1}; padding: 7px; border-radius: 9px; box-shadow: 0 14px 30px rgba(0,0,0,0.22); }
+    .pg-wrap { width: 242px; height: 342px; background: #fff; overflow: hidden; position: relative; }
+    .pg-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .spine { width: 10px; background: linear-gradient(90deg, #cbd5e1, #64748b, #cbd5e1); }
+    .pg-tag { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); background: ${c1}; color: #fde68a; font-size: 9.2px; font-weight: 800; padding: 3px 10px; border-radius: 99px; white-space: nowrap; border: 1px solid ${c2}; }
+    .steps { width: 356px; display: flex; flex-direction: column; gap: 11px; }
+    .step { background: #fff; border: 1.5px solid ${c1}; border-left: 6px solid ${c2}; border-radius: 9px; padding: 12px 14px; }
+    .sh { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; }
+    .sn { width: 22px; height: 22px; border-radius: 50%; background: ${c1}; color: #fde68a; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .sh b { font-size: 13.5px; color: ${c1}; }
+    .step p { font-size: 11.4px; line-height: 1.38; color: #334155; }
+    .foot { background: ${c1}; color: #fff; height: 40px; padding: 0 28px; border-top: 3px solid ${c2}; display: flex; align-items: center; justify-content: space-between; font-size: 11.2px; font-weight: 700; }
+    .foot b { color: ${c2}; }
+  </style></head><body><div class="canvas">
+    <header class="mast"><div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div><div class="pill">${esc(cfg.paperPill)}</div></header>
+    <div class="hero"><div class="kicker">BEAT THE TOUR-GUIDE TRAP &middot; 16 MARKS &middot; 0 SPaG</div><h1>${esc(cfg.module1Headline)}</h1><p>${esc(cfg.module1Sub)}</p></div>
+    <div class="book-stage">
+      <div class="open-book">
+        <div class="pg-wrap"><img src="${leftUri}"><div class="pg-tag">LEFT &middot; KNOWLEDGE + QR</div></div>
+        <div class="spine"></div>
+        <div class="pg-wrap"><img src="${rightUri}"><div class="pg-tag">RIGHT &middot; 8.5mm BLURT</div></div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="sh"><span class="sn">1</span><b>All 7 AQA Criteria Explained</b></div><p>Location, Function, Structure, Design, Key People, Culture/Fashions &amp; Wider Events — zero skipped strands.</p></div>
+        <div class="step"><div class="sh"><span class="sn">2</span><b>Cover &amp; Blurt on 8.5 mm Lines</b></div><p>Recall concrete site details on the Left column and explain <b>&ldquo;so what?&rdquo;</b> wider context on the Right.</p></div>
+        <div class="step"><div class="sh"><span class="sn">3</span><b>Green-Pen Fix + 2-Min Parent Guide</b></div><p>Fix gaps immediately, park weak dates on your Re-Test List, and use the Parent Guide upfront.</p></div>
+      </div>
+    </div>
+    <footer class="foot"><span><b>FOR 2027 EXAMS</b> &middot; ${esc(cfg.shortTitle)}</span><span><b>60 Pages &middot; A4 Monochrome</b></span><span><b>16 Marks &middot; 0 SPaG</b></span></footer>
+  </div></body></html>`;
+}
+
+function htmlAqaModule2({ cfg, logoUri, mapUris }) {
+  const c1 = cfg.accentPrimary;
+  const c2 = cfg.accentGold;
+  const bg = cfg.accentCream;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${fontFacesCss()}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 970px; height: 600px; overflow: hidden; font-family: 'Inter', sans-serif; background: ${bg}; color: ${c1}; }
+    .canvas { width: 970px; height: 600px; display: flex; flex-direction: column; }
+    .mast { background: ${c1}; color: #fff; height: 52px; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 4px solid ${c2}; }
+    .brand { display: flex; align-items: center; gap: 9px; }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; border: 1px solid ${c2}; }
+    .brand-word { font-family: 'Lora', serif; font-size: 19px; font-weight: 700; }
+    .brand-word span { color: ${c2}; }
+    .pill { background: ${c2}; color: ${c1}; font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em; padding: 5px 12px; border-radius: 5px; }
+    .hero { text-align: center; padding: 14px 30px 8px; }
+    .hero h1 { font-family: 'Lora', serif; font-size: 24.5px; color: ${c1}; margin-bottom: 3px; }
+    .hero p { font-size: 12.2px; color: #334155; }
+    .maps { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 8px 28px 12px; }
+    .mcard { background: #fff; border: 1.5px solid ${c1}; border-top: 4px solid ${c2}; border-radius: 9px; padding: 9px; display: flex; flex-direction: column; box-shadow: 0 6px 16px rgba(0,0,0,0.08); }
+    .mshot { height: 325px; border: 1px solid #cbd5e1; border-radius: 5px; overflow: hidden; margin-bottom: 8px; }
+    .mshot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .mcard b { font-family: 'Lora', serif; font-size: 13.5px; color: ${c1}; margin-bottom: 2px; }
+    .mcard span { font-size: 10.5px; color: #475569; line-height: 1.3; }
+    .foot { background: ${c1}; color: #fff; height: 54px; padding: 0 28px; border-top: 3px solid ${c2}; display: flex; align-items: center; justify-content: space-between; }
+    .fl { display: flex; align-items: center; gap: 12px; }
+    .fqr { width: 42px; height: 42px; background: #fff; padding: 2px; border-radius: 4px; border: 1.5px solid ${c2}; flex-shrink: 0; }
+    .fqr svg { width: 100%; height: 100%; display: block; }
+    .ft b { display: block; font-size: 12.2px; color: ${c2}; }
+    .ft span { font-size: 10.5px; color: #e2e8f0; }
+  </style></head><body><div class="canvas">
+    <header class="mast"><div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div><div class="pill">3 TACTICAL MAPS + FREE STUDIO AUDIO</div></header>
+    <div class="hero"><h1>Natural Earth Phase Maps Paired With Free Studio Audio</h1><p>Original monochrome cartography facing 8.5 mm hotspot blurt sheets — plus clickable colour audio maps online.</p></div>
+    <div class="maps">
+      <div class="mcard"><div class="mshot"><img src="${mapUris[0]}"></div><b>Phase 1 Tactical Map</b><span>Opening moves, coastal bases &amp; geographic bottlenecks.</span></div>
+      <div class="mcard"><div class="mshot"><img src="${mapUris[1]}"></div><b>Phase 2 Tactical Map</b><span>Core turning-point ground, key formations &amp; terrain traps.</span></div>
+      <div class="mcard"><div class="mshot"><img src="${mapUris[2]}"></div><b>Phase 3 Tactical Map</b><span>Decisive breakthrough, aftermath &amp; political fallout.</span></div>
+    </div>
+    <footer class="foot">
+      <div class="fl"><div class="fqr">${qrSvg(cfg.studioUrl)}</div><div class="ft"><b>${esc(cfg.voiceLine)}</b><span>Zero logins &middot; zero subscriptions &middot; works 100% offline with pen &amp; paper too.</span></div></div>
+      <div style="font-size:10.5px;font-weight:800;color:${c2};">HUB IP CARTOGRAPHY<br>ZERO AI ARTWORK</div>
+    </footer>
+  </div></body></html>`;
+}
+
+function htmlAqaModule3({ cfg, logoUri, cardUris }) {
+  const c1 = cfg.accentPrimary;
+  const c2 = cfg.accentGold;
+  const bg = cfg.accentCream;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${fontFacesCss()}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 970px; height: 600px; overflow: hidden; font-family: 'Inter', sans-serif; background: ${bg}; color: ${c1}; }
+    .canvas { width: 970px; height: 600px; display: flex; flex-direction: column; }
+    .mast { background: ${c1}; color: #fff; height: 52px; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 4px solid ${c2}; }
+    .brand { display: flex; align-items: center; gap: 9px; }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; border: 1px solid ${c2}; }
+    .brand-word { font-family: 'Lora', serif; font-size: 19px; font-weight: 700; }
+    .brand-word span { color: ${c2}; }
+    .pill { background: ${c2}; color: ${c1}; font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em; padding: 5px 12px; border-radius: 5px; }
+    .hero { text-align: center; padding: 14px 30px 10px; }
+    .hero h1 { font-family: 'Lora', serif; font-size: 24px; color: ${c1}; margin-bottom: 4px; }
+    .hero p { font-size: 12.2px; color: #334155; }
+    .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 6px 26px 14px; }
+    .pcard { background: #fff; border: 1.5px solid ${c1}; border-top: 4px solid ${c2}; border-radius: 9px; padding: 9px; display: flex; flex-direction: column; }
+    .shot { height: 282px; border: 1px solid #cbd5e1; border-radius: 5px; overflow: hidden; margin-bottom: 9px; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .tag { align-self: flex-start; background: ${c1}; color: #fde68a; font-size: 8.5px; font-weight: 800; padding: 2.5px 7px; border-radius: 4px; margin-bottom: 5px; }
+    .pcard h3 { font-family: 'Lora', serif; font-size: 13.5px; color: ${c1}; margin-bottom: 3px; }
+    .pcard p { font-size: 10.2px; line-height: 1.32; color: #334155; }
+    .foot { background: ${c1}; color: #fff; height: 38px; padding: 0 28px; border-top: 3px solid ${c2}; display: flex; align-items: center; justify-content: space-between; font-size: 11.2px; font-weight: 700; }
+    .foot b { color: ${c2}; }
+  </style></head><body><div class="canvas">
+    <header class="mast"><div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div><div class="pill">REAL INTERIOR PAGES &middot; 60 PAGES (A4)</div></header>
+    <div class="hero"><h1>${esc(cfg.module3Headline)}</h1><p>Calibrated strictly to AQA 8145/2B Q4 (AO1:8 / AO2:8 &middot; 0 SPaG &middot; 350–435w Grade 9 envelope).</p></div>
+    <div class="grid">${cfg.module3Cards.map((c, idx) => `<div class="pcard"><div class="shot"><img src="${cardUris[idx]}"></div><span class="tag">${esc(c.tag)}</span><h3>${esc(c.title)}</h3><p>${esc(c.sub)}</p></div>`).join('')}</div>
+    <footer class="foot"><span>Aligned to <b>${esc(cfg.boardLine)}</b></span><span>Includes <b>Night-Before 18 Killer Facts</b> &amp; 24-Minute Clock</span></footer>
+  </div></body></html>`;
+}
+
+function htmlAqaModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
+  const c1 = cfg.accentPrimary;
+  const c2 = cfg.accentGold;
+  const bg = cfg.accentCream;
+  const rows = [
+    ['Dedicated exclusively to the 2027 AQA site (zero filler)', true, false],
+    ['All 7 AQA Criteria as Notes Left / 8.5 mm Blurt Right', true, false],
+    ['3 Natural Earth tactical maps + hotspot blurt sheets', true, false],
+    ['Free British Studio Audio Guide QR (zero logins)', true, false],
+    ['60 Rapid-Recall Quiz Qs + bolded Answer Key', true, 'Partial'],
+    ['6 Grade 9 Q4 essays (350–435w, 0 SPaG) + 6 writing pages', true, false],
+    ['100% PD / CC0 / Hub IP plates (zero CC BY-SA or AI art)', true, 'Varies'],
+  ];
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${fontFacesCss()}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 970px; height: 600px; overflow: hidden; font-family: 'Inter', sans-serif; background: ${bg}; color: ${c1}; }
+    .canvas { width: 970px; height: 600px; display: flex; flex-direction: column; }
+    .mast { background: ${c1}; color: #fff; height: 52px; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 4px solid ${c2}; }
+    .brand { display: flex; align-items: center; gap: 9px; }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; border: 1px solid ${c2}; }
+    .brand-word { font-family: 'Lora', serif; font-size: 19px; font-weight: 700; }
+    .brand-word span { color: ${c2}; }
+    .pill { background: #4a154b; color: #fde68a; border: 1.5px solid ${c2}; font-size: 10.5px; font-weight: 800; padding: 5px 12px; border-radius: 5px; }
+    .body { flex: 1; display: grid; grid-template-columns: 1.48fr 1fr; gap: 20px; padding: 18px 26px 16px; }
+    .col { background: #fff; border: 1.5px solid ${c1}; border-top: 5px solid ${c2}; border-radius: 10px; padding: 15px 18px; display: flex; flex-direction: column; }
+    h2 { font-family: 'Lora', serif; font-size: 19.5px; color: ${c1}; margin-bottom: 4px; }
+    .sub { font-size: 11.2px; color: #475569; margin-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; flex: 1; }
+    th { font-size: 9.8px; font-weight: 800; text-transform: uppercase; padding: 7px 6px; border-bottom: 2px solid ${c1}; text-align: left; background: #f8fafc; }
+    th.c, td.c { text-align: center; width: 88px; }
+    td { font-size: 11.1px; padding: 8px 6px; border-bottom: 1px solid #e2e8f0; color: #1e293b; }
+    tr:last-child td { border-bottom: none; }
+    .yes { display: inline-flex; align-items: center; justify-content: center; width: 21px; height: 21px; border-radius: 50%; background: ${c1}; color: ${c2}; font-size: 12px; font-weight: 800; }
+    .no { color: #94a3b8; font-weight: 700; font-size: 14px; }
+    .txt { font-size: 9.6px; color: #64748b; font-weight: 600; }
+    .sc { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 4px 0 12px; }
+    .simg { height: 228px; border: 1.5px solid ${c1}; border-radius: 5px; overflow: hidden; margin-bottom: 7px; }
+    .simg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .scard { text-align: center; }
+    .scard b { display: block; font-size: 11.2px; color: ${c1}; }
+    .scard span { display: block; font-size: 9.6px; color: #475569; margin-top: 2px; }
+    .snote { margin-top: auto; background: ${c1}; color: #fff; border-radius: 7px; padding: 10px 12px; border-left: 4px solid ${c2}; font-size: 10.6px; line-height: 1.38; }
+    .snote b { color: ${c2}; }
+    .foot { background: ${c1}; color: #cbd5e1; height: 38px; padding: 0 28px; border-top: 3px solid ${c2}; display: flex; align-items: center; justify-content: space-between; font-size: 10.8px; }
+    .foot b { color: ${c2}; }
+  </style></head><body><div class="canvas">
+    <header class="mast"><div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div><div class="pill">FOR 2027 EXAMS &middot; AQA 8145/2B</div></header>
+    <div class="body">
+      <div class="col">
+        <h2>Why Students &amp; Parents Choose HistoryStep</h2>
+        <div class="sub">Everything needed for the 10%-of-GCSE 16-mark essay in one calm book.</div>
+        <table>
+          <thead><tr><th>2027 Historic Environment Feature</th><th class="c">HistoryStep</th><th class="c">Typical Guide</th></tr></thead>
+          <tbody>${rows.map(([l, , t]) => `<tr><td>${l}</td><td class="c"><span class="yes">&#x2713;</span></td><td class="c">${t === false ? '<span class="no">&times;</span>' : `<span class="txt">${t}</span>`}</td></tr>`).join('')}</tbody>
+        </table>
+      </div>
+      <div class="col">
+        <h2>2027 AQA Paper 2B Editions</h2>
+        <div class="sub">Separate dedicated editions — never buy the wrong site!</div>
+        <div class="sc">
+          <div class="scard"><div class="simg"><img src="${coverUri}"></div><b>${esc(cfg.shortTitle)}</b><span>This Book &middot; 60p</span></div>
+          <div class="scard"><div class="simg"><img src="${otherCoverUri}"></div><b>${esc(cfg.otherTitle)}</b><span>${esc(cfg.otherMeta)}</span></div>
+        </div>
+        <div class="snote"><b>For Schools:</b> Class sets (30+ copies) available direct at <b>&pound;5.50/copy</b> via <b>historystep.co.uk/schools/</b>.</div>
+      </div>
+    </div>
+    <footer class="foot"><span>${esc(cfg.nonEndorse)}</span><span><b>historystep.co.uk</b></span></footer>
+  </div></body></html>`;
+}
+
 async function buildUnitAPlus(unitId) {
   const cfg = UNITS[unitId];
   if (!cfg) throw new Error(`Unsupported unit: ${unitId}`);
@@ -809,7 +1108,6 @@ async function buildUnitAPlus(unitId) {
   fs.mkdirSync(localDir, { recursive: true });
 
   const logoUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
-  const mobileColorUri = await toDataUri(path.join(ROOT, 'scripts', 'assets', 'kdp', `mobile_recap_${unitId}.png`), 700);
   const leftUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.leftSpread), 700);
   const rightUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.rightSpread), 700);
   const cardFiles = cfg.shots.card1
@@ -822,12 +1120,27 @@ async function buildUnitAPlus(unitId) {
   const coverUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.cover), 600);
   const otherCoverUri = await toDataUri(path.join(cfg.otherPreviewDir, 'cover_front.png'), 600);
 
-  const modules = [
-    { file: '01_aplus_facing_spread_970x600.png', html: htmlModule1({ cfg, logoUri, leftUri, rightUri }) },
-    { file: '02_aplus_qr_audio_app_970x600.png', html: htmlModule2({ cfg, logoUri, mobileColorUri }) },
-    { file: '03_aplus_inside_pages_970x600.png', html: htmlModule3({ cfg, logoUri, cardUris }) },
-    { file: '04_aplus_comparison_series_970x600.png', html: htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) },
-  ];
+  let modules;
+  if (cfg.isAqaSite) {
+    const mapUris = [];
+    for (const mf of [cfg.shots.map1, cfg.shots.map2, cfg.shots.map3]) {
+      mapUris.push(await toDataUri(path.join(cfg.previewDir, mf), 700));
+    }
+    modules = [
+      { file: '01_aplus_facing_spread_970x600.png', html: htmlAqaModule1({ cfg, logoUri, leftUri, rightUri }) },
+      { file: '02_aplus_maps_audio_970x600.png', html: htmlAqaModule2({ cfg, logoUri, mapUris }) },
+      { file: '03_aplus_inside_pages_970x600.png', html: htmlAqaModule3({ cfg, logoUri, cardUris }) },
+      { file: '04_aplus_comparison_series_970x600.png', html: htmlAqaModule4({ cfg, logoUri, coverUri, otherCoverUri }) },
+    ];
+  } else {
+    const mobileColorUri = await toDataUri(path.join(ROOT, 'scripts', 'assets', 'kdp', `mobile_recap_${unitId}.png`), 700);
+    modules = [
+      { file: '01_aplus_facing_spread_970x600.png', html: htmlModule1({ cfg, logoUri, leftUri, rightUri }) },
+      { file: '02_aplus_qr_audio_app_970x600.png', html: htmlModule2({ cfg, logoUri, mobileColorUri }) },
+      { file: '03_aplus_inside_pages_970x600.png', html: htmlModule3({ cfg, logoUri, cardUris }) },
+      { file: '04_aplus_comparison_series_970x600.png', html: htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) },
+    ];
+  }
 
   const browser = await puppeteer.launch({
     headless: true,
@@ -896,10 +1209,10 @@ Click **Add Module** → choose **Standard Image Header With Text** (uses \`970 
 
 | Slot | Upload File | Exact Image Keywords (Alt-Text, max 100 chars) |
 | :---: | :--- | :--- |
-| **Module 1** | \`01_aplus_facing_spread_970x600.png\` | \`${cfg.altPrefix} facing notes and blank blurt spread\` |
-| **Module 2** | \`02_aplus_qr_audio_app_970x600.png\` | \`Free QR 1-minute British Studio audio and interactive Hide and Blurt app\` |
-| **Module 3** | \`03_aplus_inside_pages_970x600.png\` | \`${cfg.module3Alt || "120 GCSE History quiz questions, Who's Who, unseen mock paper and Grade 9 models"}\` |
-| **Module 4** | \`04_aplus_comparison_series_970x600.png\` | \`HistoryStep GCSE Edexcel History revision series comparison chart\` |
+| **Module 1** | \`${modules[0].file}\` | \`${cfg.altPrefix} facing notes and blank blurt spread\` |
+| **Module 2** | \`${modules[1].file}\` | \`${cfg.module2Alt || 'Free QR 1-minute British Studio audio and interactive Hide and Blurt app'}\` |
+| **Module 3** | \`${modules[2].file}\` | \`${cfg.module3Alt || "120 GCSE History quiz questions, Who's Who, unseen mock paper and Grade 9 models"}\` |
+| **Module 4** | \`${modules[3].file}\` | \`${cfg.module4Alt || 'HistoryStep GCSE Edexcel History revision series comparison chart'}\` |
 
 1. Click **Next: Apply ASINs** → paste your book's **ASIN** (shown on your KDP Bookshelf as soon as it changes from *In review* to *Live*).
 2. Click **Next: Review & Submit** → **Submit for approval** (Amazon normally approves A+ Content within 2–5 working days).
