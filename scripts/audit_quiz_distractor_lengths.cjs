@@ -71,6 +71,43 @@ const LOCKED_CLEAN_UNITS = new Set([
   'migrants_britain',
   'anglo_saxon_norman',
   'henry_viii_ministers',
+  // KS1 (6)
+  'ks1_castles_and_monarchs',
+  'ks1_great_fire_of_london',
+  'ks1_local_history_doorstep',
+  'ks1_nurses_who_changed_history',
+  'ks1_pioneers_flight_exploration',
+  'ks1_toys_homes_seaside',
+  // KS2 (12)
+  'ks2_ancient_egypt',
+  'ks2_ancient_greece',
+  'ks2_anglo_saxons_vikings',
+  'ks2_crime_and_punishment',
+  'ks2_early_islamic_baghdad',
+  'ks2_kingdom_of_benin',
+  'ks2_local_history_detective',
+  'ks2_maya_civilisation',
+  'ks2_romans',
+  'ks2_stone_to_iron_age',
+  'ks2_victorian_britain',
+  'ks2_ww2',
+  // KS3 (16)
+  'age_of_revolutions',
+  'australia',
+  'cold_war',
+  'first_british_empire',
+  'great_war',
+  'great_war_part2',
+  'industrialisation_and_empire',
+  'interwar_ww2',
+  'medieval_england',
+  'medieval_world_connected',
+  'monarchy_religion_power',
+  'post_war_britain',
+  'second_british_empire',
+  'the_shoah',
+  'us_civil_rights',
+  'water_and_sanitation',
 ]);
 
 // Era-aware anachronism rules evaluated strictly against DISTRACTORS
@@ -110,11 +147,17 @@ const UNIT_ERA_CAP = {
 };
 
 function boardOf(uid) {
+  if (uid.startsWith('ks1_')) return 'KS1';
+  if (uid.startsWith('ks2_')) return 'KS2';
   if (uid.startsWith('aqa_')) return 'AQA 8145';
   if (uid.startsWith('cie_')) return 'CIE 0470';
   if (uid.startsWith('igcse_edexcel_')) return 'Edexcel 4HI1';
   if (uid.startsWith('ocr_')) return 'OCR J198';
-  return 'Edexcel 1HI0';
+  try {
+    const reg = JSON.parse(fs.readFileSync(REGISTRY_PATH, 'utf8'));
+    if (reg.units && Object.prototype.hasOwnProperty.call(reg.units, uid)) return 'Edexcel 1HI0';
+  } catch (_) {}
+  return 'KS3';
 }
 
 function inferStemMaxYear(unitId, lessonTitle, questionText) {
@@ -234,6 +277,8 @@ function auditUnit(unitId) {
             if (rule.re.test(qText) || rule.re.test(ansText)) continue;
             // Skip explicitly labelled post-war/modern comparison distractors for post-1945 institutions
             if (rule.label === 'NHS pre-1948' && /\bpost[\s-]?war\b/i.test(d)) continue;
+            // Colossus (Bletchley Park, 1943–44) predates the 1960 general computer cutoff
+            if (rule.label === 'internet/computer pre-1960' && /\bcolossus\b/i.test(d)) continue;
             if (rule.re.test(d)) {
               anachronisms.push({
                 lessonId: lid,
@@ -303,18 +348,38 @@ function severityBadge(r) {
   return '✅ HEALTHY';
 }
 
+function getAllCurriculumUnits() {
+  return fs
+    .readdirSync(DATA_DIR)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .filter((uid) => {
+      try {
+        const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, `${uid}.json`), 'utf8'));
+        const payload = raw && raw.data && !raw.lessons ? raw.data : raw;
+        return payload && Array.isArray(payload.lessons);
+      } catch (_) {
+        return false;
+      }
+    })
+    .sort();
+}
+
 function main() {
   const args = process.argv.slice(2);
   const unitArg = args.find((a) => a.startsWith('--unit='));
   const showWorstArg = args.find((a) => a.startsWith('--show-worst='));
   const strict = args.includes('--strict');
   const gate = args.includes('--gate');
+  const allStages = args.includes('--all-stages');
   const asJson = args.includes('--json');
   const showWorstN = showWorstArg ? Math.max(1, Number(showWorstArg.split('=')[1]) || 10) : 0;
 
   let units;
   if (unitArg) {
     units = [unitArg.split('=')[1].trim()];
+  } else if (allStages || gate) {
+    units = getAllCurriculumUnits();
   } else {
     units = getExamUnits();
   }
@@ -371,6 +436,23 @@ function main() {
   }
   console.log('------------------------------------------------------------------------------------------------');
   console.log(`Totals: Broken=${totalBroken} | MissingExpl=${totalMissingExpl} | >=1.5x=${totalR15} (${((totalR15 / Math.max(1, totalQs)) * 100).toFixed(1)}%) | Anachronisms=${totalAnach}`);
+
+  if (allStages) {
+    const byBoard = new Map();
+    for (const r of results) {
+      if (!byBoard.has(r.board)) byBoard.set(r.board, { units: 0, qs: 0, r15: 0, missingExpl: 0, anach: 0 });
+      const b = byBoard.get(r.board);
+      b.units++;
+      b.qs += r.total;
+      b.r15 += r.ratio15Count;
+      b.missingExpl += r.missingExplanationCount;
+      b.anach += r.anachronismCount;
+    }
+    console.log('\nStage / Board Roll-Up:');
+    for (const [board, s] of byBoard.entries()) {
+      console.log(`  ${board.padEnd(13)} ${String(s.units).padStart(2)} units | ${String(s.qs).padStart(4)} Qs | >=1.5x: ${String(s.r15).padStart(3)} (${((s.r15 / Math.max(1, s.qs)) * 100).toFixed(1)}%) | MissingExpl: ${s.missingExpl} | Anach: ${s.anach}`);
+    }
+  }
 
   if (showWorstN > 0) {
     for (const r of results) {

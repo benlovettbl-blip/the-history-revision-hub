@@ -55,13 +55,22 @@ Before overwriting any `pupil_workbook.html` or `public/pdfs/*.pdf` on `main`:
 ## 4. Turnkey Pre-Push Verification Sequence
 ```bash
 npm run sync:pdfs:r2
-npm run audit:security
-npm run audit:privacy
-node scripts/verify_sanitization.cjs
-node scripts/verify_images.cjs
-npm run audit:stages
-npm run audit:links
-npm run build
-npm run audit:seo
+npm run audit:pre-push
+# Expands to: security, sanitization, verify:vault (77 units),
+# audit:quiz-psychometrics (43/43 exam lock), audit:quiz-semantics (77 units),
+# audit:freshness (77/77), audit:uniformity (43/43), audit:links, build, audit:seo
 ```
+
+---
+
+## 5. Zero-Error Automation & Post-Deploy Verification Contract
+1. **Single-Source-of-Truth (`data/*.json` First):**
+   - `scripts/build_database.cjs` reads canonical `data/<unitId>.json` FIRST (falling back to `units/<unitId>/data.js` only when `--v2` is set or no JSON exists) so stale `data.js` files can never silently overwrite newer `public/data/*.json` or `public/database.json`.
+   - Both `database.json` and `public/database.json` are written **compact** (`~73.6 MB`, keeping safe headroom below GitHub's `100 MB` limit).
+2. **77-Unit Quiz Integrity Gates (Enforced in `.husky/pre-commit` AND `.github/workflows/ci.yml`):**
+   - `npm run verify:vault` (`scripts/verify_vault_answers.cjs`): scans all **77** units from canonical `data/*.json` — hard-fails on empty options, duplicate options, `q.correct` vs `q.answer` mismatches, and unresolvable answers.
+   - `npm run audit:quiz-psychometrics` (`scripts/audit_quiz_distractor_lengths.cjs --gate`): locks all **43/43** exam units (`strictLongest <= 38%`, `>=1.5x <= 12%`, `0` anachronisms, `0` broken keys). Use `--all-stages` to inspect KS1/KS2/KS3 too.
+   - `npm run audit:quiz-semantics` (`scripts/audit_quiz_semantics.cjs --gate`): scans all **77** units for broken keys, duplicate same-lesson stems, missing exam explanations, interrogative↔answer-shape mismatches, and block-shifted explanations.
+3. **Post-Deploy Live Production Check (`~10 min` after pushing `origin main`):**
+   - Run `npm run audit:post-deploy` (`node scripts/audit_live_and_a11y.mjs`) against live `https://historystep.co.uk` and `https://media.historystep.co.uk` (checks HTTP statuses, redirects, `sw.js` cache stamp, R2 assets, runtime privacy/zero-ping, WCAG 2.1 AA axe-core, keyboard nav, and Chromebook `1366×768` CWV). Report saved to `audits/weekly_health_reports/`.
 

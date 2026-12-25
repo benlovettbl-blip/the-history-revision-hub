@@ -29,6 +29,8 @@ Execute this skill whenever asked to:
    ```bash
    node scripts/sync_unit.cjs <unit_id> --skip-pdfs
    node scripts/audit_quiz_distractor_lengths.cjs --unit=<unit_id> --strict
+   node scripts/audit_quiz_semantics.cjs --unit=<unit_id> --show-advisories
+   npm run verify:vault
    npm run audit:quiz-traceability
    node scripts/verify_sanitization.cjs
    ```

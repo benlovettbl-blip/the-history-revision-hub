@@ -28,11 +28,38 @@ async function buildDatabase() {
     );
   }
 
+  const canonicalDataDir = path.join(__dirname, '..', 'data');
   for (const unitId of dirs) {
     if (unitId === 'trip_ypres') continue; // Decommissioned units
+    const canonicalJsonPath = path.join(canonicalDataDir, `${unitId}.json`);
     let dataPath = path.join(unitsDir, unitId, isV2 ? 'data_v2_4act.js' : 'data.js');
     if (isV2 && !fs.existsSync(dataPath)) {
       dataPath = path.join(unitsDir, unitId, 'data.js');
+    }
+    if (!isV2 && fs.existsSync(canonicalJsonPath)) {
+      try {
+        const rawJson = JSON.parse(fs.readFileSync(canonicalJsonPath, 'utf8'));
+        const unitData = rawJson && rawJson.data && !rawJson.lessons ? rawJson.data : rawJson;
+        if (unitData && Array.isArray(unitData.lessons || unitData.subtopics)) {
+          unitData.edition = unitData.edition || '2026.1';
+          mergeUnitVideoSidecar(unitId, unitData);
+          const issues = auditEntityIntegrity(unitId, unitData);
+          if (issues.length > 0) {
+            console.warn(
+              `⚠️  [Entity Integrity Linter] Found ${issues.length} suspicious blank(s) in ${unitId}:`,
+            );
+            issues.forEach((iss) => {
+              console.warn(`    - ${iss.path} (${iss.desc}): "${iss.snippet}"`);
+            });
+          }
+          db[unitId] = { data: unitData };
+          console.log(`✅ Included unit (canonical JSON): ${unitId}`);
+          continue;
+        }
+      } catch (err) {
+        console.error(`❌ Error reading canonical data/${unitId}.json:`, err.message);
+        process.exit(1);
+      }
     }
     if (fs.existsSync(dataPath)) {
       try {
@@ -159,9 +186,9 @@ async function buildDatabase() {
   }
   fs.writeFileSync(path.join(publicDataDir, 'database_index.json'), JSON.stringify(dbIndex), 'utf8');
 
-  // Write compact JSON to public/database.json so dist/database.json stays well under Cloudflare Pages' 25 MiB per-file limit
+  // Write compact JSON to both public/database.json (Cloudflare Pages 25 MiB cap) and root database.json (GitHub 100 MiB cap)
   fs.writeFileSync(publicDbPath, JSON.stringify(db), 'utf8');
-  fs.writeFileSync(rootDbPath, JSON.stringify(db, null, 2), 'utf8');
+  fs.writeFileSync(rootDbPath, JSON.stringify(db), 'utf8');
   console.log(
     `🎉 Successfully built database.json (${Object.keys(db).length} keys) + database_index.json (${Object.keys(dbIndex).length} units).`,
   );

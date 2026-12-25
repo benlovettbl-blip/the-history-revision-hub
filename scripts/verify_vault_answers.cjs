@@ -19,12 +19,15 @@
 
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 const { pathToFileURL } = require('url');
 const { PATHS } = require('./config.cjs');
 
 const rootDir = path.join(__dirname, '..');
+const dataDir = path.join(rootDir, 'data');
 const unitsSourceDir = path.join(rootDir, 'units');
 const publicUnitsDir = path.join(PATHS.PUBLIC, 'units');
+const normChoice = (s) => String(s ?? '').replace(/\s+/g, ' ').trim().toLowerCase();
 
 console.log('====================================================');
 console.log('🔒 RUNNING VAULT & OPTIONS VERIFICATION SUITE');
@@ -34,9 +37,10 @@ console.log('====================================================\n');
   let hasErrors = false;
 
   // ----------------------------------------------------
-  // STAGE 1: Options Completeness Linter (Source data.js)
+  // STAGE 1: Options Completeness & Answer-Key Linter (Canonical data/*.json first)
   // ----------------------------------------------------
-  console.log('--- STAGE 1: Source Data "Options Completeness" Linter ---');
+  console.log('--- STAGE 1: Source Data "Options Completeness & Answer-Key" Linter ---');
+  let totalUnitsScanned = 0;
   let totalQuestionsScanned = 0;
   const optionsViolations = [];
 
@@ -48,19 +52,57 @@ console.log('====================================================\n');
 
     for (const unitId of unitDirs) {
       if (unitId === 'trip_ypres') continue;
+      const jsonPath = path.join(dataDir, `${unitId}.json`);
       const dataJsPath = path.join(unitsSourceDir, unitId, 'data.js');
-      if (!fs.existsSync(dataJsPath)) continue;
 
-      let unit;
-      try {
-        const mod = await import(pathToFileURL(dataJsPath).href);
-        unit = mod.unitData || mod.default || mod[unitId];
-      } catch (e) {
-        console.warn(`⚠️ Warning: Could not import data.js for ${unitId}: ${e.message}`);
+      let unit = null;
+      if (fs.existsSync(jsonPath)) {
+        try {
+          const parsed = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+          unit = parsed && parsed.data && !parsed.lessons ? parsed.data : parsed;
+        } catch (e) {
+          optionsViolations.push({
+            unitId,
+            lesson: '(JSON parse)',
+            source: `data/${unitId}.json`,
+            qNum: 0,
+            question: '',
+            issue: `Invalid JSON: ${e.message}`,
+            options: [],
+          });
+          continue;
+        }
+      } else if (fs.existsSync(dataJsPath)) {
+        try {
+          globalThis.window = {};
+          const mod = await import(pathToFileURL(dataJsPath).href);
+          unit =
+            mod.unitData ||
+            mod.default ||
+            mod[unitId] ||
+            Object.values(globalThis.window).find((v) => v && Array.isArray(v.lessons));
+        } catch (e) {
+          try {
+            const raw = fs.readFileSync(dataJsPath, 'utf8');
+            const sandbox = { window: {}, module: { exports: {} }, exports: {} };
+            vm.createContext(sandbox);
+            vm.runInContext(raw.replace(/export\s+default[\s\S]*$/, ''), sandbox);
+            const exp = sandbox.module.exports;
+            unit =
+              exp && (exp.lessons || exp.subtopics || exp.data)
+                ? exp.data || exp
+                : Object.values(sandbox.window).find((v) => v && Array.isArray(v.lessons));
+          } catch (e2) {
+            console.warn(`⚠️ Warning: Could not load data for ${unitId}: ${e2.message}`);
+            continue;
+          }
+        }
+      } else {
         continue;
       }
 
-      if (!unit || !unit.lessons) continue;
+      if (!unit || !Array.isArray(unit.lessons)) continue;
+      totalUnitsScanned++;
 
       unit.lessons.forEach((lesson, lessonIdx) => {
         const lessonLabel = lesson.title || lesson.id || `Lesson ${lessonIdx + 1}`;
@@ -121,6 +163,52 @@ console.log('====================================================\n');
                   options: q.options,
                 });
               }
+
+              // Check 3: numeric q.correct vs string q.answer agreement
+              if (q.options.length >= 3 && typeof q.correct === 'number' && typeof q.answer === 'string') {
+                const byIdx = q.options[q.correct];
+                if (byIdx === undefined || normChoice(byIdx) !== normChoice(q.answer)) {
+                  optionsViolations.push({
+                    unitId,
+                    lesson: lessonLabel,
+                    source: arraySource,
+                    qNum,
+                    question: qText,
+                    issue: `correct index (${q.correct} -> "${byIdx}") disagrees with answer string ("${q.answer}")`,
+                    options: q.options,
+                  });
+                }
+              }
+
+              // Check 4: MCQ answer resolves to a valid option index
+              if (q.options.length >= 3) {
+                let ansIdx = -1;
+                if (typeof q.correct === 'number' && q.correct >= 0 && q.correct < q.options.length) {
+                  ansIdx = q.correct;
+                } else if (typeof q.answer === 'number' && q.answer >= 0 && q.answer < q.options.length) {
+                  ansIdx = q.answer;
+                } else if (typeof q.answer === 'string') {
+                  const rawAns = q.answer.trim();
+                  if (/^\d+$/.test(rawAns) && Number(rawAns) >= 0 && Number(rawAns) < q.options.length) {
+                    ansIdx = Number(rawAns);
+                  } else {
+                    ansIdx = q.options.findIndex((o) => normChoice(o) === normChoice(rawAns));
+                  }
+                } else if (typeof q.a === 'string') {
+                  ansIdx = q.options.findIndex((o) => normChoice(o) === normChoice(q.a));
+                }
+                if (ansIdx < 0) {
+                  optionsViolations.push({
+                    unitId,
+                    lesson: lessonLabel,
+                    source: arraySource,
+                    qNum,
+                    question: qText,
+                    issue: `Answer could not be resolved to any option (correct=${JSON.stringify(q.correct)}, answer=${JSON.stringify(q.answer)})`,
+                    options: q.options,
+                  });
+                }
+              }
             }
           });
         };
@@ -133,7 +221,7 @@ console.log('====================================================\n');
   }
 
   console.log(
-    `📊 Scanned ${totalQuestionsScanned} question objects across source curriculum files.`,
+    `📊 Scanned ${totalQuestionsScanned} question objects across ${totalUnitsScanned} unit(s).`,
   );
 
   if (optionsViolations.length > 0) {

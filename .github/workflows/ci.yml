@@ -50,6 +50,15 @@ jobs:
           node scripts/audit_museum_v2.cjs
           node scripts/verify_living_timelines.cjs --all
 
+      - name: Quiz Integrity, Psychometrics, Semantics, Freshness, Uniformity & Links Gate
+        run: |
+          node scripts/verify_vault_answers.cjs
+          node scripts/audit_quiz_distractor_lengths.cjs --gate
+          node scripts/audit_quiz_semantics.cjs --gate
+          node scripts/verify_unit_freshness.cjs
+          node scripts/audit_exam_uniformity_blindspots.cjs
+          node scripts/audit_app_links.cjs
+
       - name: Production Vite Build, Cloudflare Edge Limits & SEO Parity Gate
         run: |
           npm run build
