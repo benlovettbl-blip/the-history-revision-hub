@@ -1517,6 +1517,12 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     return;
   }
 
+  if (document.activeViewTransition && typeof document.activeViewTransition.skipTransition === 'function') {
+    try {
+      document.activeViewTransition.skipTransition();
+    } catch (_) {}
+  }
+
   const transition = document.startViewTransition(async () => {
     await executeSwitchView(viewName, param, skipHistory, options);
   });
@@ -1853,6 +1859,16 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const infoEl = typeof document !== 'undefined' && document.getElementById('hub-infographic-modal');
     if (infoEl && infoEl.style.display !== 'none') {
       window.closeInfographicModal();
+    }
+  }
+  if (typeof document !== 'undefined') {
+    const rapidModal = document.getElementById('hh-rapid-map-modal');
+    if (rapidModal && rapidModal.classList.contains('open')) {
+      if (typeof window !== 'undefined' && typeof window.closeRapidMapModal === 'function') {
+        window.closeRapidMapModal();
+      } else {
+        rapidModal.classList.remove('open');
+      }
     }
   }
   if (typeof window !== 'undefined' && typeof window.closeDiagnosticModal === 'function') {
@@ -3980,7 +3996,7 @@ if (typeof window !== 'undefined') {
       }
     } catch (_) {}
     const params = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
-    const isKs2Portal = params?.get('portal') === 'ks2' || document.body?.classList.contains('ks2-mode');
+    const isKs2Portal = params?.get('portal') === 'ks2' || document.body?.classList.contains('ks2-mode-active');
     const dbKeys = Object.keys((typeof window !== 'undefined' && window.db) || state.db || {}).filter((id) =>
       isUnitAllowedForSchool(id),
     );
@@ -3994,7 +4010,8 @@ if (typeof window !== 'undefined') {
       : allowedCurUnit || pinned[0] || recentUnits[0]?.unitId || '';
 
     const sidebar = document.getElementById('app-sidebar');
-    if (sidebar) sidebar.classList.remove('open');
+    if (sidebar) sidebar.classList.remove('mobile-open', 'open');
+    document.querySelector('.sidebar-overlay')?.classList.remove('active');
 
     if (!targetUnit && typeof window.hhOpenQuickCoursePicker === 'function') {
       window.hhOpenQuickCoursePicker({

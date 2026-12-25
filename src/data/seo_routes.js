@@ -1031,7 +1031,7 @@ export const SCHOOLS_SEO_PAGE = {
   seoTitle:
     `For UK Primary, KS3, GCSE & IGCSE History Teachers | ${_dirCounts.total} Courses | HistoryStep`,
   metaDescription:
-    `Built by a practising UK History teacher across ${_dirCounts.total} courses (772 lessons) for KS1 (${_dirCounts.ks1} units), KS2 (${_dirCounts.ks2} units), KS3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198) & IGCSE: 15/15 Edexcel 1-Min Revision Trios, studio audio, printable booklets, and zero student logins.`,
+    `Built by a practising UK History teacher across ${_dirCounts.total} courses (802 lessons) for KS1 (${_dirCounts.ks1} units), KS2 (${_dirCounts.ks2} units), KS3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198) & IGCSE: 17/17 Edexcel 1-Min Revision Trios, studio audio, printable booklets, and zero student logins.`,
   priority: '0.9',
 };
 

@@ -92,6 +92,14 @@ const ROOT_DB_PATH = path.join(ROOT, 'database.json');
 const PUB_DB_PATH = path.join(ROOT, 'public', 'database.json');
 const MANIFEST_PATH = path.join(PUBLIC_DATA_DIR, 'infographics_manifest.json');
 const PDFS_DIR = path.join(ROOT, 'public', 'pdfs');
+const R2_PDFS_MANIFEST_PATH = path.join(DATA_DIR, 'r2_pdfs_sync_manifest.json');
+const r2PdfFiles = new Set();
+if (fs.existsSync(R2_PDFS_MANIFEST_PATH)) {
+  try {
+    const m = JSON.parse(fs.readFileSync(R2_PDFS_MANIFEST_PATH, 'utf8'));
+    Object.keys(m.files || {}).forEach((k) => r2PdfFiles.add(k.replace(/^\/+/, '')));
+  } catch (_) {}
+}
 
 function sha1Short(val) {
   return crypto.createHash('sha1').update(String(val || ''), 'utf8').digest('hex').slice(0, 12);
@@ -400,8 +408,10 @@ function main() {
 
     for (const pdfName of expectedPdfs) {
       const pdfPath = path.join(PDFS_DIR, pdfName);
-      if (!fs.existsSync(pdfPath) || fs.statSync(pdfPath).size < 5000) {
-        driftErrors.push(`[${unitId}] Missing or empty registered Master Textbook PDF: public/pdfs/${pdfName}`);
+      const existsLocal = fs.existsSync(pdfPath) && fs.statSync(pdfPath).size >= 5000;
+      const existsR2 = r2PdfFiles.has(`pdfs/${pdfName.replace(/^\/+/, '')}`);
+      if (!existsLocal && !existsR2) {
+        driftErrors.push(`[${unitId}] Missing or empty registered Master Textbook PDF (local & R2): public/pdfs/${pdfName}`);
       }
     }
 

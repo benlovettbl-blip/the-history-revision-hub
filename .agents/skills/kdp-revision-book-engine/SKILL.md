@@ -76,6 +76,8 @@ Give every exam board an unmistakable cover badge, spine prefix, and accent trim
 
 ## 4. Standing Tone & Editorial Guardrails (Books 6–17)
 
+- **Nominative Board Phrasing (Titles & Subtitles):** Always write **`"for Edexcel GCSE..."` / `"for AQA GCSE..."`** (never bare `"Edexcel..."` or `"AQA..."` leading a title/subtitle) for clean trademark separation.
+- **Kindle eBook Defaults:** Keep GCSE & Museum eBooks whose prose overlaps `historystep.co.uk` **Wide / Non-Select** (full 70% royalty on `£1.77–£12.99`, zero KDP Select exclusivity conflict; reserve KDP Select strictly for book-only titles). Keep **AI-Generated Content** answers consistent across linked Paperback and Kindle editions (`Images: None`).
 - Keep dry, syllabus-accurate British wit on playful cover stamps, owner lines, and side-effects strips (e.g., teasing Edexcel vs AQA boundaries, spelling, or pre-modern tropes).
 - Never joke about dictatorship, legalised terror, atrocities, racial violence, persecution, famine, displacement, or live/recent conflicts — apply calm, sober, impartial phrasing matching Book 3 (`cme_new`) for sensitive units: specifically **Russia & the Soviet Union (1917–41)**, **Mao's China (1945–76)**, **The USA (1954–75)**, **Migrants in Britain**, and **The American West**.
 - Avoid invented statistical claims in body or footer copy if phrasing can stay naturally warm without them.

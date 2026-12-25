@@ -558,7 +558,6 @@ export function renderDashboard() {
       ? `<button
           type="button"
           class="hh-card-pin-btn ${isPinned ? 'is-pinned' : ''}"
-          data-action="toggle-unit-pin"
           data-pin-unit="${unit.id}"
           aria-pressed="${isPinned ? 'true' : 'false'}"
           aria-label="${isPinned ? `Remove ${displayTitle} from My Courses` : `Save ${displayTitle} to My Courses`}"

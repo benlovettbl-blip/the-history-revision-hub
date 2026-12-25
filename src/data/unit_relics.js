@@ -8765,11 +8765,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'ba_04',
         tier: 4,
-        lessonIndex: 11,
+        lessonIndex: 10,
         name: '“Stamp Act Repeal’d” Creamware Teapot',
         date: 'c.1766',
-        lessonLink: 'KT 3.1 · Stamp Act, Townshend Duties & Boston Massacre (1765–70)',
-        accreditationCue: 'Complete KT 3.1 Quick Check (60%+) or Exam Practice',
+        lessonLink: 'KT 2.6 · Postwar Relations, War Debt & the Sugar Act (1763–64)',
+        accreditationCue: 'Complete KT 2.6 Quick Check (60%+) or Exam Practice',
         image: 'images/british_america/plate_stamp_act_teapot.jpg',
         archive: 'Peabody Essex Museum (Wikimedia Commons, CC BY-SA)',
         mysteryClues: [

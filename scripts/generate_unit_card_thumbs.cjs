@@ -44,6 +44,7 @@ async function main() {
       });
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
+  const missingOnly = process.argv.includes('--missing-only');
 
   let totalBeforeBytes = 0;
   let totalAfterBytes = 0;
@@ -53,6 +54,11 @@ async function main() {
 
   for (const [unitId, data] of entries) {
     if (!unitId) continue;
+    const outPath = path.join(OUT_DIR, `${unitId}.webp`);
+    if (missingOnly && fs.existsSync(outPath) && fs.statSync(outPath).size > 500) {
+      skipped++;
+      continue;
+    }
     const rawImg = data.homepage_background || data.cover_image;
     if (!rawImg) {
       skipped++;
@@ -65,7 +71,6 @@ async function main() {
       continue;
     }
 
-    const outPath = path.join(OUT_DIR, `${unitId}.webp`);
     const beforeSize = fs.statSync(srcPath).size;
     await sharp(srcPath)
       .resize({ width: 480, withoutEnlargement: true })

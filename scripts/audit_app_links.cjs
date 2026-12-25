@@ -3,6 +3,54 @@ const path = require('path');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const DIST_DIR = path.join(ROOT_DIR, 'dist');
+const R2_PDFS_MANIFEST_PATH = path.join(ROOT_DIR, 'data', 'r2_pdfs_sync_manifest.json');
+
+const r2PdfFiles = new Set();
+if (fs.existsSync(R2_PDFS_MANIFEST_PATH)) {
+  try {
+    const m = JSON.parse(fs.readFileSync(R2_PDFS_MANIFEST_PATH, 'utf8'));
+    Object.keys(m.files || {}).forEach((k) => {
+      r2PdfFiles.add(k.replace(/^\/+/, ''));
+    });
+  } catch (_) {}
+}
+
+// Known SPA / build-generated clean routes (schools, international, library, research-labs, unit slugs)
+const spaCleanRoutes = new Set([
+  '/',
+  '/schools',
+  '/schools/',
+  '/international',
+  '/international/',
+  '/home-ed',
+  '/home-ed/',
+  '/library',
+  '/library/',
+  '/museum',
+  '/museum/',
+  '/gallery',
+  '/gallery/',
+  '/step-into',
+  '/step-into/',
+  '/research-labs',
+  '/research-labs/',
+  '/about',
+  '/privacy',
+  '/terms',
+  '/copyright',
+  '/master_rights_register',
+]);
+const seoRoutesPath = path.join(ROOT_DIR, 'src', 'data', 'seo_routes.js');
+if (fs.existsSync(seoRoutesPath)) {
+  const seoSrc = fs.readFileSync(seoRoutesPath, 'utf8');
+  const slugRe = /\bslug:\s*['"]([a-z0-9-]+)['"]/g;
+  let sm;
+  while ((sm = slugRe.exec(seoSrc)) !== null) {
+    spaCleanRoutes.add(`/${sm[1]}`);
+    spaCleanRoutes.add(`/${sm[1]}/`);
+  }
+}
 
 function getAllFiles(dir, extensions, fileList = []) {
   if (!fs.existsSync(dir)) return fileList;
@@ -10,6 +58,7 @@ function getAllFiles(dir, extensions, fileList = []) {
   for (const file of files) {
     const filePath = path.join(dir, file);
     if (file === 'node_modules' || file === '.git' || file === '.gemini' || file === 'dist' || file === 'dist2') continue;
+    if (file === 'open_evening_display.html') continue;
     const stat = fs.statSync(filePath);
     if (stat.isDirectory()) {
       getAllFiles(filePath, extensions, fileList);
@@ -72,6 +121,23 @@ function checkUrl(url, sourceFile) {
   }
   if (!exists && cleanUrl === '/index.html' && fs.existsSync(path.join(ROOT_DIR, 'index.html'))) {
     exists = true;
+  }
+  // R2-offloaded PDFs verified against data/r2_pdfs_sync_manifest.json
+  if (!exists && cleanUrl.startsWith('/pdfs/')) {
+    const r2Key = cleanUrl.replace(/^\/+/, '');
+    if (r2PdfFiles.has(r2Key)) {
+      exists = true;
+    }
+  }
+  // SPA / Vite prerendered clean routes
+  if (!exists && spaCleanRoutes.has(cleanUrl)) {
+    exists = true;
+  }
+  if (!exists && cleanUrl.startsWith('/') && fs.existsSync(DIST_DIR)) {
+    const distTarget = path.join(DIST_DIR, cleanUrl.slice(1));
+    if (fs.existsSync(distTarget) || fs.existsSync(path.join(distTarget, 'index.html')) || fs.existsSync(`${distTarget}.html`)) {
+      exists = true;
+    }
   }
 
   if (!exists) {

@@ -36448,7 +36448,7 @@
       "key_stage": "GCSE (Years 10–11)",
       "exam_board": "Pearson Edexcel GCSE (9–1) History (Option P4 • 1HI0/P4)",
       "total_lessons": 12,
-      "total_sources": 240,
+      "total_sources": 241,
       "sources": [
         {
           "lesson_num": 0,
@@ -39866,6 +39866,20 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1110-018,_Berlin,_Checkpoint_Charlie,_Nacht_des_Mauerfalls.jpg",
           "asset_path": "/images/gcse_cold_war/kt3/cw_parallel_checkpoint_charlie_1989.jpg",
           "caption": "Berliners strolling casually past the four-language \"You Are Entering the American Sector\" sign and open wire gate at Allied Checkpoint Charlie on the night of 10 November 1989."
+        },
+        {
+          "lesson_num": 11,
+          "lesson_title": "KT3.3: The Collapse of Soviet Control & End of the Cold War, 1985–1991 (KDP Cover Plate)",
+          "source_id": "kdp_cover_gcse_cold_war_inf_1987",
+          "artifact_title": "President Ronald Reagan and Soviet General Secretary Mikhail Gorbachev signing the Intermediate-Range Nuclear Forces (INF) Treaty in the East Room of the White House",
+          "date": "8 December 1987",
+          "creator": "White House Photographic Office (Official U.S. Federal Government Photograph)",
+          "repository": "U.S. National Archives and Records Administration (NARA) / Ronald Reagan Presidential Library",
+          "accession_id": "NARA NAID 198588 (C44071-15A)",
+          "rights_status": "Public Domain (Work of the US Federal Government — 17 U.S.C. § 105 / PD-USGov)",
+          "commercial_use_permitted": true,
+          "source_url": "https://catalog.archives.gov/id/198588",
+          "asset_path": "scripts/assets/kdp/cover_gcse_cold_war_inf_1987.jpg"
         }
       ]
     },
@@ -134732,11 +134746,11 @@
     }
   },
   "total_units": 83,
-  "total_sources": 9592,
+  "total_sources": 9593,
   "total_lessons": 762,
-  "total_registered_sources": 9592,
+  "total_registered_sources": 9593,
   "last_audit": "2026-12-24",
   "total_verified_assets": 9500,
-  "total_sources_documented": 9592,
+  "total_sources_documented": 9593,
   "last_updated": "2026-12-25"
 }

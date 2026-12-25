@@ -22,6 +22,8 @@
     "build-unit": "node scripts/build_unit.cjs",
     "test:content": "node scripts/test_content.mjs && node scripts/verify_vault_answers.cjs",
     "test:e2e": "node scripts/e2e_smoke_test.mjs",
+    "test:clicks": "node scripts/e2e_comprehensive_click_audit.mjs",
+    "audit:health": "npm run audit:security && npm run verify:sanitization && npm run audit:freshness && npm run audit:links && npm run audit:infographics && npm run audit:museum-hypotheses && npm run audit:museum-v2 && npm run audit:seo && npm run test:e2e && npm run test:clicks",
     "verify:facts": "node scripts/verify_curriculum_facts.cjs",
     "verify:vault": "node scripts/verify_vault_answers.cjs",
     "verify:vocab": "node scripts/verify_vocab_parity.cjs",

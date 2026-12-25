@@ -75,3 +75,7 @@ data/museum_v2_tour_hashes/*/*.mp3
 public/audio/people/**/*.mp3
 public/audio/quiz/**/*.mp3
 public/audio/vocab/**/*.mp3
+public/audio/rapid_recap/**/*.mp3
+audits/mark_scheme_previews/
+audits/overnight_trio_previews/
+audits/rights_api_audit/

@@ -24737,13 +24737,15 @@
       "name": "Thomas Phelippes",
       "group": "🎓 Tier 4: Professionals & High-Ranking Clergy",
       "bio": "Walsingham’s chief cryptographer and codebreaker.",
-      "image": ""
+      "image": "",
+      "monogram": "TP"
     },
     {
       "name": "Gilbert Gifford",
       "group": "🎓 Tier 4: Professionals & High-Ranking Clergy",
       "bio": "A Catholic priest who acted as Walsingham’s agent provocateur during the Babington Plot.",
-      "image": ""
+      "image": "",
+      "monogram": "GG"
     },
     {
       "name": "Edmund Campion",
@@ -24755,7 +24757,8 @@
       "name": "Roberto Ridolfi",
       "group": "⚖️ Tier 5: The \"Middling Sort\" (Wealthy Merchants & Bankers)",
       "bio": "An Italian banker based in London who used his financial networks to organise the Ridolfi Plot in 1571.",
-      "image": ""
+      "image": "",
+      "monogram": "RR"
     },
     {
       "name": "Chief Wingina",

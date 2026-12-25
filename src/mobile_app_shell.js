@@ -2767,6 +2767,18 @@ export function closeAnyOpenMobileModalOrDrawer() {
     return { closed: true, hadHistoryEntry: false };
   }
 
+  // 3b. 1-Min Revision Recap Modal (#hh-rapid-map-modal)
+  const rapidModal = document.getElementById('hh-rapid-map-modal');
+  if (rapidModal && rapidModal.classList.contains('open')) {
+    if (typeof window.closeRapidMapModal === 'function') {
+      window.closeRapidMapModal();
+    } else {
+      rapidModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    return { closed: true, hadHistoryEntry: false };
+  }
+
   // 4. Diagnostic Benchmark Modal (#diagnostic-benchmark-modal)
   const diagModal = document.getElementById('diagnostic-benchmark-modal');
   if (diagModal && window.getComputedStyle(diagModal).display !== 'none') {

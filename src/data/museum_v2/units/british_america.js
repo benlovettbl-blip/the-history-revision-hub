@@ -194,8 +194,8 @@ export const BRITISH_AMERICA_CURATED = {
         badge: 'GCSE Edexcel P2',
         isGcse: true,
         unitId: 'british_america',
-        lessonIndex: 11,
-        title: 'British America · KT 3.1: Stamp Act, Townshend Duties & Boston Massacre (1765–70)',
+        lessonIndex: 10,
+        title: 'British America · KT 2.6: Postwar Relations, War Debt & the Sugar Act (1763–64)',
       },
     ],
     connected: [

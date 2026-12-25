@@ -1732,7 +1732,7 @@ function buildWebRegisterHtml(meta) {
       pagerInfo.textContent = 'Showing ' + (start + 1).toLocaleString('en-GB') + '–' + Math.min(start + PAGE_SIZE, total).toLocaleString('en-GB') + ' of ' + total.toLocaleString('en-GB') + ' entries';
 
       rowsBody.innerHTML = slice.map(function (r, idx) {
-        const safeUrl = /^https?:\/\//i.test(r.u) ? r.u : '';
+        const safeUrl = new RegExp('^https?://', 'i').test(r.u) ? r.u : '';
         const badgeCls = r.ok ? 'badge' : 'badge badge-warn';
         return '<tr>'
           + '<td>' + (start + idx + 1) + '</td>'

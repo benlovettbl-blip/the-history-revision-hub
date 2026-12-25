@@ -20593,14 +20593,31 @@ blockquote {
 
 /* =========================================================================
    Modern Web Navigation: Same-Document View Transitions (#main-content)
+   Disable default :root snapshot so the header & sidebar stay 100% live and
+   clickable during view switches, while #main-content cross-fades cleanly.
    ========================================================================= */
+:root {
+  view-transition-name: none;
+}
+
 #main-content {
   view-transition-name: main-view-stage;
 }
 
+/* Keep the top-layer View Transition overlay non-blocking so clicks on
+   sidebar links, headers, and newly rendered buttons are never swallowed. */
+::view-transition,
+::view-transition-group(*),
+::view-transition-image-pair(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  pointer-events: none;
+}
+
+::view-transition-group(main-view-stage),
 ::view-transition-old(main-view-stage),
 ::view-transition-new(main-view-stage) {
-  animation-duration: 0.18s;
+  animation-duration: 0.14s;
   animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
 }
 

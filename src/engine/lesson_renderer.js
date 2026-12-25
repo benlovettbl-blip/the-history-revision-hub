@@ -5929,7 +5929,7 @@ export function renderLesson(lesson) {
                 <span class="hh-paired-kicker"><i class="fa-solid fa-columns" aria-hidden="true"></i> 2 Sources on Stage ${stageNum}</span>
                 ${pairBridgeText ? `<span class="hh-paired-bridge-text">${escHtmlSafe(pairBridgeText)}</span>` : ''}
               </div>
-              <button type="button" class="hh-pair-compare-btn" data-action="toggle-compare-pair" aria-pressed="false">
+              <button type="button" class="hh-pair-compare-btn" aria-pressed="false">
                 <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
                 <span class="hh-pair-btn-desktop">Compare Side-by-Side</span>
                 <span class="hh-pair-btn-mobile">Open Both Sources</span>
@@ -5964,7 +5964,8 @@ export function renderLesson(lesson) {
             }
           };
 
-          btn.addEventListener('click', () => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
             const nextSideBySide = !grid.classList.contains('is-side-by-side');
             drawers.forEach((d) => {
               d.open = nextSideBySide;

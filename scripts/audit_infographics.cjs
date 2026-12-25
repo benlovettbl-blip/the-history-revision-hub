@@ -18,6 +18,20 @@ const path = require('path');
 const ROOT_DIR = path.resolve(__dirname, '..');
 const MANIFEST_PATH = path.join(ROOT_DIR, 'public', 'data', 'infographics_manifest.json');
 const DATABASE_PATH = path.join(ROOT_DIR, 'public', 'database.json');
+const R2_AUDIO_MANIFEST_PATH = path.join(ROOT_DIR, 'data', 'r2_audio_sync_manifest.json');
+
+const r2AudioFiles = new Set();
+if (fs.existsSync(R2_AUDIO_MANIFEST_PATH)) {
+  try {
+    const m = JSON.parse(fs.readFileSync(R2_AUDIO_MANIFEST_PATH, 'utf8'));
+    Object.keys(m.files || {}).forEach((k) => r2AudioFiles.add(k.replace(/^\/+/, '')));
+  } catch (_) {}
+}
+
+function hasAudioAsset(relPathFromPublic) {
+  const clean = relPathFromPublic.replace(/^\/+/, '');
+  return fs.existsSync(path.join(ROOT_DIR, 'public', clean)) || r2AudioFiles.has(clean);
+}
 
 if (!fs.existsSync(MANIFEST_PATH)) {
   console.error('❌ Manifest not found at:', MANIFEST_PATH);
@@ -162,18 +176,18 @@ for (const unitId of units) {
       const numMatch = interactiveRel.match(/lesson_(\d+)_visual_story\.html$/);
       if (numMatch && !AUDIO_PENDING_UNITS.has(unitId)) {
         const lPrefix = `l${numMatch[1]}`;
-        const cinemaMp3Path = path.join(ROOT_DIR, 'public', 'audio', 'visual_sheets', unitId, `${lPrefix}_cinema.mp3`);
-        if (item.cinemaMode && fs.existsSync(cinemaMp3Path)) {
-          // Canonical v2 Cinema Quick Story audio verified via single continuous <lesson>_cinema.mp3
+        const cinemaRel = `audio/visual_sheets/${unitId}/${lPrefix}_cinema.mp3`;
+        if (item.cinemaMode && hasAudioAsset(cinemaRel)) {
+          // Canonical v2 Cinema Quick Story audio verified locally or in Cloudflare R2 manifest
         } else {
           const expectedClips =
             expectedCardCount === 4
               ? ['s1', 's2', 's3', 's4', 'takeaway']
               : ['s1', 's2', 's3', 's4', 's5', 's6', 'takeaway'];
           for (const suffix of expectedClips) {
-            const mp3Path = path.join(ROOT_DIR, 'public', 'audio', 'visual_sheets', unitId, `${lPrefix}_${suffix}.mp3`);
-            if (!fs.existsSync(mp3Path)) {
-              console.error(`  ❌ ${prefix} Missing Studio Voice MP3: public/audio/visual_sheets/${unitId}/${lPrefix}_${suffix}.mp3`);
+            const mp3Rel = `audio/visual_sheets/${unitId}/${lPrefix}_${suffix}.mp3`;
+            if (!hasAudioAsset(mp3Rel)) {
+              console.error(`  ❌ ${prefix} Missing Studio Voice MP3 (local & R2): public/${mp3Rel}`);
               totalErrors++;
             }
           }

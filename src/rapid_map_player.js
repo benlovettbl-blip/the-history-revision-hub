@@ -2599,4 +2599,5 @@ if (typeof window !== 'undefined') {
   window.hasRapidMapUnit = hasRapidMapUnit;
   window.getRapidMapCount = getRapidMapCount;
   window.openRapidMapModal = openRapidMapModal;
+  window.closeRapidMapModal = closeRapidMapModal;
 }

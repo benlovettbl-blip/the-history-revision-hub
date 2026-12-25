@@ -26,9 +26,10 @@ export default {
       "title": "Hub Summative Mock Paper A: Conflict in the Middle East, 1945–95",
       "url": "cme_mock_a.html",
       "paper_pdf_url": "/pdfs/mocks/cme_new/cme_mock_a.pdf",
-      "model_answers_pdf_url": "/pdfs/mocks/cme_new/cme_mock_a_model_answers.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cme_new/cme_mock_a_mark_scheme.pdf",
+      "mark_scheme_pdf_url": "/pdfs/mocks/cme_new/cme_mock_a_mark_scheme.pdf",
       "has_mark_scheme": true,
-      "mark_scheme_url": "cme_mock_a_model_answers.html",
+      "mark_scheme_url": "cme_mock_a_mark_scheme.html",
       "paper_reference": "1HI0/P5",
       "total_marks": 32,
       "time_minutes": 55

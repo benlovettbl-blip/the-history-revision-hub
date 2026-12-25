@@ -4375,5 +4375,6 @@ export function openDigitalTextbookReader(
 if (typeof window !== 'undefined') {
   window.openDigitalReader = openDigitalTextbookReader;
   window.openDigitalTextbookReader = openDigitalTextbookReader;
+  window.renderDigitalReaderView = renderDigitalReaderView;
   window.getLessonTextbookLocator = getLessonTextbookLocator;
 }
