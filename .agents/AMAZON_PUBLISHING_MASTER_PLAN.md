@@ -115,6 +115,10 @@ Audited on 25 Dec 2026 across all **84** unit buckets (**`9,611` total entries**
    - **`ks2_ww2`** (*The Song of Potato Pete*, Ministry of Food 1941): **SAFE** — published Crown Copyright expired in **1991**.
    - **`the_shoah`** (*Mordechai Anielewicz Final Letter*, May 1943): UK `life + 70` expired **2013** — verify US foreign/unpublished term (`2013` vs `URAA`) if distributing on `Amazon.com`.
 5. **False-Positive Hygiene:** `J. Paul Getty Museum` (`3` rows) is Getty's **Open Content CC0** museum (SAFE!), *not* Getty Images stock agency. Allowlist `getty.edu` / `j. paul getty museum` while blocking `gettyimages.com`.
+6. **AQA 2027 Historic Environment KDP Image Lock (Added 25 Dec 2026 Audit):**
+   - **Battle of Hastings (`aqa_he_norman_2027_battle_of_hastings`):** **EXCLUDE** website Lesson 13 Source B (`public/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg`, **`CC BY-SA 4.0`**) from all paid Amazon KDP books (paperback, hardcover, and Kindle). Use **ONLY** verified Public Domain / Hub IP assets: `he_2027_battle_abbey_pd.jpg` (1865 engraving of the Victorian Abbot's Hall over Battle Abbey's ruins — qualify high-altar placement as tradition/`Battle Abbey Chronicle`), Bayeux Tapestry PD plates, Arbo Stamford Bridge PD painting, and HistoryStep Natural Earth / topographic SVG maps.
+   - **Spanish Armada (`aqa_he_elizabeth_2027_spanish_armada`):** 100% PD / Hub IP cleared across the 2027 Studio and 8-page PDF pack. Use `l12_siege_of_antwerp_1585.jpg` (Jan Luyken 1679, Rijksmuseum PD) for the Flanders blockade — **never** the mislabelled `l08_banner_vroom_galleons.jpg` (1600 East Indiaman *Mauritius*).
+   - **2028 / 2029 Rotating Sites Warning:** `he_2028_*` and `he_2029_*` website photographs include `CC BY-SA` files and require verified `PD`/`CC0`/`CC BY` swaps before any future paid 2028/2029 KDP books.
 
 ### 2.3 Hard Commercial-Book Allowlist vs Blocklist Rules
 
