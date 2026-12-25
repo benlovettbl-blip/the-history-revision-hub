@@ -412,5 +412,71 @@
         }
       ]
     }
+  ],
+  "crime_punishment": [
+    {
+      "id": "kdp_book_unseen_1",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 1 (pp. 74–75)",
+      "bookPages": "pp. 74–75",
+      "selfMarkPage": "p. 89",
+      "questions": [
+        {
+          "slotId": "p1_q1a",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the work of H Division in Whitechapel.",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q1b",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the slum area of Whitechapel (the rookeries, alleys and courts).",
+          "lockedLessonId": "lesson_5_1"
+        },
+        {
+          "slotId": "p1_q2a",
+          "slotGroup": "p1_q2a",
+          "stem": "How useful are Sources A and B for an enquiry into investigative policing in Whitechapel during the ‘Ripper’ murders of 1888?",
+          "lockedLessonId": "lesson_5_4"
+        },
+        {
+          "slotId": "p1_q2b",
+          "slotGroup": "p1_q2b",
+          "stem": "How could you follow up Source B to find out more about investigative policing in Whitechapel in 1888?",
+          "lockedLessonId": "lesson_5_4"
+        },
+        {
+          "slotId": "p1_q3",
+          "slotGroup": "p1_q3",
+          "stem": "Explain one way in which punishments in the medieval period (c1000–c1500) were different from punishments in the modern period (c1900–present).",
+          "stimulusHint": "public hanging stocks mutilation 1965 abolition probation community service tagging",
+          "lockedKtId": "cross_period",
+          "lockedLessonIds": ["lesson_1_1", "lesson_4_3", "lesson_4_4"]
+        },
+        {
+          "slotId": "p1_q4",
+          "slotGroup": "p1_q4",
+          "stem": "Explain why there were changes in policing in Britain in the period c1700–c1900.",
+          "stimulusHint": "The Fielding brothers Robert Peel's Metropolitan Police 1829 1856 Police Act CID 1878",
+          "lockedKtId": "thematic-era-3",
+          "lockedLessonIds": ["lesson_3_3"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘The use of science and technology was the main reason why policing changed in the period c1900–present.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "DNA profiling Neighbourhood Watch fingerprints 999 CCTV Fraud Squad",
+          "lockedKtId": "thematic-era-4",
+          "lockedLessonIds": ["lesson_4_2"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘Prison reform in the nineteenth century was mainly designed to rehabilitate prisoners rather than punish them.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "Elizabeth Fry Pentonville Prison 1842 John Howard Separate System 1865 Silent System",
+          "lockedKtId": "thematic-era-3",
+          "lockedLessonIds": ["lesson_3_4"]
+        }
+      ]
+    }
   ]
 }

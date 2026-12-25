@@ -101,7 +101,7 @@ const UNITS = {
     module3Headline: '4-Map Atlas, 120 Quizzes, 2 Unseen Mocks & Grade 9 Models',
     module3Cards: [
       { tag: '4-MAP TERRITORIAL ATLAS', title: '1947–1995 Maps & Terms', sub: 'Original Natural Earth maps (1947, 1949, 1967, 1995 Oslo II) plus balanced terminology & UN resolutions.' },
-      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Quick-Fire Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
       { tag: '2 UNSEEN MOCKS · 12 WRITING PP.', title: 'Two Full Paper 2P Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 12 ruled writing pages & Feedback QRs.' },
       { tag: 'LEVEL 3 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 & Q3 answers with Grade 5→9 Upgrade Labs, Plans & traps to avoid.' },
     ],
@@ -138,7 +138,7 @@ const UNITS = {
     module3Headline: '6-Map Atlas, 120 Quizzes, 2 Unseen Mocks & Grade 9 Models',
     module3Cards: [
       { tag: '6-MAP ATLAS & TRAP BUSTER', title: 'Cold War Maps & Summits', sub: '6 original Natural Earth maps (1945–91), Summits & Leaders wave plus Examiner Trap Buster.' },
-      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Quick-Fire Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
       { tag: '2 UNSEEN MOCKS · 12 WRITING PP.', title: 'Two Full Paper 2P Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 12 ruled writing pages & Feedback QRs.' },
       { tag: 'LEVEL 3 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 & Q3 answers with Grade 5→9 Upgrade Labs & live Feedback QRs.' },
     ],
@@ -174,7 +174,7 @@ const UNITS = {
     module3Headline: '4-Map Atlas, Plot Matrices, 2 Unseen Mocks & Grade 9 Models',
     module3Cards: [
       { tag: '4-MAP ATLAS & MATRICES', title: 'Armada, Plots & Essay Lab', sub: '4 original Natural Earth maps (Armada, Drake, Roanoke), 4-Plot Matrix & 12-Topic Essay Lab.' },
-      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Quick-Fire Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
       { tag: '2 UNSEEN MOCKS · 12 WRITING PP.', title: 'Two Full Paper 2B Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 12 ruled writing pages & Feedback QRs.' },
       { tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 (12m) & Q3/4 (16m) models teaching the 2024+ 3-Aspect rule & QRs.' },
     ],
@@ -184,6 +184,42 @@ const UNITS = {
     seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Early Elizabethan England (P2B) with Cold War (P2P) or Middle East (P2P), plus Medicine Through Time (P1) &amp; Weimar &amp; Nazi Germany (P3).',
     altPrefix: 'For Edexcel GCSE Early Elizabethan England 1-Min Blurt',
     module3Alt: '4-Map Elizabethan atlas, 120 quiz questions, 2 unseen Paper 2B mocks and Grade 9 models',
+  },
+  crime_punishment: {
+    unitId: 'crime_punishment',
+    slug: 'gcse-crime-punishment-c1000-present',
+    paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 1',
+    shortTitle: 'Crime & Punishment in Britain',
+    subtitle: 'c1000–present & Whitechapel, c1870–c1900 · Option 10',
+    pages: 98,
+    spreads: 21,
+    ktSpan: 'KT 1–KT 5',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_crime'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_medicine'),
+    otherTitle: 'Medicine Through Time (Paper 1)',
+    otherMeta: '104p · 27 Spreads · 120 Quiz Qs · Unseen Mock',
+    shots: {
+      leftSpread: 'p06_spread01_knowledge.png',
+      rightSpread: 'p07_spread01_blurt.png',
+      card1: 'p52_whitechapel_map.png',
+      card2: 'p56_quiz_kt1_1.png',
+      card3: 'p74_practice_secA.png',
+      card4: 'p91_evidence.png',
+      cover: 'cover_front.png',
+    },
+    module3Headline: 'Whitechapel Map, Q2(b) Matcher, 120 Quizzes & Unseen Mock',
+    module3Cards: [
+      { tag: 'WHITECHAPEL MAP & MATCHER', title: '1888 Precinct & Q2(b) Key', sub: 'Original schematic map plus exact archive matcher so students stop losing Q2(b) marks.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Quick-Fire Retrieval Quizzes', sub: 'KT 1–KT 5 plus 20-question Mixed-Era Synoptic Challenge & complete 6-page Answer Key.' },
+      { tag: 'UNSEEN 52M MOCK · 8 WRITING PP.', title: 'Full Paper 1 + 8 Pages', sub: 'Complete 2026+ unseen Paper 1 (1h 20m) with Punch & TNA MEPO 3/140 sources + QR.' },
+      { tag: 'GRADE 9 MODELS & COUNTDOWN', title: 'Essays + 18 Killer Facts', sub: 'Annotated Q1–Q6 models (+4 SPaG bank), 7-Day Countdown & Night-Before 18-Fact Sheet.' },
+    ],
+    mockFeatureRow: 'Full Unseen 52m Paper 1 + 8 ruled exam writing pages',
+    modelFeatureRow: 'Grade 9 Q1–Q6 models, 18 Killer Facts & Feedback QR',
+    archiveFeatureRow: '100% genuine Public Domain archives (zero AI art)',
+    seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Crime &amp; Punishment (P1) with Medicine (P1), Weimar &amp; Nazi Germany (P3), Cold War (P2P), Elizabeth (P2B) &amp; Middle East (P2P).',
+    altPrefix: 'For Edexcel GCSE Crime and Punishment 1-Min Blurt Book',
+    module3Alt: 'Whitechapel map, 120 quiz questions, unseen Paper 1 mock and 18 killer facts sheet',
   },
 };
 
@@ -542,7 +578,7 @@ function htmlModule2({ cfg, logoUri, mobileColorUri }) {
 // MODULE 3 (970x600): Inside the Exam Toolkit (4 Real Interior Page Snapshots)
 function htmlModule3({ cfg, logoUri, cardUris }) {
   const defaultCards = [
-    { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across every Key Topic + Mixed-Topic Challenges + full Answer Key.' },
+    { tag: '120 QUICK-FIRE Qs + KEY', title: 'Quick-Fire Retrieval Quizzes', sub: '1-line & 2-line recall across every Key Topic + Mixed-Topic Challenges + full Answer Key.' },
     { tag: '20 FIGURES + 15 DATES', title: 'Who’s Who & Anchor Dates', sub: 'Exact names, dates, breakthroughs & examiner takeaways built to cover and self-test.' },
     { tag: '52 MARKS + 8 WRITING PAGES', title: 'Full Unseen Practice Paper', sub: 'Authentic 2026+ exam paper with genuine museum sources + 8 pre-labelled ruled exam pages.' },
     { tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Worked Answers', sub: 'Calibrated top-band answers showing WHY they score, traps to avoid & live Feedback QR.' },
@@ -631,7 +667,7 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
     ['Matched 2-page Notes Left / Blank Blurt Right spreads', true, false],
     ['Free 1-Min British Studio Audio QR on every topic (zero logins)', true, false],
     ['Interactive mobile Hide & Blurt mode + live captions', true, false],
-    ['120 tiered Quick-Fire Quiz questions + complete Answer Key', true, 'Partial'],
+    ['120 Quick-Fire Quiz questions + complete Answer Key', true, 'Partial'],
     [cfg.mockFeatureRow || 'Full Unseen Practice Paper + 8 ruled exam writing pages', true, 'Sold separately'],
     [cfg.modelFeatureRow || 'Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, false],
     [cfg.archiveFeatureRow || '100% genuine museum archives (zero AI-generated artwork)', true, 'Varies'],

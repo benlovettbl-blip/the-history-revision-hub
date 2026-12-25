@@ -32,8 +32,9 @@ const require = createRequire(import.meta.url);
 const puppeteer = require('puppeteer');
 const sharp = require('sharp');
 const { JSDOM } = require('jsdom');
-const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
+const { selectLessonRetrievalQuestions, hasRetrievalCollision } = require('./lib/retrieval_selector.cjs');
 const { auditKdpCommercialRights } = require('./audit_kdp_commercial_rights.cjs');
+import { formatKdpQuizAnswerHtml } from './lib/kdp_quiz_curation.mjs';
 
 import {
   BOOK_META,
@@ -190,6 +191,36 @@ import {
   renderCmePracticeBModels4,
   renderCmePracticeBSelfMark,
 } from './lib/kdp_book_cme.mjs';
+
+import {
+  CRIME_META,
+  buildCrimePageMap,
+  buildCrimeQuizSections,
+  CRIME_WHOS_WHO_P1,
+  CRIME_WHOS_WHO_P2,
+  CRIME_ANCHOR_DATES,
+  renderCrimeRoadmapPage,
+  renderCrimeBigPicturePage,
+  renderCrimeArchiveMatcherPage,
+  renderCrimeChangeMatrixPage,
+  renderCrimeTrapBusterPage,
+  renderCrimeExamTechniquePage,
+  renderCrimeCapsGlossaryPage,
+  renderCrimeModelsPage1,
+  renderCrimeModelsPage2,
+  renderCrimeModelsPage3,
+  renderCrimeModelsPage4,
+  renderCrimePracticePaperSecA,
+  renderCrimePracticePaperSecB,
+  renderCrimePracticeModels1,
+  renderCrimePracticeModels2,
+  renderCrimePracticeModels3,
+  renderCrimePracticeModels4,
+  renderCrimePracticeModels5,
+  renderCrimePracticeSelfMarkPage,
+  renderCrimeCountdownPage,
+  renderCrimeEvidenceSheetPage,
+} from './lib/kdp_book_crime.mjs';
 
 function resolveAssetAbs(assetPath) {
   const rel = String(assetPath || '').replace(/^\/+/, '');
@@ -803,8 +834,125 @@ function getUnitConfig(unitId) {
     };
   }
 
+  if (unitId === 'crime_punishment') {
+    const meta = CRIME_META;
+    return {
+      unitId,
+      meta,
+      ebookFileBase: 'HistoryStep-GCSE-Crime-and-Punishment-Kindle',
+      boardBadge: 'EDX · P1 · 10',
+      boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 1 (1HI0/10)',
+      ebookTitle: 'Crime & Punishment in Britain: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 1 (1HI0/10): c1000–present & Whitechapel — 120 Qs & Unseen Mock',
+      shortKindleSub: 'c1000–present & Whitechapel, c1870–c1900\nReflowable Phone, Tablet & Kindle Edition',
+      coverTitleFontPx: '94px',
+      coverPillars: ['21 TOPICS', '120 QUIZZES', 'UNSEEN MOCK'],
+      coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
+      paperDuration: '1 hr 20 mins',
+      paperMarks: '52 marks (+4 SPaG)',
+      mockLabel: 'Unseen Practice Paper 1',
+      coverPlateAlt: 'Bow Street Office hand-coloured aquatint by T. Rowlandson and A. Pugin, 1808',
+      coverCaptionShort: 'Bow Street Office, Rowlandson & Pugin, 1808 (BL / PD)',
+      images: [
+        {
+          id: 'cover',
+          zipPath: 'OEBPS/images/cover.jpg',
+          assetPath: meta.coverImage,
+          role: 'Front Cover Plate',
+          grayscale: false,
+          maxWidth: 1600,
+        },
+        {
+          id: 'source_a',
+          zipPath: 'OEBPS/images/models_source_a.jpg',
+          assetPath: meta.sourceAImage,
+          role: 'Worked Models — Source A (Wentworth Street, Whitechapel, Doré, 1872)',
+          grayscale: true,
+          maxWidth: 1050,
+          quality: 74,
+        },
+        {
+          id: 'practice_source_a',
+          zipPath: 'OEBPS/images/practice_source_a.jpg',
+          assetPath: meta.practiceSourceAImage,
+          role: 'Unseen Practice Paper — Source A (Punch Blind-Man’s Buff, 22 Sep 1888)',
+          grayscale: true,
+          maxWidth: 1050,
+          quality: 74,
+        },
+      ],
+      primarySourcesAudit: [
+        {
+          location: 'Worked Models — Source B',
+          title: 'Dr John Liddle sanitary inspection report to Whitechapel District Board of Works',
+          date: '1881',
+          creator: 'Dr John Liddle, Medical Officer of Health (Whitechapel)',
+          repository: 'London Metropolitan Archives',
+          rightsClass: 'Public Domain',
+          legalBasis: 'Published 1881 (>70 years post-mortem & pre-1931 US); official local sanitary report.',
+        },
+        {
+          location: 'Unseen Practice Paper — Source B',
+          title: 'Metropolitan Police printed notice "To the Occupier" distributed across Whitechapel',
+          date: '30 September 1888',
+          creator: 'Metropolitan Police Office (printed by McCorquodale & Co.)',
+          repository: 'The National Archives, Kew (MEPO 3/140)',
+          rightsClass: 'Public Domain',
+          legalBasis: 'Pre-1976 UK Crown Copyright expired (s.163 CDPA 1988) & pre-1931 US.',
+        },
+      ],
+      usesOgl: false,
+      kdpKeywords: meta.kdpKeywords,
+      buildQuiz: () => buildCrimeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip),
+      buildPageMap: (lessonCount) => buildCrimePageMap(lessonCount),
+      whosWho1: CRIME_WHOS_WHO_P1,
+      whosWho2: CRIME_WHOS_WHO_P2,
+      whosWhoTitle1: meta.whosWhoTitle1,
+      whosWhoTitle2: meta.whosWhoTitle2,
+      anchorDates: CRIME_ANCHOR_DATES,
+      buildSections: ({ meta: m, pm }) => ({
+        roadmapHtml: renderCrimeRoadmapPage({ meta: m, totalPages: 1 }),
+        bigPictureHtml: renderCrimeBigPicturePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        extraReferenceChapters: [
+          {
+            id: 'whitechapel_matrix_lab',
+            file: '05b_reference_lab.xhtml',
+            title: 'Q2(b) Archive Matcher, 1,000-Year Matrix & Trap Busters',
+            bodyHtml:
+              `<div class="k-banner"><p class="k-eyebrow">Quick-Check Reference</p><h1>Whitechapel Archives, 1,000-Year Matrix &amp; Trap Busters</h1><p>Memorise authentic Q2(b) archives, compare all 4 eras, and dodge the 6 classic Option 10 mix-ups.</p></div>` +
+              convertPaperPageHtmlToKindleFragment(renderCrimeArchiveMatcherPage({ meta: m, pageNo: 1, totalPages: 1 })) +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderCrimeChangeMatrixPage({ meta: m, pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderCrimeTrapBusterPage({ meta: m, pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderCrimeCountdownPage({ meta: m, pm, pageNo: 1, totalPages: 1 }))}</div>` +
+              `<div class="k-section-break">${convertPaperPageHtmlToKindleFragment(renderCrimeEvidenceSheetPage({ meta: m, pm, pageNo: 1, totalPages: 1 }))}</div>`,
+          },
+        ],
+        examTechHtml: renderCrimeExamTechniquePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        capsGlossHtml: renderCrimeCapsGlossaryPage({ meta: m, pageNo: 1, totalPages: 1 }),
+        workedModelsHtml: [
+          renderCrimeModelsPage1({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderCrimeModelsPage2({ meta: m, sourceAUri: 'images/models_source_a.jpg', pageNo: 1, totalPages: 1 }),
+          renderCrimeModelsPage3({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderCrimeModelsPage4({ meta: m, pageNo: 1, totalPages: 1 }),
+        ],
+        practicePaperHtml: [
+          renderCrimePracticePaperSecA({ meta: m, pm, practiceSourceAUri: 'images/practice_source_a.jpg', pageNo: 1, totalPages: 1 }),
+          renderCrimePracticePaperSecB({ meta: m, pm, pageNo: 1, totalPages: 1 }),
+        ],
+        practiceModelsHtml: [
+          renderCrimePracticeModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderCrimePracticeModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderCrimePracticeModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderCrimePracticeModels4({ pm, pageNo: 1, totalPages: 1 }),
+          renderCrimePracticeModels5({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMarkHtml: renderCrimePracticeSelfMarkPage({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+      }),
+    };
+  }
+
   throw new Error(
-    `Unit "${unitId}" is not yet configured in scripts/generate_kdp_ebook.mjs. Currently supported: edexcel_medicine, weimar_nazi_germany, eee, gcse_cold_war, cme_new.`,
+    `Unit "${unitId}" is not yet configured in scripts/generate_kdp_ebook.mjs. Currently supported: edexcel_medicine, weimar_nazi_germany, eee, gcse_cold_war, cme_new, crime_punishment.`,
   );
 }
 
@@ -2205,7 +2353,7 @@ function buildQuizQuestionsBody(cfg, quizSections) {
         .map(
           (q) => `
       <div class="quiz-item" id="q-${q.num}">
-        <p class="quiz-q"><span class="quiz-num">Q${q.num}.</span> ${xmlEscText(q.q)} <span class="quiz-tag">${xmlEscText(q.ktTag)} ${xmlEscText(q.pips)}</span></p>
+        <p class="quiz-q"><span class="quiz-num">Q${q.num}.</span> ${xmlEscText(q.q)} <span class="quiz-tag">${xmlEscText(q.ktTag)}</span></p>
         <p class="quiz-jump"><a href="11_quiz_answers.xhtml#a-${q.num}">Check Answer &#8594;</a></p>
       </div>`,
         )
@@ -2231,7 +2379,6 @@ function buildQuizQuestionsBody(cfg, quizSections) {
   </div>
   <div class="k-box">
     <p><strong>Jump to a section:</strong> ${jumpBar}</p>
-    <p class="k-muted">Difficulty pips: <strong>&#9656;</strong> Core fact &nbsp;|&nbsp; <strong>&#9656;&#9656;</strong> Linked detail &nbsp;|&nbsp; <strong>&#9656;&#9656;&#9656;</strong> Deeper explanation</p>
   </div>
   ${secsHtml}`;
 }
@@ -2244,7 +2391,7 @@ function buildQuizAnswersBody(cfg, quizSections) {
         .map(
           (q) => `
       <div class="quiz-item" id="a-${q.num}">
-        <p class="quiz-q"><span class="quiz-num">A${q.num}.</span> ${xmlEscText(q.a)} <span class="quiz-tag">${xmlEscText(q.ktTag)} ${xmlEscText(q.pips)}</span></p>
+        <p class="quiz-q"><span class="quiz-num">A${q.num}.</span> ${formatKdpQuizAnswerHtml(q.a, q.keywords, { tag: 'strong', escapeFn: xmlEscText })} <span class="quiz-tag">${xmlEscText(q.ktTag)}</span></p>
         <p class="quiz-jump"><a href="10_quiz_questions.xhtml#q-${q.num}">&#8617; Back to Question ${q.num}</a></p>
       </div>`,
         )
@@ -2261,7 +2408,7 @@ function buildQuizAnswersBody(cfg, quizSections) {
   <div class="k-banner">
     <p class="k-eyebrow">Interactive Answer Key</p>
     <h1>120-Question Answer Key</h1>
-    <p>Tap <em>Back to Question</em> after each check to return straight to your place in the quiz.</p>
+    <p>Tap <em>Back to Question</em> after each check to return straight to your place in the quiz. <strong>Bolded words</strong> mark the core date, name, or causal point needed.</p>
   </div>
   ${secsHtml}`;
 }

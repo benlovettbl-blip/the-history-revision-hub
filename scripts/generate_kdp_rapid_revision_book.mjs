@@ -27,9 +27,16 @@ const puppeteer = require('puppeteer');
 const QRCode = require('qrcode');
 const sharp = require('sharp');
 const { PDFDocument } = require('pdf-lib');
-const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
+const { selectLessonRetrievalQuestions, hasRetrievalCollision } = require('./lib/retrieval_selector.cjs');
 const { auditKdpInteriorHtml } = require('./audit_kdp_exam_authenticity.cjs');
 const { auditKdpCommercialRights } = require('./audit_kdp_commercial_rights.cjs');
+import {
+  getQuizLineCount,
+  getQuizPip,
+  formatKdpQuizAnswerHtml,
+  selectCuratedKdpQuizSections,
+  MEDICINE_QUIZ_CURATION,
+} from './lib/kdp_quiz_curation.mjs';
 import {
   WEIMAR_META,
   buildWeimarQuizSections,
@@ -176,6 +183,39 @@ import {
   EEE_EXTRA_CSS,
   buildEeeListingSheetMd,
 } from './lib/kdp_book_eee.mjs';
+import {
+  CRIME_META,
+  buildCrimePageMap,
+  buildCrimeQuizSections,
+  CRIME_WHOS_WHO_P1,
+  CRIME_WHOS_WHO_P2,
+  CRIME_ANCHOR_DATES,
+  renderCrimeRoadmapPage,
+  renderCrimeBigPicturePage,
+  renderCrimeWhitechapelMapPage,
+  renderCrimeArchiveMatcherPage,
+  renderCrimeChangeMatrixPage,
+  renderCrimeTrapBusterPage,
+  renderCrimeExamTechniquePage,
+  renderCrimeCapsGlossaryPage,
+  renderCrimeModelsPage1,
+  renderCrimeModelsPage2,
+  renderCrimeModelsPage3,
+  renderCrimeModelsPage4,
+  renderCrimePracticePaperSecA,
+  renderCrimePracticePaperSecB,
+  renderCrimeExamWritingPages,
+  renderCrimePracticeModels1,
+  renderCrimePracticeModels2,
+  renderCrimePracticeModels3,
+  renderCrimePracticeModels4,
+  renderCrimePracticeModels5,
+  renderCrimePracticeSelfMarkPage,
+  renderCrimeCountdownPage,
+  renderCrimeEvidenceSheetPage,
+  CRIME_EXTRA_CSS,
+  buildCrimeListingSheetMd,
+} from './lib/kdp_book_crime.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -289,6 +329,7 @@ const BOOK_META = {
   cme_new: CME_META,
   gcse_cold_war: COLD_WAR_META,
   eee: EEE_META,
+  crime_punishment: CRIME_META,
 };
 
 function parseArgs(argv) {
@@ -610,44 +651,13 @@ function buildPageMap(lessonCount) {
   };
 }
 
-function getQuizPip(item, answerText) {
-  const len = String(answerText || '').trim().length;
-  if (item?.tier === 'schema' || len > 70) return { pips: '▸▸▸', level: 3 };
-  if (len >= 36) return { pips: '▸▸', level: 2 };
-  return { pips: '▸', level: 1 };
-}
-
-function formatQuizAnswerHtml(raw) {
-  return esc(String(raw || '').trim())
-    .replace(/\b(1[0-9]{3}|20[0-9]{2}(?:[–-][0-9]{2,4})?)\b/g, '<b>$1</b>');
+function formatQuizAnswerHtml(raw, keywords = null) {
+  return formatKdpQuizAnswerHtml(raw, keywords, { tag: 'b', escapeFn: esc });
 }
 
 function buildMedicineQuizSections() {
   const medPath = path.join(ROOT, 'data', 'edexcel_medicine.json');
   const medData = JSON.parse(fs.readFileSync(medPath, 'utf8'));
-  const badRe = /which of the following|which statement|which option|all of the above|none of the above|select the|tick the/i;
-  const used = new Set();
-
-  const pickFromLesson = (lessonId, k, ktTag) => {
-    const lesson = medData.lessons.find((l) => l.id === lessonId);
-    if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/edexcel_medicine.json`);
-    const clean = (lesson.quiz || []).filter((x) => {
-      const qt = String(x.question || x.q || '').trim();
-      const at = String(x.answer || x.a || '').trim();
-      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase());
-    });
-    const picked = selectLessonRetrievalQuestions(clean, k);
-    if (picked.length < k) {
-      throw new Error(`Lesson "${lessonId}" supplied only ${picked.length}/${k} clean quiz questions`);
-    }
-    return picked.map((item) => {
-      const q = String(item.question || item.q || '').trim();
-      const a = String(item.answer || item.a || '').trim();
-      used.add(q.toLowerCase());
-      const { pips, level } = getQuizPip(item, a);
-      return { lessonId, ktTag, q, a, pips, level };
-    });
-  };
 
   const specs = [
     {
@@ -723,26 +733,19 @@ function buildMedicineQuizSections() {
       subtitle: 'Interleaved recall across 800 years — perfect for exam-week testing',
       entries: [
         ['lesson_1_1', 1, 'KT1'], ['lesson_2_1', 1, 'KT2'], ['lesson_3_1', 1, 'KT3'], ['lesson_4_1', 1, 'KT4'], ['lesson_5_1', 1, 'KT5'],
-        ['lesson_1_2', 1, 'KT1'], ['lesson_2_2', 1, 'KT2'], ['lesson_3_2', 1, 'KT3'], ['lesson_4_2', 1, 'KT4'], ['lesson_5_2', 1, 'KT5'],
-        ['lesson_1_3', 1, 'KT1'], ['lesson_2_3', 1, 'KT2'], ['lesson_3_3', 1, 'KT3'], ['lesson_4_3', 1, 'KT4'], ['lesson_5_3', 1, 'KT5'],
-        ['lesson_1_4', 1, 'KT1'], ['lesson_2_4', 1, 'KT2'], ['lesson_3_4', 1, 'KT3'], ['lesson_4_4', 1, 'KT4'], ['lesson_5_4', 1, 'KT5'],
+        ['lesson_1_2', 1, 'KT1'], ['lesson_2_2', 1, 'KT2'], ['lesson_3_2', 1, 'KT3'], ['lesson_4_2', 1, 'KT4'], ['lesson_5_4', 1, 'KT5'],
+        ['lesson_1_3', 1, 'KT1'], ['lesson_2_3', 1, 'KT2'], ['lesson_3_3', 1, 'KT3'], ['lesson_4_3', 1, 'KT4'], ['lesson_5_5', 1, 'KT5'],
+        ['lesson_1_4', 1, 'KT1'], ['lesson_2_4', 1, 'KT2'], ['lesson_3_4', 1, 'KT3'], ['lesson_4_4', 1, 'KT4'], ['lesson_5_6', 1, 'KT5'],
       ],
     },
   ];
 
-  let nextNum = 1;
-  return specs.map((sec, sIdx) => {
-    const questions = sec.entries.flatMap(([id, count, tagOverride]) =>
-      pickFromLesson(id, count, tagOverride || sec.badge.replace(/\s+/g, '')),
-    );
-    const numbered = questions.map((item) => ({ ...item, num: nextNum++ }));
-    return {
-      ...sec,
-      sectionIndex: sIdx,
-      questions: numbered,
-      startNum: numbered[0].num,
-      endNum: numbered[numbered.length - 1].num,
-    };
+  return selectCuratedKdpQuizSections({
+    unitData: medData,
+    specs,
+    selectLessonRetrievalQuestions,
+    hasRetrievalCollision,
+    ...MEDICINE_QUIZ_CURATION,
   });
 }
 
@@ -1318,7 +1321,7 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
     .join('');
 
   return `
-  <section class="page verso info-page contents-page${data.lessons.length <= 24 ? ' ct-compact-23' : ''}${data.lessons.length <= 16 ? ' cme-ct-16' : ''}${data.lessons.length <= 12 ? ' cw-ct-12' : ''}" data-page="4" data-kind="contents">
+  <section class="page verso info-page contents-page${data.lessons.length <= 24 ? ' ct-compact-23' : ''}${data.lessons.length <= 16 ? ' cme-ct-16' : ''}${data.lessons.length <= 12 ? ' cw-ct-12' : ''}${meta.unitId === 'crime_punishment' ? ' cp-ct-21' : ''}" data-page="4" data-kind="contents">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Contents &amp; Recall Tracker</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
@@ -1718,7 +1721,6 @@ function renderQuizBankPage({ meta, section, halfIndex, pageNo, totalPages, ansP
         <div class="qz-top">
           <div class="qz-num-col">
             <span class="qz-num">Q${item.num}</span>
-            <span class="qz-pip">${item.pips}</span>
           </div>
           <div class="qz-main">
             <div class="qz-q">${isSynoptic ? `<span class="qz-era-tag">${esc(item.ktTag)}</span> ` : ''}${esc(item.q)}</div>
@@ -1748,9 +1750,7 @@ function renderQuizBankPage({ meta, section, halfIndex, pageNo, totalPages, ansP
       </div>
     </div>
     <div class="qz-legend">
-      <span><b>&#x25B8;</b> Recall (1 line)</span>
-      <span><b>&#x25B8;&#x25B8;</b> Detail (2 lines)</span>
-      <span><b>&#x25B8;&#x25B8;&#x25B8;</b> Challenge (2 lines)</span>
+      <span><b>1 line</b> = concise recall &nbsp;&middot;&nbsp; <b>2 lines</b> = fuller explanation</span>
       <span class="qz-leg-tip">Tick each right answer (&check;) &mdash; Answers on p. ${ansPageNo}</span>
     </div>
     <div class="qz-col-bar">
@@ -1984,11 +1984,10 @@ function renderQuizAnswerKeyPage({ section, quizPage1, quizPage2, pageNo, totalP
         <div class="qa-item">
           <div class="qa-head">
             <span class="qa-num">Q${item.num}</span>
-            <span class="qa-pip">${item.pips}</span>
             ${section.key === 'synoptic' ? `<span class="qz-era-tag">${esc(item.ktTag)}</span>` : ''}
           </div>
           <div class="qa-q">${esc(item.q)}</div>
-          <div class="qa-a">${formatQuizAnswerHtml(item.a)}</div>
+          <div class="qa-a">${formatQuizAnswerHtml(item.a, item.keywords)}</div>
         </div>`,
       )
       .join('');
@@ -3220,13 +3219,16 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
   const isCme = meta.unitId === 'cme_new';
   const isColdWar = meta.unitId === 'gcse_cold_war';
   const isEee = meta.unitId === 'eee';
+  const isCrime = meta.unitId === 'crime_punishment';
 
   const pages = [
     renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount: n, totalFacts }),
     renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }),
     renderHowToUsePage({ meta, pm, totalPages }),
     renderContentsPage({ data, meta, pm, totalPages }),
-    isEee
+    isCrime
+      ? renderCrimeRoadmapPage({ meta, totalPages })
+      : isEee
       ? renderEeeRoadmapPage({ meta, totalPages })
       : isColdWar
         ? renderColdWarRoadmapPage({ meta, totalPages })
@@ -3247,7 +3249,16 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderBlurtRightPage({ data, meta, lesson, index, pm, totalPages }));
   });
 
-  if (isEee) {
+  if (isCrime) {
+    pages.push(renderCrimeBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
+    pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
+    pages.push(renderWhosWhoPage({ meta, items: CRIME_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
+    pages.push(renderWhosWhoPage({ meta, items: CRIME_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: CRIME_ANCHOR_DATES }));
+    pages.push(renderCrimeWhitechapelMapPage({ meta, pageNo: pm.whitechapelMapPage, totalPages }));
+    pages.push(renderCrimeArchiveMatcherPage({ meta, pageNo: pm.archiveMatcherPage, totalPages }));
+    pages.push(renderCrimeChangeMatrixPage({ meta, pageNo: pm.changeMatrixPage, totalPages }));
+    pages.push(renderCrimeTrapBusterPage({ meta, pageNo: pm.trapBusterPage, totalPages }));
+  } else if (isEee) {
     pages.push(renderEeeBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
     pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
     pages.push(renderWhosWhoPage({ meta, items: EEE_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
@@ -3297,7 +3308,25 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderQuizBankPage({ meta, section: sec, halfIndex: 1, pageNo: pm.quizStart + sIdx * 2 + 1, totalPages, ansPageNo, ansRange }));
   });
 
-  if (isEee) {
+  if (isCrime) {
+    pages.push(renderCrimeExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
+    pages.push(renderCrimeCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
+    pages.push(renderCrimeModelsPage1({ meta, pageNo: pm.modelsStart, totalPages }));
+    pages.push(renderCrimeModelsPage2({ meta, sourceAUri, pageNo: pm.modelsStart + 1, totalPages }));
+    pages.push(renderCrimeModelsPage3({ meta, pageNo: pm.modelsStart + 2, totalPages }));
+    pages.push(renderCrimeModelsPage4({ meta, pageNo: pm.modelsStart + 3, totalPages }));
+    pages.push(renderCrimePracticePaperSecA({ meta, pm, practiceSourceAUri, pageNo: pm.practiceSecA, totalPages }));
+    pages.push(renderCrimePracticePaperSecB({ meta, pm, pageNo: pm.practiceSecB, totalPages }));
+    pages.push(...renderCrimeExamWritingPages({ meta, pm, totalPages }));
+    pages.push(renderCrimePracticeModels1({ pm, pageNo: pm.practiceModelsStart, totalPages }));
+    pages.push(renderCrimePracticeModels2({ pm, pageNo: pm.practiceModelsStart + 1, totalPages }));
+    pages.push(renderCrimePracticeModels3({ pm, pageNo: pm.practiceModelsStart + 2, totalPages }));
+    pages.push(renderCrimePracticeModels4({ pm, pageNo: pm.practiceModelsStart + 3, totalPages }));
+    pages.push(renderCrimePracticeModels5({ pm, pageNo: pm.practiceModelsStart + 4, totalPages }));
+    pages.push(renderCrimePracticeSelfMarkPage({ meta, pm, qrSvg, pageNo: pm.selfMark, totalPages }));
+    pages.push(renderCrimeCountdownPage({ meta, pm, pageNo: pm.countdownPage, totalPages }));
+    pages.push(renderCrimeEvidenceSheetPage({ meta, pm, pageNo: pm.evidenceSheetPage, totalPages }));
+  } else if (isEee) {
     pages.push(renderEeeExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
     pages.push(renderEeeCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
     pages.push(renderEeeModelsPage1({ meta, pageNo: pm.modelsStart, totalPages }));
@@ -5269,7 +5298,6 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       border-radius: 0.6mm;
       letter-spacing: 0.02em;
     }
-    .qz-pip { font-size: 7.4pt; font-weight: 800; letter-spacing: 0.05em; color: #111827; margin-top: 0.7mm; }
     .qz-main { display: flex; flex-direction: column; }
     .qz-q { font-size: 9.4pt; font-weight: 600; line-height: 1.28; color: #000000; }
     .qz-era-tag {
@@ -5453,9 +5481,9 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     .qa-item:last-child { border-bottom: none; }
     .qa-head { display: flex; align-items: center; gap: 1.6mm; margin-bottom: 0.35mm; }
     .qa-num { font-size: 8.2pt; font-weight: 800; color: #000000; }
-    .qa-pip { font-size: 7pt; font-weight: 800; color: #374151; }
     .qa-q { font-size: 7.3pt; line-height: 1.22; color: #4b5563; margin-bottom: 0.45mm; }
-    .qa-a { font-size: 8.45pt; font-weight: 600; line-height: 1.28; color: #000000; }
+    .qa-a { font-size: 8.45pt; font-weight: 400; line-height: 1.28; color: #000000; }
+    .qa-a b { font-weight: 800; color: #000000; }
 
     /* ============================================================
        PAGE 68: BACK INSIDE COMPANION & SERIES
@@ -5820,6 +5848,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     ${isCme ? CME_EXTRA_CSS : ''}
     ${isColdWar ? COLD_WAR_EXTRA_CSS : ''}
     ${isEee ? EEE_EXTRA_CSS : ''}
+    ${isCrime ? CRIME_EXTRA_CSS : ''}
   `;
 
   return `<!DOCTYPE html>
@@ -6577,7 +6606,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
           <div class="bk-fcard bk-fcard-gold">
             <div class="bk-fcard-kicker">Beat the Forgetting Curve</div>
             <h3>120 Quick-Fire Quiz Qs + Key</h3>
-            <p>${esc(meta.backCoverQuizBlurb || 'Tiered recall questions across every era with a full Answer Key at the back — ideal for solo checking or quick-fire testing with family or friends.')}</p>
+            <p>${esc(meta.backCoverQuizBlurb || 'Quick-fire recall questions across every era with a full Answer Key at the back — ideal for solo checking or testing with family or friends.')}</p>
           </div>
           <div class="bk-fcard">
             <div class="bk-fcard-kicker">2026+ Exam Ready</div>
@@ -6747,7 +6776,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li>All <b>5 Key Topics</b>: Medieval (c1250–c1500), Medical Renaissance (c1500–c1700), 18th &amp; 19th Century (c1700–c1900), Modern Medicine (c1900–present), and the British Sector of the Western Front (1914–18).</li>
   <li><b>${data.lessons.length} facing spreads</b> (${data.lessons.length * 9} explained facts + causal links).</li>
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>800-Year Thematic Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
-  <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (tiered across all 5 Key Topics + Mixed-Era Challenge) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo testing or quick-fire practice with family or friends.</li>
+  <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (across all 5 Key Topics + Mixed-Era Challenge) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo testing or quick-fire practice with family or friends.</li>
   <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Examiner Mark Caps, 10-Term Command-Word Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1a/b, Q2a with authentic Western Front sources, Q2b, Q3, Q4 &amp; Q5/Q6 + 4 SPaG).</li>
   <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (Q1&ndash;Q4 plus BOTH Q5 &amp; Q6 + 4 SPaG), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
@@ -7120,6 +7149,7 @@ async function compileBook(args) {
   const isCme = meta.unitId === 'cme_new';
   const isColdWar = meta.unitId === 'gcse_cold_war';
   const isEee = meta.unitId === 'eee';
+  const isCrime = meta.unitId === 'crime_punishment';
   const { colorUri, monoUri } = await prepareCoverImages(meta.coverImage);
   const { mobileColorUri, mobileMonoUri } = await prepareMobileRecapImages(meta.unitId);
   const sourceAUri = meta.sourceAImage ? await prepareMonoPlate(meta.sourceAImage) : '';
@@ -7137,8 +7167,10 @@ async function compileBook(args) {
         ? await prepareCmeAtlasImages(ROOT)
         : null;
 
-  const pm = isEee
-    ? buildEeePageMap(data.lessons.length)
+  const pm = isCrime
+    ? buildCrimePageMap(data.lessons.length)
+    : isEee
+      ? buildEeePageMap(data.lessons.length)
     : isColdWar
       ? buildColdWarPageMap(data.lessons.length)
       : isCme
@@ -7148,8 +7180,10 @@ async function compileBook(args) {
   if (totalPages > 110) {
     throw new Error(`Total pages ${totalPages} exceeds UK KDP £2.15 flat-rate ceiling (110p)!`);
   }
-  const quizSections = isEee
-    ? buildEeeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+  const quizSections = isCrime
+    ? buildCrimeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+    : isEee
+      ? buildEeeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
     : isColdWar
       ? buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
       : isCme
@@ -7385,7 +7419,14 @@ async function compileBook(args) {
         [pm.retest, `p${pm.retest}_retest.png`],
         [pm.whosWho1, `p${pm.whosWho1}_whos_who_1.png`],
         [pm.whosWho2, `p${pm.whosWho2}_whos_who_2.png`],
-        ...(isEee
+        ...(isCrime
+          ? [
+              [pm.whitechapelMapPage, `p${pm.whitechapelMapPage}_whitechapel_map.png`],
+              [pm.archiveMatcherPage, `p${pm.archiveMatcherPage}_archive_matcher.png`],
+              [pm.changeMatrixPage, `p${pm.changeMatrixPage}_change_matrix.png`],
+              [pm.trapBusterPage, `p${pm.trapBusterPage}_trap_buster.png`],
+            ]
+          : isEee
           ? [
               [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
               [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
@@ -7453,6 +7494,12 @@ async function compileBook(args) {
                     ]
                   : []),
             ]
+          : isCrime
+            ? [
+                [pm.practiceModelsEnd, `p${pm.practiceModelsEnd}_practice_models_5.png`],
+                [pm.countdownPage, `p${pm.countdownPage}_countdown.png`],
+                [pm.evidenceSheetPage, `p${pm.evidenceSheetPage}_evidence.png`],
+              ]
           : [[pm.practiceModelsEnd, `p${pm.practiceModelsEnd}_practice_models_5.png`]]),
         [pm.selfMark, `p${pm.selfMark}_practice_selfmark.png`],
         [pm.quizAnsStart, `p${pm.quizAnsStart}_quiz_answers_1.png`],
@@ -7608,8 +7655,10 @@ async function compileBook(args) {
   }
 
   // 4. WRITE KDP UPLOAD LISTING SHEET
-  const listingMd = isEee
-    ? buildEeeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+  const listingMd = isCrime
+    ? buildCrimeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+    : isEee
+      ? buildEeeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
     : isColdWar
       ? buildColdWarListingSheetMd({ meta, data, dims, interiorFile, coverFile })
       : isCme
@@ -7636,6 +7685,7 @@ export {
   resolveCardFooterTag,
   cleanTwoSentenceClue,
   pickFreshGoingDeeperClues,
+  getQuizLineCount,
   getQuizPip,
   formatQuizAnswerHtml,
   buildMedicineQuizSections,
