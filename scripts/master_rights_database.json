@@ -5540,7 +5540,7 @@
       "exam_board": "Edexcel Paper 3 (Option 31)",
       "unit_title": "Weimar and Nazi Germany, 1918–1939",
       "total_lessons": 16,
-      "total_sources": 244,
+      "total_sources": 245,
       "sources": [
         {
           "lesson_num": 1,
@@ -9085,6 +9085,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:A_German_passport_issued_to_Siegfried_Jacobsberg_and_stamped_with_the_letter_J_for_Jude._Siegfried_used_this_passport_to_escape_to_Shanghai_in_June_1939_-_03-04-1939..jpg",
           "asset_path": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg"
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "KT1.1: The Origins of the Republic, 1918–1919 (KDP Cover Plate)",
+          "source_id": "kdp_cover_reichstag_proclamation_1918",
+          "artifact_title": "Crowds outside the Reichstag building in Berlin during Philipp Scheidemann’s proclamation of the German Republic",
+          "date": "9 November 1918",
+          "creator": "International Film Service (press photograph)",
+          "repository": "U.S. National Archives and Records Administration (NARA)",
+          "accession_id": "NARA NAID 31478581 (165-WW-160A-35, RG 165)",
+          "rights_status": "Public Domain (US Federal Archive / Pre-1931 Publication)",
+          "commercial_use_permitted": true,
+          "source_url": "https://catalog.archives.gov/id/31478581",
+          "asset_path": "/images/weimar_nazi_germany/kdp_cover_reichstag_proclamation_1918.jpg"
         }
       ]
     },
@@ -134718,11 +134732,11 @@
     }
   },
   "total_units": 83,
-  "total_sources": 9591,
+  "total_sources": 9592,
   "total_lessons": 762,
-  "total_registered_sources": 9591,
+  "total_registered_sources": 9592,
   "last_audit": "2026-12-24",
-  "total_verified_assets": 9499,
-  "total_sources_documented": 9591,
-  "last_updated": "2026-12-24"
+  "total_verified_assets": 9500,
+  "total_sources_documented": 9592,
+  "last_updated": "2026-12-25"
 }

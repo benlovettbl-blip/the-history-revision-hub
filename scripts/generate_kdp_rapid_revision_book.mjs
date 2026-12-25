@@ -7595,7 +7595,44 @@ async function compileBook(args) {
   console.log(`[KDP] ✅ SUCCESS — ${meta.unitId} (${totalPages}p, spine ${dims.spineMm} mm, cover ${dims.coverWmm}×${dims.coverHmm} mm)`);
 }
 
-compileBook(parseArgs(process.argv.slice(2))).catch((err) => {
-  console.error('❌', err.message || err);
-  process.exit(1);
-});
+export {
+  BOOK_META,
+  esc,
+  renderBold,
+  cleanCounter,
+  getLensLabels,
+  resolveCardFooterTag,
+  cleanTwoSentenceClue,
+  pickFreshGoingDeeperClues,
+  getQuizPip,
+  formatQuizAnswerHtml,
+  buildMedicineQuizSections,
+  MEDICINE_WHOS_WHO_P1,
+  MEDICINE_WHOS_WHO_P2,
+  MEDICINE_ANCHOR_DATES,
+  renderRoadmapPage,
+  renderBigPicturePage,
+  renderExamTechniquePage,
+  renderCapsGlossaryPage,
+  renderModelsPage64,
+  renderModelsPage65,
+  renderModelsPage66,
+  renderModelsPage67,
+  renderPracticePaperSecA,
+  renderPracticePaperSecB,
+  renderPracticeModelsPage70,
+  renderPracticeModelsPage71,
+  renderPracticeModelsPage72,
+  renderPracticeModelsPage73,
+  renderPracticeModelsPage74,
+  renderPracticeSelfMarkPage,
+};
+
+const isDirectCli =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isDirectCli) {
+  compileBook(parseArgs(process.argv.slice(2))).catch((err) => {
+    console.error('❌', err.message || err);
+    process.exit(1);
+  });
+}
