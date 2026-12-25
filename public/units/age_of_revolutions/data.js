@@ -702,10 +702,10 @@ export default {
           "question": "Which costly overseas war left King Louis XVI nearly broke before 1789?",
           "q": "Which costly overseas war left King Louis XVI nearly broke before 1789?",
           "options": [
-            "Crimean War",
+            "Naval raids in the Baltic",
             "Costly wars in America",
-            "First World War",
-            "Boer War"
+            "Border wars in Poland",
+            "Sieges along the Danube"
           ],
           "answer": "Costly wars in America",
           "a": "Costly wars in America",
@@ -758,10 +758,10 @@ export default {
           "question": "Why were Third Estate deputies angry with the Estates-General voting system?",
           "q": "Why were Third Estate deputies angry with the Estates-General voting system?",
           "options": [
-            "Meetings ran in Latin",
+            "Only deputies owning Paris land could take part in votes",
             "Clergy and nobles could outvote them two votes to one",
-            "No taxes were allowed",
-            "Only Paris voted"
+            "The king vetoed every debate before any ballot was held",
+            "Peasant delegates had to wait outside the Versailles hall"
           ],
           "answer": "Clergy and nobles could outvote them two votes to one",
           "a": "Clergy and nobles could outvote them two votes to one",
@@ -800,10 +800,10 @@ export default {
           "question": "Where did deputies swear their famous constitution oath on 20 June 1789?",
           "q": "Where did deputies swear their famous constitution oath on 20 June 1789?",
           "options": [
-            "Notre-Dame Cathedral",
-            "At the Bastille",
+            "Inside Notre-Dame Cathedral",
+            "The courtyard of the Bastille",
             "A nearby indoor tennis court",
-            "Windsor Castle"
+            "A royal gallery at Versailles"
           ],
           "answer": "A nearby indoor tennis court",
           "a": "A nearby indoor tennis court",
@@ -814,10 +814,10 @@ export default {
           "question": "What did the Tennis Court Oath vow never to do before winning a written rulebook?",
           "q": "What did the Tennis Court Oath vow never to do before winning a written rulebook?",
           "options": [
-            "Never to crown a king",
+            "Never to approve taxes on merchant guilds",
             "Never to go home until royal power was curbed",
-            "Never to leave Paris",
-            "Never to tax nobles"
+            "Never to let nobles keep assembly seats",
+            "Never to fund another overseas campaign"
           ],
           "answer": "Never to go home until royal power was curbed",
           "a": "Never to go home until royal power was curbed",
@@ -829,9 +829,9 @@ export default {
           "q": "Why did deputies march to an indoor tennis court on 20 June 1789?",
           "options": [
             "Royal guards locked their usual meeting room in Versailles",
-            "They wanted to play sport",
-            "Winter snow flooded Versailles",
-            "The king invited them there"
+            "Heavy summer storms flooded the floor of their usual chamber",
+            "Louis XVI moved talks next door to announce steep tax cuts",
+            "Angry bakers locked the doorway of their usual meeting room"
           ],
           "answer": "Royal guards locked their usual meeting room in Versailles",
           "a": "Royal guards locked their usual meeting room in Versailles",
@@ -856,10 +856,10 @@ export default {
           "question": "What was the “Great Fear” in summer 1789?",
           "q": "What was the “Great Fear” in summer 1789?",
           "options": [
-            "A royal victory at sea",
+            "Noble officers arresting local village bakers",
             "Panicking peasants burning noble tax rolls",
-            "A tax on church bells",
-            "A Paris fire"
+            "Rumours of British ships landing off Calais",
+            "Panic after a royal palace fire near Lyon"
           ],
           "answer": "Panicking peasants burning noble tax rolls",
           "a": "Panicking peasants burning noble tax rolls",
@@ -870,10 +870,10 @@ export default {
           "question": "Which August 1789 document proclaimed that citizens were born free and equal?",
           "q": "Which August 1789 document proclaimed that citizens were born free and equal?",
           "options": [
-            "Code Civil",
+            "Charter of Estates and Royal Law",
             "Declaration of the Rights of Man",
-            "Bill of Rights",
-            "Magna Carta"
+            "Ordinance of the Royal Treasury",
+            "Decree of National Grain Reform"
           ],
           "answer": "Declaration of the Rights of Man",
           "a": "Declaration of the Rights of Man",
@@ -885,9 +885,9 @@ export default {
           "q": "Why did fearful nobles agree to drop feudal dues on 4 August 1789?",
           "options": [
             "Panicking peasants burned noble tax rolls during the Great Fear",
-            "Louis XVI ordered them to",
-            "Britain threatened to invade",
-            "Bread prices dropped to zero"
+            "Louis XVI threatened to jail lords who kept old estate rents",
+            "Austrian armies warned they would march unless old dues ended",
+            "Rich Paris bankers offered to purchase every feudal noble title"
           ],
           "answer": "Panicking peasants burned noble tax rolls during the Great Fear",
           "a": "Panicking peasants burned noble tax rolls during the Great Fear",
@@ -898,10 +898,10 @@ export default {
           "question": "Who led the twelve-mile march from Paris to Versailles on 5 October 1789?",
           "q": "Who led the twelve-mile march from Paris to Versailles on 5 October 1789?",
           "options": [
-            "Mounted nobles",
+            "Disbanded royal guards from Saint-Denis",
             "Seven thousand angry Paris market women",
-            "Austrian cavalry",
-            "British sailors"
+            "Wealthy merchants from Lyon silk guilds",
+            "Young lawyers from the National Assembly"
           ],
           "answer": "Seven thousand angry Paris market women",
           "a": "Seven thousand angry Paris market women",
@@ -913,9 +913,9 @@ export default {
           "q": "What rumour outside bread queues angered Paris women by October 1789?",
           "options": [
             "That royal officers had trampled the new national badge",
-            "That Louis XVI had abolished taxes",
-            "That wheat grew on trees",
-            "That the Bastille had been rebuilt"
+            "That Louis XVI had doubled the price of every loaf daily",
+            "That grain barges were sunk outside the city walls",
+            "That foreign troops had recaptured the ruined Bastille"
           ],
           "answer": "That royal officers had trampled the new national badge",
           "a": "That royal officers had trampled the new national badge",
@@ -926,10 +926,10 @@ export default {
           "question": "Where were Louis XVI and the royal court forced back to after 5 October 1789?",
           "q": "Where were Louis XVI and the royal court forced back to after 5 October 1789?",
           "options": [
-            "London",
+            "Down to Bordeaux under naval guard",
             "Back to Paris watched by city crowds",
-            "Elba",
-            "Bordeaux"
+            "East to Strasbourg near the Rhine",
+            "North to Rouen watched by guildmen"
           ],
           "answer": "Back to Paris watched by city crowds",
           "a": "Back to Paris watched by city crowds",
@@ -940,10 +940,10 @@ export default {
           "question": "How long was the march from Paris to Versailles on 5 October 1789?",
           "q": "How long was the march from Paris to Versailles on 5 October 1789?",
           "options": [
-            "Two miles",
+            "Five miles along the Seine",
             "Twelve miles through rain",
-            "Fifty miles",
-            "One hundred miles"
+            "Thirty miles in cold fog",
+            "Fifty miles of muddy road"
           ],
           "answer": "Twelve miles through rain",
           "a": "Twelve miles through rain",
@@ -2184,10 +2184,10 @@ export default {
           "question": "How did the flight to Varennes alter ordinary townsfolk’s view of Louis XVI?",
           "q": "How did the flight to Varennes alter ordinary townsfolk’s view of Louis XVI?",
           "options": [
-            "He proved he loved reform",
+            "Many admired him for dodging rioting crowds safely",
             "To many townsfolk, the king looked like a traitor",
-            "It ended bread prices",
-            "It saved nobles’ tax cuts"
+            "Most thought Austrian spies had forced him to flee",
+            "Townsfolk trusted him more to lower bread prices"
           ],
           "answer": "To many townsfolk, the king looked like a traitor",
           "a": "To many townsfolk, the king looked like a traitor",
@@ -2254,10 +2254,10 @@ export default {
           "question": "Which region of western France saw fierce civil war in 1793?",
           "q": "Which region of western France saw fierce civil war in 1793?",
           "options": [
-            "Normandy",
+            "The Brittany coast",
             "The Vendée civil war",
-            "Provence",
-            "Alsace"
+            "The Normandy marshes",
+            "The Gascony valleys"
           ],
           "answer": "The Vendée civil war",
           "a": "The Vendée civil war",
@@ -2268,10 +2268,10 @@ export default {
           "question": "Who led the twelve-man Committee of Public Safety during 1793–1794?",
           "q": "Who led the twelve-man Committee of Public Safety during 1793–1794?",
           "options": [
-            "Napoleon Bonaparte",
+            "Georges Jacques Danton",
             "Maximilien Robespierre",
-            "Abbé Sieyès",
-            "Louis Philippe"
+            "Emmanuel Joseph Sieyès",
+            "Charles Maurice Talleyrand"
           ],
           "answer": "Maximilien Robespierre",
           "a": "Maximilien Robespierre",
@@ -2282,10 +2282,10 @@ export default {
           "question": "Why did the Jacobins cap bread prices alongside drafting a million men in 1793?",
           "q": "Why did the Jacobins cap bread prices alongside drafting a million men in 1793?",
           "options": [
-            "To give nobles higher rents",
+            "To weaken rival merchant guilds in Lyon",
             "To save the state amidst fear and war",
-            "To raise royal taxes",
-            "To pay British soldiers"
+            "To repay war debts owed to Spanish banks",
+            "To reward loyal nobles with higher rents"
           ],
           "answer": "To save the state amidst fear and war",
           "a": "To save the state amidst fear and war",
@@ -2324,10 +2324,10 @@ export default {
           "question": "How did artist Jacques-Louis David paint Marat in 1793?",
           "q": "How did artist Jacques-Louis David paint Marat in 1793?",
           "options": [
-            "Fighting outdoors",
+            "Leading an armed march across Paris",
             "Like a calm saint, sparking wild fury",
-            "Hiding indoors",
-            "With Napoleon"
+            "Arguing fiercely inside the Assembly",
+            "Hiding quietly from royal tax guards"
           ],
           "answer": "Like a calm saint, sparking wild fury",
           "a": "Like a calm saint, sparking wild fury",
@@ -2338,10 +2338,10 @@ export default {
           "question": "Roughly how many people did Paris courts send to the blade over twelve months of Terror?",
           "q": "Roughly how many people did Paris courts send to the blade over twelve months of Terror?",
           "options": [
-            "Around five hundred",
+            "Around two thousand suspects",
             "Around seventeen thousand people",
-            "One million",
-            "Twenty nobles"
+            "Around eighty thousand citizens",
+            "Around five hundred noblemen"
           ],
           "answer": "Around seventeen thousand people",
           "a": "Around seventeen thousand people",
@@ -2352,10 +2352,10 @@ export default {
           "question": "How did the Reign of Terror end in July 1794?",
           "q": "How did the Reign of Terror end in July 1794?",
           "options": [
-            "Louis XVI returned",
+            "Royalist troops beat Paris guards right outside Versailles",
             "Fearful MPs finally turned and executed Robespierre himself",
-            "Britain occupied Paris",
-            "Saint-Domingue invaded"
+            "British and Austrian fleets blockaded every French harbour",
+            "Hungry crowds forced open the prisons and burned court lists"
           ],
           "answer": "Fearful MPs finally turned and executed Robespierre himself",
           "a": "Fearful MPs finally turned and executed Robespierre himself",
@@ -2366,10 +2366,10 @@ export default {
           "question": "Which rich sugar-growing French Caribbean colony saw a major rebel uprising from 1791?",
           "q": "Which rich sugar-growing French Caribbean colony saw a major rebel uprising from 1791?",
           "options": [
-            "Jamaica",
-            "Barbados",
+            "Saint-Barthélemy",
+            "French Martinique",
             "Saint-Domingue",
-            "Martinique"
+            "Saint-Eustatius"
           ],
           "answer": "Saint-Domingue",
           "a": "Saint-Domingue",
@@ -3611,9 +3611,9 @@ export default {
           "q": "How did Napoleon make his seizure of power look popular by 1802?",
           "options": [
             "Stage-managed polls giving huge majorities",
-            "TV debates",
-            "Giving women votes",
-            "Asking Britain"
+            "Open debates with European monarchs",
+            "Granting votes to all adult women",
+            "Asking British envoys to count ballots"
           ],
           "answer": "Stage-managed polls giving huge majorities",
           "a": "Stage-managed polls giving huge majorities",
@@ -3638,10 +3638,10 @@ export default {
           "question": "How did Napoleon’s 1804 Code Civil harm French women’s legal rights?",
           "q": "How did Napoleon’s 1804 Code Civil harm French women’s legal rights?",
           "options": [
-            "It exiled women from Paris",
+            "Single women were barred from owning any town shops",
             "Wives became legal minors needing a husband’s consent",
-            "It doubled women’s taxes",
-            "It banned girls from reading"
+            "Daughters were forbidden from learning to read or write",
+            "Widows had to pay double the annual property land tax"
           ],
           "answer": "Wives became legal minors needing a husband’s consent",
           "a": "Wives became legal minors needing a husband’s consent",
@@ -3652,10 +3652,10 @@ export default {
           "question": "What reactionary law did Napoleon pass in May 1802 regarding French colonies?",
           "q": "What reactionary law did Napoleon pass in May 1802 regarding French colonies?",
           "options": [
-            "Gave Cuba to Britain",
+            "Handing Martinique and Guadeloupe over to Britain",
             "Restoring colonial slavery, sparking war in Haiti",
-            "Freed Jamaica",
-            "Banned sugar"
+            "Banning sugar fleets from sailing into Europe",
+            "Giving voting seats to every colonial governor"
           ],
           "answer": "Restoring colonial slavery, sparking war in Haiti",
           "a": "Restoring colonial slavery, sparking war in Haiti",
@@ -3667,9 +3667,9 @@ export default {
           "q": "Which 1789 ideals survived for men inside the 1804 Code Civil?",
           "options": [
             "Equal courts, protected faiths, and army posts by talent",
-            "Equal pay for women",
-            "Free strikes",
-            "End of the army"
+            "Free trade unions, shorter hours, and strike protection",
+            "Annual village elections for every French parish priest",
+            "Shared farmland and complete removal of all land taxes"
           ],
           "answer": "Equal courts, protected faiths, and army posts by talent",
           "a": "Equal courts, protected faiths, and army posts by talent",
@@ -3694,10 +3694,10 @@ export default {
           "question": "What was Napoleon’s Continental System (1806)?",
           "q": "What was Napoleon’s Continental System (1806)?",
           "options": [
-            "A canal network",
+            "A vast canal network joining Paris to Antwerp",
             "Tried starving British trade with his 1806 ban",
-            "A voting system",
-            "A hospital chain"
+            "A new voting system for Italian client towns",
+            "A chain of army hospitals along the Rhine road"
           ],
           "answer": "Tried starving British trade with his 1806 ban",
           "a": "Tried starving British trade with his 1806 ban",
@@ -3708,10 +3708,10 @@ export default {
           "question": "Why did invading Spain in 1808 turn into a long nightmare for Napoleon?",
           "q": "Why did invading Spain in 1808 turn into a long nightmare for Napoleon?",
           "options": [
-            "Spanish winters froze Paris",
+            "Freezing mountain winters trapped supply ships",
             "Spanish guerrilla raids bled French troops dry",
-            "Spain had no roads",
-            "The Pope fought in Madrid"
+            "Portuguese forts blocked every mountain pass",
+            "Spanish kings bribed his frontline generals"
           ],
           "answer": "Spanish guerrilla raids bled French troops dry",
           "a": "Spanish guerrilla raids bled French troops dry",
@@ -3722,10 +3722,10 @@ export default {
           "question": "What real 1808 event did Francisco Goya paint in The Third of May 1808?",
           "q": "What real 1808 event did Francisco Goya paint in The Third of May 1808?",
           "options": [
-            "Napoleon’s coronation",
+            "Napoleon crowning himself inside Notre-Dame",
             "French firing squads shooting Madrid rebels",
-            "Trafalgar’s sea battle",
-            "The Bastille storming"
+            "British ships crushing the fleet at Trafalgar",
+            "Armed Paris crowds storming the Bastille"
           ],
           "answer": "French firing squads shooting Madrid rebels",
           "a": "French firing squads shooting Madrid rebels",
@@ -3736,10 +3736,10 @@ export default {
           "question": "Roughly how many troops marched in Napoleon’s army into Russia in June 1812?",
           "q": "Roughly how many troops marched in Napoleon’s army into Russia in June 1812?",
           "options": [
-            "60,000",
+            "Around 60,000 troops",
             "Over 600,000 soldiers",
-            "Two million",
-            "15,000"
+            "Around 180,000 men",
+            "Over 2 million troops"
           ],
           "answer": "Over 600,000 soldiers",
           "a": "Over 600,000 soldiers",
@@ -3750,10 +3750,10 @@ export default {
           "question": "How did Russian commanders ruin Napoleon’s 1812 invasion without open surrender?",
           "q": "How did Russian commanders ruin Napoleon’s 1812 invasion without open surrender?",
           "options": [
-            "Paying him gold",
+            "Tsar Alexander bribed French marshals with gold and Baltic ports",
             "Russian armies drew back, burned grain, and left Moscow in flames",
-            "Building sea walls",
-            "Signing a trade pact"
+            "Cossack fleets sailed around Denmark to blockade French harbours",
+            "Border stone forts trapped the entire French cavalry all autumn"
           ],
           "answer": "Russian armies drew back, burned grain, and left Moscow in flames",
           "a": "Russian armies drew back, burned grain, and left Moscow in flames",
@@ -3764,10 +3764,10 @@ export default {
           "question": "What destroyed over half a million of Napoleon’s troops during the October 1812 retreat?",
           "q": "What destroyed over half a million of Napoleon’s troops during the October 1812 retreat?",
           "options": [
-            "British navy ships",
+            "British warships off the coast",
             "Frost, hunger, and Russian raids",
-            "Spanish cannons",
-            "A plague in Paris"
+            "Spanish cannons from the south",
+            "Flooding rivers and torn boots"
           ],
           "answer": "Frost, hunger, and Russian raids",
           "a": "Frost, hunger, and Russian raids",
@@ -3779,9 +3779,9 @@ export default {
           "q": "Why did Napoleon invade Russia in June 1812?",
           "options": [
             "Tsar Alexander I quit the British trade ban",
-            "Russia invaded Belgium",
-            "Moscow threatened Madrid",
-            "To find gold"
+            "Russian armies crossed into Belgium",
+            "Moscow swore to free Spanish captives",
+            "Merchants sought Polish silver mines"
           ],
           "answer": "Tsar Alexander I quit the British trade ban",
           "a": "Tsar Alexander I quit the British trade ban",
@@ -3806,10 +3806,10 @@ export default {
           "question": "Which two commanders beat Napoleon at Waterloo (18 June 1815)?",
           "q": "Which two commanders beat Napoleon at Waterloo (18 June 1815)?",
           "options": [
-            "Nelson and Pitt",
+            "Admiral Nelson and the Spanish fleet at Cadiz",
             "The Duke of Wellington and Blücher’s Prussians",
-            "Washington and Lafayette",
-            "Grey and Disraeli"
+            "General Washington and Lafayette’s French army",
+            "Charles Grey and Russian cavalry near Vienna"
           ],
           "answer": "The Duke of Wellington and Blücher’s Prussians",
           "a": "The Duke of Wellington and Blücher’s Prussians",
@@ -3834,10 +3834,10 @@ export default {
           "question": "What positive reforms still survived across half of Europe even after Napoleon fell in 1815?",
           "q": "What positive reforms still survived across half of Europe even after Napoleon fell in 1815?",
           "options": [
-            "Royal absolute power",
+            "Absolute kings and noble courts",
             "Merit schools and his Code Civil",
-            "Serfdom and tithes",
-            "Decimal clocks"
+            "Unpaid serfdom and church tithes",
+            "Decimal clocks and new calendars"
           ],
           "answer": "Merit schools and his Code Civil",
           "a": "Merit schools and his Code Civil",
@@ -4995,10 +4995,10 @@ export default {
           "question": "Which groups united behind Paris street barricades to drive Charles X abroad in July 1830?",
           "q": "Which groups united behind Paris street barricades to drive Charles X abroad in July 1830?",
           "options": [
-            "Priests and generals",
+            "Country bishops and generals",
             "Paris workers and shopkeepers",
-            "Austrians and Prussians",
-            "Kings and peasants"
+            "Austrian and Prussian soldiers",
+            "Bourbon nobles and royal guards"
           ],
           "answer": "Paris workers and shopkeepers",
           "a": "Paris workers and shopkeepers",
@@ -5009,10 +5009,10 @@ export default {
           "question": "Under which banned national symbol did Paris street fighters pile barricades in July 1830?",
           "q": "Under which banned national symbol did Paris street fighters pile barricades in July 1830?",
           "options": [
-            "Royal lilies",
+            "The white royal lily flag",
             "The banned Tricolour flag",
-            "British Union Jack",
-            "A black skull"
+            "The golden imperial eagle",
+            "The black worker standard"
           ],
           "answer": "The banned Tricolour flag",
           "a": "The banned Tricolour flag",
@@ -5023,10 +5023,10 @@ export default {
           "question": "What happened at Peterloo in Manchester on 16 August 1819?",
           "q": "What happened at Peterloo in Manchester on 16 August 1819?",
           "options": [
-            "Women gained the vote",
+            "Factory owners burned the main cotton exchange before early dawn",
             "Cavalry charged sixty thousand peaceful marchers, killing eighteen",
-            "Chartists burned the Tower",
-            "Charles X visited Britain"
+            "MPs passed a sudden emergency bill granting women the local vote",
+            "Striking weavers seized the army barracks and marched towards York"
           ],
           "answer": "Cavalry charged sixty thousand peaceful marchers, killing eighteen",
           "a": "Cavalry charged sixty thousand peaceful marchers, killing eighteen",
@@ -5079,10 +5079,10 @@ export default {
           "question": "What three reforms lay at the heart of the 1838 People’s Charter?",
           "q": "What three reforms lay at the heart of the 1838 People’s Charter?",
           "options": [
-            "Higher bread tax, longer hours, and wars",
+            "Higher bread tariffs, land taxes, and navy cuts",
             "Votes for all men, secret ballots, and paid MPs",
-            "Votes only for lords",
-            "Ending Parliament"
+            "Property votes, open polls, and church tithes",
+            "Closing Parliament, noble rule, and press bans"
           ],
           "answer": "Votes for all men, secret ballots, and paid MPs",
           "a": "Votes for all men, secret ballots, and paid MPs",
@@ -5093,10 +5093,10 @@ export default {
           "question": "How did women across Britain join Chartism despite lacking parliamentary votes?",
           "q": "How did women across Britain join Chartism despite lacking parliamentary votes?",
           "options": [
-            "They banned the Northern Star",
+            "They petitioned Charles X to send printing presses across the English Channel",
             "Over a hundred Female Political Unions raised funds and ran shop boycotts",
-            "They supported Charles X",
-            "They guarded Versailles"
+            "Factory matrons marched into Westminster demanding seats for wealthy lords",
+            "Village societies burned Northern Star issues at county meetings all winter"
           ],
           "answer": "Over a hundred Female Political Unions raised funds and ran shop boycotts",
           "a": "Over a hundred Female Political Unions raised funds and ran shop boycotts",
@@ -5107,10 +5107,10 @@ export default {
           "question": "How many giant Chartist petitions did MPs reject between 1839 and 1848?",
           "q": "How many giant Chartist petitions did MPs reject between 1839 and 1848?",
           "options": [
-            "One",
+            "One single petition (1839 only)",
             "Three giant petitions (1839, 1842, 1848)",
-            "Ten",
-            "None"
+            "Two giant petitions (1839, 1848)",
+            "Four major petitions (1839, 1841, 1845, 1848)"
           ],
           "answer": "Three giant petitions (1839, 1842, 1848)",
           "a": "Three giant petitions (1839, 1842, 1848)",
@@ -5121,10 +5121,10 @@ export default {
           "question": "What did British Chartists rely on instead of reaching for guns like European rebels?",
           "q": "What did British Chartists rely on instead of reaching for guns like European rebels?",
           "options": [
-            "Army coups",
+            "Street barricades and coups",
             "Peaceful protests and petitions",
-            "Burning London bridges",
-            "Foreign ships"
+            "Burning bridges and docks",
+            "Hiring French ships and guns"
           ],
           "answer": "Peaceful protests and petitions",
           "a": "Peaceful protests and petitions",
@@ -5135,10 +5135,10 @@ export default {
           "question": "What phrase describes the 1848 wave of European revolutions from Paris to Vienna and Berlin?",
           "q": "What phrase describes the 1848 wave of European revolutions from Paris to Vienna and Berlin?",
           "options": [
-            "Ancien Régime",
+            "Fall of the Old Order",
             "Springtime of Peoples",
-            "Great Fear",
-            "Glorious Revolution"
+            "Age of Royal Charters",
+            "Great Continental Panic"
           ],
           "answer": "Springtime of Peoples",
           "a": "Springtime of Peoples",
@@ -5149,10 +5149,10 @@ export default {
           "question": "Which cities alongside Paris saw revolts during the 1848 Springtime of Peoples?",
           "q": "Which cities alongside Paris saw revolts during the 1848 Springtime of Peoples?",
           "options": [
-            "London and Manchester",
+            "London, Bristol, Leeds, York, and Liverpool",
             "Vienna, Berlin, Prague, Budapest, and Milan",
-            "Madrid only",
-            "Edinburgh and York"
+            "Madrid, Lisbon, Seville, Porto, and Granada",
+            "Edinburgh, Glasgow, Dundee, Perth, and Bath"
           ],
           "answer": "Vienna, Berlin, Prague, Budapest, and Milan",
           "a": "Vienna, Berlin, Prague, Budapest, and Milan",
@@ -5163,10 +5163,10 @@ export default {
           "question": "Why did 1848 ignite uprisings across continental Europe when Britain stayed calm?",
           "q": "Why did 1848 ignite uprisings across continental Europe when Britain stayed calm?",
           "options": [
-            "Europe had zero towns",
+            "Britain had no mills or crowded towns",
             "Kings banned unions and blocked free votes",
-            "Britain had no cities",
-            "Napoleon returned"
+            "Napoleon escaped exile to rally troops",
+            "Farmers abroad refused to grow wheat"
           ],
           "answer": "Kings banned unions and blocked free votes",
           "a": "Kings banned unions and blocked free votes",
@@ -5177,10 +5177,10 @@ export default {
           "question": "What happened in Paris in February 1848 behind street barricades?",
           "q": "What happened in Paris in February 1848 behind street barricades?",
           "options": [
-            "Charles X crowned Napoleon",
+            "Royal armies crushed crowds and restored old noble tax privileges",
             "Paris workers toppled their king and gave every French man the vote",
-            "The Bastille was rebuilt",
-            "Britain invaded France"
+            "Charles X returned from exile to shut down every Paris newspaper",
+            "British soldiers crossed the Channel to rebuild the fallen Bastille"
           ],
           "answer": "Paris workers toppled their king and gave every French man the vote",
           "a": "Paris workers toppled their king and gave every French man the vote",
@@ -5205,10 +5205,10 @@ export default {
           "question": "Which two later Reform Acts gave votes to town workers and farm hands without bloodshed?",
           "q": "Which two later Reform Acts gave votes to town workers and farm hands without bloodshed?",
           "options": [
-            "1804 and 1815 Acts",
+            "1804 and 1815 Ballot Acts",
             "1867 and 1884 Reform Acts",
-            "1789 and 1794 Acts",
-            "1911 and 1913 Acts"
+            "1838 and 1848 Charter Laws",
+            "1911 and 1913 Suffrage Acts"
           ],
           "answer": "1867 and 1884 Reform Acts",
           "a": "1867 and 1884 Reform Acts",
@@ -6402,10 +6402,10 @@ export default {
           "question": "Which local voting rights did unmarried British women ratepayers win in 1869–1870?",
           "q": "Which local voting rights did unmarried British women ratepayers win in 1869–1870?",
           "options": [
-            "Parliamentary MPs",
+            "County parliamentary election votes",
             "Town council and school-board votes",
-            "House of Lords seats",
-            "Police commissioner"
+            "Seats on the local magistrate bench",
+            "Votes for chief police commissioners"
           ],
           "answer": "Town council and school-board votes",
           "a": "Town council and school-board votes",
@@ -6430,10 +6430,10 @@ export default {
           "question": "Why did decades of petitions after 1866 still fail to win national votes?",
           "q": "Why did decades of petitions after 1866 still fail to win national votes?",
           "options": [
-            "Women never signed petitions",
+            "Northern women refused to sign any more petitions",
             "Opponents talked out every national women’s bill",
-            "Mill opposed women’s votes",
-            "Britain banned MPs"
+            "John Stuart Mill opposed women’s bills in debate",
+            "Parliament banned every private member’s ballot"
           ],
           "answer": "Opponents talked out every national women’s bill",
           "a": "Opponents talked out every national women’s bill",
@@ -6472,10 +6472,10 @@ export default {
           "question": "What tactics did Fawcett’s Suffragists strictly rely on?",
           "q": "What tactics did Fawcett’s Suffragists strictly rely on?",
           "options": [
-            "Throwing stones and arson",
+            "Smashing shop glass and cutting telegraph wires",
             "Orderly talks, rallies, and lobbying MPs",
-            "Strikes in mills",
-            "Armed marches"
+            "Refusing taxes and setting postboxes alight",
+            "Armed marches outside Downing Street gates"
           ],
           "answer": "Orderly talks, rallies, and lobbying MPs",
           "a": "Orderly talks, rallies, and lobbying MPs",
@@ -6486,10 +6486,10 @@ export default {
           "question": "How large did Fawcett’s peaceful NUWSS grow across Britain?",
           "q": "How large did Fawcett’s peaceful NUWSS grow across Britain?",
           "options": [
-            "Around five hundred",
+            "Around five hundred women",
             "Fifty thousand supporters",
-            "Ten million",
-            "Fifty"
+            "Over ten million citizens",
+            "Roughly two thousand men"
           ],
           "answer": "Fifty thousand supporters",
           "a": "Fifty thousand supporters",
@@ -6584,10 +6584,10 @@ export default {
           "question": "Which Indian princess sold suffrage papers at Hampton Court Palace and refused taxes without votes?",
           "q": "Which Indian princess sold suffrage papers at Hampton Court Palace and refused taxes without votes?",
           "options": [
-            "Queen Victoria",
+            "Princess Bamba Duleep Singh",
             "Princess Sophia Duleep Singh",
-            "Annie Kenney",
-            "Edith Garrud"
+            "Princess Victoria Gouramma",
+            "Maharani Suniti Devi"
           ],
           "answer": "Princess Sophia Duleep Singh",
           "a": "Princess Sophia Duleep Singh",
@@ -6626,10 +6626,10 @@ export default {
           "question": "What happened outside Parliament on Black Friday, 18 November 1910?",
           "q": "What happened outside Parliament on Black Friday, 18 November 1910?",
           "options": [
-            "Parliament passed suffrage",
+            "MPs passed the Conciliation Bill after midnight debates",
             "Police and hostile men battered marchers for six hours",
-            "King George V joined the march",
-            "Fawcett became Prime Minister"
+            "King George V stepped outside to greet peaceful marchers",
+            "Mounted guards jailed every Liberal cabinet minister"
           ],
           "answer": "Police and hostile men battered marchers for six hours",
           "a": "Police and hostile men battered marchers for six hours",
@@ -6640,10 +6640,10 @@ export default {
           "question": "Why was Black Friday a fatal turning point in WSPU tactics?",
           "q": "Why was Black Friday a fatal turning point in WSPU tactics?",
           "options": [
-            "It ended newspapers",
+            "Newspaper editors agreed to drop all suffrage headlines",
             "Trust snapped, driving militants to attack property next",
-            "It made everyone join NUWSS",
-            "It freed all prisoners permanently"
+            "Most WSPU leaders resigned to join Fawcett’s calm NUWSS",
+            "Parliament released every jailed suffragette for good"
           ],
           "answer": "Trust snapped, driving militants to attack property next",
           "a": "Trust snapped, driving militants to attack property next",
@@ -7850,10 +7850,10 @@ export default {
           "question": "What protest did thousands of suffragettes stage on night of 2 April 1911?",
           "q": "What protest did thousands of suffragettes stage on night of 2 April 1911?",
           "options": [
-            "Window smashing in Leeds",
+            "The Tax Strike (“No vote, no income tax”)",
             "The Census Boycott (“No vote, no census”)",
-            "Seizing trains",
-            "Burning Parliament"
+            "The Rail Halt (“No vote, no morning train”)",
+            "The Window Raid (“No vote, no glass left”)"
           ],
           "answer": "The Census Boycott (“No vote, no census”)",
           "a": "The Census Boycott (“No vote, no census”)",
@@ -7892,10 +7892,10 @@ export default {
           "question": "What targets did secret WSPU teams strike when another bill failed in 1912?",
           "q": "What targets did secret WSPU teams strike when another bill failed in 1912?",
           "options": [
-            "Royal warships",
+            "Royal Navy dockyards, barracks, and coal barges",
             "West End glass, empty sports huts, and postboxes",
-            "Village schools",
-            "Only Hyde Park trees"
+            "Village primary schools, clinics, and bakeries",
+            "Country railway engines, canal locks, and mills"
           ],
           "answer": "West End glass, empty sports huts, and postboxes",
           "a": "West End glass, empty sports huts, and postboxes",
@@ -7920,10 +7920,10 @@ export default {
           "question": "Who began the first prison hunger strike in 1909 when denied political-prisoner status?",
           "q": "Who began the first prison hunger strike in 1909 when denied political-prisoner status?",
           "options": [
-            "Emily Davison",
+            "Emily Wilding Davison",
             "Marion Wallace Dunlop",
-            "Annie Kenney",
-            "Nancy Astor"
+            "Christabel Pankhurst",
+            "Lady Constance Lytton"
           ],
           "answer": "Marion Wallace Dunlop",
           "a": "Marion Wallace Dunlop",
@@ -7948,10 +7948,10 @@ export default {
           "question": "Why did Constance Lytton disguise herself as seamstress “Jane Warton”?",
           "q": "Why did Constance Lytton disguise herself as seamstress “Jane Warton”?",
           "options": [
-            "To win a play role",
+            "To smuggle newspapers past jail guards",
             "To expose harsh treatment of poor women",
-            "To visit Hyde Park",
-            "To dodge taxes"
+            "To spy on Asquith’s private meetings",
+            "To dodge paying annual property rent"
           ],
           "answer": "To expose harsh treatment of poor women",
           "a": "To expose harsh treatment of poor women",
@@ -7962,10 +7962,10 @@ export default {
           "question": "What painful method did prison doctors use during force-feeding?",
           "q": "What painful method did prison doctors use during force-feeding?",
           "options": [
-            "Hot tea",
+            "Withholding drinking water for three days",
             "Forced rubber tubes into throats or noses",
-            "Cold water baths",
-            "Dark cells"
+            "Locking prisoners in dark unheated cellars",
+            "Drenching strikers in icy prison bath tubs"
           ],
           "answer": "Forced rubber tubes into throats or noses",
           "a": "Forced rubber tubes into throats or noses",
@@ -7976,10 +7976,10 @@ export default {
           "question": "Why did MPs pass the Cat and Mouse Act in April 1913?",
           "q": "Why did MPs pass the Cat and Mouse Act in April 1913?",
           "options": [
-            "To reward suffragettes",
+            "Hoping shorter terms calmed protests",
             "Fearing deaths in jail would make martyrs",
-            "To end voting forever",
-            "To close all courts"
+            "Needing empty cells for fresh arrests",
+            "Granting peaceful strikers bail rights"
           ],
           "answer": "Fearing deaths in jail would make martyrs",
           "a": "Fearing deaths in jail would make martyrs",
@@ -7990,10 +7990,10 @@ export default {
           "question": "What did WSPU posters show to turn public pity against Liberal ministers in 1913?",
           "q": "What did WSPU posters show to turn public pity against Liberal ministers in 1913?",
           "options": [
-            "It looked harmless",
+            "A grinning judge tearing a petition",
             "A fierce black cat holding a limp woman",
-            "It praised the Home Secretary",
-            "It sold tickets"
+            "A prison door bolted from outside",
+            "A constable guarding a poll booth"
           ],
           "answer": "A fierce black cat holding a limp woman",
           "a": "A fierce black cat holding a limp woman",
@@ -8004,10 +8004,10 @@ export default {
           "question": "What happened once a woman freed under the Cat and Mouse Act grew strong enough?",
           "q": "What happened once a woman freed under the Cat and Mouse Act grew strong enough?",
           "options": [
-            "She left politics forever",
+            "Courts cancelled the rest of her sentence",
             "Police seized her again to finish jail terms",
-            "Police joined the WSPU",
-            "Prisons stayed unlocked"
+            "Ministers granted her a local council vote",
+            "She was exiled until the next election"
           ],
           "answer": "Police seized her again to finish jail terms",
           "a": "Police seized her again to finish jail terms",
@@ -8018,10 +8018,10 @@ export default {
           "question": "Where was Emily Wilding Davison struck by King George V’s horse on 4 June 1913?",
           "q": "Where was Emily Wilding Davison struck by King George V’s horse on 4 June 1913?",
           "options": [
-            "Ascot Gold Cup",
+            "At the Ascot Gold Cup race",
             "At the crowded Epsom Derby",
-            "Kennington Common",
-            "Trafalgar Square"
+            "Near the Grand National fence",
+            "Outside Goodwood racecourse"
           ],
           "answer": "At the crowded Epsom Derby",
           "a": "At the crowded Epsom Derby",
@@ -8032,10 +8032,10 @@ export default {
           "question": "What clues inside Emily Davison’s bag suggest she meant to pin a flag rather than die?",
           "q": "What clues inside Emily Davison’s bag suggest she meant to pin a flag rather than die?",
           "options": [
-            "A boat ticket to Paris",
+            "A ferry ticket to Calais and French suffrage notes",
             "An unused return train ticket and rolled WSPU flags",
-            "A royal invitation",
-            "A shotgun"
+            "A royal invitation and handwritten speech index cards",
+            "A brass whistle and keys to a rented Epsom room"
           ],
           "answer": "An unused return train ticket and rolled WSPU flags",
           "a": "An unused return train ticket and rolled WSPU flags",
@@ -8046,10 +8046,10 @@ export default {
           "question": "Whose galloping horse hit Emily Wilding Davison on 4 June 1913?",
           "q": "Whose galloping horse hit Emily Wilding Davison on 4 June 1913?",
           "options": [
-            "Duke of Wellington’s",
+            "Prime Minister Asquith’s private colt",
             "King George V’s galloping horse Anmer",
-            "Robespierre’s",
-            "Asquith’s"
+            "The Duke of Westminster’s bay stallion",
+            "Earl Spencer’s prize-winning racehorse"
           ],
           "answer": "King George V’s galloping horse Anmer",
           "a": "King George V’s galloping horse Anmer",
@@ -8074,10 +8074,10 @@ export default {
           "question": "What did Anti-Suffrage posters try to make voters think of militant Suffragettes by 1914?",
           "q": "What did Anti-Suffrage posters try to make voters think of militant Suffragettes by 1914?",
           "options": [
-            "Quiet helpers",
+            "Painted them as loyal helpers",
             "Smeared militants as wreckers",
-            "True soldiers",
-            "Future MPs"
+            "Called them sensible taxpayers",
+            "Praised them as calm debaters"
           ],
           "answer": "Smeared militants as wreckers",
           "a": "Smeared militants as wreckers",
@@ -8088,10 +8088,10 @@ export default {
           "question": "What happened to women’s voting bills in Parliament during 1912 and 1913?",
           "q": "What happened to women’s voting bills in Parliament during 1912 and 1913?",
           "options": [
-            "All passed narrowly",
+            "Both passed narrowly inside the Commons",
             "Swing MPs voted down bills in 1912 and 1913",
-            "Lords approved them alone",
-            "King signed them"
+            "The Lords approved them ahead of all MPs",
+            "The King signed them silently into law"
           ],
           "answer": "Swing MPs voted down bills in 1912 and 1913",
           "a": "Swing MPs voted down bills in 1912 and 1913",
@@ -8103,9 +8103,9 @@ export default {
           "q": "Why did many voters feel sympathy despite arson before July 1914?",
           "options": [
             "Disgust at police blows, force-feeding tubes, and Cat and Mouse chases",
-            "Militants paid voters",
-            "Only men marched",
-            "Taxes vanished"
+            "Support for slashing paintings, smashing glass, and burning postboxes",
+            "Belief that militants would cancel income tax once women could vote",
+            "Relief that Emmeline Pankhurst halted street marches in early 1912"
           ],
           "answer": "Disgust at police blows, force-feeding tubes, and Cat and Mouse chases",
           "a": "Disgust at police blows, force-feeding tubes, and Cat and Mouse chases",
@@ -8116,10 +8116,10 @@ export default {
           "question": "When world war broke out in August 1914, did British women hold the national parliamentary vote?",
           "q": "When world war broke out in August 1914, did British women hold the national parliamentary vote?",
           "options": [
-            "Yes, over 30",
+            "Yes — women aged over thirty already voted",
             "No — women still had zero national MPs votes",
-            "Yes, equal with men",
-            "Only in Manchester"
+            "Yes — women voted equally alongside men",
+            "Partly — only women in Manchester voted"
           ],
           "answer": "No — women still had zero national MPs votes",
           "a": "No — women still had zero national MPs votes",
@@ -9277,10 +9277,10 @@ export default {
           "question": "Why were wartime shell workers nicknamed “Canary Girls”?",
           "q": "Why were wartime shell workers nicknamed “Canary Girls”?",
           "options": [
-            "They wore yellow caps",
+            "Factory bosses issued bright yellow canvas safety scarves",
             "Toxic TNT powder dyed shell workers’ skin bright yellow",
-            "They bred birds",
-            "They worked only outdoors"
+            "Workers sang cheerful marching tunes on every night shift",
+            "Workshops kept caged birds to warn against leaking gas"
           ],
           "answer": "Toxic TNT powder dyed shell workers’ skin bright yellow",
           "a": "Toxic TNT powder dyed shell workers’ skin bright yellow",
@@ -9292,9 +9292,9 @@ export default {
           "q": "Roughly how many women ran buses, banks, farms, and shell plants during WWI?",
           "options": [
             "Over 900,000 women",
-            "Under 5,000",
-            "Ten million",
-            "Fifty women"
+            "Around 50,000 women",
+            "Under 250,000 women",
+            "Over 5 million women"
           ],
           "answer": "Over 900,000 women",
           "a": "Over 900,000 women",
@@ -9305,10 +9305,10 @@ export default {
           "question": "What old excuse against women’s votes did wartime factory and farm work shatter?",
           "q": "What old excuse against women’s votes did wartime factory and farm work shatter?",
           "options": [
-            "Claims that women lacked boots",
+            "Claims women refused work outside cities",
             "Claims women were too weak for public life",
-            "Claims that shells cost too much",
-            "Claims that men preferred factories"
+            "Claims factories needed wealthy bosses",
+            "Claims shell work took no real training"
           ],
           "answer": "Claims women were too weak for public life",
           "a": "Claims women were too weak for public life",
@@ -9319,10 +9319,10 @@ export default {
           "question": "Why did old British voting rules force MPs to pass a new law around 1917?",
           "q": "Why did old British voting rules force MPs to pass a new law around 1917?",
           "options": [
-            "Women worked nothing in WWI",
+            "Wartime taxes stopped rich landlords from standing for office",
             "Old voting rules blocked returning troops who left home to fight",
-            "Men lost their votes in 1918",
-            "Pankhurst refused votes"
+            "Officials shut down local polling stations right across London",
+            "Women left buses unless men forfeited all their voting rights"
           ],
           "answer": "Old voting rules blocked returning troops who left home to fight",
           "a": "Old voting rules blocked returning troops who left home to fight",
@@ -9361,10 +9361,10 @@ export default {
           "question": "Who did Sylvia Pankhurst lead in East London during 1914–1917?",
           "q": "Who did Sylvia Pankhurst lead in East London during 1914–1917?",
           "options": [
-            "Wealthy landowners",
+            "Wealthy Chelsea salon hosts",
             "East London working mothers",
-            "Spanish guerrillas",
-            "House of Lords peers"
+            "Retired naval dockyard clerks",
+            "Oxford university debate clubs"
           ],
           "answer": "East London working mothers",
           "a": "East London working mothers",
@@ -9389,10 +9389,10 @@ export default {
           "question": "At what age could British women first vote under the 1918 Act?",
           "q": "At what age could British women first vote under the 1918 Act?",
           "options": [
-            "18",
-            "21",
+            "Aged twenty-one with no limits",
+            "Aged twenty-five if unmarried",
             "Aged thirty with property links",
-            "40"
+            "Aged forty as householders"
           ],
           "answer": "Aged thirty with property links",
           "a": "Aged thirty with property links",
@@ -9403,10 +9403,10 @@ export default {
           "question": "At what age could all men vote in February 1918?",
           "q": "At what age could all men vote in February 1918?",
           "options": [
-            "18 (only if rich)",
+            "Eighteen, if owning a business",
             "Twenty-one, or nineteen if soldiers",
-            "30+",
-            "25+"
+            "Twenty-five, or twenty if wed",
+            "Thirty, matching women’s rule"
           ],
           "answer": "Twenty-one, or nineteen if soldiers",
           "a": "Twenty-one, or nineteen if soldiers",
@@ -9417,10 +9417,10 @@ export default {
           "question": "Which young workers remained unfairly shut out by the February 1918 age-thirty rule?",
           "q": "Which young workers remained unfairly shut out by the February 1918 age-thirty rule?",
           "options": [
-            "Retired generals",
+            "Middle-aged factory shift bosses",
             "Young twenty-something “Canary Girls”",
-            "Factory owners",
-            "Titled landowners"
+            "Retired signalmen over sixty",
+            "Wealthy women owning town homes"
           ],
           "answer": "Young twenty-something “Canary Girls”",
           "a": "Young twenty-something “Canary Girls”",
@@ -9431,9 +9431,9 @@ export default {
           "question": "Who was the first woman ever elected to Parliament in 1918 (though she refused her seat)?",
           "q": "Who was the first woman ever elected to Parliament in 1918 (though she refused her seat)?",
           "options": [
-            "Nancy Astor",
+            "Christabel Pankhurst",
             "Constance Markievicz",
-            "Annie Kenney",
+            "Margaret Bondfield",
             "Eleanor Rathbone"
           ],
           "answer": "Constance Markievicz",
@@ -9459,10 +9459,10 @@ export default {
           "question": "What else did British women win during 1919–1927 alongside fighting the age-thirty barrier?",
           "q": "What else did British women win during 1919–1927 alongside fighting the age-thirty barrier?",
           "options": [
-            "Equal pay everywhere",
+            "Equal factory pay across Britain",
             "Jury duty and university degrees",
-            "Control of France",
-            "End of elections"
+            "Half the seats inside the Commons",
+            "Votes at age eighteen in elections"
           ],
           "answer": "Jury duty and university degrees",
           "a": "Jury duty and university degrees",
@@ -9487,10 +9487,10 @@ export default {
           "question": "What law finally gave women aged twenty-one equal ballot rights with men on 2 July 1928?",
           "q": "What law finally gave women aged twenty-one equal ballot rights with men on 2 July 1928?",
           "options": [
-            "Great Reform Act",
+            "Representation of the People Act (1918)",
             "Equal Franchise Act (1928)",
-            "Cat and Mouse Act",
-            "Code Civil"
+            "Third Great Reform Act (1884)",
+            "Cat and Mouse Act (1913)"
           ],
           "answer": "Equal Franchise Act (1928)",
           "a": "Equal Franchise Act (1928)",
@@ -9501,10 +9501,10 @@ export default {
           "question": "How many new female voters were added under the July 1928 Equal Franchise Act?",
           "q": "How many new female voters were added under the July 1928 Equal Franchise Act?",
           "options": [
-            "50,000",
+            "500,000 women voters",
             "5.2 million new voters",
-            "500,000",
-            "20 million"
+            "1.5 million new voters",
+            "15 million new voters"
           ],
           "answer": "5.2 million new voters",
           "a": "5.2 million new voters",

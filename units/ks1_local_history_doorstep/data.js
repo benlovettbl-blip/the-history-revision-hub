@@ -586,67 +586,79 @@ window.ks1_local_history_doorstep_data = {
           "question": "What word means right near our school and town?",
           "options": [
             "Local",
-            "Space",
-            "Ocean"
+            "Away",
+            "Wide",
+            "Busy"
           ],
           "answer": "Local",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q1.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q1.mp3",
+          "explanation": "Well done! Local means the streets, shops, and buildings right around our school and town."
         },
         {
           "question": "Why do old brick houses have tall chimneys?",
           "options": [
-            "For rockets",
+            "For garden rain",
             "For coal fires",
-            "For slides"
+            "For attic light",
+            "For roof bells"
           ],
           "answer": "For coal fires",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q2.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q2.mp3",
+          "explanation": "Great spotting! Families burned coal fires to stay warm, and smoke escaped up tall chimneys."
         },
         {
           "question": "What old buildings sit at the centre of many towns?",
           "options": [
-            "Moon pads",
-            "Giant pyramids",
-            "Market halls"
+            "Harbour forts",
+            "Windmill barns",
+            "Market halls",
+            "Canal tunnels"
           ],
           "answer": "Market halls",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q3.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q3.mp3",
+          "explanation": "Brilliant! People walked to old market halls to buy bread, apples, and warm wool clothes."
         },
         {
           "question": "What colour plaque tells who lived on a street?",
           "options": [
-            "Pink spot",
+            "Red badge",
             "Blue plaque",
-            "Green flag"
+            "Gold sign",
+            "Green tag"
           ],
           "answer": "Blue plaque",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q4.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q4.mp3",
+          "explanation": "Lovely work! Round blue plaques on brick walls remember special people from that street."
         },
         {
           "question": "Do streets stay the same forever or change slowly?",
           "options": [
             "They change slowly",
-            "They vanish overnight",
-            "They float away"
+            "They stay frozen",
+            "They shrink yearly",
+            "They move underground"
           ],
           "answer": "They change slowly",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q5.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q5.mp3",
+          "explanation": "Yes! New signs and cars appear, yet old brick walls and bridges often still stand."
         },
         {
           "question": "What helps people cross a river for hundreds of years?",
           "options": [
-            "A paper hat",
-            "A balloon",
-            "A stone bridge"
+            "A wooden jetty",
+            "A grassy bank",
+            "A stone bridge",
+            "A brick archway"
           ],
           "answer": "A stone bridge",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q6.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l01_q6.mp3",
+          "explanation": "Spot on! Strong old stone bridges have carried people safely across rivers for centuries."
         }
       ],
       "workbook_stages": [
@@ -1009,67 +1021,79 @@ window.ks1_local_history_doorstep_data = {
           "question": "Who helped bring pillar postboxes to Britain in 1852?",
           "options": [
             "Anthony Trollope",
-            "Orville Wright",
-            "Samuel Pepys"
+            "Isambard Brunel",
+            "Samuel Pepys",
+            "George Stephenson"
           ],
           "answer": "Anthony Trollope",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q1.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q1.mp3",
+          "explanation": "Well done! Anthony Trollope worked for the Post Office and introduced pillar postboxes in 1852."
         },
         {
           "question": "What is the royal stamp on a postbox called?",
           "options": [
-            "A bucket",
+            "A stamp",
             "A cypher",
-            "A bridge"
+            "A crest",
+            "A label"
           ],
           "answer": "A cypher",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q2.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q2.mp3",
+          "explanation": "Great remembering! The royal letters stamped on every postbox are called a royal cypher."
         },
         {
           "question": "Which Queen do the letters VR stand for?",
           "options": [
-            "Elizabeth I",
-            "Mary Seacole",
-            "Queen Victoria"
+            "Queen Elizabeth I",
+            "Queen Anne",
+            "Queen Victoria",
+            "Queen Mary"
           ],
           "answer": "Queen Victoria",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q3.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q3.mp3",
+          "explanation": "Yes! VR stands for Queen Victoria, so those old postboxes are over 125 years old."
         },
         {
           "question": "Which letters appear on the NEWEST postboxes today?",
           "options": [
-            "VR",
+            "EIIR",
             "CIIIR",
-            "GR"
+            "EVIIR",
+            "GVIR"
           ],
           "answer": "CIIIR",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q4.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q4.mp3",
+          "explanation": "Brilliant! Brand-new postboxes show CIIIR for King Charles III, who became king in 2022."
         },
         {
           "question": "Which postbox is OLDER: VR or EIIR?",
           "options": [
             "VR (Victoria)",
             "EIIR (Elizabeth II)",
-            "Same age"
+            "Neither (same age)",
+            "CIIIR (Charles III)"
           ],
           "answer": "VR (Victoria)",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q5.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q5.mp3",
+          "explanation": "Spot on! Queen Victoria ruled long before Queen Elizabeth II, so VR boxes are older."
         },
         {
           "question": "What letters stand for Queen Elizabeth II?",
           "options": [
-            "ABC",
-            "XYZ",
-            "EIIR"
+            "VR",
+            "GVIR",
+            "EIIR",
+            "CIIIR"
           ],
           "answer": "EIIR",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q6.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l02_q6.mp3",
+          "explanation": "Super work! EIIR stands for Queen Elizabeth II, who ruled from 1952 to 2022."
         }
       ],
       "workbook_stages": [
@@ -1432,67 +1456,79 @@ window.ks1_local_history_doorstep_data = {
           "question": "What flat stone did old pupils write on?",
           "options": [
             "A slate",
-            "A pillow",
-            "A brick"
+            "A tile",
+            "A tray",
+            "A card"
           ],
           "answer": "A slate",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q1.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q1.mp3",
+          "explanation": "Yes! Pupils wrote with chalk on a flat stone slate and wiped it clean afterwards."
         },
         {
           "question": "Why were Victorian school windows built high up?",
           "options": [
-            "For birds",
+            "To keep classrooms warmer",
             "To stop pupils looking out",
-            "To reach snow"
+            "To let more rain hit glass",
+            "To stop birds flying inside"
           ],
           "answer": "To stop pupils looking out",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q2.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q2.mp3",
+          "explanation": "Right you are! High windows helped children stay focused on their teacher instead of outside."
         },
         {
           "question": "What tiny helpers sat at the bottom of some slates?",
           "options": [
-            "Toy cars",
-            "Paper hats",
-            "Counting beads"
+            "Brass buttons",
+            "Wooden letters",
+            "Counting beads",
+            "Small chalk pots"
           ],
           "answer": "Counting beads",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q3.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q3.mp3",
+          "explanation": "Great spotting! Counting beads along the bottom frame helped Victorian children practise simple sums."
         },
         {
           "question": "What white aprons did many girls wear in 1894?",
           "options": [
-            "Swimsuits",
+            "Blouses",
             "Pinafores",
-            "Spacesuits"
+            "Bonnets",
+            "Shawls"
           ],
           "answer": "Pinafores",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q4.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q4.mp3",
+          "explanation": "Well remembered! Many girls wore neat white aprons called pinafores over their school dresses."
         },
         {
           "question": "Why did pupils reuse slates every day?",
           "options": [
             "Paper was costly",
-            "Pencils were banned",
-            "Chalk was tasty"
+            "Ink froze solid",
+            "Pens were too big",
+            "Desks had no room"
           ],
           "answer": "Paper was costly",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q5.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q5.mp3",
+          "explanation": "Lovely answer! Paper cost too much long ago, so pupils wiped slates clean each day."
         },
         {
           "question": "What rung on old village schools to call pupils in?",
           "options": [
             "A drum",
-            "A horn",
-            "A bell"
+            "A gong",
+            "A bell",
+            "A horn"
           ],
           "answer": "A bell",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q6.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l03_q6.mp3",
+          "explanation": "Ding dong! Old village schools had a bell tower to call children inside for lessons."
         }
       ],
       "workbook_stages": [
@@ -1855,67 +1891,79 @@ window.ks1_local_history_doorstep_data = {
           "question": "What does a 1909 datestone tell us?",
           "options": [
             "When the building was built",
-            "How many dogs live there",
-            "The price of bread"
+            "Who painted the front door",
+            "How many rooms sat inside",
+            "What shop sold fresh bread"
           ],
           "answer": "When the building was built",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q1.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q1.mp3",
+          "explanation": "Spot on! A carved datestone shows the year builders finished putting up that old wall."
         },
         {
           "question": "What drawing shows streets and hills from above?",
           "options": [
-            "A kettle",
+            "A diary",
             "A map",
+            "A badge",
             "A slate"
           ],
           "answer": "A map",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q2.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q2.mp3",
+          "explanation": "Yes! A map is a flat drawing showing streets, rivers, and hills from high above."
         },
         {
           "question": "What short concrete post stands on hilltops for map makers?",
           "options": [
-            "A slide",
-            "A slide post",
-            "A trig pillar"
+            "A milepost",
+            "A gatepost",
+            "A trig pillar",
+            "A kerbstone"
           ],
           "answer": "A trig pillar",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q3.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q3.mp3",
+          "explanation": "Great detective work! Map makers stood by hilltop trig pillars to measure land across Britain."
         },
         {
           "question": "How did Ordnance Survey makers draw old maps?",
           "options": [
-            "With a drone",
+            "With carved stamps",
             "By hand with ink",
-            "On a phone"
+            "With wax crayons",
+            "With chalk boards"
           ],
           "answer": "By hand with ink",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q4.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q4.mp3",
+          "explanation": "Well done! Long ago, clever map makers carefully drew every road and field by hand."
         },
         {
           "question": "Is the year 1909 over 100 years ago?",
           "options": [
             "Yes!",
-            "No, last week",
-            "Yesterday"
+            "No, ten",
+            "No, fifty",
+            "Not yet"
           ],
           "answer": "Yes!",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q5.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q5.mp3",
+          "explanation": "Yes indeed! The year 1909 was more than 115 years ago, over a whole century!"
         },
         {
           "question": "Where do you usually look to find a carved datestone?",
           "options": [
-            "Under mud",
-            "Inside a drawer",
-            "High up above a door"
+            "Down beside the gate",
+            "Behind a wooden fence",
+            "High up above a door",
+            "Along the garden path"
           ],
           "answer": "High up above a door",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q6.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l04_q6.mp3",
+          "explanation": "Look up! Builders often placed carved datestones high on walls or right above old doors."
         }
       ],
       "workbook_stages": [
@@ -2278,67 +2326,79 @@ window.ks1_local_history_doorstep_data = {
           "question": "What animals pulled wooden carts before cars?",
           "options": [
             "Horses",
-            "Pandas",
-            "Penguins"
+            "Sheep",
+            "Swans",
+            "Rabbits"
           ],
           "answer": "Horses",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q1.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q1.mp3",
+          "explanation": "Brilliant! Strong horses pulled heavy wooden carts loaded with milk, bread, and firewood down lanes."
         },
         {
           "question": "What long flat waterway was built for narrowboats?",
           "options": [
-            "A sky path",
+            "A moat",
             "A canal",
-            "A volcano"
+            "A pond",
+            "A stream"
           ],
           "answer": "A canal",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q2.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q2.mp3",
+          "explanation": "Well done! Horses walked beside flat canals and pulled narrowboats filled with bricks and coal."
         },
         {
           "question": "What famous 1829 steam train is shown in our story?",
           "options": [
-            "Big Boat",
-            "Fast Kite",
-            "Rocket"
+            "Comet",
+            "Arrow",
+            "Rocket",
+            "Meteor"
           ],
           "answer": "Rocket",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q3.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q3.mp3",
+          "explanation": "Whoosh! George Stephenson’s Rocket ran along iron tracks in 1829 and made trips much faster."
         },
         {
           "question": "Which is faster: a canal boat or a modern train?",
           "options": [
             "Canal boat",
             "Modern train",
+            "Horse cart",
             "Same speed"
           ],
           "answer": "Modern train",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q4.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q4.mp3",
+          "explanation": "Yes! Modern trains travel very fast, while canal boats glided slowly along calm water."
         },
         {
           "question": "What bright red vehicle carries town passengers today?",
           "options": [
             "Double-decker bus",
-            "Wooden cart",
-            "Sled"
+            "Horse-drawn wagon",
+            "Covered stagecoach",
+            "Wooden handcart"
           ],
           "answer": "Double-decker bus",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q5.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q5.mp3",
+          "explanation": "Beep beep! Bright red double-decker buses drive smoothly along roads to carry people around town."
         },
         {
           "question": "Why did people build stone arch bridges?",
           "options": [
-            "To fly kites",
-            "To hide hats",
-            "To cross rivers and canals"
+            "To shelter sheep from rain",
+            "To store firewood for winter",
+            "To cross rivers and canals",
+            "To mark quiet town corners"
           ],
           "answer": "To cross rivers and canals",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q6.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l05_q6.mp3",
+          "explanation": "Great thinking! Strong stone arch bridges helped horses, carts, and buses cross water safely."
         }
       ],
       "workbook_stages": [
@@ -2701,67 +2761,79 @@ window.ks1_local_history_doorstep_data = {
           "question": "What round sign remembers special local people?",
           "options": [
             "A blue plaque",
-            "A stop sign",
-            "A price tag"
+            "A lamp post",
+            "A town clock",
+            "A gate crest"
           ],
           "answer": "A blue plaque",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q1.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q1.mp3",
+          "explanation": "Lovely remembering! Round blue plaques sit on walls to share stories about helpful local people."
         },
         {
           "question": "Who can be honoured on a local plaque?",
           "options": [
-            "Only dinosaurs",
+            "Only kings, queens and royal princes",
             "Teachers, nurses, writers & helpers",
-            "Only robots"
+            "Only builders of giant stone castles",
+            "Only captains of huge wooden ships"
           ],
           "answer": "Teachers, nurses, writers & helpers",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q2.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q2.mp3",
+          "explanation": "That’s right! Local plaques celebrate everyday heroes like nurses, writers, teachers, and kind helpers."
         },
         {
           "question": "What letters sit on the oldest postboxes?",
           "options": [
             "CIIIR",
             "EIIR",
-            "VR"
+            "VR",
+            "GVIR"
           ],
           "answer": "VR",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q3.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q3.mp3",
+          "explanation": "You’ve got it! VR postboxes belonged to Queen Victoria and are over 125 years old."
         },
         {
           "question": "What does a carved 1909 stone tell us?",
           "options": [
-            "A phone number",
+            "Who painted its door",
             "When it was built",
-            "A bus ticket"
+            "How tall its roof is",
+            "What street it faced"
           ],
           "answer": "When it was built",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q4.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q4.mp3",
+          "explanation": "Well done! A carved 1909 datestone shows the year builders finished making that old building."
         },
         {
           "question": "Why should towns look after old buildings?",
           "options": [
             "So future kids can see our story",
-            "To hide books",
-            "To stop birds"
+            "So roads stay much wider today",
+            "So streets keep only new walls",
+            "So maps have fewer tiny lines"
           ],
           "answer": "So future kids can see our story",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q5.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q5.mp3",
+          "explanation": "What a great thought! Looking after old buildings keeps our town’s story alive for everyone."
         },
         {
           "question": "Where can you find local history clues?",
           "options": [
-            "Only in Egypt",
-            "Only on the Moon",
-            "Right outside our school gate"
+            "Only inside giant royal palaces",
+            "Only in faraway museum vaults",
+            "Right outside our school gate",
+            "Only inside old dusty castles"
           ],
           "answer": "Right outside our school gate",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q6.mp3"
+          "audio": "/audio/quiz/ks1_local_history_doorstep/lh_l06_q6.mp3",
+          "explanation": "Hooray, clue hunter! History begins right outside our school gate on walls, roofs, and postboxes."
         }
       ],
       "workbook_stages": [

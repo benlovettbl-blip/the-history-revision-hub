@@ -607,18 +607,20 @@
           ],
           "answer": "past",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q1.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q1.mp3",
+          "explanation": "Well done! The past means all the days and events that happened before today."
         },
         {
           "question": "What does living memory mean?",
           "options": [
-            "Time of dinosaurs",
+            "Time when the dinosaurs lived",
             "Time older grown-ups remember",
-            "Time next week"
+            "Time that has not happened yet"
           ],
           "answer": "Time older grown-ups remember",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q2.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q2.mp3",
+          "explanation": "Great thinking! Living memory means times that older grown-ups around us still remember."
         },
         {
           "question": "Who comes FIRST on your personal timeline?",
@@ -629,7 +631,8 @@
           ],
           "answer": "You as a baby",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q3.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q3.mp3",
+          "explanation": "That is right! Everyone begins life as a tiny baby before growing taller."
         },
         {
           "question": "Which word means right here today?",
@@ -640,7 +643,8 @@
           ],
           "answer": "now",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q4.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q4.mp3",
+          "explanation": "Spot on! Now means everything happening right here in our lives today."
         },
         {
           "question": "Can a tiny baby ride a big bicycle yet?",
@@ -651,7 +655,8 @@
           ],
           "answer": "No, not yet",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q5.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q5.mp3",
+          "explanation": "Correct! Tiny babies sleep and drink milk, so they cannot walk or cycle yet."
         },
         {
           "question": "What helps us put old and new pictures in order?",
@@ -662,7 +667,8 @@
           ],
           "answer": "A timeline",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q6.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l01_q6.mp3",
+          "explanation": "Lovely work! A timeline lines up pictures in order from old to new."
         }
       ],
       "workbook_stages": [
@@ -1030,7 +1036,8 @@
           ],
           "answer": "Wood",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q1.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q1.mp3",
+          "explanation": "Well done! Skilled carpenters carved strong rocking horses from wood by hand."
         },
         {
           "question": "How did an old tin toy car move?",
@@ -1041,7 +1048,8 @@
           ],
           "answer": "A wind-up key",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q2.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q2.mp3",
+          "explanation": "Great detective work! Turning a small key wound a spring inside the tin car."
         },
         {
           "question": "Who helped make famous early soft teddy bears?",
@@ -1052,7 +1060,8 @@
           ],
           "answer": "Margarete Steiff",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q3.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q3.mp3",
+          "explanation": "Brilliant! Margarete Steiff helped make soft teddy bears over one hundred years ago."
         },
         {
           "question": "Did a wooden spinning top need batteries?",
@@ -1063,7 +1072,8 @@
           ],
           "answer": "No, just your hand",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q4.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q4.mp3",
+          "explanation": "Spot on! You twisted a wooden top with your fingers to make it spin."
         },
         {
           "question": "Which old toy do children STILL love today?",
@@ -1074,18 +1084,20 @@
           ],
           "answer": "Teddy bears",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q5.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q5.mp3",
+          "explanation": "Lovely answer! Children loved cuddling teddy bears long ago and still do today."
         },
         {
           "question": "What word means what a toy is made from?",
           "options": [
             "Seaside",
-            "Now",
+            "Holiday",
             "Material"
           ],
           "answer": "Material",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q6.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l02_q6.mp3",
+          "explanation": "Well done! A material is what something is made from, like wood or tin."
         }
       ],
       "workbook_stages": [
@@ -1449,22 +1461,24 @@
           "options": [
             "Stone",
             "Plastic",
-            "Hay"
+            "Cotton"
           ],
           "answer": "Plastic",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q1.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q1.mp3",
+          "explanation": "Great job! Plastic toys feel light and smooth, and grown-ups wash them easily."
         },
         {
           "question": "When did bright plastic toys fill most shops?",
           "options": [
             "After the 1950s",
-            "In 1666",
-            "With the Romans"
+            "During Roman times",
+            "During Tudor times"
           ],
           "answer": "After the 1950s",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q2.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q2.mp3",
+          "explanation": "Spot on! After 1950, shops filled with bright red, blue, and green plastic toys."
         },
         {
           "question": "Which modern toy uses a glowing screen?",
@@ -1475,7 +1489,8 @@
           ],
           "answer": "Tablet",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q3.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q3.mp3",
+          "explanation": "That is right! Today many children play games on a flat, glowing tablet screen."
         },
         {
           "question": "How do wooden blocks feel in your hands?",
@@ -1486,18 +1501,20 @@
           ],
           "answer": "Warm and solid",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q4.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q4.mp3",
+          "explanation": "Well remembered! Wood feels warm, solid, and heavy, and lasts for many years."
         },
         {
           "question": "Which wooden toy is STILL popular today?",
           "options": [
             "Wooden train track",
-            "Coal scuttle",
-            "Iron hoop"
+            "Old wooden washboard",
+            "Metal tin wind-up car"
           ],
           "answer": "Wooden train track",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q5.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q5.mp3",
+          "explanation": "Lovely thinking! Children still build wooden train tracks with no wires or screens."
         },
         {
           "question": "Did older grown-ups have tablets at age six?",
@@ -1508,7 +1525,8 @@
           ],
           "answer": "No, not yet",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q6.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l03_q6.mp3",
+          "explanation": "Correct! Older grown-ups never had flat tablet screens when they were six years old."
         }
       ],
       "workbook_stages": [
@@ -1876,7 +1894,8 @@
           ],
           "answer": "Spin a round dial",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q1.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q1.mp3",
+          "explanation": "Great work! Old table phones had a round dial you spun to make calls."
         },
         {
           "question": "Who helped invent early television?",
@@ -1887,7 +1906,8 @@
           ],
           "answer": "John Logie Baird",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q2.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q2.mp3",
+          "explanation": "Brilliant! John Logie Baird helped invent early television so families could watch together."
         },
         {
           "question": "What colours did most 1950s TVs show?",
@@ -1898,7 +1918,8 @@
           ],
           "answer": "Black and white",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q3.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q3.mp3",
+          "explanation": "Spot on! Most 1950s TVs were small and only showed black and white pictures."
         },
         {
           "question": "What tool helped scrub clothes clean by hand?",
@@ -1909,18 +1930,20 @@
           ],
           "answer": "A washboard",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q4.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q4.mp3",
+          "explanation": "Well done! Before washing machines, families scrubbed wet clothes on a bumpy washboard."
         },
         {
           "question": "Who helped invent the first telephone?",
           "options": [
             "Alexander Graham Bell",
-            "King Charles II",
-            "Orville Wright"
+            "John Logie Baird",
+            "King Henry the Eighth"
           ],
           "answer": "Alexander Graham Bell",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q5.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q5.mp3",
+          "explanation": "Super answer! Alexander Graham Bell helped make the very first working telephone."
         },
         {
           "question": "What do modern kitchens use to keep food cold?",
@@ -1931,7 +1954,8 @@
           ],
           "answer": "A fridge",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q6.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l04_q6.mp3",
+          "explanation": "That is right! Modern kitchens use an electric fridge to keep food fresh and cold."
         }
       ],
       "workbook_stages": [
@@ -2299,7 +2323,8 @@
           ],
           "answer": "Steam train",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q1.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q1.mp3",
+          "explanation": "Well done! Few homes had cars, so crowds rode steam trains to the coast."
         },
         {
           "question": "What is the word for a town beside the sea?",
@@ -2310,7 +2335,8 @@
           ],
           "answer": "Seaside",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q2.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q2.mp3",
+          "explanation": "Spot on! A seaside town sits beside the sea, with sand, piers, and beach huts."
         },
         {
           "question": "What friendly animal gave beach rides?",
@@ -2321,18 +2347,20 @@
           ],
           "answer": "Donkey",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q3.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q3.mp3",
+          "explanation": "Great memory! Children rode friendly donkeys along the sand, just like many do today."
         },
         {
           "question": "How did families send holiday news before mobile phones?",
           "options": [
-            "Text app",
+            "Text messages",
             "Paper postcards",
-            "Video call"
+            "Video calls"
           ],
           "answer": "Paper postcards",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q4.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q4.mp3",
+          "explanation": "Lovely work! Families posted paper postcards home to share sunny seaside news with friends."
         },
         {
           "question": "What colourful little wooden buildings sit by the beach?",
@@ -2343,18 +2371,20 @@
           ],
           "answer": "Beach huts",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q5.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q5.mp3",
+          "explanation": "Correct! Families painted bright wooden beach huts beside the sand at British seaside towns."
         },
         {
           "question": "What beach toy is still used to dig sandcastles?",
           "options": [
-            "Washboard",
-            "Horn radio",
+            "Spinning top",
+            "Tin toy car",
             "Bucket and spade"
           ],
           "answer": "Bucket and spade",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q6.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l05_q6.mp3",
+          "explanation": "Super! Buckets and spades have helped children dig sandcastles then and right now."
         }
       ],
       "workbook_stages": [
@@ -2717,23 +2747,25 @@
           "question": "What is a great way to learn about living memory?",
           "options": [
             "Asking older grown-ups",
-            "Guessing wildly",
-            "Closing our eyes"
+            "Reading about dinosaurs",
+            "Looking at brand-new toys"
           ],
           "answer": "Asking older grown-ups",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q1.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q1.mp3",
+          "explanation": "Great idea! Older grown-ups can share true stories about the games they played."
         },
         {
           "question": "What colour are many very old photos?",
           "options": [
-            "Neon pink",
+            "Bright red and gold",
             "Black and white",
-            "Bright green"
+            "Neon pink and blue"
           ],
           "answer": "Black and white",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q2.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q2.mp3",
+          "explanation": "Spot on! Many old photos and postcards are black and white windows to the past."
         },
         {
           "question": "Where are old toys kept safe for everyone to see?",
@@ -2744,7 +2776,8 @@
           ],
           "answer": "In a museum",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q3.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q3.mp3",
+          "explanation": "Well done! Museums look after old toys, radios, and tin cars for everyone."
         },
         {
           "question": "Which toy stayed loved from the past to today?",
@@ -2755,7 +2788,8 @@
           ],
           "answer": "Teddy bear",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q4.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q4.mp3",
+          "explanation": "Lovely thinking! Toys changed a lot, yet children still love cuddling soft teddy bears."
         },
         {
           "question": "What clue hides on the back or top of an old postcard?",
@@ -2766,7 +2800,8 @@
           ],
           "answer": "Handwritten news",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q5.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q5.mp3",
+          "explanation": "Great detective skills! Handwritten notes on old postcards tell us what families enjoyed."
         },
         {
           "question": "Does history connect older grown-ups and children today?",
@@ -2777,7 +2812,8 @@
           ],
           "answer": "Yes, always!",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q6.mp3"
+          "audio": "/audio/quiz/ks1_toys_homes_seaside/th_l06_q6.mp3",
+          "explanation": "Brilliant! Stories, toys, and seaside fun link the past and now together."
         }
       ],
       "workbook_stages": [

@@ -1502,9 +1502,9 @@
           "q": "Why did Celtic roundhouse communities produce very little concentrated sewage?",
           "options": [
             "Small Celtic roundhouses set far apart across green pastures",
-            "They used modern chemical toilets",
-            "They burned all their waste daily",
-            "They had flush toilets"
+            "Deep brick cesspits built beneath every crowded hilltop town",
+            "Tall stone sewers flushing waste away from walled round forts",
+            "Wide timber aqueducts linking every neighbouring hill village"
           ],
           "answer": "Small Celtic roundhouses set far apart across green pastures",
           "a": "Small Celtic roundhouses set far apart across green pastures",
@@ -1632,9 +1632,9 @@
           "question": "How did Romans clean their skin in the baths instead of using soap?",
           "q": "How did Romans clean their skin in the baths instead of using soap?",
           "options": [
-            "Rubbed sand and lemon juice",
-            "Washed with vinegar and salt",
-            "Used lye soap from animal tallow",
+            "Rubbed river sand and sour wine with rough wool cloths",
+            "Soaked in salty vinegar and brushed with coarse reeds",
+            "Scoured skin with crushed chalk and dried rose petals",
             "Applied olive oil and scraped with a bronze strigil"
           ],
           "answer": "Applied olive oil and scraped with a bronze strigil",
@@ -1660,10 +1660,10 @@
           "question": "What was the tersorium used for in Roman communal latrines?",
           "q": "What was the tersorium used for in Roman communal latrines?",
           "options": [
-            "Scraping dead skin in baths",
+            "A curved bronze blade for scraping off bath oil",
             "A communal sea sponge on a stick for wiping",
-            "Stirring bath water",
-            "Cleaning bronze strigils"
+            "A hollow clay ladle for pouring warm water",
+            "A woven linen towel for drying stone seats"
           ],
           "answer": "A communal sea sponge on a stick for wiping",
           "a": "A communal sea sponge on a stick for wiping",
@@ -1675,9 +1675,9 @@
           "q": "What chronic medical condition was caused by lead pipes and lead cookware?",
           "options": [
             "Plumbism (lead poisoning)",
-            "Cholera",
-            "The Black Death",
-            "Scurvy"
+            "Scurvy (lack of fresh fruit)",
+            "Dysentery (bloody gut flux)",
+            "Rickets (soft bending bones)"
           ],
           "answer": "Plumbism (lead poisoning)",
           "a": "Plumbism (lead poisoning)",
@@ -1707,10 +1707,10 @@
           "question": "Which intestinal diseases spread among Roman bathers because warm bath water was rarely changed?",
           "q": "Which intestinal diseases spread among Roman bathers because warm bath water was rarely changed?",
           "options": [
-            "Smallpox and scurvy",
-            "Rickets and gout",
+            "Skin boils and painful lung coughs",
+            "Swollen joints and bleeding gum rot",
             "Gut worms and bloody stomach bugs",
-            "Malaria and yellow fever"
+            "Eye blisters and shivering fevers"
           ],
           "answer": "Gut worms and bloody stomach bugs",
           "a": "Gut worms and bloody stomach bugs",
@@ -1768,10 +1768,10 @@
           "question": "What fatal weakness caused Roman public health infrastructure in Britain to collapse after AD 410?",
           "q": "What fatal weakness caused Roman public health infrastructure in Britain to collapse after AD 410?",
           "options": [
-            "A volcanic eruption across southern England",
-            "An earthquake that destroyed every river",
+            "A severe coastal flood across every southern town wall",
+            "A series of earthquakes shattering British mountain springs",
             "Reliance on Roman army skills and steady central taxes",
-            "A royal law banning stone masonry"
+            "A sudden imperial order banning British stone repairs"
           ],
           "answer": "Reliance on Roman army skills and steady central taxes",
           "a": "Reliance on Roman army skills and steady central taxes",
@@ -3377,9 +3377,9 @@
           "question": "What specialist workers were hired to dig out cesspits under cover of darkness?",
           "q": "What specialist workers were hired to dig out cesspits under cover of darkness?",
           "options": [
-            "Town rakers",
-            "Blacksmiths",
-            "Monastic scribes",
+            "Town rakers (street sweepers)",
+            "Pavers (cobble stone layers)",
+            "Waterbearers (conduit sellers)",
             "Gong farmers (nightmen)"
           ],
           "answer": "Gong farmers (nightmen)",
@@ -3420,9 +3420,9 @@
           "q": "What engineering feature was used at Canterbury to filter sand and silt from spring water?",
           "options": [
             "Five successive settling tanks",
-            "Electric carbon filters",
-            "Boiling cauldrons",
-            "Chlorine tablets"
+            "Stacked willow straining baskets",
+            "Stepped chalk gravel channels",
+            "Twin vaulted rainwater cisterns"
           ],
           "answer": "Five successive settling tanks",
           "a": "Five successive settling tanks",
@@ -3434,9 +3434,9 @@
           "q": "How did wealthy medieval monasteries like Christ Church Priory and Fountains Abbey keep their stone toilets clean?",
           "options": [
             "They set stone toilets above diverted streams so rushing water carried waste out",
-            "They banned all toilets inside monastery stone walls",
-            "They pumped chlorinated chemicals through iron steam engines",
-            "They dumped waste directly into their own kitchen wells"
+            "They outlawed indoor toilets inside stone cloisters and used distant field pits",
+            "They paid nightmen each week to haul full stone troughs out onto abbey pastures",
+            "They sealed cellar waste inside vaulted stone tanks beneath monastic kitchens"
           ],
           "answer": "They set stone toilets above diverted streams so rushing water carried waste out",
           "a": "They set stone toilets above diverted streams so rushing water carried waste out",
@@ -5147,9 +5147,9 @@
           "question": "What happened to England’s national population between 1500 and 1700?",
           "q": "What happened to England’s national population between 1500 and 1700?",
           "options": [
-            "It dropped by half due to famine",
-            "It stayed exactly the same",
-            "It rose to 50 million",
+            "It dropped from 5 million to under 2.5 million",
+            "It stayed roughly steady around 2.5 million",
+            "It jumped from 2.5 million to nearly 25 million",
             "It doubled from 2.5 million to over 5 million"
           ],
           "answer": "It doubled from 2.5 million to over 5 million",
@@ -5175,10 +5175,10 @@
           "question": "What material was used to make the underground pipes distributing New River water across London?",
           "q": "What material was used to make the underground pipes distributing New River water across London?",
           "options": [
-            "Stainless steel",
+            "Welded sheets of hammered lead",
             "Hollowed-out elm tree trunks",
-            "Plastic PVC",
-            "Cast aluminium"
+            "Kiln-fired glazed clay troughs",
+            "Mortar-lined square brick ducts"
           ],
           "answer": "Hollowed-out elm tree trunks",
           "a": "Hollowed-out elm tree trunks",
@@ -5278,10 +5278,10 @@
           "question": "Where did the New River bring clean spring water from?",
           "q": "Where did the New River bring clean spring water from?",
           "options": [
-            "The River Thames at London Bridge",
-            "The English Channel",
+            "Kentish chalk hills (Maidstone and Dartford)",
+            "Surrey chalk downs (Guildford and Farnham)",
             "Hertfordshire (Amwell and Chadwell)",
-            "Scotland"
+            "Essex river valleys (Chelmsford and Maldon)"
           ],
           "answer": "Hertfordshire (Amwell and Chadwell)",
           "a": "Hertfordshire (Amwell and Chadwell)",
@@ -5429,8 +5429,8 @@
           "q": "Did the Scientific Revolution of Harvey and Hooke immediately lead to better treatments for epidemic disease?",
           "options": [
             "No, epidemic medicine remained trapped in medieval miasma theory",
-            "Yes, Asiatic cholera was cured across London within a single decade",
-            "Yes, early antibiotics were developed using Hooke's microscopes in 1670",
+            "Yes, plague outbreaks were ended in London within a single decade",
+            "Yes, Hooke's microscopes allowed doctors to identify plague bacteria",
             "No, Parliament banned all anatomical and medical research until 1750"
           ],
           "answer": "No, epidemic medicine remained trapped in medieval miasma theory",
@@ -7143,10 +7143,10 @@
           "question": "Why did the spread of over 200,000 flushing water closets by 1855 create an environmental catastrophe in London?",
           "q": "Why did the spread of over 200,000 flushing water closets by 1855 create an environmental catastrophe in London?",
           "options": [
-            "They drained all water out of the New River canal",
-            "They caused underground gas mains to explode",
+            "Heavy water demand drained the New River canal dry before supplies reached East London",
+            "Leaking cistern valves soaked timber floorboards and collapsed hundreds of tenements",
             "Over 200,000 flushing toilets dumped raw sewage straight into the tidal River Thames",
-            "They froze solid every summer across Westminster"
+            "Rapid flushing overwhelmed steam drains and flooded Westminster railway cellars daily"
           ],
           "answer": "Over 200,000 flushing toilets dumped raw sewage straight into the tidal River Thames",
           "a": "Over 200,000 flushing toilets dumped raw sewage straight into the tidal River Thames",
@@ -8785,9 +8785,9 @@
           "q": "Roughly how many people died within ten days inside 250 yards of the Broad Street intersection in August–September 1854?",
           "options": [
             "Five hundred dead in ten days",
-            "Around 25 deaths",
-            "Over 10,000 deaths",
-            "Just 70 deaths"
+            "Around seventy recorded deaths",
+            "About twenty-five parish deaths",
+            "Over ten thousand city victims"
           ],
           "answer": "Five hundred dead in ten days",
           "a": "Five hundred dead in ten days",
@@ -8798,9 +8798,9 @@
           "question": "What share of terrified residents fled the Soho neighbourhood during the deadly ten-day outbreak in 1854?",
           "q": "What share of terrified residents fled the Soho neighbourhood during the deadly ten-day outbreak in 1854?",
           "options": [
-            "One-tenth of the neighbourhood",
-            "Only wealthy doctors",
-            "Nobody left the parish",
+            "Only a few wealthy doctors left for the coast",
+            "Almost nobody chose to leave their Soho homes",
+            "Just one-tenth of street lodgers moved away",
             "Terrified families loaded handcarts and fled"
           ],
           "answer": "Terrified families loaded handcarts and fled",
@@ -8873,10 +8873,10 @@
           "question": "Why did all 70 workers at Soho's Lion Brewery escape cholera despite working right beside Broad Street?",
           "q": "Why did all 70 workers at Soho's Lion Brewery escape cholera despite working right beside Broad Street?",
           "options": [
-            "They wore face masks soaked in vinegar",
-            "They slept in sterile suburban villas",
+            "They wore linen cloths soaked in vinegar throughout every shift",
+            "They travelled home to airy hillside cottages far from central Soho",
             "They drank free beer instead of water from the Broad Street pump",
-            "They burned tar barrels outside the brewery gates"
+            "They kept pitch and tar barrels burning outside the brewery gates"
           ],
           "answer": "They drank free beer instead of water from the Broad Street pump",
           "a": "They drank free beer instead of water from the Broad Street pump",
@@ -9024,9 +9024,9 @@
           "q": "What crucial legal difference made the Public Health Act of 1875 succeed where the 1848 Act had failed?",
           "options": [
             "Every council now had to supply clean piped water and a health officer",
-            "It abolished all local town councils",
-            "It paid householders £50 to dig backyard cesspits",
-            "It applied only to wealthy Westminster streets"
+            "It abolished elected town councils and placed London doctors in charge",
+            "It offered homeowners fifty pounds to rebuild cracked backyard cesspits",
+            "It applied exclusively to wealthy parishes inside central Westminster"
           ],
           "answer": "Every council now had to supply clean piped water and a health officer",
           "a": "Every council now had to supply clean piped water and a health officer",
@@ -9037,9 +9037,9 @@
           "question": "Which public officials were town councils legally forced to appoint under the compulsory 1875 Public Health Act?",
           "q": "Which public officials were town councils legally forced to appoint under the compulsory 1875 Public Health Act?",
           "options": [
-            "Gong farmers and nightsoil carters",
-            "Billeting officers and ARP wardens",
-            "Privateers and customs collectors",
+            "Parish beadles and Poor Law relieving officers",
+            "Municipal gong farmers and nightsoil carters",
+            "County magistrates and local harbour collectors",
             "Medical Officers of Health and water inspectors"
           ],
           "answer": "Medical Officers of Health and water inspectors",
@@ -9051,10 +9051,10 @@
           "question": "Which core municipal services did the 1875 Public Health Act compel local councils to provide for citizens?",
           "q": "Which core municipal services did the 1875 Public Health Act compel local councils to provide for citizens?",
           "options": [
-            "Free beer rations and public bathhouses",
-            "Perfumed pomanders and street tar barrels",
+            "Public wash-houses, free beer rations, gravel yards, and a parish constable",
+            "Burning tar barrels, herbal pomanders, brick drains, and a factory inspector",
             "Clean piped water, paved lanes, refuse carts, and a Medical Officer of Health",
-            "Private canals and marble aqueducts"
+            "Private river tolls, chalk water wells, nightsoil carts, and a poor law clerk"
           ],
           "answer": "Clean piped water, paved lanes, refuse carts, and a Medical Officer of Health",
           "a": "Clean piped water, paved lanes, refuse carts, and a Medical Officer of Health",
@@ -10462,10 +10462,10 @@
           "question": "How much public money did Parliament allocate in 1858 to build Sir Joseph Bazalgette's London drainage network?",
           "q": "How much public money did Parliament allocate in 1858 to build Sir Joseph Bazalgette's London drainage network?",
           "options": [
-            "£50",
-            "£20",
+            "£300,000",
+            "£12 million",
             "£3 million",
-            "£100 million"
+            "£50 million"
           ],
           "answer": "£3 million",
           "a": "£3 million",
@@ -10552,9 +10552,9 @@
           "q": "Under which British Prime Minister did Parliament pass the compulsory Public Health Act of 1875?",
           "options": [
             "Prime Minister Benjamin Disraeli",
-            "Neville Chamberlain",
-            "David Lloyd George",
-            "Winston Churchill"
+            "Prime Minister William Gladstone",
+            "Prime Minister Viscount Palmerston",
+            "Prime Minister Sir Robert Peel"
           ],
           "answer": "Prime Minister Benjamin Disraeli",
           "a": "Prime Minister Benjamin Disraeli",

@@ -724,9 +724,9 @@
           "q": "Why did Abbasid caliphs lose control of distant provinces after 900?",
           "options": [
             "Distant governors kept tax silver",
-            "Paper mills ran dry",
-            "Cairo flooded Baghdad",
-            "Córdoba invaded Iraq"
+            "Cairo merchants refused to pay taxes",
+            "Fatimid armies captured Iraq in 905",
+            "Byzantine emperors ruled from Baghdad"
           ],
           "answer": "Distant governors kept tax silver",
           "a": "Distant governors kept tax silver",
@@ -779,10 +779,10 @@
           "question": "Which two seas did Fatimid Cairo link through Egyptian ports?",
           "q": "Which two seas did Fatimid Cairo link through Egyptian ports?",
           "options": [
-            "Baltic and North Sea",
+            "Black Sea and Caspian Sea to Baltic Sea",
             "Indian Ocean and Red Sea to Mediterranean",
-            "Black Sea and Atlantic",
-            "Caspian and Pacific"
+            "Adriatic Sea and North Sea to Atlantic",
+            "Persian Gulf and Yellow Sea to Black Sea"
           ],
           "answer": "Indian Ocean and Red Sea to Mediterranean",
           "a": "Indian Ocean and Red Sea to Mediterranean",
@@ -850,9 +850,9 @@
           "q": "What made Córdoba look different from tenth-century northern European towns?",
           "options": [
             "Paved streets, public baths, and Great Mosque",
-            "Skyscrapers and steam mills",
-            "Zero stone walls",
-            "Only wooden huts"
+            "Massive stone castles, moats, and wooden halls",
+            "Wide brick canals, water mills, and town walls",
+            "Tall timber towers, clay forts, and salt markets"
           ],
           "answer": "Paved streets, public baths, and Great Mosque",
           "a": "Paved streets, public baths, and Great Mosque",
@@ -905,10 +905,10 @@
           "question": "Why did cheap rag paper beat animal-skin parchment for spreading science?",
           "q": "Why did cheap rag paper beat animal-skin parchment for spreading science?",
           "options": [
-            "It was made from gold dust",
+            "It lasted much longer in damp river floods",
             "It cost far less than sheep-skin parchment",
-            "It came only from London",
-            "Only kings could touch it"
+            "It came straight from southern Chinese mines",
+            "It needed no ink when copying Arabic texts"
           ],
           "answer": "It cost far less than sheep-skin parchment",
           "a": "It cost far less than sheep-skin parchment",
@@ -934,8 +934,8 @@
           "q": "Which Fustat merchant-scholar received Genizah trade letters from Jerusalem and Sicily around 1060?",
           "options": [
             "Nahray ibn Nissim",
-            "Al-Sulami",
-            "Kalonymos",
+            "Muhammad al-Idrisi",
+            "Abu Ishaq al-Saheli",
             "Abraham Cresques"
           ],
           "answer": "Nahray ibn Nissim",
@@ -2168,10 +2168,10 @@
           "question": "How did overland merchants actually move packs across Central Asian deserts?",
           "q": "How did overland merchants actually move packs across Central Asian deserts?",
           "options": [
-            "Non-stop trips from Rome to Beijing",
+            "Single non-stop camel treks from Rome to China",
             "Short relay trade hops between caravanserai inns",
-            "Paved stone motorways",
-            "Only river rafts"
+            "Heavy ox carts following old Roman stone roads",
+            "Long wooden barges sailing down desert canals"
           ],
           "answer": "Short relay trade hops between caravanserai inns",
           "a": "Short relay trade hops between caravanserai inns",
@@ -2183,9 +2183,9 @@
           "q": "Why did Central Asian oasis traders sometimes use plain bolts of white silk?",
           "options": [
             "Like cash when metal coins ran short",
-            "Only for royal crowns",
-            "To wrap ship sails",
-            "To burn as fuel"
+            "To pay annual tolls to sea fleets",
+            "As warm robes for camel guards",
+            "To wrap clay jars for voyages"
           ],
           "answer": "Like cash when metal coins ran short",
           "a": "Like cash when metal coins ran short",
@@ -2197,9 +2197,9 @@
           "q": "Besides silk, what other goods appear in surviving oasis trade records?",
           "options": [
             "War horses, jade, spices, paper, and captives",
-            "Steam engines and coal",
-            "Tea bags and potatoes",
-            "Tobacco and sugar"
+            "Olive oil, Baltic amber, linen, and salt fish",
+            "Wool cloth, iron nails, honey, and carved oak",
+            "Gold dust, palm oil, cowrie shells, and brass"
           ],
           "answer": "War horses, jade, spices, paper, and captives",
           "a": "War horses, jade, spices, paper, and captives",
@@ -2224,10 +2224,10 @@
           "question": "Which Andalusi geographer drew a South-up world map for King Roger II of Sicily in 1154?",
           "q": "Which Andalusi geographer drew a South-up world map for King Roger II of Sicily in 1154?",
           "options": [
-            "Al-Biruni",
+            "Nahray ibn Nissim",
             "Muhammad al-Idrisi",
-            "Ibn Battuta",
-            "Marco Polo"
+            "Usama ibn Munqidh",
+            "Abu Ishaq al-Saheli"
           ],
           "answer": "Muhammad al-Idrisi",
           "a": "Muhammad al-Idrisi",
@@ -2253,9 +2253,9 @@
           "q": "Why did ocean ships outperform desert caravans for many traders?",
           "options": [
             "Ships carried tons of heavy cargo cheaply",
-            "Camels hated spices",
-            "No winds blew over oceans",
-            "Sea routes avoided all ports"
+            "Monsoon ships never risked stormy weather",
+            "Caravans could only carry salt and timber",
+            "Ports charged zero customs fees to buyers"
           ],
           "answer": "Ships carried tons of heavy cargo cheaply",
           "a": "Ships carried tons of heavy cargo cheaply",
@@ -2295,9 +2295,9 @@
           "q": "What was an iron-and-silver Mongol paiza tablet used for?",
           "options": [
             "Bringing horses, food, and safety",
-            "Cooking rice on caravans",
-            "Measuring stars at sea",
-            "Buying Egyptian flax"
+            "Weighing silk bolts at gates",
+            "Logging palace debts in cash",
+            "Measuring star angles at sea"
           ],
           "answer": "Bringing horses, food, and safety",
           "a": "Bringing horses, food, and safety",
@@ -2308,10 +2308,10 @@
           "question": "Why does Mongol history between 1258 and 1320 present a sharp contrast?",
           "q": "Why does Mongol history between 1258 and 1320 present a sharp contrast?",
           "options": [
-            "They built only churches",
+            "They conquered Cairo yet closed sea ports",
             "They smashed Baghdad yet guarded caravans",
-            "They banned all horses",
-            "They burned every compass"
+            "They spared Córdoba yet halted all trade",
+            "They rebuilt Antioch yet banned merchants"
           ],
           "answer": "They smashed Baghdad yet guarded caravans",
           "a": "They smashed Baghdad yet guarded caravans",
@@ -2322,10 +2322,10 @@
           "question": "Which Uyghur Turk monk born near Beijing met European kings in 1287–1288?",
           "q": "Which Uyghur Turk monk born near Beijing met European kings in 1287–1288?",
           "options": [
-            "Marco Polo",
+            "Abraham Cresques",
             "Rabban Bar Sauma",
-            "Zhao Rugua",
-            "Al-Idrisi"
+            "Solomon bar Simson",
+            "Nahray ibn Nissim"
           ],
           "answer": "Rabban Bar Sauma",
           "a": "Rabban Bar Sauma",
@@ -2350,10 +2350,10 @@
           "question": "Why do modern historians treat Marco Polo’s Travels carefully?",
           "q": "Why do modern historians treat Marco Polo’s Travels carefully?",
           "options": [
-            "He wrote in Chinese only",
+            "His original book was lost before 1350 fires",
             "Scholars debate how much he truly saw himself",
-            "He never left Bordeaux",
-            "His book had no dates"
+            "He wrote only in Mongolian court shorthand",
+            "No European reader saw his text until 1495"
           ],
           "answer": "Scholars debate how much he truly saw himself",
           "a": "Scholars debate how much he truly saw himself",
@@ -2365,9 +2365,9 @@
           "q": "Which European leaders did Rabban Bar Sauma meet in Rome, Paris, and Bordeaux?",
           "options": [
             "The Pope, Philip IV, and King Edward I",
-            "Julius Caesar and Nero",
-            "Saladin and Mansa Musa",
-            "William I and Wat Tyler"
+            "King Richard I, John, and Henry III",
+            "King William I, Louis VI, and Urban II",
+            "Henry IV, Baldwin I, and Roger II"
           ],
           "answer": "The Pope, Philip IV, and King Edward I",
           "a": "The Pope, Philip IV, and King Edward I",
@@ -2393,9 +2393,9 @@
           "q": "Which three Chinese inventions moved steadily west along Eurasian corridors?",
           "options": [
             "Gunpowder, printing, and magnetic compasses",
-            "Telescopes, steam engines, and coins",
-            "Parchment, olive oil, and bronze",
-            "Glass windows and wool"
+            "Windmills, stone arches, and glass lanterns",
+            "Bronze stirrups, water wheels, and oil lamps",
+            "Tin glazing, lateen sails, and wool looms"
           ],
           "answer": "Gunpowder, printing, and magnetic compasses",
           "a": "Gunpowder, printing, and magnetic compasses",
@@ -2406,10 +2406,10 @@
           "question": "How did the 1340s Black Death reach Cairo, Paris, and 1348 England?",
           "q": "How did the 1340s Black Death reach Cairo, Paris, and 1348 England?",
           "options": [
-            "Only by flying birds",
+            "Carried north by pilgrims leaving Timbuktu",
             "Along Mongol caravan routes and Genoese grain ships",
-            "From Antarctica",
-            "From North America"
+            "Spread east from English ports after raids",
+            "Brought from Viking settlements in Iceland"
           ],
           "answer": "Along Mongol caravan routes and Genoese grain ships",
           "a": "Along Mongol caravan routes and Genoese grain ships",
@@ -2420,10 +2420,10 @@
           "question": "How did busy trade networks turn deadly in the 1340s?",
           "q": "How did busy trade networks turn deadly in the 1340s?",
           "options": [
-            "No ships sailed before 1340",
+            "River floods spread rot across Egyptian farms",
             "Plague germs rode Mongol roads and grain ships",
-            "Mongols invented medicine",
-            "Paper carried germs from Sicily"
+            "Silk bolts carried fever straight from London",
+            "Oasis wells poisoned every caravan near Tunis"
           ],
           "answer": "Plague germs rode Mongol roads and grain ships",
           "a": "Plague germs rode Mongol roads and grain ships",
@@ -3630,10 +3630,10 @@
           "question": "Which two rival Muslim powers split the eastern Mediterranean in 1095?",
           "q": "Which two rival Muslim powers split the eastern Mediterranean in 1095?",
           "options": [
-            "Abbasids and Córdoba",
+            "Abbasid Baghdad and Umayyad Spain",
             "Seljuk Turks and Fatimid Egypt",
-            "Mali and Songhai",
-            "Byzantines and Normans"
+            "Buyid Iraq and Norman Sicily",
+            "Mamluk Egypt and Mongol Persia"
           ],
           "answer": "Seljuk Turks and Fatimid Egypt",
           "a": "Seljuk Turks and Fatimid Egypt",
@@ -3645,9 +3645,9 @@
           "q": "Who sent envoys to Pope Urban II in 1095 asking for disciplined Western knights?",
           "options": [
             "Emperor Alexios I Komnenos",
-            "Caliph al-Hakam II",
-            "Sultan Saladin",
-            "King Edward I"
+            "Caliph al-Mustansir Billah",
+            "Sultan Malik-Shah I Seljuk",
+            "King Roger II of Palermo"
           ],
           "answer": "Emperor Alexios I Komnenos",
           "a": "Emperor Alexios I Komnenos",
@@ -3686,10 +3686,10 @@
           "question": "Where and when did Pope Urban II preach the First Crusade?",
           "q": "Where and when did Pope Urban II preach the First Crusade?",
           "options": [
-            "Rome in 1066",
+            "Constantinople in 1096",
             "Clermont in November 1095",
-            "Mainz in May 1096",
-            "Jerusalem in 1099"
+            "Jerusalem in July 1099",
+            "Antioch in October 1097"
           ],
           "answer": "Clermont in November 1095",
           "a": "Clermont in November 1095",
@@ -3757,9 +3757,9 @@
           "q": "Who led Jewish defenders at the palace gate in Mainz in May 1096?",
           "options": [
             "Kalonymos ben Meshullam",
-            "Nahray ibn Nissim",
-            "Al-Sulami",
-            "Solomon bar Simson"
+            "Count Emicho of Leiningen",
+            "Solomon bar Simson",
+            "Godfrey of Bouillon"
           ],
           "answer": "Kalonymos ben Meshullam",
           "a": "Kalonymos ben Meshullam",
@@ -3771,9 +3771,9 @@
           "q": "How did local bishops in Speyer and Worms respond to the 1096 mob attacks?",
           "options": [
             "They tried to shelter Jewish families",
-            "They led Count Emicho’s army",
-            "They sailed to Jerusalem",
-            "They burned down Cairo"
+            "They armed mobs to storm the towns",
+            "They marched east with Emicho",
+            "They sailed south for Cyprus"
           ],
           "answer": "They tried to shelter Jewish families",
           "a": "They tried to shelter Jewish families",
@@ -3869,9 +3869,9 @@
           "q": "Which 1100 document proves Jewish captives survived 1099 and were ransomed at Ascalon?",
           "options": [
             "The Cairo Genizah letter",
-            "The Catalan Atlas",
-            "Domesday Book",
-            "Magna Carta"
+            "The Alexiad royal history",
+            "The Domesday Book survey",
+            "The Anglo-Saxon Chronicle"
           ],
           "answer": "The Cairo Genizah letter",
           "a": "The Cairo Genizah letter",
@@ -5135,9 +5135,9 @@
           "q": "Why did Outremer rulers rely heavily on local Muslim, Jewish, and Eastern Christian residents?",
           "options": [
             "Too few European knights stayed east to farm or fill towns",
-            "Pope Urban II banned farms",
-            "All ships sank in 1099",
-            "Mongols paid their taxes"
+            "Pope Urban II ordered local residents to rebuild Jerusalem",
+            "Byzantine emperors refused to let Western nobles own land",
+            "Heavy sea storms sank almost every pilgrim ship after 1099"
           ],
           "answer": "Too few European knights stayed east to farm or fill towns",
           "a": "Too few European knights stayed east to farm or fill towns",
@@ -5149,9 +5149,9 @@
           "q": "Which Syrian Arab noble hunted with Frankish knights and admired Frankish vinegar medicine?",
           "options": [
             "Usama ibn Munqidh",
-            "Al-Sulami",
-            "Al-Umari",
-            "Ibn al-Athir"
+            "Baha al-Din ibn Shaddad",
+            "Ibn al-Athir",
+            "Muhammad al-Idrisi"
           ],
           "answer": "Usama ibn Munqidh",
           "a": "Usama ibn Munqidh",
@@ -5204,10 +5204,10 @@
           "question": "Who did Saladin spend most of his first fifteen years in power fighting?",
           "q": "Who did Saladin spend most of his first fifteen years in power fighting?",
           "options": [
-            "King Richard I",
+            "Crusader fleets along the Red Sea coast",
             "Rival Muslim governors in Syria and Iraq",
-            "Byzantine emperors",
-            "West African kings"
+            "Byzantine armies defending Anatolia forts",
+            "English knights landing near Jaffa port"
           ],
           "answer": "Rival Muslim governors in Syria and Iraq",
           "a": "Rival Muslim governors in Syria and Iraq",
@@ -5246,10 +5246,10 @@
           "question": "How was Saladin’s 1187 capture of Jerusalem balanced in reality?",
           "q": "How was Saladin’s 1187 capture of Jerusalem balanced in reality?",
           "options": [
-            "Zero prisoners existed",
+            "He freed every noble knight without payment, yet burned all western church buildings",
             "He set fixed ransoms without a massacre, though unpaid poor citizens were enslaved",
-            "Every knight stayed free for nothing",
-            "Richard I paid every ransom"
+            "He allowed peaceful citizens to keep homes, yet banished every trader to coastal Acre",
+            "He marched all prisoners out to Damascus, yet spared only English pilgrims from ransom"
           ],
           "answer": "He set fixed ransoms without a massacre, though unpaid poor citizens were enslaved",
           "a": "He set fixed ransoms without a massacre, though unpaid poor citizens were enslaved",
@@ -5260,10 +5260,10 @@
           "question": "What major fact disproves the Luttrell Psalter painting of Richard I jousting Saladin?",
           "q": "What major fact disproves the Luttrell Psalter painting of Richard I jousting Saladin?",
           "options": [
-            "Richard never left England",
+            "Richard never sailed past Sicily",
             "The two leaders never met face to face",
-            "Saladin died in 1180",
-            "Horses were banned in Acre"
+            "Saladin left Jerusalem before 1191",
+            "Tournaments were banned in Islam"
           ],
           "answer": "The two leaders never met face to face",
           "a": "The two leaders never met face to face",
@@ -5303,9 +5303,9 @@
           "q": "What agreement signed in September 1192 opened Jerusalem to peaceful Christian pilgrims?",
           "options": [
             "The Jaffa truce (hudna)",
-            "Magna Carta",
-            "The Cairo Genizah",
-            "The Clermont Pledge"
+            "The Damascus charter (waqf)",
+            "The Cairo decree (fatwa)",
+            "The Antioch tax (jizya)"
           ],
           "answer": "The Jaffa truce (hudna)",
           "a": "The Jaffa truce (hudna)",
@@ -6608,9 +6608,9 @@
           "q": "Who preserved Sundiata’s deeds and constitutional laws through oral performance?",
           "options": [
             "Griots (jeli)",
-            "Mamluk cavalry",
-            "Buyid commanders",
-            "Frankish clerks"
+            "Scribes (katibs)",
+            "Scholars (ulama)",
+            "Soldiers (mamluks)"
           ],
           "answer": "Griots (jeli)",
           "a": "Griots (jeli)",
@@ -6636,9 +6636,9 @@
           "q": "How did Mali’s emperors gain steady wealth from goldfields without digging every mine?",
           "options": [
             "Claimed pure gold nuggets and taxed caravan trade",
-            "Banned salt completely",
-            "Borrowed from Baghdad",
-            "Sold ships to Venice"
+            "Sold iron ploughs to farmers and taxed sea ports",
+            "Owned every salt pit and banned foreign caravans",
+            "Minted silver coins and charged pilgrims a toll"
           ],
           "answer": "Claimed pure gold nuggets and taxed caravan trade",
           "a": "Claimed pure gold nuggets and taxed caravan trade",
@@ -6650,9 +6650,9 @@
           "q": "Which two vital trade goods beside gold powered Mali’s economy at Taghaza and Takedda?",
           "options": [
             "Saharan salt slabs and copper bars",
-            "Silk robes and tea",
-            "Tin and English wool",
-            "Ivory and porcelain"
+            "Chinese silk bolts and green bowls",
+            "English wool cloth and pewter tins",
+            "Ivory tusks and Baltic amber beads"
           ],
           "answer": "Saharan salt slabs and copper bars",
           "a": "Saharan salt slabs and copper bars",
@@ -6706,9 +6706,9 @@
           "q": "Why do historians dismiss the “$400 billion” net worth claim about Mansa Musa?",
           "options": [
             "No medieval tax records support modern dollar guesses",
-            "Mali had no gold",
-            "Musa never visited Cairo",
-            "Coins did not exist in 1324"
+            "Contemporary Cairo accounts say Mali mined no silver",
+            "Mansa Musa borrowed gold from Venice before his Hajj",
+            "Arab geographers refused to write about West Africa"
           ],
           "answer": "No medieval tax records support modern dollar guesses",
           "a": "No medieval tax records support modern dollar guesses",
@@ -6720,9 +6720,9 @@
           "q": "How did Mansa Musa show his royal independence upon reaching Cairo in 1324?",
           "options": [
             "He refused to kiss the ground before Cairo’s Sultan",
-            "He attacked Al-Azhar",
-            "He traded away Timbuktu",
-            "He stayed in Sicily"
+            "He demanded tribute from the Mamluk army in Egypt",
+            "He rode past the royal citadel without any escort",
+            "He paid his palace rent strictly in Saharan salt"
           ],
           "answer": "He refused to kiss the ground before Cairo’s Sultan",
           "a": "He refused to kiss the ground before Cairo’s Sultan",
@@ -6734,9 +6734,9 @@
           "q": "What happened to Mansa Musa’s finances on his return trip from Mecca?",
           "options": [
             "He borrowed silver back from Cairo lenders",
-            "He bought France",
-            "He stopped in China",
-            "He ended all caravans"
+            "He gifted his royal crown to Baghdad emirs",
+            "He closed the Taghaza salt pits for a year",
+            "He sent ships to collect debts in Granada"
           ],
           "answer": "He borrowed silver back from Cairo lenders",
           "a": "He borrowed silver back from Cairo lenders",
@@ -6762,9 +6762,9 @@
           "q": "What do modern digs prove about Spanish poet Abu Ishaq al-Saheli?",
           "options": [
             "West Africans built banco walls earlier; he only ran one royal hall",
-            "He built Great Zimbabwe",
-            "He conquered Benin",
-            "He wrote the Catalan Atlas"
+            "He shipped cut granite from Córdoba; locals only built reed huts",
+            "He designed every mosque in Mali; older towns had no mud walls",
+            "He ruled Timbuktu for ten years; his heirs built Great Zimbabwe"
           ],
           "answer": "West Africans built banco walls earlier; he only ran one royal hall",
           "a": "West Africans built banco walls earlier; he only ran one royal hall",
@@ -6790,9 +6790,9 @@
           "q": "How old are the earliest surviving manuscripts inside Timbuktu’s private family libraries?",
           "options": [
             "From the 11th century",
-            "From 1877",
-            "From 1650 only",
-            "From 1498"
+            "From the 13th century",
+            "From the 14th century",
+            "From the 15th century"
           ],
           "answer": "From the 11th century",
           "a": "From the 11th century",
@@ -6804,9 +6804,9 @@
           "q": "What do clay figures from Djenné reveal about Mali’s society?",
           "options": [
             "Local rituals and faiths thrived beside Muslim courts",
-            "No one sculpted in Mali",
-            "Artists copied English castles",
-            "All art was banned"
+            "Carved figures came from Chinese trade caravans only",
+            "Mali banned all pottery after the 1324 royal Hajj",
+            "Every sculptor copied figures from Crusader castles"
           ],
           "answer": "Local rituals and faiths thrived beside Muslim courts",
           "a": "Local rituals and faiths thrived beside Muslim courts",
@@ -6818,9 +6818,9 @@
           "q": "Who painted Mansa Musa holding a gold orb on the c. 1375 Catalan Atlas?",
           "options": [
             "Abraham Cresques",
-            "Fra Mauro",
-            "Al-Idrisi",
-            "Zhao Rugua"
+            "Usama ibn Munqidh",
+            "Rabban Bar Sauma",
+            "Fra Mauro"
           ],
           "answer": "Abraham Cresques",
           "a": "Abraham Cresques",
@@ -6832,9 +6832,9 @@
           "q": "How did the 1375 Catalan Atlas describe Mansa Musa?",
           "options": [
             "“The richest and most noble king in all the land”",
-            "“A mysterious pirate”",
-            "“A vassal of Venice”",
-            "“A silent hermit”"
+            "“The boldest sea captain sailing from Venice”",
+            "“The fiercest Mongol rider on steppe trails”",
+            "“The wisest desert merchant in all of Cairo”"
           ],
           "answer": "“The richest and most noble king in all the land”",
           "a": "“The richest and most noble king in all the land”",
@@ -6846,9 +6846,9 @@
           "q": "Why did European mapmakers take such strong interest in West African kings in 1375?",
           "options": [
             "Europe’s gold coins relied on Malian trade",
-            "Portugal already ruled Mali",
-            "England bordered Timbuktu",
-            "Baghdad ordered them"
+            "Spanish fleets conquered Timbuktu in 1370",
+            "English wool merchants farmed near the Niger",
+            "Papal armies sought allies against Byzantium"
           ],
           "answer": "Europe’s gold coins relied on Malian trade",
           "a": "Europe’s gold coins relied on Malian trade",
@@ -8072,9 +8072,9 @@
           "q": "Which archaeologist proves Great Zimbabwe did not vanish mysteriously after 1450?",
           "options": [
             "Shadreck Chirikure",
-            "Howard Carter",
-            "Arthur Evans",
-            "Mary Leakey"
+            "Leonard Woolley",
+            "Flinders Petrie",
+            "Heinrich Schliemann"
           ],
           "answer": "Shadreck Chirikure",
           "a": "Shadreck Chirikure",
@@ -8086,9 +8086,9 @@
           "q": "Which Swahili Coast sultan minted Arabic gold coins at Kilwa around 1310–1333?",
           "options": [
             "Sultan al-Hasan ibn Sulaiman",
-            "Sultan Saladin",
-            "Mansa Musa",
-            "Askia Muhammad"
+            "Caliph al-Hakam of Córdoba",
+            "Emperor Alexios I Komnenos",
+            "Sultan Salah al-Din Yusuf"
           ],
           "answer": "Sultan al-Hasan ibn Sulaiman",
           "a": "Sultan al-Hasan ibn Sulaiman",
@@ -8100,9 +8100,9 @@
           "q": "Which Chinese ceramics did Kilwa merchants swap Zimbabwe gold for across Asian seas?",
           "options": [
             "Green Chinese celadon bowls",
-            "Blue Cairo lustreware",
-            "Dutch delft tiles",
-            "English bone china"
+            "Painted Cairo lustre plates",
+            "Gilded Byzantine glass jars",
+            "Glazed Persian cobalt tiles"
           ],
           "answer": "Green Chinese celadon bowls",
           "a": "Green Chinese celadon bowls",
@@ -8198,9 +8198,9 @@
           "q": "How can art historians tell early 15th-century Benin brass altar heads apart from later ones?",
           "options": [
             "Early heads are thin-walled with tight collars",
-            "Early heads carry printed years",
-            "Early heads are plastic",
-            "Later heads came from China"
+            "Early heads carry carved dates in Arabic script",
+            "Later heads were sculpted from soft Nile clay",
+            "Later heads hold imported English pewter cups"
           ],
           "answer": "Early heads are thin-walled with tight collars",
           "a": "Early heads are thin-walled with tight collars",
@@ -8296,9 +8296,9 @@
           "q": "Which two oceanic shifts right around 1492 and 1498 slowly pulled global power toward Europe?",
           "options": [
             "Voyages reaching the Americas and Vasco da Gama rounding Africa",
-            "The 1258 siege of Baghdad and 1095 Clermont",
-            "The 1066 conquest and 1215 Magna Carta",
-            "The 1324 Hajj and 1375 Atlas"
+            "Crusader fleets seizing Acre and Venetian galleys reaching Tyre",
+            "Zheng He’s voyages to Kilwa and Mansa Musa’s caravan across Egypt",
+            "Mongol horses crossing Russia and Songhai fleets sailing the Niger"
           ],
           "answer": "Voyages reaching the Americas and Vasco da Gama rounding Africa",
           "a": "Voyages reaching the Americas and Vasco da Gama rounding Africa",

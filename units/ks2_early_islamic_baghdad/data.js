@@ -1876,7 +1876,7 @@ window.UNIT_DATA = {
           "q": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
           "options": [
             "Cheap paper replaced costly parchment so bookshops and translations boomed",
-            "Watermills printed Greek scrolls without needing any human translators",
+            "Merchant ships hauled stone tablets from Athens without scribes",
             "Hunayn ibn Ishaq banned old cattle parchment across Samarkand",
             "Christian scholars copied books onto stone walls along the Silk Road"
           ],
@@ -3864,7 +3864,7 @@ window.UNIT_DATA = {
           "q": "Which luxury goods arrived in Baghdad’s bazaars along overland Silk Road trails?",
           "options": [
             "Potatoes, yellow sweetcorn, red tomatoes, and dried blocks of tree rubber",
-            "British mined coal, iron railway tracks, and steam-powered weaving looms",
+            "English tin ingots, northern amber beads, and dyed woollen tunics",
             "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
             "Norwegian whale bone, Scottish woollen tartans, and thick oak barrels"
           ],
@@ -6123,7 +6123,7 @@ window.UNIT_DATA = {
           "q": "Which everyday inventions trace back to Ibn al-Haytham’s light tests in Baghdad?",
           "options": [
             "Glasses, microscopes, and smartphone cameras",
-            "Steam railway engines and electric telegraphs",
+            "Clockwork astrolabes and magnetic compasses",
             "Cast-iron aqueducts and hot-air balloons",
             "Two-humped Silk Road caravans and trebuchets"
           ],

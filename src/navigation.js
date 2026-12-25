@@ -3268,14 +3268,16 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   }
 
   // Wire Unit Card click handler (Always returns to Unit Overview)
+  // Keep role="button"/tabindex on #sidebar-unit-title so #sidebar-unit-save-btn is never nested inside a button
   const unitCard = document.getElementById('sidebar-unit-card');
   if (unitCard) {
-    unitCard.setAttribute('role', 'button');
-    unitCard.setAttribute('tabindex', '0');
+    unitCard.removeAttribute('role');
+    unitCard.removeAttribute('tabindex');
     unitCard.title = 'Return to Unit Overview';
     unitCard.onmouseenter = null;
 
     const handleUnitCardClick = (e) => {
+      if (e && e.target && e.target.closest('#sidebar-unit-save-btn')) return;
       if (e) e.preventDefault();
       window._unitReturnOrigin = null;
       window.currentLessonIndex = null;
@@ -3284,11 +3286,16 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     };
 
     unitCard.onclick = handleUnitCardClick;
-    unitCard.onkeydown = (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        handleUnitCardClick(e);
-      }
-    };
+    unitCard.onkeydown = null;
+    if (unitTitleEl) {
+      unitTitleEl.setAttribute('role', 'button');
+      unitTitleEl.setAttribute('tabindex', '0');
+      unitTitleEl.onkeydown = (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          handleUnitCardClick(e);
+        }
+      };
+    }
   }
 
   // Calculate and display Lesson Count Micro-Badge

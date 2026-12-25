@@ -3446,7 +3446,7 @@ export default {
             "Raw plantation sugar, molasses, and cotton",
             "Chinese porcelain tea chests and silk cloth",
             "Guns, brass pans, iron bars, and textiles",
-            "Steam railway engines and telegraph cable"
+            "Scottish woollen cloth and iron farm tools"
           ],
           "answer": "Guns, brass pans, iron bars, and textiles",
           "a": "Guns, brass pans, iron bars, and textiles",
@@ -5444,7 +5444,7 @@ export default {
           "options": [
             "Quinine cinchona factories",
             "Herbal medicine",
-            "X-ray diagnostics",
+            "Galenic bloodletting",
             "Chloroform surgery"
           ],
           "answer": "Herbal medicine",

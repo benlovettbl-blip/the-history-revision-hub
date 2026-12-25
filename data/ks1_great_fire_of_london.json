@@ -834,9 +834,9 @@
           "question": "What were most London houses built from in 1666?",
           "q": "What were most London houses built from in 1666?",
           "options": [
-            "Concrete",
-            "Glass and metal",
-            "Plastic bricks",
+            "Thick brick (clay) and tiled roofs",
+            "Solid stone (rock) and slate roofs",
+            "Hard marble (stone) and lead roofs",
             "Wood (timber) and tarred roofs"
           ],
           "correct": 3,
@@ -1359,9 +1359,9 @@
           "q": "Which three things helped the fire spread fast?",
           "options": [
             "Dry wood, narrow streets, strong wind",
-            "Rain, snow, brick walls",
-            "Fire engines, sirens, wide roads",
-            "Metal roofs and cold weather"
+            "Wet wood, wide streets, and calm air",
+            "Brick walls, muddy lanes, heavy rain",
+            "Stone roofs, open fields, gentle wind"
           ],
           "correct": 0,
           "answer": "Dry wood, narrow streets, strong wind",
@@ -1374,10 +1374,10 @@
           "question": "What did Lord Mayor Sir Thomas Bludworth do first?",
           "q": "What did Lord Mayor Sir Thomas Bludworth do first?",
           "options": [
-            "He called 999",
+            "He rang the town bell",
             "He went back to bed",
-            "He drove a fire engine",
-            "He poured rain on it"
+            "He rode for the King",
+            "He pulled down houses"
           ],
           "correct": 1,
           "answer": "He went back to bed",
@@ -1390,10 +1390,10 @@
           "question": "How did Thomas Farriner’s family escape?",
           "q": "How did Thomas Farriner’s family escape?",
           "options": [
-            "Through a tunnel",
-            "In a red fire engine",
+            "Down the stairs and out the door",
+            "Across the wooden bakery garden",
             "Out of a top window onto a roof",
-            "By helicopter"
+            "Through the cellar into the lane"
           ],
           "correct": 2,
           "answer": "Out of a top window onto a roof",
@@ -1849,9 +1849,9 @@
           "question": "How did Samuel Pepys write his diary?",
           "q": "How did Samuel Pepys write his diary?",
           "options": [
-            "With felt-tip pens",
-            "On a laptop",
-            "By text message",
+            "In bright coloured chalk",
+            "With a long charcoal stick",
+            "In big capital letters only",
             "In secret shorthand code"
           ],
           "correct": 3,
@@ -1866,9 +1866,9 @@
           "q": "What surprising food did Pepys bury in his garden?",
           "options": [
             "Parmesan cheese",
-            "Pizza slices",
-            "Ice cream",
-            "Crisps"
+            "Oat biscuits",
+            "Fresh apples",
+            "Salt pork pies"
           ],
           "correct": 0,
           "answer": "Parmesan cheese",
@@ -1883,8 +1883,8 @@
           "options": [
             "King Charles II",
             "His maid, Jane",
-            "A firefighter",
-            "His cat"
+            "A night watchman",
+            "His baker friend"
           ],
           "correct": 1,
           "answer": "His maid, Jane",
@@ -1897,10 +1897,10 @@
           "question": "How did many London families escape the flames?",
           "q": "How did many London families escape the flames?",
           "options": [
-            "On the Underground train",
-            "By aeroplane",
+            "In royal coaches on the road",
+            "On donkeys along the tracks",
             "By boat on the River Thames",
-            "In a bus"
+            "On flat hay carts at night"
           ],
           "correct": 2,
           "answer": "By boat on the River Thames",
@@ -1913,7 +1913,7 @@
           "question": "Who wrote a second diary about the fire?",
           "q": "Who wrote a second diary about the fire?",
           "options": [
-            "Neil Armstrong",
+            "King Charles II",
             "Thomas Farriner",
             "Christopher Wren",
             "John Evelyn"
@@ -2371,9 +2371,9 @@
           "q": "What is a firebreak?",
           "options": [
             "A wide gap where houses are pulled down",
-            "A chocolate snack",
-            "A long water hose",
-            "A red siren"
+            "A long wall built from wet river bricks",
+            "A deep ditch dug around a burning oven",
+            "A line of buckets filled at the river"
           ],
           "correct": 0,
           "answer": "A wide gap where houses are pulled down",
@@ -2386,10 +2386,10 @@
           "question": "What did Londoners pass in lines from the river?",
           "q": "What did Londoners pass in lines from the river?",
           "options": [
-            "Plastic hosepipes",
+            "Metal scoops",
             "Leather buckets",
-            "Glass cups",
-            "Paper bags"
+            "Wooden bowls",
+            "Clay bottles"
           ],
           "correct": 1,
           "answer": "Leather buckets",
@@ -2403,7 +2403,7 @@
           "q": "Who rode out to help and ordered houses pulled down?",
           "options": [
             "Samuel Pepys",
-            "Queen Victoria",
+            "Sir Christopher Wren",
             "King Charles II",
             "Thomas Farriner"
           ],
@@ -2418,9 +2418,9 @@
           "question": "Which day did the wind drop and the big flames nearly go out?",
           "q": "Which day did the wind drop and the big flames nearly go out?",
           "options": [
-            "Monday 1 May",
             "Sunday 2 September",
-            "Friday 10 October",
+            "Monday 3 September",
+            "Tuesday 4 September",
             "Wednesday 5 September"
           ],
           "correct": 3,
@@ -2889,10 +2889,10 @@
           "question": "What did King Charles II’s new rules say houses must be built of?",
           "q": "What did King Charles II’s new rules say houses must be built of?",
           "options": [
-            "Dry straw",
+            "Timber and clay",
             "Brick or stone",
-            "Cardboard",
-            "Old timber"
+            "Straw and reeds",
+            "Wood and mud"
           ],
           "correct": 1,
           "answer": "Brick or stone",
@@ -2921,9 +2921,9 @@
           "question": "On Hollar’s 1666 map, what does the blank white space show?",
           "q": "On Hollar’s 1666 map, what does the blank white space show?",
           "options": [
-            "New shops",
-            "A snowy park",
-            "A swimming pool",
+            "New stone shops",
+            "Open grass parks",
+            "Wide river ponds",
             "The burned area"
           ],
           "correct": 3,
@@ -2951,10 +2951,10 @@
           "question": "What new emergency helper groups began after 1666?",
           "q": "What new emergency helper groups began after 1666?",
           "options": [
-            "Space rockets",
+            "The city bell ringers",
             "The first fire brigades",
-            "Robot cleaners",
-            "Aeroplanes"
+            "The river boat guides",
+            "The royal cart makers"
           ],
           "correct": 1,
           "answer": "The first fire brigades",
@@ -3408,10 +3408,10 @@
           "question": "What is The Monument built to help us remember?",
           "q": "What is The Monument built to help us remember?",
           "options": [
-            "Old toys",
-            "The Moon landing",
+            "The old Tower of London",
+            "The first London Bridge",
             "The Great Fire of London",
-            "The Romans"
+            "The royal river gardens"
           ],
           "correct": 2,
           "answer": "The Great Fire of London",
@@ -3424,9 +3424,9 @@
           "question": "How many steps lead to the top of The Monument?",
           "q": "How many steps lead to the top of The Monument?",
           "options": [
-            "5",
-            "10",
-            "20",
+            "150",
+            "220",
+            "450",
             "311"
           ],
           "correct": 3,
@@ -3456,10 +3456,10 @@
           "question": "What beeps inside modern homes to keep us safe from smoke?",
           "q": "What beeps inside modern homes to keep us safe from smoke?",
           "options": [
-            "Doorbell",
+            "House bell",
             "Smoke alarm",
-            "Radio",
-            "Toaster"
+            "Wall clock",
+            "Oven timer"
           ],
           "correct": 1,
           "answer": "Smoke alarm",
@@ -3488,9 +3488,9 @@
           "question": "Which three things help historians remember 1666?",
           "q": "Which three things help historians remember 1666?",
           "options": [
-            "Guessing",
-            "Phones, emails, and videos",
-            "Cartoons only",
+            "Riddles, games, and guesses",
+            "Wishes, dreams, and rumours",
+            "Jokes, tricks, and cartoons",
             "Diaries, maps, and monuments"
           ],
           "correct": 3,

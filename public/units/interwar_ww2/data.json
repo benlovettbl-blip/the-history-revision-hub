@@ -1469,10 +1469,10 @@
           "question": "Why did angry Italian veterans turn against their new parliament after 1919?",
           "q": "Why did angry Italian veterans turn against their new parliament after 1919?",
           "options": [
-            "Germany invaded Rome",
+            "Parliament cut their army pensions to pay war debts",
             "They felt cheated of land amid factory strikes",
-            "Mussolini raised farm pay",
-            "All taxes disappeared"
+            "Britain seized Italian ports after the peace treaty",
+            "Rival generals disbanded all veteran associations"
           ],
           "answer": "They felt cheated of land amid factory strikes",
           "a": "They felt cheated of land amid factory strikes",
@@ -1511,10 +1511,10 @@
           "question": "Why did American banks urgently call back loans from Berlin and Vienna after October 1929?",
           "q": "Why did American banks urgently call back loans from Berlin and Vienna after October 1929?",
           "options": [
-            "Britain banned loans",
+            "European parliaments refused to pay interest on US loans",
             "New York share prices crashed and wrecked world trade",
-            "Stalin bought all factories",
-            "Hindenburg demanded war"
+            "President Hoover ended overseas trade to cut inflation",
+            "German factories stopped exporting coal and steel abroad"
           ],
           "answer": "New York share prices crashed and wrecked world trade",
           "a": "New York share prices crashed and wrecked world trade",
@@ -1525,10 +1525,10 @@
           "question": "How did the Great Depression weaken moderate democratic cabinets in Germany?",
           "q": "How did the Great Depression weaken moderate democratic cabinets in Germany?",
           "options": [
-            "Unemployment vanished completely",
+            "Middle-class voters rallied behind the Weimar coalition parties",
             "Desperate voters left moderate groups for extreme movements",
-            "Voters banned all newspapers",
-            "Factories raised all wages"
+            "Army generals suspended the Reichstag after every state election",
+            "Trade unions replaced elected ministers with factory committees"
           ],
           "answer": "Desperate voters left moderate groups for extreme movements",
           "a": "Desperate voters left moderate groups for extreme movements",
@@ -1553,10 +1553,10 @@
           "question": "What happened to Soviet peasant families under Stalin’s farm policy after 1928?",
           "q": "What happened to Soviet peasant families under Stalin’s farm policy after 1928?",
           "options": [
-            "They were given US loans",
+            "They kept small plots after paying heavy grain taxes",
             "They were forced onto state-run farms",
-            "They returned land to princes",
-            "They stopped growing grain"
+            "They were resettled in new industrial towns in Siberia",
+            "They were allowed to hire extra farm labourers cheaply"
           ],
           "answer": "They were forced onto state-run farms",
           "a": "They were forced onto state-run farms",
@@ -1582,9 +1582,9 @@
           "q": "What heavy industries did Stalin’s Five-Year Plans build across the Soviet Union?",
           "options": [
             "Steelworks, dams, and tank plants",
-            "Luxury hotels and villas",
-            "Royal palaces and churches",
-            "Cruise ships for London"
+            "Cotton mills, bakeries, and shoe shops",
+            "Department stores, hotels, and cinemas",
+            "Fishing fleets, orchards, and tea farms"
           ],
           "answer": "Steelworks, dams, and tank plants",
           "a": "Steelworks, dams, and tank plants",
@@ -1595,10 +1595,10 @@
           "question": "Which three groups did Adolf Hitler repeatedly blame in speeches for Germany’s troubles?",
           "q": "Which three groups did Adolf Hitler repeatedly blame in speeches for Germany’s troubles?",
           "options": [
-            "France, Japan, and Italy",
+            "French diplomats, British bankers, and American traders",
             "Versailles, democratic leaders, and Jewish citizens",
-            "The USA, Spain, and Norway",
-            "Trade unions, farmers, and kings"
+            "German trade unions, Catholic priests, and army officers",
+            "Polish border guards, Czech leaders, and Soviet generals"
           ],
           "answer": "Versailles, democratic leaders, and Jewish citizens",
           "a": "Versailles, democratic leaders, and Jewish citizens",
@@ -1624,9 +1624,9 @@
           "q": "Who were the brown-shirted street fighters who battled communists for the Nazi Party?",
           "options": [
             "The SA Stormtroopers",
-            "The Blackshirts",
-            "The Bolsheviks",
-            "The Gestapo"
+            "The Italian Blackshirts",
+            "The Freikorps veterans",
+            "The Gestapo police"
           ],
           "answer": "The SA Stormtroopers",
           "a": "The SA Stormtroopers",
@@ -2879,10 +2879,10 @@
           "question": "Which African country did Mussolini invade in October 1935?",
           "q": "Which African country did Mussolini invade in October 1935?",
           "options": [
-            "Kenya",
+            "British Somaliland (Somalia)",
             "Abyssinia (Ethiopia)",
-            "Egypt",
-            "Morocco"
+            "Tanganyika (Tanzania)",
+            "Nyasaland (Malawi)"
           ],
           "answer": "Abyssinia (Ethiopia)",
           "a": "Abyssinia (Ethiopia)",
@@ -2922,9 +2922,9 @@
           "q": "What treaty rule did Hitler break in March 1936 by sending twenty thousand troops west?",
           "options": [
             "Demilitarisation of the Rhineland",
-            "The Munich Pact",
-            "The Polish Corridor",
-            "Naval tonnage limits"
+            "The naval limits set at Washington",
+            "Reparation payments to Allied powers",
+            "The ban on conscription in Bavaria"
           ],
           "answer": "Demilitarisation of the Rhineland",
           "a": "Demilitarisation of the Rhineland",
@@ -2949,10 +2949,10 @@
           "question": "What did the March 1938 Anschluss achieve for Adolf Hitler?",
           "q": "What did the March 1938 Anschluss achieve for Adolf Hitler?",
           "options": [
-            "Peace with France",
+            "The occupation of the Sudetenland",
             "The union of Germany and Austria",
-            "Control of Dunkirk",
-            "An alliance with Britain"
+            "A military alliance with Hungary",
+            "Control of the Polish Corridor"
           ],
           "answer": "The union of Germany and Austria",
           "a": "The union of Germany and Austria",
@@ -2963,10 +2963,10 @@
           "question": "Why did absorbing Austria in 1938 put Czechoslovakia in grave danger?",
           "q": "Why did absorbing Austria in 1938 put Czechoslovakia in grave danger?",
           "options": [
-            "Austria bordered Britain",
+            "Austrian troops joined Italy to blockade Czech railways",
             "Germany now surrounded Czechoslovakia on three borders",
-            "Austria destroyed Czech planes",
-            "Italy invaded Prague"
+            "Britain withdrew its trade guarantees across Central Europe",
+            "France broke its mutual defence pact with the Czech army"
           ],
           "answer": "Germany now surrounded Czechoslovakia on three borders",
           "a": "Germany now surrounded Czechoslovakia on three borders",
@@ -2991,10 +2991,10 @@
           "question": "Which border region of Czechoslovakia did Hitler demand in September 1938?",
           "q": "Which border region of Czechoslovakia did Hitler demand in September 1938?",
           "options": [
-            "Alsace-Lorraine",
+            "West Prussia",
             "The Sudetenland",
-            "Danzig",
-            "Bohemia"
+            "Upper Silesia",
+            "East Prussia"
           ],
           "answer": "The Sudetenland",
           "a": "The Sudetenland",
@@ -3005,10 +3005,10 @@
           "question": "Roughly how many Czech army divisions stood ready behind mountain forts in 1938?",
           "q": "Roughly how many Czech army divisions stood ready behind mountain forts in 1938?",
           "options": [
-            "Five",
-            "Twelve",
+            "Seventeen",
+            "Forty-two",
             "Thirty-five",
-            "Ninety"
+            "Eighty"
           ],
           "answer": "Thirty-five",
           "a": "Thirty-five",
@@ -3019,10 +3019,10 @@
           "question": "Which country was NOT invited to the September 1938 Munich Conference?",
           "q": "Which country was NOT invited to the September 1938 Munich Conference?",
           "options": [
-            "Italy",
+            "Great Britain",
             "Czechoslovakia",
-            "France",
-            "Britain"
+            "Fascist Italy",
+            "Nazi Germany"
           ],
           "answer": "Czechoslovakia",
           "a": "Czechoslovakia",
@@ -3047,10 +3047,10 @@
           "question": "What happened in March 1939 that finally proved Hitler’s Munich promise was worthless?",
           "q": "What happened in March 1939 that finally proved Hitler’s Munich promise was worthless?",
           "options": [
-            "Hitler withdrew from the Rhineland",
+            "Hitler sent troops to retake the demilitarised Rhineland zone",
             "German troops occupied Prague and seized the rest of Czechoslovakia",
-            "Italy invaded Britain",
-            "France annexed Austria"
+            "German warships blockaded Danzig to force Poland into concessions",
+            "Mussolini marched Italian forces across Austria to join Germany"
           ],
           "answer": "German troops occupied Prague and seized the rest of Czechoslovakia",
           "a": "German troops occupied Prague and seized the rest of Czechoslovakia",
@@ -3089,10 +3089,10 @@
           "question": "Why did Stalin sign the August 1939 Nazi–Soviet Pact with Adolf Hitler?",
           "q": "Why did Stalin sign the August 1939 Nazi–Soviet Pact with Adolf Hitler?",
           "options": [
-            "He loved fascism",
+            "Hitler promised to give Stalin eastern Prussia in return",
             "Stalin doubted Britain would truly fight Germany",
-            "He wanted to give Ukraine away",
-            "Britain banned trade with the USSR"
+            "Soviet troops planned to invade Britain before winter came",
+            "France had already signed a separate trade pact with Berlin"
           ],
           "answer": "Stalin doubted Britain would truly fight Germany",
           "a": "Stalin doubted Britain would truly fight Germany",
@@ -3145,10 +3145,10 @@
           "question": "What completed air defence by 1940 do modern writers cite to defend Munich’s delay?",
           "q": "What completed air defence by 1940 do modern writers cite to defend Munich’s delay?",
           "options": [
-            "The Maginot Line",
+            "Underground aircraft hangars in central Wales",
             "Empty factories and the completed radar chain",
-            "Tank factories in Prague",
-            "Atomic submarines"
+            "The fortified concrete bunkers of the Maginot Line",
+            "Mass-produced Sherman tanks shipped from Canada"
           ],
           "answer": "Empty factories and the completed radar chain",
           "a": "Empty factories and the completed radar chain",
@@ -4425,10 +4425,10 @@
           "question": "Which women’s operators mapped enemy paths live inside Fighter Command?",
           "q": "Which women’s operators mapped enemy paths live inside Fighter Command?",
           "options": [
-            "ATS",
+            "ATS gun crews",
             "WAAF operators",
-            "Land Army",
-            "WVS"
+            "WRNS sailors",
+            "WVS helpers"
           ],
           "answer": "WAAF operators",
           "a": "WAAF operators",
@@ -4453,10 +4453,10 @@
           "question": "What mistake did Hitler make in September 1940 during the Battle of Britain?",
           "q": "What mistake did Hitler make in September 1940 during the Battle of Britain?",
           "options": [
-            "He invaded Ireland",
+            "He sent his fighters to escort troops invading neutral Ireland",
             "He switched raids to London so RAF airfields healed",
-            "He withdrew all fighters",
-            "He signed peace at Munich"
+            "He halted daylight bombing to wait for heavy winter storms",
+            "He moved most Luftwaffe squadrons east against the USSR early"
           ],
           "answer": "He switched raids to London so RAF airfields healed",
           "a": "He switched raids to London so RAF airfields healed",
@@ -4495,10 +4495,10 @@
           "question": "What sharp inequality divided West End hotel guests and East End dockers in September 1940?",
           "q": "What sharp inequality divided West End hotel guests and East End dockers in September 1940?",
           "options": [
-            "Only farmers paid taxes",
+            "West End shops kept rationing coupons while East End markets closed",
             "Dry West End hotel cellars versus damp East End railway arches",
-            "Rationing gave dockers too much meat",
-            "Radios were banned in London"
+            "Only wealthy homeowners qualified for Morrison or Anderson shelters",
+            "Only residents with private cars could reach public air-raid shelters"
           ],
           "answer": "Dry West End hotel cellars versus damp East End railway arches",
           "a": "Dry West End hotel cellars versus damp East End railway arches",
@@ -4509,10 +4509,10 @@
           "question": "Who pulled strangers from Blitz rubble and kept tea vans and fire pumps running?",
           "q": "Who pulled strangers from Blitz rubble and kept tea vans and fire pumps running?",
           "options": [
-            "German U-boats",
+            "Army engineers and regular soldiers from Dunkirk",
             "Neighbours, wardens, and women volunteers",
-            "President Hindenburg",
-            "The League of Nations"
+            "Mounted police and hired contractors from Whitehall",
+            "Conscripted factory clerks and dockyard apprentices"
           ],
           "answer": "Neighbours, wardens, and women volunteers",
           "a": "Neighbours, wardens, and women volunteers",
@@ -4523,10 +4523,10 @@
           "question": "Why did Parliament enforce strict rationing of butter, meat, sugar, and petrol?",
           "q": "Why did Parliament enforce strict rationing of butter, meat, sugar, and petrol?",
           "options": [
-            "To punish factory strikers",
+            "To cut household wages and pay for radar stations",
             "So families ate fairly while shops ran low",
-            "To raise funds for Italy",
-            "To close all rural farms"
+            "To stop farmers hoarding grain inside country towns",
+            "To reserve British meat supplies solely for exports"
           ],
           "answer": "So families ate fairly while shops ran low",
           "a": "So families ate fairly while shops ran low",
@@ -4537,10 +4537,10 @@
           "question": "Which women’s military crew helped guide anti-aircraft guns across Britain?",
           "q": "Which women’s military crew helped guide anti-aircraft guns across Britain?",
           "options": [
-            "WSPU",
+            "WVS helpers",
             "ATS crews",
-            "NUWSS",
-            "SOE"
+            "SOE agents",
+            "RAF pilots"
           ],
           "answer": "ATS crews",
           "a": "ATS crews",
@@ -4551,10 +4551,10 @@
           "question": "Which wartime organisation sent millions of British women to work in agriculture?",
           "q": "Which wartime organisation sent millions of British women to work in agriculture?",
           "options": [
-            "The WAAF",
+            "The Women’s Royal Navy",
             "The Women’s Land Army",
-            "Mass Observation",
-            "The Dowding System"
+            "The Civil Defence Corps",
+            "The Royal Observer Corps"
           ],
           "answer": "The Women’s Land Army",
           "a": "The Women’s Land Army",
@@ -4579,10 +4579,10 @@
           "question": "Where did Alan Turing and Joan Clarke work on cracking German ciphers?",
           "q": "Where did Alan Turing and Joan Clarke work on cracking German ciphers?",
           "options": [
-            "Dunkirk",
+            "RAF Duxford",
             "Bletchley Park",
-            "Duxford",
-            "Aldwych"
+            "Biggin Hill",
+            "Scapa Flow"
           ],
           "answer": "Bletchley Park",
           "a": "Bletchley Park",
@@ -4608,9 +4608,9 @@
           "q": "Which group of skilled women operated the Bombe and Colossus codebreaking machines?",
           "options": [
             "Thousands of skilled Wrens",
-            "The Blackshirts",
-            "The Land Army",
-            "The Suffragettes"
+            "Nurses from the Red Cross",
+            "Typists from Whitehall",
+            "Plotters of the WAAF"
           ],
           "answer": "Thousands of skilled Wrens",
           "a": "Thousands of skilled Wrens",
@@ -4621,10 +4621,10 @@
           "question": "What secret codename was given to decoded enemy signals kept hidden for thirty years?",
           "q": "What secret codename was given to decoded enemy signals kept hidden for thirty years?",
           "options": [
-            "Blitz",
-            "Dynamo",
+            "Operation Dynamo",
+            "Chain Home radar",
             "Ultra intelligence",
-            "Overlord"
+            "Operation Sealion"
           ],
           "answer": "Ultra intelligence",
           "a": "Ultra intelligence",
@@ -5887,10 +5887,10 @@
           "question": "Why was defending Egypt’s Suez Canal vital to Britain’s war effort?",
           "q": "Why was defending Egypt’s Suez Canal vital to Britain’s war effort?",
           "options": [
-            "It guarded London’s Underground",
+            "It linked British ports straight to Soviet Baltic supply convoys",
             "It protected Britain’s sea lifeline to India, Australia, and oilfields",
-            "It bordered Germany",
-            "It held British radar factories"
+            "It gave Royal Navy ships a safe harbour away from German U-boats",
+            "It supplied Britain’s northern coal mines with Egyptian iron ore"
           ],
           "answer": "It protected Britain’s sea lifeline to India, Australia, and oilfields",
           "a": "It protected Britain’s sea lifeline to India, Australia, and oilfields",
@@ -5915,10 +5915,10 @@
           "question": "Which nations fought together in the Allied Eighth Army at El Alamein?",
           "q": "Which nations fought together in the Allied Eighth Army at El Alamein?",
           "options": [
-            "Only English regiments",
+            "British, American, Canadian, and Free French infantry divisions",
             "British, Australian, New Zealand, Indian, and South African troops",
-            "Soviet and Japanese forces",
-            "Only Canadian soldiers"
+            "Only regular English regiments reinforced by Gurkha rifle units",
+            "British, Polish, Soviet, and Brazilian amphibious landing forces"
           ],
           "answer": "British, Australian, New Zealand, Indian, and South African troops",
           "a": "British, Australian, New Zealand, Indian, and South African troops",
@@ -5943,10 +5943,10 @@
           "question": "What closed the deadly mid-Atlantic “air gap” by May 1943?",
           "q": "What closed the deadly mid-Atlantic “air gap” by May 1943?",
           "options": [
-            "The Suez Canal",
+            "Huge dreadnought battleships sailing in tight rings around merchant grain convoys",
             "Escort aircraft carriers, Liberator planes, radar, and Bletchley Park intelligence",
-            "French Resistance trains",
-            "The Munich Agreement"
+            "Long-range torpedo boats patrolling north from Gibraltar toward the Irish Sea coast",
+            "Heavy bomber raids destroying every concrete German U-boat pen along the French coast"
           ],
           "answer": "Escort aircraft carriers, Liberator planes, radar, and Bletchley Park intelligence",
           "a": "Escort aircraft carriers, Liberator planes, radar, and Bletchley Park intelligence",
@@ -5985,10 +5985,10 @@
           "question": "In which city on the Volga River was the German Sixth Army trapped in late 1942?",
           "q": "In which city on the Volga River was the German Sixth Army trapped in late 1942?",
           "options": [
-            "Moscow",
+            "Leningrad",
             "Stalingrad",
-            "Berlin",
-            "Kiev"
+            "Smolensk",
+            "Kharkov"
           ],
           "answer": "Stalingrad",
           "a": "Stalingrad",
@@ -6055,10 +6055,10 @@
           "question": "How did French Resistance teams help D-Day on the night before landings?",
           "q": "How did French Resistance teams help D-Day on the night before landings?",
           "options": [
-            "By flying Spitfires from Paris",
+            "They sailed landing craft from Cherbourg",
             "They cut railways across the night",
-            "By guarding German ports",
-            "By building Mulberry ports"
+            "They seized German airfields inside Paris",
+            "They marched British tanks over the Seine"
           ],
           "answer": "They cut railways across the night",
           "a": "They cut railways across the night",
@@ -7262,10 +7262,10 @@
           "question": "Across which three continents did Indian Army divisions fight during the Second World War?",
           "q": "Across which three continents did Indian Army divisions fight during the Second World War?",
           "options": [
-            "North America, Antarctica, and Europe",
+            "Africa, Europe (Spain), and Oceania (Fiji)",
             "Africa, Europe (Italy), and Asia (Burma)",
-            "Only Asia",
-            "South America and Australia"
+            "Europe (Poland), Asia (China), and America",
+            "Africa (Congo), Asia (Japan), and Australia"
           ],
           "answer": "Africa, Europe (Italy), and Asia (Burma)",
           "a": "Africa, Europe (Italy), and Asia (Burma)",
@@ -7333,9 +7333,9 @@
           "q": "Which two African divisions sailed from 1943 to fight in Burma’s jungles?",
           "options": [
             "81st West African and 11th East African Divisions",
-            "303rd Squadron",
-            "2nd Australian Battalion",
-            "6th Army"
+            "4th Indian Division and 7th Armoured Brigade",
+            "1st Canadian Corps and 2nd New Zealand Division",
+            "51st Highland and 6th Airborne Divisions"
           ],
           "answer": "81st West African and 11th East African Divisions",
           "a": "81st West African and 11th East African Divisions",
@@ -7346,10 +7346,10 @@
           "question": "What vital river in Burma did the East African divisions cross in 1944?",
           "q": "What vital river in Burma did the East African divisions cross in 1944?",
           "options": [
-            "The Thames",
+            "The Mekong River",
             "The Chindwin River",
-            "The Nile",
-            "The Rhine"
+            "The Ganges River",
+            "The Salween River"
           ],
           "answer": "The Chindwin River",
           "a": "The Chindwin River",
@@ -7430,10 +7430,10 @@
           "question": "Roughly how many protesters were jailed by British rulers during the August 1942 Quit India Movement?",
           "q": "Roughly how many protesters were jailed by British rulers during the August 1942 Quit India Movement?",
           "options": [
-            "Six hundred",
-            "Six thousand",
+            "Roughly six thousand",
+            "Around ten thousand",
             "Over sixty thousand",
-            "Five million"
+            "Nearly half a million"
           ],
           "answer": "Over sixty thousand",
           "a": "Over sixty thousand",
@@ -7458,10 +7458,10 @@
           "question": "What wartime combination triggered mass starvation in the 1943 Bengal Famine?",
           "q": "What wartime combination triggered mass starvation in the 1943 Bengal Famine?",
           "options": [
-            "Only low rainfall in Europe",
+            "Allied bombing raids destroyed Bengal’s rail network, floods ruined crops, and exports ended",
             "Japan’s capture of Burma cut off rice imports, cyclones, and officials seized river boats",
-            "Peace treaties",
-            "Soviet grain surpluses"
+            "German U-boats blockaded Calcutta harbour, severe drought struck farms, and taxes doubled",
+            "Soviet grain shipments stopped arriving, local railways closed down, and prices fell sharply"
           ],
           "answer": "Japan’s capture of Burma cut off rice imports, cyclones, and officials seized river boats",
           "a": "Japan’s capture of Burma cut off rice imports, cyclones, and officials seized river boats",
@@ -7472,10 +7472,10 @@
           "question": "Why did returning Indian, Nigerian, and Kenyan veterans push strongly for freedom after 1945?",
           "q": "Why did returning Indian, Nigerian, and Kenyan veterans push strongly for freedom after 1945?",
           "options": [
-            "They had lost all weapons",
+            "Parliament cut their wartime pensions immediately after the peace treaty",
             "Having risked death to free Europe, they remained denied votes at home",
-            "Britain gave them extra colonies",
-            "The USA banned trade"
+            "British officials refused to let any colonial veterans return to Europe",
+            "Allied commanders excluded their regiments from every victory parade held"
           ],
           "answer": "Having risked death to free Europe, they remained denied votes at home",
           "a": "Having risked death to free Europe, they remained denied votes at home",
@@ -7500,10 +7500,10 @@
           "question": "Which ship brought Caribbean RAF veterans such as Sam King to Tilbury in June 1948?",
           "q": "Which ship brought Caribbean RAF veterans such as Sam King to Tilbury in June 1948?",
           "options": [
-            "USS Missouri",
-            "HMT Empire Windrush",
             "HMS Ark Royal",
-            "RMS Lusitania"
+            "HMT Empire Windrush",
+            "SS Arandora Star",
+            "RMS Queen Mary"
           ],
           "answer": "HMT Empire Windrush",
           "a": "HMT Empire Windrush",
@@ -7514,10 +7514,10 @@
           "question": "What wider post-1945 global shift followed Indian and Pakistani independence in 1947?",
           "q": "What wider post-1945 global shift followed Indian and Pakistani independence in 1947?",
           "options": [
-            "Britain annexed Burma",
+            "Britain expanded direct imperial rule across Malaya, Kenya, and Egypt",
             "Decolonisation moved fast across Burma, Ghana, and Caribbean states",
-            "Canada ended elections",
-            "Europe built new colonies"
+            "Commonwealth nations surrendered foreign policy back to Westminster MPs",
+            "European empires merged their colonies into one single Atlantic union"
           ],
           "answer": "Decolonisation moved fast across Burma, Ghana, and Caribbean states",
           "a": "Decolonisation moved fast across Burma, Ghana, and Caribbean states",
@@ -8723,10 +8723,10 @@
           "question": "Why did Japan strike across Malaya, Hong Kong, the Philippines, and Burma in 1941–1942?",
           "q": "Why did Japan strike across Malaya, Hong Kong, the Philippines, and Burma in 1941–1942?",
           "options": [
-            "To defend London",
+            "To break a Soviet naval blockade of Tokyo Bay",
             "Seeking oil and rubber blocked by US trade bans",
-            "To join the League of Nations",
-            "To help Soviet factories"
+            "To seize French wheat supplies stored in Hanoi",
+            "To capture Soviet oilfields along the Siberian coast"
           ],
           "answer": "Seeking oil and rubber blocked by US trade bans",
           "a": "Seeking oil and rubber blocked by US trade bans",
@@ -8793,10 +8793,10 @@
           "question": "Roughly how many Japanese troops and civilians died alongside 12,000 Americans at Okinawa?",
           "q": "Roughly how many Japanese troops and civilians died alongside 12,000 Americans at Okinawa?",
           "options": [
-            "Five thousand",
-            "Twenty thousand",
+            "Around twelve thousand",
+            "About forty thousand",
             "Over one hundred thousand",
-            "One million"
+            "Nearly five hundred thousand"
           ],
           "answer": "Over one hundred thousand",
           "a": "Over one hundred thousand",
@@ -8849,7 +8849,7 @@
           "question": "Which second Japanese city was hit by an atomic bomb three days after Hiroshima?",
           "q": "Which second Japanese city was hit by an atomic bomb three days after Hiroshima?",
           "options": [
-            "Tokyo",
+            "Sapporo",
             "Osaka",
             "Nagasaki",
             "Kyoto"
@@ -8905,10 +8905,10 @@
           "question": "What shock Soviet attack hit Japanese-held Manchuria on 8 August 1945?",
           "q": "What shock Soviet attack hit Japanese-held Manchuria on 8 August 1945?",
           "options": [
-            "Stalin resigned",
+            "Red Army forces landed on Hokkaido islands",
             "Stalin’s Red Army smashed into Manchuria",
-            "Russia joined Japan",
-            "The Berlin Wall was built"
+            "Soviet submarines blockaded Tokyo harbour",
+            "Stalin ordered troops to withdraw from Korea"
           ],
           "answer": "Stalin’s Red Army smashed into Manchuria",
           "a": "Stalin’s Red Army smashed into Manchuria",
@@ -8919,10 +8919,10 @@
           "question": "Why do defenders argue Truman ordered the atomic strikes in August 1945?",
           "q": "Why do defenders argue Truman ordered the atomic strikes in August 1945?",
           "options": [
-            "To protect German U-boats",
+            "He believed Japan lacked any warships left to fight in Asia",
             "The bombs spared troops from a bloody 1946 mainland invasion",
-            "To help Italy keep Abyssinia",
-            "Japan had no factories"
+            "He wanted to force British troops out of Malaya and Burma",
+            "He needed to avenge the fall of Singapore to Japanese troops"
           ],
           "answer": "The bombs spared troops from a bloody 1946 mainland invasion",
           "a": "The bombs spared troops from a bloody 1946 mainland invasion",
@@ -8933,10 +8933,10 @@
           "question": "What promise made at Yalta in February 1945 did Stalin soon break in Poland?",
           "q": "What promise made at Yalta in February 1945 did Stalin soon break in Poland?",
           "options": [
-            "Nuclear weapons bans",
+            "Withdraw Soviet forces from East Prussia",
             "Hold free votes across Eastern Europe",
-            "Giving Austria to Japan",
-            "Ending the United Nations"
+            "Share atomic bomb blueprints with Britain",
+            "Restore the monarchy across western Poland"
           ],
           "answer": "Hold free votes across Eastern Europe",
           "a": "Hold free votes across Eastern Europe",
@@ -8961,10 +8961,10 @@
           "question": "How did Truman hint at America’s atomic secret to Stalin at the July 1945 Potsdam Conference?",
           "q": "How did Truman hint at America’s atomic secret to Stalin at the July 1945 Potsdam Conference?",
           "options": [
-            "He surrendered Poland immediately",
+            "He offered Stalin a share of control over occupied Japan",
             "He told Stalin America held a new weapon of unusual force",
-            "He cancelled the Red Army",
-            "He banned the United Nations"
+            "He threatened to withdraw US troops from western Germany",
+            "He demanded Soviet troops leave Berlin within thirty days"
           ],
           "answer": "He told Stalin America held a new weapon of unusual force",
           "a": "He told Stalin America held a new weapon of unusual force",

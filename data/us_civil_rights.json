@@ -2310,9 +2310,9 @@
           "question": "Where did winning a Supreme Court vote fail to shield Black children in 1955?",
           "options": [
             "Mississippi",
-            "London",
-            "Canada",
-            "California"
+            "Massachusetts",
+            "Pennsylvania",
+            "Connecticut"
           ],
           "a": "Mississippi",
           "answer": "Mississippi",
@@ -3581,9 +3581,9 @@
           "question": "Which young pastor became spokesman for the Montgomery Improvement Association (MIA)?",
           "options": [
             "Martin Luther King Jr.",
-            "Malcolm X",
             "Thurgood Marshall",
-            "John Lewis"
+            "Ralph David Abernathy",
+            "Fred Shuttlesworth"
           ],
           "a": "Martin Luther King Jr.",
           "answer": "Martin Luther King Jr.",
@@ -3686,9 +3686,9 @@
           "question": "Why did television pictures from Little Rock embarrass America overseas?",
           "options": [
             "Handed Soviet media an easy taunt",
-            "Broke all TV sets",
-            "Cut farm pay in Arkansas",
-            "Stopped British buses running"
+            "Weakened NATO defence treaty talks",
+            "Prompted European trade embargoes",
+            "Delayed US aid to West Germany"
           ],
           "a": "Handed Soviet media an easy taunt",
           "answer": "Handed Soviet media an easy taunt",
@@ -3746,9 +3746,9 @@
           "question": "What happened outside Central High on 23 September 1957 that forced Eisenhower to act?",
           "options": [
             "An angry mob attacked Black journalists",
-            "The school roof collapsed in rain",
-            "A hurricane flooded Little Rock",
-            "Soviet diplomats visited Arkansas"
+            "The state guard refused federal orders",
+            "The city council shut Central High down",
+            "Segregationists blockaded the governor"
           ],
           "a": "An angry mob attacked Black journalists",
           "answer": "An angry mob attacked Black journalists",
@@ -3776,9 +3776,9 @@
           "question": "How did Governor Faubus dodge school integration in Little Rock in 1958–1959?",
           "options": [
             "He closed all city high schools for a year",
-            "He resigned from office",
-            "He arrested the Supreme Court",
-            "He paid every student to move"
+            "He transferred public lessons to church halls",
+            "He moved federal funding into rural colleges",
+            "He banned out-of-state teachers from Arkansas"
           ],
           "a": "He closed all city high schools for a year",
           "answer": "He closed all city high schools for a year",
@@ -3806,9 +3806,9 @@
           "question": "Why did Washington presidents move faster between 1955 and 1957?",
           "options": [
             "TV pictures of mob hatred threatened federal law",
-            "Southern governors begged for federal soldiers",
-            "Congress banned every Jim Crow sign in 1955",
-            "Newspapers ignored civil rights"
+            "Southern governors appealed for federal intervention",
+            "Supreme Court justices resigned in open protest",
+            "Boycotts halted interstate trains across America"
           ],
           "a": "TV pictures of mob hatred threatened federal law",
           "answer": "TV pictures of mob hatred threatened federal law",
@@ -5086,9 +5086,9 @@
           "question": "Why did Ella Baker warn students against joining SCLC as a junior wing?",
           "options": [
             "She wanted group decisions rather than one famous leader",
-            "She opposed non-violent protests",
-            "She disliked northern students",
-            "She supported state segregation"
+            "She feared student sit-ins would anger Southern church donors",
+            "She believed court appeals worked faster than public marches",
+            "She hoped federal judges would outlaw segregated lunchrooms"
           ],
           "a": "She wanted group decisions rather than one famous leader",
           "answer": "She wanted group decisions rather than one famous leader",
@@ -5101,9 +5101,9 @@
           "question": "How many student leaders attended the Easter 1960 founding conference in Raleigh?",
           "options": [
             "Over two hundred",
-            "Only four",
-            "Twenty-five",
-            "Two thousand"
+            "Roughly fifteen",
+            "About fifty-five",
+            "Nearly two thousand"
           ],
           "a": "Over two hundred",
           "answer": "Over two hundred",
@@ -5221,9 +5221,9 @@
           "question": "Why did Attorney General Robert Kennedy pressure Alabama to protect the Freedom Riders?",
           "options": [
             "He feared Cold War shame before a superpower summit",
-            "He had ridden the bus himself",
-            "He wanted higher bus fares",
-            "He belonged to CORE"
+            "He had promised local Southern mayors federal troop aid",
+            "He wanted to delay the Supreme Court’s ruling on buses",
+            "He hoped to win segregationist votes inside the South"
           ],
           "a": "He feared Cold War shame before a superpower summit",
           "answer": "He feared Cold War shame before a superpower summit",
@@ -5266,9 +5266,9 @@
           "question": "How did student tactics differ from older NAACP court appeals before 1960?",
           "options": [
             "Polite sit-ins and willing arrests",
-            "Asking Britain for US laws",
-            "Banning all white students",
-            "Buying Southern bus depots"
+            "Secret lobbying and private letters",
+            "Armed marches and courthouse blockades",
+            "Economic strikes and factory walkouts"
           ],
           "a": "Polite sit-ins and willing arrests",
           "answer": "Polite sit-ins and willing arrests",
@@ -5281,9 +5281,9 @@
           "question": "Why were the 1960–1961 youth protests a turning point?",
           "options": [
             "Forced Washington to enforce its own rules",
-            "Ended every poll tax in Mississippi",
-            "Passed the Voting Rights Act",
-            "Opened every Southern school"
+            "Ended every poll tax across the Deep South",
+            "Secured the Voting Rights Act within weeks",
+            "Convinced Southern states to drop Jim Crow"
           ],
           "a": "Forced Washington to enforce its own rules",
           "answer": "Forced Washington to enforce its own rules",
@@ -6447,9 +6447,9 @@
           "question": "Why was Birmingham nicknamed \"Bombingham\" by civil rights activists in 1963?",
           "options": [
             "It suffered 18 unsolved anti-Black bombings in six years",
-            "It built aircraft during the Cold War",
-            "It had the largest army base in Texas",
-            "It banned newspapers in 1960"
+            "It faced fierce strikes at local steel and coal factories",
+            "It hosted major military munitions depots during the Cold War",
+            "It drew heavy criticism after violent factory lockouts"
           ],
           "a": "It suffered 18 unsolved anti-Black bombings in six years",
           "answer": "It suffered 18 unsolved anti-Black bombings in six years",
@@ -6492,9 +6492,9 @@
           "question": "What famous line did King write in his April 1963 Letter from Birmingham Jail?",
           "options": [
             "Justice too long delayed is justice denied",
-            "By any means necessary",
-            "Separate but equal forever",
-            "All deliberate speed"
+            "Segregation now, segregation tomorrow and forever",
+            "Freedom comes only through armed self-defence today",
+            "All deliberate speed across every Southern school"
           ],
           "a": "Justice too long delayed is justice denied",
           "answer": "Justice too long delayed is justice denied",
@@ -6507,9 +6507,9 @@
           "question": "Why did adult protests in Birmingham slow down in late April 1963?",
           "options": [
             "Working parents feared losing their jobs",
-            "The city council granted full voting rights",
-            "Heavy snow closed the churches",
-            "Martin Luther King moved to London"
+            "City officials repealed every Jim Crow law",
+            "Federal courts banned marches for six months",
+            "King paused protests to focus on rural Texas"
           ],
           "a": "Working parents feared losing their jobs",
           "answer": "Working parents feared losing their jobs",
@@ -6537,9 +6537,9 @@
           "question": "What did Bull Connor use against schoolchildren on 3 May 1963 before TV cameras?",
           "options": [
             "Police dogs and high-pressure fire hoses",
-            "Army tanks and helicopters",
-            "Mounted cavalry and swords",
-            "Tear gas inside high schools"
+            "Mounted officers and wooden street barriers",
+            "Armed state troopers and rubber baton charges",
+            "Tear gas canisters and overnight city curfews"
           ],
           "a": "Police dogs and high-pressure fire hoses",
           "answer": "Police dogs and high-pressure fire hoses",
@@ -7949,9 +7949,9 @@
           "question": "What impossible test did white clerks use to fail Black voter applicants?",
           "options": [
             "Rigged literacy tests",
-            "Swimming tests",
-            "Music tests",
-            "Driving tests"
+            "Mandatory property deeds",
+            "Strict military records",
+            "Annual income certificates"
           ],
           "a": "Rigged literacy tests",
           "answer": "Rigged literacy tests",
@@ -7964,9 +7964,9 @@
           "question": "Why did Southern clerks print Black voter applicants’ names in local newspapers?",
           "options": [
             "So white bosses could sack them",
-            "To praise their citizenship",
-            "To invite them to dinners",
-            "To offer them free bus passes"
+            "To confirm their county address",
+            "To let rival parties invite them",
+            "To warn them about new poll fees"
           ],
           "a": "So white bosses could sack them",
           "answer": "So white bosses could sack them",
@@ -7979,9 +7979,9 @@
           "question": "Which political offices stayed completely white while Black Southerners lacked the vote?",
           "options": [
             "Local sheriffs and school boards",
-            "US Supreme Court justices",
-            "British cabinet ministers",
-            "Northern train drivers"
+            "Northern governors and city mayors",
+            "Federal cabinet heads and ambassadors",
+            "US Supreme Court justices and clerks"
           ],
           "a": "Local sheriffs and school boards",
           "answer": "Local sheriffs and school boards",
@@ -8144,9 +8144,9 @@
           "question": "How many marchers reached Montgomery’s Capitol steps on 25 March 1965?",
           "options": [
             "Twenty-five thousand",
-            "Six hundred",
-            "One thousand",
-            "Two hundred"
+            "Roughly twelve hundred",
+            "Just under four thousand",
+            "About ninety thousand"
           ],
           "a": "Twenty-five thousand",
           "answer": "Twenty-five thousand",
@@ -8189,9 +8189,9 @@
           "question": "How did the 1965 Voting Rights Act break Southern county blocks immediately?",
           "options": [
             "It banned literacy tests and sent federal registrars",
-            "It paid white sheriffs extra money",
-            "It closed Southern town halls",
-            "It moved voters to New York"
+            "It fined county clerks who delayed local road repairs",
+            "It replaced all Southern mayors with northern senators",
+            "It forced voters to register only at Washington courts"
           ],
           "a": "It banned literacy tests and sent federal registrars",
           "answer": "It banned literacy tests and sent federal registrars",
@@ -9477,8 +9477,8 @@
           "options": [
             "De facto segregation",
             "De jure segregation",
-            "Direct action",
-            "Federal rule"
+            "Statutory separation",
+            "Legalised redistricting"
           ],
           "a": "De facto segregation",
           "answer": "De facto segregation",
@@ -9521,9 +9521,9 @@
           "question": "What did the 1968 Kerner Commission warn America was splitting into?",
           "options": [
             "Two societies, one black, one white",
-            "Fifty small countries",
-            "Three northern unions",
-            "Four farm zones"
+            "One united market without racial divides",
+            "Separate northern and southern republics",
+            "Rival parties competing for suburban votes"
           ],
           "a": "Two societies, one black, one white",
           "answer": "Two societies, one black, one white",
@@ -9566,9 +9566,9 @@
           "question": "What did Stokely Carmichael’s call for Black Power urge Black communities to build?",
           "options": [
             "Black-led political parties and cultural pride",
-            "All-white town councils",
-            "Segregated bus companies",
-            "Federal prison camps"
+            "Immediate integration under federal army control",
+            "A return to quiet lobbying inside white town halls",
+            "Permanent alliances with Southern state governors"
           ],
           "a": "Black-led political parties and cultural pride",
           "answer": "Black-led political parties and cultural pride",
@@ -9581,9 +9581,9 @@
           "question": "How many times had Stokely Carmichael been arrested before launching the Black Power cry?",
           "options": [
             "Twenty-seven times",
-            "Twice",
-            "Once",
-            "Zero times"
+            "Seventeen times",
+            "Forty-three times",
+            "More than fifty times"
           ],
           "a": "Twenty-seven times",
           "answer": "Twenty-seven times",
@@ -9611,9 +9611,9 @@
           "question": "Why did Black Panther members carry unloaded guns and law books in Oakland?",
           "options": [
             "Follow police patrols legally",
-            "Invade northern farms",
-            "Join the US Army",
-            "Rob city shops"
+            "Guard integrated high schools",
+            "Escort Southern Freedom Riders",
+            "Protect voter queues at night"
           ],
           "a": "Follow police patrols legally",
           "answer": "Follow police patrols legally",
@@ -9626,9 +9626,9 @@
           "question": "Which everyday community programme did the Black Panthers run across dozens of US cities?",
           "options": [
             "Free Breakfast for Children",
-            "City bus routes",
-            "Royal Navy cadets",
-            "Poll tax booths"
+            "Desegregated Subway Stations",
+            "State-Funded Housing Estates",
+            "Church-Led Bus Carpool Schemes"
           ],
           "a": "Free Breakfast for Children",
           "answer": "Free Breakfast for Children",
@@ -9642,8 +9642,8 @@
           "options": [
             "The Ten-Point Programme",
             "The Southern Manifesto",
-            "Brown II",
-            "The 1956 Flyer"
+            "The Freedom Summer Charter",
+            "The March on Washington Pledge"
           ],
           "a": "The Ten-Point Programme",
           "answer": "The Ten-Point Programme",
@@ -9656,9 +9656,9 @@
           "question": "Which workers was Martin Luther King Jr. supporting in Memphis in March 1968?",
           "options": [
             "Striking Memphis dustmen",
-            "Airline pilots",
-            "Wall Street bankers",
-            "Arkansas troopers"
+            "Unemployed steelworkers",
+            "Protesting cotton farmers",
+            "Dismissed city bus drivers"
           ],
           "a": "Striking Memphis dustmen",
           "answer": "Striking Memphis dustmen",
@@ -9701,9 +9701,9 @@
           "question": "How many cities saw riots across America in the days following King’s assassination?",
           "options": [
             "More than a hundred cities",
-            "Only two cities",
-            "Five Southern towns",
-            "Zero cities"
+            "Fewer than a dozen cities",
+            "Around thirty Southern towns",
+            "Roughly twenty northern cities"
           ],
           "a": "More than a hundred cities",
           "answer": "More than a hundred cities",
@@ -10940,9 +10940,9 @@
           "question": "Which London district saw racist riots against Caribbean residents in 1958?",
           "options": [
             "Notting Hill",
-            "Topeka",
-            "Selma",
-            "Oakland"
+            "Camden Town",
+            "Hammersmith",
+            "Stoke Newington"
           ],
           "a": "Notting Hill",
           "answer": "Notting Hill",
@@ -11150,9 +11150,9 @@
           "question": "Who inspired the 1963 Bristol protest according to historians?",
           "options": [
             "Rosa Parks",
-            "Robert Clive",
             "Earl Warren",
-            "George Wallace"
+            "George Wallace",
+            "Thurgood Marshall"
           ],
           "a": "Rosa Parks",
           "answer": "Rosa Parks",
@@ -11165,9 +11165,9 @@
           "question": "Why were British Black and Asian activists more than imitators of US protests?",
           "options": [
             "Proud anti-colonial roots and Indian Workers’ Associations",
-            "Written Jim Crow state laws",
-            "They never used boycotts",
-            "They banned trade unions"
+            "Strict Jim Crow statutes copied from Southern state codes",
+            "Direct funding and speakers sent weekly by the US Senate",
+            "Existing British laws that already outlawed all racial bias"
           ],
           "a": "Proud anti-colonial roots and Indian Workers’ Associations",
           "answer": "Proud anti-colonial roots and Indian Workers’ Associations",
@@ -11180,9 +11180,9 @@
           "question": "Which two other global struggles echoed US Civil Rights methods in the late 1960s?",
           "options": [
             "Northern Ireland marches and Indigenous Australian campaigns",
-            "Russian Tsars and medieval crusades",
-            "Roman legions and Spanish galleons",
-            "French kings and British railways"
+            "British suffragette rallies and Indian salt protests",
+            "French resistance networks and Italian factory strikes",
+            "Irish Home Rule debates and South African gold miners’ unions"
           ],
           "a": "Northern Ireland marches and Indigenous Australian campaigns",
           "answer": "Northern Ireland marches and Indigenous Australian campaigns",
@@ -11195,9 +11195,9 @@
           "question": "How is 1960s transatlantic civil rights protest best described?",
           "options": [
             "A two-way exchange linking US tactics and local roots",
-            "A one-way American law",
-            "A purely sports event",
-            "An accidental bus strike"
+            "A single campaign directed straight from Washington",
+            "A series of unconnected strikes across factory towns",
+            "A legal dispute limited strictly to American state courts"
           ],
           "a": "A two-way exchange linking US tactics and local roots",
           "answer": "A two-way exchange linking US tactics and local roots",

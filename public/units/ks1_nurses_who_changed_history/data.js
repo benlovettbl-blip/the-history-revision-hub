@@ -601,67 +601,73 @@ window.ks1_nurses_who_changed_history_data = {
           "question": "What is a safe place where nurses help sick people?",
           "options": [
             "A hospital",
-            "A bakery",
-            "A pier"
+            "A bread shop",
+            "A toy shop"
           ],
           "answer": "A hospital",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q1.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q1.mp3",
+          "explanation": "A hospital is a safe place where kind nurses and doctors help sick people get better."
         },
         {
           "question": "What were many old 1850s hospitals like?",
           "options": [
-            "Bright with Wi-Fi",
+            "Bright and empty",
             "Dark and crowded",
-            "Built of glass"
+            "Big and spotless"
           ],
           "answer": "Dark and crowded",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q2.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q2.mp3",
+          "explanation": "Old 1850s hospitals were dark, dusty, and full, with shut windows and very few clean sheets."
         },
         {
           "question": "Had doctors proved modern germ theory in 1854?",
           "options": [
-            "Yes, in 1666",
-            "Yes, every school knew",
+            "Yes, long ago",
+            "Yes, in 1854",
             "No, not yet"
           ],
           "answer": "No, not yet",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q3.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q3.mp3",
+          "explanation": "Doctors in 1854 did not yet know how tiny germs spread around hospital wards."
         },
         {
           "question": "What tool helps listen to a heartbeat?",
           "options": [
-            "A kettle",
+            "A warm blanket",
             "A stethoscope",
-            "A wooden block"
+            "A wooden spoon"
           ],
           "answer": "A stethoscope",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q4.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q4.mp3",
+          "explanation": "Doctors and nurses use a stethoscope to listen carefully to heartbeats and gentle breathing."
         },
         {
           "question": "How are modern NHS hospitals different from 1854?",
           "options": [
             "Clean, bright, and trained",
-            "Dark and dusty",
-            "No soap allowed"
+            "Dark, dusty, and crowded",
+            "Warm, empty, and unwashed"
           ],
           "answer": "Clean, bright, and trained",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q5.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q5.mp3",
+          "explanation": "Modern NHS hospitals are bright and clean, with fresh sheets, soap, and trained nurses."
         },
         {
           "question": "About how long ago were the 1850s?",
           "options": [
-            "Two weeks ago",
-            "Ten years ago",
+            "About ten years ago",
+            "About fifty years ago",
             "Over 170 years ago"
           ],
           "answer": "Over 170 years ago",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q6.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l01_q6.mp3",
+          "explanation": "The 1850s were over 170 years ago, long before our grandparents were born."
         }
       ],
       "workbook_stages": [
@@ -1023,13 +1029,14 @@ window.ks1_nurses_who_changed_history_data = {
         {
           "question": "What job did Florence dream of doing?",
           "options": [
-            "Becoming a baker",
+            "Hosting fine parties",
             "Becoming a nurse",
-            "Sailing a pirate ship"
+            "Running a big shop"
           ],
           "answer": "Becoming a nurse",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q1.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q1.mp3",
+          "explanation": "Even though her family wanted fancy parties, Florence bravely chose to train as a nurse."
         },
         {
           "question": "Who asked Florence to lead nurses in 1854?",
@@ -1040,29 +1047,32 @@ window.ks1_nurses_who_changed_history_data = {
           ],
           "answer": "Sidney Herbert",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q2.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q2.mp3",
+          "explanation": "Minister Sidney Herbert wrote to Florence and asked her to lead nurses to the Crimea."
         },
         {
           "question": "How many nurses sailed with Florence?",
           "options": [
-            "Only 2",
-            "1000",
+            "12 nurses",
+            "80 nurses",
             "38 nurses"
           ],
           "answer": "38 nurses",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q3.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q3.mp3",
+          "explanation": "Florence chose 38 nurses to sail across the sea with soap, clothes, and care."
         },
         {
           "question": "How did Florence travel to Scutari?",
           "options": [
             "By steam ship",
-            "By rocket",
-            "By bicycle"
+            "By wooden cart",
+            "By rowing boat"
           ],
           "answer": "By steam ship",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q4.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q4.mp3",
+          "explanation": "Florence and her team travelled across the sea on a long voyage by steam ship."
         },
         {
           "question": "Which British monarch thanked Florence?",
@@ -1073,18 +1083,20 @@ window.ks1_nurses_who_changed_history_data = {
           ],
           "answer": "Queen Victoria",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q5.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q5.mp3",
+          "explanation": "Queen Victoria read about Florence’s brave care and sent her a kind thank-you letter."
         },
         {
           "question": "What kind nickname did people give Florence?",
           "options": [
-            "The Loud Mayor",
-            "The Fast Pilot",
+            "The Kind Captain",
+            "The Queen’s Baker",
             "The Soldier’s Friend"
           ],
           "answer": "The Soldier’s Friend",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q6.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l02_q6.mp3",
+          "explanation": "People called Florence the Soldier’s Friend because she cared so kindly for sick soldiers."
         }
       ],
       "workbook_stages": [
@@ -1446,68 +1458,74 @@ window.ks1_nurses_who_changed_history_data = {
         {
           "question": "What did Florence use to walk safely past beds at night?",
           "options": [
-            "A mobile phone",
+            "A shiny bell",
             "A small lamp",
-            "A TV screen"
+            "A thick book"
           ],
           "answer": "A small lamp",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q1.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q1.mp3",
+          "explanation": "With no electric lights in 1854, Florence carried a small lamp past the beds."
         },
         {
           "question": "Why did Florence draw her famous rose chart?",
           "options": [
             "To show clean wards saved lives",
-            "To paint flowers",
-            "To draw London"
+            "To paint a picture of flowers",
+            "To draw a map of London roads"
           ],
           "answer": "To show clean wards saved lives",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q2.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q2.mp3",
+          "explanation": "Florence loved maths and drew a rose chart showing clean wards saved hundreds of lives."
         },
         {
           "question": "Where did Florence open her famous nursing school?",
           "options": [
-            "Pudding Lane",
-            "Blackpool Pier",
+            "St Paul’s Cathedral",
+            "Buckingham Palace",
             "St Thomas’ Hospital"
           ],
           "answer": "St Thomas’ Hospital",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q3.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q3.mp3",
+          "explanation": "Back in London, Florence opened a nursing school at St Thomas’ Hospital to train nurses."
         },
         {
           "question": "What did nurses scrub with to fight dirt?",
           "options": [
-            "Mud",
+            "Dry cloth and dust",
             "Soap and hot water",
-            "Cold sand"
+            "Cold water and salt"
           ],
           "answer": "Soap and hot water",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q4.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q4.mp3",
+          "explanation": "Florence’s nurses scrubbed floors with soap and hot water to make the wards clean."
         },
         {
           "question": "What did the big shrinking blue wedges on her chart show?",
           "options": [
             "Fewer soldiers died",
-            "More rain fell",
-            "Ships ran late"
+            "Fewer ships sailed",
+            "More soldiers arrived"
           ],
           "answer": "Fewer soldiers died",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q5.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q5.mp3",
+          "explanation": "The shrinking blue shapes on Florence’s chart showed that clean air and soap saved lives."
         },
         {
           "question": "What did Florence’s team open to bring fresh air inside?",
           "options": [
-            "Ovens",
-            "Brick walls",
+            "Cupboards",
+            "Coal cellars",
             "Windows"
           ],
           "answer": "Windows",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q6.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l03_q6.mp3",
+          "explanation": "They opened the hospital windows wide so cool fresh air could blow through the wards."
         }
       ],
       "workbook_stages": [
@@ -1875,7 +1893,8 @@ window.ks1_nurses_who_changed_history_data = {
           ],
           "answer": "Jamaica",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q1.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q1.mp3",
+          "explanation": "Mary Seacole was born in sunny Kingston, Jamaica, in 1805, and grew up helping others."
         },
         {
           "question": "Who taught Mary herbal medicine?",
@@ -1886,51 +1905,56 @@ window.ks1_nurses_who_changed_history_data = {
           ],
           "answer": "Her mother",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q2.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q2.mp3",
+          "explanation": "Mary’s mother was a kind doctress who taught her how to mix herbs and soups."
         },
         {
           "question": "What happened when Mary asked to join Florence’s team?",
           "options": [
+            "They said yes fast",
             "She led Scutari",
-            "She flew a plane",
             "Officials said no"
           ],
           "answer": "Officials said no",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q3.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q3.mp3",
+          "explanation": "Sad to say, officials in London turned Mary down when she asked to join Florence."
         },
         {
           "question": "What did Mary do next?",
           "options": [
-            "Went home sad",
+            "Sailed back home to rest",
             "Paid her own way to help",
-            "Became a baker"
+            "Opened a London bread shop"
           ],
           "answer": "Paid her own way to help",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q4.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q4.mp3",
+          "explanation": "Mary never gave up and bought her own ship ticket to go and help soldiers."
         },
         {
           "question": "What word meant a caring Jamaican woman healer?",
           "options": [
             "Doctress",
-            "Pilot",
-            "Mayor"
+            "Merchant",
+            "Captain"
           ],
           "answer": "Doctress",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q5.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q5.mp3",
+          "explanation": "A doctress was a respected Jamaican woman healer who cared for sick travellers and soldiers."
         },
         {
           "question": "What tool helps grind dried herbs by hand?",
           "options": [
-            "A bucket",
-            "A bicycle",
+            "A bucket of soap",
+            "A pan and spoon",
             "A mortar and pestle"
           ],
           "answer": "A mortar and pestle",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q6.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l04_q6.mp3",
+          "explanation": "Mary could grind dried herbs with a mortar and pestle to make soothing care."
         }
       ],
       "workbook_stages": [
@@ -2293,45 +2317,49 @@ window.ks1_nurses_who_changed_history_data = {
           "question": "What did Mary call her building near Balaklava?",
           "options": [
             "The British Hotel",
-            "St Paul’s Hall",
-            "The Big Pier"
+            "The Scutari Ward",
+            "The London Inn"
           ],
           "answer": "The British Hotel",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q1.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q1.mp3",
+          "explanation": "Mary named her cosy wooden hut near Balaklava the British Hotel, opening it in 1855."
         },
         {
           "question": "Did Mary work inside Florence’s Scutari hospital?",
           "options": [
-            "Yes, every day",
+            "Yes, she scrubbed wards",
             "No, she ran her own place",
-            "She owned Scutari"
+            "Yes, she lived at Scutari"
           ],
           "answer": "No, she ran her own place",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q2.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q2.mp3",
+          "explanation": "Mary did not work at Scutari; instead, she ran her own British Hotel near Balaklava."
         },
         {
           "question": "What nickname did grateful soldiers give Mary?",
           "options": [
-            "Lady Lamp",
-            "Captain Ship",
+            "Lady of Scutari",
+            "Auntie Kingston",
             "Mother Seacole"
           ],
           "answer": "Mother Seacole",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q3.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q3.mp3",
+          "explanation": "Grateful soldiers loved Mary’s warm smile and gentle care, so they called her Mother Seacole."
         },
         {
           "question": "What did Mary serve to help sick, tired soldiers?",
           "options": [
-            "Plastic toys",
+            "Cold water and dry oats",
             "Hot soup and herbal care",
-            "Cold mud"
+            "Cold milk and bread"
           ],
           "answer": "Hot soup and herbal care",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q4.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q4.mp3",
+          "explanation": "Mary cooked hot soup, baked bread, and mixed soothing herbs for tired and hurt soldiers."
         },
         {
           "question": "What year did the British Hotel open?",
@@ -2342,18 +2370,20 @@ window.ks1_nurses_who_changed_history_data = {
           ],
           "answer": "1855",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q5.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q5.mp3",
+          "explanation": "Mary’s British Hotel opened its doors near Balaklava in 1855, during the Crimean War."
         },
         {
           "question": "Who sketched Mrs Seacole’s real hut?",
           "options": [
-            "Samuel Pepys",
-            "John Logie Baird",
+            "Florence Nightingale",
+            "Minister Herbert",
             "Lady Alicia Blackwood"
           ],
           "answer": "Lady Alicia Blackwood",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q6.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l05_q6.mp3",
+          "explanation": "Lady Alicia Blackwood was a real visitor who drew a picture of Mary’s wooden hut."
         }
       ],
       "workbook_stages": [
@@ -2721,62 +2751,68 @@ window.ks1_nurses_who_changed_history_data = {
           ],
           "answer": "A statue",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q1.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q1.mp3",
+          "explanation": "A statue is a lasting stone or metal model built to honour someone very special."
         },
         {
           "question": "What did Mary Seacole write in 1857?",
           "options": [
             "A book of her life story",
-            "A toy list",
-            "A bus map"
+            "A letter to the Queen",
+            "A chart of clean beds"
           ],
           "answer": "A book of her life story",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q2.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q2.mp3",
+          "explanation": "In 1857, Mary wrote a wonderful book telling the story of her brave life."
         },
         {
           "question": "Where does Mary Seacole’s statue stand?",
           "options": [
-            "Blackpool Beach",
-            "York Shambles",
+            "Buckingham Palace",
+            "The Tower of London",
             "St Thomas’ Hospital"
           ],
           "answer": "St Thomas’ Hospital",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q3.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q3.mp3",
+          "explanation": "Mary Seacole’s proud statue stands right outside St Thomas’ Hospital in London for all to see."
         },
         {
           "question": "What object does Florence hold on her statue?",
           "options": [
             "Her lamp",
-            "A guitar",
-            "A bucket of sand"
+            "A rose chart",
+            "A soup spoon"
           ],
           "answer": "Her lamp",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q4.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q4.mp3",
+          "explanation": "Florence’s bronze statue in London shows her holding up her small lamp with pride."
         },
         {
           "question": "Who should we remember from this unit?",
           "options": [
-            "Only Florence",
+            "Only Florence’s nurses",
             "Both Florence and Mary",
             "Only Queen Victoria"
           ],
           "answer": "Both Florence and Mary",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q5.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q5.mp3",
+          "explanation": "Both Florence and Mary helped sick soldiers bravely, so we remember them both together!"
         },
         {
           "question": "What do nurses STILL do today thanks to their ideas?",
           "options": [
-            "Ignore dirt",
-            "Leave windows locked",
+            "Keep windows shut tight",
+            "Leave floors unwashed",
             "Keep wards clean and kind"
           ],
           "answer": "Keep wards clean and kind",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q6.mp3"
+          "audio": "/audio/quiz/ks1_nurses_who_changed_history/nh_l06_q6.mp3",
+          "explanation": "Today’s NHS nurses still follow their rules: clean rooms, fresh air, good food, and kindness."
         }
       ],
       "workbook_stages": [

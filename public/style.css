@@ -90,7 +90,8 @@
 }
 
 [data-theme='primary'] .sidebar-logo span {
-  color: #94a3b8;
+  color: #cbd5e1;
+  opacity: 0.96;
 }
 
 [data-theme='primary'] .nav-item {
@@ -359,7 +360,7 @@ body {
 
 .sidebar-logo span {
   font-size: 0.78rem;
-  opacity: 0.72;
+  opacity: 0.94;
 }
 
 .sidebar-nav {
@@ -374,7 +375,7 @@ body {
   font-weight: 800;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: #64748b;
+  color: #94a3b8;
   padding: 9px 12px 2px 12px;
   user-select: none;
 }
@@ -7825,6 +7826,46 @@ body.sen-mode .header-tool-btn.btn-dyslexia.active {
   color: #ffffff !important;
   border-color: #b45309 !important;
   box-shadow: 0 2px 8px rgba(217, 119, 6, 0.3) !important;
+}
+
+/* Preserve WCAG AA light-on-dark contrast when Easy Read (sen-mode) is active on dark/space theme */
+html[data-theme='space'] body.sen-mode {
+  --text-main: #f8fafc !important;
+  --text-muted: #cbd5e1 !important;
+  color: #f8fafc !important;
+}
+html[data-theme='space'] body.sen-mode .hh-da-trigger.is-has-active {
+  background: rgba(30, 64, 175, 0.65) !important;
+  border-color: #93c5fd !important;
+  color: #f8fafc !important;
+}
+html[data-theme='space'] body.sen-mode .app-sidebar .sidebar-logo h2,
+html[data-theme='primary'] body.sen-mode .app-sidebar .sidebar-logo h2,
+body.sen-mode.dark-mode .app-sidebar .sidebar-logo h2 {
+  color: #f8fafc !important;
+}
+html[data-theme='space'] body.sen-mode .app-sidebar .sidebar-logo span,
+html[data-theme='primary'] body.sen-mode .app-sidebar .sidebar-logo span,
+body.sen-mode.dark-mode .app-sidebar .sidebar-logo span {
+  color: #cbd5e1 !important;
+  opacity: 1 !important;
+}
+html[data-theme='space'] body.sen-mode .app-sidebar .nav-item:not(.active),
+html[data-theme='primary'] body.sen-mode .app-sidebar .nav-item:not(.active),
+body.sen-mode.dark-mode .app-sidebar .nav-item:not(.active) {
+  color: #e2e8f0 !important;
+}
+html[data-theme='space'] body.sen-mode .app-sidebar .nav-item.active,
+html[data-theme='primary'] body.sen-mode .app-sidebar .nav-item.active,
+body.sen-mode.dark-mode .app-sidebar .nav-item.active,
+body.sen-mode .app-sidebar .nav-item.active {
+  color: #3730a3 !important;
+}
+html[data-theme='space'] body.sen-mode .app-sidebar .sidebar-nav-group-label,
+html[data-theme='space'] body.sen-mode .app-sidebar .sidebar-unit-group-label,
+html[data-theme='primary'] body.sen-mode .app-sidebar .sidebar-nav-group-label,
+html[data-theme='primary'] body.sen-mode .app-sidebar .sidebar-unit-group-label {
+  color: #cbd5e1 !important;
 }
 
 /* Mobile Brand Title in Header */
@@ -20111,7 +20152,7 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
   font-size: 0.66rem;
   text-transform: uppercase;
   letter-spacing: 0.09em;
-  color: rgba(255, 255, 255, 0.42);
+  color: rgba(226, 232, 240, 0.85);
   font-weight: 800;
   user-select: none;
 }
@@ -26953,9 +26994,11 @@ body:is(.ks1-mode-active, .ks2-mode-active)
     .sidebar-explore-summary,
     .sidebar-staff-summary,
     .sidebar-accordion-toggle,
+    .sidebar-units-toggle,
+    #sidebar-units-header span,
     .theme-label
   ) {
-  color: #6b5f50 !important;
+  color: #57534e !important;
 }
 
 :root:not([data-theme='space'])

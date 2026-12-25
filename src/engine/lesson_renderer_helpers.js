@@ -4804,8 +4804,7 @@ export function renderLessonLaunchpad({
         data-action="switch-launchpad-tab"
         data-tab="${tab.key}"
         onclick="if(!this.closest('[popover]')&&this.scrollIntoView){this.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}"
-        role="${isMenuItem ? 'button' : 'tab'}"
-        aria-selected="${isActive ? 'true' : 'false'}"
+        ${isMenuItem ? 'role="button"' : `aria-pressed="${isActive ? 'true' : 'false'}"`}
         title="${tab.label}">
         <i class="${tab.icon}"></i>
         ${labelDualHtml}
@@ -4821,7 +4820,7 @@ export function renderLessonLaunchpad({
   return `
     <div class="lesson-launchpad-container" id="lesson-launchpad-${lesson.id || 'current'}">
       <div class="launchpad-bar">
-        <div class="launchpad-tabs-group" role="tablist">
+        <div class="launchpad-tabs-group" role="toolbar" aria-label="Lesson study tools">
           ${primaryTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
           ${groupSepHtml}
           ${overviewTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}

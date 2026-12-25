@@ -5054,7 +5054,7 @@ window.UNIT_DATA = {
             "She funded her British Hotel serving hot food and remedies",
             "She built London’s Great Exhibition out of iron girders",
             "She wired electric telegraphs across wounded hospital wards",
-            "She taught computer algorithms to nurses in Jamaica"
+            "She ran a royal nursing school inside Windsor Castle"
           ],
           "answer": "She funded her British Hotel serving hot food and remedies",
           "a": "She funded her British Hotel serving hot food and remedies",

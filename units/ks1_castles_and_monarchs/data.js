@@ -601,67 +601,79 @@ window.ks1_castles_and_monarchs_data = {
           "question": "What is a big grassy hill built under an early castle?",
           "options": [
             "A motte",
-            "A bus",
-            "A slate"
+            "A moat",
+            "A keep",
+            "A bridge"
           ],
           "answer": "A motte",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q1.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q1.mp3",
+          "explanation": "A motte is a steep grassy hill piled up under an early castle tower."
         },
         {
           "question": "Why did builders switch from wood to stone?",
           "options": [
-            "Wood floats",
+            "Wood lasted longer in the rain",
             "Stone is stronger and safer",
-            "Stone is soft"
+            "Stone stayed lighter to carry",
+            "Stone was easier to cut neatly"
           ],
           "answer": "Stone is stronger and safer",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q2.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q2.mp3",
+          "explanation": "Wood could rot or burn, so thick stone walls kept castles strong for centuries."
         },
         {
           "question": "What famous stone tower stands in London?",
           "options": [
-            "Big Wheel",
-            "Pudding Tower",
-            "White Tower"
+            "Bell Tower",
+            "Salt Tower",
+            "White Tower",
+            "West Gate"
           ],
           "answer": "White Tower",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q3.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q3.mp3",
+          "explanation": "The White Tower is the giant square stone keep beside the River Thames."
         },
         {
           "question": "Who built the White Tower after 1066?",
           "options": [
-            "Orville Wright",
+            "King Charles III",
             "King William I",
-            "Samuel Pepys"
+            "Queen Victoria",
+            "King Edward I"
           ],
           "answer": "King William I",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q4.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q4.mp3",
+          "explanation": "King William I built the White Tower after coming to England in 1066."
         },
         {
           "question": "What famous cloth tells the story of 1066?",
           "options": [
             "Bayeux Tapestry",
-            "A picnic rug",
-            "A bed sheet"
+            "Windsor Cloth",
+            "Royal Blanket",
+            "London Banner"
           ],
           "answer": "Bayeux Tapestry",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q5.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q5.mp3",
+          "explanation": "People stitched King William's story into the long wool Bayeux Tapestry long ago."
         },
         {
           "question": "Who still guides visitors inside the Tower of London?",
           "options": [
-            "Astronauts",
             "Bakers",
-            "Beefeaters"
+            "Builders",
+            "Beefeaters",
+            "Musicians"
           ],
           "answer": "Beefeaters",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q6.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l01_q6.mp3",
+          "explanation": "Friendly Beefeaters live at the Tower and share its long story with visitors."
         }
       ],
       "workbook_stages": [
@@ -1024,67 +1036,79 @@ window.ks1_castles_and_monarchs_data = {
           "question": "What wide ring of water went around Bodiam Castle?",
           "options": [
             "A moat",
-            "A bath",
-            "A cup"
+            "A pond",
+            "A well",
+            "A ditch"
           ],
           "answer": "A moat",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q1.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q1.mp3",
+          "explanation": "A moat was a wide ring of cool water around the stone castle walls."
         },
         {
           "question": "What heavy sliding gate protected the doorway?",
           "options": [
-            "A tent",
+            "A drawbridge",
             "A portcullis",
-            "A curtain"
+            "A wood door",
+            "A tall arch"
           ],
           "answer": "A portcullis",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q2.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q2.mp3",
+          "explanation": "A heavy iron portcullis slid down tight to keep the castle safe at night."
         },
         {
           "question": "What bumpy stone walls sit at the very top?",
           "options": [
-            "Chairs",
-            "Bookshelves",
-            "Battlements"
+            "Bridges",
+            "Towers",
+            "Battlements",
+            "Courtyards"
           ],
           "answer": "Battlements",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q3.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q3.mp3",
+          "explanation": "Battlements were the bumpy stone walls where guards watched across the green hills."
         },
         {
           "question": "Why did towers have twisting spiral stairs?",
           "options": [
-            "To slide down",
+            "To keep rain off the stairs",
             "To save space going high",
-            "To hide beds"
+            "To stay warm inside towers",
+            "To let in more sunlight"
           ],
           "answer": "To save space going high",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q4.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q4.mp3",
+          "explanation": "Twisting spiral stairs curved inside round towers to save lots of indoor space."
         },
         {
           "question": "Who built Conwy Castle in Wales?",
           "options": [
             "King Edward I",
-            "Bessie Coleman",
-            "Anthony Trollope"
+            "King William I",
+            "Queen Victoria",
+            "Elizabeth II"
           ],
           "answer": "King Edward I",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q5.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q5.mp3",
+          "explanation": "King Edward I built Conwy Castle beside the river and sea in Wales."
         },
         {
           "question": "How did visitors cross over a castle moat?",
           "options": [
-            "By rocket",
-            "By plane",
-            "Over a bridge"
+            "Through a tunnel",
+            "Across the grass",
+            "Over a bridge",
+            "Down a stone step"
           ],
           "answer": "Over a bridge",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q6.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l02_q6.mp3",
+          "explanation": "Visitors walked across a small bridge right over the cool water moat."
         }
       ],
       "workbook_stages": [
@@ -1447,67 +1471,79 @@ window.ks1_castles_and_monarchs_data = {
           "question": "What was the biggest eating room in a castle?",
           "options": [
             "Great Hall",
-            "Play shed",
-            "Post office"
+            "Gatehouse",
+            "Kitchen",
+            "Courtyard"
           ],
           "answer": "Great Hall",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q1.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q1.mp3",
+          "explanation": "The Great Hall was the biggest room where everyone ate warm meals together."
         },
         {
           "question": "Where did castle cooks bake bread and stew?",
           "options": [
-            "In a freezer",
+            "Over a small brass lamp",
             "Over a big brick fire",
-            "On a bus"
+            "Beside a cool stone well",
+            "Inside a big wooden box"
           ],
           "answer": "Over a big brick fire",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q2.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q2.mp3",
+          "explanation": "Castle cooks boiled soup and baked bread over crackling open kitchen fires."
         },
         {
           "question": "What word means a big joyful meal with music?",
           "options": [
             "A moat",
-            "A map",
-            "A feast"
+            "A gate",
+            "A feast",
+            "A tower"
           ],
           "answer": "A feast",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q3.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q3.mp3",
+          "explanation": "A feast was a joyful castle meal filled with pies, music, and jokes."
         },
         {
           "question": "Who told funny jokes during a castle feast?",
           "options": [
-            "A pilot",
+            "A baker",
             "A jester",
-            "A baker"
+            "A smith",
+            "A guard"
           ],
           "answer": "A jester",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q4.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q4.mp3",
+          "explanation": "A cheerful jester told funny jokes to make feast guests laugh together."
         },
         {
           "question": "What heavy shiny clothes did guards wear?",
           "options": [
             "Metal armour",
-            "Soft pyjamas",
-            "Wool hats"
+            "Velvet cloaks",
+            "Linen tunics",
+            "Woollen caps"
           ],
           "answer": "Metal armour",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q5.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q5.mp3",
+          "explanation": "Smiths shaped strong plates of metal armour for guards to wear."
         },
         {
           "question": "What kept cold stone castle walls warmer?",
           "options": [
-            "Ice blocks",
-            "Plastic bags",
-            "Woven wool hangings"
+            "Smooth clay tiles",
+            "Flat wooden shutters",
+            "Woven wool hangings",
+            "Tall brass lanterns"
           ],
           "answer": "Woven wool hangings",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q6.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l03_q6.mp3",
+          "explanation": "Colourful woven wool hangings blocked chilly drafts and brightened stone castle walls."
         }
       ],
       "workbook_stages": [
@@ -1870,67 +1906,79 @@ window.ks1_castles_and_monarchs_data = {
           "question": "What word means a king or queen who rules a country?",
           "options": [
             "A monarch",
-            "A canal",
-            "A brick"
+            "A painter",
+            "A baker",
+            "A builder"
           ],
           "answer": "A monarch",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q1.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q1.mp3",
+          "explanation": "A monarch is a king or queen who rules over a country."
         },
         {
           "question": "How did people see Queen Elizabeth I with no cameras?",
           "options": [
-            "On phones",
+            "In woven rugs",
             "In paintings",
-            "On TV"
+            "On carved wood",
+            "In story songs"
           ],
           "answer": "In paintings",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q2.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q2.mp3",
+          "explanation": "With no cameras yet, artists painted Queen Elizabeth I in bright oil paint."
         },
         {
           "question": "Which Queen ruled during VR postboxes and steam trains?",
           "options": [
             "Elizabeth I",
-            "Mary Seacole",
-            "Queen Victoria"
+            "Elizabeth II",
+            "Queen Victoria",
+            "Queen Anne"
           ],
           "answer": "Queen Victoria",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q3.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q3.mp3",
+          "explanation": "Queen Victoria ruled when Britain built steam trains, brick schools, and VR postboxes."
         },
         {
           "question": "What sparkling hat do monarchs wear on special days?",
           "options": [
-            "A swimming cap",
+            "A cap",
             "A crown",
-            "A helmet"
+            "A hood",
+            "A bonnet"
           ],
           "answer": "A crown",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q4.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q4.mp3",
+          "explanation": "Monarchs wear a sparkling gold crown with bright jewels on special days."
         },
         {
           "question": "Who ruled LONGER AGO: Elizabeth I or Victoria?",
           "options": [
             "Elizabeth I (1558)",
             "Victoria (1837)",
-            "Same year"
+            "Elizabeth II (1952)",
+            "Charles III (2022)"
           ],
           "answer": "Elizabeth I (1558)",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q5.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q5.mp3",
+          "explanation": "Queen Elizabeth I became queen in 1558, long before Victoria in 1837."
         },
         {
           "question": "How long did Queen Victoria rule Britain?",
           "options": [
-            "2 weeks",
-            "5 years",
-            "Over 63 years"
+            "About 10 years",
+            "Around 25 years",
+            "Over 63 years",
+            "Under 5 years"
           ],
           "answer": "Over 63 years",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q6.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l04_q6.mp3",
+          "explanation": "Queen Victoria ruled Britain from 1837 until 1901, for over 63 years."
         }
       ],
       "workbook_stages": [
@@ -2293,67 +2341,79 @@ window.ks1_castles_and_monarchs_data = {
           "question": "How many years did Queen Elizabeth II serve Britain?",
           "options": [
             "70 years",
-            "2 years",
-            "5 months"
+            "10 years",
+            "25 years",
+            "40 years"
           ],
           "answer": "70 years",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q1.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q1.mp3",
+          "explanation": "Queen Elizabeth II served Britain from 1952 to 2022 for 70 wonderful years."
         },
         {
           "question": "Who is Britain’s monarch today?",
           "options": [
             "King Edward I",
             "King Charles III",
-            "Orville Wright"
+            "King William I",
+            "King Henry VIII"
           ],
           "answer": "King Charles III",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q2.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q2.mp3",
+          "explanation": "King Charles III is our monarch today and loves green trees and parks."
         },
         {
           "question": "When do kings and queens wear the heavy crown?",
           "options": [
-            "In the bath",
-            "At bedtime",
-            "On big special days"
+            "At breakfast every day",
+            "While walking in parks",
+            "On big special days",
+            "When reading storybooks"
           ],
           "answer": "On big special days",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q3.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q3.mp3",
+          "explanation": "The heavy gold crown is saved carefully for very big royal occasions."
         },
         {
           "question": "Where are Britain’s real crowns kept safe?",
           "options": [
-            "Under a bridge",
+            "Inside Buckingham Palace hall",
             "Inside the Tower of London",
-            "Inside a bus"
+            "Inside a room at Windsor Castle",
+            "Inside a safe hall in Conwy"
           ],
           "answer": "Inside the Tower of London",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q4.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q4.mp3",
+          "explanation": "The glittering Crown Jewels stay safe inside the Tower of London with Beefeaters."
         },
         {
           "question": "How do towns celebrate big royal days?",
           "options": [
             "Street parties & bunting",
-            "Hiding indoors",
-            "Turning lights off"
+            "Quiet mornings in bed",
+            "Staying indoors all day",
+            "Closing every local park"
           ],
           "answer": "Street parties & bunting",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q5.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q5.mp3",
+          "explanation": "Towns celebrate royal days with bright bunting, cake, street parties, and paper crowns."
         },
         {
           "question": "Why did Queen Elizabeth II wear bright coats?",
           "options": [
-            "To hide",
-            "To stay chilly",
-            "So crowds could spot her"
+            "To match every stone wall",
+            "To stay cool on warm days",
+            "So crowds could spot her",
+            "So painters saw her smile"
           ],
           "answer": "So crowds could spot her",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q6.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l05_q6.mp3",
+          "explanation": "Her bright pink and blue coats helped cheering crowds spot her smile quickly."
         }
       ],
       "workbook_stages": [
@@ -2716,67 +2776,79 @@ window.ks1_castles_and_monarchs_data = {
           "question": "What grand bright home do modern monarchs use?",
           "options": [
             "A palace",
-            "A tent",
-            "A canal boat"
+            "A tower",
+            "A barn",
+            "A cottage"
           ],
           "answer": "A palace",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q1.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q1.mp3",
+          "explanation": "Modern monarchs live in bright, warm palaces with large windows and no moats."
         },
         {
           "question": "Which is the oldest lived-in castle in the world?",
           "options": [
             "Bodiam Castle",
             "Windsor Castle",
-            "Space station"
+            "Conwy Castle",
+            "York Keep"
           ],
           "answer": "Windsor Castle",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q2.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q2.mp3",
+          "explanation": "Windsor Castle blends thick old stone walls with warm rooms people still use."
         },
         {
           "question": "Does Buckingham Palace have a wide water moat?",
           "options": [
-            "Yes, huge!",
-            "Two moats",
-            "No moat!"
+            "Yes, one moat!",
+            "Yes, two moats!",
+            "No moat!",
+            "Yes, a lake moat!"
           ],
           "answer": "No moat!",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q3.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q3.mp3",
+          "explanation": "Buckingham Palace is a modern royal home without a moat or drawbridge."
         },
         {
           "question": "How are modern palace windows different from 1066?",
           "options": [
-            "Tiny slits",
+            "Tiny thin stone slits",
             "Wide and bright glass",
-            "Made of mud"
+            "Narrow wooden shutters",
+            "Small round cloth holes"
           ],
           "answer": "Wide and bright glass",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q4.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q4.mp3",
+          "explanation": "Old castles had tiny slits, while modern palaces have wide bright glass windows."
         },
         {
           "question": "Why do families still visit old castles today?",
           "options": [
             "To explore and learn",
-            "To hide cars",
-            "To buy TVs"
+            "To stay warm in winter",
+            "To bake loaves of bread",
+            "To live there all year"
           ],
           "answer": "To explore and learn",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q5.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q5.mp3",
+          "explanation": "Families explore old castles today to climb stone steps and hear real stories."
         },
         {
           "question": "Who built the first castles in England in 1066?",
           "options": [
-            "Orville Wright",
-            "Anthony Trollope",
-            "King William I"
+            "King Edward I",
+            "Elizabeth I",
+            "King William I",
+            "Victoria"
           ],
           "answer": "King William I",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q6.mp3"
+          "audio": "/audio/quiz/ks1_castles_and_monarchs/cm_l06_q6.mp3",
+          "explanation": "King William I built England's first strong castles starting back in 1066."
         }
       ],
       "workbook_stages": [

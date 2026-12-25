@@ -601,67 +601,79 @@
           "question": "What made the Montgolfier balloon float upward?",
           "options": [
             "Hot air",
-            "Heavy bricks",
-            "Cold ice"
+            "Cool rain",
+            "Fast wind",
+            "Sea water"
           ],
           "answer": "Hot air",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q1.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q1.mp3",
+          "explanation": "Well done! Warm smoke filled the cloth bag, and hot air rises up into the sky."
         },
         {
           "question": "Which animals took the first balloon test ride?",
           "options": [
-            "Lions and bears",
+            "Horse, goat, and pigeon",
             "Sheep, duck, and rooster",
-            "Two sharks"
+            "Pig, goose, and rabbit",
+            "Cow, chicken, and frog"
           ],
           "answer": "Sheep, duck, and rooster",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q2.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q2.mp3",
+          "explanation": "Great remembering! Those three farm animals floated safely for eight minutes before people tried."
         },
         {
           "question": "In what year did the Montgolfier brothers launch?",
           "options": [
             "1969",
             "1666",
-            "1783"
+            "1783",
+            "1903"
           ],
           "answer": "1783",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q3.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q3.mp3",
+          "explanation": "Spot on! The two French brothers launched their painted cloth balloon in 1783."
         },
         {
           "question": "What problem did hot-air balloons have?",
           "options": [
-            "Too heavy to float",
+            "Too tiny to see",
             "Hard to steer",
-            "Too loud"
+            "Too loud to fly",
+            "Too flat to rise"
           ],
           "answer": "Hard to steer",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q4.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q4.mp3",
+          "explanation": "Yes! Balloons had no wings or engine, so they drifted wherever the wind blew."
         },
         {
           "question": "What word means moving through the air?",
           "options": [
             "Flight",
-            "Brick",
-            "Statue"
+            "Harbour",
+            "Balloon",
+            "Compass"
           ],
           "answer": "Flight",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q5.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q5.mp3",
+          "explanation": "Brilliant word work! Flight means moving through the air above the ground."
         },
         {
           "question": "Who dreams up and builds something brand new?",
           "options": [
-            "A mayor",
-            "A baker",
-            "An inventor"
+            "A gardener",
+            "A traveller",
+            "An inventor",
+            "A shopkeeper"
           ],
           "answer": "An inventor",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q6.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l01_q6.mp3",
+          "explanation": "That’s right! Inventors imagine brand-new things and test how to build them."
         }
       ],
       "workbook_stages": [
@@ -1023,68 +1035,80 @@
         {
           "question": "What shop did the Wright brothers run first?",
           "options": [
-            "A bakery",
+            "A carriage shop",
             "A bicycle shop",
-            "A sweet shop"
+            "A bookshop",
+            "A flower shop"
           ],
           "answer": "A bicycle shop",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q1.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q1.mp3",
+          "explanation": "Yes! Fixing bicycle spokes and chains taught them how light machines balance."
         },
         {
           "question": "What rides on the wind without an engine?",
           "options": [
             "A glider",
-            "A bus",
-            "A brick"
+            "A biplane",
+            "A tractor",
+            "A steamer"
           ],
           "answer": "A glider",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q2.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q2.mp3",
+          "explanation": "Well done! A glider uses light wings to ride on strong wind without an engine."
         },
         {
           "question": "What living creatures taught them how to steer wings?",
           "options": [
             "Fish",
-            "Frogs",
-            "Birds"
+            "Bees",
+            "Birds",
+            "Bats"
           ],
           "answer": "Birds",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q3.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q3.mp3",
+          "explanation": "Great spotting! The brothers watched birds twist their wing tips to turn smoothly."
         },
         {
           "question": "Why did they test over soft sand dunes?",
           "options": [
-            "To build castles",
+            "Deep water & wide flat paths",
             "Strong wind & softer landings",
-            "To swim"
+            "Quiet skies & warm sunshine",
+            "Tall trees & shady picnic spots"
           ],
           "answer": "Strong wind & softer landings",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q4.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q4.mp3",
+          "explanation": "Clever thinking! Strong ocean wind lifted the wings, and soft sand cushioned bumps."
         },
         {
           "question": "What did they do when gliders crashed?",
           "options": [
             "Fixed mistakes & tried again",
-            "Gave up fast",
-            "Threw wood away"
+            "Stopped tests & sold the shop",
+            "Built a boat & sailed away",
+            "Hid the wings & went home"
           ],
           "answer": "Fixed mistakes & tried again",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q5.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q5.mp3",
+          "explanation": "That’s the spirit! They wrote notes on every bump, fixed their wings, and kept trying."
         },
         {
           "question": "What were the brothers’ first names?",
           "options": [
-            "Tom and Sam",
-            "Bob and Dan",
-            "Orville and Wilbur"
+            "George and Albert",
+            "Arthur and Ernest",
+            "Orville and Wilbur",
+            "Edward and Thomas"
           ],
           "answer": "Orville and Wilbur",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q6.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l02_q6.mp3",
+          "explanation": "Awesome! Orville and Wilbur Wright worked together as a brilliant inventor team."
         }
       ],
       "workbook_stages": [
@@ -1447,67 +1471,79 @@
           "question": "In what year did the Wright Flyer first fly?",
           "options": [
             "1903",
-            "1666",
+            "1783",
+            "1932",
             "1969"
           ],
           "answer": "1903",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q1.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q1.mp3",
+          "explanation": "Yes! On 17 December 1903, the wooden Wright Flyer lifted off at Kitty Hawk."
         },
         {
           "question": "How long did Orville’s very first flight last?",
           "options": [
-            "Two hours",
+            "15 minutes",
             "12 seconds",
-            "Five days"
+            "12 minutes",
+            "Two hours"
           ],
           "answer": "12 seconds",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q2.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q2.mp3",
+          "explanation": "Amazing fact! That very first powered flight lasted 12 seconds and flew about 120 feet."
         },
         {
           "question": "What is a flying machine with wings and an engine?",
           "options": [
-            "A boat",
-            "A kettle",
-            "An aeroplane"
+            "A hot-air balloon",
+            "A wind glider",
+            "An aeroplane",
+            "A wooden raft"
           ],
           "answer": "An aeroplane",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q3.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q3.mp3",
+          "explanation": "Spot on! An aeroplane uses both wings and an engine to fly and steer."
         },
         {
           "question": "Who flew the very first flight after winning a coin toss?",
           "options": [
             "Wilbur",
             "Orville",
-            "Samuel Pepys"
+            "Charlie",
+            "Arthur"
           ],
           "answer": "Orville",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q4.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q4.mp3",
+          "explanation": "Great recall! Orville won the coin toss and flew first, while Wilbur flew later."
         },
         {
           "question": "Who runs the controls and flies an aeroplane?",
           "options": [
             "A pilot",
-            "A baker",
-            "A mayor"
+            "A sailor",
+            "A builder",
+            "A potter"
           ],
           "answer": "A pilot",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q5.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q5.mp3",
+          "explanation": "Brilliant! A pilot is the trained person who steers and flies an aeroplane."
         },
         {
           "question": "About how many years after 1903 did humans land on the Moon?",
           "options": [
-            "2 years",
-            "500 years",
-            "66 years"
+            "12 years",
+            "29 years",
+            "66 years",
+            "100 years"
           ],
           "answer": "66 years",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q6.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l03_q6.mp3",
+          "explanation": "Incredible! Just 66 years after Kitty Hawk, astronauts stepped onto the Moon in 1969."
         }
       ],
       "workbook_stages": [
@@ -1870,67 +1906,79 @@
           "question": "What country did Bessie sail to for flying lessons?",
           "options": [
             "France",
+            "Spain",
             "Japan",
-            "Australia"
+            "Italy"
           ],
           "answer": "France",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q1.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q1.mp3",
+          "explanation": "Well done! US schools said no, so brave Bessie sailed across the sea to France."
         },
         {
           "question": "In what year did Bessie earn her pilot’s licence?",
           "options": [
-            "1666",
+            "1903",
             "1921",
+            "1932",
             "1969"
           ],
           "answer": "1921",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q2.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q2.mp3",
+          "explanation": "Yes! In 1921, Bessie Coleman became the first Black woman with a world pilot’s licence."
         },
         {
           "question": "What new language did Bessie learn?",
           "options": [
-            "Latin",
             "Spanish",
-            "French"
+            "Italian",
+            "French",
+            "German"
           ],
           "answer": "French",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q3.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q3.mp3",
+          "explanation": "Super work! She learned French so she could read books and join her flying school."
         },
         {
           "question": "Why did early pilots wear goggles?",
           "options": [
-            "For swimming",
+            "To see clearly under dark waves",
             "To block wind in open cockpits",
-            "To sleep"
+            "To hear engines over loud crowds",
+            "To keep raindrops off their maps"
           ],
           "answer": "To block wind in open cockpits",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q4.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q4.mp3",
+          "explanation": "Right! Early planes had open seats, so goggles kept rushing wind out of pilots’ eyes."
         },
         {
           "question": "What did cheering crowds nickname Bessie?",
           "options": [
             "Brave Bessie",
-            "Fast Mary",
-            "Quiet Sam"
+            "Lucky Lizzie",
+            "Speedy Susan",
+            "Happy Hannah"
           ],
           "answer": "Brave Bessie",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q5.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q5.mp3",
+          "explanation": "Yes! Fans called her Brave Bessie because she looped and soared in exciting air shows."
         },
         {
           "question": "Did Bessie let unfair rules stop her dream?",
           "options": [
-            "Yes, right away",
-            "She forgot planes",
-            "No, she never gave up!"
+            "Yes, she stayed in Texas",
+            "Yes, she stopped learning",
+            "No, she never gave up!",
+            "She chose to drive trains"
           ],
           "answer": "No, she never gave up!",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q6.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l04_q6.mp3",
+          "explanation": "Not at all! Bessie kept working hard and proved the sky is for everyone."
         }
       ],
       "workbook_stages": [
@@ -2293,67 +2341,79 @@
           "question": "Which ocean did Amelia fly across alone in 1932?",
           "options": [
             "The Atlantic Ocean",
-            "A tiny pond",
-            "A river"
+            "The Pacific Ocean",
+            "The Indian Ocean",
+            "The Arctic Ocean"
           ],
           "answer": "The Atlantic Ocean",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q1.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q1.mp3",
+          "explanation": "Spot on! Amelia flew her red aeroplane all the way across the stormy Atlantic Ocean."
         },
         {
           "question": "About how many hours did her 1932 flight take?",
           "options": [
-            "12 seconds",
+            "15 minutes",
             "15 hours",
-            "10 days"
+            "12 seconds",
+            "Three days"
           ],
           "answer": "15 hours",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q2.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q2.mp3",
+          "explanation": "What a long night! She flew alone through dark clouds for nearly 15 hours."
         },
         {
           "question": "Where did Amelia land safely?",
           "options": [
-            "On the Moon",
-            "In a swimming pool",
-            "In Northern Ireland"
+            "In sunny France",
+            "In southern Spain",
+            "In Northern Ireland",
+            "In western Wales"
           ],
           "answer": "In Northern Ireland",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q3.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q3.mp3",
+          "explanation": "Yes! She landed in a green cow field in Northern Ireland and surprised a farmer."
         },
         {
           "question": "Did Amelia have a modern GPS screen?",
           "options": [
-            "Yes, on her phone",
+            "Yes, inside her helmet",
             "No, just a compass",
-            "A talking robot"
+            "Yes, on a map screen",
+            "Yes, on a mobile phone"
           ],
           "answer": "No, just a compass",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q4.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q4.mp3",
+          "explanation": "Good catch! In 1932 there were no map screens, so Amelia guided herself with a compass."
         },
         {
           "question": "What did Amelia and Bessie both prove?",
           "options": [
             "Women can be fearless pilots",
-            "Planes cannot fly",
-            "Oceans are tiny"
+            "Balloons beat fast planes",
+            "Only birds can cross oceans",
+            "Only big ships cross oceans"
           ],
           "answer": "Women can be fearless pilots",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q5.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q5.mp3",
+          "explanation": "Brilliant! Both Bessie and Amelia showed that women can be brave, skilled record-breaking pilots."
         },
         {
           "question": "What word means travelling to discover a new place?",
           "options": [
-            "Brick",
-            "Diary",
-            "Explore"
+            "Balance",
+            "Compass",
+            "Explore",
+            "Lantern"
           ],
           "answer": "Explore",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q6.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l05_q6.mp3",
+          "explanation": "Great vocabulary! To explore means travelling to find out about a brand-new place."
         }
       ],
       "workbook_stages": [
@@ -2715,68 +2775,80 @@
         {
           "question": "In what year did humans first walk on the Moon?",
           "options": [
-            "1903",
+            "1783",
             "1969",
-            "1783"
+            "1903",
+            "1932"
           ],
           "answer": "1969",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q1.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q1.mp3",
+          "explanation": "Hooray! On 20 July 1969, Apollo 11 astronauts stepped onto grey Moon dust."
         },
         {
           "question": "Who checked the Apollo 11 rocket maths by hand?",
           "options": [
             "Katherine Johnson",
-            "Samuel Pepys",
-            "Thomas Farriner"
+            "Amelia Earhart",
+            "Bessie Coleman",
+            "Orville Wright"
           ],
           "answer": "Katherine Johnson",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q2.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q2.mp3",
+          "explanation": "Wonderful! Astronauts trusted Katherine Johnson’s exact hand-checked sums to fly safely home."
         },
         {
           "question": "What is a trained explorer who travels into space?",
           "options": [
-            "A baker",
-            "A glider",
-            "An astronaut"
+            "An engineer",
+            "An inventor",
+            "An astronaut",
+            "A navigator"
           ],
           "answer": "An astronaut",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q3.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q3.mp3",
+          "explanation": "Yes! Astronauts train for years to fly rockets and explore space safely."
         },
         {
           "question": "What giant rocket lifted Apollo 11 off Earth?",
           "options": [
             "Wright Flyer",
             "Saturn V",
-            "Old Bridge"
+            "Silver Wing",
+            "Cloud Hopper"
           ],
           "answer": "Saturn V",
           "correct": 1,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q4.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q4.mp3",
+          "explanation": "Blast off! The huge Saturn V rocket roared up with bright flames into space."
         },
         {
           "question": "What mark stays in Moon dust because there is no wind?",
           "options": [
             "Astronaut bootprints",
-            "Car tracks",
-            "Mud puddles"
+            "Rocket tyre tracks",
+            "Bright chalk arrows",
+            "Deep rain puddles"
           ],
           "answer": "Astronaut bootprints",
           "correct": 0,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q5.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q5.mp3",
+          "explanation": "Amazing! Because no wind blows on the Moon, those astronaut bootprints stay there today."
         },
         {
           "question": "How many years passed from Kitty Hawk (1903) to the Moon (1969)?",
           "options": [
-            "500 years",
-            "2 years",
-            "66 years"
+            "12 years",
+            "29 years",
+            "66 years",
+            "120 years"
           ],
           "answer": "66 years",
           "correct": 2,
-          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q6.mp3"
+          "audio": "/audio/quiz/ks1_pioneers_flight_exploration/pf_l06_q6.mp3",
+          "explanation": "What an adventure! Humans went from wooden wings to the Moon in just 66 years."
         }
       ],
       "workbook_stages": [
