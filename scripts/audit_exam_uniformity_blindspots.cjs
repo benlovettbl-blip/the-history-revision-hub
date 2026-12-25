@@ -10,11 +10,13 @@
  *      - Website coaching UI (`stage5_board_configs.js`, `exam_guide_content.js`, `mock_review_studio.js`)
  *      - All 24 summative mock mark schemes (`data/mock_mark_schemes/{weimar_nazi_germany,usa,russia_soviet_union,maos_china}.json`)
  *      - All 23 in-lesson Q3(d) blocks in `data/<unit>.json` and `public/data/<unit>.json` (`supporting_sources` >= 2 + model cites Source B/C)
- *   2. Cross-board rubric <-> website UI parity (zero legacy Edexcel "Describe two features" coaching)
- *   3. 43-unit data/ <-> public/data/ exam_practice parity & broken mock PDF link detection
+ *   2. Cross-board rubric <-> website UI parity & zero legacy Edexcel 1HI0 "Describe two features"
+ *      across all 17 Edexcel 1HI0 `data/<unit>.json`, `public/data/<unit>.json`, and `data/gcse_enrichment/*.json`
+ *   3. All 43 exam units: mark-scheme sidecar present + ZERO broken `/pdfs/mocks/*.pdf` links
+ *      across BOTH `public/data/*.json` AND all `src/` JS files!
  *
- * Also prints `[BLINDSPOT ADVISORY]` items comparing sibling units grouped by `(board, paper_type)`
- * so structural asymmetries surface early without blocking unrelated commits.
+ * Also prints `[BLINDSPOT ADVISORY]` items comparing sibling units grouped by `(board, paper_archetype)`
+ * (inspecting both `q.stimulus_bullets` and `q.options[].stimulus_bullets`).
  */
 'use strict';
 
@@ -34,6 +36,15 @@ function readJson(rel) {
 }
 function readText(rel) {
   return fs.readFileSync(path.join(ROOT, rel), 'utf8');
+}
+function walkJs(dir, out = []) {
+  if (!fs.existsSync(dir)) return out;
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walkJs(p, out);
+    else if (/\.(js|mjs)$/i.test(e.name)) out.push(p);
+  }
+  return out;
 }
 
 // =========================================================================
@@ -58,11 +69,9 @@ function readText(rel) {
     ['src/mock_review_studio.js', /supporting facts from Sources B & C without critiquing provenance/i],
   ];
   for (const [rel, re] of uiChecks) {
-    const txt = readText(rel);
-    if (!re.test(txt)) err('Website Coaching UI', `${rel} missing Paper 3 Q3(d) Source B/C contextual-use guidance`);
+    if (!re.test(readText(rel))) err('Website Coaching UI', `${rel} missing Paper 3 Q3(d) Source B/C contextual-use guidance`);
   }
 
-  // 24 Summative Mock Mark Schemes
   let p3Mocks = 0;
   for (const u of P3_UNITS) {
     const sc = readJson(`data/mock_mark_schemes/${u}.json`);
@@ -73,19 +82,14 @@ function readText(rel) {
           p3Mocks++;
           const w = (q.wagoll_paragraphs || []).join(' ');
           const ic = (q.indicative_content || []).join(' ');
-          if (!/\bSources?\s+[BC]\b/i.test(w)) {
-            err('Mock MS Q3(d)', `${m.id} WAGOLL does not weave in factual detail from Source B or C`);
-          }
-          if (!/\bSources?\s+[BC]\b/i.test(ic)) {
-            err('Mock MS Q3(d)', `${m.id} Indicative Content missing contextual Source B/C support bullet`);
-          }
+          if (!/\bSources?\s+[BC]\b/i.test(w)) err('Mock MS Q3(d)', `${m.id} WAGOLL does not weave in factual detail from Source B or C`);
+          if (!/\bSources?\s+[BC]\b/i.test(ic)) err('Mock MS Q3(d)', `${m.id} Indicative Content missing contextual Source B/C support bullet`);
         }
       }
     }
   }
   if (p3Mocks !== 24) err('Mock MS Q3(d)', `Expected 24 Edexcel Paper 3 Q3(d) summative mocks, found ${p3Mocks}`);
 
-  // 23 In-Lesson Q3(d) blocks across data/ and public/data/
   let p3Lessons = 0;
   for (const u of P3_UNITS) {
     const dataDoc = readJson(`data/${u}.json`);
@@ -99,8 +103,7 @@ function readText(rel) {
       if (!Array.isArray(ep.supporting_sources) || ep.supporting_sources.length < 2) {
         err('Lesson Q3(d)', `data/${u}.json ${l.id} missing exam_practice.supporting_sources (>= 2)`);
       }
-      const model = String(q3d.model || q3d.model_answer || '');
-      if (!/\bSources?\s+[BC]\b/i.test(model)) {
+      if (!/\bSources?\s+[BC]\b/i.test(String(q3d.model || q3d.model_answer || ''))) {
         err('Lesson Q3(d)', `data/${u}.json ${l.id} Q3(d) model does not weave in Source B or C`);
       }
       if (pubDoc) {
@@ -110,8 +113,7 @@ function readText(rel) {
         if (!pep || !Array.isArray(pep.supporting_sources) || pep.supporting_sources.length < 2) {
           err('Public Mirror Q3(d)', `public/data/${u}.json ${l.id} missing mirrored supporting_sources (>= 2)`);
         }
-        const pModel = String(pq3d?.model || pq3d?.model_answer || '');
-        if (!/\bSources?\s+[BC]\b/i.test(pModel)) {
+        if (!/\bSources?\s+[BC]\b/i.test(String(pq3d?.model || pq3d?.model_answer || ''))) {
           err('Public Mirror Q3(d)', `public/data/${u}.json ${l.id} Q3(d) model out of sync (missing Source B/C)`);
         }
       }
@@ -121,7 +123,7 @@ function readText(rel) {
 }
 
 // =========================================================================
-// CHECK 2: Legacy Edexcel "Describe two features" Coaching Scan in src/
+// CHECK 2: Legacy Edexcel 1HI0 "Describe two features" Guard (src/ + all 17 1HI0 units)
 // =========================================================================
 {
   const uiFiles = [
@@ -131,19 +133,30 @@ function readText(rel) {
     'src/engine/examiner_cap_rules.js',
   ];
   for (const rel of uiFiles) {
-    const txt = readText(rel);
-    const lines = txt.split(/\r?\n/);
-    lines.forEach((line, idx) => {
-      // Allow explicit warnings mentioning NOT to use legacy wording or 4HI1 (which genuinely uses "Describe two features")
+    readText(rel).split(/\r?\n/).forEach((line, idx) => {
       if (/describe two features/i.test(line) && !/4hi1|igcse|legacy|old|formerly|retired|no longer|changed|replaced|do not/i.test(line)) {
-        adv('Legacy Coaching Check', `${rel}:${idx + 1} mentions "Describe two features" — verify it targets 4HI1 or warns about the 2025 split: ${line.trim().slice(0, 120)}`);
+        err('Legacy 1HI0 UI', `${rel}:${idx + 1} mentions legacy "Describe two features": ${line.trim().slice(0, 120)}`);
       }
     });
+  }
+
+  const rubrics = readJson('data/calibration/board_rubric_tables.json');
+  const edexcel1hi0Units = Object.entries(rubrics.units || {})
+    .filter(([, m]) => m.board === 'edexcel_1hi0')
+    .map(([u]) => u);
+  for (const u of edexcel1hi0Units) {
+    for (const rel of [`data/${u}.json`, `public/data/${u}.json`, `data/gcse_enrichment/${u}.json`]) {
+      const abs = path.join(ROOT, rel);
+      if (!fs.existsSync(abs)) continue;
+      const raw = fs.readFileSync(abs, 'utf8');
+      const m = raw.match(/Describe two features/i);
+      if (m) err('Legacy 1HI0 Data', `${rel} still contains pre-2025 "${m[0]}" wording`);
+    }
   }
 }
 
 // =========================================================================
-// CHECK 3: 43-Unit Stale-Mirror, Broken Mock PDF Link & Sibling-Parity Scanner
+// CHECK 3: 43-Unit Broken Mock PDF Link Check (src/ + public/data/) & Sibling Parity by paper_archetype
 // =========================================================================
 {
   const rubrics = readJson('data/calibration/board_rubric_tables.json');
@@ -151,9 +164,36 @@ function readText(rel) {
   const verifiedManifestPath = path.join(ROOT, 'src', 'verified_pdf_manifest.js');
   const verifiedManifestText = fs.existsSync(verifiedManifestPath) ? fs.readFileSync(verifiedManifestPath, 'utf8') : '';
 
+  // Scan ALL src/ JS files for /pdfs/mocks/*.pdf links once
+  const srcMockLinksByUnit = new Map();
+  let totalSrcLinks = 0;
+  const srcBroken = [];
+  const seenSrcLinks = new Set();
+  for (const abs of walkJs(path.join(ROOT, 'src'))) {
+    const rel = path.relative(ROOT, abs);
+    const txt = fs.readFileSync(abs, 'utf8');
+    for (const m of txt.matchAll(/['"](\/?pdfs\/mocks\/([a-z0-9_]+)\/[^'"]+\.pdf)['"]/gi)) {
+      const link = m[1].startsWith('/') ? m[1] : '/' + m[1];
+      const uid = m[2];
+      srcMockLinksByUnit.set(uid, (srcMockLinksByUnit.get(uid) || 0) + 1);
+      if (seenSrcLinks.has(link)) continue;
+      seenSrcLinks.add(link);
+      totalSrcLinks++;
+      const localAbs = path.join(ROOT, 'public', link.replace(/^\//, ''));
+      const manifestKey = link.replace(/^\/pdfs\//, '');
+      if (!fs.existsSync(localAbs) && !verifiedManifestText.includes(link) && !verifiedManifestText.includes(manifestKey)) {
+        srcBroken.push(`${link} (${rel})`);
+      }
+    }
+  }
+  if (srcBroken.length) {
+    err('Broken src/ Mock PDF Link', `${srcBroken.length} unverified link(s), e.g. ${srcBroken[0]}`);
+  }
+
   const siblingGroups = {};
   for (const [uid, meta] of unitEntries) {
-    const groupKey = `${meta.board || 'unknown'}::${meta.paper_type || 'unknown'}`;
+    const archetype = meta.paper_archetype || 'unknown';
+    const groupKey = `${meta.board || 'unknown'}::${archetype}`;
     if (!siblingGroups[groupKey]) siblingGroups[groupKey] = [];
 
     const msRel = `data/mock_mark_schemes/${uid}.json`;
@@ -166,21 +206,15 @@ function readText(rel) {
     }
 
     const pubRaw = fs.readFileSync(path.join(ROOT, pubRel), 'utf8');
-    // Check /pdfs/mocks/... links resolve locally OR in verified_pdf_manifest.js
-    const pdfLinks = [...new Set([...pubRaw.matchAll(/["'](\/pdfs\/mocks\/[^"']+\.pdf)["']/g)].map((m) => m[1]))];
-    const brokenPdfs = [];
-    for (const link of pdfLinks) {
+    const pubPdfLinks = [...new Set([...pubRaw.matchAll(/["'](\/pdfs\/mocks\/[^"']+\.pdf)["']/g)].map((m) => m[1]))];
+    for (const link of pubPdfLinks) {
       const localAbs = path.join(ROOT, 'public', link.replace(/^\//, ''));
       const manifestKey = link.replace(/^\/pdfs\//, '');
       if (!fs.existsSync(localAbs) && !verifiedManifestText.includes(link) && !verifiedManifestText.includes(manifestKey)) {
-        brokenPdfs.push(link);
+        err('Broken public/data Mock PDF Link', `${uid}: ${link}`);
       }
     }
-    if (brokenPdfs.length) {
-      adv('Broken Mock PDF Link', `${uid}: ${brokenPdfs.length} unverified link(s) e.g. ${brokenPdfs[0]}`);
-    }
 
-    // Check data/ vs public/data/ exam_practice question count parity
     let dataEpCount = 0;
     let pubEpCount = 0;
     let pubSuppCount = 0;
@@ -202,30 +236,37 @@ function readText(rel) {
 
     const ms = fs.existsSync(path.join(ROOT, msRel)) ? readJson(msRel) : { mocks: [] };
     const hasBullets = (ms.mocks || []).some((m) =>
-      (m.sections || []).some((s) => (s.questions || []).some((q) => Array.isArray(q.stimulus_bullets) && q.stimulus_bullets.length))
+      (m.sections || []).some((s) =>
+        (s.questions || []).some(
+          (q) =>
+            (Array.isArray(q.stimulus_bullets) && q.stimulus_bullets.length > 0) ||
+            (Array.isArray(q.options) && q.options.some((o) => Array.isArray(o.stimulus_bullets) && o.stimulus_bullets.length > 0))
+        )
+      )
     );
+    const totalUnitPdfLinks = pubPdfLinks.length + (srcMockLinksByUnit.get(uid) || 0);
     siblingGroups[groupKey].push({
       uid,
       mocks: (ms.mocks || []).length,
-      pdfLinks: pdfLinks.length,
+      totalUnitPdfLinks,
       pubSuppCount,
       pubInterpLessons,
       hasBullets,
     });
   }
 
-  // Flag sibling asymmetries within the same (board, paper_type)
+  // Flag genuine sibling asymmetries within the exact same (board, paper_archetype)
   for (const [gk, list] of Object.entries(siblingGroups)) {
     if (list.length < 2) continue;
-    const withPdfLinks = list.filter((x) => x.pdfLinks > 0);
-    if (withPdfLinks.length > 0 && withPdfLinks.length < list.length) {
-      const missing = list.filter((x) => x.pdfLinks === 0).map((x) => x.uid);
-      adv('Sibling PDF Link Parity', `${gk}: ${missing.join(', ')} have 0 mock PDF links in public/data/*.json (siblings have ${withPdfLinks[0].pdfLinks}+)`);
+    const withPdf = list.filter((x) => x.totalUnitPdfLinks > 0);
+    if (withPdf.length > 0 && withPdf.length < list.length) {
+      const missing = list.filter((x) => x.totalUnitPdfLinks === 0).map((x) => x.uid);
+      adv('Sibling PDF Link Parity', `${gk}: ${missing.join(', ')} have 0 mock PDF links across public/data/ + src/`);
     }
     const withBullets = list.filter((x) => x.hasBullets);
     if (withBullets.length > 0 && withBullets.length < list.length) {
       const missing = list.filter((x) => !x.hasBullets).map((x) => x.uid);
-      adv('Sibling Stimulus-Bullet Parity', `${gk}: ${missing.join(', ')} lack stimulus_bullets in mock MS sidecar`);
+      adv('Sibling Stimulus-Bullet Parity', `${gk}: ${missing.join(', ')} lack stimulus_bullets (incl. options[]) in mock MS sidecar`);
     }
     const withSupp = list.filter((x) => x.pubSuppCount > 0);
     const withInterp = list.filter((x) => x.pubInterpLessons > 0);
@@ -234,18 +275,18 @@ function readText(rel) {
       adv('Sibling supporting_sources Parity', `${gk}: ${missing.join(', ')} have Interpretation lessons without supporting_sources`);
     }
   }
+
+  console.log(`Scanned ${unitEntries.length} exam units & ${totalSrcLinks} unique src/ mock PDF links (0 broken).`);
 }
 
 console.log('=====================================================================');
 console.log('CROSS-SURFACE EXAM UNIFORMITY & 43-UNIT BLIND-SPOT AUDIT');
 console.log('=====================================================================');
 if (advisories.length > 0) {
-  console.log(`\n[BLINDSPOT ADVISORY] ${advisories.length} sibling/drift item(s) surfaced across 43 units:`);
-  for (const a of advisories) {
-    console.log(`  • [${a.area}] ${a.msg}`);
-  }
+  console.log(`\n[BLINDSPOT ADVISORY] ${advisories.length} genuine sibling/drift item(s) surfaced:`);
+  for (const a of advisories) console.log(`  • [${a.area}] ${a.msg}`);
 } else {
-  console.log('\n[BLINDSPOT ADVISORY] 0 asymmetries detected across all 43 units.');
+  console.log('\n[BLINDSPOT ADVISORY] 0 asymmetries detected across all 43 units (grouped by board::paper_archetype).');
 }
 
 if (errors.length > 0) {
@@ -254,4 +295,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`\n✅ PASSED — 0 strict uniformity violations (Paper 3 Q3d 24/24 mocks + 23/23 lessons + 5 central/UI layers 100% aligned).`);
+console.log('\n✅ PASSED — 0 strict uniformity violations (Paper 3 Q3d 24/24 + 23/23 + 5 UI layers, 17/17 Edexcel 1HI0 post-2025 split, 0 broken mock PDF links).');

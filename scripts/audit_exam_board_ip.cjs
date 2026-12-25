@@ -282,7 +282,7 @@ async function main() {
     'public/pdfs/mocks/usa/usa_mock_1.pdf',
     'public/pdfs/mocks/usa/usa_mock_1_mark_scheme.pdf',
     'public/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf',
-    'public/pdfs/crime_punishment_mock_a.pdf',
+    'public/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf',
   ];
   const mockPdfFailures = [];
   for (const rel of mockPdfSamples) {
