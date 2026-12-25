@@ -12694,6 +12694,19 @@ dialog.search-modal-backdrop::backdrop {
   opacity: 0.6;
 }
 
+body.donow-whiteboard-active .app-header,
+body.donow-whiteboard-active #app-sidebar,
+body.donow-whiteboard-active .app-sidebar,
+body.donow-whiteboard-active .sticky-lesson-header,
+body.donow-whiteboard-active #app-global-footer,
+body.donow-whiteboard-active #mobile-bottom-nav {
+  display: none !important;
+}
+
+body.donow-whiteboard-active #main-content {
+  view-transition-name: none !important;
+}
+
 .donow-panel-content.donow-presentation-mode {
   position: fixed !important;
   inset: 0 !important;
