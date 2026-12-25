@@ -296,7 +296,7 @@ function renderCanonicalHtml(sidecar, mock, rubricsData, memory) {
   <title>${esc(mock.title)} — Teacher Mark Scheme | HistoryStep</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
-    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    @page { size: A4 portrait; margin: 11mm 12mm 14mm 12mm; }
     body {
       margin: 0 auto;
       padding: 16px;
@@ -617,6 +617,7 @@ function renderCanonicalHtml(sidecar, mock, rubricsData, memory) {
       body { padding: 0; max-width: none; background: #ffffff; }
       .no-print { display: none !important; }
       .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-footer { display: none !important; }
       .ms-section-break { page-break-before: auto; break-before: auto; }
     }
   </style>
@@ -698,8 +699,11 @@ async function compilePdfsAndPreviews(jobs, opts) {
           const pdfBuf = await page.pdf({
             format: 'A4',
             printBackground: true,
-            preferCSSPageSize: true,
-            margin: { top: '11mm', right: '12mm', bottom: '13mm', left: '12mm' },
+            preferCSSPageSize: false,
+            displayHeaderFooter: true,
+            headerTemplate: '<div></div>',
+            footerTemplate: `<div style="width:100%;font-family:Arial,Helvetica,sans-serif;font-size:6.5pt;color:#475569;border-top:0.5pt solid #cbd5e1;padding:3px 12mm 0;display:flex;justify-content:space-between;align-items:center;box-sizing:border-box;"><span>${esc(job.disclaimer)}</span><span style="white-space:nowrap;margin-left:8px;">Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`,
+            margin: { top: '11mm', right: '12mm', bottom: '15mm', left: '12mm' },
           });
           if (pdfBuf.length < 5120) throw new Error(`PDF too small (${pdfBuf.length}b): ${job.pdfRel}`);
           fs.mkdirSync(path.dirname(job.pdfAbs), { recursive: true });
@@ -803,6 +807,7 @@ async function main() {
         htmlAbs,
         pdfRel: mock.pdf_path || '',
         pdfAbs: mock.pdf_path ? path.join(ROOT, mock.pdf_path) : '',
+        disclaimer: (rubricsData.boards[sidecar.board] || {}).disclaimer || '',
       });
     }
   }
