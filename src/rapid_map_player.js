@@ -153,6 +153,34 @@ function writeSessionTheme(theme) {
   }
 }
 
+const ALLOWED_SPEEDS = [0.8, 0.9, 1.0, 1.15, 1.25];
+const AUTO_NEXT_DELAY_MS = 1600;
+
+function readSessionSpeed() {
+  try {
+    const raw = window.sessionStorage?.getItem('hrm_speed');
+    if (raw !== null && raw !== '') {
+      const parsed = parseFloat(raw);
+      const match = ALLOWED_SPEEDS.find((s) => Math.abs(s - parsed) < 0.01);
+      if (match !== undefined) return match;
+    }
+  } catch {
+    // ignore storage blocks
+  }
+  return 1.0;
+}
+
+function writeSessionSpeed(speed) {
+  try {
+    const match = ALLOWED_SPEEDS.find((s) => Math.abs(s - speed) < 0.01);
+    if (match !== undefined) {
+      window.sessionStorage?.setItem('hrm_speed', String(match));
+    }
+  } catch {
+    // ignore storage blocks
+  }
+}
+
 const manifestCache = new Map();
 let activeState = {
   unitId: '',
@@ -172,6 +200,14 @@ let activeState = {
 
 let modalEl = null;
 let audioEl = null;
+let autoNextTimer = null;
+
+function clearAutoNextTimer() {
+  if (autoNextTimer !== null) {
+    clearTimeout(autoNextTimer);
+    autoNextTimer = null;
+  }
+}
 
 export function hasRapidMapUnit(unitId) {
   return Boolean(unitId && RAPID_MAP_UNITS.has(String(unitId).trim()));
@@ -1710,11 +1746,25 @@ function updateCaptionsUi() {
   renderCaption();
 }
 
+function updateSpeedUi() {
+  if (audioEl) {
+    audioEl.playbackRate = activeState.speed;
+    if ('preservesPitch' in audioEl) audioEl.preservesPitch = true;
+  }
+  if (!modalEl) return;
+  modalEl.querySelectorAll('#hrm-speeds .spd').forEach((b) => {
+    const isSel = Math.abs((parseFloat(b.dataset.spd) || 0) - activeState.speed) < 0.01;
+    b.classList.toggle('sel', isSel);
+    b.setAttribute('aria-pressed', String(isSel));
+  });
+}
+
 function ensureModal() {
   injectStylesOnce();
   if (modalEl) return modalEl;
 
   activeState.theme = readSessionTheme();
+  activeState.speed = readSessionSpeed();
 
   modalEl = document.createElement('div');
   modalEl.id = 'hh-rapid-map-modal';
@@ -1806,8 +1856,9 @@ function ensureModal() {
             <button type="button" class="hrm-btn cap-on" id="hrm-captions-btn" aria-pressed="true" title="Show or hide spoken captions"><i class="fa-solid fa-closed-captioning"></i> <span class="hrm-cap-lbl">Captions</span></button>
           </div>
           <div class="hrm-grp" id="hrm-speeds">
+            <button type="button" class="hrm-btn spd" data-spd="0.8">0.8×</button>
             <button type="button" class="hrm-btn spd" data-spd="0.9">0.9×</button>
-            <button type="button" class="hrm-btn spd sel" data-spd="1.0">1.0×</button>
+            <button type="button" class="hrm-btn spd" data-spd="1.0">1.0×</button>
             <button type="button" class="hrm-btn spd" data-spd="1.15">1.15×</button>
             <button type="button" class="hrm-btn spd" data-spd="1.25">1.25×</button>
             <span class="hrm-time" id="hrm-time">0:00 / 0:00</span>
@@ -1851,6 +1902,7 @@ function ensureModal() {
   });
   modalEl.querySelector('#hrm-btn-autonext').addEventListener('click', () => {
     activeState.autoNext = !activeState.autoNext;
+    if (!activeState.autoNext) clearAutoNextTimer();
     updateAutoNextBtn();
   });
   modalEl.querySelector('#hrm-btn-quickstory').addEventListener('click', () => {
@@ -1927,6 +1979,7 @@ function ensureModal() {
     if (pos >= 0 && pos + 1 < list.length) renderLesson(list[pos + 1], true);
   });
   modalEl.querySelector('#hrm-blurt').addEventListener('click', () => {
+    clearAutoNextTimer();
     if (activeState.blurtMode === 'off') {
       if (audioEl) audioEl.pause();
       activeState.blurtMode = 'cued';
@@ -1955,15 +2008,16 @@ function ensureModal() {
   });
   modalEl.querySelectorAll('#hrm-speeds .spd').forEach((btn) => {
     btn.addEventListener('click', () => {
-      activeState.speed = parseFloat(btn.dataset.spd) || 1.0;
-      audioEl.playbackRate = activeState.speed;
-      if ('preservesPitch' in audioEl) audioEl.preservesPitch = true;
-      modalEl.querySelectorAll('#hrm-speeds .spd').forEach((b) => b.classList.remove('sel'));
-      btn.classList.add('sel');
+      const parsed = parseFloat(btn.dataset.spd);
+      const match = ALLOWED_SPEEDS.find((s) => Math.abs(s - parsed) < 0.01);
+      activeState.speed = match !== undefined ? match : 1.0;
+      writeSessionSpeed(activeState.speed);
+      updateSpeedUi();
     });
   });
 
   audioEl.addEventListener('play', () => {
+    clearAutoNextTimer();
     modalEl.querySelector('#hrm-play').innerHTML = '<i class="fa-solid fa-pause"></i> Pause';
   });
   audioEl.addEventListener('pause', () => {
@@ -1971,13 +2025,18 @@ function ensureModal() {
   });
   audioEl.addEventListener('timeupdate', () => syncVisuals(audioEl.currentTime));
   audioEl.addEventListener('ended', () => {
+    clearAutoNextTimer();
+    const lesson = getCurrentLesson();
+    if (lesson?.beats?.length) syncVisuals(lesson.beats[lesson.beats.length - 1].start);
     const list = activeState.filteredIndices;
     const pos = list.indexOf(activeState.lessonIdx);
     if (activeState.autoNext && pos >= 0 && pos + 1 < list.length) {
-      renderLesson(list[pos + 1], true);
-    } else {
-      const lesson = getCurrentLesson();
-      if (lesson?.beats?.length) syncVisuals(lesson.beats[lesson.beats.length - 1].start);
+      const nextIdx = list[pos + 1];
+      autoNextTimer = window.setTimeout(() => {
+        autoNextTimer = null;
+        if (!modalEl?.classList.contains('open') || !activeState.autoNext) return;
+        renderLesson(nextIdx, true);
+      }, AUTO_NEXT_DELAY_MS);
     }
   });
 
@@ -2000,6 +2059,7 @@ function ensureModal() {
 
   updateThemeUi();
   updateCaptionsUi();
+  updateSpeedUi();
   return modalEl;
 }
 
@@ -2007,6 +2067,7 @@ function openDeeperPopover(factorNum, detailObj) {
   if (!modalEl || !detailObj) return;
   const pop = modalEl.querySelector('#hrm-deeper-modal');
   if (!pop) return;
+  clearAutoNextTimer();
   activeState.resumeAfterPopover = Boolean(audioEl && !audioEl.paused);
   if (audioEl) audioEl.pause();
   modalEl.querySelector('#hrm-pop-eyebrow').innerHTML =
@@ -2248,6 +2309,7 @@ function syncVisuals(t) {
 }
 
 function renderLesson(idx, autoplay = false) {
+  clearAutoNextTimer();
   const unitData = activeState.unitData;
   if (!unitData?.lessons?.length) return;
   activeState.lessonIdx = Math.max(0, Math.min(unitData.lessons.length - 1, idx));
@@ -2472,6 +2534,8 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
   activeState.unitId = unitId;
   activeState.autoNext = options.autoNext !== false;
   activeState.ktFilter = 'ALL';
+  activeState.speed = readSessionSpeed();
+  updateSpeedUi();
   const printPackBtn = modal.querySelector('#hrm-btn-print-pack');
   if (printPackBtn) {
     const packPath = RAPID_REVISION_PACK_PDFS[unitId];
@@ -2522,6 +2586,7 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
 }
 
 export function closeRapidMapModal() {
+  clearAutoNextTimer();
   if (audioEl) {
     audioEl.pause();
     audioEl.currentTime = 0;
