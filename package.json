@@ -23,7 +23,8 @@
     "test:content": "node scripts/test_content.mjs && node scripts/verify_vault_answers.cjs",
     "test:e2e": "node scripts/e2e_smoke_test.mjs",
     "test:clicks": "node scripts/e2e_comprehensive_click_audit.mjs",
-    "audit:health": "npm run audit:security && npm run verify:sanitization && npm run audit:freshness && npm run audit:links && npm run audit:infographics && npm run audit:museum-hypotheses && npm run audit:museum-v2 && npm run audit:seo && npm run test:e2e && npm run test:clicks",
+    "audit:live-a11y": "node scripts/audit_live_and_a11y.mjs",
+    "audit:health": "npm run audit:security && npm run audit:uniformity && npm run verify:sanitization && npm run audit:freshness && npm run audit:links && npm run audit:infographics && npm run audit:museum-hypotheses && npm run audit:museum-v2 && npm run audit:seo && npm run test:e2e && npm run test:clicks",
     "verify:facts": "node scripts/verify_curriculum_facts.cjs",
     "verify:vault": "node scripts/verify_vault_answers.cjs",
     "verify:vocab": "node scripts/verify_vocab_parity.cjs",
@@ -68,6 +69,7 @@
     "verify:sanitization": "node scripts/verify_sanitization.cjs",
     "audit:privacy": "node scripts/audit_privacy_compliance.cjs",
     "audit:historians": "node scripts/audit_historian_attribution.cjs",
+    "audit:uniformity": "node scripts/audit_exam_uniformity_blindspots.cjs",
     "audit:security": "node scripts/audit_staff_security_gate.mjs && node scripts/test_school_config_api.mjs && node scripts/audit_privacy_compliance.cjs && node scripts/audit_historian_attribution.cjs",
     "audit:pedagogy": "node scripts/audit_pedagogy_standards.cjs",
     "verify:sources": "node scripts/verify_source_sync.cjs",
@@ -151,6 +153,7 @@
     "sharp": "^0.35.3"
   },
   "devDependencies": {
+    "axe-core": "^4.14.1",
     "d3-geo": "^3.1.2",
     "docx": "^9.7.1",
     "husky": "^9.1.7",

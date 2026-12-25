@@ -367,6 +367,7 @@ export const weimarGuide = `
     ],
     [
       '<strong>How the View is Conveyed:</strong> Have I indicated how the historians’ views are conveyed (e.g., through their choice of tone, loaded language, emphasis, or omission of details) to unlock high Level 4?',
+      '<strong>Using Sources B &amp; C as Context (Optional Boost):</strong> Have I briefly woven in any helpful factual detail from Sources B &amp; C to back up my contextual knowledge without turning Q3(d) into a provenance audit?',
       '<strong>Specialist Terminology (SPaG):</strong> Have I used precise key terms (e.g., <em>Dolchstoss</em>, <em>Gleichschaltung</em>, <em>putsch</em>, <em>Diktat</em>, <em>Article 48</em>) to secure the 4 SPaG marks?'
     ]
   )}

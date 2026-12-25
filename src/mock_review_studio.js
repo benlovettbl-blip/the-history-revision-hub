@@ -1394,7 +1394,7 @@ const PAPER_QUESTIONS = {
       skillKey: 'interp_verdict_16',
       blankReasonId: 'p3q3d_blank',
       fixRule:
-        'Protect ~34 mins at the end! Quote & evaluate Interpretation 2, counter using Interpretation 1, test BOTH with precise own knowledge, and give a clear verdict.',
+        'Protect ~34 mins at the end! Quote & evaluate Interpretation 2, counter using Interpretation 1, test BOTH with precise own knowledge (you may briefly draw supporting facts from Sources B & C without critiquing provenance), and give a clear verdict.',
       rescueFixRule:
         'Never leave Q3(d) blank (it is 20 marks!). Use this 3-step starter: Para 1 = quote Int. 2 + 2 facts that support it; Para 2 = quote Int. 1 + 2 facts against Int. 2; Verdict = 3 lines saying how far you agree.',
       stretchFixRule:

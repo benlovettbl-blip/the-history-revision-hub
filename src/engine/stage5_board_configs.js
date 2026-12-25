@@ -755,7 +755,7 @@ export function resolveBoardStructureGuide(q, unitId = '', boardConfig = null) {
             { tag: 'I1', text: 'Counter-Case (Other Interpretation): Quote and test the rival interpretation’s claims + language against own knowledge.' },
             { tag: 'V', text: 'Sustained Verdict: Weigh both interpretations using clear criteria and accurate specialist vocabulary (+4 SPaG).' },
           ],
-          rule: 'You MUST evaluate both interpretations using detailed own knowledge AND explain how their views are conveyed to reach Level 4.',
+          rule: 'You MUST evaluate both interpretations using detailed own knowledge AND explain how their views are conveyed to reach Level 4. You may briefly draw factual details from Sources B & C to reinforce your own knowledge, without critiquing their provenance.',
         }
       : {
           title: `Edexcel 16-Mark${q?.spagMarks ? ` (+${q.spagMarks} SPaG)` : ''} Evaluative Essay (25 mins)`,
