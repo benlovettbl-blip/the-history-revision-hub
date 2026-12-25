@@ -15,7 +15,7 @@
       "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
       "audio": "/audio/source_tours/ocr_alexander_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/ocr_alexander_unit_cover_score.mp3",
-      "credit": "Archival plates & museum collections: Museo Archeologico Nazionale di Napoli (Pompeii Alexander Mosaic); Ny Carlsberg Glyptotek (Philip II portrait); Museum of the Royal Tombs at Aigai / Vergina (Golden Larnax); Istanbul Archaeology Museums (Alexander Sarcophagus); British Museum (Babylonian Astronomical Diary BM 36761, Porus decadrachm, Ptolemy tetradrachm, Darius cylinder seal); Metropolitan Museum of Art (Lysimachus tetradrachm); Musée du Louvre (Susa guard); Archaeological Museum of Pella (Lion Hunt Mosaic); Pergamon Museum (Ishtar Gate) & Persepolis / Makran sites",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & museum collections: Museo Archeologico Nazionale di Napoli (Pompeii Alexander Mosaic); Ny Carlsberg Glyptotek (Philip II portrait); Museum of the Royal Tombs at Aigai / Vergina (Golden Larnax); Istanbul Archaeology Museums (Alexander Sarcophagus); British Museum (Babylonian Astronomical Diary BM 36761, Porus decadrachm, Ptolemy tetradrachm, Darius cylinder seal); Metropolitan Museum of Art (Lysimachus tetradrachm); Musée du Louvre (Susa guard); Archaeological Museum of Pella (Lion Hunt Mosaic); Pergamon Museum (Ishtar Gate) & Persepolis / Makran sites",
       "durationSec": 204.6,
       "openingTitle": {
         "eyebrow": "OCR GCSE ANCIENT HISTORY J198/01 • 356–323 BC",
@@ -70,7 +70,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 19.45,
           "durSec": 19.45,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 22,
           "originY": 42,
@@ -122,10 +121,6 @@
           "speechStartSec": 36.16,
           "speechEndSec": 52.77,
           "durSec": 16.75,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Raised between King Philip II and fierce Queen Olympias, tutored by Aristotle, Alexander inherited an unmatched pike phalanx—and a blood-stained throne when Philip fell to an assassin at Aegae in 336 BC."
         },
         {
@@ -134,32 +129,21 @@
           "eraBadge": "ASIA MINOR & TYRE • 334–332 BC",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/ocr_ancient/alex_sarcophagus_sidon.jpg",
-          "compareImages": [
-            {
-              "image": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
-              "label": "Companion Cavalry Helmet",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/ocr_ancient/alex_sarcophagus_sidon.jpg",
-              "label": "Sidon Sarcophagus • Issus",
-              "objectPosition": "50% 52%",
-              "fit": "contain"
-            }
-          ],
+          "image": "/images/ocr_ancient/maps/ocr_alex_map_1_west_334_331.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
           "startSec": 53.43,
           "speechStartSec": 53.49,
           "speechEndSec": 68.67,
           "durSec": 15.24,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Crossing the Hellespont in 334 BC, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius III at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon."
+          "subtitle": "Crossing the Hellespont in 334 BC, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius III at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b5",
@@ -188,10 +172,6 @@
           "speechStartSec": 68.77,
           "speechEndSec": 84.73,
           "durSec": 16.02,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In October 331 BC, a contemporary Babylonian diary recorded panic and rout as Darius’s host collapsed at Gaugamela. Days later, Babylon opened its gates—and Xerxes’ cedar halls at Persepolis went up in flames."
         },
         {
@@ -221,10 +201,6 @@
           "speechStartSec": 84.83,
           "speechEndSec": 100.7,
           "durSec": 15.93,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Yet victory fractured his own camp. As Alexander adopted Persian dress and demanded proskynesis, Macedonian veterans bristled—erupting in Cleitus’s drunken spear-murder at Maracanda and Callisthenes’ arrest."
         },
         {
@@ -254,10 +230,6 @@
           "speechStartSec": 100.8,
           "speechEndSec": 116.73,
           "durSec": 15.99,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Storming Aornus Rock into the Indus Valley, Alexander charged King Porus’s war elephants at the Hydaspes—until monsoon-drenched troops finally stood fast and refused to cross the River Hyphasis in 326 BC."
         },
         {
@@ -286,10 +258,6 @@
           "speechStartSec": 116.85,
           "speechEndSec": 134.82,
           "durSec": 18.03,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Thirst in the Gedrosian Desert decimated his column. Back at Susa in 324 BC, Alexander staged ninety mass weddings with Persian noblewomen and paraded thirty thousand Iranian recruits—triggering mutiny at Opis."
         },
         {
@@ -318,10 +286,6 @@
           "speechStartSec": 134.94,
           "speechEndSec": 152.74,
           "durSec": 17.86,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When his lifelong companion Hephaestion died in 324 BC, Alexander’s grief boiled over—extinguishing sacred fires and demanding hero-cult honours before marching back to Babylon despite priests warning of death."
         },
         {
@@ -341,7 +305,6 @@
           "speechStartSec": 153.52,
           "speechEndSec": 179.78,
           "durSec": 26.58,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 48,
@@ -353,11 +316,11 @@
           "eraBadge": "356–323 BC • YOU DECIDE",
           "speaker": "The Big Enquiry",
           "voiceKey": "male_historian",
-          "image": "/images/ocr_ancient/alexander_bucephalus_mosaic_or_statue.jpg",
+          "image": "/images/ocr_ancient/maps/ocr_alex_map_2_empire_323.webp",
           "cutMode": "crossfade",
           "scoreGain": 0.14,
-          "objectPosition": "50% 44%",
-          "startScale": 1.56,
+          "objectPosition": "50% 50%",
+          "startScale": 1.08,
           "startSec": 180.08,
           "speechStartSec": 180.63,
           "speechEndSec": 200.79,
@@ -365,8 +328,9 @@
           "isPullBack": true,
           "scale": 1,
           "originX": 50,
-          "originY": 44,
-          "subtitle": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide."
+          "originY": 50,
+          "subtitle": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide.",
+          "fit": "contain"
         }
       ],
       "audioHash": "b800ca29ca67",

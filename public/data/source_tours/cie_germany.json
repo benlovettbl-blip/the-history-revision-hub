@@ -17,7 +17,7 @@
       "audioHash": "76417109e8f2",
       "scoreAudio": "/audio/source_tours/cie_germany_unit_cover_score.mp3",
       "scoreHash": "cc1bc5aef284",
-      "credit": "Archival plates & state records: Berlin Revolution 1918 (NARA, PD), Treaty of Versailles (IWM, PD), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF, PD), Bauhaus Dessau (PD), Nazi Poster 1932 (DHM, PD), Punch 1933 (British Cartoon Archive, PD), Autobahn 1939 & Hitler Youth 1937 (PD), Nuremberg 1937, Aachen Synagogue 1938, Göring Directive 1941 (NARA, PD), Blohm+Voss Shipyard 1936, White Rose Leaflet 1943, Dresden Ruins 1945 & Berlin Reichstag 1945 (IWM, PD)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & state records: Berlin Revolution 1918 (NARA, PD), Treaty of Versailles (IWM, PD), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF, PD), Bauhaus Dessau (PD), Nazi Poster 1932 (DHM, PD), Punch 1933 (British Cartoon Archive, PD), Autobahn 1939 & Hitler Youth 1937 (PD), Nuremberg 1937, Aachen Synagogue 1938, Göring Directive 1941 (NARA, PD), Blohm+Voss Shipyard 1936, White Rose Leaflet 1943, Dresden Ruins 1945 & Berlin Reichstag 1945 (IWM, PD)",
       "durationSec": 176.5,
       "openingTitle": {
         "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY B • 1918–1945",
@@ -67,7 +67,6 @@
           "speechStartSec": 2.4,
           "speechEndSec": 16.8,
           "durSec": 16.8,
-          "isPullBack": false,
           "scale": 1.7,
           "originX": 50,
           "originY": 45,
@@ -98,32 +97,21 @@
           "eraBadge": "CRISIS • 1919–1923",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
-              "label": "Treaty of Versailles • 1919",
-              "objectPosition": "50% 58%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
-              "label": "Billion-Mark Note • 1923",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            }
-          ],
+          "image": "/images/shared_trailer_maps/eu_map_versailles_1919.webp",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.14,
           "startSec": 30.74,
           "speechStartSec": 30.88,
           "speechEndSec": 45.42,
           "durSec": 14.68,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "The hated Treaty of Versailles, street uprisings, the 1923 French invasion of the Ruhr, and hyperinflation stamped a billion Marks onto one note—while Hitler launched his failed Munich Putsch."
+          "subtitle": "The hated Treaty of Versailles, street uprisings, the 1923 French invasion of the Ruhr, and hyperinflation stamped a billion Marks onto one note—while Hitler launched his failed Munich Putsch.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b4",
@@ -150,10 +138,6 @@
           "speechStartSec": 45.56,
           "speechEndSec": 59.53,
           "durSec": 14.03,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Gustav Stresemann steadied the currency, negotiated American Dawes loans, and brought Germany into the League of Nations—sparking bold Weimar art and architecture built on borrowed foreign credit."
         },
         {
@@ -182,10 +166,6 @@
           "speechStartSec": 59.67,
           "speechEndSec": 74.45,
           "durSec": 14.84,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When Wall Street crashed in 1929, six million lost their jobs and banks shut their doors. Democratic coalitions paralysed while Goebbels’ propaganda and SA violence pitched Hitler as Germany’s last hope."
         },
         {
@@ -214,10 +194,6 @@
           "speechStartSec": 74.59,
           "speechEndSec": 89.16,
           "durSec": 14.63,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In January 1933, backstairs deals handed Hitler the Chancellery. Within months, the Reichstag Fire, the Enabling Act, and the Night of the Long Knives destroyed democracy and made him Führer."
         },
         {
@@ -245,10 +221,6 @@
           "speechStartSec": 89.88,
           "speechEndSec": 103.31,
           "durSec": 13.98,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Rearmament and public works slashed unemployment as trade unions vanished. Nazi schools, the Hitler Youth, and rewards for motherhood reshaped everyday family life to serve the regime."
         },
         {
@@ -276,10 +248,6 @@
           "speechStartSec": 103.45,
           "speechEndSec": 121.98,
           "durSec": 18.59,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Towering Nuremberg rallies and censored radio built loyalty while Himmler’s SS and Gestapo enforced terror—yet lone dissenters, from dockyard workers to the Confessing Church, quietly refused to conform."
         },
         {
@@ -308,10 +276,6 @@
           "speechStartSec": 122.12,
           "speechEndSec": 139.68,
           "durSec": 17.62,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Boycotts, the 1935 Nuremberg Laws, and Kristallnacht’s burning synagogues stripped Jews and minorities of rights—before wartime occupation escalated into the Final Solution, murdering six million Jews."
         },
         {
@@ -321,20 +285,6 @@
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
           "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
-              "label": "White Rose Leaflet • 1943",
-              "objectPosition": "50% 48%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg",
-              "label": "Ruined Dresden • 1945",
-              "objectPosition": "50% 45%",
-              "fit": "contain"
-            }
-          ],
           "cutMode": "dip-black",
           "scoreDrop": true,
           "pauseAfterSec": 0.85,
@@ -342,11 +292,13 @@
           "speechStartSec": 140.48,
           "speechEndSec": 158.01,
           "durSec": 17.85,
-          "isPullBack": false,
-          "scale": 1,
+          "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "As Total War brought rationing, Allied bombing, and forced labour, students of the White Rose and July 1944 army plotters risked execution to defy Hitler’s doomed dictatorship."
+          "subtitle": "As Total War brought rationing, Allied bombing, and forced labour, students of the White Rose and July 1944 army plotters risked execution to defy Hitler’s doomed dictatorship.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 0.96
         },
         {
           "id": "b11",

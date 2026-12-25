@@ -17,7 +17,7 @@
       "audioHash": "b6ebffcccd3c",
       "scoreAudio": "/audio/source_tours/igcse_edexcel_ww1_unit_cover_score.mp3",
       "scoreHash": "67fef37590b1",
-      "credit": "Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Somme, Passchendaele, Jutland & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / PD), Petrograd 1917, Zimmermann Telegram (NARA, PD), Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (PD)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Somme, Passchendaele, Jutland & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / PD), Petrograd 1917, Zimmermann Telegram (NARA, PD), Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (PD)",
       "durationSec": 174,
       "openingTitle": {
         "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • OPTION A1 • 1905–1918",
@@ -67,7 +67,6 @@
           "speechStartSec": 2.4,
           "speechEndSec": 14.97,
           "durSec": 14.97,
-          "isPullBack": false,
           "scale": 1.74,
           "originX": 52,
           "originY": 40,
@@ -98,32 +97,21 @@
           "eraBadge": "CRISES • 1905–1913",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
-              "label": "Puck: Naval Race • 1909",
-              "objectPosition": "50% 48%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-              "label": "Punch: The Boiling Point • 1912",
-              "objectPosition": "50% 46%",
-              "fit": "contain"
-            }
-          ],
+          "image": "/images/shared_trailer_maps/eu_map_ww1_alliances_1914.webp",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.14,
           "startSec": 27.35,
           "speechStartSec": 27.49,
           "speechEndSec": 41.47,
           "durSec": 14.12,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Clashes over Morocco, the Bosnian Crisis, and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia."
+          "subtitle": "Clashes over Morocco, the Bosnian Crisis, and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b4",
@@ -151,10 +139,6 @@
           "speechStartSec": 41.61,
           "speechEndSec": 54.87,
           "durSec": 13.32,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When Gavrilo Princip shot Archduke Franz Ferdinand in Sarajevo, mobilisation timetables took over. Germany’s Blank Cheque, Russian mobilisation, and invading neutral Belgium dragged Britain into war."
         },
         {
@@ -183,10 +167,6 @@
           "speechStartSec": 55.01,
           "speechEndSec": 68.64,
           "durSec": 13.69,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Germany’s Schlieffen Plan stalled against Belgian defiance, British troops, and the Battle of the Marne. Both armies dug zig-zag trenches from Switzerland to the North Sea—locking Europe into stalemate."
         },
         {
@@ -214,10 +194,6 @@
           "speechStartSec": 68.78,
           "speechEndSec": 86.95,
           "durSec": 18.23,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Machine guns, barbed wire, gas, and early tanks turned attacks into slaughter. Across Verdun, the Somme, and Passchendaele’s flooded mud, months of attrition bought only metres of shattered earth."
         },
         {
@@ -246,10 +222,6 @@
           "speechStartSec": 87.67,
           "speechEndSec": 105.76,
           "durSec": 18.64,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Far from the trenches, two giant fleets fought for the sea lanes. Britain’s naval blockade slowly starved Germany through the Turnip Winter, Jutland trapped Germany’s battleships in port, and Allied convoys finally defeated the U-boats."
         },
         {
@@ -278,10 +250,6 @@
           "speechStartSec": 105.9,
           "speechEndSec": 121.96,
           "durSec": 16.12,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In 1917, the war’s balance shifted sharply. Revolution knocked exhausted Russia out of the conflict—while unrestricted U-boat attacks and the coded Zimmermann Telegram brought fresh American power in."
         },
         {
@@ -310,10 +278,6 @@
           "speechStartSec": 122.1,
           "speechEndSec": 134.83,
           "durSec": 12.79,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Ludendorff’s 1918 Spring Offensive gambled everything before American divisions arrived, surging forty miles—before Foch’s combined-arms Hundred Days offensive smashed the Hindenburg Line."
         },
         {
@@ -333,7 +297,6 @@
           "speechStartSec": 135.63,
           "speechEndSec": 153.01,
           "durSec": 17.7,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 48,

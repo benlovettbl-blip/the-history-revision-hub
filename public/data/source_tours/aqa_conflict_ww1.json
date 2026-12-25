@@ -15,7 +15,7 @@
       "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
       "audio": "/audio/source_tours/aqa_conflict_ww1_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/aqa_conflict_ww1_unit_cover_score.mp3",
-      "credit": "Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Battle of the Somme, Passchendaele & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / Public Domain), Gallipoli Landings (AWM, PD), Jutland (IWM, PD), Petrograd Red Guards (1917), Zimmermann Telegram (NARA, PD), Reichsanzeiger Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (Public Domain)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Battle of the Somme, Passchendaele & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / Public Domain), Gallipoli Landings (AWM, PD), Jutland (IWM, PD), Petrograd Red Guards (1917), Zimmermann Telegram (NARA, PD), Reichsanzeiger Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (Public Domain)",
       "durationSec": 165.2,
       "openingTitle": {
         "eyebrow": "AQA GCSE PAPER 1 • 1894–1918",
@@ -65,7 +65,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 15.37,
           "durSec": 15.37,
-          "isPullBack": false,
           "scale": 1.74,
           "originX": 52,
           "originY": 40,
@@ -96,32 +95,21 @@
           "eraBadge": "CRISES • 1905–1913",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
-              "label": "Puck: Naval Race • 1909",
-              "objectPosition": "50% 48%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-              "label": "Punch: The Boiling Point • 1912",
-              "objectPosition": "50% 46%",
-              "fit": "contain"
-            }
-          ],
+          "image": "/images/shared_trailer_maps/eu_map_ww1_alliances_1914.webp",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.72,
           "startSec": 27.24,
           "speechStartSec": 27.38,
           "speechEndSec": 39.64,
           "durSec": 12.4,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Showdowns in Morocco and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia."
+          "subtitle": "Showdowns in Morocco and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b4",
@@ -149,10 +137,6 @@
           "speechStartSec": 40.36,
           "speechEndSec": 53.12,
           "durSec": 12.82,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When Gavrilo Princip shot Archduke Franz Ferdinand in Sarajevo, railway timetables took over. Germany’s Blank Cheque, Russian mobilisation, and invading neutral Belgium pulled Britain into war."
         },
         {
@@ -181,10 +165,6 @@
           "speechStartSec": 53.22,
           "speechEndSec": 66.34,
           "durSec": 13.18,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Germany’s Schlieffen Plan stalled at Liège, Mons, and the Marne. Both armies dug deep zig-zag trenches from Switzerland to the North Sea—locking the Western Front in deadlock."
         },
         {
@@ -212,10 +192,6 @@
           "speechStartSec": 66.44,
           "speechEndSec": 83.56,
           "durSec": 17.18,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Machine guns, poison gas, and early tanks transformed warfare—yet at Verdun, the Somme, and Passchendaele’s flooded mud, months of attrition bought only metres of cratered earth."
         },
         {
@@ -244,10 +220,6 @@
           "speechStartSec": 83.68,
           "speechEndSec": 96.73,
           "durSec": 13.11,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "From ANZAC beaches at Gallipoli and Indian and West Indian regiments in Flanders to Jutland’s naval clash and U-boat blockades, empire troops and sailors fought across a global war."
         },
         {
@@ -276,10 +248,6 @@
           "speechStartSec": 96.83,
           "speechEndSec": 111.63,
           "durSec": 14.86,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In 1917, the war’s balance shifted dramatically. Revolution knocked exhausted Russia out—while unrestricted U-boat attacks and this coded Zimmermann Telegram brought fresh American power in."
         },
         {
@@ -308,10 +276,6 @@
           "speechStartSec": 111.77,
           "speechEndSec": 124.03,
           "durSec": 12.32,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Ludendorff’s 1918 Spring Offensive gambled everything before US troops arrived, surging forty miles—before Foch’s combined-arms Hundred Days offensive broke the Hindenburg Line."
         },
         {
@@ -331,7 +295,6 @@
           "speechStartSec": 124.83,
           "speechEndSec": 143.52,
           "durSec": 19.01,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 48,

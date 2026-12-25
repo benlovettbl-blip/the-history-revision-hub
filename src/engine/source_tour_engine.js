@@ -76,6 +76,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'aqa_conflict_asia',
   'aqa_power_people',
   'aqa_migration_empires',
+  'aqa_germany',
   'cie_20c_core',
   'cie_germany',
   'cie_russia',

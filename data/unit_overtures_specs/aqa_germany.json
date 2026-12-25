@@ -10,7 +10,7 @@
   "title": "Germany, 1890–1945: Democracy & Dictatorship — The Big Story",
   "eyebrow": "AQA GCSE PAPER 1 • 1890–1945",
   "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
-  "credit": "Archival plates & state records: High Seas Fleet (U.S. Naval Historical Center / NARA, PD), Western Front Trench (Wikimedia Commons, PD), Treaty of Versailles (Imperial War Museum, Crown Copyright Expired), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF Gallica, PD), Bauhaus Dessau (Wikimedia Commons, PD), 1932 Nazi Election Poster (Deutsches Historisches Museum, PD), Punch 'The Temporary Triangle' (Sir Bernard Partridge / British Cartoon Archive, PD), Reichsautobahn 1939 (Landesarchiv Baden-Württemberg, CC BY 4.0), Hitler Youth 1937 (Stadtarchiv Tübingen, PD), Nuremberg 1937 & Göring Directive 1941 (NARA, PD), White Rose Leaflet 1943 (Bavarian State Archives / White Rose Foundation, PD) & Berlin Revolution 1918 (NARA, PD)",
+  "credit": "Archival plates & state records: High Seas Fleet (U.S. Naval Historical Center / NARA, PD), Western Front Trench (Wikimedia Commons, PD), Treaty of Versailles (Imperial War Museum, Crown Copyright Expired), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF Gallica, PD), Bauhaus Dessau (Wikimedia Commons, PD), 1932 Nazi Election Poster (Deutsches Historisches Museum, PD), Punch 'The Temporary Triangle' (Sir Bernard Partridge / British Cartoon Archive, PD), Reichsautobahn 1939 (Landesarchiv Baden-Württemberg, CC BY 4.0), Hitler Youth 1937 (Stadtarchiv Tübingen, PD), Nuremberg 1937 & Göring Directive 1941 (NARA, PD), White Rose Leaflet 1943 (Bavarian State Archives / White Rose Foundation, PD) & Reichstag Ruins June 1945 (IWM BU 8573, Crown Copyright Expired)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -282,17 +282,18 @@
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
       "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.54,
+      "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.08,
       "scale": 1,
       "originX": 50,
-      "originY": 48,
+      "originY": 50,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
       "text": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in 1945—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide.",
-      "ttsText": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in nineteen forty-five—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide."
+      "ttsText": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in nineteen forty-five—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide.",
+      "fit": "contain"
     }
   ]
 }

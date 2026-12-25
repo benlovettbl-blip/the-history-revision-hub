@@ -10,7 +10,7 @@
   "title": "Germany, 1918–45 — The Big Story",
   "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY B",
   "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
-  "credit": "Archival plates & state records: Berlin Revolution 1918 (NARA, PD), Treaty of Versailles (IWM, PD), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF, PD), Bauhaus Dessau (PD), Nazi Poster 1932 (DHM, PD), Punch 1933 (British Cartoon Archive, PD), Autobahn 1939 & Hitler Youth 1937 (PD), Nuremberg 1937, Aachen Synagogue 1938, Göring Directive 1941 (NARA, PD), Blohm+Voss Shipyard 1936, White Rose Leaflet 1943, Dresden Ruins 1945 & Berlin Reichstag 1945 (IWM, PD)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & state records: Berlin Revolution 1918 (NARA, PD), Treaty of Versailles (IWM, PD), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF, PD), Bauhaus Dessau (PD), Nazi Poster 1932 (DHM, PD), Punch 1933 (British Cartoon Archive, PD), Autobahn 1939 & Hitler Youth 1937 (PD), Nuremberg 1937, Aachen Synagogue 1938, Göring Directive 1941 (NARA, PD), Blohm+Voss Shipyard 1936, White Rose Leaflet 1943, Dresden Ruins 1945 & Berlin Reichstag 1945 (IWM, PD)",
   "coldOpenSec": 2.4,
   "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
@@ -90,25 +90,18 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "engaged, vivid British documentary narrator linking diplomatic humiliation to economic ruin, steady warm broadcast volume, zero whispering",
-      "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
-          "label": "Treaty of Versailles • 1919",
-          "objectPosition": "50% 58%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
-          "label": "Billion-Mark Note • 1923",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/shared_trailer_maps/eu_map_versailles_1919.webp",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.14,
       "text": "The hated Treaty of Versailles, street uprisings, the 1923 French invasion of the Ruhr, and hyperinflation stamped a billion Marks onto one note—while Hitler launched his failed Munich Putsch.",
-      "ttsText": "The hated Treaty of Versailles, street uprisings, the nineteen twenty-three French invasion of the Ruhr, and hyperinflation stamped a billion Marks onto one note—while Hitler launched his failed Munich Putsch."
+      "ttsText": "The hated Treaty of Versailles, street uprisings, the nineteen twenty-three French invasion of the Ruhr, and hyperinflation stamped a billion Marks onto one note—while Hitler launched his failed Munich Putsch.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b4",
@@ -269,25 +262,17 @@
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
       "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
-          "label": "White Rose Leaflet • 1943",
-          "objectPosition": "50% 48%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg",
-          "label": "Ruined Dresden • 1945",
-          "objectPosition": "50% 45%",
-          "fit": "contain"
-        }
-      ],
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
       "text": "As Total War brought rationing, Allied bombing, and forced labour, students of the White Rose and July 1944 army plotters risked execution to defy Hitler’s doomed dictatorship.",
-      "ttsText": "As Total War brought rationing, Allied bombing, and forced labour, students of the White Rose and July nineteen forty-four army plotters risked execution to defy Hitler’s doomed dictatorship."
+      "ttsText": "As Total War brought rationing, Allied bombing, and forced labour, students of the White Rose and July nineteen forty-four army plotters risked execution to defy Hitler’s doomed dictatorship.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 0.96,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50
     },
     {
       "id": "b11",

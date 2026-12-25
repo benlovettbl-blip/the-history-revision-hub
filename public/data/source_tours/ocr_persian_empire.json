@@ -15,7 +15,7 @@
       "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
       "audio": "/audio/source_tours/ocr_persian_empire_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/ocr_persian_empire_unit_cover_score.mp3",
-      "credit": "Archival plates & museum collections: Pasargadae, Persepolis, Marathon & Athens archaeological sites; British Museum (Nabonidus Chronicle BM 35382, Cyrus Cylinder BM 90920, Croeseid gold stater); Musée du Louvre (Croesus amphora, Saqqara Apis bull); Vatican Museums (Udjahorresnet statue Inv. 22690); Bisitun Rock Relief; Archaeological Museum of Sparta (Inv. 3365); Acropolis Museum (Lenormant trireme relief); National Museum of Scotland (hoplite kylix) & National Archaeological Museum of Athens (Thermopylae finds)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & museum collections: Pasargadae, Persepolis, Marathon & Athens archaeological sites; British Museum (Nabonidus Chronicle BM 35382, Cyrus Cylinder BM 90920, Croeseid gold stater); Musée du Louvre (Croesus amphora, Saqqara Apis bull); Vatican Museums (Udjahorresnet statue Inv. 22690); Bisitun Rock Relief; Archaeological Museum of Sparta (Inv. 3365); Acropolis Museum (Lenormant trireme relief); National Museum of Scotland (hoplite kylix) & National Archaeological Museum of Athens (Thermopylae finds)",
       "durationSec": 196,
       "openingTitle": {
         "eyebrow": "OCR GCSE ANCIENT HISTORY J198/01 • 559–465 BC",
@@ -70,7 +70,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 19.51,
           "durSec": 19.51,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 50,
           "originY": 62,
@@ -122,10 +121,6 @@
           "speechStartSec": 36.09,
           "speechEndSec": 53.36,
           "durSec": 17.41,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Cyrus toppled Media, seized wealthy Lydia from King Croesus, and took Babylon in 539 BC. Where Herodotus told of funeral pyres and diverted rivers, the clay Cyrus Cylinder hailed him as liberator chosen by Marduk."
         },
         {
@@ -155,10 +150,6 @@
           "speechStartSec": 54.08,
           "speechEndSec": 71.69,
           "durSec": 17.67,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Next, Cambyses II conquered Egypt in 525 BC. Herodotus painted him as a madman who stabbed Memphis’s sacred Apis bull—yet Saqqara burials and Udjahorresnet’s statue record a king honouring Egyptian shrines."
         },
         {
@@ -177,7 +168,6 @@
           "speechStartSec": 71.79,
           "speechEndSec": 87.2,
           "durSec": 15.47,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 50,
@@ -189,32 +179,21 @@
           "eraBadge": "CONSOLIDATION • 522–486 BC",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
-          "compareImages": [
-            {
-              "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
-              "label": "Apadana Relief • Persepolis",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
-              "label": "Gold Daric of Darius I",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            }
-          ],
+          "image": "/images/ocr_ancient/maps/ocr_persia_map_1_empire_500.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
           "startSec": 87.24,
           "speechStartSec": 87.3,
           "speechEndSec": 103.47,
           "durSec": 16.23,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Across satrapies from Egypt to India, Darius I bound his realm with gold Darics, the Royal Road, and vast palaces at Susa and Persepolis—where carved delegations still march bearing tribute."
+          "subtitle": "Across satrapies from Egypt to India, Darius I bound his realm with gold Darics, the Royal Road, and vast palaces at Susa and Persepolis—where carved delegations still march bearing tribute.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b7",
@@ -222,31 +201,21 @@
           "eraBadge": "AEGEAN CLASH • 499–490 BC",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
-          "compareImages": [
-            {
-              "image": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
-              "label": "Hoplite vs Persian • c.480 BC",
-              "objectPosition": "50% 50%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
-              "label": "Soros Mound • Marathon 490 BC",
-              "objectPosition": "50% 52%"
-            }
-          ],
+          "image": "/images/ocr_ancient/maps/ocr_persia_map_2_aegean_490_480.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.12,
           "startSec": 103.51,
           "speechStartSec": 103.57,
           "speechEndSec": 120.06,
           "durSec": 16.55,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Yet Persia’s western frontier burned. When Ionian Greeks revolted in 499 BC and Athens helped torch Sardis, Darius sent a fleet across the Aegean—only for Athenian hoplites to shock Persia at Marathon."
+          "subtitle": "Yet Persia’s western frontier burned. When Ionian Greeks revolted in 499 BC and Athens helped torch Sardis, Darius sent a fleet across the Aegean—only for Athenian hoplites to shock Persia at Marathon.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b8",
@@ -275,10 +244,6 @@
           "speechStartSec": 120.18,
           "speechEndSec": 137.72,
           "durSec": 17.6,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In 480 BC, Xerxes I bridged the Hellespont with vast forces—though Herodotus’s millions stretch belief. Excavated arrowheads at Thermopylae recall Spartan defiance before Persian troops burned the Athenian Acropolis."
         },
         {
@@ -307,10 +272,6 @@
           "speechStartSec": 137.84,
           "speechEndSec": 152.3,
           "durSec": 14.52,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Weeks later, Greek triremes shattered Xerxes’ navy at Salamis, and Athens later struck back at Eurymedon—yet back in Iran, Xerxes still completed Persepolis’s towering Gate of All Nations."
         },
         {
@@ -330,7 +291,6 @@
           "speechStartSec": 153.08,
           "speechEndSec": 170.38,
           "durSec": 17.62,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 48,

@@ -10,7 +10,7 @@
   "title": "The Persian Empire (559–465 BC)",
   "eyebrow": "OCR GCSE Ancient History J198/01 • 559–465 BC",
   "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
-  "credit": "Archival plates & museum collections: Pasargadae, Persepolis, Marathon & Athens archaeological sites; British Museum (Nabonidus Chronicle BM 35382, Cyrus Cylinder BM 90920, Croeseid gold stater); Musée du Louvre (Croesus amphora, Saqqara Apis bull); Vatican Museums (Udjahorresnet statue Inv. 22690); Bisitun Rock Relief; Archaeological Museum of Sparta (Inv. 3365); Acropolis Museum (Lenormant trireme relief); National Museum of Scotland (hoplite kylix) & National Archaeological Museum of Athens (Thermopylae finds)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & museum collections: Pasargadae, Persepolis, Marathon & Athens archaeological sites; British Museum (Nabonidus Chronicle BM 35382, Cyrus Cylinder BM 90920, Croeseid gold stater); Musée du Louvre (Croesus amphora, Saqqara Apis bull); Vatican Museums (Udjahorresnet statue Inv. 22690); Bisitun Rock Relief; Archaeological Museum of Sparta (Inv. 3365); Acropolis Museum (Lenormant trireme relief); National Museum of Scotland (hoplite kylix) & National Archaeological Museum of Athens (Thermopylae finds)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -169,25 +169,18 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "sharp, dramatic British female archivist highlighting imperial administration and royal splendour, steady normal broadcast volume, zero whispering",
-      "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
-      "compareImages": [
-        {
-          "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
-          "label": "Apadana Relief • Persepolis",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
-          "label": "Gold Daric of Darius I",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/ocr_ancient/maps/ocr_persia_map_1_empire_500.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
       "text": "Across satrapies from Egypt to India, Darius I bound his realm with gold Darics, the Royal Road, and vast palaces at Susa and Persepolis—where carved delegations still march bearing tribute.",
-      "ttsText": "Across satrapies from Egypt to India, Darius the First bound his realm with gold Darics, the Royal Road, and vast palaces at Susa and Persepolis—where carved delegations still march bearing tribute."
+      "ttsText": "Across satrapies from Egypt to India, Darius the First bound his realm with gold Darics, the Royal Road, and vast palaces at Susa and Persepolis—where carved delegations still march bearing tribute.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b7",
@@ -196,24 +189,18 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "crisp, energetic British documentary narrator with rising momentum as war reaches Greece, steady normal broadcast volume, zero whispering",
-      "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
-      "compareImages": [
-        {
-          "image": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
-          "label": "Hoplite vs Persian • c.480 BC",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
-          "label": "Soros Mound • Marathon 490 BC",
-          "objectPosition": "50% 52%"
-        }
-      ],
+      "image": "/images/ocr_ancient/maps/ocr_persia_map_2_aegean_490_480.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.12,
       "text": "Yet Persia’s western frontier burned. When Ionian Greeks revolted in 499 BC and Athens helped torch Sardis, Darius sent a fleet across the Aegean—only for Athenian hoplites to shock Persia at Marathon.",
-      "ttsText": "Yet Persia’s western frontier burned. When Ionian Greeks revolted in 499 B C and Athens helped torch Sardis, Darius sent a fleet across the Aegean—only for Athenian hoplites to shock Persia at Marathon."
+      "ttsText": "Yet Persia’s western frontier burned. When Ionian Greeks revolted in 499 B C and Athens helped torch Sardis, Darius sent a fleet across the Aegean—only for Athenian hoplites to shock Persia at Marathon.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b8",

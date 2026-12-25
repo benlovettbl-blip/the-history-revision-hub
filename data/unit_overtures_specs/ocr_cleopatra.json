@@ -10,7 +10,7 @@
   "title": "Cleopatra — Rome and Egypt (69–30 BC)",
   "eyebrow": "OCR GCSE (9–1) J198/02 • 69–30 BC",
   "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
-  "credit": "Archival monuments, coins & papyri: Temple of Horus at Edfu (CC BY-SA 4.0), Temple of Hathor at Dendera (PD), Altes Museum Berlin (Cleopatra Bust CC0, Ascalon Coin PD), Bibliothèque nationale de France (Ptolemy XII Coin PD), Turin Museo di Antichità (Caesar Tusculum PD), Palestrina (Nile Mosaic PD), Musei Capitolini (Cicero CC BY-SA 4.0), British Museum (EID·MAR Aureus CC BY-SA 4.0), Vatican Museums (Mark Antony PD, Augustus Prima Porta PD, Praeneste Galley CC BY-SA 4.0), Louvre (Agrippa PD), Met Museum (Greek Papyrus CC0), Classical Numismatic Group (Antony & Cleopatra Denarius CC BY-SA 2.5), Tarsus Gate (CC BY-SA 3.0) & Royal Museums Greenwich (Battle of Actium PD)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival monuments, coins & papyri: Temple of Horus at Edfu (CC BY-SA 4.0), Temple of Hathor at Dendera (PD), Altes Museum Berlin (Cleopatra Bust CC0, Ascalon Coin PD), Bibliothèque nationale de France (Ptolemy XII Coin PD), Turin Museo di Antichità (Caesar Tusculum PD), Palestrina (Nile Mosaic PD), Musei Capitolini (Cicero CC BY-SA 4.0), British Museum (EID·MAR Aureus CC BY-SA 4.0), Vatican Museums (Mark Antony PD, Augustus Prima Porta PD, Praeneste Galley CC BY-SA 4.0), Louvre (Agrippa PD), Met Museum (Greek Papyrus CC0), Classical Numismatic Group (Antony & Cleopatra Denarius CC BY-SA 2.5), Tarsus Gate (CC BY-SA 3.0) & Royal Museums Greenwich (Battle of Actium PD)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -256,25 +256,18 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "urgent, dramatic British documentary narrator tracing naval starvation and breakout, steady energetic broadcast volume, zero whispering",
-      "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
-      "compareImages": [
-        {
-          "image": "/images/ocr_ancient/cleo_agrippa_bust.jpg",
-          "label": "Admiral Agrippa • Blockade",
-          "objectPosition": "50% 42%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
-          "label": "War Galley Relief",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/ocr_ancient/maps/ocr_cleo_map_med_48_30.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.78,
       "text": "In 31 BC Admiral Agrippa starved their fleet inside the Gulf of Actium. On 2 September, Cleopatra’s sixty ships punched through the blockade with Egypt’s treasury—painted by Rome as cowardly flight.",
-      "ttsText": "In thirty-one B C Admiral Agrippa starved their fleet inside the Gulf of Actium. On two September, Cleopatra’s sixty ships punched through the blockade with Egypt’s treasury—painted by Rome as cowardly flight."
+      "ttsText": "In thirty-one B C Admiral Agrippa starved their fleet inside the Gulf of Actium. On two September, Cleopatra’s sixty ships punched through the blockade with Egypt’s treasury—painted by Rome as cowardly flight.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b10",

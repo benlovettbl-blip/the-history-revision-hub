@@ -15,7 +15,7 @@
       "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
       "audio": "/audio/source_tours/aqa_migration_empires_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/aqa_migration_empires_unit_cover_score.mp3",
-      "credit": "Archival plates & museum artefacts: British Library (Diwani Grant 1765, PD), Musée de la Tapisserie de Bayeux (1070s, PD), Lindisfarne Priory / English Heritage (Viking Raider Stone, CC BY-SA), National Portrait Gallery / British Museum (Equiano 1789 & Pocahontas 1616, PD), Royal Ontario Museum (Spitalfields Silk 1745, CC0), The National Archives (Empire Windrush Passenger List 1948, CC BY-SA 4.0), Imperial War Museums (Indian Army WWI, PD), Punch (Rhodes Colossus 1892, PD) & Wikimedia Commons (Gokstad Ship, Queen Nanny Maroon Monument, Rani Lakshmibai 1857, Petticoat Lane, Gandhi Salt March 1930, Leicester Belgrave Road CC BY-SA)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & museum artefacts: British Library (Diwani Grant 1765, PD), Musée de la Tapisserie de Bayeux (1070s, PD), Lindisfarne Priory / English Heritage (Viking Raider Stone, CC BY-SA), National Portrait Gallery / British Museum (Equiano 1789 & Pocahontas 1616, PD), Royal Ontario Museum (Spitalfields Silk 1745, CC0), The National Archives (Empire Windrush Passenger List 1948, CC BY-SA 4.0), Imperial War Museums (Indian Army WWI, PD), Punch (Rhodes Colossus 1892, PD) & Wikimedia Commons (Gokstad Ship, Queen Nanny Maroon Monument, Rani Lakshmibai 1857, Petticoat Lane, Gandhi Salt March 1930, Leicester Belgrave Road CC BY-SA)",
       "durationSec": 161.6,
       "openingTitle": {
         "eyebrow": "AQA GCSE 8145/2A/C • c790–PRESENT",
@@ -70,7 +70,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 10.41,
           "durSec": 10.41,
-          "isPullBack": false,
           "scale": 1.82,
           "originX": 48,
           "originY": 54,
@@ -101,20 +100,21 @@
           "eraBadge": "TWELVE CENTURIES • c790–PRESENT",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+          "image": "/images/aqa_migration_empires/maps/aqa_mig_map_global_empire.webp",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.72,
-          "objectPosition": "36% 48%",
-          "startScale": 1.06,
+          "objectPosition": "50% 50%",
+          "startScale": 1.08,
           "startSec": 24.44,
           "speechStartSec": 24.58,
           "speechEndSec": 39.37,
           "durSec": 14.93,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 36,
-          "originY": 48,
-          "subtitle": "Across twelve centuries—from Norse longships raiding Northumbria around 790 to post-war ships and flights arriving in London—migration and empire continually reshaped Britain and the wider world."
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Across twelve centuries—from Norse longships raiding Northumbria around 790 to post-war ships and flights arriving in London—migration and empire continually reshaped Britain and the wider world.",
+          "fit": "contain"
         },
         {
           "id": "b4",
@@ -142,10 +142,6 @@
           "speechStartSec": 40.09,
           "speechEndSec": 54,
           "durSec": 13.97,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Viking settlers built the Danelaw, Cnut forged a North Sea empire, and Norman cavalry conquered England in 1066—before Plantagenet wars in France forged a sharper English identity."
         },
         {
@@ -175,10 +171,6 @@
           "speechStartSec": 54.1,
           "speechEndSec": 66.16,
           "durSec": 12.12,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Looking west, English planters built Caribbean sugar wealth on kidnapped African labour—yet enslaved survivors like Olaudah Equiano and Maroon leaders like Queen Nanny fought back."
         },
         {
@@ -207,10 +199,6 @@
           "speechStartSec": 66.24,
           "speechEndSec": 79.84,
           "durSec": 13.66,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Settlers crossed the Atlantic into Powhatan lands before losing thirteen American colonies in 1783—while Huguenot weavers enriched London even as Highland Clearances drove Scots overseas."
         },
         {
@@ -240,10 +228,6 @@
           "speechStartSec": 79.96,
           "speechEndSec": 93.77,
           "durSec": 13.87,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Across India and Africa, British expansion faced fierce challenge—from Rani Lakshmibai leading armies in the 1857 Indian Rebellion to colonial rivalry exposed during the Scramble for Africa."
         },
         {
@@ -261,7 +245,6 @@
           "speechStartSec": 93.87,
           "speechEndSec": 107.19,
           "durSec": 13.38,
-          "isPullBack": false,
           "scale": 1.22,
           "originX": 50,
           "originY": 56,
@@ -293,10 +276,6 @@
           "speechStartSec": 107.33,
           "speechEndSec": 123.08,
           "durSec": 15.81,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Colonial soldiers fought and died in two World Wars—yet leaders like Gandhi, Kwame Nkrumah, and Jomo Kenyatta, alongside the 1956 Suez humiliation, brought British imperial rule to an end."
         },
         {
@@ -315,7 +294,6 @@
           "speechStartSec": 123.88,
           "speechEndSec": 142.96,
           "durSec": 19.4,
-          "isPullBack": false,
           "scale": 1.14,
           "originX": 50,
           "originY": 48,

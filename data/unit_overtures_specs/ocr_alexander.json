@@ -10,7 +10,7 @@
   "title": "Alexander the Great (356–323 BC)",
   "eyebrow": "OCR GCSE Ancient History J198/01 • 356–323 BC",
   "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
-  "credit": "Archival plates & museum collections: Museo Archeologico Nazionale di Napoli (Pompeii Alexander Mosaic); Ny Carlsberg Glyptotek (Philip II portrait); Museum of the Royal Tombs at Aigai / Vergina (Golden Larnax); Istanbul Archaeology Museums (Alexander Sarcophagus); British Museum (Babylonian Astronomical Diary BM 36761, Porus decadrachm, Ptolemy tetradrachm, Darius cylinder seal); Metropolitan Museum of Art (Lysimachus tetradrachm); Musée du Louvre (Susa guard); Archaeological Museum of Pella (Lion Hunt Mosaic); Pergamon Museum (Ishtar Gate) & Persepolis / Makran sites",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & museum collections: Museo Archeologico Nazionale di Napoli (Pompeii Alexander Mosaic); Ny Carlsberg Glyptotek (Philip II portrait); Museum of the Royal Tombs at Aigai / Vergina (Golden Larnax); Istanbul Archaeology Museums (Alexander Sarcophagus); British Museum (Babylonian Astronomical Diary BM 36761, Porus decadrachm, Ptolemy tetradrachm, Darius cylinder seal); Metropolitan Museum of Art (Lysimachus tetradrachm); Musée du Louvre (Susa guard); Archaeological Museum of Pella (Lion Hunt Mosaic); Pergamon Museum (Ishtar Gate) & Persepolis / Makran sites",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -122,25 +122,18 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "crisp, incisive British female archivist racing through the opening Persian victories, steady normal broadcast volume, zero whispering",
-      "image": "/images/ocr_ancient/alex_sarcophagus_sidon.jpg",
-      "compareImages": [
-        {
-          "image": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
-          "label": "Companion Cavalry Helmet",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/ocr_ancient/alex_sarcophagus_sidon.jpg",
-          "label": "Sidon Sarcophagus • Issus",
-          "objectPosition": "50% 52%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/ocr_ancient/maps/ocr_alex_map_1_west_334_331.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
       "text": "Crossing the Hellespont in 334 BC, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius III at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon.",
-      "ttsText": "Crossing the Hellespont in 334 B C, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius the Third at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon."
+      "ttsText": "Crossing the Hellespont in 334 B C, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius the Third at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b5",
@@ -301,16 +294,17 @@
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
       "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/ocr_ancient/alexander_bucephalus_mosaic_or_statue.jpg",
-      "objectPosition": "50% 44%",
-      "startScale": 1.56,
+      "image": "/images/ocr_ancient/maps/ocr_alex_map_2_empire_323.webp",
+      "objectPosition": "50% 50%",
+      "startScale": 1.08,
       "scale": 1,
       "originX": 50,
-      "originY": 44,
+      "originY": 50,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide."
+      "text": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide.",
+      "fit": "contain"
     }
   ]
 }

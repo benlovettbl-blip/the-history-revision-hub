@@ -15,7 +15,7 @@
       "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
       "audio": "/audio/source_tours/aqa_conflict_interwar_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/aqa_conflict_interwar_unit_cover_score.mp3",
-      "credit": "Archival plates & cartoons: Hall of Mirrors 1919, Compiègne Armistice 1918, Ypres Ruins 1919, Sir William Orpen Versailles 1919, Ruhr Occupation 1923, Kellogg-Briand Pact 1928, Wall Street Crash 1929, Matsuoka League Walkout 1933, Haile Selassie in Geneva 1936, Prague March 1939 & Will Dyson 'Peace and Future Cannon Fodder' 1919 (Public Domain); Palais Wilson Geneva (CC BY-SA 4.0); Punch 'The Gap in the Bridge' 1919 (Public Domain); Guernica Ruins 1937, Hitler-Mussolini Axis 1937 & Westerplatte Poland 1939 (Bundesarchiv, CC BY-SA 3.0 DE); Chamberlain at Heston 1938 (CC BY-SA 4.0)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & cartoons: Hall of Mirrors 1919, Compiègne Armistice 1918, Ypres Ruins 1919, Sir William Orpen Versailles 1919, Ruhr Occupation 1923, Kellogg-Briand Pact 1928, Wall Street Crash 1929, Matsuoka League Walkout 1933, Haile Selassie in Geneva 1936, Prague March 1939 & Will Dyson 'Peace and Future Cannon Fodder' 1919 (Public Domain); Palais Wilson Geneva (CC BY-SA 4.0); Punch 'The Gap in the Bridge' 1919 (Public Domain); Guernica Ruins 1937, Hitler-Mussolini Axis 1937 & Westerplatte Poland 1939 (Bundesarchiv, CC BY-SA 3.0 DE); Chamberlain at Heston 1938 (CC BY-SA 4.0)",
       "durationSec": 198,
       "openingTitle": {
         "eyebrow": "AQA GCSE 8145/1B/B • 1918–1939",
@@ -65,7 +65,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 21.11,
           "durSec": 21.11,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 52,
           "originY": 56,
@@ -115,10 +114,6 @@
           "speechStartSec": 38.28,
           "speechEndSec": 54.27,
           "durSec": 16.13,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When guns fell silent in November 1918, France and Belgium lay scarred across miles of shell-shattered towns—while Britain, France, and the United States arrived in Paris with sharply clashing aims."
         },
         {
@@ -127,31 +122,21 @@
           "eraBadge": "DIKTAT & RUHR • 1919–1923",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
-              "label": "Hall of Mirrors Signing • 1919",
-              "objectPosition": "50% 54%",
-              "fit": "contain"
-            },
-            {
-              "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
-              "label": "Ruhr Occupation • 1923",
-              "objectPosition": "50% 48%"
-            }
-          ],
+          "image": "/images/shared_trailer_maps/eu_map_versailles_1919.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
           "startSec": 54.93,
           "speechStartSec": 54.99,
           "speechEndSec": 71.37,
           "durSec": 16.44,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in 1923—leaving Germans furious at a dictated peace."
+          "subtitle": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in 1923—leaving Germans furious at a dictated peace.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b5",
@@ -179,10 +164,6 @@
           "speechStartSec": 71.47,
           "speechEndSec": 86.3,
           "durSec": 14.89,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Woodrow Wilson championed a League of Nations to settle disputes through collective security—yet without the United States, Germany, or the USSR, cartoonists warned the bridge of peace lacked its keystone."
         },
         {
@@ -196,7 +177,8 @@
             {
               "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
               "label": "Kellogg-Briand Pact • 1928",
-              "objectPosition": "50% 44%"
+              "objectPosition": "50% 44%",
+              "fit": "contain"
             },
             {
               "image": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
@@ -211,10 +193,6 @@
           "speechStartSec": 86.4,
           "speechEndSec": 101.11,
           "durSec": 14.77,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "For a brief spell, League commissions aided refugees while Locarno and the 1928 Kellogg-Briand Pact promised peace—until the 1929 Wall Street Crash plunged nations into depression and nationalist aggression."
         },
         {
@@ -243,10 +221,6 @@
           "speechStartSec": 101.23,
           "speechEndSec": 117.19,
           "durSec": 16.02,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When Japan seized Manchuria and Mussolini invaded Abyssinia, Geneva’s hesitant protests failed. Emperor Haile Selassie stood before the Assembly in 1936 and warned that collective security had been abandoned."
         },
         {
@@ -274,10 +248,6 @@
           "speechStartSec": 117.29,
           "speechEndSec": 131.49,
           "durSec": 14.26,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Seeing the democracies hesitate, Adolf Hitler tore up Versailles—rearming Germany, marching into the Rhineland, testing bombers over Spain’s Guernica, and forging an Axis pact with Mussolini’s Italy."
         },
         {
@@ -286,30 +256,21 @@
           "eraBadge": "APPEASEMENT • 1938–1939",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
-              "label": "Chamberlain at Heston • Sept 1938",
-              "objectPosition": "50% 48%"
-            },
-            {
-              "image": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
-              "label": "German Tanks in Prague • Mar 1939",
-              "objectPosition": "50% 52%"
-            }
-          ],
+          "image": "/images/shared_trailer_maps/eu_map_expansion_1936_39.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
           "startSec": 131.57,
           "speechStartSec": 131.63,
           "speechEndSec": 148.51,
           "durSec": 16.94,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the 1938 Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later."
+          "subtitle": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the 1938 Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b10",
@@ -327,7 +288,6 @@
           "speechStartSec": 149.31,
           "speechEndSec": 172.25,
           "durSec": 23.26,
-          "isPullBack": false,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,

@@ -270,24 +270,17 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
-      "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
-          "label": "US Supreme Court • 1937",
-          "objectPosition": "50% 58%"
-        },
-        {
-          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
-          "label": "Migrant Mother • 1936",
-          "objectPosition": "50% 35%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Yet fierce critics struck back—from Republicans and Huey Long to a Supreme Court that overturned key laws. Even as Dorothea Lange photographed families still in need, millions of Black workers and sharecroppers waited outside full recovery."
+      "text": "Yet fierce critics struck back—from Republicans and Huey Long to a Supreme Court that overturned key laws. Even as Dorothea Lange photographed families still in need, millions of Black workers and sharecroppers waited outside full recovery.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 0.96,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50
     },
     {
       "id": "b11",

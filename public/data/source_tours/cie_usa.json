@@ -67,7 +67,6 @@
           "speechStartSec": 2.4,
           "speechEndSec": 16.49,
           "durSec": 16.49,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 36,
           "originY": 42,
@@ -119,10 +118,6 @@
           "speechStartSec": 28.96,
           "speechEndSec": 45.7,
           "durSec": 16.88,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Radios crackled inside living rooms, Hollywood launched talking pictures, and jazz swept city dance halls. Women won the vote in 1920 and flappers challenged old rules—though rural traditions and lower pay endured."
         },
         {
@@ -151,10 +146,6 @@
           "speechStartSec": 45.84,
           "speechEndSec": 61.51,
           "durSec": 15.73,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Yet prosperity passed millions by. Falling crop prices ruined farmers, coal and textile wages shrank, and Black families fleeing Southern segregation met crowded tenements and unequal pay in northern cities."
         },
         {
@@ -183,10 +174,6 @@
           "speechStartSec": 61.65,
           "speechEndSec": 77.74,
           "durSec": 16.15,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Beneath the glitter lay bitter division. Prohibition fuelled hidden speakeasies and Al Capone’s gang wars, while the Red Scare, Sacco and Vanzetti, and harsh quota laws slammed America’s gates against newcomers."
         },
         {
@@ -215,10 +202,6 @@
           "speechStartSec": 77.88,
           "speechEndSec": 97.35,
           "durSec": 19.53,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Four million joined a revived Ku Klux Klan marching openly down Washington’s avenues. Jim Crow violence terrorised the South, while the 1925 Monkey Trial exposed a nation fiercely divided over race, faith, and modern life."
         },
         {
@@ -247,10 +230,6 @@
           "speechStartSec": 98.07,
           "speechEndSec": 118.49,
           "durSec": 20.97,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "October 1929. Built on borrowed margin bets and unsold goods, Wall Street snapped on Black Tuesday. Five thousand banks collapsed and twelve million stood jobless while President Hoover clung to rugged individualism."
         },
         {
@@ -278,10 +257,6 @@
           "speechStartSec": 118.63,
           "speechEndSec": 134.14,
           "durSec": 15.57,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Evicted families packed into scrap-wood Hoovervilles as the 1932 Bonus Army was driven from Washington. On the Great Plains, towering Dust Bowl storms drove ruined families westward toward California."
         },
         {
@@ -309,10 +284,6 @@
           "speechStartSec": 134.28,
           "speechEndSec": 149.49,
           "durSec": 15.27,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "March 1933. Franklin D. Roosevelt calmed panic with Sunday fireside chats and launched his Hundred Days—building the CCC, TVA, AAA, WPA jobs, and Social Security pensions."
         },
         {
@@ -321,20 +292,7 @@
           "eraBadge": "OPPOSITION & REALITY • 1935–1939",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
-              "label": "US Supreme Court • 1937",
-              "objectPosition": "50% 58%"
-            },
-            {
-              "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
-              "label": "Migrant Mother • 1936",
-              "objectPosition": "50% 35%",
-              "fit": "contain"
-            }
-          ],
+          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
           "cutMode": "dip-black",
           "scoreDrop": true,
           "pauseAfterSec": 0.85,
@@ -342,11 +300,13 @@
           "speechStartSec": 150.29,
           "speechEndSec": 171.37,
           "durSec": 21.4,
-          "isPullBack": false,
-          "scale": 1,
+          "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Yet fierce critics struck back—from Republicans and Huey Long to a Supreme Court that overturned key laws. Even as Dorothea Lange photographed families still in need, millions of Black workers and sharecroppers waited outside full recovery."
+          "subtitle": "Yet fierce critics struck back—from Republicans and Huey Long to a Supreme Court that overturned key laws. Even as Dorothea Lange photographed families still in need, millions of Black workers and sharecroppers waited outside full recovery.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 0.96
         },
         {
           "id": "b11",

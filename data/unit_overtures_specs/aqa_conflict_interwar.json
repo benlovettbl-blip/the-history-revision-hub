@@ -10,7 +10,7 @@
   "title": "Conflict and Tension: The Inter-War Years, 1918–1939 — The Big Story",
   "eyebrow": "AQA GCSE 8145/1B/B • 1918–1939",
   "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
-  "credit": "Archival plates & cartoons: Hall of Mirrors 1919, Compiègne Armistice 1918, Ypres Ruins 1919, Sir William Orpen Versailles 1919, Ruhr Occupation 1923, Kellogg-Briand Pact 1928, Wall Street Crash 1929, Matsuoka League Walkout 1933, Haile Selassie in Geneva 1936, Prague March 1939 & Will Dyson 'Peace and Future Cannon Fodder' 1919 (Public Domain); Palais Wilson Geneva (CC BY-SA 4.0); Punch 'The Gap in the Bridge' 1919 (Public Domain); Guernica Ruins 1937, Hitler-Mussolini Axis 1937 & Westerplatte Poland 1939 (Bundesarchiv, CC BY-SA 3.0 DE); Chamberlain at Heston 1938 (CC BY-SA 4.0)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & cartoons: Hall of Mirrors 1919, Compiègne Armistice 1918, Ypres Ruins 1919, Sir William Orpen Versailles 1919, Ruhr Occupation 1923, Kellogg-Briand Pact 1928, Wall Street Crash 1929, Matsuoka League Walkout 1933, Haile Selassie in Geneva 1936, Prague March 1939 & Will Dyson 'Peace and Future Cannon Fodder' 1919 (Public Domain); Palais Wilson Geneva (CC BY-SA 4.0); Punch 'The Gap in the Bridge' 1919 (Public Domain); Guernica Ruins 1937, Hitler-Mussolini Axis 1937 & Westerplatte Poland 1939 (Bundesarchiv, CC BY-SA 3.0 DE); Chamberlain at Heston 1938 (CC BY-SA 4.0)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -116,24 +116,18 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "crisp, inquisitive British female archivist linking Versailles clauses to European outrage, steady normal broadcast volume, zero whispering",
-      "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
-          "label": "Hall of Mirrors Signing • 1919",
-          "objectPosition": "50% 54%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
-          "label": "Ruhr Occupation • 1923",
-          "objectPosition": "50% 48%"
-        }
-      ],
+      "image": "/images/shared_trailer_maps/eu_map_versailles_1919.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
       "text": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in 1923—leaving Germans furious at a dictated peace.",
-      "ttsText": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in nineteen twenty-three—leaving Germans furious at a dictated peace."
+      "ttsText": "The Treaty of Versailles stripped Germany of land, weapons, and colonies, imposed War Guilt and huge reparations, and later sparked French troops marching into the Ruhr in nineteen twenty-three—leaving Germans furious at a dictated peace.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b5",
@@ -173,7 +167,8 @@
         {
           "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
           "label": "Kellogg-Briand Pact • 1928",
-          "objectPosition": "50% 44%"
+          "objectPosition": "50% 44%",
+          "fit": "contain"
         },
         {
           "image": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
@@ -244,23 +239,18 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "grave, steady British documentary narrator contrasting Heston cheering with tanks in Prague, steady broadcast volume, zero whispering",
-      "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
-          "label": "Chamberlain at Heston • Sept 1938",
-          "objectPosition": "50% 48%"
-        },
-        {
-          "image": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
-          "label": "German Tanks in Prague • Mar 1939",
-          "objectPosition": "50% 52%"
-        }
-      ],
+      "image": "/images/shared_trailer_maps/eu_map_expansion_1936_39.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.8,
       "text": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the 1938 Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later.",
-      "ttsText": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the nineteen thirty-eight Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later."
+      "ttsText": "Seeking to avoid another slaughter, Neville Chamberlain pursued Appeasement and signed the nineteen thirty-eight Munich Agreement over Czechoslovakia’s Sudetenland—only to see German tanks roll into Prague six months later.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b10",

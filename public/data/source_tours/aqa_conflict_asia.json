@@ -15,7 +15,7 @@
       "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
       "audio": "/audio/source_tours/aqaca_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/aqaca_unit_cover_score.mp3",
-      "credit": "Archival plates & official records: Inchon Landing 1950, Mao & Stalin 1950, Chosin Reservoir 1950, Korean Armistice Signatures 1953, Dien Bien Phu 1954, Eisenhower & Ngo Dinh Diem 1957, LBJ Gulf of Tonkin Resolution 1964, US Marines at Da Nang 1965, Cu Chi Tunnel 1967, Air Cavalry Huey 1966, Tet Saigon Embassy 1968, Nixon & Kissinger, Nixon & Mao 1972, Kent State Scranton Commission Map 1970 & Operation Frequent Wind 1975 (US National Archives / US Marine Corps / US Army / Public Domain); UN Security Council Korea 1950 (UN Photo, Public Domain); Walter Cronkite in Hue 1968 (CBS / Public Domain)",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & official records: Inchon Landing 1950, Mao & Stalin 1950, Chosin Reservoir 1950, Korean Armistice Signatures 1953, Dien Bien Phu 1954, Eisenhower & Ngo Dinh Diem 1957, LBJ Gulf of Tonkin Resolution 1964, US Marines at Da Nang 1965, Cu Chi Tunnel 1967, Air Cavalry Huey 1966, Tet Saigon Embassy 1968, Nixon & Kissinger, Nixon & Mao 1972, Kent State Scranton Commission Map 1970 & Operation Frequent Wind 1975 (US National Archives / US Marine Corps / US Army / Public Domain); UN Security Council Korea 1950 (UN Photo, Public Domain); Walter Cronkite in Hue 1968 (CBS / Public Domain)",
       "durationSec": 200.5,
       "openingTitle": {
         "eyebrow": "AQA GCSE 8145/1B/D • 1950–1975",
@@ -65,7 +65,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 19.64,
           "durSec": 19.64,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 44,
           "originY": 62,
@@ -96,30 +95,21 @@
           "eraBadge": "KOREA • 1949–1950",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_conflict_asia/l01_b4_mao_stalin_moscow_1950.jpg",
-              "label": "Mao & Stalin, Moscow • 1950",
-              "objectPosition": "50% 42%"
-            },
-            {
-              "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
-              "label": "UN Security Council • 1950",
-              "objectPosition": "50% 46%"
-            }
-          ],
+          "image": "/images/aqa_conflict_asia/maps/aqa_asia_map_1_korea_1950_53.webp",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.72,
           "startSec": 37.74,
           "speechStartSec": 37.88,
           "speechEndSec": 56.37,
           "durSec": 18.63,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "After Mao’s 1949 Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s 38th parallel in June 1950. With the Soviet Union boycotting the UN, Washington rallied a sixteen-nation coalition under General MacArthur."
+          "subtitle": "After Mao’s 1949 Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s 38th parallel in June 1950. With the Soviet Union boycotting the UN, Washington rallied a sixteen-nation coalition under General MacArthur.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b4",
@@ -147,10 +137,6 @@
           "speechStartSec": 57.09,
           "speechEndSec": 73.34,
           "durSec": 16.31,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When UN troops pushed north toward China’s Yalu River, three hundred thousand Chinese volunteers entered the war. MacArthur was dismissed, bitter trench stalemate froze the hills, and the 1953 Armistice drew the DMZ."
         },
         {
@@ -159,30 +145,21 @@
           "eraBadge": "INDOCHINA • 1954–1960",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
-          "compareImages": [
-            {
-              "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
-              "label": "Dien Bien Phu • May 1954",
-              "objectPosition": "50% 45%"
-            },
-            {
-              "image": "/images/aqa_conflict_asia/l05_b3_diem_honor_guard_1957.jpg",
-              "label": "Diem & Eisenhower • 1957",
-              "objectPosition": "50% 44%"
-            }
-          ],
+          "image": "/images/aqa_conflict_asia/maps/aqa_asia_map_2_vietnam_1954_75.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
           "startSec": 73.38,
           "speechStartSec": 73.44,
           "speechEndSec": 90.34,
           "durSec": 16.96,
-          "isPullBack": false,
+          "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in 1954. Geneva divided Vietnam at the 17th parallel—and fearing falling dominoes, the USA backed Ngo Dinh Diem’s unpopular regime in the South."
+          "subtitle": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in 1954. Geneva divided Vietnam at the 17th parallel—and fearing falling dominoes, the USA backed Ngo Dinh Diem’s unpopular regime in the South.",
+          "fit": "contain",
+          "objectPosition": "50% 50%",
+          "startScale": 1.08
         },
         {
           "id": "b6",
@@ -210,10 +187,6 @@
           "speechStartSec": 90.44,
           "speechEndSec": 105.06,
           "durSec": 14.68,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "As Diem’s rule collapsed in 1963 and Vietcong resistance grew, President Lyndon Johnson used the 1964 Gulf of Tonkin Resolution to launch Operation Rolling Thunder and land US combat Marines at Da Nang."
         },
         {
@@ -242,10 +215,6 @@
           "speechStartSec": 105.18,
           "speechEndSec": 120.71,
           "durSec": 15.59,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Underground in Cu Chi tunnels and along the Ho Chi Minh Trail, Vietcong fighters endured years of relentless bombing, defoliants, and Search and Destroy sweeps—turning American firepower into a gruelling war of attrition."
         },
         {
@@ -273,10 +242,6 @@
           "speechStartSec": 120.81,
           "speechEndSec": 138.35,
           "durSec": 17.6,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In January 1968, the Tet Offensive struck across South Vietnam, even breaching the US Embassy compound in Saigon. Televised nightly in American homes, the shock convinced veteran anchor Walter Cronkite the war was stalemated."
         },
         {
@@ -304,10 +269,6 @@
           "speechStartSec": 138.49,
           "speechEndSec": 154.01,
           "durSec": 15.58,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Richard Nixon promised peace with honour through Vietnamisation—training South Vietnamese troops while widening bombing into Cambodia and Laos, and opening historic talks with Beijing and Moscow to pressure Hanoi."
         },
         {
@@ -327,7 +288,6 @@
           "speechStartSec": 154.81,
           "speechEndSec": 176.56,
           "durSec": 22.07,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 50,

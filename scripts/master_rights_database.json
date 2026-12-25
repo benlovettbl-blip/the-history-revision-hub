@@ -47580,6 +47580,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Aegeus_consults_the_Pythia_Attic_red-figured_kylix_by_the_Kodros_painter_Antikensammlung_Berlin.jpg",
           "asset_path": "/images/ocr_ancient/q09_persia_delphi_pythia_kylix.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ocr_persia_map_1_empire_500",
+          "artifact_title": "The Achaemenid Persian Empire, c.500 BC (Cinema Map)",
+          "date": "2026 (historical c.500 BC)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ocr_persia_map_1_empire_500.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/ocr_ancient/maps/ocr_persia_map_1_empire_500.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ocr_persia_map_2_aegean_490_480",
+          "artifact_title": "The Persian Wars: Ionia to Salamis, 499–479 BC (Cinema Map)",
+          "date": "2026 (historical 499–479 BC)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ocr_persia_map_2_aegean_490_480.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/ocr_ancient/maps/ocr_persia_map_2_aegean_490_480.webp"
         }
       ]
     },
@@ -48715,6 +48743,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Olympias_-_Walters_592_-_Obverse.jpg",
           "asset_path": "/images/ocr_ancient/q09_alex_olympias_gold_medallion.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ocr_alex_map_1_west_334_331",
+          "artifact_title": "Alexander’s Western Campaign, 334–331 BC (Cinema Map)",
+          "date": "2026 (historical 334–331 BC)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ocr_alex_map_1_west_334_331.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/ocr_ancient/maps/ocr_alex_map_1_west_334_331.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ocr_alex_map_2_empire_323",
+          "artifact_title": "Alexander’s Empire: Macedon to India, 334–323 BC (Cinema Map)",
+          "date": "2026 (historical 334–323 BC)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ocr_alex_map_2_empire_323.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/ocr_ancient/maps/ocr_alex_map_2_empire_323.webp"
         }
       ]
     },
@@ -50756,6 +50812,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_head_of_Octavia_the_Younger_(%3F)_at_the_National_Archaeological_Museum_of_Athens_on_27_March_2018.jpg",
           "asset_path": "/images/ocr_ancient/q09_cleo_octavia_minor_bust.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ocr_cleo_map_med_48_30",
+          "artifact_title": "Cleopatra & Rome: The Eastern Mediterranean, 48–30 BC (Cinema Map)",
+          "date": "2026 (historical 48–30 BC)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ocr_cleo_map_med_48_30.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/ocr_ancient/maps/ocr_cleo_map_med_48_30.webp"
         }
       ]
     },
@@ -69518,6 +69588,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/Category:Stamps_of_Saar",
           "asset_path": "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "eu_map_versailles_1919",
+          "artifact_title": "Europe Redrawn: Treaty of Versailles, 1919 (Cinema Map)",
+          "date": "2026 (historical 1919)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "eu_map_versailles_1919.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/shared_trailer_maps/eu_map_versailles_1919.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "eu_map_expansion_1936_39",
+          "artifact_title": "Road to War: Hitler’s Expansion, 1936–39 (Cinema Map)",
+          "date": "2026 (historical 1936–39)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "eu_map_expansion_1936_39.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/shared_trailer_maps/eu_map_expansion_1936_39.webp"
         }
       ]
     },
@@ -79248,6 +79346,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:C22693-gorbanevskaya02.jpg",
           "asset_path": "/images/aqa_cold_war/ki_natalya_gorbanevskaya.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "cw_map_iron_curtain_1948",
+          "artifact_title": "Divided Europe & The Iron Curtain, 1945–49 (Cinema Map)",
+          "date": "2026 (historical 1945–49)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "cw_map_iron_curtain_1948.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/shared_trailer_maps/cw_map_iron_curtain_1948.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "cw_map_cuba_1962",
+          "artifact_title": "The Cuban Missile Crisis, October 1962 (Cinema Map)",
+          "date": "2026 (historical 1962)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "cw_map_cuba_1962.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/shared_trailer_maps/cw_map_cuba_1962.webp"
         }
       ]
     },
@@ -91451,6 +91577,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.nationalarchives.gov.uk/",
           "asset_path": null
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "eu_map_ww1_alliances_1914",
+          "artifact_title": "Europe Divided: Alliances & The Balkans, 1914 (Cinema Map)",
+          "date": "2026 (historical 1914)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "eu_map_ww1_alliances_1914.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/shared_trailer_maps/eu_map_ww1_alliances_1914.webp"
         }
       ]
     },
@@ -97294,6 +97434,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
           "asset_path": "/images/aqa_migration_empires/ki_mahatma_gandhi_1931.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "aqa_mig_map_global_empire",
+          "artifact_title": "Britain, Migration & Empire: c790–Present (Cinema Map)",
+          "date": "2026 (historical c790–present)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "aqa_mig_map_global_empire.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/aqa_migration_empires/maps/aqa_mig_map_global_empire.webp"
         }
       ]
     },
@@ -100287,6 +100441,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Dang_Thuy_Tram.jpg",
           "asset_path": "/images/aqa_conflict_asia/ki_dang_thuy_tram.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "aqa_asia_map_1_korea_1950_53",
+          "artifact_title": "The Korean War, 1950–53 (Cinema Map)",
+          "date": "2026 (historical 1950–53)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "aqa_asia_map_1_korea_1950_53.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/aqa_conflict_asia/maps/aqa_asia_map_1_korea_1950_53.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "aqa_asia_map_2_vietnam_1954_75",
+          "artifact_title": "Vietnam & Indochina, 1954–75 (Cinema Map)",
+          "date": "2026 (historical 1954–75)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "aqa_asia_map_2_vietnam_1954_75.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/aqa_conflict_asia/maps/aqa_asia_map_2_vietnam_1954_75.webp"
         }
       ]
     },
@@ -111760,6 +111942,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.nationalarchives.gov.uk/",
           "asset_path": null
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "cie_russia_map_1918_21",
+          "artifact_title": "Brest-Litovsk & The Russian Civil War, 1918–21 (Cinema Map)",
+          "date": "2026 (historical 1918–21)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "cie_russia_map_1918_21.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/cie_russia/maps/cie_russia_map_1918_21.webp"
         }
       ]
     },
@@ -133149,6 +133345,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:8_reales_Potosi.jpg",
           "asset_path": "/images/spain_new_world/museum/museum_06_potosi_8_reales.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "spain_map_1_atlantic_1492_1519",
+          "artifact_title": "Spain Crosses the Atlantic & Tordesillas, 1492–1519 (Cinema Map)",
+          "date": "2026 (historical 1492–1519)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "spain_map_1_atlantic_1492_1519.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/spain_new_world/maps/spain_map_1_atlantic_1492_1519.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "spain_map_2_empire_1519_55",
+          "artifact_title": "The Spanish Empire & Silver Fleets, 1519–55 (Cinema Map)",
+          "date": "2026 (historical 1519–55)",
+          "creator": "HistoryStep Cartography (Natural Earth Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "spain_map_2_empire_1519_55.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/spain_new_world/maps/spain_map_2_empire_1519_55.webp"
         }
       ]
     },

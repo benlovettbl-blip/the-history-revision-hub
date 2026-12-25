@@ -10,7 +10,7 @@
   "title": "Russia, 1905–41 — The Big Story",
   "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY C",
   "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
-  "credit": "Archival plates & state records: Snow Protest Banners, State Duma Admission Pass (1906), Women’s Day Petrograd (Mar 1917), Petrograd Soviet (1917), Cruiser Aurora & Izvestia Decree on Land (Oct 1917), Brest-Litovsk Map (1918), Red Army Poster (1920), Volga Famine (1921), Literacy Class (1920s), Kremlin Leadership & Stalin-Yezhov (1920s–37), Kolkhoz Poster (1930s), Kharkiv Famine (Alexander Wienerberger, 1933), Dnieproges Dam (1932), Moscow Metro (1935), NKVD Troika Order (Nov 1937) & White Sea Canal Gulag • Public Domain",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & state records: Snow Protest Banners, State Duma Admission Pass (1906), Women’s Day Petrograd (Mar 1917), Petrograd Soviet (1917), Cruiser Aurora & Izvestia Decree on Land (Oct 1917), Brest-Litovsk Map (1918), Red Army Poster (1920), Volga Famine (1921), Literacy Class (1920s), Kremlin Leadership & Stalin-Yezhov (1920s–37), Kolkhoz Poster (1930s), Kharkiv Famine (Alexander Wienerberger, 1933), Dnieproges Dam (1932), Moscow Metro (1935), NKVD Troika Order (Nov 1937) & White Sea Canal Gulag • Public Domain",
   "coldOpenSec": 2.4,
   "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
@@ -59,7 +59,7 @@
       "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
       "objectPosition": "42% 48%",
-      "startScale": 2.0,
+      "startScale": 2,
       "scale": 1.68,
       "originX": 42,
       "originY": 48,
@@ -73,24 +73,16 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
-      "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
-      "compareImages": [
-        {
-          "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
-          "label": "Russian Demonstrators • Snow March",
-          "objectPosition": "50% 48%"
-        },
-        {
-          "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
-          "label": "State Duma Pass • 1906",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.14,
       "text": "In 1905, war defeat and Bloody Sunday shook Tsar Nicholas II’s autocracy. His October Manifesto promised an elected Duma—yet Fundamental Laws and Stolypin’s repression soon clawed real power back.",
-      "ttsText": "In nineteen oh five, war defeat and Bloody Sunday shook Tsar Nicholas the Second’s autocracy. His October Manifesto promised an elected Duma—yet Fundamental Laws and Stolypin’s repression soon clawed real power back."
+      "ttsText": "In nineteen oh five, war defeat and Bloody Sunday shook Tsar Nicholas the Second’s autocracy. His October Manifesto promised an elected Duma—yet Fundamental Laws and Stolypin’s repression soon clawed real power back.",
+      "objectPosition": "50% 50%",
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b3",
@@ -150,24 +142,17 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
-      "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
-      "compareImages": [
-        {
-          "image": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
-          "label": "Brest-Litovsk Losses • 1918",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
-          "label": "Red Army Recruitment • 1920",
-          "objectPosition": "50% 48%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/cie_russia/maps/cie_russia_map_1918_21.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
-      "text": "The Treaty of Brest-Litovsk surrendered vast western lands to Germany, igniting a ferocious Civil War. Trotsky’s disciplined Red Army defeated divided White armies across central railways."
+      "text": "The Treaty of Brest-Litovsk surrendered vast western lands to Germany, igniting a ferocious Civil War. Trotsky’s disciplined Red Army defeated divided White armies across central railways.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b6",
@@ -277,25 +262,18 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
-      "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
-      "compareImages": [
-        {
-          "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
-          "label": "NKVD Execution Order • Nov 1937",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
-          "label": "White Sea Canal Gulag • 1930s",
-          "objectPosition": "50% 50%"
-        }
-      ],
+      "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
       "text": "Behind the Cult of Stalin and the 1936 Constitution lay terror: Moscow Show Trials, purged Red Army generals, NKVD troika verdicts stamped ‘To Be Shot’, and millions trapped in Arctic Gulags.",
-      "ttsText": "Behind the Cult of Stalin and the nineteen thirty-six Constitution lay terror: Moscow Show Trials, purged Red Army generals, N K V D troika verdicts stamped ‘To Be Shot’, and millions trapped in Arctic Gulags."
+      "ttsText": "Behind the Cult of Stalin and the nineteen thirty-six Constitution lay terror: Moscow Show Trials, purged Red Army generals, N K V D troika verdicts stamped ‘To Be Shot’, and millions trapped in Arctic Gulags.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 0.96,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50
     },
     {
       "id": "b11",

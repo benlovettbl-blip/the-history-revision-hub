@@ -10,7 +10,7 @@
   "title": "Conflict and Tension in Asia, 1950–1975 — The Big Story",
   "eyebrow": "AQA GCSE 8145/1B/D • 1950–1975",
   "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
-  "credit": "Archival plates & official records: Inchon Landing 1950, Mao & Stalin 1950, Chosin Reservoir 1950, Korean Armistice Signatures 1953, Dien Bien Phu 1954, Eisenhower & Ngo Dinh Diem 1957, LBJ Gulf of Tonkin Resolution 1964, US Marines at Da Nang 1965, Cu Chi Tunnel 1967, Air Cavalry Huey 1966, Tet Saigon Embassy 1968, Nixon & Kissinger, Nixon & Mao 1972, Kent State Scranton Commission Map 1970 & Operation Frequent Wind 1975 (US National Archives / US Marine Corps / US Army / Public Domain); UN Security Council Korea 1950 (UN Photo, Public Domain); Walter Cronkite in Hue 1968 (CBS / Public Domain)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & official records: Inchon Landing 1950, Mao & Stalin 1950, Chosin Reservoir 1950, Korean Armistice Signatures 1953, Dien Bien Phu 1954, Eisenhower & Ngo Dinh Diem 1957, LBJ Gulf of Tonkin Resolution 1964, US Marines at Da Nang 1965, Cu Chi Tunnel 1967, Air Cavalry Huey 1966, Tet Saigon Embassy 1968, Nixon & Kissinger, Nixon & Mao 1972, Kent State Scranton Commission Map 1970 & Operation Frequent Wind 1975 (US National Archives / US Marine Corps / US Army / Public Domain); UN Security Council Korea 1950 (UN Photo, Public Domain); Walter Cronkite in Hue 1968 (CBS / Public Domain)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -91,23 +91,18 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "engaged, vivid British documentary narrator widening the canvas across Asian Cold War alignments, steady warm broadcast volume, zero whispering",
-      "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_conflict_asia/l01_b4_mao_stalin_moscow_1950.jpg",
-          "label": "Mao & Stalin, Moscow • 1950",
-          "objectPosition": "50% 42%"
-        },
-        {
-          "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
-          "label": "UN Security Council • 1950",
-          "objectPosition": "50% 46%"
-        }
-      ],
+      "image": "/images/aqa_conflict_asia/maps/aqa_asia_map_1_korea_1950_53.webp",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.72,
       "text": "After Mao’s 1949 Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s 38th parallel in June 1950. With the Soviet Union boycotting the UN, Washington rallied a sixteen-nation coalition under General MacArthur.",
-      "ttsText": "After Mao’s nineteen forty-nine Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s thirty-eighth parallel in June nineteen fifty. With the Soviet Union boycotting the U N, Washington rallied a sixteen-nation coalition under General MacArthur."
+      "ttsText": "After Mao’s nineteen forty-nine Communist victory in China, Kim Il Sung’s northern forces crossed Korea’s thirty-eighth parallel in June nineteen fifty. With the Soviet Union boycotting the U N, Washington rallied a sixteen-nation coalition under General MacArthur.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b4",
@@ -142,23 +137,18 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "crisp, measured British documentary narrator linking French defeat to American entanglement, steady normal broadcast volume, zero whispering",
-      "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
-          "label": "Dien Bien Phu • May 1954",
-          "objectPosition": "50% 45%"
-        },
-        {
-          "image": "/images/aqa_conflict_asia/l05_b3_diem_honor_guard_1957.jpg",
-          "label": "Diem & Eisenhower • 1957",
-          "objectPosition": "50% 44%"
-        }
-      ],
+      "image": "/images/aqa_conflict_asia/maps/aqa_asia_map_2_vietnam_1954_75.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
       "text": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in 1954. Geneva divided Vietnam at the 17th parallel—and fearing falling dominoes, the USA backed Ngo Dinh Diem’s unpopular regime in the South.",
-      "ttsText": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in nineteen fifty-four. Geneva divided Vietnam at the seventeenth parallel—and fearing falling dominoes, the U S A backed Ngo Dinh Diem’s unpopular regime in the South."
+      "ttsText": "Meanwhile in Indochina, Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in nineteen fifty-four. Geneva divided Vietnam at the seventeenth parallel—and fearing falling dominoes, the U S A backed Ngo Dinh Diem’s unpopular regime in the South.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b6",

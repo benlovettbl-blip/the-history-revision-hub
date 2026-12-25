@@ -10,7 +10,7 @@
   "title": "Spain and the ‘New World’ — The Big Story (c1490–c1555)",
   "eyebrow": "EDEXCEL GCSE PAPER 2 • c1490–c1555",
   "image": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
-  "credit": "Archival plates, codices & Indigenous chronicles: Wikimedia Commons Public Domain (Francisco Pradilla 1882, John Vanderlyn 1847, Cantino Planisphere 1502, Capitulations of Santa Fe 1492, Waldseemüller 1507, Abraham Ortelius 1589, Florentine Codex, Lienzo de Tlaxcala, Codex Kingsborough, Felipe Guaman Poma de Ayala c1615, Juan Gómez de Trasmonte 1628, Juan Lepiani, New Laws 1542, Cieza de León 1553, Braun & Hogenberg Seville 1588); CC BY-SA 4.0 aerial reconstruction of Tenochtitlan & Sacsayhuamán photograph",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & archival plates, codices & Indigenous chronicles: Wikimedia Commons Public Domain (Francisco Pradilla 1882, John Vanderlyn 1847, Capitulations of Santa Fe 1492, Abraham Ortelius 1589, Florentine Codex, Lienzo de Tlaxcala, Codex Kingsborough, Felipe Guaman Poma de Ayala c1615, New Laws 1542, Cieza de León 1553, Braun & Hogenberg Seville 1588)",
   "coldOpenSec": 2.6,
   "actSwellSec": 0.95,
   "turnPauseSec": 0.22,
@@ -90,20 +90,14 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "engaged, vivid British documentary narrator widening the canvas across oceans and treaties, steady warm broadcast volume, zero whispering",
-      "image": "/images/spain_new_world/l03_banner_cantino_map.jpg",
-      "compareImages": [
-        {
-          "image": "/images/spain_new_world/l02_banner_columbus_1492.jpg",
-          "label": "Columbus Lands • 1492",
-          "objectPosition": "60% 42%"
-        },
-        {
-          "image": "/images/spain_new_world/l03_banner_cantino_map.jpg",
-          "label": "Cantino Planisphere • 1502",
-          "objectPosition": "28% 50%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/spain_new_world/maps/spain_map_1_atlantic_1492_1519.webp",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.06,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true,
       "cutMode": "crossfade",
       "pauseAfterSec": 0.72,
       "text": "Within two years of Columbus’s landing in the Caribbean, the 1494 Treaty of Tordesillas carved an imaginary line down the Atlantic—splitting an entire continent between Spain and Portugal.",
@@ -214,11 +208,11 @@
     },
     {
       "id": "b8",
-      "label": "8. The Human Reckoning",
-      "eraBadge": "ENCOMIENDA & NEW LAWS • 1512–42",
+      "label": "8. Smallpox & Encomienda",
+      "eraBadge": "HUMAN COST • 1512–42",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence with quiet dignity, clear steady broadcast volume, zero whispering",
+      "style": "sober, incisive British female archivist carrying quiet dignity and moral clarity, steady normal broadcast volume, zero whispering",
       "image": "/images/spain_new_world/l04_p2_smallpox_florentine_codex.jpg",
       "compareImages": [
         {
@@ -234,11 +228,9 @@
           "fit": "contain"
         }
       ],
-      "cutMode": "dip-black",
-      "scoreDrop": true,
-      "pauseAfterSec": 0.78,
-      "text": "Behind every royal crest stood immense suffering. Smallpox tore through families with no immunity, forced encomienda labour crushed communities, and Bartolomé de las Casas begged Spain’s king to pass the 1542 New Laws.",
-      "ttsText": "Behind every royal crest stood immense suffering. Smallpox tore through families with no immunity, forced encomienda labour crushed communities, and Bartolomé de las Casas begged Spain’s king to pass the fifteen forty-two New Laws."
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Behind every royal crest stood immense suffering. Old World smallpox tore through families with no immunity, while forced encomienda labour crushed Indigenous communities across islands, Mexico, and Peru."
     },
     {
       "id": "b9",
@@ -263,23 +255,44 @@
         }
       ],
       "cutMode": "crossfade",
-      "pauseAfterSec": 0.22,
+      "pauseAfterSec": 0.78,
       "text": "Then in 1545, miners uncovered mountains of silver at Potosí. Galleons poured treasure into Seville—yet European wars, rising prices, and crushing debts left Spain asking whether empire truly made it strong.",
       "ttsText": "Then in fifteen forty-five, miners uncovered mountains of silver at Potosí. Galleons poured treasure into Seville—yet European wars, rising prices, and crushing debts left Spain asking whether empire truly made it strong."
     },
     {
       "id": "b10",
-      "label": "10. The Big Question",
-      "eraBadge": "c1490–c1555 • YOU DECIDE",
-      "speaker": "The Big Enquiry",
+      "label": "10. Conscience & New Laws",
+      "eraBadge": "1542 • MORAL RECKONING",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.48,
-      "scale": 1,
+      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence with quiet dignity, clear steady broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l12_p1_new_laws_1542.jpg",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 0.96,
+      "scale": 1.03,
       "originX": 50,
       "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.8,
+      "text": "Fierce voices confronted that cruelty. Friar Bartolomé de las Casas pleaded before Spain’s king, winning the 1542 New Laws to protect Indigenous peoples—yet distant settlers defied reform as populations collapsed.",
+      "ttsText": "Fierce voices confronted that cruelty. Friar Bar-to-lo-may de las Casas pleaded before Spain’s king, winning the fifteen forty-two New Laws to protect Indigenous peoples—yet distant settlers defied reform as populations collapsed."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "c1490–c1555 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/maps/spain_map_2_empire_1519_55.webp",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.1,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,

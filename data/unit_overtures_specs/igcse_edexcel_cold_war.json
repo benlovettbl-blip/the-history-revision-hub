@@ -10,7 +10,7 @@
   "title": "Superpower Relations, 1943–72 — The Big Story",
   "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6",
   "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
-  "credit": "Archival plates & diplomatic records: US Signal Corps (Tehran 1943, Potsdam 1945, PD), USAAF (Hiroshima 1945, PD), Fulton Missouri (1946, PD), Clifford Berryman Cartoon (1947, PD), USAF (Berlin Airlift 1948, PD), US DoE (Castle Bravo 1954, PD), NASA (Sputnik 1 1957, PD), CIA / NPIC (Cuba U-2 1962, PD), US Navy (Cuba Quarantine 1962, PD), JFK Library (Test Ban Treaty 1963, PD), White House / NARA (SALT I Moscow 1972, PD) & Archival Press Collections (Budapest 1956, Checkpoint Charlie 1961, Prague 1968, PD)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & diplomatic records: US Signal Corps (Tehran 1943, Potsdam 1945, PD), USAAF (Hiroshima 1945, PD), Fulton Missouri (1946, PD), Clifford Berryman Cartoon (1947, PD), USAF (Berlin Airlift 1948, PD), US DoE (Castle Bravo 1954, PD), NASA (Sputnik 1 1957, PD), CIA / NPIC (Cuba U-2 1962, PD), US Navy (Cuba Quarantine 1962, PD), JFK Library (Test Ban Treaty 1963, PD), White House / NARA (SALT I Moscow 1972, PD) & Archival Press Collections (Budapest 1956, Checkpoint Charlie 1961, Prague 1968, PD)",
   "coldOpenSec": 2.4,
   "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
@@ -109,23 +109,17 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "crisp, incisive British female archivist tracing European polarisation at a brisk engaging pace, steady normal broadcast volume, zero whispering",
-      "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
-          "label": "Churchill & Truman • Mar 1946",
-          "objectPosition": "50% 42%"
-        },
-        {
-          "image": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
-          "label": "Truman Doctrine • 1947",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/shared_trailer_maps/cw_map_iron_curtain_1948.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
-      "text": "As Stalin built Soviet satellite states across Eastern Europe, Churchill warned of an Iron Curtain. Truman answered with containment and Marshall Plan billions, while Stalin tightened control through Cominform."
+      "text": "As Stalin built Soviet satellite states across Eastern Europe, Churchill warned of an Iron Curtain. Truman answered with containment and Marshall Plan billions, while Stalin tightened control through Cominform.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b5",
@@ -210,24 +204,18 @@
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
       "style": "focused, dramatic British female archivist exposing aerial intelligence and naval brinkmanship, steady normal broadcast volume, zero whispering",
-      "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
-          "label": "U-2 Cuba Intel • Oct 1962",
-          "objectPosition": "50% 50%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
-          "label": "Naval Quarantine • Nov 1962",
-          "objectPosition": "50% 50%"
-        }
-      ],
+      "image": "/images/shared_trailer_maps/cw_map_cuba_1962.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
       "text": "After Castro’s revolution and the failed Bay of Pigs invasion, U-2 spy planes spotted Soviet nuclear missiles in Cuba. For thirteen terrifying days, Kennedy’s naval blockade held the world on the brink.",
-      "ttsText": "After Castro’s revolution and the failed Bay of Pigs invasion, U-Two spy planes spotted Soviet nuclear missiles in Cuba. For thirteen terrifying days, Kennedy’s naval blockade held the world on the brink."
+      "ttsText": "After Castro’s revolution and the failed Bay of Pigs invasion, U-Two spy planes spotted Soviet nuclear missiles in Cuba. For thirteen terrifying days, Kennedy’s naval blockade held the world on the brink.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b9",

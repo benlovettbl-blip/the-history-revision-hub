@@ -10,7 +10,7 @@
   "title": "First World War, 1905–18 — The Big Story",
   "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A1",
   "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
-  "credit": "Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Somme, Passchendaele, Jutland & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / PD), Petrograd 1917, Zimmermann Telegram (NARA, PD), Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (PD)",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Somme, Passchendaele, Jutland & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / PD), Petrograd 1917, Zimmermann Telegram (NARA, PD), Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (PD)",
   "coldOpenSec": 2.4,
   "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
@@ -89,24 +89,17 @@
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
       "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
-      "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-      "compareImages": [
-        {
-          "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
-          "label": "Puck: Naval Race • 1909",
-          "objectPosition": "50% 48%",
-          "fit": "contain"
-        },
-        {
-          "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-          "label": "Punch: The Boiling Point • 1912",
-          "objectPosition": "50% 46%",
-          "fit": "contain"
-        }
-      ],
+      "image": "/images/shared_trailer_maps/eu_map_ww1_alliances_1914.webp",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.14,
-      "text": "Clashes over Morocco, the Bosnian Crisis, and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia."
+      "text": "Clashes over Morocco, the Bosnian Crisis, and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia.",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "startScale": 1.08,
+      "scale": 1,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true
     },
     {
       "id": "b4",

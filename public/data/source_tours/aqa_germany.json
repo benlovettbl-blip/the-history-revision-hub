@@ -15,7 +15,7 @@
       "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
       "audio": "/audio/source_tours/aqa_germany_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/aqa_germany_unit_cover_score.mp3",
-      "credit": "Archival plates & state records: High Seas Fleet (U.S. Naval Historical Center / NARA, PD), Western Front Trench (Wikimedia Commons, PD), Treaty of Versailles (Imperial War Museum, Crown Copyright Expired), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF Gallica, PD), Bauhaus Dessau (Wikimedia Commons, PD), 1932 Nazi Election Poster (Deutsches Historisches Museum, PD), Punch 'The Temporary Triangle' (Sir Bernard Partridge / British Cartoon Archive, PD), Reichsautobahn 1939 (Landesarchiv Baden-Württemberg, CC BY 4.0), Hitler Youth 1937 (Stadtarchiv Tübingen, PD), Nuremberg 1937 & Göring Directive 1941 (NARA, PD), White Rose Leaflet 1943 (Bavarian State Archives / White Rose Foundation, PD) & Berlin Revolution 1918 (NARA, PD)",
+      "credit": "Archival plates & state records: High Seas Fleet (U.S. Naval Historical Center / NARA, PD), Western Front Trench (Wikimedia Commons, PD), Treaty of Versailles (Imperial War Museum, Crown Copyright Expired), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF Gallica, PD), Bauhaus Dessau (Wikimedia Commons, PD), 1932 Nazi Election Poster (Deutsches Historisches Museum, PD), Punch 'The Temporary Triangle' (Sir Bernard Partridge / British Cartoon Archive, PD), Reichsautobahn 1939 (Landesarchiv Baden-Württemberg, CC BY 4.0), Hitler Youth 1937 (Stadtarchiv Tübingen, PD), Nuremberg 1937 & Göring Directive 1941 (NARA, PD), White Rose Leaflet 1943 (Bavarian State Archives / White Rose Foundation, PD) & Reichstag Ruins June 1945 (IWM BU 8573, Crown Copyright Expired)",
       "durationSec": 177.2,
       "openingTitle": {
         "eyebrow": "AQA GCSE PAPER 1 • 1890–1945",
@@ -65,7 +65,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 14.37,
           "durSec": 14.37,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 30,
           "originY": 52,
@@ -105,7 +104,6 @@
           "speechStartSec": 27,
           "speechEndSec": 40.13,
           "durSec": 13.27,
-          "isPullBack": false,
           "scale": 1.22,
           "originX": 50,
           "originY": 48,
@@ -138,10 +136,6 @@
           "speechStartSec": 40.85,
           "speechEndSec": 55.72,
           "durSec": 14.93,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "From 1919 to 1923, Weimar democracy survived the hated Treaty of Versailles, left- and right-wing uprisings, and hyperinflation that stamped a billion Marks onto one note."
         },
         {
@@ -169,10 +163,6 @@
           "speechStartSec": 55.82,
           "speechEndSec": 69.18,
           "durSec": 13.42,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Gustav Stresemann steadied the currency, secured American loans, and returned Germany to Geneva—sparking Weimar’s bold Bauhaus culture, though prosperity still rested on foreign credit."
         },
         {
@@ -201,10 +191,6 @@
           "speechStartSec": 69.28,
           "speechEndSec": 84.51,
           "durSec": 15.29,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In 1929, the Wall Street Crash recalled those loans. Six million lost work, democratic coalitions paralysed, and Goebbels’ posters paired with SA street power pitched Hitler as Germany’s last hope."
         },
         {
@@ -233,10 +219,6 @@
           "speechStartSec": 84.63,
           "speechEndSec": 98.09,
           "durSec": 13.52,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In January 1933, Papen and Hindenburg backed Hitler believing they could control him. Weeks later, after the Reichstag Fire, the Enabling Act and the 1934 purge made him Führer."
         },
         {
@@ -264,10 +246,6 @@
           "speechStartSec": 98.19,
           "speechEndSec": 112.46,
           "durSec": 14.33,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Inside Nazi Germany, work schemes and rearmament cut unemployment while unions vanished—and schools, women’s roles, and the Hitler Youth reshaped daily life around the regime."
         },
         {
@@ -296,10 +274,6 @@
           "speechStartSec": 112.6,
           "speechEndSec": 129.55,
           "durSec": 17.01,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Nuremberg rallies, censored radio, and Himmler’s SS and Gestapo enforced conformity—yet voices from the Confessing Church, the White Rose, and July 1944 army plotters still risked death to resist."
         },
         {
@@ -319,7 +293,6 @@
           "speechStartSec": 130.35,
           "speechEndSec": 154.05,
           "durSec": 24.02,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 48,
@@ -331,11 +304,11 @@
           "eraBadge": "1890–1945 • YOU DECIDE",
           "speaker": "The Big Enquiry",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
           "cutMode": "crossfade",
           "scoreGain": 0.14,
-          "objectPosition": "50% 48%",
-          "startScale": 1.54,
+          "objectPosition": "50% 50%",
+          "startScale": 1.08,
           "startSec": 154.35,
           "speechStartSec": 154.9,
           "speechEndSec": 173.4,
@@ -343,8 +316,9 @@
           "isPullBack": true,
           "scale": 1,
           "originX": 50,
-          "originY": 48,
-          "subtitle": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in 1945—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide."
+          "originY": 50,
+          "subtitle": "From the Kaiser’s empire and Weimar’s brief democracy to Hitler’s regime and total defeat in 1945—why did democracy fall in Germany, and how did terror and consent sustain dictatorship? You decide.",
+          "fit": "contain"
         }
       ],
       "audioHash": "e0ff14fec0e8",
