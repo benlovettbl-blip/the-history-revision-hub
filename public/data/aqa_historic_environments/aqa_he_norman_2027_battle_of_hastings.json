@@ -30,20 +30,20 @@
           "widerContextLink": "Immediate coastal fortification protected William's supply line back to Normandy and provoked Harold into risking a decisive battle quickly rather than starving the Normans out.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_pevensey_landing.mp3",
           "guideScript": "Begin at Pevensey on the twenty-eighth of September 1066, where William’s fleet landed unopposed inside ruined Roman stone walls before throwing up a wooden motte-and-bailey fort at Hastings. Why did coastal fortification matter? It protected William’s supply lifeline back to Normandy and baited Harold into risking a rapid decisive battle rather than starving the invaders out.",
-          "closeupImage": "/images/aqa_norman_england/l02_pevensey_castle.jpg",
-          "closeupCaption": "Surviving Roman and Norman masonry at Pevensey Castle, where Duke William’s fleet landed unopposed on 28 September 1066 (CC BY-SA)."
+          "closeupImage": "/images/aqa_norman_england/l02_bayeux_hastings_motte.jpg",
+          "closeupCaption": "Bayeux Tapestry Scene 45 (c1077): Norman troops raising the timber motte-and-bailey fort at Hastings after landing at Pevensey (Public Domain)."
         },
         {
           "id": "stamford_march",
           "label": "Forced March from Stamford Bridge",
           "xPct": 49,
           "yPct": 21,
-          "physicalFeature": "Harold's army marched roughly 190 miles north to crush Hardrada on 25 September, then raced back via London in under two weeks.",
+          "physicalFeature": "Harold's army marched roughly 190 miles north from London to crush Hardrada on 25 September, then raced roughly 250 miles south to Sussex in under two weeks.",
           "widerContextLink": "Exhausted housecarls and depleted ranks meant Harold fought at Hastings without fresh northern levies under Earls Edwin and Morcar.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_stamford_march.mp3",
           "guideScript": "Trace Harold’s exhausting forced march. After racing roughly one hundred and ninety miles north to crush Harald Hardrada at Stamford Bridge on the twenty-fifth of September, Harold’s housecarls pounded straight back through London in under two weeks. That relentless march explains why Harold faced William on Senlac Ridge with depleted ranks and without Earls Edwin and Morcar’s fresh northern troops.",
-          "closeupImage": "/images/aqa_norman_england/l02_stamford_bridge_derwent.jpg",
-          "closeupCaption": "The River Derwent crossing at Stamford Bridge, where Harold Godwinson’s depleted army shattered the Viking invasion on 25 September 1066 (CC BY-SA 2.0)."
+          "closeupImage": "/images/aqa_norman_england/ki_harald_hardrada.jpg",
+          "closeupCaption": "Peter Nicolai Arbo (1870): The Battle of Stamford Bridge, 25 September 1066 — where Harold crushed Hardrada before racing south (Public Domain)."
         },
         {
           "id": "senlac_bottleneck",
@@ -134,8 +134,8 @@
           "widerContextLink": "Building a Benedictine abbey on Senlac Ridge turned battlefield bloodshed into royal penance and permanent Norman religious propaganda backed by papal approval.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_battle_abbey_altar.mp3",
           "guideScript": "Near dusk, King Harold fell beside the dragon banner on the ridge summit. Years later, King William built Benedictine Battle Abbey with its high altar anchored directly over the exact spot where Harold died—turning battlefield slaughter into royal penance and enduring Norman religious propaganda backed by papal approval.",
-          "closeupImage": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
-          "closeupCaption": "View uphill toward Senlac Ridge and the ruins of Battle Abbey, whose high altar stood over the spot where King Harold fell (CC BY-SA)."
+          "closeupImage": "/images/aqa_norman_england/he_2027_battle_abbey_pd.jpg",
+          "closeupCaption": "1865 engraving of Battle Abbey, East Sussex, founded on Senlac Ridge over the spot where King Harold fell (Public Domain)."
         },
         {
           "id": "berkhamsted_coronation",
@@ -217,12 +217,14 @@
           "isCorrect": true
         },
         {
-          "text": "It served purely as a peaceful monastery for Benedictine monks to copy Latin manuscripts.",
-          "isCorrect": false
+          "text": "Pevensey was an old Roman stone shore fort with thick curtain walls beside the Sussex coast.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! That only describes Pevensey’s Roman walls without linking them to William’s supply line or forcing Harold into battle."
         },
         {
-          "text": "It was the northernmost river bridge where Harold defeated Harald Hardrada in Yorkshire.",
-          "isCorrect": false
+          "text": "William stayed locked inside Pevensey waiting to starve out London’s garrisons over winter.",
+          "isCorrect": false,
+          "feedback": "Check the sequence: William built a wooden fort at Hastings and raided Sussex specifically to provoke a rapid decisive battle."
         }
       ]
     },
@@ -237,12 +239,14 @@
           "isCorrect": true
         },
         {
-          "text": "Flat open sandy beaches let Norman knights gallop effortlessly behind Harold's line at dawn.",
-          "isCorrect": false
+          "text": "Senlac Ridge measured around 750 metres long and rose roughly 200 feet above the surrounding slopes.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Measurements alone stay in Level 1–2 — always link height and slope directly to how cavalry momentum was blunted."
         },
         {
-          "text": "High stone keep walls prevented any Norman arrows from ever reaching the English soldiers.",
-          "isCorrect": false
+          "text": "The slope allowed Harold’s cavalry to charge downhill repeatedly against Norman infantry at dawn.",
+          "isCorrect": false,
+          "feedback": "Careful on tactics: Anglo-Saxon housecarls fought strictly on foot in a locked shieldwall, not as heavy cavalry."
         }
       ]
     },
@@ -257,12 +261,14 @@
           "isCorrect": true
         },
         {
-          "text": "They let Harald Hardrada's Viking longships sail straight up onto the ridge.",
-          "isCorrect": false
+          "text": "Narrow streams ran along both edges of the ridge, with trees lining the ground behind.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Listing landscape features without analysing their military effect caps your answer at Level 1–2."
         },
         {
-          "text": "They forced both kings to abandon weapons and settle the crown through Domesday clerks.",
-          "isCorrect": false
+          "text": "They forced Duke William to withdraw all his Breton horsemen back to Hastings before midday.",
+          "isCorrect": false,
+          "feedback": "Not quite: William kept his cavalry in the fight and later turned their slope movements into feigned retreats."
         }
       ]
     },
@@ -277,12 +283,14 @@
           "isCorrect": true
         },
         {
-          "text": "They proved Normans lacked horsemen and had to surrender Dover Castle.",
-          "isCorrect": false
+          "text": "Norman horsemen rode backwards down the ridge and turned around twice during the afternoon.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Explain WHY the trick worked — pulling raw fyrdmen out of the shieldwall exposed the crest to combined arms."
         },
         {
-          "text": "They occurred after Christmas Day 1066 during the northern Harrying.",
-          "isCorrect": false
+          "text": "They tricked Harold’s army into abandoning the ridge immediately after the Stamford Bridge victory on 25 September.",
+          "isCorrect": false,
+          "feedback": "Watch your dates: Stamford Bridge was 25 September, while the feigned retreats occurred late on 14 October."
         }
       ]
     },
@@ -297,12 +305,14 @@
           "isCorrect": true
         },
         {
-          "text": "William secretly restored Anglo-Saxon earls to run all southern counties independently.",
-          "isCorrect": false
+          "text": "Battle Abbey was built from pale sandstone blocks with a long cloister and tall stone gatehouse.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Architecture alone earns low marks — always bridge the altar’s site to papal penance and conquest legitimacy."
         },
         {
-          "text": "Normans abandoned Christianity and tore down every stone abbey across Sussex.",
-          "isCorrect": false
+          "text": "It was built purely as a wooden coastal fortress to protect ships arriving from Normandy.",
+          "isCorrect": false,
+          "feedback": "That confuses Battle Abbey (a inland stone Benedictine abbey built after 1066) with the temporary timber fort at Hastings."
         }
       ]
     }
@@ -323,7 +333,7 @@
             "explanation": "Proves Norman tactical flexibility outperformed a static defensive wall."
           },
           {
-            "text": "Harold's army was exhausted after marching 190 miles north to fight Hardrada at Stamford Bridge (25 Sept) and racing south without northern earls.",
+            "text": "Harold's army was exhausted after marching roughly 190 miles north to fight Hardrada at Stamford Bridge (25 Sept) and racing roughly 250 miles south without northern earls.",
             "bucket": "other",
             "explanation": "Alternative factor: Anglo-Saxon fatigue and missing troops weakened Harold's ridge defence."
           },
@@ -375,20 +385,34 @@
         "statement": "‘Luck and Anglo-Saxon exhaustion mattered more than Norman planning in deciding the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement?",
         "cards": [
           {
-            "text": "Harold’s forced march roughly 190 miles south straight after Stamford Bridge left his housecarls fatigued and missing Edwin and Morcar’s northern levies.",
-            "bucket": "supports"
+            "text": "Harold’s forced march roughly 250 miles south straight after Stamford Bridge left his housecarls fatigued and missing Edwin and Morcar’s northern levies.",
+            "bucket": "supports",
+            "explanation": "Links northern campaign exhaustion directly to reduced fighting stamina and smaller Saxon numbers on Senlac Ridge."
           },
           {
             "text": "Breton cavalry panic and King Harold’s late-afternoon death broke English resistance at a critical moment when Senlac’s summit still held.",
-            "bucket": "supports"
+            "bucket": "supports",
+            "explanation": "Shows how unpredictable battlefield shocks and the sudden loss of the English king shattered morale."
+          },
+          {
+            "text": "Favourable Channel winds carried William’s fleet across on 28 September precisely while Harold was still fighting Vikings in Yorkshire.",
+            "bucket": "supports",
+            "explanation": "Highlights fortunate timing that gave the Normans an unopposed landing at Pevensey without facing an English fleet."
           },
           {
             "text": "Duke William’s coastal fortification of Pevensey and Hastings baited Harold into fighting immediately rather than starving the invaders out.",
-            "bucket": "other"
+            "bucket": "other",
+            "explanation": "Demonstrates deliberate Norman strategic planning that dictated the pace and location of the campaign."
           },
           {
             "text": "Combined-arms Norman waves of high-angle archers and cavalry feigned retreats deliberately exploited Senlac’s exposed lower flanks.",
-            "bucket": "other"
+            "bucket": "other",
+            "explanation": "Credits disciplined Norman tactical organisation rather than chance for cracking the ridge shieldwall."
+          },
+          {
+            "text": "Pope Alexander II’s consecrated banner and months of logistics at St-Valery supplied William with professional knights, horses, and morale.",
+            "bucket": "other",
+            "explanation": "Proves careful pre-invasion preparation and papal diplomacy underpinned Norman success before 14 October."
           }
         ],
         "modelJudgement": "Anglo-Saxon exhaustion after Stamford Bridge and sudden battlefield fortunes clearly shaped Hastings, yet Norman strategic planning turned those advantages into conquest: fortifying Pevensey forced a rapid battle, while combined-arms feigned retreats broke the shieldwall atop Senlac Ridge."
@@ -419,7 +443,7 @@
     },
     {
       "date": "25 Sept 1066",
-      "event": "Harold marches 190 miles north to crush Hardrada at Stamford Bridge, depleting elite housecarls."
+      "event": "Harold marches 190 miles north to crush Hardrada at Stamford Bridge, then races 250 miles south with depleted housecarls."
     },
     {
       "date": "14 Oct 1066",

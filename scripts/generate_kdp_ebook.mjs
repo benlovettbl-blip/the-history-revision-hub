@@ -161,6 +161,36 @@ import {
   renderColdWarCountdownPage2,
 } from './lib/kdp_book_cold_war.mjs';
 
+import {
+  CME_META,
+  buildCmePageMap,
+  buildCmeQuizSections,
+  CME_WHOS_WHO_P1,
+  CME_WHOS_WHO_P2,
+  CME_ANCHOR_DATES,
+  renderCmeRoadmapPage,
+  renderCmeBigPicturePage,
+  renderCmeTerminologyPage,
+  renderCmeExamTechniquePage,
+  renderCmeCapsGlossaryPage,
+  renderCmeModelsPage1,
+  renderCmeModelsPage2,
+  renderCmeModelsPage3,
+  renderCmeModelsPage4,
+  renderCmePracticeAPrompt,
+  renderCmePracticeAModels1,
+  renderCmePracticeAModels2,
+  renderCmePracticeAModels3,
+  renderCmePracticeAModels4,
+  renderCmePracticeASelfMark,
+  renderCmePracticeBPrompt,
+  renderCmePracticeBModels1,
+  renderCmePracticeBModels2,
+  renderCmePracticeBModels3,
+  renderCmePracticeBModels4,
+  renderCmePracticeBSelfMark,
+} from './lib/kdp_book_cme.mjs';
+
 function resolveAssetAbs(assetPath) {
   const rel = String(assetPath || '').replace(/^\/+/, '');
   const direct = path.join(ROOT, rel);
@@ -671,8 +701,110 @@ function getUnitConfig(unitId) {
     };
   }
 
+  if (unitId === 'cme_new') {
+    const meta = CME_META;
+    return {
+      unitId,
+      meta,
+      ebookFileBase: 'HistoryStep-GCSE-Conflict-Middle-East-Kindle',
+      boardBadge: 'EDX · P2 · P5',
+      boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 2 (1HI0/P5)',
+      ebookTitle: 'Conflict in the Middle East: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95, Audio Links & 2 Unseen Papers',
+      shortKindleSub: '1945–1995\nReflowable Phone, Tablet & Kindle Edition',
+      coverTitleFontPx: '94px',
+      coverPillars: ['16 TOPICS', '120 QUIZZES', '2 UNSEEN MOCKS'],
+      coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
+      footerCol3Sub: '+ Grade 9 Answers',
+      paperDuration: '55 mins (Paper 2P)',
+      paperMarks: '32 marks (0 SPaG)',
+      mockLabel: 'Unseen Practice Paper 2A',
+      mockLabel2: 'Unseen Practice Paper 2B',
+      practicePaperSummaryBullet:
+        '<b>TWO complete Unseen Practice Papers (32 marks each, 55 mins)</b> with full Grade 9 answers and Self-Mark Checklists.',
+      coverPlateAlt: 'Anwar Sadat, Jimmy Carter, and Menachem Begin at the Camp David Accords signing, White House, 17 September 1978',
+      coverCaptionShort: 'Camp David Accords, 17 Sep 1978 (US NARA 181393 / PD)',
+      images: [
+        {
+          id: 'cover',
+          zipPath: 'OEBPS/images/cover.jpg',
+          assetPath: meta.coverImage,
+          role: 'Front Cover Plate (Camp David Accords signing, 17 Sep 1978)',
+          grayscale: false,
+          maxWidth: 1600,
+        },
+      ],
+      primarySourcesAudit: [
+        {
+          location: 'Terminology, Treaties, Models & 2 Unseen Mocks',
+          title: 'Original HistoryStep balanced Paper 2P prompts, dual-perspective terminology & Grade 9 answers',
+          date: '2026',
+          creator: 'HistoryStep',
+          repository: 'HistoryStep original editorial content',
+          rightsClass: 'HistoryStep IP',
+          legalBasis: '100% original HistoryStep prose and exam-style prompts; strictly within 1945–1995 and compliant with Education Act 1996 ss.406–407.',
+        },
+      ],
+      usesOgl: false,
+      kdpKeywords: [
+        'for edexcel gcse middle east 1945 95 kindle',
+        'conflict in the middle east digital guide',
+        'edexcel 1hi0 paper 2 option p5 revision',
+        'middle east 1945 95 grade 9 model answers',
+        'gcse history 120 quiz questions active recall',
+        'year 10 year 11 edexcel paper 2 middle east',
+        'gcse history period study exam technique 2026',
+      ],
+      buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip),
+      buildPageMap: (lessonCount) => buildCmePageMap(lessonCount),
+      whosWho1: CME_WHOS_WHO_P1,
+      whosWho2: CME_WHOS_WHO_P2,
+      whosWhoTitle1: meta.whosWhoTitle1,
+      whosWhoTitle2: meta.whosWhoTitle2,
+      anchorDates: CME_ANCHOR_DATES,
+      buildSections: ({ meta: m, pm }) => ({
+        roadmapHtml: renderCmeRoadmapPage({ meta: m, totalPages: 1 }),
+        bigPictureHtml: renderCmeBigPicturePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        extraReferenceChapters: [
+          {
+            id: 'terminology_treaties',
+            file: '05b_terminology_treaties.xhtml',
+            title: 'Dual-Perspective Terminology & Key Treaties',
+            bodyHtml:
+              `<div class="k-banner"><p class="k-eyebrow">Balanced Exam Language &amp; Key Resolutions</p><h1>Dual-Perspective Terminology &amp; Key Treaties</h1><p>Calm, impartial exam phrasing alongside all ten core UN resolutions and peace agreements (1947–1995).</p></div>` +
+              convertPaperPageHtmlToKindleFragment(renderCmeTerminologyPage({ meta: m, pageNo: 1, totalPages: 1 })),
+          },
+        ],
+        examTechHtml: renderCmeExamTechniquePage({ meta: m, pageNo: 1, totalPages: 1 }),
+        capsGlossHtml: renderCmeCapsGlossaryPage({ meta: m, pageNo: 1, totalPages: 1 }),
+        workedModelsHtml: [
+          renderCmeModelsPage1({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderCmeModelsPage2({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderCmeModelsPage3({ meta: m, pageNo: 1, totalPages: 1 }),
+          renderCmeModelsPage4({ meta: m, pageNo: 1, totalPages: 1 }),
+        ],
+        practicePaperHtml: [renderCmePracticeAPrompt({ pm, totalPages: 1 })],
+        practiceModelsHtml: [
+          renderCmePracticeAModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderCmePracticeAModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderCmePracticeAModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderCmePracticeAModels4({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMarkHtml: renderCmePracticeASelfMark({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+        practicePaper2Html: [renderCmePracticeBPrompt({ pm, totalPages: 1 })],
+        practiceModels2Html: [
+          renderCmePracticeBModels1({ pm, pageNo: 1, totalPages: 1 }),
+          renderCmePracticeBModels2({ pm, pageNo: 1, totalPages: 1 }),
+          renderCmePracticeBModels3({ pm, pageNo: 1, totalPages: 1 }),
+          renderCmePracticeBModels4({ pm, pageNo: 1, totalPages: 1 }),
+        ],
+        selfMark2Html: renderCmePracticeBSelfMark({ meta: m, pm, qrSvg: () => '', pageNo: 1, totalPages: 1 }),
+      }),
+    };
+  }
+
   throw new Error(
-    `Unit "${unitId}" is not yet configured in scripts/generate_kdp_ebook.mjs. Currently supported: edexcel_medicine, weimar_nazi_germany, eee, gcse_cold_war.`,
+    `Unit "${unitId}" is not yet configured in scripts/generate_kdp_ebook.mjs. Currently supported: edexcel_medicine, weimar_nazi_germany, eee, gcse_cold_war, cme_new.`,
   );
 }
 
@@ -1469,7 +1601,7 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
   const gold = cfg.meta.accentGold || '#d9a441';
   const cream = cfg.meta.accentCream || '#faf7f0';
 
-  const titleFontSize = cfg.unitId === 'weimar_nazi_germany' ? '106px' : '112px';
+  const titleFontSize = cfg.coverTitleFontPx || (cfg.unitId === 'weimar_nazi_germany' ? '106px' : '112px');
 
   const html = `<!DOCTYPE html>
 <html lang="en">

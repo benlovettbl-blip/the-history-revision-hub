@@ -172,6 +172,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     phaseIdx: 0,
     activePinId: null,
     showOverviewMap: false,
+    manualZoom: null,
+    autoZoom: false,
     showAllLessonYears: false,
     isSpeaking: false,
     autoTourRunning: false,
