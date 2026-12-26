@@ -1,0 +1,125 @@
+{
+  "unit_id": "stuarts_civil_war",
+  "terms": [
+    {
+      "term": "Union of the Crowns",
+      "definition": "The 1603 joining of Scotland and England under one monarch, James VI and I, while keeping separate laws and parliaments.",
+      "lesson": 1
+    },
+    {
+      "term": "Divine Right",
+      "definition": "The belief that a king was chosen directly by God and answered only to God, not to Parliament.",
+      "lesson": 1
+    },
+    {
+      "term": "Recusant",
+      "definition": "A person, usually Catholic, who refused to attend Church of England services and faced legal fines.",
+      "lesson": 1
+    },
+    {
+      "term": "Conspiracy",
+      "definition": "A secret plan made by a small group to carry out an unlawful or violent act.",
+      "lesson": 1
+    },
+    {
+      "term": "Personal Rule",
+      "definition": "The eleven years (1629–1640) when Charles I governed England without calling Parliament at all.",
+      "lesson": 2
+    },
+    {
+      "term": "Ship Money",
+      "definition": "An old coastal tax that Charles I stretched across inland towns every year without Parliament’s vote.",
+      "lesson": 2
+    },
+    {
+      "term": "National Covenant",
+      "definition": "The 1638 Scottish oath promising to defend Scotland’s Presbyterian church against Charles I’s changes.",
+      "lesson": 2
+    },
+    {
+      "term": "Presbyterian",
+      "definition": "A Protestant church led by elected elders rather than bishops, dominant in Scotland.",
+      "lesson": 2
+    },
+    {
+      "term": "New Model Army",
+      "definition": "Parliament’s full-time, paid, disciplined army formed in 1645 where officers won promotion on skill.",
+      "lesson": 3
+    },
+    {
+      "term": "Levellers",
+      "definition": "A radical 1640s group demanding votes for ordinary men, religious freedom, and fairer laws.",
+      "lesson": 3
+    },
+    {
+      "term": "Putney Debates",
+      "definition": "October 1647 army talks inside Putney church debating who should vote in a new England.",
+      "lesson": 3
+    },
+    {
+      "term": "Diggers",
+      "definition": "A 1649 radical group led by Gerrard Winstanley who dug common land to share food equally.",
+      "lesson": 3
+    },
+    {
+      "term": "Daemonologie",
+      "definition": "King James VI’s 1597 book arguing witches made real pacts with the Devil and deserved harsh punishment.",
+      "lesson": 4
+    },
+    {
+      "term": "Familiar",
+      "definition": "An animal or “imp” such as a cat, dog, or toad that accusers claimed helped a witch cast spells.",
+      "lesson": 4
+    },
+    {
+      "term": "Witchfinder",
+      "definition": "A paid hunter, like Matthew Hopkins, who travelled towns questioning suspects for money.",
+      "lesson": 4
+    },
+    {
+      "term": "Watching",
+      "definition": "Keeping an accused person awake for days without rest until exhausted confessions tumbled out.",
+      "lesson": 4
+    },
+    {
+      "term": "Protectorate",
+      "definition": "Oliver Cromwell’s rule from 1653 to 1658 as Lord Protector under a written constitution.",
+      "lesson": 5
+    },
+    {
+      "term": "Lord Protector",
+      "definition": "The title Cromwell held from December 1653 after turning down the crown of England.",
+      "lesson": 5
+    },
+    {
+      "term": "Garrison",
+      "definition": "Soldiers stationed inside a walled town or fort to hold it against siege.",
+      "lesson": 5
+    },
+    {
+      "term": "Resettlement",
+      "definition": "The forced move of Catholic Irish landowners west across the River Shannon under the 1652 Act.",
+      "lesson": 5
+    },
+    {
+      "term": "Restoration",
+      "definition": "The return of King Charles II, the House of Lords, and the Church of England in May 1660.",
+      "lesson": 6
+    },
+    {
+      "term": "Bills of Mortality",
+      "definition": "Weekly printed parish sheets listing births, burials, and causes of death inside London.",
+      "lesson": 6
+    },
+    {
+      "term": "Rebuilding Act",
+      "definition": "The 1667 law requiring London’s new houses after the Great Fire to use brick and stone with wider streets.",
+      "lesson": 6
+    },
+    {
+      "term": "Seven Bishops",
+      "definition": "Church leaders put on trial in June 1688 for refusing James II’s order to read his religious declaration.",
+      "lesson": 6
+    }
+  ]
+}

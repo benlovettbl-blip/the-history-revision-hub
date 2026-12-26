@@ -609,6 +609,33 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  stuarts_civil_war: {
+    l1_james_vi_gunpowder_plot: {
+      cardImage: "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+      cardPosition: "center 25%",
+    },
+    l2_wars_of_three_kingdoms: {
+      cardImage: "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+      cardPosition: "center 35%",
+    },
+    l3_world_turned_upside_down: {
+      cardImage: "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+      cardPosition: "center 35%",
+    },
+    l4_witchcraft_craze_1645_1647: {
+      cardImage: "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg",
+      cardPosition: "center 20%",
+    },
+    l5_cromwell_ireland_and_republic: {
+      cardImage: "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
+      cardPosition: "center 35%",
+    },
+    l6_restoration_plague_fire_1689: {
+      cardImage: "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+      cardPosition: "center 45%",
+    },
+  },
+
   first_british_empire: {
     lesson_1: {
       cardImage: "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",

@@ -2401,6 +2401,37 @@ export const UNIT_RESOURCES_CATALOG = {
     ],
   },
 
+  stuarts_civil_war: {
+    unitTitle: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)',
+    specSubtitle: 'Key Stage 3 • Year 8 Four-Nations Depth Study',
+    stage: 'ks3',
+    eraAtlases: [
+      {
+        id: 'scw_map_l2',
+        tabBadge: 'L2',
+        label: 'One King, Three Rebellions (1637–1642)',
+        desc: 'Scotland’s Prayer Book riot & Covenant, Ireland’s 1641 Ulster uprising, and England’s 1642 Nottingham standard.',
+        svgUrl: '/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg',
+        lessonRange: [1, 1],
+      },
+      {
+        id: 'scw_map_l5',
+        tabBadge: 'L5',
+        label: 'Cromwell’s Campaigns (1649–1651)',
+        desc: 'Dublin, Drogheda, Wexford, Dunbar, and Worcester uniting all Three Kingdoms.',
+        svgUrl: '/images/stuarts_civil_war/maps/scw_map_l5_cromwell_campaigns_1649_1651.svg',
+        lessonRange: [4, 4],
+      },
+      {
+        id: 'scw_map_overview',
+        tabBadge: 'Overview',
+        label: 'The Three Kingdoms & Stuart Britain (1603–1689)',
+        desc: 'All major political, religious, radical, and military flashpoints across Scotland, Ireland, England, and Wales.',
+        svgUrl: '/images/stuarts_civil_war/maps/scw_era_atlas_three_kingdoms_1603_1689.svg',
+      },
+    ],
+  },
+
   medieval_world_connected: {
     unitTitle: 'The Medieval World Connected (c. 900–1500)',
     specSubtitle: 'Key Stage 3 • Pre-Colonial World Depth Study',

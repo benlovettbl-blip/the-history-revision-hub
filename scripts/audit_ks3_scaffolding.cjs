@@ -28,6 +28,7 @@ const CORE_V2_UNITS = [
   'monarchy_religion_power',
   'post_war_britain',
   'second_british_empire',
+  'stuarts_civil_war',
   'us_civil_rights',
   'water_and_sanitation',
 ];

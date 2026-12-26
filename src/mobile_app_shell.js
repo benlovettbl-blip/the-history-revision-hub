@@ -84,6 +84,7 @@ export const CANONICAL_COURSES = [
   { id: 'ks3_migration_britain', title: 'Migration to Britain (c. AD 43–1905)', group: 'ks3', badge: 'KS3 Thematic' },
   { id: 'medieval_world_connected', title: 'The Medieval World Connected (c. 900–1500)', group: 'ks3', badge: 'KS3 World Study' },
   { id: 'monarchy_religion_power', title: 'Crown, Church & Parliament (1517–1689)', group: 'ks3', badge: 'KS3 Early Modern' },
+  { id: 'stuarts_civil_war', title: 'A World Turned Upside Down: Stuarts & Civil War (1603–1689)', group: 'ks3', badge: 'KS3 Three Kingdoms' },
   { id: 'first_british_empire', title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)', group: 'ks3', badge: 'KS3 Slavery & Empire' },
   { id: 'age_of_revolutions', title: 'Age of Revolutions & Votes for Women (1789–1928)', group: 'ks3', badge: 'KS3 Revolutions' },
   { id: 'industrialisation_and_empire', title: 'The Industrial Revolution (1750–1872)', group: 'ks3', badge: 'KS3 Industry' },
@@ -434,6 +435,7 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
   const posFallbacks = {
     the_shoah: 'center 20%',
     monarchy_religion_power: 'center 12%',
+    stuarts_civil_war: 'center 45%',
     first_british_empire: 'center 52%',
     medieval_england: 'center 38%',
     ks3_migration_britain: 'center 35%',

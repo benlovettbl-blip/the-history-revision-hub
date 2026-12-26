@@ -1,0 +1,410 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_james_vi_gunpowder_plot",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. The Dark Cellar",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Westminster (4 Nov 1605)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The Lantern Beneath the Firewood: Midnight on 4 November 1605",
+    "author": "HistoryStep · Grounded in State Papers & The Monteagle Letter",
+    "provenance_note": "Original narrative grounded in the surviving 1605 Monteagle Letter and Tower of London interrogation records.",
+    "author_context": "Nine days after Lord Monteagle received a strange unsigned warning, Sir Thomas Knyvet climbed quietly down into a rented Westminster cellar late at night.",
+    "cover_image": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg",
+    "cover_caption": "The surviving unsigned Monteagle Letter, 26 October 1605.",
+    "vocabVault": [
+      {
+        "term": "Cellar",
+        "pronunciation": "SEL-uh",
+        "def": "A ground-floor stone vault rented directly beneath the House of Lords."
+      },
+      {
+        "term": "Faggots",
+        "pronunciation": "FAG-uts",
+        "def": "Bundles of tied firewood stacked over the barrels to hide them."
+      },
+      {
+        "term": "Treason",
+        "pronunciation": "TREE-zun",
+        "def": "The crime of trying to kill or overthrow the monarch."
+      }
+    ],
+    "extract": "Just past eleven at night on 4 November 1605, rain dripped off the stone eaves of Westminster. Sir Thomas Knyvet stepped slowly toward a wooden cellar door tucked beneath the House of Lords. Beside the door stood a tall bearded man wrapped in a dark cloak, boots buckled for a fast ride out of London.\n\nThe man claimed his name was John Johnson, servant to Thomas Percy, watching winter firewood. Yet inside Knyvet’s pocket sat the folded warning sent nine days earlier to Lord Monteagle—promising “a terrible blow this Parliament.” Guards pushed past the stranger with lanterns raised.\n\nUnder neatly piled faggots and black coal lay thirty-six wooden barrels packed tight with gunpowder. Searching the prisoner’s pockets, officers pulled out a pocket watch, slow matches, and touchwood ready for a single spark. Hours later, racked in the Tower of London, “John Johnson” wrote a faint, trembling name before finally signing clearly as Guido Fawkes.\n\nNext morning, London’s church bells rang across the fog. A tiny plot had failed by hours, yet its shadow stretched across centuries of law, suspicion, and 5 November bonfires.",
+    "parent_discussion": [
+      {
+        "question": "Why did Guy Fawkes carry a pocket watch into the dark cellar?",
+        "answer": "He needed to time the fuse precisely for when the King, Lords, and MPs gathered overhead."
+      },
+      {
+        "question": "Why was it unfair that the 1606 laws punished ordinary Catholics across England?",
+        "answer": "Only a tiny handful of plotters joined the conspiracy; most Catholics stayed peaceful and loyal."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What false name did Guy Fawkes give when caught?",
+        "options": [
+          "John Johnson",
+          "Thomas Percy",
+          "Robert Cecil",
+          "William Parker"
+        ],
+        "answer": "John Johnson"
+      },
+      {
+        "question": "How many days passed between the Monteagle Letter and the cellar search?",
+        "options": [
+          "Nine days",
+          "One hour",
+          "Two years",
+          "Six weeks"
+        ],
+        "answer": "Nine days"
+      }
+    ]
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_wars_of_three_kingdoms",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. St Giles’ Stool",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Edinburgh (1637–1638)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Bibles, Stools, and Ink: The Day Edinburgh Said No",
+    "author": "HistoryStep · Grounded in 1637–1638 Scottish Kirk Records",
+    "provenance_note": "Original narrative grounded in eye-witness accounts of the July 1637 St Giles’ riot and the February 1638 National Covenant.",
+    "author_context": "In Scotland, churches belonged to plain preaching and elected elders. When Charles I sent an English-style prayer book north in 1637, ordinary worshippers filled the stone aisles of St Giles’ Cathedral.",
+    "cover_image": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg",
+    "cover_caption": "Early woodcut showing the 1637 prayer-book uproar inside St Giles’ Cathedral.",
+    "vocabVault": [
+      {
+        "term": "Kirk",
+        "pronunciation": "KURK",
+        "def": "The traditional Scottish word for the Church of Scotland."
+      },
+      {
+        "term": "Creepie-stool",
+        "pronunciation": "KREE-pee stool",
+        "def": "A small three-legged folding wooden stool worshippers carried to church."
+      },
+      {
+        "term": "Covenant",
+        "pronunciation": "KUV-uh-nunt",
+        "def": "A solemn written promise made together before God."
+      }
+    ],
+    "extract": "Wooden stools scraped loudly across the flagstones of St Giles’ Cathedral on 23 July 1637. Families brought their own small folding seats because the old stone kirk held no long rows of pews. Everyone waited tensely for the dean to open the new red-ink prayer book sent down from King Charles’s court in England.\n\nAt the very first sentence, shouting burst from the back stalls. Voices cried out that the new words sounded like the old Catholic Mass. Wooden stools flew whistling toward the pulpit while ministers hurried out through locked doors before angry crowds threw mud at the Bishop of Edinburgh’s carriage.\n\nLater generations loved naming a fiery market trader, Jenny Geddes, as the woman who threw the first stool. Historians admit no sure proof survives for her name—yet what followed was unmistakably real. Seven months later, nobles, craftsmen, and townsfolk packed Greyfriars Kirkyard to sign the National Covenant on flat gravestones, swearing to protect their Scottish kirk.\n\nA storm that shook London’s throne did not start in Westminster at all. It began inside one crowded Scottish church.",
+    "parent_discussion": [
+      {
+        "question": "Why should we be honest that Jenny Geddes’s exact name comes from later stories?",
+        "answer": "Good history separates proven facts (the 1637 riot and 1638 Covenant) from popular legend."
+      },
+      {
+        "question": "Why did signing a single parchment together feel so powerful to Scots in 1638?",
+        "answer": "It proved ordinary citizens and nobles stood united across the entire nation."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why did worshippers have wooden stools inside St Giles’ Cathedral?",
+        "options": [
+          "They brought seats because pews were missing",
+          "Soldiers handed them out as weapons",
+          "Charles ordered every family to buy one",
+          "They were gifts from Ireland"
+        ],
+        "answer": "They brought seats because pews were missing"
+      },
+      {
+        "question": "Where did thousands sign the National Covenant seven months later?",
+        "options": [
+          "Greyfriars Kirkyard",
+          "Westminster Hall",
+          "Nottingham Castle",
+          "St Paul’s"
+        ],
+        "answer": "Greyfriars Kirkyard"
+      }
+    ]
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_world_turned_upside_down",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Putney Voices",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "intimate_eyewitness",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Eyewitness Shorthand · Putney Debates (Oct 1647)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "The Poorest He: Recorded Inside Putney Church (1647)",
+    "author": "Colonel Thomas Rainsborough & Henry Ireton (Clarke Papers)",
+    "provenance_note": "Public-domain verbatim extracts taken down in shorthand by army clerk William Clarke on 29 October 1647.",
+    "author_context": "In October 1647, Parliament’s generals sat around a plain table inside St Mary’s Church, Putney, arguing face to face with elected ordinary soldiers over who should vote in England.",
+    "cover_image": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg",
+    "cover_caption": "An Agreement of the People, 1647 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Consent",
+        "pronunciation": "kun-SENT",
+        "def": "Agreement given freely to be governed by chosen laws."
+      },
+      {
+        "term": "Estate",
+        "pronunciation": "iss-TAYT",
+        "def": "Owned land or property—required to vote under old rules."
+      },
+      {
+        "term": "Shorthand",
+        "pronunciation": "SHAWRT-hand",
+        "def": "Fast symbol writing used by clerks to capture live speeches."
+      }
+    ],
+    "extract": "Colonel Thomas Rainsborough stood among cavalry boots and quiet generals inside Putney church:\n\n“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it is clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”\n\nGeneral Henry Ireton answered immediately from across the table, defending property owners:\n\n“I think that no person hath a right to an interest or share in the disposing of the affairs of the kingdom... that hath not a permanent fixed interest in this kingdom.”\n\nQuietly in the corner, young clerk William Clarke scratched those clashing voices down in tiny shorthand symbols. Forgotten inside an Oxford library for over two hundred years, his notes preserved the afternoon ordinary soldiers asked whether freedom belonged only to the rich.",
+    "parent_discussion": [
+      {
+        "question": "Why did Ireton insist voters needed a “permanent fixed interest” like land?",
+        "answer": "He feared men without property would vote to take or divide wealthy landowners’ estates."
+      },
+      {
+        "question": "Why did William Clarke’s hidden notebook matter so much centuries later?",
+        "answer": "Without his shorthand record, we would barely know ordinary soldiers argued for democracy in 1647."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Who wrote down the Putney speeches in shorthand?",
+        "options": [
+          "William Clarke",
+          "Samuel Pepys",
+          "John Gaule",
+          "Robert Catesby"
+        ],
+        "answer": "William Clarke"
+      },
+      {
+        "question": "What did Ireton argue voters needed to own?",
+        "options": [
+          "A fixed interest such as land",
+          "A ship on the Thames",
+          "A seat in Scotland",
+          "A printing press"
+        ],
+        "answer": "A fixed interest such as land"
+      }
+    ]
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_witchcraft_craze_1645_1647",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. John Gaule Speaks",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "intimate_eyewitness",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Primary Eyewitness Protest · Huntingdonshire (1646)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "A Brave Vicar’s Warning: John Gaule Against the Witchfinder",
+    "author": "Rev. John Gaule, Select Cases of Conscience (1646)",
+    "provenance_note": "Public-domain verbatim extract from John Gaule’s 1646 book challenging Matthew Hopkins’s methods.",
+    "author_context": "When Matthew Hopkins wrote to warn Great Staughton in 1646 that he might visit soon, parish vicar John Gaule preached fearlessly against him—and printed this sharp protest.",
+    "cover_image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+    "cover_caption": "Matthew Hopkins’s 1647 defence written after critics like Gaule spoke out.",
+    "vocabVault": [
+      {
+        "term": "Weary",
+        "pronunciation": "WEER-ee",
+        "def": "Completely worn out from exhaustion or fear."
+      },
+      {
+        "term": "Scandal",
+        "pronunciation": "SKAN-dul",
+        "def": "Harmful gossip or false accusation ruining a neighbour’s name."
+      },
+      {
+        "term": "Vicar",
+        "pronunciation": "VIK-uh",
+        "def": "A local parish church minister serving one town or village."
+      }
+    ],
+    "extract": "Rev. John Gaule wrote directly to warn magistrates how easily ordinary neighbours turned harmless poverty into “proof” of witchcraft:\n\n“Every old woman with a wrinkled face, a furred brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a rugged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch.”\n\nHe then exposed the cruel trick used after arrest:\n\n“Having taken the suspected witch, she is placed in the middle of a room upon a stool or table, cross-legged, or in some other uneasy posture... And in this sort they keep her from sleep till she is weary of her life, and ready to confess anything.”\n\nAt a time when staying silent felt far safer, one country minister refused to look away—leaving historians vital proof that not everyone in the 1640s accepted Hopkins’s panic.",
+    "parent_discussion": [
+      {
+        "question": "Notice how many everyday signs of old age or poverty Gaule lists—what does that tell us?",
+        "answer": "Neighbours targeted lonely, ageing women who simply looked different or needed charity."
+      },
+      {
+        "question": "Why was it brave for Gaule to speak against Hopkins in 1646?",
+        "answer": "Critics risked being accused of defending witches themselves during a frightened war."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Where did Rev. John Gaule serve as parish vicar?",
+        "options": [
+          "Great Staughton",
+          "Manningtree",
+          "Edinburgh",
+          "Drogheda"
+        ],
+        "answer": "Great Staughton"
+      },
+      {
+        "question": "What cruel practice did Gaule say made suspects “weary of her life”?",
+        "options": [
+          "Keeping them from sleep",
+          "Refusing them church music",
+          "Moving them to Ireland",
+          "Making them pay Ship Money"
+        ],
+        "answer": "Keeping them from sleep"
+      }
+    ]
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_cromwell_ireland_and_republic",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Milton’s Sonnet",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Public-Domain Classic Verse · London (May 1652)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "To the Lord General Cromwell (May 1652)",
+    "author": "John Milton (1608–1674)",
+    "provenance_note": "Public-domain poem written by poet and Commonwealth official John Milton in May 1652—an admiring voice to read critically beside Drogheda.",
+    "author_context": "Poet John Milton worked directly for Oliver Cromwell’s government. Reading his admiring 1652 sonnet side by side with Cromwell’s brutal 1649 Irish letters shows pupils why interpretations clash so sharply.",
+    "cover_image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+    "cover_caption": "Cromwell at Dunbar (1886) — Milton praises “Dunbar field” inside line 8.",
+    "vocabVault": [
+      {
+        "term": "Guided",
+        "pronunciation": "GY-did",
+        "def": "Steered firmly through danger—Milton praises Cromwell’s skill in battle."
+      },
+      {
+        "term": "Trophies",
+        "pronunciation": "TROH-feez",
+        "def": "Prizes of victory; Milton warns peace needs mercy and fairness too."
+      },
+      {
+        "term": "Conscience",
+        "pronunciation": "KON-shuns",
+        "def": "A person’s inner sense of moral and religious belief."
+      }
+    ],
+    "extract": "Cromwell, our chief of men, who through a cloud\nNot of war only, but detractions rude,\nGuided by faith and matchless fortitude,\nTo peace and truth thy glorious way hast ploughed,\nAnd on the neck of crownèd Fortune proud\nHast reared God’s trophies, and his work pursued,\nWhile Darwen stream with blood of Scots imbrued,\nAnd Dunbar field resounds thy praises loud,\nAnd Worcester’s laureate wreath; yet much remains\nTo conquer still; peace hath her victories\nNo less renowned than war, new foes arise\nThreatening to bind our souls with secular chains:\nHelp us to save free conscience from the paw\nOf hireling wolves whose gospel is their maw.",
+    "parent_discussion": [
+      {
+        "question": "Notice Milton praises Dunbar and Worcester—what campaign does he leave completely unmentioned?",
+        "answer": "Milton omits the brutal sieges of Drogheda and Wexford in Ireland, showing how admirers selected glorious moments."
+      },
+      {
+        "question": "What famous line in the poem reminds us peace matters just as much as winning battles?",
+        "answer": "“Peace hath her victories / No less renowned than war.”"
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why was John Milton especially likely to praise Oliver Cromwell?",
+        "options": [
+          "He worked inside Cromwell’s government",
+          "He was an Irish Royalist",
+          "He fought beside Charles II",
+          "He wrote after 1700"
+        ],
+        "answer": "He worked inside Cromwell’s government"
+      },
+      {
+        "question": "Which two battles does Milton celebrate in lines 8–9?",
+        "options": [
+          "Dunbar and Worcester",
+          "Naseby and Boyne",
+          "Hastings and York",
+          "Edgehill and London"
+        ],
+        "answer": "Dunbar and Worcester"
+      }
+    ]
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "l6_restoration_plague_fire_1689",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Pepys’s Fire Diary",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "intimate_eyewitness",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Intimate Eyewitness Diary · London (2–4 Sept 1666)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "One Entire Arch of Fire: Samuel Pepys’s Diary (September 1666)",
+    "author": "Samuel Pepys (1633–1703)",
+    "provenance_note": "Public-domain diary entries recorded in London on 2 and 4 September 1666.",
+    "author_context": "Woken at three in the morning by his maid Jane shouting that fire lit the sky, navy official Samuel Pepys rowed down the Thames—and even buried his expensive Parmesan cheese in his garden to save it.",
+    "cover_image": "/images/pepys.jpg",
+    "cover_caption": "Portrait of Samuel Pepys by John Hayls, 1666 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Lighters",
+        "pronunciation": "LY-tuhz",
+        "def": "Flat-bottomed wooden cargo barges on the River Thames."
+      },
+      {
+        "term": "Lamentable",
+        "pronunciation": "LAM-en-tuh-bul",
+        "def": "Deeply sad, shocking, and disastrous."
+      },
+      {
+        "term": "Pigeons",
+        "pronunciation": "PIJ-unz",
+        "def": "Pepys noticed startled rooftop pigeons fluttering blindly around the flames."
+      }
+    ],
+    "extract": "2 September 1666 (Lord’s day): “Some of our maids sitting up late last night... Jane called us up about three in the morning, to tell us of a great fire they saw in the City. So I rose and slipped on my nightgown, and went to her window... I saw a lamentable fire.\n\n“Everybody endeavouring to remove their goods, and flinging into the river or bringing them into lighters that lay off; poor people staying in their houses as long as till the very fire touched them, and then running into boats... And among other things, the poor pigeons, I perceive, were loth to leave their houses, but hovered about the windows and balconies till they were some of them burned, their wings, and fell down.\n\n“We stayed till, it being darkish, we saw the fire as only one entire arch of fire from this to the other side the bridge, and in a bow up the hill for an arch of above a mile long: it made me weep to see it.”\n\nTwo days later, Pepys dug a pit in his own garden to hide his precious wine, official papers—and one giant wheel of Parmesan cheese.",
+    "parent_discussion": [
+      {
+        "question": "Why does noticing the pigeons and the hidden cheese make Pepys feel so real to readers today?",
+        "answer": "Small personal details bring disaster alive far better than bare numbers alone."
+      },
+      {
+        "question": "How did escaping the 1666 Fire differ between rich officials like Pepys and poor families?",
+        "answer": "Wealthy residents hired carts and gardens outside the flames, while poor families clung to belongings until the fire reached them."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Who woke Samuel Pepys at three in the morning on 2 September 1666?",
+        "options": [
+          "His maid Jane",
+          "King Charles II",
+          "Sir Christopher Wren",
+          "Thomas Farriner"
+        ],
+        "answer": "His maid Jane"
+      },
+      {
+        "question": "What unusual food did Pepys bury in his garden on 4 September to save it?",
+        "options": [
+          "Parmesan cheese",
+          "Dried salted fish",
+          "Apple pies",
+          "Roast mutton"
+        ],
+        "answer": "Parmesan cheese"
+      }
+    ]
+  }
+]

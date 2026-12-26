@@ -208,6 +208,7 @@ function getYearStageBadge(unitId) {
       'ks3_migration_britain',
       'medieval_world_connected',
       'monarchy_religion_power',
+      'stuarts_civil_war',
       'first_british_empire',
       'age_of_revolutions',
       'industrialisation_and_empire',

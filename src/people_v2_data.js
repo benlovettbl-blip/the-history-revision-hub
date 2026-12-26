@@ -1890,6 +1890,33 @@ export const CURATED_COMPARE_PAIRS = {
     },
   ],
 
+  stuarts_civil_war: [
+    {
+      label: 'James VI & I vs Jenny Geddes (Tradition)',
+      badge: 'Three Kingdoms Clash',
+      a: 'King James VI & I',
+      b: 'Jenny Geddes (Tradition)',
+      takeaway:
+        'James VI & I tried to steer three separate kingdoms through Divine Right; Scottish resistance in St Giles’ Cathedral showed ordinary worshippers pushed back against imposed worship.',
+    },
+    {
+      label: 'Rainsborough vs Leveller Women',
+      badge: 'Radical Voices (1647–49)',
+      a: 'Colonel Thomas Rainsborough',
+      b: 'Elizabeth Lilburne & London Petitioners',
+      takeaway:
+        'Rainsborough championed voting consent for ordinary men at Putney (1647); London women went further in May 1649, claiming equal standing before God in public petitions.',
+    },
+    {
+      label: 'Oliver Cromwell vs John Gaule',
+      badge: 'Power & Conscience',
+      a: 'Oliver Cromwell',
+      b: 'Rev. John Gaule',
+      takeaway:
+        'Cromwell wielded unmatched military power across Ireland, Scotland, and England while sparking fierce debate; parish vicar John Gaule showed quiet moral courage by condemning witchfinders in 1646.',
+    },
+  ],
+
   medieval_world_connected: [
     {
       label: 'Lubna vs Al-Biruni',

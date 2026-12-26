@@ -65,6 +65,7 @@ const COHORT_SPECS = {
     requirePronunciation: false,
     units: [
       'monarchy_religion_power',
+      'stuarts_civil_war',
       'first_british_empire',
       'age_of_revolutions',
       'medieval_world_connected',

@@ -694,6 +694,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'stuarts_civil_war',
+    slug: 'stuarts-civil-war-witchcraft-1603-1689',
+    aliases: ['stuarts-civil-war', 'world-turned-upside-down-1603-1689'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)',
+    seoTitle:
+      'Stuarts, Civil War, Witchcraft & 1689 | KS3 History Lessons & Sources | HistoryStep',
+    metaDescription:
+      'Interactive Year 8 UK Key Stage 3 History lessons, primary sources, and Natural Earth GIS maps across the Three Kingdoms (Scotland, Ireland, and England): James VI & I, Gunpowder Plot, Civil War, Levellers, Witchcraft Trials, Cromwell in Ireland, Plague, Fire, and the 1689 Bill of Rights.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],

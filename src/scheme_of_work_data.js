@@ -1330,6 +1330,76 @@ const SOW_KS123 = {
       }
     ]
   },
+  "stuarts_civil_war": {
+    "unitId": "stuarts_civil_war",
+    "yearGroup": "Year 8",
+    "keyStage": "KS3",
+    "title": "A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)",
+    "subtitle": "Union of the Crowns, Gunpowder Plot, Wars of the Three Kingdoms, Witchcraft Trials, Cromwell in Ireland, Plague, Great Fire & 1689 Bill of Rights",
+    "overarchingEnquiry": "How did Scotland, Ireland, and England challenge royal power—and reshape Britain—between 1603 and 1689?",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Two Crowns & The Gunpowder Plot (1603–1625)",
+        "enquiryQuestion": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
+        "disciplinaryFocus": "causation",
+        "sources": "The Monteagle Letter (1605); Guy Fawkes’s Signature Before and After Torture (1605); King James I Addresses Parliament (1610); The Commons Protestation (1621); Summary of the 1609 Ulster Plantation Orders",
+        "keyFigure": "King James VI & I",
+        "figureRole": "King of Scotland, England & Ireland",
+        "vocabulary": ["Union of the Crowns", "Divine Right", "Recusant", "Conspiracy", "Plantation", "Protestation"]
+      },
+      {
+        "num": 2,
+        "title": "One King, Three Kingdoms: The Slide to Civil War (1625–1642)",
+        "enquiryQuestion": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
+        "disciplinaryFocus": "similarity_difference",
+        "sources": "Charles I in Three Positions by Van Dyck (1635–36); John Hampden Portrait (1637); The Scottish National Covenant (1638); Grievances of the Ulster Rebellion (1641); The Grand Remonstrance (1641)",
+        "keyFigure": "Jenny Geddes (Tradition)",
+        "figureRole": "Legendary Edinburgh Market Trader",
+        "vocabulary": ["Personal Rule", "Ship Money", "National Covenant", "Presbyterian", "Grand Remonstrance", "Three Kingdoms"]
+      },
+      {
+        "num": 3,
+        "title": "Civil War, Levellers & Regicide (1642–1649)",
+        "enquiryQuestion": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
+        "disciplinaryFocus": "consequence",
+        "sources": "An Agreement of the People (1647); Colonel Thomas Rainsborough at Putney (1647); The Leveller Women’s Petition (1649); Death Warrant of Charles I (1649); Gerrard Winstanley, True Levellers Standard (1649)",
+        "keyFigure": "Elizabeth Lilburne & London Petitioners",
+        "figureRole": "Radical Printer & Women’s Petition Organisers",
+        "vocabulary": ["New Model Army", "Levellers", "Putney Debates", "Diggers", "Regicide", "Commonwealth"]
+      },
+      {
+        "num": 4,
+        "title": "Fear in the Villages: Witchcraft Trials (1645–1647)",
+        "enquiryQuestion": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
+        "disciplinaryFocus": "evidence",
+        "sources": "James VI & I, Daemonologie (1597 / 1603); Examination of Elizabeth Clarke (1645); Matthew Hopkins, The Discovery of Witches (1647); Rev. John Gaule, Select Cases of Conscience (1646); Ralph Gardiner on Newcastle’s Witchfinder (1655)",
+        "keyFigure": "Elizabeth Clarke",
+        "figureRole": "Accused Widow at Manningtree (1645)",
+        "vocabulary": ["Daemonologie", "Familiar", "Witchfinder", "Watching", "Pamphlet", "Assize"]
+      },
+      {
+        "num": 5,
+        "title": "Cromwell, Ireland & The Republic (1649–1660)",
+        "enquiryQuestion": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Oliver Cromwell on Drogheda (1649); Act for the Settling of Ireland (1652); Thomas Hobbes, Leviathan Frontispiece (1651); Jewish Resettlement Petition (1655–56); Two Summarised Verdicts on Cromwell",
+        "keyFigure": "Oliver Cromwell",
+        "figureRole": "Cavalry Commander & Lord Protector",
+        "vocabulary": ["Protectorate", "Lord Protector", "Garrison", "Resettlement", "Toleration", "Interpretation"]
+      },
+      {
+        "num": 6,
+        "title": "Plague, Fire & 1689: How Far Did Britain Change? (1660–1689)",
+        "enquiryQuestion": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
+        "disciplinaryFocus": "change_continuity",
+        "sources": "London Bill of Mortality (Sept 1665); Samuel Pepys Diary on the Great Fire (Sept 1666); Trial of the Seven Bishops (1688); The Bill of Rights (Dec 1689); The Battle of the Boyne (July 1690)",
+        "keyFigure": "Samuel Pepys",
+        "figureRole": "Navy Official & Restoration Diarist",
+        "vocabulary": ["Restoration", "Bills of Mortality", "Rebuilding Act", "Seven Bishops", "Bill of Rights", "Claim of Right"]
+      }
+    ]
+  },
   "medieval_world_connected": {
     "unitId": "medieval_world_connected",
     "yearGroup": "Key Stage 3",

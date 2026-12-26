@@ -72,6 +72,7 @@ const CANONICAL_UNITS = [
   'monarchy_religion_power',
   'post_war_britain',
   'second_british_empire',
+  'stuarts_civil_war',
   'the_shoah',
   'us_civil_rights',
   'usa',

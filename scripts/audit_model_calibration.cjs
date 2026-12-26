@@ -93,6 +93,7 @@ const KS3_Y7_UNITS = new Set([
 const KS3_Y8_UNITS = new Set([
   'age_of_revolutions',
   'second_british_empire',
+  'stuarts_civil_war',
   'australia',
   'great_war',
   'great_war_part2',

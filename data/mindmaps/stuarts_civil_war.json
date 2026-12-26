@@ -1,0 +1,209 @@
+{
+  "unitId": "stuarts_civil_war",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689",
+  "examDateBoundary": "1603–1689",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Stuarts & Civil War",
+    "subLabel": "KS3 Year 8",
+    "dateChip": "1603–1689",
+    "gloss": "Three kingdoms under one crown, civil war, radical ideas, witchcraft panic, Cromwell’s rule, plague, fire, and the 1689 Bill of Rights.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "Part 1: Two Crowns & Three Rebellions",
+        "dateChip": "1603–1642",
+        "children": [
+          {
+            "id": "kt1_l1",
+            "tier": 2,
+            "label": "James VI & Gunpowder Plot",
+            "dateChip": "1603–1625",
+            "children": [
+              {
+                "id": "kt1_l1_a",
+                "tier": 3,
+                "label": "Union of Crowns (1603)",
+                "gloss": "Separate Scottish, English & Irish laws"
+              },
+              {
+                "id": "kt1_l1_b",
+                "tier": 3,
+                "label": "1605 Plot & 1609 Ulster",
+                "gloss": "Monteagle letter, fines & land seizure"
+              },
+              {
+                "id": "kt1_l1_c",
+                "tier": 3,
+                "label": "Divine Right vs 1621",
+                "gloss": "James tore Commons Protestation page"
+              }
+            ]
+          },
+          {
+            "id": "kt1_l2",
+            "tier": 2,
+            "label": "Three Kingdoms in Revolt",
+            "dateChip": "1629–1642",
+            "children": [
+              {
+                "id": "kt1_l2_a",
+                "tier": 3,
+                "label": "Ship Money & Laud",
+                "gloss": "Hampden 1637 trial; Personal Rule"
+              },
+              {
+                "id": "kt1_l2_b",
+                "tier": 3,
+                "label": "Scotland 1637–40",
+                "gloss": "St Giles’ riot & National Covenant"
+              },
+              {
+                "id": "kt1_l2_c",
+                "tier": 3,
+                "label": "Ireland 1641 & Nottingham",
+                "gloss": "Ulster revolt panicked London MPs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1e3a8a",
+        "label": "Part 2: Civil War, Witches & Cromwell",
+        "dateChip": "1645–1658",
+        "children": [
+          {
+            "id": "kt2_l3",
+            "tier": 2,
+            "label": "Levellers, Diggers & Regicide",
+            "dateChip": "1645–1649",
+            "children": [
+              {
+                "id": "kt2_l3_a",
+                "tier": 3,
+                "label": "Naseby (14 June 1645)",
+                "gloss": "Paid New Model Army defeated Charles"
+              },
+              {
+                "id": "kt2_l3_b",
+                "tier": 3,
+                "label": "Putney & Women 1649",
+                "gloss": "Rainsborough, Diggers & Women’s Petition"
+              },
+              {
+                "id": "kt2_l3_c",
+                "tier": 3,
+                "label": "Whitehall (30 Jan 1649)",
+                "gloss": "59 signed warrant; Commonwealth formed"
+              }
+            ]
+          },
+          {
+            "id": "kt2_l4",
+            "tier": 2,
+            "label": "East Anglian Witchcraft",
+            "dateChip": "1645–1647",
+            "children": [
+              {
+                "id": "kt2_l4_a",
+                "tier": 3,
+                "label": "Daemonologie (1597/1603)",
+                "gloss": "James VI & 1604 Witchcraft Act"
+              },
+              {
+                "id": "kt2_l4_b",
+                "tier": 3,
+                "label": "Hopkins & Clarke (1645)",
+                "gloss": "Watching, imps & 18 Bury executions"
+              },
+              {
+                "id": "kt2_l4_c",
+                "tier": 3,
+                "label": "Gaule & Newcastle (1650)",
+                "gloss": "Critics exposed fear & 20s fee motive"
+              }
+            ]
+          },
+          {
+            "id": "kt2_l5",
+            "tier": 2,
+            "label": "Cromwell Across 3 Realms",
+            "dateChip": "1649–1658",
+            "children": [
+              {
+                "id": "kt2_l5_a",
+                "tier": 3,
+                "label": "Drogheda & 1652 Act",
+                "gloss": "Brutal siege & Connaught resettlement"
+              },
+              {
+                "id": "kt2_l5_b",
+                "tier": 3,
+                "label": "Dunbar & Worcester",
+                "gloss": "Forced union of Scotland & Ireland"
+              },
+              {
+                "id": "kt2_l5_c",
+                "tier": 3,
+                "label": "Lord Protector (1653–58)",
+                "gloss": "Refused crown; 1656 Jewish return"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "Part 3: Restoration, Disaster & 1689",
+        "dateChip": "1660–1690",
+        "children": [
+          {
+            "id": "kt3_l6",
+            "tier": 2,
+            "label": "Plague, Fire & Bill of Rights",
+            "dateChip": "1660–1690",
+            "children": [
+              {
+                "id": "kt3_l6_a",
+                "tier": 3,
+                "label": "Restoration (May 1660)",
+                "gloss": "Charles II & theatres back; tax kept"
+              },
+              {
+                "id": "kt3_l6_b",
+                "tier": 3,
+                "label": "Plague 1665 & Fire 1666",
+                "gloss": "68,596 deaths; 1667 brick Rebuilding Act"
+              },
+              {
+                "id": "kt3_l6_c",
+                "tier": 3,
+                "label": "1689 Rights & Boyne",
+                "gloss": "William III; Bill & Claim of Right"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

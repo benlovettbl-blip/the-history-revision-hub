@@ -1,0 +1,264 @@
+{
+  "unitId": "stuarts_civil_war",
+  "version": 1,
+  "lessons": {
+    "l1_james_vi_gunpowder_plot": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1–1.2]",
+          "hint": "Check [1.1–1.2]: Why did uniting crowns leave Scottish, English, and Irish tensions open?",
+          "check": "Each kingdom kept separate laws and churches, while MPs rejected Great Britain union and James restored Catholic fines."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2–1.3]",
+          "hint": "Check [1.2–1.3]: Connect the 1605 gunpowder cellar plot and 1609 Ulster plantation.",
+          "check": "Catesby and Fawkes hid 36 barrels under Parliament; after discovery, the 1606 Act hardened fear and 1609 seized Ulster land."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: Contrast James’s 1610 speech with the 1621 Protestation.",
+          "check": "James claimed Divine Right above MPs, while Commons defended free speech as a birthright—ending in the torn 1621 journal page."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Restored recusant fines crushed Catholic hopes and helped trigger the 1605 plot."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Heightened fear made MPs guard their laws and tax power tightly against James."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.5]",
+          "hint": "Think about whether the 1621 clash was just one angry day or a deeper fight over power.",
+          "check": "Keeping the page would have calmed tempers briefly, yet Divine Right and tax rows still divided King and Parliament."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.4]",
+          "hint": "Look at James calling monarchy “the supremest thing upon earth.”",
+          "check": "It implied MPs’ historic rights came only from the King’s kindness, not as an independent birthright."
+        }
+      ]
+    },
+    "l2_wars_of_three_kingdoms": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: What triggered St Giles’ Cathedral in July 1637?",
+          "check": "Charles imposing an English-style prayer book on Scotland’s Presbyterian kirk."
+        },
+        "r0_c2": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: What angered Gaelic Irish lords in Ulster?",
+          "check": "Land lost in the 1609 Ulster plantation plus fear of anti-Catholic ministers."
+        },
+        "r0_c3": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: What taxed inland England without Parliament?",
+          "check": "Ship Money stretched inland alongside Archbishop Laud’s church changes."
+        },
+        "r1_c1": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: What written oath did Scots sign in February 1638?",
+          "check": "The National Covenant, defending Scotland’s kirk and raising Covenanter troops."
+        },
+        "r1_c2": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: What broke out in northern Ireland in October 1641?",
+          "check": "The Ulster uprising against Protestant plantation settlers and English control."
+        },
+        "r1_c3": {
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: What list passed by 11 votes in December 1641?",
+          "check": "The Grand Remonstrance blaming bad counsellors for harming English laws."
+        },
+        "r2_c1": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: How did the Bishops’ Wars hit Charles’s wallet?",
+          "check": "Scottish victories forced a broke Charles back to call the English Parliament in 1640."
+        },
+        "r2_c2": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: How did wild London pamphlets alter MPs’ trust?",
+          "check": "Panic made MPs refuse to let Charles command a new army to crush Ireland."
+        },
+        "r2_c3": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: Where did Charles raise his banner in August 1642?",
+          "check": "After failing to arrest Five Members, Charles raised the Royal Standard at Nottingham."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[2.5]",
+          "hint": "Compare what all three hated with what each wanted most.",
+          "check": "All three resisted royal church changes without consent, yet Scots defended their kirk, Ireland fought for Ulster land, and MPs guarded laws and taxes."
+        }
+      ]
+    },
+    "l3_world_turned_upside_down": {
+      "archetype": "consequence_shockwave_audit",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[3.1]",
+          "hint": "Check [3.1]: What made the New Model Army different at Naseby in June 1645?",
+          "check": "Paid regularly, dressed in red coats, and promoted on skill rather than noble birth—crushing Charles’s army at Naseby."
+        },
+        {
+          "index": 1,
+          "stageRef": "[3.2–3.3]",
+          "hint": "Check [3.2–3.3]: Name demands by Putney Levellers, Diggers, and London women.",
+          "check": "Rainsborough asked for voting consent, Winstanley’s Diggers farmed common land, and women petitioned for equal freedoms in May 1649."
+        },
+        {
+          "index": 2,
+          "stageRef": "[3.4–3.5]",
+          "hint": "Check [3.4–3.5]: Trace Pride’s Purge to Whitehall on 30 January 1649.",
+          "check": "59 commissioners signed the warrant; Charles died in regicide, ending monarchy and the Lords while provoking Scotland to back Charles II."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[3.5]",
+          "hint": "Weigh short-term defeat of radicals against long-term ideas about rights and law.",
+          "check": "Landowners stopped Diggers and women in 1649, yet debating votes and trying a monarch planted lasting democratic ideas."
+        }
+      ]
+    },
+    "l4_witchcraft_craze_1645_1647": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 26,
+          "yPct": 28,
+          "label": "Matthew Hopkins title",
+          "stageRef": "[4.3]",
+          "hint": "Read the caption straight above the cloaked figure.",
+          "check": "Calls himself “Witch Finder Generall,” showing how he styled himself as an official expert to justify town fees."
+        },
+        {
+          "num": 2,
+          "xPct": 37,
+          "yPct": 40,
+          "label": "Accused women speech",
+          "stageRef": "[4.3]",
+          "hint": "Look at the speech ribbons coming from the two seated women.",
+          "check": "Shows women supposedly confessing their imps calmly—hiding the sleepless “watching” used on poor widows like Elizabeth Clarke."
+        },
+        {
+          "num": 3,
+          "xPct": 24,
+          "yPct": 74,
+          "label": "Named animal imps",
+          "stageRef": "[4.4]",
+          "hint": "Spot the horned and running creatures drawn below the women.",
+          "check": "Labelled imps like Vinegar Tom, Sacke & Sugar, and Jarmara turned ordinary pets and farm animals into frightening proof."
+        },
+        {
+          "num": 4,
+          "xPct": 76,
+          "yPct": 68,
+          "label": "Exodus 22:18 quote",
+          "stageRef": "[4.4]",
+          "hint": "Read the italic Bible verse printed at the bottom right.",
+          "check": "“Thou shalt not suffer a witch to live” claimed God’s direct command backed Hopkins’s hunting and hanging verdicts."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closing",
+          "stageRef": "[4.5]",
+          "hint": "Contrast Hopkins’s confident picture with John Gaule’s 1646 criticism.",
+          "check": "Hopkins leaves out poverty, fees, and sleepless watching; Gaule proves ordinary old women were terrified into false confessions."
+        }
+      ]
+    },
+    "l5_cromwell_ireland_and_republic": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.2, 5.4]",
+          "hint": "Check [5.2, 5.4]: Pick key violent or strict actions critics highlight.",
+          "check": "Drogheda and Wexford (1649), 1652 Irish land seizures, dissolving the Rump Parliament (1653), and Major-Generals."
+        },
+        "r0_c2": {
+          "stageRef": "[5.4]",
+          "hint": "Check [5.4]: Pick key reforms or liberty actions defenders highlight.",
+          "check": "Refusing the crown (1657), written constitution, Protestant sect freedom, and 1656 Jewish resettlement in London."
+        },
+        "r1_c1": {
+          "stageRef": "[5.4]",
+          "hint": "Check [5.4]: What positive Cromwell actions does the tyrant view leave out?",
+          "check": "Leaves out refusing kingship in 1657 and opening London to Jewish worship after 366 years."
+        },
+        "r1_c2": {
+          "stageRef": "[5.2, 5.4]",
+          "hint": "Check [5.2, 5.4]: What harsh Irish or army facts does the reformer view downplay?",
+          "check": "Downplays Drogheda killings, forced Connaught land resettlement, and clearing Parliament with soldiers."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[5.5]",
+          "hint": "Compare a Dublin Catholic family with a London Baptist or Jewish merchant.",
+          "check": "A fair judgement depends on place: Cromwell brought brutal conquest to Ireland yet religious toleration to Protestant sects and Jews in England."
+        }
+      ]
+    },
+    "l6_restoration_plague_fire_1689": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "score": 7,
+          "hint": "Check [6.1]: Charles II returned with Lords and bishops, yet MPs still controlled taxes.",
+          "check": "Score ~7 (strong royal revival after 1660, though Parliament kept key money limits)."
+        },
+        {
+          "score": 6,
+          "hint": "Check [6.2]: The court fled plague-hit London to Oxford while watchmen locked streets.",
+          "check": "Score ~6 (royal power stayed intact, though crisis shook confidence in city care)."
+        },
+        {
+          "score": 5,
+          "hint": "Check [6.3]: Parliament blocked Wren’s grand plan and passed the 1667 Rebuilding Act itself.",
+          "check": "Score ~5 (Parliament and property owners proved they shaped rebuilding ahead of royal plans)."
+        },
+        {
+          "score": 3,
+          "hint": "Check [6.4]: Juries freed the Seven Bishops and nobles invited William of Orange.",
+          "check": "Score ~3 (James II lost public trust, army loyalty, and control over the law)."
+        },
+        {
+          "score": 2,
+          "hint": "Check [6.5]: The 1689 Bill of Rights and Scottish Claim of Right permanently checked monarchs.",
+          "check": "Score ~2 (kings remained important, yet unchecked Divine Right ended for good)."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[6.5]",
+          "hint": "Pair one big change in law with one surviving limit or conflict.",
+          "check": "Change: Parliament barred royal taxes, peacetime armies, and suspended laws. Continuity: elites ruled and war hit Ireland at the Boyne in 1690."
+        }
+      ]
+    }
+  }
+}

@@ -226,6 +226,19 @@ export const unitSynopses = {
       'Welcoming or Hostile? Historian Debate',
     ],
   },
+  stuarts_civil_war: {
+    period: '1603 – 1689',
+    synopsis:
+      'From the 1603 Union of the Crowns to the 1689 Bill of Rights, trace how one royal house struggled to govern three divided kingdoms. Investigate the Gunpowder Plot, rebellions across Scotland, Ireland, and England, Levellers, Diggers, and London women, the 1645–1647 East Anglian witchcraft panic, Oliver Cromwell’s fiercely debated rule in Ireland and Britain, and how plague, fire, and William of Orange transformed monarchy.',
+    tags: [
+      'Union of the Crowns & Gunpowder Plot (1603–1625)',
+      'Wars of the Three Kingdoms: Scotland, Ireland & England',
+      'New Model Army, Levellers, Women & Regicide (1642–1649)',
+      'East Anglian Witchcraft Trials (1645–1647)',
+      'Cromwell, Drogheda, Dunbar & Protectorate (1649–1660)',
+      'Restoration, Plague, Great Fire & 1689 Bill of Rights',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:
@@ -1104,6 +1117,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace the rise of Mussolini, Stalin, and Hitler out of 1920s crisis, the fierce debate over appeasement, and Britain’s 1940 survival in the skies and Blitz shelters. Connect El Alamein, Stalingrad, the Atlantic, and D-Day alongside millions of Commonwealth soldiers and the solemn 1945 atomic aftermath.',
   ks3_migration_britain:
     'Journey from Roman frontier soldiers on Hadrian’s Wall and Viking Jorvik through medieval Jewish and Flemish England, Black Tudors, Huguenot silk weavers, Equiano, Sancho, South Asian Ayahs and Lascars, Irish Famine arrivals, East End Jewish refuge, and the 1905 Aliens Act.',
+  stuarts_civil_war:
+    'Explore Stuart Britain and Ireland from the 1603 Union of the Crowns and Gunpowder Plot through Scottish, Irish, and English rebellions, Levellers and Diggers, the 1645–1647 witchcraft trials, Cromwell’s rule, the Plague and Great Fire, and the 1689 Bill of Rights.',
   medieval_world_connected:
     'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
   age_of_revolutions:

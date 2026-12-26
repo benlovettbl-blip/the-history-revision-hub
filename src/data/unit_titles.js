@@ -135,6 +135,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Crown, Church & Parliament',
     stage: 'ks3',
   },
+  stuarts_civil_war: {
+    title: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)',
+    shortTitle: 'Stuarts & Civil War',
+    stage: 'ks3',
+  },
   first_british_empire: {
     title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     shortTitle: 'First British Empire & Abolition',

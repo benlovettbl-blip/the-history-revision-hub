@@ -86,6 +86,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'ks3_migration_britain', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Migration to Britain Through Time (c. AD 43–1905)' },
   { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
+  { unitId: 'stuarts_civil_war', phase: 'KS3', cohort: 'Year 8', displayTitle: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)' },
   { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
   { unitId: 'age_of_revolutions', phase: 'KS3', cohort: 'Year 8/9', displayTitle: 'Age of Revolutions & Votes for Women (1789–1928)' },
   { unitId: 'industrialisation_and_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Industrialisation, Empire & Power (1750–1900)' },
@@ -836,6 +837,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Regina & John Blanke’s petition → Equiano, Sancho’s 1774 vote & Somerset 1772 → Brune St & Zangwill (L1, L3, L4, L5, L6)',
       lessonsCovered: [1, 3, 4, 5, 6],
+    },
+  ],
+
+  stuarts_civil_war: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Divine Right, Regicide & Constitutional Limits',
+      color: '#1e3a8a',
+      trajectory: '1603 Union of the Crowns → Ship Money & 1642 war → 1649 Regicide & Protectorate → 1689 Bill & Claim of Right (L1, L2, L3, L5, L6)',
+      lessonsCovered: [1, 2, 3, 5, 6],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Cheap Print, Pamphlets & Rebuilding London',
+      color: '#0369a1',
+      trajectory: '1641 Ulster pamphlets → Leveller/Digger print & Hopkins woodcuts → 1665 Bills of Mortality & 1667 brick Act (L2, L3, L4, L6)',
+      lessonsCovered: [2, 3, 4, 6],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Rival Churches, Witch Panic & Toleration',
+      color: '#b91c1c',
+      trajectory: '1605 Gunpowder backlash → Prayer Book & Ulster rising → 1645 witch trials & 1656 Jewish return → Seven Bishops (L1, L2, L4, L5, L6)',
+      lessonsCovered: [1, 2, 4, 5, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Four-Nations Dissent & Ordinary Voices',
+      color: '#15803d',
+      trajectory: 'St Giles’ stool & National Covenant → Putney Debates, Diggers & Women’s Petition → John Gaule’s 1646 protest (L2, L3, L4, L5)',
+      lessonsCovered: [2, 3, 4, 5],
     },
   ],
 
