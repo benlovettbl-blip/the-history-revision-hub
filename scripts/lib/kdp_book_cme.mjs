@@ -749,14 +749,10 @@ function renderCmeFullMapPage({ sideCls, pageNo, totalPages, partLabel, dateTag,
     </div>
 
     <div class="cme-fp-info">
-      <div class="cme-fp-col">
+      <div class="cme-fp-col cme-fp-stats-col">
         <div class="cme-rm-kh">KEY TERRITORIAL FIGURES</div>
         <div class="cme-rm-stats">
           ${stats.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}
-        </div>
-        <div class="cme-rm-kh" style="margin-top:2mm;">PRINT SHADING KEY</div>
-        <div class="cme-rm-key">
-          ${keys.map(([cls, lbl]) => `<div><i class="${cls}"></i><span>${esc(lbl)}</span></div>`).join('')}
         </div>
       </div>
       <div class="cme-fp-col cme-fp-exam">
@@ -876,7 +872,7 @@ export function renderCmeAtlasPage4({ meta, atlasUris, pageNo, totalPages }) {
       ['sw-hatch2', 'Area B — shared security (hatch)'],
       ['sw-light', 'Area C — full Israeli control (light)'],
     ],
-    exam: 'Oslo II left the West Bank fragmented into unconnected islands of Palestinian self-rule (Area A). <b>Hebron</b> was excluded from the 1995 handover (split in 1997). Crucial final-status issues &mdash; <b>Jerusalem, permanent borders, refugees, settlements, and water</b> &mdash; were all deferred for five years.',
+    exam: 'Oslo II left the West Bank fragmented into unconnected islands of Palestinian self-rule (Area A). <b>Hebron</b> was excluded from the 1995 handover (split in 1997). Inside Gaza, two small <b>Israeli-controlled settlement blocs</b> (including Gush Katif) stayed under Israeli military control until 2005 alongside Area C in the West Bank. Crucial final-status issues &mdash; <b>Jerusalem, permanent borders, refugees, settlements, and water</b> &mdash; were all deferred for five years.',
     footRule: '<b>EXAM GEOGRAPHY RULE:</b> <b>Oslo II did NOT create an independent Palestinian state.</b> Area C (60%, including Jewish settlements and the Jordan Valley) stayed under full Israeli control.',
   });
 }
@@ -2841,7 +2837,7 @@ export const CME_EXTRA_CSS = `
     }
     .cme-atlas-full .cme-fp-img img {
       max-width: 100%;
-      max-height: 176mm;
+      max-height: 188mm;
       width: auto;
       height: auto;
       display: block;
@@ -2849,19 +2845,38 @@ export const CME_EXTRA_CSS = `
     }
     .cme-fp-info {
       display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 3mm;
+      grid-template-columns: 0.72fr 1.28fr;
+      align-items: stretch;
+      gap: 3.4mm;
       border: 0.9pt solid #000000;
       border-radius: 1.4mm;
-      padding: 2.4mm 3mm;
+      padding: 2.6mm 3.4mm;
       background: #f9fafb;
       margin-bottom: 2.2mm;
     }
+    .cme-fp-stats-col {
+      display: flex;
+      flex-direction: column;
+      border-right: 0.6pt solid #d1d5db;
+      padding-right: 3mm;
+    }
+    .cme-fp-stats-col .cme-rm-stats {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-top: 1.2mm;
+      gap: 1.1mm;
+    }
+    .cme-fp-exam {
+      display: flex;
+      flex-direction: column;
+    }
     .cme-fp-exam p {
-      font-size: 7.5pt;
-      line-height: 1.42;
+      font-size: 7.9pt;
+      line-height: 1.46;
       color: #111827;
-      margin: 1mm 0 0;
+      margin: 1.1mm 0 0;
     }
     ${KDP_ATLAS_QR_CSS}
 `;

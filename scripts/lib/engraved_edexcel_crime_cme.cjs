@@ -497,7 +497,7 @@ async function buildCme1995() {
     keyItems: [
       { swatch: { fill: '#3a404a' }, label: 'Area A (18%)', sub: 'Full PA control' },
       { swatch: { fill: 'url(#cme_hatchNeg45)' }, label: 'Area B (22%)', sub: 'Shared security' },
-      { swatch: { fill: '#e4e8ee' }, label: 'Area C (60%)', sub: 'Israeli control' },
+      { swatch: { fill: '#e4e8ee' }, label: 'Area C (60%) & Gaza blocs', sub: 'Israeli control' },
       { swatch: { fill: '#7b8391' }, label: 'Jerusalem', sub: 'Deferred issue' },
     ],
     overlays: (pt) => [
@@ -519,6 +519,8 @@ async function buildCme1995() {
       cityDot(...pt(278.9, 617.0), 'Gaza City', { dx: 18, dy: 8, anchor: 'start', size: 26 }),
       cityDot(...pt(221.4, 691.1), 'Khan Yunis', { dx: 18, dy: 10, anchor: 'start', size: 25 }),
       mapLabel(...pt(120, 626), 'GAZA STRIP', { size: 25, weight: 900, halo: '#f3f5f8', haloW: 6, sub: '(May 1994)', subSize: 25 }),
+      `<line x1="${pt(166, 704)[0].toFixed(1)}" y1="${pt(166, 704)[1].toFixed(1)}" x2="${pt(200, 692)[0].toFixed(1)}" y2="${pt(200, 692)[1].toFixed(1)}" stroke="#374151" stroke-width="2.2"/><circle cx="${pt(200, 692)[0].toFixed(1)}" cy="${pt(200, 692)[1].toFixed(1)}" r="4.5" fill="#374151" stroke="#ffffff" stroke-width="1.5"/>`,
+      mapLabel(...pt(158, 704), 'Israeli Gaza blocs', { size: 25, weight: 800, anchor: 'end', halo: '#f3f5f8', haloW: 6, sub: '(kept until 2005)', subSize: 25 }),
       cityDot(...pt(407.5, 734.6), 'Beersheba', { dx: -16, dy: 10, anchor: 'end', size: 25 }),
     ].join(''),
   });

@@ -495,14 +495,17 @@ export const HASTINGS_2027_PHASES = [
     hotspots: [
       {
         label: '1. Pevensey Roman Walls & Hastings Fort (28 Sept)',
+        note: 'William patched Pevensey’s Roman walls and raised a pre-cut timber motte-and-bailey fort at Hastings, securing supply ships from Normandy while ravaging Sussex to force Harold south.',
         hint: 'Why did immediate coastal fortification protect Normandy’s lifeline and bait Harold south?',
       },
       {
         label: '2. Stamford Bridge Forced March (25 Sept)',
+        note: 'Harold marched ~190 miles north to crush Harald Hardrada on 25 September, then raced ~250 miles south in under two weeks — arriving exhausted without northern Earls Edwin and Morcar.',
         hint: 'How did ~190 mi north + ~250 mi south leave Harold tired & missing Earls Edwin and Morcar?',
       },
       {
         label: '3. Senlac Ridge Road Bottleneck (13 Oct)',
+        note: 'Senlac Ridge sat astride the sole dry London road through dense Anderida Weald woodland, forcing William to attack uphill rather than march around Harold’s flank.',
         hint: 'Why did blocking the sole dry forest road force William into an uphill fight?',
       },
     ],
@@ -520,14 +523,17 @@ export const HASTINGS_2027_PHASES = [
     hotspots: [
       {
         label: '1. Senlac Ridge Crest (~275 ft ASL)',
+        note: 'Harold’s housecarls locked shields across ~750 metres of steep sandstone crest (~275 ft ASL), swinging two-handed Danish axes downward to break heavy cavalry momentum for six hours.',
         hint: 'How did 750m of steep sandstone crest and Danish axes cancel heavy cavalry speed?',
       },
       {
         label: '2. Marshy Flanking Streams & Weald Rear',
+        note: 'Boggy stream valleys protected both flanks from cavalry encirclement, forcing frontal Norman waves — yet thick rear woods and wet ground later trapped fleeing English troops.',
         hint: 'Why did boggy valleys funnel William into frontal waves — yet block English retreat later?',
       },
       {
         label: '3. Breton Left-Flank Break & Helmet Rally',
+        note: 'When Breton horsemen panicked amid rumours William was dead, English fyrdmen broke rank to chase downhill — William lifted his nasal helmet to rally his men and turn pursuit into a trap.',
         hint: 'How did William lifting his nasal helmet inspire deliberate afternoon feigned retreats?',
       },
     ],
@@ -543,14 +549,17 @@ export const HASTINGS_2027_PHASES = [
     hotspots: [
       {
         label: '1. Feigned Retreats & High-Angle Archery',
+        note: 'Calculated Norman cavalry retreats lured raw fyrdmen off the crest onto open Telham-facing slopes, while plunging arrow volleys thinned the shieldwall until horsemen broke the summit.',
         hint: 'Why did raw fyrdmen chasing downhill down the Telham-facing slope shatter shieldwall density?',
       },
       {
         label: '2. Harold’s Fall & Battle Abbey High Altar',
+        note: 'King Harold and his brothers Gyrth and Leofwine fell late afternoon, ending organised resistance. Later Battle Abbey Chronicle tradition places the abbey’s high altar where Harold died.',
         hint: 'Qualify the high-altar claim using contemporary tradition & the Battle Abbey Chronicle!',
       },
       {
         label: '3. Dover, Winchester & Berkhamsted Loop',
+        note: 'With England’s king and elite lost in one afternoon, William took Dover and Winchester, ringed London until nobles submitted at Berkhamsted, and was crowned on 25 December 1066.',
         hint: 'Why did losing England’s king and elite in one afternoon open Westminster on 25 Dec?',
       },
     ],

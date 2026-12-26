@@ -493,14 +493,17 @@ export const ARMADA_2027_PHASES = [
     hotspots: [
       {
         label: '1. Plymouth Sound & Weather Gauge',
+        note: 'Howard and Drake warped ~200 nimble ships out of Plymouth at night on 29–30 July to seize the upwind weather gauge, using Hawkins’s sleek race-built hulls to dictate battle range.',
         hint: 'What happened here (29–30 Jul) & why did Hawkins’s sleek race-built hulls make this tactic work?',
       },
       {
         label: '2. 7-Mile Spanish Crescent (Portland Bill)',
+        note: 'Medina Sidonia formed ~130 ships into a tight 7-mile half-moon with heavy warships on the outer horns, protecting slow troop and supply hulks safely inside for eight days.',
         hint: 'Why did Medina Sidonia shield slow hulks inside a crescent rather than hunt English warships?',
       },
       {
         label: '3. Isle of Wight Repulse (3–4 Aug)',
+        note: 'On 3–4 August English squadrons drove Spain away from the Solent shelter into the Dover Strait, exposing Philip II’s fatal flaw: Spain held no deep-water northern port.',
         hint: 'How did repulsing Spain from the Solent expose Philip II’s biggest northern-port flaw?',
       },
     ],
@@ -519,14 +522,17 @@ export const ARMADA_2027_PHASES = [
     hotspots: [
       {
         label: '1. Calais Roads Fireships (7–8 Aug)',
+        note: 'After midnight on 7–8 August, eight pitch-soaked English hulks drifted into Calais Roads. No Spanish ship burned, yet panicked crews hacked irreplaceable heavy storm anchors and broke formation.',
         hint: 'How many ships actually burned — and what was the real long-term anchor catastrophe?',
       },
       {
         label: '2. Flemish Shoals & Dunkirk Blockade',
+        note: 'Shallow Flemish sandbanks blocked deep-draft Spanish galleons while Justin of Nassau’s flat-bottomed Dutch flyboats — backed by Elizabeth’s 1585 Treaty of Nonsuch — pinned ~17,000 troops inside Dunkirk.',
         hint: 'Link shallow sandbanks, Justin of Nassau’s flyboats, Parma’s ~17,000 troops, and the 1585 Treaty of Nonsuch.',
       },
       {
         label: 'Bonus Strategy Link: Parma’s Missing Courier & Timing Failure',
+        note: 'Philip II’s rigid orders demanded an exact sea link-up without rapid communication: Parma lacked sea-worthy barges and refused to launch unarmed troops straight into Dutch coastal guns.',
         hint: 'Why could Philip II’s Lisbon fleet and Parma’s Army of Flanders never coordinate cleanly?',
       },
     ],
@@ -542,14 +548,17 @@ export const ARMADA_2027_PHASES = [
     hotspots: [
       {
         label: '1. Battle of Gravelines (8 Aug)',
+        note: 'On 8 August English warships closed to pistol range against scattered galleons, using compact four-wheeled truck carriages to out-reload Spain’s bulky siege carts and smash hulls.',
         hint: 'Explain how compact four-wheeled truck carriages turned close range into crushing hull damage.',
       },
       {
         label: '2. Tilbury Fort & Thames Militia',
+        note: 'Leicester fortified Tilbury with a river boom and ~16,000 militia, where Elizabeth I delivered her 9 Aug OS / 19 Aug NS speech in breastplate armour to rally Protestant resolve.',
         hint: 'Link Leicester’s 16,000 militia, river boom, and 9 Aug OS / 19 Aug NS royal propaganda.',
       },
       {
         label: '3. Scotland & Ireland Storm Wrecks',
+        note: 'Driven north into the Atlantic without storm anchors and short of fresh water after Drake’s 1587 Cadiz raid, 25+ ships wrecked in September gales — celebrated on Dutch Flavit Jehovah medals.',
         hint: 'Why did anchorless hulls wreck in September gales — and how did Flavit Jehovah medals spin it?',
       },
     ],

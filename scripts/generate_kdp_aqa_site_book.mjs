@@ -755,7 +755,7 @@ h1.pg-h1 {
 .map-frame img {
   width: 100%;
   height: auto;
-  max-height: 140mm;
+  max-height: 144mm;
   object-fit: contain;
   display: block;
   filter: grayscale(100%) contrast(1.14);
@@ -771,15 +771,15 @@ h1.pg-h1 {
   padding-top: 1.4mm;
 }
 ${KDP_ATLAS_QR_CSS}
-.hs-guide-grid { display: flex; flex-direction: column; gap: 3.8mm; }
+.hs-guide-grid { display: flex; flex-direction: column; gap: 2.4mm; }
 .hs-guide-card {
   border: 0.85pt solid #000000;
-  border-left: 3.6pt solid #000000;
-  padding: 4.9mm 4.4mm;
+  border-left: 3.4pt solid #000000;
+  padding: 2.8mm 3.8mm;
   background: #f7f7f7;
 }
-.hs-guide-card b { font-size: 9.2pt; display: block; margin-bottom: 1mm; }
-.hs-guide-card span { font-size: 8.45pt; line-height: 1.44; color: #222222; }
+.hs-guide-card b { font-size: 8.8pt; display: block; margin-bottom: 0.7mm; }
+.hs-guide-card span { font-size: 7.95pt; line-height: 1.38; color: #1f2937; display: block; }
 .phase-blurt-box { border: 0.9pt solid #000000; padding: 1.6mm 2.6mm 1.8mm; }
 .phase-blurt-h { font-size: 8.1pt; font-weight: 800; border-bottom: 0.8pt solid #000000; padding-bottom: 0.7mm; margin-bottom: 0.6mm; }
 .phase-blurt-p { font-size: 7.2pt; font-style: italic; color: #222222; margin-bottom: 0.4mm; }
@@ -1372,9 +1372,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
             ${renderAtlasQrBadge(atlasUnit, `p${ph.num}`)}
           </figcaption>
         </figure>
-        <div class="sec-h" style="margin-top:0.5mm;">Key Map Stops to Master (Audio Guide Stops)<span>Cover &amp; explain each &ldquo;so what?&rdquo;</span></div>
+        <div class="sec-h" style="margin-top:0.5mm;">Key Map Stops Explained (Study Before Blurting)<span>Write your full answers on p. ${rp} &rarr;</span></div>
         <div class="hs-guide-grid">
-          ${ph.hotspots.map((hs) => `<div class="hs-guide-card"><b>${esc(hs.label)}</b><span>${esc(hs.hint)}</span></div>`).join('')}
+          ${ph.hotspots.map((hs) => `<div class="hs-guide-card"><b>${esc(hs.label)}</b><span>${esc(hs.note || hs.hint)}</span></div>`).join('')}
         </div>
         <div class="blurt-conf" style="padding:2.2mm 3.4mm;font-size:7.6pt;">
           <span>Before turning to p. ${rp}:</span>
@@ -1382,8 +1382,8 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <span class="chk-grp"><span class="chk-sq"></span>Linked terrain/position to outcome</span>
           <span class="chk-grp"><span class="chk-sq"></span>Ready to blurt</span>
         </div>
-        <div class="box-tint" style="padding:3.4mm 4mm;">
-          <p style="font-size:8.2pt;line-height:1.45;"><b>Exam-Room Map Habit:</b> Never write &ldquo;on the map it shows&hellip;&rdquo; like a tourist. Turn each numbered stop above into one <b>Location / Terrain &rarr; Military Outcome &rarr; Wider Context</b> sentence on the facing blurt sheet (<b>p. ${rp}</b>).</p>
+        <div class="box-tint" style="padding:3mm 3.8mm;">
+          <p style="font-size:8pt;line-height:1.42;"><b>Facing Blurt Sheet (p. ${rp} &rarr;):</b> Study stops 1&ndash;3 above, then cover this page and write full exam answers on the <b>22 ruled 8.5 mm lines</b> opposite (<b>p. ${rp}</b>).</p>
         </div>
       </div>
       ${renderPageFooter(meta, lp)}
