@@ -1,0 +1,263 @@
+{
+  "unitId": "stuarts_civil_war",
+  "id": "scw_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "stuarts_civil_war_unit_cover"
+  ],
+  "title": "A World Turned Upside Down — The Big Story (1603–1689)",
+  "eyebrow": "KS3 DEPTH STUDY • 1603–1689",
+  "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+  "credit": "Archival plates & museum artefacts: Crispijn van de Passe (1605), William Allan (Greyfriars Kirkyard), Joshua Sprigge (Naseby, 1647), Abraham Bosse (1651), Dutch School (Great Fire, 1666), Willem de Heusch / Rijksmuseum (Battle of the Boyne, 1690), The National Archives, Parliamentary Archives, Wellcome Collection & Portable Antiquities Scheme",
+  "coldOpenSec": 2.4,
+  "actSwellSec": 0.9,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • 1603–1689",
+    "title": "A World Turned Upside Down",
+    "subtitle": "How did Stuart Britain shift from Gunpowder Plot to Bill of Rights?"
+  },
+  "closingTitle": {
+    "eyebrow": "STUARTS, CIVIL WAR, WITCHCRAFT & 1689",
+    "title": "Who really won the battle for Britain between 1603 and 1689?",
+    "tagline": "Six Enquiries • 1603–1689 • You Decide"
+  },
+  "scorePrompt": "Create a 98-second strictly instrumental BBC prestige historical documentary trailer score for 17th-century Stuart Britain (1603–1689). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:24) opens mysterious and tense at 74 BPM with resonant harpsichord ostinato, low viola da gamba, and subtle plucked lute; Act 2 (0:24–1:08) drives forward with taut baroque chamber strings, light snare drum pulse, and restrained brass tension rising to 96 BPM; Act 3 (1:08–1:38) strips back cleanly to a warm solo cello and sustained strings resolving onto a calm, open-fifth final chord. Mixed softly in the mid-range for crystal-clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Across 1603 to 1689, what reshaped Britain most—war across Three Kingdoms, fearless new ideas, or laws binding the Crown?",
+    "tip": "Pick one moment or object you just glimpsed and give your partner a 60-second instinct before we test it across all six enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see how your judgement shifted.",
+    "museumCta": {
+      "unitId": "stuarts_civil_war",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Two Crowns & The Gunpowder Plot (1603–1625)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "One King, Three Kingdoms: The Slide to Civil War (1625–1642)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Civil War, Levellers & Regicide (1642–1649)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Fear in the Villages: Witchcraft Trials (1645–1647)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Cromwell, Ireland & The Republic (1649–1660)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Plague, Fire & 1689: How Far Did Britain Change? (1660–1689)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. One Union, Many Fears",
+      "eraBadge": "1603–1605",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet suspense, steady warm broadcast volume, zero whispering",
+      "image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+      "objectPosition": "65% 42%",
+      "startScale": 1.68,
+      "scale": 1.42,
+      "originX": 65,
+      "originY": 42,
+      "pauseAfterSec": 0.1,
+      "text": "One Scottish king wore England’s crown in 1603. Barely two years later, gunpowder barrels waited silently beneath Parliament.",
+      "ttsText": "One Scottish king wore England’s crown in sixteen oh three. Barely two years later, gunpowder barrels waited silently beneath Parliament."
+    },
+    {
+      "id": "b2",
+      "label": "2. Warning in Ink",
+      "eraBadge": "GUNPOWDER PLOT • 1605",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, curious British female curator jumping in with lively conviction, steady warm broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg",
+      "objectPosition": "50% 56%",
+      "startScale": 1.08,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 56,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "One creased warning letter exposed the plot, yet trust between Crown, Catholics, and Parliament never truly healed."
+    },
+    {
+      "id": "b3",
+      "label": "3. Three Kingdoms Resist",
+      "eraBadge": "1637–1642",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas with growing momentum, steady warm broadcast volume, zero whispering",
+      "image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+      "objectPosition": "58% 46%",
+      "startScale": 1.06,
+      "scale": 1.22,
+      "originX": 58,
+      "originY": 46,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.65,
+      "text": "Under Charles the First, Scottish covenants, Irish rebellion, and angry English MPs collided across three restless kingdoms."
+    },
+    {
+      "id": "b4",
+      "label": "4. Maps of War",
+      "eraBadge": "THREE KINGDOMS • 1637–1642",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, inquisitive British female curator drawing attention across nations with engaging pace, steady warm broadcast volume, zero whispering",
+      "image": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg",
+      "fit": "contain",
+      "compareImages": [
+        {
+          "image": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg",
+          "label": "Three Rebellions • 1637–42",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+          "label": "Naseby • June 1645",
+          "objectPosition": "52% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "War tore neighbours apart from Edinburgh to Ulster to Naseby’s ridge, raising radical questions once whispered only in secret."
+    },
+    {
+      "id": "b5",
+      "label": "5. Fear in the Villages",
+      "eraBadge": "WITCHCRAFT TRIALS • 1645–1647",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, intrigued British documentary narrator lowering intensity slightly with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+      "objectPosition": "34% 48%",
+      "startScale": 1.08,
+      "scale": 1.24,
+      "originX": 34,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "With local courts shaken by war, witch-finders sold pamphlets of imps and turned neighbour against neighbour in terrified eastern villages."
+    },
+    {
+      "id": "b6",
+      "label": "6. A King on Trial",
+      "eraBadge": "REGICIDE • 1649",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "solemn, focused British female curator marking a turning point clearly, steady warm broadcast volume, zero whispering",
+      "image": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg",
+      "objectPosition": "38% 58%",
+      "startScale": 1.06,
+      "scale": 1.22,
+      "originX": 38,
+      "originY": 58,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "In January 1649, fifty-nine men pressed crimson wax onto a warrant and put an anointed king to death.",
+      "ttsText": "In January sixteen forty-nine, fifty-nine men pressed crimson wax onto a warrant and put an anointed king to death."
+    },
+    {
+      "id": "b7",
+      "label": "7. Republic & Conquest",
+      "eraBadge": "CROMWELL • 1649–1658",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, balanced British documentary narrator weighing fierce historical dispute, steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+      "objectPosition": "54% 56%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 54,
+      "originY": 56,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Oliver Cromwell built a republic and fought ruthlessly in Ireland and Scotland, leaving historians sharply divided to this day."
+    },
+    {
+      "id": "b8",
+      "label": "8. Plague & Flames",
+      "eraBadge": "1665–1666",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "vivid, empathetic British female curator contrasting disaster with rebuilding, steady warm broadcast volume, zero whispering",
+      "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+      "objectPosition": "46% 52%",
+      "startScale": 1.05,
+      "scale": 1.26,
+      "originX": 46,
+      "originY": 52,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Even after kings returned in 1660, plague silenced London’s parishes and fire swept timber streets to ash in 1666.",
+      "ttsText": "Even after kings returned in sixteen sixty, plague silenced London’s parishes and fire swept timber streets to ash in sixteen sixty-six."
+    },
+    {
+      "id": "b9",
+      "label": "9. William & The Boyne",
+      "eraBadge": "1688–1690",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, brisk British documentary narrator bridging England, Scotland, and Ireland, steady warm broadcast volume, zero whispering",
+      "image": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg",
+      "fit": "cover",
+      "compareImages": [
+        {
+          "image": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg",
+          "label": "William Lands • 1688",
+          "objectPosition": "52% 38%"
+        },
+        {
+          "image": "/images/stuarts_civil_war/scw_battle_of_boyne_1690_rijksmuseum.jpg",
+          "label": "Battle of the Boyne • 1690",
+          "objectPosition": "50% 56%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.72,
+      "text": "In 1688, William of Orange landed with a Dutch fleet—opening bloodless change in London, yet bitter fighting in Ireland and Scotland.",
+      "ttsText": "In sixteen eighty-eight, William of Orange landed with a Dutch fleet—opening bloodless change in London, yet bitter fighting in Ireland and Scotland."
+    },
+    {
+      "id": "b10",
+      "label": "10. Written Limits",
+      "eraBadge": "BILL OF RIGHTS • 1689",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "resonant, poised British female curator landing the final open question cleanly, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
+      "objectPosition": "50% 34%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 34,
+      "isPullBack": true,
+      "pauseAfterSec": 0.2,
+      "text": "By 1689, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours.",
+      "ttsText": "By sixteen eighty-nine, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours."
+    }
+  ]
+}

@@ -1,0 +1,2497 @@
+{
+  "unitId": "stuarts_civil_war",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "l1_james_vi_gunpowder_plot",
+      "num": "01",
+      "shortTitle": "Two Crowns & Gunpowder Plot",
+      "label": "Two Crowns & The Gunpowder Plot (1603–1625)",
+      "takeaway": "James VI united England and Scotland under one crown in 1603, yet broken hopes, recusancy fines, and the 1605 Gunpowder Plot poisoned trust with Catholics and Parliament.",
+      "cover": {
+        "title": "Why Did Union Fail to Stop the Gunpowder Plot?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How could a king crowned over two kingdoms in peace face thirty-six barrels of gunpowder beneath Parliament two years later?",
+        "hookSub": "Union of the Crowns (1603), Catholic disappointment, the Monteagle letter, torture warrants, and lasting mistrust.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Contemporary engraving of the Gunpowder Plot conspirators by Crispijn van de Passe · 1605",
+        "image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Union of Two Crowns",
+          "date": "1603–1604",
+          "top": {
+            "kicker": "ONE KING, TWO PARLIAMENTS",
+            "title": "James VI Takes England’s Throne",
+            "sub": "Scotland and England kept separate **laws, churches, and MPs**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "HOPES DASHED",
+            "title": "Catholic Fines Returned in 1604",
+            "sub": "Recusancy fines hit **£20 per month** for missing Protestant church",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "The Plot Beneath Parliament",
+          "date": "1604–1605",
+          "top": {
+            "kicker": "CATESBY’S CONSPIRACY",
+            "num": "36 Barrels",
+            "sub": "Plotters rented a **ground-floor cellar** beneath the **House of Lords**",
+            "tone": "red"
+          },
+          "pill": "EXPOSED",
+          "bottom": {
+            "kicker": "26 OCTOBER 1605",
+            "title": "The Monteagle Warning Letter",
+            "sub": "Passed straight to **Robert Cecil** nine days before **Parliament** met",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Discovery & Torture",
+          "date": "5–9 Nov 1605",
+          "kicker": "ROYAL WARRANT",
+          "num": "Nov 1605",
+          "sub": "**Guy Fawkes** caught by the barrels with matches and a **pocket watch**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · WRITTEN ORDER",
+              "title": "James Authorised Torture",
+              "sub": "English law barred torture without **royal written consent**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · BROKEN SIGNATURE",
+              "title": "Shaky Scrawl Revealed",
+              "sub": "Top panel scrawl contrasts with firm **Guido Fawkes** before",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Lasting Distrust",
+          "date": "1606–1625",
+          "kicker": "PROPAGANDA & LAW",
+          "num": "5 Nov Law",
+          "sub": "Parliament passed strict **anti-Catholic oaths** and annual thanksgiving",
+          "tone": "blue",
+          "bullets": [
+            "**January 1606** executions staged publicly in **London** as warning",
+            "**5 November** church sermons kept Catholic fear alive for **generations**",
+            "MPs clashed with **James** over **royal spending** and **Divine Right**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Three-Kingdom Pressure",
+          "date": "1603–1625",
+          "top": {
+            "kicker": "ULSTER PLANTATION",
+            "num": "1609",
+            "sub": "English and Scottish settlers took **Catholic land** in northern **Ireland**",
+            "tone": "gold"
+          },
+          "pill": "STORED UP",
+          "bottom": {
+            "kicker": "LONG-TERM CONSEQUENCE",
+            "title": "Shared Crown, Split Trust",
+            "sub": "James avoided war, yet **religious resentment** deepened across **Britain**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Causes of Mistrust",
+          "date": "1603–1625",
+          "rows": [
+            {
+              "kicker": "1 · UNEASY UNION",
+              "title": "One King, Separate States",
+              "sub": "English **MPs** feared a Scottish king backing **Divine Right**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · FAILED CONSPIRACY",
+              "title": "36 Barrels & Monteagle Letter",
+              "sub": "Plot shattered **Catholic hopes** for quiet toleration in **1605**",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · IRELAND & FEAR",
+              "title": "Plantation & 5 November Law",
+              "sub": "Confiscated **Ulster** land and **oaths** stored up **future rebellion**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1603–1625",
+          "cards": [
+            {
+              "kicker": "TRIGGERED IN 1604",
+              "title": "Broken Catholic Expectations",
+              "sub": "James restored **recusancy fines**, driving **Catesby’s** small circle to act",
+              "stat": "36 BARRELS",
+              "tone": "red"
+            },
+            {
+              "kicker": "STATE RESPONSE",
+              "title": "Torture, Trials & Sermons",
+              "sub": "**Cecil** turned foiled treason into fierce **Protestant loyalty**",
+              "stat": "NOV 1605",
+              "tone": "gold"
+            },
+            {
+              "kicker": "DEEPER LEGACY",
+              "title": "Mistrust Outlived James",
+              "sub": "**Ulster** seizures and **parliamentary** clashes greeted **Charles I** in 1625",
+              "stat": "3 KINGDOMS",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Union & Plot",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+          "caption": "Crispijn van de Passe engraving naming the Gunpowder Plot conspirators beneath James’s new title, 1605.",
+          "sourceTag": "STUART BRITAIN · 1603–25",
+          "sourceMeta": "Rijksmuseum / Public Domain",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain, 1603 to 1625. One Scottish king ruled England peacefully, yet plotters packed gunpowder beneath Parliament. Why did mistrust grow so fast?",
+          "ttsText": "Britain, sixteen oh three to sixteen twenty-five. One Scottish king ruled England peacefully, yet plotters packed gunpowder beneath Parliament. Why did mistrust grow so fast?"
+        },
+        {
+          "id": "b1",
+          "label": "2. One King, Separate States",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/maps/scw_era_atlas_three_kingdoms_1603_1689.svg",
+          "caption": "Three Kingdoms atlas marking Edinburgh, Ulster, and Westminster across Stuart Britain.",
+          "sourceTag": "THREE KINGDOMS · 1603",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 55,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "When Elizabeth died in 1603, James the Sixth of Scotland inherited England and Ireland too. <short pause> He called himself King of Great Britain. Yet England and Scotland kept separate parliaments, separate laws, and uneasy churches.",
+          "ttsText": "When Elizabeth died in sixteen oh three, James the Sixth of Scotland inherited England and Ireland too. <short pause> He called himself King of Great Britain. Yet England and Scotland kept separate parliaments, separate laws, and uneasy churches."
+        },
+        {
+          "id": "b2",
+          "label": "3. Fines & Barrels Beneath Lords",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/crime_punishment/cinema/cp_gunpowder_plot_broadside.jpg",
+          "caption": "Jacobean broadside print \"The Powder Treason\" showing barrels hidden beneath Parliament.",
+          "sourceTag": "CONSPIRACY · 1604–05",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 64,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "English Catholics hoped James would ease heavy fines for skipping Protestant church. Instead, harsh penalties returned in 1604. <short pause> Robert Catesby gathered a small circle and rolled thirty-six barrels beneath the House of Lords. Then a warning letter reached Lord Monteagle.",
+          "ttsText": "English Catholics hoped James would ease heavy fines for skipping Protestant church. Instead, harsh penalties returned in sixteen oh four. <short pause> Robert Catesby gathered a small circle and rolled thirty-six barrels beneath the House of Lords. Then a warning letter reached Lord Monteagle.",
+          "driftScale": 1.14,
+          "midAtFrac": 0.56,
+          "midImage": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg",
+          "midSourceTag": "WARNING LETTER · 1605",
+          "midSourceMeta": "The National Archives",
+          "midCaption": "Anonymous warning letter sent to Lord Monteagle on 26 October 1605."
+        },
+        {
+          "id": "b3",
+          "label": "4. Caught & Tortured Under Warrant",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/crime_punishment/kt2_guy_fawkes_signature_torture.jpg",
+          "caption": "Guy Fawkes’s broken signature after torture above his steady signature before interrogation.",
+          "sourceTag": "INTERROGATION · NOV 1605",
+          "sourceMeta": "The National Archives",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Monteagle passed the sheet straight to minister Robert Cecil. Guards caught Guy Fawkes guarding the cellar on five November. <short pause> English law usually banned torture. King James signed a special warrant anyway, leaving Fawkes’s signature barely readable after questioning.",
+          "ttsText": "Monteagle passed the sheet straight to minister Robert Cecil. Guards caught Guy Fawkes guarding the cellar on the fifth of November. <short pause> English law usually banned torture. King James signed a special warrant anyway, leaving Fawkes’s signature barely readable after questioning.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b4",
+          "label": "5. Executions & Anti-Catholic Law",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+          "caption": "Contemporary engraving of the public executions of the Gunpowder conspirators, January 1606.",
+          "sourceTag": "JANUARY 1606",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.24,
+          "originX": 48,
+          "originY": 58,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Eight survivors died horribly in London in January 1606 as a public warning. <short pause> Parliament ordered annual thanksgiving sermons every fifth of November. Loyalty oaths targeted English Catholics, turning a tiny conspiracy into decades of suspicion against an entire community.",
+          "ttsText": "Eight survivors died horribly in London in January sixteen oh six as a public warning. <short pause> Parliament ordered annual thanksgiving sermons every fifth of November. Loyalty oaths targeted English Catholics, turning a tiny conspiracy into decades of suspicion against an entire community.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b5",
+          "label": "6. Books, Kings & Divine Right",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
+          "caption": "London 1603 edition of King James’s Daemonologie, linking royal authority to defending true faith.",
+          "sourceTag": "ROYAL BELIEF · 1603",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "James also angered English MPs by preaching the Divine Right of Kings. He argued God chose monarchs alone, above parliamentary challenge. <short pause> Whenever he demanded extra taxes to pay royal debts, wary MPs refused or questioned his court favourites.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b6",
+          "label": "7. Ulster Plantation Spreads Tension",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/warfare_british_society/l05_b1_pike_and_shot.jpg",
+          "caption": "Seventeenth-century engraved musketeer and pikeman reflecting garrison power across Stuart kingdoms.",
+          "sourceTag": "GARRISON ERA · 1609",
+          "sourceMeta": "Rijksmuseum / CC0",
+          "graphicIdx": 4,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Across the Irish Sea, mistrust turned into lost land. From 1609, James planted thousands of Scottish and English Protestant settlers on Ulster estates taken from Catholic lords. <short pause> Peace held on the surface, yet bitter anger grew under every kingdom he ruled.",
+          "ttsText": "Across the Irish Sea, mistrust turned into lost land. From sixteen oh nine, James planted thousands of Scottish and English Protestant settlers on Ulster estates taken from Catholic lords. <short pause> Peace held on the surface, yet bitter anger grew under every kingdom he ruled.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Foundations of Mistrust",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/crime_punishment/cinema/kt2_visscher_southwark_houses_1616.jpg",
+          "caption": "Comparing union, plot evidence, and public warning across Britain.",
+          "sourceTag": "SYNTHESIS · 1603–25",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Three forces worked together. Uniting crowns did not unite laws or faiths. A foiled gunpowder plot hardened Protestant fear across Britain. <short pause> And land seizures in Ulster planted deep grievances that exploded under James’s son, Charles the First.",
+          "compareImages": [
+            {
+              "label": "Warning Letter (Oct 1605)",
+              "src": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg"
+            },
+            {
+              "label": "Torture Warrant (Nov 1605)",
+              "src": "/images/crime_punishment/kt2_guy_fawkes_signature_torture.jpg"
+            },
+            {
+              "label": "Public Warning (Jan 1606)",
+              "src": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Verdict: Peace With Cracks",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+          "caption": "Gunpowder Plot conspirators engraving, 1605.",
+          "sourceTag": "VERDICT · PART 1",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "So James kept Britain out of major foreign wars, yet he never solved trust. <short pause> Broken promises drove desperate plotters under Parliament, while tough oaths and Ulster plantations widened religious divides across all three kingdoms."
+        },
+        {
+          "id": "b9",
+          "label": "10. Legacy & Next Question",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+          "caption": "Gunpowder Plot conspirators engraving, 1605.",
+          "sourceTag": "VERDICT · PART 2",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "When Charles the First inherited the throne in 1625, Parliament already doubted royal spending and church policy. <short pause> How did one king trigger rebellions in Scotland, Ireland, and England all at once? That crisis comes next.",
+          "ttsText": "When Charles the First inherited the throne in sixteen twenty-five, Parliament already doubted royal spending and church policy. <short pause> How did one king trigger rebellions in Scotland, Ireland, and England all at once? That crisis comes next."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did English Catholics feel bitterly disappointed by James I in 1604?",
+          "opts": [
+            "He returned heavy monthly fines for skipping Protestant church",
+            "He permanently closed the Scottish Parliament in Edinburgh",
+            "He signed a treaty surrendering Ireland to Catholic Spain"
+          ],
+          "ans": 0,
+          "fb": "Exact match: Catholics had hoped James would ease penal laws, so restoring £20 monthly recusancy fines triggered fury."
+        },
+        {
+          "q": "Why was King James’s signature needed before interrogators tortured Guy Fawkes?",
+          "opts": [
+            "The House of Commons controlled all Tower keys directly",
+            "Torture required a written warrant because law barred it",
+            "Scottish judges had to authorise English treason trials"
+          ],
+          "ans": 1,
+          "fb": "Spot on: common law normally forbade torture, so only the monarch’s special written warrant allowed it in treason cases."
+        },
+        {
+          "q": "What long-term tension began in northern Ireland from 1609?",
+          "opts": [
+            "Parliamentary taxes funded a permanent Irish navy",
+            "English MPs voted to grant Ireland full independence",
+            "Protestant colonists settled land seized in Ulster"
+          ],
+          "ans": 2,
+          "fb": "Right: the Ulster Plantation stripped Catholic landholders and sowed bitter resentment that erupted in 1641."
+        }
+      ]
+    },
+    {
+      "lessonId": "l2_wars_of_three_kingdoms",
+      "num": "02",
+      "shortTitle": "One King, Three Rebellions",
+      "label": "One King, Three Kingdoms: The Slide to Civil War (1625–1642)",
+      "takeaway": "Religious reform, taxes without MPs, and land loss sparked linked rebellions in Scotland (1637–38), Ireland (1641), and England (1642).",
+      "cover": {
+        "title": "How Did Charles I Spark Three Rebellions?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
+        "hookSub": "Ship Money, Archbishop Laud’s Prayer Book riot, the 1638 Covenant, Ulster 1641, and the Five Members.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "William Allan · Signing the National Covenant in Greyfriars Kirkyard, Edinburgh (1638)",
+        "image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Eleven Years Without MPs",
+          "date": "1629–1637",
+          "top": {
+            "kicker": "PERSONAL RULE",
+            "title": "Charles Ruled Without Parliament",
+            "sub": "Raised **Ship Money** inland without consent; **Hampden** fought in court",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "RELIGIOUS SPARK",
+            "title": "Laud Pushed High Church Changes",
+            "sub": "Altar rails and **prayer books** stoked Puritan anger in **England & Scotland**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Scotland Explodes First",
+          "date": "1637–1640",
+          "top": {
+            "kicker": "EDINBURGH · 1637",
+            "num": "St Giles Riot",
+            "sub": "Crowd hurled **stools** at the English **Prayer Book**; **1638 Covenant** signed",
+            "tone": "blue"
+          },
+          "pill": "INVADED",
+          "bottom": {
+            "kicker": "BISHOPS’ WARS",
+            "title": "Scots Held Northern England",
+            "sub": "Forced **Charles** to recall **Parliament** for cash in **1640**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Three Kingdoms Collide",
+          "date": "1641–1642",
+          "kicker": "CHAIN REACTION",
+          "num": "Oct 1641",
+          "sub": "**Catholic** leaders in **Ulster** rose to reclaim lost **Irish land** and **faith**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · FEAR IN LONDON",
+              "title": "Exaggerated Pamphlets Spread",
+              "sub": "Panic over **Protestant settlers** sped demands for **MP control** of troops",
+              "tone": "red"
+            },
+            {
+              "label": "2 · ARMY DISPUTE",
+              "title": "Who Commands the Army?",
+              "sub": "**MPs** refused to hand **Charles** a fresh force to crush **Ireland**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Breaking Point at Westminster",
+          "date": "Jan–Aug 1642",
+          "kicker": "FATAL GAMBLE",
+          "num": "Jan 1642",
+          "sub": "**Charles** marched armed guards into the **Commons** to seize **Five Members**",
+          "tone": "blue",
+          "bullets": [
+            "The **five MPs** had already slipped away by boat down the **Thames**",
+            "Speaker **Lenthall** declared he only served the **House**, not the King",
+            "On **22 August 1642**, Charles raised his standard at **Nottingham**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Comparing Rebellions",
+          "date": "1637–1642",
+          "top": {
+            "kicker": "SHARED CAUSE",
+            "num": "Religion & Law",
+            "sub": "All three resisted **Charles’s** power over **worship, taxes, or land**",
+            "tone": "gold"
+          },
+          "pill": "YET DIFFERENT",
+          "bottom": {
+            "kicker": "KEY DIFFERENCE",
+            "title": "Land vs Parliamentary Rule",
+            "sub": "**Ireland** fought **land loss**; **England** fought **MP rights & taxes**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Flashpoints (1637–42)",
+          "date": "1637–1642",
+          "rows": [
+            {
+              "kicker": "1 · SCOTLAND (1637–38)",
+              "title": "Prayer Book & Covenant",
+              "sub": "Defended **Presbyterian** kirk from **English bishops** and forced **1640 Parliament**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · IRELAND (OCT 1641)",
+              "title": "Ulster Plantation Uprising",
+              "sub": "Catholic **gentry** rose against **land seizures**; **London** feared invasion",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · ENGLAND (JAN–AUG 1642)",
+              "title": "Five Members & Nottingham",
+              "sub": "Battle over **army control** tipped debate into open **civil war**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "similarity_difference",
+          "badge": "Historical Verdict",
+          "date": "1637–1642",
+          "cards": [
+            {
+              "kicker": "SCOTLAND LED",
+              "title": "Sparked the Royal Collapse",
+              "sub": "Without the **Covenanters**, Charles may never have recalled **MPs**",
+              "stat": "1638 COVENANT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "IRELAND DEEPENED FEAR",
+              "title": "Turned Trust Into Panic",
+              "sub": "No side dared let the other command an **Irish expedition**",
+              "stat": "OCT 1641",
+              "tone": "red"
+            },
+            {
+              "kicker": "ENGLAND SPLIT",
+              "title": "Royal Standard Raised",
+              "sub": "Shared anger at **Charles**, yet very different **national goals**",
+              "stat": "AUG 1642",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Three Kingdoms Collide",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+          "caption": "Scots signing the National Covenant in Greyfriars Kirkyard, Edinburgh, 1638.",
+          "sourceTag": "THREE KINGDOMS · 1625–42",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain and Ireland, 1625 to 1642. War did not start in London first. How did Charles the First spark rebellions across three separate kingdoms?",
+          "ttsText": "Britain and Ireland, sixteen twenty-five to sixteen forty-two. War did not start in London first. How did Charles the First spark rebellions across three separate kingdoms?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Personal Rule & Ship Money",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/warfare_british_society/l05_src_a_17c_artillery.jpg",
+          "caption": "Seventeenth-century woodcut of a gunner measuring cannon elevation, reflecting royal coastal-defence taxes.",
+          "sourceTag": "SHIP MONEY · 1629–37",
+          "sourceMeta": "Deutsche Fotothek / Public Domain",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "For eleven years from 1629, Charles ruled England without calling Parliament. He charged inland towns Ship Money, a coastal defence tax never voted by MPs. <short pause> Landowner John Hampden sued in 1637. Charles barely won, yet thousands stopped paying.",
+          "ttsText": "For eleven years from sixteen twenty-nine, Charles ruled England without calling Parliament. He charged inland towns Ship Money, a coastal defence tax never voted by MPs. <short pause> Landowner John Hampden sued in sixteen thirty-seven. Charles barely won, yet thousands stopped paying."
+        },
+        {
+          "id": "b2",
+          "label": "3. Edinburgh Prayer Book Riot",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg",
+          "caption": "Woodcut depicting worshippers hurling stools in St Giles Cathedral, Edinburgh, July 1637.",
+          "sourceTag": "ST GILES · JULY 1637",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 48,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Then Charles forced an English-style prayer book onto Scotland’s strict Presbyterian church in 1637. <short pause> Worshippers erupted in Edinburgh’s St Giles Cathedral, hurling wooden stools toward the pulpit. Soon thousands signed the National Covenant swearing to resist.",
+          "ttsText": "Then Charles forced an English-style prayer book onto Scotland’s strict Presbyterian church in sixteen thirty-seven. <short pause> Worshippers erupted in Edinburgh’s Saint Giles Cathedral, hurling wooden stools toward the pulpit. Soon thousands signed the National Covenant swearing to resist.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b3",
+          "label": "4. Map of Linked Crises",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg",
+          "caption": "Natural Earth map tracing Edinburgh (1637–38), Ulster (1641), and Nottingham (1642).",
+          "sourceTag": "THREE REBELLIONS · 1637–42",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Scottish troops crossed northern England and defeated Charles’s weak force. Desperate for cash to pay them off, Charles finally recalled Parliament in 1640. <short pause> Then in October 1641, dispossessed Catholic landowners rose in Ulster, planning even to seize Dublin Castle.",
+          "ttsText": "Scottish troops crossed northern England and defeated Charles’s weak force. Desperate for cash to pay them off, Charles finally recalled Parliament in sixteen forty. <short pause> Then in October sixteen forty-one, dispossessed Catholic landowners rose in Ulster, planning even to seize Dublin Castle.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b4",
+          "label": "5. Fear & Control of the Army",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/warfare_british_society/l07_b3_17c_plunder_broadside.jpg",
+          "caption": "Wartime broadside woodcut capturing fear of armed raids spreading through Stuart Britain.",
+          "sourceTag": "ARMY PANIC · LATE 1641",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 54,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Wild pamphlets in London exaggerated massacres against Protestant settlers in Ireland. Somebody had to lead an army across the Irish Sea. <short pause> MPs terrified that Charles would turn that army against Parliament refused to trust him with troops.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b5",
+          "label": "6. Charles Storms the Commons",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
+          "caption": "John Singleton Copley study of Charles I confronting Speaker Lenthall in the Commons, January 1642.",
+          "sourceTag": "FIVE MEMBERS · JAN 1642",
+          "sourceMeta": "Harvard Art Museums / Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.24,
+          "originX": 46,
+          "originY": 54,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In January 1642, Charles gambled everything. Armed soldiers marched behind him into the House of Commons to arrest five leading MPs. <short pause> The birds had already flown by river. Speaker Lenthall knelt and answered only to Parliament, never to the King.",
+          "ttsText": "In January sixteen forty-two, Charles gambled everything. Armed soldiers marched behind him into the House of Commons to arrest five leading MPs. <short pause> The birds had already flown by river. Speaker Lenthall knelt and answered only to Parliament, never to the King.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b6",
+          "label": "7. Nottingham Standard Raised",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg",
+          "caption": "Matchlock musket and powder case from the Civil War era.",
+          "sourceTag": "CIVIL WAR · AUG 1642",
+          "sourceMeta": "CC BY 2.0",
+          "graphicIdx": 4,
+          "scale": 1.18,
+          "originX": 52,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Charles fled London and summoned loyal nobles north. On twenty-two August 1642, in pouring rain at Nottingham, he raised his royal standard for war. <short pause> Three kingdoms were now locked together inside one bitter struggle.",
+          "ttsText": "Charles fled London and summoned loyal nobles north. On the twenty-second of August sixteen forty-two, in pouring rain at Nottingham, he raised his royal standard for war. <short pause> Three kingdoms were now locked together inside one bitter struggle.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing the Three Uprisings",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/warfare_british_society/l05_b1_pike_and_shot.jpg",
+          "caption": "Comparing Scotland, Ireland, and England side-by-side.",
+          "sourceTag": "COMPARISON · 1637–42",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Every kingdom resisted royal interference, yet for different reasons. Scots defended their kirk against bishops. Irish rebels fought lost Catholic lands and power. <short pause> English MPs challenged illegal taxes and demanded control over ministers and armed forces.",
+          "compareImages": [
+            {
+              "label": "Scotland: Prayer Book (1637)",
+              "src": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg"
+            },
+            {
+              "label": "Ireland: Ulster Land (1641)",
+              "src": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg"
+            },
+            {
+              "label": "England: Five Members (1642)",
+              "src": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Verdict: A Chain Reaction",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+          "caption": "Signing the National Covenant, 1638.",
+          "sourceTag": "VERDICT · PART 1",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "So the English Civil War never began from English arguments alone. <short pause> Scotland broke the King’s budget, Ireland destroyed any hope of trust over an army, and Charles’s raid on the Commons killed compromise."
+        },
+        {
+          "id": "b9",
+          "label": "10. Legacy & Next Question",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+          "caption": "Signing the National Covenant, 1638.",
+          "sourceTag": "VERDICT · PART 2",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Once Parliament built a new kind of army to beat the King, victory unleashed radical demands nobody expected. <short pause> Who tried to turn England upside down between 1642 and 1649? Find out next.",
+          "ttsText": "Once Parliament built a new kind of army to beat the King, victory unleashed radical demands nobody expected. <short pause> Who tried to turn England upside down between sixteen forty-two and sixteen forty-nine? Find out next."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did the 1637 Scottish Prayer Book riot force Charles I to recall Parliament in 1640?",
+          "opts": [
+            "Scots voted to abolish England’s Ship Money taxes",
+            "He needed cash after Covenanters defeated his army",
+            "French warships blockaded Bristol harbour in 1639"
+          ],
+          "ans": 1,
+          "fb": "Exact match: Charles’s Personal Rule collapsed financially once war against Scotland demanded urgent funds."
+        },
+        {
+          "q": "How did the October 1641 Ulster uprising push England closer to civil war?",
+          "opts": [
+            "It ended all religious arguments inside Westminster",
+            "Parliament immediately granted Ireland independence",
+            "MPs feared giving Charles an army for Ireland"
+          ],
+          "ans": 2,
+          "fb": "Right: panic over Ulster made army control the fatal sticking point between King and Parliament."
+        },
+        {
+          "q": "What happened when Charles entered the House of Commons in January 1642?",
+          "opts": [
+            "Five MPs had fled and Lenthall defended the Commons",
+            "MPs handed over keys and approved Ship Money",
+            "Cromwell arrested the King inside Parliament"
+          ],
+          "ans": 0,
+          "fb": "Spot on: the failed arrest convinced England Charles would use force against elected representatives."
+        }
+      ]
+    },
+    {
+      "lessonId": "l3_world_turned_upside_down",
+      "num": "03",
+      "shortTitle": "Civil War, Levellers & Regicide",
+      "label": "Civil War, Levellers & Regicide (1642–1649)",
+      "takeaway": "Victory at Naseby gave the New Model Army power to debate votes for ordinary men, spark radical Digger protests, put Charles I on trial, and execute him in 1649.",
+      "cover": {
+        "title": "How Did Victory Turn England Upside Down?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
+        "hookSub": "New Model Army, Naseby (1645), Putney Debates (1647), Diggers, Pride’s Purge, and Whitehall regicide (1649).",
+        "sourceLabel": "Key Evidence",
+        "provenance": "1792 engraving after Joshua Sprigge’s battle map of Naseby (14 June 1645)",
+        "image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "A New Kind of Army",
+          "date": "1645",
+          "top": {
+            "kicker": "FAIRFAX & CROMWELL",
+            "title": "New Model Army Formed",
+            "sub": "Paid regularly; officers promoted on **merit**, not **noble birth**",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "14 JUNE 1645",
+            "title": "Decisive Victory at Naseby",
+            "sub": "Captured Charles’s **baggage letters** exposing pleas for **foreign help**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Putney Debates",
+          "date": "Oct–Nov 1647",
+          "top": {
+            "kicker": "LEVELLER SOLDIERS",
+            "num": "Every Man",
+            "sub": "Thomas Rainsborough demanded **votes** for the **poorest Englishman**",
+            "tone": "blue"
+          },
+          "pill": "CLASHED",
+          "bottom": {
+            "kicker": "ARMY GENERALS",
+            "title": "Henry Ireton Defended Property",
+            "sub": "Argued only **property owners** held a safe stake in **law-making**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Radical Voices Beyond Army",
+          "date": "1647–1649",
+          "kicker": "PRINTING BOOM",
+          "num": "1649",
+          "sub": "Cheap **pamphlets** carried **women’s petitions** and **Digger** land claims",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · WOMEN PETITION",
+              "title": "Leveller Women Spoke Out",
+              "sub": "Crowded **Westminster** defending **imprisoned leaders** and peace",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · ST GEORGE’S HILL",
+              "title": "Diggers Ploughed Commons",
+              "sub": "Claimed **common earth** belonged to the poor, not **rich landlords**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Road to Regicide",
+          "date": "Dec 1648 – Jan 1649",
+          "kicker": "TRIAL OF A KING",
+          "num": "59 Seals",
+          "sub": "After a **Second Civil War**, army commanders refused more royal deals",
+          "tone": "red",
+          "bullets": [
+            "**Pride’s Purge** (Dec 1648) barred moderate **MPs** from the **Commons**",
+            "**Charles I** refused to recognise the court’s right to **try a monarch**",
+            "**59 commissioners** signed the **death warrant** dated **29 Jan 1649**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "World Turned Upside Down",
+          "date": "30 Jan 1649",
+          "top": {
+            "kicker": "OUTSIDE WHITEHALL",
+            "num": "Regicide",
+            "sub": "King beheaded on a **cold public scaffold**; **monarchy abolished**",
+            "tone": "red"
+          },
+          "pill": "SHOCKWAVE",
+          "bottom": {
+            "kicker": "MIXED AFTERMATH",
+            "title": "Power Shifted, Not Equality",
+            "sub": "Kings fell, yet **Levellers** and **Diggers** were soon **suppressed**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Consequences (1645–49)",
+          "date": "1645–1649",
+          "rows": [
+            {
+              "kicker": "1 · SOLDIERS & IDEAS",
+              "title": "Putney & Leveller Pamphlets",
+              "sub": "Fought for **equal rights**, **fair pay**, and **annual parliaments**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "2 · WOMEN & POOR",
+              "title": "Petitions & Digger Fields",
+              "sub": "Ordinary **voices** entered public politics despite **backlash**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "3 · THE CROWN",
+              "title": "Trial & Whitehall Scaffold",
+              "sub": "**Rump Parliament** ended kingship and declared a **Commonwealth**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "consequence",
+          "badge": "Historical Verdict",
+          "date": "1642–1649",
+          "cards": [
+            {
+              "kicker": "MOST DRAMATIC ACT",
+              "title": "Executing an Anointed King",
+              "sub": "**Regicide** stunned Europe and sparked war in **Ireland & Scotland**",
+              "stat": "30 JAN 1649",
+              "tone": "red"
+            },
+            {
+              "kicker": "SHORT-LIVED DREAM",
+              "title": "Radicals Lost to Order",
+              "sub": "Generals crushed **Leveller mutiny** and drove off the **Diggers**",
+              "stat": "PUTNEY 1647",
+              "tone": "gold"
+            },
+            {
+              "kicker": "LASTING ECHO",
+              "title": "New Questions Born",
+              "sub": "Debates on **free speech** and **voting** echoed for **centuries**",
+              "stat": "PRINT BOOM",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Consequences of Victory",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+          "caption": "Battle map of Naseby (14 June 1645), showing Fairfax and Cromwell facing Charles I.",
+          "sourceTag": "CIVIL WAR · 1642–49",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "England, 1642 to 1649. Parliament won the war on the battlefield, yet victory raised shocking new questions. What changed most for soldiers, ordinary people, and the King?",
+          "ttsText": "England, sixteen forty-two to sixteen forty-nine. Parliament won the war on the battlefield, yet victory raised shocking new questions. What changed most for soldiers, ordinary people, and the King?"
+        },
+        {
+          "id": "b1",
+          "label": "2. New Model Army & Naseby",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg",
+          "caption": "Excavated Civil War lobster-tail pot helmet worn by Parliamentary cavalry.",
+          "sourceTag": "NEW MODEL ARMY · 1645",
+          "sourceMeta": "CC BY 2.0",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In 1645, Parliament built the New Model Army under Thomas Fairfax and Oliver Cromwell. Soldiers received regular pay, carried pocket Bibles, and earned promotion through skill rather than noble title. <short pause> At Naseby that June, they shattered the King’s main army.",
+          "ttsText": "In sixteen forty-five, Parliament built the New Model Army under Thomas Fairfax and Oliver Cromwell. Soldiers received regular pay, carried pocket Bibles, and earned promotion through skill rather than noble title. <short pause> At Naseby that June, they shattered the King’s main army."
+        },
+        {
+          "id": "b2",
+          "label": "3. Putney Debates in 1647",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg",
+          "caption": "Printed title page of An Agreement of the People, published in 1647.",
+          "sourceTag": "LEVELLERS · 1647",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "After victory, soldiers began debating politics openly inside Putney church in October 1647. <short pause> Levellers backed An Agreement of the People, calling for broader votes and fair laws. Officer Thomas Rainsborough defended the poorest man’s voice. General Ireton feared chaos without property.",
+          "ttsText": "After victory, soldiers began debating politics openly inside Putney church in October sixteen forty-seven. <short pause> Levellers backed An Agreement of the People, calling for broader votes and fair laws. Officer Thomas Rainsborough defended the poorest man’s voice. General Ireton feared chaos without property.",
+          "driftScale": 1.14,
+          "midAtFrac": 0.56,
+          "midImage": "/images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg",
+          "midSourceTag": "POCKET BIBLE · 1643",
+          "midSourceMeta": "Public Domain",
+          "midCaption": "The Souldiers Pocket Bible printed for Parliamentarian troops during the Civil War."
+        },
+        {
+          "id": "b3",
+          "label": "4. Diggers & Women Petitioners",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/scw_diggers_declaration_1649.jpg",
+          "caption": "1649 London pamphlet printing the Digger declaration delivered to Lord General Fairfax.",
+          "sourceTag": "DIGGERS & WOMEN · 1649",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Cheap printing presses spread bold voices far beyond army tents. Thousands of Leveller women petitioned Westminster demanding cheaper bread and their husbands’ release. <short pause> Meanwhile, the Diggers dug common land at Saint George’s Hill, claiming earth belonged to everyone alike.",
+          "ttsText": "Cheap printing presses spread bold voices far beyond army tents. Thousands of Leveller women petitioned Westminster demanding cheaper bread and their husbands’ release. <short pause> Meanwhile, the Diggers dug common land at Saint George’s Hill, claiming earth belonged to everyone alike.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b4",
+          "label": "5. Pride’s Purge & Trial",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
+          "caption": "Trial of King Charles I inside Westminster Hall, January 1649.",
+          "sourceTag": "WESTMINSTER · JAN 1649",
+          "sourceMeta": "Library of Congress / Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.24,
+          "originX": 44,
+          "originY": 54,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "A second civil war in 1648 ended army patience completely. In December, Colonel Pride blocked moderate MPs from Westminster. <short pause> The remaining Rump Parliament put Charles on trial in January 1649. Refusing to recognise their court, Charles stayed silent and lost.",
+          "ttsText": "A second civil war in sixteen forty-eight ended army patience completely. In December, Colonel Pride blocked moderate MPs from Westminster. <short pause> The remaining Rump Parliament put Charles on trial in January sixteen forty-nine. Refusing to recognise their court, Charles stayed silent and lost.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b5",
+          "label": "6. Fifty-Nine Crimson Seals",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg",
+          "caption": "Original death warrant of Charles I bearing fifty-nine red wax seals, January 1649.",
+          "sourceTag": "DEATH WARRANT · 1649",
+          "sourceMeta": "Parliamentary Archives / Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 38,
+          "originY": 58,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Fifty-nine commissioners pressed red wax onto parchment, sealing the King’s death warrant. <short pause> Even at the last moment, clerks scribbled hurried changes across the sheet. Every man signing knew future revenge might hunt him down.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b6",
+          "label": "7. Whitehall Scaffold (30 Jan 1649)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
+          "caption": "Contemporary 1649 broadsheet of the regicide outside Banqueting House, Whitehall.",
+          "sourceTag": "30 JANUARY 1649",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 4,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "On a freezing thirty January 1649, Charles walked onto a black-draped scaffold outside Whitehall. <short pause> When the axe fell, a shocked groan swept the crowd. Parliament abolished the monarchy and House of Lords soon after, declaring England a republic.",
+          "ttsText": "On a freezing thirtieth of January sixteen forty-nine, Charles walked onto a black-draped scaffold outside Whitehall. <short pause> When the axe fell, a shocked groan swept the crowd. Parliament abolished the monarchy and House of Lords soon after, declaring England a republic.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Worlds Changed",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/warfare_british_society/l05_src_a_17c_artillery.jpg",
+          "caption": "Comparing army pamphlets, Digger claims, and the death warrant.",
+          "sourceTag": "SYNTHESIS · 1645–49",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Victory opened a brief, astonishing window. Soldiers argued over who deserved the vote. Women and poor labourers claimed public space in print. <short pause> Yet once Charles died, army leaders silenced Leveller mutinies and chased Diggers off common ground.",
+          "compareImages": [
+            {
+              "label": "Leveller Rights (1647)",
+              "src": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg"
+            },
+            {
+              "label": "Digger Earth (1649)",
+              "src": "/images/stuarts_civil_war/scw_diggers_declaration_1649.jpg"
+            },
+            {
+              "label": "Regicide Warrant (1649)",
+              "src": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Verdict: Dreams vs Reality",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+          "caption": "Battle map of Naseby, 1645.",
+          "sourceTag": "VERDICT · PART 1",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "For the King, defeat brought total upheaval: trial, regicide, and a republic. <short pause> For ordinary men and women, freedom proved brief, though ideas printed in pamphlets never quite vanished."
+        },
+        {
+          "id": "b9",
+          "label": "10. Legacy & Next Question",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+          "caption": "Battle map of Naseby, 1645.",
+          "sourceTag": "VERDICT · PART 2",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Yet while armies debated democracy, another dark fear tore through eastern villages. <short pause> Why did witchcraft accusations explode during the Civil War? That mystery is up next."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Naseby (June 1645) prove such a decisive turning point?",
+          "opts": [
+            "Charles captured London docks and halted army pay",
+            "Scottish troops switched sides to join the Levellers",
+            "Parliament crushed his army and took secret letters"
+          ],
+          "ans": 2,
+          "fb": "Exact match: Naseby crushed Royalist field power and exposed Charles’s private letters seeking foreign troops."
+        },
+        {
+          "q": "What divided Levellers and army generals at the Putney Debates of 1647?",
+          "opts": [
+            "Whether men without property deserved the vote",
+            "Whether to restore inland Ship Money defence taxes",
+            "Whether to burn every printing press in London"
+          ],
+          "ans": 0,
+          "fb": "Right: Thomas Rainsborough argued for the poorest Englishman’s vote, while Ireton defended property qualifications."
+        },
+        {
+          "q": "What happened immediately after Pride’s Purge in December 1648?",
+          "opts": [
+            "Charles escaped safely to Spain and signed peace",
+            "Moderate MPs were barred so the Rump tried Charles",
+            "The Diggers seized control of the House of Lords"
+          ],
+          "ans": 1,
+          "fb": "Spot on: purging moderate MPs cleared the path for the trial and execution of Charles I."
+        }
+      ]
+    },
+    {
+      "lessonId": "l4_witchcraft_craze_1645_1647",
+      "num": "04",
+      "shortTitle": "Witchcraft Trials (1645–1647)",
+      "label": "Fear in the Villages: Witchcraft Trials (1645–1647)",
+      "takeaway": "Civil War chaos, James I’s harsh 1604 law, village poverty, and paid witch-finders like Matthew Hopkins combined to drive deadly East Anglian witchcraft trials before critics ended them.",
+      "cover": {
+        "title": "Why Did Witchcraft Trials Explode in 1645?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
+        "hookSub": "Daemonologie (1597), witch bottles, Matthew Hopkins’s 1647 pamphlet, sleep deprivation, and John Gaule’s pushback.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Matthew Hopkins · The Discovery of Witches (May 1647), frontispiece woodcut & title page",
+        "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Beliefs From Above",
+          "date": "1597–1604",
+          "top": {
+            "kicker": "ROYAL BOOK",
+            "title": "James’s Daemonologie",
+            "sub": "Warned **Devil pacts** threatened Christian kings and villages alike",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "HARSH LAW",
+            "title": "1604 Witchcraft Act",
+            "sub": "Made **keeping evil imps** or harming livestock a **hanging crime**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "War Broke Local Courts",
+          "date": "1644–1645",
+          "top": {
+            "kicker": "EAST ANGLIA · 1645",
+            "num": "Fear Rising",
+            "sub": "Wartime **taxes, troop raids, and bad harvests** hit poor parishes hard",
+            "tone": "red"
+          },
+          "pill": "NO JUDGES",
+          "bottom": {
+            "kicker": "LOCAL VACUUM",
+            "title": "Normal Assizes Disrupted",
+            "sub": "With royal **judges absent**, self-appointed **hunters** stepped in",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Matthew Hopkins’s Methods",
+          "date": "1645–1646",
+          "kicker": "SELF-NAMED HUNTER",
+          "num": "Paid Per Town",
+          "sub": "**Hopkins** and **Stearne** charged local parishes fees during wartime panic",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · SLEEP DEPRIVATION",
+              "title": "Watched Until Exhausted",
+              "sub": "Kept mostly **poor elderly women** awake until **false confessions** came",
+              "tone": "red"
+            },
+            {
+              "label": "2 · DEVIL’S MARKS",
+              "title": "Pricking & Searching",
+              "sub": "Treated harmless **moles or scars** as proof of **familiar imps**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Fear Turned Into Print",
+          "date": "1647–1650",
+          "kicker": "PAMPHLET WAR",
+          "num": "May 1647",
+          "sub": "Hopkins printed **The Discovery of Witches** to answer rising **local critics**",
+          "tone": "blue",
+          "bullets": [
+            "Woodcut pictured **imps** named **Vinegar Tom** and **Sacke & Sugar**",
+            "Minister **John Gaule** preached fiercely against **cruel watching**",
+            "Even **Newcastle (1650)** saw **15 people** hanged before trials faded"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Reading Source Evidence",
+          "date": "1645–1650",
+          "top": {
+            "kicker": "HOPKINS’S CLAIM",
+            "num": "Defence Brief",
+            "sub": "Claimed he acted for **whole kingdom** under **Bible scripture**",
+            "tone": "gold"
+          },
+          "pill": "TEST IT",
+          "bottom": {
+            "kicker": "WHAT’S MISSING",
+            "title": "Voices of the Accused",
+            "sub": "Poor **villagers** could rarely print their side against **fearful courts**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Forces Behind the Spike",
+          "date": "1645–1647",
+          "rows": [
+            {
+              "kicker": "1 · LAW & IDEAS",
+              "title": "Daemonologie & 1604 Act",
+              "sub": "Longstanding **royal law** gave parish accusations **deadly weight**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · WAR & POVERTY",
+              "title": "Troops, Taxes & Witch Bottles",
+              "sub": "Desperate **neighbours** blamed **misfortune** on vulnerable women",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · PROFIT & PRINT",
+              "title": "Hopkins & Paid Hunting",
+              "sub": "Pamphlets turned **coerced confessions** into neat **courtroom proof**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "source_utility",
+          "badge": "Historical Verdict",
+          "date": "1645–1647",
+          "cards": [
+            {
+              "kicker": "CONTENT",
+              "title": "Shows How Fear Looked",
+              "sub": "Named **imps** and **Bible quotes** reveal what accusers wanted **believed**",
+              "stat": "MAY 1647",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PROVENANCE",
+              "title": "Written to Save Himself",
+              "sub": "**Hopkins** defended his fees against **angry ministers and judges**",
+              "stat": "ONE-SIDED",
+              "tone": "red"
+            },
+            {
+              "kicker": "WHAT’S MISSING",
+              "title": "Silent Accused Neighbours",
+              "sub": "Only comparing **court notes & John Gaule** exposes **coercion**",
+              "stat": "TEST CLAIMS",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: War & Village Fear",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+          "caption": "Matthew Hopkins’s 1647 pamphlet showing named animal imps alongside scripture quotes.",
+          "sourceTag": "WITCHCRAFT TRIALS · 1645–47",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Eastern England, 1645 to 1647. While armies battled for the throne, over a hundred villagers stood trial for witchcraft. Why did accusations spike during war?",
+          "ttsText": "Eastern England, sixteen forty-five to sixteen forty-seven. While armies battled for the throne, over a hundred villagers stood trial for witchcraft. Why did accusations spike during war?"
+        },
+        {
+          "id": "b1",
+          "label": "2. James’s Book & 1604 Law",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
+          "caption": "1603 London edition of King James’s Daemonologie.",
+          "sourceTag": "ROYAL LAW · 1597–1604",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Belief in witches had deep roots long before war began. King James published Daemonologie in 1597, warning that witches plotted against rulers and crops. <short pause> England’s 1604 Witchcraft Act made keeping evil spirit helpers, called imps, punishable by death.",
+          "ttsText": "Belief in witches had deep roots long before war began. King James published Dee-mon-ol-o-gee in fifteen ninety-seven, warning that witches plotted against rulers and crops. <short pause> England’s sixteen oh four Witchcraft Act made keeping evil spirit helpers, called imps, punishable by death."
+        },
+        {
+          "id": "b2",
+          "label": "3. Everyday Fear in Stoneware",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg",
+          "caption": "Seventeenth-century Bellarmine stoneware bottle reused beneath hearths as a charm against witchcraft.",
+          "sourceTag": "VILLAGE CHARM · c. 1645",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Ordinary villagers genuinely feared dark curses during hard times. People buried bearded stoneware jugs beneath doorways, packed with bent pins, hair, and urine, to trap spells. <short pause> Civil War taxes, billeting troops, and failed crops pushed neighbourly suspicion to breaking point.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b3",
+          "label": "4. Hopkins Steps Into Chaos",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/crime_punishment/cinema/kt2_tudor_sturdy_beggar_woodcut.jpg",
+          "caption": "Early modern woodcut showing wandering poor travellers suspected in anxious village communities.",
+          "sourceTag": "VILLAGE SUSPICION · 1645",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 48,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "With royal judges disrupted by war, a failed lawyer named Matthew Hopkins stepped in alongside John Stearne. <short pause> Paid fees by anxious Suffolk and Essex towns, they kept suspects awake for days and searched skin for harmless moles, calling them devil marks.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b4",
+          "label": "5. Printing Fear to Answer Critics",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/crime_punishment/cinema/cp_gresham_college_royal_society.jpg",
+          "caption": "Gresham College, London — later home to the Royal Society, where scholars demanded tested proof.",
+          "sourceTag": "REASON & CRITICS · 1647+",
+          "sourceMeta": "Wellcome Collection · CC BY 4.0",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Most accused suspects were poor, older women who lacked money or powerful friends to defend them. <short pause> By May 1647, angry judges and minister John Gaule criticised cruel sleep deprivation. Hopkins quickly printed a defensive pamphlet quoting scripture to protect his reputation.",
+          "ttsText": "Most accused suspects were poor, older women who lacked money or powerful friends to defend them. <short pause> By May sixteen forty-seven, angry judges and minister John Gaule criticised cruel sleep deprivation. Hopkins quickly printed a defensive pamphlet quoting scripture to protect his reputation.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b5",
+          "label": "6. Newcastle Hangings (1650)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/crime_punishment/cinema/kt2_newcastle_witches_hanged_1655.png",
+          "caption": "Engraving depicting public executions of accused witches in Newcastle.",
+          "sourceTag": "NEWCASTLE · 1650",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Even after Hopkins died in 1647, panic travelled north. Newcastle’s town council paid a Scottish pricker in 1650, leading to fifteen public hangings. <short pause> Only when steadier courts returned after war did judges start demanding stronger evidence and tossing confessions out.",
+          "ttsText": "Even after Hopkins died in sixteen forty-seven, panic travelled north. Newcastle’s town council paid a Scottish pricker in sixteen fifty, leading to fifteen public hangings. <short pause> Only when steadier courts returned after war did judges start demanding stronger evidence and tossing confessions out.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b6",
+          "label": "7. Testing One-Sided Evidence",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/maps/scw_era_atlas_three_kingdoms_1603_1689.svg",
+          "caption": "Three Kingdoms atlas marking Manningtree and East Anglia.",
+          "sourceTag": "EAST ANGLIA · 1645",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 4,
+          "scale": 1.38,
+          "originX": 67,
+          "originY": 70,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Remember the golden rule for reading pamphlet woodcuts. They show exactly what anxious readers feared and what Hopkins wanted judges to accept. <short pause> They almost never preserve the frightened voices of accused women speaking without sleep."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Clues Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/warfare_british_society/l07_src_a_hollar_london_1647.jpg",
+          "caption": "Comparing royal book, village charm, and Hopkins’s pamphlet.",
+          "sourceTag": "SYNTHESIS · 1645–47",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Put the three clues side by side. Royal law loaded the weapon. Everyday poverty and wartime panic squeezed anxious neighbours. <short pause> Then paid witch-finders and cheap print turned desperate rumours into deadly confessions across eastern England and northern towns.",
+          "compareImages": [
+            {
+              "label": "James I’s Law (1597–1604)",
+              "src": "/images/crime_punishment/kt2_daemonologie_james_i.jpg"
+            },
+            {
+              "label": "Village Fear (Witch Bottle)",
+              "src": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg"
+            },
+            {
+              "label": "Trials & Hangings (1650)",
+              "src": "/images/crime_punishment/cinema/kt2_newcastle_witches_hanged_1655.png"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Verdict: Provenance Matters",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+          "caption": "Matthew Hopkins pamphlet, 1647.",
+          "sourceTag": "VERDICT · PART 1",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "So Hopkins’s woodcut is hugely useful as a window into wartime fear, yet unreliable as proof of crime. <short pause> He published it specifically to answer critics challenging his fees and cruel methods."
+        },
+        {
+          "id": "b9",
+          "label": "10. Legacy & Next Question",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+          "caption": "Matthew Hopkins pamphlet, 1647.",
+          "sourceTag": "VERDICT · PART 2",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Once courts steadied after 1660, English witchcraft convictions dropped sharply. <short pause> Meanwhile, Britain’s brand-new republic faced fierce wars in Ireland and Scotland under Oliver Cromwell. Why does he still divide historians? Next up.",
+          "ttsText": "Once courts steadied after sixteen sixty, English witchcraft convictions dropped sharply. <short pause> Meanwhile, Britain’s brand-new republic faced fierce wars in Ireland and Scotland under Oliver Cromwell. Why does he still divide historians? Next up."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did witchcraft trials spike specifically in 1645–1647?",
+          "opts": [
+            "Parliament banned all parish sermons across Suffolk",
+            "War broke royal courts as hunters fuelled panic",
+            "New telescopes proved planets cursed village crops"
+          ],
+          "ans": 1,
+          "fb": "Exact match: wartime breakdown created a vacuum that Matthew Hopkins and John Stearne exploited."
+        },
+        {
+          "q": "Why did Matthew Hopkins print The Discovery of Witches in May 1647?",
+          "opts": [
+            "To defend his fees against ministers and judges",
+            "To apologise to villages for unfair witch trials",
+            "To announce his election to the House of Commons"
+          ],
+          "ans": 0,
+          "fb": "Spot on: knowing the defensive purpose of a pamphlet is crucial when testing its reliability."
+        },
+        {
+          "q": "Which everyday belief is shown by buried Bellarmine witch bottles?",
+          "opts": [
+            "Merchants hid spare gold coins from taxmen",
+            "Doctors brewed pottery drinks for plague fevers",
+            "Villagers buried charms fearing dark curses"
+          ],
+          "ans": 2,
+          "fb": "Right: witch bottles prove belief in magic ran deep in everyday village homes."
+        }
+      ]
+    },
+    {
+      "lessonId": "l5_cromwell_ireland_and_republic",
+      "num": "05",
+      "shortTitle": "Cromwell, Ireland & Republic",
+      "label": "Cromwell, Ireland & The Republic (1649–1660)",
+      "takeaway": "Oliver Cromwell defeated Royalist and Confederate resistance brutally in Ireland (1649) and Scotland (1650–51), yet governed England through stability, partial religious toleration, and military rule.",
+      "cover": {
+        "title": "Why Do Historians Disagree About Cromwell?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
+        "hookSub": "Drogheda & Wexford (1649), Dunbar (1650), Leviathan (1651), Lord Protector, and competing British & Irish verdicts.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Andrew Carrick Gow · Cromwell at Dunbar (Tate Britain, Public Domain)",
+        "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "A Republic Under Threat",
+          "date": "1649",
+          "top": {
+            "kicker": "THREE-KINGDOM DANGER",
+            "title": "Charles II Proclaimed Abroad",
+            "sub": "**Royalist** and **Confederate** alliances threatened England’s new **republic**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "AUGUST 1649",
+            "title": "Cromwell Landed at Dublin",
+            "sub": "New Model Army carried **heavy siege cannon** into **Ireland**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Drogheda & Wexford",
+          "date": "Sept–Oct 1649",
+          "top": {
+            "kicker": "SIEGE MASSACRE",
+            "num": "Drogheda",
+            "sub": "Refusal to surrender ended in **killing of defenders, priests, & civilians**",
+            "tone": "red"
+          },
+          "pill": "LAND TAKEN",
+          "bottom": {
+            "kicker": "1652 ACT OF SETTLEMENT",
+            "title": "Catholic Lands Confiscated",
+            "sub": "Over **two-thirds** shifted to **English planters & army veterans**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Scotland & Final Battle",
+          "date": "1650–1651",
+          "kicker": "NORTHERN & ENGLISH FRONTS",
+          "num": "Sept 1650",
+          "sub": "Outnumbered at **Dunbar**, **Cromwell** broke the Scottish **Covenanter** army",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · DUNBAR · 1650",
+              "title": "Dawn Attack Turned War",
+              "sub": "Thousands of **Scottish** prisoners marched south; many died of **disease**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · WORCESTER · 1651",
+              "title": "End of Civil War Fighting",
+              "sub": "Young **Charles II** escaped abroad; **republic** controlled all three",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Protectorate & Order",
+          "date": "1653–1658",
+          "kicker": "LORD PROTECTOR",
+          "num": "1653–1658",
+          "sub": "**Hobbes’s Leviathan** argued firm power stopped fresh **civil war chaos**",
+          "tone": "blue",
+          "bullets": [
+            "Refused the **English crown** twice, yet ruled with **Major-Generals**",
+            "Granted **Protestant sects** freedom and welcomed **Jewish families (1656)**",
+            "Curbed **alehouses**, theatres, and **Christmas** feasts under moral rules"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Two Competing Verdicts",
+          "date": "1649–Today",
+          "top": {
+            "kicker": "ADMIRERS’ VIEW",
+            "num": "Stability & Law",
+            "sub": "Ended **war**, rebuilt **English navy**, widened **Protestant toleration**",
+            "tone": "blue"
+          },
+          "pill": "DIVIDED",
+          "bottom": {
+            "kicker": "CRITICS’ VIEW",
+            "title": "Brutality & Dictatorship",
+            "sub": "**Irish massacres**, **land seizures**, and **army rule** without free MPs",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Kingdoms Under Cromwell",
+          "date": "1649–1660",
+          "rows": [
+            {
+              "kicker": "1 · IRELAND (1649–52)",
+              "title": "Drogheda, Wexford & Land Loss",
+              "sub": "Seized **estates** reshaped **Irish society** for **centuries**",
+              "tone": "red"
+            },
+            {
+              "kicker": "2 · SCOTLAND (1650–51)",
+              "title": "Dunbar & Forced Union",
+              "sub": "Military **conquest** ended separate **Scottish** rule until **1660**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · ENGLAND (1653–58)",
+              "title": "Protectorate & Stability",
+              "sub": "Restored **peace and trade**, yet relied on **military force**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "interpretation",
+          "badge": "Historical Verdict",
+          "date": "1649–1660",
+          "cards": [
+            {
+              "kicker": "IRELAND’S MEMORY",
+              "title": "Ruthless Conquerors",
+              "sub": "**Drogheda**, **Wexford**, and **1652 land acts** left lasting **bitterness**",
+              "stat": "1649–52",
+              "tone": "red"
+            },
+            {
+              "kicker": "ORDER & FAITH",
+              "title": "Pragmatic Protector",
+              "sub": "**Toleration** for sects & **Jewish readmission** contrasted **moral rules**",
+              "stat": "1653–58",
+              "tone": "blue"
+            },
+            {
+              "kicker": "WHY DISAGREE?",
+              "title": "Depends Where You Stand",
+              "sub": "**Peace in London** looked starkly different from **loss in Ireland**",
+              "stat": "INTERPRETATION",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Divided Verdict",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+          "caption": "Oliver Cromwell rallying troops at Dunbar, September 1650.",
+          "sourceTag": "THE REPUBLIC · 1649–60",
+          "sourceMeta": "Tate Britain / Public Domain",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain and Ireland, 1649 to 1660. One man saved the republic from collapse, yet remains fiercely hated in Ireland. Why do historians disagree so sharply about Oliver Cromwell?",
+          "ttsText": "Britain and Ireland, sixteen forty-nine to sixteen sixty. One man saved the republic from collapse, yet remains fiercely hated in Ireland. Why do historians disagree so sharply about Oliver Cromwell?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Campaigns Across Three Kingdoms",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/stuarts_civil_war/maps/scw_map_l5_cromwell_campaigns_1649_1651.svg",
+          "caption": "Natural Earth map of Cromwell’s campaigns in Ireland (1649), Scotland (1650), and Worcester (1651).",
+          "sourceTag": "CAMPAIGNS · 1649–51",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 0,
+          "scale": 1.5,
+          "originX": 40,
+          "originY": 60,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "After Charles died, Ireland and Scotland rallied behind his son. In August 1649, Cromwell landed at Dublin with heavy siege cannon. <short pause> He aimed to crush Royalist and Catholic resistance fast before England faced invasion from two directions at once.",
+          "ttsText": "After Charles died, Ireland and Scotland rallied behind his son. In August sixteen forty-nine, Cromwell landed at Dublin with heavy siege cannon. <short pause> He aimed to crush Royalist and Catholic resistance fast before England faced invasion from two directions at once."
+        },
+        {
+          "id": "b2",
+          "label": "3. Drogheda & Land Seizure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/warfare_british_society/l07_banner_colchester_siege.jpg",
+          "caption": "Contemporary 1648 siege map showing New Model Army earthworks, trenches, and siege artillery tactics used across the 1649–50 campaigns.",
+          "sourceTag": "SIEGE WARFARE · 1648–49",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "When Drogheda refused to surrender in September 1649, Cromwell ordered no mercy once walls broke. Defenders, priests, and hundreds of townspeople were killed, followed by Wexford in October. <short pause> Under the 1652 settlement, most Catholic land passed to English soldiers and investors.",
+          "ttsText": "When Draw-hed-uh refused to surrender in September sixteen forty-nine, Cromwell ordered no mercy once walls broke. Defenders, priests, and hundreds of townspeople were killed, followed by Wexford in October. <short pause> Under the sixteen fifty-two settlement, most Catholic land passed to English soldiers and investors.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b3",
+          "label": "4. Dunbar & Worcester (1650–51)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/crime_punishment/cinema/kt2_battle_of_naseby_1645.jpg",
+          "caption": "Nineteenth-century engraving of seventeenth-century Civil War cavalry clashes.",
+          "sourceTag": "DUNBAR & WORCESTER · 1650–51",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 52,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Next, Cromwell marched north into Scotland. Outnumbered and pinned against the coast at Dunbar in September 1650, he launched a surprise dawn attack and won. <short pause> A year later, final defeat at Worcester crushed Charles the Second’s army and ended major fighting.",
+          "ttsText": "Next, Cromwell marched north into Scotland. Outnumbered and pinned against the coast at Dunbar in September sixteen fifty, he launched a surprise dawn attack and won. <short pause> A year later, final defeat at Worcester crushed Charles the Second’s army and ended major fighting.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b4",
+          "label": "5. Hobbes & Craving Order",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg",
+          "caption": "Engraved title page of Thomas Hobbes’s Leviathan (1651).",
+          "sourceTag": "LEVIATHAN · 1651",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 48,
+          "originY": 28,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "War left citizens exhausted and desperate for calm. In 1651, writer Thomas Hobbes published Leviathan, picturing a giant ruler built from tiny citizens. <short pause> Hobbes argued strong authority kept life safe from violent chaos—explaining why many accepted firm rule.",
+          "ttsText": "War left citizens exhausted and desperate for calm. In sixteen fifty-one, writer Thomas Hobbes published Leviathan, picturing a giant ruler built from tiny citizens. <short pause> Hobbes argued strong authority kept life safe from violent chaos—explaining why many accepted firm rule.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b5",
+          "label": "6. Lord Protector & Toleration",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg",
+          "caption": "Pocket scripture reflecting Puritan moral discipline during the Protectorate.",
+          "sourceTag": "PROTECTORATE · 1653–58",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Cromwell dismissed quarrelling MPs in 1653 and ruled as Lord Protector. He refused the title of king twice, yet governed through army Major-Generals. <short pause> Admirers praise his navy, Protestant religious freedom, and welcoming Jewish families back to England in 1656.",
+          "ttsText": "Cromwell dismissed quarrelling MPs in sixteen fifty-three and ruled as Lord Protector. He refused the title of king twice, yet governed through army Major-Generals. <short pause> Admirers praise his navy, Protestant religious freedom, and welcoming Jewish families back to England in sixteen fifty-six.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b6",
+          "label": "7. Strict Rules & Death (1658)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
+          "caption": "Whitehall skyline marking the seat of Protectorate power until 1658.",
+          "sourceTag": "END OF REPUBLIC · 1658–60",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 4,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Critics point to censorship, shut theatres, banned Christmas feasts, and ruthless military rule across all three nations. <short pause> When Cromwell died in September 1658, his son Richard could not hold the army together. Within two years, England invited Charles the Second home.",
+          "ttsText": "Critics point to censorship, shut theatres, banned Christmas feasts, and ruthless military rule across all three nations. <short pause> When Cromwell died in September sixteen fifty-eight, his son Richard could not hold the army together. Within two years, England invited Charles the Second home.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b7",
+          "label": "8. Comparing Competing Histories",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg",
+          "caption": "Comparing Ireland, Scotland, and England side-by-side.",
+          "sourceTag": "SYNTHESIS · 1649–60",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Your verdict depends deeply on where you stand. In England, Cromwell brought peace after war, strong trade, and wider Protestant freedom. <short pause> In Scotland, he meant conquest. In Ireland, Drogheda, Wexford, and massive land loss left bitter scars still remembered today.",
+          "compareImages": [
+            {
+              "label": "Siege Warfare (1648–49)",
+              "src": "/images/warfare_british_society/l07_banner_colchester_siege.jpg"
+            },
+            {
+              "label": "Scotland: Dunbar (1650)",
+              "src": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg"
+            },
+            {
+              "label": "England: Order (1651–58)",
+              "src": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Verdict: Hero or Tyrant?",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+          "caption": "Cromwell at Dunbar, 1650.",
+          "sourceTag": "VERDICT · PART 1",
+          "sourceMeta": "Tate Britain / Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "That is why historians refuse a simple label. Cromwell was neither flawless hero nor simple villain. <short pause> He refused a crown, yet ruled by the sword—protecting English Protestants while crushing resistance harshly across Ireland and Scotland."
+        },
+        {
+          "id": "b9",
+          "label": "10. Legacy & Next Question",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+          "caption": "Cromwell at Dunbar, 1650.",
+          "sourceTag": "VERDICT · PART 2",
+          "sourceMeta": "Tate Britain / Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "When Charles the Second returned in 1660, crowds cheered the return of monarchy and feasts. <short pause> Yet plague, fire, and one final clash over religion soon tested how far Britain had changed by 1689. Find out next.",
+          "ttsText": "When Charles the Second returned in sixteen sixty, crowds cheered the return of monarchy and feasts. <short pause> Yet plague, fire, and one final clash over religion soon tested how far Britain had changed by sixteen eighty-nine. Find out next."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why does Thomas Hobbes’s Leviathan (1651) help explain support for Cromwell’s Protectorate?",
+          "opts": [
+            "Hobbes demanded restoring medieval feudal lords",
+            "The book urged soldiers to disband the navy",
+            "Tired citizens backed strong power preventing war"
+          ],
+          "ans": 2,
+          "fb": "Exact match: Leviathan shows how desperate people were for stability and safety after bloody civil war."
+        },
+        {
+          "q": "Why is Cromwell remembered so much more harshly in Ireland than in parts of England?",
+          "opts": [
+            "He ended all trade between Dublin and London",
+            "Drogheda, Wexford, and vast Catholic land losses",
+            "He crowned an Irish Catholic king in Dublin"
+          ],
+          "ans": 1,
+          "fb": "Right: brutality in 1649 and the 1652 Act of Settlement devastated Irish society for generations."
+        },
+        {
+          "q": "Which two policies are often cited by historians praising Cromwell’s rule in England?",
+          "opts": [
+            "Wider Protestant toleration and Jewish return (1656)",
+            "Equal voting rights for women and open theatres",
+            "Abolishing taxes and disbanding the entire army"
+          ],
+          "ans": 0,
+          "fb": "Spot on: balancing achievements like toleration against military rule is the heart of historical debate."
+        }
+      ]
+    },
+    {
+      "lessonId": "l6_restoration_plague_fire_1689",
+      "num": "06",
+      "shortTitle": "Plague, Fire & 1689 Settlement",
+      "label": "Plague, Fire & 1689: How Far Did Britain Change? (1660–1689)",
+      "takeaway": "Monarchy returned in 1660 and London rebuilt in brick after plague and fire, yet the 1688–89 settlement permanently bound the Crown under Parliament’s Bill of Rights while war raged in Ireland and Scotland.",
+      "cover": {
+        "title": "How Far Did Britain Change (1660–1689)?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
+        "hookSub": "Restoration (1660), Great Plague (1665), Great Fire (1666), Seven Bishops (1688), Bill of Rights, & Boyne (1690).",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Dutch School · The Great Fire of London, September 1666 (Public Domain)",
+        "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Restoration & Old Habits",
+          "date": "1660–1665",
+          "top": {
+            "kicker": "MAY 1660",
+            "title": "Charles II Returned Home",
+            "sub": "Theatres and **Christmas** reopened, yet **regicides** faced trial",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "SUMMER 1665",
+            "title": "Great Plague Hit London",
+            "sub": "**7,165 plague deaths** logged in **one September week** alone",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Fire Rebuilt London",
+          "date": "Sept 1666 – 1667",
+          "top": {
+            "kicker": "PUDDING LANE · 1666",
+            "num": "4 Nights",
+            "sub": "Blaze gutted **13,200 homes** and **Old St Paul’s** in roaring heat",
+            "tone": "red"
+          },
+          "pill": "REBUILT",
+          "bottom": {
+            "kicker": "1667 REBUILDING ACT",
+            "title": "Brick Replaced Timber",
+            "sub": "**Wren** planned wide boulevards; laws mandated **brick & stone** fronts",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Crisis Under James II",
+          "date": "1685–1688",
+          "kicker": "CATHOLIC KING",
+          "num": "June 1688",
+          "sub": "**James II** clashed with **Protestant MPs** and put **Seven Bishops** on trial",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · JURY ACQUITTAL",
+              "title": "Bishops Freed in London",
+              "sub": "Cheers echoed outside **Westminster Hall** when jurors stood firm",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · SECRET LETTER",
+              "title": "William of Orange Invited",
+              "sub": "Seven nobles invited **Mary’s husband** to sail from **Holland**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Written Limits on Kings",
+          "date": "1688–1689",
+          "kicker": "BILL OF RIGHTS",
+          "num": "Dec 1689",
+          "sub": "**William & Mary** crowned jointly after **James II** fled to **France**",
+          "tone": "blue",
+          "bullets": [
+            "No **royal taxes** or **peacetime army** without **Parliament’s consent**",
+            "Guaranteed **free parliamentary speech** and regular **elected sittings**",
+            "Scotland’s **Claim of Right (Apr 1689)** placed parallel limits in **Edinburgh**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Not Bloodless Everywhere",
+          "date": "1689–1690",
+          "top": {
+            "kicker": "LONDON · 1688",
+            "num": "Peaceful",
+            "sub": "Often called **Glorious Revolution** because English troops did not clash",
+            "tone": "blue"
+          },
+          "pill": "YET WAR",
+          "bottom": {
+            "kicker": "IRELAND & SCOTLAND",
+            "title": "Killiecrankie & Boyne",
+            "sub": "**Jacobite** fighting raged fiercely in **1689** and **July 1690**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Change vs Continuity (1660–89)",
+          "date": "1660–1689",
+          "rows": [
+            {
+              "kicker": "1 · EVERYDAY LIFE",
+              "title": "Brick Cities, Same Hardship",
+              "sub": "**Fire laws** improved buildings, yet **disease & poverty** lingered",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · CONSTITUTION",
+              "title": "Law Now Bound the Throne",
+              "sub": "**1689 Bill of Rights** ended absolute **Divine Right** claims",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · THREE KINGDOMS",
+              "title": "Unfinished Across Britain",
+              "sub": "**Battle of the Boyne (1690)** cemented deep **Irish divisions**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "thematic_change",
+          "badge": "Historical Verdict",
+          "date": "1660–1689",
+          "cards": [
+            {
+              "kicker": "MAJOR CHANGE",
+              "title": "Crown Answered to Law",
+              "sub": "**Parliament** gained regular power over **tax, law, and armies**",
+              "stat": "1689 ACT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CONTINUITY",
+              "title": "Rich Still Ruled Britain",
+              "sub": "Ordinary **poor & women** still lacked the **parliamentary vote**",
+              "stat": "ELITE VOTE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "THREE KINGDOMS",
+              "title": "A Bitter Divide Remained",
+              "sub": "**Bloodless** in London, yet **costly war** in **Scotland & Ireland**",
+              "stat": "BOYNE 1690",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Change & Continuity",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+          "caption": "Dutch School painting of the Great Fire of London, September 1666.",
+          "sourceTag": "RESTORATION · 1660–89",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain and Ireland, 1660 to 1689. Kings returned, plague struck, and London burned before Parliament wrote new limits on power. How far did Britain really change?",
+          "ttsText": "Britain and Ireland, sixteen sixty to sixteen eighty-nine. Kings returned, plague struck, and London burned before Parliament wrote new limits on power. How far did Britain really change?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Great Plague of 1665",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
+          "caption": "1665 pictorial broadside showing sickrooms, burial carts, mass pits, and Londoners fleeing.",
+          "sourceTag": "GREAT PLAGUE · 1665",
+          "sourceMeta": "Wellcome / Public Domain",
+          "graphicIdx": 0,
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Charles the Second returned cheerfully in 1660, reopening theatres and Christmas feasts while punishing surviving regicides. <short pause> Five years later, summer brought the Great Plague. One September week alone recorded seven thousand one hundred and sixty-five plague deaths in London.",
+          "ttsText": "Charles the Second returned cheerfully in sixteen sixty, reopening theatres and Christmas feasts while punishing surviving regicides. <short pause> Five years later, summer brought the Great Plague. One September week alone recorded seven thousand one hundred and sixty-five plague deaths in London.",
+          "midAtFrac": 0.56,
+          "midImage": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+          "midSourceTag": "BILL OF MORTALITY · 1665",
+          "midSourceMeta": "Public Domain",
+          "midCaption": "Weekly London Bill of Mortality recording 7,165 plague deaths in one week of September 1665."
+        },
+        {
+          "id": "b2",
+          "label": "3. Fire & Brick Rebuilding (1666)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/scw_wren_london_plan_1666_wellcome.jpg",
+          "caption": "Sir Christopher Wren’s original 1666 plan for rebuilding London with wide straight avenues.",
+          "sourceTag": "REBUILDING · 1666–67",
+          "sourceMeta": "Wellcome Collection · CC BY 4.0",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 48,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Before London recovered, fire broke out in Pudding Lane in September 1666. Four days of flames swallowed Old Saint Paul’s and over thirteen thousand homes. <short pause> Though Christopher Wren’s grand avenues never won full approval, Parliament ordered safer brick and stone rebuilding.",
+          "ttsText": "Before London recovered, fire broke out in Pudding Lane in September sixteen sixty-six. Four days of flames swallowed Old Saint Paul’s and over thirteen thousand homes. <short pause> Though Christopher Wren’s grand avenues never won full approval, Parliament ordered safer brick and stone rebuilding.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b3",
+          "label": "4. Trial of the Seven Bishops",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg",
+          "caption": "The Trial of the Seven Bishops in crowded Westminster Hall, June 1688.",
+          "sourceTag": "WESTMINSTER · JUNE 1688",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Religion soon split the Crown again. Catholic king James the Second replaced Protestant officers and prosecuted seven Anglican bishops in June 1688. <short pause> When jurors freed them, cheers tore across London. That very night, seven nobles secretly invited William of Orange to sail from Holland.",
+          "ttsText": "Religion soon split the Crown again. Catholic king James the Second replaced Protestant officers and prosecuted seven Anglican bishops in June sixteen eighty-eight. <short pause> When jurors freed them, cheers tore across London. That very night, seven nobles secretly invited William of Orange to sail from Holland.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b4",
+          "label": "5. Dutch Fleet & Joint Crown",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg",
+          "caption": "William of Orange riding ashore at Brixham in November 1688 with the Dutch fleet anchored behind.",
+          "sourceTag": "BRIXHAM · NOV 1688",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "William landed at Brixham in November 1688 with fifteen thousand soldiers. Deserted by key commanders, James fled to France. <short pause> In April 1689, Westminster Abbey crowned William and his wife Mary together as joint monarchs—invited by Parliament, not by Divine Right alone.",
+          "ttsText": "William landed at Brixham in November sixteen eighty-eight with fifteen thousand soldiers. Deserted by key commanders, James fled to France. <short pause> In April sixteen eighty-nine, Westminster Abbey crowned William and his wife Mary together as joint monarchs—invited by Parliament, not by Divine Right alone.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b5",
+          "label": "6. Bill of Rights (1689)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
+          "caption": "Printed text of the 1689 Bill of Rights limiting royal suspension of law, taxation, and armies.",
+          "sourceTag": "BILL OF RIGHTS · 1689",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In December 1689, the Bill of Rights put firm written limits on future monarchs. Kings could no longer suspend laws, levy taxes, or keep a peacetime army without Parliament. <short pause> Scotland passed its own Claim of Right in Edinburgh that April too.",
+          "ttsText": "In December sixteen eighty-nine, the Bill of Rights put firm written limits on future monarchs. Kings could no longer suspend laws, levy taxes, or keep a peacetime army without Parliament. <short pause> Scotland passed its own Claim of Right in Edinburgh that April too.",
+          "driftScale": 1.14
+        },
+        {
+          "id": "b6",
+          "label": "7. War in Ireland & Boyne (1690)",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/scw_battle_of_boyne_1690_rijksmuseum.jpg",
+          "caption": "Painting of the Battle of the Boyne in Ireland, July 1690.",
+          "sourceTag": "BOYNE · JULY 1690",
+          "sourceMeta": "Rijksmuseum / Public Domain",
+          "graphicIdx": 4,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 54,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Yet calling 1688 bloodless ignores Scotland and Ireland. Highland Jacobites fought fiercely at Killiecrankie in July 1689. <short pause> A year later, William defeated James at the Battle of the Boyne in Ireland, cementing Protestant dominance and bitter memories lasting centuries.",
+          "ttsText": "Yet calling sixteen eighty-eight bloodless ignores Scotland and Ireland. Highland Jacobites fought fiercely at Killiecrankie in July sixteen eighty-nine. <short pause> A year later, William defeated James at the Battle of the Boyne in Ireland, cementing Protestant dominance and bitter memories lasting centuries.",
+          "driftScale": 1.13
+        },
+        {
+          "id": "b7",
+          "label": "8. Measuring Change vs Continuity",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_shorthand_page.jpg",
+          "caption": "Comparing coronation, written law, and Irish conflict.",
+          "sourceTag": "SYNTHESIS · 1660–89",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Compare the three sides. At the top, monarchy changed sharply because Parliament gained lasting power under written law. <short pause> Yet ordinary workers and women still lacked the vote, London’s poor still fought disease, and Ireland faced fresh conflict after the Boyne.",
+          "compareImages": [
+            {
+              "label": "Joint Coronation (Apr 1689)",
+              "src": "/images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg"
+            },
+            {
+              "label": "Bill of Rights (Dec 1689)",
+              "src": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg"
+            },
+            {
+              "label": "Battle of the Boyne (1690)",
+              "src": "/images/stuarts_civil_war/scw_battle_of_boyne_1690_rijksmuseum.jpg"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Verdict: Partial Revolution",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "assured, warm, engaging early-30s British history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with clear broadcast diction",
+          "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+          "caption": "The Great Fire of London, 1666.",
+          "sourceTag": "VERDICT · PART 1",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "So Britain changed dramatically in politics and city building between 1660 and 1689. <short pause> Absolute Divine Right was finished in London and Edinburgh, brick replaced timber lanes, and Parliament became permanent."
+        },
+        {
+          "id": "b9",
+          "label": "10. Final Big-Story Anchor",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "clear, lively, warm early-30s Scottish history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp phrasing and natural energy",
+          "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+          "caption": "The Great Fire of London, 1666.",
+          "sourceTag": "VERDICT · PART 2",
+          "sourceMeta": "Public Domain",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Yet freedom stayed uneven: rich landowners still steered Parliament, and Ireland carried deep wounds long past 1690. <short pause> Britain was turned upside down—just not equally for everyone. Now test your own judgement.",
+          "ttsText": "Yet freedom stayed uneven: rich landowners still steered Parliament, and Ireland carried deep wounds long past sixteen ninety. <short pause> Britain was turned upside down—just not equally for everyone. Now test your own judgement."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which major rule did the 1689 Bill of Rights impose on future English monarchs?",
+          "opts": [
+            "No taxes or peacetime army without Parliament",
+            "Every adult immediately gained the right to vote",
+            "Catholic kings gained automatic rule in Scotland"
+          ],
+          "ans": 0,
+          "fb": "Exact match: the Bill of Rights permanently anchored taxation, law-making, and armies in Parliament."
+        },
+        {
+          "q": "Why do historians challenge calling 1688–1689 a \"bloodless\" revolution everywhere?",
+          "opts": [
+            "London burned during William’s joint coronation",
+            "The Seven Bishops were executed in Westminster",
+            "War still raged at Killiecrankie and the Boyne"
+          ],
+          "ans": 2,
+          "fb": "Spot on: London saw little bloodshed, yet Scotland and Ireland experienced costly Jacobite warfare."
+        },
+        {
+          "q": "What stayed the same for ordinary people despite the 1689 political settlement?",
+          "opts": [
+            "Wooden houses remained mandatory across London",
+            "Poor workers and women still lacked the vote",
+            "Divine Right still gave kings unlimited tax power"
+          ],
+          "ans": 1,
+          "fb": "Right: distinguishing constitutional change from social continuity is essential at Year 8."
+        }
+      ]
+    }
+  ]
+}

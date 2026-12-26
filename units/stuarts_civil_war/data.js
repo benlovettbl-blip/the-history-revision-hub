@@ -796,13 +796,110 @@ window.UNIT_DATA = {
       "visual_story_sheet": {
         "num": "01",
         "slug": "stuarts_civil_war_l01_visual_story_sheet",
-        "ktBadge": "KS3 • Enquiry 1",
+        "ktBadge": "Year 8 • Enquiry 1",
         "datesBadge": "1603–1625",
         "topicLabel": "Enquiry 1: Two Crowns & The Gunpowder Plot (1603–1625)",
-        "title": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
-        "spokenTitle": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
+        "title": "Why Did Union Fail to Stop the Gunpowder Plot?",
+        "spokenTitle": "Why Did Union Fail to Stop the Gunpowder Plot?",
         "thumbUrl": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
-        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery).",
+        "provenanceNote": "Wikimedia Commons, National Archives, Parliamentary Archives, Rijksmuseum & Wellcome Collection (Zero AI Imagery).",
+        "bridges": [
+          "Union 1603",
+          "Fines & Land",
+          "36 Barrels",
+          "Torture Warrant",
+          "Lasting Doubt"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "One King, Separate Kingdoms",
+            "date": "1603",
+            "img": "/images/stuarts_civil_war/maps/scw_era_atlas_three_kingdoms_1603_1689.svg",
+            "mode": "contain",
+            "stat": "One King, Separate Kingdoms",
+            "html": "James VI ruled Scotland, England, and Ireland without shared laws.",
+            "spoken": "James VI ruled Scotland, England, and Ireland without shared laws.",
+            "paired_prose_hash": "dac1218d12",
+            "connective": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "Broken Hopes and Ulster Land",
+            "date": "1604–1609",
+            "img": "/images/crime_punishment/cinema/cp_gunpowder_plot_broadside.jpg",
+            "mode": "contain",
+            "stat": "Broken Hopes and Ulster Land",
+            "html": "Recusant fines returned and Ulster land was seized for Protestant settlers.",
+            "spoken": "Recusant fines returned and Ulster land was seized for Protestant settlers.",
+            "paired_prose_hash": "f0947ec996",
+            "connective": "How did James disappoint English and Irish Catholics by 1609?"
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Barrels Beneath the Lords",
+            "date": "1604–1605",
+            "img": "/images/crime_punishment/kt2_guy_fawkes_signature_torture.jpg",
+            "mode": "contain",
+            "stat": "Barrels Beneath the Lords",
+            "html": "Monteagle’s letter exposed Fawkes and thirty-six gunpowder barrels.",
+            "spoken": "Monteagle’s letter exposed Fawkes and thirty-six gunpowder barrels.",
+            "paired_prose_hash": "a12e0a2d23",
+            "connective": "What exposed the Gunpowder Plot before Parliament opened?"
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "Divine Right Meets Angry MPs",
+            "date": "Nov 1605",
+            "img": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+            "mode": "contain",
+            "stat": "Divine Right Meets Angry MPs",
+            "html": "God-given royal claims clashed with MPs guarding tax rights.",
+            "spoken": "God-given royal claims clashed with MPs guarding tax rights.",
+            "paired_prose_hash": "bc67cd8f0f",
+            "connective": "Why did Divine Right cause fierce rows with MPs from 1610?"
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Harsh Laws and the 1621 Protestation",
+            "date": "1606–1625",
+            "img": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
+            "mode": "contain",
+            "stat": "Harsh Laws and the 1621 Protestation",
+            "html": "Penal laws and the torn 1621 Protestation passed mistrust to Charles I.",
+            "spoken": "Penal laws and the torn 1621 Protestation passed mistrust to Charles I.",
+            "paired_prose_hash": "7b975df6ad",
+            "connective": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Two Crowns & Gunpowder Plot",
+            "date": "By 1625",
+            "img": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+            "mode": "contain",
+            "stat": "Union of the Crowns (1603)",
+            "html": "James VI united England and Scotland under one crown in 1603, yet broken hopes, recusancy fines, and the 1605 Gunpowder Plot poisoned trust with Catholics and Parliament.",
+            "spoken": "James VI united England and Scotland under one crown in 1603, yet broken hopes, recusancy fines, and the 1605 Gunpowder Plot poisoned trust with Catholics and Parliament.",
+            "connective": "Big takeaway across the enquiry."
+          }
+        ],
+        "takeaway": "James VI united England and Scotland under one crown in 1603, yet broken hopes, recusancy fines, and the 1605 Gunpowder Plot poisoned trust with Catholics and Parliament.",
+        "spokenTakeaway": "James VI united England and Scotland under one crown in 1603, yet broken hopes, recusancy fines, and the 1605 Gunpowder Plot poisoned trust with Catholics and Parliament.",
+        "vocab": [
+          [
+            "1. Union of the Crowns",
+            "The 1603 joining of Scotland and England under one monarch, James VI and I, while keeping separate laws and parliaments."
+          ],
+          [
+            "2. Divine Right",
+            "The belief that a king was chosen directly by God and answered only to God, not to Parliament."
+          ],
+          [
+            "3. Recusant",
+            "A person, usually Catholic, who refused to attend Church of England services and faced legal fines."
+          ]
+        ],
         "stages": [
           {
             "stage": 1,
@@ -1680,13 +1777,110 @@ window.UNIT_DATA = {
       "visual_story_sheet": {
         "num": "02",
         "slug": "stuarts_civil_war_l02_visual_story_sheet",
-        "ktBadge": "KS3 • Enquiry 2",
+        "ktBadge": "Year 8 • Enquiry 2",
         "datesBadge": "1625–1642",
         "topicLabel": "Enquiry 2: One King, Three Kingdoms: The Slide to Civil War (1625–1642)",
-        "title": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
-        "spokenTitle": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
+        "title": "How Did Charles I Spark Three Rebellions?",
+        "spokenTitle": "How Did Charles I Spark Three Rebellions?",
         "thumbUrl": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
-        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery).",
+        "provenanceNote": "Wikimedia Commons, National Archives, Parliamentary Archives, Rijksmuseum & Wellcome Collection (Zero AI Imagery).",
+        "bridges": [
+          "Ship Money",
+          "St Giles 1637",
+          "Ulster 1641",
+          "Five Members",
+          "War Aug 1642"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "Personal Rule and Ship Money",
+            "date": "1629–1637",
+            "img": "/images/warfare_british_society/l05_src_a_17c_artillery.jpg",
+            "mode": "contain",
+            "stat": "Personal Rule and Ship Money",
+            "html": "Eleven years without MPs plus Ship Money bred English resentment.",
+            "spoken": "Eleven years without MPs plus Ship Money bred English resentment.",
+            "paired_prose_hash": "e1e040f9e7",
+            "connective": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "Scotland: Prayer Books and Covenant",
+            "date": "1637–1640",
+            "img": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg",
+            "mode": "contain",
+            "stat": "Scotland: Prayer Books and Covenant",
+            "html": "Scots resisted Laud’s prayer book and won the Bishops’ Wars.",
+            "spoken": "Scots resisted Laud’s prayer book and won the Bishops’ Wars.",
+            "paired_prose_hash": "1323259413",
+            "connective": "How did Scottish Covenanters force Charles back to Parliament?"
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Ireland: Ulster Uprising and Panic",
+            "date": "Oct 1641",
+            "img": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg",
+            "mode": "contain",
+            "stat": "Ireland: Ulster Uprising and Panic",
+            "html": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London.",
+            "spoken": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London.",
+            "paired_prose_hash": "7c34a43185",
+            "connective": "Why did the 1641 Ulster uprising panic English MPs in London?"
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "England: Five Members and Crisis",
+            "date": "Jan 1642",
+            "img": "/images/warfare_british_society/l07_b3_17c_plunder_broadside.jpg",
+            "mode": "contain",
+            "stat": "England: Five Members and Crisis",
+            "html": "Grand Remonstrance and failed 1642 arrest shattered London trust.",
+            "spoken": "Grand Remonstrance and failed 1642 arrest shattered London trust.",
+            "paired_prose_hash": "2fbe59b5b3",
+            "connective": "What happened when Charles marched into the Commons in 1642?"
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Nottingham & Three Kingdoms",
+            "date": "Aug 1642",
+            "img": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
+            "mode": "contain",
+            "stat": "Nottingham Standard and Three Kingdoms",
+            "html": "Nottingham turned three connected crises into open civil war.",
+            "spoken": "Nottingham turned three connected crises into open civil war.",
+            "paired_prose_hash": "55a877f36f",
+            "connective": "How were the Scottish, Irish, and English rebellions alike or different?"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "One King, Three Rebellions",
+            "date": "1637–1642",
+            "img": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+            "mode": "contain",
+            "stat": "Ship Money",
+            "html": "Religious reform, taxes without MPs, and land loss sparked linked rebellions in Scotland (1637–38), Ireland (1641), and England (1642).",
+            "spoken": "Religious reform, taxes without MPs, and land loss sparked linked rebellions in Scotland (1637–38), Ireland (1641), and England (1642).",
+            "connective": "Big takeaway across the enquiry."
+          }
+        ],
+        "takeaway": "Religious reform, taxes without MPs, and land loss sparked linked rebellions in Scotland (1637–38), Ireland (1641), and England (1642).",
+        "spokenTakeaway": "Religious reform, taxes without MPs, and land loss sparked linked rebellions in Scotland (1637–38), Ireland (1641), and England (1642).",
+        "vocab": [
+          [
+            "1. Personal Rule",
+            "The eleven years (1629–1640) when Charles I governed England without calling Parliament at all."
+          ],
+          [
+            "2. Ship Money",
+            "An old coastal tax that Charles I stretched across inland towns every year without Parliament’s vote."
+          ],
+          [
+            "3. National Covenant",
+            "The 1638 Scottish oath promising to defend Scotland’s Presbyterian church against Charles I’s changes."
+          ]
+        ],
         "stages": [
           {
             "stage": 1,
@@ -2509,13 +2703,110 @@ window.UNIT_DATA = {
       "visual_story_sheet": {
         "num": "03",
         "slug": "stuarts_civil_war_l03_visual_story_sheet",
-        "ktBadge": "KS3 • Enquiry 3",
+        "ktBadge": "Year 8 • Enquiry 3",
         "datesBadge": "1642–1649",
         "topicLabel": "Enquiry 3: Civil War, Levellers & Regicide (1642–1649)",
-        "title": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
-        "spokenTitle": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
+        "title": "How Did Victory Turn England Upside Down?",
+        "spokenTitle": "How Did Victory Turn England Upside Down?",
         "thumbUrl": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
-        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery).",
+        "provenanceNote": "Wikimedia Commons, National Archives, Parliamentary Archives, Rijksmuseum & Wellcome Collection (Zero AI Imagery).",
+        "bridges": [
+          "Naseby 1645",
+          "Putney 1647",
+          "Diggers & Women",
+          "Pride’s Purge",
+          "Whitehall 1649"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "The New Model Army and Naseby",
+            "date": "1645",
+            "img": "/images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg",
+            "mode": "contain",
+            "stat": "The New Model Army and Naseby",
+            "html": "Fairfax and Cromwell’s trained army crushed Royalists at Naseby (1645).",
+            "spoken": "Fairfax and Cromwell’s trained army crushed Royalists at Naseby (1645).",
+            "paired_prose_hash": "a4159cc7c8",
+            "connective": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "Putney Debates and Digger Fields",
+            "date": "Oct 1647",
+            "img": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg",
+            "mode": "contain",
+            "stat": "Putney Debates and Digger Fields",
+            "html": "Soldiers demanded voting rights; Diggers ploughed shared common land.",
+            "spoken": "Soldiers demanded voting rights; Diggers ploughed shared common land.",
+            "paired_prose_hash": "bc048c9624",
+            "connective": "What bold ideas did Levellers and Diggers push after victory?"
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Women Enter the Streets and Print",
+            "date": "1649",
+            "img": "/images/stuarts_civil_war/scw_diggers_declaration_1649.jpg",
+            "mode": "contain",
+            "stat": "Women Enter the Streets and Print",
+            "html": "Women petitioners argued for equal freedoms before God and Parliament.",
+            "spoken": "Women petitioners argued for equal freedoms before God and Parliament.",
+            "paired_prose_hash": "84cb9f1cad",
+            "connective": "How did London women claim a public voice in May 1649?"
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "Pride’s Purge and a King on Trial",
+            "date": "Dec 1648",
+            "img": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
+            "mode": "contain",
+            "stat": "Pride’s Purge and a King on Trial",
+            "html": "Soldiers purged moderate MPs; fifty-nine signed the death warrant.",
+            "spoken": "Soldiers purged moderate MPs; fifty-nine signed the death warrant.",
+            "paired_prose_hash": "9cfce01192",
+            "connective": "Why did soldiers purge Parliament and put Charles I on trial?"
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Whitehall Execution and Republic",
+            "date": "30 Jan 1649",
+            "img": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg",
+            "mode": "contain",
+            "stat": "Whitehall Execution and Republic",
+            "html": "Regicide created the Commonwealth and angered Scotland and Ireland.",
+            "spoken": "Regicide created the Commonwealth and angered Scotland and Ireland.",
+            "paired_prose_hash": "9a4a4beac1",
+            "connective": "What immediate shockwaves followed Charles I’s death in 1649?"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Civil War, Levellers & Regicide",
+            "date": "1642–1649",
+            "img": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+            "mode": "contain",
+            "stat": "New Model Army",
+            "html": "Victory at Naseby gave the New Model Army power to debate votes for ordinary men, spark radical Digger protests, put Charles I on trial, and execute him in 1649.",
+            "spoken": "Victory at Naseby gave the New Model Army power to debate votes for ordinary men, spark radical Digger protests, put Charles I on trial, and execute him in 1649.",
+            "connective": "Big takeaway across the enquiry."
+          }
+        ],
+        "takeaway": "Victory at Naseby gave the New Model Army power to debate votes for ordinary men, spark radical Digger protests, put Charles I on trial, and execute him in 1649.",
+        "spokenTakeaway": "Victory at Naseby gave the New Model Army power to debate votes for ordinary men, spark radical Digger protests, put Charles I on trial, and execute him in 1649.",
+        "vocab": [
+          [
+            "1. New Model Army",
+            "Parliament’s full-time, paid, disciplined army formed in 1645 where officers won promotion on skill."
+          ],
+          [
+            "2. Levellers",
+            "A radical 1640s group demanding votes for ordinary men, religious freedom, and fairer laws."
+          ],
+          [
+            "3. Putney Debates",
+            "October 1647 army talks inside Putney church debating who should vote in a new England."
+          ]
+        ],
         "stages": [
           {
             "stage": 1,
@@ -3329,13 +3620,110 @@ window.UNIT_DATA = {
       "visual_story_sheet": {
         "num": "04",
         "slug": "stuarts_civil_war_l04_visual_story_sheet",
-        "ktBadge": "KS3 • Enquiry 4",
+        "ktBadge": "Year 8 • Enquiry 4",
         "datesBadge": "1645–1647",
         "topicLabel": "Enquiry 4: Fear in the Villages: Witchcraft Trials (1645–1647)",
-        "title": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
-        "spokenTitle": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
-        "thumbUrl": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
-        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery).",
+        "title": "Why Did Witchcraft Trials Explode in 1645?",
+        "spokenTitle": "Why Did Witchcraft Trials Explode in 1645?",
+        "thumbUrl": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+        "provenanceNote": "Wikimedia Commons, National Archives, Parliamentary Archives, Rijksmuseum & Wellcome Collection (Zero AI Imagery).",
+        "bridges": [
+          "1604 Law",
+          "Wartime Fear",
+          "Hopkins Fees",
+          "1647 Pamphlet",
+          "Newcastle 1650"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "Wartime Fear in Eastern Villages",
+            "date": "1597–1604",
+            "img": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
+            "mode": "contain",
+            "stat": "Wartime Fear in Eastern Villages",
+            "html": "War disrupted parish courts while hardship stoked village suspicion.",
+            "spoken": "War disrupted parish courts while hardship stoked village suspicion.",
+            "paired_prose_hash": "e09320bbbb",
+            "connective": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "A King’s Book Across Two Nations",
+            "date": "1645",
+            "img": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg",
+            "mode": "contain",
+            "stat": "A King’s Book Across Two Nations",
+            "html": "James VI’s Daemonologie and the 1604 Act backed harsh trials.",
+            "spoken": "James VI’s Daemonologie and the 1604 Act backed harsh trials.",
+            "paired_prose_hash": "b34a72736d",
+            "connective": "How did James VI’s book shape witchcraft laws in Scotland and England?"
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Hopkins, Stearne & Clarke",
+            "date": "1645–1646",
+            "img": "/images/crime_punishment/cinema/kt2_tudor_sturdy_beggar_woodcut.jpg",
+            "mode": "contain",
+            "stat": "Hopkins, Stearne, and Elizabeth Clarke",
+            "html": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women.",
+            "spoken": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women.",
+            "paired_prose_hash": "a024b799d1",
+            "connective": "What harsh methods pushed Elizabeth Clarke to name animal imps?"
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "Woodcuts, Imps, and Newcastle",
+            "date": "May 1647",
+            "img": "/images/crime_punishment/cinema/cp_gresham_college_royal_society.jpg",
+            "mode": "contain",
+            "stat": "Woodcuts, Imps, and Newcastle",
+            "html": "1647 woodcuts and Newcastle’s paid pricker kept panic spreading.",
+            "spoken": "1647 woodcuts and Newcastle’s paid pricker kept panic spreading.",
+            "paired_prose_hash": "f12de4e555",
+            "connective": "How did cheap print and fees keep hunts going even after 1647?"
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Bury St Edmunds and Gaule’s Protest",
+            "date": "1650",
+            "img": "/images/crime_punishment/cinema/kt2_newcastle_witches_hanged_1655.png",
+            "mode": "contain",
+            "stat": "Bury St Edmunds and Gaule’s Protest",
+            "html": "Gaule exposed cruelty; pamphlets show fear yet silence victims.",
+            "spoken": "Gaule exposed cruelty; pamphlets show fear yet silence victims.",
+            "paired_prose_hash": "eaa45ab0ae",
+            "connective": "What do pamphlets reveal—and hide—about the 1645–1647 trials?"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Witchcraft Trials (1645–1647)",
+            "date": "1645–1647",
+            "img": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+            "mode": "contain",
+            "stat": "Daemonologie (1597)",
+            "html": "Civil War chaos, James I’s harsh 1604 law, village poverty, and paid witch-finders like Matthew Hopkins combined to drive deadly East Anglian witchcraft trials before critics ended them.",
+            "spoken": "Civil War chaos, James I’s harsh 1604 law, village poverty, and paid witch-finders like Matthew Hopkins combined to drive deadly East Anglian witchcraft trials before critics ended them.",
+            "connective": "Big takeaway across the enquiry."
+          }
+        ],
+        "takeaway": "Civil War chaos, James I’s harsh 1604 law, village poverty, and paid witch-finders like Matthew Hopkins combined to drive deadly East Anglian witchcraft trials before critics ended them.",
+        "spokenTakeaway": "Civil War chaos, James I’s harsh 1604 law, village poverty, and paid witch-finders like Matthew Hopkins combined to drive deadly East Anglian witchcraft trials before critics ended them.",
+        "vocab": [
+          [
+            "1. Daemonologie",
+            "King James VI’s 1597 book arguing witches made real pacts with the Devil and deserved harsh punishment."
+          ],
+          [
+            "2. Familiar",
+            "An animal or “imp” such as a cat, dog, or toad that accusers claimed helped a witch cast spells."
+          ],
+          [
+            "3. Witchfinder",
+            "A paid hunter, like Matthew Hopkins, who travelled towns questioning suspects for money."
+          ]
+        ],
         "stages": [
           {
             "stage": 1,
@@ -4215,13 +4603,110 @@ window.UNIT_DATA = {
       "visual_story_sheet": {
         "num": "05",
         "slug": "stuarts_civil_war_l05_visual_story_sheet",
-        "ktBadge": "KS3 • Enquiry 5",
+        "ktBadge": "Year 8 • Enquiry 5",
         "datesBadge": "1649–1660",
         "topicLabel": "Enquiry 5: Cromwell, Ireland & The Republic (1649–1660)",
-        "title": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
-        "spokenTitle": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
+        "title": "Why Do Historians Disagree About Cromwell?",
+        "spokenTitle": "Why Do Historians Disagree About Cromwell?",
         "thumbUrl": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
-        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery).",
+        "provenanceNote": "Wikimedia Commons, National Archives, Parliamentary Archives, Rijksmuseum & Wellcome Collection (Zero AI Imagery).",
+        "bridges": [
+          "Dublin 1649",
+          "Drogheda",
+          "Dunbar 1650",
+          "Protectorate",
+          "Divided Legacy"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "Threat Across the Seas",
+            "date": "Aug 1649",
+            "img": "/images/stuarts_civil_war/maps/scw_map_l5_cromwell_campaigns_1649_1651.svg",
+            "mode": "contain",
+            "stat": "Threat Across the Seas",
+            "html": "Scotland crowned Charles II and Irish Royalists threatened invasion.",
+            "spoken": "Scotland crowned Charles II and Irish Royalists threatened invasion.",
+            "paired_prose_hash": "879ca92b17",
+            "connective": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "Drogheda, Wexford & Land",
+            "date": "Sept–Oct 1649",
+            "img": "/images/warfare_british_society/l07_banner_colchester_siege.jpg",
+            "mode": "contain",
+            "stat": "Drogheda, Wexford, and Lost Irish Land",
+            "html": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness.",
+            "spoken": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness.",
+            "paired_prose_hash": "05dcf70f3c",
+            "connective": "What happened at Drogheda and under the 1652 Irish Settlement Act?"
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Dunbar, Worcester, and Forced Union",
+            "date": "1650–1651",
+            "img": "/images/crime_punishment/cinema/kt2_battle_of_naseby_1645.jpg",
+            "mode": "contain",
+            "stat": "Dunbar, Worcester, and Forced Union",
+            "html": "Victories in 1650–51 forcibly joined England, Scotland, and Ireland.",
+            "spoken": "Victories in 1650–51 forcibly joined England, Scotland, and Ireland.",
+            "paired_prose_hash": "5fa294e5fa",
+            "connective": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?"
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "Lord Protector and Religious Liberty",
+            "date": "1651–1658",
+            "img": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg",
+            "mode": "contain",
+            "stat": "Lord Protector and Religious Liberty",
+            "html": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration.",
+            "spoken": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration.",
+            "paired_prose_hash": "79c34af4b7",
+            "connective": "How did Cromwell govern England as Lord Protector after 1653?"
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "1658 Death & Two Verdicts",
+            "date": "1658–1660",
+            "img": "/images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg",
+            "mode": "contain",
+            "stat": "Death in 1658 and Two Bitter Verdicts",
+            "html": "1659 collapse exposed two clashing verdicts on tyrant vs reformer.",
+            "spoken": "1659 collapse exposed two clashing verdicts on tyrant vs reformer.",
+            "paired_prose_hash": "c7361a790b",
+            "connective": "Why do later accounts disagree so sharply about Cromwell’s rule?"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Cromwell, Ireland & Republic",
+            "date": "1649–1660",
+            "img": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
+            "mode": "contain",
+            "stat": "Drogheda & Wexford (1649)",
+            "html": "Oliver Cromwell defeated Royalist and Confederate resistance brutally in Ireland (1649) and Scotland (1650–51), yet governed England through stability, partial religious toleration, and military rule.",
+            "spoken": "Oliver Cromwell defeated Royalist and Confederate resistance brutally in Ireland (1649) and Scotland (1650–51), yet governed England through stability, partial religious toleration, and military rule.",
+            "connective": "Big takeaway across the enquiry."
+          }
+        ],
+        "takeaway": "Oliver Cromwell defeated Royalist and Confederate resistance brutally in Ireland (1649) and Scotland (1650–51), yet governed England through stability, partial religious toleration, and military rule.",
+        "spokenTakeaway": "Oliver Cromwell defeated Royalist and Confederate resistance brutally in Ireland (1649) and Scotland (1650–51), yet governed England through stability, partial religious toleration, and military rule.",
+        "vocab": [
+          [
+            "1. Protectorate",
+            "Oliver Cromwell’s rule from 1653 to 1658 as Lord Protector under a written constitution."
+          ],
+          [
+            "2. Lord Protector",
+            "The title Cromwell held from December 1653 after turning down the crown of England."
+          ],
+          [
+            "3. Garrison",
+            "Soldiers stationed inside a walled town or fort to hold it against siege."
+          ]
+        ],
         "stages": [
           {
             "stage": 1,
@@ -5053,13 +5538,110 @@ window.UNIT_DATA = {
       "visual_story_sheet": {
         "num": "06",
         "slug": "stuarts_civil_war_l06_visual_story_sheet",
-        "ktBadge": "KS3 • Enquiry 6",
+        "ktBadge": "Year 8 • Enquiry 6",
         "datesBadge": "1660–1689",
         "topicLabel": "Enquiry 6: Plague, Fire & 1689: How Far Did Britain Change? (1660–1689)",
-        "title": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
-        "spokenTitle": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
+        "title": "How Far Did Britain Change (1660–1689)?",
+        "spokenTitle": "How Far Did Britain Change (1660–1689)?",
         "thumbUrl": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
-        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery).",
+        "provenanceNote": "Wikimedia Commons, National Archives, Parliamentary Archives, Rijksmuseum & Wellcome Collection (Zero AI Imagery).",
+        "bridges": [
+          "Return 1660",
+          "Plague 1665",
+          "Brick Rebuilt",
+          "Seven Bishops",
+          "Bill of Rights"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "The Restoration of Charles II",
+            "date": "1660",
+            "img": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
+            "mode": "contain",
+            "stat": "The Restoration of Charles II",
+            "html": "Monarchy and theatres returned in 1660, yet MPs guarded tax power.",
+            "spoken": "Monarchy and theatres returned in 1660, yet MPs guarded tax power.",
+            "paired_prose_hash": "5128d8ad17",
+            "connective": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?"
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "The Great Plague of London",
+            "date": "1665",
+            "img": "/images/stuarts_civil_war/scw_wren_london_plan_1666_wellcome.jpg",
+            "mode": "contain",
+            "stat": "The Great Plague of London",
+            "html": "1665 plague killed 68,596 officially while rich court fled.",
+            "spoken": "1665 plague killed 68,596 officially while rich court fled.",
+            "paired_prose_hash": "6b3288b3c5",
+            "connective": "How did wealth shape who suffered most during the 1665 plague?"
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "The Great Fire and Brick Streets",
+            "date": "1666–1667",
+            "img": "/images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg",
+            "mode": "contain",
+            "stat": "The Great Fire and Brick Streets",
+            "html": "1666 fire destroyed 13,200 homes; 1667 Act required brick and stone.",
+            "spoken": "1666 fire destroyed 13,200 homes; 1667 Act required brick and stone.",
+            "paired_prose_hash": "e2af260084",
+            "connective": "How did the 1667 Rebuilding Act change London after the Fire?"
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "James II and the Dutch Fleet",
+            "date": "June 1688",
+            "img": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg",
+            "mode": "contain",
+            "stat": "James II and the Dutch Fleet",
+            "html": "Seven Bishops trial and Catholic heir led nobles to invite William.",
+            "spoken": "Seven Bishops trial and Catholic heir led nobles to invite William.",
+            "paired_prose_hash": "90b738ef50",
+            "connective": "Why did English nobles invite William of Orange in 1688?"
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Bill of Rights & 1689",
+            "date": "1689–1690",
+            "img": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
+            "mode": "contain",
+            "stat": "Bill of Rights, Three Kingdoms, and 1689",
+            "html": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland.",
+            "spoken": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland.",
+            "paired_prose_hash": "ec850670b9",
+            "connective": "How far did Britain change between 1660 and December 1689?"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Plague, Fire & 1689 Settlement",
+            "date": "1660–1689",
+            "img": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+            "mode": "contain",
+            "stat": "Restoration (1660)",
+            "html": "Monarchy returned in 1660 and London rebuilt in brick after plague and fire, yet the 1688–89 settlement permanently bound the Crown under Parliament’s Bill of Rights while war raged in Ireland and Scotland.",
+            "spoken": "Monarchy returned in 1660 and London rebuilt in brick after plague and fire, yet the 1688–89 settlement permanently bound the Crown under Parliament’s Bill of Rights while war raged in Ireland and Scotland.",
+            "connective": "Big takeaway across the enquiry."
+          }
+        ],
+        "takeaway": "Monarchy returned in 1660 and London rebuilt in brick after plague and fire, yet the 1688–89 settlement permanently bound the Crown under Parliament’s Bill of Rights while war raged in Ireland and Scotland.",
+        "spokenTakeaway": "Monarchy returned in 1660 and London rebuilt in brick after plague and fire, yet the 1688–89 settlement permanently bound the Crown under Parliament’s Bill of Rights while war raged in Ireland and Scotland.",
+        "vocab": [
+          [
+            "1. Restoration",
+            "The return of King Charles II, the House of Lords, and the Church of England in May 1660."
+          ],
+          [
+            "2. Bills of Mortality",
+            "Weekly printed parish sheets listing births, burials, and causes of death inside London."
+          ],
+          [
+            "3. Rebuilding Act",
+            "The 1667 law requiring London’s new houses after the Great Fire to use brick and stone with wider streets."
+          ]
+        ],
         "stages": [
           {
             "stage": 1,

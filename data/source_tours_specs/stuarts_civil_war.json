@@ -1,0 +1,730 @@
+{
+  "unitId": "stuarts_civil_war",
+  "tours": [
+    {
+      "id": "scw_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "stuarts_civil_war_l1_james_vi_gunpowder_plot_banner"
+      ],
+      "title": "The Gunpowder Plot Conspirators — Faces Wanted Across Europe (1605)",
+      "eyebrow": "ENGRAVING • CRISPIJN VAN DE PASSE, 1605",
+      "image": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg",
+      "credit": "Crispijn van de Passe the Elder • Concilium Septem Nobilium Anglorum Coniurantium, 1605 (Public Domain)",
+      "styleSuffix": "speaking with brisk investigative intrigue and crisp documentary clarity",
+      "watchQuestion": "Spot the new royal title carved at the very top of this print — why might a Scottish king ruling England alarm plotters so soon?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Great Britain Named",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 10,
+          "text": "Run your eye along the top inscription: it calls James King of Great Britain, uniting two uneasy crowns barely two years earlier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fawkes & Catesby",
+          "scale": 1.82,
+          "originX": 67,
+          "originY": 42,
+          "text": "Guy Fawkes stares straight back at you beside Robert Catesby, whose gloved hand grips a sword hilt beneath feathered hats."
+        },
+        {
+          "id": "b3",
+          "label": "3. Servant & Note",
+          "scale": 1.88,
+          "originX": 14,
+          "originY": 40,
+          "text": "Over on the far left, Catesby’s servant Thomas Bates whispers near Robert Winter, who clutches a folded scrap of warning paper."
+        },
+        {
+          "id": "b4",
+          "label": "4. Ten Hours Before",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 62,
+          "text": "Printed news below boasts the plot fell ten hours before Parliament opened, yet deeper mistrust between Crown and subjects had only begun."
+        }
+      ]
+    },
+    {
+      "id": "scw_l1_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l1_scw_src_a"
+      ],
+      "matchImageSubstrings": [
+        "kt2_monteagle_letter_1605.jpg"
+      ],
+      "title": "The Monteagle Letter — A Cryptic Warning in Ink (26 October 1605)",
+      "eyebrow": "ARCHIVAL MANUSCRIPT • 26 OCTOBER 1605",
+      "image": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg",
+      "credit": "The National Archives • Anonymous Warning Letter Sent to Lord Monteagle, 26 October 1605 (Public Domain)",
+      "styleSuffix": "speaking with forensic restraint and lively detective curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Creased & Torn",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Hard fold lines slice across the middle of this sheet, carried secretly to Catholic Lord Monteagle nine days before Parliament opened."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Terrible Blow",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 62,
+          "text": "Scratched corrections blotch the cramped ink right where the writer warns Parliament will receive a terrible blow without seeing who strikes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Burn This Sheet",
+          "scale": 1.88,
+          "originX": 52,
+          "originY": 82,
+          "text": "Near the bottom margin, the letter begs him to burn it at once, yet Monteagle handed it straight to Robert Cecil."
+        }
+      ]
+    },
+    {
+      "id": "scw_l1_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "l1_scw_src_b"
+      ],
+      "matchImageSubstrings": [
+        "kt2_guy_fawkes_signature_torture.jpg"
+      ],
+      "title": "Guy Fawkes’s Signature — Before and After the Rack (November 1605)",
+      "eyebrow": "ARCHIVAL INTERROGATION RECORD • NOVEMBER 1605",
+      "image": "/images/crime_punishment/kt2_guy_fawkes_signature_torture.jpg",
+      "credit": "The National Archives • Two Signatures of Guy Fawkes, November 1605 (Public Domain)",
+      "styleSuffix": "speaking quietly and gravely with respectful historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steady First Name",
+          "scale": 1.62,
+          "originX": 50,
+          "originY": 76,
+          "text": "Start along the bottom strip: bold, looping brown ink spells Guido Fawkes cleanly, signed before interrogators touched his wrists."
+        },
+        {
+          "id": "b2",
+          "label": "2. Broken Letters",
+          "scale": 1.68,
+          "originX": 50,
+          "originY": 28,
+          "text": "Now raise your gaze to the top strip, where faint trembling scratches stop halfway through his first name."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed Under Warrant",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 52,
+          "text": "English law normally barred torture, so James issued a written warrant permitting force, proving how fiercely the Crown feared Catholic conspiracy."
+        }
+      ]
+    },
+    {
+      "id": "scw_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "stuarts_civil_war_l2_wars_of_three_kingdoms_banner"
+      ],
+      "title": "Signing the Scottish National Covenant — Greyfriars Kirkyard (1638)",
+      "eyebrow": "PAINTING • WILLIAM ALLAN, c. 1838",
+      "image": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg",
+      "credit": "William Allan • Signing the National Covenant in Greyfriars Kirkyard, 1638 (Public Domain)",
+      "styleSuffix": "speaking with vivid historical momentum and warm curatorial authority",
+      "watchQuestion": "Notice how many ordinary people pack this churchyard — how could a quarrel over one Scottish prayer book spark war in three kingdoms?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blue Banner Above",
+          "scale": 1.85,
+          "originX": 78,
+          "originY": 24,
+          "text": "Beneath Edinburgh Castle’s silhouette, a pale blue flag whips across the churchyard sky declaring loyalty to God and the Covenant."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gravestone Desk",
+          "scale": 1.78,
+          "originX": 54,
+          "originY": 58,
+          "text": "Men press forward over a flat stone tomb used as a makeshift desk, dipping quills into ink while an elder covers his face."
+        },
+        {
+          "id": "b3",
+          "label": "3. Families Watching",
+          "scale": 1.72,
+          "originX": 45,
+          "originY": 80,
+          "text": "Women and children sit right in the foreground, painted two centuries later to show a whole nation swearing resistance against royal church reform."
+        },
+        {
+          "id": "b4",
+          "label": "4. First Domino",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Defiance in Edinburgh forced Charles to summon Parliament for money, pulling Scotland, Ireland, and England towards one shared collision."
+        }
+      ]
+    },
+    {
+      "id": "scw_l2_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l2_scw_src_a"
+      ],
+      "matchImageSubstrings": [
+        "mrp_l4_s0_charles_i_three_positions_vandyck.jpg"
+      ],
+      "title": "Charles I in Three Positions — A Portrait Built for Rome (1635–1636)",
+      "eyebrow": "OIL ON CANVAS • ANTHONY VAN DYCK, 1635–1636",
+      "image": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg",
+      "credit": "Anthony van Dyck • Charles I in Three Positions, 1635–1636 (Public Domain)",
+      "styleSuffix": "speaking with poised art-historical curiosity and sharp political insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Royal Angles",
+          "scale": 1.68,
+          "originX": 18,
+          "originY": 44,
+          "text": "Start at the left profile: Van Dyck painted three angles of Charles on one canvas so a Roman sculptor could carve a marble bust."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silk, Lace & Garter",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 46,
+          "text": "Fine lace and the bright blue Order of the Garter ribbon frame an aloof gaze made for a monarch convinced God alone appointed him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rumours of Rome",
+          "scale": 1.7,
+          "originX": 82,
+          "originY": 48,
+          "text": "Pope Urban arranged that marble gift—quietly deepening Puritan suspicion that Charles’s court leaned too close to Catholic Europe."
+        }
+      ]
+    },
+    {
+      "id": "scw_l2_map_plate",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "stuarts_civil_war_l2_wars_of_three_kingdoms_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "scw_map_l2_three_kingdoms_1637_1642.svg"
+      ],
+      "title": "One King, Three Rebellions — Guided Map Briefing (1637–1642)",
+      "eyebrow": "GUIDED MAP BRIEFING • 1637–1642",
+      "image": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg",
+      "credit": "HistoryStep Cartography (Natural Earth 1:50m Public Domain)",
+      "styleSuffix": "speaking with crisp BBC atlas clarity and rhythmic geographical pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Edinburgh Ignites",
+          "scale": 1.72,
+          "originX": 56,
+          "originY": 33,
+          "text": "Begin north in Scotland, where the 1637 prayer-book riot in Edinburgh turned into the Covenanting army marching toward the border."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ulster & Dublin",
+          "scale": 1.66,
+          "originX": 35,
+          "originY": 55,
+          "text": "Now cross the Irish Sea to Ulster: dispossessed Catholic landowners rose in October 1641, plotting even to seize Dublin Castle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Westminster Crisis",
+          "scale": 1.68,
+          "originX": 66,
+          "originY": 78,
+          "text": "Down at Westminster, panicked English MPs argued over who should command the army sent to Ireland before Charles marched inside Parliament."
+        },
+        {
+          "id": "b4",
+          "label": "4. Standard at Nottingham",
+          "scale": 1.15,
+          "originX": 54,
+          "originY": 56,
+          "text": "By August 1642 Charles raised his royal banner at Nottingham, turning three separate crises into one tangled British war."
+        }
+      ]
+    },
+    {
+      "id": "scw_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "stuarts_civil_war_l3_world_turned_upside_down_banner"
+      ],
+      "title": "The Battle of Naseby — Two Armies Facing Across a Ridge (1645)",
+      "eyebrow": "ENGRAVED BATTLE MAP • AFTER JOSHUA SPRIGGE, 1647",
+      "image": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg",
+      "credit": "1792 engraving after Joshua Sprigge’s Anglia Rediviva, 1647 (Public Domain)",
+      "styleSuffix": "speaking with crisp battlefield clarity and rising historical tension",
+      "watchQuestion": "Pick out the Royalist and Parliamentarian commanders lined up across this ridge — once the King lost here, what happened to ordinary people’s hopes?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The King’s Baggage",
+          "scale": 1.78,
+          "originX": 51,
+          "originY": 16,
+          "text": "High on the top ridge sits the King’s baggage train, packed with private letters that Parliament would soon print to damage Charles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rupert’s Cavalry Wing",
+          "scale": 1.85,
+          "originX": 19,
+          "originY": 37,
+          "text": "Along the left flank, Prince Rupert’s horse lines up to smash Henry Ireton’s wing, charging hard right off the main battlefield."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fairfax & Cromwell",
+          "scale": 1.82,
+          "originX": 78,
+          "originY": 57,
+          "text": "Opposite them on the right flank stand Fairfax and Oliver Cromwell’s disciplined troopers, holding steady where Royalist discipline broke."
+        },
+        {
+          "id": "b4",
+          "label": "4. Victory Opens Floodgates",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 52,
+          "text": "Victory at Naseby destroyed the King’s field army, leaving soldiers, Levellers, and anxious MPs arguing what England should become next."
+        }
+      ]
+    },
+    {
+      "id": "scw_l3_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l3_scw_src_d"
+      ],
+      "matchImageSubstrings": [
+        "death_warrant_charles_i_1649.jpg"
+      ],
+      "title": "The Death Warrant of Charles I — Fifty-Nine Wax Seals (1649)",
+      "eyebrow": "PARLIAMENTARY ARCHIVE • 29 JANUARY 1649",
+      "image": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg",
+      "credit": "Parliamentary Archives • Death Warrant of King Charles I, 29 January 1649 (Public Domain)",
+      "styleSuffix": "speaking with poised forensic gravity and crystalline pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Charged as Traitor",
+          "scale": 1.82,
+          "originX": 30,
+          "originY": 24,
+          "text": "Bold opening handwriting names Charles Stuart King of England, charged for treason against his own subjects after years of war."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cromwell’s Seal",
+          "scale": 2.05,
+          "originX": 10,
+          "originY": 76,
+          "text": "Drop to the third crimson wax seal on the far left edge, where Oliver Cromwell’s tight signature sits right beside Thomas Grey."
+        },
+        {
+          "id": "b3",
+          "label": "3. Squeezed Corrections",
+          "scale": 1.75,
+          "originX": 56,
+          "originY": 38,
+          "text": "Closer inspection catches scratched-out phrases and squeezed dates, betraying clerks scrambling under intense pressure to seal the trial."
+        },
+        {
+          "id": "b4",
+          "label": "4. Fifty-Nine Marked Men",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 62,
+          "text": "Fifty-nine men pressed their seals into parchment, knowing forever that if monarchy returned, this sheet would become evidence against them."
+        }
+      ]
+    },
+    {
+      "id": "scw_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "stuarts_civil_war_l4_witchcraft_craze_1645_1647_banner"
+      ],
+      "title": "King James VI & I — A Padded King Who Feared Witches (c. 1605)",
+      "eyebrow": "PORTRAIT • JOHN DE CRITZ, c. 1605",
+      "image": "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg",
+      "credit": "John de Critz • Portrait of King James VI and I, c. 1605 (Public Domain)",
+      "styleSuffix": "speaking with hushed psychological curiosity and crisp pacing",
+      "watchQuestion": "Study James’s jewellery and padded white suit carefully — how could a king’s personal fears fuel witchcraft trials forty years later?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Diamond Plume",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 16,
+          "text": "A glittering diamond badge pins his tall black hat, crowning a ruler who survived plots long before leaving Scotland for London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Saint George Collar",
+          "scale": 1.92,
+          "originX": 57,
+          "originY": 48,
+          "text": "Across his chest swings England’s golden Saint George jewel, linking a new Scottish king to fierce Protestant protection."
+        },
+        {
+          "id": "b3",
+          "label": "3. Quilted Doublet",
+          "scale": 1.78,
+          "originX": 60,
+          "originY": 77,
+          "text": "Thick pearl-stitched quilting bulks out his hips and waist; James wore heavily padded clothes partly out of constant dread of assassins."
+        },
+        {
+          "id": "b4",
+          "label": "4. Ideas That Outlived Him",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "text": "He had already written a book hunting witches, leaving English law sharp enough to spark terror once civil war emptied local courts."
+        }
+      ]
+    },
+    {
+      "id": "scw_l4_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "l4_scw_src_c"
+      ],
+      "matchImageSubstrings": [
+        "cp_discovery_of_witches_1647.jpg"
+      ],
+      "title": "Matthew Hopkins’s Pamphlet — Selling Fear in Print (1647)",
+      "eyebrow": "PRINTED PAMPHLET • MAY 1647",
+      "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+      "credit": "Matthew Hopkins • The Discovery of Witches, London, May 1647 (Public Domain)",
+      "styleSuffix": "speaking with sharp source-detective scepticism and lively pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Witch Finder Generall",
+          "scale": 1.95,
+          "originX": 27,
+          "originY": 22,
+          "text": "At the top of the woodcut, Hopkins stands booted and cloaked beneath a self-awarded title: Witch Finder Generall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Named Creatures",
+          "scale": 1.92,
+          "originX": 27,
+          "originY": 70,
+          "text": "Strange labelled animals crowd the lower frame, from a black rabbit to horned greyhound Vinegar Tom, turning rumour into printable fear."
+        },
+        {
+          "id": "b3",
+          "label": "3. Speech Ribbon",
+          "scale": 1.88,
+          "originX": 37,
+          "originY": 44,
+          "text": "A ribbon curls from an accused woman’s mouth listing tiny imps, presenting coerced confessions as neat, undeniable courtroom proof."
+        },
+        {
+          "id": "b4",
+          "label": "4. Answer to Critics",
+          "scale": 1.65,
+          "originX": 74,
+          "originY": 62,
+          "text": "Beside her, scripture text justifies harsh punishment, yet Hopkins printed this in May 1647 because local ministers and judges were pushing back."
+        }
+      ]
+    },
+    {
+      "id": "scw_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "stuarts_civil_war_l5_cromwell_ireland_and_republic_banner"
+      ],
+      "title": "Whitehall, 30 January 1649 — After the Regicide",
+      "eyebrow": "CONTEMPORARY BROADSHEET • 1649",
+      "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
+      "credit": "German contemporary broadsheet of the execution of Charles I, Whitehall, 1649 (Public Domain)",
+      "styleSuffix": "speaking quietly, gravely, and with dignified historical restraint",
+      "watchQuestion": "Look at the three portraits floating above the Banqueting House roof — why would killing a king divide three kingdoms so fiercely afterwards?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Medallions",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 16,
+          "text": "Above the Banqueting House, this German broadsheet floats three portraits: Fairfax on the left, Charles centred, and Oliver Cromwell on the right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowded Rooftops",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 30,
+          "text": "Silent Londoners cling along the sloping roofline and pack every window, witnessing an act almost no European kingdom had ever seen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shock Below",
+          "scale": 1.72,
+          "originX": 78,
+          "originY": 80,
+          "text": "In the foreground below the scaffold, horrified spectators clasp their cheeks and catch a fainting onlooker as grief ripples outward."
+        },
+        {
+          "id": "b4",
+          "label": "4. No Easy Peace",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 54,
+          "text": "Ending the King’s life did not end the struggle: Ireland and Scotland rallied quickly, pulling Cromwell’s republic straight into brutal campaigns."
+        }
+      ]
+    },
+    {
+      "id": "scw_l5_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l5_scw_src_c"
+      ],
+      "matchImageSubstrings": [
+        "hobbes_leviathan_frontispiece_1651.jpg"
+      ],
+      "title": "Thomas Hobbes’s Leviathan — A Giant Built of Citizens (1651)",
+      "eyebrow": "ENGRAVED FRONTISPIECE • ABRAHAM BOSSE, 1651",
+      "image": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg",
+      "credit": "Abraham Bosse • Engraved title page for Thomas Hobbes’s Leviathan, 1651 (Public Domain)",
+      "styleSuffix": "speaking with lucid analytical poise and lively intellectual wonder",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Body of People",
+          "scale": 2.02,
+          "originX": 46,
+          "originY": 22,
+          "text": "Peer inside the crowned giant’s chest: his armour is actually hundreds of tiny citizens, all turned to face their sovereign ruler."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword & Crosier",
+          "scale": 1.58,
+          "originX": 48,
+          "originY": 24,
+          "text": "One hand raises a soldier’s sword while the other lifts a bishop’s staff, uniting military force and church authority inside one figure."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twin Power Panels",
+          "scale": 1.66,
+          "originX": 50,
+          "originY": 68,
+          "text": "Below him, castle, crown, and cannon mirror church, mitre, and courtroom panels, mapping every tool needed to keep peace after civil war."
+        },
+        {
+          "id": "b4",
+          "label": "4. Quiet Empty Town",
+          "scale": 1.72,
+          "originX": 52,
+          "originY": 44,
+          "text": "Notice the strangely calm, empty city beneath the hills—telling why exhausted readers craved firm order during the republic years."
+        }
+      ]
+    },
+    {
+      "id": "scw_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "stuarts_civil_war_l6_restoration_plague_fire_1689_banner"
+      ],
+      "title": "The Great Fire of London — Wooden Streets Turned to Ash (1666)",
+      "eyebrow": "OIL PAINTING • DUTCH SCHOOL, c. 1666",
+      "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+      "credit": "Dutch School • The Great Fire of London, September 1666 (Public Domain)",
+      "styleSuffix": "speaking with atmospheric documentary wonder and steady pace",
+      "watchQuestion": "Pick out what survived and what vanished in the flames — how much did Britain’s cities and monarchy genuinely change between 1660 and 1689?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Old St Paul’s Burns",
+          "scale": 1.82,
+          "originX": 43,
+          "originY": 53,
+          "text": "Right across the glowing skyline, flames swallow the stone nave of Old St Paul’s Cathedral, turning lead roofs molten in the night."
+        },
+        {
+          "id": "b2",
+          "label": "2. White Tower Spared",
+          "scale": 1.78,
+          "originX": 87,
+          "originY": 44,
+          "text": "Look east to the pale walls of the Tower of London, saved only when gunpowder blasts blew firebreaks across crowded lanes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Riverfront Escape",
+          "scale": 1.72,
+          "originX": 78,
+          "originY": 82,
+          "text": "On the embankment below, exhausted families pile carts and barrels toward Thames boats, carrying whatever survived four nights of fire."
+        },
+        {
+          "id": "b4",
+          "label": "4. Rebuilt or Restored",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 52,
+          "text": "Brick streets soon replaced timber alleys, just as later laws tested whether restored kings could rule like their fathers ever again."
+        }
+      ]
+    },
+    {
+      "id": "scw_l6_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "l6_scw_src_a"
+      ],
+      "matchImageSubstrings": [
+        "was_l3_s4_bill_of_mortality_sept_1665_r.jpg"
+      ],
+      "title": "London Bill of Mortality — Counting One Week of Plague (1665)",
+      "eyebrow": "PRINTED PARISH SHEET • SEPTEMBER 1665",
+      "image": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg",
+      "credit": "Worshipful Company of Parish Clerks • Weekly Bill of Mortality, 12–19 September 1665 (Public Domain)",
+      "styleSuffix": "speaking quietly and empathetically with measured documentary precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. One Terrible Week",
+          "scale": 1.88,
+          "originX": 74,
+          "originY": 36,
+          "text": "Right down the second column, one single line towers above every other cause: plague, seven thousand one hundred and sixty-five."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ordinary Lives Too",
+          "scale": 1.9,
+          "originX": 27,
+          "originY": 38,
+          "text": "Beside it sit quieter entries—one man burnt by a candle at Cripplegate, others listed simply as grief or frighted."
+        },
+        {
+          "id": "b3",
+          "label": "3. Christened vs Buried",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 76,
+          "text": "Along the foot of the sheet, only one hundred and seventy-six births contrast against eight thousand two hundred and ninety-seven burials."
+        },
+        {
+          "id": "b4",
+          "label": "4. Four Clear Parishes",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 62,
+          "text": "Only four London parishes stayed clear that week, reminding readers how fiercely everyday life could shatter despite a restored monarchy."
+        }
+      ]
+    },
+    {
+      "id": "scw_l6_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "l6_scw_src_c"
+      ],
+      "matchImageSubstrings": [
+        "trial_of_seven_bishops_1688.jpg"
+      ],
+      "title": "The Trial of the Seven Bishops — Westminster Hall (June 1688)",
+      "eyebrow": "COURTROOM ENGRAVING • JUNE 1688",
+      "image": "/images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg",
+      "credit": "After John Rogers Herbert • The Trial of the Seven Bishops, Westminster Hall, June 1688 (Public Domain)",
+      "styleSuffix": "speaking with poised dramatic tension and crystal-clear pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Packed Gallery",
+          "scale": 1.72,
+          "originX": 50,
+          "originY": 16,
+          "text": "Look up into the timber balcony of Westminster Hall: anxious crowds leaned over the rail as churchmen challenged a Catholic king."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seven White Sleeves",
+          "scale": 1.85,
+          "originX": 43,
+          "originY": 62,
+          "text": "Seated in bright white linen near centre stage, seven Anglican bishops awaited judgment for refusing James’s declaration over church pulpits."
+        },
+        {
+          "id": "b3",
+          "label": "3. Canopy of Judges",
+          "scale": 1.78,
+          "originX": 85,
+          "originY": 42,
+          "text": "On the right under the royal canopy, judges listened closely as defence lawyers insisted subjects held a lawful right to petition."
+        },
+        {
+          "id": "b4",
+          "label": "4. Invitation Sent",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 54,
+          "text": "The jury freed all seven, triggering cheers across London and a secret letter inviting William of Orange to sail across the sea."
+        }
+      ]
+    }
+  ]
+}
