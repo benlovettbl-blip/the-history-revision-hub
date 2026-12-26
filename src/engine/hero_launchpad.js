@@ -4,6 +4,7 @@ import {
   UNIT_RESOURCES_CATALOG,
   getUnitCatalogEntry,
   isStaffModeActive,
+  canAccessUnitPdfs,
   resolveCanonicalPdfUrl,
 } from '../data/unit_resources_catalog.js';
 
@@ -392,8 +393,11 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     : '';
 
   // 3. Build Printable Booklets Panel
+  const allowPdfs = canAccessUnitPdfs(unitId);
   const isKs2OrKs3 = isKs2 || cfg.stage === 'ks2' || cfg.stage === 'ks3';
-  const bookletCards = [
+  const bookletCards = !allowPdfs
+    ? []
+    : [
     renderBookletCard(unitId, 'textbook', cfg.textbook, '#2563eb', 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;', staffActive),
     renderBookletCard(unitId, 'workbook', cfg.workbook, '#d97706', 'background:#fffbeb;color:#b45309;border:1px solid #fde68a;', staffActive),
     renderBookletCard(unitId, 'retrieval', cfg.retrieval, '#7c3aed', 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;', staffActive),

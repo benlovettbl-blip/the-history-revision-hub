@@ -68,85 +68,23 @@ if (!fs.existsSync(path.join(distDir, 'privacy.html'))) {
 if (!fs.existsSync(path.join(distDir, 'terms.html'))) {
   seoErrors.push('Missing legal page: dist/terms.html');
 }
+// Verify /schools/ and /international/ remain mothballed (zero-risk pupil site firewall)
 const schoolsPath = path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html');
 const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
-if (!fs.existsSync(schoolsPath)) {
-  seoErrors.push(`Missing static SEO page: dist/${SCHOOLS_SEO_PAGE.slug}/index.html`);
-} else {
-  const sHtml = fs.readFileSync(schoolsPath, 'utf8');
-  if (sHtml.includes('noindex')) {
-    seoErrors.push('Expected dist/schools/index.html to be indexable (noindex tag found)');
-  }
-  if (!sHtml.includes(`rel="canonical" href="${schoolsCanonical}"`)) {
-    seoErrors.push(`Canonical mismatch on dist/schools/index.html (expected ${schoolsCanonical})`);
-  }
-  const bannedSchoolsClaims = [
-    /£0(?![.\d])/i,
-    /£49\b/i,
-    /£99\b/i,
-    /£199\b/i,
-    /History Hub Plus/i,
-    /Request (?:Department |Primary )?Invoice/i,
-    /\bfree forever\b/i,
-    /\bZero GDPR\b/i,
-  ];
-  for (const pat of bannedSchoolsClaims) {
-    if (pat.test(sHtml)) {
-      seoErrors.push(`Prohibited commercial/pricing or GDPR claim (${pat}) found in dist/schools/index.html`);
-    }
-  }
+if (fs.existsSync(schoolsPath)) {
+  seoErrors.push(`Expected mothballed page absent: dist/${SCHOOLS_SEO_PAGE.slug}/index.html`);
 }
-if (!sitemap.includes(`<loc>${schoolsCanonical}</loc>`)) {
-  seoErrors.push(`Missing from dist/sitemap.xml: ${schoolsCanonical}`);
-}
-if (!headersTxt.includes(`/${SCHOOLS_SEO_PAGE.slug}*`)) {
-  seoErrors.push(`Missing edge cache rule in _headers for /${SCHOOLS_SEO_PAGE.slug}*`);
-} else {
-  const schoolsHeaderMatch = headersTxt.match(/\/schools\*[\s\S]*?(?=\n\/|$)/);
-  if (schoolsHeaderMatch && /noindex/i.test(schoolsHeaderMatch[0])) {
-    seoErrors.push('Remove X-Robots-Tag: noindex from /schools* block in dist/_headers');
-  }
+if (sitemap.includes(`<loc>${schoolsCanonical}</loc>`)) {
+  seoErrors.push(`Mothballed URL should not be in dist/sitemap.xml: ${schoolsCanonical}`);
 }
 
-// Verify /international/ SEO spoke
 const intlPath = path.join(distDir, INTERNATIONAL_SEO_PAGE.slug, 'index.html');
 const intlCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
-if (!fs.existsSync(intlPath)) {
-  seoErrors.push(`Missing static SEO page: dist/${INTERNATIONAL_SEO_PAGE.slug}/index.html`);
-} else {
-  const iHtml = fs.readFileSync(intlPath, 'utf8');
-  if (iHtml.includes('noindex')) {
-    seoErrors.push('Expected dist/international/index.html to be indexable (noindex tag found)');
-  }
-  if (!iHtml.includes(`rel="canonical" href="${intlCanonical}"`)) {
-    seoErrors.push(`Canonical mismatch on dist/international/index.html (expected ${intlCanonical})`);
-  }
-  const bannedIntlClaims = [
-    /£0(?![.\d])/i,
-    /£49\b/i,
-    /£99\b/i,
-    /£199\b/i,
-    /History Hub Plus/i,
-    /Request (?:Department |Primary )?Invoice/i,
-    /\bfree forever\b/i,
-    /\bZero GDPR\b/i,
-  ];
-  for (const pat of bannedIntlClaims) {
-    if (pat.test(iHtml)) {
-      seoErrors.push(`Prohibited commercial/pricing or GDPR claim (${pat}) found in dist/international/index.html`);
-    }
-  }
+if (fs.existsSync(intlPath)) {
+  seoErrors.push(`Expected mothballed page absent: dist/${INTERNATIONAL_SEO_PAGE.slug}/index.html`);
 }
-if (!sitemap.includes(`<loc>${intlCanonical}</loc>`)) {
-  seoErrors.push(`Missing from dist/sitemap.xml: ${intlCanonical}`);
-}
-if (!headersTxt.includes(`/${INTERNATIONAL_SEO_PAGE.slug}*`)) {
-  seoErrors.push(`Missing edge cache rule in _headers for /${INTERNATIONAL_SEO_PAGE.slug}*`);
-} else {
-  const intlHeaderMatch = headersTxt.match(/\/international\*[\s\S]*?(?=\n\/|$)/);
-  if (intlHeaderMatch && /noindex/i.test(intlHeaderMatch[0])) {
-    seoErrors.push('Remove X-Robots-Tag: noindex from /international* block in dist/_headers');
-  }
+if (sitemap.includes(`<loc>${intlCanonical}</loc>`)) {
+  seoErrors.push(`Mothballed URL should not be in dist/sitemap.xml: ${intlCanonical}`);
 }
 
 for (const route of SEO_UNIT_ROUTES) {

@@ -54,6 +54,13 @@ export function isStaffModeActive() {
   }
 }
 
+export const PUBLIC_PDF_UNIT_ALLOWLIST = new Set(['ks2_ww2']);
+
+export function canAccessUnitPdfs(unitId = '') {
+  if (isStaffModeActive()) return true;
+  return PUBLIC_PDF_UNIT_ALLOWLIST.has(String(unitId || '').trim());
+}
+
 export const UNIT_RESOURCES_CATALOG = {
   // ============================================================================
   // KEY STAGE 1 (INFANT PRIMARY)

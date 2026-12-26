@@ -11,6 +11,7 @@
 
 import './aqa_historic_environment.css';
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
+import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 
 const siteCache = new Map();
@@ -426,9 +427,15 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
 
     const meta = getActiveSiteMeta();
     const rawPackPdfUrl = data?.packPdfUrl || (meta?.siteId ? `/pdfs/${unitId}/${meta.siteId}_pack.pdf` : '');
-    const livePdfHref = rawPackPdfUrl ? resolvePdfUrl(rawPackPdfUrl) : '';
-    if (livePdfHref) {
-      document.querySelectorAll('[data-aqa-he-wb-link]').forEach((a) => {
+    const allowUnitPdfs = canAccessUnitPdfs(unitId);
+    const livePdfHref = allowUnitPdfs && rawPackPdfUrl ? resolvePdfUrl(rawPackPdfUrl) : '';
+    document.querySelectorAll('[data-aqa-he-wb-link]').forEach((a) => {
+      if (!allowUnitPdfs) {
+        a.style.display = 'none';
+        return;
+      }
+      a.style.display = '';
+      if (livePdfHref) {
         a.setAttribute('href', livePdfHref);
         a.setAttribute('title', `Open printable 8-page AQA ${yr} Historic Environment Pack (pp. 1–8)`);
         const kind = a.getAttribute('data-aqa-he-wb-link');
@@ -438,8 +445,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         } else {
           a.textContent = `AQA ${yr} Pack (8p)`;
         }
-      });
-    }
+      }
+    });
   }
 
   function syncStickyOffset() {
@@ -1106,7 +1113,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                 : ''
             }
             ${
-              packPdfUrl
+              packPdfUrl && canAccessUnitPdfs(unitId)
                 ? `<a class="aqa-he-pack-link" href="${esc(packPdfUrl)}" target="_blank" rel="noopener" title="Open printable 8-page PDF Study & Exam Booklet">
                     <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> <span>8-Page PDF</span>
                   </a>`

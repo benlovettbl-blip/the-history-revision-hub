@@ -1,6 +1,7 @@
 import { formatMultiPartExamStemHtml } from './engine/exam_stem_formatter.js';
 import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
+import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 
 export function getStructureStrip(questionObj, marks, unitId = '') {
@@ -1733,8 +1734,9 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     }
   }
 
-  // Render Mock Exams Section
-  if (unitData.mock_exams && unitData.mock_exams.length > 0) {
+  // Render Mock Exams Section (Staff Mode / allowlisted units only — silently hidden for public pupils)
+  const activeMockCheckUnitId = String(unitData.id || window.currentUnitId || '');
+  if (unitData.mock_exams && unitData.mock_exams.length > 0 && canAccessUnitPdfs(activeMockCheckUnitId)) {
     const activeMockUnitId = String(unitData.id || window.currentUnitId || '');
     const isAqaMocks = activeMockUnitId.startsWith('aqa_');
     const isOcrMocks = activeMockUnitId.startsWith('ocr_');

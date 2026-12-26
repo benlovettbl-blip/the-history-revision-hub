@@ -263,142 +263,35 @@ async function runSuite() {
       await page.close();
     }
 
-    // 5. /schools/ Role-Switcher Hub, /international/ Spoke, ?for= Deep-Link, Captions & Legal Pages
+    // 5. Zero-Risk Pupil Site Firewall (/schools/ & /international/ mothballed, YouTube removed, PDF gating w/ ks2_ww2 allowlist) & Legal Pages
     {
       const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
       await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      const desktopNavCheck = await page.evaluate(() => {
-        const navSchools = document.getElementById('nav-schools');
-        const headerSchools = document.getElementById('btn-header-schools');
-        const footerSchools = document.getElementById('footer-schools-link-wrap');
-        return {
-          navVisible: Boolean(navSchools && window.getComputedStyle(navSchools).display !== 'none'),
-          headerVisible: Boolean(headerSchools && window.getComputedStyle(headerSchools).display !== 'none'),
-          footerVisible: Boolean(footerSchools && window.getComputedStyle(footerSchools).display !== 'none'),
-        };
-      });
+      const firewallCheck = await page.evaluate(() => ({
+        hasNavSchools: Boolean(document.getElementById('nav-schools')),
+        hasFooterSchools: Boolean(document.getElementById('footer-schools-link-wrap')),
+        hasYoutubeLink: Boolean(document.querySelector('a[href*="youtube.com/@historystep"]')),
+      }));
 
       await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      await new Promise((r) => setTimeout(r, 400));
+      const schoolsRedirected = await page.evaluate(() => !document.querySelector('.schools-showcase-wrap'));
 
-      // Test hero anchor smooth scroll (#schools-tour) and role tab switcher (?for=primary)
-      const primaryTabBtn = await page.$('#role-tab-primary');
-      if (primaryTabBtn) await primaryTabBtn.click();
-      await new Promise((r) => setTimeout(r, 150));
-
-      const schoolsCheck = await page.evaluate(async (expectedCount) => {
-        const text = document.querySelector('.schools-showcase-wrap')?.innerText || '';
-        const banned = [
-          /£0(?![.\d])/i,
-          /£49\b/i,
-          /£99\b/i,
-          /£199\b/i,
-          /History Hub Plus/i,
-          /free forever/i,
-          /Zero GDPR/i,
-          /Request .*Invoice/i,
-        ];
-        const foundBanned = banned.filter((r) => r.test(text)).map((r) => r.toString());
-        const tabCount = document.querySelectorAll('.schools-role-tab[role="tab"]').length;
-        const primarySelected = document.getElementById('role-tab-primary')?.getAttribute('aria-selected') === 'true';
-        const primaryPanelVisible = !document.getElementById('role-panel-primary')?.hasAttribute('hidden');
-        const hasPlayOverlay = Boolean(document.getElementById('schools-tour-play-overlay'));
-        const hasCopyEmailBtn = Boolean(document.querySelector('[data-copy-email]'));
-        const hasPractitionerBar = Boolean(document.querySelector('.schools-practitioner-bar'));
-        const ks1ToggleBtn = document.querySelector('#role-panel-primary [data-subpreview-btn="ks1"]');
-        const ks2ToggleBtn = document.querySelector('#role-panel-primary [data-subpreview-btn="ks2"]');
-        const ks1DefaultActive = ks1ToggleBtn?.getAttribute('aria-pressed') === 'true';
-        const ks1GuideBtn = document.querySelector('#role-panel-primary [data-open-teacher-guide="ks1"]');
-        let ks2SwitchedOk = false;
-        let ks1ModalPdfOk = false;
-        if (ks1GuideBtn) {
-          ks1GuideBtn.click();
-          const modalLink = document.querySelector('#schools-tg-content a[href*="ks1_great_fire_of_london_teacher_quick_card.pdf"]');
-          ks1ModalPdfOk = Boolean(modalLink);
-          const dlg = document.getElementById('schools-teacher-guide-dialog');
-          if (dlg && typeof dlg.close === 'function') dlg.close();
-        }
-        if (ks2ToggleBtn) {
-          ks2ToggleBtn.click();
-          ks2SwitchedOk =
-            ks2ToggleBtn.getAttribute('aria-pressed') === 'true' &&
-            Boolean(document.querySelector('#role-panel-primary [data-open-teacher-guide="ks2"]'));
-        }
-        const urlHasForPrimary = window.location.search.includes('for=primary');
-        const tracks = Array.from(document.querySelectorAll('track[kind="captions"]')).map((t) => t.getAttribute('src') || '');
-        const trackStatuses = await Promise.all(
-          tracks.map(async (src) => {
-            try {
-              const r = await fetch(src);
-              return { src, status: r.status };
-            } catch {
-              return { src, status: 0 };
-            }
-          }),
-        );
-        return {
-          hasCoursesCount: text.includes(`${expectedCount} courses`) || text.includes(`${expectedCount} Courses`),
-          tabCount,
-          primarySelected,
-          primaryPanelVisible,
-          urlHasForPrimary,
-          hasPlayOverlay,
-          hasCopyEmailBtn,
-          hasPractitionerBar,
-          ks1DefaultActive,
-          ks2SwitchedOk,
-          ks1ModalPdfOk,
-          hasStale58Note: /58-course milestone/i.test(text),
-          coursePillCount: document.querySelectorAll('.schools-course-pill').length,
-          trackStatuses,
-          foundBanned,
-        };
-      }, EXPECTED_COURSE_COUNT);
-
-      // Verify ?for=primary deep-link directly
-      await page.goto(`${origin}/schools/?for=primary`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
-      const deepLinkOk = await page.evaluate(
-        () =>
-          document.getElementById('role-tab-primary')?.getAttribute('aria-selected') === 'true' &&
-          !document.getElementById('role-panel-primary')?.hasAttribute('hidden'),
-      );
-
-      // Verify /international/ direct route boots on International lens
       await page.goto(`${origin}/international/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
-      const intlBootOk = await page.evaluate(
-        () =>
-          document.getElementById('role-tab-international')?.getAttribute('aria-selected') === 'true' &&
-          !document.getElementById('role-panel-international')?.hasAttribute('hidden'),
-      );
+      await new Promise((r) => setTimeout(r, 400));
+      const intlRedirected = await page.evaluate(() => !document.querySelector('.schools-showcase-wrap'));
 
-      await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
-      await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      const mobileNavHidden = await page.evaluate(() => {
-        const isHidden = (el) => !el || window.getComputedStyle(el).display === 'none';
-        return (
-          isHidden(document.getElementById('nav-schools')) &&
-          isHidden(document.getElementById('btn-header-schools')) &&
-          isHidden(document.getElementById('footer-schools-link-wrap'))
-        );
-      });
+      // Desktop Weimar (Staff OFF) -> PDFs & Booklets button hidden
+      await page.goto(`${origin}/weimar-nazi-germany/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await new Promise((r) => setTimeout(r, 500));
+      const weimarPdfBtnHidden = await page.evaluate(() => !document.getElementById('unit-bar-btn-booklets'));
 
-      await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
-      const mobileSchoolsCheck = await page.evaluate(() => {
-        const tabs = Array.from(document.querySelectorAll('#schools-role-tablist .schools-role-tab'));
-        const allTabsInViewport =
-          tabs.length === 5 &&
-          tabs.every((t) => {
-            const r = t.getBoundingClientRect();
-            return r.width > 0 && r.left >= -1 && r.right <= window.innerWidth + 1;
-          });
-        return {
-          scrollWidth: document.documentElement.scrollWidth,
-          innerWidth: window.innerWidth,
-          allTabsInViewport,
-        };
+      // Desktop KS2 WW2 (Staff OFF) -> PDFs & Booklets button stays visible for January KS2 teacher
+      await page.goto(`${origin}/ks2-world-war-2/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await new Promise((r) => setTimeout(r, 500));
+      const ks2Ww2PdfBtnVisible = await page.evaluate(() => {
+        const el = document.getElementById('unit-bar-btn-booklets');
+        return Boolean(el && window.getComputedStyle(el).display !== 'none');
       });
 
       await page.goto(`${origin}/privacy.html`, { waitUntil: 'networkidle2', timeout: 30000 });
@@ -406,45 +299,22 @@ async function runSuite() {
       await page.goto(`${origin}/terms.html`, { waitUntil: 'networkidle2', timeout: 30000 });
       const termsOk = await page.evaluate(() => (document.body.innerText || '').includes('Terms of Use'));
 
-      const badTracks = schoolsCheck.trackStatuses.filter((t) => t.status !== 200);
-      if (pageErrors.length) fail('/schools/ & Legal Pages', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
-      else if (failedLocal.length) fail('/schools/ & Legal Pages', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
-      else if (!desktopNavCheck.navVisible || !desktopNavCheck.footerVisible) {
-        fail('/schools/ & Legal Pages', `Expected /schools/ links visible on desktop (nav=${desktopNavCheck.navVisible}, footer=${desktopNavCheck.footerVisible})`);
-      } else if (!mobileNavHidden) {
-        fail('/schools/ & Legal Pages', 'Expected /schools/ nav/footer entry points hidden on < 933px mobile pupil mode');
-      } else if (
-        !schoolsCheck.hasCoursesCount ||
-        schoolsCheck.tabCount !== 5 ||
-        !schoolsCheck.primarySelected ||
-        !schoolsCheck.primaryPanelVisible ||
-        !schoolsCheck.urlHasForPrimary ||
-        !schoolsCheck.hasPlayOverlay ||
-        !schoolsCheck.hasCopyEmailBtn ||
-        !schoolsCheck.hasPractitionerBar ||
-        !schoolsCheck.ks1DefaultActive ||
-        !schoolsCheck.ks2SwitchedOk ||
-        !schoolsCheck.ks1ModalPdfOk ||
-        schoolsCheck.hasStale58Note ||
-        schoolsCheck.coursePillCount !== EXPECTED_COURSE_COUNT
-      ) {
-        fail('/schools/ & Legal Pages', `Schools showcase check mismatch: ${JSON.stringify(schoolsCheck)}`);
-      } else if (schoolsCheck.trackStatuses.length < 4 || badTracks.length > 0) {
-        fail('/schools/ & Legal Pages', `WebVTT captions check failed: ${JSON.stringify(schoolsCheck.trackStatuses)}`);
-      } else if (!deepLinkOk) {
-        fail('/schools/ & Legal Pages', 'Expected /schools/?for=primary to activate Primary tab');
-      } else if (!intlBootOk) {
-        fail('/schools/ & Legal Pages', 'Expected /international/ to activate International tab');
-      } else if (schoolsCheck.foundBanned.length > 0) {
-        fail('/schools/ & Legal Pages', `Prohibited pricing/free-forever text found: ${schoolsCheck.foundBanned.join(', ')}`);
-      } else if (mobileSchoolsCheck.scrollWidth > mobileSchoolsCheck.innerWidth + 4 || !mobileSchoolsCheck.allTabsInViewport) {
-        fail('/schools/ & Legal Pages', `Mobile /schools/ check failed: ${JSON.stringify(mobileSchoolsCheck)}`);
+      if (pageErrors.length) fail('Firewall & Legal Pages', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('Firewall & Legal Pages', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (firewallCheck.hasNavSchools || firewallCheck.hasFooterSchools || firewallCheck.hasYoutubeLink) {
+        fail('Firewall & Legal Pages', `Unexpected exposed links: ${JSON.stringify(firewallCheck)}`);
+      } else if (!schoolsRedirected || !intlRedirected) {
+        fail('Firewall & Legal Pages', `Expected /schools/ & /international/ redirected (schools=${schoolsRedirected}, intl=${intlRedirected})`);
+      } else if (!weimarPdfBtnHidden) {
+        fail('Firewall & Legal Pages', 'Expected Weimar #unit-bar-btn-booklets hidden for public visitors');
+      } else if (!ks2Ww2PdfBtnVisible) {
+        fail('Firewall & Legal Pages', 'Expected ks2_ww2 #unit-bar-btn-booklets visible for January KS2 teacher');
       } else if (!privacyOk || !termsOk) {
-        fail('/schools/ & Legal Pages', 'Expected UK GDPR & Terms of Use content');
+        fail('Firewall & Legal Pages', 'Expected UK GDPR & Terms of Use content');
       } else {
         pass(
-          '/schools/ & Legal Pages',
-          `Desktop/mobile nav separation OK, ${schoolsCheck.coursePillCount} courses, 5 role tabs (2-col mobile OK), ?for=primary & /international/ OK, ${schoolsCheck.trackStatuses.length} VTT tracks 200, 0 pricing leaks, 0px mobile overflow, Privacy & Terms OK`,
+          'Firewall & Legal Pages',
+          'Zero /schools/, /international/, or YouTube footer links; /schools/ & /international/ redirect to dashboard; Weimar PDFs hidden; ks2_ww2 PDFs open; Privacy & Terms OK',
         );
       }
       await page.close();

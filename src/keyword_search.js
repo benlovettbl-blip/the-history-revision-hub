@@ -4,7 +4,7 @@
  * key historical figures, chronology milestones, and syllabus lessons.
  */
 
-import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { UNIT_RESOURCES_CATALOG, isStaffModeActive, canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
@@ -1068,8 +1068,8 @@ function searchCurriculumWithCounts(
     if (enforceKs2SafeguardFence) {
       if (item.type === 'exam' || !isKs2UnitId(item.unitId)) continue;
     }
-    // Hide printable PDF booklet downloads from mobile pupil search
-    if (isMobilePupilSearch && item.type === 'resource' && item.resourceKind === 'booklet') {
+    // Hide printable PDF booklet downloads from public pupil search (Staff Mode + ks2_ww2 allowlist only)
+    if (!canAccessUnitPdfs(item.unitId) && item.type === 'resource' && item.resourceKind === 'booklet') {
       continue;
     }
     if (isKs1PortalActive && item.stageBadge !== 'Key Stage 1') {

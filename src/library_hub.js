@@ -8,7 +8,7 @@
 
 import './library_hub.css';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
-import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext, isKs2PortalSession } from './utils/ks2_mode.js';
 import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { openReadingShareModal } from './guided_reading.js';
@@ -251,10 +251,14 @@ export async function renderLibraryView(options = {}) {
                               <i class="fa-solid fa-book-open" aria-hidden="true"></i>
                               <span>${isKs2Locked ? 'Start Reading' : `Open Stories (${u.n})`}</span>
                             </button>
-                            <button type="button" class="hh-lib-btn-ghost" data-action="open-anthology-pdf" data-unit="${esc(u.id)}">
+                            ${
+                              canAccessUnitPdfs(u.id)
+                                ? `<button type="button" class="hh-lib-btn-ghost" data-action="open-anthology-pdf" data-unit="${esc(u.id)}">
                               <i class="fa-solid fa-file-pdf" style="color: #dc2626;" aria-hidden="true"></i>
                               <span>Anthology PDF</span>
-                            </button>
+                            </button>`
+                                : ''
+                            }
                           </div>
                         </div>
                       </article>
@@ -359,7 +363,9 @@ export async function renderLibraryView(options = {}) {
                 ${
                   isKs2Locked
                     ? 'Explore true stories, classic myths, and real voices from Prehistory to World War II — all read aloud by British narrators.'
-                    : 'Every voiced read-aloud companion and printable Anthology PDF in one chronological reading room — grab a 5-minute story, print A4, or copy a zero-login homework link.'
+                    : isStaffModeActive()
+                      ? 'Every voiced read-aloud companion and printable Anthology PDF in one chronological reading room — grab a 5-minute story, print A4, or copy a zero-login homework link.'
+                      : 'Every voiced read-aloud companion in one chronological reading room — explore true stories, classic literature, and eyewitness voices with British narration.'
                 }
               </p>
             </div>
@@ -377,7 +383,7 @@ export async function renderLibraryView(options = {}) {
           <div class="hh-lib-stats">
             <span class="hh-lib-stat-pill">${allUnits.length} ${isKs2Locked ? 'Topics' : 'Units'}</span>
             <span class="hh-lib-stat-pill">${allStories.length} Voiced Stories</span>
-            <span class="hh-lib-stat-pill">${allUnits.length} Printable Anthology PDFs</span>
+            ${isStaffModeActive() ? `<span class="hh-lib-stat-pill">${allUnits.length} Printable Anthology PDFs</span>` : ''}
             <span class="hh-lib-stat-pill">Zero Login &middot; Free UK Audio</span>
           </div>
         </header>

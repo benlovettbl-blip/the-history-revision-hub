@@ -8,6 +8,7 @@
 
 import { state } from './state.js';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
+import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 import { primeAudioElementForIos, tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 
 let sharedReaderAudioEl = null;
@@ -3480,9 +3481,15 @@ async function loadAndDisplaySpread() {
 
     const btnDownload = document.getElementById('reader-btn-download');
     if (btnDownload) {
-      btnDownload.href = resolvePdfUrl(bundle.ktData.pdfUrl);
-      const dlSuffix = currentReader.ktId === 'MAIN' ? '' : `_${currentReader.ktId}`;
-      btnDownload.download = `${currentReader.unitId}_textbook${dlSuffix}.pdf`;
+      if (canAccessUnitPdfs(currentReader.unitId)) {
+        btnDownload.href = resolvePdfUrl(bundle.ktData.pdfUrl);
+        const dlSuffix = currentReader.ktId === 'MAIN' ? '' : `_${currentReader.ktId}`;
+        btnDownload.download = `${currentReader.unitId}_textbook${dlSuffix}.pdf`;
+        btnDownload.style.display = 'inline-flex';
+      } else {
+        btnDownload.removeAttribute('href');
+        btnDownload.style.display = 'none';
+      }
     }
 
     renderFilmstrip(bundle.ktData);

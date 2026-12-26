@@ -947,7 +947,7 @@ export function initNavigationUI() {
               : pathIsLibrary
                 ? 'library'
                 : pathIsSchools
-                  ? 'schools'
+                  ? 'dashboard'
                   : pathUnlisted || null);
       const urlUnit = currentUrlParams.get('unit') || pathUnit;
       const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
@@ -1553,8 +1553,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'departments' ||
     rawView === 'for-departments'
   ) {
-    viewName = 'schools';
+    // Mothballed during zero-risk pupil site firewall: redirect silently to Home Dashboard
+    viewName = 'dashboard';
     param = null;
+    if (typeof window !== 'undefined' && (isSchoolsPathname(window.location.pathname) || isInternationalPathname(window.location.pathname))) {
+      try {
+        window.history.replaceState({ view: 'dashboard', unitId: null }, '', '/');
+      } catch (_) {}
+    }
   } else if (
     rawView === 'escape-rooms' ||
     rawView === 'escape-room' ||
@@ -2495,16 +2501,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   if (viewName === 'dashboard' || viewName === 'profile') {
     renderDashboard();
   } else if (viewName === 'schools') {
-    const { renderSchoolsShowcase } = await import('./schools_showcase.js');
-    const isIntlRoute = Boolean(
-      options?.internationalRoute ||
-        (!options?.forceSchoolsPath &&
-          typeof window !== 'undefined' &&
-          isInternationalPathname(window.location.pathname)),
-    );
-    renderSchoolsShowcase({
-      initialRoleOverride: isIntlRoute ? 'international' : options?.role || '',
-    });
+    // Mothballed: always fall back to Home Dashboard (never dynamically load schools_showcase.js)
+    renderDashboard();
   } else if (viewName === 'escape-rooms') {
     const { renderResearchLabsGallery } = await import('./research_labs_gallery.js');
     renderResearchLabsGallery({ ...(options || {}), lab: 'escape-rooms' });

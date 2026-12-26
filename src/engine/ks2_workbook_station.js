@@ -13,6 +13,7 @@ import {
 } from './lesson_exam_practice_panel.js';
 import { renderSpeakableVocabChipHTML } from './lesson_renderer_helpers.js';
 import { resolvePdfUrl } from './assets.js';
+import { canAccessUnitPdfs } from '../data/unit_resources_catalog.js';
 
 const ks2WbUnitCache = new Map();
 const ks2WbPendingFetches = new Map();
@@ -855,10 +856,14 @@ function renderStationInner(unitId, lesson, currentIndex, unitJson) {
         <i class="fa-solid fa-book-open" style="color: #059669;"></i>
         Full Booklet: ${escHtml(lessonEntry.bookletSpread)} &bull; Loose Worksheet: 2-sided A4
       </span>
-      <span class="ks2-wb-pdf-links no-print">
+      ${
+        canAccessUnitPdfs(unitId)
+          ? `<span class="ks2-wb-pdf-links no-print">
         ${lessonEntry.looseWorksheetPdfUrl ? `<a class="ks2-wb-pdf-link" href="${escHtml(resolvePdfUrl(lessonEntry.looseWorksheetPdfUrl))}" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Open Loose Lesson PDF</a>` : ''}
         ${unitJson.illustratedPdfUrl ? `<a class="ks2-wb-pdf-link" href="${escHtml(resolvePdfUrl(unitJson.illustratedPdfUrl))}" target="_blank" rel="noopener"><i class="fa-solid fa-book"></i> Full Illustrated PDF</a>` : ''}
-      </span>
+      </span>`
+          : ''
+      }
     </div>
   `;
 

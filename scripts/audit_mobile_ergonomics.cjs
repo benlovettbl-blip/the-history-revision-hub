@@ -20,8 +20,7 @@ const TARGET_ROUTES = [
   { name: 'GCSE Middle East Lesson', path: '/?unit=cme_new&lesson=1' },
   { name: 'GCSE Weimar Germany Lesson', path: '/?unit=weimar_nazi_germany&lesson=1' },
   { name: 'Quizzing Hub', path: '/?view=quizzing' },
-  { name: 'GCSE Exam Practice Hub', path: '/?view=mock-exams&unit=weimar_nazi_germany' },
-  { name: 'Schools Showcase', path: '/schools/' }
+  { name: 'GCSE Exam Practice Hub', path: '/?view=mock-exams&unit=weimar_nazi_germany' }
 ];
 
 const MIME_TYPES = {

@@ -208,7 +208,6 @@ function seoCoursePagesPlugin() {
               <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
               <a href="/research-labs/causal-bridge/" style="margin-right: 12px;">Causal Bridge Lab</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
-              <a href="/schools/" style="font-weight: 700; margin-right: 12px;">For UK Schools &amp; HoDs</a>
               <a href="/about" style="margin-right: 12px;">About &amp; Standards</a>
               <a href="/privacy" style="margin-right: 12px;">Privacy &amp; Cookies</a>
               <a href="/terms" style="margin-right: 12px;">Terms of Use</a>
@@ -775,208 +774,7 @@ function seoCoursePagesPlugin() {
         });
       }
 
-      // 3. Generate dedicated static SEO page for /schools/ (non-commercial pedagogy & curriculum showcase)
-      const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
-      const gcseRoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('GCSE')).length;
-      const edexcelCount = SEO_UNIT_ROUTES.filter(
-        (r) => r.keyStage.startsWith('GCSE') && r.examBoard.includes('Edexcel'),
-      ).length;
-      const aqaCount = SEO_UNIT_ROUTES.filter(
-        (r) => r.keyStage.startsWith('GCSE') && r.examBoard.includes('AQA'),
-      ).length;
-      const ocrCount = SEO_UNIT_ROUTES.filter(
-        (r) => r.keyStage.startsWith('GCSE') && r.examBoard.includes('OCR'),
-      ).length;
-      const ks3RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 3')).length;
-      const ks2RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 2')).length;
-      const ks1RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 1')).length;
-      const igcseRoutesList = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('IGCSE'));
-      const igcseRoutesCount = igcseRoutesList.length;
-      const igcseCieCount = igcseRoutesList.filter((r) => r.examBoard.includes('Cambridge')).length;
-      const igcseEdexcelCount = igcseRoutesList.filter((r) => r.examBoard.includes('Edexcel')).length;
-      const totalRoutesCount = SEO_UNIT_ROUTES.length;
-      let totalSchoolsLessons = 0;
-      let totalSchoolsBlocks = 0;
-      let totalSchoolsLiterary = 0;
-      for (const r of SEO_UNIT_ROUTES) {
-        const rec = db[r.unitId];
-        const u = (rec && (rec.data || rec)) || {};
-        const ls = u.lessons || u.subtopics || [];
-        totalSchoolsLessons += ls.length;
-        for (const l of ls) {
-          totalSchoolsBlocks += (l.narrative_blocks || []).length;
-        }
-        if (Array.isArray(u.guided_reading)) {
-          totalSchoolsLiterary += u.guided_reading.length;
-        } else if (u.guided_reading && Array.isArray(u.guided_reading.stories)) {
-          totalSchoolsLiterary += u.guided_reading.stories.length;
-        }
-      }
-      const schoolsSchema = {
-        '@context': 'https://schema.org',
-        '@graph': [
-          {
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
-              { '@type': 'ListItem', position: 2, name: SCHOOLS_SEO_PAGE.heading, item: schoolsCanonical },
-            ],
-          },
-          {
-            '@type': 'WebPage',
-            name: SCHOOLS_SEO_PAGE.seoTitle,
-            description: SCHOOLS_SEO_PAGE.metaDescription,
-            url: schoolsCanonical,
-            inLanguage: 'en-GB',
-            about: {
-              '@type': 'EducationalOrganization',
-              name: 'HistoryStep',
-              url: `${SITE_ORIGIN}/`,
-              email: 'contact@historystep.co.uk',
-            },
-          },
-        ],
-      };
-      const schoolsOgImage = `${SITE_ORIGIN}/images/schools_showcase/poster_schools_tour_v2.webp`;
-      const schoolsBodyHtml = `
-          <article class="seo-schools-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
-            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
-            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
-            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">No Student Logins &bull; Print-Ready Booklets &bull; Studio Audio</h2>
-            <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
-              <li><strong>NEW &mdash; 17/17 Edexcel GCSE 1-Min Revision Trios (281 Lessons, 2,529 1-to-1 Card Backs):</strong> Zero-cookie Hide &amp; Blurt British studio audio player (<a href="/weimar-nazi-germany/?recap=lesson_1_1">try Weimar Lesson 1.1 live</a>), saddle-stitch Revision Pack PDFs, and 1-cut duplex A5 Revision Cards.</li>
-              <li><strong>100% Verified Museum Archives &bull; Zero AI Art:</strong> 9,565 registered museum and archive source entries published openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
-              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks1RoutesCount} Key Stage 1 Primary units, ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, ${gcseRoutesCount} UK GCSE (9–1) units (${edexcelCount} Edexcel 1HI0, ${aqaCount} AQA 8145 incl. 2027–2029 rotating Historic Environment packs, ${ocrCount} OCR Ancient History J198), and ${igcseRoutesCount} International GCSE units (${igcseCieCount} Cambridge 0470/0977 &amp; ${igcseEdexcelCount} Edexcel 4HI1).</li>
-              <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Read-Aloud Literary Companions:</strong> British studio narration with sentence highlighting, Calm Read, Easy Read, coloured reading overlays, and local-only Laptop Coach Lens drafts.</li>
-              <li><strong>Beyond Worksheets:</strong> <strong>The Library</strong> (read-aloud stories), <strong>The Museum</strong> (curated artefact audio close-looks), <strong>The Gallery</strong> (two-voice artwork tours), <strong>4 Step Into</strong> narrated field trips (1666 London, Wartime London, Ypres &amp; Divided Berlin), and <em>Catch the AI</em> claim audits.</li>
-              <li><strong>Four Separate Print Booklets Per Course:</strong> Narrative Reading Textbooks, photocopy-ready Pupil Workbooks with Teacher Copies, Retrieval Quiz Packs, and Timed GCSE/IGCSE Mock Papers with Grade 9 exemplars.</li>
-            </ul>
-            <p style="margin-bottom: 20px;"><strong>Open Department Pilots:</strong> Want to trial a unit with your department and share feedback? Email <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a>. International school? <a href="/international/"><strong>Explore Cambridge 0470 &amp; Edexcel 4HI1</strong></a>. Home educating in the UK? <a href="/home-ed/"><strong>View our Home Education guide</strong></a>.</p>
-            <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
-              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
-              <a href="/international/" style="font-weight: 700; margin-right: 14px;">International Schools (IGCSE)</a>
-              <a href="/home-ed/" style="font-weight: 700; margin-right: 14px;">Home Education</a>
-              <a href="/library/" style="margin-right: 14px;">The Library</a>
-              <a href="/research-labs/" style="margin-right: 14px;">History Research Labs</a>
-              <a href="/privacy" style="margin-right: 14px;">Privacy &amp; Cookies</a>
-              ${SEO_UNIT_ROUTES.map((r) => `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`).join('\n              ')}
-            </nav>
-          </article>`;
-      const schoolsHtml = baseHtml
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(SCHOOLS_SEO_PAGE.seoTitle)}</title>`)
-        .replace(
-          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
-          `<meta name="description" content="${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}" />`,
-        )
-        .replace(
-          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
-          `<link rel="canonical" href="${escapeHtml(schoolsCanonical)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:title" content="${escapeHtml(SCHOOLS_SEO_PAGE.seoTitle)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:description" content="${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:url" content="${escapeHtml(schoolsCanonical)}" />`,
-        )
-        .replace(
-          '</head>',
-          `    <meta property="og:image" content="${escapeHtml(schoolsOgImage)}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${escapeHtml(SCHOOLS_SEO_PAGE.seoTitle)}" />\n    <meta name="twitter:description" content="${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}" />\n    <meta name="twitter:image" content="${escapeHtml(schoolsOgImage)}" />\n    <script type="application/ld+json">${JSON.stringify(schoolsSchema)}</script>\n  </head>`,
-        )
-        .replace(
-          /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
-          `<div class="content-container" id="main-content" tabindex="-1">${schoolsBodyHtml}\n        </div>`,
-        );
-      const schoolsOutDir = path.join(distDir, SCHOOLS_SEO_PAGE.slug);
-      fs.mkdirSync(schoolsOutDir, { recursive: true });
-      fs.writeFileSync(path.join(schoolsOutDir, 'index.html'), schoolsHtml, 'utf8');
-
-      // 3a. Generate dedicated static SEO page for /international/ (Cambridge IGCSE 0470/0977 & Edexcel 4HI1)
-      const internationalCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
-      const internationalSchema = {
-        '@context': 'https://schema.org',
-        '@graph': [
-          {
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
-              { '@type': 'ListItem', position: 2, name: INTERNATIONAL_SEO_PAGE.heading, item: internationalCanonical },
-            ],
-          },
-          {
-            '@type': 'WebPage',
-            name: INTERNATIONAL_SEO_PAGE.seoTitle,
-            description: INTERNATIONAL_SEO_PAGE.metaDescription,
-            url: internationalCanonical,
-            inLanguage: 'en-GB',
-            about: {
-              '@type': 'EducationalOrganization',
-              name: 'HistoryStep',
-              url: `${SITE_ORIGIN}/`,
-              email: 'contact@historystep.co.uk',
-            },
-          },
-        ],
-      };
-      const internationalBodyHtml = `
-          <article class="seo-international-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
-            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(INTERNATIONAL_SEO_PAGE.heading)}</h1>
-            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}</p>
-            <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
-              <li><strong>${igcseRoutesCount} Complete IGCSE Courses:</strong> ${igcseCieCount} Cambridge IGCSE (0470/0977) units &amp; ${igcseEdexcelCount} Pearson Edexcel International GCSE (4HI1) units with full textbooks, workbooks, Teacher Copies, and retrieval packs.</li>
-              <li><strong>Built for EAL Cohorts:</strong> British studio read-aloud audio with live sentence highlighting, click-to-open glossaries, Calm Read, and local-only Laptop Coach Lens writing checks.</li>
-              <li><strong>Zero Overseas Textbook Shipping:</strong> Print PDF booklets locally or teach 100% digitally on school Chromebooks, iPads, and laptops &mdash; zero student logins.</li>
-              <li><strong>Verified Museum Archives (0% AI Art):</strong> Logged openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
-            </ul>
-            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">All ${igcseRoutesCount} IGCSE Courses</h2>
-            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 20px;">
-              ${igcseRoutesList.map((r) => `<li><a href="/${escapeHtml(r.slug)}/"><strong>${escapeHtml(r.heading)}</strong></a> &mdash; ${escapeHtml(r.examBoard)}</li>`).join('\n              ')}
-            </ul>
-            <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
-              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
-              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">For Schools &amp; HoDs</a>
-              <a href="/home-ed/" style="margin-right: 14px;">Home Education</a>
-              <a href="/privacy">Privacy &amp; Cookies</a>
-            </nav>
-          </article>`;
-      const internationalHtml = baseHtml
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(INTERNATIONAL_SEO_PAGE.seoTitle)}</title>`)
-        .replace(
-          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
-          `<meta name="description" content="${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}" />`,
-        )
-        .replace(
-          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
-          `<link rel="canonical" href="${escapeHtml(internationalCanonical)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:title" content="${escapeHtml(INTERNATIONAL_SEO_PAGE.seoTitle)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:description" content="${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:url" content="${escapeHtml(internationalCanonical)}" />`,
-        )
-        .replace(
-          '</head>',
-          `    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(internationalSchema)}</script>\n  </head>`,
-        )
-        .replace(
-          /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
-          `<div class="content-container" id="main-content" tabindex="-1">${internationalBodyHtml}\n        </div>`,
-        );
-      const intlOutDir = path.join(distDir, INTERNATIONAL_SEO_PAGE.slug);
-      fs.mkdirSync(intlOutDir, { recursive: true });
-      fs.writeFileSync(path.join(intlOutDir, 'index.html'), internationalHtml, 'utf8');
+      // 3. /schools/ and /international/ mothballed during zero-risk pupil site firewall (302 -> / via _redirects)
 
       // 3b. Generate dedicated static SEO gallery page for /escape-rooms/ + 10 individual topic-searchable mission pages
       const escapeGalleryCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/`;
@@ -1022,7 +820,6 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
-              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">For UK Schools &amp; HoDs</a>
               <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
@@ -1196,7 +993,6 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
-              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">For UK Schools &amp; HoDs</a>
               <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
@@ -1393,7 +1189,6 @@ function seoCoursePagesPlugin() {
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
-              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">For UK Schools &amp; HoDs</a>
               <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
@@ -1435,8 +1230,6 @@ function seoCoursePagesPlugin() {
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
-        `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(SCHOOLS_SEO_PAGE.priority)}</priority>\n  </url>`,
-        `  <url>\n    <loc>${internationalCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(INTERNATIONAL_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${libraryHubCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${escapeHtml(LIBRARY_HUB_SEO.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/about</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.65</priority>\n  </url>`,
@@ -1473,7 +1266,7 @@ function seoCoursePagesPlugin() {
       }
 
       console.log(
-        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As, ${totalIndexedSources} indexed primary sources) + /schools/ + /library/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 7} URLs) in dist/.`,
+        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As, ${totalIndexedSources} indexed primary sources) + /library/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 5} URLs) in dist/.`,
       );
     },
   };

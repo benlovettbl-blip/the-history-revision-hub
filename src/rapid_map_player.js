@@ -14,6 +14,7 @@
  */
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
+import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
 
 export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'british_america', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society']);
 export const RAPID_MAP_COUNTS = {
@@ -2536,9 +2537,10 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
   activeState.ktFilter = 'ALL';
   activeState.speed = readSessionSpeed();
   updateSpeedUi();
+  const allowPdfs = canAccessUnitPdfs(unitId);
   const printPackBtn = modal.querySelector('#hrm-btn-print-pack');
   if (printPackBtn) {
-    const packPath = RAPID_REVISION_PACK_PDFS[unitId];
+    const packPath = allowPdfs ? RAPID_REVISION_PACK_PDFS[unitId] : null;
     if (packPath) {
       printPackBtn.setAttribute('href', resolvePdfUrl(packPath));
       printPackBtn.style.display = 'inline-flex';
@@ -2549,7 +2551,7 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
   }
   const printCardsBtn = modal.querySelector('#hrm-btn-print-cards');
   if (printCardsBtn) {
-    const cardsPath = RAPID_REVISION_CARDS_PDFS[unitId];
+    const cardsPath = allowPdfs ? RAPID_REVISION_CARDS_PDFS[unitId] : null;
     if (cardsPath) {
       printCardsBtn.setAttribute('href', resolvePdfUrl(cardsPath));
       printCardsBtn.style.display = 'inline-flex';
