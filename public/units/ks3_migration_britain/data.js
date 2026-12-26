@@ -135,14 +135,14 @@ export default {
           "tier": "3"
         }
       ],
-      "vocab_cloze_text": "Roman soldiers lived in a northern __garrison__ along Hadrian’s Wall. Many troops were __auxiliary__ fighters from Africa, Syria, and Gaul who hoped to earn Roman citizenship. Historians learn about their daily lives through __archaeology__, such as graves, thin wooden letters, and carved stones. Later monks recorded raids in a yearly __chronicle__. When Viking families stayed to farm and trade, they built a rich town at __Jorvik__ inside the __Danelaw__.",
+      "vocab_cloze_text": "Roman soldiers lived in a northern [Garrison] along Hadrian’s Wall. Many troops were [Auxiliary] fighters from Africa, Syria, and Gaul who hoped to earn Roman citizenship. Historians learn about their daily lives through [Archaeology], such as graves, thin wooden letters, and carved stones. Later monks recorded raids in a yearly [Chronicle]. When Viking families stayed to farm and trade, they built a rich town at [Jorvik] inside the [Danelaw].",
       "narrative_blocks": [
         {
           "act": 1,
           "title": "Soldiers From Across the Empire (AD 43–250)",
           "theme_heading": "Soldiers From Across the Empire (AD 43–250)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes prove Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes prove Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
@@ -238,8 +238,8 @@ export default {
           "act": 2,
           "title": "Love, Trade & Graves on the Tyne (2nd–4th Century)",
           "theme_heading": "Love, Trade & Graves on the Tyne (2nd–4th Century)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Graves and tombstones tell quieter human stories than army rolls. At <strong>Arbeia</strong> port near the Tyne, a carved stone remembers <strong>Regina</strong>, a British woman who died at thirty. Her husband, <strong>Barates</strong>, came from Syria to sell banners to the army.</p><p class=\"prose-p\">Near York, <strong>archaeology</strong> uncovered another rich grave filled with ivory bangles and jet beads. Bone tests show the young woman had North African roots. Even far from Rome, families mixed across borders and made Britain home.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Graves and tombstones tell quieter human stories than army rolls. At <strong>Arbeia</strong> port near the Tyne, a carved stone remembers <strong>Regina</strong>, a British woman who died at thirty. Her husband, <strong>Barates</strong>, came from Syria to sell banners to the army.</p><p class=\"prose-p\">Near York, <strong>archaeology</strong> uncovered another rich grave filled with ivory bangles and jet beads. Bone tests show the young woman had North African roots. Even far from Rome, families mixed across borders and made Britain home.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At <strong>Arbeia</strong> port near the Tyne, a grieving husband paid for a finely carved limestone grave. <strong>Barates</strong> had travelled from Syria to sell banners to the army. His stone kept alive the name of <strong>Regina</strong>, his British wife who died at thirty.</p><p class=\"prose-p\">Further south near York, <strong>archaeology</strong> uncovered the grave of the <strong>Ivory Bangle Lady</strong>, buried with ivory bangles and jet beads. Bone tests showed she had North African roots, proving families crossed borders to make Britain home.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At <strong>Arbeia</strong> port near the Tyne, a grieving husband paid for a finely carved limestone grave. <strong>Barates</strong> had travelled from Syria to sell banners to the army. His stone kept alive the name of <strong>Regina</strong>, his British wife who died at thirty.</p><p class=\"prose-p\">Further south near York, <strong>archaeology</strong> uncovered the grave of the <strong>Ivory Bangle Lady</strong>, buried with ivory bangles and jet beads. Bone tests showed she had North African roots, proving families crossed borders to make Britain home.</p>",
           "isReversed": true,
           "sources": []
         },
@@ -247,8 +247,8 @@ export default {
           "act": 3,
           "title": "New Farms After Rome Left (c. AD 410–650)",
           "theme_heading": "New Farms After Rome Left (c. AD 410–650)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Roman rule in Britain ended around <strong>AD 410</strong> when troops marched south to defend Italy. Within fifty years, boats from Denmark and northern Germany carried <strong>Anglo-Saxon</strong> families across the North Sea. Some fought British kings, while many more arrived seeking dry farmland.</p><p class=\"prose-p\">At <strong>West Stow</strong> in Suffolk, diggers found wooden halls, loom weights, and grain pits. Over time, newcomers married local Britons and shaped Old English speech, place names, and village life.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Roman rule in Britain ended around <strong>AD 410</strong> when troops marched south to defend Italy. Within fifty years, boats from Denmark and northern Germany carried <strong>Anglo-Saxon</strong> families across the North Sea. Some fought British kings, while many more arrived seeking dry farmland.</p><p class=\"prose-p\">At <strong>West Stow</strong> in Suffolk, diggers found wooden halls, loom weights, and grain pits. Over time, newcomers married local Britons and shaped Old English speech, place names, and village life.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Roman legions withdrew from Britain around <strong>AD 410</strong> to defend a crumbling heartland in Italy. Within fifty years, wooden boats from Denmark and northern Germany carried <strong>Anglo-Saxon</strong> families across the grey North Sea. Some fought British kings, while many more sought dry farmland.</p><p class=\"prose-p\">At <strong>West Stow</strong> in Suffolk, diggers later uncovered timber halls, clay loom weights, and deep grain pits. Over time, newcomers married local Britons and shaped Old English speech, place names, and village life.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Roman legions withdrew from Britain around <strong>AD 410</strong> to defend a crumbling heartland in Italy. Within fifty years, wooden boats from Denmark and northern Germany carried <strong>Anglo-Saxon</strong> families across the grey North Sea. Some fought British kings, while many more sought dry farmland.</p><p class=\"prose-p\">At <strong>West Stow</strong> in Suffolk, diggers later uncovered timber halls, clay loom weights, and deep grain pits. Over time, newcomers married local Britons and shaped Old English speech, place names, and village life.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
@@ -259,8 +259,8 @@ export default {
           "act": 4,
           "title": "Raiders Who Became Town Builders (793–950)",
           "theme_heading": "Raiders Who Became Town Builders (793–950)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Sleek oak longships appeared through sea mist off <strong>Lindisfarne</strong> in <strong>793</strong>. Monks wrote in terror about Vikings stealing silver and burning books. Yet raids were only half the story of Scandinavian migration to Britain.</p><p class=\"prose-p\">In <strong>866</strong>, Danish forces seized York and renamed it <strong>Jorvik</strong>. Inside the <strong>Danelaw</strong>, settlers carved deer antlers into combs, stitched leather shoes, and farmed rich river valleys. Earlier Anglo-Saxon craft was still prized nearby, seen in the fine iron helmet found at Coppergate in York.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Sleek oak longships appeared through sea mist off <strong>Lindisfarne</strong> in <strong>793</strong>. Monks wrote in terror about Vikings stealing silver and burning books. Yet raids were only half the story of Scandinavian migration to Britain.</p><p class=\"prose-p\">In <strong>866</strong>, Danish forces seized York and renamed it <strong>Jorvik</strong>. Inside the <strong>Danelaw</strong>, settlers carved deer antlers into combs, stitched leather shoes, and farmed rich river valleys. Earlier Anglo-Saxon craft was still prized nearby, seen in the fine iron helmet found at Coppergate in York.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Sleek oak longships slipped through sea mist off <strong>Lindisfarne</strong> in <strong>793</strong>. Terrified monks wrote of Viking raiders seizing silver and burning sacred books. Yet fierce coastal raids told only half the story of Scandinavian arrivals in Britain.</p><p class=\"prose-p\">In <strong>866</strong>, Danish forces captured York and renamed the busy port <strong>Jorvik</strong>. Inside the <strong>Danelaw</strong>, settlers carved deer antlers into combs, stitched leather shoes, and farmed fertile valleys. Fine Anglo-Saxon craft endured nearby too, shown by the iron helmet found at Coppergate in York.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Sleek oak longships slipped through sea mist off <strong>Lindisfarne</strong> in <strong>793</strong>. Terrified monks wrote of Viking raiders seizing silver and burning sacred books. Yet fierce coastal raids told only half the story of Scandinavian arrivals in Britain.</p><p class=\"prose-p\">In <strong>866</strong>, Danish forces captured York and renamed the busy port <strong>Jorvik</strong>. Inside the <strong>Danelaw</strong>, settlers carved deer antlers into combs, stitched leather shoes, and farmed fertile valleys. Fine Anglo-Saxon craft endured nearby too, shown by the iron helmet found at Coppergate in York.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
@@ -271,8 +271,8 @@ export default {
           "act": 5,
           "title": "Putting Stone, Soil & Ink Together (c. 900–1066)",
           "theme_heading": "Putting Stone, Soil & Ink Together (c. 900–1066)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Why do historians read objects beside books? A frightened monk’s <strong>chronicle</strong> turns every newcomer into a cruel enemy. Meanwhile, a tombstone, a leather shoe, or a bone comb tells of trade, craft, and quiet family homes.</p><p class=\"prose-p\">Even before <strong>1066</strong>, Britain was already shaped by Romans, North Africans, Syrians, Anglo-Saxons, and Vikings living side by side. Reading stone, soil, and ink together shows the full picture of early arrivals.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Why do historians read objects beside books? A frightened monk’s <strong>chronicle</strong> turns every newcomer into a cruel enemy. Meanwhile, a tombstone, a leather shoe, or a bone comb tells of trade, craft, and quiet family homes.</p><p class=\"prose-p\">Even before <strong>1066</strong>, Britain was already shaped by Romans, North Africans, Syrians, Anglo-Saxons, and Vikings living side by side. Reading stone, soil, and ink together shows the full picture of early arrivals.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Written pages alone painted a one-sided picture of early Britain. A frightened monk’s <strong>chronicle</strong> turned every newcomer into a cruel enemy with fire and sword. Buried objects told a much quieter human tale of craft, trade, and shared roofs.</p><p class=\"prose-p\">Regina’s stone at Arbeia, timber halls at West Stow, and antler combs from Jorvik each carried voices that books left out.</p><p class=\"prose-p\">Long before <strong>1066</strong>, Romans, North Africans, Syrians, Anglo-Saxons, and Vikings had already shaped Britain side by side. Reading stone, soil, and ink together revealed the full story of early arrivals.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Written pages alone painted a one-sided picture of early Britain. A frightened monk’s <strong>chronicle</strong> turned every newcomer into a cruel enemy with fire and sword. Buried objects told a much quieter human tale of craft, trade, and shared roofs.</p><p class=\"prose-p\">Regina’s stone at Arbeia, timber halls at West Stow, and antler combs from Jorvik each carried voices that books left out.</p><p class=\"prose-p\">Long before <strong>1066</strong>, Romans, North Africans, Syrians, Anglo-Saxons, and Vikings had already shaped Britain side by side. Reading stone, soil, and ink together revealed the full story of early arrivals.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -298,7 +298,7 @@ export default {
               }
             ],
             "discussion_prompt": "Which type of evidence gives the fairest picture of everyday migrant life—a monk’s chronicle or a grave find?",
-            "prose_hash": "f84cdc6752fe"
+            "prose_hash": "5db5ad8fb9ab"
           }
         }
       ],
@@ -915,31 +915,67 @@ export default {
       "prologue": "Stone masons hoisted white Caen blocks high above the muddy Thames. Below them stood conquered Saxons, French-speaking lords, Jewish lenders from Rouen, and Flemish merchants buying bags of raw English wool.",
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Which northern Roman fort held wooden letters showing a diverse garrison?",
-            "answer": "Vindolanda",
-            "explanation": "Wet soil at Vindolanda preserved thin wooden ink letters sent to troops near Hadrian’s Wall."
+            "stage": 1,
+            "question": "What kind of source found at Vindolanda showed daily soldier life on Hadrian’s Wall?",
+            "answer": "Thin wooden ink letters",
+            "explanation": "Damp soil at Vindolanda preserved hundreds of thin birch wooden writing tablets."
           },
           {
-            "question": "Who was the Syrian flag seller buried beside his wife Regina at Arbeia?",
-            "answer": "Barates",
-            "explanation": "Barates came from Syria and raised a carved stone tombstone to his British wife Regina."
+            "stage": 1,
+            "question": "Where did the Aurelian Moors come from before serving Rome in northern Britain?",
+            "answer": "North Africa",
+            "explanation": "The Aurelian Moors were an auxiliary unit originally raised in North Africa."
           },
           {
-            "question": "In what year did Vikings raid the monastery at Lindisfarne?",
-            "answer": "793",
-            "explanation": "The 793 raid shocked monastic writers across northern Britain."
+            "stage": 1,
+            "question": "What was the job of Barates, the husband remembered on Regina’s tombstone?",
+            "answer": "Banner seller",
+            "explanation": "Barates came from Palmyra in Syria and sold flags and banners to the Roman army."
           },
           {
-            "question": "What Viking trading town grew out of York after 866?",
-            "answer": "Jorvik",
-            "explanation": "York became Jorvik, famous for leatherwork, antler combs, and river trade."
+            "stage": 1,
+            "question": "At which Roman supply fort near the River Tyne was Regina’s stone found?",
+            "answer": "Arbeia",
+            "explanation": "Arbeia at South Shields guarded the sea mouth of the Tyne supplying Hadrian’s Wall."
           },
           {
-            "question": "Name one way physical archaeology corrects a fearful written chronicle.",
-            "answer": "It shows everyday farming, crafts, and peaceful family homes.",
-            "explanation": "Chronicles often highlight battles, whereas objects reveal daily life and trade."
+            "stage": 1,
+            "question": "What did bone tests on the young woman buried with ivory bangles near York show?",
+            "answer": "She had North African roots",
+            "explanation": "Archaeological study of the rich York burial indicated North African ancestry."
+          },
+          {
+            "stage": 1,
+            "question": "Around which year did Roman rule in Britain come to an end?",
+            "answer": "AD 410",
+            "explanation": "Roman soldiers withdrew around AD 410 to defend other borders of the empire."
+          },
+          {
+            "stage": 1,
+            "question": "Which site in Suffolk shows early Anglo-Saxon timber halls and loom weights?",
+            "answer": "West Stow",
+            "explanation": "West Stow preserves post-holes of fifth-century Anglo-Saxon halls and farm buildings."
+          },
+          {
+            "stage": 1,
+            "question": "Which monastery suffered a major recorded Viking raid in 793?",
+            "answer": "Lindisfarne",
+            "explanation": "Scandinavian raiders struck the island monastery of Lindisfarne in 793."
+          },
+          {
+            "stage": 1,
+            "question": "In what year did Danish forces capture York and turn it into Jorvik?",
+            "answer": "866",
+            "explanation": "Viking forces captured York in 866 and built Jorvik into a lively trading town."
+          },
+          {
+            "stage": 1,
+            "question": "Why did many Anglo-Saxon families cross the North Sea after Rome left?",
+            "answer": "To find dry farmland",
+            "explanation": "Along with fighting, many newcomers crossed seeking good land to farm and settle."
           }
         ]
       },
@@ -987,14 +1023,14 @@ export default {
           "tier": "3"
         }
       ],
-      "vocab_cloze_text": "After 1066, Norman kings relied on a Jewish __moneylender__ to help pay for stone castles and armies. Kings collected a special __tallage__ tax from Jewish families until ordering their total __expulsion__ in 1290. By contrast, King Edward III sent a protective __charter__ to Flemish weavers so they could teach cloth skills. Even so, jealous local craftsmen in each __guild__ sometimes resisted foreign rivals, while German merchants traded safely inside London’s __Steelyard__.",
+      "vocab_cloze_text": "After 1066, Norman kings relied on a Jewish [Moneylender] to help pay for stone castles and armies. Kings collected a special [Tallage] tax from Jewish families until ordering their total [Expulsion] in 1290. By contrast, King Edward III sent a protective [Charter] to Flemish weavers so they could teach cloth skills. Even so, jealous local craftsmen in each [Guild] sometimes resisted foreign rivals, while German merchants traded safely inside London’s [Steelyard].",
       "narrative_blocks": [
         {
           "act": 1,
           "title": "Norman Lords Take Over (1066–1100)",
           "theme_heading": "Norman Lords Take Over (1066–1100)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> William of Normandy crossed the Channel with knights, archers, and builders in <strong>1066</strong>. Unlike poor refugees, these French-speaking newcomers arrived as conquerors. They raised stone castles like the <strong>White Tower</strong> in London to show who ruled.</p><p class=\"prose-p\">By <strong>1086</strong>, the <strong>Domesday Book</strong> proved almost every great estate had passed to Norman lords. Ordinary English peasants still spoke Old English, while courts, bishops, and royal clerks worked in French and Latin.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> William of Normandy crossed the Channel with knights, archers, and builders in <strong>1066</strong>. Unlike poor refugees, these French-speaking newcomers arrived as conquerors. They raised stone castles like the <strong>White Tower</strong> in London to show who ruled.</p><p class=\"prose-p\">By <strong>1086</strong>, the <strong>Domesday Book</strong> proved almost every great estate had passed to Norman lords. Ordinary English peasants still spoke Old English, while courts, bishops, and royal clerks worked in French and Latin.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> William of Normandy crossed the Channel with knights, archers, and masons in <strong>1066</strong>. Unlike poor families fleeing war, these French-speaking newcomers arrived as conquerors. They raised tall stone castles such as the <strong>White Tower</strong> in London to show English towns who ruled.</p><p class=\"prose-p\">By <strong>1086</strong>, the <strong>Domesday Book</strong> recorded how almost every great estate had passed to Norman lords. Ordinary peasants still spoke Old English in the fields, while bishops, royal clerks, and courts worked in French and Latin.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> William of Normandy crossed the Channel with knights, archers, and masons in <strong>1066</strong>. Unlike poor families fleeing war, these French-speaking newcomers arrived as conquerors. They raised tall stone castles such as the <strong>White Tower</strong> in London to show English towns who ruled.</p><p class=\"prose-p\">By <strong>1086</strong>, the <strong>Domesday Book</strong> recorded how almost every great estate had passed to Norman lords. Ordinary peasants still spoke Old English in the fields, while bishops, royal clerks, and courts worked in French and Latin.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
@@ -1005,8 +1041,8 @@ export default {
           "act": 2,
           "title": "Jewish Communities Invited by Kings (1070–1190)",
           "theme_heading": "Jewish Communities Invited by Kings (1070–1190)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Soon after 1066, King William invited Jewish families from Rouen in Normandy to settle in London, Lincoln, and York. Church law barred Christians from charging interest on loans. A Jewish <strong>moneylender</strong> like <strong>Aaron of Lincoln</strong> helped fund grand abbeys and castles.</p><p class=\"prose-p\">Kings protected Jews as royal property, yet hatred grew when debts piled up. In <strong>1190</strong>, a violent mob trapped York’s Jewish community inside the wooden castle keep where <strong>Clifford’s Tower</strong> now stands, killing many families.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Soon after 1066, King William invited Jewish families from Rouen in Normandy to settle in London, Lincoln, and York. Church law barred Christians from charging interest on loans. A Jewish <strong>moneylender</strong> like <strong>Aaron of Lincoln</strong> helped fund grand abbeys and castles.</p><p class=\"prose-p\">Kings protected Jews as royal property, yet hatred grew when debts piled up. In <strong>1190</strong>, a violent mob trapped York’s Jewish community inside the wooden castle keep where <strong>Clifford’s Tower</strong> now stands, killing many families.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Soon after the conquest, royal ships brought Jewish families from <strong>Rouen</strong> in Normandy to London, Lincoln, and York. Church law barred Christians from charging interest on loans. A Jewish <strong>moneylender</strong> such as <strong>Aaron of Lincoln</strong> helped pay for stone abbeys, towns, and castles.</p><p class=\"prose-p\">Kings guarded Jewish households as royal property, yet anger sharpened when heavy debts grew. In <strong>1190</strong>, a violent mob trapped York’s Jewish families inside the wooden castle keep where <strong>Clifford’s Tower</strong> later rose, killing many inside.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Soon after the conquest, royal ships brought Jewish families from <strong>Rouen</strong> in Normandy to London, Lincoln, and York. Church law barred Christians from charging interest on loans. A Jewish <strong>moneylender</strong> such as <strong>Aaron of Lincoln</strong> helped pay for stone abbeys, towns, and castles.</p><p class=\"prose-p\">Kings guarded Jewish households as royal property, yet anger sharpened when heavy debts grew. In <strong>1190</strong>, a violent mob trapped York’s Jewish families inside the wooden castle keep where <strong>Clifford’s Tower</strong> later rose, killing many inside.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
@@ -1017,8 +1053,8 @@ export default {
           "act": 3,
           "title": "Rising Taxes & the 1290 Expulsion",
           "theme_heading": "Rising Taxes & the 1290 Expulsion",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> During the thirteenth century, life turned far harsher for England’s Jews. Kings squeezed heavy <strong>tallage</strong> taxes from them to pay for wars in France and Wales. New laws forced Jewish people to wear a cloth badge shaped like stone tablets.</p><p class=\"prose-p\">In <strong>1290</strong>, King Edward I ordered the total <strong>expulsion</strong> of every Jewish family from England. Around three thousand people lost their homes and crossed the sea, leaving an empty gap that lasted over 360 years.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> During the thirteenth century, life turned far harsher for England’s Jews. Kings squeezed heavy <strong>tallage</strong> taxes from them to pay for wars in France and Wales. New laws forced Jewish people to wear a cloth badge shaped like stone tablets.</p><p class=\"prose-p\">In <strong>1290</strong>, King Edward I ordered the total <strong>expulsion</strong> of every Jewish family from England. Around three thousand people lost their homes and crossed the sea, leaving an empty gap that lasted over 360 years.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Royal taxmen knocked harder on Jewish doors as the thirteenth century wore on. Kings squeezed heavy <strong>tallage</strong> taxes from Jewish lenders to fund costly wars in France and Wales. New rules forced Jewish men and women to wear a cloth badge shaped like stone tablets.</p><p class=\"prose-p\">In <strong>1290</strong>, King <strong>Edward I</strong> ordered the total <strong>expulsion</strong> of every Jewish family from England. Around three thousand people lost their homes and crossed the sea, leaving an empty gap lasting over 360 years.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Royal taxmen knocked harder on Jewish doors as the thirteenth century wore on. Kings squeezed heavy <strong>tallage</strong> taxes from Jewish lenders to fund costly wars in France and Wales. New rules forced Jewish men and women to wear a cloth badge shaped like stone tablets.</p><p class=\"prose-p\">In <strong>1290</strong>, King <strong>Edward I</strong> ordered the total <strong>expulsion</strong> of every Jewish family from England. Around three thousand people lost their homes and crossed the sea, leaving an empty gap lasting over 360 years.</p>",
           "isReversed": false,
           "sources": []
         },
@@ -1026,8 +1062,8 @@ export default {
           "act": 4,
           "title": "Flemish Weavers & German Traders (1300–1500)",
           "theme_heading": "Flemish Weavers & German Traders (1300–1500)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Wool paid for England’s armies, yet weavers across the sea turned raw fleece into fine cloth. In <strong>1331</strong>, King Edward III granted a royal <strong>charter</strong> inviting Flemish weaver <strong>John Kempe</strong> to teach local workers his trade.</p><p class=\"prose-p\">German Hanseatic traders also thrived in London’s walled <strong>Steelyard</strong> beside the Thames. Portraits painted later by Hans Holbein show how wealthy these foreign merchants grew, dealing in Baltic timber, wax, and English wool.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Wool paid for England’s armies, yet weavers across the sea turned raw fleece into fine cloth. In <strong>1331</strong>, King Edward III granted a royal <strong>charter</strong> inviting Flemish weaver <strong>John Kempe</strong> to teach local workers his trade.</p><p class=\"prose-p\">German Hanseatic traders also thrived in London’s walled <strong>Steelyard</strong> beside the Thames. Portraits painted later by Hans Holbein show how wealthy these foreign merchants grew, dealing in Baltic timber, wax, and English wool.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> English wool paid for royal armies, yet skilled weavers across the sea turned raw fleece into fine cloth. In <strong>1331</strong>, King Edward III granted a royal <strong>charter</strong> inviting Flemish weaver <strong>John Kempe</strong> to teach English workers his craft.</p><p class=\"prose-p\">German Hanseatic traders also grew rich inside London’s walled <strong>Steelyard</strong> beside the Thames. Portraits painted later by <strong>Hans Holbein</strong> showed how wealthy these foreign merchants became, dealing in Baltic timber, beeswax, and English wool.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> English wool paid for royal armies, yet skilled weavers across the sea turned raw fleece into fine cloth. In <strong>1331</strong>, King Edward III granted a royal <strong>charter</strong> inviting Flemish weaver <strong>John Kempe</strong> to teach English workers his craft.</p><p class=\"prose-p\">German Hanseatic traders also grew rich inside London’s walled <strong>Steelyard</strong> beside the Thames. Portraits painted later by <strong>Hans Holbein</strong> showed how wealthy these foreign merchants became, dealing in Baltic timber, beeswax, and English wool.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg",
@@ -1038,8 +1074,8 @@ export default {
           "act": 5,
           "title": "Power, Wealth & Royal Need (1066–1500)",
           "theme_heading": "Power, Wealth & Royal Need (1066–1500)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Not all medieval migrants met the same welcome. Normans seized land by force, while Jews and Flemish weavers stayed only while kings needed their money or skills. When debts clashed with envy, a local <strong>guild</strong> or angry mob could turn quickly on foreign workers.</p><p class=\"prose-p\">That rule mattered most in <strong>1290</strong>, when Edward I traded Jewish protection for taxes from Parliament. In medieval England, royal need decided who belonged and who was forced to leave.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Not all medieval migrants met the same welcome. Normans seized land by force, while Jews and Flemish weavers stayed only while kings needed their money or skills. When debts clashed with envy, a local <strong>guild</strong> or angry mob could turn quickly on foreign workers.</p><p class=\"prose-p\">That rule mattered most in <strong>1290</strong>, when Edward I traded Jewish protection for taxes from Parliament. In medieval England, royal need decided who belonged and who was forced to leave.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Two newcomers could cross the same narrow Channel and meet very different fates. Norman lords held power by the sword, while Jewish bankers and Flemish weavers stayed safe only while kings needed their silver or cloth skills.</p><p class=\"prose-p\">Whenever trade dipped or debts piled up, a jealous local <strong>guild</strong> or angry mob could turn quickly on foreign workers.</p><p class=\"prose-p\">That harsh truth peaked in <strong>1290</strong>, when Edward I traded away Jewish safety for fresh taxes from Parliament. Across medieval England, royal need decided who stayed protected and who lost support.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Two newcomers could cross the same narrow Channel and meet very different fates. Norman lords held power by the sword, while Jewish bankers and Flemish weavers stayed safe only while kings needed their silver or cloth skills.</p><p class=\"prose-p\">Whenever trade dipped or debts piled up, a jealous local <strong>guild</strong> or angry mob could turn quickly on foreign workers.</p><p class=\"prose-p\">That harsh truth peaked in <strong>1290</strong>, when Edward I traded away Jewish safety for fresh taxes from Parliament. Across medieval England, royal need decided who stayed protected and who lost support.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -1054,23 +1090,23 @@ export default {
             "rows": [
               {
                 "criterion": "Norman Elite (1066+)",
-                "a": "Seized estates via conquest, built stone keeps like the White Tower, and ruled in French and Latin.",
-                "b": "Conquered English workers bore heavy taxes and lost land in the 1086 Domesday Book."
+                "a": "Seized land by force, built the White Tower, and ruled in French.",
+                "b": "Conquered English workers lost land and bore taxes in Domesday Book."
               },
               {
                 "criterion": "Jewish Families (1070–1290)",
-                "a": "Invited from Rouen to lend silver when Church rules barred Christians from charging interest.",
-                "b": "Heavy tallage taxes, the 1190 York attack, and Edward I’s 1290 total expulsion ended their safety."
+                "a": "Invited from Rouen to lend silver when Church rules barred Christians.",
+                "b": "Heavy tallage taxes, York 1190, and 1290 expulsion ended safety."
               },
               {
-                "criterion": "Flemish & Hanseatic Traders",
-                "a": "Edward III granted charters to John Kempe (1331) while German traders grew rich in London’s Steelyard.",
-                "b": "Local craft guilds resented skilled foreign weavers and kept Hanseatic merchants behind walls."
+                "criterion": "Flemish & Hanseatic",
+                "a": "Charters backed John Kempe (1331); Germans traded at London’s Steelyard.",
+                "b": "Local guilds resented foreign weavers and walled Hanseatic traders."
               }
             ],
-            "outcome": "Outside Norman conquerors, royal need decided which medieval newcomers stayed safe and who was forced out.",
-            "discussion_prompt": "Why were Flemish weavers still welcome in 1400 even after Jewish families were forced out in 1290?",
-            "prose_hash": "94b4f340e048"
+            "outcome": "Royal need decided who stayed safe and who was forced out.",
+            "discussion_prompt": "Why were Flemish weavers welcomed in 1400 after Jews were expelled in 1290?",
+            "prose_hash": "1295e71c524a"
           }
         }
       ],
@@ -1261,8 +1297,8 @@ export default {
           "stage": 5,
           "title": "Royal Need & Welcome",
           "para_ref": "[2.5]",
-          "question": "What decides whether a medieval group stayed safe or lost support?",
-          "questionHeading": "What decides whether a medieval group stayed safe or lost support?"
+          "question": "What decided whether a medieval group stayed safe or lost support?",
+          "questionHeading": "What decided whether a medieval group stayed safe or lost support?"
         }
       ],
       "causal_domino_spine": {
@@ -1697,31 +1733,67 @@ export default {
       "prologue": "Trumpet notes echoed across Westminster as six royal horsemen blew shiny brass horns. One trumpeter wore a bright turban and claimed double pay—a free Black Londoner working right beside Henry VIII’s throne.",
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Which stone fortress did William I raise in London using Caen stone?",
+            "stage": 1,
+            "question": "Which stone fortress did William I build in London using pale Caen stone?",
             "answer": "The White Tower",
-            "explanation": "Built beside the Thames, the White Tower stamped Norman power over London."
+            "explanation": "The White Tower displayed Norman royal control above the River Thames."
           },
           {
-            "question": "Name the wealthy medieval Jewish financier who helped fund castles and abbeys.",
+            "stage": 1,
+            "question": "What did the 1086 Domesday Book reveal about land in England?",
+            "answer": "Normans held most estates",
+            "explanation": "Within twenty years, almost every large English estate had passed to Norman lords."
+          },
+          {
+            "stage": 1,
+            "question": "Who was the famous wealthy medieval Jewish financier named in this lesson?",
             "answer": "Aaron of Lincoln",
-            "explanation": "Aaron of Lincoln loaned large sums across twelfth-century England."
+            "explanation": "Aaron of Lincoln lent silver that helped build royal castles and English abbeys."
           },
           {
-            "question": "In what year did Edward I expel all Jewish families from England?",
+            "stage": 1,
+            "question": "What happened at York’s wooden castle mound in March 1190?",
+            "answer": "A deadly mob attack",
+            "explanation": "A violent mob attacked York’s Jewish community inside the castle keep and burned debt papers."
+          },
+          {
+            "stage": 1,
+            "question": "Who condemned the 1190 York attack in his English chronicle?",
+            "answer": "William of Newburgh",
+            "explanation": "English monk William of Newburgh wrote sharply against the York mob and debt-burning."
+          },
+          {
+            "stage": 1,
+            "question": "What was tallage in medieval England?",
+            "answer": "A heavy royal tax",
+            "explanation": "Kings forced Jewish families to pay steep tallage taxes to fund medieval wars."
+          },
+          {
+            "stage": 1,
+            "question": "In what year did King Edward I order the expulsion of all Jews from England?",
             "answer": "1290",
-            "explanation": "Around three thousand Jews were forced to leave in 1290."
+            "explanation": "In 1290 Edward I forced around three thousand Jewish people to leave England."
           },
           {
-            "question": "Which king gave Flemish weaver John Kempe a letter of protection in 1331?",
-            "answer": "Edward III",
-            "explanation": "Edward III welcomed Flemish cloth skills to build up English manufacturing."
+            "stage": 1,
+            "question": "Roughly how long did England’s medieval Jewish expulsion last?",
+            "answer": "Over 360 years",
+            "explanation": "Jewish communities were not openly allowed to resettle in England until the 1650s."
           },
           {
-            "question": "What was London’s walled riverside base for German Hanseatic merchants called?",
-            "answer": "The Steelyard",
-            "explanation": "Hanseatic merchants traded Baltic timber and English cloth from the Steelyard."
+            "stage": 1,
+            "question": "How did the arrival of Norman barons in 1066 differ from most other medieval migrations?",
+            "answer": "They arrived as conquerors",
+            "explanation": "Normans came as armed rulers seizing land rather than workers or refugees seeking shelter."
+          },
+          {
+            "stage": 1,
+            "question": "Why did medieval kings invite Jewish families from Normandy after 1066?",
+            "answer": "To lend money legally",
+            "explanation": "Church law barred Christians from charging loan interest, so Jewish lenders funded building."
           }
         ]
       },
@@ -1769,14 +1841,14 @@ export default {
           "tier": "3"
         }
       ],
-      "vocab_cloze_text": "Royal trumpeter John Blanke sent a bold __petition__ to Henry VIII asking for double pay. Later, Protestant weavers known as __Strangers__ arrived in Norwich to escape religious war in the Low Countries. After 1685, every French __Huguenot__ became a __refugee__ when France banned Protestant worship. Many bought __denizen__ papers and set up a wooden __silk loom__ inside bright attic lofts across Spitalfields.",
+      "vocab_cloze_text": "Royal trumpeter John Blanke sent a bold [Petition] to Henry VIII asking for double pay. Later, Protestant weavers known as [Strangers] arrived in Norwich to escape religious war in the Low Countries. After 1685, every French [Huguenot] became a [Refugee] when France banned Protestant worship. Many bought [Denizen] papers and set up a wooden [Silk Loom] inside bright attic lofts across Spitalfields.",
       "narrative_blocks": [
         {
           "act": 1,
           "title": "Black Tudors at Court & in Workshops (1507–1592)",
           "theme_heading": "Black Tudors at Court & in Workshops (1507–1592)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> More than three hundred African people lived in Tudor England as free workers, sailors, and musicians. In <strong>1507</strong>, royal trumpeter <strong>John Blanke</strong> played for Henry VII and later rode in Henry VIII’s grand 1511 tournament.</p><p class=\"prose-p\">Blanke even sent a brave <strong>petition</strong> asking for double wages—and the king said yes. Across London, <strong>Reasonable Blackman</strong> wove fine silk in Southwark, paying church fees and raising his children beside English neighbours.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> More than three hundred African people lived in Tudor England as free workers, sailors, and musicians. In <strong>1507</strong>, royal trumpeter <strong>John Blanke</strong> played for Henry VII and later rode in Henry VIII’s grand 1511 tournament.</p><p class=\"prose-p\">Blanke even sent a brave <strong>petition</strong> asking for double wages—and the king said yes. Across London, <strong>Reasonable Blackman</strong> wove fine silk in Southwark, paying church fees and raising his children beside English neighbours.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Brass trumpets rang across Westminster in <strong>1511</strong> as royal horseman <strong>John Blanke</strong> rode in Henry VIII’s grand jousting tournament. He had already played for Henry VII in <strong>1507</strong>, one of over three hundred free African workers, sailors, and musicians in Tudor England.</p><p class=\"prose-p\">Blanke sent a bold <strong>petition</strong> asking for double wages, and the king agreed. Across the river in Southwark, <strong>Reasonable Blackman</strong> wove fine silk, paid church fees, and raised his children beside English neighbours.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Brass trumpets rang across Westminster in <strong>1511</strong> as royal horseman <strong>John Blanke</strong> rode in Henry VIII’s grand jousting tournament. He had already played for Henry VII in <strong>1507</strong>, one of over three hundred free African workers, sailors, and musicians in Tudor England.</p><p class=\"prose-p\">Blanke sent a bold <strong>petition</strong> asking for double wages, and the king agreed. Across the river in Southwark, <strong>Reasonable Blackman</strong> wove fine silk, paid church fees, and raised his children beside English neighbours.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
@@ -1787,8 +1859,8 @@ export default {
           "act": 2,
           "title": "Religious Wars Push Out Protestants (1560–1580)",
           "theme_heading": "Religious Wars Push Out Protestants (1560–1580)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Across the narrow sea, fierce religious wars tore apart France and the Low Countries. Catholic rulers arrested Protestant families and closed their churches. Thousands packed small boats and crossed to England seeking safety as a <strong>refugee</strong>.</p><p class=\"prose-p\">Norwich, Sandwich, and Canterbury all struggled with poor trade during the 1560s. Newcomers carried weaving tools, new cloth styles, and fresh ideas that could revive dying English towns.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Across the narrow sea, fierce religious wars tore apart France and the Low Countries. Catholic rulers arrested Protestant families and closed their churches. Thousands packed small boats and crossed to England seeking safety as a <strong>refugee</strong>.</p><p class=\"prose-p\">Norwich, Sandwich, and Canterbury all struggled with poor trade during the 1560s. Newcomers carried weaving tools, new cloth styles, and fresh ideas that could revive dying English towns.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Fierce wars of faith tore through France and the Low Countries during the 1560s. Catholic rulers arrested Protestant families, burned books, and locked church doors. One crowded <strong>refugee</strong> boat after another slipped across the Channel toward English shores.</p><p class=\"prose-p\">At the same time, Norwich, Sandwich, and Canterbury struggled with sluggish wool sales and empty looms. Newcomers stepped ashore carrying weaving tools, bright dyes, and fresh cloth skills that could lift fading English towns.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Fierce wars of faith tore through France and the Low Countries during the 1560s. Catholic rulers arrested Protestant families, burned books, and locked church doors. One crowded <strong>refugee</strong> boat after another slipped across the Channel toward English shores.</p><p class=\"prose-p\">At the same time, Norwich, Sandwich, and Canterbury struggled with sluggish wool sales and empty looms. Newcomers stepped ashore carrying weaving tools, bright dyes, and fresh cloth skills that could lift fading English towns.</p>",
           "isReversed": true,
           "sources": []
         },
@@ -1796,8 +1868,8 @@ export default {
           "act": 3,
           "title": "Elizabeth I Invites the Strangers (1565–1600)",
           "theme_heading": "Elizabeth I Invites the Strangers (1565–1600)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In <strong>1565</strong>, Queen Elizabeth I invited thirty Dutch and Walloon master weavers to live in <strong>Norwich</strong>. Townsfolk called these newcomers the <strong>Strangers</strong> and let them gather inside historic timber buildings like Strangers’ Hall.</p><p class=\"prose-p\">They taught locals to weave lighter, brighter woollen cloth known as the New Draperies. Towns earned higher taxes, though angry local apprentices still grumbled when prices rose or jobs seemed tight.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In <strong>1565</strong>, Queen Elizabeth I invited thirty Dutch and Walloon master weavers to live in <strong>Norwich</strong>. Townsfolk called these newcomers the <strong>Strangers</strong> and let them gather inside historic timber buildings like Strangers’ Hall.</p><p class=\"prose-p\">They taught locals to weave lighter, brighter woollen cloth known as the New Draperies. Towns earned higher taxes, though angry local apprentices still grumbled when prices rose or jobs seemed tight.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Norwich’s worried mayor turned straight to the crown for help with failing cloth trade. In <strong>1565</strong>, Queen Elizabeth I invited thirty Dutch and Walloon master weavers to settle in <strong>Norwich</strong>. Townsfolk called these newcomers the <strong>Strangers</strong> and gave them timber meeting halls such as Strangers’ Hall.</p><p class=\"prose-p\">Their lighter, brighter woollen cloth, called the New Draperies, soon filled local market stalls. Town taxes climbed, though angry English apprentices still grumbled whenever bread prices rose or jobs felt scarce.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Norwich’s worried mayor turned straight to the crown for help with failing cloth trade. In <strong>1565</strong>, Queen Elizabeth I invited thirty Dutch and Walloon master weavers to settle in <strong>Norwich</strong>. Townsfolk called these newcomers the <strong>Strangers</strong> and gave them timber meeting halls such as Strangers’ Hall.</p><p class=\"prose-p\">Their lighter, brighter woollen cloth, called the New Draperies, soon filled local market stalls. Town taxes climbed, though angry English apprentices still grumbled whenever bread prices rose or jobs felt scarce.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
@@ -1808,8 +1880,8 @@ export default {
           "act": 4,
           "title": "1685: Huguenots & Spitalfields Silk",
           "theme_heading": "1685: Huguenots & Spitalfields Silk",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Nearly a century later, France’s King Louis XIV ended safety for Protestants in <strong>1685</strong>. Almost fifty thousand French <strong>Huguenot</strong> refugees slipped out of France by boat or disguise. Many reached London with few coins yet remarkable craft skills.</p><p class=\"prose-p\">Settling in <strong>Spitalfields</strong>, east of London’s wall, they built tall attic windows so winter sun lit every <strong>silk loom</strong>. Their rich floral silks transformed British fashion, clockmaking, and silversmith work.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Nearly a century later, France’s King Louis XIV ended safety for Protestants in <strong>1685</strong>. Almost fifty thousand French <strong>Huguenot</strong> refugees slipped out of France by boat or disguise. Many reached London with few coins yet remarkable craft skills.</p><p class=\"prose-p\">Settling in <strong>Spitalfields</strong>, east of London’s wall, they built tall attic windows so winter sun lit every <strong>silk loom</strong>. Their rich floral silks transformed British fashion, clockmaking, and silversmith work.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> A single royal order in France sparked an even wider flight in <strong>1685</strong>. King Louis XIV ended legal safety for French Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out by night boat or disguise.</p><p class=\"prose-p\">Many reached London with few coins yet remarkable craft skills. Settling in <strong>Spitalfields</strong> east of London’s wall, they fitted tall attic windows so winter light lit every <strong>silk loom</strong>. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> A single royal order in France sparked an even wider flight in <strong>1685</strong>. King Louis XIV ended legal safety for French Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out by night boat or disguise.</p><p class=\"prose-p\">Many reached London with few coins yet remarkable craft skills. Settling in <strong>Spitalfields</strong> east of London’s wall, they fitted tall attic windows so winter light lit every <strong>silk loom</strong>. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
@@ -1820,8 +1892,8 @@ export default {
           "act": 5,
           "title": "Push Factors Meet Pull Factors (1500–1700)",
           "theme_heading": "Push Factors Meet Pull Factors (1500–1700)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Why did early modern Britain become home to so many new groups at once? Sea trade opened doors for free Black Tudors seeking work and wages. At the same time, religious fear pushed Dutch and French Protestants across the sea.</p><p class=\"prose-p\">Yet push factors alone do not explain the whole story. Kings and queens pulled newcomers in with <strong>denizen</strong> rights, town charters, and work because Britain needed skilled cloth, silk, and trade. By 1700, refugee workshops stood right at the heart of English wealth.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Why did early modern Britain become home to so many new groups at once? Sea trade opened doors for free Black Tudors seeking work and wages. At the same time, religious fear pushed Dutch and French Protestants across the sea.</p><p class=\"prose-p\">Yet push factors alone do not explain the whole story. Kings and queens pulled newcomers in with <strong>denizen</strong> rights, town charters, and work because Britain needed skilled cloth, silk, and trade. By 1700, refugee workshops stood right at the heart of English wealth.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Two powerful currents met across Britain between 1500 and <strong>1700</strong>. Global sea trade brought free Black Tudors into paid courts, workshops, and ports. Across the Channel, fear of prison and war pushed Dutch and French Protestants onto waiting boats.</p><p class=\"prose-p\">Yet push factors alone never told the whole story. Tudor and Stuart rulers actively pulled skilled newcomers in with charters and <strong>denizen</strong> rights because England wanted bright cloth, fine silk, and thriving trade.</p><p class=\"prose-p\">By 1700, refugee workshops stood right at the heart of English wealth, even as older fears waited nearby.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Two powerful currents met across Britain between 1500 and <strong>1700</strong>. Global sea trade brought free Black Tudors into paid courts, workshops, and ports. Across the Channel, fear of prison and war pushed Dutch and French Protestants onto waiting boats.</p><p class=\"prose-p\">Yet push factors alone never told the whole story. Tudor and Stuart rulers actively pulled skilled newcomers in with charters and <strong>denizen</strong> rights because England wanted bright cloth, fine silk, and thriving trade.</p><p class=\"prose-p\">By 1700, refugee workshops stood right at the heart of English wealth, even as older fears waited nearby.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -1847,7 +1919,7 @@ export default {
               }
             ],
             "discussion_prompt": "Which mattered more in bringing Huguenots to London—being pushed out of France or pulled in by England?",
-            "prose_hash": "b2226d240deb"
+            "prose_hash": "53efae1332f2"
           }
         }
       ],
@@ -2471,31 +2543,67 @@ export default {
       "prologue": "Salt spray coated the London docks as trading ships tied up from Bengal and the West Indies. Alongside chests of tea and sugar stepped African writers, Indian sailors, and caring nannies who changed Britain for good.",
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Who was the free Black Tudor trumpeter who asked Henry VIII for equal wages?",
+            "stage": 1,
+            "question": "Who was the free Black royal trumpeter pictured on the 1511 Tournament Roll?",
             "answer": "John Blanke",
-            "explanation": "John Blanke played at the royal court and won a pay rise in 1509."
+            "explanation": "John Blanke played for both Henry VII and Henry VIII and petitioned for equal wages."
           },
           {
-            "question": "In what year did Elizabeth I invite thirty Dutch weavers to Norwich?",
+            "stage": 1,
+            "question": "What craft did Reasonable Blackman practise in Tudor Southwark?",
+            "answer": "Silk weaving",
+            "explanation": "Reasonable Blackman was a free silk weaver living and raising his family in Southwark."
+          },
+          {
+            "stage": 1,
+            "question": "Roughly how many African people lived in Tudor England according to historians?",
+            "answer": "Over three hundred",
+            "explanation": "Parish and court records trace more than three hundred Black Tudors across England."
+          },
+          {
+            "stage": 1,
+            "question": "What nickname did English towns give Dutch and Walloon Protestant refugees?",
+            "answer": "The Strangers",
+            "explanation": "Towns like Norwich, Sandwich, and Canterbury called these newcomers the Strangers."
+          },
+          {
+            "stage": 1,
+            "question": "In what year did Queen Elizabeth I invite thirty Dutch master weavers to Norwich?",
             "answer": "1565",
-            "explanation": "Letters Patent of 1565 brought Dutch Strangers to revive Norwich cloth."
+            "explanation": "Letters Patent of 1565 invited master weavers to rescue Norwich’s cloth trade."
           },
           {
+            "stage": 1,
+            "question": "Which historic Norwich building recalls the Dutch and Walloon refugees?",
+            "answer": "Old Steelyard Dockyard",
+            "explanation": "Strangers’ Hall still stands in Norwich as a museum of local and newcomer history."
+          },
+          {
+            "stage": 1,
+            "question": "What was a Huguenot in early modern Europe?",
+            "answer": "A French Protestant",
+            "explanation": "Huguenots were French Protestants persecuted inside Catholic France."
+          },
+          {
+            "stage": 1,
             "question": "Which French king ended Protestant safety in 1685?",
             "answer": "Louis XIV",
-            "explanation": "Louis XIV revoked the Edict of Nantes, forcing Huguenots to flee France."
+            "explanation": "Louis XIV revoked the Edict of Nantes in 1685, sparking Huguenot flight."
           },
           {
-            "question": "Which district east of London became famous for Huguenot silk weavers?",
+            "stage": 1,
+            "question": "About how many French Huguenot refugees reached England after 1685?",
+            "answer": "Fifty thousand",
+            "explanation": "Close to fifty thousand skilled French Protestants settled across Britain."
+          },
+          {
+            "stage": 1,
+            "question": "Which area east of London’s walls became famed for Huguenot silk weavers?",
             "answer": "Spitalfields",
-            "explanation": "Tall windows in Spitalfields lit wooden silk looms with daylight."
-          },
-          {
-            "question": "What is the difference between a push factor and a pull factor?",
-            "answer": "Push drives people away; pull draws them to a new place.",
-            "explanation": "Wars push refugees out, while jobs, freedom, and safety pull them in."
+            "explanation": "Huguenots turned Spitalfields into Britain’s busiest fine silk-weaving district."
           }
         ]
       },
@@ -2543,14 +2651,14 @@ export default {
           "tier": "3"
         }
       ],
-      "vocab_cloze_text": "British sugar wealth came from forced labour on an overseas __plantation__. Freed writer Olaudah Equiano became a bold __abolitionist__ whose book moved Parliament and the public. Meanwhile, Ignatius Sancho opened a Westminster shop and became Britain’s first known Black __voter__. Ships owned by the __East India Company__ also carried each tired __lascar__ sailor and each caring __ayah__ nanny into London’s crowded ports.",
+      "vocab_cloze_text": "British sugar wealth came from forced labour on an overseas [Plantation]. Freed writer Olaudah Equiano became a bold [Abolitionist] whose book moved Parliament and the public. Meanwhile, Ignatius Sancho opened a Westminster shop and became Britain’s first known Black [Voter]. Ships owned by the [East India Company] also carried each tired [Lascar] sailor and each caring [Ayah] nanny into London’s crowded ports.",
       "narrative_blocks": [
         {
           "act": 1,
           "title": "Olaudah Equiano Challenges Slavery (1745–1797)",
           "theme_heading": "Olaudah Equiano Challenges Slavery (1745–1797)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1770, about ten thousand Black people lived in busy Georgian London, Bristol, and Liverpool. Ships linked Britain to West African coasts and every Caribbean <strong>plantation</strong>. One sailor, <strong>Olaudah Equiano</strong>, bought his own freedom after years enslaved at sea.</p><p class=\"prose-p\">In <strong>1789</strong>, he published his life story in London. Readers queued to buy it, turning Equiano into a leading <strong>abolitionist</strong> who helped push Britain to ban the slave trade in 1807.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1770, about ten thousand Black people lived in busy Georgian London, Bristol, and Liverpool. Ships linked Britain to West African coasts and every Caribbean <strong>plantation</strong>. One sailor, <strong>Olaudah Equiano</strong>, bought his own freedom after years enslaved at sea.</p><p class=\"prose-p\">In <strong>1789</strong>, he published his life story in London. Readers queued to buy it, turning Equiano into a leading <strong>abolitionist</strong> who helped push Britain to ban the slave trade in 1807.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowds queued outside London bookshops in <strong>1789</strong> to buy the life story of a former sailor named <strong>Olaudah Equiano</strong>. By 1770, roughly ten thousand Black people lived in busy Georgian London, Bristol, and Liverpool. Ocean trade tied Britain directly to West Africa and every Caribbean <strong>plantation</strong>.</p><p class=\"prose-p\">After years enslaved at sea, Equiano saved his earnings and bought his own freedom. His bestselling book turned him into a leading <strong>abolitionist</strong> who helped push Parliament to ban the slave trade in 1807.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowds queued outside London bookshops in <strong>1789</strong> to buy the life story of a former sailor named <strong>Olaudah Equiano</strong>. By 1770, roughly ten thousand Black people lived in busy Georgian London, Bristol, and Liverpool. Ocean trade tied Britain directly to West Africa and every Caribbean <strong>plantation</strong>.</p><p class=\"prose-p\">After years enslaved at sea, Equiano saved his earnings and bought his own freedom. His bestselling book turned him into a leading <strong>abolitionist</strong> who helped push Parliament to ban the slave trade in 1807.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
@@ -2646,8 +2754,8 @@ export default {
           "act": 2,
           "title": "Ignatius Sancho: Shopkeeper & Voter (1729–1780)",
           "theme_heading": "Ignatius Sancho: Shopkeeper & Voter (1729–1780)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Not every Black Georgian fought his battles only on ships. <strong>Ignatius Sancho</strong> was born on an Atlantic slave ship yet grew into a witty writer, music composer, and Westminster grocer. Friends paid for his famous portrait by Thomas Gainsborough.</p><p class=\"prose-p\">Because he rented his own shop in London, Sancho met the property rule to cast a ballot. In <strong>1774</strong>, he became the first known Black <strong>voter</strong> in a British general election.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Not every Black Georgian fought his battles only on ships. <strong>Ignatius Sancho</strong> was born on an Atlantic slave ship yet grew into a witty writer, music composer, and Westminster grocer. Friends paid for his famous portrait by Thomas Gainsborough.</p><p class=\"prose-p\">Because he rented his own shop in London, Sancho met the property rule to cast a ballot. In <strong>1774</strong>, he became the first known Black <strong>voter</strong> in a British general election.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Behind a neat Westminster shop counter, chests of tea sat beside sheet music and witty letters. <strong>Ignatius Sancho</strong> had been born aboard an Atlantic slave ship, yet he grew into a respected writer, composer, and grocer. Friends even paid for Thomas Gainsborough to paint his portrait.</p><p class=\"prose-p\">Because he rented his own London shop, Sancho met the property rule for casting a ballot. In <strong>1774</strong>, he became the first known Black <strong>voter</strong> in a British general election.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Behind a neat Westminster shop counter, chests of tea sat beside sheet music and witty letters. <strong>Ignatius Sancho</strong> had been born aboard an Atlantic slave ship, yet he grew into a respected writer, composer, and grocer. Friends even paid for Thomas Gainsborough to paint his portrait.</p><p class=\"prose-p\">Because he rented his own London shop, Sancho met the property rule for casting a ballot. In <strong>1774</strong>, he became the first known Black <strong>voter</strong> in a British general election.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
@@ -2658,8 +2766,8 @@ export default {
           "act": 3,
           "title": "1772: The Somerset Court Case",
           "theme_heading": "1772: The Somerset Court Case",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Freedom in Britain was also argued inside smoky London courtrooms. In <strong>1772</strong>, an enslaved man named <strong>James Somerset</strong> escaped his master in London before being forced back onto a ship for Jamaica.</p><p class=\"prose-p\">Judge <strong>Lord Mansfield</strong> ruled no master could drag Somerset out of England by force. Many listeners celebrated as if slavery had ended at once, even though the law only stopped forced removal from England itself.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Freedom in Britain was also argued inside smoky London courtrooms. In <strong>1772</strong>, an enslaved man named <strong>James Somerset</strong> escaped his master in London before being forced back onto a ship for Jamaica.</p><p class=\"prose-p\">Judge <strong>Lord Mansfield</strong> ruled no master could drag Somerset out of England by force. Many listeners celebrated as if slavery had ended at once, even though the law only stopped forced removal from England itself.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Iron chains rattled on the Thames in <strong>1772</strong> when an enslaved man named <strong>James Somerset</strong> was seized in London. He had escaped his master and was forced onto a ship bound for Jamaica. Abolitionists rushed his case into a packed London courtroom.</p><p class=\"prose-p\">Judge <strong>Lord Mansfield</strong> ruled no master could drag Somerset out of England by force. Many listeners cheered as if slavery itself had ended, though the ruling only barred forced removal from England alone.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Iron chains rattled on the Thames in <strong>1772</strong> when an enslaved man named <strong>James Somerset</strong> was seized in London. He had escaped his master and was forced onto a ship bound for Jamaica. Abolitionists rushed his case into a packed London courtroom.</p><p class=\"prose-p\">Judge <strong>Lord Mansfield</strong> ruled no master could drag Somerset out of England by force. Many listeners cheered as if slavery itself had ended, though the ruling only barred forced removal from England alone.</p>",
           "isReversed": false,
           "sources": []
         },
@@ -2667,8 +2775,8 @@ export default {
           "act": 4,
           "title": "Indian Lascars & Ayahs in London Docks",
           "theme_heading": "Indian Lascars & Ayahs in London Docks",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Ships of the <strong>East India Company</strong> linked Bengal ports to London’s cold Thames docks. Each vessel carried dozens of South Asian sailors known as a <strong>lascar</strong> crew. Paid less than British seamen, many waited hungry in winter alleys for a return ship home.</p><p class=\"prose-p\">Alongside them travelled every South Asian <strong>ayah</strong> caring for British officers’ children. Once families arrived safely, some dismissed their nannies without a return ticket, leaving them stranded until Hackney opened the Ayahs’ Home.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Ships of the <strong>East India Company</strong> linked Bengal ports to London’s cold Thames docks. Each vessel carried dozens of South Asian sailors known as a <strong>lascar</strong> crew. Paid less than British seamen, many waited hungry in winter alleys for a return ship home.</p><p class=\"prose-p\">Alongside them travelled every South Asian <strong>ayah</strong> caring for British officers’ children. Once families arrived safely, some dismissed their nannies without a return ticket, leaving them stranded until Hackney opened the Ayahs’ Home.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Ships of the <strong>East India Company</strong> unloaded Bengal tea and cloth along London’s foggy Thames docks. Each ship relied on dozens of South Asian sailors serving on a <strong>lascar</strong> crew. Paid far less than British seamen, many waited hungry in cold winter alleys for a ship back home.</p><p class=\"prose-p\">On those same decks, a South Asian <strong>ayah</strong> cared for a British officer’s young children throughout the long voyage. Ashore, some employers sacked nannies without a return ticket, leaving stranded women in need until Hackney opened the Ayahs’ Home.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Ships of the <strong>East India Company</strong> unloaded Bengal tea and cloth along London’s foggy Thames docks. Each ship relied on dozens of South Asian sailors serving on a <strong>lascar</strong> crew. Paid far less than British seamen, many waited hungry in cold winter alleys for a ship back home.</p><p class=\"prose-p\">On those same decks, a South Asian <strong>ayah</strong> cared for a British officer’s young children throughout the long voyage. Ashore, some employers sacked nannies without a return ticket, leaving stranded women in need until Hackney opened the Ayahs’ Home.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg",
@@ -2679,8 +2787,8 @@ export default {
           "act": 5,
           "title": "Why These Voices Mattered Long Term",
           "theme_heading": "Why These Voices Mattered Long Term",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Why did Black Georgians, Ayahs, and Lascars matter so much before 1850? Their hard work kept global trade, sugar, and East India ships sailing into British ports.</p><p class=\"prose-p\">Even more, Equiano, Sancho, and James Somerset proved Britain’s own fights over rights and votes were shaped by newcomers. Long before Victorian times, empire had come home to British streets.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Why did Black Georgians, Ayahs, and Lascars matter so much before 1850? Their hard work kept global trade, sugar, and East India ships sailing into British ports.</p><p class=\"prose-p\">Even more, Equiano, Sancho, and James Somerset proved Britain’s own fights over rights and votes were shaped by newcomers. Long before Victorian times, empire had come home to British streets.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Long before Victorian factories peaked, Britain’s global empire had already arrived on everyday city streets. The hard work of South Asian <strong>lascar</strong> crews and Indian nannies kept East India cargoes and colonial households moving between Bengal and London.</p><p class=\"prose-p\">Their mark reached far deeper than busy quays and sugar ships. Through books, ballots, and courtroom fights, Equiano, Sancho, and James Somerset forced Britain to test its own proud claims of liberty before <strong>1850</strong>.</p><p class=\"prose-p\">Empire no longer stayed across distant oceans; it now shaped British rights, work, and daily life at home.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Long before Victorian factories peaked, Britain’s global empire had already arrived on everyday city streets. The hard work of South Asian <strong>lascar</strong> crews and Indian nannies kept East India cargoes and colonial households moving between Bengal and London.</p><p class=\"prose-p\">Their mark reached far deeper than busy quays and sugar ships. Through books, ballots, and courtroom fights, Equiano, Sancho, and James Somerset forced Britain to test its own proud claims of liberty before <strong>1850</strong>.</p><p class=\"prose-p\">Empire no longer stayed across distant oceans; it now shaped British rights, work, and daily life at home.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -2706,7 +2814,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did the Ayahs’ Home in Hackney need to exist if British families had promised return passages?",
-            "prose_hash": "eede65164b94"
+            "prose_hash": "4144de059213"
           }
         }
       ],
@@ -3338,31 +3446,67 @@ export default {
       "prologue": "Rain lashed the granite quays of Liverpool as crowded steamboats dropped off starving families from Ireland. Forty years later, new trains rolled into London’s East End carrying Jewish tailors fleeing violence across Eastern Europe.",
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Which freed African writer published a bestselling London book in 1789?",
-            "answer": "Olaudah Equiano",
-            "explanation": "Equiano’s narrative moved readers across Britain to oppose the slave trade."
+            "stage": 1,
+            "question": "Roughly how many Black people lived in Georgian London, Bristol, and Liverpool by 1770?",
+            "answer": "About ten thousand",
+            "explanation": "Historians estimate around ten thousand Black residents lived in Georgian port cities."
           },
           {
-            "question": "Who became Britain’s first known Black voter in 1774?",
-            "answer": "Ignatius Sancho",
-            "explanation": "Ignatius Sancho rented his own shop in Westminster and voted in 1774."
+            "stage": 1,
+            "question": "In what year did Equiano publish his bestselling London narrative?",
+            "answer": "1789",
+            "explanation": "Equiano’s book appeared in 1789 and won huge support for the abolition campaign."
           },
           {
-            "question": "What did the 1772 Somerset court case rule?",
-            "answer": "Masters could not force enslaved people out of England.",
-            "explanation": "Lord Mansfield blocked James Somerset’s forced removal to Jamaica."
+            "stage": 1,
+            "question": "Which law did Equiano’s campaigning help push Britain to pass in 1807?",
+            "answer": "Banning the slave trade",
+            "explanation": "Britain abolished the transatlantic slave trade in 1807, though colony slavery lasted longer."
           },
           {
-            "question": "Which shelter in east London cared for stranded South Asian nannies?",
-            "answer": "The Ayahs’ Home in Hackney",
-            "explanation": "Charities opened the Hackney home to feed and shelter returning ayahs."
+            "stage": 1,
+            "question": "What shop did Ignatius Sancho run in Westminster?",
+            "answer": "A grocery shop",
+            "explanation": "Sancho ran a grocery shop in Westminster, selling tea, sugar, and tobacco."
           },
           {
-            "question": "Who were the Lascar crews?",
-            "answer": "Asian and East African sailors on British merchant ships.",
-            "explanation": "Lascars powered East India Company ships trading around Africa."
+            "stage": 1,
+            "question": "Which famous British artist painted Ignatius Sancho’s portrait?",
+            "answer": "Sir Godfrey Kneller",
+            "explanation": "Thomas Gainsborough painted Sancho’s portrait in 1768, later engraved for his book."
+          },
+          {
+            "stage": 1,
+            "question": "In what year did Lord Mansfield rule on the James Somerset case?",
+            "answer": "1772",
+            "explanation": "The famous Somerset v Stewart ruling took place in London in June 1772."
+          },
+          {
+            "stage": 1,
+            "question": "What did the 1772 Somerset court ruling actually stop?",
+            "answer": "Forced removal from England",
+            "explanation": "Mansfield barred masters from dragging Somerset back to Jamaica by force."
+          },
+          {
+            "stage": 1,
+            "question": "In what year did Britain pass the Slavery Abolition Act ending colony slavery?",
+            "answer": "1833",
+            "explanation": "Parliament abolished slavery across most British colonies in 1833."
+          },
+          {
+            "stage": 1,
+            "question": "How did Olaudah Equiano gain his freedom from slavery?",
+            "answer": "He bought it himself",
+            "explanation": "Through careful trading at sea, Equiano saved enough money to buy his own freedom."
+          },
+          {
+            "stage": 1,
+            "question": "Why was Ignatius Sancho able to vote in the 1774 general election?",
+            "answer": "He rented his shop",
+            "explanation": "Renting his own London property qualified him to cast a ballot in 1774."
           }
         ]
       },
@@ -3410,14 +3554,14 @@ export default {
           "tier": "3"
         }
       ],
-      "vocab_cloze_text": "After potato blight caused a deadly __famine__ in Ireland, thousands sailed to Liverpool. Many workers found hard pay as a railway __navvy__ laying tracks across Britain. From 1881, a violent __pogrom__ pushed Eastern European Jewish families west into East End clothing workshops—often a crowded __sweatshop__. Rising backlash led Parliament to pass the 1905 __Aliens Act__, though it still kept a promise of __asylum__ for true refugees.",
+      "vocab_cloze_text": "After potato blight caused a deadly [Famine] in Ireland, thousands sailed to Liverpool. Many workers found hard pay as a railway [Navvy] laying tracks across Britain. From 1881, a violent [Pogrom] pushed Eastern European Jewish families west into East End clothing workshops—often a crowded [Sweatshop]. Rising backlash led Parliament to pass the 1905 [Aliens Act], though it still kept a promise of [Asylum] for true refugees.",
       "narrative_blocks": [
         {
           "act": 1,
           "title": "1845–1852: Fleeing Ireland’s Great Famine",
           "theme_heading": "1845–1852: Fleeing Ireland’s Great Famine",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Black potato blight rotted Irish crops in 1845, starting a deadly <strong>famine</strong> across Ireland. Around one million people died and two million fled by sea. Over 300,000 poor arrivals reached <strong>Liverpool</strong> docks in 1847 alone.</p><p class=\"prose-p\">Crowded cellar homes lacked clean water, so fever spread fast. Some papers blamed Irish arrivals for want, even though Ireland was part of the UK.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Black potato blight rotted Irish crops in 1845, starting a deadly <strong>famine</strong> across Ireland. Around one million people died and two million fled by sea. Over 300,000 poor arrivals reached <strong>Liverpool</strong> docks in 1847 alone.</p><p class=\"prose-p\">Crowded cellar homes lacked clean water, so fever spread fast. Some papers blamed Irish arrivals for want, even though Ireland was part of the UK.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Black potato blight rotted Irish harvests in <strong>1845</strong>, sparking a deadly <strong>famine</strong> across Ireland. Around one million people died and two million fled across the sea. Over 300,000 starving arrivals landed on <strong>Liverpool</strong>’s wet granite docks in <strong>1847</strong> alone.</p><p class=\"prose-p\">Magistrate <strong>Edward Rushton</strong> wrote to London warning that humanity forbade shutting Liverpool’s port. Damp cellar homes spread fever fast, yet hostile papers blamed Irish families for poverty, even though Ireland belonged to the <strong>United Kingdom</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Black potato blight rotted Irish harvests in <strong>1845</strong>, sparking a deadly <strong>famine</strong> across Ireland. Around one million people died and two million fled across the sea. Over 300,000 starving arrivals landed on <strong>Liverpool</strong>’s wet granite docks in <strong>1847</strong> alone.</p><p class=\"prose-p\">Magistrate <strong>Edward Rushton</strong> wrote to London warning that humanity forbade shutting Liverpool’s port. Damp cellar homes spread fever fast, yet hostile papers blamed Irish families for poverty, even though Ireland belonged to the <strong>United Kingdom</strong>.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
@@ -3428,8 +3572,8 @@ export default {
           "act": 2,
           "title": "Irish Navvies Build Victorian Britain",
           "theme_heading": "Irish Navvies Build Victorian Britain",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Hard work pulled Irish newcomers into booming towns. With iron spades, each Irish <strong>navvy</strong> cut steep rail hills, dug docks, and laid sewers across Britain.</p><p class=\"prose-p\">Women worked in cloth mills and town markets too. Despite rough jokes in press pages, Irish families built lasting churches, schools, and proud dockside streets.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Hard work pulled Irish newcomers into booming towns. With iron spades, each Irish <strong>navvy</strong> cut steep rail hills, dug docks, and laid sewers across Britain.</p><p class=\"prose-p\">Women worked in cloth mills and town markets too. Despite rough jokes in press pages, Irish families built lasting churches, schools, and proud dockside streets.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Heavy picks and iron spades rang out across Britain’s booming Victorian towns. Working inside a tough <strong>navvy</strong> gang, Irish labourers sliced deep railway cuttings, dug wide stone docks, and laid brick city sewers. Without their hard work, Britain’s new transport network would have stalled.</p><p class=\"prose-p\">Irish women ran noisy looms in cotton mills and worked busy town markets too. Despite cruel press cartoons, Irish families built lasting parish churches, local schools, and proud dockside streets across northern Britain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Heavy picks and iron spades rang out across Britain’s booming Victorian towns. Working inside a tough <strong>navvy</strong> gang, Irish labourers sliced deep railway cuttings, dug wide stone docks, and laid brick city sewers. Without their hard work, Britain’s new transport network would have stalled.</p><p class=\"prose-p\">Irish women ran noisy looms in cotton mills and worked busy town markets too. Despite cruel press cartoons, Irish families built lasting parish churches, local schools, and proud dockside streets across northern Britain.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
@@ -3440,8 +3584,8 @@ export default {
           "act": 3,
           "title": "1881: Fleeing Pogroms to the East End",
           "theme_heading": "1881: Fleeing Pogroms to the East End",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> After <strong>1881</strong>, deadly mob attacks hit Jewish towns in the Russian Empire. Each <strong>pogrom</strong> burned homes and drove over 120,000 Jews west to London, Leeds, and Manchester.</p><p class=\"prose-p\">Families moved into <strong>Whitechapel</strong> and old brick houses near Brick Lane. Many sewed coats in a tiny <strong>sweatshop</strong> room while their kids learned English at local schools.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> After <strong>1881</strong>, deadly mob attacks hit Jewish towns in the Russian Empire. Each <strong>pogrom</strong> burned homes and drove over 120,000 Jews west to London, Leeds, and Manchester.</p><p class=\"prose-p\">Families moved into <strong>Whitechapel</strong> and old brick houses near Brick Lane. Many sewed coats in a tiny <strong>sweatshop</strong> room while their kids learned English at local schools.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Fire and fear swept Jewish towns across the Russian Empire after <strong>1881</strong>. Each violent <strong>pogrom</strong> wrecked homes, smashed shops, and drove frightened families west across Europe. Over 120,000 Jewish refugees reached Britain, settling mainly in London, Leeds, and Manchester.</p><p class=\"prose-p\">In east London, families packed into old brick lanes around <strong>Whitechapel</strong> and Brick Lane. Parents bent late over sewing machines inside cramped <strong>sweatshop</strong> rooms while their children learned English at busy local schools.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Fire and fear swept Jewish towns across the Russian Empire after <strong>1881</strong>. Each violent <strong>pogrom</strong> wrecked homes, smashed shops, and drove frightened families west across Europe. Over 120,000 Jewish refugees reached Britain, settling mainly in London, Leeds, and Manchester.</p><p class=\"prose-p\">In east London, families packed into old brick lanes around <strong>Whitechapel</strong> and Brick Lane. Parents bent late over sewing machines inside cramped <strong>sweatshop</strong> rooms while their children learned English at busy local schools.</p>",
           "isReversed": false,
           "sources": []
         },
@@ -3449,8 +3593,8 @@ export default {
           "act": 4,
           "title": "Kindness, Culture & Rising Backlash",
           "theme_heading": "Kindness, Culture & Rising Backlash",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Older British Jews opened free soup kitchens, like the one on <strong>Brune Street</strong>, to help new arrivals through cold winters. Yiddish plays and Sunday stalls filled Whitechapel with song.</p><p class=\"prose-p\">Yet papers blamed Jewish tailors for low pay and tight homes. Jokes mocked sellers, even while East End shops made cheap, smart coats for working Britons.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Older British Jews opened free soup kitchens, like the one on <strong>Brune Street</strong>, to help new arrivals through cold winters. Yiddish plays and Sunday stalls filled Whitechapel with song.</p><p class=\"prose-p\">Yet papers blamed Jewish tailors for low pay and tight homes. Jokes mocked sellers, even while East End shops made cheap, smart coats for working Britons.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Steaming bowls of broth warmed cold hands at the free <strong>Brune Street</strong> soup kitchen, opened by older British Jews in freezing winters. Nearby, Yiddish plays filled the Pavilion Theatre, Sunday stalls buzzed, and writer <strong>Israel Zangwill</strong> captured East End hope in <em>Children of the Ghetto</em>.</p><p class=\"prose-p\">Still, angry newspapers and mocking <em>Punch</em> cartoons blamed Jewish tailors for low wages and tight rooms. They ignored how East End workshops stitched smart, cheap coats for working Britons.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Steaming bowls of broth warmed cold hands at the free <strong>Brune Street</strong> soup kitchen, opened by older British Jews in freezing winters. Nearby, Yiddish plays filled the Pavilion Theatre, Sunday stalls buzzed, and writer <strong>Israel Zangwill</strong> captured East End hope in <em>Children of the Ghetto</em>.</p><p class=\"prose-p\">Still, angry newspapers and mocking <em>Punch</em> cartoons blamed Jewish tailors for low wages and tight rooms. They ignored how East End workshops stitched smart, cheap coats for working Britons.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
@@ -3461,8 +3605,8 @@ export default {
           "act": 5,
           "title": "1905: The Aliens Act Changes the Door",
           "theme_heading": "1905: The Aliens Act Changes the Door",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> For ages, Britain kept open ports in peacetime. In <strong>1905</strong>, Parliament broke that old habit and passed the <strong>Aliens Act</strong>. Officers could now block poor or sick passengers off crowded ships.</p><p class=\"prose-p\">Yet change was not total. MPs kept a rule promising <strong>asylum</strong> to those fleeing deadly harm for faith or views. From 1845 to 1905, the door grew narrower, yet safe refuge stayed alive.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> For ages, Britain kept open ports in peacetime. In <strong>1905</strong>, Parliament broke that old habit and passed the <strong>Aliens Act</strong>. Officers could now block poor or sick passengers off crowded ships.</p><p class=\"prose-p\">Yet change was not total. MPs kept a rule promising <strong>asylum</strong> to those fleeing deadly harm for faith or views. From 1845 to 1905, the door grew narrower, yet safe refuge stayed alive.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> For centuries, Britain had kept open ports in peacetime without routine border guards. In <strong>1905</strong>, Prime Minister <strong>Arthur Balfour</strong>’s government broke that old habit by passing the <strong>Aliens Act</strong>. Port officers gained power to turn back poor or sick passengers off crowded ships.</p><p class=\"prose-p\">Fierce critics such as <strong>Sir Charles Dilke</strong> fought to protect true refugees in Parliament. MPs kept a clear promise of <strong>asylum</strong> for anyone fleeing deadly danger for their faith or beliefs.</p><p class=\"prose-p\">Between 1845 and 1905, Britain’s door grew narrower, yet the principle of safe refuge stayed alive.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> For centuries, Britain had kept open ports in peacetime without routine border guards. In <strong>1905</strong>, Prime Minister <strong>Arthur Balfour</strong>’s government broke that old habit by passing the <strong>Aliens Act</strong>. Port officers gained power to turn back poor or sick passengers off crowded ships.</p><p class=\"prose-p\">Fierce critics such as <strong>Sir Charles Dilke</strong> fought to protect true refugees in Parliament. MPs kept a clear promise of <strong>asylum</strong> for anyone fleeing deadly danger for their faith or beliefs.</p><p class=\"prose-p\">Between 1845 and 1905, Britain’s door grew narrower, yet the principle of safe refuge stayed alive.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -3479,7 +3623,7 @@ export default {
               {
                 "date": "1881–1902",
                 "title": "East End Jewish Refuge",
-                "detail": "Russian pogroms drove 120,000 Jewish refugees to Whitechapel, where Brune Street’s soup kitchen and Yiddish theatres thrived beside Punch jokes."
+                "detail": "Russian pogroms drove 120,000 Jewish refugees to Whitechapel, where Brune Street’s soup kitchen and Yiddish theatres thrived beside mocking Punch cartoons."
               },
               {
                 "date": "1905",
@@ -3489,7 +3633,7 @@ export default {
             ],
             "continuity_anchor": "Even inside the strict 1905 Aliens Act, MPs kept legal asylum for anyone fleeing deadly religious or political danger.",
             "discussion_prompt": "Was the 1905 Aliens Act a complete closing of Britain’s doors, or did something older survive?",
-            "prose_hash": "a2b963efb610"
+            "prose_hash": "db079711dd60"
           }
         }
       ],
@@ -4117,31 +4261,67 @@ export default {
       "prologue": "One East End brick building on Brick Lane began as a French church, later became a Jewish synagogue, and today serves as a Muslim mosque. Standing beside its doorway, two historians read the same story very differently.",
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Which famine drove over 300,000 Irish arrivals into Liverpool in 1847?",
-            "answer": "The Great Famine",
-            "explanation": "Potato blight ruined harvests across Ireland from 1845."
+            "stage": 1,
+            "question": "What crop failure triggered the Great Famine in Ireland from 1845?",
+            "answer": "Potato blight",
+            "explanation": "Potato blight destroyed the main food crop of millions of poor Irish families."
           },
           {
-            "question": "What hard work did an Irish navvy do across Britain?",
-            "answer": "Digging railways, canals, and docks.",
-            "explanation": "Navvies helped build Britain’s industrial transport network."
+            "stage": 1,
+            "question": "Roughly how many Irish arrivals landed at Liverpool docks in 1847 alone?",
+            "answer": "Over 300,000",
+            "explanation": "Liverpool bore the sharpest shock, receiving around 300,000 arrivals in 1847."
           },
           {
-            "question": "What violent attacks pushed Jewish families from the Russian Empire after 1881?",
-            "answer": "Pogroms",
-            "explanation": "Deadly mob attacks forced over 120,000 Jewish refugees westward."
+            "stage": 1,
+            "question": "What legal status did Ireland hold during the 1845–1852 Famine?",
+            "answer": "Part of the UK",
+            "explanation": "Ireland had been united legally with Great Britain since 1801."
           },
           {
-            "question": "What law added Britain’s first peacetime border checks in 1905?",
-            "answer": "The Aliens Act",
-            "explanation": "Parliament passed the 1905 Aliens Act amid rising backlash."
+            "stage": 1,
+            "question": "What tough job was an Irish navvy famous for in Victorian Britain?",
+            "answer": "Digging railway tracks",
+            "explanation": "Navvies dug canals, deep railway cuttings, tunnels, and city docks across Britain."
           },
           {
-            "question": "Which clause stayed inside the 1905 Aliens Act?",
-            "answer": "Asylum for religious or political refugees.",
-            "explanation": "True refugees facing deadly danger could still enter Britain safely."
+            "stage": 1,
+            "question": "Who wrote to London in 1847 saying humanity forbade shutting Liverpool’s door?",
+            "answer": "Edward Rushton",
+            "explanation": "Liverpool magistrate Edward Rushton balanced worry about cost with human sympathy."
+          },
+          {
+            "stage": 1,
+            "question": "What pushed over 120,000 Jewish refugees westward from 1881?",
+            "answer": "Violent Russian pogroms",
+            "explanation": "Organised violent mob attacks called pogroms swept towns across the Russian Empire."
+          },
+          {
+            "stage": 1,
+            "question": "Which East End London district became the main home for 1881+ Jewish arrivals?",
+            "answer": "Whitechapel",
+            "explanation": "Whitechapel and Spitalfields housed bustling Jewish tailors, schools, and markets."
+          },
+          {
+            "stage": 1,
+            "question": "What was a sweatshop in Victorian East End London?",
+            "answer": "A crowded clothing room",
+            "explanation": "Workers stitched garments in cramped rooms for long hours and very low pay."
+          },
+          {
+            "stage": 1,
+            "question": "Which artist drew the exaggerated 1897 Petticoat Lane cartoon for Punch?",
+            "answer": "Phil May",
+            "explanation": "Phil May’s comic drawing reflects common Victorian stereotypes of Jewish market traders."
+          },
+          {
+            "stage": 1,
+            "question": "Why did older British-Jewish families build the Brune Street soup kitchen?",
+            "answer": "To feed poor arrivals",
+            "explanation": "Built in 1902, it offered free warm meals to struggling immigrant families."
           }
         ]
       },
@@ -4189,14 +4369,14 @@ export default {
           "tier": "3"
         }
       ],
-      "vocab_cloze_text": "Historians form a different __interpretation__ depending on which clues they choose to stress. One book celebrates warm __tolerance__ and shared __heritage__ on streets like Brick Lane. Another warns that sharp __hostility__ met newcomers again and again before 1905. Successful __integration__ took patience across generations, long before writer Israel Zangwill popularised the phrase __melting pot__.",
+      "vocab_cloze_text": "Historians form a different [Interpretation] depending on which clues they choose to stress. One book celebrates warm [Tolerance] and shared [Heritage] on streets like Brick Lane. Another warns that sharp [Hostility] met newcomers again and again before 1905. Successful [Integration] took patience across generations, long before writer Israel Zangwill popularised the phrase [Melting Pot].",
       "narrative_blocks": [
         {
           "act": 1,
           "title": "One Brick Building, Three Different Faiths",
           "theme_heading": "One Brick Building, Three Different Faiths",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Walk down Brick Lane in London and you find a living clue. French Huguenots built its brick hall in <strong>1743</strong>. Later, Jewish families used it as a synagogue, and now it is a mosque.</p><p class=\"prose-p\">That one hall shows newcomers kept shaping Britain’s <strong>heritage</strong>. Yet writers still argue over how warmly locals greeted each new wave of arrivals.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Walk down Brick Lane in London and you find a living clue. French Huguenots built its brick hall in <strong>1743</strong>. Later, Jewish families used it as a synagogue, and now it is a mosque.</p><p class=\"prose-p\">That one hall shows newcomers kept shaping Britain’s <strong>heritage</strong>. Yet writers still argue over how warmly locals greeted each new wave of arrivals.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On the corner of Brick Lane in east London stood one brick hall that served three different faiths across two centuries. French Huguenot weavers raised its walls as a church in <strong>1743</strong>. Jewish refugees turned it into a synagogue in <strong>1898</strong>, and Bangladeshi Muslims later opened it as a mosque.</p><p class=\"prose-p\">That single hall stood as proof that migration kept shaping Britain’s <strong>heritage</strong>. Yet historians still argued sharply over how warmly locals greeted each new wave.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On the corner of Brick Lane in east London stood one brick hall that served three different faiths across two centuries. French Huguenot weavers raised its walls as a church in <strong>1743</strong>. Jewish refugees turned it into a synagogue in <strong>1898</strong>, and Bangladeshi Muslims later opened it as a mosque.</p><p class=\"prose-p\">That single hall stood as proof that migration kept shaping Britain’s <strong>heritage</strong>. Yet historians still argued sharply over how warmly locals greeted each new wave.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
@@ -4207,8 +4387,8 @@ export default {
           "act": 2,
           "title": "The Traditional Celebration View",
           "theme_heading": "The Traditional Celebration View",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Many writers see Britain as an open land shaped by mixing. In <em>Bloody Foreigners</em>, <strong>Robert Winder</strong> shows how Romans, Normans, Dutch weavers, and Huguenots steadily joined British life.</p><p class=\"prose-p\">In this view, shared towns, marriages, and long habits of <strong>tolerance</strong> beat fear in the end. Over time, newcomers stopped seeming strange and helped build daily British life.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Many writers see Britain as an open land shaped by mixing. In <em>Bloody Foreigners</em>, <strong>Robert Winder</strong> shows how Romans, Normans, Dutch weavers, and Huguenots steadily joined British life.</p><p class=\"prose-p\">In this view, shared towns, marriages, and long habits of <strong>tolerance</strong> beat fear in the end. Over time, newcomers stopped seeming strange and helped build daily British life.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Long before modern debates, writer <strong>Daniel Defoe</strong> mocked anti-Dutch prejudice in his <strong>1701</strong> poem <em>The True-Born Englishman</em>. He reminded readers that English blood had always mixed older tribes and newcomers together. Later, in <em>Bloody Foreigners</em>, <strong>Robert Winder</strong> followed that bright thread across two thousand years.</p><p class=\"prose-p\">Winder traced Romans, Normans, Dutch weavers, Huguenots, and Irish workers joining everyday life. In this view, shared towns, marriages, and patient <strong>tolerance</strong> slowly overcame fear over time.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Long before modern debates, writer <strong>Daniel Defoe</strong> mocked anti-Dutch prejudice in his <strong>1701</strong> poem <em>The True-Born Englishman</em>. He reminded readers that English blood had always mixed older tribes and newcomers together. Later, in <em>Bloody Foreigners</em>, <strong>Robert Winder</strong> followed that bright thread across two thousand years.</p><p class=\"prose-p\">Winder traced Romans, Normans, Dutch weavers, Huguenots, and Irish workers joining everyday life. In this view, shared towns, marriages, and patient <strong>tolerance</strong> slowly overcame fear over time.</p>",
           "isReversed": true,
           "sources": []
         },
@@ -4216,8 +4396,8 @@ export default {
           "act": 3,
           "title": "The Harder Reality View",
           "theme_heading": "The Harder Reality View",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Other writers say a bright tale hides real pain. In <em>An Immigration History of Britain</em>, <strong>Panikos Panayi</strong> argues that <strong>hostility</strong> stood beside welcome in every age.</p><p class=\"prose-p\">He points straight to York in 1190, the 1290 Jewish exit, angry Tudor guilds, cold Lascar crews, and the 1905 Aliens Act. Even Canterbury’s Old Weavers’ House saw local rivals protest when trade slowed.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Other writers say a bright tale hides real pain. In <em>An Immigration History of Britain</em>, <strong>Panikos Panayi</strong> argues that <strong>hostility</strong> stood beside welcome in every age.</p><p class=\"prose-p\">He points straight to York in 1190, the 1290 Jewish exit, angry Tudor guilds, cold Lascar crews, and the 1905 Aliens Act. Even Canterbury’s Old Weavers’ House saw local rivals protest when trade slowed.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> A cheerful story of welcome left out deep scars, argued historian <strong>Panikos Panayi</strong> in <em>An Immigration History of Britain</em>. He claimed that sharp <strong>hostility</strong> stood right beside kindness in every single century of British life.</p><p class=\"prose-p\">Panayi pointed straight to the 1190 York attack, Edward I’s <strong>1290 Jewish expulsion</strong>, angry Tudor guilds, and protests outside Canterbury’s Old Weavers’ House. He also stressed stranded Lascar crews, mocking Victorian cartoons, and the strict 1905 Aliens Act.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> A cheerful story of welcome left out deep scars, argued historian <strong>Panikos Panayi</strong> in <em>An Immigration History of Britain</em>. He claimed that sharp <strong>hostility</strong> stood right beside kindness in every single century of British life.</p><p class=\"prose-p\">Panayi pointed straight to the 1190 York attack, Edward I’s <strong>1290 Jewish expulsion</strong>, angry Tudor guilds, and protests outside Canterbury’s Old Weavers’ House. He also stressed stranded Lascar crews, mocking Victorian cartoons, and the strict 1905 Aliens Act.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/migrants_britain/l07_b3_old_weavers_house_canterbury.jpg",
@@ -4228,8 +4408,8 @@ export default {
           "act": 4,
           "title": "Why Historians Reach Different Views",
           "theme_heading": "Why Historians Reach Different Views",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Why does one <strong>interpretation</strong> sound warm while the next sounds stern? Both writers read the same two thousand years of past events. They simply pick different clues to stress.</p><p class=\"prose-p\">Focus on silk, <strong>integration</strong>, and <strong>Israel Zangwill</strong> dreaming of a <strong>melting pot</strong>, and Britain looks open. Focus on riots, cruel jokes, and tough laws, and Britain looks far harder.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Why does one <strong>interpretation</strong> sound warm while the next sounds stern? Both writers read the same two thousand years of past events. They simply pick different clues to stress.</p><p class=\"prose-p\">Focus on silk, <strong>integration</strong>, and <strong>Israel Zangwill</strong> dreaming of a <strong>melting pot</strong>, and Britain looks open. Focus on riots, cruel jokes, and tough laws, and Britain looks far harder.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Two writers studied the same two thousand years of British records yet built sharply rival accounts. Every historical <strong>interpretation</strong> shifted depending on which clues a writer placed front and centre.</p><p class=\"prose-p\">Stress Spitalfields silk, quiet <strong>integration</strong>, and Dutch houses in Sandwich. Add <strong>Israel Zangwill</strong>’s dream of a <strong>melting pot</strong>, and Britain looked warm and open. Stress riots, cruel cartoons, and tough border laws, and the same island looked far harsher.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Two writers studied the same two thousand years of British records yet built sharply rival accounts. Every historical <strong>interpretation</strong> shifted depending on which clues a writer placed front and centre.</p><p class=\"prose-p\">Stress Spitalfields silk, quiet <strong>integration</strong>, and Dutch houses in Sandwich. Add <strong>Israel Zangwill</strong>’s dream of a <strong>melting pot</strong>, and Britain looked warm and open. Stress riots, cruel cartoons, and tough border laws, and the same island looked far harsher.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/ki_israel_zangwill_1905.jpg",
@@ -4240,8 +4420,8 @@ export default {
           "act": 5,
           "title": "From Roman Forts to Windrush (1948)",
           "theme_heading": "From Roman Forts to Windrush (1948)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hate tells the whole tale before 1905. From Hadrian’s Wall to Whitechapel, newcomers met doubt at the door yet still shaped laws, streets, words, and foods.</p><p class=\"prose-p\">That long story did not end in 1905. In <strong>1948</strong>, the ship <em>Empire Windrush</em> sailed from the Caribbean to Tilbury Docks, opening the next chapter of British history.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hate tells the whole tale before 1905. From Hadrian’s Wall to Whitechapel, newcomers met doubt at the door yet still shaped laws, streets, words, and foods.</p><p class=\"prose-p\">That long story did not end in 1905. In <strong>1948</strong>, the ship <em>Empire Windrush</em> sailed from the Caribbean to Tilbury Docks, opening the next chapter of British history.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hate told Britain’s whole story before 1905. From rain-swept forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met doubt at the door. Even so, they reshaped Britain’s laws, streets, words, and everyday foods.</p><p class=\"prose-p\">That long human journey did not close when Parliament passed the 1905 Aliens Act. Older doors narrowed, yet safe refuge stayed alive.</p><p class=\"prose-p\">In June <strong>1948</strong>, the ship <em>Empire Windrush</em> steamed from the Caribbean to Tilbury Docks. That arrival opened the next great chapter of British history.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hate told Britain’s whole story before 1905. From rain-swept forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met doubt at the door. Even so, they reshaped Britain’s laws, streets, words, and everyday foods.</p><p class=\"prose-p\">That long human journey did not close when Parliament passed the 1905 Aliens Act. Older doors narrowed, yet safe refuge stayed alive.</p><p class=\"prose-p\">In June <strong>1948</strong>, the ship <em>Empire Windrush</em> steamed from the Caribbean to Tilbury Docks. That arrival opened the next great chapter of British history.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -4287,7 +4467,7 @@ export default {
               }
             ],
             "discussion_prompt": "How do both Robert Winder (blending & heritage) and Panikos Panayi (hostility & limits) read these exact same numbers differently?",
-            "prose_hash": "fcea657fbebf"
+            "prose_hash": "a4b0f85ccd73"
           }
         }
       ],
