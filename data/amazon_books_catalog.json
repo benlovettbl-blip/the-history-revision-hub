@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26",
+  "marketplace": "https://www.amazon.co.uk",
+  "defaultSeriesName": "HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series",
+  "books": {
+    "edexcel_medicine": {
+      "unitId": "edexcel_medicine",
+      "status": "live",
+      "format": "paperback",
+      "asin": "B0HXW6L6RT",
+      "url": "https://www.amazon.co.uk/dp/B0HXW6L6RT",
+      "priceGbp": 7.99,
+      "pages": 104,
+      "shortTitle": "Edexcel GCSE Medicine Through Time (1HI0/11)",
+      "bookTitle": "Medicine Through Time: The 1-Min Knowledge & Blurt Revision Book",
+      "unitUrl": "https://historystep.co.uk/edexcel-medicine/",
+      "matchKeywords": [
+        "medicine",
+        "cholera",
+        "john snow",
+        "penicillin",
+        "vesalius",
+        "harvey",
+        "black death",
+        "western front",
+        "gassed"
+      ],
+      "videoIds": [
+        "Hms4gDjtGU0",
+        "kuzvcWvJu_4",
+        "w6A7I6IftfU",
+        "tVlX2nDGigg",
+        "wgdrn_tQljM",
+        "ZLZMT72gsaI",
+        "qlTCbFoeYv0",
+        "YU0vKyZ0wz4"
+      ]
+    },
+    "weimar_nazi_germany": {
+      "unitId": "weimar_nazi_germany",
+      "status": "in_review",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": 96,
+      "shortTitle": "Edexcel GCSE Weimar & Nazi Germany (1HI0/31)",
+      "bookTitle": "Weimar & Nazi Germany: The 1-Min Knowledge & Blurt Revision Book",
+      "unitUrl": "https://historystep.co.uk/weimar-nazi-germany/",
+      "matchKeywords": [
+        "weimar",
+        "nazi",
+        "hitler",
+        "stresemann",
+        "bauhaus",
+        "ludendorff",
+        "munich putsch",
+        "goebbels",
+        "article 48"
+      ],
+      "videoIds": []
+    },
+    "eee": {
+      "unitId": "eee",
+      "status": "queued",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": 92,
+      "shortTitle": "Edexcel GCSE Early Elizabethan England (1HI0/B4)",
+      "bookTitle": "Early Elizabethan England: The 1-Min Knowledge & Blurt Revision Book",
+      "unitUrl": "https://historystep.co.uk/early-elizabethan-england/",
+      "matchKeywords": [
+        "elizabeth",
+        "elizabethan",
+        "spanish armada",
+        "armada",
+        "babington",
+        "mary of scots",
+        "mary queen of scots"
+      ],
+      "videoIds": []
+    },
+    "gcse_cold_war": {
+      "unitId": "gcse_cold_war",
+      "status": "queued",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": 92,
+      "shortTitle": "Edexcel GCSE Superpower Relations & Cold War (1HI0/P4)",
+      "bookTitle": "Superpower Relations & the Cold War: The 1-Min Knowledge & Blurt Revision Book",
+      "unitUrl": "https://historystep.co.uk/gcse-cold-war-1941-1991/",
+      "matchKeywords": [
+        "cold war",
+        "berlin airlift",
+        "berlin blockade",
+        "berlin wall",
+        "cuban missile",
+        "prague spring",
+        "detente",
+        "gorbachev"
+      ],
+      "videoIds": []
+    },
+    "cme_new": {
+      "unitId": "cme_new",
+      "status": "queued",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": 92,
+      "shortTitle": "Edexcel GCSE Conflict in the Middle East (1HI0/P5)",
+      "bookTitle": "Conflict in the Middle East: The 1-Min Knowledge & Blurt Revision Book",
+      "unitUrl": "https://historystep.co.uk/conflict-in-the-middle-east/",
+      "matchKeywords": [
+        "middle east",
+        "suez",
+        "six days",
+        "oslo accords",
+        "israel"
+      ],
+      "videoIds": []
+    },
+    "crime_punishment": {
+      "unitId": "crime_punishment",
+      "status": "queued",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": 98,
+      "shortTitle": "Edexcel GCSE Crime & Punishment (1HI0/10)",
+      "bookTitle": "Crime & Punishment in Britain: The 1-Min Knowledge & Blurt Revision Book",
+      "unitUrl": "https://historystep.co.uk/gcse-crime-punishment-c1000-present/",
+      "matchKeywords": [
+        "crime",
+        "bloody code",
+        "gin lane",
+        "wergild",
+        "whitechapel",
+        "hanging crimes"
+      ],
+      "videoIds": []
+    },
+    "aqa_he_elizabeth_2027_spanish_armada": {
+      "unitId": "aqa_he_elizabeth_2027_spanish_armada",
+      "status": "queued",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": null,
+      "shortTitle": "AQA 2027 Historic Environment: Spanish Armada (8145)",
+      "bookTitle": "The Spanish Armada (2027 Exams): AQA GCSE Historic Environment Masterclass",
+      "unitUrl": "https://historystep.co.uk/aqa-gcse-elizabethan-england-c1568-1603/",
+      "matchKeywords": [
+        "spanish armada",
+        "armada portrait",
+        "armada"
+      ],
+      "videoIds": []
+    },
+    "aqa_he_norman_2027_battle_of_hastings": {
+      "unitId": "aqa_he_norman_2027_battle_of_hastings",
+      "status": "queued",
+      "format": "paperback",
+      "asin": null,
+      "url": null,
+      "priceGbp": 7.99,
+      "pages": null,
+      "shortTitle": "AQA 2027 Historic Environment: Battle of Hastings (8145)",
+      "bookTitle": "The Battle of Hastings (2027 Exams): AQA GCSE Historic Environment Masterclass",
+      "unitUrl": "https://historystep.co.uk/aqa-gcse-norman-england-c1066-c1100/",
+      "matchKeywords": [
+        "battle of hastings",
+        "hastings",
+        "bayeux"
+      ],
+      "videoIds": []
+    }
+  }
+}

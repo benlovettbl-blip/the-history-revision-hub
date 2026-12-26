@@ -35,6 +35,64 @@ const ROOT = path.resolve(__dirname, '..');
 const OAUTH_DIR = path.join(ROOT, '.youtube_oauth');
 const CLIENT_SECRET_PATH = path.join(OAUTH_DIR, 'client_secret.json');
 const TOKEN_PATH = path.join(OAUTH_DIR, 'token.json');
+const AMAZON_BOOKS_PATH = path.join(ROOT, 'data', 'amazon_books_catalog.json');
+
+function loadAmazonBooksCatalog() {
+  try {
+    if (!fs.existsSync(AMAZON_BOOKS_PATH)) return {};
+    const parsed = JSON.parse(fs.readFileSync(AMAZON_BOOKS_PATH, 'utf8'));
+    return parsed && typeof parsed.books === 'object' ? parsed.books : {};
+  } catch {
+    return {};
+  }
+}
+
+function getLiveAmazonBook(unitId) {
+  const books = loadAmazonBooksCatalog();
+  const entry = books[unitId];
+  return entry && entry.status === 'live' && entry.url ? entry : null;
+}
+
+function buildAmazonDescriptionUpdates(video, books) {
+  const videoId = video.id;
+  const title = String(video.snippet?.title || '');
+  const origDesc = String(video.snippet?.description || '');
+  const haystack = `${title}\n${origDesc}`.toLowerCase();
+
+  let nextDesc = origDesc
+    .split(/\r?\n/)
+    .filter((line) => !/https?:\/\/(?:www\.)?historystep\.co\.uk\/schools\b/i.test(line))
+    .join('\n');
+
+  nextDesc = nextDesc
+    .replace(/\bprintable workbooks\b/gi, 'interactive studio audio & quizzes')
+    .replace(/\bprintable booklets\b/gi, 'interactive studio audio & quizzes')
+    .replace(/\bprintable packs\b/gi, 'interactive studio audio & quizzes');
+
+  let matchedBook = null;
+  for (const book of Object.values(books)) {
+    if (!book || book.status !== 'live' || !book.url) continue;
+    const idHit = Array.isArray(book.videoIds) && book.videoIds.includes(videoId);
+    const kwHit =
+      Array.isArray(book.matchKeywords) &&
+      book.matchKeywords.some((kw) => kw && haystack.includes(String(kw).toLowerCase()));
+    if (idHit || kwHit) {
+      matchedBook = book;
+      break;
+    }
+  }
+
+  let addedAmazonLink = false;
+  if (matchedBook && !nextDesc.includes(matchedBook.url)) {
+    const bridgeLine = `📘 Matching A4 1-Min Knowledge & Blurt Revision Book (Amazon UK): ${matchedBook.url}`;
+    nextDesc = `${bridgeLine}\n\n${nextDesc.trimStart()}`;
+    addedAmazonLink = true;
+  }
+
+  nextDesc = nextDesc.replace(/\n{3,}/g, '\n\n').trim();
+  const changed = nextDesc !== origDesc.trim();
+  return { changed, addedAmazonLink, matchedBook, nextDesc };
+}
 const REDIRECT_URI = 'http://127.0.0.1:3456/oauth2callback';
 const SCOPES = [
   'https://www.googleapis.com/auth/youtube',
@@ -1030,7 +1088,11 @@ async function handleUploadRapidMaps(flags) {
     if (!title || title.length > 100) {
       throw new Error(`Invalid title length (${title.length}) for ${lessonId}: "${title}"`);
     }
+    const liveBook = getLiveAmazonBook(unitId);
     const description = [
+      ...(liveBook
+        ? [`📘 Matching A4 1-Min Knowledge & Blurt Book (Amazon UK): ${liveBook.url}`, '']
+        : []),
       `2-Pass GCSE Rapid Map: 3 key factors + box-by-box judgement on ${lesson.title}.`,
       ...(funnel?.filmUrl ? ['', `🎬 ${funnel.filmLabel}: ${funnel.filmUrl}`] : []),
       '',
@@ -1219,6 +1281,55 @@ async function main() {
     const token = await getAccessToken();
     const days = Math.max(1, parseInt(flags.days || '28', 10) || 28);
     await fetchChannelAnalytics(token, days);
+    return;
+  }
+
+  if (flags['sync-amazon-descriptions']) {
+    const dryRun = Boolean(flags['dry-run']);
+    const books = loadAmazonBooksCatalog();
+    const liveBooks = Object.values(books).filter((b) => b && b.status === 'live' && b.url);
+    console.log(`\n📚 Syncing YouTube descriptions with Amazon UK catalog (${liveBooks.length} live book(s), dryRun=${dryRun})...`);
+    const token = await getAccessToken();
+    const playlistItems = await listChannelVideos(token, 200);
+    const allIds = playlistItems
+      .map((it) => it.contentDetails?.videoId || it.snippet?.resourceId?.videoId)
+      .filter(Boolean);
+
+    let updatedCount = 0;
+    let skippedPrivate = 0;
+    let unchangedCount = 0;
+    let amazonLinksAdded = 0;
+
+    for (let i = 0; i < allIds.length; i += 50) {
+      const chunk = allIds.slice(i, i + 50).join(',');
+      const res = await fetch(
+        `https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id=${encodeURIComponent(chunk)}`,
+        { headers: { Authorization: `Bearer ${token}` } }
+      );
+      const data = await resJsonOrThrow(res, 'Failed to fetch videos for Amazon description sync');
+      for (const v of data.items || []) {
+        const isUnscheduledPrivate = v.status?.privacyStatus === 'private' && !v.status?.publishAt;
+        if (isUnscheduledPrivate) {
+          skippedPrivate++;
+          continue;
+        }
+        const { changed, addedAmazonLink, matchedBook, nextDesc } = buildAmazonDescriptionUpdates(v, books);
+        if (!changed) {
+          unchangedCount++;
+          continue;
+        }
+        console.log(
+          `  ${dryRun ? '[DRY RUN] ' : ''}${v.id} [${v.status?.privacyStatus}${v.status?.publishAt ? `->${v.status.publishAt.slice(0, 10)}` : ''}] "${v.snippet?.title}"${matchedBook ? ` (+${matchedBook.asin})` : ' (copy cleanup)'}`
+        );
+        await updateVideoMetadata(token, v.id, { description: nextDesc, dryRun });
+        updatedCount++;
+        if (addedAmazonLink) amazonLinksAdded++;
+      }
+    }
+
+    console.log(
+      `\n✅ Amazon description sync complete: ${updatedCount} ${dryRun ? 'would update' : 'updated'} (${amazonLinksAdded} Amazon links added), ${unchangedCount} unchanged, ${skippedPrivate} unscheduled private skipped.`
+    );
     return;
   }
 
@@ -1528,6 +1639,7 @@ async function main() {
   node scripts/upload_youtube_api.mjs --set-privacy <videoId> <public|unlisted|private>
   node scripts/upload_youtube_api.mjs --list-captions <videoId>
   node scripts/upload_youtube_api.mjs --upload-captions <videoId> <srtPath> [--language en-GB] [--name "English (UK)"]
+  node scripts/upload_youtube_api.mjs --sync-amazon-descriptions [--dry-run]
   node scripts/upload_youtube_api.mjs --upload-lesson <unit_id> <lessonFolder> [--start-date YYYY-MM-DD] [--time 16:00] [--privacy scheduled|unlisted|private] [--dry-run]`);
 }
 

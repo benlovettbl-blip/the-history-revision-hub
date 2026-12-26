@@ -35,7 +35,7 @@ export const WAVE2_ANCHOR_LESSONS = {
     ],
     nextCardTitle: 'NEXT: PENICILLIN 1928',
     nextCardSub: 'Fleming, Oxford & WWII Factories',
-    endcardSub: 'Full Crime & Punishment sources, quizzes & workbooks',
+    endcardSub: 'Full Crime & Punishment sources, quizzes & studio audio',
     endcardBoard: 'Edexcel 1HI0/10 & OCR GCSE History',
     youtubeTitle: 'Why Did the Bloody Code Fail? (1688–1861) | Edexcel & OCR GCSE Crime & Punishment (2027)',
     youtubeDescriptionLead:

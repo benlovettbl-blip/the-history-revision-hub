@@ -83,6 +83,20 @@ const CLOUD_VOICE_MAP = {
 
 const SEO_MAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'youtube_seo_map.json'), 'utf8'));
 const RIGHTS_DB = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'master_rights_database.json'), 'utf8'));
+const AMAZON_BOOKS_PATH = path.join(ROOT, 'data', 'amazon_books_catalog.json');
+const AMAZON_BOOKS = fs.existsSync(AMAZON_BOOKS_PATH)
+  ? (JSON.parse(fs.readFileSync(AMAZON_BOOKS_PATH, 'utf8')).books || {})
+  : {};
+
+function getAmazonBridgeLines(unitId, fallbackUnitUrl) {
+  const book = AMAZON_BOOKS[unitId];
+  if (!book || book.status !== 'live' || !book.url) return '';
+  return [
+    `📘 Matching A4 1-Min Knowledge & Blurt Revision Book (Amazon UK): ${book.url}`,
+    `🎧 Free interactive audio & Blurt app: ${book.unitUrl || fallbackUnitUrl || 'https://historystep.co.uk/'}`,
+    '',
+  ].join('\n');
+}
 
 const PALETTE = {
   bg: '#1A1F2B',
@@ -1168,7 +1182,7 @@ async function renderAnswerPng({ answer, feedback, unitUrl, outPng }) {
     ${ansSvg}
     <rect x="260" y="546" width="1400" height="4" fill="#34D399" fill-opacity="0.45"/>
     ${fbSvg}
-    <text x="960" y="922" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#6EE7B7">20-Question Quiz &amp; Workbook at ${escXml(displayUrl)}</text>
+    <text x="960" y="922" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#6EE7B7">20-Question Quizzes &amp; Studio Audio at ${escXml(displayUrl)}</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPng);
 }
@@ -1177,7 +1191,7 @@ async function renderEndCardPng(lesson, seo, outPng) {
   const W = 1920;
   const H = 1080;
   const displayUrl = String(seo?.unitUrl || 'https://historystep.co.uk/').replace(/^https?:\/\//, '');
-  const endcardSub = lesson.endcardSub || 'Full quizzes, primary sources & printable workbooks';
+  const endcardSub = lesson.endcardSub || 'Full quizzes, primary sources & studio audio';
   const endcardBoard = lesson.endcardBoard || 'GCSE Edexcel & AQA Course';
   const svg = `
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
@@ -1847,9 +1861,9 @@ ${lesson.youtubeTitle}
 \`\`\`
 * **Description:**
 \`\`\`text
-${lesson.youtubeDescriptionLead}${boardMappingBlock}
+${getAmazonBridgeLines(lesson.unitId, seo.unitUrl)}${lesson.youtubeDescriptionLead}${boardMappingBlock}
 
-👉 Interactive 20-question quiz, primary sources & workbooks:
+👉 Free interactive 20-question quiz, primary sources & studio audio:
 ${seo.unitUrl}
 
 CHAPTERS:

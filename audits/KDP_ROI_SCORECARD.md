@@ -21,7 +21,7 @@
 
 | Wk | Week Ending (Sun) | Live Titles (PB / eB) | Units PB | Units Kindle | Royalty PB (£) | Royalty Kindle (£) | Kindle Share % | Top Seller | Cumul. Net (£) | Gate / Next Action |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- |
-| **0** | 2026-12-27 | 2 / 2 *(Med, Wei)* | — | — | £0.00 | £0.00 | — | — | £0.00 | Launch Wk 1 (`eee`, `gcse_cold_war`) |
+| **0** | 2026-12-27 | 2 / 2 *(Med PB LIVE `B0HXW6L6RT` 26 Dec; Wei)* | — | — | £0.00 | £0.00 | — | — | £0.00 | Launch Wk 1 (`eee`, `gcse_cold_war`) |
 | **1** | 2027-01-03 | 4 / 4 | — | — | — | — | — | — | — | Launch Wk 2 (`cme_new`, `crime_punishment`) |
 | **2** | 2027-01-10 | 6 / 6 | — | — | — | — | — | — | — | Launch Wk 3 (AQA 2027 Armada & Hastings) |
 | **3** | 2027-01-17 | 8 / 8 | — | — | — | — | — | — | — | **🚦 GATE 1:** PB vs Kindle `< 10%` check |
@@ -43,7 +43,7 @@
 ## 3. B2B School Class-Set Order Log (Direct Invoice Multiplier)
 
 - **Standard Benchmark:** 30 Author Copies (`~£2.15` print + `~£0.25` bulk UK shipping = **`~£2.40` landed**) sold direct at **`£5.50/copy`** (31% below Amazon `£7.99`!) = **`~£3.10/copy` net profit (`~£93` per 30-copy order!)**.
-- **Bonus Upsell:** Every school class-set invoice gets a link to `historystep.co.uk/schools/` for a `£250/yr` whole-department licence.
+- **Bonus Upsell:** Every school class-set invoice cross-sells the matching papers in the Amazon UK GCSE revision series and points teachers & pupils to the free digital audio & Blurt hub at `historystep.co.uk` (zero `/schools/` links or subscription licences).
 
 | Date | School / Dept (Anon Ref) | Unit / Title | Qty | Unit Price (£) | Est. Landed Cost (£) | Net Profit (£) | Paid? |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |

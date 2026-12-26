@@ -5,8 +5,10 @@
  * Generates museum-grade 1080x1350 (4:5 portrait) native Facebook/Instagram
  * carousel slides + caption.txt bundles into exports/social_carousels/<id>/.
  *
- * Zero AI art: every slide composites verified archival plates or real
- * HistoryStep printable spread previews using sharp.
+ * Aligned to HistoryStep's Free Digital (historystep.co.uk) + Amazon UK Books model:
+ *   - Zero /schools/ links, zero "free printable PDF/workbook" promises
+ *   - Zero AI art: every slide composites verified archival plates or real
+ *     HistoryStep Amazon A+ / mobile companion captures using sharp.
  */
 
 import fs from 'node:fs';
@@ -17,9 +19,17 @@ import sharp from 'sharp';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const OUT_ROOT = path.join(ROOT, 'exports', 'social_carousels');
+const MED_APLUS = 'G:\\My Drive\\HistoryStep Exports\\kdp\\edexcel_medicine\\a_plus';
 
 const W = 1080;
 const H = 1350;
+
+function requireAsset(filePath) {
+  if (!fs.existsSync(filePath)) {
+    throw new Error(`Missing required carousel asset: ${filePath}`);
+  }
+  return filePath;
+}
 
 function esc(str = '') {
   return String(str)
@@ -49,6 +59,7 @@ function wrapLines(text, maxChars = 44) {
 }
 
 async function prepareContainedPanel(imgPath, boxW, boxH, bgHex = '#0b1224', cropRegion = null) {
+  requireAsset(imgPath);
   let pipeline = sharp(imgPath);
   if (cropRegion) {
     const meta = await pipeline.metadata();
@@ -83,13 +94,14 @@ function buildTextLayerSvg({
   titleLines,
   titleSize = 52,
   bodyLines = [],
-  bodySize = 31,
+  bodySize = 30,
   showTrustPill = false,
   ctaPill = '',
-  footerLeft = 'HistoryStep • UK KS2, KS3 & GCSE History',
+  ctaFontSize = 24,
+  footerLeft = 'HistoryStep • UK KS1–KS3 & GCSE History',
   footerRight = 'historystep.co.uk',
   titleStartY = 128,
-  bodyStartY = 930,
+  bodyStartY = 928,
 }) {
   const titleSvg = titleLines
     .map(
@@ -107,14 +119,14 @@ function buildTextLayerSvg({
 
   const trustPillSvg = showTrustPill
     ? `
-  <rect x="64" y="1126" width="600" height="48" rx="24" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
-  <text x="364" y="1157" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="1.1" fill="#fef08a">100% VERIFIED MUSEUM ARCHIVES  •  ZERO AI ART</text>`
+  <rect x="64" y="1126" width="660" height="48" rx="24" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="394" y="1157" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="1.0" fill="#fef08a">100% VERIFIED MUSEUM ARCHIVES  •  ZERO AI ART</text>`
     : '';
 
   const ctaSvg = ctaPill
     ? `
-  <rect x="64" y="1116" width="952" height="62" rx="16" fill="#fbbf24"/>
-  <text x="540" y="1156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0f172a">${esc(ctaPill)}</text>`
+  <rect x="64" y="1114" width="952" height="64" rx="16" fill="#fbbf24"/>
+  <text x="540" y="1155" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="${ctaFontSize}" font-weight="700" fill="#0f172a">${esc(ctaPill)}</text>`
     : '';
 
   return Buffer.from(`
@@ -134,7 +146,7 @@ function buildTextLayerSvg({
   <rect width="${W}" height="${H}" fill="url(#bg)"/>
   <rect x="28" y="28" width="${W - 56}" height="${H - 56}" rx="20" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-opacity="0.35"/>
 
-  <text x="64" y="78" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2.8" fill="#fbbf24">${esc(eyebrow)}</text>
+  <text x="64" y="78" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2.4" fill="#fbbf24">${esc(eyebrow)}</text>
   <rect x="928" y="50" width="88" height="38" rx="19" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
   <text x="972" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fef08a">${slideNum}/${totalSlides}</text>
 
@@ -159,9 +171,9 @@ async function renderSlide(outPath, spec) {
     const {
       path: imgPath,
       x = 64,
-      y = 290,
+      y = 280,
       w = 952,
-      h = 580,
+      h = 590,
       crop = null,
       frameColor = '#f8fafc',
     } = spec.imagePanel;
@@ -193,121 +205,112 @@ async function renderSlide(outPath, spec) {
 
 const CAROUSELS = [
   {
-    id: 'carousel_01_real_booklets_not_ai_slop',
-    caption: `Tired of AI-generated worksheets with wrong dates and garbled maps?\n\nHere is what real UK History resources look like — built by a practising UK History teacher across 58 free courses (KS2, KS3 & GCSE):\n\n• 100% verified museum archives — zero AI art\n• Photocopier-crisp #000000 double-page workbooks & 16-page KS2 reading books\n• British studio read-aloud audio + Calm Read & Page Tints on every lesson\n• Zero student logins — open straight on any device or print\n\nSwipe through real pages from KS2 Ancient Egypt, KS3 Interwar Europe, Edexcel Weimar Germany & AQA 2027 Spanish Armada.\n\nExplore all 58 courses free at https://historystep.co.uk\nTeachers & departments: https://historystep.co.uk/schools/\n\n#UKHistory #HistoryTeacher #HomeEducationUK #GCSEHistory #KS3History #KS2History #HistoryStep`,
+    id: 'carousel_01_medicine_book_launch',
+    caption: `Our first HistoryStep GCSE Revision Book is live on Amazon UK! 📚\n\nMedicine Through Time: The 1-Min Knowledge & Blurt Revision Book (for Edexcel GCSE 9–1 Paper 1, 1HI0/11 — c1250–present & Western Front).\n\nWhat’s inside this 104-page A4 paperback (£7.99):\n• 27 matched facing spreads: explained Notes on the Left, blank 8.5mm Blurt Sheet on the Right\n• Free QR on every topic → British Studio 1-Min Audio & interactive Hide & Blurt (zero logins)\n• 120 quick-fire quiz questions + full Answer Key\n• Full unseen 2026+ Practice Paper 1 + 8 ruled exam writing pages + annotated Grade 9 models\n• 100% Verified Museum Archives • Zero AI Art\n\nPaperback on Amazon UK: https://www.amazon.co.uk/dp/B0HXW6L6RT\nFree interactive audio & quizzes: https://historystep.co.uk/edexcel-medicine/\n\n#GCSEHistory #MedicineThroughTime #EdexcelHistory #GCSERevision #HistoryStep`,
     slides: [
       {
-        eyebrow: 'HISTORYSTEP • UK KS2, KS3 & GCSE',
-        titleLines: ['Real History Booklets.', 'Zero AI Slop.'],
-        titleSize: 56,
+        eyebrow: 'NEW RELEASE • AMAZON UK PAPERBACK (£7.99)',
+        titleLines: ['Our First GCSE Revision', 'Book Is Live on Amazon UK'],
+        titleSize: 49,
         titleStartY: 132,
         imagePanel: {
-          path: path.join(ROOT, 'public/images/schools_showcase/sample_ks3_interwar_spread.webp'),
+          path: path.join(ROOT, 'public/images/edexcel_medicine/kt3/med_kt3_l3_b1_scutari_ward_simpson.jpg'),
           x: 64,
           y: 280,
           w: 952,
           h: 590,
-          frameColor: '#e2e8f0',
+          frameColor: '#faf6ee',
         },
-        bodyStartY: 928,
+        bodyStartY: 926,
         bodyLines: wrapLines(
-          '58 complete UK History courses built by a practising History teacher — with real museum sources, studio narration, and crisp printable booklets.',
+          'Medicine Through Time (for Edexcel GCSE 9–1 Paper 1, 1HI0/11): a calm 104-page A4 active-recall & blurt paperback built by a practising UK History teacher.',
           47,
         ),
         showTrustPill: true,
       },
       {
-        eyebrow: 'KEY STAGE 2 • AGES 7–11 (12 COURSES)',
-        titleLines: ['Illustrated 16-Page KS2', 'Reading Textbooks'],
-        titleSize: 50,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(ROOT, 'public/images/schools_showcase/sample_ks2_ancient_egypt_spread.webp'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#e2e8f0',
-        },
-        bodyStartY: 928,
-        bodyLines: wrapLines(
-          'Age-calibrated storytelling with custom geographical maps, Picture Word Banks, and built-in British studio read-aloud audio. Kept strictly separate from Secondary units.',
-          47,
-        ),
-      },
-      {
-        eyebrow: 'KEY STAGE 3 • YEARS 7–9 (16 COURSES)',
-        titleLines: ['Monochrome Double-Page', 'Pupil Workbooks'],
-        titleSize: 50,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(ROOT, 'public/images/schools_showcase/sample_ks3_interwar_spread.webp'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#e2e8f0',
-        },
-        bodyStartY: 928,
-        bodyLines: wrapLines(
-          'Left-hand 5-stage notes paired with right-hand historical thinking tasks, generous 8.5mm handwriting lines, QR audio tours, and page-matched Teacher Copies.',
-          47,
-        ),
-      },
-      {
-        eyebrow: 'GCSE (9–1) • EDEXCEL, AQA & OCR (30 COURSES)',
-        titleLines: ['Exam-Board Word-Locked', 'Workbooks & 2027 Packs'],
+        eyebrow: 'INSIDE THE BOOK • 27 FACING SPREADS',
+        titleLines: ['Left Page: 1-Min Knowledge.', 'Right Page: Blurt Sheet.'],
         titleSize: 48,
-        titleStartY: 130,
-        dualPanels: [
-          {
-            path: path.join(ROOT, 'public/images/schools_showcase/sample_gcse_edexcel_weimar_spread.webp'),
-            x: 64,
-            y: 278,
-            w: 560,
-            h: 580,
-            frameColor: '#e2e8f0',
-          },
-          {
-            path: path.join(ROOT, 'public/images/schools_showcase/sample_aqa_2027_armada_cover.webp'),
-            x: 648,
-            y: 278,
-            w: 368,
-            h: 580,
-            frameColor: '#e2e8f0',
-          },
-        ],
-        bodyStartY: 918,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(MED_APLUS, '01_aplus_facing_spread_970x600.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
         bodyLines: wrapLines(
-          'Mapped directly to Edexcel 1HI0, AQA 8145 & OCR J198 — including 28-page narrative textbooks, timed mock packs, mark schemes, and 2027 Spanish Armada packs.',
+          'Study 3 clear pillars and 9 bolded specifics on the Left. Cover it, write from memory on 8.5mm ruled lines on the Right, then fix gaps in green pen.',
           47,
         ),
       },
       {
-        eyebrow: 'FREE TO TEACH & REVISE FROM TODAY',
-        titleLines: ['58 Courses. 604 Lessons.', 'Zero Student Logins.'],
-        titleSize: 52,
+        eyebrow: 'FREE QR DIGITAL COMPANION • ZERO LOGINS',
+        titleLines: ['Scan Any Page for Free', 'British Studio Audio'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(MED_APLUS, '02_aplus_qr_audio_app_970x600.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'No app installs, no accounts, no ads. Point a phone camera at any Left Page QR for synced 1-Min Studio narration, captions, and interactive Blurt mode.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'COMPLETE EXAM PREP • 104 PAGES (A4)',
+        titleLines: ['120 Quiz Qs, Unseen Mock', '& Grade 9 Models'],
+        titleSize: 49,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(MED_APLUS, '03_aplus_inside_pages_970x600.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Includes 20 Who’s Who figures, 15 anchor dates, 120 quick-fire Qs with full Answer Key, a 52-mark unseen Paper 1 + 8 writing pages, and annotated models.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'FREE ONLINE REVISION • PRINT ON AMAZON UK',
+        titleLines: ['Free Online Revision.', 'Matching Books on Amazon.'],
+        titleSize: 48,
         titleStartY: 136,
         imagePanel: {
-          path: path.join(ROOT, 'public/images/armada_portrait.jpg'),
+          path: path.join(MED_APLUS, '04_aplus_comparison_series_970x600.png'),
           x: 64,
-          y: 288,
+          y: 280,
           w: 952,
-          h: 530,
-          frameColor: '#090e1c',
+          h: 560,
+          frameColor: '#faf6ee',
         },
-        bodyStartY: 882,
+        bodyStartY: 896,
         bodyLines: wrapLines(
-          'Includes Easy Read typography, coloured page tints, British studio narration, and verified museum provenance on every source.',
+          'Weimar & Nazi Germany follows next, with Elizabeth, Cold War, Middle East, Crime & AQA 2027 Armada/Hastings rolling out weekly.',
           47,
         ),
-        ctaPill: 'Open Free at historystep.co.uk  (Teachers: /schools/)',
+        ctaPill: "Amazon UK: Search 'HistoryStep Medicine' • historystep.co.uk",
+        ctaFontSize: 22,
       },
     ],
   },
   {
     id: 'carousel_02_armada_portrait_hidden_clues',
-    caption: `Look closely at the two windows behind Queen Elizabeth I in the Armada Portrait (c. 1588) — every detail was painted as royal propaganda.\n\nSwipe through 3 hidden visual clues inside this verified public-domain portrait (zero AI imagery).\n\nStudying Elizabethan England for KS3 or AQA/Edexcel GCSE? Listen to the Two-Voice Guided Source Tour and open the full lesson free at https://historystep.co.uk\n\n#TudorHistory #ElizabethI #SpanishArmada #GCSEHistory #KS3History #HistoryStep`,
+    caption: `Look closely at the two windows behind Queen Elizabeth I in the Armada Portrait (c. 1588) — every detail was painted as royal propaganda.\n\nSwipe through 3 hidden visual clues inside this verified public-domain portrait (100% Verified Museum Archives • Zero AI Art).\n\nStudying Elizabethan England for KS3 or AQA/Edexcel GCSE? Hear the Two-Voice Guided Source Tour and explore the free interactive lessons & audio at https://historystep.co.uk — with our matching AQA 2027 Spanish Armada revision book coming soon on Amazon UK.\n\n#TudorHistory #ElizabethI #SpanishArmada #GCSEHistory #HistoryStep`,
     slides: [
       {
         eyebrow: 'ARCHIVAL MYSTERY • c. 1588',
@@ -390,30 +393,30 @@ const CAROUSELS = [
         ),
       },
       {
-        eyebrow: 'GUIDED SOURCE TOUR & GCSE PACKS',
+        eyebrow: 'GUIDED SOURCE TOUR & 2027 BOOK SERIES',
         titleLines: ['Hear the Full Two-Voice', 'Armada Source Tour'],
         titleSize: 50,
         titleStartY: 136,
         imagePanel: {
-          path: path.join(ROOT, 'public/images/schools_showcase/sample_aqa_2027_armada_cover.webp'),
-          x: 240,
+          path: path.join(ROOT, 'public/images/armada_gravelines_chart_1590.jpg'),
+          x: 64,
           y: 282,
-          w: 600,
-          h: 540,
-          frameColor: '#e2e8f0',
+          w: 952,
+          h: 550,
+          frameColor: '#f8fafc',
         },
-        bodyStartY: 882,
+        bodyStartY: 890,
         bodyLines: wrapLines(
-          'Free interactive Elizabethan England lessons (AQA 2027 Historic Environment & Edexcel Paper 2), studio audio tours, and printable packs.',
+          'Free interactive Elizabethan lessons & British studio audio at historystep.co.uk — 2027 AQA Spanish Armada revision book coming soon on Amazon UK.',
           47,
         ),
-        ctaPill: 'Explore Free at historystep.co.uk',
+        ctaPill: 'Explore Free Interactive Audio at historystep.co.uk',
       },
     ],
   },
   {
     id: 'carousel_03_bayeux_helmet_1066',
-    caption: `Look at the Latin stitched right above William’s head on the Bayeux Tapestry: "HIC EST WILLELMUS DVX" — Here is Duke William.\n\nWhy did the Norman leader tip his helmet back in the middle of the Battle of Hastings (1066)? Swipe through three primary-source details from the Tapestry.\n\nFull Norman Conquest lessons, quizzes & printable workbooks free at https://historystep.co.uk\n\n#1066 #BattleOfHastings #BayeuxTapestry #GCSEHistory #KS3History #HistoryStep`,
+    caption: `Look at the Latin stitched right above William’s head on the Bayeux Tapestry: "HIC EST WILLELMUS DVX" — Here is Duke William.\n\nWhy did the Norman leader tip his helmet back in the middle of the Battle of Hastings (1066)? Swipe through three primary-source details from the Tapestry (100% Verified Museum Archives • Zero AI Art).\n\nExplore free interactive 1066–1088 lessons, Bayeux source tours & quizzes at https://historystep.co.uk\n\n#1066 #BattleOfHastings #BayeuxTapestry #GCSEHistory #HistoryStep`,
     slides: [
       {
         eyebrow: 'PRIMARY SOURCE • BAYEUX TAPESTRY (1066)',
@@ -496,7 +499,7 @@ const CAROUSELS = [
       },
       {
         eyebrow: 'KS3 MEDIEVAL ENGLAND & GCSE NORMANS',
-        titleLines: ['Teach 1066 With Real', 'Sources & Studio Audio'],
+        titleLines: ['Revise 1066 With Real', 'Sources & Studio Audio'],
         titleSize: 50,
         titleStartY: 136,
         imagePanel: {
@@ -509,10 +512,123 @@ const CAROUSELS = [
         },
         bodyStartY: 882,
         bodyLines: wrapLines(
-          'Full 1066–1088 units for KS3 and GCSE (Edexcel B1 & AQA Normans): narrative lessons, Bayeux source tours, quizzes & printable booklets.',
+          'Free interactive 1066–1088 lessons, Bayeux source tours & quizzes at historystep.co.uk — matching AQA 2027 Battle of Hastings book coming soon on Amazon UK.',
           47,
         ),
         ctaPill: 'Open Free at historystep.co.uk',
+      },
+    ],
+  },
+  {
+    id: 'carousel_04_free_site_plus_amazon_books',
+    caption: `How HistoryStep works — simple, calm, and built by a practising UK History teacher:\n\n1. Free digital revision at historystep.co.uk — KS1 to GCSE lessons, British Studio read-aloud audio, verified museum sources & interactive quizzes (zero student logins, zero ads).\n2. Matching print books rolling out gradually on Amazon UK — A4 active-recall & blurt paperbacks paired with free QR audio.\n\n100% Verified Museum Archives • Zero AI Art.\n\nFirst paperback live now (Edexcel GCSE Medicine Through Time): https://www.amazon.co.uk/dp/B0HXW6L6RT\nExplore free online: https://historystep.co.uk\n\n#UKHistory #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
+    slides: [
+      {
+        eyebrow: 'PINNED GUIDE • HOW HISTORYSTEP WORKS',
+        titleLines: ['Free Digital History.', 'Print Books on Amazon UK.'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'public/images/magna_carta_1215.jpg'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Built by a practising UK History teacher: everything interactive stays free online at historystep.co.uk, while physical A4 revision books roll out weekly on Amazon UK.',
+          47,
+        ),
+        showTrustPill: true,
+      },
+      {
+        eyebrow: 'PART 1 • 100% FREE ON ANY DEVICE',
+        titleLines: ['KS1–GCSE Lessons, Quizzes', '& British Studio Audio'],
+        titleSize: 48,
+        titleStartY: 132,
+        dualPanels: [
+          {
+            path: path.join(ROOT, 'public/images/armada_portrait.jpg'),
+            x: 64,
+            y: 280,
+            w: 460,
+            h: 590,
+            frameColor: '#090e1c',
+          },
+          {
+            path: path.join(ROOT, 'scripts/assets/kdp/mobile_recap_edexcel_medicine.png'),
+            x: 556,
+            y: 280,
+            w: 460,
+            h: 590,
+            frameColor: '#ffffff',
+          },
+        ],
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Zero student accounts, zero tracking cookies, zero ads. Includes Calm Read typography, coloured page tints, interactive Hide & Blurt, and narrated museum tours.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'PART 2 • VERIFIED PRIMARY SOURCES',
+        titleLines: ['Real Museum Archives.', 'Zero AI-Generated Art.'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'public/images/bayeux_william_hastings_wide.jpg'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#e2e8f0',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Every portrait, parchment, map, and engraving comes from genuine public-domain, CC0, or museum holdings — never AI-invented faces or garbled historical maps.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'PART 3 • PRINT EDITIONS ON AMAZON UK',
+        titleLines: ['Calm A4 Blurt Books', 'Paired With Free QR Audio'],
+        titleSize: 49,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(MED_APLUS, '04_aplus_comparison_series_970x600.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Edexcel Medicine Through Time is live now (£7.99), followed gradually by Weimar Germany, Elizabeth, Cold War, Middle East, Crime & AQA 2027 site guides.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'START REVISING TODAY',
+        titleLines: ['Bookmark the Free Site.', 'Collect Books as They Launch.'],
+        titleSize: 47,
+        titleStartY: 136,
+        imagePanel: {
+          path: path.join(MED_APLUS, '01_aplus_facing_spread_970x600.png'),
+          x: 64,
+          y: 282,
+          w: 952,
+          h: 550,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 888,
+        bodyLines: wrapLines(
+          'Free digital lessons & studio audio live 24/7 at historystep.co.uk. Physical 1-Min Knowledge & Blurt paperbacks on Amazon UK.',
+          47,
+        ),
+        ctaPill: 'Free App: historystep.co.uk  •  Books: Amazon UK',
       },
     ],
   },
@@ -520,6 +636,11 @@ const CAROUSELS = [
 
 async function main() {
   fs.mkdirSync(OUT_ROOT, { recursive: true });
+  const legacyDir = path.join(OUT_ROOT, 'carousel_01_real_booklets_not_ai_slop');
+  if (fs.existsSync(legacyDir)) {
+    fs.rmSync(legacyDir, { recursive: true, force: true });
+    console.log('🧹 Removed superseded carousel_01_real_booklets_not_ai_slop');
+  }
   for (const carousel of CAROUSELS) {
     const dir = path.join(OUT_ROOT, carousel.id);
     fs.mkdirSync(dir, { recursive: true });

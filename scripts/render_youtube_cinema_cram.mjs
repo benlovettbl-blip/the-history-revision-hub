@@ -469,7 +469,7 @@ async function renderActiveRecallAnswer({ seqIdx, answer, feedback, outPath }) {
     ${ansSvg}
     <rect x="260" y="568" width="1400" height="3" fill="#34d399" fill-opacity="0.45"/>
     ${fbSvg}
-    <text x="960" y="910" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#6ee7b7">Full 20-question quizzes &amp; workbooks at historystep.co.uk</text>
+    <text x="960" y="910" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#6ee7b7">Full 20-question quizzes &amp; studio audio at historystep.co.uk</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPath);
 }
@@ -978,8 +978,8 @@ async function main() {
   const ecWav = path.join(tmpDir, `seg_${String(segIdx).padStart(4, '0')}_endcard.wav`);
   await renderEndCard16x9({
     ctaSubtitle: SEO.escapeRoomTitle
-      ? `Free quizzes, workbooks & ${SEO.escapeRoomTitle}`
-      : 'Interactive lessons, primary sources, quizzes & workbooks',
+      ? `Free quizzes, studio audio & ${SEO.escapeRoomTitle}`
+      : 'Interactive lessons, primary sources, quizzes & studio audio',
     outPath: ecPng,
   });
   buildSilenceWav(ecWav, ENDCARD_DUR);
@@ -1011,8 +1011,8 @@ async function main() {
   const mb = (fs.statSync(mp4Out).size / (1024 * 1024)).toFixed(1);
 
   const missionLine = SEO.escapeRoomUrl
-    ? `🕹️ Try our zero-login Escape Room (${SEO.escapeRoomTitle}):\n${SEO.escapeRoomUrl}\n\n👉 Full interactive lessons, primary sources, 20-question quizzes & workbooks:\n${SEO.unitUrl}`
-    : `👉 Interactive lessons, primary sources, 20-question quizzes & workbooks:\n${SEO.unitUrl}`;
+    ? `🕹️ Try our zero-login Escape Room (${SEO.escapeRoomTitle}):\n${SEO.escapeRoomUrl}\n\n👉 Full interactive lessons, primary sources, 20-question quizzes & studio audio:\n${SEO.unitUrl}`
+    : `👉 Interactive lessons, primary sources, 20-question quizzes & studio audio:\n${SEO.unitUrl}`;
 
   const provenanceRows = usedPhotos.map(
     (p) => `| \`${p.file}\` | ${[...p.lessons].join(', ')} | ${p.repository}${p.accessionId ? ` (${p.accessionId})` : ''} | ${p.rightsStatus} | ${p.isBySa ? '⚠️ CC BY-SA' : '✅ Commercial-Safe'} |`

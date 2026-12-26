@@ -35,7 +35,7 @@ export const WAVE1_ANCHOR_LESSONS = {
     ],
     nextCardTitle: 'NEXT: HARRYING 1069',
     nextCardSub: 'Northern Revolt & 1086 Domesday',
-    endcardSub: 'Full Elizabethan quizzes, Armada sources & workbooks',
+    endcardSub: 'Full Elizabethan quizzes, Armada sources & studio audio',
     endcardBoard: 'AQA 8145 (2027 Site) & Edexcel 1HI0',
     youtubeTitle: 'Why Did the Spanish Armada Fail? (1588) | AQA 2027 Historic Environment & Edexcel GCSE',
     youtubeDescriptionLead:
@@ -424,7 +424,7 @@ export const WAVE1_ANCHOR_LESSONS = {
     ],
     nextCardTitle: 'NEXT: BERLIN 1948',
     nextCardSub: 'Blockade, 62s Airlift & NATO',
-    endcardSub: 'Full Norman quizzes, Domesday sources & workbooks',
+    endcardSub: 'Full Norman quizzes, Domesday sources & studio audio',
     endcardBoard: 'Edexcel 1HI0/B1 & AQA 8145',
     youtubeTitle: 'Harrying of the North (1069–70): Why 60% of Yorkshire Was Waste | Edexcel & AQA GCSE (2027)',
     youtubeDescriptionLead:
@@ -815,7 +815,7 @@ export const WAVE1_ANCHOR_LESSONS = {
     ],
     nextCardTitle: 'NEXT: JOHN SNOW',
     nextCardSub: '1854 Cholera & Broad Street Pump',
-    endcardSub: 'Full Cold War quizzes, maps & printable workbooks',
+    endcardSub: 'Full Cold War quizzes, maps & studio audio',
     endcardBoard: 'Edexcel 1HI0/P4 & AQA 8145/1B/B',
     youtubeTitle: 'Berlin Blockade & Airlift (1948–49): Causes, 62s Tempo & NATO | GCSE Cold War (2027)',
     youtubeDescriptionLead:
@@ -1205,7 +1205,7 @@ export const WAVE1_ANCHOR_LESSONS = {
     ],
     nextCardTitle: 'NEXT: WEIMAR KT1',
     nextCardSub: 'Origins, Crises & Stresemann',
-    endcardSub: 'Full Medicine quizzes, primary sources & workbooks',
+    endcardSub: 'Full Medicine quizzes, primary sources & studio audio',
     endcardBoard: 'Edexcel 1HI0/11 & AQA 8145/2A/A',
     youtubeTitle: 'John Snow & 1854 Cholera: Broad Street Pump, Brewery Clue & Limits | GCSE Medicine (2027)',
     youtubeDescriptionLead:

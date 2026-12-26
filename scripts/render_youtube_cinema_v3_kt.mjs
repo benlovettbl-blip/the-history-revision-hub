@@ -293,7 +293,7 @@ const KT_VIDEO_CONFIG = {
     shortsFunnel: [],
     customDescriptionPrefix: [
       '👉 FREE Interactive Revision Hub (Zero Login): https://historystep.co.uk/conflict-in-the-middle-east/',
-      'Interactive 60-second Quick Checks, 1-Min Recaps, flashcards, timelines, printable workbooks & Grade 9 exam practice for every chapter in this film.',
+      'Interactive 60-second Quick Checks, 1-Min Recaps, flashcards, timelines, studio audio & Grade 9 exam practice for every chapter in this film.',
       '🗝️ Try our free classroom History Escape Rooms: https://historystep.co.uk/escape-rooms/',
       '',
       'Complete 32-minute museum-grade revision film covering every turning point from the 1915–1939 British Mandate to the 1993–1995 Oslo Accords.',
@@ -308,7 +308,7 @@ const KT_VIDEO_CONFIG = {
     ].join('\n'),
     endcardBadge: 'HistoryStep • Complete Unit Revision',
     endcardHeadline: 'Conflict in the Middle East (1945–1995)',
-    endcardSub: 'Free Interactive Quick Checks, 1-Min Recaps, Printable Workbooks &amp; Grade 9 Exam Practice (Zero Login)',
+    endcardSub: 'Free Interactive Quick Checks, 1-Min Recaps, Studio Audio &amp; Grade 9 Exam Practice (Zero Login)',
     endcardCta: 'historystep.co.uk/conflict-in-the-middle-east',
     tags: [
       'Conflict in the Middle East',
@@ -1289,7 +1289,7 @@ function makeBumperHtml({ ktNum, isWholeUnit = false, partIdx, totalParts, title
 
 function makeEndcardHtml({ ktNum, ktTitle, badgeText, subText, ctaText }) {
   const badge = badgeText || `HistoryStep • Key Topic ${ktNum} Complete`;
-  const sub = subText || 'Free Interactive Quick Checks, Printable Workbooks &amp; Grade 9 Exam Practice';
+  const sub = subText || 'Free Interactive Quick Checks, Studio Audio &amp; Grade 9 Exam Practice';
   const cta = ctaText || 'historystep.co.uk';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&family=Lora:wght@700&display=swap');
@@ -1791,15 +1791,24 @@ async function main() {
       .concat(
         isWholeUnit
           ? []
-          : `${fmtChapterTime(actualCursor)} Free Practice & Workbooks (historystep.co.uk)`
+          : `${fmtChapterTime(actualCursor)} Free Practice & Quizzes (historystep.co.uk)`
       )
       .join('\n');
 
     const seoTitle =
       ktCfg?.seoTitle || `${ktRawTitle} | Complete GCSE Key Topic ${ktNum} Revision — ${seo.titleSuffix}`;
 
+    const amazonCatalogPath = path.join(ROOT, 'data', 'amazon_books_catalog.json');
+    const amazonBook = fs.existsSync(amazonCatalogPath)
+      ? (JSON.parse(fs.readFileSync(amazonCatalogPath, 'utf8')).books || {})[unitId]
+      : null;
+    const amazonPrefix = amazonBook && amazonBook.status === 'live' && amazonBook.url
+      ? `📘 Matching A4 1-Min Knowledge & Blurt Revision Book (Amazon UK): ${amazonBook.url}\n`
+      : '';
+
     const description = ktCfg?.customDescriptionPrefix
       ? [
+          ...(amazonPrefix ? [amazonPrefix.trim(), ''] : []),
           ktCfg.customDescriptionPrefix,
           '',
           '⏱️ CHAPTERS:',
@@ -1812,9 +1821,10 @@ async function main() {
           seo.hashtags,
         ].join('\n')
       : [
+          ...(amazonPrefix ? [amazonPrefix.trim(), ''] : []),
           `Complete ${Math.round(actualTotal / 60)}-minute GCSE revision walkthrough of ${ktRawTitle}, covering every key turning point for ${seo.examCodes}.`,
           '',
-          `👉 Practise interactive Quick Checks, printable workbooks, and Grade 9 exam stems free at: ${seo.unitUrl || 'https://historystep.co.uk/'}`,
+          `👉 Practise interactive Quick Checks, studio audio, and Grade 9 exam stems free at: ${seo.unitUrl || 'https://historystep.co.uk/'}`,
           '',
           '⏱️ CHAPTERS:',
           chaptersText,
@@ -1853,7 +1863,7 @@ async function main() {
     };
 
     const pinnedCommentSection = isWholeUnit
-      ? `\n## Ready-to-Pin Comment (When Published)\n\`\`\`text\n📌 FREE interactive revision for every single chapter in this film (zero login): ${seo.unitUrl || 'https://historystep.co.uk/'}\nIncludes 60-second Quick Checks, 1-Min Recaps, flashcards, timelines, printable workbooks & Grade 9 exam practice.\n\nWhich chapter are you revising first? Drop your exam board (Edexcel 1HI0, Edexcel iGCSE 4HI1, or Cambridge 0470) below!\n\`\`\`\n`
+      ? `\n## Ready-to-Pin Comment (When Published)\n\`\`\`text\n📌 FREE interactive revision for every single chapter in this film (zero login): ${seo.unitUrl || 'https://historystep.co.uk/'}\nIncludes 60-second Quick Checks, 1-Min Recaps, flashcards, timelines, studio audio & Grade 9 exam practice.\n\nWhich chapter are you revising first? Drop your exam board (Edexcel 1HI0, Edexcel iGCSE 4HI1, or Cambridge 0470) below!\n\`\`\`\n`
       : '';
 
     fs.writeFileSync(path.join(outDir, 'UPLOAD_METADATA.json'), JSON.stringify(metadata, null, 2) + '\n', 'utf8');
