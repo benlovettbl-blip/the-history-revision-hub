@@ -350,7 +350,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page ${versoPageNum} &bull; Enquiry 0${lIdx + 1}: ${shortTitle}</span>
-        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; Medicine in Britain (c1250&ndash;Present)</span>
         <span class="footer-right">Paper 1 Option 11</span>
       </footer>
     </div>
@@ -365,11 +365,11 @@ function extractDateFromParen(title) {
       <div class="spread-banner recto-banner">
         <div class="banner-top-row">
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 0${lIdx + 1} &bull; PART II</span>
-          <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
+          <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Continued (Stages 3&ndash;5)</span>
         </div>
         <h2 class="enquiry-title recto-title">${cs.title || 'Historical Significance &amp; Decisive Turning Points'}</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
-          <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="eq-badge" style="background: #1e3a8a;">KEY IDEA</span>
           <span class="eq-text" style="color: #1e3a8a;">${cleanTakeaway}</span>
         </div>
       </div>
@@ -413,7 +413,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page ${rectoPageNum} &bull; Enquiry 0${lIdx + 1}: Turning Points &amp; Outcomes</span>
-        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; Medicine in Britain (c1250&ndash;Present)</span>
         <span class="footer-right">Paper 1 Option 11</span>
       </footer>
     </div>
@@ -466,7 +466,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 2 &bull; Chronological Milestone Spine</span>
-        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; Medicine in Britain (c1250&ndash;Present)</span>
         <span class="footer-right">1914–1918</span>
       </footer>
     </div>
@@ -531,7 +531,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 15 &bull; Historic Environment Anatomy &amp; Evacuation Atlas</span>
-        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; Medicine in Britain (c1250&ndash;Present)</span>
         <span class="footer-right">The Western Front</span>
       </footer>
     </div>
@@ -1912,7 +1912,7 @@ function extractDateFromParen(title) {
 
     <footer class="page-footer">
       <span class="footer-left">Page ${totalPages} &bull; Master Knowledge Retrieval Quiz</span>
-      <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span class="footer-mid">HistoryStep &bull; Medicine in Britain (c1250&ndash;Present)</span>
       <span class="footer-right">Paper 1 Option 11</span>
     </footer>
   </div>

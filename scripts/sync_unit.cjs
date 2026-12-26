@@ -818,6 +818,7 @@ async function runSync(preferDataJs = false) {
           'node scripts/render_maos_china_era_textbooks.cjs',
           'node scripts/render_maos_china_28page_master_textbook.cjs',
         ],
+        migrants_britain: ['node scripts/render_migrants_britain_textbooks.cjs'],
         ocr_persian_empire: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_persian_empire'],
         ocr_alexander: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_alexander'],
         ocr_foundations_of_rome: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_foundations_of_rome'],

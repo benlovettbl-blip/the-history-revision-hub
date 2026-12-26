@@ -389,8 +389,8 @@ function buildAqaElizabethanTextbookHtml() {
       </div>
       <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 3).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
-        <span>Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Enquiry ${String(num).padStart(2, '0')} Part I</span>
-        <span class="page-num">${versoPage}</span>
+        <span>HistoryStep &bull; Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Enquiry ${String(num).padStart(2, '0')} Part I</span>
+        <span class="page-num">Page ${versoPage} / 28</span>
       </footer>
     </div>
 
@@ -401,18 +401,18 @@ function buildAqaElizabethanTextbookHtml() {
       </header>
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">${config.ktCode} PART II: TURNING POINTS, IMPACT &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">${config.ktCode} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${esc(config.rectoSubtitle)}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${esc(config.rectoAnchor)}</span>
         </div>
       </div>
       <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(3, 5).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
-        <span>Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Enquiry ${String(num).padStart(2, '0')} Part II</span>
-        <span class="page-num">${rectoPage}</span>
+        <span>HistoryStep &bull; Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Enquiry ${String(num).padStart(2, '0')} Part II</span>
+        <span class="page-num">Page ${rectoPage} / 28</span>
       </footer>
     </div>`;
   });
@@ -506,8 +506,8 @@ function buildAqaElizabethanTextbookHtml() {
     </div>
     <div class="inside-cover-content">${insideCoverHtml}</div>
     <footer class="page-running-footer">
-      <span>Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Course Specification Directory</span>
-      <span class="page-num">2</span>
+      <span>HistoryStep &bull; Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Course Specification Directory</span>
+      <span class="page-num">Page 2 / 28</span>
     </footer>
   </div>
 
@@ -526,8 +526,8 @@ function buildAqaElizabethanTextbookHtml() {
     </div>
     <div class="spine-container">${milestoneItemsHtml}</div>
     <footer class="page-running-footer">
-      <span>Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Master Chronological Milestone Spine</span>
-      <span class="page-num">3</span>
+      <span>HistoryStep &bull; Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Master Chronological Milestone Spine</span>
+      <span class="page-num">Page 3 / 28</span>
     </footer>
   </div>
 
@@ -546,8 +546,8 @@ function buildAqaElizabethanTextbookHtml() {
     </div>
     <div class="quiz-grid">${quizCardsHtml}</div>
     <footer class="page-running-footer">
-      <span>Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Master Knowledge Retrieval Quiz</span>
-      <span class="page-num">28</span>
+      <span>HistoryStep &bull; Elizabethan England, c1568&ndash;1603 (AQA 8145/2B/C) &bull; Master Knowledge Retrieval Quiz</span>
+      <span class="page-num">Page 28 / 28</span>
     </footer>
   </div>
   ${scriptBlock}

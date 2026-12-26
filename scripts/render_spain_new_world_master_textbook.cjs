@@ -462,7 +462,7 @@ function runHead(left, right) {
   return `<div class="run-head"><span>${esc(left)}</span><span>${esc(right)}</span></div>`;
 }
 function runFoot(left, pageNum, totalPages) {
-  return `<div class="run-foot"><span>${esc(left)}</span><span>Page ${pageNum} of ${totalPages}</span></div>`;
+  return `<div class="run-foot"><span>${esc(left)}</span><span>Page ${pageNum} / ${totalPages}</span></div>`;
 }
 
 function renderSpreadPages(lesson, spreadNum, versoPageNum, totalPages, bookLabel) {
@@ -503,21 +503,21 @@ function renderSpreadPages(lesson, spreadNum, versoPageNum, totalPages, bookLabe
         ${leftBlocks.map((b, i) => renderBlock(b, i)).join('\n')}
       </div>
     </div>
-    ${runFoot(`Spain and the ‘New World’, c1490–c1555 • Pure Narrative Textbook`, versoPageNum, totalPages)}
+    ${runFoot(`HistoryStep · ${ktCode}: ${cleanTitle}`, versoPageNum, totalPages)}
   </div>
   <div class="a4-page" id="page-${versoPageNum + 1}">
     ${runHead(`HistoryStep • ${bookLabel}`, `${ktCode} • Part II`)}
     <div class="interior-pad">
       <div class="recto-banner">
-        <div class="recto-kicker">Decisive Historical Mechanism • Turning Points &amp; Consequences</div>
-        <div class="recto-sub">${esc(cleanTitle)} — Resolution &amp; Impact</div>
+        <div class="recto-kicker">Continued (Stages 3&ndash;5) &bull; Key Idea</div>
+        <div class="recto-sub">${esc(cleanTitle)} — Continued (Stages 3&ndash;5)</div>
         <div class="recto-thesis">${esc(rectoAnchor)}</div>
       </div>
       <div class="two-col" data-spread-cols>
         ${rightBlocks.map((b, i) => renderBlock(b, i + 3)).join('\n')}
       </div>
     </div>
-    ${runFoot(`Spain and the ‘New World’, c1490–c1555 • Pure Narrative Textbook`, versoPageNum + 1, totalPages)}
+    ${runFoot(`HistoryStep · ${ktCode}: ${cleanTitle}`, versoPageNum + 1, totalPages)}
   </div>`;
 }
 

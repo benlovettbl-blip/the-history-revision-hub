@@ -12,6 +12,10 @@
  *    stage Check / Pause & Check questions at the BOTTOM of each narrative block (0 top-of-block).
  * 3. Baked Typography Parity: Zero live TEXTBOOK_CATALOG editions with unbaked autoFit scripts
  *    (guarantees identical zero-gap rendering in the script-stripped Digital Flipbook Reader).
+ * 4. Uniform Header/Footer Standard (KS3 / GCSE / IGCSE / OCR): Bans legacy/jargon labels
+ *    ("DECISIVE HISTORICAL MECHANISM", "The History Revision Hub", "Escalation & Consequences",
+ *    "PART II: CLIMAX/TURNING POINTS", "GCSE Master Textbook Standard", and "Pure Narrative"
+ *    inside reading-page footers).
  */
 
 const fs = require('fs');
@@ -147,7 +151,18 @@ function main() {
     }
   }
 
-  // 2. Check ALL canonical non-KS1 / non-KS2 textbooks for strict Pure Narrative Spreads (0 in-spread visual sources)
+  // 2. Check ALL canonical non-KS1 / non-KS2 textbooks for strict Pure Narrative Spreads & Uniform Headers/Footers
+  const BANNED_TEXTBOOK_PATTERNS = [
+    ['DECISIVE HISTORICAL MECHANISM', /DECISIVE HISTORICAL MECHANISM/i],
+    ['The History Revision Hub', /The History Revision Hub/i],
+    ['Escalation & Consequences', /Escalation\s*(?:&amp;|&)\s*Consequences/i],
+    [
+      'PART II: CLIMAX/TURNING POINTS',
+      /PART II:\s*(?:CLIMAX,\s*)?TURNING POINTS(?:,\s*IMPACT)?\s*(?:&amp;|&)\s*CONSEQUENCES/i,
+    ],
+    ['GCSE Master Textbook Standard', /GCSE Master Textbook Standard/i],
+    ['Pure Narrative footer/label', /Pure Narrative\s*(?:Complete|Reading Spread|Textbook|•|&bull;|\s+Companion)/i],
+  ];
   for (const rel of canonicalRelPaths) {
     const unitMatch = rel.match(/^units\/([^/]+)\//i);
     const unitId = unitMatch ? unitMatch[1] : '';
@@ -162,6 +177,11 @@ function main() {
         `[PURE-NARRATIVE-VIOLATION] ${rel} -> found in-spread visual source(s) (plateHits=${plateHits}, spreadImgHits=${spreadImgHits}). Visual sources belong on the website, not inside KS3/GCSE/IGCSE/OCR reading spreads.`,
       );
     }
+    for (const [label, rx] of BANNED_TEXTBOOK_PATTERNS) {
+      if (rx.test(html)) {
+        violations.push(`[HEADER-FOOTER-DRIFT] ${rel} -> banned legacy/jargon copy: "${label}"`);
+      }
+    }
   }
 
   console.log('====================================================');
@@ -175,7 +195,7 @@ function main() {
     violations.forEach((v) => console.error('  - ' + v));
     process.exit(1);
   }
-  console.log('✅ PASSED — 0 in-spread visual sources on KS3/GCSE/IGCSE/OCR, 100% bottom-of-block Check questions, 0 unbaked Flipbook gaps.');
+  console.log('✅ PASSED — 0 in-spread visual sources, 0 legacy/jargon headers or footers, 100% bottom-of-block Check questions, 0 unbaked Flipbook gaps.');
 }
 
 main();

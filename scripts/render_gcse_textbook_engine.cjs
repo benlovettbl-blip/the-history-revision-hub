@@ -253,11 +253,11 @@ function buildHtml() {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">${enquiry.ktCode || 'ENQ ' + num} PART II: CLIMAX, TURNING POINTS &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">${enquiry.ktCode || 'ENQ ' + num} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${enquiry.rectoSubtitle || 'Part II'}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${enquiry.rectoAnchor}</span>
         </div>
       </div>

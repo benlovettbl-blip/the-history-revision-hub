@@ -255,10 +255,7 @@ const CSS = `
 `;
 
 function footer(pageNum, era, label) {
-  const even = pageNum % 2 === 0;
-  return even
-    ? `<div class="footer"><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span><span><em>${esc(label)}</em> &bull; Not endorsed by AQA</span></div>`
-    : `<div class="footer"><span><em>${esc(label)}</em> &bull; HistoryStep</span><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
+  return `<div class="footer"><span>${esc(label)}</span><span style="font-weight:900;color:#0f172a;">Page ${pageNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
 function renderCoverPage(era) {
@@ -294,7 +291,7 @@ function renderCoverPage(era) {
 
       <div style="text-align:center;margin:6px 0 4px 0;">
         <div style="font-family:'Inter',sans-serif;font-size:8.2pt;font-weight:900;text-transform:uppercase;letter-spacing:1.2px;color:#b91c1c;">
-          Britain: Migration, Empires and the People &bull; Part ${era.partNum} Pure-Narrative Textbook
+          Britain: Migration, Empires and the People &bull; Part ${era.partNum} Classroom Textbook
         </div>
         <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:21.5pt;font-weight:900;color:#0f284e;margin:2px 0;">
           ${esc(era.title)}
@@ -322,14 +319,14 @@ function renderCoverPage(era) {
 
       <div style="margin-top:6px;">
         <div style="font-family:'Inter',sans-serif;font-size:7.8pt;font-weight:900;text-transform:uppercase;color:#0f284e;letter-spacing:0.5px;margin-bottom:4px;">
-          Classroom Enquiries Included in Part ${era.partNum} (4 Double-Page Pure-Narrative Spreads)
+          Classroom Enquiries Included in Part ${era.partNum} (4 Double-Page Reading Spreads)
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">
           ${tocCards}
         </div>
       </div>
     </div>
-    ${footer(1, era, `Britain: Migration, Empires & the People • Part ${era.partNum} Classroom Textbook`)}
+    ${footer(1, era, `HistoryStep · Britain: Migration, Empires & the People • Part ${era.partNum} Classroom Textbook • Not endorsed by AQA`)}
   </div>`;
 }
 
@@ -383,7 +380,7 @@ function renderPage2SpineAndMap(era) {
         ${factorHtml}
       </div>
     </div>
-    ${footer(2, era, `Part ${era.partNum} Spatial Atlas & Milestone Spine • Pure Narrative Companion`)}
+    ${footer(2, era, `HistoryStep · Part ${era.partNum}: Chronological Spine & Atlas`)}
   </div>`;
 }
 
@@ -428,14 +425,14 @@ function renderLessonSpread(era, lessonIdx, spreadIdx) {
         ${renderSection(blocks[1], 1)}
       </div>
     </div>
-    ${footer(versoPage, era, `${lesson.key_topic} Pure Narrative • Read carefully alongside your Workbook`)}
+    ${footer(versoPage, era, `HistoryStep · ${lesson.key_topic}: ${cleanTitle}`)}
   </div>`;
 
   const rectoHtml = `
   <div class="page verso spread-lesson-page" id="page-${rectoPage}">
     <div class="page-body" style="justify-content:flex-start;gap:7px;">
       <div style="border-bottom:2px solid #b91c1c;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;flex-shrink:0;">
-        <span style="background:#b91c1c;color:#fff;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">DECISIVE HISTORICAL MECHANISM &bull; ${esc(lesson.key_topic)}</span>
+        <span style="background:#b91c1c;color:#fff;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">CONTINUED &middot; STAGES 3&ndash;5 &bull; ${esc(lesson.key_topic)}</span>
         <span style="font-family:'Inter',sans-serif;font-size:7.4pt;font-weight:800;color:#0f284e;">${esc(cleanTitle)} (Continued)</span>
       </div>
 
@@ -445,7 +442,7 @@ function renderLessonSpread(era, lessonIdx, spreadIdx) {
         ${renderSection(blocks[4], 4)}
       </div>
     </div>
-    ${footer(rectoPage, era, `${lesson.key_topic} Pure Narrative Complete`)}
+    ${footer(rectoPage, era, `HistoryStep · ${lesson.key_topic}: ${cleanTitle}`)}
   </div>`;
 
   return versoHtml + rectoHtml;

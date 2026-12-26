@@ -165,11 +165,11 @@ function buildNarrativeTextbookHtml() {
       <!-- Recto Section Header -->
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">ENQUIRY 0${num} PART II: CLIMAX, TURNING POINTS &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">ENQUIRY 0${num} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${enquiry.rectoSubtitle}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${enquiry.rectoAnchor || RECTO_ANCHORS[num] || 'Causal Turning Points & Historical Consequences'}</span>
         </div>
       </div>

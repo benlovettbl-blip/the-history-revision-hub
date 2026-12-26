@@ -1458,7 +1458,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 1 &bull; Master Cover &amp; Course Directory</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span class="page-pill">Option 26/27</span>
     </div>
 
@@ -1500,7 +1500,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 2 &bull; Master Chronological Spine</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span class="page-pill">1945–1991</span>
     </div>
 
@@ -1692,7 +1692,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 3 &bull; Geopolitical Theater Atlas</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span class="page-pill">Page 3 / 12</span>
     </div>
 
@@ -1707,7 +1707,7 @@ function buildHtml() {
       const isVerso = pageNum % 2 === 0;
       const runningHeaderTag = isVerso
         ? 'KEY ENQUIRY QUESTION &bull; DISCIPLINARY INVESTIGATION'
-        : 'DECISIVE HISTORICAL MECHANISM &bull; NARRATIVE EXPLANATION';
+        : 'CONTINUED (STAGES 3&ndash;5)';
 
       const coreEnquiryQuestion =
         lesson.enquiry ||
@@ -1767,7 +1767,7 @@ function buildHtml() {
 
       <div class="running-footer">
         <span>Page ${pageNum} &bull; Superpower Relations and the Cold War</span>
-        <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span>HistoryStep &bull; Classroom Textbook</span>
         <span class="page-pill">Ref [${lIdx + 1}.1]&ndash;[${lIdx + 1}.${(lesson.narrative_blocks || []).length}]</span>
       </div>
 
@@ -1860,7 +1860,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 11 &bull; Historiography, Theory &amp; Concepts</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span class="page-pill">Page 11 / 12</span>
     </div>
 
@@ -1899,7 +1899,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 12 &bull; Master Knowledge Retrieval Quiz</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span class="page-pill">35 Recall Questions</span>
     </div>
 

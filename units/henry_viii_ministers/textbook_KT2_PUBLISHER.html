@@ -577,33 +577,58 @@
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
+    }
+    .lesson-prologue {
+      margin-top: 5px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
+    }
+    .prologue-kicker {
+      display: inline;
+      font-size: 6.4pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      margin-right: 6px;
+    }
+    .prologue-txt {
+      display: inline;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #000000;
+      margin: 0;
     }
 
     .prose-wrap {
@@ -678,7 +703,7 @@
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -923,7 +948,7 @@
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
@@ -985,7 +1010,7 @@
             <td class="dir-code" style="padding: 10.7px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
             <td class="dir-main" style="padding: 10.7px 10px;">
               <div class="dir-title" style="font-size: 12.15pt;">The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward</div>
-              <div class="dir-eq" style="font-size: 10.63pt;">Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?</div>
+              <div class="dir-eq" style="font-size: 10.63pt;">Why did Anne Boleyn fall in 1536, and why did Jane Seymour matter so deeply?</div>
             </td>
             <td class="dir-date" style="padding: 10.7px 10px; font-size: 8.86pt;">1536–37</td>
             <td class="dir-pg" style="text-align: right; padding: 10.7px 10px; font-size: 9.66pt;">pp. 6–7</td>
@@ -1005,7 +1030,7 @@
             <td class="dir-code" style="padding: 10.7px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
             <td class="dir-main" style="padding: 10.7px 10px;">
               <div class="dir-title" style="font-size: 12.15pt;">The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell</div>
-              <div class="dir-eq" style="font-size: 10.63pt;">Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?</div>
+              <div class="dir-eq" style="font-size: 10.63pt;">Why did the Cleves marriage fail, and how did Norfolk destroy Thomas Cromwell in 1540?</div>
             </td>
             <td class="dir-date" style="padding: 10.7px 10px; font-size: 8.86pt;">1538–40</td>
             <td class="dir-pg" style="text-align: right; padding: 10.7px 10px; font-size: 9.66pt;">pp. 10–11</td>
@@ -1016,7 +1041,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
+      <span>HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
       <span class="pg">Page 1 / 12</span>
     </footer>
   </section>
@@ -1133,7 +1158,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Henry VIII &amp; Cromwell · Key Figures &amp; Terminology Dossier</span>
+      <span>HistoryStep · Henry VIII &amp; Cromwell · Key Figures &amp; Terminology Dossier</span>
       <span class="pg">Page 2 / 12</span>
     </footer>
   </section>
@@ -1287,7 +1312,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Henry VIII &amp; Cromwell · Master Chronological Spine</span>
+      <span>HistoryStep · Henry VIII &amp; Cromwell · Master Chronological Spine</span>
       <span class="pg">Page 3 / 12</span>
     </footer>
   </section>
@@ -1339,37 +1364,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">When Wolsey fell from grace in 1529, fear gripped every servant inside his ruined London house. One shrewd lawyer refused to flee, betting he could rescue his own skin and crack a stalled royal marriage crisis.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 19.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">Early Career &amp; Service to Wolsey</span>
+              <span class="block-title" style="font-size: 10.13pt;">Early Career &amp; Service to Wolsey</span>
               <span class="block-date">c1485–1529</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 16px;">Born around 1485 in Putney to a blacksmith and brewer, <strong>Thomas Cromwell</strong> forged an extraordinary <strong>early career</strong> abroad. As a youth in Italy and Flanders, he served as soldier, Florentine bank clerk, and Antwerp cloth merchant. Returning to London fluent in Italian, French, and Latin, he quickly mastered commercial law.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 0px;">Entering dedicated <strong>service to Wolsey</strong> by 1524, Cromwell impressed courtiers with his witty, unsentimental <strong>personality</strong> and sharp memory. Wolsey trusted him to dissolve twenty-nine tiny priories to endow colleges at Oxford and Ipswich. That work gave Cromwell vital legal training while avoiding the scarlet pomp that angered nobles.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">Born around 1485 in Putney to a blacksmith and brewer, <strong>Thomas Cromwell</strong> forged an extraordinary <strong>early career</strong> abroad. As a youth in Italy and Flanders, he served as soldier, Florentine bank clerk, and Antwerp cloth merchant. Returning to London fluent in Italian, French, and Latin, he quickly mastered commercial law.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Entering dedicated <strong>service to Wolsey</strong> by 1524, Cromwell impressed courtiers with his witty, unsentimental <strong>personality</strong> and sharp memory. Wolsey trusted him to dissolve twenty-nine tiny priories to endow colleges at Oxford and Ipswich. That work gave Cromwell vital legal training while avoiding the scarlet pomp that angered nobles.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> How did Cromwell’s early career and service to Wolsey train him for power?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> How did Cromwell’s early career and service to Wolsey train him for power?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">Election as MP &amp; Royal Council Seat</span>
+              <span class="block-title" style="font-size: 10.13pt;">Election as MP &amp; Royal Council Seat</span>
               <span class="block-date">Nov 1529–1531</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 16px;">When Wolsey fell in October 1529, Cromwell feared ruin alongside his master. Instead, court allies helped him win <strong>election as MP</strong> for Taunton in November 1529. Speaking bravely in the Commons to defeat a Bill of Attainder against Wolsey, Cromwell earned Henry’s lasting respect.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 0px;">Meanwhile, Sir Thomas More and the Duke of Norfolk had no answer for the stalled annulment. Offering bold statutory ideas, Cromwell won eventual membership of the <strong>Royal Council</strong> by late 1530. Early in 1531, Crown pressure fined the English clergy £118,840 under Praemunire. Reluctant bishops called Henry Supreme Head only ‘so far as Christ’s law allows’.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">When Wolsey fell in October 1529, Cromwell feared ruin alongside his master. Instead, court allies helped him win <strong>election as MP</strong> for Taunton in November 1529. Speaking bravely in the Commons to defeat a Bill of Attainder against Wolsey, Cromwell earned Henry’s lasting respect.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Meanwhile, Sir Thomas More and the Duke of Norfolk had no answer for the stalled annulment. Offering bold statutory ideas, Cromwell won eventual membership of the <strong>Royal Council</strong> by late 1530. Early in 1531, Crown pressure fined the English clergy £118,840 under Praemunire. Reluctant bishops called Henry Supreme Head only ‘so far as Christ’s law allows’.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did Cromwell gain election as MP and membership of the Royal Council?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> How did Cromwell gain election as MP and membership of the Royal Council?</div>
           </div>
       </div>
     </div>
@@ -1377,7 +1407,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Handling of the King’s Annulment · Stage 4: ‘This Realm Is an Empire’ &amp; Influence · Stage 5: Role as the King’s Chief Minister</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: Thomas Cromwell’s Rise to Power, Handling the Annulment &amp; Chief Minister</span>
+      <span>HistoryStep · Enquiry 01: Thomas Cromwell’s Rise to Power, Handling the Annulment &amp; Chief Minister</span>
       <span class="pg">Page 4 / 12</span>
     </footer>
   </section>
@@ -1391,7 +1421,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HENRY VIII &amp; HIS MINISTERS · KT2 (1529–1540)</div>
-          <h2 class="hdr-h2">Thomas Cromwell’s Rise to Power, Handling the Annulment &amp; Chief Minister — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Thomas Cromwell’s Rise to Power, Handling the Annulment &amp; Chief Minister — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1532–1536</div>
       </div>
@@ -1400,52 +1430,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.91pt;">Handling of the King’s Annulment</span>
+              <span class="block-title" style="font-size: 9.78pt;">Handling of the King’s Annulment</span>
               <span class="block-date">1532–May 1533</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">Cromwell’s visionary <strong>handling of the king’s annulment</strong> recognised one plain truth. Rome would never defy Charles V, so Parliament itself must settle the marriage inside England. In spring 1532, Cromwell steered the Commons’ <em>Supplication Against the Ordinaries</em> and threatened papal tax payments. On 15 May 1532 bishops accepted the <strong>Submission of the Clergy</strong>, prompting Sir Thomas More to resign.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Urgency peaked when Anne Boleyn conceived a child and married Henry secretly in January 1533. Within weeks, Cromwell piloted the landmark <strong>Act in Restraint of Appeals</strong> through Parliament in March 1533, banning Catherine from appealing any English verdict to Rome. Newly consecrated Archbishop <strong>Thomas Cranmer</strong> convened court at Dunstable, annulled Catherine’s union on 23 May, and crowned pregnant Anne Queen.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">Cromwell’s visionary <strong>handling of the king’s annulment</strong> recognised one plain truth. Rome would never defy Charles V, so Parliament itself must settle the marriage inside England. In spring 1532, Cromwell steered the Commons’ <em>Supplication Against the Ordinaries</em> and threatened papal tax payments. On 15 May 1532 bishops accepted the <strong>Submission of the Clergy</strong>, prompting Sir Thomas More to resign.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 0px;">Urgency peaked when Anne Boleyn conceived a child and married Henry secretly in January 1533. Within weeks, Cromwell piloted the landmark <strong>Act in Restraint of Appeals</strong> through Parliament in March 1533, banning Catherine from appealing any English verdict to Rome. Newly consecrated Archbishop <strong>Thomas Cranmer</strong> convened court at Dunstable, annulled Catherine’s union on 23 May, and crowned pregnant Anne Queen.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>3.</strong> How did Cromwell’s handling of the king’s annulment break the deadlock?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>3.</strong> How did Cromwell’s handling of the king’s annulment break the deadlock?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.91pt;">‘This Realm Is an Empire’ &amp; Influence</span>
+              <span class="block-title" style="font-size: 9.78pt;">‘This Realm Is an Empire’ &amp; Influence</span>
               <span class="block-date">1533–1534</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">Delivering Anne’s crown won Cromwell unmatched <strong>influence over Henry</strong>. Opening the March 1533 Appeals Act, Cromwell wrote his most famous constitutional line: ‘this realm of England is an empire’. Ancient chronicles, he argued, proved England’s king wore an imperial crown and answered to nobody beneath God. That ringing legal formula flattered Henry’s deepest beliefs.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Crucially, Cromwell learned from Wolsey’s mistakes. Avoiding rival palaces like Hampton Court or scarlet silk, he wore sober black lawyer’s wool. Every morning before dawn, he worked through correspondence at his modest Austin Friars house. Whenever presenting radical statutes, he framed himself as a humble clerk carrying out Henry’s royal genius.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">Delivering Anne’s crown won Cromwell unmatched <strong>influence over Henry</strong>. Opening the March 1533 Appeals Act, Cromwell wrote his most famous constitutional line: ‘this realm of England is an empire’. Ancient chronicles, he argued, proved England’s king wore an imperial crown and answered to nobody beneath God. That ringing legal formula flattered Henry’s deepest beliefs.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 0px;">Crucially, Cromwell learned from Wolsey’s mistakes. Avoiding rival palaces like Hampton Court or scarlet silk, he wore sober black lawyer’s wool. Every morning before dawn, he worked through correspondence at his modest Austin Friars house. Whenever presenting radical statutes, he framed himself as a humble clerk carrying out Henry’s royal genius.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>4.</strong> How did Cromwell build lasting political influence over Henry?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>4.</strong> How did Cromwell build lasting political influence over Henry?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.91pt;">Role as the King’s Chief Minister</span>
+              <span class="block-title" style="font-size: 9.78pt;">Role as the King’s Chief Minister</span>
               <span class="block-date">1533–1536</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">By 1534, nobody doubted Cromwell’s role as the king’s <strong>Chief Minister</strong>. Unlike Wolsey, lay lawyer Cromwell avoided grand church titles like Lord Chancellor or Cardinal. Instead, he gathered flexible offices: Chancellor of the Exchequer in 1533, then <strong>Principal Secretary</strong> and Master of the Rolls in 1534. In 1535 he became <strong>Vicegerent in Spirituals</strong>, adding Lord Privy Seal in 1536.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Under Cromwell, the once-minor post of Principal Secretary became the nerve centre of government. Every foreign dispatch, treason report, parliamentary bill, and bishop’s licence crossed his desk. Yet behind the parchment stacks at Austin Friars, one hard truth remained. Like Wolsey before him, Cromwell survived only while pleasing an unpredictable king.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 6.6px;">By 1534, nobody doubted Cromwell’s role as the king’s <strong>Chief Minister</strong>. Unlike Wolsey, lay lawyer Cromwell avoided grand church titles like Lord Chancellor or Cardinal. Instead, he gathered flexible offices: Chancellor of the Exchequer in 1533, then <strong>Principal Secretary</strong> and Master of the Rolls in 1534. In 1535 he became <strong>Vicegerent in Spirituals</strong>, adding Lord Privy Seal in 1536.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.58; margin-bottom: 0px;">Under Cromwell, the once-minor post of Principal Secretary became the nerve centre of government. Every foreign dispatch, treason report, parliamentary bill, and bishop’s licence crossed his desk. Yet behind the parchment stacks at Austin Friars, one hard truth remained. Like Wolsey before him, Cromwell survived only while pleasing an unpredictable king.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>5.</strong> What offices and duties defined Cromwell’s role as Chief Minister?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.55pt;"><strong>5.</strong> What offices and duties defined Cromwell’s role as Chief Minister?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: Thomas Cromwell’s Rise to Power, Handling the Annulment &amp; Chief Minister</span>
+      <span>HistoryStep · Enquiry 01: Thomas Cromwell’s Rise to Power, Handling the Annulment &amp; Chief Minister</span>
       <span class="pg">Page 5 / 12</span>
     </footer>
   </section>
@@ -1495,39 +1525,44 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?”</span>
+        <span class="eq-txt">“Why did Anne Boleyn fall in 1536, and why did Jane Seymour matter so deeply?”</span>
+      </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">By early 1536, England stood free of papal control, yet the Tudor throne still lacked a living son. At a tense court packed with circling rivals, cooling royal favour placed the proud queen in deadly peril.</p>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 16.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.44pt;">Miscarriages &amp; Catherine’s Death</span>
+              <span class="block-title" style="font-size: 10.03pt;">Miscarriages &amp; Catherine’s Death</span>
               <span class="block-date">1533–Jan 1536</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 14.8px;">Three years after tearing England from Rome to crown <strong>Anne Boleyn</strong>, the royal marriage soured. After bearing Princess Elizabeth in September 1533, Anne suffered a painful miscarriage in 1534. Worse still, the sharp wit and jealous flashes that once thrilled Henry now irritated him inside marriage. By late 1535, Henry was courting quiet, demure lady-in-waiting <strong>Jane Seymour</strong>.</p>
-<p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 0px;">Two January 1536 shocks sealed the underlying <strong>reasons</strong> for Anne’s <strong>fall</strong>. On 7 January, exiled Catherine of Aragon died naturally at Kimbolton: if Henry rid himself of Anne now, nobody could force him back to Catherine. On 24 January, forty-four-year-old Henry lay unconscious for two hours after a jousting horse crushed him; five days later, shocked Anne miscarried a male foetus.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 11.7px;">Three years after tearing England from Rome to crown <strong>Anne Boleyn</strong>, the royal marriage soured. After bearing Princess Elizabeth in September 1533, Anne suffered a painful miscarriage in 1534. Worse still, the sharp wit and jealous flashes that once thrilled Henry now irritated him inside marriage. By late 1535, Henry was courting quiet, demure lady-in-waiting <strong>Jane Seymour</strong>.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 0px;">Two January 1536 shocks sealed the underlying <strong>reasons</strong> for Anne’s <strong>fall</strong>. On 7 January, exiled Catherine of Aragon died naturally at Kimbolton: if Henry rid himself of Anne now, nobody could force him back to Catherine. On 24 January, forty-four-year-old Henry lay unconscious for two hours after a jousting horse crushed him; five days later, shocked Anne miscarried a male foetus.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.08pt;"><strong>1.</strong> Why had Henry turned against Anne Boleyn by January 1536?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>1.</strong> Why had Henry turned against Anne Boleyn by January 1536?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.44pt;">Cromwell’s Role in Anne Boleyn’s Fall</span>
+              <span class="block-title" style="font-size: 10.03pt;">Cromwell’s Role in Anne Boleyn’s Fall</span>
               <span class="block-date">April–19 May 1536</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 14.8px;">By spring 1536, former allies Anne and <strong>Cromwell</strong> collided dangerously. Pro-French Anne blocked Cromwell’s talks with Charles V, while her chaplains preached that dissolved abbey funds belonged to charity. Seeing Henry turn toward Jane, Cromwell feared Anne would destroy him just as she had destroyed Wolsey.</p>
-<p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 0px;">Turning court flirtation into high treason, Cromwell interrogated Flemish musician <strong>Mark Smeaton</strong> on 30 April until he confessed to adultery. Within two days, Cromwell arrested Privy Chamber courtiers Norris, Brereton, and Weston alongside Anne’s brother George. Although almost certainly innocent, Anne was beheaded by a Calais swordsman on 19 May.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 11.7px;">By spring 1536, former allies Anne and <strong>Cromwell</strong> collided dangerously. Pro-French Anne blocked Cromwell’s talks with Charles V, while her chaplains preached that dissolved abbey funds belonged to charity. Seeing Henry turn toward Jane, Cromwell feared Anne would destroy him just as she had destroyed Wolsey.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.69; margin-bottom: 0px;">Turning court flirtation into high treason, Cromwell interrogated Flemish musician <strong>Mark Smeaton</strong> on 30 April until he confessed to adultery. Within two days, Cromwell arrested Privy Chamber courtiers Norris, Brereton, and Weston alongside Anne’s brother George. Although almost certainly innocent, Anne was beheaded by a Calais swordsman on 19 May.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.08pt;"><strong>2.</strong> What was Cromwell’s role in destroying Anne in May 1536?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.75pt;"><strong>2.</strong> What was Cromwell’s role in destroying Anne in May 1536?</div>
           </div>
       </div>
     </div>
@@ -1535,7 +1570,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Marriage to Jane Seymour &amp; Seymour Rise · Stage 4: Birth of the Male Heir: Prince Edward · Stage 5: Jane Seymour’s Death &amp; Foreign Search</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward</span>
+      <span>HistoryStep · Enquiry 02: The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1549,7 +1584,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HENRY VIII &amp; HIS MINISTERS · KT2 (1529–1540)</div>
-          <h2 class="hdr-h2">The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1536–1537</div>
       </div>
@@ -1558,52 +1593,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.02pt;">Marriage to Jane Seymour &amp; Seymour Rise</span>
+              <span class="block-title" style="font-size: 9.93pt;">Marriage to Jane Seymour &amp; Seymour Rise</span>
               <span class="block-date">May–July 1536</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Just twenty-four hours after Anne’s execution, Henry became betrothed to twenty-seven-year-old <strong>Jane Seymour</strong>, marrying her on 30 May 1536. Deliberately contrasting herself with Anne, pale, gentle Jane banned French fashions and wore traditional English hoods. She chose the submissive motto ‘Bound to obey and serve’.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Politically, the Seymour <strong>marriage</strong> reshaped court alliances and promoted Jane’s brother <strong>Edward Seymour</strong>. Backed by court conservatives, Jane gently persuaded Henry to welcome twenty-year-old <strong>Lady Mary</strong> back to court after Mary signed submission. Meanwhile, June’s Second Act of Succession declared both Mary and Elizabeth illegitimate, clearing the throne for Jane’s children.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Just twenty-four hours after Anne’s execution, Henry became betrothed to twenty-seven-year-old <strong>Jane Seymour</strong>, marrying her on 30 May 1536. Deliberately contrasting herself with Anne, pale, gentle Jane banned French fashions and wore traditional English hoods. She chose the submissive motto ‘Bound to obey and serve’.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">Politically, the Seymour <strong>marriage</strong> reshaped court alliances and promoted Jane’s brother <strong>Edward Seymour</strong>. Backed by court conservatives, Jane gently persuaded Henry to welcome twenty-year-old <strong>Lady Mary</strong> back to court after Mary signed submission. Meanwhile, June’s Second Act of Succession declared both Mary and Elizabeth illegitimate, clearing the throne for Jane’s children.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>3.</strong> How did Henry’s marriage to Jane Seymour reshape court alliances?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>3.</strong> How did Henry’s marriage to Jane Seymour reshape court alliances?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.02pt;">Birth of the Male Heir: Prince Edward</span>
+              <span class="block-title" style="font-size: 9.93pt;">Birth of the Male Heir: Prince Edward</span>
               <span class="block-date">12 October 1537</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Following nearly thirty exhausting hours of labour at Hampton Court Palace, Queen Jane gave birth on 12 October 1537 to a healthy son: <strong>Prince Edward</strong>. Across London church bells pealed until midnight, free wine flowed in Cheapside, and Tower cannon fired two thousand salutes. After twenty-eight years on the throne, forty-six-year-old Henry finally held an undisputed male <strong>heir</strong>.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Edward’s birth carried immense political <strong>significance</strong>. Because both Catherine of Aragon and Anne Boleyn were already dead when Jane wed Henry, nobody could challenge baby Edward’s legitimacy. Even Catholic courts abroad had to accept him, while Edward Seymour rose to become Earl of Hertford.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Following nearly thirty exhausting hours of labour at Hampton Court Palace, Queen Jane gave birth on 12 October 1537 to a healthy son: <strong>Prince Edward</strong>. Across London church bells pealed until midnight, free wine flowed in Cheapside, and Tower cannon fired two thousand salutes. After twenty-eight years on the throne, forty-six-year-old Henry finally held an undisputed male <strong>heir</strong>.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">Edward’s birth carried immense political <strong>significance</strong>. Because both Catherine of Aragon and Anne Boleyn were already dead when Jane wed Henry, nobody could challenge baby Edward’s legitimacy. Even Catholic courts abroad had to accept him, while Edward Seymour rose to become Earl of Hertford.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>4.</strong> Why was the birth of Prince Edward in October 1537 so significant?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>4.</strong> Why was the birth of Prince Edward in October 1537 so significant?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.02pt;">Jane Seymour’s Death &amp; Foreign Search</span>
+              <span class="block-title" style="font-size: 9.93pt;">Jane Seymour’s Death &amp; Foreign Search</span>
               <span class="block-date">24 October 1537</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Joy turned swiftly to grief. Weakened after Prince Edward’s christening, Queen Jane died of postnatal infection at Hampton Court on 24 October 1537. Heartbroken Henry wore black mourning into the New Year and buried Jane in St George’s Chapel at Windsor. Soon afterwards, Holbein’s giant Whitehall mural enshrined Jane permanently as Henry’s one true queen.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Yet in an era of high infant mortality—remembering Prince Arthur’s teenage death—one baby boy remained a fragile thread. Within weeks of Jane’s <strong>death</strong>, the Royal Council urged Henry to marry again for a ‘spare’ second son and a European diplomatic shield. Taking charge of that bridal search, Cromwell unwittingly stepped onto the path toward his own execution.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 7.2px;">Joy turned swiftly to grief. Weakened after Prince Edward’s christening, Queen Jane died of postnatal infection at Hampton Court on 24 October 1537. Heartbroken Henry wore black mourning into the New Year and buried Jane in St George’s Chapel at Windsor. Soon afterwards, Holbein’s giant Whitehall mural enshrined Jane permanently as Henry’s one true queen.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.61; margin-bottom: 0px;">Yet in an era of high infant mortality—remembering Prince Arthur’s teenage death—one baby boy remained a fragile thread. Within weeks of Jane’s <strong>death</strong>, the Royal Council urged Henry to marry again for a ‘spare’ second son and a European diplomatic shield. Taking charge of that bridal search, Cromwell unwittingly stepped onto the path toward his own execution.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>5.</strong> Why did Queen Jane’s sudden death in October 1537 endanger Cromwell?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.85pt;"><strong>5.</strong> Why did Queen Jane’s sudden death in October 1537 endanger Cromwell?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward</span>
+      <span>HistoryStep · Enquiry 02: The Fall of Anne Boleyn, Marriage to Jane Seymour &amp; Birth of Prince Edward</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1655,37 +1690,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Breaking with Rome had handed Henry VIII vast new claims over land, law, and faith across his realm. Now Thomas Cromwell faced a huge task: reshaping clumsy medieval habits to govern and pay for a far stronger kingdom.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.22pt;">Taxing the Church &amp; Valor Survey</span>
+              <span class="block-title" style="font-size: 9.8pt;">Taxing the Church &amp; Valor Survey</span>
               <span class="block-date">1534–1535</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Before 1534, ordinary Crown income hovered around one hundred thousand pounds a year—never enough for palaces and forts. Cromwell’s systematic <strong>reform</strong> of <strong>royal finance</strong> tapped England’s richest untouched reservoir: the Church. Under November 1534’s <strong>Act of First Fruits and Tenths</strong>, newly appointed clergy paid their first year’s income to the Crown. Every parish and bishopric then paid a ten per cent annual tax.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Collecting ten per cent accurately required knowing what every parish, bishopric, and monastery earned. In January 1535, Cromwell sent commissioners across every diocese to compile the <strong>Valor Ecclesiasticus</strong> within six months. Adding forty thousand pounds yearly right away, that vast survey also exposed monastic land wealth exceeding one hundred and sixty thousand pounds.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 10.4px;">Before 1534, ordinary Crown income hovered around one hundred thousand pounds a year—never enough for palaces and forts. Cromwell’s systematic <strong>reform</strong> of <strong>royal finance</strong> tapped England’s richest untouched reservoir: the Church. Under November 1534’s <strong>Act of First Fruits and Tenths</strong>, newly appointed clergy paid their first year’s income to the Crown. Every parish and bishopric then paid a ten per cent annual tax.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 0px;">Collecting ten per cent accurately required knowing what every parish, bishopric, and monastery earned. In January 1535, Cromwell sent commissioners across every diocese to compile the <strong>Valor Ecclesiasticus</strong> within six months. Adding forty thousand pounds yearly right away, that vast survey also exposed monastic land wealth exceeding one hundred and sixty thousand pounds.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>1.</strong> How did First Fruits and the 1535 Valor survey boost royal finance?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>1.</strong> How did First Fruits and the 1535 Valor survey boost royal finance?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.22pt;">Specialised Bureaucratic Revenue Courts</span>
+              <span class="block-title" style="font-size: 9.8pt;">Specialised Bureaucratic Revenue Courts</span>
               <span class="block-date">1536–1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Early Tudors had stored cash informally inside the King’s Privy Chamber rather than the slow medieval Exchequer. Once dissolved abbey estates flooded in from 1536, annual royal income more than doubled past two hundred and fifty thousand pounds. One household treasurer could no longer manage such vast sums informally.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Cromwell created permanent bureaucratic departments run by salaried lawyers and auditors that outlived any individual minister. First came the <strong>Court of Augmentations</strong> in April 1536 under Chancellor <strong>Sir Richard Rich</strong> to handle monastic estates. Soon followed the <strong>Court of First Fruits and Tenths</strong> and the 1540 <strong>Court of Wards</strong> for underage noble inheritances.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 10.4px;">Early Tudors had stored cash informally inside the King’s Privy Chamber rather than the slow medieval Exchequer. Once dissolved abbey estates flooded in from 1536, annual royal income more than doubled past two hundred and fifty thousand pounds. One household treasurer could no longer manage such vast sums informally.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 0px;">Cromwell created permanent bureaucratic departments run by salaried lawyers and auditors that outlived any individual minister. First came the <strong>Court of Augmentations</strong> in April 1536 under Chancellor <strong>Sir Richard Rich</strong> to handle monastic estates. Soon followed the <strong>Court of First Fruits and Tenths</strong> and the 1540 <strong>Court of Wards</strong> for underage noble inheritances.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>2.</strong> Why did Cromwell create specialised revenue courts like Augmentations?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>2.</strong> Why did Cromwell create specialised revenue courts like Augmentations?</div>
           </div>
       </div>
     </div>
@@ -1693,7 +1733,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Privy Council &amp; Unifying the Realm · Stage 4: Management &amp; Use of Parliament · Stage 5: Debating the ‘Tudor Revolution’</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Cromwell and Government — Royal Finance, the Privy Council &amp; Parliament</span>
+      <span>HistoryStep · Enquiry 03: Cromwell and Government — Royal Finance, the Privy Council &amp; Parliament</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1707,7 +1747,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HENRY VIII &amp; HIS MINISTERS · KT2 (1529–1540)</div>
-          <h2 class="hdr-h2">Cromwell and Government — Royal Finance, the Privy Council &amp; Parliament — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Cromwell and Government — Royal Finance, the Privy Council &amp; Parliament — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1536–1540</div>
       </div>
@@ -1719,49 +1759,49 @@
           <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.81pt;">Privy Council &amp; Unifying the Realm</span>
+              <span class="block-title" style="font-size: 9.65pt;">Privy Council &amp; Unifying the Realm</span>
               <span class="block-date">1536–1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Equally lasting was Cromwell’s <strong>reform</strong> of central <strong>government</strong>. Under Henry VII and Wolsey, the old Royal Council numbered over fifty honorary nobles and churchmen. Between 1536 and 1540, a compact <strong>Privy Council</strong> of roughly twenty professional administrators emerged with a dedicated clerk and minute book.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Outside Westminster, Cromwell stamped uniform royal authority across semi-independent borderlands. His 1536 <em>Act Resuming Liberties to the Crown</em> abolished feudal franchises like Durham where royal sheriffs had been barred. Alongside it, the 1536 <strong>Laws in Wales Act</strong> introduced English shires, JPs, and Welsh MPs, while York’s permanent <strong>Council of the North</strong> policed northern counties.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.6; margin-bottom: 6.9px;">Equally lasting was Cromwell’s <strong>reform</strong> of central <strong>government</strong>. Under Henry VII and Wolsey, the old Royal Council numbered over fifty honorary nobles and churchmen. Between 1536 and 1540, a compact <strong>Privy Council</strong> of roughly twenty professional administrators emerged with a dedicated clerk and minute book.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.6; margin-bottom: 0px;">Outside Westminster, Cromwell stamped uniform royal authority across semi-independent borderlands. His 1536 <em>Act Resuming Liberties to the Crown</em> abolished feudal franchises like Durham where royal sheriffs had been barred. Alongside it, the 1536 <strong>Laws in Wales Act</strong> introduced English shires, JPs, and Welsh MPs, while York’s permanent <strong>Council of the North</strong> policed northern counties.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>3.</strong> How did Cromwell reform the Privy Council and outlying regions?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>3.</strong> How did Cromwell reform the Privy Council and outlying regions?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.81pt;">Management &amp; Use of Parliament</span>
+              <span class="block-title" style="font-size: 9.65pt;">Management &amp; Use of Parliament</span>
               <span class="block-date">1529–1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Nothing separated Cromwell from Wolsey more sharply than his <strong>management</strong> and <strong>use</strong> of <strong>Parliament</strong>. Wolsey distrusted unruly MPs, calling Parliament just twice in fifteen years. Cromwell sat through all seven sessions of the Reformation Parliament from 1529 to 1536, passing one hundred and thirty-seven statutes. Across the 1530s, <strong>statute law</strong> reshaped Church doctrine, treason, succession, and property.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Because no earthly court outranked <strong>King-in-Parliament</strong>, statutes gave Henry’s Reformation unbreakable legal authority. Yet Parliament was never a passive rubber stamp. Cromwell worked tirelessly—writing printed pamphlets, guiding Commons debates, packing committees, and monitoring by-elections. When MPs resisted clauses in the 1539 Act of Proclamations, Cromwell sensibly compromised to pass the bill.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.6; margin-bottom: 6.9px;">Nothing separated Cromwell from Wolsey more sharply than his <strong>management</strong> and <strong>use</strong> of <strong>Parliament</strong>. Wolsey distrusted unruly MPs, calling Parliament just twice in fifteen years. Cromwell sat through all seven sessions of the Reformation Parliament from 1529 to 1536, passing one hundred and thirty-seven statutes. Across the 1530s, <strong>statute law</strong> reshaped Church doctrine, treason, succession, and property.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.6; margin-bottom: 0px;">Because no earthly court outranked <strong>King-in-Parliament</strong>, statutes gave Henry’s Reformation unbreakable legal authority. Yet Parliament was never a passive rubber stamp. Cromwell worked tirelessly—writing printed pamphlets, guiding Commons debates, packing committees, and monitoring by-elections. When MPs resisted clauses in the 1539 Act of Proclamations, Cromwell sensibly compromised to pass the bill.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>4.</strong> How did Cromwell manage and transform the role of Parliament?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>4.</strong> How did Cromwell manage and transform the role of Parliament?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.81pt;">Debating the ‘Tudor Revolution’</span>
+              <span class="block-title" style="font-size: 9.65pt;">Debating the ‘Tudor Revolution’</span>
               <span class="block-date">1534–1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Assessing Cromwell’s legacy divides historians between two clear perspectives. Under the Traditional View, Cromwell masterminded a constitutional revolution in Tudor government. Audited state courts, unified borders, sovereign statutes, and a professional <strong>Privy Council</strong> replaced medieval household rule. Tellingly, after 1540 Henry governed through that Privy Council without ever needing another single Chief Minister.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Under the Modern View, however, many reforms reacted hastily to crises like the 1536 rebellion. Henry also drained new monastic revenues on coastal artillery forts and looming foreign rivalries near 1540 (later 1540s wars fall outside the 1509–40 syllabus). Above all, bureaucratic minute books never tamed Tudor court faction: access to the King’s ear could still destroy the mightiest minister.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.6; margin-bottom: 6.9px;">Assessing Cromwell’s legacy divides historians between two clear perspectives. Under the Traditional View, Cromwell masterminded a constitutional revolution in Tudor government. Audited state courts, unified borders, sovereign statutes, and a professional <strong>Privy Council</strong> replaced medieval household rule. Tellingly, after 1540 Henry governed through that Privy Council without ever needing another single Chief Minister.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.6; margin-bottom: 0px;">Under the Modern View, however, many reforms reacted hastily to crises like the 1536 rebellion. Henry also drained new monastic revenues on coastal artillery forts and looming foreign rivalries near 1540 (later 1540s wars fall outside the 1509–40 syllabus). Above all, bureaucratic minute books never tamed Tudor court faction: access to the King’s ear could still destroy the mightiest minister.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>5.</strong> How completely had Cromwell modernised Tudor government by 1540?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.3pt;"><strong>5.</strong> How completely had Cromwell modernised Tudor government by 1540?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Cromwell and Government — Royal Finance, the Privy Council &amp; Parliament</span>
+      <span>HistoryStep · Enquiry 03: Cromwell and Government — Royal Finance, the Privy Council &amp; Parliament</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1811,39 +1851,44 @@
       
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
-        <span class="eq-txt">“Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?”</span>
+        <span class="eq-txt">“Why did the Cleves marriage fail, and how did Norfolk destroy Thomas Cromwell in 1540?”</span>
+      </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">By 1538, Thomas Cromwell stood at the height of Tudor power after reshaping both church and state. Yet fresh danger from Catholic Europe and fierce rivals at court soon pushed him into a deadly gamble.</p>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.22pt;">1538 Invasion Scare &amp; Cleves Treaty</span>
+              <span class="block-title" style="font-size: 9.8pt;">1538 Invasion Scare &amp; Cleves Treaty</span>
               <span class="block-date">1538–Oct 1539</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">For a decade England’s safety had rested on rivalry between France and the Empire. In June 1538 that shield vanished when Francis I and Charles V signed a ten-year truce at <strong>Nice</strong>. Worse still, in December Pope Paul III called for a Catholic crusade against excommunicated Henry. While coastal castles rose along the Channel, Cromwell sought German allies.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Duke William of <strong>Cleves</strong> controlled strategic Rhineland lands bordering Charles V’s Netherlands and had ties to German Protestant princes without being an extreme Lutheran himself. Dispatched to Düren in summer 1539, court artist <strong>Hans Holbein</strong> painted a dignified front-facing portrait of twenty-four-year-old <strong>Anne of Cleves</strong>. Pleased with Holbein’s picture and Cromwell’s glowing praise, Henry signed the October 1539 marriage treaty.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 10.4px;">For a decade England’s safety had rested on rivalry between France and the Empire. In June 1538 that shield cracked when Francis I and Charles V signed a ten-year truce at <strong>Nice</strong>. Worse still, in December Pope Paul III urged a Catholic crusade, and in January 1539 the <strong>Treaty of Toledo</strong> bound Francis and Charles against any separate English alliance. Facing invasion fears, Cromwell sought German allies.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 0px;">Duke William of <strong>Cleves</strong> controlled strategic Rhineland lands bordering Charles V’s Netherlands and had ties to the German Protestant princes of the <strong>Schmalkaldic League</strong> without being an extreme Lutheran himself. Dispatched to Düren in summer 1539, court artist <strong>Hans Holbein</strong> painted a dignified portrait of twenty-four-year-old <strong>Anne of Cleves</strong>. Pleased with the likeness, Henry signed the October 1539 marriage treaty.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>1.</strong> Why did Cromwell arrange Henry’s marriage to Anne of Cleves in 1539?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>1.</strong> Why did Cromwell arrange Henry’s marriage to Anne of Cleves in 1539?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.22pt;">Religious Backlash: Six Articles</span>
+              <span class="block-title" style="font-size: 9.8pt;">Religious Backlash: Six Articles</span>
               <span class="block-date">1539</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Even while negotiating with Cleves, Cromwell lost ground on religion at home. Radical preachers in London and English-held Calais alarmed orthodox Henry by mocking the Catholic Mass. Intervening personally in Parliament in June 1539, Henry backed the fierce <strong>Act of Six Articles</strong>—nicknamed the ‘whip with six strings’. Denying <strong>transubstantiation</strong> now carried mandatory execution by burning.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Clerical celibacy, private Masses, and confession to a priest were all reaffirmed, forcing reformist bishops Latimer and Shaxton to resign. Triumphant conservatives led by the <strong>Duke of Norfolk</strong> and <strong>Bishop Stephen Gardiner</strong> of Winchester sensed blood. If Cromwell’s German marriage stumbled, they could brand him a secret protector of heretics.</p>
+              <p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 10.4px;">Even while negotiating with Cleves, Cromwell lost ground on religion at home. Radical preachers in London and English-held Calais alarmed orthodox Henry by mocking the Catholic Mass. Intervening personally in Parliament in June 1539, Henry backed the fierce <strong>Act of Six Articles</strong>—nicknamed the ‘whip with six strings’. Denying <strong>transubstantiation</strong> now carried mandatory execution by burning.</p>
+<p class="prose-p" style="font-size: 13.15pt; line-height: 1.66; margin-bottom: 0px;">Clerical celibacy, private Masses, and confession to a priest were all reaffirmed, forcing reformist bishops Latimer and Shaxton to resign. Triumphant conservatives led by the <strong>Duke of Norfolk</strong> and <strong>Bishop Stephen Gardiner</strong> of Winchester sensed blood. If Cromwell’s German marriage stumbled, they could brand him a secret protector of heretics.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>2.</strong> How did the 1539 Act of Six Articles weaken Cromwell’s position?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.15pt;"><strong>2.</strong> How did the 1539 Act of Six Articles weaken Cromwell’s position?</div>
           </div>
       </div>
     </div>
@@ -1851,7 +1896,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Rochester Humiliation &amp; Cleves Fiasco · Stage 4: Duke of Norfolk &amp; Catherine Howard · Stage 5: Attainder, Execution &amp; Henry’s Regret</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell</span>
+      <span>HistoryStep · Enquiry 04: The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1865,7 +1910,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">HENRY VIII &amp; HIS MINISTERS · KT2 (1529–1540)</div>
-          <h2 class="hdr-h2">The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">Jan–July 1540</div>
       </div>
@@ -1874,52 +1919,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.91pt;">Rochester Humiliation &amp; Cleves Fiasco</span>
+              <span class="block-title" style="font-size: 9.8pt;">Rochester Humiliation &amp; Cleves Fiasco</span>
               <span class="block-date">Jan–July 1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">On New Year’s Day 1540, impatient forty-eight-year-old Henry rode down to <strong>Rochester</strong>. Wearing a hooded disguise for a courtly romance game, he burst unannounced into Anne’s chamber. Speaking no English and unfamiliar with English masques, startled Anne stared blankly out of the window instead of swooning. Mortified in his male pride, Henry stomped out declaring, ‘I like her not!’</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Desperately, Henry ordered Cromwell to find a legal escape before the 6 January wedding, yet breaking off then risked driving Cleves into Charles V’s arms. Forced down the aisle muttering he put his neck in a yoke, Henry never consummated the <strong>marriage</strong>. Worse for Cromwell’s <strong>significance</strong>, by spring 1540 Francis I and Charles V quarrelled again—making the hated Cleves alliance diplomatically pointless!</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 6.7px;">On New Year’s Day 1540, impatient forty-eight-year-old Henry rode down to <strong>Rochester</strong>. Wearing a hooded disguise for a courtly romance game, he burst unannounced into Anne’s chamber. Speaking no English and unfamiliar with English masques, startled Anne stared blankly out of the window instead of swooning. Mortified in his male pride, Henry stomped out declaring, ‘I like her not!’</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 0px;">Desperately, Henry ordered Cromwell to find a legal escape before the 6 January wedding, yet breaking off then risked driving Cleves into Charles V’s arms. Forced down the aisle muttering he put his neck in a yoke, Henry never consummated the <strong>marriage</strong>. Worse for Cromwell’s <strong>significance</strong>, by spring 1540 Francis I and Charles V quarrelled again—making the hated Cleves alliance diplomatically pointless!</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>3.</strong> Why was Henry’s marriage to Anne of Cleves so damaging to Cromwell?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>3.</strong> Why was Henry’s marriage to Anne of Cleves so damaging to Cromwell?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.91pt;">Duke of Norfolk &amp; Catherine Howard</span>
+              <span class="block-title" style="font-size: 9.8pt;">Duke of Norfolk &amp; Catherine Howard</span>
               <span class="block-date">Spring–10 June 1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">Sensing Henry’s resentment, sixty-six-year-old <strong>Thomas Howard, Duke of Norfolk</strong> replayed the 1529 Boleyn strategy with lethal skill. Exploiting the Cleves crisis and Henry’s conservative sympathy after the 1539 Act of Six Articles, Norfolk and Gardiner orchestrated quiet court suppers to undermine Cromwell. Even when Henry made Cromwell Earl of Essex in April <strong>1540</strong>, traps were closing.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Norfolk and Gardiner fed Henry dossiers claiming Cromwell sheltered Sacramentarian heretics in Calais and stalled the Cleves divorce. On <strong>10 June 1540</strong>, as Cromwell sat at the Privy Council table, the Captain of the Guard arrested him for treason. Triumphant Norfolk stepped forward and ripped the St George medal from Cromwell’s neck.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 6.7px;">Sensing Henry’s resentment, sixty-six-year-old <strong>Thomas Howard, Duke of Norfolk</strong> replayed the 1529 Boleyn strategy with lethal skill. Exploiting the Cleves crisis and Henry’s conservative sympathy after the 1539 Act of Six Articles, Norfolk and Gardiner orchestrated quiet court suppers to undermine Cromwell. Even when Henry made Cromwell Earl of Essex in April <strong>1540</strong>, traps were closing.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 0px;">Norfolk and Gardiner fed Henry dossiers claiming Cromwell sheltered Sacramentarian heretics in Calais and stalled the Cleves divorce. On <strong>10 June 1540</strong>, as Cromwell sat at the Privy Council table, the Captain of the Guard arrested him for treason. Triumphant Norfolk stepped forward and ripped the St George medal from Cromwell’s neck.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>4.</strong> How did the Duke of Norfolk engineer Cromwell’s arrest in June 1540?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>4.</strong> How did the Duke of Norfolk engineer Cromwell’s arrest in June 1540?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.91pt;">Attainder, Execution &amp; Henry’s Regret</span>
+              <span class="block-title" style="font-size: 9.8pt;">Attainder, Execution &amp; Henry’s Regret</span>
               <span class="block-date">June–28 July 1540</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">Irony marked every step of Cromwell’s final <strong>fall</strong>. Afraid his legal skill would shred thin charges in court, rivals condemned him unheard via an <strong>Act of Attainder</strong>. Cromwell stayed alive in the Tower only long enough to write testimony helping annul the Cleves union on 9 July. Pragmatic Anne sensibly accepted generous estates as the ‘King’s Beloved Sister’.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">On <strong>28 July 1540</strong>—less than three weeks after the Cleves annulment—a clumsy executioner beheaded Thomas Cromwell on Tower Hill, marking the end of an era. Within months, missing Cromwell’s tireless genius, irritable Henry scolded his councillors for making him kill his most faithful servant.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 6.7px;">Irony marked every step of Cromwell’s final <strong>fall</strong>. Afraid his legal skill would shred thin charges in court, rivals condemned him unheard via an <strong>Act of Attainder</strong>. Cromwell stayed alive in the Tower only long enough to write testimony helping annul the Cleves union on 9 July. Pragmatic Anne sensibly accepted generous estates as the ‘King’s Beloved Sister’.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 0px;">On <strong>28 July 1540</strong>—less than three weeks after the Cleves annulment—a clumsy executioner beheaded Thomas Cromwell on Tower Hill, marking the end of an era. Within months, missing Cromwell’s tireless genius, irritable Henry scolded his councillors for making him kill his most faithful servant.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>5.</strong> Why was Cromwell condemned by Attainder and mourned too late by Henry?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>5.</strong> Why was Cromwell condemned by Attainder and mourned too late by Henry?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell</span>
+      <span>HistoryStep · Enquiry 04: The Cleves Marriage, the Duke of Norfolk &amp; the Fall of Thomas Cromwell</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>
@@ -1987,7 +2032,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Henry VIII &amp; Cromwell · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · Henry VIII &amp; Cromwell · Knowledge Retrieval Quiz</span>
       <span class="pg">Page 12 / 12</span>
     </footer>
   </section>

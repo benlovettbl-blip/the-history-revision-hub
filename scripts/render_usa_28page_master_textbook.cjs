@@ -917,7 +917,7 @@ function buildUsaHtml() {
           <h2 class="banner-title">${config.rectoSubtitle}</h2>
         </div>
         <div class="key-mechanism-box">
-          <span class="mechanism-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="mechanism-badge">KEY IDEA</span>
           <p class="mechanism-text">${config.rectoAnchor}</p>
         </div>
       </div>
@@ -2014,7 +2014,7 @@ function buildUsaHtml() {
 
       <footer class="cover-footer-meta">
         <span>Page 1 &bull; Master Cover</span>
-        <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span>HistoryStep &bull; Classroom Textbook</span>
         <span>Course Specification &amp; Disciplinary Directory &bull; Inside Front Cover (p. 2)</span>
       </footer>
     </div>

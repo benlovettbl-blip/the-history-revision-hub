@@ -789,11 +789,11 @@ function buildCmeHtml() {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">${config.ktCode} PART II: CLIMAX, TURNING POINTS &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">${config.ktCode} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${config.rectoSubtitle}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${config.rectoAnchor}</span>
         </div>
       </div>
@@ -1976,7 +1976,7 @@ function buildCmeHtml() {
 
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span>Course Specification &amp; Disciplinary Directory &bull; Inside Front Cover (p. 2)</span>
     </footer>
   </div>

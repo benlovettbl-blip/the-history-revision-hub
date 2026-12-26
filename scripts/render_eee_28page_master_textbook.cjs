@@ -859,7 +859,7 @@ function buildTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Page ${versoPage} &bull; Early Elizabethan England, 1558–1588</span>
-            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
             <span class="footer-right">Ref [${num}.1]–[${num}.3]</span>
           </footer>
         </div>
@@ -874,7 +874,7 @@ function buildTextbookHtml(unitData) {
               <span class="spread-subtitle">${config.rectoSubtitle}</span>
             </div>
             <div class="spread-question-banner recto-q-banner">
-              <span class="q-badge">DECISIVE HISTORICAL MECHANISM</span>
+              <span class="q-badge">KEY IDEA</span>
               <h2 class="spread-q-title">${config.decisiveMechanism}</h2>
             </div>
           </header>
@@ -894,7 +894,7 @@ function buildTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Ref [${num}.4]–[${num}.5]</span>
-            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
             <span class="footer-right">Early Elizabethan England, 1558–1588 &bull; Page ${rectoPage}</span>
           </footer>
         </div>
@@ -2004,7 +2004,7 @@ function buildTextbookHtml(unitData) {
 
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span>Directory: Inside Cover (p. 2)</span>
     </footer>
   </div>
@@ -2093,7 +2093,7 @@ function buildTextbookHtml(unitData) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 28 &bull; Master Knowledge Retrieval Quiz</span>
-        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
         <span class="footer-right">60 Essential Curriculum Questions</span>
       </footer>
     </div>

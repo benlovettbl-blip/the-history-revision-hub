@@ -456,7 +456,7 @@ function buildNarrativeTextbookHtml() {
 
       <!-- Recto Section Header -->
       <div class="recto-header-banner">
-        <span class="recto-part-tag">PART II: CLIMAX, TURNING POINTS &amp; HISTORICAL CONSEQUENCE</span>
+        <span class="recto-part-tag">PART II: CONTINUED (STAGES 3&ndash;5)</span>
         <span class="recto-subhead">${enquiry.rectoSubtitle}</span>
       </div>
 

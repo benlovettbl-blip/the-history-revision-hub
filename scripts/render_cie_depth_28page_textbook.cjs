@@ -425,16 +425,16 @@ function buildHtml(unitData) {
           <div class="enquiry-question-box"><span class="eq-badge">KEY ENQUIRY QUESTION</span><span class="eq-text">${esc(l.enquiry)}</span></div>
         </div>
         <div class="prose-body"><div class="prose-columns">${versoBlocks.map((b, i) => renderBlock(b, i)).join('\n')}</div></div>
-        <footer class="page-running-footer"><span>${esc(CFG.runningFooterLeft)} &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part I</span><span class="page-num">${versoP}</span></footer>
+        <footer class="page-running-footer"><span>HistoryStep &bull; ${esc(CFG.runningFooterLeft)} &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part I</span><span class="page-num">Page ${versoP} / 28</span></footer>
       </div>
       <div class="a4-page recto textbook-page spread-density-medium" data-page="${rectoP}" id="page-${rectoP}">
         <header class="page-running-header"><span class="rh-left">${esc(CFG.runningTitle)}</span><span class="rh-right">${esc(l.prefix)} &bull; PART II</span></header>
         <div class="recto-header-banner">
-          <div class="recto-meta-row"><span class="recto-part-tag">${esc(l.prefix)} PART II: TURNING POINTS &amp; CONSEQUENCES</span><span class="recto-subhead">${esc(rectoBlocks.map((b) => b.title).join(' • '))}</span></div>
-          <div class="recto-anchor-box"><span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span><span class="anchor-text">${esc(l.narrative_blocks[4]?.desc || l.enquiry)}</span></div>
+          <div class="recto-meta-row"><span class="recto-part-tag">${esc(l.prefix)} PART II: CONTINUED (STAGES 3&ndash;5)</span><span class="recto-subhead">${esc(rectoBlocks.map((b) => b.title).join(' • '))}</span></div>
+          <div class="recto-anchor-box"><span class="anchor-badge">KEY IDEA</span><span class="anchor-text">${esc(l.narrative_blocks[4]?.desc || l.enquiry)}</span></div>
         </div>
         <div class="prose-body"><div class="prose-columns">${rectoBlocks.map((b, i) => renderBlock(b, i + 2)).join('\n')}</div></div>
-        <footer class="page-running-footer"><span>HistoryStep &bull; Independent Publication (Not Endorsed by Cambridge)</span><span class="page-num">${rectoP}</span></footer>
+        <footer class="page-running-footer"><span>HistoryStep &bull; ${esc(CFG.runningFooterLeft)} &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part II</span><span class="page-num">Page ${rectoP} / 28</span></footer>
       </div>`;
   }).join('\n');
 
@@ -469,13 +469,13 @@ function buildHtml(unitData) {
   <div class="a4-page verso inside-cover" id="page-2" data-page="2">
     <header class="page-running-header"><span class="rh-left">SPECIFICATION DIRECTORY &bull; CIE 0470/0977</span><span class="rh-right">INSIDE FRONT COVER</span></header>
     <div class="inside-directory-container">${generateInsideFrontCover(unitData)}</div>
-    <footer class="page-running-footer"><span>Independent resource aligned to Cambridge IGCSE History (0470/0977) &bull; Zero SPaG Marks</span><span class="page-num">2</span></footer>
+    <footer class="page-running-footer"><span>Independent resource aligned to Cambridge IGCSE History (0470/0977) &bull; Zero SPaG Marks</span><span class="page-num">Page 2 / 28</span></footer>
   </div>
   <div class="a4-page recto milestone-page" id="page-3" data-page="3">
     <header class="page-running-header"><span class="rh-left">CHRONOLOGICAL MILESTONE SPINE &bull; ${esc(unitData.period)}</span><span class="rh-right">SIXTEEN TURNING POINTS</span></header>
     <div class="spine-header-strip"><span class="shs-badge">MASTER TIMELINE</span><span class="shs-title">${esc(CFG.coverTitle)}: Sixteen Defining Turning Points</span></div>
     <div class="spine-timeline-list">${milestoneItemsHtml}</div>
-    <footer class="page-running-footer"><span>${esc(CFG.runningFooterLeft)} &bull; Chronological Overview</span><span class="page-num">3</span></footer>
+    <footer class="page-running-footer"><span>HistoryStep &bull; ${esc(CFG.runningFooterLeft)} &bull; Chronological Overview</span><span class="page-num">Page 3 / 28</span></footer>
   </div>
   ${spreadsHtml}
   <div class="a4-page recto quiz-page" id="page-28" data-page="28">
@@ -483,7 +483,7 @@ function buildHtml(unitData) {
     <div class="quiz-top-masthead"><div class="qtm-title-group"><h1>60-Question Knowledge Retrieval Check</h1><p>${esc(CFG.coverTitle)} &bull; Partner Quiz or Solo Closed-Book Recall</p></div><span class="qtm-badge">60 QUESTIONS</span></div>
     <div class="quiz-instructions-banner"><strong>How to Use:</strong> Cover the narrative pages and answer ten questions from each focus card. Check answers inside your HistoryStep Retrieval Companion or online at <strong>historystep.co.uk</strong>. Zero SPaG marks apply on Cambridge IGCSE History (0470/0977).</div>
     <div class="quiz-grid">${quizCardsHtml}</div>
-    <footer class="page-running-footer"><span>HistoryStep &bull; ${esc(CFG.runningFooterLeft)} &bull; Retrieval Check</span><span class="page-num">28</span></footer>
+    <footer class="page-running-footer"><span>HistoryStep &bull; ${esc(CFG.runningFooterLeft)} &bull; Retrieval Check</span><span class="page-num">Page 28 / 28</span></footer>
   </div>
   ${scriptBlock}
 </body></html>`;

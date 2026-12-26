@@ -858,11 +858,11 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">ENQUIRY ${ktNum}.${enquiryNum} PART II: CLIMAX, TURNING POINTS &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">ENQUIRY ${ktNum}.${enquiryNum} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${editorial.rectoSubtitle}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${editorial.rectoAnchor}</span>
         </div>
       </div>

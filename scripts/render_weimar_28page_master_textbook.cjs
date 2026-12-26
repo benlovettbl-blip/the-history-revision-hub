@@ -913,7 +913,7 @@ function generateTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Page ${versoPage} &bull; Weimar and Nazi Germany, 1918–1939</span>
-            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
             <span class="footer-right">Ref [${versoFirstRef}]–[${versoLastRef}]</span>
           </footer>
         </div>
@@ -928,7 +928,7 @@ function generateTextbookHtml(unitData) {
               <span class="spread-subtitle">${config.rectoSubtitle}</span>
             </div>
             <div class="spread-question-banner recto-q-banner">
-              <span class="q-badge">DECISIVE HISTORICAL MECHANISM</span>
+              <span class="q-badge">KEY IDEA</span>
               <h2 class="spread-q-title">${config.decisiveMechanism}</h2>
             </div>
           </header>
@@ -941,7 +941,7 @@ function generateTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Ref [${rectoFirstRef}]–[${rectoLastRef}]</span>
-            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
             <span class="footer-right">Weimar and Nazi Germany, 1918–1939 &bull; Page ${rectoPage}</span>
           </footer>
         </div>
@@ -1888,7 +1888,7 @@ function generateTextbookHtml(unitData) {
 
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; Classroom Textbook</span>
       <span>Course Specification &amp; Disciplinary Directory &bull; Inside Front Cover (p. 2)</span>
     </footer>
   </div>
@@ -1976,7 +1976,7 @@ function generateTextbookHtml(unitData) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 28 &bull; Master Knowledge Retrieval Quiz</span>
-        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; Classroom Textbook</span>
         <span class="footer-right">60 Essential Curriculum Questions</span>
       </footer>
     </div>

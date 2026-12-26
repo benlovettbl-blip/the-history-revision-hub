@@ -537,8 +537,8 @@ function buildTextbookHtml(cfg) {
       </main>
 
       <footer class="page-running-footer">
-        <span>${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Spread ${enqNum} Part I</span>
-        <span class="page-num">${versoPage}</span>
+        <span>HistoryStep &bull; ${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Spread ${enqNum} Part I</span>
+        <span class="page-num">Page ${versoPage} / 28</span>
       </footer>
     </div>
 
@@ -550,11 +550,11 @@ function buildTextbookHtml(cfg) {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">KT ${ktNum}.${ktSub} PART II: TURNING POINTS &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">KT ${ktNum}.${ktSub} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${esc(cleanT)}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${esc(decisiveMechanism)}</span>
         </div>
       </div>
@@ -566,8 +566,8 @@ function buildTextbookHtml(cfg) {
       </main>
 
       <footer class="page-running-footer">
-        <span>${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Spread ${enqNum} Part II</span>
-        <span class="page-num">${rectoPage}</span>
+        <span>HistoryStep &bull; ${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Spread ${enqNum} Part II</span>
+        <span class="page-num">Page ${rectoPage} / 28</span>
       </footer>
     </div>`;
   });
@@ -1609,8 +1609,8 @@ function buildTextbookHtml(cfg) {
     </div>
 
     <footer class="page-running-footer">
-      <span>${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Course Specification &amp; Disciplinary Directory</span>
-      <span class="page-num">2</span>
+      <span>HistoryStep &bull; ${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Course Specification &amp; Disciplinary Directory</span>
+      <span class="page-num">Page 2 / 28</span>
     </footer>
   </div>
 
@@ -1635,8 +1635,8 @@ function buildTextbookHtml(cfg) {
     </div>
 
     <footer class="page-running-footer">
-      <span>${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Master Chronological Milestone Spine</span>
-      <span class="page-num">3</span>
+      <span>HistoryStep &bull; ${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Master Chronological Milestone Spine</span>
+      <span class="page-num">Page 3 / 28</span>
     </footer>
   </div>
 
@@ -1662,8 +1662,8 @@ function buildTextbookHtml(cfg) {
     </div>
 
     <footer class="page-running-footer">
-      <span>${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Independent Resource; Not Endorsed by Cambridge OCR</span>
-      <span class="page-num">28</span>
+      <span>HistoryStep &bull; ${esc(cfg.title)} (${esc(cfg.dateRange)}) &bull; Independent Resource; Not Endorsed by Cambridge OCR</span>
+      <span class="page-num">Page 28 / 28</span>
     </footer>
   </div>
 

@@ -468,7 +468,7 @@ function generateTextbookHtml(unitData) {
     const isVerso = pageNum % 2 === 0;
     const runningHeaderTag = isVerso
       ? 'KEY ENQUIRY QUESTION &bull; DISCIPLINARY INVESTIGATION'
-      : 'DECISIVE HISTORICAL MECHANISM &bull; NARRATIVE EXPLANATION';
+      : 'CONTINUED (STAGES 3&ndash;5)';
 
     // Parse blocks
     const parsedBlocks = rawBlocks.slice(0, 5).map((b, bIdx) => {

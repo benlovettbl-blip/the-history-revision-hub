@@ -568,8 +568,8 @@ function buildRussiaTextbookHtml() {
       </div>
       <div class="prose-body"><div class="prose-columns">${versoBlocks.map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
-        <span>Russia and the Soviet Union, 1917&ndash;41 &bull; Spread ${String(num).padStart(2, '0')} Part I</span>
-        <span class="page-num">${versoPage}</span>
+        <span>HistoryStep &bull; Russia and the Soviet Union, 1917&ndash;41 &bull; Spread ${String(num).padStart(2, '0')} Part I</span>
+        <span class="page-num">Page ${versoPage} / 28</span>
       </footer>
     </div>
 
@@ -584,14 +584,14 @@ function buildRussiaTextbookHtml() {
           <span class="recto-subhead">${esc(config.rectoSubtitle)}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${esc(config.rectoAnchor)}</span>
         </div>
       </div>
       <div class="prose-body"><div class="prose-columns">${rectoBlocks.map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
-        <span>Russia and the Soviet Union, 1917&ndash;41 &bull; Spread ${String(num).padStart(2, '0')} Part II</span>
-        <span class="page-num">${rectoPage}</span>
+        <span>HistoryStep &bull; Russia and the Soviet Union, 1917&ndash;41 &bull; Spread ${String(num).padStart(2, '0')} Part II</span>
+        <span class="page-num">Page ${rectoPage} / 28</span>
       </footer>
     </div>`;
   });
@@ -840,8 +840,8 @@ function buildRussiaTextbookHtml() {
     </div>
     <div class="inside-cover-content">${insideCoverHtml}</div>
     <footer class="page-running-footer">
-      <span>Russia and the Soviet Union, 1917&ndash;41 &bull; Course Specification &amp; Disciplinary Directory</span>
-      <span class="page-num">2</span>
+      <span>HistoryStep &bull; Russia and the Soviet Union, 1917&ndash;41 &bull; Course Specification &amp; Disciplinary Directory</span>
+      <span class="page-num">Page 2 / 28</span>
     </footer>
   </div>
 
@@ -860,8 +860,8 @@ function buildRussiaTextbookHtml() {
     </div>
     <div class="spine-container">${milestoneItemsHtml}</div>
     <footer class="page-running-footer">
-      <span>Russia and the Soviet Union, 1917&ndash;41 &bull; Master Chronological Milestone Spine</span>
-      <span class="page-num">3</span>
+      <span>HistoryStep &bull; Russia and the Soviet Union, 1917&ndash;41 &bull; Master Chronological Milestone Spine</span>
+      <span class="page-num">Page 3 / 28</span>
     </footer>
   </div>
 
@@ -880,8 +880,8 @@ function buildRussiaTextbookHtml() {
     </div>
     <div class="quiz-grid">${quizCardsHtml}</div>
     <footer class="page-running-footer">
-      <span>Russia and the Soviet Union, 1917&ndash;41 &bull; Master Knowledge Retrieval Quiz</span>
-      <span class="page-num">28</span>
+      <span>HistoryStep &bull; Russia and the Soviet Union, 1917&ndash;41 &bull; Master Knowledge Retrieval Quiz</span>
+      <span class="page-num">Page 28 / 28</span>
     </footer>
   </div>
 

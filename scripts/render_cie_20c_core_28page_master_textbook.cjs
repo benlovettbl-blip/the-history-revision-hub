@@ -288,8 +288,8 @@ function buildCie20cCoreTextbookHtml() {
         </div>
         <div class="prose-body"><div class="prose-columns">${versoBlocks.map((b, i) => renderBlock(b, i)).join('\n')}</div></div>
         <footer class="page-running-footer">
-          <span>The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part I</span>
-          <span class="page-num">${versoP}</span>
+          <span>HistoryStep &bull; The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part I</span>
+          <span class="page-num">Page ${versoP} / 28</span>
         </footer>
       </div>
       <div class="a4-page recto textbook-page spread-density-medium" data-page="${rectoP}" id="page-${rectoP}">
@@ -299,18 +299,18 @@ function buildCie20cCoreTextbookHtml() {
         </header>
         <div class="recto-header-banner">
           <div class="recto-meta-row">
-            <span class="recto-part-tag">${esc(l.prefix)} PART II: TURNING POINTS &amp; CONSEQUENCES</span>
+            <span class="recto-part-tag">${esc(l.prefix)} PART II: CONTINUED (STAGES 3&ndash;5)</span>
             <span class="recto-subhead">${esc(rectoBlocks.map((b) => b.title).join(' • '))}</span>
           </div>
           <div class="recto-anchor-box">
-            <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+            <span class="anchor-badge">KEY IDEA</span>
             <span class="anchor-text">${esc(rectoAnchor)}</span>
           </div>
         </div>
         <div class="prose-body"><div class="prose-columns">${rectoBlocks.map((b, i) => renderBlock(b, i + 2)).join('\n')}</div></div>
         <footer class="page-running-footer">
-          <span>HistoryStep &bull; Independent Publication (Not Endorsed by Cambridge)</span>
-          <span class="page-num">${rectoP}</span>
+          <span>HistoryStep &bull; The Twentieth Century Core, 1919&ndash;1989 &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part II</span>
+          <span class="page-num">Page ${rectoP} / 28</span>
         </footer>
       </div>`;
     })
@@ -405,8 +405,8 @@ function buildCie20cCoreTextbookHtml() {
     </div>
     <div class="inside-cover-content">${insideCoverHtml}</div>
     <footer class="page-running-footer">
-      <span>The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Course Specification Directory</span>
-      <span class="page-num">2</span>
+      <span>HistoryStep &bull; The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Course Specification Directory</span>
+      <span class="page-num">Page 2 / 28</span>
     </footer>
   </div>
 
@@ -425,8 +425,8 @@ function buildCie20cCoreTextbookHtml() {
     </div>
     <div class="spine-container">${milestoneItemsHtml}</div>
     <footer class="page-running-footer">
-      <span>The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Master Chronological Milestone Spine</span>
-      <span class="page-num">3</span>
+      <span>HistoryStep &bull; The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Master Chronological Milestone Spine</span>
+      <span class="page-num">Page 3 / 28</span>
     </footer>
   </div>
 
@@ -445,8 +445,8 @@ function buildCie20cCoreTextbookHtml() {
     </div>
     <div class="quiz-grid">${quizCardsHtml}</div>
     <footer class="page-running-footer">
-      <span>The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Master Knowledge Retrieval Quiz</span>
-      <span class="page-num">28</span>
+      <span>HistoryStep &bull; The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Master Knowledge Retrieval Quiz</span>
+      <span class="page-num">Page 28 / 28</span>
     </footer>
   </div>
   ${scriptBlock}

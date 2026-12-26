@@ -677,8 +677,8 @@ function buildMaster28PageHtml(unitData) {
       </main>
 
       <footer class="page-running-footer">
-        <span>Crime &amp; Punishment in Britain (c1000&ndash;Present) &bull; Spread ${String(sp.num).padStart(2, '0')} Part I</span>
-        <span class="page-num">${versoPage}</span>
+        <span>HistoryStep &bull; Crime &amp; Punishment in Britain (c1000&ndash;Present) &bull; Spread ${String(sp.num).padStart(2, '0')} Part I</span>
+        <span class="page-num">Page ${versoPage} / 28</span>
       </footer>
     </div>
 
@@ -690,11 +690,11 @@ function buildMaster28PageHtml(unitData) {
 
       <div class="recto-header-banner">
         <div class="recto-meta-row">
-          <span class="recto-part-tag">${esc(sp.ktCode)} PART II: TURNING POINTS &amp; CONSEQUENCES</span>
+          <span class="recto-part-tag">${esc(sp.ktCode)} PART II: CONTINUED (STAGES 3&ndash;5)</span>
           <span class="recto-subhead">${esc(sp.rectoSubtitle)}</span>
         </div>
         <div class="recto-anchor-box">
-          <span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span>
+          <span class="anchor-badge">KEY IDEA</span>
           <span class="anchor-text">${esc(sp.decisiveMechanism)}</span>
         </div>
       </div>
@@ -706,8 +706,8 @@ function buildMaster28PageHtml(unitData) {
       </main>
 
       <footer class="page-running-footer">
-        <span>Crime &amp; Punishment in Britain (c1000&ndash;Present) &bull; Spread ${String(sp.num).padStart(2, '0')} Part II</span>
-        <span class="page-num">${rectoPage}</span>
+        <span>HistoryStep &bull; Crime &amp; Punishment in Britain (c1000&ndash;Present) &bull; Spread ${String(sp.num).padStart(2, '0')} Part II</span>
+        <span class="page-num">Page ${rectoPage} / 28</span>
       </footer>
     </div>`;
   });
@@ -1766,8 +1766,8 @@ function buildMaster28PageHtml(unitData) {
     </div>
 
     <footer class="page-running-footer">
-      <span>Crime &amp; Punishment in Britain (c1000&ndash;Present &amp; Whitechapel) &bull; Course Specification Directory</span>
-      <span class="page-num">2</span>
+      <span>HistoryStep &bull; Crime &amp; Punishment in Britain (c1000&ndash;Present &amp; Whitechapel) &bull; Course Specification Directory</span>
+      <span class="page-num">Page 2 / 28</span>
     </footer>
   </div>
 
@@ -1792,8 +1792,8 @@ function buildMaster28PageHtml(unitData) {
     </div>
 
     <footer class="page-running-footer">
-      <span>Crime &amp; Punishment in Britain (c1000&ndash;Present &amp; Whitechapel) &bull; Master Chronological Milestone Spine</span>
-      <span class="page-num">3</span>
+      <span>HistoryStep &bull; Crime &amp; Punishment in Britain (c1000&ndash;Present &amp; Whitechapel) &bull; Master Chronological Milestone Spine</span>
+      <span class="page-num">Page 3 / 28</span>
     </footer>
   </div>
 
@@ -1820,7 +1820,7 @@ function buildMaster28PageHtml(unitData) {
 
     <footer class="page-running-footer">
       <span>HistoryStep &bull; Master Knowledge Retrieval Quiz (1HI0/10)</span>
-      <span class="page-num">28</span>
+      <span class="page-num">Page 28 / 28</span>
     </footer>
   </div>
 

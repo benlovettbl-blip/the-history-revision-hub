@@ -287,7 +287,7 @@ function renderSpecPage(unitData, specData, ktFilter, pNum, totalPages, bookLabe
     <h2 style="font-family:'Cinzel',serif; font-size:14pt; color:var(--accent-dark); margin-bottom:1.5mm;">Official Course Specification &amp; Enquiry Map</h2>
     <p style="font-size:8.4pt; color:#475569; margin-bottom:3mm;">Aligned verbatim to Pearson Edexcel GCSE (9–1) History Option P2 (1HI0/P2) — Independent classroom resource, not endorsed by Pearson.</p>
     <div data-autofit-page style="flex:1; min-height:0; overflow:hidden;">${html}</div>
-    <div class="run-foot"><span>HistoryStep • Pure Narrative Classroom Textbook</span><span>Page ${pNum} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep • Key Figures &amp; Terminology</span><span>Page ${pNum} / ${totalPages}</span></div>
   </div></div>`;
 }
 
@@ -299,7 +299,7 @@ function renderSpinePage(ktFilter, pNum, totalPages, bookLabel) {
     <h2 style="font-family:'Cinzel',serif; font-size:14pt; color:var(--accent-dark); margin-bottom:1.2mm;">${ktFilter ? `Key Topic ${ktFilter} Turning Points` : 'Sixteen Defining Turning Points (1713–1783)'}</h2>
     <p style="font-size:8.2pt; color:#475569; margin-bottom:3mm;">Sixteen defining causal turning points arranged chronologically — 1713 to 1783.</p>
     <div data-autofit-page style="flex:1; min-height:0; overflow:hidden; border-left:2px solid var(--accent-soft); padding-left:3mm;">${rows}</div>
-    <div class="run-foot"><span>HistoryStep • Pure Narrative Classroom Textbook</span><span>Page ${pNum} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep • Key Figures &amp; Terminology</span><span>Page ${pNum} / ${totalPages}</span></div>
   </div></div>`;
 }
 
@@ -329,13 +329,13 @@ function renderSpreadPages(lesson, lessonNum, pLeft, totalPages, bookLabel) {
     </div>
     <div class="eq-box"><span class="eq-lbl">Key Enquiry Question</span><em>${esc(lesson.enquiry)}</em></div>
     <div class="nar-cols" data-spread-cols>${leftHtml}</div>
-    <div class="run-foot"><span>${esc(lesson.prefix)} • Pure Narrative Reading Spread</span><span>Page ${pLeft} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep · ${esc(lesson.prefix)}: ${esc(lesson.title.replace(/^KT \d+\.\d+:\s*/, ''))}</span><span>Page ${pLeft} / ${totalPages}</span></div>
   </div></div>
   <div class="a4-page" id="page-${pRight}"><div class="interior-pad recto-pad">
     <div class="run-head"><span>${esc(bookLabel)}</span><span>Enquiry ${lessonNum} • Part II</span></div>
-    <div class="eq-box"><span class="eq-lbl">Decisive Historical Mechanism</span>${esc(lesson.causal_domino_spine?.title || lesson.enquiry)}</div>
+    <div class="eq-box"><span class="eq-lbl">Key Idea</span>${esc(lesson.causal_domino_spine?.title || lesson.enquiry)}</div>
     <div class="nar-cols" data-spread-cols>${rightHtml}</div>
-    <div class="run-foot"><span>${esc(lesson.prefix)} • Continue notes inside Pupil Workbook</span><span>Page ${pRight} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep · ${esc(lesson.prefix)}: ${esc(lesson.title.replace(/^KT \d+\.\d+:\s*/, ''))}</span><span>Page ${pRight} / ${totalPages}</span></div>
   </div></div>`;
 }
 
@@ -348,7 +348,7 @@ function renderReferencePage(meta, pNum, totalPages, bookLabel) {
     <div class="ref-grid">${figs}</div>
     <h2 style="font-family:'Cinzel',serif; font-size:13pt; color:var(--accent-dark); margin-bottom:2.5mm;">Essential Specification Vocabulary</h2>
     <div class="ref-grid">${terms}</div>
-    <div class="run-foot"><span>HistoryStep • Pure Narrative Classroom Textbook</span><span>Page ${pNum} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep • Key Figures &amp; Terminology</span><span>Page ${pNum} / ${totalPages}</span></div>
   </div></div>`;
 }
 
@@ -359,7 +359,7 @@ function renderSynthesisPage(meta, pNum, totalPages, bookLabel) {
     <div style="background:var(--accent-tint); border:1px solid #bae6fd; border-left:4px solid var(--accent); padding:5mm; font-size:10.5pt; line-height:1.65; margin-bottom:5mm;">${esc(meta.synthesisNote)}</div>
     <h3 style="font-family:'Inter',sans-serif; font-size:8.5pt; text-transform:uppercase; color:var(--accent-dark); margin-bottom:2mm;">Independent Reading Notes</h3>
     <div style="flex:1;">${'<div class="note-line"></div>'.repeat(16)}</div>
-    <div class="run-foot"><span>HistoryStep • Pure Narrative Classroom Textbook</span><span>Page ${pNum} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep • Key Figures &amp; Terminology</span><span>Page ${pNum} / ${totalPages}</span></div>
   </div></div>`;
 }
 
@@ -368,7 +368,7 @@ function renderNotesPage(pNum, totalPages, bookLabel) {
     <div class="run-head"><span>${esc(bookLabel)}</span><span>Classroom Reading Notes</span></div>
     <h2 style="font-family:'Cinzel',serif; font-size:13pt; color:var(--accent-dark); margin-bottom:3mm;">Reading Notes &amp; Timeline Jottings</h2>
     <div style="flex:1;">${'<div class="note-line"></div>'.repeat(27)}</div>
-    <div class="run-foot"><span>HistoryStep • Pure Narrative Classroom Textbook</span><span>Page ${pNum} of ${totalPages}</span></div>
+    <div class="run-foot"><span>HistoryStep • Key Figures &amp; Terminology</span><span>Page ${pNum} / ${totalPages}</span></div>
   </div></div>`;
 }
 

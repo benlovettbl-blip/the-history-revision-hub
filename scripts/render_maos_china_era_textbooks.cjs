@@ -262,10 +262,7 @@ const CSS = `
 `;
 
 function footer(pageNum, kt, label) {
-  const even = pageNum % 2 === 0;
-  return even
-    ? `<div class="footer"><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span><span><em>${esc(label)}</em> &bull; Independent Resource (Not endorsed by Pearson)</span></div>`
-    : `<div class="footer"><span><em>${esc(label)}</em> &bull; HistoryStep</span><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
+  return `<div class="footer"><span>${esc(label)}</span><span style="font-weight:900;color:#0f172a;">Page ${pageNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
 function renderCoverPage(kt) {
@@ -301,7 +298,7 @@ function renderCoverPage(kt) {
 
       <div style="text-align:center;margin:6px 0 4px 0;">
         <div style="font-family:'Inter',sans-serif;font-size:8.2pt;font-weight:900;text-transform:uppercase;letter-spacing:1.2px;color:#991b1b;">
-          Mao’s China, 1945–76 &bull; Key Topic ${kt.ktNum} Pure-Narrative Textbook
+          Mao’s China, 1945–76 &bull; Key Topic ${kt.ktNum} Classroom Textbook
         </div>
         <h1 style="font-family:'Playfair Display',Georgia,serif;font-size:21.5pt;font-weight:900;color:#0f284e;margin:2px 0;">
           ${esc(kt.title)}
@@ -329,14 +326,14 @@ function renderCoverPage(kt) {
 
       <div style="margin-top:6px;">
         <div style="font-family:'Inter',sans-serif;font-size:7.8pt;font-weight:900;text-transform:uppercase;color:#0f284e;letter-spacing:0.5px;margin-bottom:4px;">
-          Classroom Enquiries Included in Key Topic ${kt.ktNum} (4 Double-Page Pure-Narrative Spreads)
+          Classroom Enquiries Included in Key Topic ${kt.ktNum} (4 Double-Page Reading Spreads)
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">
           ${tocCards}
         </div>
       </div>
     </div>
-    ${footer(1, kt, `Mao’s China (1945–76) • Key Topic ${kt.ktNum} Classroom Textbook`)}
+    ${footer(1, kt, `HistoryStep · Mao’s China (1945–76) • Key Topic ${kt.ktNum} Classroom Textbook • Independent Resource (Not endorsed by Pearson)`)}
   </div>`;
 }
 
@@ -390,7 +387,7 @@ function renderPage2SpineAndMap(kt) {
         ${factorHtml}
       </div>
     </div>
-    ${footer(2, kt, `Key Topic ${kt.ktNum} Spatial Atlas & Milestone Spine • Pure Narrative Companion`)}
+    ${footer(2, kt, `HistoryStep · Key Topic ${kt.ktNum}: Chronological Spine & Atlas`)}
   </div>`;
 }
 
@@ -436,14 +433,14 @@ function renderLessonSpread(kt, lessonIdx, spreadIdx) {
         ${renderSection(blocks[1], 1)}
       </div>
     </div>
-    ${footer(versoPage, kt, `${ktCode} Pure Narrative • Read carefully alongside your Workbook`)}
+    ${footer(versoPage, kt, `HistoryStep · ${ktCode}: ${cleanTitle}`)}
   </div>`;
 
   const rectoHtml = `
   <div class="page verso spread-lesson-page" id="page-${rectoPage}">
     <div class="page-body" style="justify-content:flex-start;gap:7px;">
       <div style="border-bottom:2px solid #991b1b;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;flex-shrink:0;">
-        <span style="background:#991b1b;color:#fff;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">DECISIVE HISTORICAL MECHANISM &bull; ${esc(ktCode)}</span>
+        <span style="background:#991b1b;color:#fff;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">CONTINUED &middot; STAGES 3&ndash;5 &bull; ${esc(ktCode)}</span>
         <span style="font-family:'Inter',sans-serif;font-size:7.6pt;font-weight:800;color:#0f284e;">${esc(cleanTitle)} (Continued)</span>
       </div>
 
@@ -453,7 +450,7 @@ function renderLessonSpread(kt, lessonIdx, spreadIdx) {
         ${renderSection(blocks[4], 4)}
       </div>
     </div>
-    ${footer(rectoPage, kt, `${ktCode} Pure Narrative Complete`)}
+    ${footer(rectoPage, kt, `HistoryStep · ${ktCode}: ${cleanTitle}`)}
   </div>`;
 
   return versoHtml + rectoHtml;
