@@ -592,6 +592,10 @@ export function refreshDashboardPersonalShelves() {
   }
 }
 
+if (typeof window !== 'undefined') {
+  window.refreshDashboardPersonalShelves = refreshDashboardPersonalShelves;
+}
+
 export function pinSingleUnitQuick(unitId) {
   const cleanId = normalizeUnitId(unitId);
   if (!cleanId || !isValidUnitId(cleanId)) return;
@@ -1352,6 +1356,22 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
   const exploredCount = countExploredTopicsLocal();
   const effectiveFilter = String(activeFilter || getSavedDashFilterRaw() || 'all').toLowerCase();
   const hasSavedStage = Boolean(effectiveFilter && effectiveFilter !== 'all');
+  const hasTeacherClassesActive = (() => {
+    if (
+      typeof document === 'undefined' ||
+      !document.body?.classList?.contains('staff-mode-active')
+    ) {
+      return false;
+    }
+    try {
+      const raw = localStorage.getItem('hh_teacher_class_bookmarks_v1');
+      if (!raw) return false;
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) && parsed.length > 0;
+    } catch {
+      return false;
+    }
+  })();
   const isReturning = pinnedIds.length > 0 || Boolean(lastLesson) || recentUnits.length > 0;
   const isKs2OnlyPinned =
     pinnedIds.length > 0 &&
@@ -1390,7 +1410,13 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
 
   // Band 0 (Cold Visitors Only): Friendly 2-click Stage → Exam Board starter card
   let coldStarterInnerHtml = '';
-  if (!isLockedKs2 && pinnedIds.length === 0 && !lastLesson && recentUnits.length === 0) {
+  if (
+    !isLockedKs2 &&
+    !hasTeacherClassesActive &&
+    pinnedIds.length === 0 &&
+    !lastLesson &&
+    recentUnits.length === 0
+  ) {
     if (!hasSavedStage) {
       const stageBtns = [
         hasAnyGcse

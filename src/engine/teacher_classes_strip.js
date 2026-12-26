@@ -958,6 +958,9 @@ export function refreshTeacherClassesStrip() {
   ensureTeacherClassesStyles();
   root.innerHTML = buildStripInnerHTML();
   hydrateTeacherClassesStrip(root);
+  if (typeof window !== 'undefined' && typeof window.refreshDashboardPersonalShelves === 'function') {
+    window.refreshDashboardPersonalShelves();
+  }
 }
 
 function getAvailableUnitsList() {
