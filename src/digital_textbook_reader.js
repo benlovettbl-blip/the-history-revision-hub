@@ -3433,7 +3433,11 @@ function attachReaderEvents(options = {}) {
       navigateSpread(1);
     } else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey) {
       if (btnFullscreen) btnFullscreen.click();
-    } else if (e.key === 'Escape' && document.fullscreenElement) {
+    } else if (
+      e.key === 'Escape' &&
+      document.fullscreenElement &&
+      document.fullscreenElement === document.getElementById('digital-reader-root')
+    ) {
       document.exitFullscreen();
     }
   };
@@ -3799,7 +3803,10 @@ function renderSpreadInIframe(preloadedBundle = null) {
         bindZoomAndPanGestures(doc);
         doc.addEventListener('keydown', (e) => {
           if (e.key === 'Escape') {
-            if (document.fullscreenElement) {
+            if (
+              document.fullscreenElement &&
+              document.fullscreenElement === document.getElementById('digital-reader-root')
+            ) {
               document.exitFullscreen();
             } else if (currentReader.isOverlay && typeof currentReader.onOverlayClose === 'function') {
               e.preventDefault();
@@ -4515,7 +4522,11 @@ export function openDigitalTextbookOverlay(
   dialog.id = 'hh-textbook-overlay-dialog';
   dialog.className = 'hh-textbook-overlay-dialog no-print';
   dialog.setAttribute('aria-labelledby', 'reader-spread-title');
-  document.body.appendChild(dialog);
+  const mountHost =
+    document.fullscreenElement && document.fullscreenElement !== document.documentElement
+      ? document.fullscreenElement
+      : document.body;
+  mountHost.appendChild(dialog);
   dialog.showModal();
 
   const closeOverlay = () => {

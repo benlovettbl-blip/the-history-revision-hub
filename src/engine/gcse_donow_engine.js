@@ -3679,6 +3679,19 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
       if (!panel) return;
       const isFs = !!document.fullscreenElement;
       if (!isFs && panel.classList.contains('donow-presentation-mode')) {
+        const tbOverlay = document.getElementById('hh-textbook-overlay-dialog');
+        if (tbOverlay && tbOverlay.open) {
+          try {
+            tbOverlay.close();
+          } catch (_) {}
+          return;
+        }
+        if (
+          window.__hhTextbookOverlayClosedAt &&
+          Date.now() - window.__hhTextbookOverlayClosedAt < 300
+        ) {
+          return;
+        }
         window.toggleDoNowPresentationMode(false);
       }
     });
