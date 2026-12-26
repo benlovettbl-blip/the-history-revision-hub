@@ -31,6 +31,7 @@ import sharp from 'sharp';
 import puppeteer from 'puppeteer';
 import { createRequire } from 'node:module';
 import { selectCuratedKdpQuizSections, EEE_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+import { renderAtlasQrBadge, KDP_ATLAS_QR_CSS } from './kdp_atlas_qr.mjs';
 
 const require = createRequire(import.meta.url);
 const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
@@ -727,7 +728,7 @@ export function renderEeeBigPicturePage({ meta, pageNo, totalPages }) {
 // 2-PAGE 4-MAP ELIZABETHAN HISTORICAL ATLAS (pp. 34–35 · 2 LARGE MAPS/PAGE)
 // =========================================================================
 
-function renderEeeUprightAtlasBlurtPage({ sideCls, pageNo, totalPages, partLabel, heading, lead, uri, cap, prompts, ruleHtml }) {
+function renderEeeUprightAtlasBlurtPage({ sideCls, pageNo, totalPages, partLabel, heading, lead, uri, mapKey, cap, prompts, ruleHtml }) {
   return `
   <section class="page ${sideCls} info-page eee-atlas-page eng-atlas-blurt" data-page="${pageNo}" data-kind="eee-atlas">
     <header class="mini-bar">
@@ -740,7 +741,10 @@ function renderEeeUprightAtlasBlurtPage({ sideCls, pageNo, totalPages, partLabel
     </div>
     <figure class="eng-up-plate">
       <div class="eng-up-img"><img src="${uri}" alt="${esc(heading)}"></div>
-      <figcaption>${cap}</figcaption>
+      <figcaption class="hs-atlas-foot-row">
+        <span class="hs-atlas-foot-copy">${cap}</span>
+        ${renderAtlasQrBadge('eee', mapKey)}
+      </figcaption>
     </figure>
     <div class="eng-blurt-box">
       <div class="eng-blurt-h">2-MINUTE ACTIVE MAP BLURT <span>Cover the key or write from memory in exam phrases</span></div>
@@ -764,6 +768,7 @@ export function renderEeeAtlasPage1({ meta, atlasUris, pageNo, totalPages }) {
     heading: 'Foreign Threats on Accession (1558–60)',
     lead: 'Trace pins <b>&#x2460;&ndash;&#x2464;</b> to explain why the Franco-Scottish <b>Auld Alliance</b> scared Elizabeth more than Spain in 1558.',
     uri: atlasUris.map1558,
+    mapKey: '1558',
     cap: '<b>Map 1 &middot; 1558&ndash;60 Encirclement:</b> France held Calais (Jan 1558) and troops in Scotland under Mary of Guise, while Philip II controlled England&rsquo;s vital Antwerp cloth market.',
     prompts: [
       ['1. Using pins <b>&#x2460;&ndash;&#x2461;</b>, explain why Mary of Guise in Scotland was Elizabeth&rsquo;s most urgent 1558 threat (ended by July 1560):', 3],
@@ -780,6 +785,7 @@ export function renderEeeAtlasPage2({ meta, atlasUris, pageNo, totalPages }) {
     heading: 'Revolt of the Northern Earls (Nov–Dec 1569)',
     lead: 'Use pins <b>&#x2460;&ndash;&#x2465;</b> to explain why Northumberland &amp; Westmorland failed before Alba&rsquo;s Spanish troops ever sailed.',
     uri: atlasUris.map1569,
+    mapKey: '1569',
     cap: '<b>Map 2 &middot; Northern Earls (1569):</b> 4,600 rebels restored Latin Mass at Durham and took Hartlepool, yet Sir George Bowes held Barnard Castle 11 days while Sussex raised 12,000 royal troops.',
     prompts: [
       ['1. Give <b>two</b> religious or political motives behind pin <b>&#x2460;</b> (Durham Cathedral, 14 Nov 1569):', 3],
@@ -796,6 +802,7 @@ export function renderEeeAtlasPage3({ meta, atlasUris, pageNo, totalPages }) {
     heading: 'Spanish Armada Campaign (May–Oct 1588)',
     lead: 'Explain why Spain&rsquo;s link-up off Flanders failed <b>before</b> Atlantic storms struck Scotland and Ireland (pins <b>&#x2460;&ndash;&#x2466;</b>).',
     uri: atlasUris.map1588,
+    mapKey: '1588',
     cap: '<b>Map 3 &middot; 1588 Armada:</b> Spanish galleons held their crescent to Calais, but Parma lacked a deep-water port, 8 fireships broke formation, Gravelines drove Spain north, and gales wrecked 25+ ships.',
     prompts: [
       ['1. Why did the <b>English Channel</b> weather gauge (pins <b>&#x2461;&ndash;&#x2462;</b>) and <b>8 Calais fireships</b> (pin <b>&#x2463;</b>) break the Armada?', 3],
@@ -818,8 +825,9 @@ export function renderEeeAtlasPage4({ meta, atlasUris, pageNo, totalPages }) {
         <img src="${atlasUris.mapVirginia}" alt="Raleigh Virginia Colonies 1584-90" class="eng-rot-img">
       </div>
     </div>
-    <div class="cme-atlas-foot" style="margin-top:0;margin-bottom:2mm;font-size:7.3pt;">
-      <b>Raleigh&rsquo;s Virginia Colonies (1584&ndash;90):</b> <i>The Tiger</i> flooded seed stores (1585), violence with Chief Wingina ended food trade (1586), and the 1588 Armada blocked relief until Aug 1590 (&ldquo;CROATOAN&rdquo;).
+    <div class="cme-atlas-foot hs-atlas-foot-row" style="margin-top:0;margin-bottom:2mm;font-size:7.3pt;">
+      <div class="hs-atlas-foot-copy"><b>Raleigh&rsquo;s Virginia Colonies (1584&ndash;90):</b> <i>The Tiger</i> flooded seed stores (1585), violence with Chief Wingina ended food trade (1586), and the 1588 Armada blocked relief until Aug 1590 (&ldquo;CROATOAN&rdquo;).</div>
+      ${renderAtlasQrBadge('eee', 'virginia')}
     </div>
     <footer class="footer">
       <span>HistoryStep &middot; Real-DEM &amp; Natural Earth PD Engraved Atlas &middot; historystep.co.uk</span>
@@ -3314,16 +3322,17 @@ export const EEE_EXTRA_CSS = `
       display: block;
     }
     /* Shared Engraved 1-per-page Blurt & 90° Rotated Hero Plate CSS */
-    .eng-up-plate { border: 0.9pt solid #000000; border-radius: 1.4mm; padding: 1.4mm; background: #fff; margin: 0 0 2mm; }
-    .eng-up-img img { width: 100%; height: auto; max-height: 104mm; object-fit: contain; display: block; margin: 0 auto; }
-    .eng-up-plate figcaption { font-size: 7.6pt; line-height: 1.36; color: #111827; padding: 1.6mm 1.6mm 0.4mm; border-top: 0.5pt solid #d1d5db; margin-top: 1.4mm; }
-    .eng-blurt-box { border: 0.95pt solid #000000; border-radius: 1.6mm; padding: 2.2mm 3.2mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 1.8mm; }
+    .eng-up-plate { border: 0.9pt solid #000000; border-radius: 1.4mm; padding: 1.4mm; background: #fff; margin: 0 0 1.8mm; }
+    .eng-up-img img { width: 100%; height: auto; max-height: 94mm; object-fit: contain; display: block; margin: 0 auto; }
+    .eng-up-plate figcaption { font-size: 7.4pt; line-height: 1.33; color: #111827; padding: 1mm 1.2mm 0.4mm; border-top: 0.5pt solid #d1d5db; margin-top: 1mm; }
+    .eng-blurt-box { border: 0.95pt solid #000000; border-radius: 1.6mm; padding: 1.8mm 3.2mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 1.6mm; }
     .eng-blurt-h { font-size: 8.2pt; font-weight: 900; letter-spacing: 0.04em; border-bottom: 0.9pt solid #000000; padding-bottom: 1.2mm; margin-bottom: 1.8mm; display: flex; justify-content: space-between; align-items: baseline; }
     .eng-blurt-h span { font-size: 6.9pt; font-weight: 600; color: #4b5563; letter-spacing: 0; }
     .eng-bp-item { margin-bottom: 0.9mm; }
     .eng-bp-q { font-size: 7.7pt; line-height: 1.32; color: #111827; margin-bottom: 0.6mm; }
     .eng-rline { height: 8.5mm; border-bottom: 0.6pt solid #9ca3af; }
     .eng-rot-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .eng-rot-box { width: 174mm; height: 248mm; display: flex; align-items: center; justify-content: center; overflow: visible; }
-    .eng-rot-img { width: 246mm; max-width: none; height: auto; max-height: 172mm; object-fit: contain; transform: rotate(-90deg); transform-origin: center center; display: block; flex-shrink: 0; }
+    .eng-rot-box { width: 174mm; height: 242mm; display: flex; align-items: center; justify-content: center; overflow: visible; }
+    .eng-rot-img { width: 240mm; max-width: none; height: auto; max-height: 170mm; object-fit: contain; transform: rotate(-90deg); transform-origin: center center; display: block; flex-shrink: 0; }
+    ${KDP_ATLAS_QR_CSS}
 `;

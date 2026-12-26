@@ -25,6 +25,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { createRequire } from 'node:module';
 import { selectCuratedKdpQuizSections, COLD_WAR_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+import { renderAtlasQrBadge, KDP_ATLAS_QR_CSS } from './kdp_atlas_qr.mjs';
 
 const require = createRequire(import.meta.url);
 const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
@@ -786,7 +787,7 @@ function renderColdWarAtlasSpreadPage({ pageNo, sideCls, partLabel, heading, lea
   </section>`;
 }
 
-function renderCwRotatedHeroPage({ pageNo, totalPages, sideCls, partLabel, title, mapUri, alt, note }) {
+function renderCwRotatedHeroPage({ pageNo, totalPages, sideCls, partLabel, title, mapUri, mapKey, alt, note }) {
   return `
   <section class="page ${sideCls} info-page eng-rot-page" data-page="${pageNo}" data-kind="cw-atlas-hero">
     <header class="mini-bar">
@@ -798,8 +799,9 @@ function renderCwRotatedHeroPage({ pageNo, totalPages, sideCls, partLabel, title
         <img class="eng-rot-img" src="${mapUri}" alt="${esc(alt)}">
       </div>
     </div>
-    <div class="cme-atlas-foot" style="margin-top:0;margin-bottom:2mm;font-size:7.3pt;">
-      <b>${esc(title)}:</b> ${note}
+    <div class="cme-atlas-foot hs-atlas-foot-row" style="margin-top:0;margin-bottom:2mm;font-size:7.3pt;">
+      <div class="hs-atlas-foot-copy"><b>${esc(title)}:</b> ${note}</div>
+      ${renderAtlasQrBadge('cw', mapKey)}
     </div>
     <footer class="footer">
       <span>HistoryStep &middot; Real-DEM &amp; Natural Earth PD Engraved Atlas &middot; historystep.co.uk</span>
@@ -808,7 +810,7 @@ function renderCwRotatedHeroPage({ pageNo, totalPages, sideCls, partLabel, title
   </section>`;
 }
 
-function renderCwUprightBlurtPage({ pageNo, totalPages, sideCls, partLabel, heading, lead, mapUri, caption, blurtPrompts, footRule }) {
+function renderCwUprightBlurtPage({ pageNo, totalPages, sideCls, partLabel, heading, lead, mapUri, mapKey, caption, blurtPrompts, footRule }) {
   return `
   <section class="page ${sideCls} info-page eng-atlas-blurt" data-page="${pageNo}" data-kind="cw-atlas">
     <header class="mini-bar">
@@ -821,7 +823,10 @@ function renderCwUprightBlurtPage({ pageNo, totalPages, sideCls, partLabel, head
     </div>
     <figure class="eng-up-plate">
       <div class="eng-up-img"><img src="${mapUri}" alt="${esc(heading)}"></div>
-      <figcaption>${caption}</figcaption>
+      <figcaption class="hs-atlas-foot-row">
+        <span class="hs-atlas-foot-copy">${caption}</span>
+        ${renderAtlasQrBadge('cw', mapKey)}
+      </figcaption>
     </figure>
     <div class="eng-blurt-box">
       <div class="eng-blurt-h">2-MINUTE ACTIVE MAP BLURT <span>Cover the plate above &amp; answer from memory (8.5 mm lines)</span></div>
@@ -853,6 +858,7 @@ export function renderColdWarAtlasPage1({ atlasUris, pageNo, totalPages }) {
     partLabel: 'Plate 1 of 6 · 90° Hero',
     title: 'Four-Zone Germany & Berlin (1945)',
     mapUri: atlasUris.map1945,
+    mapKey: '1945',
     alt: 'Four-Zone Germany and Berlin 1945 Engraved Atlas',
     note: 'West Berlin lay 100 miles inside the Soviet Zone (hatched). Trace the 3 Allied air corridors that defeated Stalin&rsquo;s 1948&ndash;49 blockade.',
   });
@@ -867,6 +873,7 @@ export function renderColdWarAtlasPage2({ atlasUris, pageNo, totalPages }) {
     heading: 'NATO (1949–55) vs Warsaw Pact (May 1955)',
     lead: 'West Germany joining NATO triggered Moscow&rsquo;s rival Warsaw Pact days later, hardening Europe&rsquo;s Iron Curtain into two armed camps.',
     mapUri: atlasUris.map1955,
+    mapKey: '1955',
     caption: '<b>Figure 2:</b> Compare the NATO alliance (1949, enlarged by FRG in May 1955), Soviet-led Warsaw Pact states, and neutral Austria/Yugoslavia.',
     blurtPrompts: [
       'Why did Stalin (and later Khrushchev) treat Eastern Europe as a vital &ldquo;buffer zone&rdquo;?',
@@ -886,6 +893,7 @@ export function renderColdWarAtlasPage3({ atlasUris, pageNo, totalPages }) {
     heading: 'The Berlin Wall & Sectors (13 August 1961)',
     lead: 'Built overnight to halt East Germany&rsquo;s skilled refugee drain, sealing 2.5 million West Berliners behind 155 km of concrete and barbed wire.',
     mapUri: atlasUris.map1961,
+    mapKey: '1961',
     caption: '<b>Figure 3:</b> Four divided city sectors inside the GDR. Note Checkpoint Charlie (Friedrichstra&szlig;e), site of the October 1961 tank standoff.',
     blurtPrompts: [
       'Explain why Khrushchev issued the 1958 Berlin Ultimatum and why 2.7 million+ fled west by 1961:',
@@ -905,6 +913,7 @@ export function renderColdWarAtlasPage4({ atlasUris, pageNo, totalPages }) {
     heading: 'Cuban Missile Crisis & Ranges (October 1962)',
     lead: 'Soviet MRBM/IRBM sites 90 miles from Florida threatened major US cities until Kennedy&rsquo;s naval quarantine and the secret Turkey missile swap.',
     mapUri: atlasUris.map1962,
+    mapKey: '1962',
     caption: '<b>Figure 4:</b> SS-4 (2,000 km) and SS-5 (4,500 km) strike arcs from Cuba plus the 500-mile US naval quarantine perimeter (22–28 Oct 1962).',
     blurtPrompts: [
       'Why did Khrushchev place nuclear missiles in Cuba in 1962? (Give two reasons — think Turkey &amp; Bay of Pigs!)',
@@ -924,6 +933,7 @@ export function renderColdWarAtlasPage5({ atlasUris, pageNo, totalPages }) {
     heading: 'Soviet Invasion of Afghanistan (December 1979)',
     lead: 'Moscow&rsquo;s move into Kabul shattered 1970s D&eacute;tente: fearing for Persian Gulf oil, Carter pulled SALT 2 and backed Mujahideen rebels.',
     mapUri: atlasUris.map1979,
+    mapKey: '1979',
     caption: '<b>Figure 5:</b> Red Army pincer routes from the USSR into Kabul, Mujahideen supply paths through Pakistan, and proximity to the Strait of Hormuz.',
     blurtPrompts: [
       'Why did Brezhnev send 100,000 Soviet troops into Afghanistan in December 1979?',
@@ -942,6 +952,7 @@ export function renderColdWarAtlasPage6({ atlasUris, pageNo, totalPages }) {
     partLabel: 'Plate 6 of 6 · 90° Hero',
     title: 'Collapse of the Eastern Bloc & USSR (1989–91)',
     mapUri: atlasUris.map1989,
+    mapKey: '1989',
     alt: 'Collapse of Eastern Bloc and USSR 1989-91 Engraved Atlas',
     note: 'Dropping the Brezhnev Doctrine freed 6 Eastern Bloc satellites in 1989; Germany reunited in Oct 1990 and 15 Soviet republics left the USSR by Dec 1991.',
   });
@@ -3276,18 +3287,19 @@ export const COLD_WAR_EXTRA_CSS = `
     }
 
     /* Shared Engraved 1-per-page Blurt & 90° Rotated Hero Plate CSS */
-    .eng-up-plate { border: 0.9pt solid #000000; border-radius: 1.4mm; padding: 1.4mm; background: #fff; margin: 0 0 2.6mm; }
-    .eng-up-img img { width: 100%; height: auto; max-height: 112mm; object-fit: contain; display: block; margin: 0 auto; }
-    .eng-up-plate figcaption { font-size: 7.6pt; line-height: 1.36; color: #111827; padding: 1.6mm 1.6mm 0.4mm; border-top: 0.5pt solid #d1d5db; margin-top: 1.4mm; }
-    .eng-blurt-box { border: 0.95pt solid #000000; border-radius: 1.6mm; padding: 2.8mm 3.4mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 2.4mm; }
-    .eng-blurt-h { font-size: 8.2pt; font-weight: 900; letter-spacing: 0.04em; border-bottom: 0.9pt solid #000000; padding-bottom: 1.2mm; margin-bottom: 1.8mm; display: flex; justify-content: space-between; align-items: baseline; }
+    .eng-up-plate { border: 0.9pt solid #000000; border-radius: 1.4mm; padding: 1.4mm; background: #fff; margin: 0 0 1.8mm; }
+    .eng-up-img img { width: 100%; height: auto; max-height: 99mm; object-fit: contain; display: block; margin: 0 auto; }
+    .eng-up-plate figcaption { font-size: 7.4pt; line-height: 1.33; color: #111827; padding: 1mm 1.2mm 0.4mm; border-top: 0.5pt solid #d1d5db; margin-top: 1mm; }
+    .eng-blurt-box { border: 0.95pt solid #000000; border-radius: 1.6mm; padding: 2mm 3.2mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 1.8mm; }
+    .eng-blurt-h { font-size: 8.2pt; font-weight: 900; letter-spacing: 0.04em; border-bottom: 0.9pt solid #000000; padding-bottom: 1mm; margin-bottom: 1.4mm; display: flex; justify-content: space-between; align-items: baseline; }
     .eng-blurt-h span { font-size: 6.9pt; font-weight: 600; color: #4b5563; letter-spacing: 0; }
-    .eng-bp-item { margin-bottom: 1.4mm; }
+    .eng-bp-item { margin-bottom: 0.8mm; }
     .eng-bp-q { font-size: 7.7pt; line-height: 1.32; color: #111827; margin-bottom: 0.6mm; }
     .eng-rline { height: 8.5mm; border-bottom: 0.6pt solid #9ca3af; }
     .eng-rot-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .eng-rot-box { width: 174mm; height: 248mm; display: flex; align-items: center; justify-content: center; overflow: visible; }
-    .eng-rot-img { width: 246mm; max-width: none; height: auto; max-height: 172mm; object-fit: contain; transform: rotate(-90deg); transform-origin: center center; display: block; flex-shrink: 0; }
+    .eng-rot-box { width: 174mm; height: 242mm; display: flex; align-items: center; justify-content: center; overflow: visible; }
+    .eng-rot-img { width: 240mm; max-width: none; height: auto; max-height: 170mm; object-fit: contain; transform: rotate(-90deg); transform-origin: center center; display: block; flex-shrink: 0; }
+    ${KDP_ATLAS_QR_CSS}
 `;
 
 // =========================================================================

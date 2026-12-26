@@ -165,10 +165,10 @@ async function buildEee1569() {
     <path d="M${pt(-1.69, 52.86)[0].toFixed(1)},${pt(-1.69, 52.86)[1].toFixed(1)} L${pt(-1.52, 52.41)[0].toFixed(1)},${pt(-1.52, 52.41)[1].toFixed(1)}" fill="none" stroke="#111111" stroke-width="4.5" stroke-dasharray="8,5"/>
 
     ${mapLabel(...pt(-3.9, 55.65), 'SCOTLAND', { size: 30, weight: 900, halo: '#f6f7f9', haloW: 8, sub: '(Regent Moray)', subSize: 25 })}
-    ${mapLabel(...pt(-1.6, 52.6), 'ENGLAND', { size: 29, weight: 900, halo: '#dde2e8', haloW: 8 })}
+    ${mapLabel(...pt(-0.35, 52.85), 'ENGLAND', { size: 29, weight: 900, halo: '#dde2e8', haloW: 8 })}
     ${mapLabel(...pt(-4.1, 54.05), 'Irish Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(0.7, 54.85), 'North Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
-    ${mapLabel(...pt(-2.55, 54.22), 'HEARTLAND', { size: 25, weight: 800, anchor: 'end', halo: '#dde2e8', haloW: 7 })}
+    ${mapLabel(...pt(-2.35, 54.42), 'HEARTLAND', { size: 25, weight: 800, anchor: 'end', halo: '#dde2e8', haloW: 7 })}
 
     ${cityDot(...pt(-1.69, 52.86), 'Tutbury', { dx: -16, dy: 8, anchor: 'end', size: 25 })}
     ${cityDot(...pt(-1.52, 52.41), 'Coventry', { dx: -16, dy: 8, anchor: 'end', size: 25 })}
@@ -284,27 +284,49 @@ async function buildEeeVirginia() {
   const body = stripped
     .replace(/<svg[^>]*>/i, '').replace(/<\/svg>\s*$/i, '')
     .replace(/<defs[^>]*>[\s\S]*?<\/defs>/i, '').replace(/<style[^>]*>[\s\S]*?<\/style>/gi, '')
+    // Strip orphaned milestone leaders/dots/star, leftover circles, inset leaders, old chrome & empty inset legend box
+    .replace(/<g\s+class="layer-va-milestones"[^>]*>[\s\S]*?<\/g>/gi, '')
+    .replace(/<circle[^>]*\/>/gi, '')
+    .replace(/<line\s+x1="(?:1010\.2|975\.9|747\.2)"[^>]*\/>/gi, '')
+    .replace(/<rect[^>]*x="702"[^>]*y="592"[^>]*width="362"[^>]*height="58"[^>]*\/>/gi, '')
+    .replace(/<line\s+x1="702"[^>]*y1="592"[^>]*\/>/gi, '')
+    .replace(/<line\s+x1="716"[^>]*y1="(?:610|632)"[^>]*\/>/gi, '')
+    .replace(/<rect[^>]*x="0\.75"[^>]*\/>/gi, '')
+    .replace(/<rect[^>]*x="0"[^>]*y="0"[^>]*height="58"[^>]*\/>/gi, '')
+    .replace(/<line[^>]*y1="(?:58|98|666)"[^>]*\/>/gi, '')
+    .replace(/<rect[^>]*x="0"[^>]*y="666"[^>]*height="74"[^>]*\/>/gi, '')
+    .replace(/<g\s+transform="translate\(\d+,\s*685\)"[^>]*>[\s\S]*?<\/g>/gi, '')
+    .replace(/<rect[^>]*fill="#(?:0f172a|1e293b)"[^>]*\/>/gi, '')
     .replace(/fill="#(?:bfdbfe|dbeafe|cbe7f9|bae6fd|e0f2fe)"/gi, 'fill="url(#ev_sea)"')
     .replace(/fill="#(?:fde68a|fef08a|fed7aa|fef3c7)"/gi, 'fill="#e6e9ee"')
     .replace(/fill="#(?:bbf7d0|86efac|dcfce7|d1fae5)"/gi, 'fill="url(#ev_hatch45)"')
     .replace(/fill="#(?:fecaca|fca5a5|fda4af|fecdd3)"/gi, 'fill="url(#ev_dotsLight)"')
     .replace(/fill="#(?:f1f5f9|f8fafc|e2e8f0)"/gi, 'fill="#f7f8fa"')
-    .replace(/stroke="#(?:1d4ed8|1e40af|be123c|dc2626|9f1239|b45309|d97706|059669|047857)"/gi, 'stroke="#111111"')
-    .replace(/fill="#(?:1d4ed8|1e40af|be123c|dc2626|9f1239|b45309|d97706|059669|047857)"/gi, 'fill="#111111"')
-    .replace(/<rect[^>]*fill="#0f172a"[^>]*\/>/gi, '');
+    .replace(/stroke="#(?:1d4ed8|1e40af|be123c|dc2626|9f1239|b45309|d97706|059669|047857|7c3aed)"/gi, 'stroke="#111111"')
+    .replace(/fill="#(?:1d4ed8|1e40af|be123c|dc2626|9f1239|b45309|d97706|059669|047857|7c3aed)"/gi, 'fill="#111111"');
 
-  const sc = Math.min((W - 24) / 1080, (MAP_BOT - MAP_TOP) / 608);
+  const sc = Math.min((W - 24) / 1080, (MAP_BOT - 12) / 608);
   const ox = 12 + ((W - 24) - 1080 * sc) / 2;
   const oy = MAP_TOP + ((MAP_BOT - MAP_TOP) - 608 * sc) / 2 - 58 * sc;
   const pt = (sx, sy) => [ox + sx * sc, oy + sy * sc];
 
   const pins = [
-    { n: 1, sx: 400, sy: 120, dark: true, label: 'Chesapeake Bay (1587 Target)', sub: 'Deep-water harbour missed' },
-    { n: 2, sx: 404, sy: 372, dark: true, label: 'Roanoke Island (1585 & 1587)', sub: 'Lane 108 men · White 115 settlers' },
-    { n: 3, sx: 382, sy: 378, dark: false, label: 'Dasamonquepeuc (Jun 1586)', sub: 'Chief Wingina / Pemisapan ambush' },
-    { n: 4, sx: 368, sy: 514, dark: true, label: 'Wokokon / Ocracoke Inlet', sub: 'Tiger grounded (1585), corn ruined' },
-    { n: 5, sx: 432, sy: 448, dark: false, label: 'Croatoan / Hatteras (1590)', sub: '“CROATOAN” carved post found' },
+    { n: 1, tx: 318.2, ty: 155.1, bx: 318.2, by: 155.1, dark: true, label: 'Chesapeake Bay (1587 Target)', sub: 'Deep-water harbour missed' },
+    { n: 2, tx: 373.3, ty: 382.3, bx: 398, by: 370, dark: true, label: 'Roanoke Island (1585 & 1587)', sub: 'Lane 108 men · White 115 settlers' },
+    { n: 3, tx: 351.3, ty: 384.2, bx: 326, by: 396, dark: false, label: 'Dasamonquepeuc (Jun 1586)', sub: 'Chief Wingina / Pemisapan ambush' },
+    { n: 4, tx: 321.4, ty: 540.9, bx: 321.4, by: 540.9, dark: true, label: 'Wokokon / Ocracoke Inlet', sub: 'Tiger grounded (1585), corn ruined' },
+    { n: 5, tx: 392.2, ty: 504.3, bx: 392.2, by: 504.3, dark: false, label: 'Croatoan / Hatteras (1590)', sub: '“CROATOAN” carved post found' },
   ];
+
+  const renderEvPins = pins.map((p) => {
+    const [tx, ty] = pt(p.tx, p.ty);
+    const [bx, by] = pt(p.bx, p.by);
+    const dist = Math.hypot(bx - tx, by - ty);
+    const tick = dist > 4
+      ? `<line x1="${tx.toFixed(1)}" y1="${ty.toFixed(1)}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}" stroke="#111111" stroke-width="2.6"/><circle cx="${tx.toFixed(1)}" cy="${ty.toFixed(1)}" r="6" fill="#111111" stroke="#ffffff" stroke-width="2.2"/>`
+      : '';
+    return tick + pinBadge(bx, by, p.n, { r: 24, dark: p.dark, fontSize: 28 });
+  }).join('');
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">
@@ -326,18 +348,20 @@ async function buildEeeVirginia() {
     ${mapLabel(...pt(548, 250), 'Western', { size: 30, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4, sub: 'Atlantic Ocean', subSize: 28 })}
     ${mapLabel(...pt(330, 326), 'Albemarle', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(510, 412), 'Outer Banks', { size: 28, weight: 800, fill: '#27272a', halo: '#f3f5f8', haloW: 6 })}
-    ${mapLabel(...pt(210, 444), 'Secotan', { size: 28, weight: 800, fill: '#27272a', halo: '#f7f8fa', haloW: 6 })}
+    ${cityDot(...pt(230.0, 473.4), 'Secotan', { dx: -16, dy: 8, anchor: 'end', size: 28 })}
 
-    <!-- Right Inset Labels (>= 28px!) -->
-    ${mapLabel(...pt(912, 162), 'Plymouth', { size: 28, weight: 900, halo: '#f7f8fa', sub: '(1588 Armada Delay)', subSize: 28 })}
-    ${mapLabel(...pt(996, 240), 'SPAIN', { size: 28, weight: 900, halo: '#f7f8fa' })}
-    ${mapLabel(...pt(770, 316), 'Roanoke', { size: 28, weight: 900, halo: '#f7f8fa', anchor: 'start' })}
-    ${mapLabel(...pt(868, 396), 'NE Trade Winds →', { size: 28, weight: 800, halo: '#f3f5f8', haloW: 5 })}
+    <!-- Right Inset Labels (exact verified source-SVG coords, >= 28px = 7.94pt!) -->
+    ${cityDot(...pt(1010.2, 165.6), 'Plymouth', { dx: -16, dy: 4, anchor: 'end', size: 28, sub: '(1588 Armada Delay)', subSize: 28 })}
+    ${mapLabel(...pt(1019.5, 224), 'SPAIN', { size: 28, weight: 900, halo: '#f7f8fa' })}
+    ${cityDot(...pt(975.9, 268.8), 'Canary Is.', { dx: -14, dy: 6, anchor: 'end', size: 28 })}
+    ${cityDot(...pt(931.2, 219.7), 'Azores', { dx: -14, dy: -8, anchor: 'end', size: 28 })}
+    ${cityDot(...pt(747.2, 232.9), 'Roanoke', { dx: 16, dy: 24, anchor: 'start', size: 28 })}
+    ${mapLabel(...pt(896, 332), '← NE Trade Winds', { size: 28, weight: 800, halo: '#f3f5f8', haloW: 5 })}
 
-    ${pins.map((p) => pinBadge(...pt(p.sx, p.sy), p.n, { r: 24, dark: p.dark, fontSize: 28 })).join('')}
+    ${renderEvPins}
 
     ${titleCartouche({ x: 34, y: 34, w: 690, h: 138, kicker: '1584–AUG 1590 · OPTION B4 (KT 3)', title: 'Raleigh’s Virginia Colonies', sub: 'Roanoke, Tiger grounding & “CROATOAN”', kickerSize: 28, titleSize: 40, subSize: 28 })}
-    ${compassEngraved(W - 88, 134, 34)}
+    ${compassEngraved(Math.round(ox + 636 * sc), 94, 34)}
   </g>
   ${keyStrip({
     y: MAP_BOT, w: W - 24, h: H - MAP_BOT - 12, cols: 3, fontSize: 28, rowStep: 50,

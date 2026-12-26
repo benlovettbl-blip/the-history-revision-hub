@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>HistoryStep · Free Full-Colour Interactive GCSE Historical Atlas</title>
+  <meta name="description" content="Free zoomable full-colour GCSE historical maps from HistoryStep: Crime &amp; Punishment, Conflict in the Middle East, Cold War, Early Elizabethan England, Battle of Hastings (1066) and Spanish Armada (1588). Zero logins, zero ads.">
+  <link rel="canonical" href="https://historystep.co.uk/atlas.html">
+  <meta property="og:title" content="HistoryStep · Full-Colour Interactive GCSE Historical Atlas">
+  <meta property="og:description" content="Pinch-to-zoom full-colour revision maps matched directly to HistoryStep GCSE revision books.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://historystep.co.uk/atlas.html">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --border: #d6d3d1;
+      --accent: #0f172a;
+      --gold: #b45309;
+      --gold-soft: #fef3c7;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      min-height: 100%;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--accent);
+      color: #ffffff;
+      border-bottom: 3px solid #d97706;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: #d97706;
+      color: #0f172a;
+      font-family: Georgia, serif;
+      font-weight: 900;
+      font-size: 0.92rem;
+    }
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 4px 10px;
+      color: #fef3c7;
+    }
+    .hub-link {
+      color: #fef3c7;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid rgba(254, 243, 199, 0.45);
+      border-radius: 6px;
+      padding: 6px 10px;
+      white-space: nowrap;
+    }
+    .hub-link:hover, .hub-link:focus-visible {
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 12px 28px;
+    }
+    .unit-strip {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+    }
+    .unit-tab {
+      flex: 0 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 40px;
+    }
+    .unit-tab.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .map-card {
+      margin-top: 8px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+    }
+    .map-head {
+      padding: 12px 14px 10px;
+      border-bottom: 1px solid #e7e5e4;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .map-eyebrow {
+      font-size: 0.69rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 2px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 1.24rem;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .map-sub {
+      margin: 4px 0 0;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .ctrl-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 11px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .ctrl-btn:hover, .ctrl-btn:focus-visible {
+      background: #e2e8f0;
+    }
+    .zoom-readout {
+      min-width: 48px;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .map-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 14px;
+      background: #faf9f6;
+      border-bottom: 1px solid #e7e5e4;
+      -webkit-overflow-scrolling: touch;
+    }
+    .map-pill {
+      flex: 0 0 auto;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #1f2937;
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 36px;
+    }
+    .map-pill.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: #78350f;
+    }
+    .viewport {
+      position: relative;
+      background: #e7e5e4;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      min-height: 320px;
+      max-height: 76vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 10px;
+    }
+    .stage {
+      display: inline-block;
+      line-height: 0;
+      transition: width 0.14s ease;
+    }
+    .stage img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #ffffff;
+      border: 1px solid #94a3b8;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+    }
+    .exam-tip {
+      padding: 12px 14px;
+      background: #fafaf9;
+      border-top: 1px solid #e7e5e4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      line-height: 1.45;
+      color: #1f2937;
+    }
+    .exam-tip b { color: #0f172a; }
+    .open-raw {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      text-decoration: none;
+      white-space: nowrap;
+      border: 1px solid #bfdbfe;
+      background: #eff6ff;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    footer {
+      margin-top: 14px;
+      padding: 10px 4px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.76rem;
+      color: #57534e;
+    }
+    footer a { color: #1e293b; text-decoration: none; font-weight: 600; }
+    .hint {
+      font-size: 0.74rem;
+      color: #57534e;
+      padding: 6px 14px;
+      background: #f5f5f4;
+      border-bottom: 1px solid #e7e5e4;
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 1.08rem; }
+      .shell { padding: 8px 8px 24px; }
+      .viewport { padding: 6px; max-height: 68vh; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">HS</span>
+      <span>HistoryStep &middot; Colour Atlas</span>
+    </a>
+    <span class="badge">Free &middot; Zero Logins &middot; Zero Ads</span>
+    <a id="unitHubLink" class="hub-link" href="/">Open Revision Unit &rarr;</a>
+  </header>
+
+  <main class="shell">
+    <nav id="unitStrip" class="unit-strip" aria-label="GCSE book units"></nav>
+
+    <section class="map-card" aria-live="polite">
+      <div class="map-head">
+        <div>
+          <div id="mapEyebrow" class="map-eyebrow">GCSE Historical Atlas</div>
+          <h1 id="mapTitle">Loading atlas&hellip;</h1>
+          <p id="mapSub" class="map-sub"></p>
+        </div>
+        <div class="controls" aria-label="Map zoom controls">
+          <button type="button" id="btnOut" class="ctrl-btn" aria-label="Zoom out">&minus;</button>
+          <span id="zoomReadout" class="zoom-readout">100%</span>
+          <button type="button" id="btnIn" class="ctrl-btn" aria-label="Zoom in">+</button>
+          <button type="button" id="btnFit" class="ctrl-btn">Fit</button>
+          <button type="button" id="btnFull" class="ctrl-btn" aria-label="Full screen">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div id="mapPills" class="map-pills" role="tablist" aria-label="Maps in this book"></div>
+      <div class="hint">Tip: Pinch to zoom or tap <b>+</b> to inspect coastlines, borders &amp; key cities in full colour. Your printed KDP map stands alone offline; this is your free zoomable companion.</div>
+
+      <div id="viewport" class="viewport">
+        <div id="stage" class="stage" style="width:100%;">
+          <img id="mapImg" alt="Full-colour historical revision map" decoding="async">
+        </div>
+      </div>
+
+      <div class="exam-tip">
+        <div id="mapTip"></div>
+        <a id="openRaw" class="open-raw" target="_blank" rel="noopener">Open Full-Screen SVG &nearr;</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 HistoryStep &middot; Original Hub Cartography (Natural Earth PD &amp; Borough GIS)</span>
+      <span><a href="/">historystep.co.uk</a> &middot; <a href="/master_rights_register.html">Rights Register</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const CATALOG = {
+        crime: {
+          label: 'Crime & Punishment',
+          board: 'For Edexcel GCSE History (1HI0/10)',
+          hubUrl: '/gcse-crime-punishment-c1000-present/?recap=1',
+          maps: [
+            {
+              key: 'whitechapel',
+              pill: 'Whitechapel (c1888)',
+              title: 'Whitechapel Historic Environment Atlas (c1888)',
+              sub: 'Street layout of H Division, Flower & Dean Street rookeries, Peabody Estate (1881) and the City of London Police border at Mitre Square.',
+              src: '/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg',
+              tip: '<b>Exam payoff:</b> Naming real streets and archives (Flower &amp; Dean St, Leman St HQ, Mitre Square, TNA MEPO 3) lifts Q1 and Q2(b) answers immediately.'
+            }
+          ]
+        },
+        cme: {
+          label: 'Middle East (1945–95)',
+          board: 'For Edexcel GCSE History (1HI0/2A)',
+          hubUrl: '/conflict-in-the-middle-east/?recap=1',
+          maps: [
+            {
+              key: '1947',
+              pill: '1947 Partition',
+              title: 'UN Partition Plan (29 November 1947 · Res 181)',
+              sub: 'Proposed two-state split (56% Jewish state, 43% Arab state, 1% international UN Jerusalem). Proposed — never implemented.',
+              src: '/images/cme_gcse_map_1947_partition.svg',
+              tip: '<b>Compare 1947 vs 1949:</b> Much of the proposed Jewish state was arid Negev desert, while Jaffa formed an Arab enclave inside the coastal plain.'
+            },
+            {
+              key: '1949',
+              pill: '1949 Green Line',
+              title: '1949 Rhodes Armistice Lines (“Green Line”)',
+              sub: 'Temporary military ceasefire lines signed after the 1948–49 war: Israel ≈78%, Jordanian-held West Bank ≈21%, Egyptian Gaza ≈1%.',
+              src: '/images/cme_gcse_map_1949_green_line.svg',
+              tip: '<b>Exam rule:</b> Never call the Green Line a permanent peace border. Write “temporary military ceasefire lines signed at Rhodes in 1949”.'
+            },
+            {
+              key: '1967',
+              pill: '1967 Six-Day War',
+              title: 'The Six-Day War & Occupied Territories (5–10 June 1967)',
+              sub: 'Pre-emptive strikes on 5 June followed by Israeli capture of Sinai & Gaza (Egypt), West Bank & East Jerusalem (Jordan), and Golan Heights (Syria).',
+              src: '/images/cme_gcse_map_1967_six_day_war.svg',
+              tip: '<b>Exam rule:</b> Do not mix up Sinai (returned to Egypt by 1982 after the 1979 Treaty of Washington) with the Golan Heights or West Bank.'
+            },
+            {
+              key: '1995',
+              pill: '1995 Oslo II',
+              title: 'Oslo II (Taba): West Bank Areas A, B & C (28 Sept 1995)',
+              sub: 'Interim five-year split: Area A (18%, full PA control), Area B (22%, shared security), Area C (60%, full Israeli control). Final status deferred.',
+              src: '/images/cme_gcse_map_1995_oslo_accords.svg',
+              tip: '<b>Exam rule:</b> Oslo II did not create an independent Palestinian state. Jerusalem, borders, refugees, settlements and water were all deferred.'
+            }
+          ]
+        },
+        cw: {
+          label: 'Cold War (1941–91)',
+          board: 'For Edexcel GCSE History (1HI0/2P)',
+          hubUrl: '/gcse-cold-war-1941-1991/?recap=1',
+          maps: [
+            {
+              key: '1945',
+              pill: '1945 Zones',
+              title: 'Four-Zone Germany & Berlin (Yalta & Potsdam, 1945)',
+              sub: 'Division into British, US, French and Soviet occupation zones — with West Berlin isolated 100 miles inside the Soviet Zone (SBZ).',
+              src: '/images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg',
+              tip: '<b>Exam rule:</b> Trace the three Allied air corridors (Hamburg, Hanover, Frankfurt) that defeated Stalin’s 1948–49 Berlin Blockade.'
+            },
+            {
+              key: '1955',
+              pill: '1955 Blocs',
+              title: 'NATO (1949–55) vs Warsaw Pact (May 1955)',
+              sub: 'West Germany joining NATO in May 1955 triggered the Soviet-led Warsaw Pact days later, hardening Europe’s Iron Curtain.',
+              src: '/images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg',
+              tip: '<b>Exam rule:</b> Never confuse West Germany (FRG, capital Bonn) with West Berlin (an enclave inside East Germany).'
+            },
+            {
+              key: '1961',
+              pill: '1961 Wall',
+              title: 'Divided Berlin & The Berlin Wall (13 August 1961)',
+              sub: '43 km inner-city sector wall plus 112 km outer GDR ring (155 km total) built overnight to stop the East-to-West refugee “brain drain”.',
+              src: '/images/gcse_cold_war/kt2/cw_map_l5_berlin_wall_sectors_1961.svg',
+              tip: '<b>Exam rule:</b> The Wall sealed West Berlin inside the GDR — it did not run along the border between FRG and GDR.'
+            },
+            {
+              key: '1962',
+              pill: '1962 Cuba',
+              title: 'Cuban Missile Crisis & Strike Ranges (October 1962)',
+              sub: 'Soviet SS-4 (2,000 km) and SS-5 (4,500 km) ranges from San Cristóbal, Cuba, with the 500-mile US naval quarantine line.',
+              src: '/images/gcse_cold_war/kt2/cw_map_l6_cuban_missile_crisis_ranges_1962.svg',
+              tip: '<b>Exam rule:</b> Remember the secret swap — the USA pledged to remove Jupiter missiles from Turkey within six months.'
+            },
+            {
+              key: '1979',
+              pill: '1979 Afghan.',
+              title: 'Soviet Invasion of Afghanistan (December 1979)',
+              sub: 'Red Army pincer routes to Kabul, Mujahideen supply bases in Pakistan, and strategic proximity to the Persian Gulf oil route.',
+              src: '/images/gcse_cold_war/kt3/cw_map_l10_soviet_invasion_afghanistan_1979.svg',
+              tip: '<b>Exam rule:</b> Link oil geography — the Strait of Hormuz explains President Carter’s January 1980 Carter Doctrine.'
+            },
+            {
+              key: '1989',
+              pill: '1989–91 End',
+              title: 'Collapse of the Eastern Bloc & USSR (1989–91)',
+              sub: 'Dropping the Brezhnev Doctrine triggered 6 Eastern Bloc revolutions in 1989; 15 Soviet republics broke away by December 1991.',
+              src: '/images/gcse_cold_war/kt3/cw_map_l12_collapse_eastern_bloc_ussr_1989_91.svg',
+              tip: '<b>Exam rule:</b> Pair political openness (Glasnost) and economic strain (Perestroika) with Sinatra Doctrine non-intervention.'
+            }
+          ]
+        },
+        eee: {
+          label: 'Elizabeth (1558–88)',
+          board: 'For Edexcel GCSE History (1HI0/B4)',
+          hubUrl: '/early-elizabethan-england/?recap=1',
+          maps: [
+            {
+              key: '1558',
+              pill: '1558 Threats',
+              title: 'Foreign Threats on Elizabeth’s Accession (1558–60)',
+              sub: 'French troops in Scotland under Mary of Guise, the loss of Calais (Jan 1558), and England’s Antwerp wool trade dependency.',
+              src: '/images/eee/kt1/eee_map_l1_england_foreign_threats_1558.svg',
+              tip: '<b>Exam rule:</b> In 1558 France (via the Auld Alliance with Scotland) was the immediate threat — Spain initially wanted peace.'
+            },
+            {
+              key: '1569',
+              pill: '1569 N. Earls',
+              title: 'Revolt of the Northern Earls (Nov–Dec 1569)',
+              sub: 'Northumberland and Westmorland marched from Durham to Bramham Moor while seizing Hartlepool to await Spanish help.',
+              src: '/images/eee/kt2/eee_map_l5_northern_earls_revolt_1569.svg',
+              tip: '<b>Exam rule:</b> The 1570 Papal Bull came after the revolt collapsed — never claim it caused the 1569 rising.'
+            },
+            {
+              key: '1588',
+              pill: '1588 Armada',
+              title: 'The Spanish Armada Campaign (May–Oct 1588)',
+              sub: 'Crescent formation up the English Channel, 8 Calais fireships, Gravelines broadsides and devastating storms around Scotland and Ireland.',
+              src: '/images/eee/kt2/eee_map_l8_spanish_armada_campaign_1588.svg',
+              tip: '<b>Exam rule:</b> Edexcel Option B4 ends in 1588 — focus on command, ship design, fireships and weather.'
+            },
+            {
+              key: 'virginia',
+              pill: '1584–90 Virginia',
+              title: 'Raleigh’s Colonisation of Virginia & Roanoke (1584–90)',
+              sub: 'Chesapeake target, Tiger grounding at Ocracoke, conflict with Chief Wingina’s Secotan people, and the “CROATOAN” post (1590).',
+              src: '/images/eee/kt3/eee_map_l12_raleigh_roanoke_virginia_1584_90.svg',
+              tip: '<b>Exam rule:</b> Note the North Atlantic trade-wind loop — the 1588 Armada delayed John White’s relief ship until 1590.'
+            }
+          ]
+        },
+        hastings: {
+          label: 'Hastings (1066)',
+          board: 'For AQA GCSE History (8145/2B/A · 2027)',
+          hubUrl: '/?unit=aqa_norman_england&lesson=lesson_13&site=2027',
+          maps: [
+            {
+              key: 'p1',
+              pill: 'Phase 1: Landing',
+              title: 'Phase 1: Pevensey Landing & Forced March (Sept–Oct 1066)',
+              sub: 'William’s crossing from St-Valéry to Pevensey (28 Sept) vs Harold’s double forced march from Stamford Bridge to Senlac Ridge.',
+              src: '/images/aqa_norman_england/hastings_phase1_landing_march.svg',
+              tip: '<b>AQA HE habit:</b> Link distance and fatigue directly to why Harold marched south without waiting for his full fyrd.'
+            },
+            {
+              key: 'p2',
+              pill: 'Phase 2: Ridge',
+              title: 'Phase 2: Senlac Ridge & the Anglo-Saxon Shield Wall',
+              sub: 'Contour terrain, Malfosse ravine, flanking streams, marshy valley floor and three Norman tactical divisions facing uphill.',
+              src: '/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg',
+              tip: '<b>AQA HE habit:</b> Explain how elevation helped archers and infantry uphill — until discipline broke on the flanks.'
+            },
+            {
+              key: 'p3',
+              pill: 'Phase 3: Retreat',
+              title: 'Phase 3: Feigned Retreats & Decisive Norman Breakthrough',
+              sub: 'Break in the shield wall, cavalry encirclement on the lower slope, Harold’s death and the collapse of English resistance.',
+              src: '/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg',
+              tip: '<b>AQA HE habit:</b> Balance Norman leadership and tactics with luck (wind shift) and Harold’s mistakes to hit Level 4.'
+            }
+          ]
+        },
+        armada: {
+          label: 'Armada (1588)',
+          board: 'For AQA GCSE History (8145/2B/C · 2027)',
+          hubUrl: '/?unit=aqa_elizabethan_england&lesson=lesson_13&site=2027',
+          maps: [
+            {
+              key: 'p1',
+              pill: 'Phase 1: Channel',
+              title: 'Phase 1: English Channel & Crescent Formation (Jul–Aug 1588)',
+              sub: 'Armada entry past the Lizard, English windward advantage from Plymouth and running skirmishes toward the Isle of Wight.',
+              src: '/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg',
+              tip: '<b>AQA HE habit:</b> Show why the weather gauge mattered — faster English race-built galleons kept upwind out of boarding reach.'
+            },
+            {
+              key: 'p2',
+              pill: 'Phase 2: Calais',
+              title: 'Phase 2: Calais Roads & Midnight Fireships (7–8 Aug 1588)',
+              sub: 'Shallow Flanders sandbanks, Dutch flyboats blockading ~17,000 embarkation troops at Dunkirk (from Parma’s ~27,000 Army of Flanders), and 8 English fireships breaking anchor lines.',
+              src: '/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg',
+              tip: '<b>AQA HE habit:</b> Stress that Parma lacked a deep-water port — the link-up failed structurally before fireships even struck.'
+            },
+            {
+              key: 'p3',
+              pill: 'Phase 3: Retreat',
+              title: 'Phase 3: Gravelines & Northern Storm Retreat (Aug–Oct 1588)',
+              sub: 'Close-range English broadsides off Gravelines, gale winds driving Spain north around Scotland, and 25+ wrecks along Ireland.',
+              src: '/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg',
+              tip: '<b>AQA HE habit:</b> Link Spanish shot/design limits, Dutch blockade and Atlantic weather into one sustained causal argument.'
+            }
+          ]
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      let curUnit = CATALOG[params.get('u')] ? params.get('u') : 'cme';
+      let curMap = params.get('m') || CATALOG[curUnit].maps[0].key;
+      if (!CATALOG[curUnit].maps.some((x) => x.key === curMap)) {
+        curMap = CATALOG[curUnit].maps[0].key;
+      }
+      let zoom = 100;
+
+      const unitStrip = document.getElementById('unitStrip');
+      const mapPills = document.getElementById('mapPills');
+      const mapEyebrow = document.getElementById('mapEyebrow');
+      const mapTitle = document.getElementById('mapTitle');
+      const mapSub = document.getElementById('mapSub');
+      const mapImg = document.getElementById('mapImg');
+      const mapTip = document.getElementById('mapTip');
+      const openRaw = document.getElementById('openRaw');
+      const unitHubLink = document.getElementById('unitHubLink');
+      const stage = document.getElementById('stage');
+      const zoomReadout = document.getElementById('zoomReadout');
+      const viewport = document.getElementById('viewport');
+
+      function applyZoom(val) {
+        zoom = Math.max(100, Math.min(350, val));
+        stage.style.width = zoom + '%';
+        zoomReadout.textContent = zoom + '%';
+        if (zoom === 100) {
+          viewport.scrollLeft = 0;
+          viewport.scrollTop = 0;
+        }
+      }
+
+      function renderUnits() {
+        unitStrip.innerHTML = '';
+        Object.keys(CATALOG).forEach((uk) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'unit-tab' + (uk === curUnit ? ' active' : '');
+          b.textContent = CATALOG[uk].label;
+          b.addEventListener('click', () => {
+            curUnit = uk;
+            curMap = CATALOG[uk].maps[0].key;
+            applyZoom(100);
+            syncUrl();
+            renderAll();
+          });
+          unitStrip.appendChild(b);
+        });
+      }
+
+      function renderPills() {
+        const unit = CATALOG[curUnit];
+        mapPills.innerHTML = '';
+        unit.maps.forEach((m) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'map-pill' + (m.key === curMap ? ' active' : '');
+          b.setAttribute('role', 'tab');
+          b.setAttribute('aria-selected', m.key === curMap ? 'true' : 'false');
+          b.textContent = m.pill;
+          b.addEventListener('click', () => {
+            curMap = m.key;
+            applyZoom(100);
+            syncUrl();
+            renderMap();
+            renderPills();
+          });
+          mapPills.appendChild(b);
+        });
+      }
+
+      function renderMap() {
+        const unit = CATALOG[curUnit];
+        const m = unit.maps.find((x) => x.key === curMap) || unit.maps[0];
+        mapEyebrow.textContent = unit.board + ' · Free Colour Atlas';
+        mapTitle.textContent = m.title;
+        mapSub.textContent = m.sub;
+        mapImg.src = m.src;
+        mapImg.alt = m.title;
+        mapTip.innerHTML = m.tip;
+        openRaw.href = m.src;
+        unitHubLink.href = unit.hubUrl;
+        document.title = m.title + ' · HistoryStep Colour Atlas';
+      }
+
+      function syncUrl() {
+        const next = '?u=' + encodeURIComponent(curUnit) + '&m=' + encodeURIComponent(curMap);
+        window.history.replaceState(null, '', next);
+      }
+
+      function renderAll() {
+        renderUnits();
+        renderPills();
+        renderMap();
+      }
+
+      document.getElementById('btnIn').addEventListener('click', () => applyZoom(zoom + 50));
+      document.getElementById('btnOut').addEventListener('click', () => applyZoom(zoom - 50));
+      document.getElementById('btnFit').addEventListener('click', () => applyZoom(100));
+      document.getElementById('btnFull').addEventListener('click', () => {
+        if (document.fullscreenElement) {
+          document.exitFullscreen();
+        } else if (viewport.requestFullscreen) {
+          viewport.requestFullscreen();
+        } else {
+          window.open(openRaw.href, '_blank', 'noopener');
+        }
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

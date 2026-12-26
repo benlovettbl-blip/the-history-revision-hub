@@ -32,6 +32,7 @@ import sharp from 'sharp';
 import puppeteer from 'puppeteer';
 import { createRequire } from 'node:module';
 import { CRIME_QUIZ_CURATION, selectCuratedKdpQuizSections } from './kdp_quiz_curation.mjs';
+import { renderAtlasQrBadge, KDP_ATLAS_QR_CSS } from './kdp_atlas_qr.mjs';
 
 const require = createRequire(import.meta.url);
 const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
@@ -543,8 +544,9 @@ export function renderCrimeWhitechapelMapPage({ meta, mapUri, pageNo, totalPages
       </div>
     </div>
 
-    <div class="ex-check-strip" style="margin-top:auto;">
-      <b>Q1 EXAM PAYOFF:</b> Mentioning <b>named streets or records</b> (<i>Flower &amp; Dean St, Leman St, Peabody 1881, Mitre Square border</i>) turns vague Victorian answers into instant <b>2/2</b> marks.
+    <div class="ex-check-strip hs-atlas-foot-row" style="margin-top:auto;">
+      <div class="hs-atlas-foot-copy"><b>Q1 EXAM PAYOFF:</b> Mentioning <b>named streets or records</b> (<i>Flower &amp; Dean St, Leman St, Peabody 1881, Mitre Square border</i>) turns vague Victorian answers into instant <b>2/2</b> marks.</div>
+      ${renderAtlasQrBadge('crime', 'whitechapel')}
     </div>
 
     <footer class="footer">
@@ -2100,9 +2102,10 @@ export const CRIME_EXTRA_CSS = `
   .bp-tag { font-size: 6.45pt; font-weight: 800; letter-spacing: 0.06em; color: #555; }
 
   /* Feature Spreads (pp. 52–55) */
-  .cp-map-frame { border: 1.1pt solid #000000; border-radius: 1.5mm; overflow: hidden; margin: 1.6mm 0 3.2mm; background: #ffffff; }
+  .cp-map-frame { border: 1.1pt solid #000000; border-radius: 1.5mm; overflow: hidden; margin: 1.4mm 0 2.6mm; background: #ffffff; }
   .cp-map-frame img { width: 100%; height: auto; display: block; }
-  .cp-q1-hooks { border: 0.95pt solid #000000; border-radius: 1.8mm; padding: 3.8mm 4.4mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; margin-bottom: 3mm; }
+  .cp-q1-hooks { border: 0.95pt solid #000000; border-radius: 1.8mm; padding: 3.2mm 4mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; margin-bottom: 2.2mm; }
+  ${KDP_ATLAS_QR_CSS}
   .cp-hooks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm 3.8mm; font-size: 8.2pt; line-height: 1.5; margin-top: 2.6mm; flex: 1; }
   .cp-hooks-grid > div { background: #f9fafb; border: 0.5pt solid #d1d5db; border-radius: 1.4mm; padding: 3.4mm 3.8mm; display: block; align-content: center; }
   .cp-arch-tbl { width: 100%; border-collapse: collapse; font-size: 7.75pt; line-height: 1.42; flex: 1; }

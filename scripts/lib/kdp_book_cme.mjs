@@ -25,6 +25,7 @@ import sharp from 'sharp';
 import puppeteer from 'puppeteer';
 import { createRequire } from 'node:module';
 import { selectCuratedKdpQuizSections, CME_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
+import { renderAtlasQrBadge, KDP_ATLAS_QR_CSS } from './kdp_atlas_qr.mjs';
 
 const require = createRequire(import.meta.url);
 const { hasRetrievalCollision } = require('./retrieval_selector.cjs');
@@ -730,7 +731,7 @@ export function renderCmeBigPicturePage({ meta, pageNo, totalPages }) {
 // UN TREATIES (p. 44) & BALANCED LANGUAGE (p. 45)
 // =========================================================================
 
-function renderCmeFullMapPage({ sideCls, pageNo, totalPages, partLabel, dateTag, heading, lead, uri, stats, keys, exam, footRule }) {
+function renderCmeFullMapPage({ sideCls, pageNo, totalPages, partLabel, dateTag, heading, lead, uri, mapKey, stats, keys, exam, footRule }) {
   return `
   <section class="page ${sideCls} info-page cme-atlas-page cme-atlas-full" data-page="${pageNo}" data-kind="cme-atlas">
     <header class="mini-bar">
@@ -764,8 +765,9 @@ function renderCmeFullMapPage({ sideCls, pageNo, totalPages, partLabel, dateTag,
       </div>
     </div>
 
-    <div class="cme-atlas-foot" style="margin-top:auto;">
-      ${footRule}
+    <div class="cme-atlas-foot hs-atlas-foot-row" style="margin-top:auto;">
+      <div class="hs-atlas-foot-copy">${footRule}</div>
+      ${renderAtlasQrBadge('cme', mapKey)}
     </div>
 
     <footer class="footer">
@@ -785,6 +787,7 @@ export function renderCmeAtlasPage1({ meta, atlasUris, pageNo, totalPages }) {
     heading: '1. UN Partition Plan (November 1947)',
     lead: 'Proposed by the UN (never implemented) &mdash; compare directly with the <b>1949 Rhodes Armistice Lines</b> on the facing page opposite.',
     uri: atlasUris.map1947,
+    mapKey: '1947',
     stats: [
       ['Jewish State', '56% (~1/3 pop.)'],
       ['Arab State', '43% (~2/3 pop.)'],
@@ -810,6 +813,7 @@ export function renderCmeAtlasPage2({ meta, atlasUris, pageNo, totalPages }) {
     heading: '2. 1949 Armistice Lines (“Green Line”)',
     lead: 'Temporary military ceasefire lines signed after the 1948&ndash;49 Arab-Israeli War &mdash; <b>NOT</b> permanent recognised peace borders.',
     uri: atlasUris.map1949,
+    mapKey: '1949',
     stats: [
       ['Israel Held', '≈78% of Mandate'],
       ['West Bank', '~21% (Jordan)'],
@@ -835,6 +839,7 @@ export function renderCmeAtlasPage3({ meta, atlasUris, pageNo, totalPages }) {
     heading: '3. Six-Day War & Occupied Territories (1967)',
     lead: 'Follow numbered pins <b>&#x2460;&ndash;&#x2464;</b> to see how Israel struck Egyptian airfields on 5 June (07:45) and captured four territories in six days.',
     uri: atlasUris.map1967,
+    mapKey: '1967',
     stats: [
       ['From Egypt', 'Sinai & Gaza'],
       ['From Jordan', 'W. Bank & E. Jlm'],
@@ -860,6 +865,7 @@ export function renderCmeAtlasPage4({ meta, atlasUris, pageNo, totalPages }) {
     heading: '4. Oslo II: West Bank Areas A, B & C (1995)',
     lead: 'Interim five-year arrangement following the 1993 Oslo I handshake and May 1994 Gaza&ndash;Jericho self-rule accord.',
     uri: atlasUris.map1995,
+    mapKey: '1995',
     stats: [
       ['Area A (PA)', '18% (6 cities + Jericho)'],
       ['Area B (Shared)', '22% (rural villages)'],
@@ -2835,7 +2841,7 @@ export const CME_EXTRA_CSS = `
     }
     .cme-atlas-full .cme-fp-img img {
       max-width: 100%;
-      max-height: 184mm;
+      max-height: 176mm;
       width: auto;
       height: auto;
       display: block;
@@ -2857,6 +2863,7 @@ export const CME_EXTRA_CSS = `
       color: #111827;
       margin: 1mm 0 0;
     }
+    ${KDP_ATLAS_QR_CSS}
 `;
 
 // =========================================================================

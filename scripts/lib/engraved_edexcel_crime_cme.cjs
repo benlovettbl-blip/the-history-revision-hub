@@ -54,12 +54,22 @@ function cmeInnerToMono(rawSvg, { mapKey }) {
     .replace(/<defs[^>]*>[\s\S]*?<\/defs>/i, '')
     .replace(/<style[^>]*>[\s\S]*?<\/style>/gi, '');
   body = removeCalloutGroups(body);
+  // Strip orphaned source-SVG leader lines, graticules, outer neatline frames & chrome
+  body = body.replace(/<g\s+stroke="#334155"\s+stroke-width="1\.15"\s+fill="none"[^>]*>[\s\S]*?<\/g>/gi, '');
+  body = body.replace(/<g[^>]*stroke-opacity="0\.1[5-9]"[^>]*>[\s\S]*?<\/g>/gi, '');
+  body = body.replace(/<rect[^>]*x="0\.5"[^>]*width="859"[^>]*\/>/gi, '');
+  body = body.replace(/<rect[^>]*x="0\.75"[^>]*\/>/gi, '');
+  if (mapKey === '1967') {
+    body = body.replace(/<line\s+x1="428\.5"\s+y1="870\.7"\s+x2="450\.5"\s+y2="902\.7"[^>]*\/>/gi, '');
+  }
   // Strip leftover duplicate city circles & empty rounded label-pill rects (our overlays render crisp verified dots & labels)
   body = body.replace(/<circle[^>]*\/>/gi, '');
   body = body.replace(/<rect[^>]*rx="(?:4|6|7|8)"[^>]*\/>/gi, '');
-  // On 1995, also strip the faint dashed Gaza-Jericho connector arc if its pill text is removed (keep map zones pure)
+  // On 1995, also strip the faint dashed Gaza-Jericho connector arc & orphaned Gaza/Jerusalem leaders
   if (mapKey === '1995') {
     body = body.replace(/<path\s+d="M\s*272\.8,638\.3[\s\S]*?\/>/gi, '');
+    body = body.replace(/<line\s+x1="173"\s+y1="612"\s+x2="225"\s+y2="628"[^>]*\/>/gi, '');
+    body = body.replace(/<polyline\s+points="564\.5,491\.0[^>]*\/>/gi, '');
   }
 
   // Clean monochrome swaps (preserve distinct hatch vs flat vs dark grey hierarchy!)
@@ -261,7 +271,7 @@ async function buildCrimeWhitechapel() {
 
     ${mapLabel(cityX, cityY, 'CITY OF', { size: 28, weight: 700, family: 'Georgia,serif', spacing: 1.2, fill: '#27272a', halo: '#e9edf2', haloW: 6 })}
     ${mapLabel(cityX, cityY + 32, 'LONDON', { size: 28, weight: 700, family: 'Georgia,serif', spacing: 1.2, fill: '#27272a', halo: '#e9edf2', haloW: 6 })}
-    ${mapLabel(cityX, cityY + 62, '(City Police)', { size: 25, weight: 700, fill: '#3f3f46', halo: '#e9edf2', haloW: 5.5 })}
+    ${mapLabel(cityX, cityY + 70, '(City Police)', { size: 25, weight: 700, fill: '#3f3f46', halo: '#e9edf2', haloW: 5.5 })}
     ${mapLabel(whX, whY, 'WHITECHAPEL', { size: 32, weight: 700, family: 'Georgia,serif', spacing: 2.2, fill: '#4b5563', halo: '#ffffff', haloW: 6 })}
     ${mapLabel(thX, thY, 'River Thames', { size: 27, weight: 700, family: 'Georgia,serif', italic: true, spacing: 1.4, fill: '#334155', halo: '#d7dce3', haloW: 4 })}
     ${mapLabel(dkX, dkY, 'London Docks', { size: 25, weight: 800, fill: '#334155', halo: '#d7dce3', haloW: 3.5 })}
@@ -359,31 +369,32 @@ async function buildCme1947() {
       { swatch: { fill: '#e2e6ec' }, label: 'Jewish State (56%)', sub: '~1/3 pop.' },
       { swatch: { fill: 'url(#cme_hatch45)' }, label: 'Arab State (43%)', sub: '~2/3 pop.' },
       { swatch: { fill: '#3f4652' }, label: 'UN Jerusalem (1%)' },
-      { swatch: { type: 'line', stroke: '#111111', dash: '10,5' }, label: 'Mandate Border' },
+      { swatch: { type: 'line', stroke: '#111111', dash: '10,5' }, label: 'International Borders' },
     ],
     overlays: (pt) => [
       mapLabel(...pt(190, 290), 'MEDITERRANEAN', { size: 30, family: 'Georgia,serif', italic: true, fill: '#334155', halo: '#f3f5f8', haloW: 5 }),
       mapLabel(...pt(190, 314), 'SEA', { size: 28, family: 'Georgia,serif', italic: true, fill: '#334155', halo: '#f3f5f8', haloW: 5 }),
-      mapLabel(...pt(698, 128), 'LEBANON', { size: 25, weight: 700, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(680, 260), 'SYRIA', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(682, 468), 'TRANSJORDAN', { size: 28, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(175, 678), 'EGYPT (SINAI)', { size: 28, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      cityDot(...pt(630, 146), 'Damascus', { dx: 14, dy: 8, anchor: 'start', size: 25 }),
-      cityDot(...pt(622, 405), 'Amman', { dx: 14, dy: 8, anchor: 'start', size: 25 }),
-      cityDot(...pt(418, 224), 'Haifa', { dx: -16, dy: 8, anchor: 'end', size: 26 }),
-      cityDot(...pt(430, 198), 'Acre', { dx: -16, dy: -6, anchor: 'end', size: 25 }),
-      cityDot(...pt(486, 232), 'Tiberias', { dx: 14, dy: 4, anchor: 'start', size: 25 }),
-      cityDot(...pt(465, 256), 'Nazareth', { dx: -16, dy: 8, anchor: 'end', size: 25 }),
-      cityDot(...pt(375, 360), 'Tel Aviv / Jaffa', { dx: -18, dy: 8, anchor: 'end', size: 26 }),
-      cityDot(...pt(463, 344), 'Nablus', { dx: 18, dy: 8, anchor: 'start', size: 25 }),
-      cityDot(...pt(467, 424), 'Jerusalem', { dx: 26, dy: 2, anchor: 'start', size: 27, sub: '(UN Zone)', subSize: 25 }),
-      cityDot(...pt(462, 444), 'Bethlehem', { dx: -18, dy: 28, anchor: 'end', size: 25 }),
-      cityDot(...pt(437, 480), 'Hebron', { dx: -18, dy: 12, anchor: 'end', size: 25 }),
-      cityDot(...pt(318, 496), 'Gaza', { dx: -18, dy: 8, anchor: 'end', size: 26 }),
-      cityDot(...pt(385, 535), 'Beersheba', { dx: -18, dy: 10, anchor: 'end', size: 25 }),
-      mapLabel(...pt(404, 650), 'NEGEV', { size: 28, weight: 900, halo: '#e2e6ec', haloW: 7 }),
-      mapLabel(...pt(404, 674), 'DESERT (56%)', { size: 25, weight: 800, halo: '#e2e6ec', haloW: 6 }),
-      cityDot(...pt(430, 845), 'Umm al-Rashrash / Aqaba', { dx: 18, dy: 8, anchor: 'start', size: 25 }),
+      mapLabel(...pt(592, 114), 'LEBANON', { size: 25, weight: 700, fill: '#52525b', halo: '#f5f6f8' }),
+      mapLabel(...pt(698, 250), 'SYRIA', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
+      mapLabel(...pt(698, 496), 'TRANSJORDAN', { size: 28, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
+      mapLabel(...pt(210, 678), 'EGYPT (SINAI)', { size: 28, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
+      cityDot(...pt(668.0, 96.0), 'Damascus', { dx: 16, dy: 8, anchor: 'start', size: 25 }),
+      cityDot(...pt(611.7, 379.3), 'Amman', { dx: 16, dy: 8, anchor: 'start', size: 25 }),
+      cityDot(...pt(470.1, 188.0), 'Acre', { dx: -16, dy: -6, anchor: 'end', size: 25 }),
+      cityDot(...pt(464.5, 205.0), 'Haifa', { dx: -16, dy: 12, anchor: 'end', size: 26 }),
+      cityDot(...pt(549.5, 218.5), 'Tiberias', { dx: 16, dy: 4, anchor: 'start', size: 25 }),
+      cityDot(...pt(515.0, 226.0), 'Nazareth', { dx: -16, dy: 30, anchor: 'end', size: 25 }),
+      cityDot(...pt(417.6, 349.0), 'Tel Aviv', { dx: -16, dy: -4, anchor: 'end', size: 25 }),
+      cityDot(...pt(412.8, 362.5), 'Jaffa', { dx: -16, dy: 20, anchor: 'end', size: 25 }),
+      cityDot(...pt(500.5, 338.0), 'Nablus', { dx: 16, dy: 6, anchor: 'start', size: 25 }),
+      cityDot(...pt(499.0, 427.5), 'Jerusalem', { dx: 24, dy: -4, anchor: 'start', size: 27, sub: '(UN Zone)', subSize: 25 }),
+      cityDot(...pt(497.5, 441.5), 'Bethlehem', { dx: -16, dy: 16, anchor: 'end', size: 25 }),
+      cityDot(...pt(484.0, 474.5), 'Hebron', { dx: -16, dy: 14, anchor: 'end', size: 25 }),
+      cityDot(...pt(359.3, 469.0), 'Gaza', { dx: -16, dy: 8, anchor: 'end', size: 26 }),
+      cityDot(...pt(422.5, 519.8), 'Beersheba', { dx: -16, dy: 10, anchor: 'end', size: 25 }),
+      mapLabel(...pt(455, 646), 'NEGEV', { size: 28, weight: 900, halo: '#e2e6ec', haloW: 7 }),
+      mapLabel(...pt(455, 672), 'DESERT (56%)', { size: 25, weight: 800, halo: '#e2e6ec', haloW: 6 }),
+      cityDot(...pt(444.5, 862.5), 'Umm al-Rashrash / Aqaba', { dx: 16, dy: 8, anchor: 'start', size: 25 }),
     ].join(''),
   });
 }
@@ -405,24 +416,26 @@ async function buildCme1949() {
       { swatch: { type: 'line', stroke: '#111111', dash: '10,5' }, label: '1949 Green Line' },
     ],
     overlays: (pt) => [
+      // Mask phantom 1947 Beersheba enclave circle inherited inside source 1949 SVG polygon
+      `<circle cx="${pt(422.5, 519.8)[0].toFixed(1)}" cy="${pt(422.5, 519.8)[1].toFixed(1)}" r="22" fill="#e2e6ec" stroke="none"/>`,
       mapLabel(...pt(190, 290), 'MEDITERRANEAN', { size: 30, family: 'Georgia,serif', italic: true, fill: '#334155', halo: '#f3f5f8', haloW: 5 }),
       mapLabel(...pt(190, 314), 'SEA', { size: 28, family: 'Georgia,serif', italic: true, fill: '#334155', halo: '#f3f5f8', haloW: 5 }),
-      mapLabel(...pt(698, 128), 'LEBANON', { size: 25, weight: 700, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(680, 260), 'SYRIA', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(694, 470), 'JORDAN', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(175, 678), 'EGYPT (SINAI)', { size: 28, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      cityDot(...pt(630, 146), 'Damascus', { dx: 14, dy: 8, anchor: 'start', size: 25 }),
-      cityDot(...pt(622, 405), 'Amman', { dx: 14, dy: 8, anchor: 'start', size: 25 }),
-      cityDot(...pt(418, 224), 'Haifa', { dx: -16, dy: 8, anchor: 'end', size: 26 }),
-      mapLabel(...pt(468, 210), 'GALILEE', { size: 25, weight: 900, halo: '#e2e6ec', haloW: 6 }),
-      cityDot(...pt(375, 360), 'Tel Aviv', { dx: -18, dy: 8, anchor: 'end', size: 26 }),
-      mapLabel(...pt(470, 360), 'WEST BANK', { size: 26, weight: 900, halo: '#f3f4f6', haloW: 7, sub: '(Jordan-held)', subSize: 25 }),
-      cityDot(...pt(467, 424), 'Jerusalem', { dx: 30, dy: 4, anchor: 'start', size: 27, sub: '(Divided)', subSize: 25 }),
-      cityDot(...pt(437, 480), 'Hebron', { dx: -18, dy: 12, anchor: 'end', size: 25 }),
-      cityDot(...pt(318, 496), 'Gaza Strip', { dx: -22, dy: 8, anchor: 'end', size: 26, sub: '(Egypt admin.)', subSize: 25 }),
-      cityDot(...pt(385, 535), 'Beersheba', { dx: -18, dy: 10, anchor: 'end', size: 25 }),
-      mapLabel(...pt(404, 650), 'STATE OF ISRAEL', { size: 28, weight: 900, halo: '#e2e6ec', haloW: 7, sub: '≈78% of Mandate', subSize: 25 }),
-      cityDot(...pt(430, 845), 'Eilat (Israel)', { dx: -20, dy: 8, anchor: 'end', size: 26 }),
+      mapLabel(...pt(592, 114), 'LEBANON', { size: 25, weight: 700, fill: '#52525b', halo: '#f5f6f8' }),
+      mapLabel(...pt(698, 250), 'SYRIA', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
+      mapLabel(...pt(698, 496), 'JORDAN', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
+      mapLabel(...pt(210, 678), 'EGYPT (SINAI)', { size: 28, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
+      cityDot(...pt(668.0, 96.0), 'Damascus', { dx: 16, dy: 8, anchor: 'start', size: 25 }),
+      cityDot(...pt(611.7, 379.3), 'Amman', { dx: 16, dy: 8, anchor: 'start', size: 25 }),
+      cityDot(...pt(464.5, 205.0), 'Haifa', { dx: -16, dy: 8, anchor: 'end', size: 26 }),
+      mapLabel(...pt(508, 192), 'GALILEE', { size: 25, weight: 900, halo: '#e2e6ec', haloW: 6 }),
+      cityDot(...pt(417.6, 349.0), 'Tel Aviv', { dx: -16, dy: 8, anchor: 'end', size: 26 }),
+      mapLabel(...pt(502, 356), 'WEST BANK', { size: 26, weight: 900, halo: '#f3f4f6', haloW: 7, sub: '(Jordan-held)', subSize: 25 }),
+      cityDot(...pt(499.0, 427.5), 'Jerusalem', { dx: 26, dy: 4, anchor: 'start', size: 27, sub: '(Divided)', subSize: 25 }),
+      cityDot(...pt(484.0, 474.5), 'Hebron', { dx: -16, dy: 12, anchor: 'end', size: 25 }),
+      cityDot(...pt(359.3, 469.0), 'Gaza Strip', { dx: -18, dy: 8, anchor: 'end', size: 26, sub: '(Egypt admin.)', subSize: 25 }),
+      cityDot(...pt(422.5, 519.8), 'Beersheba', { dx: -16, dy: 10, anchor: 'end', size: 25 }),
+      mapLabel(...pt(456, 650), 'STATE OF ISRAEL', { size: 28, weight: 900, halo: '#e2e6ec', haloW: 7, sub: '≈78% of Mandate', subSize: 25 }),
+      cityDot(...pt(444.5, 862.5), 'Eilat (Israel)', { dx: -18, dy: 8, anchor: 'end', size: 26 }),
     ].join(''),
   });
 }
@@ -451,22 +464,22 @@ async function buildCme1967() {
       mapLabel(...pt(718, 226), 'SYRIA', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
       mapLabel(...pt(704, 520), 'JORDAN', { size: 30, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
       mapLabel(...pt(125, 670), 'EGYPT', { size: 32, weight: 800, fill: '#52525b', halo: '#f5f6f8' }),
-      mapLabel(...pt(360, 628), 'SINAI', { size: 29, weight: 900, halo: '#f3f4f6', haloW: 7, sub: 'PENINSULA', subSize: 25 }),
-      mapLabel(...pt(562, 512), 'ISRAEL', { size: 27, weight: 900, halo: '#e4e8ee', haloW: 6, sub: '(Pre-67)', subSize: 25 }),
-      cityDot(...pt(120, 560), 'Cairo', { dx: -16, dy: 12, anchor: 'end', size: 26 }),
-      cityDot(...pt(245, 434), 'Port Said', { dx: -18, dy: -6, anchor: 'end', size: 25 }),
-      cityDot(...pt(244, 558), 'Suez', { dx: -18, dy: 10, anchor: 'end', size: 25 }),
-      cityDot(...pt(698, 128), 'Damascus', { dx: 14, dy: 12, anchor: 'start', size: 25 }),
-      cityDot(...pt(660, 392), 'Amman', { dx: 14, dy: 10, anchor: 'start', size: 25 }),
-      cityDot(...pt(514, 300), 'Tel Aviv', { dx: -18, dy: 4, anchor: 'end', size: 25 }),
-      cityDot(...pt(526, 224), 'Haifa', { dx: -18, dy: 4, anchor: 'end', size: 25 }),
-      cityDot(...pt(424, 834), 'Sharm el-Sheikh', { dx: -20, dy: 12, anchor: 'end', size: 25 }),
-      // Clean bold numbered pins replacing the 4 bulky rectangular text boxes!
+      mapLabel(...pt(374, 678), 'SINAI', { size: 29, weight: 900, halo: '#f3f4f6', haloW: 7, sub: 'PENINSULA', subSize: 25 }),
+      mapLabel(...pt(515, 474), 'ISRAEL', { size: 27, weight: 900, halo: '#e4e8ee', haloW: 6, sub: '(Pre-67)', subSize: 25 }),
+      cityDot(...pt(70.8, 596.0), 'Cairo', { dx: 14, dy: 28, anchor: 'start', size: 26 }),
+      cityDot(...pt(205.5, 418.4), 'Port Said', { dx: -16, dy: -6, anchor: 'end', size: 25 }),
+      cityDot(...pt(235.9, 606.7), 'Suez', { dx: -16, dy: 10, anchor: 'end', size: 25 }),
+      cityDot(...pt(704.8, 84.1), 'Damascus', { dx: -16, dy: 24, anchor: 'end', size: 25 }),
+      cityDot(...pt(659.5, 316.8), 'Amman', { dx: 16, dy: 8, anchor: 'start', size: 25 }),
+      cityDot(...pt(515.5, 297.2), 'Tel Aviv', { dx: -18, dy: 6, anchor: 'end', size: 25 }),
+      cityDot(...pt(541.6, 188.1), 'Haifa', { dx: -18, dy: 6, anchor: 'end', size: 25 }),
+      cityDot(...pt(454.5, 908.7), 'Sharm el-Sheikh', { dx: -18, dy: 6, anchor: 'end', size: 25 }),
+      // Clean bold numbered pins snapped to exact operational targets
       pinBadge(...pt(232, 342), '1', { r: 24, dark: true, fontSize: 26 }),
       pinBadge(...pt(396, 480), '2', { r: 24, dark: true, fontSize: 26 }),
-      pinBadge(...pt(582, 384), '3', { r: 24, dark: true, fontSize: 26 }),
-      pinBadge(...pt(610, 178), '4', { r: 24, dark: true, fontSize: 26 }),
-      pinBadge(...pt(474, 868), '5', { r: 24, dark: false, fontSize: 26 }),
+      pinBadge(...pt(584, 336), '3', { r: 24, dark: true, fontSize: 26 }),
+      pinBadge(...pt(644, 168), '4', { r: 24, dark: true, fontSize: 26 }),
+      pinBadge(...pt(490, 868), '5', { r: 24, dark: false, fontSize: 26 }),
     ].join(''),
   });
 }
@@ -491,22 +504,22 @@ async function buildCme1995() {
       mapLabel(...pt(180, 355), 'MEDITERRANEAN', { size: 30, family: 'Georgia,serif', italic: true, fill: '#334155', halo: '#f3f5f8', haloW: 5 }),
       mapLabel(...pt(180, 379), 'SEA', { size: 28, family: 'Georgia,serif', italic: true, fill: '#334155', halo: '#f3f5f8', haloW: 5 }),
       mapLabel(...pt(358, 412), 'ISRAEL', { size: 32, weight: 800, fill: '#52525b', halo: '#ffffff', haloW: 7 }),
-      mapLabel(...pt(745, 488), 'JORDAN', { size: 32, weight: 800, fill: '#52525b', halo: '#f5f6f8', haloW: 7 }),
-      mapLabel(...pt(732, 316), '1994 Peace Treaty', { size: 25, weight: 800, fill: '#111111', halo: '#ffffff', haloW: 6, sub: '(26 Oct 1994)', subSize: 25 }),
-      cityDot(...pt(368, 326), 'Tel Aviv', { dx: -18, dy: 8, anchor: 'end', size: 25 }),
-      cityDot(...pt(792, 412), 'Amman', { dx: -16, dy: -14, anchor: 'end', size: 25 }),
-      cityDot(...pt(566, 200), 'Jenin', { dx: 18, dy: 4, anchor: 'start', size: 25 }),
-      cityDot(...pt(490, 260), 'Tulkarm', { dx: -18, dy: 6, anchor: 'end', size: 25 }),
-      cityDot(...pt(532, 286), 'Nablus', { dx: -18, dy: 12, anchor: 'end', size: 26 }),
-      cityDot(...pt(538, 446), 'Ramallah', { dx: -20, dy: 4, anchor: 'end', size: 25 }),
-      cityDot(...pt(614, 466), 'Jericho', { dx: 20, dy: 8, anchor: 'start', size: 25 }),
-      cityDot(...pt(532, 502), 'Jerusalem', { dx: -22, dy: 8, anchor: 'end', size: 26, sub: '(Deferred)', subSize: 25 }),
-      cityDot(...pt(530, 560), 'Bethlehem', { dx: -20, dy: 10, anchor: 'end', size: 25 }),
-      cityDot(...pt(496, 650), 'Hebron', { dx: -20, dy: 10, anchor: 'end', size: 26 }),
-      cityDot(...pt(270, 628), 'Gaza City', { dx: 18, dy: 8, anchor: 'start', size: 26 }),
-      cityDot(...pt(212, 712), 'Khan Yunis', { dx: 18, dy: 12, anchor: 'start', size: 25 }),
+      mapLabel(...pt(760, 488), 'JORDAN', { size: 32, weight: 800, fill: '#52525b', halo: '#f5f6f8', haloW: 7 }),
+      mapLabel(...pt(760, 262), '1994 Peace Treaty', { size: 25, weight: 800, fill: '#111111', halo: '#ffffff', haloW: 6, sub: '(26 Oct 1994)', subSize: 25 }),
+      cityDot(...pt(403.3, 348.8), 'Tel Aviv', { dx: -16, dy: 8, anchor: 'end', size: 25 }),
+      cityDot(...pt(837.1, 409.4), 'Amman', { dx: -16, dy: -10, anchor: 'end', size: 25 }),
+      cityDot(...pt(603.0, 175.1), 'Jenin', { dx: 16, dy: 4, anchor: 'start', size: 25 }),
+      cityDot(...pt(498.5, 244.5), 'Tulkarm', { dx: -16, dy: 6, anchor: 'end', size: 25 }),
+      cityDot(...pt(588.4, 285.3), 'Nablus', { dx: -16, dy: 14, anchor: 'end', size: 26 }),
+      cityDot(...pt(566.1, 433.1), 'Ramallah', { dx: -18, dy: 4, anchor: 'end', size: 25 }),
+      cityDot(...pt(662.8, 454.8), 'Jericho', { dx: 18, dy: 8, anchor: 'start', size: 25 }),
+      cityDot(...pt(574.5, 491.0), 'Jerusalem', { dx: -20, dy: 4, anchor: 'end', size: 26, sub: '(Deferred)', subSize: 25 }),
+      cityDot(...pt(565.7, 525.7), 'Bethlehem', { dx: -18, dy: 24, anchor: 'end', size: 25 }),
+      cityDot(...pt(525.8, 604.9), 'Hebron', { dx: -18, dy: 10, anchor: 'end', size: 26 }),
+      cityDot(...pt(278.9, 617.0), 'Gaza City', { dx: 18, dy: 8, anchor: 'start', size: 26 }),
+      cityDot(...pt(221.4, 691.1), 'Khan Yunis', { dx: 18, dy: 10, anchor: 'start', size: 25 }),
       mapLabel(...pt(120, 626), 'GAZA STRIP', { size: 25, weight: 900, halo: '#f3f5f8', haloW: 6, sub: '(May 1994)', subSize: 25 }),
-      mapLabel(...pt(358, 760), 'Beersheba', { size: 25, weight: 700, fill: '#52525b', halo: '#ffffff' }),
+      cityDot(...pt(407.5, 734.6), 'Beersheba', { dx: -16, dy: 10, anchor: 'end', size: 25 }),
     ].join(''),
   });
 }

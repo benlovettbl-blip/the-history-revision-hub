@@ -78,7 +78,7 @@ function doubleNeatlineRect(x, y, w, h, pad = 6) {
 function titleCartouche({ x, y, w, h, kicker, title, sub = '', kickerSize = 25, titleSize = 36, subSize = 25 }) {
   const line2Y = y + kickerSize + 10;
   const titleY = line2Y + titleSize + 8;
-  const subY = titleY + subSize + 8;
+  const subY = titleY + subSize + 13;
   const boxH = Math.max(h, sub ? (subY - y + 18) : (titleY - y + 18));
   return `
     <g>

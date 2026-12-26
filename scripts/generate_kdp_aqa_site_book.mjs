@@ -31,6 +31,7 @@ const sharp = require('sharp');
 const { PDFDocument } = require('pdf-lib');
 const { auditKdpCommercialRights } = require('./audit_kdp_commercial_rights.cjs');
 const { auditKdpInteriorHtml } = require('./audit_kdp_exam_authenticity.cjs');
+import { renderAtlasQrBadge, KDP_ATLAS_QR_CSS } from './lib/kdp_atlas_qr.mjs';
 
 import {
   ARMADA_2027_META,
@@ -754,7 +755,7 @@ h1.pg-h1 {
 .map-frame img {
   width: 100%;
   height: auto;
-  max-height: 148mm;
+  max-height: 140mm;
   object-fit: contain;
   display: block;
   filter: grayscale(100%) contrast(1.14);
@@ -762,11 +763,14 @@ h1.pg-h1 {
 .map-cap {
   font-family: 'Lora', Georgia, serif;
   font-style: italic;
-  font-size: 7.8pt;
-  margin-top: 1.6mm;
+  font-size: 7.5pt;
+  margin-top: 1.4mm;
   color: #222222;
-  text-align: center;
+  text-align: left;
+  border-top: 0.5pt solid #d4d4d4;
+  padding-top: 1.4mm;
 }
+${KDP_ATLAS_QR_CSS}
 .hs-guide-grid { display: flex; flex-direction: column; gap: 3.8mm; }
 .hs-guide-card {
   border: 0.85pt solid #000000;
@@ -1348,20 +1352,25 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   });
 
   // pp. 20–25: 3 Tactical Phase Map Spreads (6 pages)
+  const atlasUnit = meta.unitId === 'aqa_norman_england' ? 'hastings' : 'armada';
   phases.forEach((ph, idx) => {
     const lp = 20 + idx * 2;
     const rp = lp + 1;
+    const cleanCap = (ph.mapCaption || 'HistoryStep Natural Earth Cartography (Hub IP · Monochrome Print Edition).').replace(/\s*Scan p\.?\s*5\s*QR[^.]*\.?/i, '');
     pages.push(`
     <section class="page verso" data-page="${lp}" data-kind="phase-map">
       ${renderPageHeader(`HistoryStep &middot; Tactical Map <span class="kt-pill">PHASE ${ph.num} OF 3</span>`, ph.dates)}
-      <div class="body-fill" style="gap:4.6mm;">
+      <div class="body-fill" style="gap:3.2mm;">
         <div>
           <h1 class="pg-h1" style="font-size:17.5pt;">${esc(ph.title)}</h1>
-          <p class="pg-lead" style="font-size:8.6pt;line-height:1.42;">${esc(ph.summary)}</p>
+          <p class="pg-lead" style="font-size:8.5pt;line-height:1.4;">${esc(ph.summary)}</p>
         </div>
         <figure class="map-frame">
           <img src="${mapUris[idx]}" alt="${esc(ph.title)} tactical map">
-          <figcaption class="map-cap">${esc(ph.mapCaption || 'HistoryStep Natural Earth Cartography (Hub IP · Monochrome Print Edition). Scan p. 5 QR for interactive colour map & audio.')}</figcaption>
+          <figcaption class="map-cap hs-atlas-foot-row">
+            <span class="hs-atlas-foot-copy">${esc(cleanCap)}</span>
+            ${renderAtlasQrBadge(atlasUnit, `p${ph.num}`)}
+          </figcaption>
         </figure>
         <div class="sec-h" style="margin-top:0.5mm;">Key Map Stops to Master (Audio Guide Stops)<span>Cover &amp; explain each &ldquo;so what?&rdquo;</span></div>
         <div class="hs-guide-grid">

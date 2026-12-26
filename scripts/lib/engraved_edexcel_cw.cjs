@@ -21,18 +21,47 @@ const { loadWorld50mWith1991Crimea, rewindForD3 } = gis;
 // -------------------------------------------------------------------------
 // Helper: clean monochrome swap for extracted verified Germany/Berlin vector SVG
 // -------------------------------------------------------------------------
-function cwInnerToMono(rawFragment) {
-  let s = rawFragment
-    .replace(/fill="#(?:bfdbfe|dbeafe|93c5fd|3b82f6|60a5fa)"/gi, 'fill="#dde2e8"')
-    .replace(/fill="#(?:fecaca|fca5a5|fda4af|f87171|fecdd3)"/gi, 'fill="url(#cw_hatch45)"')
-    .replace(/fill="#(?:bbf7d0|86efac|a7f3d0|dcfce7|d1fae5)"/gi, 'fill="url(#cw_dotsLight)"')
-    .replace(/fill="#(?:fde68a|fef08a|fed7aa|fef3c7|fef9c3)"/gi, 'fill="url(#cw_hatchNeg45)"')
-    .replace(/fill="#(?:e9d5ff|ddd6fe|ede9fe|c4b5fd)"/gi, 'fill="#cfd5de"')
-    .replace(/fill="#(?:cbe7f9|bae6fd|e0f2fe)"/gi, 'fill="url(#cw_sea)"')
-    .replace(/fill="#(?:f1f5f9|f8fafc|e2e8f0)"/gi, 'fill="#f7f8fa"')
-    .replace(/stroke="#(?:1d4ed8|1e40af|1e3a8a|0369a1|0284c7|be123c|dc2626|9f1239|991b1b|b45309|d97706|059669|047857|6d28d9|7c3aed)"/gi, 'stroke="#111111"')
-    .replace(/fill="#(?:1d4ed8|1e40af|1e3a8a|0369a1|0284c7|be123c|dc2626|9f1239|991b1b|b45309|d97706|059669|047857|6d28d9|7c3aed)"/gi, 'fill="#111111"')
-    .replace(/<rect[^>]*fill="#0f172a"[^>]*\/>/gi, '');
+function cwInnerToMono(rawFragment, { is1961 = false } = {}) {
+  let s = rawFragment;
+  // Strip orphaned web-SVG dots, graticules, outer neatline, old headers/footers & dark inset bars
+  s = s.replace(/<circle[^>]*\/>/gi, '');
+  s = s.replace(/<path[^>]*stroke-opacity="0\.1[5-9]"[^>]*\/>/gi, '');
+  s = s.replace(/<rect[^>]*x="0\.75"[^>]*\/>/gi, '');
+  s = s.replace(/<rect[^>]*x="0"[^>]*y="0"[^>]*height="58"[^>]*\/>/gi, '');
+  s = s.replace(/<line[^>]*x1="0"[^>]*y1="58"[^>]*\/>/gi, '');
+  s = s.replace(/<rect[^>]*x="0"[^>]*y="666"[^>]*height="74"[^>]*\/>/gi, '');
+  s = s.replace(/<line[^>]*x1="0"[^>]*y1="666"[^>]*\/>/gi, '');
+  s = s.replace(/<rect[^>]*fill="#(?:0f172a|1e293b)"[^>]*\/>/gi, '');
+  // Strip old bottom-legend <g transform="translate(..., 686)"> blocks from source SVGs
+  s = s.replace(/<g\s+transform="translate\(\d+,\s*686\)"[^>]*>[\s\S]*?<\/g>/gi, '');
+  if (!is1961) {
+    // Strip orphaned inset scalebar lines on cw_1945 (keep inset outer frames & zoom-box lines)
+    s = s.replace(/<line\s+x1="(?:977|1050)"[^>]*\/>/gi, '');
+  } else {
+    // Strip 6 orphaned landmark leaders, 3 airfield diamonds, and bottom-right orphaned scalebar on cw_1961
+    s = s.replace(/<line\s+x1="(?:522\.1|509\.6|507\.9|521\.6|478\.4|214\.5)"[^>]*\/>/gi, '');
+    s = s.replace(/<rect[^>]*transform="rotate\(45[^>]*\/>/gi, '');
+    s = s.replace(/<rect[^>]*x="978"[^>]*y="632"[^>]*\/>/gi, '');
+    s = s.replace(/<line\s+x1="(?:986|1056)"[^>]*\/>/gi, '');
+  }
+
+  // Exact 4-zone / 4-sector monochrome hierarchy (matches verified source-SVG legends!)
+  s = s
+    .replace(/fill="#cbe7f9"/gi, 'fill="url(#cw_sea)"')
+    .replace(/fill="#(?:bfdbfe|bae6fd)"/gi, 'fill="#dde2e8"')
+    .replace(/fill="#(?:dbeafe|93c5fd)"/gi, 'fill="url(#cw_dotsLight)"')
+    .replace(/fill="#(?:e0e7ff|c7d2fe)"/gi, 'fill="url(#cw_hatchNeg45)"')
+    .replace(/fill="#(?:fecdd3|fda4af|fee2e2|ffe4e6|fecaca|fca5a5)"/gi, 'fill="url(#cw_hatch45)"')
+    .replace(/fill="#fed7aa"/gi, is1961 ? 'fill="#f4f5f7"' : 'fill="#f6f7f9"')
+    .replace(/fill="#(?:ece7dc|fef3c7|f1f5f9|f8fafc|e2e8f0)"/gi, 'fill="#f7f8fa"')
+    .replace(/fill="#fef08a"/gi, 'fill="#cfd5de"')
+    .replace(/stroke="#(?:bfdbfe|bae6fd)"/gi, 'stroke="#dde2e8"')
+    .replace(/stroke="#(?:dbeafe|93c5fd)"/gi, 'stroke="#cbd5e1"')
+    .replace(/stroke="#(?:e0e7ff|c7d2fe)"/gi, 'stroke="#cbd5e1"')
+    .replace(/stroke="#(?:fecdd3|fda4af)"/gi, 'stroke="#9ca3af"')
+    .replace(/stroke="#(?:1d4ed8|1e40af|1e3a8a|0369a1|0284c7|be123c|dc2626|9f1239|991b1b|b45309|d97706|059669|047857|6d28d9|7c3aed|881337|4338ca|ea580c|312e81|0c4a6e)"/gi, 'stroke="#111111"')
+    .replace(/fill="#(?:1d4ed8|1e40af|1e3a8a|0369a1|0284c7|be123c|dc2626|9f1239|991b1b|b45309|d97706|059669|047857|6d28d9|7c3aed|881337|4338ca|ea580c|312e81|0c4a6e)"/gi, 'fill="#111111"')
+    .replace(/stroke="#(?:f59e0b|38bdf8|475569|64748b|cbd5e1)"/gi, 'stroke="#52525b"');
   return s;
 }
 
@@ -58,6 +87,7 @@ async function buildCw1945() {
       .replace(/<\/svg>\s*$/i, '')
       .replace(/<defs[^>]*>[\s\S]*?<\/defs>/i, '')
       .replace(/<style[^>]*>[\s\S]*?<\/style>/gi, ''),
+    { is1961: false },
   );
 
   // Subtle Germany DEM relief underneath main map zone
@@ -89,23 +119,23 @@ async function buildCw1945() {
     ${mapLabel(ox + 889 * sc, oy + 455 * sc + 36, 'THREE WESTERN AIR CORRIDORS', { size: 28, weight: 900, fill: '#ffffff', halo: '#111111', haloW: 0 })}
 
     <!-- Main Map Country & Zone Labels (ALL >= 28px!) -->
-    ${mapLabel(...pt(196, 232), 'BRITISH ZONE', { size: 32, weight: 900, halo: '#dde2e8', haloW: 8, sub: 'Ruhr & NW', subSize: 28 })}
-    ${mapLabel(...pt(336, 332), 'SOVIET ZONE', { size: 32, weight: 900, halo: '#f3f4f6', haloW: 8, sub: '(SBZ / East)', subSize: 28 })}
-    ${mapLabel(...pt(248, 466), 'AMERICAN ZONE', { size: 31, weight: 900, halo: '#f6f7f9', haloW: 8, sub: 'Bavaria & Hesse', subSize: 28 })}
-    ${mapLabel(...pt(126, 404), 'FRENCH', { size: 29, weight: 900, halo: '#f5f6f8', haloW: 7, sub: 'ZONE', subSize: 28 })}
+    ${mapLabel(...pt(210, 268), 'BRITISH ZONE', { size: 30, weight: 900, halo: '#dde2e8', haloW: 8, sub: 'Ruhr & NW', subSize: 28 })}
+    ${mapLabel(...pt(336, 362), 'SOVIET ZONE', { size: 30, weight: 900, halo: '#f3f4f6', haloW: 8, sub: '(SBZ / East)', subSize: 28 })}
+    ${mapLabel(...pt(256, 488), 'AMERICAN ZONE', { size: 30, weight: 900, halo: '#f6f7f9', haloW: 8, sub: 'Bavaria & Hesse', subSize: 28 })}
+    ${mapLabel(...pt(122, 434), 'FRENCH', { size: 29, weight: 900, halo: '#f5f6f8', haloW: 7, sub: 'ZONE', subSize: 28 })}
     ${mapLabel(...pt(554, 240), 'POLAND', { size: 34, weight: 900, halo: '#f7f8fa', haloW: 8, sub: '(Oder–Neisse 1945)', subSize: 28 })}
     ${mapLabel(...pt(496, 444), 'CZECHOSLOVAKIA', { size: 28, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
     ${mapLabel(...pt(40, 355), 'FRANCE', { size: 28, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
     ${mapLabel(...pt(175, 118), 'North Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(418, 92), 'Baltic Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
 
-    <!-- Key Main-Map Cities (minimal, clean, >= 28px) -->
-    ${cityDot(...pt(244, 152), 'Hamburg', { dx: 16, dy: -10, anchor: 'start', size: 28 })}
-    ${cityDot(...pt(184, 192), 'Bremen', { dx: -16, dy: 8, anchor: 'end', size: 28 })}
-    ${cityDot(...pt(144, 344), 'Bonn', { dx: 16, dy: 10, anchor: 'start', size: 28 })}
-    ${cityDot(...pt(204, 396), 'Frankfurt', { dx: 16, dy: 10, anchor: 'start', size: 28 })}
-    ${cityDot(...pt(286, 518), 'Munich', { dx: 16, dy: 10, anchor: 'start', size: 28 })}
-    ${cityDot(...pt(368, 224), 'Berlin (4-Power)', { dx: 16, dy: -18, anchor: 'start', size: 29, star: true })}
+    <!-- Key Main-Map Cities (exact verified source-SVG coords, >= 28px) -->
+    ${cityDot(...pt(248.9, 198.5), 'Hamburg', { dx: 16, dy: -8, anchor: 'start', size: 28 })}
+    ${cityDot(...pt(201.6, 227.1), 'Bremen', { dx: -16, dy: 8, anchor: 'end', size: 28 })}
+    ${cityDot(...pt(124.8, 375.2), 'Bonn', { dx: 16, dy: 8, anchor: 'start', size: 28 })}
+    ${cityDot(...pt(187.5, 419.3), 'Frankfurt', { dx: 16, dy: 10, anchor: 'start', size: 28 })}
+    ${cityDot(...pt(306.8, 550.6), 'Munich', { dx: 16, dy: 10, anchor: 'start', size: 28 })}
+    ${cityDot(...pt(381.4, 266.4), 'Berlin (4-Power)', { dx: 20, dy: -18, anchor: 'start', size: 29, star: true })}
 
     <!-- Berlin Inset Sector Labels -->
     ${mapLabel(...pt(808, 174), 'FRENCH', { size: 28, weight: 900, halo: '#f5f6f8' })}
@@ -113,14 +143,14 @@ async function buildCw1945() {
     ${mapLabel(...pt(824, 356), 'AMERICAN', { size: 28, weight: 900, halo: '#f6f7f9' })}
     ${mapLabel(...pt(958, 240), 'SOVIET', { size: 28, weight: 900, halo: '#f3f4f6', sub: '(East)', subSize: 28 })}
 
-    <!-- Air Corridors Inset Labels -->
-    ${mapLabel(...pt(792, 536), 'Hamburg', { size: 28, weight: 800, anchor: 'end', halo: '#f7f8fa' })}
-    ${mapLabel(...pt(792, 586), 'Hanover', { size: 28, weight: 800, anchor: 'end', halo: '#f7f8fa' })}
-    ${mapLabel(...pt(784, 636), 'Frankfurt', { size: 28, weight: 800, anchor: 'end', halo: '#f7f8fa' })}
-    ${mapLabel(...pt(978, 562), 'Berlin', { size: 29, weight: 900, anchor: 'start', halo: '#f3f4f6' })}
+    <!-- Air Corridors Inset exact endpoints -->
+    ${cityDot(...pt(848.6, 486.8), 'Hamburg', { dx: -14, dy: 10, anchor: 'end', r: 5, size: 28 })}
+    ${cityDot(...pt(839.5, 544.7), 'Hanover', { dx: -14, dy: 8, anchor: 'end', r: 5, size: 28 })}
+    ${cityDot(...pt(803.9, 646.0), 'Frankfurt', { dx: -14, dy: -4, anchor: 'end', r: 5, size: 28 })}
+    ${cityDot(...pt(949.5, 536.9), 'Berlin', { dx: 16, dy: 8, anchor: 'start', r: 6, size: 29 })}
 
     ${titleCartouche({ x: 34, y: 34, w: 660, h: 138, kicker: 'FEB–AUG 1945 · YALTA & POTSDAM', title: 'Four-Zone Germany & Berlin', sub: 'West Berlin lay 100 miles inside Soviet Zone', kickerSize: 28, titleSize: 40, subSize: 28 })}
-    ${compassEngraved(W - 88, 114, 34)}
+    ${compassEngraved(Math.round(ox + 638 * sc), 78, 34)}
   </g>
   ${keyStrip({
     y: MAP_BOT, w: W - 24, h: H - MAP_BOT - 12, cols: 3, fontSize: 28, rowStep: 48,
@@ -296,6 +326,7 @@ async function buildCw1961() {
   const defsInner = defsMatch ? defsMatch[1].replace(/<filter[\s\S]*?<\/filter>/gi, '') : '';
   const body = cwInnerToMono(
     stripped.replace(/<svg[^>]*>/i, '').replace(/<\/svg>\s*$/i, '').replace(/<defs[^>]*>[\s\S]*?<\/defs>/i, '').replace(/<style[^>]*>[\s\S]*?<\/style>/gi, ''),
+    { is1961: true },
   );
   const sc = Math.min((W - 24) / 1080, (MAP_BOT - 12) / 608);
   const ox = 12 + ((W - 24) - 1080 * sc) / 2;
@@ -303,13 +334,23 @@ async function buildCw1961() {
   const pt = (sx, sy) => [ox + sx * sc, oy + sy * sc];
 
   const pins = [
-    { n: 1, sx: 500, sy: 256, dark: true, label: 'Brandenburg Gate', sub: 'Sealed 13 Aug 1961' },
-    { n: 2, sx: 534, sy: 214, dark: true, label: 'Bernauer Straße', sub: 'Window jumps & tunnels' },
-    { n: 3, sx: 510, sy: 292, dark: true, label: 'Checkpoint Charlie', sub: 'Oct 1961 tank standoff' },
-    { n: 4, sx: 468, sy: 332, dark: false, label: 'Rathaus Schöneberg', sub: 'JFK “Ich bin ein Berliner”' },
-    { n: 5, sx: 526, sy: 368, dark: true, label: 'Tempelhof Airfield', sub: 'US sector & refugee flights' },
-    { n: 6, sx: 274, sy: 486, dark: false, label: 'Glienicke Bridge', sub: 'Potsdam / GDR border' },
+    { n: 1, tx: 509.6, ty: 352.9, bx: 470, by: 340, dark: true, label: 'Brandenburg Gate', sub: 'Sealed 13 Aug 1961' },
+    { n: 2, tx: 522.1, ty: 322.4, bx: 548, by: 300, dark: true, label: 'Bernauer Straße', sub: 'Window jumps & tunnels' },
+    { n: 3, tx: 521.6, ty: 366.6, bx: 562, by: 376, dark: true, label: 'Checkpoint Charlie', sub: 'Oct 1961 tank standoff' },
+    { n: 4, tx: 478.4, ty: 401.2, bx: 444, by: 412, dark: false, label: 'Rathaus Schöneberg', sub: 'JFK “Ich bin ein Berliner”' },
+    { n: 5, tx: 532.5, ty: 419.8, bx: 536, by: 432, dark: true, label: 'Tempelhof Airfield', sub: 'US sector & refugee flights' },
+    { n: 6, tx: 214.5, ty: 532.4, bx: 214.5, by: 532.4, dark: false, label: 'Glienicke Bridge', sub: 'Potsdam / GDR border' },
   ];
+
+  const renderCw61Pins = pins.map((p) => {
+    const [tx, ty] = pt(p.tx, p.ty);
+    const [bx, by] = pt(p.bx, p.by);
+    const dist = Math.hypot(bx - tx, by - ty);
+    const tick = dist > 4
+      ? `<line x1="${tx.toFixed(1)}" y1="${ty.toFixed(1)}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}" stroke="#111111" stroke-width="2.6"/><circle cx="${tx.toFixed(1)}" cy="${ty.toFixed(1)}" r="6" fill="#111111" stroke="#ffffff" stroke-width="2.2"/>`
+      : '';
+    return tick + pinBadge(bx, by, p.n, { r: 22, dark: p.dark, fontSize: 25 });
+  }).join('');
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">
@@ -331,7 +372,7 @@ async function buildCw1961() {
     ${mapLabel(...pt(100, 312), '← Hanover Corridor', { size: 25, weight: 800, fill: '#27272a', halo: '#f6f7f9', anchor: 'start' })}
     ${mapLabel(...pt(120, 560), '← Frankfurt Corridor', { size: 25, weight: 800, fill: '#27272a', halo: '#f6f7f9', anchor: 'start' })}
     ${mapLabel(...pt(546, 594), '155 KM BERLIN WALL ENCIRCLEMENT RING (13 AUG 1961)', { size: 25, weight: 900, halo: '#f6f7f9' })}
-    ${pins.map((p) => pinBadge(...pt(p.sx, p.sy), p.n, { r: 22, dark: p.dark, fontSize: 25 })).join('')}
+    ${renderCw61Pins}
     ${titleCartouche({ x: 34, y: 30, w: 500, h: 122, kicker: '13 AUG 1961 · BERLIN CRISIS', title: 'The Berlin Wall', sub: '43 km inner wall · 155 km ring', titleSize: 36 })}
     ${compassEngraved(W - 78, 78, 34)}
   </g>
@@ -488,7 +529,7 @@ async function buildCw1979() {
     ${mapLabel(...pt(47.2, 27.6), 'SAUDI', { size: 25, weight: 700, fill: '#52525b', halo: '#ffffff', sub: 'ARABIA', subSize: 25 })}
     ${mapLabel(...pt(63.2, 20.6), 'Arabian Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
 
-    ${cityDot(...pt(69.2, 34.5), 'Kabul', { dx: 0, dy: -28, anchor: 'middle', star: true, size: 26, sub: 'Amin killed', subSize: 25 })}
+    ${cityDot(...pt(69.2, 34.5), 'Kabul', { dx: 24, dy: -36, anchor: 'start', star: true, size: 26, sub: 'Amin killed', subSize: 25 })}
     ${cityDot(...pt(62.2, 34.3), 'Herat', { dx: -16, dy: 6, anchor: 'end', size: 25 })}
     ${cityDot(...pt(65.7, 31.6), 'Kandahar', { dx: -14, dy: 28, anchor: 'end', size: 25 })}
     ${cityDot(...pt(71.5, 34.0), 'Peshawar', { dx: 18, dy: 8, anchor: 'start', size: 25 })}
