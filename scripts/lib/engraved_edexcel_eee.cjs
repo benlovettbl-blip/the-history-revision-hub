@@ -14,7 +14,40 @@ const gis = require('../gis_atlas_helper.cjs');
 const kit = require('./engraved_edexcel_kit.cjs');
 
 const { ROOT, d3Geo, cleanPath, engravedDefs, doubleNeatline, titleCartouche, scaleBar, pinBadge, mapLabel, cityDot, keyStrip, compassEngraved, safeReliefBase64, stripTextAndChrome, ospreyArrow } = kit;
-const { loadWorld50mWith1991Crimea } = gis;
+const { loadWorld50mWith1991Crimea, rewindForD3 } = gis;
+
+let _cachedTudorIreland = null;
+function splitUkToGb(ukFeat) {
+  if (!ukFeat || !ukFeat.geometry) return ukFeat;
+  const polys = ukFeat.geometry.type === 'Polygon' ? [ukFeat.geometry.coordinates] : ukFeat.geometry.coordinates;
+  const gbPolys = polys.filter((poly) => {
+    const ring = poly[0];
+    const maxLon = Math.max(...ring.map((p) => p[0]));
+    const maxLat = Math.max(...ring.map((p) => p[1]));
+    return !(maxLon < -5.2 && maxLat < 55.45);
+  });
+  return { type: 'Feature', properties: { name: 'Great Britain' }, geometry: { type: 'MultiPolygon', coordinates: gbPolys } };
+}
+function getTudorIrelandFeat() {
+  if (_cachedTudorIreland) return _cachedTudorIreland;
+  const landTopo = JSON.parse(fs.readFileSync(path.join(ROOT, 'node_modules/world-atlas/land-50m.json'), 'utf8'));
+  const land = rewindForD3(topojson.feature(landTopo, landTopo.objects.land));
+  const geoms = land.features ? land.features.map((f) => f.geometry) : [land.geometry];
+  const irPolys = [];
+  for (const g of geoms) {
+    const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    for (const poly of polys) {
+      const ring = poly[0];
+      const lons = ring.map((p) => p[0]);
+      const lats = ring.map((p) => p[1]);
+      if (Math.min(...lons) > -11.5 && Math.max(...lons) < -5.2 && Math.min(...lats) > 51.0 && Math.max(...lats) < 55.6) {
+        irPolys.push(poly);
+      }
+    }
+  }
+  _cachedTudorIreland = rewindForD3({ type: 'Feature', properties: { name: 'Ireland (16th c.)' }, geometry: { type: 'MultiPolygon', coordinates: irPolys } });
+  return _cachedTudorIreland;
+}
 
 // =========================================================================
 // 1. EEE 1558 — FOREIGN THREATS ON ACCESSION (1820×1120, Upright 182mm)
@@ -28,8 +61,8 @@ async function buildEee1558() {
   const pt = (lo, la) => rawProj([lo, la]);
   const clean = (g, step = 0.7) => cleanPath(pathGen(g), step);
 
-  const uk = featureCountry('United Kingdom');
-  const ire = featureCountry('Ireland');
+  const gbFeat = splitUkToGb(featureCountry('United Kingdom'));
+  const ire = getTudorIrelandFeat();
   const fra = featureCountry('France');
   const esp = featureCountry('Spain');
   const ned = ['Belgium', 'Netherlands', 'Luxembourg'].map((n) => featureCountry(n)).filter(Boolean);
@@ -42,9 +75,9 @@ async function buildEee1558() {
     outW: 720, outH: 380, zFactor: 2.3, refLat: 50,
   });
 
-  // Scotland clip polygon (north of Anglo-Scottish border)
-  const scotPoly = gis.rewindForD3({ type: 'Polygon', coordinates: [[[-10, 54.6], [-4.8, 54.6], [-2.0, 55.78], [1, 56], [1, 61], [-10, 61], [-10, 54.6]]] });
-  const ukD = uk ? clean(uk, 0.5) : '';
+  // Scotland clip polygon (north of Anglo-Scottish border, strictly Great Britain only)
+  const scotPoly = rewindForD3({ type: 'Polygon', coordinates: [[[-5.25, 54.6], [-4.8, 54.6], [-2.0, 55.78], [1, 56], [1, 61], [-10, 61], [-10, 55.45], [-5.25, 55.45], [-5.25, 54.6]]] });
+  const gbD = gbFeat ? clean(gbFeat, 0.5) : '';
 
   const pins = [
     { n: 1, lo: -3.19, la: 55.95, dark: true, label: 'Edinburgh & Leith', sub: 'French troops · Jul 1560 Treaty' },
@@ -59,7 +92,7 @@ async function buildEee1558() {
   <defs>
     ${engravedDefs('e58')}
     <clipPath id="e58_clip"><rect x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}"/></clipPath>
-    <clipPath id="e58_uk"><path d="${ukD}"/></clipPath>
+    <clipPath id="e58_gb"><path d="${gbD}"/></clipPath>
   </defs>
   <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff"/>
   <rect x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" fill="url(#e58_sea)"/>
@@ -69,9 +102,9 @@ async function buildEee1558() {
     ${fra ? `<path d="${clean(fra)}" fill="url(#e58_hatch45)" stroke="#111111" stroke-width="1.8"/>` : ''}
     ${esp ? `<path d="${clean(esp)}" fill="url(#e58_dotsLight)" stroke="#111111" stroke-width="1.8"/>` : ''}
     ${ned.map((f) => `<path d="${clean(f)}" fill="#cfd5de" stroke="#111111" stroke-width="1.6"/>`).join('')}
-    <path d="${ukD}" fill="#dde2e8" stroke="#111111" stroke-width="2.0"/>
-    <g clip-path="url(#e58_uk)"><path d="${clean(scotPoly, 0.5)}" fill="url(#e58_hatchNeg45)" stroke="#111111" stroke-width="2.4"/></g>
-    <path d="${ukD}" fill="none" stroke="#111111" stroke-width="1.8"/>
+    <path d="${gbD}" fill="#dde2e8" stroke="#111111" stroke-width="2.0"/>
+    <g clip-path="url(#e58_gb)"><path d="${clean(scotPoly, 0.5)}" fill="url(#e58_hatchNeg45)" stroke="#111111" stroke-width="2.4"/></g>
+    <path d="${gbD}" fill="none" stroke="#111111" stroke-width="1.8"/>
     ${reliefB64 ? `<image href="data:image/png;base64,${reliefB64}" x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" preserveAspectRatio="none" opacity="0.22" style="mix-blend-mode:multiply;"/>` : ''}
 
     <!-- Auld Alliance sea pincer arrow (France -> Leith) -->
@@ -80,12 +113,12 @@ async function buildEee1558() {
     <path d="M${pt(-0.1, 51.5)[0].toFixed(1)},${pt(-0.1, 51.5)[1].toFixed(1)} L${pt(4.4, 51.2)[0].toFixed(1)},${pt(4.4, 51.2)[1].toFixed(1)}" fill="none" stroke="#111111" stroke-width="4.2" stroke-dasharray="9,6"/>
 
     ${mapLabel(...pt(-1.9, 52.8), 'ENGLAND', { size: 28, weight: 900, halo: '#dde2e8' })}
-    ${mapLabel(...pt(-4.8, 57.7), 'SCOTLAND', { size: 26, weight: 900, halo: '#f5f6f8', sub: '(Mary of Guise)', subSize: 25 })}
+    ${mapLabel(...pt(-5.2, 58.1), 'SCOTLAND', { size: 26, weight: 900, halo: '#f5f6f8', haloW: 8, sub: '(Mary of Guise)', subSize: 25 })}
     ${mapLabel(...pt(-7.8, 53.3), 'IRELAND', { size: 25, weight: 700, fill: '#52525b', halo: '#f1f3f6' })}
     ${mapLabel(...pt(2.4, 46.6), 'FRANCE', { size: 32, weight: 900, halo: '#f3f4f6', haloW: 8, sub: '(Henry II / Guise)', subSize: 25 })}
-    ${mapLabel(...pt(-3.6, 42.6), 'SPAIN', { size: 30, weight: 900, halo: '#f6f7f9', haloW: 8 })}
+    ${mapLabel(...pt(-3.9, 41.6), 'SPAIN', { size: 30, weight: 900, halo: '#f6f7f9', haloW: 8 })}
     ${mapLabel(...pt(10.0, 50.6), 'HOLY ROMAN', { size: 25, weight: 700, fill: '#52525b', halo: '#f7f8fa', sub: 'EMPIRE', subSize: 25 })}
-    ${mapLabel(...pt(-7.5, 48.0), 'Atlantic Ocean', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
+    ${mapLabel(...pt(-9.2, 48.0), 'Atlantic Ocean', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(3.8, 55.2), 'North Sea', { size: 27, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
 
     ${cityDot(...pt(-0.12, 51.51), 'London', { dx: -16, dy: 12, anchor: 'end', size: 25 })}
@@ -118,11 +151,11 @@ async function buildEee1569() {
   const pt = (lo, la) => rawProj([lo, la]);
   const clean = (g, step = 0.6) => cleanPath(pathGen(g), step);
 
-  const uk = featureCountry('United Kingdom');
-  const ire = featureCountry('Ireland');
-  const ukD = uk ? clean(uk, 0.5) : '';
-  const scotPoly = gis.rewindForD3({ type: 'Polygon', coordinates: [[[-10, 54.6], [-4.8, 54.6], [-2.0, 55.78], [2, 56], [2, 60], [-10, 60], [-10, 54.6]]] });
-  const heartland = gis.rewindForD3({ type: 'Polygon', coordinates: [[[-2.4, 54.95], [-1.0, 54.85], [-0.5, 54.05], [-1.6, 53.75], [-2.35, 54.35], [-2.4, 54.95]]] });
+  const gbFeat = splitUkToGb(featureCountry('United Kingdom'));
+  const ire = getTudorIrelandFeat();
+  const gbD = gbFeat ? clean(gbFeat, 0.5) : '';
+  const scotPoly = rewindForD3({ type: 'Polygon', coordinates: [[[-5.25, 54.6], [-4.8, 54.6], [-2.0, 55.78], [2, 56], [2, 60], [-10, 60], [-10, 55.45], [-5.25, 55.45], [-5.25, 54.6]]] });
+  const heartland = rewindForD3({ type: 'Polygon', coordinates: [[[-2.4, 54.95], [-1.0, 54.85], [-0.5, 54.05], [-1.6, 53.75], [-2.35, 54.35], [-2.4, 54.95]]] });
 
   const reliefB64 = await safeReliefBase64({
     z: 6, lonMin: -6.8, latMin: 51.8, lonMax: 2.6, latMax: 56.4,
@@ -144,18 +177,18 @@ async function buildEee1569() {
   <defs>
     ${engravedDefs('e69')}
     <clipPath id="e69_clip"><rect x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}"/></clipPath>
-    <clipPath id="e69_uk"><path d="${ukD}"/></clipPath>
+    <clipPath id="e69_gb"><path d="${gbD}"/></clipPath>
   </defs>
   <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff"/>
   <rect x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" fill="url(#e69_sea)"/>
   <g clip-path="url(#e69_clip)">
     ${ire ? `<path d="${clean(ire)}" fill="#f7f8fa" stroke="#71717a" stroke-width="1.4"/>` : ''}
-    <path d="${ukD}" fill="#dde2e8" stroke="#111111" stroke-width="2.0"/>
-    <g clip-path="url(#e69_uk)">
+    <path d="${gbD}" fill="#dde2e8" stroke="#111111" stroke-width="2.0"/>
+    <g clip-path="url(#e69_gb)">
       <path d="${clean(scotPoly, 0.5)}" fill="url(#e69_dotsLight)" stroke="#111111" stroke-width="2.4"/>
       <path d="${clean(heartland, 0.5)}" fill="url(#e69_hatch45)" stroke="#111111" stroke-width="2.2" stroke-dasharray="8,4"/>
     </g>
-    <path d="${ukD}" fill="none" stroke="#111111" stroke-width="1.8"/>
+    <path d="${gbD}" fill="none" stroke="#111111" stroke-width="1.8"/>
     ${reliefB64 ? `<image href="data:image/png;base64,${reliefB64}" x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" preserveAspectRatio="none" opacity="0.24" style="mix-blend-mode:multiply;"/>` : ''}
 
     <!-- Rebel advance south & royal counter-march north -->
@@ -164,11 +197,12 @@ async function buildEee1569() {
     <!-- Mary moved Tutbury -> Coventry -->
     <path d="M${pt(-1.69, 52.86)[0].toFixed(1)},${pt(-1.69, 52.86)[1].toFixed(1)} L${pt(-1.52, 52.41)[0].toFixed(1)},${pt(-1.52, 52.41)[1].toFixed(1)}" fill="none" stroke="#111111" stroke-width="4.5" stroke-dasharray="8,5"/>
 
-    ${mapLabel(...pt(-3.9, 55.65), 'SCOTLAND', { size: 30, weight: 900, halo: '#f6f7f9', haloW: 8, sub: '(Regent Moray)', subSize: 25 })}
+    ${mapLabel(...pt(-3.55, 55.60), 'SCOTLAND', { size: 30, weight: 900, halo: '#f6f7f9', haloW: 8, sub: '(Regent Moray)', subSize: 25 })}
     ${mapLabel(...pt(-0.35, 52.85), 'ENGLAND', { size: 29, weight: 900, halo: '#dde2e8', haloW: 8 })}
+    ${mapLabel(...pt(-7.4, 53.7), 'IRELAND', { size: 25, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
     ${mapLabel(...pt(-4.1, 54.05), 'Irish Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(0.7, 54.85), 'North Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
-    ${mapLabel(...pt(-2.35, 54.42), 'HEARTLAND', { size: 25, weight: 800, anchor: 'end', halo: '#dde2e8', haloW: 7 })}
+    ${mapLabel(...pt(-2.55, 54.35), 'HEARTLAND', { size: 25, weight: 800, anchor: 'end', halo: '#dde2e8', haloW: 7 })}
 
     ${cityDot(...pt(-1.69, 52.86), 'Tutbury', { dx: -16, dy: 8, anchor: 'end', size: 25 })}
     ${cityDot(...pt(-1.52, 52.41), 'Coventry', { dx: -16, dy: 8, anchor: 'end', size: 25 })}
@@ -197,8 +231,8 @@ async function buildEee1588() {
   const pt = (lo, la) => rawProj([lo, la]);
   const clean = (g, step = 0.7) => cleanPath(pathGen(g), step);
 
-  const uk = featureCountry('United Kingdom');
-  const ire = featureCountry('Ireland');
+  const gbFeat = splitUkToGb(featureCountry('United Kingdom'));
+  const ire = getTudorIrelandFeat();
   const esp = featureCountry('Spain');
   const bel = featureCountry('Belgium');
   const nld = featureCountry('Netherlands');
@@ -211,7 +245,7 @@ async function buildEee1588() {
     outW: 720, outH: 380, zFactor: 2.3, refLat: 52,
   });
 
-  const advance = { type: 'LineString', coordinates: [[-8.4, 43.4], [-6.2, 47.0], [-5.2, 49.9], [-2.5, 50.3], [1.85, 50.96]] };
+  const advance = { type: 'LineString', coordinates: [[-8.4, 43.4], [-6.2, 47.0], [-5.2, 49.9], [-2.5, 50.3], [2.13, 51.00]] };
   const retreat = { type: 'LineString', coordinates: [[2.13, 51.0], [2.4, 53.5], [1.8, 56.2], [-1.0, 59.5], [-4.5, 60.0], [-8.8, 58.2], [-11.4, 54.8], [-11.8, 51.0], [-9.2, 46.5], [-3.8, 43.46]] };
   const wrecks = [[-8.9, 55.2], [-10.0, 54.2], [-10.5, 52.8], [-9.7, 51.9], [-6.1, 56.4]];
 
@@ -219,10 +253,10 @@ async function buildEee1588() {
     { n: 1, lo: -8.4, la: 43.4, dark: true, label: 'Corunna (Jul 1588)', sub: '130 ships & 30,000 men' },
     { n: 2, lo: -4.8, la: 49.9, dark: true, label: 'Lizard & Plymouth', sub: '29–31 Jul · crescent sighted' },
     { n: 3, lo: -1.8, la: 50.4, dark: true, label: 'Portland & IoW (2–4 Aug)', sub: 'Solent blocked; pushed east' },
-    { n: 4, lo: 1.85, la: 50.96, dark: true, label: 'Calais & Dunkirk (7–8 Aug)', sub: '8 fireships; Parma trapped' },
-    { n: 5, lo: 3.6, la: 52.3, dark: false, label: 'Gravelines (8 Aug 1588)', sub: 'Broadsides shatter fleet' },
+    { n: 4, lo: 1.55, la: 50.85, dark: true, label: 'Calais & Dunkirk (7–8 Aug)', sub: '8 fireships; Parma trapped' },
+    { n: 5, lo: 2.48, la: 51.32, dark: false, label: 'Gravelines (8 Aug 1588)', sub: 'Broadsides shatter fleet' },
     { n: 6, lo: -1.5, la: 59.6, dark: true, label: 'Fair Isle Gales', sub: '“Protestant Wind” north' },
-    { n: 7, lo: -11.5, la: 54.4, dark: false, label: '25+ Wrecks (~65 Lost)', sub: 'Scotland & Ireland coasts' },
+    { n: 7, lo: -12.3, la: 54.4, dark: false, label: '25+ Wrecks (~65 Lost)', sub: 'Scotland & Ireland coasts' },
   ];
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
@@ -239,7 +273,7 @@ async function buildEee1588() {
     ${bel ? `<path d="${clean(bel)}" fill="url(#e88_hatch45)" stroke="#111111" stroke-width="1.8"/>` : ''}
     ${nld ? `<path d="${clean(nld)}" fill="url(#e88_hatchNeg45)" stroke="#111111" stroke-width="1.6"/>` : ''}
     ${ire ? `<path d="${clean(ire)}" fill="#f1f3f6" stroke="#52525b" stroke-width="1.5"/>` : ''}
-    ${uk ? `<path d="${clean(uk)}" fill="#dde2e8" stroke="#111111" stroke-width="2.0"/>` : ''}
+    ${gbFeat ? `<path d="${clean(gbFeat)}" fill="#dde2e8" stroke="#111111" stroke-width="2.0"/>` : ''}
     ${reliefB64 ? `<image href="data:image/png;base64,${reliefB64}" x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" preserveAspectRatio="none" opacity="0.22" style="mix-blend-mode:multiply;"/>` : ''}
 
     <path d="${clean(retreat, 0.7)}" fill="none" stroke="#ffffff" stroke-width="9"/>
@@ -248,14 +282,14 @@ async function buildEee1588() {
     <path d="${clean(advance, 0.6)}" fill="none" stroke="#000000" stroke-width="5.2"/>
     ${wrecks.map(([lo, la]) => { const [wx, wy] = pt(lo, la); return `<g transform="translate(${wx.toFixed(1)},${wy.toFixed(1)})"><circle r="10" fill="#fff" stroke="#111" stroke-width="2"/><line x1="-6" y1="-6" x2="6" y2="6" stroke="#111" stroke-width="3"/><line x1="6" y1="-6" x2="-6" y2="6" stroke="#111" stroke-width="3"/></g>`; }).join('')}
 
-    ${mapLabel(...pt(-1.4, 53.5), 'ENGLAND', { size: 28, weight: 900, halo: '#dde2e8' })}
+    ${mapLabel(...pt(-1.8, 53.6), 'ENGLAND', { size: 28, weight: 900, halo: '#dde2e8' })}
     ${mapLabel(...pt(-4.2, 56.9), 'SCOTLAND', { size: 26, weight: 800, halo: '#dde2e8' })}
-    ${mapLabel(...pt(-8.1, 52.9), 'IRELAND', { size: 25, weight: 800, halo: '#f1f3f6' })}
+    ${mapLabel(...pt(-8.4, 52.8), 'IRELAND', { size: 25, weight: 800, halo: '#f1f3f6' })}
     ${mapLabel(...pt(-3.9, 41.2), 'SPAIN (Philip II)', { size: 28, weight: 900, halo: '#f3f4f6', haloW: 8 })}
     ${mapLabel(...pt(2.6, 46.8), 'FRANCE', { size: 28, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
-    ${mapLabel(...pt(6.6, 54.3), 'North Sea', { size: 27, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
+    ${mapLabel(...pt(4.5, 55.0), 'North Sea', { size: 27, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(-14.2, 48.0), 'Atlantic', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4, sub: 'Ocean', subSize: 26 })}
-    ${cityDot(...pt(-3.8, 43.46), 'Santander (~67 return)', { dx: 18, dy: 8, anchor: 'start', size: 25 })}
+    ${cityDot(...pt(-3.8, 43.46), 'Santander', { dx: 16, dy: -16, anchor: 'start', size: 25, sub: '(~67 return)', subSize: 25 })}
 
     ${pins.map((p) => pinBadge(...pt(p.lo, p.la), p.n, { r: 21, dark: p.dark, fontSize: 25 })).join('')}
 
@@ -347,13 +381,15 @@ async function buildEeeVirginia() {
     ${mapLabel(...pt(166, 200), '“VIRGINIA”', { size: 36, weight: 900, halo: '#f7f8fa', haloW: 8, sub: '(Algonquin Lands)', subSize: 28 })}
     ${mapLabel(...pt(548, 250), 'Western', { size: 30, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4, sub: 'Atlantic Ocean', subSize: 28 })}
     ${mapLabel(...pt(330, 326), 'Albemarle', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
-    ${mapLabel(...pt(510, 412), 'Outer Banks', { size: 28, weight: 800, fill: '#27272a', halo: '#f3f5f8', haloW: 6 })}
+    <line x1="${pt(438, 434)[0].toFixed(1)}" y1="${pt(438, 434)[1].toFixed(1)}" x2="${pt(404, 434)[0].toFixed(1)}" y2="${pt(404, 434)[1].toFixed(1)}" stroke="#27272a" stroke-width="2.6"/>
+    <circle cx="${pt(404, 434)[0].toFixed(1)}" cy="${pt(404, 434)[1].toFixed(1)}" r="5.5" fill="#27272a" stroke="#ffffff" stroke-width="2"/>
+    ${mapLabel(...pt(444, 434), 'Outer Banks', { size: 28, weight: 800, fill: '#27272a', halo: '#f3f5f8', haloW: 6, anchor: 'start' })}
     ${cityDot(...pt(230.0, 473.4), 'Secotan', { dx: -16, dy: 8, anchor: 'end', size: 28 })}
 
     <!-- Right Inset Labels (exact verified source-SVG coords, >= 28px = 7.94pt!) -->
-    ${cityDot(...pt(1010.2, 165.6), 'Plymouth', { dx: -16, dy: 4, anchor: 'end', size: 28, sub: '(1588 Armada Delay)', subSize: 28 })}
-    ${mapLabel(...pt(1019.5, 224), 'SPAIN', { size: 28, weight: 900, halo: '#f7f8fa' })}
-    ${cityDot(...pt(975.9, 268.8), 'Canary Is.', { dx: -14, dy: 6, anchor: 'end', size: 28 })}
+    ${cityDot(...pt(1010.2, 165.6), 'Plymouth', { dx: -22, dy: 4, anchor: 'end', size: 28, sub: '(1588 Armada Delay)', subSize: 28 })}
+    ${mapLabel(...pt(1022, 232), 'SPAIN', { size: 28, weight: 900, halo: '#f7f8fa' })}
+    ${cityDot(...pt(975.9, 268.8), 'Canary Is.', { dx: -20, dy: 6, anchor: 'end', size: 28 })}
     ${cityDot(...pt(931.2, 219.7), 'Azores', { dx: -14, dy: -8, anchor: 'end', size: 28 })}
     ${cityDot(...pt(747.2, 232.9), 'Roanoke', { dx: 16, dy: 24, anchor: 'start', size: 28 })}
     ${mapLabel(...pt(896, 332), '← NE Trade Winds', { size: 28, weight: 800, halo: '#f3f5f8', haloW: 5 })}

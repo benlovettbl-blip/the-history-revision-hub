@@ -18,6 +18,9 @@ const kit = require('./engraved_edexcel_kit.cjs');
 const { ROOT, d3Geo, cleanPath, engravedDefs, doubleNeatline, doubleNeatlineRect, titleCartouche, scaleBar, pinBadge, mapLabel, cityDot, keyStrip, compassEngraved, safeReliefBase64, stripTextAndChrome, geoKmToPx, ospreyArrow, replaceGroupById } = kit;
 const { loadWorld50mWith1991Crimea, rewindForD3 } = gis;
 
+const IGB_COORDS = [[10.89, 53.97], [10.76, 53.78], [10.86, 53.50], [10.69, 53.37], [11.20, 53.12], [11.56, 53.03], [11.20, 52.87], [10.95, 52.60], [11.06, 52.23], [10.62, 51.80], [10.12, 51.35], [10.22, 51.00], [9.90, 50.85], [10.02, 50.52], [10.50, 50.25], [11.30, 50.45], [11.88, 50.42], [12.10, 50.32]];
+const GDR_POLY_GEO = rewindForD3({ type: 'Polygon', coordinates: [[...IGB_COORDS, [12.35, 50.05], [16.5, 50.05], [16.5, 55.6], [10.75, 55.6], [10.89, 53.97]]] });
+
 // -------------------------------------------------------------------------
 // Helper: clean monochrome swap for extracted verified Germany/Berlin vector SVG
 // -------------------------------------------------------------------------
@@ -126,7 +129,7 @@ async function buildCw1945() {
     ${mapLabel(...pt(554, 240), 'POLAND', { size: 34, weight: 900, halo: '#f7f8fa', haloW: 8, sub: '(Oder–Neisse 1945)', subSize: 28 })}
     ${mapLabel(...pt(496, 444), 'CZECHOSLOVAKIA', { size: 28, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
     ${mapLabel(...pt(40, 355), 'FRANCE', { size: 28, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
-    ${mapLabel(...pt(175, 118), 'North Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
+    ${mapLabel(...pt(125, 118), 'North Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(418, 92), 'Baltic Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
 
     <!-- Key Main-Map Cities (exact verified source-SVG coords, >= 28px) -->
@@ -144,7 +147,7 @@ async function buildCw1945() {
     ${mapLabel(...pt(958, 240), 'SOVIET', { size: 28, weight: 900, halo: '#f3f4f6', sub: '(East)', subSize: 28 })}
 
     <!-- Air Corridors Inset exact endpoints -->
-    ${cityDot(...pt(848.6, 486.8), 'Hamburg', { dx: -14, dy: 10, anchor: 'end', r: 5, size: 28 })}
+    ${cityDot(...pt(848.6, 486.8), 'Hamburg', { dx: -18, dy: 14, anchor: 'end', r: 5, size: 28 })}
     ${cityDot(...pt(839.5, 544.7), 'Hanover', { dx: -14, dy: 8, anchor: 'end', r: 5, size: 28 })}
     ${cityDot(...pt(803.9, 646.0), 'Frankfurt', { dx: -14, dy: -4, anchor: 'end', r: 5, size: 28 })}
     ${cityDot(...pt(949.5, 536.9), 'Berlin', { dx: 16, dy: 8, anchor: 'start', r: 6, size: 29 })}
@@ -159,8 +162,8 @@ async function buildCw1945() {
       { swatch: { fill: 'url(#cw_dotsLight)' }, label: 'US Zone (South)' },
       { swatch: { fill: 'url(#cw_hatchNeg45)' }, label: 'French Zone (SW)' },
       { swatch: { fill: 'url(#cw_hatch45)' }, label: 'Soviet Zone (SBZ)' },
-      { swatch: { type: 'line', stroke: '#111111', dash: '10,6' }, label: 'Oder–Neisse Line (1945)' },
-      { swatch: { type: 'line', stroke: '#111111', sw: 5 }, label: 'Allied Air Corridors' },
+      { swatch: { type: 'line', stroke: '#111111', dash: '14,7', sw: 6 }, label: 'Oder–Neisse Line (1945)' },
+      { swatch: { type: 'line', stroke: '#111111', dash: '8,5', sw: 3.5 }, label: 'Allied Air Corridors' },
     ],
   })}
   ${doubleNeatline(W, H)}
@@ -197,10 +200,8 @@ async function buildCw1955() {
 
   const deFeat = featureCountry('Germany');
   const deD = clean(deFeat, 0.5);
-  const igbCoords = [[10.89, 53.97], [10.76, 53.78], [10.86, 53.50], [10.69, 53.37], [11.20, 53.12], [11.56, 53.03], [11.20, 52.87], [10.95, 52.60], [11.06, 52.23], [10.62, 51.80], [10.12, 51.35], [10.22, 51.00], [9.90, 50.85], [10.02, 50.52], [10.50, 50.25], [11.30, 50.45], [11.88, 50.42], [12.10, 50.32]];
-  const gdrPolyGeo = rewindForD3({ type: 'Polygon', coordinates: [[...igbCoords, [12.35, 50.05], [16.5, 50.05], [16.5, 55.6], [10.75, 55.6], [10.89, 53.97]]] });
-  const gdrClipPolyD = clean(gdrPolyGeo, 0.4);
-  const igbLineD = cleanPath(pathGen({ type: 'LineString', coordinates: igbCoords }), 0.4);
+  const gdrClipPolyD = clean(GDR_POLY_GEO, 0.4);
+  const igbLineD = cleanPath(pathGen({ type: 'LineString', coordinates: IGB_COORDS }), 0.4);
 
   const natoSide = new Set(['Germany', 'Norway', 'Greece', 'Turkey']);
   const pactSide = new Set(['Czechia', 'Bulgaria', 'Albania', ...ussrNames]);
@@ -216,7 +217,7 @@ async function buildCw1955() {
   const sc500 = Math.round(geoKmToPx(rawProj, 10, 50, 500));
   const badge = (x, y, txt, dark = true) => pinBadge(x, y, txt, { r: 20, dark, fontSize: 25 });
   const [frgAx, frgAy] = pt(9.0, 50.6);
-  const [gdrAx, gdrAy] = pt(12.6, 52.8);
+  const [gdrAx, gdrAy] = pt(12.2, 51.3);
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">
@@ -263,13 +264,13 @@ async function buildCw1955() {
 
     ${mapLabel(...pt(-1.8, 53.6), 'UK', { size: 30, weight: 900, halo: '#dde2e8' })}
     ${mapLabel(...pt(2.3, 46.8), 'FRANCE', { size: 30, weight: 900, halo: '#dde2e8' })}
-    ${mapLabel(...pt(-2.4, 41.2), 'SPAIN', { size: 28, weight: 800, fill: '#3f3f46', halo: '#ffffff' })}
+    ${mapLabel(...pt(-2.6, 42.1), 'SPAIN', { size: 28, weight: 800, fill: '#3f3f46', halo: '#ffffff' })}
     ${mapLabel(...pt(12.2, 42.9), 'ITALY', { size: 28, weight: 900, halo: '#dde2e8' })}
     ${mapLabel(...pt(9.2, 59.8), 'NORWAY', { size: 27, weight: 900, halo: '#dde2e8' })}
     ${mapLabel(...pt(15.6, 58.6), 'SWEDEN', { size: 27, weight: 700, fill: '#3f3f46', halo: '#ffffff' })}
     ${mapLabel(...pt(18.0, 51.3), 'POLAND', { size: 29, weight: 900, halo: '#f3f4f6', haloW: 8 })}
     ${mapLabel(...pt(25.2, 45.9), 'ROMANIA', { size: 27, weight: 900, halo: '#f3f4f6', haloW: 8 })}
-    ${mapLabel(...pt(17.8, 44.3), 'YUGOSLAVIA', { size: 25, weight: 800, fill: '#27272a', halo: '#ffffff', sub: '(Non-Aligned)', subSize: 25 })}
+    ${mapLabel(...pt(19.0, 44.1), 'YUGOSLAVIA', { size: 25, weight: 800, fill: '#27272a', halo: '#ffffff', sub: '(Non-Aligned)', subSize: 25 })}
     ${mapLabel(...pt(23.0, 40.5), 'GREECE', { size: 26, weight: 900, halo: '#dde2e8' })}
     ${mapLabel(...pt(31.2, 40.3), 'TURKEY', { size: 27, weight: 900, halo: '#dde2e8' })}
     ${mapLabel(...pt(33.4, 55.2), 'USSR', { size: 38, weight: 900, spacing: 2, halo: '#b6bec9', haloW: 8, sub: 'Warsaw Pact HQ', subSize: 26 })}
@@ -291,13 +292,17 @@ async function buildCw1955() {
     ${compassEngraved(W - 78, 78, 34)}
   </g>
 
-  <!-- 1-6 horizontal state bar + crisp alliance legend -->
+  <!-- 1-6 horizontal state bar with true filled/hollow SVG badges matching map 1-to-1 -->
   <rect x="12" y="${MAP_BOT}" width="${W - 24}" height="56" fill="#f8fafc"/>
   <line x1="12" y1="${MAP_BOT}" x2="${W - 12}" y2="${MAP_BOT}" stroke="#111111" stroke-width="2.6"/>
   ${[
-    [36, '① Czechoslovakia'], [342, '② Austria (Neutral)'], [668, '③ Switzerland'],
-    [932, '④ Hungary'], [1174, '⑤ Bulgaria'], [1416, '⑥ Albania'],
-  ].map(([lx, lt]) => `<text x="${lx}" y="${MAP_BOT + 37}" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:25px;font-weight:800;fill:#111111;">${lt}</text>`).join('')}
+    [52, '1', true, 'Czechoslovakia'],
+    [358, '2', false, 'Austria (Neutral)'],
+    [684, '3', false, 'Switzerland'],
+    [948, '4', true, 'Hungary'],
+    [1190, '5', true, 'Bulgaria'],
+    [1432, '6', true, 'Albania'],
+  ].map(([lx, n, dark, lt]) => `<circle cx="${lx}" cy="${MAP_BOT + 28}" r="16" fill="${dark ? '#111111' : '#ffffff'}" stroke="#111111" stroke-width="2.4"/><text x="${lx}" y="${MAP_BOT + 37}" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:25px;font-weight:900;fill:${dark ? '#ffffff' : '#111111'};">${n}</text><text x="${lx + 24}" y="${MAP_BOT + 37}" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:25px;font-weight:800;fill:#111111;">${lt}</text>`).join('')}
 
   ${keyStrip({
     y: MAP_BOT + 56, w: W - 24, h: H - MAP_BOT - 68, cols: 3, rowStep: 48, fontSize: 25,
@@ -370,8 +375,8 @@ async function buildCw1961() {
     ${mapLabel(...pt(824, 128), 'EAST GERMANY (GDR)', { size: 26, weight: 700, fill: '#52525b', halo: '#f6f7f9' })}
     ${mapLabel(...pt(164, 184), '← Hamburg Corridor', { size: 25, weight: 800, fill: '#27272a', halo: '#f6f7f9', anchor: 'start' })}
     ${mapLabel(...pt(100, 312), '← Hanover Corridor', { size: 25, weight: 800, fill: '#27272a', halo: '#f6f7f9', anchor: 'start' })}
-    ${mapLabel(...pt(120, 560), '← Frankfurt Corridor', { size: 25, weight: 800, fill: '#27272a', halo: '#f6f7f9', anchor: 'start' })}
-    ${mapLabel(...pt(546, 594), '155 KM BERLIN WALL ENCIRCLEMENT RING (13 AUG 1961)', { size: 25, weight: 900, halo: '#f6f7f9' })}
+    ${mapLabel(...pt(76, 504), '← Frankfurt Corridor', { size: 25, weight: 800, fill: '#27272a', halo: '#f6f7f9', anchor: 'start' })}
+    ${mapLabel(...pt(505, 598), '155 KM BERLIN WALL ENCIRCLEMENT RING (13 AUG 1961)', { size: 25, weight: 900, halo: '#f6f7f9' })}
     ${renderCw61Pins}
     ${titleCartouche({ x: 34, y: 30, w: 500, h: 122, kicker: '13 AUG 1961 · BERLIN CRISIS', title: 'The Berlin Wall', sub: '43 km inner wall · 155 km ring', titleSize: 36 })}
     ${compassEngraved(W - 78, 78, 34)}
@@ -433,11 +438,11 @@ async function buildCw1962() {
     <path d="${clean(qArc, 0.6)}" fill="none" stroke="#111111" stroke-width="4.6" stroke-dasharray="8,5"/>
     ${ospreyArrow(csX, csY, csX - 120, csY + 42, ceX, ceY, '#111111', '#000000', 14, 5, 22, 12)}
 
-    ${mapLabel(...pt(-98, 36.2), 'UNITED STATES', { size: 32, weight: 900, halo: '#e2e6ec', haloW: 8, sub: '(DEFCON 2 Alert)', subSize: 25 })}
+    ${mapLabel(...pt(-100.8, 36.2), 'UNITED STATES', { size: 32, weight: 900, halo: '#e2e6ec', haloW: 8, sub: '(DEFCON 2 Alert)', subSize: 25 })}
     ${mapLabel(...pt(-84, 46.5), 'CANADA (NATO)', { size: 27, weight: 800, fill: '#3f3f46', halo: '#f7f8fa' })}
     ${mapLabel(...pt(-102, 23.0), 'MEXICO', { size: 27, weight: 800, fill: '#52525b', halo: '#f7f8fa' })}
     ${mapLabel(...pt(-90.5, 25.4), 'Gulf of Mexico', { size: 26, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
-    ${mapLabel(...pt(-66.5, 34.0), 'Atlantic Ocean', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
+    ${mapLabel(...pt(-55.0, 28.5), 'Atlantic Ocean', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(-76.0, 17.5), 'Caribbean Sea', { size: 26, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
 
     ${cityDot(...pt(-96.0, 41.2), 'Omaha', { dx: -16, dy: -8, anchor: 'end', size: 25 })}
@@ -447,9 +452,10 @@ async function buildCw1962() {
     ${cityDot(...pt(-84.4, 33.7), 'Atlanta', { dx: -14, dy: 8, anchor: 'end', size: 25 })}
     ${cityDot(...pt(-80.2, 25.8), 'Miami', { dx: 16, dy: 8, anchor: 'start', size: 25 })}
     ${cityDot(scX, scY, 'CUBA · San Cristóbal', { dx: -18, dy: 28, anchor: 'end', star: true, size: 26, sub: '90 mi to Florida', subSize: 25 })}
-    ${mapLabel(...pt(-59.5, 37.2), 'SS-5 (2,200 NM)', { size: 26, weight: 900, halo: '#f3f5f8', haloW: 7, sub: 'Hits NY & Chicago', subSize: 25 })}
-    ${mapLabel(...pt(-70.2, 30.8), 'SS-4 (1,100 NM)', { size: 26, weight: 900, halo: '#f3f5f8', haloW: 7, sub: '~15 mins to East Coast', subSize: 25 })}
-    ${mapLabel(csX - 80, csY + 72, 'Soviet Ships Turn Back', { size: 25, weight: 900, halo: '#f3f5f8', haloW: 7, sub: '24 Oct 1962', subSize: 25 })}
+    ${mapLabel(...pt(-58.2, 42.6), 'SS-5 (2,200 NM)', { size: 26, weight: 900, halo: '#f3f5f8', haloW: 7, sub: 'Hits NY & Chicago', subSize: 25 })}
+    ${mapLabel(...pt(-63.5, 34.4), 'SS-4 (1,100 NM)', { size: 26, weight: 900, halo: '#f3f5f8', haloW: 7, sub: 'Hits Washington D.C.', subSize: 25 })}
+    ${mapLabel(...pt(-71.4, 29.8), 'US Quarantine (500 NM)', { size: 25, weight: 900, halo: '#f3f5f8', haloW: 7 })}
+    ${mapLabel(csX - 36, csY + 72, 'Soviet Ships Turn Back', { size: 25, weight: 900, halo: '#f3f5f8', haloW: 7, sub: '24 Oct 1962', subSize: 25 })}
 
     ${titleCartouche({ x: 34, y: 30, w: 540, h: 122, kicker: '14–28 OCT 1962 · BRINKMANSHIP', title: 'Cuban Missile Crisis', sub: 'Soviet ranges & 500 NM quarantine', titleSize: 34 })}
     ${compassEngraved(W - 78, 78, 34)}
@@ -529,12 +535,12 @@ async function buildCw1979() {
     ${mapLabel(...pt(47.2, 27.6), 'SAUDI', { size: 25, weight: 700, fill: '#52525b', halo: '#ffffff', sub: 'ARABIA', subSize: 25 })}
     ${mapLabel(...pt(63.2, 20.6), 'Arabian Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
 
-    ${cityDot(...pt(69.2, 34.5), 'Kabul', { dx: 24, dy: -36, anchor: 'start', star: true, size: 26, sub: 'Amin killed', subSize: 25 })}
+    ${cityDot(...pt(69.2, 34.5), 'Kabul', { dx: 24, dy: -44, anchor: 'start', star: true, size: 26, sub: 'Amin killed', subSize: 25 })}
     ${cityDot(...pt(62.2, 34.3), 'Herat', { dx: -16, dy: 6, anchor: 'end', size: 25 })}
     ${cityDot(...pt(65.7, 31.6), 'Kandahar', { dx: -14, dy: 28, anchor: 'end', size: 25 })}
     ${cityDot(...pt(71.5, 34.0), 'Peshawar', { dx: 18, dy: 8, anchor: 'start', size: 25 })}
     ${cityDot(...pt(67.0, 30.2), 'Quetta', { dx: 16, dy: 10, anchor: 'start', size: 25 })}
-    ${mapLabel(...pt(56.5, 25.0), 'Strait of Hormuz', { size: 25, weight: 800, anchor: 'middle', halo: '#f3f5f8', haloW: 6, sub: 'Carter Doctrine (1980)', subSize: 25 })}
+    ${mapLabel(...pt(55.0, 24.8), 'Strait of Hormuz', { size: 25, weight: 800, anchor: 'middle', halo: '#f3f5f8', haloW: 6, sub: 'Carter Doctrine (1980)', subSize: 25 })}
 
     ${titleCartouche({ x: 34, y: 30, w: 632, h: 122, kicker: 'DEC 1979 – JAN 1980 · END OF DÉTENTE', title: 'Afghanistan Invasion', sub: '40th Army & Carter Doctrine', titleSize: 34 })}
     ${compassEngraved(W - 78, 78, 34)}
@@ -590,11 +596,17 @@ async function buildCw1989() {
     { n: 6, lo: 24.5, la: 56.8, dark: false, label: 'Baltic States (1990–91)', sub: 'Lithuania, Latvia & Estonia break away' },
   ];
 
+  const deFeat = featureCountry('Germany');
+  const deD = deFeat ? clean(deFeat, 0.5) : '';
+  const gdrClipPolyD = clean(GDR_POLY_GEO, 0.4);
+  const igbLineD = cleanPath(pathGen({ type: 'LineString', coordinates: IGB_COORDS }), 0.4);
+
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">
   <defs>
     ${engravedDefs('cw89')}
     <clipPath id="cw89_clip"><rect x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}"/></clipPath>
+    <clipPath id="cw89_de"><path d="${deD}"/></clipPath>
   </defs>
   <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff"/>
   <rect x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" fill="url(#cw89_sea)"/>
@@ -604,7 +616,12 @@ async function buildCw1989() {
     ${formerUssr.map((n) => { const f = featureCountry(n); return f ? `<path d="${clean(f)}" fill="#cfd5de" stroke="#27272a" stroke-width="1.6"/>` : ''; }).join('')}
     ${baltics.map((n) => { const f = featureCountry(n); return f ? `<path d="${clean(f)}" fill="#8d96a5" stroke="#111111" stroke-width="2.0"/>` : ''; }).join('')}
     ${[...bloc89.map((n) => featureCountry(n)).filter(Boolean), czech].map((f) => `<path d="${clean(f)}" fill="url(#cw89_hatch45)" stroke="#111111" stroke-width="2.0"/>`).join('')}
-    ${featureCountry('Germany') ? `<path d="${clean(featureCountry('Germany'))}" fill="url(#cw89_dots)" stroke="#000000" stroke-width="2.6"/>` : ''}
+    ${deD ? `<path d="${deD}" fill="#f1f3f6" stroke="#64748b" stroke-width="1.3"/>
+    <g clip-path="url(#cw89_de)">
+      <path d="${gdrClipPolyD}" fill="url(#cw89_dots)" stroke="none"/>
+      <path d="${igbLineD}" fill="none" stroke="#111111" stroke-width="3.6" stroke-dasharray="10,5" stroke-linecap="round"/>
+    </g>
+    <path d="${deD}" fill="none" stroke="#000000" stroke-width="2.0" stroke-linejoin="round"/>` : ''}
     ${reliefB64 ? `<image href="data:image/png;base64,${reliefB64}" x="12" y="12" width="${W - 24}" height="${MAP_BOT - 12}" preserveAspectRatio="none" opacity="0.18" style="mix-blend-mode:multiply;"/>` : ''}
 
     ${mapLabel(...pt(19.5, 52.3), 'POLAND', { size: 30, weight: 900, halo: '#f3f4f6', haloW: 8, sub: 'Jun 1989', subSize: 28 })}
@@ -615,7 +632,7 @@ async function buildCw1989() {
     ${mapLabel(...pt(64.5, 42.0), 'CENTRAL ASIA', { size: 28, weight: 800, fill: '#27272a', halo: '#cfd5de' })}
     ${mapLabel(...pt(44.0, 41.2), 'CAUCASUS', { size: 28, weight: 800, fill: '#27272a', halo: '#cfd5de' })}
     ${mapLabel(...pt(35.0, 43.3), 'Black Sea', { size: 29, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
-    ${mapLabel(...pt(51.0, 42.5), 'Caspian Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
+    ${mapLabel(...pt(50.8, 42.2), 'Caspian', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4, sub: 'Sea', subSize: 28 })}
     ${mapLabel(...pt(16.0, 57.6), 'Baltic', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(12.2, 43.4), 'NATO', { size: 28, weight: 700, fill: '#52525b', halo: '#f1f3f6', sub: '(West)', subSize: 28 })}
     ${mapLabel(...pt(34.5, 39.2), 'TURKEY', { size: 28, weight: 700, fill: '#52525b', halo: '#f1f3f6' })}

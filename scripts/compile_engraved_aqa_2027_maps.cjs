@@ -183,7 +183,7 @@ async function renderSvgToPngAndWebp(browser, svgPath, pngPath, webpPath) {
   }
 }
 
-function wrapAtlasSvg({ clipId, mono, reliefB64, landPathD, extraDefs = '', body, seaBg }) {
+function wrapAtlasSvg({ clipId, mono, reliefB64, landPathD, extraDefs = '', seaBody = '', body, seaBg }) {
   const coastInk = mono ? '#27272a' : '#4a3d2d';
   const sea = seaBg || (mono ? '#f3f4f6' : '#cfe2ec');
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -199,7 +199,9 @@ function wrapAtlasSvg({ clipId, mono, reliefB64, landPathD, extraDefs = '', body
   <g clip-path="url(#${clipId}_frame)">
     <rect x="${PAD_L}" y="${PAD_T}" width="${MAP_W}" height="${MAP_H}" fill="${sea}"/>
     <rect x="${PAD_L}" y="${PAD_T}" width="${MAP_W}" height="${MAP_H}" fill="url(#pat_sea_engr)"/>
-    ${reliefB64 ? `<g clip-path="url(#${clipId}_land)"><image href="data:image/png;base64,${reliefB64}" x="${PAD_L}" y="${PAD_T}" width="${MAP_W}" height="${MAP_H}" preserveAspectRatio="none"/></g>` : `<path d="${landPathD}" fill="${mono ? '#f1f1f1' : '#ece4cf'}"/>`}
+    ${seaBody}
+    <path d="${landPathD}" fill="${mono ? '#f1f1f1' : '#ece4cf'}"/>
+    ${reliefB64 ? `<g clip-path="url(#${clipId}_land)"><image href="data:image/png;base64,${reliefB64}" x="${PAD_L}" y="${PAD_T}" width="${MAP_W}" height="${MAP_H}" preserveAspectRatio="none"/></g>` : ''}
     <path d="${landPathD}" fill="none" stroke="${coastInk}" stroke-width="1.35" stroke-linejoin="round"/>
     ${body}
   </g>
@@ -264,9 +266,10 @@ async function buildHastingsPhase1(browser) {
       ${cityMark(svX, svY, 'St-Valéry', { dx: 12, dy: 8, anchor: 'start', color: norCol, halo, sub: '27 Sept embark', subDy: 18 })}
       ${isQuiz ? '' : `
         ${cityMark(stX, stY, 'Stamford Bridge', { dx: 36, dy: -2, anchor: 'start', color: saxCol, halo, sub: '25 Sept victory · ~190 mi N', subDy: 18 })}
-        ${cityMark(peX, peY, 'Pevensey', { dx: -20, dy: 18, anchor: 'end', color: norCol, halo, sub: '28 Sept landing', subDy: 18 })}
-        ${cityMark(haX, haY, 'Hastings Fort', { dx: 20, dy: 28, anchor: 'start', color: norCol, halo })}
-        ${cityMark(seX, seY, 'Senlac Ridge', { dx: 20, dy: -22, anchor: 'start', color: senCol, halo, sub: '13 Oct · ~250 mi S', subDy: 17 })}
+        ${cityMark(peX, peY, 'Pevensey', { dx: -20, dy: 24, anchor: 'end', color: norCol, halo, sub: '28 Sept landing', subDy: 18 })}
+        <line x1="${(haX + 6).toFixed(1)}" y1="${(haY + 3).toFixed(1)}" x2="${(haX + 38).toFixed(1)}" y2="${(haY + 13).toFixed(1)}" stroke="${norCol}" stroke-width="1.3"/>
+        ${cityMark(haX, haY, 'Hastings Fort', { dx: 42, dy: 18, anchor: 'start', color: norCol, halo })}
+        ${cityMark(seX, seY, 'Senlac Ridge', { dx: 24, dy: -26, anchor: 'start', color: senCol, halo, sub: '13 Oct · ~250 mi S', subDy: 17 })}
         ${pinBadge(peX, peY - 2, '1', norCol, 12.5)}
         ${pinBadge(stX + 18, stY - 2, '2', saxCol, 12.5)}
         ${pinBadge(seX, seY - 14, '3', senCol, 12.5)}
@@ -486,7 +489,8 @@ async function buildHastingsPhase2(browser) {
 
     const swPts = [[0.4810, 50.9162], [0.4846, 50.9154], [0.4876, 50.9144], [0.4910, 50.9136], [0.4936, 50.9129]].map(([lo, la]) => toSvg(lo, la));
     const swD = `M ${swPts[0][0].toFixed(1)},${swPts[0][1].toFixed(1)} Q ${swPts[1][0].toFixed(1)},${swPts[1][1].toFixed(1)} ${swPts[2][0].toFixed(1)},${swPts[2][1].toFixed(1)} T ${swPts[4][0].toFixed(1)},${swPts[4][1].toFixed(1)}`;
-    const roadD = `M ` + [[0.470, 50.9255], [0.478, 50.920], [0.4865, 50.9155], [0.494, 50.9115], [0.502, 50.907], [0.509, 50.903], [0.518, 50.897]].map(([lo, la]) => toSvg(lo, la).map((v) => v.toFixed(1)).join(',')).join(' L ');
+    const roadD = `M ` + [[0.476, 50.921], [0.478, 50.920], [0.4865, 50.9155], [0.494, 50.9115], [0.502, 50.907], [0.509, 50.903], [0.518, 50.897]].map(([lo, la]) => toSvg(lo, la).map((v) => v.toFixed(1)).join(',')).join(' L ');
+    const [rdLX, rdLY] = toSvg(0.5015, 50.9078);
     const wStr = [[0.4768, 50.9165], [0.4765, 50.9135], [0.4748, 50.9102], [0.4770, 50.9070], [0.4762, 50.9020], [0.4782, 50.8980]].map(([lo, la]) => toSvg(lo, la));
     const eStr = [[0.4945, 50.9125], [0.4922, 50.9095], [0.4916, 50.9074], [0.4936, 50.9045], [0.4968, 50.8995]].map(([lo, la]) => toSvg(lo, la));
     const smoothLine = (pts) => `M ${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)} ` + pts.slice(1).map((p) => `L ${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ');
@@ -509,7 +513,8 @@ async function buildHastingsPhase2(browser) {
       <image href="data:image/png;base64,${mono ? reliefMono : reliefCol}" x="${PAD_L}" y="${PAD_T}" width="${MAP_W}" height="${MAP_H}" preserveAspectRatio="none"/>
       <path d="${wealdD}" fill="url(#pat_weald)" stroke="${mono ? '#6b7280' : '#4f6d43'}" stroke-width="0.8" stroke-dasharray="4,2"/>
       ${contours.map((c) => `<path d="${c.d}" fill="none" stroke="${c.major ? (mono ? '#52525b' : '#63533d') : (mono ? '#8a8a8a' : '#8c7a5f')}" stroke-width="${c.major ? 1.15 : 0.6}" opacity="0.82"/>`).join('')}
-      <path d="${roadD}" fill="none" stroke="${mono ? '#3f3f46' : '#574631'}" stroke-width="3" stroke-dasharray="8,4" opacity="0.72"/>
+      <path d="${roadD}" fill="none" stroke="${mono ? '#3f3f46' : '#574631'}" stroke-width="1.8" stroke-dasharray="6,4" opacity="0.45"/>
+      <text x="${rdLX.toFixed(1)}" y="${(rdLY - 9).toFixed(1)}" text-anchor="middle" transform="rotate(31 ${rdLX.toFixed(1)} ${(rdLY - 9).toFixed(1)})" style="font-family:Georgia,serif;font-size:12.5px;font-style:italic;font-weight:700;fill:${mono ? '#3f3f46' : '#574631'};paint-order:stroke fill;stroke:${halo};stroke-width:4px;">London–Hastings Road</text>
       <path d="${smoothLine(wStr)}" fill="none" stroke="${watCol}" stroke-width="3.2" stroke-linecap="round"/>
       <path d="${smoothLine(eStr)}" fill="none" stroke="${watCol}" stroke-width="3.2" stroke-linecap="round"/>
 
@@ -525,7 +530,7 @@ async function buildHastingsPhase2(browser) {
       ${ospreyArrow(brX + 4, brY - 12, brX + 4, brY - 56, swPts[0][0] + 22, swPts[0][1] + 22, norCol, norStr, 11, 5, 17, 9.5)}
       ${ospreyArrow(noX + 4, noY - 12, noX + 6, noY - 62, abbX, abbY + 22, norCol, norStr, 13, 5.5, 19, 11)}
       ${ospreyArrow(ffX + 4, ffY - 12, ffX + 10, ffY - 54, swPts[4][0] - 12, swPts[4][1] + 20, norCol, norStr, 11, 5, 17, 9.5)}
-      ${ospreyArrow(telX - 24, telY - 6, (telX + noX) / 2 + 40, (telY + noY) / 2 + 24, ffX + 44, ffY + 24, mono ? '#6b7280' : '#b45309', norStr, 9, 4.5, 15, 8.5)}
+      ${ospreyArrow(telX - 24, telY - 6, (telX + noX) / 2 + 40, (telY + noY) / 2 + 24, ffX + 62, ffY + 26, mono ? '#6b7280' : '#b45309', norStr, 9, 4.5, 15, 8.5)}
 
       ${isQuiz ? '' : `
         <text x="${(PAD_L + 30).toFixed(1)}" y="${(PAD_T + 148).toFixed(1)}" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;font-style:italic;fill:${mono ? '#222' : '#3a4f2f'};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Anderida Weald (Woodland)</text>
@@ -535,7 +540,7 @@ async function buildHastingsPhase2(browser) {
         <text x="${(malX - 18).toFixed(1)}" y="${(malY + 4).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${watCol};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Marshy Stream</text>
         <text x="${(brX - 4).toFixed(1)}" y="${(brY + 34).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Bretons</text>
         <text x="${(noX).toFixed(1)}" y="${(noY + 36).toFixed(1)}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:15px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Normans (William)</text>
-        <text x="${(ffX + 26).toFixed(1)}" y="${(ffY + 34).toFixed(1)}" text-anchor="start" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Franco-Flemings</text>
+        <text x="${(ffX + 42).toFixed(1)}" y="${(ffY + 8).toFixed(1)}" text-anchor="start" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Franco-Flemings</text>
         <text x="${(telX - 8).toFixed(1)}" y="${(telY + 34).toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:17px;font-weight:700;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Telham Hill (${telhamFt} ft)</text>
         <text x="${(telX - 8).toFixed(1)}" y="${(telY + 53).toFixed(1)}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:13px;font-weight:700;fill:#27272a;paint-order:stroke fill;stroke:${halo};stroke-width:4.5px;">Dawn march from Hastings</text>
         ${pinBadge(abbX, abbY, '1', saxCol, 12.5)}
@@ -614,20 +619,20 @@ async function buildHastingsPhase3(browser) {
     const [waX, waY] = pt(-1.12, 51.60), [wiX, wiY] = pt(-1.31, 51.06), [beX, beY] = pt(-0.56, 51.76);
     const [weX, weY] = pt(-0.13, 51.50), [seX, seY] = pt(0.49, 50.92), [chX, chY] = pt(-0.1, 50.70);
 
-    // Compact Malfosse / Feigned Retreat tactical inset (bottom-right open Channel!)
-    const ix = 948, iy = 566, iw = 412, ih = 232;
+    // Compact Malfosse / Feigned Retreat tactical inset (upper-right open North Sea, below compass rose!)
+    const ix = 956, iy = 128, iw = 406, ih = 222;
     const inset = `
       <g>
         <rect x="${ix}" y="${iy}" width="${iw}" height="${ih}" rx="2" fill="rgba(255,254,250,0.97)" stroke="${mono ? '#111' : '#262018'}" stroke-width="1.4"/>
         <text x="${ix + 14}" y="${iy + 24}" style="font-family:Georgia,serif;font-size:13.5px;font-weight:700;fill:#111;">TACTICAL INSET · FEIGNED RETREAT</text>
         <line x1="${ix + 14}" y1="${iy + 31}" x2="${ix + iw - 14}" y2="${iy + 31}" stroke="#333" stroke-width="0.6"/>
-        <rect x="${ix + 70}" y="${iy + 52}" width="268" height="15" rx="2" fill="${corCol}"/>
-        <text x="${ix + 204}" y="${iy + 46}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12.5px;font-weight:800;fill:${corCol};">Senlac Shieldwall Crest</text>
-        ${ospreyArrow(ix + 140, iy + 72, ix + 132, iy + 118, ix + 108, iy + 150, mono ? '#52525b' : '#b45309', '#111', 9, 4, 14, 8)}
-        ${ospreyArrow(ix + 258, iy + 158, ix + 276, iy + 116, ix + 266, iy + 74, norCol, '#111', 11, 4.5, 16, 9)}
-        <text x="${ix + 112}" y="${iy + 174}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:#111;">1. Fyrd chases downhill</text>
-        <text x="${ix + 286}" y="${iy + 174}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:${norCol};">2. Cavalry wheels &amp; cuts</text>
-        <text x="${ix + iw / 2}" y="${iy + 210}" text-anchor="middle" style="font-family:Georgia,serif;font-size:12.2px;font-style:italic;fill:#3f3f46;">Combined arms broke the wall; Harold fell late afternoon.</text>
+        <rect x="${ix + 68}" y="${iy + 52}" width="268" height="15" rx="2" fill="${corCol}"/>
+        <text x="${ix + 202}" y="${iy + 46}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12.5px;font-weight:800;fill:${corCol};">Senlac Shieldwall Crest</text>
+        ${ospreyArrow(ix + 138, iy + 72, ix + 130, iy + 114, ix + 106, iy + 144, mono ? '#52525b' : '#b45309', '#111', 9, 4, 14, 8)}
+        ${ospreyArrow(ix + 256, iy + 150, ix + 274, iy + 112, ix + 264, iy + 74, norCol, '#111', 11, 4.5, 16, 9)}
+        <text x="${ix + 110}" y="${iy + 168}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:#111;">1. Fyrd chases downhill</text>
+        <text x="${ix + 284}" y="${iy + 168}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:${norCol};">2. Cavalry wheels &amp; cuts</text>
+        <text x="${ix + iw / 2}" y="${iy + 202}" text-anchor="middle" style="font-family:Georgia,serif;font-size:12.2px;font-style:italic;fill:#3f3f46;">Combined arms broke the wall; Harold fell late afternoon.</text>
       </g>`;
 
     const marchChev = (p1, p2) => {
@@ -649,11 +654,11 @@ async function buildHastingsPhase3(browser) {
       ${isQuiz ? '' : `
         ${cityMark(doX, doY, 'Dover (Fort)', { dx: 12, dy: 5, anchor: 'start', color: norCol, halo })}
         ${cityMark(caX, caY, 'Canterbury', { dx: 12, dy: -10, anchor: 'start', color: '#111', halo })}
-        ${cityMark(soX, soY, 'Southwark', { dx: -18, dy: 2, anchor: 'end', color: norCol, halo, sub: 'burned', subDy: 15 })}
+        ${cityMark(soX, soY, 'Southwark', { dx: -20, dy: -4, anchor: 'end', color: norCol, halo, sub: 'burned', subDy: 15 })}
         ${cityMark(waX, waY, 'Wallingford', { dx: -14, dy: 4, anchor: 'end', color: norCol, halo, sub: 'Thames crossing', subDy: 17 })}
         ${cityMark(wiX, wiY, 'Winchester', { dx: -14, dy: 6, anchor: 'end', color: winCol, halo, sub: 'royal treasury', subDy: 17 })}
         ${cityMark(beX, beY, 'Berkhamsted', { dx: 16, dy: -10, anchor: 'start', color: winCol, halo, sub: 'surrender', subDy: 17 })}
-        ${cityMark(weX, weY, 'Westminster', { dx: 16, dy: -16, anchor: 'start', color: corCol, halo, sub: 'crowned 25 Dec', subDy: 16 })}
+        ${cityMark(weX, weY, 'Westminster', { dx: 18, dy: -20, anchor: 'start', color: corCol, halo, sub: 'crowned 25 Dec', subDy: 16 })}
         ${cityMark(seX, seY, 'Battle / Senlac', { dx: -22, dy: -16, anchor: 'end', color: mono ? '#000' : '#b45309', halo, sub: 'Abbey altar (trad.)', subDy: 17 })}
         ${pinBadge(seX - 18, seY + 26, '1', norCol, 12.5)}
         ${pinBadge(seX + 8, seY - 8, '2', mono ? '#333' : '#b45309', 12.5)}
@@ -673,7 +678,7 @@ async function buildHastingsPhase3(browser) {
         mono,
       })}
       ${inset}
-      ${scaleBarSvg(44, H - 92, sc50, 2, ['0', '25', '50 mi'], 'TRUE GROUND SCALE', mono)}
+      ${scaleBarSvg(790, H - 92, sc50, 2, ['0', '25', '50 mi'], 'TRUE GROUND SCALE', mono)}
       ${compassRoseSvg(W - 68, 76, 22, mono)}
     `;
     return wrapAtlasSvg({ clipId: `has3_${mode}_${isQuiz ? 'q' : 'm'}`, mono, reliefB64: mono ? reliefMono : reliefCol, landPathD: landD, body });
@@ -758,8 +763,8 @@ async function buildArmadaPhase1(browser) {
         ${cityMark(coX, coY, 'Corunna', { dx: 12, dy: 6, anchor: 'start', color: spCol, halo, sub: '22 Jul · ~130 ships', subDy: 17 })}
         ${cityMark(liX, liY, 'Lizard Pt', { dx: -16, dy: -6, anchor: 'end', color: spCol, halo, sub: '29 Jul sighted', subDy: 17 })}
         ${cityMark(plX, plY, 'Plymouth', { dx: -18, dy: -26, anchor: 'end', color: enCol, halo, sub: '30 Jul breakout', subDy: 16 })}
-        ${cityMark(poX, poY, 'Portland Bill', { dx: -16, dy: -36, anchor: 'middle', color: enCol, halo, sub: '2 Aug', subDy: 16 })}
-        ${cityMark(iwX, iwY, 'Isle of Wight', { dx: 16, dy: -32, anchor: 'start', color: enCol, halo, sub: '3–4 Aug repulse', subDy: 16 })}
+        ${cityMark(poX, poY, 'Portland Bill', { dx: -10, dy: -42, anchor: 'middle', color: enCol, halo, sub: '2 Aug', subDy: 16 })}
+        ${cityMark(iwX, iwY, 'Isle of Wight', { dx: 10, dy: -46, anchor: 'start', color: enCol, halo, sub: '3–4 Aug repulse', subDy: 16 })}
         ${pinBadge(plX, plY + 4, '1', enCol, 12.5)}
         ${pinBadge(crX, crY + 4, '2', spCol, 12.5)}
         ${pinBadge(iwX, iwY + 4, '3', enCol, 12.5)}
@@ -815,7 +820,7 @@ async function buildArmadaPhase2(browser) {
     const pathFn = d3Geo.geoPath(proj);
     const shoalsPoly = {
       type: 'Polygon',
-      coordinates: [[[1.96, 51.06], [2.25, 51.24], [2.98, 51.42], [3.08, 51.29], [2.70, 51.14], [2.36, 51.06], [1.96, 51.06]]],
+      coordinates: [[[1.96, 51.05], [2.25, 51.24], [2.98, 51.42], [3.12, 51.28], [2.72, 51.08], [2.36, 51.01], [1.96, 51.05]]],
     };
     const shoalsD = cleanPath(pathFn(shoalsPoly));
     const fireshipArrow = [pt(1.52, 51.02), pt(1.85, 50.99)];
@@ -840,7 +845,7 @@ async function buildArmadaPhase2(browser) {
         <!-- Deep-draft Spanish galleon (grounded risk!) -->
         <path d="M ${ix + 58},${iy + 78} L ${ix + 132},${iy + 78} L ${ix + 118},${iy + 116} L ${ix + 70},${iy + 116} Z" fill="${spCol}"/>
         <rect x="${ix + 92}" y="${iy + 46}" width="5" height="32" fill="${spCol}"/>
-        <text x="${ix + 95}" y="${iy + 136}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:${spCol};paint-order:stroke fill;stroke:#fff;stroke-width:4.5px;">Galleon (deep draft)</text>
+        <text x="${ix + 95}" y="${iy + 131}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:${spCol};paint-order:stroke fill;stroke:#fff;stroke-width:4.5px;">Galleon (deep draft)</text>
         <!-- Shallow-draft Dutch flyboat -->
         <path d="M ${ix + 258},${iy + 78} L ${ix + 332},${iy + 78} L ${ix + 322},${iy + 94} L ${ix + 266},${iy + 94} Z" fill="${duCol}"/>
         <rect x="${ix + 292}" y="${iy + 52}" width="4" height="26" fill="${duCol}"/>
@@ -848,9 +853,9 @@ async function buildArmadaPhase2(browser) {
         <text x="${ix + iw / 2}" y="${iy + 180}" text-anchor="middle" style="font-family:Georgia,serif;font-size:12px;font-style:italic;fill:#3f3f46;">No deep-water port: Parma’s barges trapped ashore.</text>
       </g>`;
 
+    const seaBody = `<path d="${shoalsD}" fill="url(#pat_shoals)" stroke="${duCol}" stroke-width="1.3" stroke-dasharray="6,4"/>`;
     const body = `
       ${renderRegionalGraticule({ proj, lons: [1, 2, 3], lats: [51, 51.5], mono })}
-      <path d="${shoalsD}" fill="url(#pat_shoals)" stroke="${duCol}" stroke-width="1.3" stroke-dasharray="6,4"/>
       ${ospreyArrow(fireshipArrow[0][0], fireshipArrow[0][1], (fireshipArrow[0][0] + fireshipArrow[1][0]) / 2, fireshipArrow[0][1] - 18, fireshipArrow[1][0] - 8, fireshipArrow[1][1] - 2, mono ? '#111' : '#ea580c', '#111', 12, 5, 17, 10)}
       ${ospreyArrow(scatterArrow[0][0] + 6, scatterArrow[0][1] - 6, scatterArrow[0][0] + 55, scatterArrow[0][1] - 48, scatterArrow[1][0] + 24, scatterArrow[1][1] - 58, spCol, '#111', 11, 4.5, 16, 9.5)}
 
@@ -860,7 +865,8 @@ async function buildArmadaPhase2(browser) {
 
       ${isQuiz ? '' : `
         ${cityMark(doX, doY, 'Dover', { dx: -14, dy: -6, anchor: 'end', color: enCol, halo })}
-        ${cityMark(calX, calY, 'Calais Roads', { dx: -26, dy: 30, anchor: 'end', color: spCol, halo, sub: '8 fireships · 7–8 Aug', subDy: 18 })}
+        <text x="${(calX - 18).toFixed(1)}" y="${(calY + 42).toFixed(1)}" text-anchor="end" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;fill:${spCol};paint-order:stroke fill;stroke:${halo};stroke-width:5px;stroke-linejoin:round;">Calais Roads</text>
+        <text x="${(calX - 18).toFixed(1)}" y="${(calY + 60).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:13.2px;font-weight:600;fill:#27272a;paint-order:stroke fill;stroke:${halo};stroke-width:4.5px;stroke-linejoin:round;">8 fireships · 7–8 Aug</text>
         ${cityMark(grX, grY, 'Gravelines', { dx: 12, dy: 26, anchor: 'start', color: enCol, halo, sub: '8 Aug broadsides', subDy: 17 })}
         ${cityMark(duX, duY, 'Dunkirk', { dx: 14, dy: 4, anchor: 'start', color: duCol, halo, sub: 'Parma trapped (~17,000)', subDy: 17 })}
         ${cityMark(niX, niY, 'Nieuport', { dx: 12, dy: 6, anchor: 'start', color: duCol, halo, sub: 'Sea Beggars blockade', subDy: 17 })}
@@ -879,7 +885,7 @@ async function buildArmadaPhase2(browser) {
       ${scaleBarSvg(44, H - 92, sc20, 2, ['0', '10', '20 mi'], 'TRUE GROUND SCALE', mono)}
       ${compassRoseSvg(W - 68, 76, 22, mono)}
     `;
-    return wrapAtlasSvg({ clipId: `arm2_${mode}_${isQuiz ? 'q' : 'm'}`, mono, reliefB64: mono ? reliefMono : reliefCol, landPathD: landD, body });
+    return wrapAtlasSvg({ clipId: `arm2_${mode}_${isQuiz ? 'q' : 'm'}`, mono, reliefB64: mono ? reliefMono : reliefCol, landPathD: landD, seaBody, body });
   }
 
   const base = path.join(OUT_ARMADA, 'armada_phase2_calais_fireships');
@@ -929,8 +935,8 @@ async function buildArmadaPhase3(browser) {
       return `<g transform="translate(${wx.toFixed(1)},${wy.toFixed(1)})"><circle r="6.8" fill="#fff" stroke="${wrCol}" stroke-width="1.4"/><line x1="-4" y1="-4" x2="4" y2="4" stroke="${wrCol}" stroke-width="2.2"/><line x1="4" y1="-4" x2="-4" y2="4" stroke="${wrCol}" stroke-width="2.2"/></g>`;
     }).join('');
     const [grX, grY] = pt(2.13, 51.00), [tiX, tiY] = pt(0.37, 51.46), [saX, saY] = pt(-3.80, 43.46);
-    const [irX, irY] = pt(-9.55, 54.05), [scX, scY] = pt(-3.8, 57.0), [enX, enY] = pt(-1.6, 52.7);
-    const [nsX, nsY] = pt(3.2, 55.6), [atX, atY] = pt(-10.5, 48.2);
+    const [irX, irY] = pt(-9.55, 54.05), [scX, scY] = pt(-3.8, 57.0), [enX, enY] = pt(-1.8, 53.35);
+    const [nsX, nsY] = pt(4.7, 55.8), [atX, atY] = pt(-6.0, 47.2);
 
     const body = `
       ${renderRegionalGraticule({ proj, lons: [-12, -8, -4, 0, 4], lats: [44, 48, 52, 56], mono })}
@@ -944,13 +950,13 @@ async function buildArmadaPhase3(browser) {
       <text x="${nsX.toFixed(1)}" y="${nsY.toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:17px;font-style:italic;fill:${mono ? '#3f3f46' : '#2a5875'};paint-order:stroke fill;stroke:${seaHalo};stroke-width:4px;">North Sea</text>
       <text x="${atX.toFixed(1)}" y="${atY.toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:18px;font-style:italic;fill:${mono ? '#3f3f46' : '#2a5875'};paint-order:stroke fill;stroke:${seaHalo};stroke-width:4px;">Atlantic Ocean</text>
 
-      <text x="${pt(-8.0, 53.3)[0].toFixed(1)}" y="${pt(-8.0, 53.3)[1].toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:14.5px;font-weight:700;letter-spacing:1.2px;fill:#222;paint-order:stroke fill;stroke:${halo};stroke-width:4px;">IRELAND</text>
+      <text x="${pt(-7.7, 53.15)[0].toFixed(1)}" y="${pt(-7.7, 53.15)[1].toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:14.5px;font-weight:700;letter-spacing:1.2px;fill:#222;paint-order:stroke fill;stroke:${halo};stroke-width:4px;">IRELAND</text>
       ${isQuiz ? '' : `
         ${cityMark(grX, grY, 'Gravelines', { dx: 14, dy: 4, anchor: 'start', color: spCol, halo, sub: '8 Aug broadsides', subDy: 17 })}
-        ${cityMark(tiX, tiY, 'Tilbury Fort', { dx: -26, dy: -22, anchor: 'end', color: enCol, halo, sub: '9 Aug OS / 19 Aug NS', subDy: 17 })}
+        ${cityMark(tiX, tiY, 'Tilbury Fort', { dx: -22, dy: 24, anchor: 'end', color: enCol, halo, sub: '9 Aug OS / 19 Aug NS', subDy: 17 })}
         ${cityMark(saX, saY, 'Santander', { dx: 14, dy: 6, anchor: 'start', color: spCol, halo, sub: '~67 of 130 return', subDy: 17 })}
-        ${cityMark(irX, irY, '25+ Shipwrecks', { dx: -18, dy: 6, anchor: 'end', color: wrCol, halo, sub: 'Scotland & Ireland gales', subDy: 17 })}
-        <text x="${pt(2.3, 54.2)[0].toFixed(1)}" y="${pt(2.3, 54.2)[1].toFixed(1)}" style="font-family:'Inter',Arial,sans-serif;font-size:13.8px;font-weight:800;fill:${mono ? '#111' : '#0369a1'};paint-order:stroke fill;stroke:${seaHalo};stroke-width:4px;">“Protestant Wind” ↗</text>
+        ${cityMark(irX, irY, '25+ Shipwrecks', { dx: -24, dy: -8, anchor: 'end', color: wrCol, halo, sub: 'Scotland & Ireland gales', subDy: 17 })}
+        <text x="${pt(2.65, 54.2)[0].toFixed(1)}" y="${pt(2.65, 54.2)[1].toFixed(1)}" style="font-family:'Inter',Arial,sans-serif;font-size:13.8px;font-weight:800;fill:${mono ? '#111' : '#0369a1'};paint-order:stroke fill;stroke:${seaHalo};stroke-width:4px;">“Protestant Wind” ↗</text>
         ${pinBadge(grX, grY - 4, '1', spCol, 12.5)}
         ${pinBadge(tiX, tiY - 4, '2', enCol, 12.5)}
         ${pinBadge(irX, irY - 4, '3', wrCol, 12.5)}
