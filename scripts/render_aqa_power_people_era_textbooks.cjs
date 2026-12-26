@@ -227,37 +227,39 @@ const CSS = `
       display: flex; justify-content: space-between; align-items: center;
       font-family: 'Inter', sans-serif; font-size: 7.7pt; color: #475569; flex-shrink: 0;
     }
-    .prose-col {
-      font-family: 'Lora', Georgia, serif; font-size: 11.4pt; line-height: 1.50; color: #0f172a;
+    .prose-columns {
+      column-count: 2; column-gap: 7.5mm; column-fill: balance;
+      text-align: justify; hyphens: auto;
     }
-    .prose-col p { margin: 0 0 6px 0; text-align: justify; hyphens: none; }
+    .narrative-block { break-inside: auto; margin-bottom: 10px; }
+    .prose-col {
+      font-family: 'Lora', Georgia, serif; font-size: 12.2pt; line-height: 1.56; color: #0f172a;
+    }
+    .prose-col p { margin: 0 0 7px 0; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
     .prose-col p:last-child { margin-bottom: 0; }
     .prose-col strong { color: #0f284e; font-weight: 700; }
     .spread-stage-q {
-      background: #f8fafc; border-left: 2.8px solid #0f284e; padding: 3.5px 8px;
-      margin: 4px 0 2px 0; border-radius: 0 3px 3px 0;
-      display: flex; align-items: baseline; gap: 6px; line-height: 1.26; flex-shrink: 0;
+      break-inside: avoid; break-before: avoid;
+      background: #f8fafc; border-left: 2.5px solid #0f284e; padding: 3px 6.5px;
+      margin: 4.5px 0 0 0; border-radius: 0 3px 3px 0;
+      display: flex; align-items: baseline; gap: 5px; line-height: 1.24;
     }
     .spread-stage-q .sq-kicker {
-      font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900;
-      letter-spacing: 0.06em; text-transform: uppercase;
-      color: #0f284e; background: #dbeafe; padding: 1px 5px; border-radius: 2px; flex-shrink: 0;
+      font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900;
+      letter-spacing: 0.05em; text-transform: uppercase;
+      color: #0f284e; background: #dbeafe; padding: 1px 4px; border-radius: 2px; flex-shrink: 0;
     }
     .spread-stage-q .sq-text {
-      font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 700;
-      color: #0f284e; line-height: 1.26; text-align: left;
+      font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 700;
+      color: #0f284e; line-height: 1.24; text-align: left;
     }
     .sec-hdr {
-      font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900;
-      color: #0f284e; text-transform: uppercase; letter-spacing: 0.35px;
-      border-left: 3.2px solid #b91c1c; padding: 1.5px 7px;
-      background: #f8fafc; margin: 3px 0 4px 0;
+      break-after: avoid; break-inside: avoid;
+      font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900;
+      color: #0f284e; text-transform: uppercase; letter-spacing: 0.3px;
+      border-left: 3px solid #b91c1c; padding: 1.5px 6px;
+      background: #f8fafc; margin: 0 0 4.5px 0; line-height: 1.2; text-align: left;
     }
-    .plate-card {
-      border: 1.2px solid #cbd5e1; border-radius: 4px; background: #ffffff; margin: 3px 0; flex-shrink: 0;
-    }
-    .plate-img { width: 100%; height: 37mm; object-fit: contain; background: #f8fafc; display: block; padding: 2px; border-bottom: 1px solid #cbd5e1; }
-    .plate-cap { font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.26; color: #334155; padding: 3px 7px; font-style: italic; }
   </style>
 `;
 
@@ -401,10 +403,6 @@ function renderLessonSpread(era, lessonIdx, spreadIdx) {
   const cleanTitle = lesson.title.replace(/^KT\s*\d+\.\d+:\s*/i, '');
   const blocks = lesson.narrative_blocks || [];
 
-  const imgBlocks = blocks.filter((b) => Boolean(b.image));
-  const vImg = imgBlocks[0] ? { img: getBase64Image(imgBlocks[0].image), cap: imgBlocks[0].caption || lesson.banner.caption } : null;
-  const rImg = imgBlocks[1] ? { img: getBase64Image(imgBlocks[1].image), cap: imgBlocks[1].caption || '' } : vImg;
-
   const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
   const cdStages = Array.isArray(lesson.causal_domino_spine?.stages) ? lesson.causal_domino_spine.stages : [];
   const getStageQ = (idx, b) => {
@@ -416,15 +414,17 @@ function renderLessonSpread(era, lessonIdx, spreadIdx) {
     const q = getStageQ(bIdx, b);
     const qHtml = q ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(q)}</span></div>` : '';
     return `
-    <div class="sec-hdr">[${lesson.part_number || era.partNum}.${bIdx + 1}] ${esc(b.date)} &mdash; ${esc(b.title)}</div>
-    <div class="prose-col">${cleanPureProse(b.text)}</div>
-    ${qHtml}`;
+    <section class="narrative-block">
+      <div class="sec-hdr">[${lesson.part_number || era.partNum}.${bIdx + 1}] ${esc(b.date)} &mdash; ${esc(b.title)}</div>
+      <div class="prose-col">${cleanPureProse(b.text)}</div>
+      ${qHtml}
+    </section>`;
   };
 
   const versoHtml = `
   <div class="page recto spread-lesson-page" id="page-${versoPage}">
-    <div class="page-body" style="justify-content:flex-start;gap:5px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;">
+    <div class="page-body" style="justify-content:flex-start;gap:7px;">
+      <div style="border-bottom:2px solid #0f284e;padding-bottom:5px;flex-shrink:0;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;">
           <span style="background:#0f284e;color:#fff;font-family:'Inter',sans-serif;font-size:7.1pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">${esc(lesson.prefix)} &bull; KEY ENQUIRY QUESTION</span>
           <span style="font-family:'Inter',sans-serif;font-size:7.6pt;font-weight:800;color:#475569;">${esc(cleanTitle)}</span>
@@ -432,25 +432,27 @@ function renderLessonSpread(era, lessonIdx, spreadIdx) {
         <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:13.0pt;font-weight:900;color:#0f284e;margin:0;line-height:1.16;">${esc(lesson.enquiry)}</h2>
       </div>
 
-      ${vImg ? `<div class="plate-card"><img src="${vImg.img}" class="plate-img" alt="Archival Plate"><div class="plate-cap">${esc(vImg.cap)}</div></div>` : ''}
-      ${renderSection(blocks[0], 0)}
-      ${renderSection(blocks[1], 1)}
+      <div class="prose-columns">
+        ${renderSection(blocks[0], 0)}
+        ${renderSection(blocks[1], 1)}
+      </div>
     </div>
     ${footer(versoPage, era, `${lesson.prefix} Pure Narrative • Read carefully alongside your Workbook`)}
   </div>`;
 
   const rectoHtml = `
   <div class="page verso spread-lesson-page" id="page-${rectoPage}">
-    <div class="page-body" style="justify-content:flex-start;gap:5px;">
-      <div style="border-bottom:2px solid #b91c1c;padding-bottom:3px;display:flex;justify-content:space-between;align-items:baseline;">
+    <div class="page-body" style="justify-content:flex-start;gap:7px;">
+      <div style="border-bottom:2px solid #b91c1c;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;flex-shrink:0;">
         <span style="background:#b91c1c;color:#fff;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">DECISIVE HISTORICAL MECHANISM &bull; ${esc(lesson.prefix)}</span>
         <span style="font-family:'Inter',sans-serif;font-size:7.6pt;font-weight:800;color:#0f284e;">${esc(cleanTitle)} (Continued)</span>
       </div>
 
-      ${renderSection(blocks[2], 2)}
-      ${rImg ? `<div class="plate-card"><img src="${rImg.img}" class="plate-img" alt="Archival Plate"><div class="plate-cap">${esc(rImg.cap)}</div></div>` : ''}
-      ${renderSection(blocks[3], 3)}
-      ${renderSection(blocks[4], 4)}
+      <div class="prose-columns">
+        ${renderSection(blocks[2], 2)}
+        ${renderSection(blocks[3], 3)}
+        ${renderSection(blocks[4], 4)}
+      </div>
     </div>
     ${footer(rectoPage, era, `${lesson.prefix} Pure Narrative Complete`)}
   </div>`;
@@ -593,48 +595,73 @@ async function main() {
       await page.goto(pathToFileURL(pubHtml).href, { waitUntil: 'networkidle0' });
       await page.evaluateHandle('document.fonts.ready');
 
-      // Bidirectionally calibrate each spread page so it fills cleanly down to the footer with 0px overflow
+      // Bidirectionally calibrate each two-column pure-narrative spread so it fills cleanly down to the footer with 0px overflow
       await page.evaluate(() => {
+        const measureBottom = (root) => {
+          let maxB = 0;
+          root.querySelectorAll('p, .sec-hdr, .spread-stage-q').forEach((el) => {
+            for (const r of el.getClientRects()) {
+              if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;
+            }
+          });
+          return maxB || root.getBoundingClientRect().bottom;
+        };
         document.querySelectorAll('.spread-lesson-page').forEach((pg) => {
           const body = pg.querySelector('.page-body');
+          const prose = pg.querySelector('.prose-columns');
           const footerEl = pg.querySelector('.footer');
           const cols = Array.from(pg.querySelectorAll('.prose-col'));
           const paras = Array.from(pg.querySelectorAll('.prose-col p'));
+          const blocks = Array.from(pg.querySelectorAll('.narrative-block'));
+          const hdrs = Array.from(pg.querySelectorAll('.sec-hdr'));
           const qTexts = Array.from(pg.querySelectorAll('.spread-stage-q .sq-text'));
-          const qBoxes = Array.from(pg.querySelectorAll('.spread-stage-q'));
-          const plateImg = pg.querySelector('.plate-img');
-          if (!body || !footerEl || !cols.length) return;
+          if (!body || !prose || !footerEl || !cols.length) return;
 
-          const apply = (fs, lh, gapPx, pMb, imgMm, qFs) => {
-            cols.forEach((c) => { c.style.fontSize = fs.toFixed(2) + 'pt'; c.style.lineHeight = lh.toFixed(2); });
-            paras.forEach((p) => { p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px'; });
-            body.style.gap = gapPx.toFixed(1) + 'px';
-            qTexts.forEach((qt) => { qt.style.fontSize = qFs.toFixed(2) + 'pt'; });
-            qBoxes.forEach((qb) => { qb.style.padding = fs < 10.6 ? '2.5px 7px' : '3.5px 8px'; });
-            if (plateImg) plateImg.style.height = imgMm.toFixed(1) + 'mm';
+          const footerTop = footerEl.getBoundingClientRect().top;
+          const apply = (st) => {
+            cols.forEach((c) => { c.style.fontSize = st.fs.toFixed(2) + 'pt'; c.style.lineHeight = st.lh.toFixed(2); });
+            paras.forEach((p) => { p.style.marginBottom = p.nextElementSibling ? st.pMb.toFixed(1) + 'px' : '0px'; });
+            blocks.forEach((b, idx) => { b.style.marginBottom = idx < blocks.length - 1 ? st.bMb.toFixed(1) + 'px' : '0px'; });
+            hdrs.forEach((h) => { h.style.marginBottom = st.hMb.toFixed(1) + 'px'; });
+            qTexts.forEach((qt) => { qt.style.fontSize = st.qFs.toFixed(2) + 'pt'; });
+            prose.style.columnGap = st.colGap.toFixed(2) + 'mm';
+            prose.style.paddingLeft = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+            prose.style.paddingRight = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+            prose.style.paddingTop = st.padTop ? st.padTop.toFixed(1) + 'px' : '';
           };
-          const getGap = () => {
-            const kids = Array.from(body.children);
-            const last = kids[kids.length - 1];
-            return last ? footerEl.getBoundingClientRect().top - last.getBoundingClientRect().bottom : 0;
-          };
-          const fits = () => pg.scrollHeight <= pg.clientHeight + 1 && body.scrollHeight <= body.clientHeight + 1 && getGap() >= 6;
+          const getGap = () => footerTop - Math.max(measureBottom(prose), prose.getBoundingClientRect().bottom);
+          const fits = () => pg.scrollHeight <= pg.clientHeight + 0.5 && prose.scrollWidth <= prose.clientWidth + 2 && getGap() >= 10;
+
           let best = null;
-          for (let fs = 9.4; fs <= 12.6 + 0.001; fs += 0.1) {
-            const t = (fs - 9.4) / 3.2;
-            const p = { fs, lh: 1.34 + t * 0.34, gapPx: 3.0 + t * 6.5, pMb: 3.5 + t * 5.5, imgMm: 29 + t * 19, qFs: 7.4 + t * 1.1 };
-            apply(p.fs, p.lh, p.gapPx, p.pMb, p.imgMm, p.qFs);
-            if (fits()) best = { ...p, gap: getGap() };
+          for (let fs = 11.2; fs <= 14.8 + 0.001; fs += 0.05) {
+            const t = (fs - 11.2) / 3.6;
+            const st = { fs, lh: 1.50 + t * 0.28, pMb: 5.5 + t * 9.5, bMb: 9.0 + t * 14.0, hMb: 3.5 + t * 3.5, qFs: 7.4 + t * 1.1, colGap: 7.5, padX: 0, padTop: 0 };
+            apply(st);
+            if (fits()) best = st;
+            else break;
+          }
+          if (!best) {
+            for (let fs = 11.1; fs >= 9.6 - 0.001; fs -= 0.1) {
+              const t = Math.max(0, (fs - 9.6) / 1.5);
+              const st = { fs, lh: 1.32 + t * 0.18, pMb: 2.5 + t * 2.5, bMb: 4.5 + t * 3.5, hMb: 2.0 + t * 1.5, qFs: 7.0 + t * 0.4, colGap: 7.0, padX: 0, padTop: 0 };
+              apply(st);
+              if (fits()) { best = st; break; }
+            }
           }
           if (best) {
-            let cur = { ...best };
-            for (let s = 0; s < 16 && cur.gap > 24; s++) {
-              const nxt = { ...cur, lh: Math.min(1.86, cur.lh + 0.02), gapPx: Math.min(18, cur.gapPx + 1.4), imgMm: Math.min(62, cur.imgMm + 3.0) };
-              apply(nxt.fs, nxt.lh, nxt.gapPx, nxt.pMb, nxt.imgMm, nxt.qFs);
-              if (fits()) cur = { ...nxt, gap: getGap() };
-              else break;
+            apply(best);
+            for (let s = 0; s < 32 && getGap() > 28; s++) {
+              const nxt = { ...best, lh: Math.min(2.02, best.lh + 0.02), pMb: Math.min(24, best.pMb + 0.5), bMb: Math.min(38, best.bMb + 0.8), padX: Math.min(12, best.padX + 0.35), colGap: Math.min(13, best.colGap + 0.2), padTop: Math.min(28, best.padTop + 0.7) };
+              apply(nxt);
+              if (fits()) best = nxt;
+              else {
+                const vOnly = { ...best, padTop: Math.min(36, best.padTop + 1.5), bMb: Math.min(44, best.bMb + 1.5) };
+                apply(vOnly);
+                if (fits()) best = vOnly;
+                else { apply(best); break; }
+              }
             }
-            apply(cur.fs, cur.lh, cur.gapPx, cur.pMb, cur.imgMm, cur.qFs);
+            apply(best);
           }
         });
       });

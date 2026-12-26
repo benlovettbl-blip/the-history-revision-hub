@@ -60,5 +60,6 @@ Every compiled textbook MUST execute `scripts/auto_calibrate_engine.cjs` in head
 1. **0px Overflow Gate:** Every page must satisfy `scrollHeight <= clientHeight + 2px`.
 2. **Exact Physical Page Count:** Verified `8` or `12` pages via `pdf-parse` (0 blank pages, 0 spillover pages).
 3. **Column Spillover Clearance Gate:** Positive clearance (`>= +25px`) above running footers.
-4. **Space Utilization Gate:** Run `node scripts/audit_page_budget.cjs` (`>= 95%` utilization, `✅ OPTIMAL`).
-5. **Institutional Neutrality & Canonical Naming:** Strictly *"The History Revision Hub"*, zero school identifiers, saved to canonical `public/pdfs/<unit_id>_textbook.pdf` (or `_FINAL.pdf` where mapped in `verified_pdf_manifest.js`).
+4. **Space Utilization Gate:** Run `node scripts/audit_page_budget.cjs` (`>= 95%` utilization, `✅ OPTIMAL`) and `node scripts/audit_all_textbooks_page_fill.cjs --unit=<unit>`.
+5. **Hard-Fail Pure-Narrative & Bottom-Check Gate (`npm run audit:textbook-pure`):** Permanently wired into `.husky/pre-commit` and `npm run audit:pre-push` — blocks any commit/push if any KS3/GCSE/IGCSE/OCR canonical textbook embeds `<img>`, `.plate-card`, or `.plate-img` inside lesson reading spreads, places stage `Check` questions at the top of a block, or leaves unbaked `autoFit` scripts.
+6. **Institutional Neutrality & Canonical Naming:** Strictly *"HistoryStep"* / *"The History Department"*, zero school identifiers, saved to canonical `public/pdfs/<unit_id>_textbook.pdf` (or `_FINAL.pdf` where mapped in `verified_pdf_manifest.js`).

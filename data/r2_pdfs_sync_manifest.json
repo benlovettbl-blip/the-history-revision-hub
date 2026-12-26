@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T22:00:55.966Z",
+  "updatedAt": "2026-12-26T22:14:19.461Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -2244,32 +2244,32 @@
       "uploadedAt": "2026-12-11T12:09:31.493Z"
     },
     "pdfs/aqa_power_people_textbook_part1.pdf": {
-      "sha256": "cac06042c00061efe983300535a3dfaf7a53fa5f7bca8bb875694aebd983c393",
-      "md5": "2d61583363a4a317b127cb9f2c0f7783",
-      "bytes": 4026282,
-      "mtimeMs": 1798321218984,
-      "uploadedAt": "2026-12-26T21:41:05.206Z"
+      "sha256": "e4811b9bdc7fe72cc5b20c50cd19d6b6a7be3d2fb0b5649651e04a872a3d9206",
+      "md5": "ff27e42a2556b3decddc521eb3f95571",
+      "bytes": 2209416,
+      "mtimeMs": 1798323119420,
+      "uploadedAt": "2026-12-26T22:14:18.725Z"
     },
     "pdfs/aqa_power_people_textbook_part2.pdf": {
-      "sha256": "e229e3b4e1e639527f82f0ffd610c2d098a9bc6f9c4b2df7e2233cb1f98ba1b0",
-      "md5": "341a83e196b264e399d4b4a5f0d5d93f",
-      "bytes": 4638074,
-      "mtimeMs": 1798321225404,
-      "uploadedAt": "2026-12-26T21:41:05.580Z"
+      "sha256": "e9d62780451f164be1a04d0727e0ee37fa798f7033bda5c35a77f0e8734dacc3",
+      "md5": "9ae5615775a863b934e1a2e53e64dff2",
+      "bytes": 2826245,
+      "mtimeMs": 1798323123489,
+      "uploadedAt": "2026-12-26T22:14:18.869Z"
     },
     "pdfs/aqa_power_people_textbook_part4.pdf": {
-      "sha256": "dca062ec396729d672c5268377b309255a6a267d4d1b1dddf4c683559f498bd7",
-      "md5": "d01c510a4d31c257c436c5d96c8cfaaa",
-      "bytes": 3547489,
-      "mtimeMs": 1798321236123,
-      "uploadedAt": "2026-12-26T21:41:05.156Z"
+      "sha256": "ea9c6c301bcd2f84a6a2792316c079309f87f77e60c39433ef81033dd6fd2232",
+      "md5": "528dcf17d8532b8a011ed2f9069188d7",
+      "bytes": 2221692,
+      "mtimeMs": 1798323130100,
+      "uploadedAt": "2026-12-26T22:14:18.747Z"
     },
     "pdfs/aqa_power_people_textbook_part3.pdf": {
-      "sha256": "a370930a5a792e2d7f967f7be8337c1c4c4089d21b9580cf25e30364ee04a155",
-      "md5": "0b987afa7a3df26ae400389d41cf0fb2",
-      "bytes": 4592834,
-      "mtimeMs": 1798321231145,
-      "uploadedAt": "2026-12-26T21:41:05.336Z"
+      "sha256": "29254644af0fc25d322cd461175e4a08f8f4272ad1276ed59e85d8645ccd0b95",
+      "md5": "2c6c3f23b95f70d2416630d05b334a22",
+      "bytes": 2206538,
+      "mtimeMs": 1798323127011,
+      "uploadedAt": "2026-12-26T22:14:18.834Z"
     },
     "pdfs/aqa_power_people/aqa_power_people_lesson_01_workbook.pdf": {
       "sha256": "b2d7168f11a2e57e69b1973f6a4f060fff80fdfd35de56cd08229158d46d8ada",
@@ -6640,25 +6640,25 @@
       "uploadedAt": "2026-12-26T22:00:54.821Z"
     },
     "pdfs/maos_china_textbook_KT1.pdf": {
-      "sha256": "eadabbb838904334632e97888d6a50c18b56aa5506ffd6a3f69b7920e366fe7c",
-      "md5": "ae459021e6af74f5d1e58538598245ce",
-      "bytes": 3606679,
-      "mtimeMs": 1798321259690,
-      "uploadedAt": "2026-12-26T21:41:06.308Z"
+      "sha256": "e13cfe37102a3c7ccb9b1926ea02166344d37cf4ba16a22f1762674ae5a6aa43",
+      "md5": "dc5905f89af477e864cb375afe5be238",
+      "bytes": 3116346,
+      "mtimeMs": 1798323149811,
+      "uploadedAt": "2026-12-26T22:14:19.258Z"
     },
     "pdfs/maos_china_textbook_KT2.pdf": {
-      "sha256": "289e80d890ae8b7c5b1924d1d5427fffa6f8d6b657c687605a662b84f49d5405",
-      "md5": "1ea59e57d5a3ed55c2e17da9b1209bc2",
-      "bytes": 4599536,
-      "mtimeMs": 1798321263438,
-      "uploadedAt": "2026-12-26T22:00:55.272Z"
+      "sha256": "866a508e882a7c812e4d3e9e7390614c4bf5c900f688dd28cb7f68ab78e758f8",
+      "md5": "806f7bf1a069dea966eb3af912648a52",
+      "bytes": 3159606,
+      "mtimeMs": 1798323153707,
+      "uploadedAt": "2026-12-26T22:14:19.167Z"
     },
     "pdfs/maos_china_textbook_KT3.pdf": {
-      "sha256": "ba9434d33998fb947ca5cb8a0576d6488f08156dbd73b19b0d5dcdb1e3fe2b19",
-      "md5": "bcf8b6cf7b62b13694bdf51a176952e1",
-      "bytes": 4874235,
-      "mtimeMs": 1798321266707,
-      "uploadedAt": "2026-12-26T22:00:55.224Z"
+      "sha256": "853bcd7ac6e6b92d03527e7d96bd77c72c881e025f0b92bb57804e28221c8fad",
+      "md5": "5c5c85d0bffe7a4025057bc42db3f803",
+      "bytes": 3298704,
+      "mtimeMs": 1798323157561,
+      "uploadedAt": "2026-12-26T22:14:19.202Z"
     },
     "pdfs/maos_china_textbook.pdf": {
       "sha256": "ef72dfe1045f1a26c655145fb9d55c8ec72e7040a08bd017ee35f4edc5c15560",
@@ -6682,11 +6682,11 @@
       "uploadedAt": "2026-12-23T23:23:44.636Z"
     },
     "pdfs/maos_china_textbook_KT4.pdf": {
-      "sha256": "5b48e0be6265414e148c0dc4a56d6464020e8b72cec9c5fc178c5a85cd867de4",
-      "md5": "bde5f8b0cd2101302dce5ccbd00c03ae",
-      "bytes": 4360636,
-      "mtimeMs": 1798321269925,
-      "uploadedAt": "2026-12-26T22:00:55.289Z"
+      "sha256": "aad6562ace714afb877e6029f59917940e18ff6b7aafa711260ad5e98a5ed92c",
+      "md5": "9ac0fd069206f4f68de7eacfb1951ff1",
+      "bytes": 3100379,
+      "mtimeMs": 1798323161086,
+      "uploadedAt": "2026-12-26T22:14:19.224Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT4.pdf": {
       "sha256": "458ff97999acd607819fba2c20679aac00a05f0dc097b822a33a4a8d0837bdc2",
@@ -6885,25 +6885,25 @@
       "uploadedAt": "2026-12-24T17:01:28.000Z"
     },
     "pdfs/maos_china/maos_china_textbook_kt1.pdf": {
-      "sha256": "eadabbb838904334632e97888d6a50c18b56aa5506ffd6a3f69b7920e366fe7c",
-      "md5": "ae459021e6af74f5d1e58538598245ce",
-      "bytes": 3606679,
-      "mtimeMs": 1798321259690,
-      "uploadedAt": "2026-12-26T21:41:06.176Z"
+      "sha256": "e13cfe37102a3c7ccb9b1926ea02166344d37cf4ba16a22f1762674ae5a6aa43",
+      "md5": "dc5905f89af477e864cb375afe5be238",
+      "bytes": 3116346,
+      "mtimeMs": 1798323149811,
+      "uploadedAt": "2026-12-26T22:14:19.237Z"
     },
     "pdfs/maos_china/maos_china_textbook_kt2.pdf": {
-      "sha256": "289e80d890ae8b7c5b1924d1d5427fffa6f8d6b657c687605a662b84f49d5405",
-      "md5": "1ea59e57d5a3ed55c2e17da9b1209bc2",
-      "bytes": 4599536,
-      "mtimeMs": 1798321263438,
-      "uploadedAt": "2026-12-26T22:00:55.537Z"
+      "sha256": "866a508e882a7c812e4d3e9e7390614c4bf5c900f688dd28cb7f68ab78e758f8",
+      "md5": "806f7bf1a069dea966eb3af912648a52",
+      "bytes": 3159606,
+      "mtimeMs": 1798323153707,
+      "uploadedAt": "2026-12-26T22:14:19.461Z"
     },
     "pdfs/maos_china/maos_china_textbook_kt3.pdf": {
-      "sha256": "ba9434d33998fb947ca5cb8a0576d6488f08156dbd73b19b0d5dcdb1e3fe2b19",
-      "md5": "bcf8b6cf7b62b13694bdf51a176952e1",
-      "bytes": 4874235,
-      "mtimeMs": 1798321266707,
-      "uploadedAt": "2026-12-26T22:00:55.555Z"
+      "sha256": "853bcd7ac6e6b92d03527e7d96bd77c72c881e025f0b92bb57804e28221c8fad",
+      "md5": "5c5c85d0bffe7a4025057bc42db3f803",
+      "bytes": 3298704,
+      "mtimeMs": 1798323157561,
+      "uploadedAt": "2026-12-26T22:14:19.414Z"
     },
     "pdfs/Master_Visual_Source_Curriculum_Roadmap.pdf": {
       "sha256": "d087d2d7f1eb3ea1d07237f3162ebfc15f0b65783567f0c7848304aca0469d6c",
@@ -7018,11 +7018,11 @@
       "uploadedAt": "2026-12-12T13:56:27.321Z"
     },
     "pdfs/maos_china/maos_china_textbook_kt4.pdf": {
-      "sha256": "5b48e0be6265414e148c0dc4a56d6464020e8b72cec9c5fc178c5a85cd867de4",
-      "md5": "bde5f8b0cd2101302dce5ccbd00c03ae",
-      "bytes": 4360636,
-      "mtimeMs": 1798321269925,
-      "uploadedAt": "2026-12-26T22:00:55.448Z"
+      "sha256": "aad6562ace714afb877e6029f59917940e18ff6b7aafa711260ad5e98a5ed92c",
+      "md5": "9ac0fd069206f4f68de7eacfb1951ff1",
+      "bytes": 3100379,
+      "mtimeMs": 1798323161086,
+      "uploadedAt": "2026-12-26T22:14:19.400Z"
     },
     "pdfs/migrants_britain_mastery_pack_FULL.pdf": {
       "sha256": "e5f5829fda06b4bebe6fe2753d2cc6caceb74c9033cf5460dfade0af0d72a7e5",
@@ -12912,11 +12912,11 @@
       "uploadedAt": "2026-12-25T02:02:53.948Z"
     },
     "pdfs/aqa_migration_empires_textbook_part4.pdf": {
-      "sha256": "3ca5e0a364e7d33f727f45f045c3958831efda964aa0e89e2452689d66e6acd9",
-      "md5": "e11458b78c0355f711b7f8ebd743c09f",
-      "bytes": 4122264,
-      "mtimeMs": 1798321255519,
-      "uploadedAt": "2026-12-26T21:41:05.279Z"
+      "sha256": "749e3a4101506361c8c5289da83c19e1d35bb6ec6083c4fdb7cff18e8b6b7ea7",
+      "md5": "ccbde50848409e8cf7d4978acc6a1e06",
+      "bytes": 2104829,
+      "mtimeMs": 1798323145387,
+      "uploadedAt": "2026-12-26T22:14:18.793Z"
     },
     "pdfs/aqa_migration_empires_scheme_of_work.pdf": {
       "sha256": "506ad7b77d81e2fb9676425c9c534d3d19427f357af0cbe1c0571dd5854f0648",
@@ -12926,11 +12926,11 @@
       "uploadedAt": "2026-12-12T11:59:25.846Z"
     },
     "pdfs/aqa_migration_empires_textbook_part3.pdf": {
-      "sha256": "9a6417a68ae3e7cc097d9d33052b57f65b13a49367dde98861a4e1cc9869f418",
-      "md5": "b2c83c98d9d0bc7376a1fff2f2a18bc4",
-      "bytes": 4450078,
-      "mtimeMs": 1798321252536,
-      "uploadedAt": "2026-12-26T21:41:05.308Z"
+      "sha256": "280535443fec56c19e0f8c61018ba9cc0d3e0e7fc06851470546ca96afb868be",
+      "md5": "11a0dc2ee8132275147e39798c1c6a1c",
+      "bytes": 2276913,
+      "mtimeMs": 1798323141805,
+      "uploadedAt": "2026-12-26T22:14:18.764Z"
     },
     "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_2_markscheme.pdf": {
       "sha256": "8f963275bf988482a9088f4bba90a78ceffca5601277792a703153940ed4a882",
@@ -12940,11 +12940,11 @@
       "uploadedAt": "2026-12-25T12:33:14.198Z"
     },
     "pdfs/aqa_migration_empires_textbook_part2.pdf": {
-      "sha256": "34eb1b7f49ad3814f0d244488960c19b11e2ddb90f057729370ba81416b9cca3",
-      "md5": "254cdbcc19a17c6a3db1806b16f9aa5e",
-      "bytes": 4874288,
-      "mtimeMs": 1798321248726,
-      "uploadedAt": "2026-12-26T21:41:05.292Z"
+      "sha256": "60c1fd63b2e324f06b9c6e15a7181307856bce9d870a12422122ba8e7ed1700a",
+      "md5": "42877f0c6f10b65d8d7c8b91d23e24cf",
+      "bytes": 2216809,
+      "mtimeMs": 1798323138244,
+      "uploadedAt": "2026-12-26T22:14:18.713Z"
     },
     "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_2_paper.pdf": {
       "sha256": "52a743dbcf607fff9e7a9c33732128ada85251838c70fc5f687894e7652b885d",
@@ -12975,11 +12975,11 @@
       "uploadedAt": "2026-12-25T02:02:53.747Z"
     },
     "pdfs/aqa_migration_empires_textbook_part1.pdf": {
-      "sha256": "adb0049e2e18d6ca2a9bd4428a679f87fb591f38ea3d7715d5a8ae2f397af121",
-      "md5": "b8b8624ef4b26c6f897fe30ee2e79979",
-      "bytes": 3968905,
-      "mtimeMs": 1798321242985,
-      "uploadedAt": "2026-12-26T21:41:05.563Z"
+      "sha256": "9b96eb754c2910ef0d60df92e2f25a5e901ed98bb0e7be218b59f4478ca22e4e",
+      "md5": "0aad6d24d93bb89b0f9d0ff75b34d429",
+      "bytes": 2195746,
+      "mtimeMs": 1798323134598,
+      "uploadedAt": "2026-12-26T22:14:18.819Z"
     },
     "pdfs/aqa_migration_empires_retrieval_companion.pdf": {
       "sha256": "d5eeabba0c44247316372cddeb76e29e212a63b0140c06a51a3989f1c97679e8",

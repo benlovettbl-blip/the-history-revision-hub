@@ -811,6 +811,7 @@ async function runSync(preferDataJs = false) {
       const BESPOKE_TEXTBOOK_COMPILERS = {
         british_america: ['node scripts/render_british_america_master_textbook.cjs'],
         spain_new_world: ['node scripts/render_spain_new_world_master_textbook.cjs'],
+        aqa_health_people: ['node scripts/render_aqa_health_people_era_textbooks.cjs'],
         aqa_power_people: ['node scripts/render_aqa_power_people_era_textbooks.cjs'],
         aqa_migration_empires: ['node scripts/render_aqa_migration_empires_era_textbooks.cjs'],
         maos_china: [

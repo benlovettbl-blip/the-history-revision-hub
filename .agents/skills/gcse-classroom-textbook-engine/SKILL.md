@@ -69,12 +69,13 @@ Each enquiry is strictly contained within ONE flat double-page spread (`2 pages 
 
 ---
 
-## 4. Reprographics & Page Budget Audit Standard
-Every textbook MUST execute `scripts/auto_calibrate_engine.cjs` inside Puppeteer and pass `node scripts/audit_page_budget.cjs` before release:
+## 4. Reprographics, Pure-Narrative & Page Budget Audit Standard
+Every textbook MUST execute `scripts/auto_calibrate_engine.cjs` (or equivalent two-column Puppeteer calibration baked back into the saved HTML for script-stripped Digital Flipbook parity) and pass ALL automated gates before release:
 1. **0px Overflow Gate:** Every page must satisfy `scrollHeight <= clientHeight + 2px`.
-2. **Exact Physical Page Count:** Verified `28` pages via `pdf-parse` (0 blank pages, 0 spillover pages).
-3. **Page Budget Gate:** Footer voids `<= 25px`; space utilization `>= 95%` (`✅ OPTIMAL`).
-4. **Strict School Anonymity:** Zero school-specific identifiers; branding is strictly *"The History Revision Hub"*.
+2. **Exact Physical Page Count:** Verified exact saddle-stitch page count (`12p`, `16p`, or `28p`) via `pdf-parse` (0 blank pages, 0 spillover pages).
+3. **Page Budget Gate:** Footer voids `<= 60px` (`<= 25px` target on 28p Masters); zero unbaked `autoFit` gaps in the Digital Flipbook Reader (`node scripts/audit_all_textbooks_page_fill.cjs --unit=<unit>`).
+4. **Hard-Fail Pure-Narrative & Bottom-Check Gate (`npm run audit:textbook-pure`):** Wired permanently into `.husky/pre-commit` and `npm run audit:pre-push`. Blocks any commit or push if any non-primary (KS3/GCSE/IGCSE/OCR) canonical textbook places `<img>`, `.plate-card`, or `.plate-img` inside lesson reading spreads, places stage `Check` questions at the top instead of the bottom of a narrative block, or leaves unbaked `autoFit` scripts.
+5. **Strict School Anonymity:** Zero school-specific identifiers; branding is strictly *"HistoryStep"* / *"The History Department"*.
 
 ---
 
