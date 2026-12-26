@@ -114,7 +114,7 @@ const UNITS = {
   },
   gcse_cold_war: {
     unitId: 'gcse_cold_war',
-    slug: 'superpower-relations-and-the-cold-war',
+    slug: 'gcse-cold-war-1941-1991',
     paperPill: 'FOR EDEXCEL GCSE (9–1) · PAPER 2P',
     pillTitle: 'Cold War (1941–91)',
     shortTitle: 'Superpower Relations & the Cold War',

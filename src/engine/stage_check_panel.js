@@ -671,6 +671,7 @@ function ensureStageQuestionsBoardStyles() {
       background: #eff6ff;
       color: #1e3a8a;
       border: 1.5px solid #93c5fd;
+      font-family: inherit;
       font-weight: 800;
       font-size: 0.86rem;
       padding: 4px 12px;
@@ -679,6 +680,24 @@ function ensureStageQuestionsBoardStyles() {
       align-items: center;
       gap: 6px;
       white-space: nowrap;
+    }
+    button.hh-sqb-pill-tb {
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease, transform 0.12s ease;
+    }
+    button.hh-sqb-pill-tb:hover {
+      background: #dbeafe;
+      border-color: #3b82f6;
+      color: #1d4ed8;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.18);
+      transform: translateY(-1px);
+    }
+    button.hh-sqb-pill-tb:active {
+      transform: translateY(0);
+    }
+    button.hh-sqb-pill-tb:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
     }
     .hh-sqb-pill-ex {
       background: #ecfdf5;
@@ -1149,7 +1168,14 @@ export async function openStageQuestionsBoard(opts = {}) {
 
   const lessonTitle = stripTags(meta.lessonTitle || 'Stage Questions');
   const enquiryQuestion = stripTags(meta.enquiryQuestion || '');
-  const textbookPill = normalizeTextbookPillLabel(meta.textbookLabel || '');
+  const textbookLocator =
+    meta.textbookLocator ||
+    (unitId && typeof window !== 'undefined' && typeof window.getLessonTextbookLocator === 'function'
+      ? window.getLessonTextbookLocator(unitId, lessonIndex)
+      : null);
+  const textbookPill = normalizeTextbookPillLabel(
+    meta.textbookLabel || textbookLocator?.fullLabel || '',
+  );
   const exerciseBookOn = Boolean(meta.exerciseBookOn);
   const count = items.length;
 
@@ -1316,7 +1342,9 @@ export async function openStageQuestionsBoard(opts = {}) {
             <div class="hh-sqb-desk-pills">
               ${
                 textbookPill
-                  ? `<span class="hh-sqb-pill-tb"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>${escHtml(textbookPill)}</span></span>`
+                  ? textbookLocator
+                    ? `<button type="button" class="hh-sqb-pill-tb" data-sqb-open-textbook="1" title="Click to preview ${escHtml(textbookLocator.fullLabel || textbookPill)} on screen (timer stays running)"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>${escHtml(textbookPill)}</span></button>`
+                    : `<span class="hh-sqb-pill-tb"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>${escHtml(textbookPill)}</span></span>`
                   : ''
               }
               ${
@@ -1543,9 +1571,33 @@ export async function openStageQuestionsBoard(opts = {}) {
     });
   });
 
+  dialog.querySelector('[data-sqb-open-textbook]')?.addEventListener('click', async () => {
+    if (!textbookLocator) return;
+    const overlayPayload = {
+      unitId: textbookLocator.unitId,
+      ktId: textbookLocator.ktId,
+      spreadIndex: textbookLocator.spreadIndex,
+      page: textbookLocator.page,
+      backLabel: 'Back to 5 Questions',
+    };
+    if (typeof window !== 'undefined' && typeof window.openDigitalTextbookOverlay === 'function') {
+      window.openDigitalTextbookOverlay(overlayPayload);
+      return;
+    }
+    try {
+      const mod = await import('../digital_textbook_reader.js');
+      if (typeof mod.openDigitalTextbookOverlay === 'function') {
+        mod.openDigitalTextbookOverlay(overlayPayload);
+      }
+    } catch (err) {
+      console.warn('[StageQuestionsBoard] Could not open textbook overlay:', err);
+    }
+  });
+
   dialog.querySelector('[data-sqb-close]')?.addEventListener('click', () => dialog.close());
 
   const onArrowKey = (e) => {
+    if (document.getElementById('hh-textbook-overlay-dialog')?.open) return;
     if (currentView !== 'focus') return;
     if (e.target && /^(INPUT|TEXTAREA|SELECT)$/i.test(e.target.tagName)) return;
     if (e.key === 'ArrowLeft') {

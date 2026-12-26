@@ -3191,7 +3191,7 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
           <li><b>${lessonCount} British Studio 1-Min Audio Recaps</b> &mdash; clear British narration for listening on the bus or revising calmly at home.</li>
           <li><b>Interactive Hide &amp; Blurt Mode</b> &mdash; test dates, names, and verdicts directly on your phone or laptop.</li>
           <li><b>Exam Practice Trainer &amp; Grade 9 Model Answers</b> &mdash; tariff-matched timers, self-checklists, and lower-band cap diagnosis.</li>
-          <li>${meta.backInsideMockBullet || '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 1 under authentic 1h 20m timing.'}</li>
+          <li>${meta.backInsideMockBullet || '<b>Mock Review Studio &amp; Self-Marking Feedback</b> &mdash; scan the Unseen Mock QR for instant gap analysis and targeted revision advice.'}</li>
         </ul>
       </div>
     </div>
@@ -5928,6 +5928,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .wrap {
       display: grid;
       grid-template-columns: ${(bleedMm + trimWmm).toFixed(3)}mm ${spineMm.toFixed(3)}mm ${(trimWmm + bleedMm).toFixed(3)}mm;
+      grid-template-rows: ${coverHmm.toFixed(3)}mm;
       width: ${coverWmm.toFixed(3)}mm;
       height: ${coverHmm.toFixed(3)}mm;
     }
@@ -5936,6 +5937,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .back-panel {
       display: flex;
       flex-direction: column;
+      height: ${coverHmm.toFixed(3)}mm;
       background: ${meta.accentCream};
       padding-left: ${bleedMm.toFixed(3)}mm;
       padding-bottom: ${bleedMm.toFixed(3)}mm;
@@ -5964,7 +5966,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       flex: 1;
       display: flex;
       flex-direction: column;
-      padding: 8.5mm 11mm 8.5mm 12.5mm;
+      padding: 6.8mm 11mm 7.5mm 12.5mm;
     }
     .bk-hook {
       font-family: 'Lora', Georgia, serif;
@@ -5972,13 +5974,13 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       font-weight: 700;
       line-height: 1.1;
       color: ${meta.accentNavy};
-      margin-bottom: 2.8mm;
+      margin-bottom: 2.2mm;
     }
     .bk-lead {
       font-size: 10pt;
-      line-height: 1.44;
+      line-height: 1.38;
       color: #1f2937;
-      margin-bottom: 6mm;
+      margin-bottom: 4.2mm;
     }
     .bk-sec-lbl {
       font-size: 7.8pt;
@@ -5988,15 +5990,15 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       color: ${meta.accentNavy};
       border-bottom: 1.2pt solid ${meta.accentGold};
       padding-bottom: 1.2mm;
-      margin-bottom: 3.4mm;
+      margin-bottom: 2.6mm;
     }
     /* Visual Open-Book Facing Spread Schematic */
     .bk-spread-wrap {
       background: #ffffff;
       border: 1.1pt solid ${meta.accentNavy};
       border-radius: 1.8mm;
-      padding: 3.4mm;
-      margin-bottom: 6mm;
+      padding: 2.8mm;
+      margin-bottom: 4.4mm;
       box-shadow: 0 1.2mm 3mm rgba(15, 36, 62, 0.08);
     }
     .bk-spread-book {
@@ -6097,15 +6099,15 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .bk-feat-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 3.4mm;
-      margin-bottom: 6mm;
+      gap: 2.8mm;
+      margin-bottom: 4.4mm;
     }
     .bk-fcard {
       background: #ffffff;
       border: 0.95pt solid #cbd5e1;
       border-top: 2.6pt solid ${meta.accentNavy};
       border-radius: 1.5mm;
-      padding: 3.6mm 4mm;
+      padding: 3mm 3.6mm;
     }
     .bk-fcard-gold { border-top-color: ${meta.accentGold}; }
     .bk-fcard-kicker {
@@ -6125,8 +6127,8 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       margin-bottom: 1.3mm;
     }
     .bk-fcard p {
-      font-size: 8.1pt;
-      line-height: 1.38;
+      font-size: 7.9pt;
+      line-height: 1.33;
       color: #334155;
     }
 
@@ -6134,7 +6136,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       display: grid;
       grid-template-columns: repeat(${Array.isArray(meta.backCoverKts) ? meta.backCoverKts.length : 5}, 1fr);
       gap: 2.2mm;
-      margin-bottom: 4.2mm;
+      margin-bottom: 3.4mm;
     }
     .bk-kt-pill {
       background: #ffffff;
@@ -6287,6 +6289,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .front-panel {
       display: flex;
       flex-direction: column;
+      height: ${coverHmm.toFixed(3)}mm;
       background: ${meta.accentCream};
       padding-right: ${bleedMm.toFixed(3)}mm;
       position: relative;
@@ -6336,6 +6339,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       justify-content: space-between;
       gap: 3mm;
       border-bottom: 1.8mm solid ${meta.accentGold};
+      flex-shrink: 0;
     }
     .fr-mast-exam {
       font-size: 13.8pt;
@@ -6357,6 +6361,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     }
     .fr-body {
       flex: 1;
+      min-height: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -6366,6 +6371,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     }
     .fr-inner-frame {
       flex: 1;
+      min-height: 0;
       width: 100%;
       border: 0.9pt solid ${meta.accentGold};
       outline: 0.7pt solid ${meta.accentNavy};
@@ -6444,7 +6450,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     }
     .fr-img-mat img {
       width: 100%;
-      height: 108mm;
+      height: 105mm;
       object-fit: ${meta.coverImgContain ? 'contain' : 'cover'};
       object-position: ${meta.coverImgContain ? 'center center' : 'center 48%'};
       display: block;
@@ -6538,6 +6544,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       align-items: center;
       text-align: center;
       gap: 1.5mm;
+      flex-shrink: 0;
     }
     .fr-feat {
       border-right: 0.7pt solid rgba(255,255,255,0.32);
@@ -7570,7 +7577,11 @@ async function compileBook(args) {
 
     const covAudit = await cPage.evaluate((bleedMmVal) => {
       const wrap = document.querySelector('.wrap');
+      const wrapRect = wrap?.getBoundingClientRect();
       const backPanel = document.querySelector('.back-panel');
+      const frontPanel = document.querySelector('.front-panel');
+      const frFoot = document.querySelector('.fr-foot');
+      const frFeat = document.querySelector('.fr-feat');
       const disclaim = document.querySelector('.bk-disclaim');
       const bc = document.querySelector('.kdp-barcode-reserve');
       const spine = document.querySelector('.spine-panel');
@@ -7580,8 +7591,19 @@ async function compileBook(args) {
       const spineMarginEachMm = spineRect && spineTxtRect
         ? Number((((spineRect.width - spineTxtRect.width) / 2) * 25.4 / 96).toFixed(2))
         : null;
-      const backTrimBottomGapMm = backPanel && disclaim
-        ? Number((((backPanel.getBoundingClientRect().bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
+      const backTrimBottomGapMm = wrapRect && disclaim
+        ? Number((((wrapRect.bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
+        : null;
+      const barcodeTrimBottomGapMm = wrapRect && bc
+        ? Number((((wrapRect.bottom - bc.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
+        : null;
+      const backOverflowPx = backPanel ? Math.max(0, Math.round(backPanel.scrollHeight - backPanel.clientHeight)) : 0;
+      const frontOverflowPx = frontPanel ? Math.max(0, Math.round(frontPanel.scrollHeight - frontPanel.clientHeight)) : 0;
+      const frontFootBottomDeltaPx = wrapRect && frFoot
+        ? Math.abs(Math.round(frFoot.getBoundingClientRect().bottom - wrapRect.bottom))
+        : 999;
+      const frontFootTextTrimGapMm = wrapRect && frFeat
+        ? Number((((wrapRect.bottom - frFeat.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
         : null;
       const text = document.body.innerText || '';
       const banned = ['Meon' + 'cross', 'The History Department', 'A3 Saddle-Stitch', 'Pass 1', 'Pass 2', 'Chip:'];
@@ -7590,13 +7612,18 @@ async function compileBook(args) {
       return {
         scrollOvY: Math.max(0, document.documentElement.scrollHeight - window.innerHeight),
         scrollOvX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
-        wrapW: wrap?.getBoundingClientRect().width || 0,
-        wrapH: wrap?.getBoundingClientRect().height || 0,
+        wrapW: wrapRect?.width || 0,
+        wrapH: wrapRect?.height || 0,
         barcodeBg: bc ? getComputedStyle(bc).backgroundColor : 'missing',
         barcodeText: bc ? (bc.innerText || '').trim() : 'missing',
         spineText: spine ? (spine.innerText || '').trim() : 'missing',
         spineMarginEachMm,
         backTrimBottomGapMm,
+        barcodeTrimBottomGapMm,
+        backOverflowPx,
+        frontOverflowPx,
+        frontFootBottomDeltaPx,
+        frontFootTextTrimGapMm,
         imgNaturalW: img?.naturalWidth || 0,
         imgNaturalH: img?.naturalHeight || 0,
         bannedHits,
@@ -7607,6 +7634,15 @@ async function compileBook(args) {
     if (covAudit.scrollOvY > 1 || covAudit.scrollOvX > 1) problems.push(`Cover overflow: X=${covAudit.scrollOvX}, Y=${covAudit.scrollOvY}`);
     if (covAudit.backTrimBottomGapMm === null || covAudit.backTrimBottomGapMm < 6.35) {
       problems.push(`Back cover disclaimer too close to bottom trim: ${covAudit.backTrimBottomGapMm} mm (KDP requires >= 6.35 mm)`);
+    }
+    if (covAudit.barcodeTrimBottomGapMm === null || covAudit.barcodeTrimBottomGapMm < 6.35) {
+      problems.push(`Barcode reserve too close to bottom trim: ${covAudit.barcodeTrimBottomGapMm} mm (KDP requires >= 6.35 mm)`);
+    }
+    if (covAudit.backOverflowPx > 1) problems.push(`Back cover vertical overflow: ${covAudit.backOverflowPx}px`);
+    if (covAudit.frontOverflowPx > 1) problems.push(`Front cover vertical overflow: ${covAudit.frontOverflowPx}px`);
+    if (covAudit.frontFootBottomDeltaPx > 2) problems.push(`Front cover bottom bar misaligned vs wrap edge: ${covAudit.frontFootBottomDeltaPx}px`);
+    if (covAudit.frontFootTextTrimGapMm === null || covAudit.frontFootTextTrimGapMm < 4.0) {
+      problems.push(`Front cover footer text too close to bottom trim: ${covAudit.frontFootTextTrimGapMm} mm (requires >= 4.0 mm)`);
     }
     if (covAudit.barcodeBg !== 'rgb(255, 255, 255)' || covAudit.barcodeText !== '') problems.push(`Barcode zone not pure empty white: ${covAudit.barcodeBg} "${covAudit.barcodeText}"`);
     if (totalPages < 79 && covAudit.spineText !== '') problems.push(`Spine must be empty for <79p book: "${covAudit.spineText}"`);

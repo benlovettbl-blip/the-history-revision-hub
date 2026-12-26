@@ -2790,7 +2790,12 @@ let currentReader = {
   iframeLoaded: false,
   returnView: 'lessons',
   returnLessonIndex: null,
+  isOverlay: false,
+  onOverlayClose: null,
 };
+
+let activeReaderKeydownHandler = null;
+let activeReaderResizeHandler = null;
 
 function getDefaultKtId(unitId) {
   const keys = Object.keys(TEXTBOOK_CATALOG[unitId]?.keyTopics || {});
@@ -2957,9 +2962,14 @@ async function loadTextbookData(unitId, ktId) {
 /**
  * Primary View Renderer for the Dual-Spread Digital Reader
  */
-export async function renderDigitalReaderView(param, targetContainer = null) {
+export async function renderDigitalReaderView(param, targetContainer = null, options = {}) {
   const contentArea = targetContainer || document.getElementById('main-content');
   if (!contentArea) return;
+
+  const isOverlay = Boolean(options && options.isOverlay);
+  currentReader.isOverlay = isOverlay;
+  currentReader.onOverlayClose =
+    isOverlay && typeof options?.onClose === 'function' ? options.onClose : null;
 
   // Parse param: "unitId:ktId:spreadIndex:pageNum"
   let initialUnit = state.selectedUnitId && TEXTBOOK_CATALOG[state.selectedUnitId]
@@ -3034,22 +3044,31 @@ export async function renderDigitalReaderView(param, targetContainer = null) {
   const ktEntries = Object.values(unitConfig.keyTopics);
   const hasMultipleEditions = ktEntries.length > 1;
   const exitBtnLabel =
-    typeof currentReader.returnLessonIndex === 'number' && currentReader.returnLessonIndex >= 0
-      ? 'Back to Lesson'
-      : currentReader.returnView === 'department-portal'
-        ? 'Portal'
-        : 'Unit';
+    isOverlay && options?.backLabel
+      ? String(options.backLabel)
+      : typeof currentReader.returnLessonIndex === 'number' && currentReader.returnLessonIndex >= 0
+        ? 'Back to Lesson'
+        : currentReader.returnView === 'department-portal'
+          ? 'Portal'
+          : 'Unit';
+
+  const rootHeightCss = isOverlay ? '100%' : 'calc(100vh - 70px)';
+  const exitBtnStyle = isOverlay
+    ? 'background: #ffffff; border: 1px solid #cbd5e1; color: #0f172a; border-radius: 6px; padding: 5px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: background-color 0.15s ease; white-space: nowrap;'
+    : 'background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); color: #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s ease; white-space: nowrap;';
+  const exitBtnTitle = isOverlay ? `${exitBtnLabel} (Esc)` : 'Exit Textbook Reader';
+  const spreadTitleTag = isOverlay ? 'h1' : 'div';
 
   contentArea.innerHTML = `
-    <div id="digital-reader-root" style="display: flex; flex-direction: column; width: 100%; height: calc(100vh - 70px); max-height: calc(100vh - 70px); background: #090d16; color: #f8fafc; font-family: 'Inter', system-ui, -apple-system, sans-serif; position: relative; overflow: hidden; box-sizing: border-box;">
+    <div id="digital-reader-root" style="display: flex; flex-direction: column; width: 100%; height: ${rootHeightCss}; max-height: ${rootHeightCss}; background: #090d16; color: #f8fafc; font-family: 'Inter', system-ui, -apple-system, sans-serif; position: relative; overflow: hidden; box-sizing: border-box;">
       
       <!-- Top Archival Navigation & Toolstrip -->
       <header style="background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding: 6px 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; z-index: 40; box-shadow: 0 4px 20px rgba(0,0,0,0.4); flex-shrink: 0;">
         
         <!-- Left: Back Button & Topic Selector -->
         <div style="display: flex; align-items: center; gap: 10px; flex-wrap: nowrap;">
-          <button id="reader-btn-exit" type="button" style="background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); color: #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s ease; white-space: nowrap;" title="Exit Textbook Reader">
-            <i class="fa-solid fa-arrow-left"></i> ${exitBtnLabel}
+          <button id="reader-btn-exit" type="button"${isOverlay ? ' autofocus' : ''} style="${exitBtnStyle}" title="${exitBtnTitle}">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> ${exitBtnLabel}
           </button>
 
           <div style="height: 22px; width: 1px; background: rgba(255, 255, 255, 0.15);"></div>
@@ -3088,9 +3107,9 @@ export async function renderDigitalReaderView(param, targetContainer = null) {
           <div id="reader-spread-badge" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: clamp(160px, 28vw, 440px);">
             Loading Textbook...
           </div>
-          <div id="reader-spread-title" style="font-size: 0.86rem; font-weight: 800; color: #ffffff; letter-spacing: -0.01em; max-width: clamp(160px, 26vw, 420px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+          <${spreadTitleTag} id="reader-spread-title" style="margin: 0; font-size: 0.86rem; font-weight: 800; color: #ffffff; letter-spacing: -0.01em; max-width: clamp(160px, 26vw, 420px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
             Preparing Archival Spread...
-          </div>
+          </${spreadTitleTag}>
         </div>
 
         <!-- Right: Audio, View Mode, Zoom & PDF Tools -->
@@ -3218,15 +3237,19 @@ export async function renderDigitalReaderView(param, targetContainer = null) {
     </div>
   `;
 
-  attachReaderEvents();
+  attachReaderEvents(options);
   await loadAndDisplaySpread();
 }
 
-function attachReaderEvents() {
+function attachReaderEvents(options = {}) {
   const btnExit = document.getElementById('reader-btn-exit');
   if (btnExit) {
     btnExit.onclick = () => {
       stopAudioNarration();
+      if (typeof options?.onClose === 'function') {
+        options.onClose();
+        return;
+      }
       const targetUnit = currentReader.unitId;
       const savedLessonIdx = currentReader.returnLessonIndex;
       const savedView = currentReader.returnView;
@@ -3396,7 +3419,7 @@ function attachReaderEvents() {
     });
   }
 
-  window.onkeydown = (e) => {
+  activeReaderKeydownHandler = (e) => {
     if (!document.getElementById('digital-reader-root')) return;
 
     if (e.key === 'ArrowRight' || e.key === 'PageDown') {
@@ -3405,17 +3428,18 @@ function attachReaderEvents() {
     } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
       e.preventDefault();
       navigateSpread(-1);
-    } else if (e.key === ' ' && !e.target.matches('input, textarea')) {
+    } else if (e.key === ' ' && !e.target.matches('input, textarea, button, a')) {
       e.preventDefault();
       navigateSpread(1);
-    } else if (e.key === 'f' || e.key === 'F') {
+    } else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey) {
       if (btnFullscreen) btnFullscreen.click();
     } else if (e.key === 'Escape' && document.fullscreenElement) {
       document.exitFullscreen();
     }
   };
+  window.onkeydown = activeReaderKeydownHandler;
 
-  window.onresize = () => {
+  activeReaderResizeHandler = () => {
     if (!document.getElementById('digital-reader-root')) return;
     if (!currentReader.userForcedMode) {
       const wantSingle = isMobileReaderSingleDefault();
@@ -3429,6 +3453,7 @@ function attachReaderEvents() {
     }
     applyIframeZoom(true);
   };
+  window.onresize = activeReaderResizeHandler;
 }
 
 function updateTopicPillsUI() {
@@ -3500,10 +3525,14 @@ async function loadAndDisplaySpread() {
       loader.innerHTML = `
         <i class="fa-solid fa-triangle-exclamation" style="color: #ef4444; font-size: 2rem;"></i>
         <span style="color: #f87171;">Failed to load textbook: ${err.message}</span>
-        <button type="button" onclick="window.renderDigitalReaderView('${currentReader.unitId}:${currentReader.ktId}')" style="background: #0284c7; color: #fff; border: none; padding: 6px 14px; border-radius: 4px; font-weight: 700; cursor: pointer;">
+        <button type="button" id="reader-btn-retry" style="background: #0284c7; color: #fff; border: none; padding: 6px 14px; border-radius: 4px; font-weight: 700; cursor: pointer;">
           Retry Loading
         </button>
       `;
+      const retryBtn = loader.querySelector('#reader-btn-retry');
+      if (retryBtn) {
+        retryBtn.onclick = () => loadAndDisplaySpread();
+      }
     }
   }
 }
@@ -3768,6 +3797,22 @@ function renderSpreadInIframe(preloadedBundle = null) {
       const win = iframe.contentWindow;
       if (doc) {
         bindZoomAndPanGestures(doc);
+        doc.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            if (document.fullscreenElement) {
+              document.exitFullscreen();
+            } else if (currentReader.isOverlay && typeof currentReader.onOverlayClose === 'function') {
+              e.preventDefault();
+              currentReader.onOverlayClose();
+            }
+          } else if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+            e.preventDefault();
+            navigateSpread(1);
+          } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+            e.preventDefault();
+            navigateSpread(-1);
+          }
+        });
       }
       if (win && isMobileTouchOrStandalonePrintFallback()) {
         win.print = () => openOrShareTextbookPdfFallback();
@@ -4379,9 +4424,139 @@ export function openDigitalTextbookReader(
   }
 }
 
+function ensureDigitalTextbookOverlayStyles() {
+  if (typeof document === 'undefined') return;
+  if (document.getElementById('hh-textbook-overlay-styles')) return;
+  const style = document.createElement('style');
+  style.id = 'hh-textbook-overlay-styles';
+  style.textContent = `
+    dialog.hh-textbook-overlay-dialog {
+      width: 100vw;
+      max-width: 100vw;
+      height: 100dvh;
+      max-height: 100dvh;
+      margin: 0;
+      padding: 0;
+      border: none;
+      background: #090d16;
+      color: #f8fafc;
+      overflow: hidden;
+    }
+    dialog.hh-textbook-overlay-dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+    dialog.hh-textbook-overlay-dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog.hh-textbook-overlay-dialog::backdrop {
+      background: rgba(9, 13, 22, 0.88);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    dialog.hh-textbook-overlay-dialog #reader-btn-exit:hover {
+      background: #e2e8f0 !important;
+    }
+    dialog.hh-textbook-overlay-dialog #reader-btn-exit:focus-visible {
+      outline: 2px solid #38bdf8;
+      outline-offset: 2px;
+    }
+  `;
+  document.head.appendChild(style);
+}
+
+/**
+ * Open the Dual-Spread Digital Textbook Flipbook in a native top-layer <dialog> overlay
+ * on top of classroom projectors (5 Stage Questions Board, Do Now Whiteboard, etc.)
+ * without closing the underlying projector, stopping its timer, or losing reveal state.
+ */
+export function openDigitalTextbookOverlay(
+  unitOrOpts = 'cme_new',
+  ktIdArg = '',
+  spreadIndexArg = 0,
+  targetPageArg = null,
+  backLabelArg = 'Back',
+) {
+  if (typeof document === 'undefined') return null;
+
+  const opts =
+    unitOrOpts && typeof unitOrOpts === 'object'
+      ? unitOrOpts
+      : {
+          unitId: unitOrOpts,
+          ktId: ktIdArg,
+          spreadIndex: spreadIndexArg,
+          page: targetPageArg,
+          backLabel: backLabelArg,
+        };
+
+  const safeUnit = TEXTBOOK_CATALOG[opts.unitId] ? opts.unitId : null;
+  if (!safeUnit) return null;
+
+  const safeKt =
+    opts.ktId && TEXTBOOK_CATALOG[safeUnit]?.keyTopics?.[opts.ktId]
+      ? opts.ktId
+      : getDefaultKtId(safeUnit);
+  const safeSpread = Number.isFinite(Number(opts.spreadIndex)) ? Number(opts.spreadIndex) : 0;
+  const safePage = Number.isFinite(Number(opts.page)) && Number(opts.page) > 0 ? Number(opts.page) : null;
+  const backLabel = String(opts.backLabel || 'Back').trim() || 'Back';
+
+  ensureDigitalTextbookOverlayStyles();
+
+  const existing = document.getElementById('hh-textbook-overlay-dialog');
+  if (existing) {
+    try {
+      if (existing.open) existing.close();
+    } catch (_) {}
+    existing.remove();
+  }
+
+  const dialog = document.createElement('dialog');
+  dialog.id = 'hh-textbook-overlay-dialog';
+  dialog.className = 'hh-textbook-overlay-dialog no-print';
+  dialog.setAttribute('aria-labelledby', 'reader-spread-title');
+  document.body.appendChild(dialog);
+  dialog.showModal();
+
+  const closeOverlay = () => {
+    try {
+      if (dialog.open) dialog.close();
+    } catch (_) {}
+  };
+
+  dialog.addEventListener('cancel', () => {
+    window.__hhTextbookOverlayClosedAt = Date.now();
+  });
+
+  dialog.addEventListener('close', () => {
+    window.__hhTextbookOverlayClosedAt = Date.now();
+    stopAudioNarration();
+    currentReader.isOverlay = false;
+    currentReader.onOverlayClose = null;
+    if (window.onkeydown === activeReaderKeydownHandler) {
+      window.onkeydown = null;
+    }
+    if (window.onresize === activeReaderResizeHandler) {
+      window.onresize = null;
+    }
+    dialog.returnValue = '';
+    dialog.remove();
+  });
+
+  const pageSuffix = safePage ? `:${safePage}` : '';
+  renderDigitalReaderView(`${safeUnit}:${safeKt}:${safeSpread}${pageSuffix}`, dialog, {
+    isOverlay: true,
+    backLabel,
+    onClose: closeOverlay,
+  });
+
+  return dialog;
+}
+
 if (typeof window !== 'undefined') {
   window.openDigitalReader = openDigitalTextbookReader;
   window.openDigitalTextbookReader = openDigitalTextbookReader;
+  window.openDigitalTextbookOverlay = openDigitalTextbookOverlay;
   window.renderDigitalReaderView = renderDigitalReaderView;
   window.getLessonTextbookLocator = getLessonTextbookLocator;
 }

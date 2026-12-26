@@ -141,7 +141,7 @@ export const EEE_META = {
   copyrightProvenanceHtml:
     '<p><b>Specification Accuracy Notice:</b> Written strictly within Pearson Edexcel&rsquo;s 1558&ndash;1588 examined window (excluding post-1588 late-Elizabethan content such as the 1601 Poor Law, 1601 Essex Rebellion, or 1599 Globe Theatre) and aligned to the June 2024+ mark scheme (3-aspect threshold for 12&ndash;16/16; zero SPaG marks on Paper 2B).</p><p><b>Archival &amp; Cartographic Provenance:</b> All four historical maps on pages 34&ndash;37 (1558 Foreign Threats, 1569 Northern Earls Revolt, 1588 Spanish Armada Campaign, and 1584&ndash;90 Raleigh &amp; Roanoke 90&deg; hero plate) are original HistoryStep Real-DEM engraved cartographic plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork).</p>',
   backInsideMockBullet:
-    '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 British Depth under authentic 55-minute timing.',
+    '<b>Mock Review Studio &amp; Self-Marking Feedback</b> &mdash; scan either Unseen Mock QR for instant gap analysis and targeted revision advice.',
   contentsBackmatterHtml: `
     <div><b>p. 30</b> &mdash; Connecting the 3 Key Topics</div>
     <div><b>p. 31</b> &mdash; My Re-Test List (25 Rows)</div>

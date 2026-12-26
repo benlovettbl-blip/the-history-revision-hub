@@ -2044,7 +2044,13 @@ export function renderGcseDoNowPanelHTML({
         <div class="donow-lsb-main">
           <div class="donow-lsb-meta-row">
             <span class="donow-lsb-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> ${todayDateGb}</span>
-            ${bannerTbLabel ? `<span class="donow-lsb-tb"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Open Textbook: ${bannerTbLabel}</span>` : ''}
+            ${
+              bannerTbLabel
+                ? tbLocForBanner
+                  ? `<button type="button" class="donow-lsb-tb" onclick="event.stopPropagation(); window.openDigitalTextbookOverlay && window.openDigitalTextbookOverlay({ unitId: '${String(tbLocForBanner.unitId || '').replace(/[^a-zA-Z0-9_-]/g, '')}', ktId: '${String(tbLocForBanner.ktId || '').replace(/[^a-zA-Z0-9_-]/g, '')}', spreadIndex: ${Number(tbLocForBanner.spreadIndex) || 0}, page: ${Number(tbLocForBanner.page) || 1}, backLabel: 'Back to Do Now' });" title="Click to preview textbook (${bannerTbLabel}) on screen"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Open Textbook: ${bannerTbLabel}</button>`
+                  : `<span class="donow-lsb-tb"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Open Textbook: ${bannerTbLabel}</span>`
+                : ''
+            }
           </div>
           ${bannerLessonTitle ? `<div class="donow-lsb-title">${bannerLessonTitle}</div>` : ''}
           ${showBannerEnq ? `<div class="donow-lsb-enquiry">&ldquo;${bannerEnqSafe}&rdquo;</div>` : ''}
@@ -3511,6 +3517,14 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     window._donowKeyHandlerAttached = true;
 
     window.addEventListener('keydown', (e) => {
+      if (
+        document.getElementById('hh-textbook-overlay-dialog')?.open ||
+        (e.key === 'Escape' &&
+          window.__hhTextbookOverlayClosedAt &&
+          Date.now() - window.__hhTextbookOverlayClosedAt < 250)
+      ) {
+        return;
+      }
       const target = e.target;
       const tag = target?.tagName?.toLowerCase();
       if (tag === 'input' || tag === 'textarea' || tag === 'select' || target?.isContentEditable) {

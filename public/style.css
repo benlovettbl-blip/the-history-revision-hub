@@ -12660,6 +12660,28 @@ dialog.search-modal-backdrop::backdrop {
   gap: 6px;
 }
 
+button.donow-lsb-tb {
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease, transform 0.12s ease;
+}
+
+button.donow-lsb-tb:hover {
+  background: #bae6fd;
+  border-color: #0284c7;
+  color: #0c4a6e;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.18);
+  transform: translateY(-1px);
+}
+
+button.donow-lsb-tb:active {
+  transform: translateY(0);
+}
+
+button.donow-lsb-tb:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
 .donow-lsb-title {
   font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
   font-size: clamp(1.22rem, 2.2vw, 1.62rem);

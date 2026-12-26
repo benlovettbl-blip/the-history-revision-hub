@@ -7608,6 +7608,7 @@ export function renderLesson(lesson) {
         lessonTitle: cleanLessonHeading || (lesson && lesson.title) || '',
         enquiryQuestion: enquiryText || '',
         textbookLabel: tbLocForBoard ? tbLocForBoard.fullLabel || `Textbook ${tbLocForBoard.pageLabel}` : '',
+        textbookLocator: tbLocForBoard || null,
         exerciseBookOn,
         vocab: cleanVocabForBoard,
       };

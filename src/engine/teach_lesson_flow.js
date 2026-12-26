@@ -433,6 +433,7 @@ export function closeAllTeachProjectors() {
   if (typeof document === 'undefined') return;
 
   for (const id of [
+    'hh-textbook-overlay-dialog',
     'hh-sq-board-dialog',
     'hh-vocab-board-dialog',
     'hh-ks3-tlab-projector-dialog',

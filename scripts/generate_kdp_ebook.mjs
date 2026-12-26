@@ -2487,7 +2487,7 @@ function buildCompanionBody(cfg, lessonCount) {
     <ul>
       <li><a href="${xmlEscAttr(hubUrl)}"><strong>${lessonCount} British Studio 1-Min Audio Recaps &amp; Hide &amp; Blurt App</strong></a><br />historystep.co.uk/${xmlEscText(cfg.meta.slug)}/?recap=1</li>
       <li><a href="${xmlEscAttr(mockUrl)}"><strong>Free Online Mock Review &amp; Feedback Tool</strong></a><br />Self-mark your Unseen Practice Paper with instant targeted advice (zero logins, browser-private).</li>
-      <li><a href="https://historystep.co.uk"><strong>Full HistoryStep Revision Hub</strong></a><br />Explore interactive timelines, flashcards, lessons &amp; printable mock papers.</li>
+      <li><a href="https://historystep.co.uk"><strong>Full HistoryStep Revision Hub</strong></a><br />Explore interactive timelines, flashcards, lessons &amp; Mock Review feedback.</li>
     </ul>
   </div>
 

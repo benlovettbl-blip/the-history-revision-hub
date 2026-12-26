@@ -114,7 +114,7 @@ export const COLD_WAR_META = {
   practiceFullBlurb:
     '6-Map Cold War Atlas, Summits & Leaders Guide, Trap Buster, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 2 (Option P4)</b> in one calm 92-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, 18-fact night-before sheet, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option P4)</b> in one calm 96-page workbook &mdash; updated for 2025/2026+ exams (1h 50m timing &amp; Q1a/1b format), with 12 blurt spreads, 6 maps, 120 quiz Qs, TWO unseen mocks, 18-fact night-before sheet, and free audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P4, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine archives &mdash; cover: Reagan &amp; Gorbachev signing the INF Treaty, White House (8 Dec 1987), White House Photographic Office / U.S. National Archives NAID 198588, Public Domain.',
   backCoverKts: [
@@ -134,7 +134,7 @@ export const COLD_WAR_META = {
   copyrightProvenanceHtml:
     '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes</b> total exam time (55 minutes for Option P4 Period Study), split <b>Q1(a) &amp; Q1(b)</b> consequence stems (4 + 4 marks), removal of the Q2 Level 2 stimulus cap while enforcing the 3-aspect requirement for Level 3, and zero SPaG marks.</p><p><b>Archival &amp; Cartographic Provenance:</b> All six maps on pages 34&ndash;39 (1945 Four Zones 90&deg; hero plate, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuban Missile Crisis, 1979 Afghanistan &amp; Carter Doctrine, and 1989&ndash;91 Collapse 90&deg; hero plate) plus the Tension Wave on page 41 are original HistoryStep Real-DEM engraved plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork).</p>',
   backInsideMockBullet:
-    '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 Period Study under authentic 55-minute timing.',
+    '<b>Mock Review Studio &amp; Self-Marking Feedback</b> &mdash; scan either Unseen Mock QR for instant gap analysis and targeted revision advice.',
   contentsMidWidgetHtml: `
     <div class="cw-score-strip">
       <div class="cw-sc-head">MY COLD WAR TARGETS &amp; SCOREBOARD <span>Fill in as you complete quizzes &amp; mocks</span></div>
@@ -169,7 +169,7 @@ export const COLD_WAR_META = {
   accentCream: '#faf7f0',
   coverImage: 'scripts/assets/kdp/cover_gcse_cold_war_inf_1987.jpg',
   coverCaption:
-    'Soviet General Secretary Mikhail Gorbachev and US President Ronald Reagan signing the INF Treaty, White House, 8 December 1987 (NARA 198588, Public Domain)',
+    'Mikhail Gorbachev and Ronald Reagan signing the INF Treaty, White House, 8 Dec 1987 (US NARA 198588, Public Domain)',
   coverCreditFull:
     'Front cover plate: Soviet General Secretary Mikhail Gorbachev (1931–2022) and US President Ronald Reagan (1911–2004) signing the Intermediate-Range Nuclear Forces (INF) Treaty in the East Room of the White House, 8 December 1987. White House Photographic Office, courtesy Ronald Reagan Presidential Library / U.S. National Archives (NAID / ARC Identifier 198588, c44071-15a). Public Domain (US Federal Government Work, 17 U.S.C. § 105).',
   sourceAImage: null,

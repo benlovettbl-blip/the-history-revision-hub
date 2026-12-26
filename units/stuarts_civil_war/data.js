@@ -144,8 +144,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "One King, Separate Kingdoms (1603–1604)",
           "theme_heading": "One King, Separate Kingdoms (1603–1604)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> King James rode south for five weeks. In May 1603, his <strong>Union of the Crowns</strong> joined Scotland and England under one king. Ireland also obeyed his crown, making three very different realms.</p><p class=\"prose-p\">MPs quickly said no. James asked to join the laws into one state called Great Britain. English lawmakers refused, fearing Scots would take jobs and weaken old English laws. Sharing one ruler never removed deep doubt.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> King James rode south for five weeks. In May 1603, his <strong>Union of the Crowns</strong> joined Scotland and England under one king. Ireland also obeyed his crown, making three very different realms.</p><p class=\"prose-p\">MPs quickly said no. James asked to join the laws into one state called Great Britain. English lawmakers refused, fearing Scots would take jobs and weaken old English laws. Sharing one ruler never removed deep doubt.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For five weeks in spring 1603, King James VI of Scotland rode south along muddy English roads to London. His peaceful arrival created the <strong>Union of the Crowns</strong>, joining Scotland and England beneath one monarch while Ireland obeyed his crown too.</p><p class=\"prose-p\">James soon urged English MPs to blend Scottish and English laws into a single kingdom called Great Britain. Lawmakers firmly refused, fearing northern rivals would take royal jobs and weaken old English customs. Meanwhile, Scottish nobles disliked losing their king’s daily court, so sharing one ruler left three separate, wary realms.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For five weeks in spring 1603, King James VI of Scotland rode south along muddy English roads to London. His peaceful arrival created the <strong>Union of the Crowns</strong>, joining Scotland and England beneath one monarch while Ireland obeyed his crown too.</p><p class=\"prose-p\">James soon urged English MPs to blend Scottish and English laws into a single kingdom called Great Britain. Lawmakers firmly refused, fearing northern rivals would take royal jobs and weaken old English customs. Meanwhile, Scottish nobles disliked losing their king’s daily court, so sharing one ruler left three separate, wary realms.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg",
@@ -156,8 +156,8 @@ window.UNIT_DATA = {
           "act": 2,
           "title": "Broken Hopes and Ulster Land (1603–1609)",
           "theme_heading": "Broken Hopes and Ulster Land (1603–1609)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> English Catholics had hoped for softer rules in 1603. James’s mother, Mary, Queen of Scots, had died a Catholic. He also ended England’s war with Spain in 1604.</p><p class=\"prose-p\">That hope died fast. In February 1604, James drove Catholic priests out and restored heavy <strong>recusant</strong> fines on families who skipped church. His 1609 Ulster <strong>plantation</strong> then took Irish Catholic land for Protestant Scots and English farmers.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> English Catholics had hoped for softer rules in 1603. James’s mother, Mary, Queen of Scots, had died a Catholic. He also ended England’s war with Spain in 1604.</p><p class=\"prose-p\">That hope died fast. In February 1604, James drove Catholic priests out and restored heavy <strong>recusant</strong> fines on families who skipped church. His 1609 Ulster <strong>plantation</strong> then took Irish Catholic land for Protestant Scots and English farmers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> English Catholics had quietly hoped James might soften the harsh rules placed on them under Queen Elizabeth. His own mother, Mary, Queen of Scots, had died a Catholic, and James ended England’s long war with Spain in 1604.</p><p class=\"prose-p\">That quiet hope ended fast. By February 1604, James ordered Catholic priests out of England and brought back heavy <strong>recusant</strong> fines on families who skipped church. Five years later, his 1609 Ulster <strong>plantation</strong> seized northern Irish estates from Catholic lords and settled Protestant Scots and English farmers there.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> English Catholics had quietly hoped James might soften the harsh rules placed on them under Queen Elizabeth. His own mother, Mary, Queen of Scots, had died a Catholic, and James ended England’s long war with Spain in 1604.</p><p class=\"prose-p\">That quiet hope ended fast. By February 1604, James ordered Catholic priests out of England and brought back heavy <strong>recusant</strong> fines on families who skipped church. Five years later, his 1609 Ulster <strong>plantation</strong> seized northern Irish estates from Catholic lords and settled Protestant Scots and English farmers there.</p>",
           "isReversed": true,
           "sources": []
         },
@@ -165,8 +165,8 @@ window.UNIT_DATA = {
           "act": 3,
           "title": "Barrels Beneath the Lords (1604–1605)",
           "theme_heading": "Barrels Beneath the Lords (1604–1605)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Robert Catesby gathered a small, angry group of plotters. Their <strong>Gunpowder Plot</strong> rented a stone cellar right under the House of Lords. They stacked thirty-six barrels of powder beneath piles of firewood and coal.</p><p class=\"prose-p\">One note broke the <strong>conspiracy</strong> open. On 26 October 1605, Lord Monteagle read a warning that “they shall receive a terrible blow” at Parliament. Guards searched late on 4 November and caught Guy Fawkes holding matches and a lantern.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Robert Catesby gathered a small, angry group of plotters. Their <strong>Gunpowder Plot</strong> rented a stone cellar right under the House of Lords. They stacked thirty-six barrels of powder beneath piles of firewood and coal.</p><p class=\"prose-p\">One note broke the <strong>conspiracy</strong> open. On 26 October 1605, Lord Monteagle read a warning that “they shall receive a terrible blow” at Parliament. Guards searched late on 4 November and caught Guy Fawkes holding matches and a lantern.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Fury hardened inside one small circle. Led by Robert Catesby, the <strong>Gunpowder Plot</strong> rented a damp stone cellar right beneath the House of Lords in Westminster. Through 1605, plotters hid thirty-six barrels of powder beneath stacks of firewood and coal.</p><p class=\"prose-p\">Late in October, an anonymous note sent to Lord Monteagle warned that Parliament would “receive a terrible blow” without seeing who struck. Acting fast, royal guards searched the vault late on 4 November 1605. They seized Guy Fawkes beside matches, slow fuses, and a lantern.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Fury hardened inside one small circle. Led by Robert Catesby, the <strong>Gunpowder Plot</strong> rented a damp stone cellar right beneath the House of Lords in Westminster. Through 1605, plotters hid thirty-six barrels of powder beneath stacks of firewood and coal.</p><p class=\"prose-p\">Late in October, an anonymous note sent to Lord Monteagle warned that Parliament would “receive a terrible blow” without seeing who struck. Acting fast, royal guards searched the vault late on 4 November 1605. They seized Guy Fawkes beside matches, slow fuses, and a lantern.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
@@ -177,8 +177,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "Divine Right Meets Angry MPs (1606–1614)",
           "theme_heading": "Divine Right Meets Angry MPs (1606–1614)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> “The state of monarchy is the supremest thing upon earth,” James told MPs in 1610. He claimed <strong>Divine Right</strong> put kings above judges and elected lawmakers.</p><p class=\"prose-p\">English MPs pushed back firmly. They feared heavy court spending and hated plans for a Spanish Catholic royal marriage. Most of all, they guarded tax rights. After talks broke down in 1610, James ruled seven years with almost no meetings.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> “The state of monarchy is the supremest thing upon earth,” James told MPs in 1610. He claimed <strong>Divine Right</strong> put kings above judges and elected lawmakers.</p><p class=\"prose-p\">English MPs pushed back firmly. They feared heavy court spending and hated plans for a Spanish Catholic royal marriage. Most of all, they guarded tax rights. After talks broke down in 1610, James ruled seven years with almost no meetings.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> “The state of monarchy is the supremest thing upon earth,” James told English MPs in March 1610. He championed the <strong>Divine Right</strong> of kings, arguing God placed rulers safely above judges, historic laws, and elected chambers.</p><p class=\"prose-p\">Lawmakers in the Commons pushed back against that sweeping claim. They complained about lavish court spending, distrusted James’s push for a Spanish Catholic marriage, and fiercely guarded their historic power over taxes. After bargain talks collapsed in 1610, James grew impatient and ruled for seven years with almost no Parliament meetings.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> “The state of monarchy is the supremest thing upon earth,” James told English MPs in March 1610. He championed the <strong>Divine Right</strong> of kings, arguing God placed rulers safely above judges, historic laws, and elected chambers.</p><p class=\"prose-p\">Lawmakers in the Commons pushed back against that sweeping claim. They complained about lavish court spending, distrusted James’s push for a Spanish Catholic marriage, and fiercely guarded their historic power over taxes. After bargain talks collapsed in 1610, James grew impatient and ruled for seven years with almost no Parliament meetings.</p>",
           "isReversed": true,
           "sources": []
         },
@@ -186,8 +186,8 @@ window.UNIT_DATA = {
           "act": 5,
           "title": "Harsh Laws and the 1621 Protestation (1606–1625)",
           "theme_heading": "Harsh Laws and the 1621 Protestation (1606–1625)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In January 1606, Parliament passed the Observance Act. It told churches to ring bells every 5 November to mark England’s escape. New laws barred English Catholics from voting, holding office, and owning land freely.</p><p class=\"prose-p\">Mistrust also split Crown and Commons. In December 1621, MPs wrote a <strong>Protestation</strong> claiming free speech as their birthright. An angry James ripped that page straight out of the Commons book. By 1625, Charles I inherited three tense realms.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In January 1606, Parliament passed the Observance Act. It told churches to ring bells every 5 November to mark England’s escape. New laws barred English Catholics from voting, holding office, and owning land freely.</p><p class=\"prose-p\">Mistrust also split Crown and Commons. In December 1621, MPs wrote a <strong>Protestation</strong> claiming free speech as their birthright. An angry James ripped that page straight out of the Commons book. By 1625, Charles I inherited three tense realms.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In January 1606, Parliament answered the failed cellar plot by passing the Observance of 5 November Act. Parish churches across England were ordered to ring thanksgiving bells every autumn to recall their narrow escape. Sweeping new laws also fined Catholics heavily and barred them from voting, public office, and many professions.</p><p class=\"prose-p\">Distrust between Crown and Commons deepened just as steadily over free speech. In December 1621, MPs recorded a formal <strong>Protestation</strong> declaring parliamentary debate their ancient birthright. Enraged, James ripped that page straight out of the Commons book. His son Charles I inherited three tense, wary realms in 1625.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> In January 1606, Parliament answered the failed cellar plot by passing the Observance of 5 November Act. Parish churches across England were ordered to ring thanksgiving bells every autumn to recall their narrow escape. Sweeping new laws also fined Catholics heavily and barred them from voting, public office, and many professions.</p><p class=\"prose-p\">Distrust between Crown and Commons deepened just as steadily over free speech. In December 1621, MPs recorded a formal <strong>Protestation</strong> declaring parliamentary debate their ancient birthright. Enraged, James ripped that page straight out of the Commons book. His son Charles I inherited three tense, wary realms in 1625.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -213,7 +213,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Which cause damaged trust the most by 1625—religious fear after 1605, or James’s fights with Parliament over money and rights?",
-            "prose_hash": "428a71e33fb4"
+            "prose_hash": "f4ce1613df11"
           }
         }
       ],
@@ -666,7 +666,7 @@ window.UNIT_DATA = {
           "a": "He suffered torture on the rack"
         },
         {
-          "question": "What did the January 1606 Observance Act order churches to mark every 5 November?",
+          "question": "What did the January 1606 Observance of 5 November Act order churches to mark every 5 November?",
           "options": [
             "Thanksgiving bells for escape",
             "Solemn fast days for dead kings",
@@ -675,7 +675,7 @@ window.UNIT_DATA = {
           ],
           "answer": "Thanksgiving bells for escape",
           "explanation": "Parliament ordered yearly church thanksgiving services every 5 November to remember the plot’s defeat.",
-          "q": "What did the January 1606 Observance Act order churches to mark every 5 November?",
+          "q": "What did the January 1606 Observance of 5 November Act order churches to mark every 5 November?",
           "a": "Thanksgiving bells for escape"
         },
         {
@@ -956,8 +956,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "Personal Rule and Ship Money (1629–1637)",
           "theme_heading": "Personal Rule and Ship Money (1629–1637)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For eleven years, Parliament stayed locked shut. Charles I began his <strong>Personal Rule</strong> across England in 1629. He raised taxes without MPs by stretching an old coastal levy called <strong>Ship Money</strong> across inland towns.</p><p class=\"prose-p\">Church changes stirred fresh anger. Archbishop William Laud ordered stone altars behind rails, stained glass, and strict bishops. When John Hampden refused twenty shillings of Ship Money in 1637, seven judges backed the King. Five opposed him, turning one tax case into anger.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For eleven years, Parliament stayed locked shut. Charles I began his <strong>Personal Rule</strong> across England in 1629. He raised taxes without MPs by stretching an old coastal levy called <strong>Ship Money</strong> across inland towns.</p><p class=\"prose-p\">Church changes stirred fresh anger. Archbishop William Laud ordered stone altars behind rails, stained glass, and strict bishops. When John Hampden refused twenty shillings of Ship Money in 1637, seven judges backed the King. Five opposed him, turning one tax case into anger.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1629 and 1640, Charles I governed across England during his <strong>Personal Rule</strong>, shutting Parliament out for eleven straight years. To pay royal bills without MPs’ votes, he stretched an old coastal defence levy called <strong>Ship Money</strong> across inland towns and farms.</p><p class=\"prose-p\">At the same time, Archbishop William Laud sparked Puritan fury by having communion tables moved to the east end behind wooden rails. When landowner John Hampden refused twenty shillings of Ship Money in 1637, seven judges sided with the King. Because five opposed him, the narrow verdict turned taxpayers fiercely against Charles.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1629 and 1640, Charles I governed across England during his <strong>Personal Rule</strong>, shutting Parliament out for eleven straight years. To pay royal bills without MPs’ votes, he stretched an old coastal defence levy called <strong>Ship Money</strong> across inland towns and farms.</p><p class=\"prose-p\">At the same time, Archbishop William Laud sparked Puritan fury by having communion tables moved to the east end behind wooden rails. When landowner John Hampden refused twenty shillings of Ship Money in 1637, seven judges sided with the King. Because five opposed him, the narrow verdict turned taxpayers fiercely against Charles.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l4_b1_archbishop_william_laud_vandyck.jpg",
@@ -968,8 +968,8 @@ window.UNIT_DATA = {
           "act": 2,
           "title": "Scotland: Prayer Books and Covenant (1637–1640)",
           "theme_heading": "Scotland: Prayer Books and Covenant (1637–1640)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stools flew across St Giles’ Cathedral in Edinburgh. On 23 July 1637, Charles tried forcing an English prayer book onto Scotland’s <strong>Presbyterian</strong> kirk. Later tales credited trader Jenny Geddes with throwing the first stool.</p><p class=\"prose-p\">Scotland did not stop there. In February 1638, thousands signed the <strong>National Covenant</strong> in Greyfriars Kirkyard. They swore to defend their kirk without bishops. When Scottish <strong>Covenanters</strong> beat Charles in the Bishops’ Wars of 1639 and 1640, he had to recall Parliament.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stools flew across St Giles’ Cathedral in Edinburgh. On 23 July 1637, Charles tried forcing an English prayer book onto Scotland’s <strong>Presbyterian</strong> kirk. Later tales credited trader Jenny Geddes with throwing the first stool.</p><p class=\"prose-p\">Scotland did not stop there. In February 1638, thousands signed the <strong>National Covenant</strong> in Greyfriars Kirkyard. They swore to defend their kirk without bishops. When Scottish <strong>Covenanters</strong> beat Charles in the Bishops’ Wars of 1639 and 1640, he had to recall Parliament.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stools flew across St Giles’ Cathedral. On 23 July 1637, Charles tried forcing an English-style prayer book onto Scotland’s <strong>Presbyterian</strong> kirk, provoking furious shouts inside Edinburgh’s main church. Later tradition credited a market trader named Jenny Geddes with hurling the first wooden seat.</p><p class=\"prose-p\">Scotland did not stop at shouting. In February 1638, nobles and townsfolk crowded Greyfriars Kirkyard to sign the <strong>National Covenant</strong>, swearing to defend their Scottish kirk against royal bishops. When disciplined Scottish <strong>Covenanters</strong> beat Charles’s troops in the Bishops’ Wars of 1639 and 1640, debt forced him back to Parliament.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stools flew across St Giles’ Cathedral. On 23 July 1637, Charles tried forcing an English-style prayer book onto Scotland’s <strong>Presbyterian</strong> kirk, provoking furious shouts inside Edinburgh’s main church. Later tradition credited a market trader named Jenny Geddes with hurling the first wooden seat.</p><p class=\"prose-p\">Scotland did not stop at shouting. In February 1638, nobles and townsfolk crowded Greyfriars Kirkyard to sign the <strong>National Covenant</strong>, swearing to defend their Scottish kirk against royal bishops. When disciplined Scottish <strong>Covenanters</strong> beat Charles’s troops in the Bishops’ Wars of 1639 and 1640, debt forced him back to Parliament.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg",
@@ -980,8 +980,8 @@ window.UNIT_DATA = {
           "act": 3,
           "title": "Ireland: Ulster Uprising and Panic (1641)",
           "theme_heading": "Ireland: Ulster Uprising and Panic (1641)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Anger over lost land broke out in Ulster. In October 1641, Gaelic Irish leaders rose against Protestant settlers in northern Ireland. They demanded their land back and safe Catholic worship.</p><p class=\"prose-p\">London print tripled the horror. Shocking pamphlets claimed hundreds of thousands died, far above the real thousands lost to war and cold. That panic convinced English MPs they could never trust Charles with a fresh army for Ireland.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Anger over lost land broke out in Ulster. In October 1641, Gaelic Irish leaders rose against Protestant settlers in northern Ireland. They demanded their land back and safe Catholic worship.</p><p class=\"prose-p\">London print tripled the horror. Shocking pamphlets claimed hundreds of thousands died, far above the real thousands lost to war and cold. That panic convinced English MPs they could never trust Charles with a fresh army for Ireland.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Long-running anger over seized farmland soon flared across the Irish Sea. In October 1641, Gaelic Irish leaders led by <strong>Sir Phelim O’Neill</strong> rose in Ulster against Protestant settlers brought in since 1609. Rebels demanded their family estates back, equal rights, and safe Catholic worship.</p><p class=\"prose-p\">As refugees reached Dublin and ports in England, cheap London pamphlets multiplied the bloodshed far beyond reality. Graphic prints claimed hundreds of thousands of Protestants lay dead, though real losses numbered in the thousands from attacks and winter cold. That wild panic convinced English MPs they dared not trust Charles with a fresh army.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Long-running anger over seized farmland soon flared across the Irish Sea. In October 1641, Gaelic Irish leaders led by <strong>Sir Phelim O’Neill</strong> rose in Ulster against Protestant settlers brought in since 1609. Rebels demanded their family estates back, equal rights, and safe Catholic worship.</p><p class=\"prose-p\">As refugees reached Dublin and ports in England, cheap London pamphlets multiplied the bloodshed far beyond reality. Graphic prints claimed hundreds of thousands of Protestants lay dead, though real losses numbered in the thousands from attacks and winter cold. That wild panic convinced English MPs they dared not trust Charles with a fresh army.</p>",
           "isReversed": false,
           "sources": [],
           "stage_hook_map": {
@@ -1041,8 +1041,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "England: Five Members and Crisis (1641–1642)",
           "theme_heading": "England: Five Members and Crisis (1641–1642)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> MPs split nearly in half in London. In December 1641, John Pym’s <strong>Grand Remonstrance</strong> passed by just eleven votes. It blamed “a malignant and pernicious design” for harming England’s laws and church.</p><p class=\"prose-p\">Charles answered with armed men. On 4 January 1642, he entered the Commons to arrest five MPs, yet they had fled. Speaker William Lenthall knelt and said he had “neither eyes to see nor tongue to speak” alone. Charles left London for good.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> MPs split nearly in half in London. In December 1641, John Pym’s <strong>Grand Remonstrance</strong> passed by just eleven votes. It blamed “a malignant and pernicious design” for harming England’s laws and church.</p><p class=\"prose-p\">Charles answered with armed men. On 4 January 1642, he entered the Commons to arrest five MPs, yet they had fled. Speaker William Lenthall knelt and said he had “neither eyes to see nor tongue to speak” alone. Charles left London for good.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> By late 1641, the House of Commons itself split sharply down the middle. John Pym’s supporters passed the <strong>Grand Remonstrance</strong> in December by eleven votes. It blamed “a malignant and pernicious design” for harming English laws and faith.</p><p class=\"prose-p\">Charles chose armed force to break that challenge. On 4 January 1642, he marched soldiers into the Commons to arrest five leading MPs, only to find they had fled by boat. Kneeling before the King, Speaker William Lenthall answered he had “neither eyes to see nor tongue to speak” alone. Charles soon abandoned London.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> By late 1641, the House of Commons itself split sharply down the middle. John Pym’s supporters passed the <strong>Grand Remonstrance</strong> in December by eleven votes. It blamed “a malignant and pernicious design” for harming English laws and faith.</p><p class=\"prose-p\">Charles chose armed force to break that challenge. On 4 January 1642, he marched soldiers into the Commons to arrest five leading MPs, only to find they had fled by boat. Kneeling before the King, Speaker William Lenthall answered he had “neither eyes to see nor tongue to speak” alone. Charles soon abandoned London.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
@@ -1053,8 +1053,8 @@ window.UNIT_DATA = {
           "act": 5,
           "title": "Nottingham Standard and Three Kingdoms (1642)",
           "theme_heading": "Nottingham Standard and Three Kingdoms (1642)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Rain lashed Nottingham on 22 August 1642. Charles I raised his Royal Standard there, starting civil war across England. Comparing all <strong>Three Kingdoms</strong> reveals clear links alongside sharp splits.</p><p class=\"prose-p\">Every nation fought a king who changed faith without consent. Yet their main goals differed: Scottish armies guarded their kirk, Irish rebels wanted lost Ulster land, and English MPs guarded laws and tax rights. War reached England only after Scotland and Ireland rose first.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Rain lashed Nottingham on 22 August 1642. Charles I raised his Royal Standard there, starting civil war across England. Comparing all <strong>Three Kingdoms</strong> reveals clear links alongside sharp splits.</p><p class=\"prose-p\">Every nation fought a king who changed faith without consent. Yet their main goals differed: Scottish armies guarded their kirk, Irish rebels wanted lost Ulster land, and English MPs guarded laws and tax rights. War reached England only after Scotland and Ireland rose first.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Rain lashed Nottingham on 22 August 1642 as King Charles I raised his Royal Standard, opening civil war across England. Looking closely across all <strong>Three Kingdoms</strong> reveals strong shared sparks alongside unmistakable national differences.</p><p class=\"prose-p\">In every realm, subjects resisted a distant king who altered religion without local consent and leaned on distrusted court advisers. Yet each uprising fought for its own urgent goal. Scottish armies guarded their kirk. Irish rebels under Sir Phelim O’Neill sought lost Ulster land, while English MPs defended old laws and tax rights. England went to war only after Scotland and Ireland acted first.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Rain lashed Nottingham on 22 August 1642 as King Charles I raised his Royal Standard, opening civil war across England. Looking closely across all <strong>Three Kingdoms</strong> reveals strong shared sparks alongside unmistakable national differences.</p><p class=\"prose-p\">In every realm, subjects resisted a distant king who altered religion without local consent and leaned on distrusted court advisers. Yet each uprising fought for its own urgent goal. Scottish armies guarded their kirk. Irish rebels under Sir Phelim O’Neill sought lost Ulster land, while English MPs defended old laws and tax rights. England went to war only after Scotland and Ireland acted first.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -1080,7 +1080,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Which nation triggered the whole crisis across the Three Kingdoms—and why couldn’t Charles solve one kingdom without upsetting another?",
-            "prose_hash": "8a81e472e93d"
+            "prose_hash": "c6171e287662"
           }
         }
       ],
@@ -1282,7 +1282,7 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "title": "Ireland: Ulster Uprising and Panic",
-            "link": "Ulster land revolt sparked panicked pamphlets in London."
+            "link": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London."
           },
           {
             "stage": 4,
@@ -1335,9 +1335,9 @@ window.UNIT_DATA = {
               "Across Scotland, Ireland, and England, rebellions against Charles I shared...",
               "By contrast, each kingdom had distinct reasons and goals because..."
             ],
-            "model_answer": "Scotland, Ireland, and England all resisted Charles I for forcing religious changes without local consent. Scots feared the 1637 prayer book, Irish Catholics feared English ministers, and English Puritans hated Laud’s stone altars.\n\nYet their aims differed sharply. Scotland’s 1638 National Covenant united a nation to guard its kirk and beat Charles in the Bishops’ Wars. Ireland’s October 1641 uprising sought lost Ulster plantation land. England fought mainly over Ship Money, the Grand Remonstrance, and army control, pushing war to Nottingham in 1642."
+            "model_answer": "Scotland, Ireland, and England all resisted Charles I for forcing religious changes without local consent. Scots feared the 1637 prayer book, Irish Catholics feared English ministers, and English Puritans hated Laud’s railed communion tables.\n\nYet their aims differed sharply. Scotland’s 1638 National Covenant united a nation to guard its kirk and beat Charles in the Bishops’ Wars. Ireland’s October 1641 uprising sought lost Ulster plantation land. England fought mainly over Ship Money, the Grand Remonstrance, and army control, pushing war to Nottingham in 1642."
           },
-          "model_answer": "Scotland, Ireland, and England all resisted Charles I for forcing religious changes without local consent. Scots feared the 1637 prayer book, Irish Catholics feared English ministers, and English Puritans hated Laud’s stone altars.\n\nYet their aims differed sharply. Scotland’s 1638 National Covenant united a nation to guard its kirk and beat Charles in the Bishops’ Wars. Ireland’s October 1641 uprising sought lost Ulster plantation land. England fought mainly over Ship Money, the Grand Remonstrance, and army control, pushing war to Nottingham in 1642.",
+          "model_answer": "Scotland, Ireland, and England all resisted Charles I for forcing religious changes without local consent. Scots feared the 1637 prayer book, Irish Catholics feared English ministers, and English Puritans hated Laud’s railed communion tables.\n\nYet their aims differed sharply. Scotland’s 1638 National Covenant united a nation to guard its kirk and beat Charles in the Bishops’ Wars. Ireland’s October 1641 uprising sought lost Ulster plantation land. England fought mainly over Ship Money, the Grand Remonstrance, and army control, pushing war to Nottingham in 1642.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
@@ -1429,7 +1429,7 @@ window.UNIT_DATA = {
             "Robert Catesby"
           ],
           "answer": "Archbishop William Laud",
-          "explanation": "Laud brought back stone altars behind rails, stained glass, and strict rules for Puritans.",
+          "explanation": "Laud brought back communion tables moved east behind rails, stained glass, and strict rules for Puritans.",
           "q": "Who led Charles’s controversial religious changes inside the Church of England?",
           "a": "Archbishop William Laud"
         },
@@ -1528,7 +1528,7 @@ window.UNIT_DATA = {
           "question": "What earlier 1609 policy fed deep anger among Gaelic Irish families in Ulster?",
           "options": [
             "The Ulster Plantation",
-            "The Observance Act",
+            "The Observance of 5 November Act",
             "The Rebuilding Act",
             "The Bill of Rights"
           ],
@@ -1685,7 +1685,7 @@ window.UNIT_DATA = {
             "title": "Ireland: Ulster Uprising and Panic",
             "para_ref": "[2.3]",
             "question": "Why did the 1641 Ulster uprising panic English MPs in London?",
-            "summary": "Ulster land revolt sparked panicked pamphlets in London."
+            "summary": "Sir Phelim O’Neill’s Ulster rising sparked panicked pamphlets in London."
           },
           {
             "stage": 4,
@@ -1828,8 +1828,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "The New Model Army and Naseby (1643–1645)",
           "theme_heading": "The New Model Army and Naseby (1643–1645)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> War split neighbours and towns across Wales, England, Scotland, and Ireland. Scottish troops joined Parliament in 1643. Meanwhile, many Welsh towns sent loyal foot soldiers to fight for Charles.</p><p class=\"prose-p\">Parliament then forged a sharper force. In 1645, the <strong>New Model Army</strong> under Thomas Fairfax and Oliver Cromwell paid troops on time. Men rose by skill, not birth, wearing neat red coats. At <strong>Naseby</strong> on 14 June 1645, they broke Charles’s main army.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> War split neighbours and towns across Wales, England, Scotland, and Ireland. Scottish troops joined Parliament in 1643. Meanwhile, many Welsh towns sent loyal foot soldiers to fight for Charles.</p><p class=\"prose-p\">Parliament then forged a sharper force. In 1645, the <strong>New Model Army</strong> under Thomas Fairfax and Oliver Cromwell paid troops on time. Men rose by skill, not birth, wearing neat red coats. At <strong>Naseby</strong> on 14 June 1645, they broke Charles’s main army.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fighting tore neighbours, towns, and families apart across England, Wales, Scotland, and Ireland after 1642. In 1643, Scottish Covenanter armies marched south to aid Parliament, while many Welsh communities sent loyal foot soldiers to back King Charles.</p><p class=\"prose-p\">Early battles dragged on until Parliament built a disciplined full-time force in 1645. Commanded by Sir Thomas Fairfax and Oliver Cromwell, the <strong>New Model Army</strong> paid troops regularly and promoted officers on skill rather than noble birth. Clad in matching red coats, its soldiers shattered Charles’s main field army at <strong>Naseby</strong> on 14 June 1645.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fighting tore neighbours, towns, and families apart across England, Wales, Scotland, and Ireland after 1642. In 1643, Scottish Covenanter armies marched south to aid Parliament, while many Welsh communities sent loyal foot soldiers to back King Charles.</p><p class=\"prose-p\">Early battles dragged on until Parliament built a disciplined full-time force in 1645. Commanded by Sir Thomas Fairfax and Oliver Cromwell, the <strong>New Model Army</strong> paid troops regularly and promoted officers on skill rather than noble birth. Clad in matching red coats, its soldiers shattered Charles’s main field army at <strong>Naseby</strong> on 14 June 1645.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l4_b2_sir_thomas_fairfax_portrait.jpg",
@@ -1840,8 +1840,8 @@ window.UNIT_DATA = {
           "act": 2,
           "title": "Putney Debates and Digger Fields (1647–1649)",
           "theme_heading": "Putney Debates and Digger Fields (1647–1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Soldiers had risked their lives in battle. Now they wanted a political voice. At the <strong>Putney Debates</strong> in October 1647, <strong>Levellers</strong> faced army chiefs inside a church. Thomas Rainsborough said “the poorest he that is in England hath a life to live, as the greatest he.”</p><p class=\"prose-p\">Rich officers blocked that idea. Henry Ireton feared landless voters would threaten property. In April 1649, Gerrard Winstanley and the <strong>Diggers</strong> dug shared land at St George’s Hill in Surrey to feed the poor. Angry landlords soon drove them off.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Soldiers had risked their lives in battle. Now they wanted a political voice. At the <strong>Putney Debates</strong> in October 1647, <strong>Levellers</strong> faced army chiefs inside a church. Thomas Rainsborough said “the poorest he that is in England hath a life to live, as the greatest he.”</p><p class=\"prose-p\">Rich officers blocked that idea. Henry Ireton feared landless voters would threaten property. In April 1649, Gerrard Winstanley and the <strong>Diggers</strong> dug shared land at St George’s Hill in Surrey to feed the poor. Angry landlords soon drove them off.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Having risked their lives to defeat the King, ordinary soldiers demanded a say in how England would be governed. At the <strong>Putney Debates</strong> in October 1647, radical <strong>Levellers</strong> confronted army generals inside a Thames-side church. Colonel Thomas Rainsborough insisted “the poorest he that is in England hath a life to live, as the greatest he.”</p><p class=\"prose-p\">Rich officers pushed back at once. General Henry Ireton argued that giving landless men the vote would endanger private estates. Going even further in April 1649, Gerrard Winstanley and the <strong>Diggers</strong> planted shared crops on St George’s Hill in Surrey until landlords drove them away.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Having risked their lives to defeat the King, ordinary soldiers demanded a say in how England would be governed. At the <strong>Putney Debates</strong> in October 1647, radical <strong>Levellers</strong> confronted army generals inside a Thames-side church. Colonel Thomas Rainsborough insisted “the poorest he that is in England hath a life to live, as the greatest he.”</p><p class=\"prose-p\">Rich officers pushed back at once. General Henry Ireton argued that giving landless men the vote would endanger private estates. Going even further in April 1649, Gerrard Winstanley and the <strong>Diggers</strong> planted shared crops on St George’s Hill in Surrey until landlords drove them away.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_diggers_declaration_1649.jpg",
@@ -1852,8 +1852,8 @@ window.UNIT_DATA = {
           "act": 3,
           "title": "Women Enter the Streets and Print (1649)",
           "theme_heading": "Women Enter the Streets and Print (1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Ordinary women stepped boldly into public politics. War left thousands running farms, guarding gates, and printing cheap tracts while men fought or sat in jail.</p><p class=\"prose-p\">In May 1649, London women signed the <strong>Leveller Women’s Petition</strong>. They sought freedom for jailed leaders and fair rights. MPs told them to wash dishes at home. Yet they insisted they shared “an interest in Christ equal unto men,” forcing their claim onto record.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Ordinary women stepped boldly into public politics. War left thousands running farms, guarding gates, and printing cheap tracts while men fought or sat in jail.</p><p class=\"prose-p\">In May 1649, London women signed the <strong>Leveller Women’s Petition</strong>. They sought freedom for jailed leaders and fair rights. MPs told them to wash dishes at home. Yet they insisted they shared “an interest in Christ equal unto men,” forcing their claim onto record.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Ordinary women stepped just as boldly into the noisy world of wartime politics. With husbands fighting far away or locked in prison, thousands kept farms running, defended besieged towns, and printed cheap news pamphlets across London.</p><p class=\"prose-p\">In May 1649, London women delivered the <strong>Leveller Women’s Petition</strong> straight to Westminster, demanding freedom for jailed leaders and fair legal protection. MPs scoffed and told them to stay home washing dishes. Yet the petitioners refused to back down, declaring they shared “an interest in Christ equal unto men” and forcing women’s voices onto the official record.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Ordinary women stepped just as boldly into the noisy world of wartime politics. With husbands fighting far away or locked in prison, thousands kept farms running, defended besieged towns, and printed cheap news pamphlets across London.</p><p class=\"prose-p\">In May 1649, London women delivered the <strong>Leveller Women’s Petition</strong> straight to Westminster, demanding freedom for jailed leaders and fair legal protection. MPs scoffed and told them to stay home washing dishes. Yet the petitioners refused to back down, declaring they shared “an interest in Christ equal unto men” and forcing women’s voices onto the official record.</p>",
           "isReversed": false,
           "sources": []
         },
@@ -1861,8 +1861,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "Pride’s Purge and a King on Trial (1648–1649)",
           "theme_heading": "Pride’s Purge and a King on Trial (1648–1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Charles refused to accept defeat. He secretly urged Scottish armies to start a second civil war in 1648. That move convinced tough army chiefs he would never keep peace.</p><p class=\"prose-p\">Soldiers struck Parliament itself. In December 1648, Colonel Thomas Pride barred moderate MPs, leaving a small “Rump.” At his January 1649 trial in Westminster Hall, Charles asked “by what power I am called hither.” Judges still convicted him, and fifty-nine men signed his death warrant.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Charles refused to accept defeat. He secretly urged Scottish armies to start a second civil war in 1648. That move convinced tough army chiefs he would never keep peace.</p><p class=\"prose-p\">Soldiers struck Parliament itself. In December 1648, Colonel Thomas Pride barred moderate MPs, leaving a small “Rump.” At his January 1649 trial in Westminster Hall, Charles asked “by what power I am called hither.” Judges still convicted him, and fifty-nine men signed his death warrant.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Charles refused to accept defeat. From captivity in 1648, he secretly backed a Scottish invasion to launch a second civil war across Britain. That gamble convinced hardened army chiefs that the King would never keep a lasting peace.</p><p class=\"prose-p\">Wasting no time, soldiers took control of Parliament itself. In December 1648, Colonel Thomas Pride barred moderate MPs from Westminster, leaving a small “Rump” willing to act. Placed on trial in Westminster Hall in January 1649, Charles demanded “by what power I am called hither.” Judges still convicted him, and fifty-nine men signed his death warrant.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Charles refused to accept defeat. From captivity in 1648, he secretly backed a Scottish invasion to launch a second civil war across Britain. That gamble convinced hardened army chiefs that the King would never keep a lasting peace.</p><p class=\"prose-p\">Wasting no time, soldiers took control of Parliament itself. In December 1648, Colonel Thomas Pride barred moderate MPs from Westminster, leaving a small “Rump” willing to act. Placed on trial in Westminster Hall in January 1649, Charles demanded “by what power I am called hither.” Judges still convicted him, and fifty-nine men signed his death warrant.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
@@ -1873,8 +1873,8 @@ window.UNIT_DATA = {
           "act": 5,
           "title": "Whitehall Execution and Republic (30 January 1649)",
           "theme_heading": "Whitehall Execution and Republic (30 January 1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Frost glazed the Thames on 30 January 1649. King Charles I stepped onto a scaffold outside Whitehall Banqueting House. Wearing two shirts against the cold, he knelt and died by one stroke of <strong>regicide</strong>.</p><p class=\"prose-p\">Shock spread fast across Britain and Europe. Parliament ended both the crown and the House of Lords. It formed a <strong>Commonwealth</strong> without a king. Soldiers had claimed votes and women had petitioned MPs. Yet Scotland quickly backed Charles’s son, sparking fresh war across three realms.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Frost glazed the Thames on 30 January 1649. King Charles I stepped onto a scaffold outside Whitehall Banqueting House. Wearing two shirts against the cold, he knelt and died by one stroke of <strong>regicide</strong>.</p><p class=\"prose-p\">Shock spread fast across Britain and Europe. Parliament ended both the crown and the House of Lords. It formed a <strong>Commonwealth</strong> without a king. Soldiers had claimed votes and women had petitioned MPs. Yet Scotland quickly backed Charles’s son, sparking fresh war across three realms.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Frost glazed the Thames on 30 January 1649 as King Charles I walked onto a black-draped scaffold outside Whitehall Banqueting House. Wearing two shirts so the winter chill would not make him shiver, he knelt quietly and died by one stroke of <strong>regicide</strong>.</p><p class=\"prose-p\">Shockwaves raced instantly across Britain and royal courts in Europe. Parliament abolished both the monarchy and the House of Lords, proclaiming England a <strong>Commonwealth</strong> republic ruled without a king. Victory sparked debate over votes, shared land, and women’s rights. Yet Scotland crowned Charles’s son, pulling all three realms back toward war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Frost glazed the Thames on 30 January 1649 as King Charles I walked onto a black-draped scaffold outside Whitehall Banqueting House. Wearing two shirts so the winter chill would not make him shiver, he knelt quietly and died by one stroke of <strong>regicide</strong>.</p><p class=\"prose-p\">Shockwaves raced instantly across Britain and royal courts in Europe. Parliament abolished both the monarchy and the House of Lords, proclaiming England a <strong>Commonwealth</strong> republic ruled without a king. Victory sparked debate over votes, shared land, and women’s rights. Yet Scotland crowned Charles’s son, pulling all three realms back toward war.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
@@ -1903,7 +1903,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Which consequence lasted longest—putting a monarch under the law, or ordinary soldiers and women debating rights in public?",
-            "prose_hash": "e2cfcfbc8a0d"
+            "prose_hash": "218cdb8d2c65"
           }
         }
       ],
@@ -2645,8 +2645,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "Wartime Fear in Eastern Villages (1645)",
           "theme_heading": "Wartime Fear in Eastern Villages (1645)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Civil war broke normal village courts. Across Essex, Suffolk, and Norfolk, families faced steep taxes, marching troops, bad harvests, and sick cows or children. Frightened neighbours looked nearby for someone to blame.</p><p class=\"prose-p\">Hidden charms stood beneath many doorways. Families buried brown clay “witch bottles” packed with pins and hair under hearths. In Puritan East Anglia, preachers warned that the Devil walked free in wartime, turning small village quarrels into deadly blame.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Civil war broke normal village courts. Across Essex, Suffolk, and Norfolk, families faced steep taxes, marching troops, bad harvests, and sick cows or children. Frightened neighbours looked nearby for someone to blame.</p><p class=\"prose-p\">Hidden charms stood beneath many doorways. Families buried brown clay “witch bottles” packed with pins and hair under hearths. In Puritan East Anglia, preachers warned that the Devil walked free in wartime, turning small village quarrels into deadly blame.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Civil war broke the steady local courts and parish routines that normally kept village quarrels in check. Across East Anglian villages in Essex, Suffolk, and Norfolk in 1645, families endured harsh taxes, marching troops, failed harvests, and sudden sickness.</p><p class=\"prose-p\">Worried villagers looked close to home for invisible enemies and tried to protect their cottages quietly. Many buried brown glazed “witch bottles” packed with bent pins and hair beneath hearths to turn away misfortune. Preachers warning that the Devil walked free during wartime turned ordinary neighbourhood arguments into deadly fear.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Civil war broke the steady local courts and parish routines that normally kept village quarrels in check. Across East Anglian villages in Essex, Suffolk, and Norfolk in 1645, families endured harsh taxes, marching troops, failed harvests, and sudden sickness.</p><p class=\"prose-p\">Worried villagers looked close to home for invisible enemies and tried to protect their cottages quietly. Many buried brown glazed “witch bottles” packed with bent pins and hair beneath hearths to turn away misfortune. Preachers warning that the Devil walked free during wartime turned ordinary neighbourhood arguments into deadly fear.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg",
@@ -2657,8 +2657,8 @@ window.UNIT_DATA = {
           "act": 2,
           "title": "A King’s Book Across Two Nations (1590–1604)",
           "theme_heading": "A King’s Book Across Two Nations (1590–1604)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Long before 1645, fear came from the throne. Storms nearly sank James VI’s ship in 1590, sparking Scotland’s harsh North Berwick witch trials. James printed <strong>Daemonologie</strong> in 1597, calling witches “these detestable slaves of the Devil.”</p><p class=\"prose-p\">Scotland executed far more suspects than England did. Scottish courts often used torture to force fresh names. Once James reached London in 1603, printers reissued his book. The 1604 Witchcraft Act then made spirit pacts a hanging crime.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Long before 1645, fear came from the throne. Storms nearly sank James VI’s ship in 1590, sparking Scotland’s harsh North Berwick witch trials. James printed <strong>Daemonologie</strong> in 1597, calling witches “these detestable slaves of the Devil.”</p><p class=\"prose-p\">Scotland executed far more suspects than England did. Scottish courts often used torture to force fresh names. Once James reached London in 1603, printers reissued his book. The 1604 Witchcraft Act then made spirit pacts a hanging crime.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Long before East Anglia panicked in 1645, fear of witchcraft carried powerful backing straight from the throne. Fierce storms nearly sank King James VI’s ship in 1590, sparking Scotland’s harsh North Berwick witch trials. James printed <strong>Daemonologie</strong> in Edinburgh in 1597, calling witches “these detestable slaves of the Devil.”</p><p class=\"prose-p\">Across the border, Scottish courts tortured suspects more freely and executed far more people than English juries did. When James inherited England in 1603, London printers quickly reissued his book. Parliament followed in 1604 with a stricter Witchcraft Act making pacts with evil spirits a hanging crime.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Long before East Anglia panicked in 1645, fear of witchcraft carried powerful backing straight from the throne. Fierce storms nearly sank King James VI’s ship in 1590, sparking Scotland’s harsh North Berwick witch trials. James printed <strong>Daemonologie</strong> in Edinburgh in 1597, calling witches “these detestable slaves of the Devil.”</p><p class=\"prose-p\">Across the border, Scottish courts tortured suspects more freely and executed far more people than English juries did. When James inherited England in 1603, London printers quickly reissued his book. Parliament followed in 1604 with a stricter Witchcraft Act making pacts with evil spirits a hanging crime.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
@@ -2669,8 +2669,8 @@ window.UNIT_DATA = {
           "act": 3,
           "title": "Hopkins, Stearne, and Elizabeth Clarke (1645)",
           "theme_heading": "Hopkins, Stearne, and Elizabeth Clarke (1645)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Profit fed the panic. In March 1645, lawyer Matthew Hopkins and John Stearne began hunting suspects across Essex and Suffolk. Paid <strong>witchfinders</strong> took town fees, food, and rooms.</p><p class=\"prose-p\">They targeted mostly poor, old, single women. One-legged widow Elizabeth Clarke of Manningtree faced sleepless <strong>watching</strong> for days. Searchers checked skin marks and tossed suspects in ponds. Cold and exhausted, Clarke finally named animal <strong>familiars</strong> and neighbours, pulling nearby towns into fear.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Profit fed the panic. In March 1645, lawyer Matthew Hopkins and John Stearne began hunting suspects across Essex and Suffolk. Paid <strong>witchfinders</strong> took town fees, food, and rooms.</p><p class=\"prose-p\">They targeted mostly poor, old, single women. One-legged widow Elizabeth Clarke of Manningtree faced sleepless <strong>watching</strong> for days. Searchers checked skin marks and tossed suspects in ponds. Cold and exhausted, Clarke finally named animal <strong>familiars</strong> and neighbours, pulling nearby towns into fear.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Profit fed the panic. In March 1645, a young Essex gentleman named Matthew Hopkins styled himself Witchfinder General and toured towns alongside Puritan John Stearne. Calling themselves expert <strong>witchfinders</strong>, they charged cash fees plus food and lodgings from frightened councils.</p><p class=\"prose-p\">Their accusations fell heavily on poor, elderly, single women lacking money or family defenders. In Manningtree, one-legged widow Elizabeth Clarke endured days of sleepless <strong>watching</strong> while searchers looked for skin marks and sometimes tested suspects in ponds. Cold and exhausted, Clarke named animal <strong>familiars</strong> and neighbours, sending fresh panic down nearby roads.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Profit fed the panic. In March 1645, a young Essex gentleman named Matthew Hopkins styled himself Witchfinder General and toured towns alongside Puritan John Stearne. Calling themselves expert <strong>witchfinders</strong>, they charged cash fees plus food and lodgings from frightened councils.</p><p class=\"prose-p\">Their accusations fell heavily on poor, elderly, single women lacking money or family defenders. In Manningtree, one-legged widow Elizabeth Clarke endured days of sleepless <strong>watching</strong> while searchers looked for skin marks and sometimes tested suspects in ponds. Cold and exhausted, Clarke named animal <strong>familiars</strong> and neighbours, sending fresh panic down nearby roads.</p>",
           "isReversed": false,
           "sources": []
         },
@@ -2678,8 +2678,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "Woodcuts, Imps, and Newcastle (1647–1650)",
           "theme_heading": "Woodcuts, Imps, and Newcastle (1647–1650)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Cheap <strong>pamphlets</strong> turned gossip into pictures. In 1647, Hopkins printed <em>The Discovery of Witches</em>. It showed horned imps like “Vinegar Tom” and “Pyewackett” beside seated women, defending his trade against rising anger.</p><p class=\"prose-p\">Hopkins died of illness in 1647, yet trials went on. In Newcastle in 1650, leaders hired a Scottish pricker for twenty shillings per guilty verdict. Ralph Gardiner recorded fifteen women and one man hanged there. Fear and cash crossed the border freely.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Cheap <strong>pamphlets</strong> turned gossip into pictures. In 1647, Hopkins printed <em>The Discovery of Witches</em>. It showed horned imps like “Vinegar Tom” and “Pyewackett” beside seated women, defending his trade against rising anger.</p><p class=\"prose-p\">Hopkins died of illness in 1647, yet trials went on. In Newcastle in 1650, leaders hired a Scottish pricker for twenty shillings per guilty verdict. Ralph Gardiner recorded fifteen women and one man hanged there. Fear and cash crossed the border freely.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Cheap printed <strong>pamphlets</strong> quickly turned local village gossip into dramatic national pictures. In May 1647, Hopkins published <em>The Discovery of Witches</em> to defend his fees against rising anger from judges and ministers. Its woodcut displayed horned imps named “Vinegar Tom” and “Pyewackett” beside seated women to look convincing.</p><p class=\"prose-p\">Even after Hopkins died of illness in August 1647, paid hunts did not disappear across Britain. In 1650, Newcastle’s town leaders hired a Scottish pricker promised twenty shillings for every guilty verdict. Writer Ralph Gardiner later recorded fifteen women and one man hanged there, showing fear crossed borders easily.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Cheap printed <strong>pamphlets</strong> quickly turned local village gossip into dramatic national pictures. In May 1647, Hopkins published <em>The Discovery of Witches</em> to defend his fees against rising anger from judges and ministers. Its woodcut displayed horned imps named “Vinegar Tom” and “Pyewackett” beside seated women to look convincing.</p><p class=\"prose-p\">Even after Hopkins died of illness in August 1647, paid hunts did not disappear across Britain. In 1650, Newcastle’s town leaders hired a Scottish pricker promised twenty shillings for every guilty verdict. Writer Ralph Gardiner later recorded fifteen women and one man hanged there, showing fear crossed borders easily.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/crime_punishment/cinema/kt2_newcastle_witches_hanged_1655.png",
@@ -2690,8 +2690,8 @@ window.UNIT_DATA = {
           "act": 5,
           "title": "Bury St Edmunds and Gaule’s Protest (1645–1647)",
           "theme_heading": "Bury St Edmunds and Gaule’s Protest (1645–1647)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Eighteen accused people died together on 27 August 1645. They were hanged at the Bury St Edmunds <strong>assize</strong> in Suffolk. Between 1645 and 1647, over one hundred victims died in England’s worst witch panic.</p><p class=\"prose-p\">Not everyone stayed quiet. In 1646, vicar John Gaule warned that sleepless watching made poor women “weary of her life.” Pamphlets reveal wartime fear, print, and paid hunters. Yet they hide the true voices of frightened women who never wrote their own side.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Eighteen accused people died together on 27 August 1645. They were hanged at the Bury St Edmunds <strong>assize</strong> in Suffolk. Between 1645 and 1647, over one hundred victims died in England’s worst witch panic.</p><p class=\"prose-p\">Not everyone stayed quiet. In 1646, vicar John Gaule warned that sleepless watching made poor women “weary of her life.” Pamphlets reveal wartime fear, print, and paid hunters. Yet they hide the true voices of frightened women who never wrote their own side.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 27 August 1645, eighteen accused men and women were hanged together at the Bury St Edmunds <strong>assize</strong> in Suffolk. Across 1645 to 1647, more than one hundred people died in England’s largest witchcraft panic—far exceeding normal peacetime trials.</p><p class=\"prose-p\">Not everyone stayed quiet. In 1646, Huntingdonshire vicar John Gaule preached boldly against Hopkins, warning that sleepless watching made elderly women “weary of her life.” Surviving pamphlets offer sharp evidence of wartime fear, cheap print, and paid hunters across England and Scotland. Yet forced confessions silence the true voices of frightened, innocent villagers who never wrote their own accounts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 27 August 1645, eighteen accused men and women were hanged together at the Bury St Edmunds <strong>assize</strong> in Suffolk. Across 1645 to 1647, more than one hundred people died in England’s largest witchcraft panic—far exceeding normal peacetime trials.</p><p class=\"prose-p\">Not everyone stayed quiet. In 1646, Huntingdonshire vicar John Gaule preached boldly against Hopkins, warning that sleepless watching made elderly women “weary of her life.” Surviving pamphlets offer sharp evidence of wartime fear, cheap print, and paid hunters across England and Scotland. Yet forced confessions silence the true voices of frightened, innocent villagers who never wrote their own accounts.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -2717,7 +2717,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Why is Hopkins’s 1647 booklet better evidence for what witchfinders wanted people to believe than for what accused women actually did?",
-            "prose_hash": "1a8e091725fc"
+            "prose_hash": "7f2c6fa1623f"
           }
         }
       ],
@@ -2917,7 +2917,7 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "title": "Hopkins, Stearne, and Elizabeth Clarke",
-            "link": "Paid witchfinders used sleepless watching on poor elderly women."
+            "link": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women."
           },
           {
             "stage": 4,
@@ -3072,7 +3072,7 @@ window.UNIT_DATA = {
           "question": "Which law made making a pact with evil spirits a hanging crime in England?",
           "options": [
             "1604 Witchcraft Act",
-            "1606 Observance Act",
+            "1606 Observance of 5 November Act",
             "1667 Rebuilding Act",
             "1689 Bill of Rights"
           ],
@@ -3307,7 +3307,7 @@ window.UNIT_DATA = {
             "title": "Hopkins, Stearne, and Elizabeth Clarke",
             "para_ref": "[4.3]",
             "question": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
-            "summary": "Paid witchfinders used sleepless watching on poor elderly women."
+            "summary": "Self-styled Witchfinder Hopkins used sleepless watching on poor elderly women."
           },
           {
             "stage": 4,
@@ -3450,8 +3450,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "Threat Across the Seas (1649)",
           "theme_heading": "Threat Across the Seas (1649)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> England’s new state stood ringed by foes. Months after Charles I died in 1649, Scotland crowned his son Charles II. Irish Royalists joined Catholic armies across the Irish Sea.</p><p class=\"prose-p\">Parliament feared an invasion from Ireland back into England. Wild 1641 tracts still blamed Irish Catholics for mass killings. London also owed troops back pay and promised them Irish land. In August 1649, Oliver Cromwell sailed to Dublin with twelve thousand tough soldiers.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> England’s new state stood ringed by foes. Months after Charles I died in 1649, Scotland crowned his son Charles II. Irish Royalists joined Catholic armies across the Irish Sea.</p><p class=\"prose-p\">Parliament feared an invasion from Ireland back into England. Wild 1641 tracts still blamed Irish Catholics for mass killings. London also owed troops back pay and promised them Irish land. In August 1649, Oliver Cromwell sailed to Dublin with twelve thousand tough soldiers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> England’s young republic stood ringed by hostile armies in early 1649. Within weeks of Charles I’s death, Scotland proclaimed his son Charles II king, while Irish Royalists joined Catholic Confederate troops across the Irish Sea.</p><p class=\"prose-p\">Parliament feared a royalist invasion sweeping out of Ireland back into England. Many MPs still recalled wild 1641 tracts blaming Irish Catholics for mass killings. London also owed troops back pay and promised them Irish land. In August 1649, Oliver Cromwell sailed into Dublin commanding twelve thousand tough, battle-hardened New Model troops.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> England’s young republic stood ringed by hostile armies in early 1649. Within weeks of Charles I’s death, Scotland proclaimed his son Charles II king, while Irish Royalists joined Catholic Confederate troops across the Irish Sea.</p><p class=\"prose-p\">Parliament feared a royalist invasion sweeping out of Ireland back into England. Many MPs still recalled wild 1641 tracts blaming Irish Catholics for mass killings. London also owed troops back pay and promised them Irish land. In August 1649, Oliver Cromwell sailed into Dublin commanding twelve thousand tough, battle-hardened New Model troops.</p>",
           "isReversed": false,
           "sources": []
         },
@@ -3459,8 +3459,8 @@ window.UNIT_DATA = {
           "act": 2,
           "title": "Drogheda, Wexford, and Lost Irish Land (1649–1652)",
           "theme_heading": "Drogheda, Wexford, and Lost Irish Land (1649–1652)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Bloody sieges swept eastern Ireland. On 11 September 1649, Cromwell stormed walled <strong>Drogheda</strong>. Around three thousand <strong>garrison</strong> troops, priests, and townsfolk died, followed by Wexford’s sack in October.</p><p class=\"prose-p\">Cromwell wrote to London that Drogheda was “a righteous judgement of God.” Yet his army killed defenders who surrendered or held out after walls fell. The 1652 Irish Settlement Act then stripped Catholic estates. Families faced forced <strong>resettlement</strong> west to Connaught’s rocky lands.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Bloody sieges swept eastern Ireland. On 11 September 1649, Cromwell stormed walled <strong>Drogheda</strong>. Around three thousand <strong>garrison</strong> troops, priests, and townsfolk died, followed by Wexford’s sack in October.</p><p class=\"prose-p\">Cromwell wrote to London that Drogheda was “a righteous judgement of God.” Yet his army killed defenders who surrendered or held out after walls fell. The 1652 Irish Settlement Act then stripped Catholic estates. Families faced forced <strong>resettlement</strong> west to Connaught’s rocky lands.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Siege cannons battered Ireland’s eastern towns throughout autumn 1649. On 11 September, Cromwell stormed <strong>Drogheda</strong> and ordered no quarter once its walls fell. Roughly three thousand <strong>garrison</strong> troops, surrendering men, priests, and townsfolk died. Wexford suffered a similar bloody sack in October.</p><p class=\"prose-p\">Brutality reshaped Ireland for centuries. Cromwell reported Drogheda as “a righteous judgement of God,” claiming harshness would frighten other towns into peace. Worse came once war ended. The 1652 Irish Settlement Act stripped Catholic estates, driving families west to Connaught’s rocky soil in harsh <strong>resettlement</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Siege cannons battered Ireland’s eastern towns throughout autumn 1649. On 11 September, Cromwell stormed <strong>Drogheda</strong> and ordered no quarter once its walls fell. Roughly three thousand <strong>garrison</strong> troops, surrendering men, priests, and townsfolk died. Wexford suffered a similar bloody sack in October.</p><p class=\"prose-p\">Brutality reshaped Ireland for centuries. Cromwell reported Drogheda as “a righteous judgement of God,” claiming harshness would frighten other towns into peace. Worse came once war ended. The 1652 Irish Settlement Act stripped Catholic estates, driving families west to Connaught’s rocky soil in harsh <strong>resettlement</strong>.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_drogheda_laurence_gate.jpg",
@@ -3523,8 +3523,8 @@ window.UNIT_DATA = {
           "act": 3,
           "title": "Dunbar, Worcester, and Forced Union (1650–1651)",
           "theme_heading": "Dunbar, Worcester, and Forced Union (1650–1651)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Next came Scotland. Cromwell marched north in 1650 to stop Charles II invading England. Trapped by the sea at <strong>Dunbar</strong> on 3 September 1650, his smaller force struck at dawn and broke the Scots.</p><p class=\"prose-p\">One year later, he beat Charles II again. On 3 September 1651 at <strong>Worcester</strong>, the last field battle ended. For the first time, all <strong>Three Kingdoms</strong> of England, Wales, Scotland, and Ireland came under one London rule backed by armed garrisons.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Next came Scotland. Cromwell marched north in 1650 to stop Charles II invading England. Trapped by the sea at <strong>Dunbar</strong> on 3 September 1650, his smaller force struck at dawn and broke the Scots.</p><p class=\"prose-p\">One year later, he beat Charles II again. On 3 September 1651 at <strong>Worcester</strong>, the last field battle ended. For the first time, all <strong>Three Kingdoms</strong> of England, Wales, Scotland, and Ireland came under one London rule backed by armed garrisons.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Next came Scotland. Cromwell marched north in summer 1650 to stop Charles II launching an invasion of England. Trapped between Scottish hills and the coast at <strong>Dunbar</strong> on 3 September 1650, his outnumbered troops struck at dawn and broke the Covenanter army.</p><p class=\"prose-p\">Almost exactly one year later, a second victory ended the long royalist war. On 3 September 1651 at <strong>Worcester</strong>, Cromwell shattered Charles II’s Scottish army in the final major field battle. For the first time, all <strong>Three Kingdoms</strong> of England, Wales, Scotland, and Ireland fell under one London rule backed by armed garrisons.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Next came Scotland. Cromwell marched north in summer 1650 to stop Charles II launching an invasion of England. Trapped between Scottish hills and the coast at <strong>Dunbar</strong> on 3 September 1650, his outnumbered troops struck at dawn and broke the Covenanter army.</p><p class=\"prose-p\">Almost exactly one year later, a second victory ended the long royalist war. On 3 September 1651 at <strong>Worcester</strong>, Cromwell shattered Charles II’s Scottish army in the final major field battle. For the first time, all <strong>Three Kingdoms</strong> of England, Wales, Scotland, and Ireland fell under one London rule backed by armed garrisons.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
@@ -3535,8 +3535,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "Lord Protector and Religious Liberty (1653–1658)",
           "theme_heading": "Lord Protector and Religious Liberty (1653–1658)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> MPs moved slowly, so Cromwell cleared the Rump with troops in April 1653. He took the title <strong>Lord Protector</strong> under a written plan. His <strong>Protectorate</strong> then ruled regions through army Major-Generals.</p><p class=\"prose-p\">Many English towns resented his strict rules. Law banned theatres, games, and public Christmas feasts. Yet he turned down the crown in 1657 and widened <strong>toleration</strong> for Baptists and Quakers. In 1656, Jewish families even returned to pray in London after 1290.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> MPs moved slowly, so Cromwell cleared the Rump with troops in April 1653. He took the title <strong>Lord Protector</strong> under a written plan. His <strong>Protectorate</strong> then ruled regions through army Major-Generals.</p><p class=\"prose-p\">Many English towns resented his strict rules. Law banned theatres, games, and public Christmas feasts. Yet he turned down the crown in 1657 and widened <strong>toleration</strong> for Baptists and Quakers. In 1656, Jewish families even returned to pray in London after 1290.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Back in London, impatient army chiefs grew tired of slow reforms inside the Rump Parliament. In April 1653, Cromwell marched soldiers into Westminster to clear the chamber, taking the title <strong>Lord Protector</strong> months later under a written law plan. His <strong>Protectorate</strong> later governed English counties through strict army Major-Generals.</p><p class=\"prose-p\">Everyday life grew tightly policed across many towns. Earlier Puritan laws passed by Parliament, now strictly enforced by Cromwell’s Major-Generals, kept theatres shut and banned public Christmas feasts. Yet Cromwell refused the crown in 1657, widened <strong>toleration</strong> for Baptists and Quakers, and quietly let Jewish families worship in London again in 1656.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Back in London, impatient army chiefs grew tired of slow reforms inside the Rump Parliament. In April 1653, Cromwell marched soldiers into Westminster to clear the chamber, taking the title <strong>Lord Protector</strong> months later under a written law plan. His <strong>Protectorate</strong> later governed English counties through strict army Major-Generals.</p><p class=\"prose-p\">Everyday life grew tightly policed across many towns. Earlier Puritan laws passed by Parliament, now strictly enforced by Cromwell’s Major-Generals, kept theatres shut and banned public Christmas feasts. Yet Cromwell refused the crown in 1657, widened <strong>toleration</strong> for Baptists and Quakers, and quietly let Jewish families worship in London again in 1656.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/warfare_british_society/ki_oliver_cromwell.jpg",
@@ -3547,8 +3547,8 @@ window.UNIT_DATA = {
           "act": 5,
           "title": "Death in 1658 and Two Bitter Verdicts (1658–1660)",
           "theme_heading": "Death in 1658 and Two Bitter Verdicts (1658–1660)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Cromwell died on 3 September 1658. His son Richard took over, yet that weak rule fell by May 1659. That quick fall shows why each <strong>interpretation</strong> splits so sharply.</p><p class=\"prose-p\">One view dominates Irish memory and Royalist books. It calls him a harsh tyrant who sacked Drogheda, took Irish land, and ruled by armed force. Another view sees a reluctant chief who refused the crown, kept order, and aided Protestant and Jewish worship. Place still shapes the verdict.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Cromwell died on 3 September 1658. His son Richard took over, yet that weak rule fell by May 1659. That quick fall shows why each <strong>interpretation</strong> splits so sharply.</p><p class=\"prose-p\">One view dominates Irish memory and Royalist books. It calls him a harsh tyrant who sacked Drogheda, took Irish land, and ruled by armed force. Another view sees a reluctant chief who refused the crown, kept order, and aided Protestant and Jewish worship. Place still shapes the verdict.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Cromwell died on 3 September 1658, passing authority to his son Richard, whose weak Protectorate fell apart by May 1659. Watching the republic collapse in just eight months helps explain why every later <strong>interpretation</strong> splits so fiercely.</p><p class=\"prose-p\">One view shapes Irish memory and Royalist books. It brands Cromwell a harsh tyrant who sacked Drogheda, took Irish land, and ruled by force. A warmer view sees a reluctant chief who stopped war, refused the crown in 1657, and aided Protestant and Jewish worship. Which side looks stronger still depends on whether you judge from Dublin or London.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Cromwell died on 3 September 1658, passing authority to his son Richard, whose weak Protectorate fell apart by May 1659. Watching the republic collapse in just eight months helps explain why every later <strong>interpretation</strong> splits so fiercely.</p><p class=\"prose-p\">One view shapes Irish memory and Royalist books. It brands Cromwell a harsh tyrant who sacked Drogheda, took Irish land, and ruled by force. A warmer view sees a reluctant chief who stopped war, refused the crown in 1657, and aided Protestant and Jewish worship. Which side looks stronger still depends on whether you judge from Dublin or London.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -3574,7 +3574,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Can one leader be remembered fairly as both a religious reformer in London and a brutal conqueror in Ireland?",
-            "prose_hash": "85cc82c75cea"
+            "prose_hash": "032e5b1b1198"
           }
         }
       ],
@@ -3653,7 +3653,7 @@ window.UNIT_DATA = {
           "citation": "Historical summary of the 1655 Whitehall Conference and 1656 London resettlement (HistoryStep Primary Synthesis).",
           "question_badge": "Comparing Voices",
           "question": "How does Cromwell’s 1656 decision complicate calling him purely intolerant?",
-          "model_answer": "Although he punished Irish Catholics harshly and banned Christmas feasts, he protected Protestant sects and reopened London to Jewish worship after 366 years.",
+          "model_answer": "Although he punished Irish Catholics harshly and enforced Parliament’s ban on Christmas feasts, he protected Protestant sects and reopened London to Jewish worship after 366 years.",
           "source_context": "Shows Cromwell drew a sharp line: wide toleration for Protestants and Jews, yet deep distrust of Catholics he linked with royal plots.",
           "context": "Shows Cromwell drew a sharp line: wide toleration for Protestants and Jews, yet deep distrust of Catholics he linked with royal plots.",
           "type": "text",
@@ -3769,7 +3769,7 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "title": "Drogheda, Wexford, and Lost Irish Land",
-            "link": "Drogheda killings and 1652 land seizures left deep Irish bitterness."
+            "link": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness."
           },
           {
             "stage": 3,
@@ -3779,7 +3779,7 @@ window.UNIT_DATA = {
           {
             "stage": 4,
             "title": "Lord Protector and Religious Liberty",
-            "link": "Protectorate banned theatres yet aided Protestant sects and Jews (1656)."
+            "link": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration."
           },
           {
             "stage": 5,
@@ -4034,15 +4034,15 @@ window.UNIT_DATA = {
         {
           "question": "Which strict rules did Cromwell’s Major-Generals enforce across England?",
           "options": [
-            "Banned theatres and Yule feasts",
+            "Enforced theatre and Yule bans",
             "Forced every citizen into wigs",
             "Closed down all London bakeries",
             "Stopped printing English Bibles"
           ],
-          "answer": "Banned theatres and Yule feasts",
-          "explanation": "Puritan moral rules banned theatres, many games, and public Christmas celebrations.",
+          "answer": "Enforced theatre and Yule bans",
+          "explanation": "Cromwell’s Major-Generals strictly enforced Parliament’s earlier Puritan laws shutting theatres and banning public Christmas feasts.",
           "q": "Which strict rules did Cromwell’s Major-Generals enforce across England?",
-          "a": "Banned theatres and Yule feasts"
+          "a": "Enforced theatre and Yule bans"
         },
         {
           "question": "Which royal honour did Oliver Cromwell refuse when offered in 1657?",
@@ -4172,7 +4172,7 @@ window.UNIT_DATA = {
             "title": "Drogheda, Wexford, and Lost Irish Land",
             "para_ref": "[5.2]",
             "question": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
-            "summary": "Drogheda killings and 1652 land seizures left deep Irish bitterness."
+            "summary": "No-quarter storming of Drogheda and 1652 land seizures left deep Irish bitterness."
           },
           {
             "stage": 3,
@@ -4186,7 +4186,7 @@ window.UNIT_DATA = {
             "title": "Lord Protector and Religious Liberty",
             "para_ref": "[5.4]",
             "question": "How did Cromwell govern England as Lord Protector after 1653?",
-            "summary": "Protectorate banned theatres yet aided Protestant sects and Jews (1656)."
+            "summary": "Major-Generals enforced Puritan bans yet widened Protestant and Jewish toleration."
           },
           {
             "stage": 5,
@@ -4237,7 +4237,7 @@ window.UNIT_DATA = {
           },
           {
             "question": "From Enquiry 5: What everyday entertainment did Cromwell’s Protectorate ban in England?",
-            "answer": "Theatres and public Christmas feasts",
+            "answer": "Theatres shut under earlier Puritan laws",
             "explanation": "Charles II reopened playhouses in 1660, earning the nickname “the Merry Monarch.”"
           },
           {
@@ -4322,8 +4322,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "The Restoration of Charles II (1660)",
           "theme_heading": "The Restoration of Charles II (1660)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Crowds tossed flowers in London in May 1660. After Richard Cromwell fell, General George Monck led the <strong>Restoration</strong> of Charles II. The King pledged pardon to most foes in his Declaration of Breda.</p><p class=\"prose-p\">Much looked familiar again. Parliament brought back lords, bishops, and lively theatres. Yet Charles II never regained unchecked power. MPs kept a firm grip on regular taxes, while men who signed Charles I’s death warrant faced trial and execution.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Crowds tossed flowers in London in May 1660. After Richard Cromwell fell, General George Monck led the <strong>Restoration</strong> of Charles II. The King pledged pardon to most foes in his Declaration of Breda.</p><p class=\"prose-p\">Much looked familiar again. Parliament brought back lords, bishops, and lively theatres. Yet Charles II never regained unchecked power. MPs kept a firm grip on regular taxes, while men who signed Charles I’s death warrant faced trial and execution.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Crowds tossed flowers across London’s streets in May 1660 as King Charles II sailed home from exile. After Richard Cromwell’s weak government collapsed, General George Monck helped arrange the <strong>Restoration</strong>. Inside his Declaration of Breda, Charles promised generous pardon to most former enemies.</p><p class=\"prose-p\">Yet much looked familiar again. Parliament restored the House of Lords, bishops, and lively London playhouses closed since the 1640s. Even so, Charles II never regained his father’s unchecked power. MPs guarded regular royal taxes tightly, while surviving men who signed Charles I’s death warrant were tried and executed.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Crowds tossed flowers across London’s streets in May 1660 as King Charles II sailed home from exile. After Richard Cromwell’s weak government collapsed, General George Monck helped arrange the <strong>Restoration</strong>. Inside his Declaration of Breda, Charles promised generous pardon to most former enemies.</p><p class=\"prose-p\">Yet much looked familiar again. Parliament restored the House of Lords, bishops, and lively London playhouses closed since the 1640s. Even so, Charles II never regained his father’s unchecked power. MPs guarded regular royal taxes tightly, while surviving men who signed Charles I’s death warrant were tried and executed.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_charles_ii_coronation_wright.jpg",
@@ -4334,8 +4334,8 @@ window.UNIT_DATA = {
           "act": 2,
           "title": "The Great Plague of London (1665)",
           "theme_heading": "The Great Plague of London (1665)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Red crosses painted on wooden doors warned neighbours away. In the hot summer of 1665, plague swept cramped timber lanes across London. Rich nobles fled to Oxford while poor families stayed shut inside.</p><p class=\"prose-p\">Weekly <strong>Bills of Mortality</strong> printed the grim count. One bad September week listed 7,165 plague deaths; the full year hit 68,596. Watchmen locked sick houses for forty days, while Samuel Pepys stayed at his navy desk and kept notes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Red crosses painted on wooden doors warned neighbours away. In the hot summer of 1665, plague swept cramped timber lanes across London. Rich nobles fled to Oxford while poor families stayed shut inside.</p><p class=\"prose-p\">Weekly <strong>Bills of Mortality</strong> printed the grim count. One bad September week listed 7,165 plague deaths; the full year hit 68,596. Watchmen locked sick houses for forty days, while Samuel Pepys stayed at his navy desk and kept notes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Bold red crosses painted on timber doors warned Londoners to walk past quickly during summer 1665. Plague swept through cramped, warm lanes across the city. Rich nobles fled west to Oxford, while poor families stayed shut inside London’s walls.</p><p class=\"prose-p\">Each week, printed <strong>Bills of Mortality</strong> tallied the rising loss for anxious readers. One terrible September sheet counted 7,165 plague deaths in seven days, pushing the full official year to 68,596. Watchmen locked sick homes shut for forty days, while Samuel Pepys remained at his navy desk recording empty streets and burial pits.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Bold red crosses painted on timber doors warned Londoners to walk past quickly during summer 1665. Plague swept through cramped, warm lanes across the city. Rich nobles fled west to Oxford, while poor families stayed shut inside London’s walls.</p><p class=\"prose-p\">Each week, printed <strong>Bills of Mortality</strong> tallied the rising loss for anxious readers. One terrible September sheet counted 7,165 plague deaths in seven days, pushing the full official year to 68,596. Watchmen locked sick homes shut for forty days, while Samuel Pepys remained at his navy desk recording empty streets and burial pits.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
@@ -4346,8 +4346,8 @@ window.UNIT_DATA = {
           "act": 3,
           "title": "The Great Fire and Brick Streets (1666–1667)",
           "theme_heading": "The Great Fire and Brick Streets (1666–1667)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Sparks leapt from Thomas Farriner’s Pudding Lane oven on 2 September 1666. Dry wood, tar, and east winds fed flames across London for four days. Crews blew up gaps to stop the fire.</p><p class=\"prose-p\">Loss struck deep: 13,200 homes and 87 churches burned, including Old St Paul’s. Christopher Wren drew wide straight streets, yet MPs rejected his plan to protect old plots. Still, the 1667 <strong>Rebuilding Act</strong> required brick walls and wider lanes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Sparks leapt from Thomas Farriner’s Pudding Lane oven on 2 September 1666. Dry wood, tar, and east winds fed flames across London for four days. Crews blew up gaps to stop the fire.</p><p class=\"prose-p\">Loss struck deep: 13,200 homes and 87 churches burned, including Old St Paul’s. Christopher Wren drew wide straight streets, yet MPs rejected his plan to protect old plots. Still, the 1667 <strong>Rebuilding Act</strong> required brick walls and wider lanes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Early on Sunday, 2 September 1666, sparks leapt from Thomas Farriner’s bakery oven in Pudding Lane. Dry wood, stored tar, and a strong east wind drove flames across London for four days. Crews blew up gaps to halt the Great Fire.</p><p class=\"prose-p\">By the end, 13,200 houses and 87 churches lay in ruins, including Old St Paul’s Cathedral. Architect Christopher Wren sketched straight avenues and open plazas, yet MPs rejected his plan to protect citizens’ old land plots. Even so, the 1667 <strong>Rebuilding Act</strong> banned wooden fronts and forced safer brick and stone walls.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Early on Sunday, 2 September 1666, sparks leapt from Thomas Farriner’s bakery oven in Pudding Lane. Dry wood, stored tar, and a strong east wind drove flames across London for four days. Crews blew up gaps to halt the Great Fire.</p><p class=\"prose-p\">By the end, 13,200 houses and 87 churches lay in ruins, including Old St Paul’s Cathedral. Architect Christopher Wren sketched straight avenues and open plazas, yet MPs rejected his plan to protect citizens’ old land plots. Even so, the 1667 <strong>Rebuilding Act</strong> banned wooden fronts and forced safer brick and stone walls.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_wren_london_plan_1666_wellcome.jpg",
@@ -4358,8 +4358,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "James II and the Dutch Fleet (1685–1688)",
           "theme_heading": "James II and the Dutch Fleet (1685–1688)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Old religious fear roared back in 1685. Catholic King James II kept a peacetime army and broke Parliament’s anti-Catholic laws. He named Catholic officers against MPs’ wishes.</p><p class=\"prose-p\">Two shocks finished James’s reign. In June 1688, juries freed the <strong>Seven Bishops</strong> as crowds cheered outside Westminster. Then James’s queen bore a Catholic son. English nobles invited Protestant Dutch prince William of Orange, who landed at Brixham on 5 November 1688. James fled to France.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Old religious fear roared back in 1685. Catholic King James II kept a peacetime army and broke Parliament’s anti-Catholic laws. He named Catholic officers against MPs’ wishes.</p><p class=\"prose-p\">Two shocks finished James’s reign. In June 1688, juries freed the <strong>Seven Bishops</strong> as crowds cheered outside Westminster. Then James’s queen bore a Catholic son. English nobles invited Protestant Dutch prince William of Orange, who landed at Brixham on 5 November 1688. James fled to France.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Old religious fear roared back in 1685. When Charles II died, his Catholic brother James II kept a standing peacetime army and appointed Catholic officers. He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain.</p><p class=\"prose-p\">Two shocks finished James’s reign. In June 1688, juries freed the <strong>Seven Bishops</strong> who had refused to read his Declaration of Indulgence, drawing loud cheers across Westminster. That same month, James’s queen bore a Catholic son. English nobles invited Protestant Dutch prince William of Orange, who landed at Brixham on 5 November 1688 as James fled.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Old religious fear roared back in 1685. When Charles II died, his Catholic brother James II kept a standing peacetime army and appointed Catholic officers. He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain.</p><p class=\"prose-p\">Two shocks finished James’s reign. In June 1688, juries freed the <strong>Seven Bishops</strong> who had refused to read his Declaration of Indulgence, drawing loud cheers across Westminster. That same month, James’s queen bore a Catholic son. English nobles invited Protestant Dutch prince William of Orange, who landed at Brixham on 5 November 1688 as James fled.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_james_ii_npg.jpg",
@@ -4370,8 +4370,8 @@ window.UNIT_DATA = {
           "act": 5,
           "title": "Bill of Rights, Three Kingdoms, and 1689",
           "theme_heading": "Bill of Rights, Three Kingdoms, and 1689",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> On 16 December 1689, William and Mary accepted England’s <strong>Bill of Rights</strong>. It barred royal taxes, suspended laws, and peacetime armies without MPs. Scotland passed its <strong>Claim of Right</strong> in April 1689, ending bishops there. Yet war soon struck Ireland at the Boyne (1690) and Highland Scotland.</p><p class=\"prose-p\">Between 1660 and 1689, both change and continuity showed clearly. Rich landowners still ruled, most people lacked votes, and Irish conflict raged on. Still, unchecked monarchy ended for good, leading directly toward the 1707 Union.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> On 16 December 1689, William and Mary accepted England’s <strong>Bill of Rights</strong>. It barred royal taxes, suspended laws, and peacetime armies without MPs. Scotland passed its <strong>Claim of Right</strong> in April 1689, ending bishops there. Yet war soon struck Ireland at the Boyne (1690) and Highland Scotland.</p><p class=\"prose-p\">Between 1660 and 1689, both change and continuity showed clearly. Rich landowners still ruled, most people lacked votes, and Irish conflict raged on. Still, unchecked monarchy ended for good, leading directly toward the 1707 Union.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> On 16 December 1689, William and Mary accepted England’s <strong>Bill of Rights</strong>, barring monarchs from taxing, suspending laws, or keeping peacetime armies without Parliament. Eight months earlier, Scotland passed its own <strong>Claim of Right</strong> in April 1689, ending episcopal bishops there. Outside Westminster, however, bloody fighting struck Ireland at the Boyne in 1690 and Highland Scotland.</p><p class=\"prose-p\">Weighing 1660 against 1689 reveals major change standing right beside deep continuity. Wealthy landowners still dominated government, ordinary men and women still lacked votes, and Irish conflict remained unresolved. Still, unchecked Divine Right monarchy ended for good, setting lasting limits on the Crown before the 1707 Union.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> On 16 December 1689, William and Mary accepted England’s <strong>Bill of Rights</strong>, barring monarchs from taxing, suspending laws, or keeping peacetime armies without Parliament. Eight months earlier, Scotland passed its own <strong>Claim of Right</strong> in April 1689, ending episcopal bishops there. Outside Westminster, however, bloody fighting struck Ireland at the Boyne in 1690 and Highland Scotland.</p><p class=\"prose-p\">Weighing 1660 against 1689 reveals major change standing right beside deep continuity. Wealthy landowners still dominated government, ordinary men and women still lacked votes, and Irish conflict remained unresolved. Still, unchecked Divine Right monarchy ended for good, setting lasting limits on the Crown before the 1707 Union.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg",
@@ -4400,7 +4400,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Why was 1688–1689 peaceful inside Westminster yet bloody in Ireland and Highland Scotland?",
-            "prose_hash": "0caaa812caac"
+            "prose_hash": "0e7e0dd5fcc3"
           }
         }
       ],
@@ -4616,7 +4616,7 @@ window.UNIT_DATA = {
           {
             "stage": 5,
             "title": "Bill of Rights, Three Kingdoms, and 1689",
-            "link": "1689 laws ended absolute rule, while war hit Ireland and Scotland."
+            "link": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland."
           }
         ]
       },
@@ -4953,7 +4953,7 @@ window.UNIT_DATA = {
           "options": [
             "The Claim of Right",
             "The National Covenant",
-            "The Observance Act",
+            "The Observance of 5 November Act",
             "The Protestation"
           ],
           "answer": "The Claim of Right",
@@ -5019,7 +5019,7 @@ window.UNIT_DATA = {
             "title": "Bill of Rights, Three Kingdoms, and 1689",
             "para_ref": "[6.5]",
             "question": "How far did Britain change between 1660 and December 1689?",
-            "summary": "1689 laws ended absolute rule, while war hit Ireland and Scotland."
+            "summary": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland."
           }
         ]
       }
