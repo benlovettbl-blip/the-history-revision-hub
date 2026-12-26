@@ -37,6 +37,7 @@ const ALL_KS3_UNITS = [
   { id: 'water_and_sanitation', year: 'Year 7', accent: '#0369a1', light: '#f0f9ff', border: '#bae6fd', label: 'Water & Sanitation Through Time' },
   { id: 'medieval_england', year: 'Year 7', accent: '#7c2d12', light: '#fff7ed', border: '#fed7aa', label: 'Medieval England, 1066–1485' },
   { id: 'medieval_world_connected', year: 'KS3', accent: '#163a5f', light: '#f8fafc', border: '#cbd5e1', label: 'The Medieval World Connected (c. 900–1500)' },
+  { id: 'ks3_migration_britain', year: 'Year 7', accent: '#1e3a5f', light: '#f8fafc', border: '#cbd5e1', label: 'Migration to Britain Through Time (c. AD 43–1905)' },
   { id: 'monarchy_religion_power', year: 'Year 8', accent: '#6d28d9', light: '#f5f3ff', border: '#ddd6fe', label: 'Crown, Church, or Parliament?' },
   { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
   { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },

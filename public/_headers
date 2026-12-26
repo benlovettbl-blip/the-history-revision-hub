@@ -162,6 +162,9 @@
 /medieval-england*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/migration-to-britain-through-time-ad-43-1905*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

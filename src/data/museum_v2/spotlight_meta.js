@@ -22,6 +22,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "med_eng_06": {
     "hook": "A 10-gram lead flywheel found across English fields—marking women’s hidden wool labour."
   },
+  "kmb_01": {
+    "hook": "Struck for Danish-born King Cnut (r. 1016–1035), this silver penny proves Scandinavian influence ran far deeper than 793 coastal raids."
+  },
+  "kmb_02": {
+    "hook": "Standing on Steep Hill in Lincoln, Jew’s House and neighbouring Jew’s Court are among England’s oldest surviving stone townhouses (c. 1170)."
+  },
+  "kmb_03": {
+    "hook": "First granted by young King Edward VI in 1550 as a sanctuary for Dutch and Flemish Protestants fleeing religious persecution, the Dutch Church at Austin Friars still serves congregations inside the City of London today."
+  },
+  "kmb_04": {
+    "hook": "Named after West Africa’s Guinea coast, this 1686 gold coin carries the tiny elephant-and-castle emblem of the Royal African Company—headed by James II himself."
+  },
+  "kmb_05": {
+    "hook": "Mounted on a Hackney brick wall, this English Heritage blue plaque marks the Ayahs’ Home (1900–1921)."
+  },
+  "kmb_06": {
+    "hook": "On the corner of Princelet Street and Wilkes Street in Spitalfields stands the home of English silk designer Anna Maria Garthwaite (1688–1763)."
+  },
   "mwc_01": {
     "hook": "Why Fatimid market inspectors checked gold coins with fragile green glass."
   },

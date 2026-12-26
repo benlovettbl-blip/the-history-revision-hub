@@ -1154,6 +1154,27 @@
       "minQuestionPt": 10.6,
       "minAnswerPt": 10.6
     },
+    "ks3_migration_britain": {
+      "unit": "ks3_migration_britain",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Migration to Britain Through Time",
+      "pdf": "pdfs/ks3_migration_britain_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks3_migration_britain_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/ks3_migration_britain/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/ks3_migration_britain/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "maos_china": {
       "unit": "maos_china",
       "variant": "main",
@@ -1646,5 +1667,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-24T15:14:28.276Z"
+  "generatedAt": "2026-12-26T19:21:21.034Z"
 }

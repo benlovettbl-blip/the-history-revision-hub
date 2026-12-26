@@ -1800,5 +1800,76 @@
     "coverPullQuote": "“Kilwa is one of the finest and best-built cities in the world.”",
     "coverPullAttribution": "Ibn Battuta on the Swahili Coast · 1331",
     "coverHook": "Four hundred thousand Córdoba books, monsoon dhows, Mansa Musa’s gold, and Kilwa coral palaces."
+  },
+  "ks3_migration_britain": {
+    "tone": "ks3",
+    "eraSceneSetter": "Stand beside a windswept Roman fort on the River Tyne, cross the North Sea with a Flemish weaver, ride with a Black trumpeter at Henry VIII’s court, step inside Ignatius Sancho’s Westminster shop, hear Yiddish songs above Whitechapel sewing machines, and grin at Daniel Defoe’s sharp 1701 rhyme.",
+    "coverHighlights": [
+      "Syrian banner-maker Barates adds a tender Aramaic farewell on Regina’s stone",
+      "Free Black trumpeter John Blanke writes directly to Henry VIII for double pay",
+      "Westminster grocer Ignatius Sancho casts his historic 1774 ballot",
+      "Israel Zangwill’s East End parents keep an English reader beside the candle"
+    ],
+    "stories": [
+      {
+        "teaser": "At Arbeia beside the Tyne, a Syrian trader carves a final farewell in his own homeland tongue beneath formal Latin.",
+        "printCredit": "Arbeia Tombstone (RIB 1065) · 2nd Century AD",
+        "sceneLead": "Roman Britain’s northern forts brought together soldiers, traders, and families speaking Latin, Celtic, and Syrian tongues.",
+        "sparkSummary": "Regina’s stone proves ordinary mixed families built homes on Hadrian’s frontier nearly two thousand years ago.",
+        "coverQuote": "“Regina, freedwoman of **Barates**, alas.”",
+        "coverSpeaker": "Barates at Arbeia · 2nd Century AD"
+      },
+      {
+        "teaser": "Trusting a young king’s wax seal, Flemish master weaver John Kempe brings his tools and apprentices across a stormy sea.",
+        "printCredit": "Patent Rolls of Edward III · 1331",
+        "sceneLead": "England exported raw wool abroad until Edward III invited skilled Flemish weavers to teach fine cloth-making at home.",
+        "sparkSummary": "Royal need protected John Kempe in 1331—only forty-one years after Edward I expelled England’s Jewish community.",
+        "coverQuote": "The king’s wax seal kept Kempe’s **workshop open** beside jealous guilds.",
+        "coverSpeaker": "John Kempe · 1331"
+      },
+      {
+        "teaser": "Riding right beside Henry VIII’s throne, royal trumpeter John Blanke sends a polite, bold letter asking for double wages.",
+        "printCredit": "National Archives SP 1/1 · 1509",
+        "sceneLead": "Over three hundred free Black workers, sailors, and musicians lived and earned wages across Tudor towns.",
+        "sparkSummary": "Henry VIII signed Blanke’s petition for sixteen pence a day, leaving rare proof of Black Tudor agency at court.",
+        "coverQuote": "A free Black Tudor stood tall and asked for **sixteen pence a day**.",
+        "coverSpeaker": "John Blanke · Westminster, 1509"
+      },
+      {
+        "teaser": "Behind tea jars and brown sugar in Westminster, Ignatius Sancho dips his quill to joke, argue, and claim his 1774 vote.",
+        "printCredit": "Letters of Ignatius Sancho · 1782",
+        "sceneLead": "Born on an Atlantic slave ship, Sancho became a respected grocer, composer, writer, and Britain’s first known Black voter.",
+        "sparkSummary": "Over 1,200 readers paid to print his letters, proving Black Georgian voices commanded real public respect.",
+        "coverQuote": "“Thank you, my good friend, for sending your kind lines to a **busy grocer**.”",
+        "coverSpeaker": "Ignatius Sancho · c. 1778"
+      },
+      {
+        "teaser": "Above Petticoat Lane’s Sunday roar, a Whitechapel mother stitches coats beside her son’s open English school reader.",
+        "printCredit": "Adapted from Israel Zangwill · 1892",
+        "sceneLead": "Fleeing pogroms after 1881, Jewish families packed East End tenements filled with Yiddish theatre, markets, and hope.",
+        "sparkSummary": "Zangwill’s warm insider portrait counters mocking Punch cartoons by spotlighting family sacrifice and schooling.",
+        "coverQuote": "It made London’s East End a **ladder built by newcomers** for the next generation.",
+        "coverSpeaker": "Israel Zangwill · 1892"
+      },
+      {
+        "teaser": "When pamphlets attack Dutch-born King William III, Daniel Defoe answers with a sharp rhyme mocking “pure English blood.”",
+        "printCredit": "Daniel Defoe · The True-Born Englishman (1701)",
+        "sceneLead": "Defoe’s 1701 satire reminded readers that Britons, Romans, Saxons, Danes, and Normans had always mixed together.",
+        "sparkSummary": "His famous couplet still sparks debate between historians stressing integration and those documenting hostility.",
+        "coverQuote": "“A true-born Englishman’s a **contradiction**, in speech an irony, in fact a fiction.”",
+        "coverSpeaker": "Daniel Defoe · 1701"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 42%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“A true-born Englishman’s a contradiction, in speech an irony, in fact a fiction.”",
+    "coverPullAttribution": "Daniel Defoe · London, 1701",
+    "coverHook": "Roman frontier love, a Tudor trumpeter’s pay letter, a 1774 voter, and Defoe’s sharp 1701 rhyme."
   }
 }

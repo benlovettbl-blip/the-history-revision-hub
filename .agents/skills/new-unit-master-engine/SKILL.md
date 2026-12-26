@@ -134,6 +134,7 @@ Never jump straight to TTS or PDF compiles before prose and images are locked.
    - Source **100% commercial-cleared archival images** (zero AI images), inspect every asset via `read_file` before captioning, and log all items in `scripts/master_rights_database.json`.
 2. **Wave 2 — Deep Content & Answerability Gates (Lock Prose BEFORE Paid TTS):**
    - `node scripts/audit_readability.cjs <unit_id> --strict --language-strict`
+   - `node scripts/audit_narrative_craft.cjs <unit_id> --strict` *(minimum block floor, `.text === .content`, zero `"Why...?"` openers, zero present-tense/colloquial slips, opener-cadence & primary-quote diversity; ban blind word-chopping `polish_*.cjs` scripts)*
    - `node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict` *(exam units)*
    - `node scripts/audit_model_calibration.cjs <unit_id> --strict` *(KS3 + exam units)*
    - `node scripts/audit_narrative_question_answerability.cjs <unit_id> --strict`

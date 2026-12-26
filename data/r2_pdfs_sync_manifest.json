@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T17:17:34.927Z",
+  "updatedAt": "2026-12-26T19:24:32.104Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -1250,11 +1250,11 @@
       "uploadedAt": "2026-12-24T17:01:26.725Z"
     },
     "pdfs/aqa_elizabethan_england_pupil_workbook_markscheme.pdf": {
-      "sha256": "b0046c0ff72f2a669b6e66de479d73753e377398119bb300b397041badcdb98c",
-      "md5": "83aa132dae5cb30270c37d8c4b49086e",
-      "bytes": 1446323,
-      "mtimeMs": 1797515831987,
-      "uploadedAt": "2026-12-17T14:00:12.271Z"
+      "sha256": "29f6f137758144bf0dc9882cc59a075bad5abf554bb6631a90c53835c7b8e781",
+      "md5": "4a07982fda8cdd1f26c29bdba23172dd",
+      "bytes": 740450,
+      "mtimeMs": 1798229104166,
+      "uploadedAt": "2026-12-26T19:24:29.979Z"
     },
     "pdfs/aqa_elizabethan_england_mastery_pack_FULL.pdf": {
       "sha256": "db44ad45603d2ab5591eadac3b65fb11e0758fc2d5b64cef168e8e76c2ae2999",
@@ -1285,158 +1285,158 @@
       "uploadedAt": "2026-12-11T12:09:23.636Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "c93cec7545cbef65fa283586dc8a3e310053c7dd33f2809d6040b137b2f33594",
-      "md5": "9c18ac0a13c569ef62281a31739b0a6f",
+      "sha256": "f3df849dfff06cadba6809cd519890a73cd6b593604a5d0de853ca689b5c5a46",
+      "md5": "c9dd83eacc6d7be3beae03882e87601d",
       "bytes": 2243209,
-      "mtimeMs": 1797515836942,
-      "uploadedAt": "2026-12-17T14:00:12.414Z"
+      "mtimeMs": 1798229110572,
+      "uploadedAt": "2026-12-26T19:24:30.028Z"
     },
     "pdfs/aqa_elizabethan_england_pupil_workbook.pdf": {
-      "sha256": "b0f4cbeef8cb5254f81cf27fde92fcd94117a9f004a280b4bdd0ade5e8573fee",
-      "md5": "513c69270321ac78e3be5165677c6669",
+      "sha256": "1937c4d3f271bf11216b5b1b125748ac52e68c068fcb114628c7b855d8dd376e",
+      "md5": "dbfafa22f1388f9e3d27d1654da984c0",
       "bytes": 2646106,
-      "mtimeMs": 1797515830454,
-      "uploadedAt": "2026-12-17T14:00:12.204Z"
+      "mtimeMs": 1798229103178,
+      "uploadedAt": "2026-12-26T19:24:30.112Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_KT1.pdf": {
-      "sha256": "c22a559f21e776883d87a8c721044237ebf57ea3fe20c35e246c0d373ff7af7a",
-      "md5": "d1b427ec4f18cf033ff948e01e12d754",
+      "sha256": "82172a8eb8cb5e64fdff6fb1fe04f1e0e91acfe04d3ac966d1990bac0841c126",
+      "md5": "c4832e162d4312f7fd7aae7ec863e1a8",
       "bytes": 2243209,
-      "mtimeMs": 1797515835950,
-      "uploadedAt": "2026-12-17T14:00:12.048Z"
+      "mtimeMs": 1798229109231,
+      "uploadedAt": "2026-12-26T19:24:30.139Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "67cc93e7c91ed9110d989a6f33d1ec182e65603ff22f581927ef867f5bea48b6",
-      "md5": "e71c16df4c6f5a5c37a88fe82cc3470d",
+      "sha256": "d97a7d45fb59cc38c12746cf3244a40fc973f198cad4a2640593c422a7fd4db5",
+      "md5": "e899d9d80daa0f692557be905662f2f9",
       "bytes": 2308238,
-      "mtimeMs": 1797515839559,
-      "uploadedAt": "2026-12-17T14:00:12.117Z"
+      "mtimeMs": 1798229113033,
+      "uploadedAt": "2026-12-26T19:24:30.023Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_KT2.pdf": {
-      "sha256": "bf7599025739973a2ce3170207533b7c8bfa9f176ae431fa93637885b48bad84",
-      "md5": "c3f5a3715867748b1c7cb05b16ec2b43",
+      "sha256": "1acf082cdc2123dbae85645593ed8b4a610046e63fb670d9b4a82ee5a238c447",
+      "md5": "c88a7391234f4781950adbce1d6270d4",
       "bytes": 2308238,
-      "mtimeMs": 1797515838403,
-      "uploadedAt": "2026-12-17T14:00:12.065Z"
+      "mtimeMs": 1798229111722,
+      "uploadedAt": "2026-12-26T19:24:30.003Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "0f0cb6903d826af0cf5af3de5310aada771220dc9ad19cea652985fe7cf3aae5",
-      "md5": "98f26b57f3397f818670bbd8900265fb",
+      "sha256": "79589e7a7e0f96aba701687f4fb7af43ab29249586f9b57db4997a20a9b77f7b",
+      "md5": "239e4a30d168676ccbbceb8a6986fad3",
       "bytes": 2481013,
-      "mtimeMs": 1797515841972,
-      "uploadedAt": "2026-12-17T14:00:12.192Z"
+      "mtimeMs": 1798229115490,
+      "uploadedAt": "2026-12-26T19:24:30.298Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_KT3.pdf": {
-      "sha256": "005f5c5bcb4560a31a3434ff76c1ae4f23d03ee59b071c87f5de6348640bf853",
-      "md5": "6ee391702c945a7cd0985179d378d20a",
+      "sha256": "22fcf0fe3336bd7559eaa8ccc161edae1b859d93661c69a457529617df82052c",
+      "md5": "69812aa7c9da36f9edd8e7561da3d72f",
       "bytes": 2481013,
-      "mtimeMs": 1797515840839,
-      "uploadedAt": "2026-12-17T14:00:12.260Z"
+      "mtimeMs": 1798229114326,
+      "uploadedAt": "2026-12-26T19:24:30.072Z"
     },
     "pdfs/aqa_elizabethan_england_textbook_UNIFIED.pdf": {
-      "sha256": "f15b9ac96511fd54cf1d5838fc7a9ea0409ffb6986fd186aaa6f574d0744d41a",
-      "md5": "5eb84a92f8b6d2767ef1bda791cf8796",
+      "sha256": "9be2bafa5ed071a45fa74a39ede9b371e8bfde52b626965e3ee5be0e0c637c3c",
+      "md5": "5f8ccdb8b575d076e0926740adee4cbf",
       "bytes": 2673358,
-      "mtimeMs": 1797515844577,
-      "uploadedAt": "2026-12-17T14:00:12.557Z"
+      "mtimeMs": 1798229118094,
+      "uploadedAt": "2026-12-26T19:24:30.413Z"
     },
     "pdfs/aqa_elizabethan_england_textbook.pdf": {
-      "sha256": "2d1b776a4595129ad425da509b40faa19368a539c54220cfa939f87e765126de",
-      "md5": "d2a510380dfeb8d3862928999983d3bd",
+      "sha256": "34c40854970ff6e48cbf777b3f1a0a376382b36acc8ce048bf46756096b1bcbe",
+      "md5": "f3800ad03e33906b9815b4c8c6a6de1f",
       "bytes": 2673358,
-      "mtimeMs": 1797515834550,
-      "uploadedAt": "2026-12-17T14:00:12.568Z"
+      "mtimeMs": 1798229107751,
+      "uploadedAt": "2026-12-26T19:24:30.581Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_01_workbook.pdf": {
-      "sha256": "f82b33cf12b0e91ef4e3c2b288cf9e15d8c218c509e75342dcc61eaceeb3c57f",
-      "md5": "72bbabef822f5a83aafae4ae55de58c4",
+      "sha256": "eb5aef1c076b11b74552c28224cf9ca0e4187aa8422a22115d34bd5fb6040131",
+      "md5": "d51194091149413752b18dc2ea9d3309",
       "bytes": 509524,
-      "mtimeMs": 1797515846439,
-      "uploadedAt": "2026-12-17T14:00:12.374Z"
+      "mtimeMs": 1798229119795,
+      "uploadedAt": "2026-12-26T19:24:30.171Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_02_workbook.pdf": {
-      "sha256": "b86f97489b864642d54effadcb789b2926cfab9975e0654edf88c2a10fb3cc6d",
-      "md5": "06e514e9620dc313c04c6ab9acb43d87",
+      "sha256": "06f3cc0228cc058993eb74c61f8e5ee0f599abb8d95d8dbe405c7243bd4cfc08",
+      "md5": "eb78544e157a2f3d6eea7494a248ed52",
       "bytes": 441869,
-      "mtimeMs": 1797515846948,
-      "uploadedAt": "2026-12-17T14:00:12.479Z"
+      "mtimeMs": 1798229120192,
+      "uploadedAt": "2026-12-26T19:24:30.356Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_03_workbook.pdf": {
-      "sha256": "15d1424e1cc41056b9917676324c1eae3cf96d5bbd4793a1730e56fd4726731c",
-      "md5": "430727b8b1f8ed43c59e86816bb27bc4",
+      "sha256": "f43a8e9c03b63003b8d833a1aae3060264b43e4227fff1cc3c01955846addb04",
+      "md5": "df15a4b6b30c80b85d97609c107cb971",
       "bytes": 442051,
-      "mtimeMs": 1797515847419,
-      "uploadedAt": "2026-12-17T14:00:12.428Z"
+      "mtimeMs": 1798229120399,
+      "uploadedAt": "2026-12-26T19:24:30.293Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_04_workbook.pdf": {
-      "sha256": "ac08b2128f6fc9ec377799a9f6fcfc2f8fb93e73598ed826413d2e0b298505d8",
-      "md5": "5a112d17ab65b4ef0bf84d810a726f6c",
-      "bytes": 471804,
-      "mtimeMs": 1797515847899,
-      "uploadedAt": "2026-12-17T14:00:12.549Z"
+      "sha256": "3c32c0f20b7b3448b200fdbfcb74365d860bdacec14e47498db57676e23fbbf2",
+      "md5": "c4d8e9bea0f95ce893d6e4583da994c3",
+      "bytes": 471801,
+      "mtimeMs": 1798229120642,
+      "uploadedAt": "2026-12-26T19:24:30.302Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_06_workbook.pdf": {
-      "sha256": "3c3630454bd06e771961d446254ec140d292c22181a522865ee79f44f5cf7bb4",
-      "md5": "85f1868fc5627ccccfbd8fb13a8f0876",
-      "bytes": 441239,
-      "mtimeMs": 1797515848848,
-      "uploadedAt": "2026-12-17T14:00:12.738Z"
+      "sha256": "b3b542a4692d5c541a1d52928408e7487cfcb3887f29cb0929f8b934612480cd",
+      "md5": "85d8fd9e8895b9f2c37430d34227cc30",
+      "bytes": 441238,
+      "mtimeMs": 1798229121135,
+      "uploadedAt": "2026-12-26T19:24:30.342Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_07_workbook.pdf": {
-      "sha256": "0c6b874bc7d5ade7ccbff4fe2106e60605667d173c7bd8d43c1254bd9e19c640",
-      "md5": "547ca8bab1cd1cfc154e7e80d011e429",
+      "sha256": "b7af0a83fc8c60402d3e08463051be8b86e5aa8f280a50fa5bf9e0ae3c825d04",
+      "md5": "b6a78272172ad03d411da926be9ef97b",
       "bytes": 471307,
-      "mtimeMs": 1797515849338,
-      "uploadedAt": "2026-12-17T14:00:12.709Z"
+      "mtimeMs": 1798229121379,
+      "uploadedAt": "2026-12-26T19:24:30.475Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_05_workbook.pdf": {
-      "sha256": "7bc0b50b37c427bd12ab337f100d3f81360cfe78dece8dff1a4dd7d668095b54",
-      "md5": "4433864f0d00e09b10edacdbe4d04fa4",
+      "sha256": "bde9a788779a92655dc2e11a6a4263f7404be4ff8c868932f14f2465a1b2553d",
+      "md5": "fa42c5c6850338a389266cbf15807da0",
       "bytes": 453675,
-      "mtimeMs": 1797515848435,
-      "uploadedAt": "2026-12-17T14:00:12.600Z"
+      "mtimeMs": 1798229120879,
+      "uploadedAt": "2026-12-26T19:24:30.289Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_08_workbook.pdf": {
-      "sha256": "2fa3cc496a3c5b72c516332e60fa859f119bc56a6ec71ec10198e7c6a510d0a4",
-      "md5": "a8b034003663b0921504bf6c8d2def15",
-      "bytes": 441812,
-      "mtimeMs": 1797515849828,
-      "uploadedAt": "2026-12-17T14:00:12.716Z"
+      "sha256": "87a426a02837faa3d29330ea21446ca2d65158fc033be128f1bcb4c2c3981d97",
+      "md5": "a01919a0779b97bcd54b401f5ae4c30e",
+      "bytes": 441811,
+      "mtimeMs": 1798229121831,
+      "uploadedAt": "2026-12-26T19:24:30.435Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_09_workbook.pdf": {
-      "sha256": "f5ec7747e8f80f1ba6699fa8e9847a1a13ea60e22bd34c54dcfca1bfadd8c706",
-      "md5": "395ffe6778194092c61e18e7a0910f37",
-      "bytes": 453849,
-      "mtimeMs": 1797515850357,
-      "uploadedAt": "2026-12-17T14:00:12.763Z"
+      "sha256": "152d2e275bae45b1424670c4fd7e54ef208667f0bfc6b3418f960f2f361a9e9b",
+      "md5": "116fd88e20aa427087ba8c767af79b23",
+      "bytes": 453848,
+      "mtimeMs": 1798229122397,
+      "uploadedAt": "2026-12-26T19:24:30.449Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_10_workbook.pdf": {
-      "sha256": "02b3f452515b2d2560910348c5a330e79ffea9101b258c121d3dccbd618fe7c3",
-      "md5": "9c462016ecec4fc1b6ccfcb9824b1d9a",
-      "bytes": 459344,
-      "mtimeMs": 1797515850813,
-      "uploadedAt": "2026-12-17T14:00:12.781Z"
+      "sha256": "823c123cfe24b5601e78ce0212c91782f00b2d1bf9da4c895cd5e5d9c89dabd7",
+      "md5": "6012bbbcf01384ac3ff3e801e27cc3a0",
+      "bytes": 459343,
+      "mtimeMs": 1798229122878,
+      "uploadedAt": "2026-12-26T19:24:30.507Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_12_workbook.pdf": {
-      "sha256": "40117b22d31611ce201a93f87a20adb448062cbad9a75c25a34601ffe8a2a679",
-      "md5": "b0e2b7e768c7ab1808a919ee583b6c5d",
+      "sha256": "2d1082c0aea0c8b0ae48f07fc935e6e108971f2e774a7f37e5f0f2d2a6dbf080",
+      "md5": "b398b3dbeff7498dfc346cf08399d3e8",
       "bytes": 453361,
-      "mtimeMs": 1797515851754,
-      "uploadedAt": "2026-12-17T14:00:12.926Z"
+      "mtimeMs": 1798229123357,
+      "uploadedAt": "2026-12-26T19:24:30.519Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_11_workbook.pdf": {
-      "sha256": "c9ceda3d5b75b8fdf1acd544b8ff6627d070a6bca4ad302db8c79f9622c7b820",
-      "md5": "00148985fc0196008e4e747f06575047",
+      "sha256": "cb8e7389374486cf4d008751c824de078ea8cf4090b844b1e6496599f94b6508",
+      "md5": "e49f3d626e869dfbcda4e966c480f75b",
       "bytes": 441749,
-      "mtimeMs": 1797515851215,
-      "uploadedAt": "2026-12-17T14:00:12.868Z"
+      "mtimeMs": 1798229123101,
+      "uploadedAt": "2026-12-26T19:24:30.570Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_13_workbook.pdf": {
-      "sha256": "dcdc00cf5115b42bcc80dd6d908bf24454cdc5fd6105156dd376efba8f2ccc6e",
-      "md5": "bb88c1aec3c6a0a12fa71815a268177d",
-      "bytes": 3331076,
-      "mtimeMs": 1797515853129,
-      "uploadedAt": "2026-12-17T14:00:13.056Z"
+      "sha256": "6954cb4d94624d40793e35b9c468a35b192a662d02048a46a6b3f9f28b1724df",
+      "md5": "7cf33220f52a3b7150872bae6482749e",
+      "bytes": 4418067,
+      "mtimeMs": 1798229124149,
+      "uploadedAt": "2026-12-26T19:24:30.970Z"
     },
     "pdfs/aqa_elizabethan_england/aqa_elizabethan_england_Guided_Quick_Story_Pack.pdf": {
       "sha256": "c1c437b8f1423af1d6890d19535b5d98d91f30ad5494d11acd932a5d297bd36f",
@@ -1943,18 +1943,18 @@
       "uploadedAt": "2026-12-09T23:54:36.557Z"
     },
     "pdfs/aqa_norman_england_pupil_workbook_markscheme.pdf": {
-      "sha256": "6c461d6fbde4e4b1479786385aacf8d82a459b40ed9f8c7fc24afa6b8d75be56",
-      "md5": "e03f7d237d29973584278d818d1cc9c9",
-      "bytes": 1382418,
-      "mtimeMs": 1797467661069,
-      "uploadedAt": "2026-12-17T00:39:24.509Z"
+      "sha256": "0fd0d4a1daee51f36a66f7d97e874ba55ef3e08f1b499b4117430e8f32565296",
+      "md5": "6dab867143b4d8332ef8103d671f3daa",
+      "bytes": 718598,
+      "mtimeMs": 1798229276912,
+      "uploadedAt": "2026-12-26T19:24:30.642Z"
     },
     "pdfs/aqa_norman_england_pupil_workbook.pdf": {
-      "sha256": "058894e3ceeea83a342be2c96019e7e4e7253278a004593bcbb3cd3d11845398",
-      "md5": "ed26251d01642aef481f66c881c66202",
-      "bytes": 2492746,
-      "mtimeMs": 1796990715121,
-      "uploadedAt": "2026-12-11T12:09:28.815Z"
+      "sha256": "ea49c294b6ce916e2597076af409209b12923fe176adea456943a93070313767",
+      "md5": "cb0c45801e7ce529d65a750145f893b8",
+      "bytes": 2492721,
+      "mtimeMs": 1798229275927,
+      "uploadedAt": "2026-12-26T19:24:30.864Z"
     },
     "pdfs/aqa_norman_england_retrieval_answer_key.pdf": {
       "sha256": "eaaee8faa0d2dddf41b282fdba1a28348e4e86011259ee979227ff446359844b",
@@ -1964,11 +1964,11 @@
       "uploadedAt": "2026-12-15T13:15:23.550Z"
     },
     "pdfs/aqa_norman_england_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "105328c410f308de9713cd05cedeb1d94ad5d77a56413255ba7ee1563c2255dd",
-      "md5": "793936bbe4b8f2d7fc0e51439b257017",
-      "bytes": 2385587,
-      "mtimeMs": 1797019351293,
-      "uploadedAt": "2026-12-11T20:21:01.260Z"
+      "sha256": "14df5e07f6c647a2836d0a7dc1aa38d8ed313415c6213d91d03c5fc91c581663",
+      "md5": "02dd05cba8c84fbac056461613a1f1ca",
+      "bytes": 2426565,
+      "mtimeMs": 1798229283244,
+      "uploadedAt": "2026-12-26T19:24:30.840Z"
     },
     "pdfs/aqa_norman_england_scheme_of_work.pdf": {
       "sha256": "edd54c0956780545a9e44b8fb50712edde1174ea05c7901ac425413436344568",
@@ -1985,39 +1985,39 @@
       "uploadedAt": "2026-12-15T13:15:23.585Z"
     },
     "pdfs/aqa_norman_england_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "5807f7dc29efa7643a2520d7af8a32f4a30c5f623280a158b6ec0bb0bb4f9ee0",
-      "md5": "0090b8edf2b518971aca262f3506b3ab",
-      "bytes": 2008440,
-      "mtimeMs": 1797019358359,
-      "uploadedAt": "2026-12-11T20:21:01.316Z"
+      "sha256": "f168510a4d209d8727bee5ab4f4b804ed2d43fdca61c418b763b265ad8629a67",
+      "md5": "aaac17b7d47c1ccf0679d1639067035e",
+      "bytes": 2067286,
+      "mtimeMs": 1798229285668,
+      "uploadedAt": "2026-12-26T19:24:30.881Z"
     },
     "pdfs/aqa_norman_england_textbook_KT1.pdf": {
-      "sha256": "00751be13c11949f54d50d4604e20bbf4342ebc6f1c59cf6323e6d9ac9c901cc",
-      "md5": "cfe1909b5b9207066f66ff001b6010eb",
-      "bytes": 2409653,
-      "mtimeMs": 1798079344565,
-      "uploadedAt": "2026-12-24T02:44:01.634Z"
+      "sha256": "f1f28bd823da252486673de35d264e39f0de9dc15498eeea951b57467e66265d",
+      "md5": "d4fe70ab745e380a566fe165d70e3138",
+      "bytes": 2426565,
+      "mtimeMs": 1798229281934,
+      "uploadedAt": "2026-12-26T19:24:30.979Z"
     },
     "pdfs/aqa_norman_england_textbook_KT2.pdf": {
-      "sha256": "758981c864f66b98e09dd3436e0bb774ab12e0bc6dd1bf5bb1a3179045822023",
-      "md5": "3ef3387876b12b739770156445b7ae15",
-      "bytes": 2050399,
-      "mtimeMs": 1798079359203,
-      "uploadedAt": "2026-12-24T02:44:01.655Z"
+      "sha256": "d5c7b17c459b991912f607c38a02e592458e27173e2e03a303ba47c946192c49",
+      "md5": "cb1bb3dab79cc7ae0583d213c9e1d906",
+      "bytes": 2067286,
+      "mtimeMs": 1798229284443,
+      "uploadedAt": "2026-12-26T19:24:31.004Z"
     },
     "pdfs/aqa_norman_england_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "0c92d1c7059b48051fd9ad0b6106454d17bc19448871cd947ee5735e7d8c735d",
-      "md5": "486aaae1debc8446e4c5991b0a80b842",
-      "bytes": 2156395,
-      "mtimeMs": 1797019365395,
-      "uploadedAt": "2026-12-11T20:21:01.396Z"
+      "sha256": "2ea9a80123f8a265e9659094d24ce1353c31fca35794c4c8c258369ae590a2e2",
+      "md5": "374673f533cd7b82a59647dd33affa05",
+      "bytes": 2295426,
+      "mtimeMs": 1798229288049,
+      "uploadedAt": "2026-12-26T19:24:30.927Z"
     },
     "pdfs/aqa_norman_england_textbook_KT3.pdf": {
-      "sha256": "4304d374da8cb76d2f26ceb7d5f992b21d864e180fa17e5b206b47266d1f950d",
-      "md5": "a2b83b171ef04d4cfea341d81623fde0",
-      "bytes": 2278483,
-      "mtimeMs": 1798079373385,
-      "uploadedAt": "2026-12-24T02:44:01.867Z"
+      "sha256": "90fc322c54cec4a4b613064c4934c020fa7bdd24cc6a29164788c5283a272ac7",
+      "md5": "1b191e7408682ad7d5fdee7b7fdf495c",
+      "bytes": 2295426,
+      "mtimeMs": 1798229287001,
+      "uploadedAt": "2026-12-26T19:24:31.056Z"
     },
     "pdfs/aqa_norman_england/aqa_he_norman_2027_battle_of_hastings_pack.pdf": {
       "sha256": "19cccc267dd8f4a66f07863e6c4adbcfa3595ce85b7c48b56962295068c59d45",
@@ -2027,18 +2027,18 @@
       "uploadedAt": "2026-12-25T20:03:51.378Z"
     },
     "pdfs/aqa_norman_england_textbook.pdf": {
-      "sha256": "0104035d33ec80df2e60b7173f8ef0ce37eaa0a05db358a222dbcd2d74ca57bd",
-      "md5": "15573c3d642bc6eacddf3b47cfe12bff",
-      "bytes": 2598418,
-      "mtimeMs": 1798079327826,
-      "uploadedAt": "2026-12-24T02:44:01.803Z"
+      "sha256": "58d79e2ba3528af2bb749ad9045f100f11b2d0beec2f39cde7bb50d7b7a78908",
+      "md5": "eeebabb8ead05907932b328df335e81b",
+      "bytes": 2617787,
+      "mtimeMs": 1798229280391,
+      "uploadedAt": "2026-12-26T19:24:31.228Z"
     },
     "pdfs/aqa_norman_england_textbook_UNIFIED.pdf": {
-      "sha256": "d81c57de42f2ff605f1b141c115bed2cb3680e0b7646032fe9dff0114d83b435",
-      "md5": "7e1d09abe30dd5369c0eac50b8ec53ae",
-      "bytes": 2232466,
-      "mtimeMs": 1796684251235,
-      "uploadedAt": "2026-12-09T23:54:37.923Z"
+      "sha256": "eafc8bb67a46cfc55cccaeafa15c72d1b99a86fbb3184761f484af4944831791",
+      "md5": "8df65d4246152250ea33b8784d77208c",
+      "bytes": 2617787,
+      "mtimeMs": 1798229291342,
+      "uploadedAt": "2026-12-26T19:24:31.341Z"
     },
     "pdfs/aqa_norman_england/aqa_he_norman_2028_white_tower_pack.pdf": {
       "sha256": "f3d5baf1ecb0368ec26c6649e241d44789904f4f19dded2241dff6b98d47e876",
@@ -2055,95 +2055,95 @@
       "uploadedAt": "2026-12-19T08:51:26.669Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_03_workbook.pdf": {
-      "sha256": "1af983bbc2d83d40969dbcef78f43086bd7ae849e1dee7aba8e434e2480b555e",
-      "md5": "62871bc58a8331acaaeb0eb0ea0e395a",
-      "bytes": 436092,
-      "mtimeMs": 1796990714440,
-      "uploadedAt": "2026-12-11T12:09:29.810Z"
+      "sha256": "7e922a8ebb013cf96471f6f77ea38dc17e78fc0623d2a1291939056b3e4de3d0",
+      "md5": "4b6c4de3d122db20e191556019006518",
+      "bytes": 453326,
+      "mtimeMs": 1798229293271,
+      "uploadedAt": "2026-12-26T19:24:31.128Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_04_workbook.pdf": {
-      "sha256": "a9988fd23ff1ba7e995c6abda744d79fa07cfc116eb8ffa73391de6671fa828c",
-      "md5": "97b177181e6cce3c372db4e0f7d9c55c",
-      "bytes": 453114,
-      "mtimeMs": 1796990714446,
-      "uploadedAt": "2026-12-11T12:09:29.740Z"
+      "sha256": "3e7696d19d95ad196e7c269c19a57d3f19863a5e8deb10a2d7f91fa847cd3302",
+      "md5": "4329876807590182b2999c79713a7981",
+      "bytes": 470398,
+      "mtimeMs": 1798229293501,
+      "uploadedAt": "2026-12-26T19:24:31.143Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_01_workbook.pdf": {
-      "sha256": "d4e6c32a1c7e36d465b8fc0e6822c4d92310ac40c4aa42f3af65122df613038a",
-      "md5": "2cb7d9da08d2205005f3824ed230a536",
-      "bytes": 488547,
-      "mtimeMs": 1796990714429,
-      "uploadedAt": "2026-12-11T12:09:29.672Z"
+      "sha256": "aed2fb42c214401884096ea34de1533cd27b48659b0d906dc073b159eb28735a",
+      "md5": "dc37ce87449264b59971de3696943e83",
+      "bytes": 505820,
+      "mtimeMs": 1798229292485,
+      "uploadedAt": "2026-12-26T19:24:31.069Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_02_workbook.pdf": {
-      "sha256": "f50fc6facdfdeaf3ef0c68942032b3c718ffc40add5998f7fc13cd21b13b4a03",
-      "md5": "bbdadbbf2c33595dd4e5283181d14682",
-      "bytes": 436084,
-      "mtimeMs": 1796990714435,
-      "uploadedAt": "2026-12-11T12:09:29.759Z"
+      "sha256": "d26ae3eed65c9685d9c05a73719ef84987019f4ef398560ffa3d3043ac1d3496",
+      "md5": "5f0edc8e03ca0ae80f4d6be3c1875f83",
+      "bytes": 453359,
+      "mtimeMs": 1798229292773,
+      "uploadedAt": "2026-12-26T19:24:31.074Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_07_workbook.pdf": {
-      "sha256": "40b3c0b1f62f7d78f1e523ce27d30c29b20c94e5eb2ebfc54326481ae0336d72",
-      "md5": "750dacb84170a811ca044d380c2460ab",
-      "bytes": 452155,
-      "mtimeMs": 1796990715067,
-      "uploadedAt": "2026-12-11T12:09:29.856Z"
+      "sha256": "81e84eaa3e95781c1d51afcd45143547d33ea7131bcede10a87bfd6c2ab0e787",
+      "md5": "7fcddbf917ce71a7799f1c439e995b3c",
+      "bytes": 469461,
+      "mtimeMs": 1798229294291,
+      "uploadedAt": "2026-12-26T19:24:31.274Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_05_workbook.pdf": {
-      "sha256": "c095be571379f81a7e8b86cd62dd9df8548fa90eb110f9d29726d7a44889e896",
-      "md5": "44d3b0061229ecee470e0f48becffa09",
-      "bytes": 435804,
-      "mtimeMs": 1796990714449,
-      "uploadedAt": "2026-12-11T12:09:29.777Z"
+      "sha256": "4c6cdb3a7f3b041c716641e81b5bc8470e617f3db1677dc8f79f8f60af3bbee7",
+      "md5": "956487d815d5147d6b35c1e3583c7553",
+      "bytes": 453050,
+      "mtimeMs": 1798229293819,
+      "uploadedAt": "2026-12-26T19:24:31.160Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_08_workbook.pdf": {
-      "sha256": "94529b79d0b9d0a26d22ca4b7fdb5b7c763bde01c2c46c98c74d834ac05d88a2",
-      "md5": "778a5722838825836412dffa8cc64da0",
-      "bytes": 435933,
-      "mtimeMs": 1796990715071,
-      "uploadedAt": "2026-12-11T12:09:29.899Z"
+      "sha256": "5a1b7e26d7797f150061a70e81f1929431c76a2ff28feed6ef6288613cf49e9e",
+      "md5": "88fbb7770cb1b4a0f36ebff3d01429e9",
+      "bytes": 453223,
+      "mtimeMs": 1798229294562,
+      "uploadedAt": "2026-12-26T19:24:31.217Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_09_workbook.pdf": {
-      "sha256": "53a451a3e009e3aaa69239061fbf0e466ee6201947352d9612a742ca4c42a6d9",
-      "md5": "aaa21b27bbb132e4dbe64334705d1cb5",
-      "bytes": 436475,
-      "mtimeMs": 1796990715075,
-      "uploadedAt": "2026-12-11T12:09:29.938Z"
+      "sha256": "072f58f6884a46fe5cb9b881767139b2e947bafbdbf2a01c6668428881f657d1",
+      "md5": "292bb2e2d30a579bfa1918a2a31b06c6",
+      "bytes": 453737,
+      "mtimeMs": 1798229294826,
+      "uploadedAt": "2026-12-26T19:24:31.292Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_11_workbook.pdf": {
-      "sha256": "2b9d4435a2827fd837bc352687cc82b6d5dbcbf68ea1950ca1b083fc77da94a4",
-      "md5": "e09de5bcb4e75c28d57e0b8103a6c351",
-      "bytes": 436467,
-      "mtimeMs": 1796990715083,
-      "uploadedAt": "2026-12-11T12:09:30.042Z"
+      "sha256": "b15d15d646b08ea2cfb2f1e514eb0fcaa931c074a9191cc9ac483c6871113eb3",
+      "md5": "cc697e8e77b28ef3f4def25f14e8fa81",
+      "bytes": 453722,
+      "mtimeMs": 1798229295626,
+      "uploadedAt": "2026-12-26T19:24:31.365Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_10_workbook.pdf": {
-      "sha256": "a3189b68637d326795bbbe2daf0829b82b9c8f020b563cde5edd633b9b740bcf",
-      "md5": "d782ea3ab42f4a63f94f9c660f981e8d",
-      "bytes": 452567,
-      "mtimeMs": 1796990715079,
-      "uploadedAt": "2026-12-11T12:09:30.015Z"
+      "sha256": "d5ff81096e7d6b9d126d8ee30c49aea17cafbb2c0afeb6d9c6a75cdceeed6948",
+      "md5": "3bcc9147a85970e5f82aa8d642c5c10a",
+      "bytes": 469884,
+      "mtimeMs": 1798229295064,
+      "uploadedAt": "2026-12-26T19:24:31.309Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_06_workbook.pdf": {
-      "sha256": "b6fb1e1db6dc3280b0b4b8e1520159be26fe33ab8e2f53536fea1e95346b77aa",
-      "md5": "64f9894f56e9af31bd947f362c369abf",
-      "bytes": 436288,
-      "mtimeMs": 1796990715062,
-      "uploadedAt": "2026-12-11T12:09:29.832Z"
+      "sha256": "9fc6279229c65386448424764740b075ad449e7acf990e15bcfea8a1ec123e82",
+      "md5": "9bc00512700071d4eb8bee83e4468029",
+      "bytes": 453596,
+      "mtimeMs": 1798229294041,
+      "uploadedAt": "2026-12-26T19:24:31.246Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_13_workbook.pdf": {
-      "sha256": "55bc3de3d3aeeff7a7a0612e1a0ff0015d9333959286c6423ffb8c32b5dfac4a",
-      "md5": "91155f45ee321f1eade0859b37ee8bc5",
-      "bytes": 616268,
-      "mtimeMs": 1796990715095,
-      "uploadedAt": "2026-12-11T12:09:30.157Z"
+      "sha256": "91f8c0b48a8b9141d4f2f3fa0ac40238defcc2f681e6a8c7fbd06b6382d98e68",
+      "md5": "732d0dedf4483f6847a0c5031a6dbf08",
+      "bytes": 4223268,
+      "mtimeMs": 1798229297103,
+      "uploadedAt": "2026-12-26T19:24:31.854Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_lesson_12_workbook.pdf": {
-      "sha256": "27240612eb58bb222ea294de1b794aa32384fc42524e86368cf1f31d031cb283",
-      "md5": "c2fcb5e53736c356c129b4c742b1b763",
-      "bytes": 436187,
-      "mtimeMs": 1796990715087,
-      "uploadedAt": "2026-12-11T12:09:30.132Z"
+      "sha256": "96372cdbad3d1fe3776147bd93d4ef1c975143756c5478aa67f79aa0f57b193d",
+      "md5": "7272f075a679a2d4c67e5457d6f7e486",
+      "bytes": 453491,
+      "mtimeMs": 1798229296193,
+      "uploadedAt": "2026-12-26T19:24:31.428Z"
     },
     "pdfs/aqa_norman_england/aqa_norman_england_source_bibliography.pdf": {
       "sha256": "98a1525fe5c47afb636ed42aa8a4a7bbc5694c43314460dfc96a5cd694fe4dca",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-24T16:59:21.052Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "0c1a77c9e6fd286b5edf00d835179bdc82890642492db1f35bf37001bf166e3e",
-      "md5": "2135467670046c8d445492e85d198c72",
+      "sha256": "7db619522b056a8b3799ed3029a6d423da2c1e6ad91e72070f6e61f6464c34f2",
+      "md5": "112901de9ef9c5e45a66f815c2f25af8",
       "bytes": 339448,
-      "mtimeMs": 1798214771859,
-      "uploadedAt": "2026-12-25T20:03:52.746Z"
+      "mtimeMs": 1798229314676,
+      "uploadedAt": "2026-12-26T19:24:31.882Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "2663c474c4921f89e8bf7c600fa80a09e239771db961912ae22fd09561f55108",
-      "md5": "5efd468b281bf14663f1518c447205c2",
+      "sha256": "4d361ac724e2061bf680bf6c3ec70721ceaec2f38c1a82ee4ad70a7b82d503ba",
+      "md5": "aa0ea18198b02aead2c0c0782ca56132",
       "bytes": 1470027,
-      "mtimeMs": 1798214780139,
-      "uploadedAt": "2026-12-25T20:03:52.862Z"
+      "mtimeMs": 1798229322980,
+      "uploadedAt": "2026-12-26T19:24:32.047Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "59868a986acabd98c15c5d7df42c774ea71a4b9194f024eb65dbc62c28fc17b2",
-      "md5": "cc4b1508a997591b742aa9548642d97f",
+      "sha256": "f8a2dee4ee3558afbbfe0f335f449b2c502e669808076f993672f627e81baad0",
+      "md5": "d12881ea1485ec7014bff1c4c9821cf4",
       "bytes": 1682683,
-      "mtimeMs": 1798214782273,
-      "uploadedAt": "2026-12-25T20:03:53.000Z"
+      "mtimeMs": 1798229325077,
+      "uploadedAt": "2026-12-26T19:24:31.994Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "3cb3622b1f252b449b7bb2f642494f76010dbd4b8d5be14428a6a516764e99af",
-      "md5": "398b60e4326c29f5afa3d2b764ff37fe",
+      "sha256": "e16c1445c2a5353457b2c08358da9d20899a33ae238e5fdd520f4c6c369d4391",
+      "md5": "607eef981a4a62c1d037d597e71ec3c4",
       "bytes": 1113899,
-      "mtimeMs": 1798214773847,
-      "uploadedAt": "2026-12-25T20:03:53.090Z"
+      "mtimeMs": 1798229316599,
+      "uploadedAt": "2026-12-26T19:24:31.989Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "2ad982845e0d7656827c5781516bb1733a3688ed8dc129614e0c90ded298cad7",
-      "md5": "874753cecad3a0cb6bc0f0c421014d4e",
+      "sha256": "305747a309de5df0bb4c72a7510daea8af519dcd100cb249c1cf7778b75e167f",
+      "md5": "2f9bc85c510b090703657afb64a94239",
       "bytes": 1319549,
-      "mtimeMs": 1798214775694,
-      "uploadedAt": "2026-12-25T20:03:53.025Z"
+      "mtimeMs": 1798229318571,
+      "uploadedAt": "2026-12-26T19:24:32.071Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "a6d729d379b685288c38f3f5aa9fd6292ece697fbaa1ecad06b81c645a08d445",
-      "md5": "ecd23d7057992fc1917877a5952d1f08",
+      "sha256": "ed27d48eb6d13eacb4f9412006ff87a330bf44ecab567686df3ee4fb6c4f659b",
+      "md5": "6bc74ec4cc58c71cc64f00c3b11e1785",
       "bytes": 1505934,
-      "mtimeMs": 1798214778013,
-      "uploadedAt": "2026-12-25T20:03:53.145Z"
+      "mtimeMs": 1798229320959,
+      "uploadedAt": "2026-12-26T19:24:32.071Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -17922,6 +17922,97 @@
       "bytes": 5285632,
       "mtimeMs": 1798305445603,
       "uploadedAt": "2026-12-26T17:17:34.927Z"
+    },
+    "pdfs/ks3_migration_britain_retrieval_answer_key.pdf": {
+      "sha256": "a16baa4cc8890ae2f2e969d4b4e57538edf18f77274652c494e3b30db39978cb",
+      "md5": "3ace9b9e68ec886b50013b72a8b79976",
+      "bytes": 340891,
+      "mtimeMs": 1798312880849,
+      "uploadedAt": "2026-12-26T19:24:31.461Z"
+    },
+    "pdfs/ks3_migration_britain_pupil_workbook_markscheme.pdf": {
+      "sha256": "7ca2c3677034f6f55dede03845a98bbc15d66fac95570fb13a86c59a56944ef3",
+      "md5": "77444e67af719359bec32cd10d568b2d",
+      "bytes": 1029086,
+      "mtimeMs": 1798312906604,
+      "uploadedAt": "2026-12-26T19:24:31.512Z"
+    },
+    "pdfs/ks3_migration_britain_literary_companion.pdf": {
+      "sha256": "4e1292f6316dfb50742025523227e9d959773e0b6904fdefd524f8b15d89e759",
+      "md5": "732e68b547420597b40dacc05d739960",
+      "bytes": 2134044,
+      "mtimeMs": 1798312636256,
+      "uploadedAt": "2026-12-26T19:24:31.553Z"
+    },
+    "pdfs/ks3_migration_britain_retrieval_companion.pdf": {
+      "sha256": "d25dbee6a3e19630852b9888351851fc23245c1e857edd784056cf7998e324da",
+      "md5": "8a83da14fee1e67d4f2d9914863f807a",
+      "bytes": 1154544,
+      "mtimeMs": 1798312879524,
+      "uploadedAt": "2026-12-26T19:24:31.568Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_lesson_02_workbook.pdf": {
+      "sha256": "0bc931e33e768cbf795d4e01a731d4a47021eb98b5bbd3aa92adaa6532c0a288",
+      "md5": "e270634a239011fa1948cc7a16982a8f",
+      "bytes": 499283,
+      "mtimeMs": 1798312992408,
+      "uploadedAt": "2026-12-26T19:24:31.608Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_lesson_01_workbook.pdf": {
+      "sha256": "5d344b306704e21b44255a75acc66064d219d79655d84294fd2c0fd12435066d",
+      "md5": "f1aa3786a1c847fe528a39af8fd4d63b",
+      "bytes": 1092717,
+      "mtimeMs": 1798312991980,
+      "uploadedAt": "2026-12-26T19:24:31.630Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_lesson_03_workbook.pdf": {
+      "sha256": "1bcbf8b1118d9aae77da016ae5b4873f5184492f35093a14fae31f2436da9aea",
+      "md5": "67f121c6385ff9197770f0fc7822c7ac",
+      "bytes": 472883,
+      "mtimeMs": 1798312992881,
+      "uploadedAt": "2026-12-26T19:24:31.676Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_lesson_05_workbook.pdf": {
+      "sha256": "b10fa19f59ffc9608ee97b43ff4f50f96979b6d3e0380eb497e100c1a6297536",
+      "md5": "4496b358386ca95be71e79781272e44c",
+      "bytes": 498609,
+      "mtimeMs": 1798312993983,
+      "uploadedAt": "2026-12-26T19:24:31.696Z"
+    },
+    "pdfs/ks3_migration_britain_textbook.pdf": {
+      "sha256": "1a606c5f6827b9d416fa6684e4a7fc23602ed84a4ef036ba55c02905c224ed97",
+      "md5": "8b5a98d8602f8f53bb42752ea6b16e5e",
+      "bytes": 2271401,
+      "mtimeMs": 1798312620329,
+      "uploadedAt": "2026-12-26T19:24:31.747Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_lesson_04_workbook.pdf": {
+      "sha256": "785eb1ba98a896409a2a0ee392d803c4612c84ac1b66e84a02a25ed8e0eb590b",
+      "md5": "2bbf64d83c31bd9098b2db8fe46d8e96",
+      "bytes": 838502,
+      "mtimeMs": 1798312993424,
+      "uploadedAt": "2026-12-26T19:24:31.763Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_lesson_06_workbook.pdf": {
+      "sha256": "37d05c16aada5ee1d8f2c693040dc0dfd8badf82bd1aa36c219a902933c3af59",
+      "md5": "4b1303eb56bd8557324d9437520d6af3",
+      "bytes": 592807,
+      "mtimeMs": 1798312994607,
+      "uploadedAt": "2026-12-26T19:24:31.781Z"
+    },
+    "pdfs/ks3_migration_britain_pupil_workbook.pdf": {
+      "sha256": "1e3237c06968a0e51b714505f2b41caadb36f1c266fc1b3b10ca3b67858d1ef8",
+      "md5": "2de734570de789a5e323a0f2f9b3ffcf",
+      "bytes": 3568896,
+      "mtimeMs": 1798312990051,
+      "uploadedAt": "2026-12-26T19:24:31.874Z"
+    },
+    "pdfs/ks3_migration_britain/ks3_migration_britain_pupil_workbook.pdf": {
+      "sha256": "1e3237c06968a0e51b714505f2b41caadb36f1c266fc1b3b10ca3b67858d1ef8",
+      "md5": "2de734570de789a5e323a0f2f9b3ffcf",
+      "bytes": 3568896,
+      "mtimeMs": 1798312990051,
+      "uploadedAt": "2026-12-26T19:24:32.104Z"
     }
   }
 }

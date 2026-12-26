@@ -43,6 +43,7 @@ export const KS2_KS3_GUIDED_READING_UNITS = [
   'ks2_local_history_detective',
   'ks2_ww2',
   'medieval_england',
+  'ks3_migration_britain',
   'medieval_world_connected',
   'monarchy_religion_power',
   'water_and_sanitation',

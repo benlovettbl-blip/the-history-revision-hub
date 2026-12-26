@@ -1,0 +1,324 @@
+{
+  "l1_roman_anglo_saxon_viking_sA": {
+    "dur": 17.01,
+    "sentences": [
+      [
+        0.08,
+        6.48
+      ],
+      [
+        7.47,
+        16.7
+      ]
+    ]
+  },
+  "l1_roman_anglo_saxon_viking_sB": {
+    "dur": 9.54,
+    "sentences": [
+      [
+        0.31,
+        9.25
+      ]
+    ]
+  },
+  "l1_roman_anglo_saxon_viking_sC": {
+    "dur": 10.25,
+    "sentences": [
+      [
+        0.08,
+        9.86
+      ]
+    ]
+  },
+  "l1_roman_anglo_saxon_viking_sD": {
+    "dur": 23.39,
+    "sentences": [
+      [
+        0.08,
+        5.39
+      ],
+      [
+        5.94,
+        12.29
+      ],
+      [
+        13.43,
+        23.04
+      ]
+    ]
+  },
+  "l1_roman_anglo_saxon_viking_sE": {
+    "dur": 13.31,
+    "sentences": [
+      [
+        0.08,
+        6.48
+      ],
+      [
+        7.26,
+        13.01
+      ]
+    ]
+  },
+  "l2_normans_jewish_flemish_sA": {
+    "dur": 17.3,
+    "sentences": [
+      [
+        0.08,
+        17
+      ]
+    ]
+  },
+  "l2_normans_jewish_flemish_sB": {
+    "dur": 13.55,
+    "sentences": [
+      [
+        0.28,
+        5.94
+      ],
+      [
+        6.51,
+        13.11
+      ]
+    ]
+  },
+  "l2_normans_jewish_flemish_sC": {
+    "dur": 12.55,
+    "sentences": [
+      [
+        0.08,
+        12.26
+      ]
+    ]
+  },
+  "l2_normans_jewish_flemish_sD": {
+    "dur": 13.35,
+    "sentences": [
+      [
+        0.08,
+        13.05
+      ]
+    ]
+  },
+  "l2_normans_jewish_flemish_sE": {
+    "dur": 12.42,
+    "sentences": [
+      [
+        0.08,
+        12.03
+      ]
+    ]
+  },
+  "l3_black_tudors_huguenots_sA": {
+    "dur": 14.4,
+    "sentences": [
+      [
+        0.08,
+        13.75
+      ]
+    ]
+  },
+  "l3_black_tudors_huguenots_sB": {
+    "dur": 15.97,
+    "sentences": [
+      [
+        0.3,
+        15.64
+      ]
+    ]
+  },
+  "l3_black_tudors_huguenots_sC": {
+    "dur": 14.74,
+    "sentences": [
+      [
+        0.08,
+        14.44
+      ]
+    ]
+  },
+  "l3_black_tudors_huguenots_sD": {
+    "dur": 11.13,
+    "sentences": [
+      [
+        0.08,
+        10.68
+      ]
+    ]
+  },
+  "l3_black_tudors_huguenots_sE": {
+    "dur": 12.98,
+    "sentences": [
+      [
+        0.08,
+        12.63
+      ]
+    ]
+  },
+  "l4_georgian_empire_ayahs_lascars_sA": {
+    "dur": 13.87,
+    "sentences": [
+      [
+        0.08,
+        7.13
+      ],
+      [
+        7.83,
+        12.49
+      ]
+    ]
+  },
+  "l4_georgian_empire_ayahs_lascars_sB": {
+    "dur": 13.84,
+    "sentences": [
+      [
+        0.08,
+        13.33
+      ]
+    ]
+  },
+  "l4_georgian_empire_ayahs_lascars_sC": {
+    "dur": 9.92,
+    "sentences": [
+      [
+        0.08,
+        6.56
+      ],
+      [
+        7.29,
+        9.58
+      ]
+    ]
+  },
+  "l4_georgian_empire_ayahs_lascars_sD": {
+    "dur": 14.55,
+    "sentences": [
+      [
+        0.08,
+        6.11
+      ],
+      [
+        6.57,
+        10.84
+      ],
+      [
+        11.27,
+        13.69
+      ]
+    ]
+  },
+  "l4_georgian_empire_ayahs_lascars_sE": {
+    "dur": 11.63,
+    "sentences": [
+      [
+        0.08,
+        10.85
+      ]
+    ]
+  },
+  "l5_irish_east_end_jewish_sA": {
+    "dur": 11.96,
+    "sentences": [
+      [
+        0.08,
+        11.64
+      ]
+    ]
+  },
+  "l5_irish_east_end_jewish_sB": {
+    "dur": 14.09,
+    "sentences": [
+      [
+        0.08,
+        8.62
+      ],
+      [
+        9.55,
+        13.71
+      ]
+    ]
+  },
+  "l5_irish_east_end_jewish_sC": {
+    "dur": 12.18,
+    "sentences": [
+      [
+        0.08,
+        11.86
+      ]
+    ]
+  },
+  "l5_irish_east_end_jewish_sD": {
+    "dur": 12.38,
+    "sentences": [
+      [
+        0.08,
+        12.1
+      ]
+    ]
+  },
+  "l5_irish_east_end_jewish_sE": {
+    "dur": 13.68,
+    "sentences": [
+      [
+        0.08,
+        6.26
+      ],
+      [
+        6.77,
+        13.39
+      ]
+    ]
+  },
+  "l6_island_of_migrants_debate_sA": {
+    "dur": 15.71,
+    "sentences": [
+      [
+        0.08,
+        6.97
+      ],
+      [
+        7.66,
+        14.56
+      ]
+    ]
+  },
+  "l6_island_of_migrants_debate_sB": {
+    "dur": 11.94,
+    "sentences": [
+      [
+        0.08,
+        11.62
+      ]
+    ]
+  },
+  "l6_island_of_migrants_debate_sC": {
+    "dur": 12.96,
+    "sentences": [
+      [
+        0.27,
+        12.65
+      ]
+    ]
+  },
+  "l6_island_of_migrants_debate_sD": {
+    "dur": 13.2,
+    "sentences": [
+      [
+        0.08,
+        12.78
+      ]
+    ]
+  },
+  "l6_island_of_migrants_debate_sE": {
+    "dur": 16.45,
+    "sentences": [
+      [
+        0.08,
+        6.69
+      ],
+      [
+        7.66,
+        16.15
+      ]
+    ]
+  }
+}

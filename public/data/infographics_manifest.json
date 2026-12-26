@@ -21853,5 +21853,151 @@
         "Summary (1713–83): Course Takeaway — Two Nations"
       ]
     }
+  ],
+  "ks3_migration_britain": [
+    {
+      "unit": "ks3_migration_britain",
+      "lessonId": "l1_roman_anglo_saxon_viking",
+      "slug": "ks3_migration_britain_l01_visual_story_sheet",
+      "title": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain? (c. AD 43–1066)",
+      "topic": "Enquiry 1: Early Migrants to Britain (c. AD 43–1066)",
+      "type": "visual_story_sheet",
+      "stepNum": 1,
+      "stepTotal": 6,
+      "lessonIndex": 0,
+      "ktBadge": "KS3 • Enquiry 1",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+      "interactiveUrl": "/units/ks3_migration_britain/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (AD 43): Roman Wall Garrisons — AD 43: Hadrian’s Wall Frontier",
+        "Stage 2 (2nd–4th C.): Arbeia & Mixed Families — 2nd–4th C.: Arbeia & York Graves",
+        "Stage 3 (AD 410+): West Stow Farms — AD 410+: West Stow Farms",
+        "Stage 4 (793): Lindisfarne Raid (793) — 793: Lindisfarne Raid",
+        "Stage 5 (866+): Ships & Jorvik Trade — 866+: Viking Jorvik & Danelaw",
+        "⚡ Outcome (c. AD 43–1066): Mixed Roots Before 1066 — AD 43–1066 • Stone, Soil & Ink"
+      ]
+    },
+    {
+      "unit": "ks3_migration_britain",
+      "lessonId": "l2_normans_jewish_flemish",
+      "slug": "ks3_migration_britain_l02_visual_story_sheet",
+      "title": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England? (1066–1500)",
+      "topic": "Enquiry 2: Medieval Migrants in England (1066–1500)",
+      "type": "visual_story_sheet",
+      "stepNum": 2,
+      "stepTotal": 6,
+      "lessonIndex": 1,
+      "ktBadge": "KS3 • Enquiry 2",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+      "interactiveUrl": "/units/ks3_migration_britain/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–1086): Norman White Tower — 1066–1086: Norman Conquest",
+        "Stage 2 (1070–1190): Lincoln Jews’ House — 1070–1190: Rouen to York",
+        "Stage 3 (1290): Clifford’s Tower, York — 1290: Total Jewish Expulsion",
+        "Stage 4 (1331): Flemish Wool Link — 1331: John Kempe Charter",
+        "Stage 5 (1300s+): London’s Steelyard — 1300s+: London’s Steelyard",
+        "⚡ Outcome (1066–1500): Royal Need Ruled Safety — 1066–1500 • Power vs Protection"
+      ]
+    },
+    {
+      "unit": "ks3_migration_britain",
+      "lessonId": "l3_black_tudors_huguenots",
+      "slug": "ks3_migration_britain_l03_visual_story_sheet",
+      "title": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain? (1500–1700)",
+      "topic": "Enquiry 3: Black Tudors, Strangers & Huguenots (1500–1700)",
+      "type": "visual_story_sheet",
+      "stepNum": 3,
+      "stepTotal": 6,
+      "lessonIndex": 2,
+      "ktBadge": "KS3 • Enquiry 3",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+      "interactiveUrl": "/units/ks3_migration_britain/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1507–1592): John Blanke (1511) — 1507–1592: 300+ Black Tudors",
+        "Stage 2 (1560s): Strangers’ Hall — 1560s: Protestant Refugees",
+        "Stage 3 (1565): 1685 Edict Revoked — 1565: Norwich Strangers",
+        "Stage 4 (1685): Fournier Street Lofts — 1685: 50,000 Huguenots",
+        "Stage 5 (1700): Spitalfields Silk — 1700: Spitalfields Silk Wealth",
+        "⚡ Outcome (1500–1700): Push Met Royal Pull — 1500–1700 • Courts & Workshops"
+      ]
+    },
+    {
+      "unit": "ks3_migration_britain",
+      "lessonId": "l4_georgian_empire_ayahs_lascars",
+      "slug": "ks3_migration_britain_l04_visual_story_sheet",
+      "title": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom? (1700–1850)",
+      "topic": "Enquiry 4: Black Georgians, Ayahs & Lascars (1700–1850)",
+      "type": "visual_story_sheet",
+      "stepNum": 4,
+      "stepTotal": 6,
+      "lessonIndex": 3,
+      "ktBadge": "KS3 • Enquiry 4",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+      "interactiveUrl": "/units/ks3_migration_britain/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1789): East India House — 1789: Equiano’s Narrative",
+        "Stage 2 (1774): Olaudah Equiano (1789) — 1774: Sancho Casts Ballot",
+        "Stage 3 (1772): Ignatius Sancho (1774) — 1772: Somerset Court Ruling",
+        "Stage 4 (1814+): Sancho’s Letters (1784) — 1814+: Lascars & Ayahs",
+        "Stage 5 (Pre-1850): Ayahs’ Home, Hackney — Pre-1850: Rights Challenged",
+        "⚡ Outcome (1700–1850): Empire Shaped British Law — 1700–1850 • Books, Votes & Courts"
+      ]
+    },
+    {
+      "unit": "ks3_migration_britain",
+      "lessonId": "l5_irish_east_end_jewish",
+      "slug": "ks3_migration_britain_l05_visual_story_sheet",
+      "title": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act? (1845–1905)",
+      "topic": "Enquiry 5: Irish Famine, East End Jews & 1905 (1845–1905)",
+      "type": "visual_story_sheet",
+      "stepNum": 5,
+      "stepTotal": 6,
+      "lessonIndex": 4,
+      "ktBadge": "KS3 • Enquiry 5",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+      "interactiveUrl": "/units/ks3_migration_britain/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1847): Great Famine (1847) — 1847: 300,000 at Liverpool",
+        "Stage 2 (1850s): Albert Dock Gateway — 1850s: Irish Navvies & Mills",
+        "Stage 3 (1881+): Railway Navvies — 1881+: 120,000 Jewish Refugees",
+        "Stage 4 (1892–1902): Brune St Soup Kitchen — 1892–1902: Brune St & Zangwill",
+        "Stage 5 (1905): Punch Caricature (1897) — 1905: Aliens Act & Asylum",
+        "⚡ Outcome (1845–1905): Narrower Door, Refuge Kept — 1845–1905 • Checks & Asylum"
+      ]
+    },
+    {
+      "unit": "ks3_migration_britain",
+      "lessonId": "l6_island_of_migrants_debate",
+      "slug": "ks3_migration_britain_l06_visual_story_sheet",
+      "title": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905? (c. AD 43–1905)",
+      "topic": "Enquiry 6: Welcoming or Hostile? The Big Debate (c. AD 43–1905)",
+      "type": "visual_story_sheet",
+      "stepNum": 6,
+      "stepTotal": 6,
+      "lessonIndex": 5,
+      "ktBadge": "KS3 • Enquiry 6",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+      "interactiveUrl": "/units/ks3_migration_britain/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1743–1898): Brick Lane (1743–Today) — 1743–1898: Brick Lane Hall",
+        "Stage 2 (1701 & 2004): Sandwich Dutch House — 1701 & 2004: Defoe & Winder",
+        "Stage 3 (2010): Canterbury Weavers — 2010: Panayi’s Hostility View",
+        "Stage 4 (Evidence): Hogarth’s “Noon” (1738) — Evidence: Welcome vs Backlash",
+        "Stage 5 (June 1948): Israel Zangwill (1905) — June 1948: Empire Windrush",
+        "⚡ Outcome (c. AD 43–1905): Two Millennia, Ongoing Story — AD 43–1948 • Heritage & Debate"
+      ]
+    }
   ]
 }

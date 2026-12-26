@@ -466,6 +466,290 @@ export const UNIT_RELIC_COLLECTIONS = {
     ],
   },
 
+  ks3_migration_britain: {
+    unitId: 'ks3_migration_britain',
+    title: 'Migration to Britain Through Time',
+    era: 'c. AD 43–1905',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Was Britain Before 1905 Welcoming or Hostile?',
+      prompt:
+        'Using the six physical objects and buildings below rather than laws alone, pair one relic that supports each claim—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'royal statutes',
+      claimA: {
+        label: 'Claim A · Open Doors & Shared Heritage',
+        text: 'Before 1905, Britain steadily absorbed newcomers into towns, crafts, trade, and everyday British streets.',
+      },
+      claimB: {
+        label: 'Claim B · Control, Empire & Hostility',
+        text: 'Welcome was never unconditional: royal power, slave-trade profits, prejudice, and social hardship shaped who stayed safe.',
+      },
+      synthesis:
+        'Together, these six relics show both sides of migration history at once. Royal charters sheltered Dutch worshippers and Spitalfields designers enriched English fashion, yet Norman stone townhouses, elephant-stamped guinea coins, and Hackney’s blue plaque recall expulsions, empire, and stranded workers.',
+    },
+    exhibits: [
+      {
+        id: 'kmb_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'Silver Penny of King Cnut (Cracked)',
+        date: 'c. 1016–1035',
+        lessonLink: 'Enquiry 1 · Early Migrants to Britain',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg',
+        archive: 'Royal Institution of Cornwall / Portable Antiquities Scheme (CC BY-SA 2.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Cracked hammered silver coin (early 11th century)' },
+          { label: 'Design', value: 'Crowned king holding a sceptre on the obverse' },
+          { label: 'Ruler', value: 'Struck for a Danish-born king ruling England' },
+        ],
+        mysteryPrompt:
+          'This battered silver penny was struck nearly thirty years before the Norman Conquest—yet its ruler came from Denmark. What does a royal English coin minted for a Scandinavian king reveal?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Norse leaders only ever smashed churches and never governed towns or trade',
+            isMatch: false,
+            note: 'Coins funded royal laws and trade—raiders did not run national mints for twenty years.',
+          },
+          {
+            id: 'b',
+            text: 'Scandinavian kings ruled England and kept English silver trade running',
+            isMatch: true,
+            note: 'Correct — Danish-born King Cnut ruled England, Denmark, and Norway together, minting familiar English silver pennies across towns before 1066.',
+          },
+          {
+            id: 'c',
+            text: 'Roman soldiers still guarded northern stone forts during Cnut’s short reign',
+            isMatch: false,
+            note: 'Roman rule ended around AD 410, over six centuries before Cnut’s silver penny.',
+          },
+        ],
+        placard:
+          'Struck for Danish-born King Cnut (r. 1016–1035), this silver penny proves Scandinavian influence ran far deeper than 793 coastal raids. Cnut kept English laws, Church ties, and trusted local mints running—linking England inside a North Sea empire long before 1066.',
+        revealHeading: 'What Raid Stories Miss',
+        revealText: 'Monastic chronicles stressed sudden violence, while a hammered silver penny reveals stable taxes, trade, and rule by a Scandinavian king before William arrived.',
+        debateSide: 'claimA',
+      },
+      {
+        id: 'kmb_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'Jew’s House & Jew’s Court, Steep Hill',
+        date: 'c. 1170–1180',
+        lessonLink: 'Enquiry 2 · Medieval Migrants in England',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg',
+        archive: 'Steep Hill, Lincoln · Photo: Tilman2007 (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Carved 12th-century limestone townhouses' },
+          { label: 'Location', value: 'Steep Hill, right below Lincoln Cathedral' },
+          { label: 'Feature', value: 'Rare Romanesque arched stone doorway built to last' },
+        ],
+        mysteryPrompt:
+          'Most medieval townspeople lived inside timber-and-thatch huts—yet these carved stone houses stood right beneath Lincoln Cathedral. What do they tell us about medieval Jewish life before 1290?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Jewish families lived beside cathedrals and built rare stone homes',
+            isMatch: true,
+            note: 'Correct — stone townhouses beside Lincoln’s cathedral show an established, skilled Jewish community decades before heavy tallage taxes and the 1290 expulsion.',
+          },
+          {
+            id: 'b',
+            text: 'They were built as fortified castles by Dutch wool weavers after 1565',
+            isMatch: false,
+            note: 'Look at the carved Romanesque arch—these are 12th-century Norman-era townhouses in Lincoln, not Tudor weavers’ halls.',
+          },
+          {
+            id: 'c',
+            text: 'Medieval Jews were completely banned from entering English towns after 1066',
+            isMatch: false,
+            note: 'Kings invited Jewish families from Rouen right after 1066 to settle in London, Lincoln, and York.',
+          },
+        ],
+        placard:
+          'Standing on Steep Hill in Lincoln, Jew’s House and neighbouring Jew’s Court are among England’s oldest surviving stone townhouses (c. 1170). Built during the decades when Aaron of Lincoln funded abbeys and castles, they prove Jewish communities stood right at the heart of English cities—until Edward I’s 1290 expulsion emptied their streets.',
+        revealHeading: 'What Expulsion Alone Hides',
+        revealText: 'Focusing only on 1290 makes medieval Jews look temporary; carved stone houses prove they belonged in English towns for over two centuries.',
+        debateSide: 'claimA',
+      },
+      {
+        id: 'kmb_03',
+        tier: 3,
+        lessonIndex: 2,
+        name: 'Dutch Church, Austin Friars, London',
+        date: 'Charter 1550 (rebuilt 1954)',
+        lessonLink: 'Enquiry 3 · Black Tudors, Strangers & Huguenots',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/migrants_britain/l06_src_a_dutch_church_austin_friars.jpg',
+        archive: 'Austin Friars, City of London · Photo: Duncan Harris (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Location', value: 'Hidden lane inside London’s modern financial square' },
+          { label: 'Royal link', value: 'Granted to Dutch Protestants by King Edward VI in 1550' },
+          { label: 'Inscription', value: 'Dutch church sign carved above the stone bench' },
+        ],
+        mysteryPrompt:
+          'Why would a Dutch Protestant congregation hold its own church right inside the busy City of London for nearly five hundred years?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'It was built as a Norman royal tax office after the 1086 Domesday survey',
+            isMatch: false,
+            note: 'Read the clue on the wall: it belongs to London’s Dutch-speaking Stranger congregation granted royal charter in 1550.',
+          },
+          {
+            id: 'b',
+            text: 'Dutch merchants conquered London by sea during Queen Elizabeth I’s reign',
+            isMatch: false,
+            note: 'England invited Protestant refugees peacefully—never through a Dutch military invasion.',
+          },
+          {
+            id: 'c',
+            text: 'English kings sheltered foreign Protestants with royal charters',
+            isMatch: true,
+            note: 'Correct — Edward VI’s 1550 charter gave Dutch Strangers a permanent London home, surviving wars, plague, and rebuilding after wartime bombing.',
+          },
+        ],
+        placard:
+          'First granted by young King Edward VI in 1550 as a sanctuary for Dutch and Flemish Protestants fleeing religious persecution, the Dutch Church at Austin Friars still serves congregations inside the City of London today. Rebuilt after Blitz bombing, it shows how royal pull factors built institutions that endured for centuries.',
+        revealHeading: 'What Short-Term Crisis Charts Miss',
+        revealText: 'Even alongside guild complaints, a 1550 Stranger church still operating beside skyscrapers proves refugee roots ran deep into London’s core.',
+        debateSide: 'claimA',
+      },
+      {
+        id: 'kmb_04',
+        tier: 4,
+        lessonIndex: 3,
+        name: '1686 Gold Guinea of James II (Elephant Mark)',
+        date: '1686',
+        lessonLink: 'Enquiry 4 · Black Georgians, Ayahs & Lascars',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/migrants_britain/l05_src_c_james_ii_elephant_guinea_1686.jpg',
+        archive: 'Royal Mint Collection (Public Domain)',
+        mysteryClues: [
+          { label: 'Metal', value: 'High-purity gold coin minted in London (1686)' },
+          { label: 'Tiny symbol', value: 'Look directly beneath the king’s bust on the left coin' },
+          { label: 'Company', value: 'Stamped by the Royal African Company using West African gold' },
+        ],
+        mysteryPrompt:
+          'Zoom closely beneath King James II’s portrait: a tiny elephant and castle sits on a British gold coin. What uncomfortable link does that miniature emblem expose?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Indian spice merchants minted British currency inside London’s Steelyard',
+            isMatch: false,
+            note: 'London’s Steelyard held German Hanseatic traders, not Royal African Company gold.',
+          },
+          {
+            id: 'b',
+            text: 'British royal coins relied directly on West African gold and slave-trade companies',
+            isMatch: true,
+            note: 'Correct — the elephant and castle stamped coins struck from gold shipped by the Royal African Company, which also trafficked enslaved Africans to the Americas.',
+          },
+          {
+            id: 'c',
+            text: 'It celebrated Lord Mansfield’s 1772 Somerset ruling against forced removal',
+            isMatch: false,
+            note: 'Look at the date: 1686—almost a full century before Mansfield’s 1772 courtroom ruling.',
+          },
+        ],
+        placard:
+          'Named after West Africa’s Guinea coast, this 1686 gold coin carries the tiny elephant-and-castle emblem of the Royal African Company—headed by James II himself. That company traded both African gold and enslaved human beings. Coins like this tie ordinary British pockets straight to the global empire challenged by Equiano, Sancho, and Somerset.',
+        revealHeading: 'What Polite Georgian Portraits Hide',
+        revealText: 'Oil portraits and tea tables looked refined, yet everyday gold coins in British pockets carried the mark of the Royal African Company.',
+        debateSide: 'claimB',
+      },
+      {
+        id: 'kmb_05',
+        tier: 5,
+        lessonIndex: 4,
+        name: 'The Ayahs’ Home Blue Plaque, Hackney',
+        date: '1900–1921',
+        lessonLink: 'Enquiry 5 · Irish Famine, East End Jews & 1905',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/migrants_britain/l10_b4_ayahs_home_blue_plaque_hackney.jpg',
+        archive: 'Hackney, East London · Photo: Matt Brown (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Location', value: 'Victorian brick townhouse in Hackney, east London' },
+          { label: 'Dates', value: '1900–1921 (opened at the end of Queen Victoria’s reign)' },
+          { label: 'Purpose', value: 'Named for “nannies and nursemaids from Asia”' },
+        ],
+        mysteryPrompt:
+          'Why did a quiet Hackney street need a dedicated hostel for South Asian nannies between 1900 and 1921?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Some families dismissed ayahs in London without return tickets',
+            isMatch: true,
+            note: 'Correct — employers relied on ayahs across long voyages yet often left them stranded without passages home, creating the need for a shelter in Hackney.',
+          },
+          {
+            id: 'b',
+            text: 'Parliament banned all Indian sailors from entering British ports in 1900',
+            isMatch: false,
+            note: 'The 1905 Aliens Act targeted poor foreign passengers, not British-subject Indian workers on East India ships.',
+          },
+          {
+            id: 'c',
+            text: 'It housed Huguenot silk weavers arriving in London from France after 1685',
+            isMatch: false,
+            note: 'Read the plaque carefully: it names nannies and nursemaids from Asia, not French Protestants.',
+          },
+        ],
+        placard:
+          'Mounted on a Hackney brick wall, this English Heritage blue plaque marks the Ayahs’ Home (1900–1921). South Asian nannies cared for British officers’ children across harsh sea voyages—yet some employers dismissed them on arrival in London without funding a return ship. Charities stepped in to house them, exposing the gap between imperial service and welcome.',
+        revealHeading: 'What Official Migration Acts Leave Out',
+        revealText: 'Parliament’s 1905 debates focused on European steamships, while this blue plaque preserves the quieter struggle of South Asian women working right inside Britain.',
+        debateSide: 'claimB',
+      },
+      {
+        id: 'kmb_06',
+        tier: 6,
+        lessonIndex: 5,
+        isSynthesisExhibit: true,
+        name: 'Anna Maria Garthwaite’s House, Spitalfields',
+        date: '1728–1763',
+        lessonLink: 'Enquiry 6 · Welcoming or Hostile? The Big Debate',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/migrants_britain/l08_src_d_princelet_street_spitalfields.jpg',
+        archive: 'Princelet Street & Wilkes Street, Spitalfields · Photo: Spudgun67 (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Street view', value: 'Corner brick house looking straight toward Christ Church' },
+          { label: 'Detail', value: 'Look closely at the blue plaque above the ground-floor stone' },
+          { label: 'District', value: 'Heart of London’s Huguenot silk-weaving neighbourhood' },
+        ],
+        mysteryPrompt:
+          'Inspect the blue plaque closely: this corner house stood right in the centre of London’s Huguenot silk quarter. What does its story reveal about Britain’s long debate over migration?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'French Huguenots lived sealed off and never collaborated with English designers',
+            isMatch: false,
+            note: 'Garthwaite was an Englishwoman whose floral patterns were woven directly onto Huguenot silk looms.',
+          },
+          {
+            id: 'b',
+            text: 'Spitalfields buildings were only used by railway navvies after 1847',
+            isMatch: false,
+            note: 'Look at the Georgian windows and Christ Church behind it—this street thrived on silk weaving a century earlier.',
+          },
+          {
+            id: 'c',
+            text: 'English artists and refugee weavers worked together to reshape British fashion',
+            isMatch: true,
+            note: 'Correct — English designer Anna Maria Garthwaite created floral silk patterns right beside Huguenot master weavers, turning Spitalfields into a shared creative triumph.',
+          },
+        ],
+        placard:
+          'On the corner of Princelet Street and Wilkes Street in Spitalfields stands the home of English silk designer Anna Maria Garthwaite (1688–1763). Working shoulder to shoulder with French Huguenot master weavers, she produced over 1,000 dazzling botanical silk designs. The house captures both sides of our debate: bright collaboration—inside a district built by refugees who had fled persecution.',
+        revealHeading: 'Mystery Finale Clue',
+        revealText: 'Read that corner carefully: bright English-Huguenot creativity thrived on the very streets where refugees had arrived fleeing war—showing why Winder and Panayi both hold part of the truth.',
+        debateSide: 'claimB',
+      },
+    ],
+  },
+
   medieval_world_connected: {
     unitId: 'medieval_world_connected',
     title: 'The Medieval World Connected',

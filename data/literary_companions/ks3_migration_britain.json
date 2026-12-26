@@ -87,7 +87,14 @@
         "correctIndex": 1,
         "feedback": "Right — he wrote his final farewell in his native Aramaic."
       }
-    ]
+    ],
+    "monday_cold_call": {
+      "question": "Which two languages did Barates carve onto Regina’s Roman tombstone at Arbeia?",
+      "answer": "Official Roman Latin and his own Syrian language, Aramaic."
+    },
+    "audio_file": "/audio/reading/ks3_migration_britain/r0.mp3",
+    "studio_audio": "/audio/reading/ks3_migration_britain/r0.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History"
   },
   {
     "lesson_index": 1,
@@ -128,7 +135,7 @@
         "def": "Unspun sheep fleece exported by England before weaving turned it into cloth."
       }
     ],
-    "extract": "In the spring of 1331, wooden creaks echoed across a small quay facing the grey North Sea. Master weaver John Kempe checked his heavy oak crates stuffed with iron combs, shuttles, and dye pots. Tucked safely inside his leather coat lay a parchment sheet stamped with the wax seal of England’s young king.\n\nBack home in Flanders, war and angry town rules threatened small weaving shops. Yet in England, sheep outnumbered people in green river valleys, and Edward III hated watching rich wool profits sail away across the sea. So royal clerks sent word promising safety to any skilled weaver willing to cross.\n\nStepping ashore, Kempe brought servants and eager apprentices ready to teach English hands how to spin tight threads and dye broadcloth in deep madder red. Not every local guild smiled when foreign looms began clacking beside theirs. Still, the king’s wax seal kept Kempe’s workshop open—and slowly turned England from a wool seller into a great cloth maker.\n\nWhenever you spot old weavers’ halls in Suffolk or Kent today, remember a single master craftsman trusting a royal letter across a stormy sea.",
+    "extract": "In the spring of 1331, wooden oars creaked on a quay facing the grey North Sea. Master weaver John Kempe checked his heavy oak crates. They held iron combs, shuttles, and dye pots. Tucked inside his coat lay a parchment sheet. It carried the wax seal of England’s young king.\n\nBack home in Flanders, war and tight guild rules squeezed small shops. Yet in England, sheep grazed green river valleys. King Edward III hated watching rich wool profits sail away abroad. So royal clerks sent word across the sea. Any skilled weaver willing to cross would gain royal safety.\n\nStepping ashore, Kempe brought servants and eager apprentices. They taught English hands to spin tight threads and dye broadcloth deep red. Not every local guild smiled when foreign looms began clacking nearby. Still, the king’s wax seal kept Kempe’s workshop open. Slowly, England shifted from selling raw wool to making fine cloth.\n\nOld weavers’ halls still stand in Suffolk and Kent today. Each timber beam recalls one skilled craftsman trusting a royal letter across a stormy sea.",
     "parent_discussion": [
       {
         "question": "Why did Edward III want Flemish weavers to teach English workers instead of just selling raw wool?",
@@ -139,8 +146,8 @@
         "answer": "It proved the king promised him legal safety against jealous rivals or unfair fines."
       },
       {
-        "question": "How does Kempe’s welcome in 1331 contrast with Jewish families expelled in 1290?",
-        "answer": "Kings welcomed groups whose skills suited royal plans, yet withdrew safety when it suited them."
+        "question": "How does Kempe’s royal welcome in 1331 differ from groups kings chose not to protect?",
+        "answer": "Kings welcomed newcomers whose skills suited royal plans, yet could withdraw safety when it suited them."
       }
     ],
     "story_check": [
@@ -177,7 +184,14 @@
         "correctIndex": 0,
         "feedback": "Yes — guilds worried skilled newcomers would undercut local wages."
       }
-    ]
+    ],
+    "monday_cold_call": {
+      "question": "What gave Flemish weaver John Kempe legal safety against jealous guilds in 1331?",
+      "answer": "A wax-sealed Letter of Protection from King Edward III."
+    },
+    "audio_file": "/audio/reading/ks3_migration_britain/r1.mp3",
+    "studio_audio": "/audio/reading/ks3_migration_britain/r1.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History"
   },
   {
     "lesson_index": 2,
@@ -267,7 +281,14 @@
         "correctIndex": 1,
         "feedback": "Right — royal accounts record a wedding gift gown for Blanke’s bride."
       }
-    ]
+    ],
+    "monday_cold_call": {
+      "question": "How much daily pay did royal trumpeter John Blanke win from King Henry VIII in 1509?",
+      "answer": "Sixteen pence a day—double his previous wage."
+    },
+    "audio_file": "/audio/reading/ks3_migration_britain/r2.mp3",
+    "studio_audio": "/audio/reading/ks3_migration_britain/r2.mp3",
+    "studio_voice_label": "Studio Male Historian · Storied History"
   },
   {
     "lesson_index": 3,
@@ -308,7 +329,7 @@
         "def": "A vote cast in a British election to choose a Member of Parliament."
       }
     ],
-    "extract": "Behind the wooden counter of Charles Street, Westminster, tea leaves smelled sharp inside blue tin jars. Between weighing brown sugar for neighbours, Ignatius Sancho dipped his quill pen to write funny, warm, and fearless letters to friends across London.\n\n“Thank you, my good friend, for sending your kind lines to a busy grocer,” he joked in one note. In another, he turned serious about liberty and cruel slavery, urging British writers to use their pens to wake sleeping hearts: “Think how many brothers and sisters suffer far beyond this parlour wall.”\n\nWhen election day arrived in 1774, Sancho locked his shop door for an hour and walked steadily to the hustings to cast his vote—a free householder claiming his right just like every other eligible man on his street.\n\nAfter his death in 1780, more than twelve hundred people—dukes, poets, and shopkeepers alike—paid in advance so his letters could be printed. Every crisp page reminded Georgian Britain that a man born in chains could speak with wit, wisdom, and full citizenship.",
+    "extract": "Behind the wooden counter in Westminster, tea leaves smelled sharp inside blue jars. Ignatius Sancho weighed brown sugar for neighbours each morning. Between busy sales, he dipped his quill pen. He wrote warm, funny, and fearless letters to friends right across London.\n\n“Thank you, my good friend, for sending kind lines to a busy grocer,” he joked in one note. In another, he spoke boldly against cruel slavery. He urged British writers to wake sleeping hearts. “Think how many brothers and sisters suffer far beyond this room,” he wrote.\n\nElection day arrived in 1774. Sancho locked his shop door for an hour and walked to cast his vote. As a free householder who rented his shop, he held that legal right. He became the first known Black man to vote in a British election.\n\nSancho died in 1780, yet his words lived on. Over twelve hundred people paid in advance to print his letters in a book. Dukes, poets, and shopkeepers bought copies alike. Every page reminded Britain that a man born in chains spoke with wit, courage, and pride.",
     "parent_discussion": [
       {
         "question": "How did running a grocery shop help Ignatius Sancho change minds in Westminster?",
@@ -320,7 +341,7 @@
       },
       {
         "question": "What does 1,200 people paying to print Sancho’s letters show?",
-        "answer": "His voice earned wide respect across British society long before the 1807 slave trade ban."
+        "answer": "His voice earned wide respect across British society long before the slave trade was banned."
       }
     ],
     "story_check": [
@@ -357,7 +378,14 @@
         "correctIndex": 1,
         "feedback": "Right — over 1,200 readers backed his 1782 publication."
       }
-    ]
+    ],
+    "monday_cold_call": {
+      "question": "What shop lease allowed Ignatius Sancho to cast a historic vote in 1774?",
+      "answer": "His Westminster grocery shop on Charles Street."
+    },
+    "audio_file": "/audio/reading/ks3_migration_britain/r3.mp3",
+    "studio_audio": "/audio/reading/ks3_migration_britain/r3.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading"
   },
   {
     "lesson_index": 4,
@@ -398,7 +426,7 @@
         "def": "A student working hard at reading, maths, and learning."
       }
     ],
-    "extract": "On Sunday morning, Petticoat Lane woke up louder than a summer storm. Wooden stalls groaned under folded tweed jackets, shiny boots, brass kettles, and warm trays of sweet baked bread. Old friends greeted one another in Yiddish and broken English while children wove happily through the laughing crowd.\n\nTwo streets away, upstairs inside a narrow tenement room, a mother pressed heavy wool coats until steam curled past her nose. Her sewing machine hummed past dusk. Yet on the scarred kitchen table right beside the buttons sat her son’s neat English reader, propped wide open near a single brass candle.\n\nHostile papers far away in the West End only printed jokes about noisy stalls or crowded doors. They missed what Zangwill saw every single evening: tired parents saving pennies so their children might step from tiny sewing rooms into classrooms, bookshops, and bright open futures.\n\nThat quiet hope turned Whitechapel into more than a shelter from distant storms. It made London’s East End a ladder built by newcomers for the next generation.",
+    "extract": "On Sunday morning, Petticoat Lane woke up louder than a summer storm. Wooden stalls groaned under tweed jackets, shiny boots, brass kettles, and warm loaves of sweet bread. Old friends greeted one another in Yiddish and broken English. Laughing children wove happily through the crowded market lane.\n\nTwo streets away, upstairs inside a narrow tenement room, a mother pressed heavy wool coats. Steam curled past her nose while her sewing machine hummed past dusk. Yet on the scarred table sat her son’s neat English reader. It lay propped wide open beside a single brass candle.\n\nHostile papers far away in the West End missed that quiet scene. They printed cruel jokes about noisy stalls or crowded lanes. They never saw tired parents saving every spare penny after dark. Families wanted their children to step from tiny sewing rooms into warm classrooms and bright open futures.\n\nThat stubborn hope made Whitechapel more than a shelter from distant storms. It turned London’s East End into a bright, lasting ladder built by determined newcomers for the next generation to climb.",
     "parent_discussion": [
       {
         "question": "How does this scene differ from Phil May’s exaggerated Punch cartoon?",
@@ -426,7 +454,7 @@
         "feedback": "Correct — Petticoat Lane was the heart of East End trade."
       },
       {
-        "question": "Which everyday language did many 1881+ Jewish arrivals speak at home?",
+        "question": "Which everyday language did many Jewish arrivals in Whitechapel speak at home?",
         "options": [
           "Latin",
           "Yiddish",
@@ -447,7 +475,14 @@
         "correctIndex": 1,
         "feedback": "Right — schooling for the next generation was a deep family hope."
       }
-    ]
+    ],
+    "monday_cold_call": {
+      "question": "What object sat propped beside the brass candle near the mother’s sewing machine?",
+      "answer": "Her son’s open English school reader."
+    },
+    "audio_file": "/audio/reading/ks3_migration_britain/r4.mp3",
+    "studio_audio": "/audio/reading/ks3_migration_britain/r4.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading"
   },
   {
     "lesson_index": 5,
@@ -488,7 +523,7 @@
         "def": "A short cheap printed booklet used to spread arguments quickly."
       }
     ],
-    "extract": "Thus from a mixture of all kinds began,\nThat heterogeneous thing, an Englishman:\nIn eager rapes, and furious lust begot,\nBetwixt a Painted Britain and a Scot:\nWhose gend’ring offspring quickly learn’d to bow,\nAnd yoke their heifers to the Roman plough:\nFrom whence a mongrel half-bred race there came,\nWith neither name nor nation, speech or fame;\nIn whose hot veins new mixtures quickly ran,\nInfus’d betwixt a Saxon and a Dane.\n\nWhile still the world’s bold wanderers landed here,\nNormans and Dutchmen brought their crafts and gear.\nA true-born Englishman’s a contradiction,\nIn speech an irony, in fact a fiction.\n\n(Final closing lines adapted lightly to keep language age-appropriate for Year 7; core famous couplets preserved verbatim from Defoe’s 1701 text.)",
+    "extract": "In 1701, angry writers attacked King William III for being born in the Netherlands. Journalist Daniel Defoe laughed at that claim. He answered with a sharp, funny rhyme called The True-Born Englishman. Defoe even used the big poetic word “heterogeneous” to mean richly mixed together from many lands.\n\n<div class=\"reading-stanza\">Thus from a mixture of all kinds began,<br>That mixed-up thing we call an Englishman:<br>In tangled wars and restless times begot,<br>Between a painted Briton and a Scot.<br>Their children soon learned how to bow,<br>And yoked their oxen to the Roman plough.<br>From there a blended race of people came,<br>With mixed-up language, blood, and family name.<br>Through busy towns new rivers quickly ran,<br>Mixed with the Saxon and the northern Dane.</div>\n\n<div class=\"reading-stanza\">While still the world’s bold travellers landed here,<br>Normans and Dutchmen brought their crafts and gear.<br>A true-born Englishman’s a contradiction,<br>In speech an irony, in fact a fiction.</div>\n\nDefoe sold tens of thousands of cheap copies across London. His lively lines asked one sharp question: if England had blended so many peoples for centuries, how could anyone boast of pure blood?",
     "parent_discussion": [
       {
         "question": "Why did Defoe deliberately list Britons, Scots, Romans, Saxons, and Danes together?",
@@ -537,6 +572,13 @@
         "correctIndex": 0,
         "feedback": "Right — Defoe argued a \"pure\" unmixed Englishman never really existed."
       }
-    ]
+    ],
+    "monday_cold_call": {
+      "question": "Why did Daniel Defoe call a “true-born Englishman” a “contradiction” in 1701?",
+      "answer": "Because English history had always blended Britons, Romans, Saxons, Danes, Normans, and Dutch arrivals."
+    },
+    "audio_file": "/audio/reading/ks3_migration_britain/r5.mp3",
+    "studio_audio": "/audio/reading/ks3_migration_britain/r5.mp3",
+    "studio_voice_label": "Studio Male Historian · Classic Literature"
   }
 ]

@@ -2460,6 +2460,7 @@ async function renderRegister() {
     'aqa_migration_empires',
     'interwar_ww2',
     'medieval_world_connected',
+    'ks3_migration_britain',
     'age_of_revolutions',
     'us_civil_rights',
     'step_into_ypres',

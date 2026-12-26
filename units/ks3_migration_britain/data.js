@@ -324,7 +324,9 @@ export default {
           },
           "target_stage": 2,
           "evidential_move": "Links Roman architecture to real mixed-origin frontier families",
-          "story_bridge": "Pairs directly with Stage 2’s story of Regina and Barates on the Tyne."
+          "story_bridge": "Pairs directly with Stage 2’s story of Regina and Barates on the Tyne.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l1_roman_anglo_saxon_viking_sA.mp3",
+          "studio_voice_label": "Reconstructed Twin-Tower Gate at…"
         },
         {
           "id": "l1_kmb_src_b",
@@ -347,7 +349,9 @@ export default {
           },
           "target_stage": 1,
           "evidential_move": "Documents official North African garrison service on Hadrian’s Wall",
-          "story_bridge": "Backs up Stage 1’s account of diverse Roman frontier troops."
+          "story_bridge": "Backs up Stage 1’s account of diverse Roman frontier troops.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l1_roman_anglo_saxon_viking_sB.mp3",
+          "studio_voice_label": "Fourth-Century Roman Army Regist…"
         },
         {
           "id": "l1_kmb_src_c",
@@ -370,7 +374,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Shows one-sided fearful memory of early coastal raids",
-          "story_bridge": "Matches Stage 4’s contrast between raid shock and Viking town life."
+          "story_bridge": "Matches Stage 4’s contrast between raid shock and Viking town life.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l1_roman_anglo_saxon_viking_sC.mp3",
+          "studio_voice_label": "The Ninth-Century Lindisfarne Gr…"
         },
         {
           "id": "l1_kmb_src_d",
@@ -393,7 +399,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Traces shift from coastal raiding to permanent farming",
-          "story_bridge": "Connects Stage 4’s Lindisfarne raid directly to settled Danelaw towns."
+          "story_bridge": "Connects Stage 4’s Lindisfarne raid directly to settled Danelaw towns.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l1_roman_anglo_saxon_viking_sD.mp3",
+          "studio_voice_label": "The Anglo-Saxon Chronicle on 793…"
         },
         {
           "id": "l1_kmb_src_e",
@@ -416,7 +424,9 @@ export default {
           },
           "target_stage": 5,
           "evidential_move": "Explains how ship technology enabled both travel and river trade",
-          "story_bridge": "Supports Stage 5’s lesson on matching physical evidence with written chronicles."
+          "story_bridge": "Supports Stage 5’s lesson on matching physical evidence with written chronicles.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l1_roman_anglo_saxon_viking_sE.mp3",
+          "studio_voice_label": "The Oak Hull of the Gokstad Ship…"
         }
       ],
       "comprehension": [
@@ -626,38 +636,108 @@ export default {
         "closingLines": 4
       },
       "visual_story_sheet": {
-        "title": "Early Migrants to Britain (c. AD 43–1066)",
+        "num": "01",
+        "slug": "ks3_migration_britain_l01_visual_story_sheet",
+        "ktBadge": "KS3 • Enquiry 1",
+        "datesBadge": "c. AD 43–1066",
+        "topicLabel": "Enquiry 1: Early Migrants to Britain (c. AD 43–1066)",
+        "title": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
+        "spokenTitle": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
+        "thumbUrl": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
         "takeaway": "Stone, soil, and ink reveal that Roman, African, Syrian, Anglo-Saxon, and Viking newcomers all shaped Britain before 1066.",
+        "bridges": [
+          "Arbeia & York",
+          "AD 410 Pullout",
+          "793 Raids",
+          "866 Jorvik",
+          "Full Picture"
+        ],
+        "vocab": [
+          [
+            "Garrison",
+            "A group of soldiers stationed in a fort or town to guard a border or frontier"
+          ],
+          [
+            "Auxiliary",
+            "A Roman soldier recruited from outside Italy who earned citizenship after long service"
+          ],
+          [
+            "Archaeology",
+            "The study of past people through dug-up objects, graves, walls, and ruined buildings"
+          ]
+        ],
         "cards": [
           {
-            "num": 1,
+            "badge": "Stage 1",
             "heading": "Roman Wall Garrisons",
+            "date": "AD 43",
+            "img": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+            "stat": "AD 43: Hadrian’s Wall Frontier",
             "html": "Soldiers from Europe and North Africa guarded Hadrian’s Wall after AD 43.",
-            "img": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg"
+            "spoken": "Roman Wall Garrisons. Soldiers from Europe and North Africa guarded Hadrian’s Wall after AD 43.",
+            "connective": "Arbeia & York",
+            "paired_prose_hash": "09117f39e5",
+            "prose_hash": "09117f39e5"
           },
           {
-            "num": 2,
+            "badge": "Stage 2",
             "heading": "Arbeia & Mixed Families",
+            "date": "2nd–4th C.",
+            "img": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
+            "stat": "2nd–4th C.: Arbeia & York Graves",
             "html": "Regina and Syrian trader Barates lived together near South Shields port.",
-            "img": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg"
+            "spoken": "Arbeia & Mixed Families. Regina and Syrian trader Barates lived together near South Shields port.",
+            "connective": "AD 410 Pullout",
+            "paired_prose_hash": "c6dec69d5f",
+            "prose_hash": "c6dec69d5f"
           },
           {
-            "num": 3,
+            "badge": "Stage 3",
             "heading": "West Stow Farms",
+            "date": "AD 410+",
+            "img": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
+            "stat": "AD 410+: West Stow Farms",
             "html": "Anglo-Saxon families built timber halls and grew crops after AD 410.",
-            "img": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg"
+            "spoken": "West Stow Farms. Anglo-Saxon families built timber halls and grew crops after AD 410.",
+            "connective": "793 Raids",
+            "paired_prose_hash": "c20feb953f",
+            "prose_hash": "c20feb953f"
           },
           {
-            "num": 4,
+            "badge": "Stage 4",
             "heading": "Lindisfarne Raid (793)",
+            "date": "793",
+            "img": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
+            "stat": "793: Lindisfarne Raid",
             "html": "Shocked monks carved armed raiders after the 793 island attack.",
-            "img": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg"
+            "spoken": "Lindisfarne Raid (793). Shocked monks carved armed raiders after the 793 island attack.",
+            "connective": "866 Jorvik",
+            "paired_prose_hash": "9d8e4b901f",
+            "prose_hash": "9d8e4b901f"
           },
           {
-            "num": 5,
+            "badge": "Stage 5",
             "heading": "Ships & Jorvik Trade",
+            "date": "866+",
+            "img": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
+            "stat": "866+: Viking Jorvik & Danelaw",
             "html": "Longships carried both raiders and craftsmen into Viking Jorvik.",
-            "img": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg"
+            "spoken": "Ships & Jorvik Trade. Longships carried both raiders and craftsmen into Viking Jorvik.",
+            "connective": "Full Picture",
+            "paired_prose_hash": "813b61b47a",
+            "prose_hash": "813b61b47a"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Mixed Roots Before 1066",
+            "date": "c. AD 43–1066",
+            "img": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+            "stat": "AD 43–1066 • Stone, Soil & Ink",
+            "html": "Stone, soil, and ink reveal that Roman, African, Syrian, Anglo-Saxon, and Viking newcomers all shaped Britain before 1066.",
+            "spoken": "Stone, soil, and ink reveal that Roman, African, Syrian, Anglo-Saxon, and Viking newcomers all shaped Britain before 1066.",
+            "connective": "Next, armed conquerors crossed the Channel in 1066."
           }
         ]
       },
@@ -679,46 +759,58 @@ export default {
         {
           "question": "What kind of source found at Vindolanda showed daily soldier life on Hadrian’s Wall?",
           "options": [
-            "Thin wooden ink letters",
             "Carved marble palace lists",
+            "Thin wooden ink letters",
             "Painted canvas portraits",
             "Gilded bronze helmet plates"
           ],
-          "answer": 0,
-          "explanation": "Damp soil at Vindolanda preserved hundreds of thin birch wooden writing tablets."
+          "answer": "Thin wooden ink letters",
+          "explanation": "Damp soil at Vindolanda preserved hundreds of thin birch wooden writing tablets.",
+          "stage": 1,
+          "q": "What kind of source found at Vindolanda showed daily soldier life on Hadrian’s Wall?",
+          "a": "Thin wooden ink letters"
         },
         {
           "question": "Where did the Aurelian Moors come from before serving Rome in northern Britain?",
           "options": [
             "Scandinavia",
-            "North Africa",
             "Normandy",
+            "North Africa",
             "Ireland"
           ],
-          "answer": 1,
-          "explanation": "The Aurelian Moors were an auxiliary unit originally raised in North Africa."
+          "answer": "North Africa",
+          "explanation": "The Aurelian Moors were an auxiliary unit originally raised in North Africa.",
+          "stage": 1,
+          "q": "Where did the Aurelian Moors come from before serving Rome in northern Britain?",
+          "a": "North Africa"
         },
         {
           "question": "What was the job of Barates, the husband remembered on Regina’s tombstone?",
           "options": [
             "Monastery scribe",
-            "Banner seller",
             "Ship builder",
-            "Wool weaver"
+            "Wool weaver",
+            "Banner seller"
           ],
-          "answer": 1,
-          "explanation": "Barates came from Palmyra in Syria and sold flags and banners to the Roman army."
+          "answer": "Banner seller",
+          "explanation": "Barates came from Palmyra in Syria and sold flags and banners to the Roman army.",
+          "stage": 2,
+          "q": "What was the job of Barates, the husband remembered on Regina’s tombstone?",
+          "a": "Banner seller"
         },
         {
           "question": "At which Roman supply fort near the River Tyne was Regina’s stone found?",
           "options": [
+            "Arbeia",
             "West Stow",
             "Jorvik",
-            "Arbeia",
             "Lindisfarne"
           ],
-          "answer": 2,
-          "explanation": "Arbeia at South Shields guarded the sea mouth of the Tyne supplying Hadrian’s Wall."
+          "answer": "Arbeia",
+          "explanation": "Arbeia at South Shields guarded the sea mouth of the Tyne supplying Hadrian’s Wall.",
+          "stage": 2,
+          "q": "At which Roman supply fort near the River Tyne was Regina’s stone found?",
+          "a": "Arbeia"
         },
         {
           "question": "What did bone tests on the young woman buried with ivory bangles near York show?",
@@ -728,8 +820,11 @@ export default {
             "She lived centuries after 1066",
             "She grew up in France"
           ],
-          "answer": 1,
-          "explanation": "Archaeological study of the rich York burial indicated North African ancestry."
+          "answer": "She had North African roots",
+          "explanation": "Archaeological study of the rich York burial indicated North African ancestry.",
+          "stage": 2,
+          "q": "What did bone tests on the young woman buried with ivory bangles near York show?",
+          "a": "She had North African roots"
         },
         {
           "question": "Around which year did Roman rule in Britain come to an end?",
@@ -739,63 +834,81 @@ export default {
             "AD 410",
             "AD 866"
           ],
-          "answer": 2,
-          "explanation": "Roman soldiers withdrew around AD 410 to defend other borders of the empire."
+          "answer": "AD 410",
+          "explanation": "Roman soldiers withdrew around AD 410 to defend other borders of the empire.",
+          "stage": 3,
+          "q": "Around which year did Roman rule in Britain come to an end?",
+          "a": "AD 410"
         },
         {
           "question": "Which site in Suffolk shows early Anglo-Saxon timber halls and loom weights?",
           "options": [
-            "West Stow",
             "Arbeia",
             "Aballava",
-            "Coppergate"
+            "Coppergate",
+            "West Stow"
           ],
-          "answer": 0,
-          "explanation": "West Stow preserves post-holes of fifth-century Anglo-Saxon halls and farm buildings."
+          "answer": "West Stow",
+          "explanation": "West Stow preserves post-holes of fifth-century Anglo-Saxon halls and farm buildings.",
+          "stage": 3,
+          "q": "Which site in Suffolk shows early Anglo-Saxon timber halls and loom weights?",
+          "a": "West Stow"
         },
         {
           "question": "Why did many Anglo-Saxon families cross the North Sea after Rome left?",
           "options": [
-            "To guard Roman forts",
             "To find dry farmland",
+            "To guard Roman forts",
             "To buy silk in France",
             "To print church books"
           ],
-          "answer": 1,
-          "explanation": "Along with fighting, many newcomers crossed seeking good land to farm and settle."
+          "answer": "To find dry farmland",
+          "explanation": "Along with fighting, many newcomers crossed seeking good land to farm and settle.",
+          "stage": 3,
+          "q": "Why did many Anglo-Saxon families cross the North Sea after Rome left?",
+          "a": "To find dry farmland"
         },
         {
           "question": "Which monastery suffered a major recorded Viking raid in 793?",
           "options": [
             "Canterbury",
-            "Westminster",
             "Lindisfarne",
+            "Westminster",
             "Norwich"
           ],
-          "answer": 2,
-          "explanation": "Scandinavian raiders struck the island monastery of Lindisfarne in 793."
+          "answer": "Lindisfarne",
+          "explanation": "Scandinavian raiders struck the island monastery of Lindisfarne in 793.",
+          "stage": 4,
+          "q": "Which monastery suffered a major recorded Viking raid in 793?",
+          "a": "Lindisfarne"
         },
         {
           "question": "In what year did Danish forces capture York and turn it into Jorvik?",
           "options": [
             "793",
-            "866",
             "876",
+            "866",
             "1066"
           ],
-          "answer": 1,
-          "explanation": "Viking forces captured York in 866 and built Jorvik into a lively trading town."
+          "answer": "866",
+          "explanation": "Viking forces captured York in 866 and built Jorvik into a lively trading town.",
+          "stage": 4,
+          "q": "In what year did Danish forces capture York and turn it into Jorvik?",
+          "a": "866"
         },
         {
           "question": "What was the Coppergate Helmet found in York?",
           "options": [
             "A Roman painted iron shield",
-            "An Anglo-Saxon helmet",
             "A Viking silver coin",
-            "A Norman crown"
+            "A Norman crown",
+            "An Anglo-Saxon helmet"
           ],
-          "answer": 1,
-          "explanation": "The eighth-century Coppergate Helmet is fine Anglo-Saxon metalwork made before the Viking capture."
+          "answer": "An Anglo-Saxon helmet",
+          "explanation": "The eighth-century Coppergate Helmet is fine Anglo-Saxon metalwork made before the Viking capture.",
+          "stage": 4,
+          "q": "What was the Coppergate Helmet found in York?",
+          "a": "An Anglo-Saxon helmet"
         },
         {
           "question": "Which area of England followed Viking laws and customs after settlement?",
@@ -805,52 +918,67 @@ export default {
             "The Marches",
             "The Pale"
           ],
-          "answer": 0,
-          "explanation": "The Danelaw covered eastern and northern England where Danish law applied."
+          "answer": "The Danelaw",
+          "explanation": "The Danelaw covered eastern and northern England where Danish law applied.",
+          "stage": 4,
+          "q": "Which area of England followed Viking laws and customs after settlement?",
+          "a": "The Danelaw"
         },
         {
           "question": "What did the Anglo-Saxon Chronicle entry for 876 record Vikings doing?",
           "options": [
             "Burning every coastal abbey",
-            "Sailing back to Rome",
             "Ploughing northern land",
+            "Sailing back to Rome",
             "Building stone walls"
           ],
-          "answer": 2,
-          "explanation": "In 876 Halfdan shared out land so Viking settlers could plough fields and support themselves."
+          "answer": "Ploughing northern land",
+          "explanation": "In 876 Halfdan shared out land so Viking settlers could plough fields and support themselves.",
+          "stage": 5,
+          "q": "What did the Anglo-Saxon Chronicle entry for 876 record Vikings doing?",
+          "a": "Ploughing northern land"
         },
         {
           "question": "Why do historians treat monks’ accounts of 793 with extra care?",
           "options": [
             "Monks liked raiders",
-            "Monks were attacked",
             "Monks lacked ink",
+            "Monks were attacked",
             "Monks wrote in Greek"
           ],
-          "answer": 1,
-          "explanation": "Church writers suffered the raids directly, so they focused on terror and loss."
+          "answer": "Monks were attacked",
+          "explanation": "Church writers suffered the raids directly, so they focused on terror and loss.",
+          "stage": 5,
+          "q": "Why do historians treat monks’ accounts of 793 with extra care?",
+          "a": "Monks were attacked"
         },
         {
           "question": "Which skill did craftsmen practise inside Viking Jorvik?",
           "options": [
-            "Carving antler combs",
             "Printing silk cloth",
             "Making brass cannons",
-            "Forging brass ship bells"
+            "Forging brass ship bells",
+            "Carving antler combs"
           ],
-          "answer": 0,
-          "explanation": "Digs in Jorvik uncovered antler combs, leather shoes, and everyday workshop goods."
+          "answer": "Carving antler combs",
+          "explanation": "Digs in Jorvik uncovered antler combs, leather shoes, and everyday workshop goods.",
+          "stage": 4,
+          "q": "Which skill did craftsmen practise inside Viking Jorvik?",
+          "a": "Carving antler combs"
         },
         {
           "question": "How did the Gokstad ship’s shallow hull help Viking migrants?",
           "options": [
-            "It stayed anchored onshore",
             "It sailed narrow rivers",
+            "It stayed anchored onshore",
             "It floated on ice",
             "It fired heavy guns"
           ],
-          "answer": 1,
-          "explanation": "Its light, shallow design crossed open oceans and also glided up English rivers."
+          "answer": "It sailed narrow rivers",
+          "explanation": "Its light, shallow design crossed open oceans and also glided up English rivers.",
+          "stage": 4,
+          "q": "How did the Gokstad ship’s shallow hull help Viking migrants?",
+          "a": "It sailed narrow rivers"
         },
         {
           "question": "What does an auxiliary soldier mean in the Roman army?",
@@ -860,19 +988,25 @@ export default {
             "A church caretaker",
             "A village tax clerk"
           ],
-          "answer": 1,
-          "explanation": "Auxiliaries were recruited from provinces outside Italy and could earn citizenship."
+          "answer": "A non-Italian troop",
+          "explanation": "Auxiliaries were recruited from provinces outside Italy and could earn citizenship.",
+          "stage": 1,
+          "q": "What does an auxiliary soldier mean in the Roman army?",
+          "a": "A non-Italian troop"
         },
         {
           "question": "What is a chronicle in medieval history?",
           "options": [
             "A ship hull plan",
-            "A year-by-year record",
             "A stone boundary wall",
+            "A year-by-year record",
             "A woven silk banner"
           ],
-          "answer": 1,
-          "explanation": "Monks kept year-by-year written chronicles of major raids, kings, and harvests."
+          "answer": "A year-by-year record",
+          "explanation": "Monks kept year-by-year written chronicles of major raids, kings, and harvests.",
+          "stage": 5,
+          "q": "What is a chronicle in medieval history?",
+          "a": "A year-by-year record"
         },
         {
           "question": "Which group did NOT settle in Britain before 1066?",
@@ -882,21 +1016,29 @@ export default {
             "Scandinavian Vikings",
             "French Huguenots"
           ],
-          "answer": 3,
-          "explanation": "French Huguenot refugees arrived much later in the sixteenth and seventeenth centuries."
+          "answer": "French Huguenots",
+          "explanation": "French Huguenot refugees arrived much later in the sixteenth and seventeenth centuries.",
+          "stage": 5,
+          "q": "Which group did NOT settle in Britain before 1066?",
+          "a": "French Huguenots"
         },
         {
           "question": "Why is combining graves, boats, and written records helpful to historians?",
           "options": [
-            "It hides all conflict",
             "It shows the full story",
+            "It hides all conflict",
             "It replaces all dates",
             "It proves raids never happened"
           ],
-          "answer": 1,
-          "explanation": "Pairing physical archaeology with written sources balances fearful raid stories with everyday life."
+          "answer": "It shows the full story",
+          "explanation": "Pairing physical archaeology with written sources balances fearful raid stories with everyday life.",
+          "stage": 5,
+          "q": "Why is combining graves, boats, and written records helpful to historians?",
+          "a": "It shows the full story"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/ks3_migration_britain/l1_roman_anglo_saxon_viking_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_normans_jewish_flemish",
@@ -1132,7 +1274,9 @@ export default {
           },
           "target_stage": 1,
           "evidential_move": "Proves land and taxes shifted rapidly into newcomer Norman hands",
-          "story_bridge": "Pairs with Stage 1’s account of Norman conquest and rule."
+          "story_bridge": "Pairs with Stage 1’s account of Norman conquest and rule.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l2_normans_jewish_flemish_sA.mp3",
+          "studio_voice_label": "Entry From the Great Domesday Bo…"
         },
         {
           "id": "l2_kmb_src_b",
@@ -1155,7 +1299,9 @@ export default {
           },
           "target_stage": 2,
           "evidential_move": "Shows money debts and hatred combined in the 1190 York massacre",
-          "story_bridge": "Directly backs Stage 2’s account of Clifford’s Tower in 1190."
+          "story_bridge": "Directly backs Stage 2’s account of Clifford’s Tower in 1190.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l2_normans_jewish_flemish_sB.mp3",
+          "studio_voice_label": "William of Newburgh on the 1190…"
         },
         {
           "id": "l2_kmb_src_c",
@@ -1178,7 +1324,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Visualises the wool link drawing Flemish weavers across the sea",
-          "story_bridge": "Sets up Stage 4’s account of Edward III’s invitation to weavers."
+          "story_bridge": "Sets up Stage 4’s account of Edward III’s invitation to weavers.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l2_normans_jewish_flemish_sC.mp3",
+          "studio_voice_label": "Medieval Sheep Shearing"
         },
         {
           "id": "l2_kmb_src_d",
@@ -1201,7 +1349,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Contrasts active royal welcome for weavers with Jewish expulsion",
-          "story_bridge": "Directly anchors Stage 4 and Stage 5’s comparison of royal policy."
+          "story_bridge": "Directly anchors Stage 4 and Stage 5’s comparison of royal policy.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l2_normans_jewish_flemish_sD.mp3",
+          "studio_voice_label": "Edward III’s Charter to John Kem…"
         },
         {
           "id": "l2_kmb_src_e",
@@ -1224,7 +1374,9 @@ export default {
           },
           "target_stage": 5,
           "evidential_move": "Shows both economic success and guarded separation in London",
-          "story_bridge": "Reinforces Stage 5’s balance of royal privilege and local resentment."
+          "story_bridge": "Reinforces Stage 5’s balance of royal privilege and local resentment.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l2_normans_jewish_flemish_sE.mp3",
+          "studio_voice_label": "London’s German Steelyard on the…"
         }
       ],
       "comprehension": [
@@ -1444,38 +1596,108 @@ export default {
         "synthesisPrompt": "In 2–3 sentences, explain why Flemish weavers were still working in England in 1400 after Jewish families were forced out in 1290:"
       },
       "visual_story_sheet": {
-        "title": "Medieval Migrants in England (1066–1500)",
+        "num": "02",
+        "slug": "ks3_migration_britain_l02_visual_story_sheet",
+        "ktBadge": "KS3 • Enquiry 2",
+        "datesBadge": "1066–1500",
+        "topicLabel": "Enquiry 2: Medieval Migrants in England (1066–1500)",
+        "title": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?",
+        "spokenTitle": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?",
+        "thumbUrl": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
         "takeaway": "In medieval England, power and royal usefulness decided who ruled, who stayed safe, and who was expelled.",
+        "bridges": [
+          "Jewish Invite",
+          "1190 York",
+          "1290 Expulsion",
+          "1331 Charter",
+          "Royal Need"
+        ],
+        "vocab": [
+          [
+            "Moneylender",
+            "A person who lent silver or gold coins for interest when Christian rules barred Christians from doing so"
+          ],
+          [
+            "Charter",
+            "A royal written document granting special rights, safety, or land to a person or town"
+          ],
+          [
+            "Expulsion",
+            "Being forced by law to leave a country permanently, as happened to English Jews in 1290"
+          ]
+        ],
         "cards": [
           {
-            "num": 1,
+            "badge": "Stage 1",
             "heading": "Norman White Tower",
+            "date": "1066–1086",
+            "img": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+            "stat": "1066–1086: Norman Conquest",
             "html": "French-speaking conquerors seized land and built stone fortresses after 1066.",
-            "img": "/images/migrants_britain/l01_b4_white_tower_thames.jpg"
+            "spoken": "Norman White Tower. French-speaking conquerors seized land and built stone fortresses after 1066.",
+            "connective": "Jewish Invite",
+            "paired_prose_hash": "f035aaae13",
+            "prose_hash": "f035aaae13"
           },
           {
-            "num": 2,
+            "badge": "Stage 2",
             "heading": "Lincoln Jews’ House",
+            "date": "1070–1190",
+            "img": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+            "stat": "1070–1190: Rouen to York",
             "html": "Invited Jewish families funded royal building while living under king’s charters.",
-            "img": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg"
+            "spoken": "Lincoln Jews’ House. Invited Jewish families funded royal building while living under king’s charters.",
+            "connective": "1190 York",
+            "paired_prose_hash": "ab32f42128",
+            "prose_hash": "ab32f42128"
           },
           {
-            "num": 3,
+            "badge": "Stage 3",
             "heading": "Clifford’s Tower, York",
+            "date": "1290",
+            "img": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+            "stat": "1290: Total Jewish Expulsion",
             "html": "Debt hatred and prejudice triggered the deadly 1190 attack in York.",
-            "img": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg"
+            "spoken": "Clifford’s Tower, York. Debt hatred and prejudice triggered the deadly 1190 attack in York.",
+            "connective": "1290 Expulsion",
+            "paired_prose_hash": "4c44fed688",
+            "prose_hash": "4c44fed688"
           },
           {
-            "num": 4,
+            "badge": "Stage 4",
             "heading": "Flemish Wool Link",
+            "date": "1331",
+            "img": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
+            "stat": "1331: John Kempe Charter",
             "html": "Edward III invited Flemish weavers like John Kempe in 1331.",
-            "img": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg"
+            "spoken": "Flemish Wool Link. Edward III invited Flemish weavers like John Kempe in 1331.",
+            "connective": "1331 Charter",
+            "paired_prose_hash": "7b58f3bbc8",
+            "prose_hash": "7b58f3bbc8"
           },
           {
-            "num": 5,
+            "badge": "Stage 5",
             "heading": "London’s Steelyard",
+            "date": "1300s+",
+            "img": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg",
+            "stat": "1300s+: London’s Steelyard",
             "html": "Wealthy German Hanseatic traders exported English cloth from Thames docks.",
-            "img": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg"
+            "spoken": "London’s Steelyard. Wealthy German Hanseatic traders exported English cloth from Thames docks.",
+            "connective": "Royal Need",
+            "paired_prose_hash": "faa240c09e",
+            "prose_hash": "faa240c09e"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Royal Need Ruled Safety",
+            "date": "1066–1500",
+            "img": "/images/migrants_britain/l01_src_d_great_domesday_folio.jpg",
+            "stat": "1066–1500 • Power vs Protection",
+            "html": "In medieval England, power and royal usefulness decided who ruled, who stayed safe, and who was expelled.",
+            "spoken": "In medieval England, power and royal usefulness decided who ruled, who stayed safe, and who was expelled.",
+            "connective": "After 1500, global sea trade and faith wars reshaped migration."
           }
         ]
       },
@@ -1497,24 +1719,30 @@ export default {
         {
           "question": "How did the arrival of Norman barons in 1066 differ from most other medieval migrations?",
           "options": [
-            "They arrived as conquerors",
             "They arrived to weave woollen cloth",
             "They fled heavy taxes",
+            "They arrived as conquerors",
             "They built only huts"
           ],
-          "answer": 0,
-          "explanation": "Normans came as armed rulers seizing land rather than workers or refugees seeking shelter."
+          "answer": "They arrived as conquerors",
+          "explanation": "Normans came as armed rulers seizing land rather than workers or refugees seeking shelter.",
+          "stage": 1,
+          "q": "How did the arrival of Norman barons in 1066 differ from most other medieval migrations?",
+          "a": "They arrived as conquerors"
         },
         {
           "question": "Which stone fortress did William I build in London using pale Caen stone?",
           "options": [
             "Clifford’s Tower",
-            "The White Tower",
             "Arbeia Fort",
-            "Strangers’ Hall"
+            "Strangers’ Hall",
+            "The White Tower"
           ],
-          "answer": 1,
-          "explanation": "The White Tower displayed Norman royal control above the River Thames."
+          "answer": "The White Tower",
+          "explanation": "The White Tower displayed Norman royal control above the River Thames.",
+          "stage": 1,
+          "q": "Which stone fortress did William I build in London using pale Caen stone?",
+          "a": "The White Tower"
         },
         {
           "question": "What did the 1086 Domesday Book reveal about land in England?",
@@ -1524,8 +1752,11 @@ export default {
             "Jews ruled every shire",
             "Peasants chose new kings"
           ],
-          "answer": 0,
-          "explanation": "Within twenty years, almost every large English estate had passed to Norman lords."
+          "answer": "Normans held most estates",
+          "explanation": "Within twenty years, almost every large English estate had passed to Norman lords.",
+          "stage": 1,
+          "q": "What did the 1086 Domesday Book reveal about land in England?",
+          "a": "Normans held most estates"
         },
         {
           "question": "Why did medieval kings invite Jewish families from Normandy after 1066?",
@@ -1535,30 +1766,39 @@ export default {
             "To shear English sheep",
             "To sail longships"
           ],
-          "answer": 1,
-          "explanation": "Church law barred Christians from charging loan interest, so Jewish lenders funded building."
+          "answer": "To lend money legally",
+          "explanation": "Church law barred Christians from charging loan interest, so Jewish lenders funded building.",
+          "stage": 2,
+          "q": "Why did medieval kings invite Jewish families from Normandy after 1066?",
+          "a": "To lend money legally"
         },
         {
           "question": "Who was the famous wealthy medieval Jewish financier named in this lesson?",
           "options": [
-            "Aaron of Lincoln",
             "John Kempe",
             "Barates of Syria",
+            "Aaron of Lincoln",
             "Hans of Antwerp"
           ],
-          "answer": 0,
-          "explanation": "Aaron of Lincoln lent silver that helped build royal castles and English abbeys."
+          "answer": "Aaron of Lincoln",
+          "explanation": "Aaron of Lincoln lent silver that helped build royal castles and English abbeys.",
+          "stage": 2,
+          "q": "Who was the famous wealthy medieval Jewish financier named in this lesson?",
+          "a": "Aaron of Lincoln"
         },
         {
           "question": "What happened at York’s wooden castle mound in March 1190?",
           "options": [
             "A royal wool fair",
-            "A deadly mob attack",
             "A charter signing",
-            "A long-awaited peace treaty"
+            "A long-awaited peace treaty",
+            "A deadly mob attack"
           ],
-          "answer": 1,
-          "explanation": "A violent mob attacked York’s Jewish community inside the castle keep and burned debt papers."
+          "answer": "A deadly mob attack",
+          "explanation": "A violent mob attacked York’s Jewish community inside the castle keep and burned debt papers.",
+          "stage": 2,
+          "q": "What happened at York’s wooden castle mound in March 1190?",
+          "a": "A deadly mob attack"
         },
         {
           "question": "Who condemned the 1190 York attack in his English chronicle?",
@@ -1568,19 +1808,25 @@ export default {
             "Hans Holbein",
             "Simon Bening"
           ],
-          "answer": 0,
-          "explanation": "English monk William of Newburgh wrote sharply against the York mob and debt-burning."
+          "answer": "William of Newburgh",
+          "explanation": "English monk William of Newburgh wrote sharply against the York mob and debt-burning.",
+          "stage": 2,
+          "q": "Who condemned the 1190 York attack in his English chronicle?",
+          "a": "William of Newburgh"
         },
         {
           "question": "What was tallage in medieval England?",
           "options": [
-            "A heavy royal tax",
             "A cloth weaving loom",
+            "A heavy royal tax",
             "A wooden merchant ship",
             "A golden coin badge"
           ],
-          "answer": 0,
-          "explanation": "Kings forced Jewish families to pay steep tallage taxes to fund medieval wars."
+          "answer": "A heavy royal tax",
+          "explanation": "Kings forced Jewish families to pay steep tallage taxes to fund medieval wars.",
+          "stage": 3,
+          "q": "What was tallage in medieval England?",
+          "a": "A heavy royal tax"
         },
         {
           "question": "In what year did King Edward I order the expulsion of all Jews from England?",
@@ -1590,30 +1836,39 @@ export default {
             "1290",
             "1331"
           ],
-          "answer": 2,
-          "explanation": "In 1290 Edward I forced around three thousand Jewish people to leave England."
+          "answer": "1290",
+          "explanation": "In 1290 Edward I forced around three thousand Jewish people to leave England.",
+          "stage": 3,
+          "q": "In what year did King Edward I order the expulsion of all Jews from England?",
+          "a": "1290"
         },
         {
           "question": "Roughly how long did England’s medieval Jewish expulsion last?",
           "options": [
             "About 40 years",
             "About 120 years",
-            "Over 360 years",
-            "Over 900 years"
+            "Over 900 years",
+            "Over 360 years"
           ],
-          "answer": 2,
-          "explanation": "Jewish communities were not openly allowed to resettle in England until the 1650s."
+          "answer": "Over 360 years",
+          "explanation": "Jewish communities were not openly allowed to resettle in England until the 1650s.",
+          "stage": 3,
+          "q": "Roughly how long did England’s medieval Jewish expulsion last?",
+          "a": "Over 360 years"
         },
         {
           "question": "Why did Edward III grant a royal charter to John Kempe in 1331?",
           "options": [
-            "To build a tall stone keep",
             "To boost English cloth",
+            "To build a tall stone keep",
             "To map river docks",
             "To lend war silver"
           ],
-          "answer": 1,
-          "explanation": "Kempe and his workers were invited from Flanders to teach fine wool weaving in England."
+          "answer": "To boost English cloth",
+          "explanation": "Kempe and his workers were invited from Flanders to teach fine wool weaving in England.",
+          "stage": 4,
+          "q": "Why did Edward III grant a royal charter to John Kempe in 1331?",
+          "a": "To boost English cloth"
         },
         {
           "question": "Which country did John Kempe and many invited medieval weavers leave?",
@@ -1623,74 +1878,95 @@ export default {
             "Norway",
             "France"
           ],
-          "answer": 1,
-          "explanation": "Flanders was Europe’s leading cloth-making region across the North Sea."
+          "answer": "Flanders",
+          "explanation": "Flanders was Europe’s leading cloth-making region across the North Sea.",
+          "stage": 4,
+          "q": "Which country did John Kempe and many invited medieval weavers leave?",
+          "a": "Flanders"
         },
         {
           "question": "What was England’s single richest export across the later Middle Ages?",
           "options": [
-            "Raw wool",
             "Silk robes",
             "Iron swords",
+            "Raw wool",
             "Paper books"
           ],
-          "answer": 0,
-          "explanation": "English sheep produced prized raw fleece sold to Flemish and European weavers."
+          "answer": "Raw wool",
+          "explanation": "English sheep produced prized raw fleece sold to Flemish and European weavers.",
+          "stage": 4,
+          "q": "What was England’s single richest export across the later Middle Ages?",
+          "a": "Raw wool"
         },
         {
           "question": "What was the Steelyard in medieval London?",
           "options": [
             "A royal stone castle",
-            "A German trading base",
             "A Viking ship yard",
-            "A church abbey school"
+            "A church abbey school",
+            "A German trading base"
           ],
-          "answer": 1,
-          "explanation": "The Steelyard housed wealthy Hanseatic merchants from northern Germany beside the Thames."
+          "answer": "A German trading base",
+          "explanation": "The Steelyard housed wealthy Hanseatic merchants from northern Germany beside the Thames.",
+          "stage": 4,
+          "q": "What was the Steelyard in medieval London?",
+          "a": "A German trading base"
         },
         {
           "question": "Which painter portrayed a wealthy German Steelyard merchant holding a letter and coins?",
           "options": [
-            "William of Newburgh",
             "Hans Holbein",
+            "William of Newburgh",
             "Simon Bening",
             "Phil May"
           ],
-          "answer": 1,
-          "explanation": "Hans Holbein the Younger painted the 1532 portrait of the Steelyard merchant Hans of Antwerp."
+          "answer": "Hans Holbein",
+          "explanation": "Hans Holbein the Younger painted the 1532 portrait of the Steelyard merchant Hans of Antwerp.",
+          "stage": 4,
+          "q": "Which painter portrayed a wealthy German Steelyard merchant holding a letter and coins?",
+          "a": "Hans Holbein"
         },
         {
           "question": "Why did local English guilds sometimes clash with foreign craftsmen?",
           "options": [
-            "Fear of losing trade",
             "Lack of sheep fleece",
+            "Fear of losing trade",
             "Storms at sea",
             "Orders from Rome"
           ],
-          "answer": 0,
-          "explanation": "Guilds tried to protect their members’ wages and resented skilled newcomers."
+          "answer": "Fear of losing trade",
+          "explanation": "Guilds tried to protect their members’ wages and resented skilled newcomers.",
+          "stage": 5,
+          "q": "Why did local English guilds sometimes clash with foreign craftsmen?",
+          "a": "Fear of losing trade"
         },
         {
           "question": "What does a royal charter grant to a newcomer or town?",
           "options": [
             "A heavy polished helmet",
-            "Written safety rights",
             "A new family name",
+            "Written safety rights",
             "Free ocean ships"
           ],
-          "answer": 1,
-          "explanation": "Charters promised royal protection, trading rights, or permission to settle."
+          "answer": "Written safety rights",
+          "explanation": "Charters promised royal protection, trading rights, or permission to settle.",
+          "stage": 4,
+          "q": "What does a royal charter grant to a newcomer or town?",
+          "a": "Written safety rights"
         },
         {
           "question": "What did medieval Jews have to wear on their clothes during the thirteenth century?",
           "options": [
             "Red silk hats",
-            "A cloth tablet badge",
             "A white rough wool cloak",
-            "Blue leather belts"
+            "Blue leather belts",
+            "A cloth tablet badge"
           ],
-          "answer": 1,
-          "explanation": "English law forced Jewish people to wear a badge shaped like stone tablets."
+          "answer": "A cloth tablet badge",
+          "explanation": "English law forced Jewish people to wear a badge shaped like stone tablets.",
+          "stage": 3,
+          "q": "What did medieval Jews have to wear on their clothes during the thirteenth century?",
+          "a": "A cloth tablet badge"
         },
         {
           "question": "Which group kept living and trading in England all the way past 1400?",
@@ -1700,8 +1976,11 @@ export default {
             "Roman legionaries",
             "Raiding crews from 793"
           ],
-          "answer": 0,
-          "explanation": "Flemish weavers and German Hanseatic traders remained active long after 1290."
+          "answer": "Flemish weavers",
+          "explanation": "Flemish weavers and German Hanseatic traders remained active long after 1290.",
+          "stage": 5,
+          "q": "Which group kept living and trading in England all the way past 1400?",
+          "a": "Flemish weavers"
         },
         {
           "question": "What main rule decided how safely medieval migrants lived in England?",
@@ -1711,10 +1990,15 @@ export default {
             "Distance from London",
             "Shape of their boats"
           ],
-          "answer": 1,
-          "explanation": "Except for Norman conquerors, migrant safety depended heavily on what the king needed."
+          "answer": "Royal need and power",
+          "explanation": "Except for Norman conquerors, migrant safety depended heavily on what the king needed.",
+          "stage": 5,
+          "q": "What main rule decided how safely medieval migrants lived in England?",
+          "a": "Royal need and power"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/ks3_migration_britain/l2_normans_jewish_flemish_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_black_tudors_huguenots",
@@ -1945,7 +2229,9 @@ export default {
           },
           "target_stage": 1,
           "evidential_move": "Proves free Black Tudor workers held legal wages and voice at court",
-          "story_bridge": "Pairs directly with Stage 1’s portrait of John Blanke."
+          "story_bridge": "Pairs directly with Stage 1’s portrait of John Blanke.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l3_black_tudors_huguenots_sA.mp3",
+          "studio_voice_label": "John Blanke Asks Henry VIII for…"
         },
         {
           "id": "l3_kmb_src_b",
@@ -1968,7 +2254,9 @@ export default {
           },
           "target_stage": 3,
           "evidential_move": "Demonstrates economic pull factor behind royal invitation",
-          "story_bridge": "Directly anchors Stage 3’s account of Strangers’ Hall in Norwich."
+          "story_bridge": "Directly anchors Stage 3’s account of Strangers’ Hall in Norwich.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l3_black_tudors_huguenots_sB.mp3",
+          "studio_voice_label": "Elizabeth I’s Letters Patent for…"
         },
         {
           "id": "l3_kmb_src_c",
@@ -1991,7 +2279,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Documents the sudden 1685 political trigger behind Huguenot flight",
-          "story_bridge": "Visualises the push factor driving Stage 4’s story."
+          "story_bridge": "Visualises the push factor driving Stage 4’s story.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l3_black_tudors_huguenots_sC.mp3",
+          "studio_voice_label": "Revocation of the Edict of Nante…"
         },
         {
           "id": "l3_kmb_src_d",
@@ -2014,7 +2304,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Uses surviving street architecture as lasting proof of migrant impact",
-          "story_bridge": "Brings Stage 4’s Spitalfields silk story directly onto a real street."
+          "story_bridge": "Brings Stage 4’s Spitalfields silk story directly onto a real street.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l3_black_tudors_huguenots_sD.mp3",
+          "studio_voice_label": "Former Huguenot Weavers’ Houses…"
         },
         {
           "id": "l3_kmb_src_e",
@@ -2037,7 +2329,9 @@ export default {
           },
           "target_stage": 5,
           "evidential_move": "Explains why public sympathy helped pull Huguenots into England",
-          "story_bridge": "Connects Stage 4’s flight with Stage 5’s analysis of push and pull."
+          "story_bridge": "Connects Stage 4’s flight with Stage 5’s analysis of push and pull.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l3_black_tudors_huguenots_sE.mp3",
+          "studio_voice_label": "Protestant Print Showing Persecu…"
         }
       ],
       "comprehension": [
@@ -2254,38 +2548,108 @@ export default {
         }
       },
       "visual_story_sheet": {
-        "title": "Black Tudors, Strangers & Huguenots (1500–1700)",
+        "num": "03",
+        "slug": "ks3_migration_britain_l03_visual_story_sheet",
+        "ktBadge": "KS3 • Enquiry 3",
+        "datesBadge": "1500–1700",
+        "topicLabel": "Enquiry 3: Black Tudors, Strangers & Huguenots (1500–1700)",
+        "title": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?",
+        "spokenTitle": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?",
+        "thumbUrl": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
         "takeaway": "Global sea trade, religious persecution abroad, and England’s need for skilled weavers shaped early modern settlement.",
+        "bridges": [
+          "1560s Faith Wars",
+          "1565 Norwich",
+          "1685 Huguenots",
+          "Spitalfields Silk",
+          "Push & Pull"
+        ],
+        "vocab": [
+          [
+            "Petition",
+            "A polite written request asking a king, queen, or council to fix an unfair problem"
+          ],
+          [
+            "Strangers",
+            "The Tudor English nickname for Dutch and Walloon Protestant refugees settling in towns"
+          ],
+          [
+            "Huguenot",
+            "A French Protestant who faced persecution in Catholic France during the 1500s and 1600s"
+          ]
+        ],
         "cards": [
           {
-            "num": 1,
+            "badge": "Stage 1",
             "heading": "John Blanke (1511)",
+            "date": "1507–1592",
+            "img": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+            "stat": "1507–1592: 300+ Black Tudors",
             "html": "Free Black royal trumpeter who petitioned Henry VIII for double wages.",
-            "img": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg"
+            "spoken": "John Blanke (1511). Free Black royal trumpeter who petitioned Henry VIII for double wages.",
+            "connective": "1560s Faith Wars",
+            "paired_prose_hash": "0cf7cf11ee",
+            "prose_hash": "0cf7cf11ee"
           },
           {
-            "num": 2,
+            "badge": "Stage 2",
             "heading": "Strangers’ Hall",
+            "date": "1560s",
+            "img": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+            "stat": "1560s: Protestant Refugees",
             "html": "Elizabeth I welcomed Dutch and Walloon weavers to Norwich from 1565.",
-            "img": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg"
+            "spoken": "Strangers’ Hall. Elizabeth I welcomed Dutch and Walloon weavers to Norwich from 1565.",
+            "connective": "1565 Norwich",
+            "paired_prose_hash": "503b372151",
+            "prose_hash": "503b372151"
           },
           {
-            "num": 3,
+            "badge": "Stage 3",
             "heading": "1685 Edict Revoked",
+            "date": "1565",
+            "img": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
+            "stat": "1565: Norwich Strangers",
             "html": "Louis XIV ended safety for French Protestants, sparking mass flight.",
-            "img": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg"
+            "spoken": "1685 Edict Revoked. Louis XIV ended safety for French Protestants, sparking mass flight.",
+            "connective": "1685 Huguenots",
+            "paired_prose_hash": "52bcce6e42",
+            "prose_hash": "52bcce6e42"
           },
           {
-            "num": 4,
+            "badge": "Stage 4",
             "heading": "Fournier Street Lofts",
+            "date": "1685",
+            "img": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg",
+            "stat": "1685: 50,000 Huguenots",
             "html": "Tall Spitalfields windows lit Huguenot silk looms with daylight.",
-            "img": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg"
+            "spoken": "Fournier Street Lofts. Tall Spitalfields windows lit Huguenot silk looms with daylight.",
+            "connective": "Spitalfields Silk",
+            "paired_prose_hash": "85e555bc2f",
+            "prose_hash": "85e555bc2f"
           },
           {
-            "num": 5,
+            "badge": "Stage 5",
             "heading": "Spitalfields Silk",
+            "date": "1700",
+            "img": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+            "stat": "1700: Spitalfields Silk Wealth",
             "html": "Refugee craft turned London into a leading silk-weaving centre.",
-            "img": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg"
+            "spoken": "Spitalfields Silk. Refugee craft turned London into a leading silk-weaving centre.",
+            "connective": "Push & Pull",
+            "paired_prose_hash": "39a007e2e1",
+            "prose_hash": "39a007e2e1"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Push Met Royal Pull",
+            "date": "1500–1700",
+            "img": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+            "stat": "1500–1700 • Courts & Workshops",
+            "html": "Global sea trade, religious persecution abroad, and England’s need for skilled weavers shaped early modern settlement.",
+            "spoken": "Global sea trade, religious persecution abroad, and England’s need for skilled weavers shaped early modern settlement.",
+            "connective": "Soon Britain’s growing overseas empire brought new voices home."
           }
         ]
       },
@@ -2312,8 +2676,11 @@ export default {
             "Ignatius Sancho",
             "Aaron of Lincoln"
           ],
-          "answer": 1,
-          "explanation": "John Blanke played for both Henry VII and Henry VIII and petitioned for equal wages."
+          "answer": "John Blanke",
+          "explanation": "John Blanke played for both Henry VII and Henry VIII and petitioned for equal wages.",
+          "stage": 1,
+          "q": "Who was the free Black royal trumpeter pictured on the 1511 Tournament Roll?",
+          "a": "John Blanke"
         },
         {
           "question": "What did John Blanke ask Henry VIII for in his 1509 signed petition?",
@@ -2323,8 +2690,11 @@ export default {
             "A silk loom shop",
             "A royal longship"
           ],
-          "answer": 1,
-          "explanation": "He requested sixteen pence a day, matching another late trumpeter’s pay, and won."
+          "answer": "Higher daily wages",
+          "explanation": "He requested sixteen pence a day, matching another late trumpeter’s pay, and won.",
+          "stage": 1,
+          "q": "What did John Blanke ask Henry VIII for in his 1509 signed petition?",
+          "a": "Higher daily wages"
         },
         {
           "question": "What craft did Reasonable Blackman practise in Tudor Southwark?",
@@ -2334,8 +2704,11 @@ export default {
             "Ship steering",
             "Tax writing"
           ],
-          "answer": 0,
-          "explanation": "Reasonable Blackman was a free silk weaver living and raising his family in Southwark."
+          "answer": "Silk weaving",
+          "explanation": "Reasonable Blackman was a free silk weaver living and raising his family in Southwark.",
+          "stage": 1,
+          "q": "What craft did Reasonable Blackman practise in Tudor Southwark?",
+          "a": "Silk weaving"
         },
         {
           "question": "Roughly how many African people lived in Tudor England according to historians?",
@@ -2345,8 +2718,11 @@ export default {
             "About ten thousand",
             "Over one million"
           ],
-          "answer": 1,
-          "explanation": "Parish and court records trace more than three hundred Black Tudors across England."
+          "answer": "Over three hundred",
+          "explanation": "Parish and court records trace more than three hundred Black Tudors across England.",
+          "stage": 1,
+          "q": "Roughly how many African people lived in Tudor England according to historians?",
+          "a": "Over three hundred"
         },
         {
           "question": "What nickname did English towns give Dutch and Walloon Protestant refugees?",
@@ -2356,8 +2732,11 @@ export default {
             "The Navvies",
             "The Lascars"
           ],
-          "answer": 1,
-          "explanation": "Towns like Norwich, Sandwich, and Canterbury called these newcomers the Strangers."
+          "answer": "The Strangers",
+          "explanation": "Towns like Norwich, Sandwich, and Canterbury called these newcomers the Strangers.",
+          "stage": 3,
+          "q": "What nickname did English towns give Dutch and Walloon Protestant refugees?",
+          "a": "The Strangers"
         },
         {
           "question": "In what year did Queen Elizabeth I invite thirty Dutch master weavers to Norwich?",
@@ -2367,8 +2746,11 @@ export default {
             "1685",
             "1701"
           ],
-          "answer": 1,
-          "explanation": "Letters Patent of 1565 invited master weavers to rescue Norwich’s cloth trade."
+          "answer": "1565",
+          "explanation": "Letters Patent of 1565 invited master weavers to rescue Norwich’s cloth trade.",
+          "stage": 3,
+          "q": "In what year did Queen Elizabeth I invite thirty Dutch master weavers to Norwich?",
+          "a": "1565"
         },
         {
           "question": "What were the lighter, brighter cloths introduced by Dutch Strangers called?",
@@ -2378,19 +2760,25 @@ export default {
             "The Silk Banners",
             "The Royal Coats"
           ],
-          "answer": 0,
-          "explanation": "New Draperies fabrics like bays and says revived struggling English cloth towns."
+          "answer": "The New Draperies",
+          "explanation": "New Draperies fabrics like bays and says revived struggling English cloth towns.",
+          "stage": 3,
+          "q": "What were the lighter, brighter cloths introduced by Dutch Strangers called?",
+          "a": "The New Draperies"
         },
         {
           "question": "Which historic Norwich building recalls the Dutch and Walloon refugees?",
           "options": [
             "White Tower",
-            "Old Steelyard Dockyard",
+            "Strangers’ Hall",
             "Steelyard Base",
             "Ayahs’ Home"
           ],
-          "answer": 1,
-          "explanation": "Strangers’ Hall still stands in Norwich as a museum of local and newcomer history."
+          "answer": "Strangers’ Hall",
+          "explanation": "Strangers’ Hall still stands in Norwich as a museum of local and newcomer history.",
+          "stage": 3,
+          "q": "Which historic Norwich building recalls the Dutch and Walloon refugees?",
+          "a": "Strangers’ Hall"
         },
         {
           "question": "What was a Huguenot in early modern Europe?",
@@ -2400,8 +2788,11 @@ export default {
             "A Roman frontier soldier",
             "A Spanish prince"
           ],
-          "answer": 1,
-          "explanation": "Huguenots were French Protestants persecuted inside Catholic France."
+          "answer": "A French Protestant",
+          "explanation": "Huguenots were French Protestants persecuted inside Catholic France.",
+          "stage": 4,
+          "q": "What was a Huguenot in early modern Europe?",
+          "a": "A French Protestant"
         },
         {
           "question": "Which French king ended Protestant safety in 1685?",
@@ -2411,8 +2802,11 @@ export default {
             "Edward III",
             "Halfdan"
           ],
-          "answer": 0,
-          "explanation": "Louis XIV revoked the Edict of Nantes in 1685, sparking Huguenot flight."
+          "answer": "Louis XIV",
+          "explanation": "Louis XIV revoked the Edict of Nantes in 1685, sparking Huguenot flight.",
+          "stage": 4,
+          "q": "Which French king ended Protestant safety in 1685?",
+          "a": "Louis XIV"
         },
         {
           "question": "About how many French Huguenot refugees reached England after 1685?",
@@ -2422,8 +2816,11 @@ export default {
             "Fifty thousand",
             "Five hundred thousand"
           ],
-          "answer": 2,
-          "explanation": "Close to fifty thousand skilled French Protestants settled across Britain."
+          "answer": "Fifty thousand",
+          "explanation": "Close to fifty thousand skilled French Protestants settled across Britain.",
+          "stage": 4,
+          "q": "About how many French Huguenot refugees reached England after 1685?",
+          "a": "Fifty thousand"
         },
         {
           "question": "Which area east of London’s walls became famed for Huguenot silk weavers?",
@@ -2433,8 +2830,11 @@ export default {
             "Jorvik",
             "Arbeia"
           ],
-          "answer": 0,
-          "explanation": "Huguenots turned Spitalfields into Britain’s busiest fine silk-weaving district."
+          "answer": "Spitalfields",
+          "explanation": "Huguenots turned Spitalfields into Britain’s busiest fine silk-weaving district.",
+          "stage": 4,
+          "q": "Which area east of London’s walls became famed for Huguenot silk weavers?",
+          "a": "Spitalfields"
         },
         {
           "question": "Why do Fournier Street houses have long rows of top-floor windows?",
@@ -2444,8 +2844,11 @@ export default {
             "To spot river ships",
             "To dry sheep wool"
           ],
-          "answer": 1,
-          "explanation": "Top-floor attic windows poured bright daylight onto delicate silk weaving frames."
+          "answer": "To light silk looms",
+          "explanation": "Top-floor attic windows poured bright daylight onto delicate silk weaving frames.",
+          "stage": 4,
+          "q": "Why do Fournier Street houses have long rows of top-floor windows?",
+          "a": "To light silk looms"
         },
         {
           "question": "What legal paper allowed a foreign-born settler to live and work in England?",
@@ -2455,8 +2858,11 @@ export default {
             "A monk chronicle",
             "A wool licence"
           ],
-          "answer": 0,
-          "explanation": "Denizen papers granted key residency and trading rights to newcomers."
+          "answer": "A denizen grant",
+          "explanation": "Denizen papers granted key residency and trading rights to newcomers.",
+          "stage": 5,
+          "q": "What legal paper allowed a foreign-born settler to live and work in England?",
+          "a": "A denizen grant"
         },
         {
           "question": "Which word describes being pushed to flee home by danger or persecution?",
@@ -2466,8 +2872,11 @@ export default {
             "Apprentice",
             "Garrison"
           ],
-          "answer": 1,
-          "explanation": "Refugees leave home searching for safety from war, violence, or religious bans."
+          "answer": "Refugee",
+          "explanation": "Refugees leave home searching for safety from war, violence, or religious bans.",
+          "stage": 2,
+          "q": "Which word describes being pushed to flee home by danger or persecution?",
+          "a": "Refugee"
         },
         {
           "question": "Why were many English crowds warmer towards Huguenots than earlier groups?",
@@ -2477,8 +2886,11 @@ export default {
             "Lower sheep taxes",
             "Cheaper oak ships"
           ],
-          "answer": 0,
-          "explanation": "Many English Protestants sympathised deeply with fellow Protestants fleeing France."
+          "answer": "Shared Protestant faith",
+          "explanation": "Many English Protestants sympathised deeply with fellow Protestants fleeing France.",
+          "stage": 2,
+          "q": "Why were many English crowds warmer towards Huguenots than earlier groups?",
+          "a": "Shared Protestant faith"
         },
         {
           "question": "Besides silk weaving, name another skilled craft Huguenots boosted in Britain.",
@@ -2488,8 +2900,11 @@ export default {
             "Rail track digging",
             "Steam ship making"
           ],
-          "answer": 0,
-          "explanation": "Huguenots also raised quality in silversmithing, clockmaking, and bookbinding."
+          "answer": "Silversmith work",
+          "explanation": "Huguenots also raised quality in silversmithing, clockmaking, and bookbinding.",
+          "stage": 4,
+          "q": "Besides silk weaving, name another skilled craft Huguenots boosted in Britain.",
+          "a": "Silversmith work"
         },
         {
           "question": "What does a push factor mean in migration history?",
@@ -2499,8 +2914,11 @@ export default {
             "Warm weather abroad",
             "A royal town invite"
           ],
-          "answer": 0,
-          "explanation": "Push factors like war or bans drive people away from their homeland."
+          "answer": "Danger forcing people out",
+          "explanation": "Push factors like war or bans drive people away from their homeland.",
+          "stage": 5,
+          "q": "What does a push factor mean in migration history?",
+          "a": "Danger forcing people out"
         },
         {
           "question": "Which city was NOT a major Tudor centre for Dutch and Walloon Strangers?",
@@ -2510,8 +2928,11 @@ export default {
             "Canterbury",
             "Liverpool"
           ],
-          "answer": 3,
-          "explanation": "Liverpool grew later as a major Atlantic and Irish Sea port in the 1700s–1800s."
+          "answer": "Liverpool",
+          "explanation": "Liverpool grew later as a major Atlantic and Irish Sea port in the 1700s–1800s.",
+          "stage": 2,
+          "q": "Which city was NOT a major Tudor centre for Dutch and Walloon Strangers?",
+          "a": "Liverpool"
         },
         {
           "question": "Why did royal need still pull newcomers into early modern Britain?",
@@ -2521,10 +2942,15 @@ export default {
             "France demanded peace",
             "Ships stopped sailing"
           ],
-          "answer": 0,
-          "explanation": "From Norwich cloth to Spitalfields silk, newcomers grew taxes, jobs, and trade."
+          "answer": "Skilled crafts built wealth",
+          "explanation": "From Norwich cloth to Spitalfields silk, newcomers grew taxes, jobs, and trade.",
+          "stage": 5,
+          "q": "Why did royal need still pull newcomers into early modern Britain?",
+          "a": "Skilled crafts built wealth"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/ks3_migration_britain/l3_black_tudors_huguenots_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_georgian_empire_ayahs_lascars",
@@ -2840,7 +3266,9 @@ export default {
           },
           "target_stage": 1,
           "evidential_move": "Shows how African writers reshaped British public opinion directly",
-          "story_bridge": "Pairs with Stage 1’s portrait of Equiano’s 1789 narrative."
+          "story_bridge": "Pairs with Stage 1’s portrait of Equiano’s 1789 narrative.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_sA.mp3",
+          "studio_voice_label": "Olaudah Equiano Appeals to Reade…"
         },
         {
           "id": "l4_kmb_src_b",
@@ -2863,7 +3291,9 @@ export default {
           },
           "target_stage": 2,
           "evidential_move": "Demonstrates lasting cultural reach of Black Georgian literature",
-          "story_bridge": "Reinforces Stage 2’s account of Sancho’s shop and voting life."
+          "story_bridge": "Reinforces Stage 2’s account of Sancho’s shop and voting life.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_sB.mp3",
+          "studio_voice_label": "Letters of the Late Ignatius San…"
         },
         {
           "id": "l4_kmb_src_c",
@@ -2886,7 +3316,9 @@ export default {
           },
           "target_stage": 3,
           "evidential_move": "Tests careful legal reading vs common classroom myths",
-          "story_bridge": "Directly backs Stage 3’s balanced account of 1772."
+          "story_bridge": "Directly backs Stage 3’s balanced account of 1772.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_sC.mp3",
+          "studio_voice_label": "Lord Mansfield on Somerset v Ste…"
         },
         {
           "id": "l4_kmb_src_d",
@@ -2909,7 +3341,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Models interrogating colonial-era framing of Asian women workers",
-          "story_bridge": "Deepens Stage 4’s account of Hackney’s Ayahs’ Home."
+          "story_bridge": "Deepens Stage 4’s account of Hackney’s Ayahs’ Home.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_sD.mp3",
+          "studio_voice_label": "Group of Ayahs at the Hackney Hostel"
         },
         {
           "id": "l4_kmb_src_e",
@@ -2932,7 +3366,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Documents unequal living conditions facing Asian sailors in London",
-          "story_bridge": "Supports Stage 4–5’s contrast between empire wealth and dockside hardship."
+          "story_bridge": "Supports Stage 4–5’s contrast between empire wealth and dockside hardship.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_sE.mp3",
+          "studio_voice_label": "Inquiry on Lascar Sailors in Lon…"
         }
       ],
       "comprehension": [
@@ -3157,38 +3593,108 @@ export default {
         }
       },
       "visual_story_sheet": {
-        "title": "Black Georgians, Ayahs & Lascars (1700–1850)",
+        "num": "04",
+        "slug": "ks3_migration_britain_l04_visual_story_sheet",
+        "ktBadge": "KS3 • Enquiry 4",
+        "datesBadge": "1700–1850",
+        "topicLabel": "Enquiry 4: Black Georgians, Ayahs & Lascars (1700–1850)",
+        "title": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?",
+        "spokenTitle": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?",
+        "thumbUrl": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
         "takeaway": "Global empire brought African writers, voters, South Asian sailors, and nannies straight into Britain’s ports and freedom debates.",
+        "bridges": [
+          "1774 Ballot",
+          "1772 Courtroom",
+          "Bengal Docks",
+          "Ayahs’ Home",
+          "Empire at Home"
+        ],
+        "vocab": [
+          [
+            "Abolitionist",
+            "A person who campaigned to end the slave trade and set enslaved people free"
+          ],
+          [
+            "Ayah",
+            "A South Asian nanny or maid hired to care for British families travelling from India"
+          ],
+          [
+            "Lascar",
+            "An Asian or East African sailor working on British merchant ships across global seas"
+          ]
+        ],
         "cards": [
           {
-            "num": 1,
+            "badge": "Stage 1",
             "heading": "East India House",
+            "date": "1789",
+            "img": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+            "stat": "1789: Equiano’s Narrative",
             "html": "London headquarters directing ships manned by Lascar crews from Bengal.",
-            "img": "/images/migrants_britain/l05_b3_east_india_house_london.jpg"
+            "spoken": "East India House. London headquarters directing ships manned by Lascar crews from Bengal.",
+            "connective": "1774 Ballot",
+            "paired_prose_hash": "5203cd0f1b",
+            "prose_hash": "5203cd0f1b"
           },
           {
-            "num": 2,
+            "badge": "Stage 2",
             "heading": "Olaudah Equiano (1789)",
+            "date": "1774",
+            "img": "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
+            "stat": "1774: Sancho Casts Ballot",
             "html": "Freed sailor whose bestselling book boosted the fight against slavery.",
-            "img": "/images/migrants_britain/ki_olaudah_equiano_1789.jpg"
+            "spoken": "Olaudah Equiano (1789). Freed sailor whose bestselling book boosted the fight against slavery.",
+            "connective": "1772 Courtroom",
+            "paired_prose_hash": "b1eacbdaeb",
+            "prose_hash": "b1eacbdaeb"
           },
           {
-            "num": 3,
+            "badge": "Stage 3",
             "heading": "Ignatius Sancho (1774)",
+            "date": "1772",
+            "img": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
+            "stat": "1772: Somerset Court Ruling",
             "html": "Westminster grocer, musician, writer, and Britain’s first known Black voter.",
-            "img": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg"
+            "spoken": "Ignatius Sancho (1774). Westminster grocer, musician, writer, and Britain’s first known Black voter.",
+            "connective": "Bengal Docks",
+            "paired_prose_hash": "4356279494",
+            "prose_hash": "4356279494"
           },
           {
-            "num": 4,
+            "badge": "Stage 4",
             "heading": "Sancho’s Letters (1784)",
+            "date": "1814+",
+            "img": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+            "stat": "1814+: Lascars & Ayahs",
             "html": "Printed editions stayed popular across Britain and Ireland after 1782.",
-            "img": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg"
+            "spoken": "Sancho’s Letters (1784). Printed editions stayed popular across Britain and Ireland after 1782.",
+            "connective": "Ayahs’ Home",
+            "paired_prose_hash": "4d8cb908de",
+            "prose_hash": "4d8cb908de"
           },
           {
-            "num": 5,
+            "badge": "Stage 5",
             "heading": "Ayahs’ Home, Hackney",
+            "date": "Pre-1850",
+            "img": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg",
+            "stat": "Pre-1850: Rights Challenged",
             "html": "Shelter aiding stranded South Asian and Chinese nannies in east London.",
-            "img": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg"
+            "spoken": "Ayahs’ Home, Hackney. Shelter aiding stranded South Asian and Chinese nannies in east London.",
+            "connective": "Empire at Home",
+            "paired_prose_hash": "2df9f0b249",
+            "prose_hash": "2df9f0b249"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Empire Shaped British Law",
+            "date": "1700–1850",
+            "img": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+            "stat": "1700–1850 • Books, Votes & Courts",
+            "html": "Global empire brought African writers, voters, South Asian sailors, and nannies straight into Britain’s ports and freedom debates.",
+            "spoken": "Global empire brought African writers, voters, South Asian sailors, and nannies straight into Britain’s ports and freedom debates.",
+            "connective": "From 1845, mass famine and persecution tested open ports."
           }
         ]
       },
@@ -3215,19 +3721,25 @@ export default {
             "Over two million",
             "About five hundred"
           ],
-          "answer": 0,
-          "explanation": "Historians estimate around ten thousand Black residents lived in Georgian port cities."
+          "answer": "About ten thousand",
+          "explanation": "Historians estimate around ten thousand Black residents lived in Georgian port cities.",
+          "stage": 1,
+          "q": "Roughly how many Black people lived in Georgian London, Bristol, and Liverpool by 1770?",
+          "a": "About ten thousand"
         },
         {
           "question": "How did Olaudah Equiano gain his freedom from slavery?",
           "options": [
-            "He bought it himself",
             "He won a royal title",
+            "He bought it himself",
             "He escaped to York",
             "He joined a guild"
           ],
-          "answer": 0,
-          "explanation": "Through careful trading at sea, Equiano saved enough money to buy his own freedom."
+          "answer": "He bought it himself",
+          "explanation": "Through careful trading at sea, Equiano saved enough money to buy his own freedom.",
+          "stage": 1,
+          "q": "How did Olaudah Equiano gain his freedom from slavery?",
+          "a": "He bought it himself"
         },
         {
           "question": "In what year did Equiano publish his bestselling London narrative?",
@@ -3237,19 +3749,25 @@ export default {
             "1789",
             "1814"
           ],
-          "answer": 2,
-          "explanation": "Equiano’s book appeared in 1789 and won huge support for the abolition campaign."
+          "answer": "1789",
+          "explanation": "Equiano’s book appeared in 1789 and won huge support for the abolition campaign.",
+          "stage": 1,
+          "q": "In what year did Equiano publish his bestselling London narrative?",
+          "a": "1789"
         },
         {
           "question": "Which law did Equiano’s campaigning help push Britain to pass in 1807?",
           "options": [
-            "Banning the slave trade",
             "Closing the Steelyard",
             "Passing a strict border act",
-            "Ending Norwich weaving"
+            "Ending Norwich weaving",
+            "Banning the slave trade"
           ],
-          "answer": 0,
-          "explanation": "Britain abolished the transatlantic slave trade in 1807, though colony slavery lasted longer."
+          "answer": "Banning the slave trade",
+          "explanation": "Britain abolished the transatlantic slave trade in 1807, though colony slavery lasted longer.",
+          "stage": 1,
+          "q": "Which law did Equiano’s campaigning help push Britain to pass in 1807?",
+          "a": "Banning the slave trade"
         },
         {
           "question": "What shop did Ignatius Sancho run in Westminster?",
@@ -3259,41 +3777,53 @@ export default {
             "A wool barn",
             "A dock inn"
           ],
-          "answer": 0,
-          "explanation": "Sancho ran a grocery shop in Westminster, selling tea, sugar, and tobacco."
+          "answer": "A grocery shop",
+          "explanation": "Sancho ran a grocery shop in Westminster, selling tea, sugar, and tobacco.",
+          "stage": 2,
+          "q": "What shop did Ignatius Sancho run in Westminster?",
+          "a": "A grocery shop"
         },
         {
           "question": "Why was Ignatius Sancho able to vote in the 1774 general election?",
           "options": [
-            "He rented his shop",
             "He led an army troop",
+            "He rented his shop",
             "He served as judge",
             "He owned a longship"
           ],
-          "answer": 0,
-          "explanation": "Renting his own London property qualified him to cast a ballot in 1774."
+          "answer": "He rented his shop",
+          "explanation": "Renting his own London property qualified him to cast a ballot in 1774.",
+          "stage": 2,
+          "q": "Why was Ignatius Sancho able to vote in the 1774 general election?",
+          "a": "He rented his shop"
         },
         {
           "question": "Which famous British artist painted Ignatius Sancho’s portrait?",
           "options": [
             "Hans Holbein",
-            "Sir Godfrey Kneller",
             "William Hogarth",
+            "Thomas Gainsborough",
             "Jan Luyken"
           ],
-          "answer": 1,
-          "explanation": "Thomas Gainsborough painted Sancho’s portrait in 1768, later engraved for his book."
+          "answer": "Thomas Gainsborough",
+          "explanation": "Thomas Gainsborough painted Sancho’s portrait in 1768, later engraved for his book.",
+          "stage": 2,
+          "q": "Which famous British artist painted Ignatius Sancho’s portrait?",
+          "a": "Thomas Gainsborough"
         },
         {
           "question": "In what year did Lord Mansfield rule on the James Somerset case?",
           "options": [
             "1745",
-            "1772",
             "1789",
-            "1833"
+            "1833",
+            "1772"
           ],
-          "answer": 1,
-          "explanation": "The famous Somerset v Stewart ruling took place in London in June 1772."
+          "answer": "1772",
+          "explanation": "The famous Somerset v Stewart ruling took place in London in June 1772.",
+          "stage": 3,
+          "q": "In what year did Lord Mansfield rule on the James Somerset case?",
+          "a": "1772"
         },
         {
           "question": "What did the 1772 Somerset court ruling actually stop?",
@@ -3303,85 +3833,109 @@ export default {
             "Wool taxes in Norwich",
             "French boats docking"
           ],
-          "answer": 0,
-          "explanation": "Mansfield barred masters from dragging Somerset back to Jamaica by force."
+          "answer": "Forced removal from England",
+          "explanation": "Mansfield barred masters from dragging Somerset back to Jamaica by force.",
+          "stage": 3,
+          "q": "What did the 1772 Somerset court ruling actually stop?",
+          "a": "Forced removal from England"
         },
         {
           "question": "In what year did Britain pass the Slavery Abolition Act ending colony slavery?",
           "options": [
             "1772",
-            "1807",
             "1833",
+            "1807",
             "1905"
           ],
-          "answer": 2,
-          "explanation": "Parliament abolished slavery across most British colonies in 1833."
+          "answer": "1833",
+          "explanation": "Parliament abolished slavery across most British colonies in 1833.",
+          "stage": 5,
+          "q": "In what year did Britain pass the Slavery Abolition Act ending colony slavery?",
+          "a": "1833"
         },
         {
           "question": "Which giant firm ran merchant ships between Bengal and London Docks?",
           "options": [
             "The Baltic Hanseatic League",
-            "The East India Company",
             "The Royal Mint",
+            "The East India Company",
             "The Norwich Guild"
           ],
-          "answer": 1,
-          "explanation": "The East India Company controlled British trade with India and hired Asian crews."
+          "answer": "The East India Company",
+          "explanation": "The East India Company controlled British trade with India and hired Asian crews.",
+          "stage": 4,
+          "q": "Which giant firm ran merchant ships between Bengal and London Docks?",
+          "a": "The East India Company"
         },
         {
           "question": "Who were the Lascars in Georgian and Victorian Britain?",
           "options": [
             "French refugee silk makers",
-            "Asian merchant sailors",
             "Irish rail diggers",
-            "Dutch wool weavers"
+            "Dutch wool weavers",
+            "Asian merchant sailors"
           ],
-          "answer": 1,
-          "explanation": "Lascar crews came from South Asia and East Africa to work British trading ships."
+          "answer": "Asian merchant sailors",
+          "explanation": "Lascar crews came from South Asia and East Africa to work British trading ships.",
+          "stage": 4,
+          "q": "Who were the Lascars in Georgian and Victorian Britain?",
+          "a": "Asian merchant sailors"
         },
         {
           "question": "Who were the Ayahs who travelled to London from India?",
           "options": [
+            "Trained children’s nannies",
             "Army officers",
-            "Senior army officers",
             "Court trumpeters",
             "Silver printers"
           ],
-          "answer": 1,
-          "explanation": "Ayahs were trained South Asian nannies hired by returning British families."
+          "answer": "Trained children’s nannies",
+          "explanation": "Ayahs were trained South Asian nannies hired by returning British families.",
+          "stage": 4,
+          "q": "Who were the Ayahs who travelled to London from India?",
+          "a": "Trained children’s nannies"
         },
         {
           "question": "Which London district opened a shelter known as the Ayahs’ Home?",
           "options": [
-            "Hackney",
             "Norwich",
+            "Hackney",
             "Westminster",
             "Bristol"
           ],
-          "answer": 0,
-          "explanation": "Hackney in east London housed stranded ayahs waiting for return ship passages."
+          "answer": "Hackney",
+          "explanation": "Hackney in east London housed stranded ayahs waiting for return ship passages.",
+          "stage": 4,
+          "q": "Which London district opened a shelter known as the Ayahs’ Home?",
+          "a": "Hackney"
         },
         {
           "question": "Before 1869, which route did East India Company ships sail from Bengal to London?",
           "options": [
-            "Around southern Africa",
             "Across northern Russia",
             "Straight over Spain",
+            "Around southern Africa",
             "Through the Irish Sea"
           ],
-          "answer": 0,
-          "explanation": "Before the Suez Canal opened in 1869, ships sailed around the Cape of Good Hope."
+          "answer": "Around southern Africa",
+          "explanation": "Before the Suez Canal opened in 1869, ships sailed around the Cape of Good Hope.",
+          "stage": 4,
+          "q": "Before 1869, which route did East India Company ships sail from Bengal to London?",
+          "a": "Around southern Africa"
         },
         {
           "question": "What did Parliament’s 1814 inquiry find about Lascar sailors in London?",
           "options": [
-            "Many lacked warm clothes",
             "All received free brick homes",
             "All earned double pay",
-            "None worked on ships"
+            "None worked on ships",
+            "Many lacked warm clothes"
           ],
-          "answer": 0,
-          "explanation": "The 1814 committee reported Lascars stuck ashore without warm coats or proper beds."
+          "answer": "Many lacked warm clothes",
+          "explanation": "The 1814 committee reported Lascars stuck ashore without warm coats or proper beds.",
+          "stage": 4,
+          "q": "What did Parliament’s 1814 inquiry find about Lascar sailors in London?",
+          "a": "Many lacked warm clothes"
         },
         {
           "question": "Why must historians question the caption calling adult ayahs “daughters of India”?",
@@ -3391,43 +3945,57 @@ export default {
             "Photographs were illegal",
             "India had no ships"
           ],
-          "answer": 0,
-          "explanation": "Charity captions spoke in a patronising tone rather than letting adult workers speak."
+          "answer": "Charity framing sounded childish",
+          "explanation": "Charity captions spoke in a patronising tone rather than letting adult workers speak.",
+          "stage": 5,
+          "q": "Why must historians question the caption calling adult ayahs “daughters of India”?",
+          "a": "Charity framing sounded childish"
         },
         {
           "question": "Which word describes someone campaigning to end the slave trade?",
           "options": [
-            "Abolitionist",
             "Moneylender",
+            "Abolitionist",
             "Auxiliary",
             "Refugee"
           ],
-          "answer": 0,
-          "explanation": "Abolitionists campaigned in books, speeches, and Parliament against slavery."
+          "answer": "Abolitionist",
+          "explanation": "Abolitionists campaigned in books, speeches, and Parliament against slavery.",
+          "stage": 3,
+          "q": "Which word describes someone campaigning to end the slave trade?",
+          "a": "Abolitionist"
         },
         {
           "question": "What proves Sancho’s letters stayed popular after his death?",
           "options": [
-            "Repeated printed editions",
             "One hidden court note",
             "A wooden fort map",
+            "Repeated printed editions",
             "A parliamentary ban"
           ],
-          "answer": 0,
-          "explanation": "Over 1,200 buyers backed the first print and a third edition appeared by 1784."
+          "answer": "Repeated printed editions",
+          "explanation": "Over 1,200 buyers backed the first print and a third edition appeared by 1784.",
+          "stage": 2,
+          "q": "What proves Sancho’s letters stayed popular after his death?",
+          "a": "Repeated printed editions"
         },
         {
           "question": "What main lesson does this period teach about Britain’s empire?",
           "options": [
-            "Empire workers lived here too",
             "Britain had zero trade links",
             "Only Europeans sailed ships",
-            "Slavery ended in 1772"
+            "Slavery ended in 1772",
+            "Empire workers lived here too"
           ],
-          "answer": 0,
-          "explanation": "Empire shaped everyday streets, docks, books, and courts right inside Britain."
+          "answer": "Empire workers lived here too",
+          "explanation": "Empire shaped everyday streets, docks, books, and courts right inside Britain.",
+          "stage": 5,
+          "q": "What main lesson does this period teach about Britain’s empire?",
+          "a": "Empire workers lived here too"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_irish_east_end_jewish",
@@ -3659,7 +4227,9 @@ export default {
           },
           "target_stage": 1,
           "evidential_move": "Connects Irish arrival to Victorian port expansion",
-          "story_bridge": "Sets the visual scene for Stage 1’s 1847 Liverpool landing."
+          "story_bridge": "Sets the visual scene for Stage 1’s 1847 Liverpool landing.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l5_irish_east_end_jewish_sA.mp3",
+          "studio_voice_label": "Vessels Entering Newly Opened Al…"
         },
         {
           "id": "l5_kmb_src_b",
@@ -3682,7 +4252,9 @@ export default {
           },
           "target_stage": 1,
           "evidential_move": "Reveals mixed compassion and strain inside Victorian Liverpool",
-          "story_bridge": "Pairs with Stage 1 to avoid reducing Victorian responses to pure hatred."
+          "story_bridge": "Pairs with Stage 1 to avoid reducing Victorian responses to pure hatred.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l5_irish_east_end_jewish_sB.mp3",
+          "studio_voice_label": "Liverpool Magistrate Edward Rush…"
         },
         {
           "id": "l5_kmb_src_c",
@@ -3705,7 +4277,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Critiques press caricatures as evidence of Victorian attitudes",
-          "story_bridge": "Directly backs Stage 4’s contrast between real culture and press jokes."
+          "story_bridge": "Directly backs Stage 4’s contrast between real culture and press jokes.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l5_irish_east_end_jewish_sC.mp3",
+          "studio_voice_label": "Phil May’s “Petticoat Lane” in P…"
         },
         {
           "id": "l5_kmb_src_d",
@@ -3728,7 +4302,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Restores dignity and hope of migrant parents in Whitechapel",
-          "story_bridge": "Pairs directly with Source C and Stage 4’s Brune Street soup kitchen."
+          "story_bridge": "Pairs directly with Source C and Stage 4’s Brune Street soup kitchen.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l5_irish_east_end_jewish_sD.mp3",
+          "studio_voice_label": "Israel Zangwill (1892)"
         },
         {
           "id": "l5_kmb_src_e",
@@ -3751,7 +4327,9 @@ export default {
           },
           "target_stage": 5,
           "evidential_move": "Balances new border control against preserved asylum principle",
-          "story_bridge": "Directly anchors Stage 5’s turning point in 1905."
+          "story_bridge": "Directly anchors Stage 5’s turning point in 1905.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l5_irish_east_end_jewish_sE.mp3",
+          "studio_voice_label": "Key Rules of the 1905 Aliens Act"
         }
       ],
       "comprehension": [
@@ -3972,38 +4550,108 @@ export default {
         }
       },
       "visual_story_sheet": {
-        "title": "Irish Famine, East End Jews & 1905 (1845–1905)",
+        "num": "05",
+        "slug": "ks3_migration_britain_l05_visual_story_sheet",
+        "ktBadge": "KS3 • Enquiry 5",
+        "datesBadge": "1845–1905",
+        "topicLabel": "Enquiry 5: Irish Famine, East End Jews & 1905 (1845–1905)",
+        "title": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?",
+        "spokenTitle": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?",
+        "thumbUrl": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
         "takeaway": "Press backlash led to 1905 border checks, yet migrant work, community help, and the asylum promise kept refuge alive.",
+        "bridges": [
+          "Navvy Gangs",
+          "1881 Pogroms",
+          "Whitechapel",
+          "Press Backlash",
+          "1905 Aliens Act"
+        ],
+        "vocab": [
+          [
+            "Famine",
+            "A terrible shortage of food across a wide area causing hunger and mass deaths"
+          ],
+          [
+            "Navvy",
+            "A tough labourer who dug canals, tunnels, and railway tracks across Victorian Britain"
+          ],
+          [
+            "Pogrom",
+            "An organised violent mob attack aimed at driving out or harming Jewish people"
+          ]
+        ],
         "cards": [
           {
-            "num": 1,
+            "badge": "Stage 1",
             "heading": "Great Famine (1847)",
+            "date": "1847",
+            "img": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+            "stat": "1847: 300,000 at Liverpool",
             "html": "Potato blight drove starving Irish families across the Irish Sea to Liverpool.",
-            "img": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg"
+            "spoken": "Great Famine (1847). Potato blight drove starving Irish families across the Irish Sea to Liverpool.",
+            "connective": "Navvy Gangs",
+            "paired_prose_hash": "556858c32e",
+            "prose_hash": "556858c32e"
           },
           {
-            "num": 2,
+            "badge": "Stage 2",
             "heading": "Albert Dock Gateway",
+            "date": "1850s",
+            "img": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+            "stat": "1850s: Irish Navvies & Mills",
             "html": "Liverpool boomed as both a global port and landing quay for arrivals.",
-            "img": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg"
+            "spoken": "Albert Dock Gateway. Liverpool boomed as both a global port and landing quay for arrivals.",
+            "connective": "1881 Pogroms",
+            "paired_prose_hash": "8355fd458b",
+            "prose_hash": "8355fd458b"
           },
           {
-            "num": 3,
+            "badge": "Stage 3",
             "heading": "Railway Navvies",
+            "date": "1881+",
+            "img": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
+            "stat": "1881+: 120,000 Jewish Refugees",
             "html": "Irish labourers dug deep tracks, tunnels, and docks across Victorian Britain.",
-            "img": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg"
+            "spoken": "Railway Navvies. Irish labourers dug deep tracks, tunnels, and docks across Victorian Britain.",
+            "connective": "Whitechapel",
+            "paired_prose_hash": "4919b65a3d",
+            "prose_hash": "4919b65a3d"
           },
           {
-            "num": 4,
+            "badge": "Stage 4",
             "heading": "Brune St Soup Kitchen",
+            "date": "1892–1902",
+            "img": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
+            "stat": "1892–1902: Brune St & Zangwill",
             "html": "Older Jewish families opened free kitchens helping 1881+ refugees survive.",
-            "img": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg"
+            "spoken": "Brune St Soup Kitchen. Older Jewish families opened free kitchens helping 1881+ refugees survive.",
+            "connective": "Press Backlash",
+            "paired_prose_hash": "bd224238a0",
+            "prose_hash": "bd224238a0"
           },
           {
-            "num": 5,
+            "badge": "Stage 5",
             "heading": "Punch Caricature (1897)",
+            "date": "1905",
+            "img": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg",
+            "stat": "1905: Aliens Act & Asylum",
             "html": "Exaggerated market cartoons expose Victorian prejudice against newcomers.",
-            "img": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg"
+            "spoken": "Punch Caricature (1897). Exaggerated market cartoons expose Victorian prejudice against newcomers.",
+            "connective": "1905 Aliens Act",
+            "paired_prose_hash": "1652298ab1",
+            "prose_hash": "1652298ab1"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Narrower Door, Refuge Kept",
+            "date": "1845–1905",
+            "img": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+            "stat": "1845–1905 • Checks & Asylum",
+            "html": "Press backlash led to 1905 border checks, yet migrant work, community help, and the asylum promise kept refuge alive.",
+            "spoken": "Press backlash led to 1905 border checks, yet migrant work, community help, and the asylum promise kept refuge alive.",
+            "connective": "Finally, historians weigh two thousand years of welcome and hostility."
           }
         ]
       },
@@ -4025,13 +4673,16 @@ export default {
         {
           "question": "What crop failure triggered the Great Famine in Ireland from 1845?",
           "options": [
-            "Potato blight",
             "Wheat rust",
+            "Potato blight",
             "Rice flood",
             "Wool rot"
           ],
-          "answer": 0,
-          "explanation": "Potato blight destroyed the main food crop of millions of poor Irish families."
+          "answer": "Potato blight",
+          "explanation": "Potato blight destroyed the main food crop of millions of poor Irish families.",
+          "stage": 1,
+          "q": "What crop failure triggered the Great Famine in Ireland from 1845?",
+          "a": "Potato blight"
         },
         {
           "question": "Roughly how many Irish arrivals landed at Liverpool docks in 1847 alone?",
@@ -4041,19 +4692,25 @@ export default {
             "Over 300,000",
             "Over 3 million"
           ],
-          "answer": 2,
-          "explanation": "Liverpool bore the sharpest shock, receiving around 300,000 arrivals in 1847."
+          "answer": "Over 300,000",
+          "explanation": "Liverpool bore the sharpest shock, receiving around 300,000 arrivals in 1847.",
+          "stage": 1,
+          "q": "Roughly how many Irish arrivals landed at Liverpool docks in 1847 alone?",
+          "a": "Over 300,000"
         },
         {
           "question": "What legal status did Ireland hold during the 1845–1852 Famine?",
           "options": [
-            "Part of the UK",
             "A French colony",
             "A Viking kingdom",
-            "An Asian empire"
+            "An Asian empire",
+            "Part of the UK"
           ],
-          "answer": 0,
-          "explanation": "Ireland had been united legally with Great Britain since 1801."
+          "answer": "Part of the UK",
+          "explanation": "Ireland had been united legally with Great Britain since 1801.",
+          "stage": 1,
+          "q": "What legal status did Ireland hold during the 1845–1852 Famine?",
+          "a": "Part of the UK"
         },
         {
           "question": "What tough job was an Irish navvy famous for in Victorian Britain?",
@@ -4063,41 +4720,53 @@ export default {
             "Painting oil portraits",
             "Printing royal maps"
           ],
-          "answer": 0,
-          "explanation": "Navvies dug canals, deep railway cuttings, tunnels, and city docks across Britain."
+          "answer": "Digging railway tracks",
+          "explanation": "Navvies dug canals, deep railway cuttings, tunnels, and city docks across Britain.",
+          "stage": 2,
+          "q": "What tough job was an Irish navvy famous for in Victorian Britain?",
+          "a": "Digging railway tracks"
         },
         {
           "question": "Who wrote to London in 1847 saying humanity forbade shutting Liverpool’s door?",
           "options": [
-            "Edward Rushton",
             "Israel Zangwill",
+            "Edward Rushton",
             "John Blanke",
             "Lord Mansfield"
           ],
-          "answer": 0,
-          "explanation": "Liverpool magistrate Edward Rushton balanced worry about cost with human sympathy."
+          "answer": "Edward Rushton",
+          "explanation": "Liverpool magistrate Edward Rushton balanced worry about cost with human sympathy.",
+          "stage": 1,
+          "q": "Who wrote to London in 1847 saying humanity forbade shutting Liverpool’s door?",
+          "a": "Edward Rushton"
         },
         {
           "question": "What pushed over 120,000 Jewish refugees westward from 1881?",
           "options": [
-            "Violent Russian pogroms",
             "Spanish silk wars",
             "Scottish wool taxes",
+            "Violent Russian pogroms",
             "Irish potato blight"
           ],
-          "answer": 0,
-          "explanation": "Organised violent mob attacks called pogroms swept towns across the Russian Empire."
+          "answer": "Violent Russian pogroms",
+          "explanation": "Organised violent mob attacks called pogroms swept towns across the Russian Empire.",
+          "stage": 3,
+          "q": "What pushed over 120,000 Jewish refugees westward from 1881?",
+          "a": "Violent Russian pogroms"
         },
         {
           "question": "Which East End London district became the main home for 1881+ Jewish arrivals?",
           "options": [
-            "Whitechapel",
             "Westminster",
             "Norwich",
-            "Sandwich"
+            "Sandwich",
+            "Whitechapel"
           ],
-          "answer": 0,
-          "explanation": "Whitechapel and Spitalfields housed bustling Jewish tailors, schools, and markets."
+          "answer": "Whitechapel",
+          "explanation": "Whitechapel and Spitalfields housed bustling Jewish tailors, schools, and markets.",
+          "stage": 3,
+          "q": "Which East End London district became the main home for 1881+ Jewish arrivals?",
+          "a": "Whitechapel"
         },
         {
           "question": "What was a sweatshop in Victorian East End London?",
@@ -4107,41 +4776,53 @@ export default {
             "A steam ship deck",
             "A warm public bath"
           ],
-          "answer": 0,
-          "explanation": "Workers stitched garments in cramped rooms for long hours and very low pay."
+          "answer": "A crowded clothing room",
+          "explanation": "Workers stitched garments in cramped rooms for long hours and very low pay.",
+          "stage": 3,
+          "q": "What was a sweatshop in Victorian East End London?",
+          "a": "A crowded clothing room"
         },
         {
           "question": "Why did older British-Jewish families build the Brune Street soup kitchen?",
           "options": [
-            "To feed poor arrivals",
             "To store wool bales",
+            "To feed poor arrivals",
             "To print church books",
             "To house rail navvies"
           ],
-          "answer": 0,
-          "explanation": "Built in 1902, it offered free warm meals to struggling immigrant families."
+          "answer": "To feed poor arrivals",
+          "explanation": "Built in 1902, it offered free warm meals to struggling immigrant families.",
+          "stage": 4,
+          "q": "Why did older British-Jewish families build the Brune Street soup kitchen?",
+          "a": "To feed poor arrivals"
         },
         {
           "question": "Which artist drew the exaggerated 1897 Petticoat Lane cartoon for Punch?",
           "options": [
-            "Phil May",
             "Hans Holbein",
             "Thomas Gainsborough",
+            "Phil May",
             "Simon Bening"
           ],
-          "answer": 0,
-          "explanation": "Phil May’s comic drawing reflects common Victorian stereotypes of Jewish market traders."
+          "answer": "Phil May",
+          "explanation": "Phil May’s comic drawing reflects common Victorian stereotypes of Jewish market traders.",
+          "stage": 4,
+          "q": "Which artist drew the exaggerated 1897 Petticoat Lane cartoon for Punch?",
+          "a": "Phil May"
         },
         {
           "question": "Why is Phil May’s cartoon still useful to historians despite its unfair jokes?",
           "options": [
-            "It proves bias existed",
             "It shows exact pay",
             "It names every ship",
-            "It ended the famine"
+            "It ended the famine",
+            "It proves bias existed"
           ],
-          "answer": 0,
-          "explanation": "Caricatures fail as fair portraits yet succeed as evidence of public attitudes."
+          "answer": "It proves bias existed",
+          "explanation": "Caricatures fail as fair portraits yet succeed as evidence of public attitudes.",
+          "stage": 4,
+          "q": "Why is Phil May’s cartoon still useful to historians despite its unfair jokes?",
+          "a": "It proves bias existed"
         },
         {
           "question": "Who wrote Children of the Ghetto (1892) showing hope inside East End life?",
@@ -4151,41 +4832,53 @@ export default {
             "Aaron of Lincoln",
             "William of Newburgh"
           ],
-          "answer": 0,
-          "explanation": "British-Jewish author Israel Zangwill grew up in the East End and wrote about its life."
+          "answer": "Israel Zangwill",
+          "explanation": "British-Jewish author Israel Zangwill grew up in the East End and wrote about its life.",
+          "stage": 4,
+          "q": "Who wrote Children of the Ghetto (1892) showing hope inside East End life?",
+          "a": "Israel Zangwill"
         },
         {
           "question": "Which 1905 law introduced Britain’s first peacetime checks on poor immigrants?",
           "options": [
-            "The Aliens Act",
             "The Domesday Act",
+            "The Aliens Act",
             "The Strangers Charter",
             "The Navigation Act"
           ],
-          "answer": 0,
-          "explanation": "The 1905 Aliens Act allowed border officers to refuse entry to very poor passengers."
+          "answer": "The Aliens Act",
+          "explanation": "The 1905 Aliens Act allowed border officers to refuse entry to very poor passengers.",
+          "stage": 5,
+          "q": "Which 1905 law introduced Britain’s first peacetime checks on poor immigrants?",
+          "a": "The Aliens Act"
         },
         {
           "question": "What crucial promise remained inside the 1905 Aliens Act?",
           "options": [
-            "Asylum for real refugees",
             "Free tickets to America",
             "Double pay for sailors",
+            "Asylum for real refugees",
             "Free silk looms for all"
           ],
-          "answer": 0,
-          "explanation": "Passengers fleeing religious or political harm still kept the right to claim asylum."
+          "answer": "Asylum for real refugees",
+          "explanation": "Passengers fleeing religious or political harm still kept the right to claim asylum.",
+          "stage": 5,
+          "q": "What crucial promise remained inside the 1905 Aliens Act?",
+          "a": "Asylum for real refugees"
         },
         {
           "question": "What does asylum mean in British law and history?",
           "options": [
-            "Safe shelter from danger",
             "A heavy city tax",
             "A railway ticket pass",
-            "A church weaving club"
+            "A church weaving club",
+            "Safe shelter from danger"
           ],
-          "answer": 0,
-          "explanation": "Asylum grants legal safety to refugees running from deadly persecution."
+          "answer": "Safe shelter from danger",
+          "explanation": "Asylum grants legal safety to refugees running from deadly persecution.",
+          "stage": 5,
+          "q": "What does asylum mean in British law and history?",
+          "a": "Safe shelter from danger"
         },
         {
           "question": "Which earlier migrant group had lived on the exact same Spitalfields streets before 1881?",
@@ -4195,41 +4888,53 @@ export default {
             "Danish Vikings",
             "Norman barons"
           ],
-          "answer": 0,
-          "explanation": "Jewish refugees moved into old brick houses originally built by Huguenot silk weavers."
+          "answer": "French Huguenots",
+          "explanation": "Jewish refugees moved into old brick houses originally built by Huguenot silk weavers.",
+          "stage": 3,
+          "q": "Which earlier migrant group had lived on the exact same Spitalfields streets before 1881?",
+          "a": "French Huguenots"
         },
         {
           "question": "What main criticism did newspapers unfairly aim at East End Jewish tailors?",
           "options": [
-            "Blaming them for low pay",
             "Calling them conquerors",
+            "Blaming them for low pay",
             "Accusing them of raids",
             "Refusing silk coats"
           ],
-          "answer": 0,
-          "explanation": "Hostile papers blamed newcomers for tight housing and falling wages."
+          "answer": "Blaming them for low pay",
+          "explanation": "Hostile papers blamed newcomers for tight housing and falling wages.",
+          "stage": 4,
+          "q": "What main criticism did newspapers unfairly aim at East End Jewish tailors?",
+          "a": "Blaming them for low pay"
         },
         {
           "question": "Which Victorian building opened in Liverpool in 1846 right during the famine?",
           "options": [
-            "Albert Dock",
             "White Tower",
             "Strangers’ Hall",
+            "Albert Dock",
             "Ayahs’ Home"
           ],
-          "answer": 0,
-          "explanation": "Albert Dock opened in 1846 beside the Mersey, linking Ireland and Atlantic shipping."
+          "answer": "Albert Dock",
+          "explanation": "Albert Dock opened in 1846 beside the Mersey, linking Ireland and Atlantic shipping.",
+          "stage": 2,
+          "q": "Which Victorian building opened in Liverpool in 1846 right during the famine?",
+          "a": "Albert Dock"
         },
         {
           "question": "Which statement best summarises 1845 to 1905?",
           "options": [
-            "Welcome narrowed, asylum stayed",
             "Borders stayed wide open",
             "No migrants ever worked",
-            "Every migrant was expelled"
+            "Every migrant was expelled",
+            "Welcome narrowed, asylum stayed"
           ],
-          "answer": 0,
-          "explanation": "Peacetime checks started in 1905, yet the core principle of asylum survived."
+          "answer": "Welcome narrowed, asylum stayed",
+          "explanation": "Peacetime checks started in 1905, yet the core principle of asylum survived.",
+          "stage": 2,
+          "q": "Which statement best summarises 1845 to 1905?",
+          "a": "Welcome narrowed, asylum stayed"
         },
         {
           "question": "Which later twentieth-century chapter picks up after 1905?",
@@ -4239,10 +4944,15 @@ export default {
             "Norman White Tower",
             "Tudor John Blanke"
           ],
-          "answer": 0,
-          "explanation": "In Year 9, post-war Britain continues the story with Empire Windrush in 1948."
+          "answer": "Windrush and post-1945",
+          "explanation": "In Year 9, post-war Britain continues the story with Empire Windrush in 1948.",
+          "stage": 5,
+          "q": "Which later twentieth-century chapter picks up after 1905?",
+          "a": "Windrush and post-1945"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/ks3_migration_britain/l5_irish_east_end_jewish_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l6_island_of_migrants_debate",
@@ -4493,7 +5203,9 @@ export default {
           },
           "target_stage": 2,
           "evidential_move": "Shows eighteenth-century writers already debated Britain’s mixed roots",
-          "story_bridge": "Backs Stage 2’s view of Britain built from blended arrivals."
+          "story_bridge": "Backs Stage 2’s view of Britain built from blended arrivals.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l6_island_of_migrants_debate_sA.mp3",
+          "studio_voice_label": "Daniel Defoe (1701)"
         },
         {
           "id": "l6_kmb_src_b",
@@ -4516,7 +5228,9 @@ export default {
           },
           "target_stage": 2,
           "evidential_move": "Uses Kent architecture to evidence lasting integration",
-          "story_bridge": "Pairs with Brick Lane in Stage 1 and Winder’s view in Stage 2."
+          "story_bridge": "Pairs with Brick Lane in Stage 1 and Winder’s view in Stage 2.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l6_island_of_migrants_debate_sB.mp3",
+          "studio_voice_label": "The Old Dutch House"
         },
         {
           "id": "l6_kmb_src_c",
@@ -4539,7 +5253,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Captures everyday diversity and gentle friction on one London street",
-          "story_bridge": "Bridges Winder’s integration view and Panayi’s friction view."
+          "story_bridge": "Bridges Winder’s integration view and Panayi’s friction view.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l6_island_of_migrants_debate_sC.mp3",
+          "studio_voice_label": "William Hogarth, “Noon” (1738)"
         },
         {
           "id": "l6_kmb_src_d",
@@ -4562,7 +5278,9 @@ export default {
           },
           "target_stage": 4,
           "evidential_move": "Highlights thriving migrant cultural agency in Whitechapel",
-          "story_bridge": "Pairs directly with Israel Zangwill in Stage 4."
+          "story_bridge": "Pairs directly with Israel Zangwill in Stage 4.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l6_island_of_migrants_debate_sD.mp3",
+          "studio_voice_label": "The Pavilion Theatre"
         },
         {
           "id": "l6_kmb_src_e",
@@ -4585,7 +5303,9 @@ export default {
           },
           "target_stage": 5,
           "evidential_move": "Links 1905 political debate directly to modern historical disagreement",
-          "story_bridge": "Closes Stage 5’s big debate and hands off cleanly to Windrush."
+          "story_bridge": "Closes Stage 5’s big debate and hands off cleanly to Windrush.",
+          "studio_audio": "/audio/sources/ks3_migration_britain/l6_island_of_migrants_debate_sE.mp3",
+          "studio_voice_label": "Debating the Aliens Bill (1905)"
         }
       ],
       "comprehension": [
@@ -4813,38 +5533,108 @@ export default {
         }
       },
       "visual_story_sheet": {
-        "title": "Welcoming or Hostile? The Big Debate (c. AD 43–1905)",
+        "num": "06",
+        "slug": "ks3_migration_britain_l06_visual_story_sheet",
+        "ktBadge": "KS3 • Enquiry 6",
+        "datesBadge": "c. AD 43–1905",
+        "topicLabel": "Enquiry 6: Welcoming or Hostile? The Big Debate (c. AD 43–1905)",
+        "title": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?",
+        "spokenTitle": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?",
+        "thumbUrl": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+        "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
         "takeaway": "Historians disagree because the exact same two thousand years hold both warm integration and harsh hostility.",
+        "bridges": [
+          "Defoe & Winder",
+          "Panayi’s View",
+          "Evidence Choice",
+          "Balanced Verdict",
+          "1948 Windrush"
+        ],
+        "vocab": [
+          [
+            "Interpretation",
+            "A historian’s argued viewpoint about the past built by choosing and weighing evidence"
+          ],
+          [
+            "Hostility",
+            "Unfriendly, angry, or unfair treatment aimed at newcomers or minority groups"
+          ],
+          [
+            "Integration",
+            "When newcomers and local people share towns, work, schools, and daily life together"
+          ]
+        ],
         "cards": [
           {
-            "num": 1,
+            "badge": "Stage 1",
             "heading": "Brick Lane (1743–Today)",
+            "date": "1743–1898",
+            "img": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+            "stat": "1743–1898: Brick Lane Hall",
             "html": "One East End building served Huguenot, Jewish, and Muslim worshippers.",
-            "img": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg"
+            "spoken": "Brick Lane (1743–Today). One East End building served Huguenot, Jewish, and Muslim worshippers.",
+            "connective": "Defoe & Winder",
+            "paired_prose_hash": "e30fc9415f",
+            "prose_hash": "e30fc9415f"
           },
           {
-            "num": 2,
+            "badge": "Stage 2",
             "heading": "Sandwich Dutch House",
+            "date": "1701 & 2004",
+            "img": "/images/migrants_britain/l07_src_b_king_street_dutch_gables_sandwich.jpg",
+            "stat": "1701 & 2004: Defoe & Winder",
             "html": "Surviving Dutch brickwork supports Winder’s story of lasting integration.",
-            "img": "/images/migrants_britain/l07_src_b_king_street_dutch_gables_sandwich.jpg"
+            "spoken": "Sandwich Dutch House. Surviving Dutch brickwork supports Winder’s story of lasting integration.",
+            "connective": "Panayi’s View",
+            "paired_prose_hash": "f534b57d98",
+            "prose_hash": "f534b57d98"
           },
           {
-            "num": 3,
+            "badge": "Stage 3",
             "heading": "Canterbury Weavers",
+            "date": "2010",
+            "img": "/images/migrants_britain/l07_b3_old_weavers_house_canterbury.jpg",
+            "stat": "2010: Panayi’s Hostility View",
             "html": "Local rivals still challenged foreign weavers when trade grew tight.",
-            "img": "/images/migrants_britain/l07_b3_old_weavers_house_canterbury.jpg"
+            "spoken": "Canterbury Weavers. Local rivals still challenged foreign weavers when trade grew tight.",
+            "connective": "Evidence Choice",
+            "paired_prose_hash": "2e1365e79a",
+            "prose_hash": "2e1365e79a"
           },
           {
-            "num": 4,
+            "badge": "Stage 4",
             "heading": "Hogarth’s “Noon” (1738)",
+            "date": "Evidence",
+            "img": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
+            "stat": "Evidence: Welcome vs Backlash",
             "html": "Shows both everyday Soho diversity and gentle teasing of Huguenots.",
-            "img": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg"
+            "spoken": "Hogarth’s “Noon” (1738). Shows both everyday Soho diversity and gentle teasing of Huguenots.",
+            "connective": "Balanced Verdict",
+            "paired_prose_hash": "7aef507e4d",
+            "prose_hash": "7aef507e4d"
           },
           {
-            "num": 5,
+            "badge": "Stage 5",
             "heading": "Israel Zangwill (1905)",
+            "date": "June 1948",
+            "img": "/images/migrants_britain/ki_israel_zangwill_1905.jpg",
+            "stat": "June 1948: Empire Windrush",
             "html": "Championed East End migrants and popularised the phrase “melting pot.”",
-            "img": "/images/migrants_britain/ki_israel_zangwill_1905.jpg"
+            "spoken": "Israel Zangwill (1905). Championed East End migrants and popularised the phrase “melting pot.”",
+            "connective": "1948 Windrush",
+            "paired_prose_hash": "1891b329b1",
+            "prose_hash": "1891b329b1"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "isOutcome": true,
+            "heading": "Two Millennia, Ongoing Story",
+            "date": "c. AD 43–1905",
+            "img": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+            "stat": "AD 43–1948 • Heritage & Debate",
+            "html": "Historians disagree because the exact same two thousand years hold both warm integration and harsh hostility.",
+            "spoken": "Historians disagree because the exact same two thousand years hold both warm integration and harsh hostility.",
+            "connective": "Next in Year 9, Post-War Britain picks up the Windrush story."
           }
         ]
       },
@@ -4866,24 +5656,30 @@ export default {
         {
           "question": "Which three faiths have used Brick Lane’s 1743 building over time?",
           "options": [
-            "Huguenot, Jewish, Muslim",
             "Roman, Viking, Norman",
             "Greek, Syrian, Dutch",
+            "Huguenot, Jewish, Muslim",
             "Catholic, Saxon, Sikh"
           ],
-          "answer": 0,
-          "explanation": "Built for French Huguenots, it later served Jewish families and today Bangladeshi Muslims."
+          "answer": "Huguenot, Jewish, Muslim",
+          "explanation": "Built for French Huguenots, it later served Jewish families and today Bangladeshi Muslims.",
+          "stage": 1,
+          "q": "Which three faiths have used Brick Lane’s 1743 building over time?",
+          "a": "Huguenot, Jewish, Muslim"
         },
         {
           "question": "What is a historical interpretation?",
           "options": [
-            "An argued view of the past",
             "A wooden fort letter",
             "A tax on sheep wool",
-            "A census map outline"
+            "A census map outline",
+            "An argued view of the past"
           ],
-          "answer": 0,
-          "explanation": "Historians build interpretations by selecting and weighing evidence to answer a question."
+          "answer": "An argued view of the past",
+          "explanation": "Historians build interpretations by selecting and weighing evidence to answer a question.",
+          "stage": 4,
+          "q": "What is a historical interpretation?",
+          "a": "An argued view of the past"
         },
         {
           "question": "Which viewpoint does Robert Winder emphasise in Bloody Foreigners?",
@@ -4893,41 +5689,53 @@ export default {
             "No migration before 1948",
             "Only Viking sea raids"
           ],
-          "answer": 0,
-          "explanation": "Winder highlights how waves of newcomers enriched British culture and towns over time."
+          "answer": "Gradual mixing and heritage",
+          "explanation": "Winder highlights how waves of newcomers enriched British culture and towns over time.",
+          "stage": 2,
+          "q": "Which viewpoint does Robert Winder emphasise in Bloody Foreigners?",
+          "a": "Gradual mixing and heritage"
         },
         {
           "question": "Which historian stresses that hostility stood beside welcome across every century?",
           "options": [
-            "Panikos Panayi",
             "Daniel Defoe",
+            "Panikos Panayi",
             "William Hogarth",
             "Arthur Balfour"
           ],
-          "answer": 0,
-          "explanation": "Panikos Panayi documents riots, expulsions, low wages, and border checks alongside refuge."
+          "answer": "Panikos Panayi",
+          "explanation": "Panikos Panayi documents riots, expulsions, low wages, and border checks alongside refuge.",
+          "stage": 3,
+          "q": "Which historian stresses that hostility stood beside welcome across every century?",
+          "a": "Panikos Panayi"
         },
         {
           "question": "Which key event backs Panayi’s view of medieval hostility?",
           "options": [
-            "The 1290 Jewish expulsion",
             "The 1511 tournament roll",
             "The 1743 Brick Lane hall",
+            "The 1290 Jewish expulsion",
             "The 1784 Sancho book"
           ],
-          "answer": 0,
-          "explanation": "Edward I’s 1290 expulsion forced England’s entire Jewish community to leave."
+          "answer": "The 1290 Jewish expulsion",
+          "explanation": "Edward I’s 1290 expulsion forced England’s entire Jewish community to leave.",
+          "stage": 3,
+          "q": "Which key event backs Panayi’s view of medieval hostility?",
+          "a": "The 1290 Jewish expulsion"
         },
         {
           "question": "Which key clue backs Winder’s view of lasting integration?",
           "options": [
-            "Dutch houses in Sandwich",
             "The 1190 York attack",
             "Punch cartoons in 1897",
-            "The 1905 Aliens Act"
+            "The 1905 Aliens Act",
+            "Dutch houses in Sandwich"
           ],
-          "answer": 0,
-          "explanation": "Surviving Dutch-gabled houses show newcomers becoming part of English towns."
+          "answer": "Dutch houses in Sandwich",
+          "explanation": "Surviving Dutch-gabled houses show newcomers becoming part of English towns.",
+          "stage": 2,
+          "q": "Which key clue backs Winder’s view of lasting integration?",
+          "a": "Dutch houses in Sandwich"
         },
         {
           "question": "Why did Daniel Defoe write The True-Born Englishman in 1701?",
@@ -4937,41 +5745,53 @@ export default {
             "To tax wool farms",
             "To close Hackney"
           ],
-          "answer": 0,
-          "explanation": "Defoe reminded English critics that England had always blended many peoples."
+          "answer": "To mock anti-Dutch bias",
+          "explanation": "Defoe reminded English critics that England had always blended many peoples.",
+          "stage": 2,
+          "q": "Why did Daniel Defoe write The True-Born Englishman in 1701?",
+          "a": "To mock anti-Dutch bias"
         },
         {
           "question": "What does William Hogarth’s 1738 print “Noon” show on one Soho street?",
           "options": [
-            "Mixed faiths and teasing",
             "A burning castle keep",
+            "Mixed faiths and teasing",
             "Tudor wool fairs trading",
             "Border guards in 1905"
           ],
-          "answer": 0,
-          "explanation": "Hogarth shows French worshippers, London locals, and an African Londoner sharing Soho."
+          "answer": "Mixed faiths and teasing",
+          "explanation": "Hogarth shows French worshippers, London locals, and an African Londoner sharing Soho.",
+          "stage": 4,
+          "q": "What does William Hogarth’s 1738 print “Noon” show on one Soho street?",
+          "a": "Mixed faiths and teasing"
         },
         {
           "question": "What was the Pavilion Theatre in Whitechapel famous for?",
           "options": [
-            "Yiddish plays and music",
             "Roman army training",
             "Silk weaving auctions",
+            "Yiddish plays and music",
             "Royal coin minting"
           ],
-          "answer": 0,
-          "explanation": "The Pavilion hosted lively Yiddish theatre for thousands of East End families."
+          "answer": "Yiddish plays and music",
+          "explanation": "The Pavilion hosted lively Yiddish theatre for thousands of East End families.",
+          "stage": 1,
+          "q": "What was the Pavilion Theatre in Whitechapel famous for?",
+          "a": "Yiddish plays and music"
         },
         {
           "question": "Who popularised the phrase “melting pot” for blended communities?",
           "options": [
-            "Israel Zangwill",
             "Edward Rushton",
             "Lord Mansfield",
-            "King Louis XIV"
+            "King Louis XIV",
+            "Israel Zangwill"
           ],
-          "answer": 0,
-          "explanation": "British-Jewish writer Israel Zangwill made the phrase famous in the early 1900s."
+          "answer": "Israel Zangwill",
+          "explanation": "British-Jewish writer Israel Zangwill made the phrase famous in the early 1900s.",
+          "stage": 4,
+          "q": "Who popularised the phrase “melting pot” for blended communities?",
+          "a": "Israel Zangwill"
         },
         {
           "question": "Which two leaders clashed over the Aliens Bill inside Parliament in 1905?",
@@ -4981,41 +5801,53 @@ export default {
             "Henry VIII and John Blanke",
             "Equiano and Sancho"
           ],
-          "answer": 0,
-          "explanation": "Prime Minister Balfour backed border checks while Sir Charles Dilke defended asylum."
+          "answer": "Arthur Balfour and Charles Dilke",
+          "explanation": "Prime Minister Balfour backed border checks while Sir Charles Dilke defended asylum.",
+          "stage": 3,
+          "q": "Which two leaders clashed over the Aliens Bill inside Parliament in 1905?",
+          "a": "Arthur Balfour and Charles Dilke"
         },
         {
           "question": "What did Sir Charles Dilke argue in 1905?",
           "options": [
-            "Keep shelter for refugees",
             "Expel all Dutch weavers",
+            "Keep shelter for refugees",
             "Stop ships from India",
             "End railway building"
           ],
-          "answer": 0,
-          "explanation": "Dilke argued turning away real refugees broke a proud British tradition."
+          "answer": "Keep shelter for refugees",
+          "explanation": "Dilke argued turning away real refugees broke a proud British tradition.",
+          "stage": 3,
+          "q": "What did Sir Charles Dilke argue in 1905?",
+          "a": "Keep shelter for refugees"
         },
         {
           "question": "Why can two historians read the exact same centuries yet reach rival conclusions?",
           "options": [
-            "They weigh different clues",
             "Only one can read Latin",
             "One invents fake years",
+            "They weigh different clues",
             "They ignore all sources"
           ],
-          "answer": 0,
-          "explanation": "Focusing on culture vs laws shifts the overall story a historian emphasises."
+          "answer": "They weigh different clues",
+          "explanation": "Focusing on culture vs laws shifts the overall story a historian emphasises.",
+          "stage": 4,
+          "q": "Why can two historians read the exact same centuries yet reach rival conclusions?",
+          "a": "They weigh different clues"
         },
         {
           "question": "Which word means unfriendly or unfair treatment aimed at newcomers?",
           "options": [
-            "Hostility",
             "Heritage",
             "Tolerance",
-            "Charter"
+            "Charter",
+            "Hostility"
           ],
-          "answer": 0,
-          "explanation": "Hostility includes riots, cruel cartoons, low wages, and harsh restrictions."
+          "answer": "Hostility",
+          "explanation": "Hostility includes riots, cruel cartoons, low wages, and harsh restrictions.",
+          "stage": 3,
+          "q": "Which word means unfriendly or unfair treatment aimed at newcomers?",
+          "a": "Hostility"
         },
         {
           "question": "Which word means allowing different beliefs or origins to live freely?",
@@ -5025,41 +5857,53 @@ export default {
             "Tallage",
             "Pogrom"
           ],
-          "answer": 0,
-          "explanation": "Tolerance lets minorities practise their faith and customs openly."
+          "answer": "Tolerance",
+          "explanation": "Tolerance lets minorities practise their faith and customs openly.",
+          "stage": 2,
+          "q": "Which word means allowing different beliefs or origins to live freely?",
+          "a": "Tolerance"
         },
         {
           "question": "Which word describes traditions and buildings passed down from past arrivals?",
           "options": [
-            "Heritage",
             "Sweatshop",
+            "Heritage",
             "Navvy",
             "Garrison"
           ],
-          "answer": 0,
-          "explanation": "Brick Lane, Dutch gables, and Old English place names all form shared heritage."
+          "answer": "Heritage",
+          "explanation": "Brick Lane, Dutch gables, and Old English place names all form shared heritage.",
+          "stage": 1,
+          "q": "Which word describes traditions and buildings passed down from past arrivals?",
+          "a": "Heritage"
         },
         {
           "question": "Which ship arrived in June 1948, opening the next chapter after 1905?",
           "options": [
-            "Empire Windrush",
             "Gokstad Ship",
             "Arbeia Barge",
+            "Empire Windrush",
             "Victory"
           ],
-          "answer": 0,
-          "explanation": "Empire Windrush carried Caribbean citizens to Tilbury in 1948."
+          "answer": "Empire Windrush",
+          "explanation": "Empire Windrush carried Caribbean citizens to Tilbury in 1948.",
+          "stage": 5,
+          "q": "Which ship arrived in June 1948, opening the next chapter after 1905?",
+          "a": "Empire Windrush"
         },
         {
           "question": "What makes a conclusion about Britain before 1905 truly balanced?",
           "options": [
-            "Using welcome and hostility",
             "Naming only happy facts",
             "Naming only bad laws",
-            "Skipping all dates"
+            "Skipping all dates",
+            "Using welcome and hostility"
           ],
-          "answer": 0,
-          "explanation": "Strong history holds both real refuge and real hostility together at once."
+          "answer": "Using welcome and hostility",
+          "explanation": "Strong history holds both real refuge and real hostility together at once.",
+          "stage": 5,
+          "q": "What makes a conclusion about Britain before 1905 truly balanced?",
+          "a": "Using welcome and hostility"
         },
         {
           "question": "Where did Huguenot and Walloon silk weavers settle beside a Kent river?",
@@ -5069,21 +5913,29 @@ export default {
             "Aballava Wall Fort",
             "West Stow Hall"
           ],
-          "answer": 0,
-          "explanation": "The Old Weavers’ House stands beside the River Great Stour in Canterbury."
+          "answer": "Old Weavers’ House, Canterbury",
+          "explanation": "The Old Weavers’ House stands beside the River Great Stour in Canterbury.",
+          "stage": 3,
+          "q": "Where did Huguenot and Walloon silk weavers settle beside a Kent river?",
+          "a": "Old Weavers’ House, Canterbury"
         },
         {
           "question": "What is the main big idea across all six lessons of this unit?",
           "options": [
-            "Migration shaped Britain early",
             "Britain was isolated till 1905",
+            "Migration shaped Britain early",
             "All arrivals met equal pay",
             "Only kings ever travelled"
           ],
-          "answer": 0,
-          "explanation": "From Roman Hadrian’s Wall to Whitechapel, newcomers shaped Britain for two thousand years."
+          "answer": "Migration shaped Britain early",
+          "explanation": "From Roman Hadrian’s Wall to Whitechapel, newcomers shaped Britain for two thousand years.",
+          "stage": 5,
+          "q": "What is the main big idea across all six lessons of this unit?",
+          "a": "Migration shaped Britain early"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/ks3_migration_britain/l6_island_of_migrants_debate_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "guided_reading": [
@@ -5175,7 +6027,14 @@ export default {
           "correctIndex": 1,
           "feedback": "Right — he wrote his final farewell in his native Aramaic."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Which two languages did Barates carve onto Regina’s Roman tombstone at Arbeia?",
+        "answer": "Official Roman Latin and his own Syrian language, Aramaic."
+      },
+      "audio_file": "/audio/reading/ks3_migration_britain/r0.mp3",
+      "studio_audio": "/audio/reading/ks3_migration_britain/r0.mp3",
+      "studio_voice_label": "Studio Male Historian · Storied History"
     },
     {
       "lesson_index": 1,
@@ -5216,7 +6075,7 @@ export default {
           "def": "Unspun sheep fleece exported by England before weaving turned it into cloth."
         }
       ],
-      "extract": "In the spring of 1331, wooden creaks echoed across a small quay facing the grey North Sea. Master weaver John Kempe checked his heavy oak crates stuffed with iron combs, shuttles, and dye pots. Tucked safely inside his leather coat lay a parchment sheet stamped with the wax seal of England’s young king.\n\nBack home in Flanders, war and angry town rules threatened small weaving shops. Yet in England, sheep outnumbered people in green river valleys, and Edward III hated watching rich wool profits sail away across the sea. So royal clerks sent word promising safety to any skilled weaver willing to cross.\n\nStepping ashore, Kempe brought servants and eager apprentices ready to teach English hands how to spin tight threads and dye broadcloth in deep madder red. Not every local guild smiled when foreign looms began clacking beside theirs. Still, the king’s wax seal kept Kempe’s workshop open—and slowly turned England from a wool seller into a great cloth maker.\n\nWhenever you spot old weavers’ halls in Suffolk or Kent today, remember a single master craftsman trusting a royal letter across a stormy sea.",
+      "extract": "In the spring of 1331, wooden oars creaked on a quay facing the grey North Sea. Master weaver John Kempe checked his heavy oak crates. They held iron combs, shuttles, and dye pots. Tucked inside his coat lay a parchment sheet. It carried the wax seal of England’s young king.\n\nBack home in Flanders, war and tight guild rules squeezed small shops. Yet in England, sheep grazed green river valleys. King Edward III hated watching rich wool profits sail away abroad. So royal clerks sent word across the sea. Any skilled weaver willing to cross would gain royal safety.\n\nStepping ashore, Kempe brought servants and eager apprentices. They taught English hands to spin tight threads and dye broadcloth deep red. Not every local guild smiled when foreign looms began clacking nearby. Still, the king’s wax seal kept Kempe’s workshop open. Slowly, England shifted from selling raw wool to making fine cloth.\n\nOld weavers’ halls still stand in Suffolk and Kent today. Each timber beam recalls one skilled craftsman trusting a royal letter across a stormy sea.",
       "parent_discussion": [
         {
           "question": "Why did Edward III want Flemish weavers to teach English workers instead of just selling raw wool?",
@@ -5227,8 +6086,8 @@ export default {
           "answer": "It proved the king promised him legal safety against jealous rivals or unfair fines."
         },
         {
-          "question": "How does Kempe’s welcome in 1331 contrast with Jewish families expelled in 1290?",
-          "answer": "Kings welcomed groups whose skills suited royal plans, yet withdrew safety when it suited them."
+          "question": "How does Kempe’s royal welcome in 1331 differ from groups kings chose not to protect?",
+          "answer": "Kings welcomed newcomers whose skills suited royal plans, yet could withdraw safety when it suited them."
         }
       ],
       "story_check": [
@@ -5265,7 +6124,14 @@ export default {
           "correctIndex": 0,
           "feedback": "Yes — guilds worried skilled newcomers would undercut local wages."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "What gave Flemish weaver John Kempe legal safety against jealous guilds in 1331?",
+        "answer": "A wax-sealed Letter of Protection from King Edward III."
+      },
+      "audio_file": "/audio/reading/ks3_migration_britain/r1.mp3",
+      "studio_audio": "/audio/reading/ks3_migration_britain/r1.mp3",
+      "studio_voice_label": "Studio Male Historian · Storied History"
     },
     {
       "lesson_index": 2,
@@ -5355,7 +6221,14 @@ export default {
           "correctIndex": 1,
           "feedback": "Right — royal accounts record a wedding gift gown for Blanke’s bride."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "How much daily pay did royal trumpeter John Blanke win from King Henry VIII in 1509?",
+        "answer": "Sixteen pence a day—double his previous wage."
+      },
+      "audio_file": "/audio/reading/ks3_migration_britain/r2.mp3",
+      "studio_audio": "/audio/reading/ks3_migration_britain/r2.mp3",
+      "studio_voice_label": "Studio Male Historian · Storied History"
     },
     {
       "lesson_index": 3,
@@ -5396,7 +6269,7 @@ export default {
           "def": "A vote cast in a British election to choose a Member of Parliament."
         }
       ],
-      "extract": "Behind the wooden counter of Charles Street, Westminster, tea leaves smelled sharp inside blue tin jars. Between weighing brown sugar for neighbours, Ignatius Sancho dipped his quill pen to write funny, warm, and fearless letters to friends across London.\n\n“Thank you, my good friend, for sending your kind lines to a busy grocer,” he joked in one note. In another, he turned serious about liberty and cruel slavery, urging British writers to use their pens to wake sleeping hearts: “Think how many brothers and sisters suffer far beyond this parlour wall.”\n\nWhen election day arrived in 1774, Sancho locked his shop door for an hour and walked steadily to the hustings to cast his vote—a free householder claiming his right just like every other eligible man on his street.\n\nAfter his death in 1780, more than twelve hundred people—dukes, poets, and shopkeepers alike—paid in advance so his letters could be printed. Every crisp page reminded Georgian Britain that a man born in chains could speak with wit, wisdom, and full citizenship.",
+      "extract": "Behind the wooden counter in Westminster, tea leaves smelled sharp inside blue jars. Ignatius Sancho weighed brown sugar for neighbours each morning. Between busy sales, he dipped his quill pen. He wrote warm, funny, and fearless letters to friends right across London.\n\n“Thank you, my good friend, for sending kind lines to a busy grocer,” he joked in one note. In another, he spoke boldly against cruel slavery. He urged British writers to wake sleeping hearts. “Think how many brothers and sisters suffer far beyond this room,” he wrote.\n\nElection day arrived in 1774. Sancho locked his shop door for an hour and walked to cast his vote. As a free householder who rented his shop, he held that legal right. He became the first known Black man to vote in a British election.\n\nSancho died in 1780, yet his words lived on. Over twelve hundred people paid in advance to print his letters in a book. Dukes, poets, and shopkeepers bought copies alike. Every page reminded Britain that a man born in chains spoke with wit, courage, and pride.",
       "parent_discussion": [
         {
           "question": "How did running a grocery shop help Ignatius Sancho change minds in Westminster?",
@@ -5408,7 +6281,7 @@ export default {
         },
         {
           "question": "What does 1,200 people paying to print Sancho’s letters show?",
-          "answer": "His voice earned wide respect across British society long before the 1807 slave trade ban."
+          "answer": "His voice earned wide respect across British society long before the slave trade was banned."
         }
       ],
       "story_check": [
@@ -5445,7 +6318,14 @@ export default {
           "correctIndex": 1,
           "feedback": "Right — over 1,200 readers backed his 1782 publication."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "What shop lease allowed Ignatius Sancho to cast a historic vote in 1774?",
+        "answer": "His Westminster grocery shop on Charles Street."
+      },
+      "audio_file": "/audio/reading/ks3_migration_britain/r3.mp3",
+      "studio_audio": "/audio/reading/ks3_migration_britain/r3.mp3",
+      "studio_voice_label": "Studio Male Historian · Archival Reading"
     },
     {
       "lesson_index": 4,
@@ -5486,7 +6366,7 @@ export default {
           "def": "A student working hard at reading, maths, and learning."
         }
       ],
-      "extract": "On Sunday morning, Petticoat Lane woke up louder than a summer storm. Wooden stalls groaned under folded tweed jackets, shiny boots, brass kettles, and warm trays of sweet baked bread. Old friends greeted one another in Yiddish and broken English while children wove happily through the laughing crowd.\n\nTwo streets away, upstairs inside a narrow tenement room, a mother pressed heavy wool coats until steam curled past her nose. Her sewing machine hummed past dusk. Yet on the scarred kitchen table right beside the buttons sat her son’s neat English reader, propped wide open near a single brass candle.\n\nHostile papers far away in the West End only printed jokes about noisy stalls or crowded doors. They missed what Zangwill saw every single evening: tired parents saving pennies so their children might step from tiny sewing rooms into classrooms, bookshops, and bright open futures.\n\nThat quiet hope turned Whitechapel into more than a shelter from distant storms. It made London’s East End a ladder built by newcomers for the next generation.",
+      "extract": "On Sunday morning, Petticoat Lane woke up louder than a summer storm. Wooden stalls groaned under tweed jackets, shiny boots, brass kettles, and warm loaves of sweet bread. Old friends greeted one another in Yiddish and broken English. Laughing children wove happily through the crowded market lane.\n\nTwo streets away, upstairs inside a narrow tenement room, a mother pressed heavy wool coats. Steam curled past her nose while her sewing machine hummed past dusk. Yet on the scarred table sat her son’s neat English reader. It lay propped wide open beside a single brass candle.\n\nHostile papers far away in the West End missed that quiet scene. They printed cruel jokes about noisy stalls or crowded lanes. They never saw tired parents saving every spare penny after dark. Families wanted their children to step from tiny sewing rooms into warm classrooms and bright open futures.\n\nThat stubborn hope made Whitechapel more than a shelter from distant storms. It turned London’s East End into a bright, lasting ladder built by determined newcomers for the next generation to climb.",
       "parent_discussion": [
         {
           "question": "How does this scene differ from Phil May’s exaggerated Punch cartoon?",
@@ -5514,7 +6394,7 @@ export default {
           "feedback": "Correct — Petticoat Lane was the heart of East End trade."
         },
         {
-          "question": "Which everyday language did many 1881+ Jewish arrivals speak at home?",
+          "question": "Which everyday language did many Jewish arrivals in Whitechapel speak at home?",
           "options": [
             "Latin",
             "Yiddish",
@@ -5535,7 +6415,14 @@ export default {
           "correctIndex": 1,
           "feedback": "Right — schooling for the next generation was a deep family hope."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "What object sat propped beside the brass candle near the mother’s sewing machine?",
+        "answer": "Her son’s open English school reader."
+      },
+      "audio_file": "/audio/reading/ks3_migration_britain/r4.mp3",
+      "studio_audio": "/audio/reading/ks3_migration_britain/r4.mp3",
+      "studio_voice_label": "Studio Male Historian · Archival Reading"
     },
     {
       "lesson_index": 5,
@@ -5576,7 +6463,7 @@ export default {
           "def": "A short cheap printed booklet used to spread arguments quickly."
         }
       ],
-      "extract": "Thus from a mixture of all kinds began,\nThat heterogeneous thing, an Englishman:\nIn eager rapes, and furious lust begot,\nBetwixt a Painted Britain and a Scot:\nWhose gend’ring offspring quickly learn’d to bow,\nAnd yoke their heifers to the Roman plough:\nFrom whence a mongrel half-bred race there came,\nWith neither name nor nation, speech or fame;\nIn whose hot veins new mixtures quickly ran,\nInfus’d betwixt a Saxon and a Dane.\n\nWhile still the world’s bold wanderers landed here,\nNormans and Dutchmen brought their crafts and gear.\nA true-born Englishman’s a contradiction,\nIn speech an irony, in fact a fiction.\n\n(Final closing lines adapted lightly to keep language age-appropriate for Year 7; core famous couplets preserved verbatim from Defoe’s 1701 text.)",
+      "extract": "In 1701, angry writers attacked King William III for being born in the Netherlands. Journalist Daniel Defoe laughed at that claim. He answered with a sharp, funny rhyme called The True-Born Englishman. Defoe even used the big poetic word “heterogeneous” to mean richly mixed together from many lands.\n\n<div class=\"reading-stanza\">Thus from a mixture of all kinds began,<br>That mixed-up thing we call an Englishman:<br>In tangled wars and restless times begot,<br>Between a painted Briton and a Scot.<br>Their children soon learned how to bow,<br>And yoked their oxen to the Roman plough.<br>From there a blended race of people came,<br>With mixed-up language, blood, and family name.<br>Through busy towns new rivers quickly ran,<br>Mixed with the Saxon and the northern Dane.</div>\n\n<div class=\"reading-stanza\">While still the world’s bold travellers landed here,<br>Normans and Dutchmen brought their crafts and gear.<br>A true-born Englishman’s a contradiction,<br>In speech an irony, in fact a fiction.</div>\n\nDefoe sold tens of thousands of cheap copies across London. His lively lines asked one sharp question: if England had blended so many peoples for centuries, how could anyone boast of pure blood?",
       "parent_discussion": [
         {
           "question": "Why did Defoe deliberately list Britons, Scots, Romans, Saxons, and Danes together?",
@@ -5625,7 +6512,14 @@ export default {
           "correctIndex": 0,
           "feedback": "Right — Defoe argued a \"pure\" unmixed Englishman never really existed."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Why did Daniel Defoe call a “true-born Englishman” a “contradiction” in 1701?",
+        "answer": "Because English history had always blended Britons, Romans, Saxons, Danes, Normans, and Dutch arrivals."
+      },
+      "audio_file": "/audio/reading/ks3_migration_britain/r5.mp3",
+      "studio_audio": "/audio/reading/ks3_migration_britain/r5.mp3",
+      "studio_voice_label": "Studio Male Historian · Classic Literature"
     }
   ],
   "key_individuals": [

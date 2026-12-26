@@ -551,6 +551,22 @@ const UNIT_ANTHOLOGY_CONFIG = {
     heroCaption: 'Medieval Arabic manuscript illustration showing sailors steering a stitched-plank dhow across the Indian Ocean.',
     expectedPages: 8,
   },
+  ks3_migration_britain: {
+    stage: 'KS3',
+    unitWord: 'Enquiry',
+    stageLabel: 'Key Stage 3 · Year 7 Literary & Eyewitness Anthology',
+    cleanTitle: 'Migration to Britain Through Time',
+    dates: 'c. AD 43 – 1905',
+    subtitle: 'Regina & Barates, John Kempe, John Blanke, Ignatius Sancho, Israel Zangwill & Daniel Defoe',
+    accent: '#1e3a5f',
+    accentDark: '#0f284e',
+    accentSoft: '#dbeafe',
+    accentTint: '#eff6ff',
+    heroBg: '#0f172a',
+    heroImage: '/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg',
+    heroCaption: 'Claes Jansz. Visscher’s 1616 panoramic engraving of London Bridge and the River Thames (Public Domain).',
+    expectedPages: 8,
+  },
 };
 
 const ALL_UNIT_IDS = Object.keys(UNIT_ANTHOLOGY_CONFIG);

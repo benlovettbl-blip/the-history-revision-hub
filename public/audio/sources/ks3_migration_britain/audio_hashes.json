@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "l6_island_of_migrants_debate_sE": {
+      "hash": "def9aa0c552b5a45",
+      "bytes": 66189,
+      "voiceKey": "male_historian",
+      "badge": "Debating the Aliens Bill (1905)",
+      "updatedAt": "2026-12-26T19:21:05.171Z"
+    },
+    "l1_roman_anglo_saxon_viking_sA": {
+      "hash": "bfafbd74cacfaccc",
+      "bytes": 68397,
+      "voiceKey": "male_historian",
+      "badge": "Reconstructed Twin-Tower Gate at…",
+      "updatedAt": "2026-12-26T19:21:10.326Z"
+    },
+    "l1_roman_anglo_saxon_viking_sC": {
+      "hash": "38603cb4d74be87f",
+      "bytes": 41421,
+      "voiceKey": "male_historian",
+      "badge": "The Ninth-Century Lindisfarne Gr…",
+      "updatedAt": "2026-12-26T19:21:10.570Z"
+    },
+    "l1_roman_anglo_saxon_viking_sE": {
+      "hash": "38e56217beeaffb4",
+      "bytes": 53613,
+      "voiceKey": "male_historian",
+      "badge": "The Oak Hull of the Gokstad Ship…",
+      "updatedAt": "2026-12-26T19:21:10.841Z"
+    },
+    "l2_normans_jewish_flemish_sA": {
+      "hash": "16ff02940ed7dac6",
+      "bytes": 69549,
+      "voiceKey": "male_historian",
+      "badge": "Entry From the Great Domesday Bo…",
+      "updatedAt": "2026-12-26T19:21:11.458Z"
+    },
+    "l2_normans_jewish_flemish_sC": {
+      "hash": "61c76286903906d5",
+      "bytes": 50637,
+      "voiceKey": "male_historian",
+      "badge": "Medieval Sheep Shearing",
+      "updatedAt": "2026-12-26T19:21:11.685Z"
+    },
+    "l2_normans_jewish_flemish_sE": {
+      "hash": "f24774d3cb86585a",
+      "bytes": 50061,
+      "voiceKey": "male_historian",
+      "badge": "London’s German Steelyard on the…",
+      "updatedAt": "2026-12-26T19:21:11.895Z"
+    },
+    "l5_irish_east_end_jewish_sB": {
+      "hash": "6c5b0df08f0dc6c8",
+      "bytes": 56781,
+      "voiceKey": "female_historian",
+      "badge": "Liverpool Magistrate Edward Rush…",
+      "updatedAt": "2026-12-26T19:21:13.425Z"
+    },
+    "l5_irish_east_end_jewish_sD": {
+      "hash": "eb487b933f647bb5",
+      "bytes": 49869,
+      "voiceKey": "female_historian",
+      "badge": "Israel Zangwill (1892)",
+      "updatedAt": "2026-12-26T19:21:13.654Z"
+    },
+    "l6_island_of_migrants_debate_sD": {
+      "hash": "4961bcf72cff8eba",
+      "bytes": 53229,
+      "voiceKey": "female_historian",
+      "badge": "The Pavilion Theatre",
+      "updatedAt": "2026-12-26T19:21:13.953Z"
+    },
+    "l3_black_tudors_huguenots_sA": {
+      "hash": "c9f132c0a3c76a81",
+      "bytes": 58029,
+      "voiceKey": "male_historian",
+      "badge": "John Blanke Asks Henry VIII for…",
+      "updatedAt": "2026-12-26T19:21:14.638Z"
+    },
+    "l3_black_tudors_huguenots_sC": {
+      "hash": "f2fea2cd53b72a5e",
+      "bytes": 59373,
+      "voiceKey": "male_historian",
+      "badge": "Revocation of the Edict of Nante…",
+      "updatedAt": "2026-12-26T19:21:14.904Z"
+    },
+    "l3_black_tudors_huguenots_sE": {
+      "hash": "0c2e6107834e88d4",
+      "bytes": 52269,
+      "voiceKey": "male_historian",
+      "badge": "Protestant Print Showing Persecu…",
+      "updatedAt": "2026-12-26T19:21:15.174Z"
+    },
+    "l4_georgian_empire_ayahs_lascars_sA": {
+      "hash": "790f68529b982816",
+      "bytes": 55917,
+      "voiceKey": "male_historian",
+      "badge": "Olaudah Equiano Appeals to Reade…",
+      "updatedAt": "2026-12-26T19:21:15.719Z"
+    },
+    "l4_georgian_empire_ayahs_lascars_sC": {
+      "hash": "58156cd64e4ae7c2",
+      "bytes": 40077,
+      "voiceKey": "male_historian",
+      "badge": "Lord Mansfield on Somerset v Ste…",
+      "updatedAt": "2026-12-26T19:21:15.977Z"
+    },
+    "l4_georgian_empire_ayahs_lascars_sE": {
+      "hash": "3a29d8b0d7e09f4e",
+      "bytes": 46893,
+      "voiceKey": "male_historian",
+      "badge": "Inquiry on Lascar Sailors in Lon…",
+      "updatedAt": "2026-12-26T19:21:16.219Z"
+    },
+    "l5_irish_east_end_jewish_sA": {
+      "hash": "dde5ef4ad41eefaf",
+      "bytes": 48237,
+      "voiceKey": "male_historian",
+      "badge": "Vessels Entering Newly Opened Al…",
+      "updatedAt": "2026-12-26T19:21:17.467Z"
+    },
+    "l5_irish_east_end_jewish_sC": {
+      "hash": "3868edc309c8ab75",
+      "bytes": 49101,
+      "voiceKey": "male_historian",
+      "badge": "Phil May’s “Petticoat Lane” in P…",
+      "updatedAt": "2026-12-26T19:21:17.780Z"
+    },
+    "l5_irish_east_end_jewish_sE": {
+      "hash": "76df1085060f2efb",
+      "bytes": 55149,
+      "voiceKey": "male_historian",
+      "badge": "Key Rules of the 1905 Aliens Act",
+      "updatedAt": "2026-12-26T19:21:18.028Z"
+    },
+    "l6_island_of_migrants_debate_sA": {
+      "hash": "c1ec895efef2e501",
+      "bytes": 63213,
+      "voiceKey": "male_historian",
+      "badge": "Daniel Defoe (1701)",
+      "updatedAt": "2026-12-26T19:21:18.530Z"
+    },
+    "l6_island_of_migrants_debate_sB": {
+      "hash": "e3cfa0ae8035b01c",
+      "bytes": 48141,
+      "voiceKey": "male_historian",
+      "badge": "The Old Dutch House",
+      "updatedAt": "2026-12-26T19:21:18.730Z"
+    },
+    "l6_island_of_migrants_debate_sC": {
+      "hash": "bf0b8c0c208aed98",
+      "bytes": 52269,
+      "voiceKey": "male_historian",
+      "badge": "William Hogarth, “Noon” (1738)",
+      "updatedAt": "2026-12-26T19:21:18.952Z"
+    },
+    "l1_roman_anglo_saxon_viking_sB": {
+      "hash": "9f8196557b80c198",
+      "bytes": 38541,
+      "voiceKey": "female_historian",
+      "badge": "Fourth-Century Roman Army Regist…",
+      "updatedAt": "2026-12-26T19:21:20.591Z"
+    },
+    "l1_roman_anglo_saxon_viking_sD": {
+      "hash": "889947460b9c23f0",
+      "bytes": 93933,
+      "voiceKey": "female_historian",
+      "badge": "The Anglo-Saxon Chronicle on 793…",
+      "updatedAt": "2026-12-26T19:21:21.062Z"
+    },
+    "l2_normans_jewish_flemish_sB": {
+      "hash": "0ff462b3abfdc336",
+      "bytes": 54573,
+      "voiceKey": "female_historian",
+      "badge": "William of Newburgh on the 1190…",
+      "updatedAt": "2026-12-26T19:21:21.374Z"
+    },
+    "l2_normans_jewish_flemish_sD": {
+      "hash": "f0201d67a9366dfb",
+      "bytes": 53805,
+      "voiceKey": "female_historian",
+      "badge": "Edward III’s Charter to John Kem…",
+      "updatedAt": "2026-12-26T19:21:21.702Z"
+    },
+    "l3_black_tudors_huguenots_sB": {
+      "hash": "40c95de2e0905858",
+      "bytes": 64269,
+      "voiceKey": "female_historian",
+      "badge": "Elizabeth I’s Letters Patent for…",
+      "updatedAt": "2026-12-26T19:21:21.963Z"
+    },
+    "l3_black_tudors_huguenots_sD": {
+      "hash": "9c1cf0f128420a5b",
+      "bytes": 44877,
+      "voiceKey": "female_historian",
+      "badge": "Former Huguenot Weavers’ Houses…",
+      "updatedAt": "2026-12-26T19:21:22.201Z"
+    },
+    "l4_georgian_empire_ayahs_lascars_sB": {
+      "hash": "f64a5c2cebe4214e",
+      "bytes": 55725,
+      "voiceKey": "female_historian",
+      "badge": "Letters of the Late Ignatius San…",
+      "updatedAt": "2026-12-26T19:21:22.452Z"
+    },
+    "l4_georgian_empire_ayahs_lascars_sD": {
+      "hash": "b5571e9c2e9d72b7",
+      "bytes": 58605,
+      "voiceKey": "female_historian",
+      "badge": "Group of Ayahs at the Hackney Hostel",
+      "updatedAt": "2026-12-26T19:21:22.692Z"
+    }
+  }
+}

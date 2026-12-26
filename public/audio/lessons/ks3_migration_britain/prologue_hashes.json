@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_roman_anglo_saxon_viking_prologue": {
+      "hash": "c6d1a74ccd303e8a",
+      "bytes": 61197,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T19:21:09.967Z"
+    },
+    "l2_normans_jewish_flemish_prologue": {
+      "hash": "098239e15fc03d5e",
+      "bytes": 68973,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T19:21:11.162Z"
+    },
+    "l3_black_tudors_huguenots_prologue": {
+      "hash": "6d207a02134b1faa",
+      "bytes": 71661,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T19:21:14.364Z"
+    },
+    "l4_georgian_empire_ayahs_lascars_prologue": {
+      "hash": "3091c1fff568cb0a",
+      "bytes": 68589,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T19:21:15.453Z"
+    },
+    "l5_irish_east_end_jewish_prologue": {
+      "hash": "992ce72d61f61a57",
+      "bytes": 71661,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T19:21:17.068Z"
+    },
+    "l6_island_of_migrants_debate_prologue": {
+      "hash": "ca4a8ed8bf84a67c",
+      "bytes": 68109,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T19:21:18.291Z"
+    }
+  }
+}

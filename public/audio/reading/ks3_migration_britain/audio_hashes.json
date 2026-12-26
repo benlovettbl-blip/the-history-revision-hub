@@ -1,0 +1,53 @@
+{
+  "unitId": "ks3_migration_britain",
+  "clips": {
+    "r2": {
+      "hash": "5a6c1f36e5fad362b3510e62",
+      "bytes": 313389,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 193,
+      "updatedAt": "2026-12-26T19:16:16.842Z"
+    },
+    "r3": {
+      "hash": "6a43228c2561bc460748741b",
+      "bytes": 317421,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 180,
+      "updatedAt": "2026-12-26T19:16:17.326Z"
+    },
+    "r0": {
+      "hash": "37a60d3942251c55381a2803",
+      "bytes": 322605,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 191,
+      "updatedAt": "2026-12-26T19:16:18.333Z"
+    },
+    "r1": {
+      "hash": "837332ce8eb3ebc627ce123c",
+      "bytes": 292845,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 176,
+      "updatedAt": "2026-12-26T19:16:18.799Z"
+    },
+    "r4": {
+      "hash": "b1609262fc62376ce0895ad1",
+      "bytes": 311469,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 177,
+      "updatedAt": "2026-12-26T19:16:20.365Z"
+    },
+    "r5": {
+      "hash": "2ecd0aed6c1526c729e51175",
+      "bytes": 305901,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 184,
+      "updatedAt": "2026-12-26T19:16:20.846Z"
+    }
+  }
+}

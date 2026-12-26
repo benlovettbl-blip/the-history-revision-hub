@@ -1223,6 +1223,8 @@ const SOW_KS123 = {
     "title": "Migration to Britain Through Time (c. AD 43–1905)",
     "subtitle": "Roman Frontier Diversity, Medieval Arrivals, Black Tudors, Huguenots, Ayahs & Lascars, Irish Famine, East End Jews & 1905 Aliens Act",
     "overarchingEnquiry": "How did migration shape Britain—and how far were newcomers welcomed—from Roman times to 1905?",
+    "textbookPdf": "/pdfs/ks3_migration_britain_textbook.pdf",
+    "workbookPdf": "/pdfs/ks3_migration_britain_pupil_workbook.pdf",
     "enquiries": [
       {
         "num": 1,

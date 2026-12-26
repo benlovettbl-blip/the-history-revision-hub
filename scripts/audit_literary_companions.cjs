@@ -53,7 +53,7 @@ const COHORT_SPECS = {
     maxSingleSent: 30,
     maxFk: 9.5,
     requirePronunciation: false,
-    units: ['water_and_sanitation', 'medieval_england'],
+    units: ['water_and_sanitation', 'medieval_england', 'ks3_migration_britain'],
   },
   y8: {
     label: 'KS3 Year 8 (Ages 12–13)',
