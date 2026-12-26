@@ -1409,7 +1409,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
             <span class="chk-grp"><span class="chk-sq"></span>Getting there</span>
             <span class="chk-grp"><span class="chk-sq"></span>Phase ${ph.num} mastered!</span>
           </div>
-          <span>Audio stops heard: ___ / ${ph.hotspots.length}</span>
+          <span>Audio stops heard: ___ / ${ph.audioStopsCount ?? ph.hotspots.length}</span>
         </div>
       </div>
       ${renderPageFooter(meta, rp)}

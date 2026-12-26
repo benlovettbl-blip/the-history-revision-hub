@@ -486,6 +486,8 @@ export const ARMADA_2027_PHASES = [
     title: 'Phase 1: Channel Crescent',
     dates: '29 July – 4 August 1588',
     mapSvgPath: '/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg',
+    mapCaption:
+      'HistoryStep Natural Earth Chart & Crescent Inset (Hub IP · Monochrome). Scan p. 5 QR for colour map & audio.',
     summary:
       'English warships warped out of Plymouth at night to seize the upwind weather gauge against Medina Sidonia’s 7-mile defensive crescent, driving Spain past Portland Bill and the Isle of Wight into the Dover Strait.',
     hotspots: [
@@ -509,6 +511,9 @@ export const ARMADA_2027_PHASES = [
     title: 'Phase 2: Calais & Fireships',
     dates: '6–8 August 1588',
     mapSvgPath: '/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg',
+    audioStopsCount: 2,
+    mapCaption:
+      'HistoryStep Natural Earth Chart & Shoals Cross-Section (Hub IP · Monochrome). Scan p. 5 QR for colour map & audio.',
     summary:
       'Anchored off Calais without Parma’s invasion army, Spain’s formation shattered when eight pitch-soaked English fireships drifted downwind at midnight — forcing captains to cut irreplaceable heavy storm anchors.',
     hotspots: [
@@ -521,7 +526,7 @@ export const ARMADA_2027_PHASES = [
         hint: 'Link shallow sandbanks, Justin of Nassau’s flyboats, Parma’s ~17,000 troops, and the 1585 Treaty of Nonsuch.',
       },
       {
-        label: '3. Missing Courier / Timing Failure',
+        label: 'Bonus Strategy Link: Parma’s Missing Courier & Timing Failure',
         hint: 'Why could Philip II’s Lisbon fleet and Parma’s Army of Flanders never coordinate cleanly?',
       },
     ],

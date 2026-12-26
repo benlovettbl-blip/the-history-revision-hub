@@ -28,6 +28,20 @@
     <marker id="arr_amber_arm2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
     </marker>
+    <marker id="arr_green_arm2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+    <marker id="arr_wind_arm2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    
+    <pattern id="pat_shoals_arm2" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#dceaf2"/>
+      <circle cx="3" cy="4" r="1.05" fill="#6a8fa8"/>
+      <circle cx="10" cy="10" r="1.05" fill="#6a8fa8"/>
+      <circle cx="11" cy="3" r="0.65" fill="#8fb0c7"/>
+      <circle cx="4" cy="12" r="0.65" fill="#8fb0c7"/>
+    </pattern>
   </defs>
 
   <rect x="0" y="64" width="1400" height="708" fill="#dbeafe"/>
@@ -35,52 +49,136 @@
     <path d="M-10,475.7L1.4,54M700,782L700,54M1410,475.7L1398.5,54" fill="none" stroke="#bfdbfe" stroke-width="0.9" stroke-dasharray="3,4"/>
     <path d="M540.2,782L547.5,764.5L547.6,737.9L549.0,715.0L560.7,706.5L550.4,691.2L549.2,683.6L548.1,657.0L544.4,633.2L544.4,621.8L545.8,611.3L553.6,589.5L557.5,580.9L560.1,570.5L557.6,557.1L551.3,536.2L551.4,528.6L551.4,525.7L559.1,519.1L563.0,517.2L569.4,517.2L577.0,514.4L582.2,508.7L592.5,493.5L604.0,484.1L671.8,453.8L678.2,455.7L691.0,448.1L747.1,441.4L808.3,421.2L812.1,418.4L814.6,418.4L836.3,421.1L865.6,413.3L879.6,406.6L884.6,402.7L892.2,397.0L904.9,392.1L953.0,355.5L1026.2,310.9L1096.6,263.3L1174.7,236.3L1231.3,217.2L1236.3,212.3L1241.3,212.2L1264.4,226.0L1298.8,234.7L1310.4,244.9L1318.1,247.6L1332.0,247.3L1344.8,250.7L1353.6,249.6L1387.4,233.5L1392.3,227.6L1394.6,217.1L1396.9,211.3L1404.6,212.1L1410,213.6L1410,782ZM1410,191.9L1407.8,190.1L1401.4,187.4L1387.4,185.9L1382.5,189.8L1372.8,209.1L1368.0,215.9L1363.0,218.9L1350.3,220.2L1346.6,223.1L1342.8,224.1L1339.0,222.3L1328.6,212.1L1306.9,202.2L1292.7,189.2L1287.6,189.3L1273.8,194.4L1265.0,195.5L1245.9,191.2L1239.5,187.5L1233.1,180.0L1229.1,171.5L1223.9,165.0L1212.3,154.7L1208.4,149.1L1207.0,139.6L1210.7,134.8L1245.5,111.2L1339.8,99.5L1347.3,100.3L1352.4,103.0L1358.9,107.6L1364.1,115.1L1366.8,122.6L1364.3,124.6L1358.1,128.6L1355.7,130.5L1355.8,134.4L1389.9,137.3L1406.5,143.5L1410,146.4L1410,191.9ZM1410,123.1L1395.5,110.5L1410,102.7L1410,123.1ZM265.6,54L267.3,58.2L272.0,54L329.7,54L330.2,56.3L331.4,60.1L333.9,67.8L330.0,70.6L328.7,75.3L328.5,88.6L327.2,91.5L324.7,94.3L319.6,98.0L328.4,97.2L332.1,99.1L333.4,102.0L323.1,118.0L305.2,134.0L289.9,143.2L284.8,146.0L269.6,151.5L241.9,146.2L231.8,147.0L231.8,146.1L226.7,146.0L225.5,145.9L224.2,146.9L217.8,153.4L212.7,155.2L207.6,155.1L202.6,156.0L198.7,160.7L192.5,155.8L191.2,155.8L182.4,155.6L158.3,161.7L156.9,165.5L155.5,171.2L152.9,177.8L149.0,183.4L143.8,186.2L137.5,187.9L132.4,190.7L155.2,187.4L157.8,185.5L160.4,181.8L161.7,178.0L163.0,176.1L185.9,169.9L242.6,179.6L247.5,183.4L251.2,191.1L251.1,196.8L248.5,199.6L240.9,200.5L228.3,197.4L223.3,197.3L211.7,208.5L199.0,211.1L192.6,214.8L195.0,218.6L197.5,222.5L200.0,225.4L202.5,227.3L232.8,227.9L248.0,232.0L244.3,225.3L243.1,217.6L244.5,211.9L252.1,212.1L253.2,219.7L256.8,230.2L261.8,238.9L265.5,243.7L340.1,253.4L383.3,239.7L497.4,230.4L506.2,236.2L502.3,254.2L501.0,258.0L499.7,260.8L497.1,263.7L495.8,265.6L483.2,265.5L480.6,267.4L481.8,279.7L484.2,289.3L490.4,304.5L492.8,326.4L490.1,348.3L482.3,366.3L472.0,377.6L449.0,385.1L438.8,392.6L435.0,393.5L427.3,392.4L423.5,394.3L419.6,397.1L417.0,401.8L414.5,403.7L406.8,407.4L383.8,407.2L376.2,409.0L369.7,413.7L355.5,426.8L337.3,453.2L333.4,459.8L334.5,474.1L338.0,496.0L325.1,500.6L298.4,491.6L274.3,482.7L260.1,487.2L225.0,520.9L210.8,527.3L133.6,541.9L119.4,548.2L118.1,548.2L114.2,552.9L110.2,558.5L110.1,561.4L97.1,568.7L83.9,587.4L69.7,587.1L63.4,586.0L46.8,579.8L43.0,578.8L30.2,578.5L27.6,576.5L21.4,570.6L15.0,567.6L-0.2,566.3L-6.6,564.2L-10,562.8L-10,54ZM317.8,216.9L325.3,225.6L327.7,234.2L326.3,240.8L317.4,244.5L275.7,240.1L269.4,237.1L263.2,231.3L258.2,222.6L254.6,215.9L259.9,200.8L262.5,197.0L267.5,196.2L310.3,212.1L314.1,214.0ZM1410,87.8L1391.2,91.5L1386.2,91.7L1372.2,87.3L1364.5,81.8L1361.8,74.2L1359.1,67.6L1352.7,63.0L1340.0,57.7L1337.4,55.8L1335.7,54L1409.1,54L1410,54.6L1410,87.8ZM1324.3,54L1318.7,61.0L1316.2,63.0L1301.1,64.3L1293.5,61.6L1289.6,55.1L1289.6,54L1324.3,54Z" fill="#ede9dd" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round"/>
     
-    <path d="M540.2,485.6L600.6,474.6L639.6,463.5" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arr_amber_arm2)"/>
-    <path d="M650.3,457.9L700,424.1L749.5,401.5" fill="none" stroke="#b91c1c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_red_arm2)"/>
-    <path d="M777.7,373.3L827.3,395.6L883.7,367.1" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3"/>
-    <text x="524.3" y="215.1" text-anchor="middle" class="sea-lbl" data-check-box="1">STRAIT OF DOVER / NORTH SEA</text>
-    <text x="329.3" y="337.0" text-anchor="middle" class="pol-lbl" data-check-box="1">KENT (ENGLAND)</text>
-    <text x="646.4" y="649.5" text-anchor="middle" class="pol-lbl" data-check-box="1">NORTHERN FRANCE &amp; SPANISH NETHERLANDS</text>
+    <path d="M636.1,474.7L714.1,441.0L806.2,412.6L919.0,361.2L1045.3,292.2L1143.2,245.6L1093.3,201.4L953.4,259.5L827.0,328.0L721.2,384.7L629.1,429.6Z" fill="url(#pat_shoals_arm2)" stroke="#5b7f98" stroke-width="1" stroke-dasharray="3,2"/>
+    <path d="M509.2,350.2L537.6,327.8L544.9,282.8L516.8,271.3L495.4,316.2Z" fill="url(#pat_shoals_arm2)" stroke="#5b7f98" stroke-width="0.9" stroke-dasharray="2,2"/>
+    <path d="M543.7,485.6L600.6,474.6L639.6,463.5" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arr_amber_arm2)"/>
+    <path d="M650.3,457.9L700,424.1L756.6,390.2" fill="none" stroke="#b91c1c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_red_arm2)"/>
+    <path d="M763.6,373.3L827.1,350.5L918.7,321.8L1010.0,281.4" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,3"/>
+    <line x1="781.8" y1="362.7" x2="787.8" y2="372.7" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><line x1="845.3" y1="339.8" x2="851.3" y2="349.8" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><line x1="915.8" y1="316.8" x2="921.8" y2="326.8" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><line x1="979.0" y1="288.0" x2="985.0" y2="298.0" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="493.8" y1="519.1" x2="586.4" y2="491.5" stroke="#334155" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr_wind_arm2)"/>
+    <text x="487.8" y="531.1" text-anchor="end" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.6px;font-weight:800;fill:#1e293b;paint-order:stroke;stroke:#dbeafe;stroke-width:3px;">SW Wind &amp; Tide ↗</text>
+    <text x="647.4" y="181.8" text-anchor="middle" class="sea-lbl" data-check-box="1">STRAIT OF DOVER / NORTH SEA</text>
+    <text x="318.5" y="348.1" text-anchor="middle" class="pol-lbl" data-check-box="1">KENT (ENGLAND)</text>
+    <text x="717.9" y="643.9" text-anchor="middle" class="pol-lbl" data-check-box="1">NORTHERN FRANCE &amp; SPANISH NETHERLANDS</text>
+    <text x="558.9" y="311.1" text-anchor="start" style="font-family:Georgia,serif;font-size:8.6px;font-style:italic;font-weight:700;fill:#2e5d7a;paint-order:stroke;stroke:#dceaf2;stroke-width:2.5px;">Goodwin Sands</text>
+    <text x="893.8" y="282.6" text-anchor="middle" style="font-family:Georgia,serif;font-size:9.2px;font-style:italic;font-weight:700;fill:#2e5d7a;paint-order:stroke;stroke:#dceaf2;stroke-width:2.5px;">Shallow Flemish Sandbanks</text>
+    <text x="799.5" y="519.8" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.4px;font-weight:800;fill:#475569;paint-order:stroke;stroke:#ede9dd;stroke-width:3px;">Parma’s ~17,000 at Dunkirk</text>
+    <text x="799.5" y="530.8" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7.8px;font-weight:700;fill:#64748b;paint-order:stroke;stroke:#ede9dd;stroke-width:2.5px;">(6+ days to embark; missing courier)</text>
     
     <circle cx="456.0" cy="377.9" r="4.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
     <text x="446.0" y="369.9" text-anchor="end" class="city-lbl" data-check-box="1">Dover</text>
     
     <circle cx="646.8" cy="480.4" r="4.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
-    <text x="638.8" y="496.4" text-anchor="end" class="city-lbl" data-check-box="1">Calais</text>
+    <text x="658.8" y="496.4" text-anchor="start" class="city-lbl" data-check-box="1">Calais</text>
     
     <circle cx="746.1" cy="457.9" r="4.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
     <text x="756.1" y="471.9" text-anchor="start" class="city-lbl" data-check-box="1">Gravelines</text>
     
     <circle cx="834.7" cy="435.1" r="4.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
-    <text x="844.7" y="449.1" text-anchor="start" class="city-lbl" data-check-box="1">Dunkirk (Parma)</text>
+    <text x="844.7" y="449.1" text-anchor="start" class="city-lbl" data-check-box="1">Dunkirk</text>
     
-    <line x1="643.2" y1="469.2" x2="418.0" y2="146.0" stroke="#b45309" stroke-width="1.8" stroke-dasharray="3,2"/>
+    <circle cx="965.2" cy="377.7" r="4.6" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="975.2" y="391.7" text-anchor="start" class="city-lbl" data-check-box="1">Nieuwpoort</text>
+    
+    <line x1="643.2" y1="469.2" x2="428.0" y2="469.2" stroke="#b45309" stroke-width="1.8" stroke-dasharray="3,2"/>
     <circle cx="643.2" cy="469.2" r="10.5" fill="#b45309" stroke="#ffffff" stroke-width="2"/>
     <text x="643.2" y="469.2" class="pin-num">1</text>
     <g data-check-box="1">
-      <rect x="28" y="100" width="390" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#b45309" stroke-width="1.7"/>
-      <text x="38" y="118" class="callout-title" fill="#b45309">1. Midnight Fireships &amp; Cut Anchors (7–8 Aug)</text>
-      <text x="38" y="134" class="callout-sub">Eight blazing hulks broke the crescent as captains cut cables.</text>
+      <rect x="28" y="446" width="400" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#b45309" stroke-width="1.7"/>
+      <text x="38" y="464" class="callout-title" fill="#b45309">1. Midnight Fireships &amp; Cut Anchors (7–8 Aug)</text>
+      <text x="38" y="480" class="callout-sub">Eight blazing hulks broke the crescent as captains cut cables.</text>
     </g>
-    <line x1="830.9" y1="384.4" x2="950.0" y2="151.0" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
-    <circle cx="830.9" cy="384.4" r="10.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
-    <text x="830.9" y="384.4" class="pin-num">2</text>
+    <line x1="869.5" y1="339.1" x2="938.0" y2="144.0" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+    <circle cx="869.5" cy="339.1" r="10.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
+    <text x="869.5" y="339.1" class="pin-num">2</text>
     <g data-check-box="1">
-      <rect x="950" y="105" width="400" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#1d4ed8" stroke-width="1.7"/>
-      <text x="960" y="123" class="callout-title" fill="#1d4ed8">2. Shallow Shoals &amp; Dutch Blockade</text>
-      <text x="960" y="139" class="callout-sub">Justin of Nassau’s flat-bottomed flyboats penned Parma in.</text>
+      <rect x="938" y="98" width="422" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#1d4ed8" stroke-width="1.7"/>
+      <text x="948" y="116" class="callout-title" fill="#1d4ed8">2. Shallow Shoals &amp; Dutch Blockade</text>
+      <text x="948" y="132" class="callout-sub">Justin of Nassau’s flat-bottomed flyboats penned Parma in.</text>
+    </g>
+    
+    <g data-check-box="1" transform="translate(938, 516)">
+      <rect x="0" y="0" width="436" height="236" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+      <rect x="0" y="0" width="436" height="26" rx="8" fill="#0f172a"/>
+      <rect x="0" y="16" width="436" height="10" fill="#0f172a"/>
+      <text x="218" y="17" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:9.6px;font-weight:800;fill:#fbbf24;letter-spacing:0.8px;">FLEMISH SHOALS &amp; RENDEZVOUS TRAP (CROSS-SECTION)</text>
+
+      <!-- Sky & Water -->
+      <rect x="10" y="34" width="416" height="58" fill="#f8fafc"/>
+      <rect x="10" y="92" width="416" height="88" fill="#dbeafe"/>
+      <line x1="10" y1="92" x2="426" y2="92" stroke="#0369a1" stroke-width="1.6"/>
+
+      <!-- Sloping seabed: Deep Channel -> Shallow Sandbanks -> Dunkirk Shore -->
+      <path d="M 10 174 L 154 174 C 194 174, 212 118, 250 116 C 296 113, 336 114, 360 112 L 386 78 L 426 78 L 426 184 L 10 184 Z" fill="#dfd5c0" stroke="#7a664a" stroke-width="1.4"/>
+
+      <!-- Deep-draught Spanish Galleon (blocked offshore) -->
+      <g transform="translate(86, 86)">
+        <polygon points="-32,-12 28,-12 36,6 26,34 -26,34 -34,6" fill="#991b1b" stroke="#450a0a" stroke-width="1.3"/>
+        <line x1="-8" y1="-12" x2="-8" y2="-40" stroke="#450a0a" stroke-width="1.8"/>
+        <line x1="10" y1="-12" x2="10" y2="-36" stroke="#450a0a" stroke-width="1.6"/>
+        <rect x="-24" y="-36" width="16" height="18" fill="#ffffff" stroke="#7f1d1d" stroke-width="0.8"/>
+        <rect x="0" y="-32" width="14" height="15" fill="#ffffff" stroke="#7f1d1d" stroke-width="0.8"/>
+        <text x="0" y="54" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7.6px;font-weight:900;fill:#7f1d1d;">Spanish Galleon</text>
+        <text x="0" y="64" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7px;font-weight:700;fill:#334155;">Deep hull (~6–7 m)</text>
+      </g>
+
+      <!-- Barrier line showing galleon grounds on shoals -->
+      <line x1="172" y1="60" x2="172" y2="146" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4,3"/>
+      <text x="172" y="52" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7.4px;font-weight:900;fill:#991b1b;">GROUNDING RISK</text>
+
+      <!-- Flat-bottomed Dutch Flyboats patrolling shoals -->
+      <g transform="translate(248, 86)">
+        <polygon points="-20,-4 18,-4 23,6 -22,6" fill="#1d4ed8" stroke="#0f172a" stroke-width="1.2"/>
+        <line x1="-2" y1="-4" x2="-2" y2="-28" stroke="#0f172a" stroke-width="1.4"/>
+        <polygon points="-2,-26 14,-14 -2,-10" fill="#ffffff" stroke="#1e3a8a" stroke-width="0.9"/>
+        <text x="0" y="-33" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7.6px;font-weight:900;fill:#1e3a8a;">Dutch Flyboats</text>
+        <text x="0" y="52" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7.4px;font-weight:800;fill:#1e3a8a;">Shallow banks</text>
+        <text x="0" y="62" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:6.8px;font-weight:700;fill:#334155;">(Justin of Nassau)</text>
+      </g>
+
+      <!-- Parma's barges trapped at Dunkirk shore -->
+      <g transform="translate(342, 88)">
+        <rect x="-18" y="-3" width="32" height="7" rx="1.5" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+        <text x="48" y="-24" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7.8px;font-weight:900;fill:#0f172a;">Dunkirk</text>
+        <text x="48" y="-14" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:6.8px;font-weight:700;fill:#475569;">Parma’s barges</text>
+        <text x="48" y="-4" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:6.6px;font-weight:700;fill:#475569;">(~17,000 troops)</text>
+      </g>
+
+      <!-- Depth markers -->
+      <text x="36" y="166" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7px;font-weight:800;fill:#1e3a8a;">Deep Channel</text>
+      <text x="394" y="128" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:7px;font-weight:800;fill:#4a3c2a;">FLANDERS</text>
+      <text x="394" y="138" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:6.8px;font-weight:700;fill:#4a3c2a;">COAST</text>
+
+      <!-- Bottom caption -->
+      <text x="218" y="218" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.2px;font-style:italic;font-weight:600;fill:#334155;">1585 Treaty of Nonsuch: Dutch rebel ships exploited shallow shoals Spain could not cross.</text>
     </g>
   
     
-    <g data-check-box="1" transform="translate(24, 638)">
-      <rect x="0" y="0" width="350" height="112" rx="8" fill="rgba(255,255,255,0.96)" stroke="#0f172a" stroke-width="1.6"/>
-      <text x="14" y="21" class="leg-hdr">Phase 2 Tactical Key (6–8 Aug 1588)</text>
-      <line x1="14" y1="42" x2="48" y2="42" stroke="#b91c1c" stroke-width="3.2" marker-end="url(#arr_red_arm2)"/>
-      <text x="58" y="46" class="leg-item">Armada anchors off Calais / scatters east</text>
-      <line x1="14" y1="67" x2="48" y2="67" stroke="#b45309" stroke-width="2.8" stroke-dasharray="5,3" marker-end="url(#arr_amber_arm2)"/>
-      <text x="58" y="71" class="leg-item">8 English fireships ("Hellburners") 7–8 Aug</text>
-      <line x1="14" y1="92" x2="48" y2="92" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="4,3"/>
-      <text x="58" y="96" class="leg-item">Dutch Sea Beggars block Parma at Dunkirk</text>
+    <g data-check-box="1" transform="translate(24, 628)">
+      <rect x="0" y="0" width="388" height="122" rx="8" fill="rgba(255,255,255,0.97)" stroke="#0f172a" stroke-width="1.6"/>
+      <text x="14" y="20" class="leg-hdr">Phase 2 Tactical Key (6–8 Aug 1588)</text>
+      <line x1="14" y1="39" x2="48" y2="39" stroke="#b91c1c" stroke-width="3.2" marker-end="url(#arr_red_arm2)"/>
+      <text x="58" y="43" class="leg-item">Armada anchors off Calais / scatters NE</text>
+      <line x1="14" y1="62" x2="48" y2="62" stroke="#b45309" stroke-width="2.8" stroke-dasharray="5,3" marker-end="url(#arr_amber_arm2)"/>
+      <text x="58" y="66" class="leg-item">8 English fireships (feared “Hellburners”) 7–8 Aug</text>
+      <line x1="14" y1="85" x2="48" y2="85" stroke="#1d4ed8" stroke-width="2.8" stroke-dasharray="6,3"/>
+      <text x="58" y="89" class="leg-item">Dutch rebel flyboats (Justin of Nassau) block Dunkirk</text>
+      <rect x="14" y="100" width="34" height="12" rx="2" fill="url(#pat_shoals_arm2)" stroke="#5b7f98" stroke-width="1"/>
+      <text x="58" y="110" class="leg-item">Shallow Flemish sandbanks (blocks deep Spanish hulls)</text>
+    </g>
+    
+    <g data-check-box="1">
+      <rect x="424" y="712" width="451.7" height="40" rx="5" fill="rgba(255,255,255,0.94)" stroke="#64748b" stroke-width="1"/>
+      <text x="649.9" y="723" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.2px;font-weight:800;fill:#334155;letter-spacing:0.6px;text-transform:uppercase;">Scale</text>
+      <rect x="446.0" y="728" width="203.9" height="6" fill="#0f172a" stroke="#0f172a" stroke-width="1"/><rect x="649.9" y="728" width="203.9" height="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/>
+      <text x="446.0" y="745" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.6px;font-weight:800;fill:#0f172a;">0</text><text x="649.9" y="745" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.6px;font-weight:800;fill:#0f172a;">25</text><text x="853.7" y="745" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:8.6px;font-weight:800;fill:#0f172a;">50 mi</text>
+    </g>
+    
+    <g transform="translate(62, 118)">
+      <circle cx="0" cy="0" r="20" fill="rgba(255,255,255,0.92)" stroke="#334155" stroke-width="1.3"/>
+      <polygon points="0,-15 4,0 0,-3 -4,0" fill="#0f172a"/>
+      <polygon points="0,15 4,0 0,3 -4,0" fill="#94a3b8"/>
+      <text x="0" y="-25" text-anchor="middle" style="font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:10px;font-weight:900;fill:#0f172a;">N</text>
     </g>
   </g>
 
@@ -95,6 +193,6 @@
   <line x1="0" y1="772" x2="1400" y2="772" stroke="#f59e0b" stroke-width="2"/>
   <rect x="24" y="786" width="144" height="24" rx="4" fill="#fbbf24"/>
   <text x="96" y="802" text-anchor="middle" class="ftr-badge">AQA 8145/2B/C</text>
-  <text x="184" y="800" class="ftr-main">Breaking the Crescent: Fireships &amp; Dutch Blockade</text>
-  <text x="184" y="821" class="ftr-sub">With shallow Flemish waters blocking Parma’s barges, 8 blazing English fireships forced Spanish captains to cut anchor cables.</text>
+  <text x="184" y="800" class="ftr-main">Breaking the Crescent: Fireships, Shallow Shoals &amp; Dutch Blockade</text>
+  <text x="184" y="821" class="ftr-sub">Shallow Flemish sandbanks kept Parma’s barges trapped inside Dunkirk while 8 blazing fireships forced Spanish captains to cut anchors.</text>
 </svg>
