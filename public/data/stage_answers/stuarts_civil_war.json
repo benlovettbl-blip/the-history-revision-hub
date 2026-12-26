@@ -8,15 +8,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "For five weeks in spring 1603, King James VI of Scotland rode south along muddy English roads to London"
+            "bullet": "James soon urged English MPs to unite Scottish and English laws into one kingdom called Great Britain"
           },
           {
             "hint": "Key detail",
-            "bullet": "James soon urged English MPs to blend Scottish and English laws into a single kingdom called Great Britain"
+            "bullet": "Lawmakers firmly refused, fearing northern courtiers would take royal jobs and weaken old English customs"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Lawmakers firmly refused, fearing northern rivals would take royal jobs and weaken old English customs"
+            "bullet": "Scottish nobles resented losing their king’s daily court in Edinburgh, leaving three proud, wary realms sharing one crown"
           }
         ],
         "context": [
@@ -33,8 +33,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "f7f6b85ea2",
-        "prose_fp": "4b8fca25",
+        "prose_hash": "122a82dca1",
+        "prose_fp": "6443a263",
         "question_hash": "dd06325583"
       },
       {
@@ -42,11 +42,11 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "English Catholics had quietly hoped James might soften the harsh rules placed on them under Queen Elizabeth"
+            "bullet": "Across English manor houses, Catholic families quietly hoped James would soften the harsh rules passed under Queen Elizabeth"
           },
           {
             "hint": "Key detail",
-            "bullet": "That quiet hope ended fast"
+            "bullet": "Losing ancestral land sowed bitter anger across Ulster"
           }
         ],
         "context": [
@@ -63,8 +63,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "d45ca0505b",
-        "prose_fp": "672e9fb9",
+        "prose_hash": "0fb6ef4fce",
+        "prose_fp": "9317a35b",
         "question_hash": "aff7bd760a"
       },
       {
@@ -72,15 +72,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Fury hardened inside one small circle"
+            "bullet": "Robert Catesby, a Warwickshire gentleman drained by fines, gambled his life on destroying King and Parliament together"
           },
           {
             "hint": "Key detail",
-            "bullet": "Through 1605, plotters hid thirty-six barrels of powder beneath stacks of firewood and coal"
+            "bullet": "Late in October 1605, an anonymous letter to Lord Monteagle warned that Parliament would “receive a terrible blow” unseen"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Acting fast, royal guards searched the vault late on 4 November 1605"
+            "bullet": "That narrow escape saved James’s life, yet left Protestant England terrified of Catholic plots"
           }
         ],
         "context": [
@@ -97,8 +97,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "4f17acd139",
-        "prose_fp": "41eae8aa",
+        "prose_hash": "3c8f1b40f7",
+        "prose_fp": "335f0e2f",
         "question_hash": "fef70b6592"
       },
       {
@@ -106,15 +106,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "“The state of monarchy is the supremest thing upon earth,” James told English MPs in March 1610"
+            "bullet": "“The state of monarchy is the supremest thing upon earth,” King James warned English MPs in March 1610"
           },
           {
             "hint": "Key detail",
-            "bullet": "He championed the Divine Right of kings, arguing God placed rulers safely above judges, historic laws, and elected chambers"
+            "bullet": "At the heart of Stuart rule stood the Divine Right of kings"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Lawmakers in the Commons pushed back against that sweeping claim"
+            "bullet": "He claimed God placed rulers above judges, laws, and elected chambers"
           }
         ],
         "context": [
@@ -131,8 +131,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "b781e339f4",
-        "prose_fp": "400abc44",
+        "prose_hash": "4482a10700",
+        "prose_fp": "dbeb0728",
         "question_hash": "c5d4c715fb"
       },
       {
@@ -165,8 +165,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "482219584c",
-        "prose_fp": "94cb7101",
+        "prose_hash": "b317f99031",
+        "prose_fp": "321b9f12",
         "question_hash": "222c2aca1f"
       }
     ],
@@ -176,11 +176,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "When landowner John Hampden refused twenty shillings of Ship Money in 1637, seven judges sided with the King"
+            "bullet": "Meanwhile, Archbishop William Laud sparked Puritan fury by moving communion tables to the east end behind wooden rails"
           },
           {
             "hint": "Key detail",
-            "bullet": "Because five opposed him, the narrow verdict turned taxpayers fiercely against Charles"
+            "bullet": "In 1637, Buckinghamshire landowner John Hampden risked prison by refusing twenty shillings of Ship Money"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "Seven judges backed the King while five opposed him, turning English taxpayers fiercely against Charles"
           }
         ],
         "context": [
@@ -197,8 +201,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "5527caa839",
-        "prose_fp": "8f0039c5",
+        "prose_hash": "30c844e13a",
+        "prose_fp": "b78377c3",
         "question_hash": "172ab258e1"
       },
       {
@@ -206,15 +210,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Stools flew across St Giles’ Cathedral"
+            "bullet": "Later tradition credited market trader Jenny Geddes with hurling the first wooden seat"
           },
           {
             "hint": "Key detail",
-            "bullet": "Later tradition credited a market trader named Jenny Geddes with hurling the first wooden seat"
+            "bullet": "Disciplined Scottish Covenanters beat Charles’s troops in the Bishops’ Wars of 1639 and 1640"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Scotland did not stop at shouting"
+            "bullet": "Crushing war debt broke his Personal Rule and forced him back to Parliament"
           }
         ],
         "context": [
@@ -231,8 +235,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "d712afe463",
-        "prose_fp": "b10ae30e",
+        "prose_hash": "e610a157e9",
+        "prose_fp": "33f6a686",
         "question_hash": "8ae874ba9a"
       },
       {
@@ -244,11 +248,11 @@
           },
           {
             "hint": "Key detail",
-            "bullet": "Rebels demanded their family estates back, equal rights, and safe Catholic worship"
+            "bullet": "Rebels fought to reclaim family estates, equal rights, and safe Catholic worship"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "As refugees reached Dublin and ports in England, cheap London pamphlets multiplied the bloodshed far beyond reality"
+            "bullet": "As terrified refugees reached Dublin and English ports, cheap London pamphlets multiplied the bloodshed far beyond reality"
           }
         ],
         "context": [
@@ -265,8 +269,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "f07c3a6d2a",
-        "prose_fp": "01e9db92",
+        "prose_hash": "2f6bce8ea0",
+        "prose_fp": "4316e03f",
         "question_hash": "71b5270183"
       },
       {
@@ -274,11 +278,11 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "By late 1641, the House of Commons itself split sharply down the middle"
+            "bullet": "By late 1641, the House of Commons split down the middle"
           },
           {
             "hint": "Key detail",
-            "bullet": "John Pym’s supporters passed the Grand Remonstrance in December by eleven votes"
+            "bullet": "In a midnight row where MPs nearly drew swords, John Pym’s supporters passed the Grand Remonstrance by eleven votes"
           },
           {
             "hint": "Why it mattered",
@@ -299,8 +303,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "074e73a285",
-        "prose_fp": "6a5730e4",
+        "prose_hash": "54350d170e",
+        "prose_fp": "48f6126a",
         "question_hash": "42d630f4c9"
       },
       {
@@ -308,15 +312,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Looking closely across all Three Kingdoms reveals strong shared sparks alongside unmistakable national differences"
+            "bullet": "Gale winds blew the banner flat that night, leaving uneasy soldiers fearing bad omens"
           },
           {
             "hint": "Key detail",
-            "bullet": "Yet each uprising fought for its own urgent goal"
+            "bullet": "Looking across all Three Kingdoms shows why the 1603 union had finally cracked"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Scottish armies guarded their kirk"
+            "bullet": "In every realm, subjects resisted a distant king who altered religion without local consent and leaned on distrusted advisers"
           }
         ],
         "context": [
@@ -333,8 +337,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "5e7c0a2cbf",
-        "prose_fp": "41e2ccab",
+        "prose_hash": "3fb59f8339",
+        "prose_fp": "a8bff5f1",
         "question_hash": "1d2c01449b"
       }
     ],
@@ -344,15 +348,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Fighting tore neighbours, towns, and families apart across England, Wales, Scotland, and Ireland after 1642"
+            "bullet": "Civil war tore neighbours, market towns, and even brothers apart across England, Wales, Scotland, and Ireland after 1642"
           },
           {
             "hint": "Key detail",
-            "bullet": "Early battles dragged on until Parliament built a disciplined full-time force in 1645"
+            "bullet": "Bloody battles dragged on until Parliament built a full-time force in 1645"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Clad in matching red coats, its soldiers shattered Charles’s main field army at Naseby on 14 June 1645"
+            "bullet": "Clad in matching red coats, its psalm-singing soldiers shattered Charles’s main army at Naseby on 14 June 1645"
           }
         ],
         "context": [
@@ -369,8 +373,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "5d694bcda9",
-        "prose_fp": "9ea302c9",
+        "prose_hash": "1f9115ed4b",
+        "prose_fp": "e9a8a5af",
         "question_hash": "ff02533ef3"
       },
       {
@@ -378,7 +382,7 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Having risked their lives to defeat the King, ordinary soldiers demanded a say in how England would be governed"
+            "bullet": "Mud-stained soldiers who had risked death to beat the King now demanded a say in England’s future"
           },
           {
             "hint": "Key detail",
@@ -386,7 +390,7 @@
           },
           {
             "hint": "Why it mattered",
-            "bullet": "General Henry Ireton argued that giving landless men the vote would endanger private estates"
+            "bullet": "General Henry Ireton warned that giving landless men the vote would endanger private estates"
           }
         ],
         "context": [
@@ -403,8 +407,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "1d28091dc8",
-        "prose_fp": "a162b089",
+        "prose_hash": "bea0ad9048",
+        "prose_fp": "abd555a7",
         "question_hash": "5175b98b60"
       },
       {
@@ -412,11 +416,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Ordinary women stepped just as boldly into the noisy world of wartime politics"
+            "bullet": "Ordinary women stepped just as boldly into wartime politics, turning old ideas of obedience upside down"
           },
           {
             "hint": "Key detail",
-            "bullet": "MPs scoffed and told them to stay home washing dishes"
+            "bullet": "They demanded freedom for jailed leaders and equal legal protection"
+          },
+          {
+            "hint": "Why it mattered",
+            "bullet": "MPs scoffed and told them to go home and wash dishes"
           }
         ],
         "context": [
@@ -433,8 +441,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "74cabe32a1",
-        "prose_fp": "724222af",
+        "prose_hash": "2da829c42f",
+        "prose_fp": "797e571a",
         "question_hash": "907a1510e5"
       },
       {
@@ -442,15 +450,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Charles refused to accept defeat"
+            "bullet": "From captivity in 1648, he secretly backed a Scottish invasion to ignite a second civil war across Britain"
           },
           {
             "hint": "Key detail",
-            "bullet": "From captivity in 1648, he secretly backed a Scottish invasion to launch a second civil war across Britain"
+            "bullet": "Bitter army chiefs now called him “that man of blood,” convinced the King would never keep peace"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "That gamble convinced hardened army chiefs that the King would never keep a lasting peace"
+            "bullet": "Wasting no time, soldiers seized control of Parliament itself"
           }
         ],
         "context": [
@@ -467,8 +475,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "b9e1a655ad",
-        "prose_fp": "023e76af",
+        "prose_hash": "349c3776f8",
+        "prose_fp": "e4c56f97",
         "question_hash": "f851d888a5"
       },
       {
@@ -476,15 +484,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Shockwaves raced instantly across Britain and royal courts in Europe"
+            "bullet": "A stunned groan rolled across the packed crowd"
           },
           {
             "hint": "Key detail",
-            "bullet": "Parliament abolished both the monarchy and the House of Lords, proclaiming England a Commonwealth republic ruled without a king"
+            "bullet": "Shockwaves raced across Britain and royal courts in Europe, where killing an anointed king seemed unthinkable"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Victory sparked debate over votes, shared land, and women’s rights"
+            "bullet": "Parliament abolished both the monarchy and the House of Lords, proclaiming England a Commonwealth republic ruled without a king"
           }
         ],
         "context": [
@@ -501,8 +509,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "c711af85b5",
-        "prose_fp": "b0cf3a6e",
+        "prose_hash": "b2855e73a9",
+        "prose_fp": "c9339174",
         "question_hash": "925cb4fdab"
       }
     ],
@@ -512,15 +520,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Civil war broke the steady local courts and parish routines that normally kept village quarrels in check"
+            "bullet": "Frightened villagers searched close to home for invisible enemies and tried to shield their cottages quietly"
           },
           {
             "hint": "Key detail",
-            "bullet": "Worried villagers looked close to home for invisible enemies and tried to protect their cottages quietly"
+            "bullet": "Many buried brown glazed “witch bottles” packed with bent pins and hair beneath hearths to block bad luck"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Many buried brown glazed “witch bottles” packed with bent pins and hair beneath hearths to turn away misfortune"
+            "bullet": "As fiery preachers warned that the Devil walked free in wartime, old neighbourly grudges turned into deadly fear"
           }
         ],
         "context": [
@@ -537,8 +545,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "3c3fbd91ff",
-        "prose_fp": "a97c808f",
+        "prose_hash": "024d5d9604",
+        "prose_fp": "a779a792",
         "question_hash": "6685530f1f"
       },
       {
@@ -550,11 +558,11 @@
           },
           {
             "hint": "Key detail",
-            "bullet": "Fierce storms nearly sank King James VI’s ship in 1590, sparking Scotland’s harsh North Berwick witch trials"
+            "bullet": "When James inherited England in 1603, London printers quickly reprinted his book"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "When James inherited England in 1603, London printers quickly reissued his book"
+            "bullet": "Parliament followed in 1604 with a stricter Witchcraft Act making pacts with evil spirits a hanging crime"
           }
         ],
         "context": [
@@ -571,8 +579,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "9b1b23dad5",
-        "prose_fp": "3e5a8180",
+        "prose_hash": "9b2ae8d0bd",
+        "prose_fp": "9ef12bfb",
         "question_hash": "4688759e62"
       },
       {
@@ -580,15 +588,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Profit fed the panic"
+            "bullet": "Calling themselves expert witchfinders , they took cash fees plus food and lodgings from frightened town councils"
           },
           {
             "hint": "Key detail",
-            "bullet": "Calling themselves expert witchfinders , they charged cash fees plus food and lodgings from frightened councils"
+            "bullet": "Their hunts targeted poor, elderly, single women lacking money or family defenders"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Their accusations fell heavily on poor, elderly, single women lacking money or family defenders"
+            "bullet": "Cold, hungry, and broken, Clarke named animal familiars and local neighbours, spreading fresh panic down nearby roads"
           }
         ],
         "context": [
@@ -605,8 +613,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "1764e3ef13",
-        "prose_fp": "b5f9656c",
+        "prose_hash": "be7885774e",
+        "prose_fp": "e95f3978",
         "question_hash": "8acf51292f"
       },
       {
@@ -618,7 +626,7 @@
           },
           {
             "hint": "Key detail",
-            "bullet": "Its woodcut displayed horned imps named “Vinegar Tom” and “Pyewackett” beside seated women to look convincing"
+            "bullet": "Its woodcut showed horned imps named “Vinegar Tom” and “Pyewackett” beside seated women to convince doubtful readers"
           },
           {
             "hint": "Why it mattered",
@@ -639,8 +647,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "7c109db1ba",
-        "prose_fp": "8b8d5cea",
+        "prose_hash": "51834216bc",
+        "prose_fp": "4f744672",
         "question_hash": "02cf34de47"
       },
       {
@@ -648,15 +656,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Across 1645 to 1647, more than one hundred people died in England’s largest witchcraft panic—far exceeding normal peacetime trials"
+            "bullet": "Across 1645 to 1647, over one hundred people died in England’s worst witchcraft panic, far beyond normal peacetime trials"
           },
           {
             "hint": "Key detail",
-            "bullet": "Not everyone stayed quiet"
+            "bullet": "Surviving pamphlets show wartime fear, cheap print, and paid hunters across England and Scotland"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Yet forced confessions silence the true voices of frightened, innocent villagers who never wrote their own accounts"
+            "bullet": "Yet forced words still silence the true voices of frightened, innocent villagers who never wrote their own story"
           }
         ],
         "context": [
@@ -673,8 +681,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "416fc7a1ee",
-        "prose_fp": "a411847a",
+        "prose_hash": "460fa55069",
+        "prose_fp": "8b2d28dd",
         "question_hash": "87236b287f"
       }
     ],
@@ -684,15 +692,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "England’s young republic stood ringed by hostile armies in early 1649"
+            "bullet": "Weeks after Charles I’s execution in January 1649, England’s young republic stood ringed by hostile armies"
           },
           {
             "hint": "Key detail",
-            "bullet": "Parliament feared a royalist invasion sweeping out of Ireland back into England"
+            "bullet": "Scotland proclaimed his son Charles II king, while Irish Royalists joined Catholic Confederate troops across the Irish Sea"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Many MPs still recalled wild 1641 tracts blaming Irish Catholics for mass killings"
+            "bullet": "Parliament feared a royalist army pouring out of Ireland back into England"
           }
         ],
         "context": [
@@ -709,8 +717,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "3f07066903",
-        "prose_fp": "4a37c8d7",
+        "prose_hash": "98a250b4e2",
+        "prose_fp": "0dd00d45",
         "question_hash": "8a253428c3"
       },
       {
@@ -718,7 +726,7 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Siege cannons battered Ireland’s eastern towns throughout autumn 1649"
+            "bullet": "Heavy siege cannons battered Ireland’s eastern towns through autumn 1649"
           },
           {
             "hint": "Key detail",
@@ -743,8 +751,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "7d4bd64c31",
-        "prose_fp": "ffd62b60",
+        "prose_hash": "ed0210cc33",
+        "prose_fp": "f4f0d634",
         "question_hash": "e8e540565a"
       },
       {
@@ -752,15 +760,11 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Next came Scotland"
+            "bullet": "Cromwell marched north in summer 1650 to stop Charles II invading England"
           },
           {
             "hint": "Key detail",
-            "bullet": "Cromwell marched north in summer 1650 to stop Charles II launching an invasion of England"
-          },
-          {
-            "hint": "Why it mattered",
-            "bullet": "Almost exactly one year later, a second victory ended the long royalist war"
+            "bullet": "By the sword, London achieved the union James I had failed to win peacefully in 1603"
           }
         ],
         "context": [
@@ -777,8 +781,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "88a2203ead",
-        "prose_fp": "1a096be4",
+        "prose_hash": "1675d4dd1b",
+        "prose_fp": "6c72fc12",
         "question_hash": "e8a491e0b3"
       },
       {
@@ -786,15 +790,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Back in London, impatient army chiefs grew tired of slow reforms inside the Rump Parliament"
+            "bullet": "Back in London, angry army chiefs lost patience with the slow Rump Parliament"
           },
           {
             "hint": "Key detail",
-            "bullet": "His Protectorate later governed English counties through strict army Major-Generals"
+            "bullet": "His Protectorate later policed England’s counties through strict army Major-Generals"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Everyday life grew tightly policed across many towns"
+            "bullet": "Yet Cromwell refused the crown in 1657 and widened toleration for Baptists and Quakers"
           }
         ],
         "context": [
@@ -811,8 +815,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "1dea8353b8",
-        "prose_fp": "3fdf660d",
+        "prose_hash": "78e8b9db6f",
+        "prose_fp": "51c3259e",
         "question_hash": "ca43ac6ae6"
       },
       {
@@ -820,15 +824,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Watching the republic collapse in just eight months helps explain why every later interpretation splits so fiercely"
+            "bullet": "Days after a fierce storm battered London, Cromwell died on 3 September 1658, the anniversary of Dunbar and Worcester"
           },
           {
             "hint": "Key detail",
-            "bullet": "One view shapes Irish memory and Royalist books"
+            "bullet": "Power passed to his son Richard, whose weak Protectorate fell apart by May 1659"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "It brands Cromwell a harsh tyrant who sacked Drogheda, took Irish land, and ruled by force"
+            "bullet": "Watching England’s republic collapse in eight months helps explain why every later interpretation splits so sharply"
           }
         ],
         "context": [
@@ -845,8 +849,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "e4c4fe28da",
-        "prose_fp": "a73b4108",
+        "prose_hash": "7c23e79bf6",
+        "prose_fp": "4d2bc7da",
         "question_hash": "1b61a5dc1f"
       }
     ],
@@ -856,15 +860,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Crowds tossed flowers across London’s streets in May 1660 as King Charles II sailed home from exile"
+            "bullet": "Tired of army rule after Richard Cromwell’s weak government collapsed, General George Monck helped arrange the Restoration "
           },
           {
             "hint": "Key detail",
-            "bullet": "After Richard Cromwell’s weak government collapsed, General George Monck helped arrange the Restoration "
+            "bullet": "Inside his Declaration of Breda, Charles promised generous pardon to most former enemies"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Inside his Declaration of Breda, Charles promised generous pardon to most former enemies"
+            "bullet": "Parliament restored the House of Lords, bishops, and lively playhouses shut since the 1640s"
           }
         ],
         "context": [
@@ -881,8 +885,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "7726126bff",
-        "prose_fp": "dfc41e19",
+        "prose_hash": "041ddf5017",
+        "prose_fp": "0908676d",
         "question_hash": "b63a4a7323"
       },
       {
@@ -890,7 +894,7 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Bold red crosses painted on timber doors warned Londoners to walk past quickly during summer 1665"
+            "bullet": "Bold red crosses and the words “Lord have mercy upon us” warned Londoners past locked doors in summer 1665"
           },
           {
             "hint": "Key detail",
@@ -898,7 +902,7 @@
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Rich nobles fled west to Oxford, while poor families stayed shut inside London’s walls"
+            "bullet": "Rich nobles fled west to Oxford, while poor families stayed trapped inside London’s walls"
           }
         ],
         "context": [
@@ -915,8 +919,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "e530dc2c14",
-        "prose_fp": "bd50d40d",
+        "prose_hash": "f98b8a8010",
+        "prose_fp": "12cecef5",
         "question_hash": "0052914b10"
       },
       {
@@ -924,15 +928,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Early on Sunday, 2 September 1666, sparks leapt from Thomas Farriner’s bakery oven in Pudding Lane"
+            "bullet": "Before dawn on 2 September 1666, sparks leapt from Thomas Farriner’s bakery in Pudding Lane"
           },
           {
             "hint": "Key detail",
-            "bullet": "Dry wood, stored tar, and a strong east wind drove flames across London for four days"
+            "bullet": "Dry wood, stored tar, and a fierce east wind drove flames across London for four days"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Crews blew up gaps to halt the Great Fire"
+            "bullet": "When smoke cleared, 13,200 houses and 87 churches lay in ruins, including Old St Paul’s Cathedral"
           }
         ],
         "context": [
@@ -949,8 +953,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "44e5532ea2",
-        "prose_fp": "dfe113ae",
+        "prose_hash": "216114a086",
+        "prose_fp": "400d4449",
         "question_hash": "9e5a472293"
       },
       {
@@ -958,15 +962,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Old religious fear roared back in 1685"
+            "bullet": "When Charles II died, his Catholic brother James II kept a peacetime army and appointed Catholic officers"
           },
           {
             "hint": "Key detail",
-            "bullet": "When Charles II died, his Catholic brother James II kept a standing peacetime army and appointed Catholic officers"
+            "bullet": "He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain"
+            "bullet": "First, his queen bore a Catholic son, threatening a lasting Catholic line"
           }
         ],
         "context": [
@@ -983,8 +987,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "a9f1891d22",
-        "prose_fp": "ddbcccf3",
+        "prose_hash": "de0d32b6ce",
+        "prose_fp": "909443c9",
         "question_hash": "97452884a1"
       },
       {
@@ -992,15 +996,15 @@
         "passage": [
           {
             "hint": "Opening fact",
-            "bullet": "Eight months earlier, Scotland passed its own Claim of Right in April 1689, ending episcopal bishops there"
+            "bullet": "Eight months earlier, Scotland passed its own Claim of Right in April 1689, ending royal bishops there"
           },
           {
             "hint": "Key detail",
-            "bullet": "Outside Westminster, however, bloody fighting struck Ireland at the Boyne in 1690 and Highland Scotland"
+            "bullet": "Outside Westminster, however, bloody fighting struck Highland Scotland and Ireland at the Boyne in 1690"
           },
           {
             "hint": "Why it mattered",
-            "bullet": "Weighing 1660 against 1689 reveals major change standing right beside deep continuity"
+            "bullet": "Weighing 1660 against 1689 reveals major change standing beside deep continuity"
           }
         ],
         "context": [
@@ -1017,8 +1021,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "c438c8ad88",
-        "prose_fp": "1c238f06",
+        "prose_hash": "2c4d4fb08e",
+        "prose_fp": "4c61c247",
         "question_hash": "8063a380c1"
       }
     ]
