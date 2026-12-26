@@ -974,14 +974,14 @@ h1.pg-h1 {
 .bi-free-card { border: 0.9pt solid #000000; border-top: 3pt solid #000000; padding: 4.8mm 3.4mm; background: #fafafa; }
 .bi-free-card b { display: block; font-size: 9.2pt; margin-bottom: 1.1mm; }
 .bi-free-card span { display: block; font-size: 8.25pt; line-height: 1.44; color: #222222; }
-.bi-b2b {
+.bi-note {
   border: 1.2pt solid #000000;
   border-left: 4pt solid #000000;
   background: #f5f5f5;
   padding: 6.2mm 5.2mm;
 }
-.bi-b2b h3 { font-family: 'Lora', Georgia, serif; font-size: 13pt; margin-bottom: 1.8mm; }
-.bi-b2b p { font-size: 9.2pt; line-height: 1.54; }
+.bi-note h3 { font-family: 'Lora', Georgia, serif; font-size: 13pt; margin-bottom: 1.8mm; }
+.bi-note p { font-size: 9.2pt; line-height: 1.54; }
 .bi-cross { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm; }
 .bi-ccard { border: 0.9pt solid #000000; padding: 5.4mm 4.4mm; }
 .bi-ccard b { font-size: 9.6pt; display: block; margin-bottom: 1mm; }
@@ -1066,7 +1066,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     ['Complete 60-Question Quiz Answer Key (Bolded Keywords)', 'pp. 56–57'],
     ['Night-Before Sheet: 18 Killer Facts &amp; 24-Minute Clock', 'p. 58'],
     ['Picture Credits &amp; Commercial Provenance Register', 'p. 59'],
-    ['Free QR Audio Hub, School Class Sets &amp; Companion Titles', 'p. 60'],
+    ['Free QR Audio Hub &amp; Companion Titles', 'p. 60'],
   ];
   pages.push(`
   <section class="page verso" data-page="2" data-kind="copyright">
@@ -1358,7 +1358,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
         </div>
         <figure class="map-frame">
           <img src="${mapUris[idx]}" alt="${esc(ph.title)} tactical map">
-          <figcaption class="map-cap">HistoryStep Natural Earth Cartography (Hub IP &middot; Monochrome Print Edition). Scan p. 5 QR for interactive colour map &amp; audio.</figcaption>
+          <figcaption class="map-cap">${esc(ph.mapCaption || 'HistoryStep Natural Earth Cartography (Hub IP · Monochrome Print Edition). Scan p. 5 QR for interactive colour map & audio.')}</figcaption>
         </figure>
         <div class="sec-h" style="margin-top:0.5mm;">Key Map Stops to Master (Audio Guide Stops)<span>Cover &amp; explain each &ldquo;so what?&rdquo;</span></div>
         <div class="hs-guide-grid">
@@ -1894,7 +1894,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
     ${renderPageFooter(meta, 59)}
   </section>`);
 
-  // p. 60 (L): Inside Back Cover — Free QR Studio + B2B School Class-Set Box + Cross-Sell + Honest Review Note
+  // p. 60 (L): Inside Back Cover — Free QR Studio + Independent Publishing Note + Cross-Sell + Honest Review Note
   pages.push(`
   <section class="page verso" data-page="60" data-kind="back-inside">
     ${renderPageHeader('HistoryStep &middot; Free Audio Hub &amp; Next Steps', 'historystep.co.uk')}
@@ -1915,9 +1915,9 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           <div class="bi-free-card"><b>Tour-Guide Trap &amp; Essay Lab</b><span>Practise spotting Level 2 description vs Level 4 analysis before sitting Paper 2.</span></div>
         </div>
       </div>
-      <div class="bi-b2b">
-        <h3>Teaching This 2027 Site? Order Class Sets Direct</h3>
-        <p>Equip every pupil in Year 10 or Year 11: <b>school class sets (30+ copies)</b> are available direct by school invoice at department rates (<b>&pound;5.50/copy</b>, saving 31% off Amazon RRP), plus full teacher guides, audio packs, and printable worksheets at <b>historystep.co.uk/schools/</b> &middot; <code>contact@historystep.co.uk</code>.</p>
+      <div class="bi-note">
+        <h3>Built for Calm, Independent Revision</h3>
+        <p>Every HistoryStep book and online lesson pairs calm, accessible typography with commercially cleared historical sources from museums and public archives worldwide. No gimmicks, no distracting ads, no pupil logins. Spotted a typo or want another exam-board edition? Email <code>contact@historystep.co.uk</code>.</p>
       </div>
       <div>
         <div class="sec-h">Companion AQA 8145 Paper 2B Editions &amp; Resources</div>

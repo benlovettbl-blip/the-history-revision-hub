@@ -494,12 +494,12 @@ export const HASTINGS_2027_PHASES = [
       'After racing ~190 miles north to crush Harald Hardrada at Stamford Bridge (25 Sept), Harold hurried ~250 miles south to block William — who had landed unopposed at Pevensey (28 Sept) — along Senlac Ridge’s narrow London track.',
     hotspots: [
       {
-        label: '1. Stamford Bridge Forced March (25 Sept)',
-        hint: 'How did ~190 mi north + ~250 mi south leave Harold tired & missing Earls Edwin and Morcar?',
+        label: '1. Pevensey Roman Walls & Hastings Fort (28 Sept)',
+        hint: 'Why did immediate coastal fortification protect Normandy’s lifeline and bait Harold south?',
       },
       {
-        label: '2. Pevensey Roman Walls & Hastings Fort (28 Sept)',
-        hint: 'Why did immediate coastal fortification protect Normandy’s lifeline and bait Harold south?',
+        label: '2. Stamford Bridge Forced March (25 Sept)',
+        hint: 'How did ~190 mi north + ~250 mi south leave Harold tired & missing Earls Edwin and Morcar?',
       },
       {
         label: '3. Senlac Ridge Road Bottleneck (13 Oct)',
@@ -513,8 +513,10 @@ export const HASTINGS_2027_PHASES = [
     title: 'Phase 2: Shieldwall & Ridge',
     dates: '14 October 1066, c. 09:00–14:00',
     mapSvgPath: '/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg',
+    mapCaption:
+      'HistoryStep Topographic Plan & Elevation Profile (Hub IP · Monochrome). Scan p. 5 QR for colour map & audio.',
     summary:
-      'Locked behind kite shields along Senlac’s ~275 ft ASL crest above boggy stream valleys, Harold’s housecarls blunted uphill Norman charges for ~6 hours — until Breton panic sparked William’s decisive helmet rally.',
+      'Locked shield-to-shield along Senlac’s ~275 ft ASL crest above boggy stream valleys, Harold’s housecarls blunted uphill Norman charges for ~6 hours — until Breton panic sparked William’s decisive helmet rally.',
     hotspots: [
       {
         label: '1. Senlac Ridge Crest (~275 ft ASL)',
