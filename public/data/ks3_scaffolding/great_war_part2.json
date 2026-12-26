@@ -1,0 +1,285 @@
+{
+  "unitId": "great_war_part2",
+  "version": 1,
+  "lessons": {
+    "lesson_1_enlistment": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: How big was Britain’s regular BEF in August 1914, and what did Kitchener ask for?",
+          "check": "With no peacetime conscription and just 120,000 BEF troops, Lord Kitchener warned of a three-year war and appealed for 500,000 volunteers."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: Why did Britain declare war on 4 August 1914, and what shocked readers about Louvain?",
+          "check": "Germany invaded neutral Belgium, calling the 1839 Treaty of London a \"scrap of paper\" and burning Louvain’s medieval library."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.3–1.4]",
+          "hint": "Check [1.3–1.4]: Contrast local Pals comradeship with the practical lure of the King’s shilling.",
+          "check": "Friends enlisted together in Accrington, Bradford, and Salford Pals Battalions while army pay, hot meals, and boots offered escape from 12-hour shifts."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: How did Kitchener’s posters and the White Feather Movement pressure hesitant men?",
+          "check": "Public posters and civilians pressing white feathers into lapels shamed men out of uniform as cowards on trams and streets."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Kitchener’s urgent volunteer call needed a powerful moral cause—and Germany’s invasion of neutral Belgium delivered it."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Once the war felt righteous and urgent, Pals comradeship and steady army pay converted anger into rapid mass sign-ups."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "When enthusiasm slowed, peer pressure and White Feather shaming pushed the remaining reluctant men toward recruiting halls."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.1, 1.3]",
+          "hint": "Compare voluntary local town regiments with mandatory national call-up notices.",
+          "check": "With pre-war conscription, town mates would not have been grouped into fragile Pals Battalions where one battle devastated whole streets."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.2–1.5]",
+          "hint": "Weigh newspapers and Louvain against Arthur Savage’s 12-hour shifts and White Feather shaming.",
+          "check": "Both mattered: Belgium inspired real outrage, yet steady wages, mateship, and social shame were vital in convincing ordinary working-class youths to sign up."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.4]",
+          "hint": "Look at Savage’s age, bottling-plant hours, and promise of \"three square meals a day\".",
+          "check": "Savage’s memoir shows escaping gruelling poverty and seeing the world mattered just as much as slogans about King and country."
+        }
+      ]
+    },
+    "lesson_2_trenches_haig": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.1–2.2]",
+          "hint": "Check [2.1–2.2]: How did early reliance on cavalry and surface movement clash with Maxim fire?",
+          "check": "Machine guns and artillery shrapnel turned open fields lethal, trapping armies along a 400-mile fortified line."
+        },
+        "r0_c2": {
+          "stageRef": "[2.1–2.2]",
+          "hint": "Check [2.1–2.2]: Why did zig-zag trenches, wire belts, and 30-foot dugouts defeat every army in 1915?",
+          "check": "No European commander knew how to break multi-tier trenches backed by deep underground concrete shelters."
+        },
+        "r1_c1": {
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: Recall 7:30 a.m., 1.5M shells, uncut wire, and 1 July 1916 casualty numbers.",
+          "check": "A seven-day barrage failed to cut wire or hurt dugouts, producing 57,470 British casualties (19,240 killed) in a single day."
+        },
+        "r1_c2": {
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: Which desperate French crisis forced Haig to attack on the Somme?",
+          "check": "Britain launched the Somme under heavy political pressure to relieve French armies bleeding at Verdun, with limited radios."
+        },
+        "r2_c1": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: What human cost continued before breakthrough arrived in 1918?",
+          "check": "High-casualty attrition, trench foot, and shell shock scarred generations even while armies searched for solutions."
+        },
+        "r2_c2": {
+          "stageRef": "[2.5]",
+          "hint": "Check [2.5]: List the combined-arms tools used between Flers-Courcelette (1916) and the Hindenburg Line (1918).",
+          "check": "Mark I tanks, flash-spotting, sound-ranging, creeping barrages, and spotter aircraft broke the Hindenburg Line in 1918."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[2.4–2.5]",
+          "hint": "Balance 1 July 1916 tactical errors against Britain’s 1918 combined-arms victory.",
+          "check": "A blend fits best: Haig deserves criticism for overconfidence on 1 July 1916 (Taylor), yet British commanders genuinely adapted to defeat Germany in 1918 (Sheffield)."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[2.4]",
+          "hint": "Note both uncut wire/blind confidence (Taylor) and deep underground Maxim engineering (Sheffield).",
+          "check": "Coppard backs Taylor by showing disastrous uncut wire—yet also highlights the formidable 30-foot German concrete shelters British generals struggled to solve."
+        }
+      ]
+    },
+    "lesson_3_empire_troops": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[3.2]",
+          "hint": "Check [3.2]: Where did 1.3M Indian volunteers serve, and what happened at Hollebeke?",
+          "check": "Indian troops reinforced First Ypres in Flanders (1914) plus Mesopotamia and Palestine; Sepoy Khudadad Khan won the VC at Hollebeke."
+        },
+        "r0_c2": {
+          "stageRef": "[3.3]",
+          "hint": "Check [3.3]: Contrast Gallipoli ANZAC combat with BWIR shell-hauling on the Somme.",
+          "check": "ANZACs stormed Anzac Cove (25 Apr 1915); War Office bans restricted 15,600 Caribbean BWIR troops to hauling live shells."
+        },
+        "r0_c3": {
+          "stageRef": "[3.4–3.5]",
+          "hint": "Check [3.4–3.5]: What jobs did 140,000 Chinese labourers and 1M+ African carriers perform?",
+          "check": "Dug trenches, repaired railways, cleared unexploded shells at Boulogne, and hauled supplies across East Africa."
+        },
+        "r1_c1": {
+          "stageRef": "[3.2]",
+          "hint": "Check [3.2]: Recall thin cotton khaki in freezing Flanders sleet.",
+          "check": "Rushed in thin cotton uniforms into freezing October mud, Indian battalions suffered appalling losses at Ypres."
+        },
+        "r1_c2": {
+          "stageRef": "[3.3]",
+          "hint": "Check [3.3]: Notice how War Office racism divided ANZACs from BWIR volunteers.",
+          "check": "White Dominion ANZACs fought as frontline riflemen, whereas racist bans barred BWIR soldiers from European frontline combat."
+        },
+        "r1_c3": {
+          "stageRef": "[3.4]",
+          "hint": "Check [3.4]: How were Chinese labourers controlled off duty in France?",
+          "check": "Confined in guarded curfew camps under strict racial segregation, corporal punishment, and no contact with French civilians."
+        },
+        "r2_c1": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: What happened to many South Asian dead in Mesopotamia and 1919 veterans?",
+          "check": "Many South Asian labourers lacked named headstones and non-white troops were excluded from London’s 1919 Victory Parade."
+        },
+        "r2_c2": {
+          "stageRef": "[3.3, 3.5]",
+          "hint": "Check [3.3, 3.5]: Compare celebrated ANZAC pride with BWIR post-war exclusion.",
+          "check": "Gallipoli forged celebrated ANZAC national identity, while BWIR veterans were barred from equal parades and recognition."
+        },
+        "r2_c3": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: Compare East African mass pits with individual Chinese Labour Corps graves fading in France.",
+          "check": "Over 100,000 African carriers died with unmarked graves; Chinese graves in France received little public remembrance after 1919."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[3.1–3.5]",
+          "hint": "Pair global wartime dependence with unequal post-war headstones and parades.",
+          "check": "All three groups risked their lives to keep the Allies fighting—yet white Dominion service was celebrated while non-white soldiers and labourers faced segregation, unmarked graves, and 1919 exclusion."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[3.2]",
+          "hint": "Notice how the Punjabi soldier compares Flanders to the ancient Indian epic, the Mahabharata.",
+          "check": "Framing industrialized trench warfare through the Mahabharata proves South Asian soldiers fought, suffered, and interpreted the Western Front right inside Europe."
+        }
+      ]
+    },
+    "lesson_4_home_front_dora": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[4.1]",
+          "score": 4,
+          "label": "Aug 1914 DORA",
+          "hint": "Check [4.1]: DORA let ministers censor press, requisition industry, and restrict pubs.",
+          "check": "Score ~4: Immediate legal foundation handing emergency wartime powers to the state."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[4.2]",
+          "score": 6,
+          "label": "May 1915 Shell Crisis",
+          "hint": "Check [4.2]: Daily Mail exposed frontline guns down to four shells a day.",
+          "check": "Score ~6: Forced a wartime coalition and Lloyd George’s nationalised Ministry of Munitions."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[4.3]",
+          "score": 8,
+          "label": "Jan 1916 Conscription",
+          "hint": "Check [4.3]: Military Service Act forced single men aged 18–41 to enlist.",
+          "check": "Score ~8 (Turning Point): Shattered centuries of British tradition against compulsory military service.",
+          "isTurningPoint": true
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[4.4]",
+          "score": 9,
+          "label": "1917 Canary Girls",
+          "hint": "Check [4.4]: Nearly one million women entered munitions, making 80% of British shells.",
+          "check": "Score ~9: Transformed industrial work despite TNT poisoning and Silvertown’s 73 deaths."
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[4.5]",
+          "score": 10,
+          "label": "Early 1918 Ration Books",
+          "hint": "Check [4.5]: German U-boats cut wheat reserves to six weeks.",
+          "check": "Score ~10: Compulsory ration books reached directly into every British kitchen table."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[4.4]",
+          "hint": "Use Lilian Miles’s yellow skin, green hair, crumbling teeth, and Shed 4 blast.",
+          "check": "Women kept Britain’s artillery firing (80% of shells) while risking toxic TNT jaundice and fatal explosions—washed up and back at benches by morning."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[4.1, 4.3]",
+          "hint": "Combine DORA courts-martial with Conscription and 16,000 Conscientious Objectors.",
+          "check": "Personal liberty shrank dramatically: criticism risked court-martial under DORA, conscription compelled military service, and objectors faced mocking tribunals and prison."
+        }
+      ]
+    },
+    "lesson_5_versailles": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 14,
+          "yPct": 58,
+          "label": "Weeping ‘1940 Class’ Child",
+          "stageRef": "[5.4]",
+          "hint": "Look behind the pillar on the far left: what year of future recruits does Dyson predict?",
+          "check": "By labelling the crying toddler \"1940 Class\", Dyson warns in May 1919 that Versailles breeds a second European war twenty years later."
+        },
+        {
+          "num": 2,
+          "xPct": 20,
+          "yPct": 89,
+          "label": "Dropped ‘Peace Treaty’ Scroll",
+          "stageRef": "[5.3–5.4]",
+          "hint": "Look on the stone step directly beside the child’s feet.",
+          "check": "The discarded \"PEACE TREATY\" lies beneath the weeping child, visually linking Versailles’ harsh terms to future bloodshed."
+        },
+        {
+          "num": 3,
+          "xPct": 63,
+          "yPct": 38,
+          "label": "Clemenceau & Allied Leaders",
+          "stageRef": "[5.2, 5.4]",
+          "hint": "Read Clemenceau’s line below (\"Curious! I seem to hear a child weeping!\") as the Big Four walk away.",
+          "check": "Dyson mocks Clemenceau (\"The Tiger\"), Lloyd George, Orlando, and Wilson as blind to the long-term trauma their treaty is creating."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.3–5.5]",
+          "hint": "Connect Article 231 war guilt to Keynes’s \"Carthaginian peace\" AND Foch’s \"armistice for twenty years\".",
+          "check": "Dyson’s \"1940 Class\" predicts backlash against Article 231 humiliation and £6.6bn reparations—echoing Keynes (too harsh on trade) and Foch (too weak to restrain Germany)."
+        }
+      ]
+    }
+  }
+}

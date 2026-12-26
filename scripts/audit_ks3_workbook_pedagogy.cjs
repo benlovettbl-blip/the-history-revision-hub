@@ -19,6 +19,7 @@ const CORE_V2_UNITS = [
   'cold_war',
   'first_british_empire',
   'great_war',
+  'great_war_part2',
   'industrialisation_and_empire',
   'interwar_ww2',
   'medieval_england',

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T16:50:54.717Z",
+  "updatedAt": "2026-12-26T17:05:15.835Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -4330,39 +4330,39 @@
       "uploadedAt": "2026-12-09T23:54:58.300Z"
     },
     "pdfs/great_war_part2_pupil_workbook.pdf": {
-      "sha256": "2e9af3c39fffa1836f6cb2f8393c15547b91f5016b61200eb4a90a667a7a1639",
-      "md5": "d53435cc9c5cd0cc18d66d78172fa72d",
-      "bytes": 2001355,
-      "mtimeMs": 1797695412786,
-      "uploadedAt": "2026-12-19T15:52:04.178Z"
+      "sha256": "e791edf9d7d5980d03a71d0b933d53bf6e42dddbfaee71a7f0611025ae6cc9cb",
+      "md5": "174d3e2f7d1d727f2da3b3ebf05c40b5",
+      "bytes": 4960277,
+      "mtimeMs": 1798304707255,
+      "uploadedAt": "2026-12-26T17:05:15.800Z"
     },
     "pdfs/great_war_part2/great_war_part2_lesson_01_workbook.pdf": {
-      "sha256": "03f1c65957920f3fd952eca088459b693f360f2e738af4dd9f1cee38441d25f0",
-      "md5": "62a8eeea1c2cab16f0ff094e02a2dbb8",
-      "bytes": 436810,
-      "mtimeMs": 1797695422279,
-      "uploadedAt": "2026-12-19T15:52:03.913Z"
+      "sha256": "16f2e47448c099a68644a856e30262de0904f961e9e2a80227d967c3a9ac1b41",
+      "md5": "bbe6f3f15f61d978a57d3c74d48f72bf",
+      "bytes": 663597,
+      "mtimeMs": 1798304708740,
+      "uploadedAt": "2026-12-26T17:05:15.282Z"
     },
     "pdfs/great_war_part2/great_war_part2_lesson_05_workbook.pdf": {
-      "sha256": "a612c841e6cd678082a0296ce233727c809c6e6d47ae9b960291ea9b5e425354",
-      "md5": "efd6abc6b778b6fbea67a4841db621bd",
-      "bytes": 458776,
-      "mtimeMs": 1797695423510,
-      "uploadedAt": "2026-12-19T15:52:04.033Z"
+      "sha256": "223411117c7cc3d45efa91b1cb18f4ad8c9cd92ddc518d331120898a35b21cc4",
+      "md5": "59e89ec0d32c925a41513a22b65e9abe",
+      "bytes": 1300542,
+      "mtimeMs": 1798304710739,
+      "uploadedAt": "2026-12-26T17:05:15.347Z"
     },
     "pdfs/great_war_part2/great_war_part2_lesson_04_workbook.pdf": {
-      "sha256": "e7fc8cf457c3edb1f204b6091b72773d7509595edc686f188dbe8d5ff5b6dabc",
-      "md5": "136d8547206e1b4fb1909ebf86290a21",
-      "bytes": 369586,
-      "mtimeMs": 1797695423207,
-      "uploadedAt": "2026-12-19T15:52:03.885Z"
+      "sha256": "eb9d0bf20fc4e5c1885a9baea0695501af9fdea3c1bff02ef0fa718ce9e4e658",
+      "md5": "ab5341744500d6d693817ba4f73e2fb6",
+      "bytes": 643350,
+      "mtimeMs": 1798304710315,
+      "uploadedAt": "2026-12-26T17:05:15.304Z"
     },
     "pdfs/great_war_part2/great_war_part2_lesson_02_workbook.pdf": {
-      "sha256": "f992d1fba840c985269af8413104cc137f782bf6f5e13fc9e47cfaf3e9d6d957",
-      "md5": "7213417d0a068adda6bd15c1b1a7e914",
-      "bytes": 506524,
-      "mtimeMs": 1797695422657,
-      "uploadedAt": "2026-12-19T15:52:03.899Z"
+      "sha256": "941deb79e9707231dd3339e5ec5b8bff02a5ffe083f140bf9687251923b415f7",
+      "md5": "4620ef5ffa8ab7eee734d049ce8d3f1f",
+      "bytes": 715756,
+      "mtimeMs": 1798304709293,
+      "uploadedAt": "2026-12-26T17:05:15.382Z"
     },
     "pdfs/great_war_part2/great_war_part2_source_bibliography.pdf": {
       "sha256": "5afa7945a4c446b4733a229134304f22843e7d1a0840f4fd0f005177fb37b09e",
@@ -4379,11 +4379,11 @@
       "uploadedAt": "2026-12-09T23:54:58.651Z"
     },
     "pdfs/great_war_part2/great_war_part2_lesson_03_workbook.pdf": {
-      "sha256": "2aa301b13579b7e7f59336d80f2d6dfcac1846bdcb1256681f4b4ffa813176e0",
-      "md5": "bd58d27b41a740ad0cd2a85eecff4933",
-      "bytes": 380069,
-      "mtimeMs": 1797695422926,
-      "uploadedAt": "2026-12-19T15:52:03.865Z"
+      "sha256": "d921f506761db904984d8a5c81736b01d6f9d2b21a2b3a470490ddcb5f0d3932",
+      "md5": "f33edf5573901e5200d821f5f80b2bfc",
+      "bytes": 642441,
+      "mtimeMs": 1798304709795,
+      "uploadedAt": "2026-12-26T17:05:15.437Z"
     },
     "pdfs/great_war_retrieval_answer_key.pdf": {
       "sha256": "f6d44225a8694f955c185a9b1233a3eed0326279bfa3d4c88fa1274a64f1581c",
@@ -17908,6 +17908,13 @@
       "bytes": 4473001,
       "mtimeMs": 1798303847743,
       "uploadedAt": "2026-12-26T16:50:54.582Z"
+    },
+    "pdfs/great_war_part2/great_war_part2_pupil_workbook.pdf": {
+      "sha256": "e791edf9d7d5980d03a71d0b933d53bf6e42dddbfaee71a7f0611025ae6cc9cb",
+      "md5": "174d3e2f7d1d727f2da3b3ebf05c40b5",
+      "bytes": 4960277,
+      "mtimeMs": 1798304707255,
+      "uploadedAt": "2026-12-26T17:05:15.835Z"
     }
   }
 }

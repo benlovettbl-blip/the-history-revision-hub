@@ -19,6 +19,7 @@ const CORE_V2_UNITS = [
   'cold_war',
   'first_british_empire',
   'great_war',
+  'great_war_part2',
   'industrialisation_and_empire',
   'interwar_ww2',
   'medieval_england',
@@ -31,7 +32,6 @@ const CORE_V2_UNITS = [
 
 const FORBIDDEN_UNITS = [
   'the_shoah',
-  'great_war_part2',
   'monarchy_religion_power',
 ];
 

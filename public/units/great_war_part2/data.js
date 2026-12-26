@@ -562,80 +562,46 @@ export default {
       },
       "tasks": [
         {
-          "id": "gw2_l1_q2_explain_why",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "badge": "KS3 ENQUIRY WRITING • 2 ANALYTICAL PARAGRAPHS",
+          "tariff": "12 mins",
+          "title": "Explain Why Young Men Volunteered in 1914",
+          "disciplinary_focus": "causation",
           "question": "Explain why young British men volunteered in such massive numbers in the autumn of 1914.",
-          "stimulus": [
-            "The moral outrage surrounding the German invasion of Belgium (1914)",
-            "The creation of civic Pals Battalions (e.g. Accrington or Salford Pals)"
-          ],
           "scaffolding": {
+            "oracy_prompt": "Tell your partner which motive sounds strongest in 1914—anger over Belgium, Pals comradeship, escaping poverty, or White Feather shaming—using one concrete fact.",
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Outrage Over Belgium & Patriotism",
-                "prompt": "Explain how Germany invading neutral Belgium (breaking the 1839 Treaty of London) and Lord Kitchener’s campaign convinced men they had a moral duty to enlist [2.1, 2.2]."
+                "col": "Paragraph 1 — Need, Duty & Pals",
+                "prompt": "Claim how Britain’s tiny 120,000-man BEF forced Kitchener’s 500,000 appeal, back with Belgium (1839 Treaty of London, Louvain) and Pals Battalions, and link to mass civic sign-ups."
               },
               {
-                "col": "PEEL Paragraph 2: Pals Battalions, Pay & Social Pressure",
-                "prompt": "Choose a second factor—serving alongside friends in Pals Battalions (e.g. Accrington or Salford Pals), guaranteed daily army pay and boots, or White Feather shaming—and explain how it drove recruitment [3.1–5.2]."
+                "col": "Paragraph 2 — Poverty & Social Pressure",
+                "prompt": "Claim how economic hardship and public shaming pushed reluctant youths forward, back with the King’s shilling, twelve-hour shifts, Kitchener posters, and White Feathers, and link to the autumn rush."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
-              "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
+              "One powerful reason hundreds of thousands enlisted in autumn 1914 was the combination of urgent national duty and local comradeship...",
+              "However, patriotic crusades alone do not explain the queues; everyday poverty and harsh social pressure also drove men forward because...",
+              "Linking all four causes together, Britain raised a vast volunteer army so rapidly because..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "As a result,",
+              "Alongside this,",
+              "Beyond slogans,",
+              "Consequently,",
+              "Together,"
             ],
             "word_bank": [
-              "British Expeditionary Force (BEF)",
+              "BEF",
               "Lord Kitchener",
-              "500,000 volunteers",
-              "1839 Treaty of London",
-              "Belgian atrocities",
-              "Pals Battalions",
               "Pals Battalions",
               "King’s Shilling",
-              "White Feather Movement"
+              "White Feather",
+              "Jingoism"
             ]
           },
-          "model_answer": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as the Accrington Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ],
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One reason young British men volunteered in 1914 was anger at Germany attacking Belgium. People read newspapers about Belgian families being hurt and wanted to help stop the German army.\n\nAnother reason was that men could join the army with their friends in Pals Battalions, and many poor workers wanted steady pay, hot food, and warm uniforms instead of hard factory jobs.",
-              "verdict": "Identifies valid reasons like Belgium, Pals Battalions, and army pay, but lacks dates, named examples, and explicit causal links back to the question."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One key reason British men volunteered in autumn 1914 was moral outrage over Belgium. When Germany invaded neutral Belgium on 4 August 1914, breaking the 1839 Treaty of London, newspaper reports of burned towns like Louvain angered the public. Lord Kitchener’s call for 500,000 volunteers therefore felt like a righteous duty.\n\nAnother reason was comradeship and the promise of a better life. Local Pals Battalions let workmates join together, while poor labourers took the King’s shilling for regular pay, hot meals, and leather boots. Posters and the White Feather Movement also shamed men into joining.",
-              "verdict": "Uses accurate facts (4 August 1914, 1839 Treaty of London, Kitchener’s 500,000, White Feather), though the second paragraph needs a clearer closing link to the question."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as the Accrington Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914.",
-              "verdict": "Develops two crisp PEEL paragraphs with exact facts (120,000 BEF, 500,000 call, 1839 Treaty of London, Accrington Pals, Arthur Savage, White Feathers) and explicit question links."
-            }
-          },
-          "model": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as the Accrington Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914."
+          "model_answer": "One major cause of mass enlistment in autumn 1914 was the urgent moral appeal sparked by Britain’s military weakness and the invasion of Belgium. With no peacetime conscription and a regular British Expeditionary Force of just 120,000 men, War Secretary Lord Kitchener warned that industrial war would last three years and called for 500,000 volunteers. When Germany marched into neutral Belgium—dismissing the 1839 Treaty of London as a \"scrap of paper\" and burning Louvain’s medieval library—newspapers framed the conflict as a righteous crusade for international law. Local Pals Battalions from Accrington, Bradford, and Salford harnessed civic pride by letting workmates and friends enlist side by side.\n\nBeyond patriotism, everyday Edwardian poverty and coercive social pressure pushed hesitant youths into recruiting halls. Exhausting twelve-hour shifts in damp industrial cities made the King’s shilling, steady wages, hot meals, and sturdy leather boots genuinely tempting—especially amid rumours the fighting would finish by Christmas. Meanwhile, pointing Kitchener posters and the civilian White Feather Movement shamed men out of uniform as cowards on trams and streets. Together, moral outrage, mateship, economic relief, and public stigma turned a tiny island army into a mass volunteer force within weeks."
         }
       ],
       "vocab_cloze_text": "In August 1914, Britain entered the conflict with a small professional army known as the [British Expeditionary Force]. To meet the demand for millions of soldiers, War Secretary [Lord Kitchener] launched an unprecedented recruitment drive. Enthusiastic [Jingoism] swept the nation as entire towns formed [Pals Battalions] to fight side-by-side. Behind the patriotic fanfare, however, civilian groups weaponised social shame by handing out the [White Feather] to men out of uniform, while working-class recruits often volunteered out of economic [Pragmatism] to escape grinding factory poverty.",
@@ -779,7 +745,37 @@ export default {
           "caption": "E. J. Kealey, Parliamentary Recruiting Committee Poster No. 75, \"Women of Britain Say—‘GO!’\" (May 1915, IWM Art.IWM PST 2763): Alongside the civilian White Feather campaign, official posters harnessed domestic expectation and social shame to pressure hesitant men into uniform.",
           "heading": "Coercive Patriotism: White Feathers & Social Pressure",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.</p><p class=\"prose-p\">Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.</p><p class=\"prose-p\">Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.</p><p class=\"prose-p\">Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Voluntary Enlistment • Autumn 1914",
+            "title": "Why Did Over 500,000 Men Volunteer in 1914?",
+            "cards": [
+              {
+                "badge": "Moral Outrage",
+                "title": "Belgium & ‘Scrap of Paper’",
+                "summary": "Invasion of neutral Belgium and Louvain’s burned library violated the 1839 Treaty of London, fuelling public outrage."
+              },
+              {
+                "badge": "Comradeship",
+                "title": "Local Pals Battalions",
+                "summary": "Accrington, Bradford, and Salford friends enlisted together—boosting morale while risking whole towns on one day."
+              },
+              {
+                "badge": "Economic Lure",
+                "title": "The King’s Shilling",
+                "summary": "Steady pay, hot meals, warm woollen uniforms, and sturdy boots offered escape from twelve-hour factory shifts."
+              },
+              {
+                "badge": "Social Pressure",
+                "title": "Posters & White Feathers",
+                "summary": "Kitchener’s pointing poster and the White Feather Movement shamed men out of uniform as cowards on city streets."
+              }
+            ],
+            "discussion_prompt": "Which pushed more volunteers toward recruiting desks—genuine duty over Belgium or everyday poverty and peer pressure?",
+            "prose_hash": "d022cb250fc4"
+          }
         }
       ],
       "quiz": [
@@ -1443,7 +1439,34 @@ export default {
           "publish_at": "2027-01-10T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "causation",
+      "workbook_recto": {
+        "archetype": "chronological_causal_web",
+        "live_lab": false,
+        "kicker": "Causation Web & Oral Testimony",
+        "title": "Why Did Young Men Rush to Enlist in Autumn 1914?",
+        "cornellBridge": "Connect your Lesson Notes on p. 2 to trace how military need, moral anger, poverty, and social shame combined.",
+        "step1Heading": "Step 1 • Open Causation Web (Annotate Around & Draw Causal Arrows)",
+        "canvasPrompt": "Note key facts around these four triggers from p. 2, then draw arrows showing how they combined to fill recruiting queues:",
+        "milestones": [
+          "1. Aug 1914: Kitchener’s 500,000 Appeal",
+          "2. Aug 1914: Belgium & ‘Scrap of Paper’",
+          "3. Sept 1914: Pals & The King’s Shilling",
+          "4. Autumn 1914: Posters & White Feathers"
+        ],
+        "counterfactual": "What If Check: Suppose Britain had already introduced peacetime conscription before 1914—how would recruitment and Pals Battalions have differed?",
+        "verdictPrompt": "My Verdict: Did young Britons volunteer mainly for noble duty over Belgium, or because of poverty, mates, and social pressure?",
+        "bottomSource": {
+          "heading": "Source D • Private Arthur Savage, 20th King’s Royal Rifle Corps",
+          "accessNote": "Inspect the 1914 ‘Scrap of Paper’ poster on Whiteboard or scan QR at home",
+          "tourId": "gw2_l1_src",
+          "qrLabel": "Scrap of Paper",
+          "extract": "“I was only seventeen, working twelve hours a day in a bottling plant for a few shillings a week. When Kitchener’s posters went up, everybody said it was a chance to see the world, get three square meals a day, and be home by Christmas.”",
+          "attribution": "Oral testimony of Private Arthur Savage, recalling August 1914",
+          "prompt": "Explain how Savage’s testimony proves everyday working-class life drove enlistment alongside patriotic slogans:"
+        }
+      }
     },
     {
       "id": "lesson_2_trenches_haig",
@@ -1991,122 +2014,50 @@ export default {
       },
       "tasks": [
         {
-          "id": "gw2_l2_q1_describe_two_features",
-          "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "question": "Describe two features of the trench defensive systems on the Western Front.",
-          "feature_1": {
-            "prompt": "Feature 1: Identify one structural feature of the trench layout and provide supporting historical detail.",
-            "starter": "One key feature of the trench defensive systems was... Specifically, this meant that...",
-            "model": "One key feature of the trench defensive systems was the three-tier parallel layout. Specifically, this meant that armies constructed Frontline fire trenches, Support trenches (70–100 yards back), and Reserve trenches connected by perpendicular communication trenches, allowing troops, rations, and ammunition to be moved under cover without exposing men to enemy sniper fire."
-          },
-          "feature_2": {
-            "prompt": "Feature 2: Identify a second feature designed for defence or shrapnel protection and provide supporting historical detail.",
-            "starter": "A second key feature was... This was designed to...",
-            "model": "A second key feature was the zig-zag or traversed design of the trenches. This was designed so that trenches were never dug in straight lines; if an enemy raiding party entered a trench or an artillery shell exploded, the blast and shrapnel were confined to a single bay rather than killing soldiers down the entire length of the trench."
-          },
-          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature of Western Front trenches was their three-tier parallel layout. Frontline, support, and reserve trenches were linked by communication trenches, allowing troops, food, and ammunition to move safely out of sight of enemy snipers.\n\nA second feature was the zig-zag design with sandbagged traverses. Building corners instead of straight lines kept shell blasts inside one small bay, while barbed wire belts and thirty-foot-deep concrete dugouts sheltered defenders.",
-          "model": "One key feature of Western Front trenches was their three-tier parallel layout. Frontline, support, and reserve trenches were linked by communication trenches, allowing troops, food, and ammunition to move safely out of sight of enemy snipers.\n\nA second feature was the zig-zag design with sandbagged traverses. Building corners instead of straight lines kept shell blasts inside one small bay, while barbed wire belts and thirty-foot-deep concrete dugouts sheltered defenders.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One feature of trenches was that they were built in three rows behind each other so soldiers could move around safely.\n\nA second feature was thick barbed wire placed in front to stop enemy soldiers attacking.",
-              "verdict": "Names two relevant features (three rows and barbed wire), but needs exact supporting details about how each defence worked."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One key feature of trench systems was their three-tier layout, linking frontline, support, and reserve trenches with communication trenches so soldiers and supplies could move safely.\n\nA second feature was the zig-zag shape with sandbagged corners, which stopped enemy bullets or shell blasts from travelling straight down the trench.",
-              "verdict": "Describes two distinct features clearly with accurate detail, though adding exact measurements or underground dugouts would make the explanation sharper."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature of Western Front trenches was their three-tier parallel layout. Frontline, support, and reserve trenches were linked by communication trenches, allowing troops, food, and ammunition to move safely out of sight of enemy snipers.\n\nA second feature was the zig-zag design with sandbagged traverses. Building corners instead of straight lines kept shell blasts inside one small bay, while barbed wire belts and thirty-foot-deep concrete dugouts sheltered defenders.",
-              "verdict": "Crisply describes two distinct defensive features with exact lesson details (three-tier layout, communication trenches, zig-zag traverses, barbed wire, thirty-foot dugouts) in tight Year 8 prose."
-            }
-          }
-        },
-        {
-          "id": "gw2_l2_q2_explain_why_somme",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why attacking trenches on the Western Front was so deadly, using 1 July 1916 as a key example.",
-          "stimulus": [
-            "Three-tier zig-zag trenches, barbed wire belts, and Maxim machine guns",
-            "The failed 7-day bombardment and deep German dugouts on 1 July 1916"
-          ],
+          "badge": "KS3 JUDGEMENT ESSAY • BALANCED + VERDICT",
+          "tariff": "15 mins",
+          "title": "Weigh Taylor vs Sheffield on Haig & the Somme",
+          "disciplinary_focus": "interpretations",
+          "question": "Historians disagree over whether Field Marshal Haig was an inflexible commander who wasted lives on the Somme (A. J. P. Taylor) or a leader who oversaw a vital learning curve to victory in 1918 (Gary Sheffield). How far do you agree that Haig deserves the blame for the cost of the Somme?",
           "scaffolding": {
+            "oracy_prompt": "Summarise Taylor’s criticism versus Sheffield’s ‘learning curve’ defence in one sentence each aloud before giving your partner your verdict.",
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Defensive Firepower & Trench Architecture",
-                "prompt": "Explain how rapid-firing Maxim machine guns, bursting artillery shrapnel, three-tier zig-zag trenches, dense barbed wire, and deep 30-foot concrete dugouts gave defenders an overwhelming advantage over attackers [2.1, 2.2]."
+                "col": "Paragraph 1 — Supporting Taylor (Criticism)",
+                "prompt": "Use 1 July 1916 (57,470 casualties, 19,240 dead), the failed 7-day / 1.5M shell bombardment, uncut barbed wire, and German 30-foot concrete dugouts to show Haig’s costly errors."
               },
               {
-                "col": "PEEL Paragraph 2: The Somme Example (1 July 1916)",
-                "prompt": "Use 1 July 1916 to prove why attacks failed: a seven-day bombardment of 1.5 million shells left German barbed wire uncut and defenders safe in deep underground shelters, leading to 57,470 British casualties (19,240 dead) in one day [2.4]."
+                "col": "Paragraph 2 — Supporting Sheffield (Learning Curve)",
+                "prompt": "Use the urgent need to relieve Verdun, industrial stalemate across 400 miles, Mark I tanks at Flers-Courcelette, flash-spotting, sound-ranging, creeping barrages, and 1918 Hundred Days victory."
+              },
+              {
+                "col": "Final Verdict (2–3 sentences)",
+                "prompt": "Weigh Haig’s genuine tactical failures on 1 July 1916 against the brutal technological learning curve that broke the Hindenburg Line in 1918."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
-              "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
+              "Historians supporting A. J. P. Taylor have stark evidence that Haig’s rigid planning magnified the slaughter on 1 July 1916 because...",
+              "Conversely, Gary Sheffield challenges the ‘donkeys’ label by showing that trench deadlock demanded a brutal learning curve after 1916...",
+              "Overall, weighing both interpretations fairly, Haig deserves significant blame for July 1916, yet..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "According to Taylor,",
+              "Conversely,",
+              "Sheffield counters that",
+              "Even so,",
+              "Overall,"
             ],
             "word_bank": [
-              "Maxim machine guns",
-              "three-tier trenches",
-              "zig-zag traverses",
-              "barbed wire",
-              "concrete dugouts",
-              "General Sir Douglas Haig",
-              "7-day bombardment",
-              "1.5 million shells",
+              "Stalemate",
+              "Attrition",
               "No Man’s Land",
-              "57,470 casualties",
-              "19,240 dead"
+              "Creeping Barrage",
+              "Mark I Tank",
+              "Hindenburg Line"
             ]
           },
-          "model_answer": "One key reason attacking trenches on the Western Front was so deadly was the unmatched strength of modern defences. Rapid-firing Maxim machine guns and bursting shrapnel shells swept flat No Man’s Land, while three-tier zig-zag trenches, thick barbed wire belts, and concrete dugouts thirty feet underground shielded defenders. Consequently, soldiers climbing into the open faced lethal crossfire before reaching enemy lines, making trench attacks terribly deadly.\n\nThe First Day of the Somme on 1 July 1916 proves this in tragic detail. Hoping to relieve French forces at Verdun, General Sir Douglas Haig ordered a seven-day bombardment of 1.5 million shells. Yet shrapnel failed to cut tangled wire twenty yards wide, and German crews waited safely underground. As a result, when British battalions advanced at 7:30 a.m., German gunners inflicted 57,470 casualties, including 19,240 dead, making attacks so deadly.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ],
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "Attacking trenches was deadly because defenders had machine guns and thick barbed wire. Soldiers trying to run across No Man’s Land were easy targets in the open.\n\nAt the Battle of the Somme on 1 July 1916, British bombs did not destroy the German wire or deep shelters, so thousands of soldiers were shot down when they attacked.",
-              "verdict": "Identifies machine guns, barbed wire, and the Somme failure, but lacks exact statistics, deep dugout details, and explicit causal links back to the question."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One reason attacking trenches was deadly was strong defensive weapons and design. Maxim machine guns and artillery shrapnel swept No Man’s Land, while barbed wire belts and thirty-foot concrete dugouts kept defenders safe. Therefore, crossing open ground was extremely dangerous.\n\nThe Battle of the Somme on 1 July 1916 shows this clearly. General Douglas Haig fired 1.5 million shells for seven days, yet the barbed wire stayed intact and German troops survived underground. When British troops attacked, German gunners emerged and caused 57,470 casualties, proving how deadly trench assaults were.",
-              "verdict": "Explains both trench defences and 1 July 1916 with accurate figures (1.5 million shells, 57,470 casualties), though adding the 19,240 death toll and Haig’s aim at Verdun would deepen the proof."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key reason attacking trenches on the Western Front was so deadly was the unmatched strength of modern defences. Rapid-firing Maxim machine guns and bursting shrapnel shells swept flat No Man’s Land, while three-tier zig-zag trenches, thick barbed wire belts, and concrete dugouts thirty feet underground shielded defenders. Consequently, soldiers climbing into the open faced lethal crossfire before reaching enemy lines, making trench attacks terribly deadly.\n\nThe First Day of the Somme on 1 July 1916 proves this in tragic detail. Hoping to relieve French forces at Verdun, General Sir Douglas Haig ordered a seven-day bombardment of 1.5 million shells. Yet shrapnel failed to cut tangled wire twenty yards wide, and German crews waited safely underground. As a result, when British battalions advanced at 7:30 a.m., German gunners inflicted 57,470 casualties, including 19,240 dead, making attacks so deadly.",
-              "verdict": "Uses two tight PEEL paragraphs packed with exact facts (Maxim guns, 30-foot dugouts, Verdun, 1.5 million shells, 57,470 casualties, 19,240 dead) and clear closing links to the question."
-            }
-          },
-          "model": "One key reason attacking trenches on the Western Front was so deadly was the unmatched strength of modern defences. Rapid-firing Maxim machine guns and bursting shrapnel shells swept flat No Man’s Land, while three-tier zig-zag trenches, thick barbed wire belts, and concrete dugouts thirty feet underground shielded defenders. Consequently, soldiers climbing into the open faced lethal crossfire before reaching enemy lines, making trench attacks terribly deadly.\n\nThe First Day of the Somme on 1 July 1916 proves this in tragic detail. Hoping to relieve French forces at Verdun, General Sir Douglas Haig ordered a seven-day bombardment of 1.5 million shells. Yet shrapnel failed to cut tangled wire twenty yards wide, and German crews waited safely underground. As a result, when British battalions advanced at 7:30 a.m., German gunners inflicted 57,470 casualties, including 19,240 dead, making attacks so deadly."
+          "model_answer": "Historians who agree with A. J. P. Taylor point to devastating mistakes on 1 July 1916 to argue that Field Marshal Haig deserves heavy blame for the Somme. Relying on a seven-day bombardment of 1.5 million shells that failed to shred twenty-yard belts of barbed wire, British commanders sent heavily laden lines across No Man’s Land at 7:30 a.m. German crews who had waited safely thirty feet underground hauled Maxim machine guns up the shafts and inflicted 57,470 British casualties—including 19,240 killed—in a single day, turning the assault into catastrophic attrition.\n\nConversely, Gary Sheffield argues convincingly that blaming Haig alone ignores both the industrial deadlock stretching 400 miles from the North Sea to Switzerland and the Allies’ urgent need to relieve France at Verdun. No European general had solved machine-gun defences or poor communications in 1916. After the Somme’s shock, British commanders deployed Mark I tanks at Flers-Courcelette in September 1916, refined flash-spotting and sound-ranging, synchronised creeping barrages, and used spotter aircraft—combined-arms tactics that smashed Germany’s Hindenburg Line during the 1918 Hundred Days Offensive. Overall, I partly agree with Taylor: Haig bears real responsibility for overconfidence on 1 July 1916, yet Sheffield’s learning-curve view better explains how the British Army adapted to win the war in 1918."
         }
       ],
       "vocab_cloze_text": "Following the Battle of the Marne in 1914, both armies dug defensive trenches, creating an unbroken 400-mile [Stalemate]. Attacking troops faced devastating machine guns and massed [Artillery] across the shell-torn expanse of [No Man's Land]. In the damp trenches, men lived in filth, suffering agonising fungal rot called [Trench Foot] and debilitating psychological trauma known as [Shell Shock]. Believing in a war of [Attrition], British Commander-in-Chief [Field Marshal Douglas Haig] sought to bleed the enemy dry, eventually perfecting the [Creeping Barrage] to coordinate infantry with advancing curtains of artillery.",
@@ -3118,7 +3069,60 @@ export default {
           "publish_at": "2026-12-13T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "interpretations",
+      "workbook_recto": {
+        "archetype": "historian_extract_audit",
+        "live_lab": false,
+        "kicker": "Historians’ Debate & Somme Eyewitness Record",
+        "title": "Was the Somme a Catastrophe—and Does Haig Deserve the Blame?",
+        "cornellBridge": "Test both named historians against your Lesson Notes on p. 4 from October 1914 to 1918.",
+        "extracts": [
+          {
+            "label": "Interpretation A • ‘Lions Led by Donkeys’",
+            "author": "A. J. P. Taylor, The First World War (1963)",
+            "text": "Argues that senior British commanders like Sir Douglas Haig failed to grasp industrial firepower, repeatedly sending brave infantry across uncut wire into Maxim machine guns on 1 July 1916."
+          },
+          {
+            "label": "Interpretation B • The ‘Learning Curve’",
+            "author": "Gary Sheffield, Forgotten Victory (2001)",
+            "text": "Argues that Haig faced unprecedented trench warfare with limited radios, yet British armies adapted rapidly after 1916—combining tanks, flash-spotting, creeping barrages, and aircraft to smash the Hindenburg Line in 1918."
+          }
+        ],
+        "step1Heading": "Step 1 • Audit Both Historians Against Your Notes",
+        "colHeaders": [
+          "Western Front Test",
+          "Proof Backing Taylor (1963)",
+          "Proof Backing Sheffield (2001)"
+        ],
+        "auditRows": [
+          {
+            "dim": "1914–1915 Stalemate",
+            "prompt": "How did firepower, barbed wire & deep dugouts trap both sides?",
+            "lines": 3
+          },
+          {
+            "dim": "1 July 1916 Somme",
+            "prompt": "Why did 1.5M shells fail—causing 57,470 British casualties?",
+            "lines": 3
+          },
+          {
+            "dim": "1916–1918 Combined Arms",
+            "prompt": "How did Mark I tanks, creeping barrages & aircraft change war?",
+            "lines": 3
+          }
+        ],
+        "verdictPrompt": "My Verdict: Which historian offers the fairer judgement on Haig—Taylor, Sheffield, or a blend of both?",
+        "bottomSource": {
+          "heading": "Source C • Private George Coppard, Machine Gun Corps (1 July 1916)",
+          "accessNote": "Inspect the 1914 Fire-Trench diagram on Whiteboard or scan QR at home",
+          "tourId": "gw2_l2_src",
+          "qrLabel": "Trench Diagram",
+          "extract": "“The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the shafts... Our waves were mown down like corn before a scythe.”",
+          "attribution": "Private George Coppard, recounting the first day of the Somme, 1 July 1916",
+          "prompt": "Does Coppard’s frontline account back Taylor’s criticism, Sheffield’s context of industrial defence, or both? Explain briefly:"
+        }
+      }
     },
     {
       "id": "lesson_3_empire_troops",
@@ -3946,7 +3950,37 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
           "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
           "caption": "Bronze Next of Kin Memorial Plaque (\"Dead Man’s Penny\", 1919): While fallen white British soldiers received individual headstones and commemorative plaques, hundreds of thousands of African carriers and colonial labourers were left in unmarked graves and barred from the July 1919 London Victory Parade.",
-          "image_alt": "Circular cast-bronze First World War Next of Kin Memorial Plaque inscribed HE DIED FOR FREEDOM AND HONOVR around Britannia holding a trident and laurel wreath above a striding British lion beside the raised name tablet ROBERT BLAKELEY"
+          "image_alt": "Circular cast-bronze First World War Next of Kin Memorial Plaque inscribed HE DIED FOR FREEDOM AND HONOVR around Britannia holding a trident and laurel wreath above a striding British lion beside the raised name tablet ROBERT BLAKELEY",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Global Imperial War • 1914–1919",
+            "title": "Global Empire & Forgotten Fronts (1914–1919)",
+            "cards": [
+              {
+                "badge": "1.3M Indian",
+                "title": "Holding First Ypres",
+                "summary": "Sikh and Baluchi battalions endured freezing Flanders sleet; Sepoy Khudadad Khan won the first South Asian Victoria Cross."
+              },
+              {
+                "badge": "ANZAC & BWIR",
+                "title": "Gallipoli & Somme Shells",
+                "summary": "ANZACs faced Ottoman cliffs in April 1915 while 15,600 Caribbean BWIR troops braved racist bans to haul live shells."
+              },
+              {
+                "badge": "Global Labour",
+                "title": "Chinese & African Corps",
+                "summary": "140,000 Chinese labourers unloaded shells at Boulogne; over one million African porters hauled supplies in East Africa."
+              },
+              {
+                "badge": "Aftermath",
+                "title": "Unmarked Graves & Erasure",
+                "summary": "Over 100,000 African dead lacked named headstones, and non-white troops were barred from London’s 1919 Victory Parade."
+              }
+            ],
+            "discussion_prompt": "Why did Britain rely on over four million imperial personnel during wartime yet exclude many from post-war remembrance?",
+            "prose_hash": "4090bffeab5d"
+          }
         }
       ],
       "quiz": [
@@ -4289,157 +4323,46 @@ export default {
       },
       "tasks": [
         {
-          "id": "gw2_l3_task_a_interp_diff",
           "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS",
-          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
-          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
-          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
-          "question": "Explain how Interpretations 1 and 2 differ about the experiences of colonial troops.",
-          "stimulus": [
-            "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal Albert Hall (1917): “The Indian Army and the troops from our dominions have rushed forward with magnificent devotion to defend the King-Emperor. Side by side with their British brothers-in-arms, they have shed their blood on the plains of Flanders, Gallipoli, and Egypt. This imperial brotherhood proves that the British Empire is held together not by force, but by mutual love, loyalty, and common sacrifice.”",
-            "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War (2014): “Over four million non-white men were mobilised as combatants and labourers by Britain. Yet their treatment was defined by systemic racism. Black and Asian soldiers were barred from becoming officers, paid a fraction of British wages, and subjected to brutal floggings. After 1918, the Imperial War Graves Commission deliberately refused to give African dead individual headstones. Their sacrifice was whitewashed from British national memory.”"
-          ],
-          "hints": [
-            "Point: State clearly that the interpretations disagree on whether Empire troops experienced equal “imperial brotherhood” or systemic racial discrimination.",
-            "Interpretation 1 (Lord Curzon, 1917): Cite Curzon’s claim that Indian and Dominion troops fought “side by side with their British brothers-in-arms” out of mutual love and loyalty.",
-            "Interpretation 2 (David Olusoga, 2014): Contrast with Olusoga’s evidence of unequal pay, bans on non-white officers, floggings, and the denial of individual headstones to African dead."
-          ],
+          "badge": "KS3 ENQUIRY WRITING • 2 ANALYTICAL PARAGRAPHS",
+          "tariff": "12 mins",
+          "title": "Compare Imperial & Colonial Wartime Experiences",
+          "disciplinary_focus": "similarity_difference",
+          "question": "Compare the roles, treatment, and post-war remembrance of Indian troops, ANZAC and Caribbean soldiers, and Chinese and African labourers during the First World War.",
           "scaffolding": {
+            "oracy_prompt": "Tell your partner one shared hardship faced across the Empire and one glaring difference in how white Dominions versus non-white troops were remembered after 1918.",
             "structure_strip": [
               {
-                "col": "Sentence 1 (Overall Difference)",
-                "prompt": "State how Interpretations 1 and 2 disagree about the treatment and experiences of colonial troops."
+                "col": "Paragraph 1 — Shared Sacrifice vs Different Roles",
+                "prompt": "Compare frontline combat by 1.3M Indian troops (Ypres, Khudadad Khan VC) and ANZACs (Gallipoli) with shell-hauling by 15,600 BWIR men and 140,000 Chinese plus 1M+ African carriers."
               },
               {
-                "col": "Sentence 2 (Interpretation 1)",
-                "prompt": "Quote or summarise Lord Curzon (1917) on loyal “imperial brotherhood”."
-              },
-              {
-                "col": "Sentences 3–4 (Interpretation 2)",
-                "prompt": "Contrast with David Olusoga (2014) on systemic racism, unequal wages, and erased memorials."
+                "col": "Paragraph 2 — Racial Barriers & Post-War Erasure",
+                "prompt": "Contrast celebrated ANZAC pride and white British named headstones against guarded Chinese curfew camps, BWIR combat bans, 100,000+ unmarked African graves, and 1919 Victory Parade exclusion."
               }
             ],
             "sentence_starters": [
-              "Interpretation 1 argues that...",
-              "In contrast, Interpretation 2 suggests that...",
-              "They disagree mainly over..."
-            ],
-            "word_bank": [
-              "Lord Curzon (1917)",
-              "David Olusoga (2014)",
-              "Indian Army",
-              "imperial brotherhood",
-              "systemic racism",
-              "Imperial War Graves Commission",
-              "whitewashed memory"
+              "Indian soldiers, ANZAC and Caribbean troops, and Chinese and African labourers were similar in one vital respect: all carried essential burdens of a global war...",
+              "Yet stark racial hierarchies produced sharp differences in both daily treatment and post-war remembrance...",
+              "Comparing all three groups reveals that Britain’s victory depended on global diversity even while..."
             ],
             "connective_bank": [
-              "Interpretation 1 argues...",
-              "For example...",
-              "In contrast...",
-              "Whereas...",
-              "Therefore..."
-            ]
-          },
-          "model_answer": "Interpretations 1 and 2 disagree sharply over whether Empire soldiers experienced equal brotherhood or harsh racial discrimination. Interpretation 1, by War Cabinet minister Lord Curzon in 1917, presents an idealised picture of “imperial brotherhood”, claiming Indian and Dominion troops fought as “brothers-in-arms” out of “mutual love, loyalty, and common sacrifice.”\n\nIn direct contrast, modern historian David Olusoga argues in 2014 that over four million non-white personnel faced “systemic racism”. He shows they were barred from becoming officers, paid lower wages, subjected to “brutal floggings”, and denied individual African headstones after 1918, leaving their sacrifice “whitewashed” from British memory.",
-          "model": "Interpretations 1 and 2 disagree sharply over whether Empire soldiers experienced equal brotherhood or harsh racial discrimination. Interpretation 1, by War Cabinet minister Lord Curzon in 1917, presents an idealised picture of “imperial brotherhood”, claiming Indian and Dominion troops fought as “brothers-in-arms” out of “mutual love, loyalty, and common sacrifice.”\n\nIn direct contrast, modern historian David Olusoga argues in 2014 that over four million non-white personnel faced “systemic racism”. He shows they were barred from becoming officers, paid lower wages, subjected to “brutal floggings”, and denied individual African headstones after 1918, leaving their sacrifice “whitewashed” from British memory.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "Interpretation 1 says that colonial soldiers loved fighting for the British Empire and were treated like brothers. However, Interpretation 2 says that non-white soldiers were treated unfairly and faced racism, low pay, and no proper graves after the war.",
-              "verdict": "Identifies the basic disagreement between loyalty and unfair treatment, but needs short quotes and named authors (Curzon and Olusoga) to prove how they differ."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "Interpretations 1 and 2 disagree about how colonial troops were treated during the war. Lord Curzon claims Indian and Dominion soldiers fought with “magnificent devotion” as “brothers-in-arms” out of loyalty. In contrast, historian David Olusoga argues that four million non-white men faced “systemic racism”, because they were barred from becoming officers, paid much less, and denied individual headstones by the Imperial War Graves Commission.",
-              "verdict": "Contrasts both views with named authors and direct quotes, though separating the main difference clearly and adding floggings or whitewashed memory would reach Top Model ★."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "Interpretations 1 and 2 disagree sharply over whether Empire soldiers experienced equal brotherhood or harsh racial discrimination. Interpretation 1, by War Cabinet minister Lord Curzon in 1917, presents an idealised picture of “imperial brotherhood”, claiming Indian and Dominion troops fought as “brothers-in-arms” out of “mutual love, loyalty, and common sacrifice.”\n\nIn direct contrast, modern historian David Olusoga argues in 2014 that over four million non-white personnel faced “systemic racism”. He shows they were barred from becoming officers, paid lower wages, subjected to “brutal floggings”, and denied individual African headstones after 1918, leaving their sacrifice “whitewashed” from British memory.",
-              "verdict": "Clearly defines the clash between loyal brotherhood and racial inequality, embedding sharp quotes from both Curzon (1917) and Olusoga (2014) in clear Year 8 prose."
-            }
-          }
-        },
-        {
-          "id": "gw2_l3_task_b_interp_why",
-          "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS",
-          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
-          "title": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
-          "topic": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
-          "question": "Suggest one reason why Interpretations 1 and 2 differ about the role of empire soldiers.",
-          "stimulus": [
-            "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal Albert Hall (1917): “The Indian Army and the troops from our dominions have rushed forward with magnificent devotion to defend the King-Emperor. Side by side with their British brothers-in-arms, they have shed their blood on the plains of Flanders, Gallipoli, and Egypt. This imperial brotherhood proves that the British Empire is held together not by force, but by mutual love, loyalty, and common sacrifice.”",
-            "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War (2014): “Over four million non-white men were mobilised as combatants and labourers by Britain. Yet their treatment was defined by systemic racism. Black and Asian soldiers were barred from becoming officers, paid a fraction of British wages, and subjected to brutal floggings. After 1918, the Imperial War Graves Commission deliberately refused to give African dead individual headstones. Their sacrifice was whitewashed from British national memory.”"
-          ],
-          "hints": [
-            "Reason: Identify that the authors have completely contrasting wartime political motives versus modern archival purposes.",
-            "Lord Curzon (1917): Explain that Curzon was a senior British War Cabinet minister speaking at the Royal Albert Hall in 1917 to boost home-front morale and sustain recruitment across the Empire.",
-            "David Olusoga (2014): Explain that Olusoga is a modern historian using declassified colonial files, soldiers’ censored letters, and Imperial War Graves Commission archives to uncover forgotten racial inequalities."
-          ],
-          "scaffolding": {
-            "structure_strip": [
-              {
-                "col": "Sentence 1 (Identify Reason)",
-                "prompt": "State that the authors have different contexts, motives, and access to archival evidence."
-              },
-              {
-                "col": "Sentence 2 (Curzon’s Motive)",
-                "prompt": "Explain Curzon’s role in 1917 delivering public wartime propaganda to sustain Empire recruitment."
-              },
-              {
-                "col": "Sentences 3–4 (Olusoga’s Focus)",
-                "prompt": "Contrast with Olusoga writing at the 2014 centenary using declassified military and war-graves records."
-              }
-            ],
-            "sentence_starters": [
-              "One reason the interpretations differ is...",
-              "Interpretation 1 focuses on...",
-              "In contrast, Interpretation 2 focuses on..."
+              "Similarly,",
+              "In sharp contrast,",
+              "Whereas",
+              "Unlike",
+              "Together,"
             ],
             "word_bank": [
-              "Lord Curzon (1917)",
-              "War Cabinet propaganda",
-              "imperial recruitment",
-              "David Olusoga (2014)",
-              "Imperial War Graves Commission",
-              "systemic racism"
-            ],
-            "connective_bank": [
-              "Interpretation 1 argues...",
-              "For example...",
-              "In contrast...",
-              "Whereas...",
-              "Therefore..."
+              "Sepoy",
+              "Victoria Cross",
+              "ANZAC",
+              "BWIR",
+              "Chinese Labour Corps",
+              "Imperial Censorship"
             ]
           },
-          "model_answer": "One key reason Interpretations 1 and 2 differ is that the authors had very different purposes and used different evidence. Speaking at the Royal Albert Hall in 1917 during total war, British War Cabinet minister Lord Curzon needed to boost public morale and keep colonial recruits volunteering, so he deliberately painted a flattering picture of loyal harmony.\n\nIn contrast, modern historian David Olusoga wrote The World’s War in 2014 for the war’s centenary, free from wartime censorship. By studying War Office files, censored Indian soldiers’ letters, and Imperial War Graves Commission records, he uncovered the racial inequalities hidden from 1917 audiences.",
-          "model": "One key reason Interpretations 1 and 2 differ is that the authors had very different purposes and used different evidence. Speaking at the Royal Albert Hall in 1917 during total war, British War Cabinet minister Lord Curzon needed to boost public morale and keep colonial recruits volunteering, so he deliberately painted a flattering picture of loyal harmony.\n\nIn contrast, modern historian David Olusoga wrote The World’s War in 2014 for the war’s centenary, free from wartime censorship. By studying War Office files, censored Indian soldiers’ letters, and Imperial War Graves Commission records, he uncovered the racial inequalities hidden from 1917 audiences.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "The two interpretations differ because the authors wrote at different times for different reasons. Lord Curzon spoke during the war in 1917 to make the Empire look united, while David Olusoga wrote much later in 2014 to tell the truth.",
-              "verdict": "Spots the difference in dates and motives, but needs specific details about Curzon’s wartime speech and the historical records Olusoga used."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One reason Interpretations 1 and 2 differ is that the authors had completely different jobs and purposes. In 1917, British War Cabinet minister Lord Curzon gave a public speech at the Royal Albert Hall to boost wartime morale and encourage Empire recruitment, so he praised loyalty. In contrast, historian David Olusoga wrote in 2014 using historical archives to expose racism that wartime leaders hid.",
-              "verdict": "Explains the contrasting wartime propaganda purpose and modern historical research well, though naming the exact records Olusoga studied would strengthen the comparison."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key reason Interpretations 1 and 2 differ is that the authors had very different purposes and used different evidence. Speaking at the Royal Albert Hall in 1917 during total war, British War Cabinet minister Lord Curzon needed to boost public morale and keep colonial recruits volunteering, so he deliberately painted a flattering picture of loyal harmony.\n\nIn contrast, modern historian David Olusoga wrote The World’s War in 2014 for the war’s centenary, free from wartime censorship. By studying War Office files, censored Indian soldiers’ letters, and Imperial War Graves Commission records, he uncovered the racial inequalities hidden from 1917 audiences.",
-              "verdict": "Explains how Curzon’s 1917 wartime propaganda purpose and Olusoga’s 2014 archival research produced contrasting accounts, grounded cleanly in the lesson context."
-            }
-          }
+          "model_answer": "Across five continents, Britain’s four million imperial and Dominion personnel shared immense physical danger and kept the Allied war effort from collapsing. In autumn 1914, Indian Expeditionary Force troops shivered in thin cotton khaki to hold First Ypres—where Sepoy Khudadad Khan became the first South Asian winner of the Victoria Cross—just as ANZAC troops endured deadly cliffs at Gallipoli in April 1915. Yet roles differed sharply along racial lines: while white Dominion regiments received full combat assignments, War Office bans relegated 15,600 Caribbean volunteers in the British West Indies Regiment to hauling live shells on the Somme. Similarly, roughly 140,000 Chinese Labour Corps workers unloaded heavy 9.2-inch munitions at Boulogne and over one million African porters carried supplies across East Africa under lethal disease and fire.\n\nEven starker differences appeared in daily freedom and post-war memory. ANZAC sacrifice forged lasting national pride and white British soldiers received individual named headstones across France and Belgium. By contrast, British authorities confined Chinese labourers to guarded curfew camps with strict segregation, while over 100,000 dead East African porters and many South Asian labourers in Mesopotamia lay in unmarked graves. When London barred non-white veterans from the 1919 Victory Parade and denied equal pensions, imperial hierarchy erased the very global allies who had saved the war effort."
         }
       ],
       "prologue": "While fighting raged in Europe, distant lands under British rule soon joined the struggle too. Crossing oceans to serve far from home, these overseas men would test what loyalty to an empire meant.",
@@ -4751,7 +4674,53 @@ export default {
       "banner_position": "center 50%",
       "card_image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
       "enquiryQuestion": "Why were over four million colonial and dominion troops erased from popular memory?",
-      "banner_caption": "Australian and New Zealand troops coming ashore from packed rowboats onto the narrow pebble beach at ANZAC Cove on the Gallipoli Peninsula (25 April 1915)."
+      "banner_caption": "Australian and New Zealand troops coming ashore from packed rowboats onto the narrow pebble beach at ANZAC Cove on the Gallipoli Peninsula (25 April 1915).",
+      "disciplinary_focus": "similarity_difference",
+      "workbook_recto": {
+        "archetype": "regime_comparison_matrix",
+        "live_lab": false,
+        "kicker": "Comparison Matrix & Sepoy Letter",
+        "title": "How Did Wartime Roles & Remembrance Compare Across the Empire?",
+        "cornellBridge": "Pull exact facts from your Lesson Notes on p. 6 to compare three groups who kept the Allied war effort alive.",
+        "question": "Complete the 3-group comparison matrix from your Lesson Notes, then explain the starkest similarity and difference in treatment and memory.",
+        "columns": [
+          "Dimension",
+          "Indian Army (Flanders & Ypres)",
+          "ANZACs & BWIR (Gallipoli & Somme)",
+          "Chinese Labour & African Porters"
+        ],
+        "rows": [
+          {
+            "label": "Frontline / Supply Role",
+            "c1": "",
+            "c2": "",
+            "c3": ""
+          },
+          {
+            "label": "Conditions & Racial Barriers",
+            "c1": "",
+            "c2": "",
+            "c3": ""
+          },
+          {
+            "label": "Post-War Memory & Graves",
+            "c1": "",
+            "c2": "",
+            "c3": ""
+          }
+        ],
+        "synthesisHeading": "Step 2 • Comparing Imperial Service & Erasure",
+        "synthesisPrompt": "Identify one shared sacrifice across all three groups—and one stark racial inequality in how Britain treated or remembered them:",
+        "bottomSource": {
+          "heading": "Source A • Censored Letter from a Wounded Punjabi Rajput Soldier (29 Jan 1915)",
+          "accessNote": "Inspect the Boulogne Chinese Labour Corps photo on Whiteboard or scan QR at home",
+          "tourId": "gw2_l3_src",
+          "qrLabel": "Labour Corps",
+          "extract": "“Do not think that this is war. This is not war. It is the ending of the world. This is just such a war as was related in the Mahabharata about our forefathers.”",
+          "attribution": "Wounded Punjabi Rajput soldier in a British hospital, censored letter, 29 January 1915",
+          "prompt": "How does this eyewitness letter challenge the idea that the Western Front was purely a European experience?"
+        }
+      }
     },
     {
       "id": "lesson_4_home_front_dora",
@@ -5803,155 +5772,50 @@ export default {
       },
       "tasks": [
         {
-          "id": "gw2_l4_q2_narrative_account",
-          "type": "narrative_account",
-          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing the key events leading from the Shell Crisis of 1915 to the introduction of compulsory conscription in 1916.",
-          "stimulus": [
-            "The 1915 Shell Crisis and the Daily Mail headlines",
-            "The passing of the Military Service Act in January 1916"
-          ],
-          "scaffolding": {
-            "structure_strip": [
-              {
-                "col": "Step 1 (Beginning — May 1915): The Shell Crisis",
-                "prompt": "Describe how frontline shell famine (four shells per gun) sparked sensational Daily Mail headlines and led David Lloyd George to head the new Ministry of Munitions [4.2]."
-              },
-              {
-                "col": "Step 2 (Turning Point — Late 1915): Volunteers Run Dry",
-                "prompt": "Explain how relentless Western Front slaughter drained Britain’s pool of willing volunteers and sparked fierce parliamentary debates over personal liberty [4.3]."
-              },
-              {
-                "col": "Step 3 (Outcome — Jan 1916): Compulsory Conscription",
-                "prompt": "Show how Parliament passed the January 1916 Military Service Act, imposing compulsory conscription on unmarried men aged 18–41 while 16,000 conscientious objectors appealed [4.3]."
-              }
-            ],
-            "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
-            ],
-            "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
-            ],
-            "word_bank": [
-              "Shell famine (May 1915)",
-              "Daily Mail headlines",
-              "Lord Kitchener",
-              "David Lloyd George",
-              "Ministry of Munitions",
-              "Military Service Act (Jan 1916)",
-              "Conscription",
-              "Conscientious objectors"
-            ]
-          },
-          "model_answer": "First, in May 1915 frontline artillery pits holding just four shells per gun sparked sensational Daily Mail headlines exposing a crippling shell famine. The public uproar forced Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George, who took state control of private workshops to boost shell production.\n\nThis massive industrial push highlighted the growing strain of total war. As relentless Western Front slaughter drained Britain’s pool of volunteers, ministers fought bitter parliamentary debates over whether forcing citizens to fight betrayed traditional British personal liberty.\n\nAs a result, in January 1916 Parliament broke with centuries of volunteer tradition by passing the Military Service Act. It forced unmarried men aged eighteen to forty-one into the army, while around 16,000 conscientious objectors appealed to local tribunals.",
-          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "hints": [
-            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
-            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
-            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
-          ],
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "First, in 1915 British soldiers ran short of artillery shells, and newspapers like the Daily Mail complained about the problem.\n\nNext, the government put David Lloyd George in charge of making more weapons, while terrible battles kept killing huge numbers of volunteer soldiers.\n\nFinally, in 1916 Britain ran out of volunteers, so Parliament passed a new law forcing men to join the army.",
-              "verdict": "Follows the right chronological order across three paragraphs, but needs exact dates, figures, and named laws (Ministry of Munitions, Military Service Act) plus clearer causal links."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "First, in May 1915 British artillery pits had only four shells per gun. Daily Mail headlines exposed this shell crisis, forcing Prime Minister Asquith to create the Ministry of Munitions under David Lloyd George.\n\nThis led to bigger state control over Britain’s factories, yet heavy losses on the Western Front soon drained the supply of willing volunteers. Politicians argued fiercely over whether forcing men to fight broke British liberty.\n\nAs a result, in January 1916 Parliament passed the Military Service Act, introducing compulsory conscription for unmarried men aged eighteen to forty-one, while conscientious objectors faced tribunals.",
-              "verdict": "Connects the 1915 Shell Crisis to 1916 conscription in three clear chronological paragraphs, though adding the 16,000 objectors and coalition government would reach Top Model ★."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "First, in May 1915 frontline artillery pits holding just four shells per gun sparked sensational Daily Mail headlines exposing a crippling shell famine. The public uproar forced Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George, who took state control of private workshops to boost shell production.\n\nThis massive industrial push highlighted the growing strain of total war. As relentless Western Front slaughter drained Britain’s pool of volunteers, ministers fought bitter parliamentary debates over whether forcing citizens to fight betrayed traditional British personal liberty.\n\nAs a result, in January 1916 Parliament broke with centuries of volunteer tradition by passing the Military Service Act. It forced unmarried men aged eighteen to forty-one into the army, while around 16,000 conscientious objectors appealed to local tribunals.",
-              "verdict": "Traces a tightly linked three-part chronology from May 1915 to January 1916 using exact lesson details (four shells per gun, Asquith coalition, Lloyd George, 16,000 objectors) and strong causal connectives."
-            }
-          },
-          "model": "First, in May 1915 frontline artillery pits holding just four shells per gun sparked sensational Daily Mail headlines exposing a crippling shell famine. The public uproar forced Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George, who took state control of private workshops to boost shell production.\n\nThis massive industrial push highlighted the growing strain of total war. As relentless Western Front slaughter drained Britain’s pool of volunteers, ministers fought bitter parliamentary debates over whether forcing citizens to fight betrayed traditional British personal liberty.\n\nAs a result, in January 1916 Parliament broke with centuries of volunteer tradition by passing the Military Service Act. It forced unmarried men aged eighteen to forty-one into the army, while around 16,000 conscientious objectors appealed to local tribunals."
-        },
-        {
-          "id": "gw2_l4_q3_explain_importance",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "question": "Explain the importance of female munitions workers to the British war effort in the period 1915–1918.",
-          "stimulus": [
-            "The production of 80% of all British weaponry and shells",
-            "The dangerous working conditions and toxic jaundice (\"Canary Girls\")"
-          ],
+          "badge": "KS3 JUDGEMENT ESSAY • BALANCED + VERDICT",
+          "tariff": "15 mins",
+          "title": "Evaluate Change & Continuity on the Home Front",
+          "disciplinary_focus": "change_continuity",
+          "question": "How far did the First World War transform everyday life, state power, and women’s work on Britain’s Home Front between 1914 and 1918?",
           "scaffolding": {
+            "oracy_prompt": "Tell your partner which Home Front shift felt biggest—Conscription, women producing 80% of shells, or compulsory Ration Books—and one hardship that stayed grimly constant.",
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Overcoming the Shell Famine",
-                "prompt": "Explain how nearly one million female munitions workers replaced men overseas and produced 80% of all British shells for the Ministry of Munitions [4.2, 4.4]."
+                "col": "Paragraph 1 — Sweeping State & Economic Transformation",
+                "prompt": "Trace how DORA (Aug 1914), Lloyd George’s Ministry of Munitions (1915), compulsory conscription (Jan 1916), and 1918 ration books ended traditional peacetime liberty and free trade."
               },
               {
-                "col": "PEEL Paragraph 2: Enduring Lethal Industrial Hazards",
-                "prompt": "Explain how \"Canary Girls\" kept artillery supplied despite poisonous TNT and cordite causing toxic jaundice and deadly blasts like the 1917 Silvertown explosion (73 killed) [4.4]."
+                "col": "Paragraph 2 — Women’s Work vs Ongoing Danger & Limits",
+                "prompt": "Balance nearly one million women making 80% of British shells (breaking workplace norms) against toxic TNT jaundice, Silvertown’s 73 deaths, and brutal tribunal treatment of 16,000 conscientious objectors."
+              },
+              {
+                "col": "Final Verdict (2–3 sentences)",
+                "prompt": "Judge overall how far total war permanently transformed civilian life versus where strict authority and inequality persisted."
               }
             ],
             "sentence_starters": [
-              "One reason this was important was...",
-              "For example, ...",
-              "As a result, ...",
-              "Another reason it mattered was..."
+              "Between 1914 and 1918, total war transformed British state power beyond recognition because...",
+              "Women’s industrial work also shifted dramatically, yet serious hardships and harsh limits remained...",
+              "Overall, the Home Front underwent sweeping transformation in law, food, and industry, although..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Dramatically,",
+              "Building on this,",
+              "At the same time,",
+              "Despite change,",
+              "Overall,"
             ],
             "word_bank": [
-              "1 million women",
-              "Ministry of Munitions",
-              "80% of British shells",
+              "DORA",
+              "Shell Crisis",
+              "Conscription",
+              "Conscientious Objector",
               "Canary Girls",
-              "poisonous TNT & cordite",
-              "toxic jaundice",
-              "1917 Silvertown explosion"
+              "Compulsory Rationing"
             ]
           },
-          "model_answer": "One key reason female munitions workers were vital to the British war effort between 1915 and 1918 was that their labour solved the 1915 shell famine. While millions of men fought abroad, nearly one million women joined heavy factories under David Lloyd George’s Ministry of Munitions, eventually making 80% of all British shells. Consequently, female workers were crucial for keeping frontline artillery firing.\n\nFurthermore, their willingness to endure deadly workplace hazards kept Britain fighting through 1918. Known as Canary Girls, workers like Lilian Miles at Chilwell packed poisonous TNT and cordite that caused yellow skin, green hair, and painful toxic jaundice. They also risked fatal blasts like the 1917 Silvertown explosion, which killed seventy-three people. As a result, female munitions workers were essential to Britain’s war effort.",
-          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ],
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "Female munitions workers were important because they replaced men who went to fight and made huge numbers of shells for the British army.\n\nThey were also important because they kept working even though the jobs were dangerous. Chemicals turned their skin yellow, and explosions in factories killed workers, yet women still carried on helping Britain win the war.",
-              "verdict": "Shows basic understanding of women’s factory work and danger, but lacks exact statistics (one million, 80%), named examples (Canary Girls, Silvertown), and causal links back to the question."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One reason female munitions workers were important was that they solved Britain’s 1915 shell shortage. Nearly one million women took factory jobs under the Ministry of Munitions and made 80% of all British shells. Therefore, they kept frontline artillery supplied while men fought overseas.\n\nAnother reason they mattered was their bravery in dangerous sheds. Nicknamed Canary Girls, women like Lilian Miles handled poisonous TNT that turned skin yellow and damaged teeth, and explosions like Silvertown in 1917 killed seventy-three people. Despite these risks, women kept working to support the British war effort.",
-              "verdict": "Includes strong evidence (one million women, 80% of shells, Canary Girls, Lilian Miles, 1917 Silvertown), though the second paragraph needs an explicit closing causal link back to the question."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key reason female munitions workers were vital to the British war effort between 1915 and 1918 was that their labour solved the 1915 shell famine. While millions of men fought abroad, nearly one million women joined heavy factories under David Lloyd George’s Ministry of Munitions, eventually making 80% of all British shells. Consequently, female workers were crucial for keeping frontline artillery firing.\n\nFurthermore, their willingness to endure deadly workplace hazards kept Britain fighting through 1918. Known as Canary Girls, workers like Lilian Miles at Chilwell packed poisonous TNT and cordite that caused yellow skin, green hair, and painful toxic jaundice. They also risked fatal blasts like the 1917 Silvertown explosion, which killed seventy-three people. As a result, female munitions workers were essential to Britain’s war effort.",
-              "verdict": "Delivers two well-developed PEEL paragraphs backed by exact facts (one million women, 80% of shells, Canary Girls, Lilian Miles, 1917 Silvertown) and explicit closing links to the question."
-            }
-          },
-          "model": "One key reason female munitions workers were vital to the British war effort between 1915 and 1918 was that their labour solved the 1915 shell famine. While millions of men fought abroad, nearly one million women joined heavy factories under David Lloyd George’s Ministry of Munitions, eventually making 80% of all British shells. Consequently, female workers were crucial for keeping frontline artillery firing.\n\nFurthermore, their willingness to endure deadly workplace hazards kept Britain fighting through 1918. Known as Canary Girls, workers like Lilian Miles at Chilwell packed poisonous TNT and cordite that caused yellow skin, green hair, and painful toxic jaundice. They also risked fatal blasts like the 1917 Silvertown explosion, which killed seventy-three people. As a result, female munitions workers were essential to Britain’s war effort."
+          "model_answer": "Between 1914 and 1918, total war transformed the power of the British state over ordinary citizens beyond recognition. Passed on 8 August 1914, the Defence of the Realm Act (DORA) gave ministers authority to censor news, cut pub hours, requisition factories, and try critics by court-martial. When the May 1915 Shell Crisis exposed frontline guns limited to four shells daily, David Lloyd George’s new Ministry of Munitions nationalised workshops and directed industrial output. In January 1916, Parliament broke centuries of tradition by passing compulsory conscription for unmarried men aged eighteen to forty-one, while German U-boats leaving just six weeks of wheat flour forced compulsory ration books for sugar, meat, butter, and jam in early 1918.\n\nWomen’s daily working lives transformed just as starkly, though old dangers and class limits endured. Nearly one million women entered heavy shell factories, producing 80% of all British shells—yet Canary Girls like Lilian Miles faced toxic TNT jaundice, green hair, crumbling teeth, and deadly blasts such as Silvertown (1917), which killed seventy-three people. Meanwhile, roughly 16,000 conscientious objectors who refused to kill still suffered harsh hostility, prison, and hard labour before local tribunals. Overall, total war dramatically reshaped British government, food, and women’s labour—even while danger, censorship, and sharp social pressure persisted throughout."
         }
       ],
       "prologue": "Back in Britain, quiet towns and villages far from the fighting soon felt the strain. Keeping armies supplied abroad meant testing how far leaders could control daily life at home.",
@@ -6265,7 +6129,51 @@ export default {
       "banner_position": "center 42%",
       "card_image": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
       "enquiryQuestion": "How far did the First World War transform life on Britain’s Home Front?",
-      "banner_caption": "Horace Nicholls’s photograph of female munitions workers inspecting thousands of high-explosive artillery shells inside National Shell Filling Factory No. 6 at Chilwell, Nottinghamshire (July 1917)."
+      "banner_caption": "Horace Nicholls’s photograph of female munitions workers inspecting thousands of high-explosive artillery shells inside National Shell Filling Factory No. 6 at Chilwell, Nottinghamshire (July 1917).",
+      "disciplinary_focus": "change_continuity",
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": false,
+        "kicker": "Living Graph & Munitionette Diary",
+        "title": "How Far Did Total War Transform Britain’s Home Front (1914–1918)?",
+        "cornellBridge": "Plot how dramatically state control and everyday civilian life shifted across five milestones from your notes on p. 10.",
+        "yAxisTitle": "STATE CONTROL & DAILY CHANGE (0–10)",
+        "pinStepLabel": "Circle the Sharpest Turning Point",
+        "events": [
+          {
+            "stage": "Aug 1914",
+            "label": "DORA Passed"
+          },
+          {
+            "stage": "May 1915",
+            "label": "Shell Crisis"
+          },
+          {
+            "stage": "Jan 1916",
+            "label": "Conscription"
+          },
+          {
+            "stage": "1917",
+            "label": "Canary Girls"
+          },
+          {
+            "stage": "Early 1918",
+            "label": "Ration Books"
+          }
+        ],
+        "bottomSource": {
+          "heading": "Step 2 • Munitionette Diary & Ration Book Tour",
+          "accessNote": "Inspect the 1918 Ration Book on Whiteboard or scan QR at home",
+          "tourId": "gw2_l4_src",
+          "qrLabel": "Ration Book",
+          "extract": "“Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us ‘Canary Girls’. We taste TNT in our bread, in our tea, in our spit. Last month, a girl in shed 4 dropped a primer; there was a roar like judgment day and three women were blown to atoms.”",
+          "attribution": "Lilian Miles, munitionette at Chilwell National Shell Factory (1917)",
+          "q1Title": "Women’s Role & Risk",
+          "q1Text": "How does Miles’s diary prove women transformed wartime industry—and what deadly dangers did they face?",
+          "q2Title": "Change vs Limits on Liberty",
+          "q2Text": "Pair DORA (1914) with 1916 Conscription and 16,000 Conscientious Objectors: how far did personal freedom shrink?"
+        }
+      }
     },
     {
       "id": "lesson_5_versailles",
@@ -7325,85 +7233,46 @@ export default {
       },
       "tasks": [
         {
-          "id": "gw2_l5_q5_evaluative_essay",
           "type": "extended_writing",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
-          "question": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement?",
-          "stimulus": [
-            "Article 231 (the War Guilt Clause), £6.6 billion reparations, and lost territory",
-            "Compromise between the Big Three and Allied divisions (Marshal Foch & US Senate rejection)"
-          ],
+          "badge": "KS3 ENQUIRY WRITING • 2 ANALYTICAL PARAGRAPHS",
+          "tariff": "12 mins",
+          "title": "Test Primary Clues on the 1919 Peace Settlement",
+          "disciplinary_focus": "evidence",
+          "question": "What do primary sources from 1918–1919—Treaty of Versailles Article 231, Will Dyson’s ‘1940 Class’ cartoon, and contemporary reactions from Keynes, Blücher, and Ho Chi Minh—reveal about why the 1919 peace proved so fragile?",
           "scaffolding": {
+            "oracy_prompt": "Tell your partner one detail from Dyson’s ‘1940 Class’ cartoon and one quote from Article 231 or Blücher showing why contemporaries doubted Versailles would last.",
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree — Harshness Bred German Fury)",
-                "prompt": "Explain how Article 231 (War Guilt), £6.6bn reparations, 13% lost land, and the 100,000-man army cap humiliated the Weimar Republic (\"Diktat\"), as Keynes and Dyson warned [5.3, 5.4, 5.5]."
+                "col": "Paragraph 1 — German Trauma & War Guilt (Article 231 & Blücher)",
+                "prompt": "Show what Article 231 (sole blame justifying £6.6bn reparations, 13% land loss, 100k army cap) and Evelyn Blücher’s Nov 1918 diary reveal about hunger, humiliation, and democratic instability."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree — Compromise & Divided Allies)",
-                "prompt": "Challenge the statement: Wilson and Lloyd George moderated Clemenceau’s demands so Germany survived intact as a trading partner, while Marshal Foch and US Senate rejection left the Allies divided [5.2, 5.5]."
-              },
-              {
-                "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why Versailles was harsh enough to infuriate Germany yet left the Allies too divided to preserve peace."
+                "col": "Paragraph 2 — Warnings From Critics & Colonies (Dyson, Keynes & Ho Chi Minh)",
+                "prompt": "Analyse Dyson’s May 1919 cartoon (‘1940 Class’ + ‘Peace Treaty’ dropped), Keynes’s ‘Carthaginian peace’ warning, Foch’s ‘twenty-year armistice’, US Senate rejection, and Ho Chi Minh’s ignored petition."
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree because...",
-              "For example, ...",
-              "On the other hand, I disagree because...",
-              "Overall, I mostly [agree / disagree] because..."
+              "Read together, Article 231 and Evelyn Blücher’s diary reveal that the new Weimar Republic began under deep humiliation and hardship because...",
+              "Meanwhile, Will Dyson’s May 1919 cartoon and warnings from Keynes, Foch, and Ho Chi Minh expose a deeper fragility across both Europe and the wider world...",
+              "Weighing all these contemporary clues together, the 1919 settlement looked dangerously short-lived because..."
             ],
             "connective_bank": [
-              "On the one hand...",
-              "For example...",
-              "This meant that...",
-              "On the other hand...",
-              "Overall, I mostly..."
+              "This reveals that",
+              "Echoing this,",
+              "From the opposite view,",
+              "Even more revealing,",
+              "Taken together,"
             ],
             "word_bank": [
-              "Article 231 (War Guilt)",
-              "£6.6bn reparations",
-              "100,000-man army",
               "Diktat",
-              "Weimar Republic",
-              "John Maynard Keynes",
-              "Carthaginian peace",
-              "Will Dyson (\"1940 Class\")",
-              "Woodrow Wilson & Lloyd George",
-              "Marshal Ferdinand Foch",
-              "US Senate rejection"
+              "Article 231",
+              "Reparations",
+              "Carthaginian Peace",
+              "1940 Class",
+              "Self-Determination"
             ]
           },
-          "model_answer": "On the one hand, the Treaty of Versailles was deeply humiliating and bred dangerous anger inside Germany. Forced upon the new Weimar Republic on 28 June 1919 as a “Diktat” without negotiation, Article 231 blamed Germany solely for the war and justified £6.6 billion in reparations. Germany lost 13% of its European land and all colonies, the Rhineland was demilitarised, and its army was capped at 100,000 men. Critics immediately saw danger: economist John Maynard Keynes warned this “Carthaginian peace” would breed extremism, while Will Dyson’s “1940 Class” cartoon predicted war in twenty years.\n\nOn the other hand, harshness alone did not make war bound to happen—Allied compromise and divisions mattered too. Woodrow Wilson and David Lloyd George softened Georges Clemenceau’s demands so Germany survived intact as a trading partner. Yet French Marshal Ferdinand Foch warned it was merely “an armistice for twenty years,” and in November 1919 the US Senate rejected both Versailles and the League of Nations.\n\nOverall, I mostly agree with the statement, because Versailles fell into the worst middle ground: harsh enough to poison German democracy with fury, yet leaving Germany intact and the Allies too divided to keep the peace.",
-          "topic": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
-          "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
-            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
-          ],
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "On the one hand, the Treaty of Versailles was very harsh on Germany. Germany had to accept blame for the war, pay lots of money, and cut its army down, which made German people angry.\n\nOn the other hand, Britain and America stopped France from breaking Germany up completely, so Germany stayed one country.\n\nOverall, I mostly agree because the treaty made Germans bitter and made another war likely.",
-              "verdict": "Covers both sides and states a clear view across three paragraphs, but needs specific treaty terms (Article 231, £6.6 billion, 100,000 army), named leaders, and a deeper final verdict."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "On the one hand, the Treaty of Versailles was harsh and caused deep anger inside Germany. Signed in June 1919 as a “Diktat” with no talks, Article 231 forced Germany to take sole blame and pay £6.6 billion in reparations. Germany also lost 13% of its European land and had its army limited to 100,000 men, which outraged people and weakened the new Weimar Republic.\n\nOn the other hand, harshness alone did not guarantee war. Woodrow Wilson and David Lloyd George softened Georges Clemenceau’s demands so Germany remained a strong trading partner, while the US Senate rejected the treaty and League of Nations in 1919.\n\nOverall, I mostly agree because the treaty angered Germany enough to fuel nationalist revenge while leaving the Allies divided.",
-              "verdict": "Balances clear treaty terms (Article 231, £6.6bn, 13% land, 100,000 army) against Big Three compromise and US rejection, though adding Keynes, Dyson, or Foch would sharpen the verdict."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "On the one hand, the Treaty of Versailles was deeply humiliating and bred dangerous anger inside Germany. Forced upon the new Weimar Republic on 28 June 1919 as a “Diktat” without negotiation, Article 231 blamed Germany solely for the war and justified £6.6 billion in reparations. Germany lost 13% of its European land and all colonies, the Rhineland was demilitarised, and its army was capped at 100,000 men. Critics immediately saw danger: economist John Maynard Keynes warned this “Carthaginian peace” would breed extremism, while Will Dyson’s “1940 Class” cartoon predicted war in twenty years.\n\nOn the other hand, harshness alone did not make war bound to happen—Allied compromise and divisions mattered too. Woodrow Wilson and David Lloyd George softened Georges Clemenceau’s demands so Germany survived intact as a trading partner. Yet French Marshal Ferdinand Foch warned it was merely “an armistice for twenty years,” and in November 1919 the US Senate rejected both Versailles and the League of Nations.\n\nOverall, I mostly agree with the statement, because Versailles fell into the worst middle ground: harsh enough to poison German democracy with fury, yet leaving Germany intact and the Allies too divided to keep the peace.",
-              "verdict": "Weighs specific treaty terms, Keynes’s warning, and Dyson’s cartoon against Big Three compromises, Foch’s warning, and US Senate rejection, reaching a sharp, balanced verdict in clear Year 8 prose."
-            }
-          },
-          "model": "On the one hand, the Treaty of Versailles was deeply humiliating and bred dangerous anger inside Germany. Forced upon the new Weimar Republic on 28 June 1919 as a “Diktat” without negotiation, Article 231 blamed Germany solely for the war and justified £6.6 billion in reparations. Germany lost 13% of its European land and all colonies, the Rhineland was demilitarised, and its army was capped at 100,000 men. Critics immediately saw danger: economist John Maynard Keynes warned this “Carthaginian peace” would breed extremism, while Will Dyson’s “1940 Class” cartoon predicted war in twenty years.\n\nOn the other hand, harshness alone did not make war bound to happen—Allied compromise and divisions mattered too. Woodrow Wilson and David Lloyd George softened Georges Clemenceau’s demands so Germany survived intact as a trading partner. Yet French Marshal Ferdinand Foch warned it was merely “an armistice for twenty years,” and in November 1919 the US Senate rejected both Versailles and the League of Nations.\n\nOverall, I mostly agree with the statement, because Versailles fell into the worst middle ground: harsh enough to poison German democracy with fury, yet leaving Germany intact and the Allies too divided to keep the peace."
+          "model_answer": "Read together, the Treaty of Versailles and Evelyn Blücher’s November 1918 diary reveal why ordinary Germans viewed the 1919 settlement as an intolerable Diktat. Blücher’s Berlin entry captures immediate civilian dread over the continuing Allied blockade bringing \"a gradual death from exhaustion.\" Six months later, Article 231 pinned sole war guilt on Germany—justifying £6.6bn in reparations alongside losing 13% of European territory, all overseas colonies, and capping its army at 100,000 volunteers inside a demilitarised Rhineland. Outraged nationalists branded young Weimar politicians traitors for signing, poisoning German democracy from summer 1919.\n\nMeanwhile, Will Dyson’s May 1919 Daily Herald cartoon exposes allied blindness directly: as Clemenceau (\"The Tiger\"), Lloyd George, and Wilson stride past a crumpled \"PEACE TREATY\", the weeping child behind the pillar is labelled \"1940 Class\"—warning that angry children would fight a fresh war twenty years later. Strikingly, economist John Maynard Keynes feared a \"Carthaginian peace\" would wreck European trade, while French Marshal Foch called the treaty \"an armistice for twenty years\" for being too lenient. Add Ho Chi Minh’s ignored 1919 petition for self-determination and US Senate rejection of the League of Nations, and contemporary evidence proves the 1919 peace satisfied almost no one."
         }
       ],
       "prologue": "When the guns fell silent in late 1918, a weary Europe stood among the ruins of war. Now the winning nations had to decide who should pay the price and whether peace could truly hold.",
@@ -7731,7 +7600,47 @@ export default {
           "publish_at": "2026-12-27T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "evidence",
+      "workbook_recto": {
+        "archetype": "centrepiece_source_halo",
+        "live_lab": false,
+        "kicker": "Centrepiece Cartoon Halo & Treaty Clause",
+        "title": "What Do 1918–1919 Clues Reveal About Why Peace Proved Fragile?",
+        "cornellBridge": "Cross-reference your Lesson Notes on p. 12 with Will Dyson’s prophetic May 1919 cartoon and Article 231.",
+        "stepHeading": "Step 1 • Annotate Will Dyson’s ‘1940 Class’ Cartoon in the Open Margins",
+        "annotatePrompt": "Circle 3 details on the May 1919 newspaper cartoon below and draw arrows outward explaining what each warns:",
+        "image": "/images/great_war_part2/gw2_l5_s4_will_dyson_cannon_fodder_1919.jpg",
+        "imageAlt": "Will Dyson political cartoon Peace and Future Cannon Fodder, Daily Herald, 17 May 1919, depicting Allied leaders walking past a weeping naked child labelled 1940 Class",
+        "caption": "Will Dyson, “Peace and Future Cannon Fodder” (Daily Herald, 17 May 1919, PD)",
+        "centerWidthMm": 88,
+        "haloHeightMm": 70,
+        "imageMaxHeightMm": 62,
+        "tourId": "gw2_l5_src",
+        "qrLabel": "1940 Class",
+        "annotateCues": [
+          {
+            "label": "1. ‘1940 Class’ Child",
+            "hint": "Look behind the left stone pillar: why does Dyson label the weeping toddler ‘1940 Class’?"
+          },
+          {
+            "label": "2. Dropped Scroll",
+            "hint": "Notice the crumpled ‘PEACE TREATY’ lying at the child’s feet on the bottom step"
+          },
+          {
+            "label": "3. Allied Leaders",
+            "hint": "Compare Clemenceau’s caption (“Curious! I seem to hear a child weeping!”) with Wilson and Lloyd George"
+          }
+        ],
+        "pairedExtract": {
+          "heading": "Source D • Treaty of Versailles, Article 231 (28 June 1919)",
+          "text": "“The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.”",
+          "attribution": "Treaty of Versailles, Article 231 (War Guilt Clause), 28 June 1919"
+        },
+        "closingStepHeading": "Step 2 • Cartoon & Treaty Cross-Check",
+        "closingQuestion": "How does Will Dyson’s May 1919 cartoon predict the fallout of Article 231—and why did Keynes and Marshal Foch reach similar warnings from opposite viewpoints?",
+        "closingLines": 6
+      }
     }
   ],
   "guided_reading": [
@@ -8254,8 +8163,8 @@ export default {
   ],
   "edition": "2026.1",
   "keyStage": "KS3",
-  "yearGroup": "Key Stage 3",
-  "year_group": "Key Stage 3",
+  "yearGroup": "Year 9",
+  "year_group": "Year 9",
   "category": "KS3",
   "key_stage": "KS3",
   "key_individuals": [
@@ -8464,5 +8373,7 @@ export default {
     "curriculum_focus": "KS3 National Curriculum: Challenges for Britain, Europe and the wider world 1901 to the present day (First World War mobilisation, Western Front trench warfare, global Empire troops, Home Front total war, and the 1919 peace settlement).",
     "disciplinary_threads": "Multi-Causal Explanation, Forensic Source Cross-Referencing, Historical Interpretations, and Significance & Memory.",
     "non_specialist_summary": "Picking up in August 1914, this five-enquiry Year 9 unit examines how an expected short European campaign turned into four years of global industrial total war. Pupils investigate voluntary enlistment and Pals Battalions, Western Front stalemate and 1916–1918 combined-arms adaptation, the indispensable yet long-marginalised service of four million colonial and Dominion personnel, DORA and female munitions labour at home, and the contested 1919 Treaty of Versailles."
-  }
+  },
+  "period": "1914–1919",
+  "ks3_standard": "v3"
 };
