@@ -202,7 +202,9 @@ async function buildEee1569() {
     ${mapLabel(...pt(-7.4, 53.7), 'IRELAND', { size: 25, weight: 700, fill: '#52525b', halo: '#f7f8fa' })}
     ${mapLabel(...pt(-4.1, 54.05), 'Irish Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     ${mapLabel(...pt(0.7, 54.85), 'North Sea', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
-    ${mapLabel(...pt(-2.55, 54.35), 'HEARTLAND', { size: 25, weight: 800, anchor: 'end', halo: '#dde2e8', haloW: 7 })}
+    ${mapLabel(...pt(-2.55, 54.35), 'REBEL', { size: 25, weight: 800, anchor: 'end', halo: '#dde2e8', haloW: 7, sub: 'HEARTLAND', subSize: 25 })}
+    ${mapLabel(...pt(-1.36, 54.28), 'Rebels', { size: 25, weight: 800, anchor: 'start', fill: '#111111', halo: '#f3f4f6', haloW: 6 })}
+    ${mapLabel(...pt(-0.85, 53.30), 'Royal army', { size: 25, weight: 800, anchor: 'start', fill: '#27272a', halo: '#dde2e8', haloW: 6, sub: '(Sussex)', subSize: 25 })}
 
     ${cityDot(...pt(-1.69, 52.86), 'Tutbury', { dx: -16, dy: 8, anchor: 'end', size: 25 })}
     ${cityDot(...pt(-1.52, 52.41), 'Coventry', { dx: -16, dy: 8, anchor: 'end', size: 25 })}
@@ -383,6 +385,7 @@ async function buildEeeVirginia() {
     ${mapLabel(...pt(330, 326), 'Albemarle', { size: 28, family: 'Georgia,serif', italic: true, fill: '#475569', halo: '#f3f5f8', haloW: 4 })}
     <line x1="${pt(438, 434)[0].toFixed(1)}" y1="${pt(438, 434)[1].toFixed(1)}" x2="${pt(404, 434)[0].toFixed(1)}" y2="${pt(404, 434)[1].toFixed(1)}" stroke="#27272a" stroke-width="2.6"/>
     <circle cx="${pt(404, 434)[0].toFixed(1)}" cy="${pt(404, 434)[1].toFixed(1)}" r="5.5" fill="#27272a" stroke="#ffffff" stroke-width="2"/>
+    ${mapLabel(...pt(410, 260), 'Planned 1587', { size: 28, weight: 800, fill: '#27272a', halo: '#f3f5f8', haloW: 6, anchor: 'start', sub: '(abandoned)', subSize: 28 })}
     ${mapLabel(...pt(444, 434), 'Outer Banks', { size: 28, weight: 800, fill: '#27272a', halo: '#f3f5f8', haloW: 6, anchor: 'start' })}
     ${cityDot(...pt(230.0, 473.4), 'Secotan', { dx: -16, dy: 8, anchor: 'end', size: 28 })}
 
