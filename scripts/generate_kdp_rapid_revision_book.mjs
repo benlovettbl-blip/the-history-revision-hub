@@ -194,6 +194,7 @@ import {
   CRIME_ANCHOR_DATES,
   renderCrimeRoadmapPage,
   renderCrimeBigPicturePage,
+  prepareCrimeWhitechapelImage,
   renderCrimeWhitechapelMapPage,
   renderCrimeArchiveMatcherPage,
   renderCrimeChangeMatrixPage,
@@ -3213,7 +3214,7 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
   </section>`;
 }
 
-function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri }) {
+function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri, crimeMapUri }) {
   const n = data.lessons.length;
   const totalPages = pm.totalPages;
   const totalFacts = n * 9;
@@ -3256,7 +3257,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
     pages.push(renderWhosWhoPage({ meta, items: CRIME_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
     pages.push(renderWhosWhoPage({ meta, items: CRIME_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: CRIME_ANCHOR_DATES }));
-    pages.push(renderCrimeWhitechapelMapPage({ meta, pageNo: pm.whitechapelMapPage, totalPages }));
+    pages.push(renderCrimeWhitechapelMapPage({ meta, mapUri: crimeMapUri, pageNo: pm.whitechapelMapPage, totalPages }));
     pages.push(renderCrimeArchiveMatcherPage({ meta, pageNo: pm.archiveMatcherPage, totalPages }));
     pages.push(renderCrimeChangeMatrixPage({ meta, pageNo: pm.changeMatrixPage, totalPages }));
     pages.push(renderCrimeTrapBusterPage({ meta, pageNo: pm.trapBusterPage, totalPages }));
@@ -7163,6 +7164,7 @@ async function compileBook(args) {
         cropRect: meta.practiceSourceACropRect || null,
       })
     : '';
+  const crimeMapUri = isCrime ? await prepareCrimeWhitechapelImage(ROOT) : '';
   const atlasUris = isEee
     ? await prepareEeeAtlasImages(ROOT)
     : isColdWar
@@ -7198,7 +7200,7 @@ async function compileBook(args) {
   const totalQuizCount = quizSections.reduce((s, sec) => s + sec.questions.length, 0);
   console.log(`[KDP] Built ${quizSections.length} quiz sections (${totalQuizCount} unique questions) · Target: ${totalPages}p`);
 
-  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri });
+  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri, crimeMapUri });
 
   // HARD EXAM-AUTHENTICITY GATE — refuses to compile PDFs with stale/duplicated/broken exam stems
   const examAuth = auditKdpInteriorHtml({ unitId: meta.unitId, html: interiorHtml });

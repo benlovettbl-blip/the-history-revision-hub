@@ -165,25 +165,25 @@
       <line x1="709.6" y1="333.6" x2="692.3" y2="376.3" stroke="#334155" stroke-width="1.05" stroke-opacity="0.88" />
       <text data-check-box="1" x="692.3" y="385.3" text-anchor="middle" class="city-lbl-maj"><tspan x="692.3" dy="0">Kabul</tspan><tspan x="692.3" dy="9.5" class="lbl-sub">(Amin Killed, 27 Dec)</tspan></text>
       <circle cx="710.8" cy="322.2" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
-      <line x1="710.8" y1="322.2" x2="667" y2="316.7" stroke="#334155" stroke-width="1.05" stroke-opacity="0.88" />
-      <text data-check-box="1" x="664" y="319.7" text-anchor="end" class="city-lbl">Bagram Airbase</text>
+      <line x1="710.8" y1="322.2" x2="659" y2="315" stroke="#334155" stroke-width="1.05" stroke-opacity="0.88" />
+      <text data-check-box="1" x="656" y="318" text-anchor="end" class="city-lbl">Bagram Airbase</text>
       <circle cx="705.1" cy="312.9" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
-      <line x1="705.1" y1="312.9" x2="648.2" y2="290.8" stroke="#334155" stroke-width="1.05" stroke-opacity="0.88" />
-      <text data-check-box="1" x="645.2" y="293.8" text-anchor="end" class="city-lbl">Salang Pass</text>
+      <line x1="705.1" y1="312.9" x2="641" y2="285" stroke="#334155" stroke-width="1.05" stroke-opacity="0.88" />
+      <text data-check-box="1" x="638" y="288" text-anchor="end" class="city-lbl">Salang Pass</text>
       <circle cx="663.8" cy="264" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
       <text data-check-box="1" x="657.8" y="259" text-anchor="end" class="city-lbl-maj">Termez</text>
       <circle cx="697.7" cy="151.4" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
       <text data-check-box="1" x="703.7" y="154.4" text-anchor="start" class="city-lbl-maj">Tashkent</text>
       <circle cx="558.4" cy="319.5" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
-      <text data-check-box="1" x="552.4" y="314.5" text-anchor="end" class="city-lbl">Kushka</text>
+      <text data-check-box="1" x="552.4" y="311" text-anchor="end" class="city-lbl">Kushka</text>
       <circle cx="555.5" cy="344.5" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
-      <text data-check-box="1" x="549.5" y="348.5" text-anchor="end" class="city-lbl-maj">Herat</text>
+      <text data-check-box="1" x="549.5" y="352" text-anchor="end" class="city-lbl-maj">Herat</text>
       <circle cx="636.1" cy="415.8" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
       <text data-check-box="1" x="629.1" y="411.8" text-anchor="end" class="city-lbl-maj">Kandahar</text>
       <circle cx="762.5" cy="343.1" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
-      <text data-check-box="1" x="768.5" y="339.1" text-anchor="start" class="city-lbl-maj">Peshawar (Khyber Pass)</text>
+      <text data-check-box="1" x="770" y="334" text-anchor="start" class="city-lbl-maj">Peshawar (Khyber Pass)</text>
       <circle cx="797.3" cy="348.5" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
-      <text data-check-box="1" x="803.3" y="357.5" text-anchor="start" class="city-lbl">Islamabad</text>
+      <text data-check-box="1" x="804" y="362" text-anchor="start" class="city-lbl">Islamabad</text>
       <circle cx="667.6" cy="453.1" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
       <text data-check-box="1" x="673.6" y="458.1" text-anchor="start" class="city-lbl-maj">Quetta</text>
       <circle cx="675.2" cy="596.2" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />

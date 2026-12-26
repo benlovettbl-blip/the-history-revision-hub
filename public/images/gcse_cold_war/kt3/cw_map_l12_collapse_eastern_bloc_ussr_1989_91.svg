@@ -197,10 +197,10 @@
       <text data-check-box="1" x="325.6" y="129.8" text-anchor="middle" class="lbl-ctx">FINLAND</text>
       <text data-check-box="1" x="387.6" y="604.9" text-anchor="middle" class="lbl-nato">TURKEY (NATO)</text>
       <text data-check-box="1" x="706.1" y="635.6" text-anchor="middle" class="lbl-ctx">IRAN</text>
-      <text data-check-box="1" x="120.6" y="301.9" text-anchor="middle" class="lbl-bloc-sm"><tspan x="120.6" dy="0">GDR</tspan><tspan x="120.6" dy="9.2" class="lbl-sub">(Nov 89)</tspan></text>
+      <text data-check-box="1" x="120.6" y="308" text-anchor="middle" class="lbl-bloc-sm"><tspan x="120.6" dy="0">GDR</tspan><tspan x="120.6" dy="9.2" class="lbl-sub">(Nov 89)</tspan></text>
       <text data-check-box="1" x="200.8" y="299.6" text-anchor="middle" class="lbl-bloc"><tspan x="200.8" dy="0">POLAND</tspan><tspan x="200.8" dy="9.2" class="lbl-sub">(Jun 1989)</tspan></text>
       <text data-check-box="1" x="180.6" y="364.6" text-anchor="middle" class="lbl-bloc-xs" transform="rotate(23 180.6 364.6)"><tspan x="180.6" dy="0">CZECHOSLOVAKIA</tspan><tspan x="180.6" dy="9.2" class="lbl-sub">(Nov 1989)</tspan></text>
-      <text data-check-box="1" x="189.2" y="417.6" text-anchor="middle" class="lbl-bloc-xs"><tspan x="189.2" dy="0">HUNGARY</tspan><tspan x="189.2" dy="9.2" class="lbl-sub">(May–Oct 89)</tspan></text>
+      <text data-check-box="1" x="189.2" y="424" text-anchor="middle" class="lbl-bloc-xs"><tspan x="189.2" dy="0">HUNGARY</tspan><tspan x="189.2" dy="9.2" class="lbl-sub">(May–Oct 89)</tspan></text>
       <text data-check-box="1" x="256.2" y="444.2" text-anchor="middle" class="lbl-bloc"><tspan x="256.2" dy="0">ROMANIA</tspan><tspan x="256.2" dy="9.2" class="lbl-sub">(Dec 1989)</tspan></text>
       <text data-check-box="1" x="265.7" y="520" text-anchor="middle" class="lbl-bloc-xs"><tspan x="265.7" dy="0">BULGARIA</tspan><tspan x="265.7" dy="9.2" class="lbl-sub">(Nov 1989)</tspan></text>
       <text data-check-box="1" x="309.1" y="194.6" text-anchor="middle" class="lbl-baltic">ESTONIA</text>
@@ -225,15 +225,15 @@
     </g>
     <g class="layer-cities">
       <circle cx="143.1" cy="284.8" r="3.9" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" />
-      <text data-check-box="1" x="139.1" y="278.8" text-anchor="middle" class="city-lbl-maj">Berlin</text>
+      <text data-check-box="1" x="139.1" y="274" text-anchor="middle" class="city-lbl-maj">Berlin</text>
       <circle cx="231.7" cy="316" r="2.9" fill="#0f172a" stroke="#ffffff" stroke-width="1.3" />
       <text data-check-box="1" x="228.7" y="327" text-anchor="middle" class="city-lbl-maj">Warsaw</text>
       <circle cx="139.7" cy="335.6" r="2.9" fill="#0f172a" stroke="#ffffff" stroke-width="1.3" />
-      <text data-check-box="1" x="144.7" y="338.6" text-anchor="start" class="city-lbl-maj">Prague</text>
+      <text data-check-box="1" x="144" y="334" text-anchor="start" class="city-lbl-maj">Prague</text>
       <circle cx="184.2" cy="402.8" r="2.9" fill="#0f172a" stroke="#ffffff" stroke-width="1.3" />
-      <text data-check-box="1" x="189.2" y="407.8" text-anchor="start" class="city-lbl-maj">Budapest</text>
+      <text data-check-box="1" x="189" y="400" text-anchor="start" class="city-lbl-maj">Budapest</text>
       <circle cx="269.1" cy="483.8" r="2.9" fill="#0f172a" stroke="#ffffff" stroke-width="1.3" />
-      <text data-check-box="1" x="275.1" y="487.8" text-anchor="start" class="city-lbl-maj">Bucharest</text>
+      <text data-check-box="1" x="275" y="490" text-anchor="start" class="city-lbl-maj">Bucharest</text>
       <circle cx="222.6" cy="511.4" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.3" />
       <text data-check-box="1" x="226.6" y="506.4" text-anchor="start" class="city-lbl">Sofia</text>
       <circle cx="291.8" cy="277.3" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.3" />

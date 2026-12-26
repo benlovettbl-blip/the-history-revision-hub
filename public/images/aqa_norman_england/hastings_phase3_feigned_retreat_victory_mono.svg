@@ -35,6 +35,8 @@
       <path d="M535.2,463.2L308.2,552.4" fill="none" stroke="#52525b" stroke-width="3.2" stroke-dasharray="8,5" stroke-linecap="round"/>
       <path d="M867.8,621.5L1007.7,587.0L1122.7,517.7L1051.2,443.3L839.8,388.6L687.5,338.7L535.2,463.2L367.3,283.7L435.7,223.6L541.4,203.5L675.1,333.7" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/>
       <path d="M867.8,621.5L1007.7,587.0L1122.7,517.7L1051.2,443.3L839.8,388.6L687.5,338.7L535.2,463.2L367.3,283.7L435.7,223.6L541.4,203.5L675.1,333.7" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+      <g transform="translate(451.3,373.5) rotate(-133.1)"><polygon points="8,0 -6,-6 -3,0 -6,6" fill="#111111" stroke="#ffffff" stroke-width="1.4"/></g>
+      <g transform="translate(488.6,213.6) rotate(-10.8)"><polygon points="8,0 -6,-6 -3,0 -6,6" fill="#111111" stroke="#ffffff" stroke-width="1.4"/></g>
 
       <text x="684.5" y="729.8" text-anchor="middle" style="font-family:Georgia,serif;font-size:18px;font-style:italic;letter-spacing:2.4px;fill:#3f3f46;">English Channel</text>
 
@@ -49,8 +51,8 @@
     
         
     <circle cx="687.6" cy="338.8" r="5" fill="#111111" stroke="#ffffff" stroke-width="1.8"/>
-    <text x="703.6" y="362.8" text-anchor="start" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;fill:#111111;paint-order:stroke fill;stroke:#f8f8f8;stroke-width:5px;stroke-linejoin:round;">Southwark</text>
-    <text x="703.6" y="378.8" text-anchor="start" style="font-family:'Inter',Arial,sans-serif;font-size:13.2px;font-weight:600;fill:#27272a;paint-order:stroke fill;stroke:#f8f8f8;stroke-width:4.5px;stroke-linejoin:round;">burned</text>
+    <text x="669.6" y="340.8" text-anchor="end" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;fill:#111111;paint-order:stroke fill;stroke:#f8f8f8;stroke-width:5px;stroke-linejoin:round;">Southwark</text>
+    <text x="669.6" y="355.8" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:13.2px;font-weight:600;fill:#27272a;paint-order:stroke fill;stroke:#f8f8f8;stroke-width:4.5px;stroke-linejoin:round;">burned</text>
         
     <circle cx="367.4" cy="283.8" r="5" fill="#111111" stroke="#ffffff" stroke-width="1.8"/>
     <text x="353.4" y="287.8" text-anchor="end" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;fill:#111111;paint-order:stroke fill;stroke:#f8f8f8;stroke-width:5px;stroke-linejoin:round;">Wallingford</text>

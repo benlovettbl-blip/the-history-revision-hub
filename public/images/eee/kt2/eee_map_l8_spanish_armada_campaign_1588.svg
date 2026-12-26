@@ -181,28 +181,26 @@
     </g>
     <text data-check-box="1" x="313.5" y="374.7" text-anchor="middle" class="sea-lbl"><tspan x="313.5" dy="0">North Atlantic</tspan><tspan x="313.5" dy="15">Ocean</tspan></text>
     <text data-check-box="1" x="514.9" y="545.8" text-anchor="middle" class="sea-lbl-sm">Bay of Biscay</text>
-    <text data-check-box="1" x="650" y="253" text-anchor="middle" class="sea-lbl">North Sea</text>
+    <text data-check-box="1" x="608" y="246" text-anchor="middle" class="sea-lbl">North Sea</text>
     <text data-check-box="1" x="530.9" y="421.3" text-anchor="middle" class="sea-lbl-sm" transform="rotate(-12 530.9 421.3)">English Channel</text>
-    <text data-check-box="1" x="553.7" y="332.1" text-anchor="middle" class="lbl-eng"><tspan x="553.7" dy="0">ENGLAND &amp; WALES</tspan><tspan x="553.7" dy="9.8" class="lbl-sub">Queen Elizabeth I</tspan></text>
+    <text data-check-box="1" x="558" y="294" text-anchor="middle" class="lbl-eng"><tspan x="558" dy="0">ENGLAND &amp; WALES</tspan><tspan x="558" dy="10.8" class="lbl-sub">Queen Elizabeth I</tspan></text>
     <text data-check-box="1" x="525.2" y="204.1" text-anchor="middle" class="lbl-sct-ind"><tspan x="525.2" dy="0">SCOTLAND</tspan><tspan x="525.2" dy="9.8" class="lbl-sub">King James VI</tspan></text>
-    <text data-check-box="1" x="448.1" y="324.3" text-anchor="middle" class="lbl-irl">IRELAND</text>
+    <text data-check-box="1" x="434" y="332" text-anchor="middle" class="lbl-irl">IRELAND</text>
     <text data-check-box="1" x="534.5" y="637" text-anchor="middle" class="lbl-spn">KINGDOM OF SPAIN (Philip II)</text>
     <text data-check-box="1" x="640.4" y="517.1" text-anchor="middle" class="lbl-ctx">KINGDOM OF FRANCE</text>
     <text data-check-box="1" x="800.1" y="359.4" text-anchor="middle" class="lbl-ctx-sm">HOLY ROMAN EMPIRE</text>
-    <text data-check-box="1" x="703.4" y="325.1" text-anchor="middle" class="lbl-ned"><tspan x="703.4" dy="0">DUTCH REBELS</tspan><tspan x="703.4" dy="9.8" class="lbl-sub">Sea Beggars Blockade</tspan></text>
-    <text data-check-box="1" x="699.4" y="395.6" text-anchor="middle" class="lbl-spn-sm"><tspan x="699.4" dy="0">SPANISH NETHERLANDS</tspan><tspan x="699.4" dy="9.8" class="lbl-sub">Duke of Parma (27,000)</tspan></text>
+    <text data-check-box="1" x="748" y="316" text-anchor="middle" class="lbl-ned"><tspan x="748" dy="0">DUTCH REBELS</tspan><tspan x="748" dy="10.8" class="lbl-sub">Sea Beggars Blockade</tspan></text>
+    <text data-check-box="1" x="768" y="398" text-anchor="middle" class="lbl-spn-sm"><tspan x="768" dy="0">SPANISH NETHERLANDS</tspan><tspan x="768" dy="10.8" class="lbl-sub">Duke of Parma (27,000)</tspan></text>
     <circle cx="591.7" cy="365.3" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.1" />
-    <text data-check-box="1" x="585.7" y="374.3" text-anchor="end" class="city-lbl-maj">London</text>
+    <text data-check-box="1" x="578" y="378" text-anchor="end" class="city-lbl-maj">London</text>
     <circle cx="535.8" cy="236.5" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.1" />
     <text data-check-box="1" x="529.8" y="239.5" text-anchor="end" class="city-lbl">Edinburgh</text>
     <circle cx="482.1" cy="311.5" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.1" />
-    <text data-check-box="1" x="488.1" y="314.5" text-anchor="start" class="city-lbl">Dublin</text>
+    <text data-check-box="1" x="476" y="311" text-anchor="end" class="city-lbl">Dublin</text>
     <circle cx="522.5" cy="602.9" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.1" />
     <text data-check-box="1" x="528.5" y="597.9" text-anchor="start" class="city-lbl">Santander (~67 Return)</text>
-    <circle cx="659.7" cy="362.7" r="2.3" fill="#0f172a" stroke="#ffffff" stroke-width="1.1" />
-    <text data-check-box="1" x="665.7" y="359.7" text-anchor="start" class="city-lbl">Flushing</text>
     <circle cx="601.3" cy="366.4" r="3.4" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.1" />
-    <text data-check-box="1" x="597.3" y="352.4" text-anchor="middle" class="city-lbl"><tspan x="597.3" dy="0">Tilbury Camp</tspan><tspan x="597.3" dy="8.8">(9 Aug)</tspan></text>
+    <text data-check-box="1" x="592" y="338" text-anchor="middle" class="city-lbl"><tspan x="592" dy="0">Tilbury Camp</tspan><tspan x="592" dy="9.8">(Aug 1588)</tspan></text>
     <line x1="423.7" y1="601.9" x2="384.1" y2="560.9" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
     <line x1="423.7" y1="601.9" x2="384.1" y2="560.9" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="423.7" cy="601.9" r="2.3" fill="#be123c" stroke="#ffffff" stroke-width="0.9" />
@@ -215,14 +213,14 @@
     <line x1="572" y1="396.2" x2="579.9" y2="461.1" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="572" cy="396.2" r="2.3" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.9" />
     <text data-check-box="1" x="579.9" y="469.1" text-anchor="middle" class="ev-navy"><tspan x="579.9" dy="0">3. Portland Bill &amp; Isle of Wight (2–4 Aug)</tspan><tspan x="579.9" dy="10.6" class="ev-sub">Solent Anchorage Blocked; Herded East</tspan></text>
-    <line x1="628.1" y1="378.8" x2="647.4" y2="439.1" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="628.1" y1="378.8" x2="647.4" y2="439.1" stroke="#d97706" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="628.1" y1="378.8" x2="664" y2="450" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="628.1" y1="378.8" x2="664" y2="450" stroke="#d97706" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="628.1" cy="378.8" r="2.3" fill="#d97706" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="652.4" y="437.1" text-anchor="start" class="ev-amber"><tspan x="652.4" dy="0">4. Calais Fireships (7–8 Aug) &amp; Dunkirk</tspan><tspan x="652.4" dy="10.6" class="ev-sub">8 Fireships Cut Anchors; Parma Trapped Ashore</tspan></text>
-    <line x1="632.6" y1="374.4" x2="641.1" y2="282.3" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="632.6" y1="374.4" x2="641.1" y2="282.3" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
+    <text data-check-box="1" x="670" y="448" text-anchor="start" class="ev-amber"><tspan x="670" dy="0">4. Calais Fireships (7–8 Aug) &amp; Dunkirk</tspan><tspan x="670" dy="10.6" class="ev-sub">8 Fireships Cut Anchors; Parma Trapped Ashore</tspan></text>
+    <line x1="632.6" y1="374.4" x2="656" y2="256" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="632.6" y1="374.4" x2="656" y2="256" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="632.6" cy="374.4" r="2.3" fill="#be123c" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="646.1" y="280.3" text-anchor="start" class="ev-red"><tspan x="646.1" dy="0">5. Battle of Gravelines (8 Aug 1588)</tspan><tspan x="646.1" dy="10.6" class="ev-sub">Race-Built Broadsides Shatter Scattered Fleet</tspan></text>
+    <text data-check-box="1" x="662" y="254" text-anchor="start" class="ev-red"><tspan x="662" dy="0">5. Battle of Gravelines (8 Aug 1588)</tspan><tspan x="662" dy="10.6" class="ev-sub">Race-Built Broadsides Shatter Scattered Fleet</tspan></text>
     <line x1="559.1" y1="130.9" x2="600.2" y2="194.2" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
     <line x1="559.1" y1="130.9" x2="600.2" y2="194.2" stroke="#9f1239" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="559.1" cy="130.9" r="2.3" fill="#9f1239" stroke="#ffffff" stroke-width="0.9" />

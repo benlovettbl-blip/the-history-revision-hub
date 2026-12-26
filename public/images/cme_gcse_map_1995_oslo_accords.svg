@@ -439,37 +439,27 @@
   </g>
     <text x="827.1" y="401.4" text-anchor="end" class="city-lbl" fill="#475569">Amman</text>
 
-    <!-- GCSE Oslo II Territorial Breakdown Card (Upper-Left Mediterranean) -->
+    <!-- GCSE Oslo II Territorial Split Card (slimmed to avoid duplicating bottom legend) -->
     <g id="oslo-breakdown-card" filter="url(#card-shadow)">
-      <rect x="20" y="92" width="292" height="196" rx="8" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1.3" />
-      <rect x="20" y="92" width="292" height="26" rx="8" fill="#0f172a" />
-      <rect x="20" y="108" width="292" height="10" fill="#0f172a" />
-      <text x="32" y="109" font-family="'Inter', Arial, sans-serif" font-size="10" font-weight="800" fill="#fbbf24" letter-spacing="1">OSLO II WEST BANK ZONES (SEPT 1995)</text>
+      <rect x="20" y="92" width="276" height="106" rx="8" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1.3" />
+      <rect x="20" y="92" width="276" height="24" rx="8" fill="#0f172a" />
+      <rect x="20" y="106" width="276" height="10" fill="#0f172a" />
+      <text x="32" y="108" font-family="'Inter', Arial, sans-serif" font-size="9.6" font-weight="800" fill="#fbbf24" letter-spacing="0.9">OSLO II WEST BANK SPLIT (SEPT 1995)</text>
 
-      <!-- Area A -->
-      <rect x="32" y="128" width="14" height="14" rx="3" fill="#15803d" stroke="#064e3b" stroke-width="1" />
-      <text x="53" y="139" class="card-body" font-weight="800" fill="#064e3b">Area A — 18% (Full PA Control)</text>
-      <text x="53" y="152" font-family="'Inter', Arial, sans-serif" font-size="9.4" fill="#64748b">PA civil rule in 6 cities + Jericho (Hebron 1997)</text>
+      <!-- Compact inline % labels above proportional stacked bar -->
+      <text x="32" y="134" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="800" fill="#064e3b">Area A 18%</text>
+      <text x="106" y="134" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="800" fill="#92400e">Area B 22%</text>
+      <text x="190" y="134" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="800" fill="#991b1b">Area C 60%</text>
 
-      <!-- Area B -->
-      <rect x="32" y="164" width="14" height="14" rx="3" fill="#fbbf24" stroke="#d97706" stroke-width="1" />
-      <text x="53" y="175" class="card-body" font-weight="800" fill="#92400e">Area B — 22% (Shared Control)</text>
-      <text x="53" y="188" font-family="'Inter', Arial, sans-serif" font-size="9.4" fill="#64748b">PA civil services · Joint / overriding Israeli security</text>
-
-      <!-- Area C -->
-      <rect x="32" y="200" width="14" height="14" rx="3" fill="#fca5a5" stroke="#dc2626" stroke-width="1" />
-      <text x="53" y="211" class="card-body" font-weight="800" fill="#991b1b">Area C — 60% (Full Israeli Control)</text>
-      <text x="53" y="224" font-family="'Inter', Arial, sans-serif" font-size="9.4" fill="#64748b">Contiguous matrix: Israeli settlements, roads &amp; Jordan Valley</text>
-
-      <!-- Proportional Stacked Bar -->
-      <rect x="32" y="234" width="47" height="9" fill="#15803d" />
-      <rect x="79" y="234" width="57" height="9" fill="#fbbf24" />
-      <rect x="136" y="234" width="156" height="9" fill="#fca5a5" />
-      <rect x="32" y="234" width="260" height="9" rx="2" fill="none" stroke="#475569" stroke-width="0.8" />
+      <!-- Proportional Stacked Bar (252px wide) -->
+      <rect x="32" y="140" width="45" height="11" fill="#15803d" />
+      <rect x="77" y="140" width="56" height="11" fill="#fbbf24" />
+      <rect x="133" y="140" width="151" height="11" fill="#fca5a5" />
+      <rect x="32" y="140" width="252" height="11" rx="2" fill="none" stroke="#475569" stroke-width="0.9" />
 
       <!-- Final Status Note -->
-      <text x="32" y="261" font-family="'Inter', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#312e81">Deferred to 5-Year Final-Status Talks:</text>
-      <text x="32" y="274" font-family="'Inter', Arial, sans-serif" font-size="9.2" fill="#475569">Jerusalem, refugees, settlements, borders &amp; water rights</text>
+      <text x="32" y="170" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="700" fill="#312e81">Deferred to 5-Year Final-Status Talks:</text>
+      <text x="32" y="184" font-family="'Inter', Arial, sans-serif" font-size="9.0" fill="#475569">Jerusalem, refugees, settlements, borders &amp; water</text>
     </g>
 
     <!-- Scale Bar & North Arrow (30 km = 125.3 px at 31.9°N) -->

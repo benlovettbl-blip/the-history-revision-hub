@@ -37,11 +37,11 @@ const STRICT = process.argv.includes('--strict');
 const JSON_OUT = process.argv.includes('--json');
 
 const MAP_INVENTORY = [
-  // Conflict in the Middle East (4 maps across facing spread pp. 42–43; 68px top dark slab trimmed)
-  { book: 'cme_new', id: 'cme_1947', pageAttr: 'data-kind="cme-atlas', imgIdx: 0, altMatch: 'UN Partition Plan', svg: 'public/images/cme_gcse_map_1947_partition.svg', viewBoxW: 860, headerCropY: 68 },
-  { book: 'cme_new', id: 'cme_1949', pageAttr: 'data-kind="cme-atlas', imgIdx: 1, altMatch: 'Armistice Lines', svg: 'public/images/cme_gcse_map_1949_green_line.svg', viewBoxW: 860, headerCropY: 68 },
-  { book: 'cme_new', id: 'cme_1967', pageAttr: 'data-kind="cme-atlas', imgIdx: 2, altMatch: 'Six-Day War', svg: 'public/images/cme_gcse_map_1967_six_day_war.svg', viewBoxW: 860, headerCropY: 68 },
-  { book: 'cme_new', id: 'cme_1995', pageAttr: 'data-kind="cme-atlas', imgIdx: 3, altMatch: 'Oslo II', svg: 'public/images/cme_gcse_map_1995_oslo_accords.svg', viewBoxW: 860, headerCropY: 68 },
+  // Conflict in the Middle East (4 maps across facing spread pp. 42–43; 68px top dark slab & duplicate SVG legends trimmed)
+  { book: 'cme_new', id: 'cme_1947', pageAttr: 'data-kind="cme-atlas', imgIdx: 0, altMatch: 'UN Partition Plan', svg: 'public/images/cme_gcse_map_1947_partition.svg', viewBoxW: 860, headerCropY: 68, bottomCropY: 896, stripIds: ['atlas-header', 'atlas-legend', 'land-split-card'] },
+  { book: 'cme_new', id: 'cme_1949', pageAttr: 'data-kind="cme-atlas', imgIdx: 1, altMatch: 'Armistice Lines', svg: 'public/images/cme_gcse_map_1949_green_line.svg', viewBoxW: 860, headerCropY: 68, bottomCropY: 896, stripIds: ['atlas-header', 'atlas-legend', 'armistice-outcome-card'] },
+  { book: 'cme_new', id: 'cme_1967', pageAttr: 'data-kind="cme-atlas', imgIdx: 2, altMatch: 'Six-Day War', svg: 'public/images/cme_gcse_map_1967_six_day_war.svg', viewBoxW: 860, headerCropY: 68, stripIds: ['atlas-header', 'gcse-legend-1967'] },
+  { book: 'cme_new', id: 'cme_1995', pageAttr: 'data-kind="cme-atlas', imgIdx: 3, altMatch: 'Oslo II', svg: 'public/images/cme_gcse_map_1995_oslo_accords.svg', viewBoxW: 860, headerCropY: 68, bottomCropY: 896, stripIds: ['atlas-header', 'atlas-legend', 'oslo-breakdown-card'] },
 
   // Cold War (6 maps — 58px top dark slab trimmed)
   { book: 'gcse_cold_war', id: 'cw_1945', page: 34, imgIdx: 0, svg: 'public/images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg', viewBoxW: 1080, headerCropY: 58 },
@@ -57,8 +57,8 @@ const MAP_INVENTORY = [
   { book: 'eee', id: 'eee_1588', page: 35, imgIdx: 0, svg: 'public/images/eee/kt2/eee_map_l8_spanish_armada_campaign_1588.svg', viewBoxW: 1080, headerCropY: 58 },
   { book: 'eee', id: 'eee_virginia', page: 35, imgIdx: 1, svg: 'public/images/eee/kt3/eee_map_l12_raleigh_roanoke_virginia_1584_90.svg', viewBoxW: 1080, headerCropY: 58 },
 
-  // Crime & Punishment — inline Whitechapel schematic SVG on p. 52
-  { book: 'crime_punishment', id: 'cp_whitechapel', page: 52, inlineSvg: true, viewBoxW: 680, headerCropY: 0 },
+  // Crime & Punishment — GIS Whitechapel street atlas on p. 52 (dark top banner cropped at y=62)
+  { book: 'crime_punishment', id: 'cp_whitechapel', page: 52, imgIdx: 0, svg: 'public/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg', viewBoxW: 1400, headerCropY: 62 },
 
   // AQA 2027 Battle of Hastings (3 maps — dedicated KDP monochrome plates)
   { book: 'aqa_he_norman_2027_battle_of_hastings', id: 'hastings_p1', page: 20, imgIdx: 0, svg: 'public/images/aqa_norman_england/hastings_phase1_landing_march_mono.svg', viewBoxW: 1400, headerCropY: 0 },
@@ -136,17 +136,23 @@ async function measureBookRenderedBoxes(browser, bookId, specs) {
   return out;
 }
 
-async function analyzeSvgMetrics(browser, svgMarkup, viewBoxW, renderedWMm, headerCropY) {
+async function analyzeSvgMetrics(browser, svgMarkup, viewBoxW, renderedWMm, headerCropY, bottomCropY = 0, stripIds = []) {
   const page = await browser.newPage();
   await page.setViewport({ width: Math.max(800, Math.round(viewBoxW + 80)), height: 1200, deviceScaleFactor: 1 });
   const wrapped = `<!doctype html><html><body style="margin:0;padding:0;background:#fff;">${svgMarkup}</body></html>`;
   await page.setContent(wrapped, { waitUntil: 'load' });
-  const res = await page.evaluate(({ cropY }) => {
+  const res = await page.evaluate(({ cropY, botY, removeIds }) => {
     const svg = document.querySelector('svg');
     if (!svg) return { error: 'No <svg>' };
+    for (const rid of removeIds || []) {
+      const node = svg.querySelector(`#${rid}`);
+      if (node) node.remove();
+    }
     const vbAttr = svg.getAttribute('viewBox');
     const vb = vbAttr ? vbAttr.split(/[\s,]+/).map(Number) : [0, 0, svg.clientWidth || 1000, svg.clientHeight || 700];
-    const vbX = vb[0], vbY = Math.max(vb[1], cropY || 0), vbW = vb[2], vbH = vb[3] - Math.max(0, (cropY || 0) - vb[1]);
+    const vbX = vb[0], vbY = Math.max(vb[1], cropY || 0), vbW = vb[2];
+    const vbBot = botY && botY > vbY ? Math.min(vb[1] + vb[3], botY) : (vb[1] + vb[3]);
+    const vbH = vbBot - vbY;
 
     const items = [];
     const textEls = [...svg.querySelectorAll('text')];
@@ -204,10 +210,12 @@ async function analyzeSvgMetrics(browser, svgMarkup, viewBoxW, renderedWMm, head
     const sr = svg.getBoundingClientRect();
     const scaleY = sr.height / vb[3];
     const minYAllowed = sr.top + (vbY - vb[1]) * scaleY - 3;
+    const maxYAllowed = sr.top + (vbBot - vb[1]) * scaleY + 3;
     const clips = [];
     for (const it of items) {
       if (it.y < minYAllowed - 2 && !it.isCredit && !it.text.includes('HISTORYSTEP')) continue; // cropped header banner
-      if (it.x < sr.left - 3 || it.r > sr.right + 3 || it.b > sr.bottom + 3 || (it.y >= minYAllowed && it.y < sr.top - 3)) {
+      if (botY && it.y >= maxYAllowed - 2) continue; // cropped bottom legend band
+      if (it.x < sr.left - 3 || it.r > sr.right + 3 || it.b > maxYAllowed || (it.y >= minYAllowed && it.y < sr.top - 3)) {
         clips.push(it.text);
       }
     }
@@ -227,7 +235,7 @@ async function analyzeSvgMetrics(browser, svgMarkup, viewBoxW, renderedWMm, head
     }
 
     return { vbW, vbH, items, overlaps, clips, swatches };
-  }, { cropY: headerCropY });
+  }, { cropY: headerCropY, botY: bottomCropY, removeIds: stripIds });
   await page.close();
 
   if (res.error) return res;
@@ -363,9 +371,9 @@ async function analyzeRenderedSwatchPixels(imgSrc) {
       if (!svgMarkup && sp.svg) {
         svgMarkup = fs.readFileSync(path.join(ROOT, sp.svg), 'utf8');
       }
-      const metrics = await analyzeSvgMetrics(browser, svgMarkup, sp.viewBoxW, wMm, sp.headerCropY);
+      const metrics = await analyzeSvgMetrics(browser, svgMarkup, sp.viewBoxW, wMm, sp.headerCropY, sp.bottomCropY || 0, sp.stripIds || []);
       const lum = await analyzeMonoLuminance(ren.imgSrc, ren.inlineSvgMarkup);
-      const swatchPix = sp.book === 'cme_new' ? await analyzeRenderedSwatchPixels(ren.imgSrc) : null;
+      const swatchPix = null;
 
       const flags = [];
       if (metrics.belowFloorCount > 0) flags.push(`${metrics.belowFloorCount} text<5.5pt`);

@@ -994,12 +994,12 @@ export function renderColdWarAtlasPage1({ atlasUris, pageNo, totalPages }) {
       {
         uri: atlasUris.map1945,
         title: 'Map 1 · Four-Zone Germany & Berlin (1945)',
-        cap: 'Agreed at Yalta and Potsdam: West Berlin lay 100 miles inside the Soviet Zone (hatched), supplied via three Western air corridors during the 1948–49 Berlin Airlift.',
+        cap: 'West Berlin lay 100 miles inside the Soviet Zone (hatched), so Stalin’s 1948 blockade forced the Western Airlift down three Allied air corridors.',
       },
       {
         uri: atlasUris.map1955,
         title: 'Map 2 · NATO (1949–55) vs Warsaw Pact (May 1955)',
-        cap: 'West Germany’s admission into NATO in May 1955 triggered Khrushchev’s Warsaw Pact days later, placing seven Eastern European armies under Moscow’s unified command.',
+        cap: 'West Germany joining NATO triggered Moscow’s rival Warsaw Pact days later, locking Europe into two armed alliances across the Iron Curtain.',
       },
     ],
     ruleHtml:
@@ -1019,12 +1019,12 @@ export function renderColdWarAtlasPage2({ atlasUris, pageNo, totalPages }) {
       {
         uri: atlasUris.map1961,
         title: 'Map 3 · Berlin Wall Sectors & Checkpoint Charlie (1961)',
-        cap: 'Over 2.7m East Germans fled west before 13 August 1961. The 155 km wall encircled all of West Berlin; US and Soviet tanks faced off at Checkpoint Charlie in October 1961.',
+        cap: 'Built overnight on 13 Aug 1961 to halt the skilled refugee drain, sealing West Berlin inside the GDR and sparking the October tank standoff.',
       },
       {
         uri: atlasUris.map1962,
         title: 'Map 4 · Cuban Missile Ranges & US Quarantine (Oct 1962)',
-        cap: 'Soviet SS-4 (1,100 NM) and SS-5 (2,200 NM) pads in Cuba threatened major US cities. Kennedy’s 500-mile naval quarantine halted Soviet ships on 24 October before the secret Turkey swap.',
+        cap: 'Soviet nuclear sites 90 miles from Florida threatened major US cities until Kennedy’s naval quarantine and the secret Turkey missile swap.',
       },
     ],
     ruleHtml:
@@ -1044,12 +1044,12 @@ export function renderColdWarAtlasPage3({ atlasUris, pageNo, totalPages }) {
       {
         uri: atlasUris.map1979,
         title: 'Map 5 · Soviet Invasion of Afghanistan & Carter Doctrine (1979–80)',
-        cap: 'Soviet troops crossed into Kabul in Dec 1979, killing Amin. Fearing threats to Persian Gulf oil, Carter vowed military defence, withdrew SALT 2, and backed Mujahideen via Pakistan.',
+        cap: 'Moscow’s Dec 1979 move into Kabul ended Détente: fearing for Gulf oil, Carter pulled SALT 2 and armed Mujahideen rebels through Pakistan.',
       },
       {
         uri: atlasUris.map1989,
         title: 'Map 6 · 1989 Revolutions, German Unity (1990) & USSR End (1991)',
-        cap: 'Once Gorbachev dropped the Brezhnev Doctrine, six Eastern Bloc regimes fell in 1989, Germany reunited (Oct 1990), the Warsaw Pact dissolved (Jul 1991), and 15 republics left the USSR (Dec 1991).',
+        cap: 'Dropping the Brezhnev Doctrine freed six Eastern Bloc states in 1989; Germany reunited in 1990 and 15 republics left the USSR by Dec 1991.',
       },
     ],
     ruleHtml:

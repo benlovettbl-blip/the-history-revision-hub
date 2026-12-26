@@ -28,6 +28,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import puppeteer from 'puppeteer';
 import { createRequire } from 'node:module';
 import { selectCuratedKdpQuizSections, EEE_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
 
@@ -413,6 +414,7 @@ export async function prepareEeeAtlasImages(rootDir) {
   ];
 
   const out = {};
+  const svgsToRender = [];
   for (const sp of specs) {
     let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
     // Trim top dark navy banner (y=0..58) so the map fills the print frame cleanly without an ink slab
@@ -436,111 +438,10 @@ export async function prepareEeeAtlasImages(rootDir) {
       /<pattern id="rebel-hatch"[\s\S]*?<\/pattern>/,
       `<pattern id="rebel-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="10" height="10" fill="#f3f4f6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#4b5563" stroke-width="1.15" stroke-opacity="0.55"/></pattern>`,
     );
-    // Surgical per-map coordinate decluttering (in-memory ONLY; zero mutation of web SVGs)
-    if (sp.key === 'map1558') {
-      svg = svg.replace(
-        /<text data-check-box="1" x="490\.7" y="136\.4" text-anchor="middle" class="lbl-sct"><tspan x="490\.7" dy="0">KINGDOM OF SCOTLAND<\/tspan><tspan x="490\.7" dy="10\.2" class="lbl-sub">\(Mary of Guise • Auld Alliance\)<\/tspan><\/text>/,
-        '<text data-check-box="1" x="432" y="114" text-anchor="middle" class="lbl-sct"><tspan x="432" dy="0">KINGDOM OF SCOTLAND</tspan><tspan x="432" dy="10.8" class="lbl-sub">(Mary of Guise)</tspan></text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="672\.2" y="331\.1" text-anchor="start" class="ev-red"><tspan x="672\.2" dy="0">LOSS OF CALAIS \(JAN 1558\)<\/tspan><tspan x="672\.2" dy="10\.2" class="ev-sub">&amp; Treaty of Cateau-Cambrésis \(Apr 1559\)<\/tspan><\/text>/,
-        '<text data-check-box="1" x="688" y="344" text-anchor="start" class="ev-red"><tspan x="688" dy="0">LOSS OF CALAIS (JAN 1558)</tspan><tspan x="688" dy="11.2" class="ev-sub">&amp; Cateau-Cambrésis (Apr 1559)</tspan></text>',
-      );
-    } else if (sp.key === 'map1569') {
-      // Move Heartland label clear of Durham->York march arrows
-      svg = svg.replace(
-        /<text data-check-box="1" x="534\.1" y="341\.1" text-anchor="middle" class="lbl-rebel-zone"><tspan x="534\.1" dy="0">NORTHERN EARLS’<\/tspan><tspan x="534\.1" dy="10\.2" class="lbl-sub">HEARTLAND \(Percy &amp; Neville\)<\/tspan><\/text>/,
-        '<text data-check-box="1" x="458" y="370" text-anchor="middle" class="lbl-rebel-zone"><tspan x="458" dy="0">EARLS’ HEARTLAND</tspan><tspan x="458" dy="10.8" class="lbl-sub">(Percy &amp; Neville)</tspan></text>',
-      );
-      // Relocate 6. Earls Flee into open left margin with crisp leader line
-      svg = svg.replace(
-        /<line x1="476\.8" y1="202\.6" x2="465\.4" y2="194\.7" stroke="#ffffff"([^/]*)\/>/g,
-        '<line x1="476.8" y1="202.6" x2="404" y2="206" stroke="#ffffff"$1/>',
-      );
-      svg = svg.replace(
-        /<line x1="476\.8" y1="202\.6" x2="465\.4" y2="194\.7" stroke="#b45309"([^/]*)\/>/g,
-        '<line x1="476.8" y1="202.6" x2="404" y2="206" stroke="#b45309"$1/>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="460\.4" y="192\.7" text-anchor="end" class="ev-amber"><tspan x="460\.4" dy="0">6\. Earls Flee into Scotland \(Dec 1569\)<\/tspan><tspan x="460\.4" dy="10\.6" class="ev-sub">~450 Rebels Executed; Council of North Reshaped<\/tspan><\/text>/,
-        '<text data-check-box="1" x="398" y="204" text-anchor="end" class="ev-amber"><tspan x="398" dy="0">6. Earls Flee to Scotland (Dec 1569)</tspan><tspan x="398" dy="11.4" class="ev-sub">~450 Executed; Council Reshaped</tspan></text>',
-      );
-      // Evenly space right-side numbered callouts 1, 2, 3, 5 in open North Sea
-      svg = svg.replace(
-        /x2="661\.4" y2="237"/g,
-        'x2="662" y2="220"',
-      ).replace(
-        /x="666\.4" y="235"/g,
-        'x="668" y="218"',
-      ).replace(
-        /x="666\.4"/g,
-        'x="668"',
-      ).replace(
-        /x2="670\.8" y2="285\.8"/g,
-        'x2="672" y2="278"',
-      ).replace(
-        /x="675\.8" y="283\.8"/g,
-        'x="678" y="276"',
-      ).replace(
-        /x="675\.8"/g,
-        'x="678"',
-      ).replace(
-        /x2="693\.5" y2="388\.8"/g,
-        'x2="692" y2="398"',
-      ).replace(
-        /x="698\.5" y="386\.8"/g,
-        'x="698" y="396"',
-      ).replace(
-        /x="698\.5"/g,
-        'x="698"',
-      );
-      // Soften river label clutter next to rebel arrows
+    // Note: coordinate declutters are now synced directly inside the canonical web SVGs.
+    if (sp.key === 'map1569') {
+      // Soften river label clutter next to rebel arrows in dense monochrome print
       svg = svg.replace(/>R\. Tyne</g, ' style="opacity:0.4">R. Tyne<').replace(/>R\. Tees</g, ' style="opacity:0.4">R. Tees<');
-    } else if (sp.key === 'map1588') {
-      // Dover Strait declutter: separate England, London, Tilbury, Dutch Rebels, Parma, Gravelines & Calais
-      svg = svg.replace(
-        /<text data-check-box="1" x="650" y="253" text-anchor="middle" class="sea-lbl">North Sea<\/text>/,
-        '<text data-check-box="1" x="608" y="246" text-anchor="middle" class="sea-lbl">North Sea</text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="553\.7" y="332\.1" text-anchor="middle" class="lbl-eng"><tspan x="553\.7" dy="0">ENGLAND &amp; WALES<\/tspan><tspan x="553\.7" dy="9\.8" class="lbl-sub">Queen Elizabeth I<\/tspan><\/text>/,
-        '<text data-check-box="1" x="558" y="294" text-anchor="middle" class="lbl-eng"><tspan x="558" dy="0">ENGLAND &amp; WALES</tspan><tspan x="558" dy="10.8" class="lbl-sub">Queen Elizabeth I</tspan></text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="448\.1" y="324\.3" text-anchor="middle" class="lbl-irl">IRELAND<\/text>/,
-        '<text data-check-box="1" x="434" y="332" text-anchor="middle" class="lbl-irl">IRELAND</text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="488\.1" y="314\.5" text-anchor="start" class="city-lbl">Dublin<\/text>/,
-        '<text data-check-box="1" x="476" y="311" text-anchor="end" class="city-lbl">Dublin</text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="585\.7" y="374\.3" text-anchor="end" class="city-lbl-maj">London<\/text>/,
-        '<text data-check-box="1" x="578" y="378" text-anchor="end" class="city-lbl-maj">London</text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="597\.3" y="352\.4" text-anchor="middle" class="city-lbl"><tspan x="597\.3" dy="0">Tilbury Camp<\/tspan><tspan x="597\.3" dy="8\.8">\(Aug 1588\)<\/tspan><\/text>/,
-        '<text data-check-box="1" x="592" y="338" text-anchor="middle" class="city-lbl"><tspan x="592" dy="0">Tilbury Camp</tspan><tspan x="592" dy="9.8">(Aug 1588)</tspan></text>',
-      );
-      // Remove tiny colliding Flushing dot & label
-      svg = svg.replace(/<circle cx="659\.7" cy="362\.7"[^>]*\/>\s*/g, '');
-      svg = svg.replace(/<text data-check-box="1" x="665\.7" y="359\.7"[^>]*>Flushing<\/text>\s*/g, '');
-      // Push Dutch Rebels & Spanish Netherlands clear into open right space
-      svg = svg.replace(
-        /<text data-check-box="1" x="703\.4" y="325\.1" text-anchor="middle" class="lbl-ned"><tspan x="703\.4" dy="0">DUTCH REBELS<\/tspan><tspan x="703\.4" dy="9\.8" class="lbl-sub">Sea Beggars Blockade<\/tspan><\/text>/,
-        '<text data-check-box="1" x="748" y="316" text-anchor="middle" class="lbl-ned"><tspan x="748" dy="0">DUTCH REBELS</tspan><tspan x="748" dy="10.8" class="lbl-sub">Sea Beggars Blockade</tspan></text>',
-      );
-      svg = svg.replace(
-        /<text data-check-box="1" x="699\.4" y="395\.6" text-anchor="middle" class="lbl-spn-sm"><tspan x="699\.4" dy="0">SPANISH NETHERLANDS<\/tspan><tspan x="699\.4" dy="9\.8" class="lbl-sub">Duke of Parma \(27,000\)<\/tspan><\/text>/,
-        '<text data-check-box="1" x="768" y="398" text-anchor="middle" class="lbl-spn-sm"><tspan x="768" dy="0">SPANISH NETHERLANDS</tspan><tspan x="768" dy="10.8" class="lbl-sub">Duke of Parma (27,000)</tspan></text>',
-      );
-      // Separate 4. Calais Fireships & 5. Gravelines cleanly away from crossing arrows
-      svg = svg.replace(/x2="647\.4" y2="439\.1"/g, 'x2="664" y2="450"')
-               .replace(/x="652\.4" y="437\.1"/g, 'x="670" y="448"')
-               .replace(/x="652\.4"/g, 'x="670"')
-               .replace(/x2="641\.1" y2="282\.3"/g, 'x2="656" y2="256"')
-               .replace(/x="646\.1" y="280\.3"/g, 'x="662" y="254"')
-               .replace(/x="646\.1"/g, 'x="662"');
     } else if (sp.key === 'mapVirginia') {
       svg = svg.replace(/#e2e8f0/g, '#e5e7eb');
     }
@@ -565,13 +466,24 @@ export async function prepareEeeAtlasImages(rootDir) {
       /<rect x="0\.75" y="0\.75" width="1078\.5" height="738\.5"[^>]*\/>/,
       '<rect x="0.75" y="58.75" width="1078.5" height="680.5" fill="none" stroke="#000000" stroke-width="1.5" />',
     );
-    // Keep inset header bar clean dark grey/black with white label
-    const buf = await sharp(Buffer.from(svg))
-      .resize({ width: 1500, fit: 'inside' })
-      .grayscale()
-      .png({ compressionLevel: 9 })
-      .toBuffer();
-    out[sp.key] = `data:image/png;base64,${buf.toString('base64')}`;
+    svgsToRender.push({ key: sp.key, svg });
+  }
+  const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--disable-setuid-sandbox'] });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1080, height: 682, deviceScaleFactor: 2 });
+    for (const item of svgsToRender) {
+      await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#fff;overflow:hidden;}svg{display:block;width:1080px;height:682px;}</style></head><body>${item.svg}</body></html>`, { waitUntil: 'load' });
+      const shot = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: 1080, height: 682 } });
+      const buf = await sharp(shot)
+        .resize({ width: 1500, fit: 'inside' })
+        .grayscale()
+        .png({ compressionLevel: 9 })
+        .toBuffer();
+      out[item.key] = `data:image/png;base64,${buf.toString('base64')}`;
+    }
+  } finally {
+    await browser.close();
   }
   return out;
 }

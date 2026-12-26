@@ -118,14 +118,14 @@
     <text data-check-box="1" x="389.6" y="273" text-anchor="middle" class="sea-lbl-sm">Solway Firth</text>
     <text data-check-box="1" x="500.2" y="139.5" text-anchor="middle" class="riv-lbl">R. Tweed</text>
     <text data-check-box="1" x="509.5" y="224.5" text-anchor="middle" class="riv-lbl">R. Tyne</text>
-    <text data-check-box="1" x="500.8" y="289.2" text-anchor="middle" class="riv-lbl">R. Tees</text>
+    <text data-check-box="1" x="484" y="289.2" text-anchor="middle" class="riv-lbl">R. Tees</text>
     <text data-check-box="1" x="747.9" y="444" text-anchor="middle" class="riv-lbl">R. Ouse / Humber</text>
     <text data-check-box="1" x="670" y="483.6" text-anchor="middle" class="riv-lbl">R. Trent</text>
     <text data-check-box="1" x="377.1" y="128.7" text-anchor="middle" class="lbl-sct"><tspan x="377.1" dy="0">KINGDOM OF SCOTLAND</tspan><tspan x="377.1" dy="10.2" class="lbl-sub">Regent Moray • Protestant Ally of Elizabeth</tspan></text>
     <text data-check-box="1" x="540.9" y="513.8" text-anchor="middle" class="lbl-eng"><tspan x="540.9" dy="0">KINGDOM OF ENGLAND</tspan><tspan x="540.9" dy="10.2" class="lbl-sub">Loyal Gentry Stand by Queen Elizabeth I</tspan></text>
     <text data-check-box="1" x="376.2" y="589.4" text-anchor="middle" class="lbl-ctx">WALES</text>
     <text data-check-box="1" x="130.4" y="299.6" text-anchor="middle" class="lbl-ctx-sm">IRELAND</text>
-    <text data-check-box="1" x="534.1" y="341.1" text-anchor="middle" class="lbl-rebel-zone"><tspan x="534.1" dy="0">NORTHERN EARLS’</tspan><tspan x="534.1" dy="10.2" class="lbl-sub">HEARTLAND (Percy &amp; Neville)</tspan></text>
+    <text data-check-box="1" x="458" y="370" text-anchor="middle" class="lbl-rebel-zone"><tspan x="458" dy="0">EARLS’ HEARTLAND</tspan><tspan x="458" dy="10.8" class="lbl-sub">(Percy &amp; Neville)</tspan></text>
     <circle cx="440" cy="97" r="3" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
     <text data-check-box="1" x="447" y="100" text-anchor="start" class="city-lbl-maj">Edinburgh</text>
     <circle cx="536" cy="123.8" r="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.2" />
@@ -144,14 +144,14 @@
     <text data-check-box="1" x="571.6" y="611.2" text-anchor="end" class="city-lbl-maj">Coventry</text>
     <circle cx="613.7" cy="383.8" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2" />
     <text data-check-box="1" x="606.7" y="379.8" text-anchor="end" class="city-lbl-maj">York</text>
-    <line x1="571" y1="267.2" x2="661.4" y2="237" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="571" y1="267.2" x2="661.4" y2="237" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="571" y1="267.2" x2="662" y2="220" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="571" y1="267.2" x2="662" y2="220" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="571" cy="267.2" r="2.3" fill="#be123c" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="666.4" y="235" text-anchor="start" class="ev-red"><tspan x="666.4" dy="0">1. Brancepeth &amp; Durham Cathedral (14 Nov 1569)</tspan><tspan x="666.4" dy="10.6" class="ev-sub">4,600 Rebels Tear Up English Bible &amp; Restore Latin Mass</tspan></text>
-    <line x1="603.9" y1="278" x2="670.8" y2="285.8" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="603.9" y1="278" x2="670.8" y2="285.8" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
+    <text data-check-box="1" x="668" y="218" text-anchor="start" class="ev-red"><tspan x="668" dy="0">1. Brancepeth &amp; Durham Cathedral (14 Nov 1569)</tspan><tspan x="668" dy="10.6" class="ev-sub">4,600 Rebels Tear Up English Bible &amp; Restore Latin Mass</tspan></text>
+    <line x1="603.9" y1="278" x2="672" y2="278" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="603.9" y1="278" x2="672" y2="278" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="603.9" cy="278" r="2.3" fill="#be123c" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="675.8" y="283.8" text-anchor="start" class="ev-red"><tspan x="675.8" dy="0">2. Hartlepool Seized (Late Nov 1569)</tspan><tspan x="675.8" dy="10.6" class="ev-sub">Alba’s Promised Spanish Troops Never Land</tspan></text>
+    <text data-check-box="1" x="678" y="276" text-anchor="start" class="ev-red"><tspan x="678" dy="0">2. Hartlepool Seized (Late Nov 1569)</tspan><tspan x="678" dy="10.6" class="ev-sub">Alba’s Promised Spanish Troops Never Land</tspan></text>
     <line x1="542.2" y1="300.4" x2="436.2" y2="315.1" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
     <line x1="542.2" y1="300.4" x2="436.2" y2="315.1" stroke="#b45309" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="542.2" cy="300.4" r="2.3" fill="#b45309" stroke="#ffffff" stroke-width="0.9" />
@@ -160,18 +160,18 @@
     <line x1="591.7" y1="395.6" x2="683.9" y2="343" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="591.7" cy="395.6" r="2.3" fill="#be123c" stroke="#ffffff" stroke-width="0.9" />
     <text data-check-box="1" x="688.9" y="341" text-anchor="start" class="ev-red"><tspan x="688.9" dy="0">3. Rebel Advance South to Bramham Moor</tspan><tspan x="688.9" dy="10.6" class="ev-sub">Halt Near Tadcaster (24 Nov) &amp; Retreat North</tspan></text>
-    <line x1="613.7" y1="383.8" x2="693.5" y2="388.8" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="613.7" y1="383.8" x2="693.5" y2="388.8" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="613.7" y1="383.8" x2="692" y2="398" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="613.7" y1="383.8" x2="692" y2="398" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="613.7" cy="383.8" r="2.3" fill="#1d4ed8" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="698.5" y="386.8" text-anchor="start" class="ev-navy"><tspan x="698.5" dy="0">5. Earl of Sussex’s Royal Army at York</tspan><tspan x="698.5" dy="10.6" class="ev-sub">Reinforced by 12,000 Southern Royal Troops</tspan></text>
+    <text data-check-box="1" x="698" y="396" text-anchor="start" class="ev-navy"><tspan x="698" dy="0">5. Earl of Sussex’s Royal Army at York</tspan><tspan x="698" dy="10.6" class="ev-sub">Reinforced by 12,000 Southern Royal Troops</tspan></text>
     <line x1="572.3" y1="574.2" x2="668.7" y2="573.7" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
     <line x1="572.3" y1="574.2" x2="668.7" y2="573.7" stroke="#6b21a8" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="572.3" cy="574.2" r="2.3" fill="#6b21a8" stroke="#ffffff" stroke-width="0.9" />
     <text data-check-box="1" x="673.7" y="571.7" text-anchor="start" class="ev-purple"><tspan x="673.7" dy="0">4. Mary Stuart Moved: Tutbury → Coventry</tspan><tspan x="673.7" dy="10.6" class="ev-sub">Hurried South (25 Nov) to Foil Rebel Rescue</tspan></text>
-    <line x1="476.8" y1="202.6" x2="465.4" y2="194.7" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
-    <line x1="476.8" y1="202.6" x2="465.4" y2="194.7" stroke="#b45309" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="476.8" y1="202.6" x2="404" y2="206" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.88" />
+    <line x1="476.8" y1="202.6" x2="404" y2="206" stroke="#b45309" stroke-width="1.3" stroke-linecap="round" />
     <circle cx="476.8" cy="202.6" r="2.3" fill="#b45309" stroke="#ffffff" stroke-width="0.9" />
-    <text data-check-box="1" x="460.4" y="192.7" text-anchor="end" class="ev-amber"><tspan x="460.4" dy="0">6. Earls Flee into Scotland (Dec 1569)</tspan><tspan x="460.4" dy="10.6" class="ev-sub">~450 Rebels Executed; Council of North Reshaped</tspan></text>
+    <text data-check-box="1" x="398" y="204" text-anchor="end" class="ev-amber"><tspan x="398" dy="0">6. Earls Flee to Scotland (Dec 1569)</tspan><tspan x="398" dy="11.4" class="ev-sub">~450 Executed; Council Reshaped</tspan></text>
   </g>
 
   <rect x="0" y="0" width="1080" height="58" fill="#0f172a" />

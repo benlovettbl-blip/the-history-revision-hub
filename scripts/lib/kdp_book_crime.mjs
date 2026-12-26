@@ -28,6 +28,8 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import sharp from 'sharp';
+import puppeteer from 'puppeteer';
 import { createRequire } from 'node:module';
 import { CRIME_QUIZ_CURATION, selectCuratedKdpQuizSections } from './kdp_quiz_curation.mjs';
 
@@ -500,19 +502,74 @@ export function renderCrimeBigPicturePage({ meta, pageNo, totalPages }) {
 }
 
 // =========================================================================
+// MONOCHROME GIS RASTERISER FOR WHITECHAPEL STREET ATLAS (p. 52)
+// =========================================================================
+
+export async function prepareCrimeWhitechapelImage(rootDir) {
+  const svgPath = path.join(rootDir, 'public/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg');
+  let svg = fs.readFileSync(svgPath, 'utf8');
+  svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
+  // Crop dark top header banner (y=0..62) so the GIS street map prints cleanly inside p. 52
+  svg = svg.replace(/viewBox="0 0 1400 840"/, 'viewBox="0 62 1400 778"').replace(/height="840"/, 'height="778"');
+  // Inject diagonal hatch pattern for the Rookery zone
+  const rookeryHatch = `<pattern id="wcRookeryHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#111827" stroke-width="1.5"/></pattern>`;
+  svg = svg.replace(/<defs>/i, `<defs>${rookeryHatch}`);
+  // Strip top dark banner elements (y=0..62)
+  svg = svg.replace(/<rect x="0" y="0" width="1400" height="62" fill="#0f172a"\s*\/>/i, '');
+  svg = svg.replace(/<rect x="18" y="14" width="299\.2" height="34" rx="5" fill="#4338ca"\s*\/>/i, '');
+  svg = svg.replace(/<text[^>]*>SECTION A • WHITECHAPEL[\s\S]*?<\/text>/i, '');
+  svg = svg.replace(/<text[^>]*>Historic Environment Street Atlas:[\s\S]*?<\/text>/i, '');
+  svg = svg.replace(/<text[^>]*>Rookery Alleys, 4d Lodging Houses[\s\S]*?<\/text>/i, '');
+  // Convert dark footer bar (y=788..840) to crisp monochrome print legend strip
+  svg = svg.replace(
+    /<rect x="0" y="788" width="1400" height="52" fill="#0f172a"\s*\/>/i,
+    '<rect x="0" y="788" width="1400" height="52" fill="#f8fafc"/><line x1="0" y1="788" x2="1400" y2="788" stroke="#000000" stroke-width="1.8"/>',
+  );
+  svg = svg.replace(/fill="#94a3b8" letter-spacing="0\.3"/g, 'fill="#1f2937" letter-spacing="0.3"');
+  svg = svg.replace(/fill="#e2e8f0"/g, 'fill="#000000"');
+  svg = svg.replace(/fill="rgba\(153,27,27,0\.22\)" stroke="#991b1b"/g, 'fill="url(#wcRookeryHatch)" stroke="#000000"');
+  // Map interior colour fills & strokes to crisp high-contrast monochrome
+  svg = svg.replace(/fill="#f1f5f9"/g, 'fill="#fafafa"');
+  svg = svg.replace(/fill="#ebe2ce"/g, 'fill="#efefef"');
+  svg = svg.replace(/stroke="#dcd0b8"/g, 'stroke="#cbd5e1"');
+  svg = svg.replace(/fill="rgba\(153,27,27,0\.17\)"\s+stroke="#991b1b" stroke-width="1\.8"/g, 'fill="url(#wcRookeryHatch)" stroke="#000000" stroke-width="2.2"');
+  svg = svg.replace(/fill="#bfdbfe"/g, 'fill="#e5e7eb"');
+  svg = svg.replace(/stroke="#60a5fa"/g, 'stroke="#374151"');
+  // Callout borders, leader lines & pins -> crisp #000000
+  const calloutColors = ['#991b1b', '#7e22ce', '#b45309', '#475569', '#1d4ed8', '#be123c', '#dc2626', '#059669', '#d97706', '#0f766e'];
+  for (const hex of calloutColors) {
+    const escHex = hex.replace('#', '\\#');
+    svg = svg.replace(new RegExp(`stroke="${escHex}" stroke-width="1\\.7"`, 'gi'), 'stroke="#000000" stroke-width="2"');
+    svg = svg.replace(new RegExp(`stroke="${escHex}"`, 'gi'), 'stroke="#000000"');
+    svg = svg.replace(new RegExp(`fill="${escHex}"`, 'gi'), 'fill="#111827"');
+  }
+  // Watermark zone labels -> crisp readable dark grey
+  svg = svg.replace(/fill="#1e3a8a" fill-opacity="0\.35"/g, 'fill="#374151" fill-opacity="0.78"');
+  svg = svg.replace(/fill="#dc2626" fill-opacity="0\.58"/g, 'fill="#1f2937" fill-opacity="0.82"');
+  svg = svg.replace(/fill="#7c2d12" fill-opacity="0\.28"/g, 'fill="#374151" fill-opacity="0.76"');
+  svg = svg.replace(/fill="#1e40af" fill-opacity="0\.6[58]"/g, 'fill="#1f2937" fill-opacity="0.82"');
+  // Crisp outer neatline
+  svg = svg.replace(/<\/svg>\s*$/i, '<rect x="0.75" y="62.75" width="1398.5" height="776.5" fill="none" stroke="#000000" stroke-width="1.5"/></svg>');
+
+  const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox'] });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1400, height: 778, deviceScaleFactor: 2 });
+    await page.setContent(`<!doctype html><html><body style="margin:0;padding:0;background:#fff;overflow:hidden;">${svg}</body></html>`, { waitUntil: 'load' });
+    const rawPng = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: 1400, height: 778 } });
+    await page.close();
+    const buf = await sharp(rawPng).grayscale().png({ compressionLevel: 9 }).toBuffer();
+    return `data:image/png;base64,${buf.toString('base64')}`;
+  } finally {
+    await browser.close();
+  }
+}
+
+// =========================================================================
 // FEATURE SPREAD 1 (pp. 52–53): WHITECHAPEL MAP & Q2(b) ARCHIVE MATCHER
 // =========================================================================
 
-export function renderCrimeWhitechapelMapPage({ meta, pageNo, totalPages }) {
-  const stats = [
-    ['30,000+', 'Population crammed inside Whitechapel by 1881 — extreme overcrowding and rookery courts.'],
-    ['233 houses', 'Common lodging houses (~8,500 beds) charging 4d/night for transient tenants on false names.'],
-    ['1875 & 1881', 'Artisans’ Dwellings Act cleared slums; Peabody Estate (1881) opened 286 flats at 3s–6s rent.'],
-    ['575 officers', 'Met Police H Division (Leman St) — only ~18–20 constables patrolling all streets per shift.'],
-    ['62 brothels', '~1,200 sex workers, heavy gin/pub culture, protection rackets & rival gangs like Bessarabian Tigers.'],
-    ['1888 Press', 'Sensational reporting (Star, Illustrated Police News) & Vigilance Committee (Lusk) added chaos.'],
-  ];
-
+export function renderCrimeWhitechapelMapPage({ meta, mapUri, pageNo, totalPages }) {
   return `
   <section class="page verso info-page cp-feat-page" data-page="${pageNo}" data-kind="whitechapel-map">
     <header class="mini-bar">
@@ -520,130 +577,21 @@ export function renderCrimeWhitechapelMapPage({ meta, pageNo, totalPages }) {
       <div class="mini-right">c1870&ndash;c1900 &middot; Section A Visual Anchor</div>
     </header>
     <div class="htu-head" style="margin-bottom:2mm;">
-      <h1>Whitechapel Precinct Schematic (c1888)</h1>
-      <p>Learn the layout behind H Division’s policing nightmare: dark courts, transient lodging houses, immigrant streets, and the jurisdictional border with the City of London Police.</p>
+      <h1>Whitechapel Historic Environment Atlas (c1888)</h1>
+      <p>Learn the real street layout behind H Division&rsquo;s policing nightmare: dark courts, transient lodging houses, migrant quarters, and the jurisdictional border with the City of London Police.</p>
     </div>
 
     <div class="cp-map-frame">
-      <svg viewBox="0 0 680 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic map of Whitechapel c1888">
-        <rect x="0" y="0" width="680" height="390" fill="#faf9f6"/>
-        <!-- City of London jurisdiction strip (West) -->
-        <g opacity="1">
-          <rect x="0" y="0" width="142" height="390" fill="#e8e5de"/>
-          <line x1="142" y1="0" x2="142" y2="390" stroke="#0f243e" stroke-width="2.6" stroke-dasharray="7,5"/>
-          <text x="70" y="34" font-size="11" font-weight="800" fill="#0f243e" text-anchor="middle">CITY OF</text>
-          <text x="70" y="48" font-size="11" font-weight="800" fill="#0f243e" text-anchor="middle">LONDON</text>
-          <text x="70" y="64" font-size="8.5" fill="#444" text-anchor="middle">(Separate Police Force)</text>
-        </g>
-
-        <!-- Rookeries shaded zone -->
-        <g opacity="1">
-          <rect x="215" y="102" width="155" height="92" fill="#d9d5cc" stroke="#111" stroke-width="1.2" stroke-dasharray="3,2"/>
-          <text x="292" y="138" font-size="9.5" font-weight="800" fill="#111" text-anchor="middle">ROOKERIES</text>
-          <text x="292" y="152" font-size="8.2" fill="#222" text-anchor="middle">Flower &amp; Dean St</text>
-          <text x="292" y="164" font-size="8.2" fill="#222" text-anchor="middle">Dorset St &middot; Thrawl St</text>
-          <text x="292" y="177" font-size="7.4" font-style="italic" fill="#333" text-anchor="middle">(233+ lodging houses nearby)</text>
-        </g>
-
-        <!-- Main Roads -->
-        <g opacity="1" stroke="#111" fill="none">
-          <!-- Whitechapel Rd / High St -->
-          <line x1="142" y1="226" x2="680" y2="178" stroke-width="7" stroke="#c8c4bc"/>
-          <line x1="142" y1="226" x2="680" y2="178" stroke-width="1.1"/>
-          <!-- Commercial Street N-S -->
-          <line x1="210" y1="0" x2="195" y2="295" stroke-width="5.5" stroke="#c8c4bc"/>
-          <line x1="210" y1="0" x2="195" y2="295" stroke-width="1"/>
-          <!-- Brick Lane N-S -->
-          <line x1="382" y1="0" x2="375" y2="205" stroke-width="4.5" stroke="#d0ccc4"/>
-          <line x1="382" y1="0" x2="375" y2="205" stroke-width="0.9"/>
-          <!-- Commercial Road SE -->
-          <line x1="195" y1="222" x2="680" y2="318" stroke-width="5.5" stroke="#c8c4bc"/>
-          <line x1="195" y1="222" x2="680" y2="318" stroke-width="1"/>
-          <!-- Leman St S -->
-          <line x1="242" y1="220" x2="225" y2="390" stroke-width="4" stroke="#d4d0c8"/>
-        </g>
-
-        <!-- Road Labels -->
-        <g opacity="1" font-family="sans-serif" font-weight="700" fill="#111" font-size="8.2">
-          <text x="505" y="186" transform="rotate(-5 505 186)" text-anchor="middle" font-size="8.6">WHITECHAPEL ROAD</text>
-          <text x="275" y="210" transform="rotate(-5 275 210)" text-anchor="middle" font-size="7.8">HIGH ST</text>
-          <text x="184" y="96" transform="rotate(-87 184 96)" text-anchor="middle" font-size="8.6">COMMERCIAL ST</text>
-          <text x="394" y="94" transform="rotate(-88 394 94)" text-anchor="middle" font-size="8.6">BRICK LANE (Jewish tailors)</text>
-          <text x="488" y="302" transform="rotate(11 488 302)" text-anchor="middle" font-size="8.6">COMMERCIAL ROAD</text>
-          <text x="290" y="378" text-anchor="middle" font-size="7.6">ROYAL MINT ST (SOUTH)</text>
-        </g>
-
-        <!-- Landmark Pins (zero overlap! Historically accurate north/south of Whitechapel High St) -->
-        <g opacity="1" font-family="sans-serif">
-          <!-- Mitre Square (City side!) -->
-          <circle cx="116" cy="238" r="7" fill="#0f243e"/>
-          <text x="116" y="241" font-size="8.4" font-weight="800" fill="#fff" text-anchor="middle">M</text>
-          <rect x="10" y="250" width="126" height="33" rx="3" fill="#fff" stroke="#0f243e" stroke-width="1"/>
-          <text x="73" y="263" font-size="8.6" font-weight="800" fill="#0f243e" text-anchor="middle">Mitre Square (30 Sep)</text>
-          <text x="73" y="276" font-size="7.8" fill="#333" text-anchor="middle">City Force — border clash!</text>
-
-          <!-- Goulston St / Graffiti — ACCURATE: NORTH of Whitechapel High St between City border & Commercial St -->
-          <circle cx="170" cy="214" r="3.4" fill="#0f243e"/>
-          <line x1="170" y1="214" x2="108" y2="178" stroke="#0f243e" stroke-width="1" stroke-dasharray="2.5,1.8"/>
-          <rect x="10" y="146" width="126" height="34" rx="2.5" fill="#f2efe8" stroke="#111" stroke-width="1"/>
-          <text x="73" y="160" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">Goulston St (N. High St)</text>
-          <text x="73" y="173" font-size="7.8" fill="#333" text-anchor="middle">Warren wiped chalk</text>
-
-          <!-- Whitechapel Workhouse -->
-          <rect x="492" y="96" width="174" height="40" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
-          <text x="579" y="110" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">2. Whitechapel Workhouse</text>
-          <text x="579" y="122" font-size="7.8" fill="#333" text-anchor="middle">Baker’s Row / South Grove</text>
-          <text x="579" y="132" font-size="7.7" fill="#444" text-anchor="middle">Casual Ward · harsh deterrent</text>
-
-          <!-- H Division HQ Leman St -->
-          <rect x="242" y="246" width="160" height="38" rx="3" fill="#0f243e"/>
-          <text x="322" y="261" font-size="8.7" font-weight="800" fill="#fff" text-anchor="middle">3. H Division HQ (Leman St)</text>
-          <text x="322" y="274" font-size="7.8" fill="#f5e6c8" text-anchor="middle">575 officers · Abberline’s base</text>
-
-          <!-- Peabody Estate (1881) — ACCURATE: south along Royal Mint St / Leman St corridor -->
-          <rect x="242" y="328" width="160" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
-          <text x="322" y="341" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">1. Peabody Estate (1881)</text>
-          <text x="322" y="354" font-size="7.8" fill="#333" text-anchor="middle">Royal Mint St · 286 flats</text>
-
-          <!-- Berner Street / Socialist & Jewish Clubs -->
-          <rect x="462" y="318" width="186" height="35" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
-          <text x="555" y="331" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">4. Berner St &amp; Docks Zone</text>
-          <text x="555" y="344" font-size="7.8" fill="#333" text-anchor="middle">Radical clubs · Irish dockers</text>
-
-          <!-- Spitalfields Market / Tenements -->
-          <rect x="226" y="24" width="144" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="1.1"/>
-          <text x="298" y="37" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">5. Spitalfields &amp; Alley Maze</text>
-          <text x="298" y="50" font-size="7.8" fill="#333" text-anchor="middle">Dim gas lamps · escapes</text>
-        </g>
-
-        <!-- Compass & Legend -->
-        <g opacity="1" font-family="sans-serif">
-          <text x="646" y="28" font-size="10" font-weight="800" fill="#0f243e" text-anchor="middle">N</text>
-          <polygon points="646,32 641,46 646,43 651,46" fill="#0f243e"/>
-          <rect x="12" y="340" width="194" height="38" rx="2" fill="#fff" stroke="#111" stroke-width="0.9"/>
-          <text x="20" y="354" font-size="7.4" font-weight="800" fill="#111">KEY (NOT TO SCALE — SCHEMATIC)</text>
-          <line x1="20" y1="366" x2="42" y2="366" stroke="#0f243e" stroke-width="2.2" stroke-dasharray="5,3"/>
-          <text x="48" y="369" font-size="7.2" fill="#222">Met Police / City Police boundary</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class="cp-stats-grid">
-      ${stats
-        .map(
-          ([k, v]) => `
-        <div class="cp-stat-card"><b>${esc(k)}</b><span>${esc(v)}</span></div>`,
-        )
-        .join('')}
+      <img src="${mapUri}" alt="Whitechapel Historic Environment Street Atlas (c1888)">
     </div>
 
     <div class="rm-box cp-q1-hooks">
       <div class="rm-bh">4 HIGH-YIELD SECTION A FACT CLUSTERS (KEEP THESE STRAIGHT FOR Q1 &amp; Q2)</div>
       <div class="cp-hooks-grid">
-        <div><b>1. Environment &amp; Housing:</b> Flower &amp; Dean St and Dorset St rookeries; 1875 Artisans&rsquo; Dwellings Act cleared slums; 1881 Peabody Estate (286 flats, 3s&ndash;6s rent excluded poorest); Whitechapel Workhouse (casual ward, oakum, family separation).</div>
-        <div><b>2. People &amp; Migration:</b> Irish dockers (Fenian fears); 1880s Eastern European Jewish refugees fleeing pogroms (tailoring workshops off Brick Lane, Yiddish press, antisemitic scapegoating); socialist clubs (Berner Street, <i>Arbeter Fraint</i>).</div>
-        <div><b>3. H Division &amp; Beat Limits:</b> Leman Street HQ (575 officers, barely 20 on duty per shift); dim gas lamps &amp; alley maze; beat constables distrusted by locals; City of London border clash at Mitre Square (30 September 1888).</div>
-        <div><b>4. 1888 Detective Methods &amp; Press:</b> Inspector Abberline&rsquo;s house-to-house checks, witness interviews &amp; handbills; bloodhounds &amp; early post-mortems; Vigilance Committee (George Lusk); press panic (<i>Star</i>, <i>Illustrated Police News</i>, hoax letters).</div>
+        <div><b>1. Environment &amp; Housing:</b> 30,000+ residents crammed inside Whitechapel by 1881. Flower &amp; Dean St and Dorset St rookeries housed <b>233 common lodging houses (~8,500 beds at 4d/night)</b> on false names. 1875 Artisans&rsquo; Dwellings Act cleared slums; 1881 Peabody Estate opened 286 flats (3s&ndash;6s rent excluded poorest); Whitechapel Workhouse used harsh casual wards, oakum-picking &amp; family separation.</div>
+        <div><b>2. People, Economy &amp; Migration:</b> Irish dockers (Fenian fears); 1880s Eastern European Jewish refugees fleeing pogroms (tailoring sweatshops off Brick Lane, Yiddish press, antisemitic scapegoating); socialist clubs (Berner St, <i>Arbeter Fraint</i>). <b>62 brothels (~1,200 sex workers)</b>, heavy gin/pub culture, protection rackets &amp; rival gangs such as the Bessarabian Tigers.</div>
+        <div><b>3. H Division &amp; Beat Limits:</b> Met Police H Division (Leman Street HQ) fielded <b>575 officers</b> &mdash; barely ~18&ndash;20 constables patrolling all streets per shift. Dim gas lamps &amp; alley maze hindered chases; beat constables were distrusted by locals. On 30 September 1888, Mitre Square fell inside the separate <b>City of London Police</b> border, sparking rivalry.</div>
+        <div><b>4. 1888 Detective Methods &amp; Press:</b> Inspector Abberline ran house-to-house checks, witness interviews &amp; 80,000 handbills, alongside bloodhounds &amp; early post-mortems. Sensational reporting (<i>Star</i>, <i>Illustrated Police News</i>, hoax letters) and George Lusk&rsquo;s <b>Vigilance Committee</b> added chaos; Warren ordered the Goulston Street chalk graffito erased.</div>
       </div>
     </div>
 
@@ -652,7 +600,7 @@ export function renderCrimeWhitechapelMapPage({ meta, pageNo, totalPages }) {
     </div>
 
     <footer class="footer">
-      <span>HistoryStep &middot; Original Schematic Cartography &middot; historystep.co.uk</span>
+      <span>HistoryStep &middot; Original Hub Cartography (London Borough GIS Base) &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -2204,14 +2152,11 @@ export const CRIME_EXTRA_CSS = `
   .bp-tag { font-size: 6.45pt; font-weight: 800; letter-spacing: 0.06em; color: #555; }
 
   /* Feature Spreads (pp. 52–55) */
-  .cp-map-frame { border: 1.1pt solid #111; border-radius: 2mm; overflow: hidden; margin: 1.2mm 0 2.6mm; background: #faf9f6; }
-  .cp-map-frame svg { width: 100%; height: auto; display: block; }
-  .cp-stats-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2.4mm; margin-bottom: 2.8mm; }
-  .cp-stat-card { border: 0.85pt solid #111; border-radius: 1.6mm; padding: 2.4mm 2.6mm; background: #fff; display: flex; flex-direction: column; gap: 0.9mm; }
-  .cp-stat-card b { font-size: 8.7pt; color: #0f243e; }
-  .cp-stat-card span { font-size: 7.15pt; line-height: 1.35; color: #222; }
-  .cp-q1-hooks { border: 0.9pt solid #111; border-radius: 1.8mm; padding: 3mm 3.4mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: center; margin-bottom: 2.6mm; }
-  .cp-hooks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm 3.8mm; font-size: 7.35pt; line-height: 1.38; margin-top: 1.6mm; }
+  .cp-map-frame { border: 1.1pt solid #000000; border-radius: 1.5mm; overflow: hidden; margin: 1.6mm 0 3.2mm; background: #ffffff; }
+  .cp-map-frame img { width: 100%; height: auto; display: block; }
+  .cp-q1-hooks { border: 0.95pt solid #000000; border-radius: 1.8mm; padding: 3.8mm 4.4mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; margin-bottom: 3mm; }
+  .cp-hooks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm 3.8mm; font-size: 8.2pt; line-height: 1.5; margin-top: 2.6mm; flex: 1; }
+  .cp-hooks-grid > div { background: #f9fafb; border: 0.5pt solid #d1d5db; border-radius: 1.4mm; padding: 3.4mm 3.8mm; display: block; align-content: center; }
   .cp-arch-tbl { width: 100%; border-collapse: collapse; font-size: 7.75pt; line-height: 1.42; flex: 1; }
   .cp-arch-tbl th { background: #0f243e; color: #fff; padding: 2.5mm 2.4mm; text-align: left; font-size: 7.2pt; }
   .cp-arch-tbl td { border: 0.6pt solid #999; padding: 3.8mm 2.4mm; vertical-align: middle; }

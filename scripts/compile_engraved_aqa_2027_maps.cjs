@@ -275,7 +275,7 @@ async function buildHastingsPhase1(browser) {
       <!-- Engraved Title Cartouche -->
       ${titleCartouche({
         x: 38, y: 36, w: 500, h: 78,
-        kicker: isQuiz ? 'AQA 2027 · SITE QUIZ MODE' : 'PHASE 1 · SEPT – 13 OCT 1066',
+        kicker: isQuiz ? 'AQA 2027 · SITE QUIZ MODE' : 'PHASE 1 · 25 SEPT – 13 OCT 1066',
         title: 'Two Invasions & Forced March',
         sub: isQuiz ? 'Identify Stops 1, 2 & 3 on the map' : 'Stamford Bridge, Pevensey & race to Senlac',
         mono,
@@ -414,32 +414,39 @@ async function buildHastingsPhase2(browser) {
   }
   const contours = [30, 40, 50, 60, 70, 80, 90, 100].map((lv) => ({ lv, major: lv % 20 === 0, d: contourPath(lv) }));
 
+  // Compute real Telham Hill peak elevation once so profile inset & map label always match
+  const profileWps = [[0.4870, 50.9188], [0.4870, 50.9148], [0.4870, 50.9070], [0.5095, 50.9030]];
+  const profileSegLen = []; let profileTotLen = 0;
+  for (let i = 0; i < profileWps.length - 1; i++) {
+    const a = lonLatToWorldPx(...profileWps[i], Z), b = lonLatToWorldPx(...profileWps[i + 1], Z);
+    const l = Math.hypot(b[0] - a[0], b[1] - a[1]); profileSegLen.push(l); profileTotLen += l;
+  }
+  const profilePts = [];
+  for (let i = 0; i <= 80; i++) {
+    const dt = (i / 80) * profileTotLen; let acc = 0, si = 0;
+    while (si < profileSegLen.length - 1 && acc + profileSegLen[si] < dt) { acc += profileSegLen[si]; si++; }
+    const lt = profileSegLen[si] > 0 ? Math.max(0, Math.min(1, (dt - acc) / profileSegLen[si])) : 0;
+    const lo = profileWps[si][0] + (profileWps[si + 1][0] - profileWps[si][0]) * lt;
+    const la = profileWps[si][1] + (profileWps[si + 1][1] - profileWps[si][1]) * lt;
+    const [wx, wy] = lonLatToWorldPx(lo, la, Z);
+    profilePts.push({ t: i / 80, e: sampleCrop(wx - mosaic.originWx - cx0, wy - mosaic.originWy - cy0) });
+  }
+  const profileSenlacPeak = profilePts.slice(8, 28).reduce((b, p) => (p.e > b.e ? p : b), profilePts[16]);
+  const profileValleyLow = profilePts.slice(30, 56).reduce((b, p) => (p.e < b.e ? p : b), profilePts[42]);
+  const profileTelhamPeak = profilePts.slice(68).reduce((b, p) => (p.e > b.e ? p : b), profilePts[76]);
+  const telhamFt = Math.round(profileTelhamPeak.e * 3.28084);
+
   // Elevation profile inset (real N -> S -> Telham DEM sample!)
   function profileInset(mono) {
-    const wps = [[0.4870, 50.9188], [0.4870, 50.9148], [0.4870, 50.9070], [0.5095, 50.9030]];
-    const sl = []; let tot = 0;
-    for (let i = 0; i < wps.length - 1; i++) {
-      const a = lonLatToWorldPx(...wps[i], Z), b = lonLatToWorldPx(...wps[i + 1], Z);
-      const l = Math.hypot(b[0] - a[0], b[1] - a[1]); sl.push(l); tot += l;
-    }
-    const pts = [];
-    for (let i = 0; i <= 80; i++) {
-      const dt = (i / 80) * tot; let acc = 0, si = 0;
-      while (si < sl.length - 1 && acc + sl[si] < dt) { acc += sl[si]; si++; }
-      const lt = sl[si] > 0 ? Math.max(0, Math.min(1, (dt - acc) / sl[si])) : 0;
-      const lo = wps[si][0] + (wps[si + 1][0] - wps[si][0]) * lt;
-      const la = wps[si][1] + (wps[si + 1][1] - wps[si][1]) * lt;
-      const [wx, wy] = lonLatToWorldPx(lo, la, Z);
-      pts.push({ t: i / 80, e: sampleCrop(wx - mosaic.originWx - cx0, wy - mosaic.originWy - cy0) });
-    }
+    const pts = profilePts;
     const ix = 936, iy = 34, iw = 432, ih = 198;
     const px0 = ix + 52, py0 = iy + 40, pw = iw - 70, ph = ih - 80;
     const toXY = (t, e) => [px0 + t * pw, py0 + ph - ((e - 28) / 100) * ph];
     const lineD = `M ${pts.map((p) => { const [x, y] = toXY(p.t, p.e); return `${x.toFixed(1)},${y.toFixed(1)}`; }).join(' L ')}`;
     const areaD = `${lineD} L ${px0 + pw},${py0 + ph} L ${px0},${py0 + ph} Z`;
-    const sp = pts.slice(8, 28).reduce((b, p) => (p.e > b.e ? p : b), pts[16]);
-    const vl = pts.slice(30, 56).reduce((b, p) => (p.e < b.e ? p : b), pts[42]);
-    const tp = pts.slice(68).reduce((b, p) => (p.e > b.e ? p : b), pts[76]);
+    const sp = profileSenlacPeak;
+    const vl = profileValleyLow;
+    const tp = profileTelhamPeak;
     const [sx, sy] = toXY(sp.t, sp.e), [vx, vy] = toXY(vl.t, vl.e), [tx, ty] = toXY(tp.t, tp.e);
     const ink = mono ? '#111' : '#262018';
     const bCol = mono ? '#111' : '#1e3a8a';
@@ -457,7 +464,7 @@ async function buildHastingsPhase2(browser) {
         <circle cx="${vx.toFixed(1)}" cy="${vy.toFixed(1)}" r="3.5" fill="${rCol}" stroke="#fff" stroke-width="1"/>
         <text x="${vx.toFixed(1)}" y="${(vy + 16).toFixed(1)}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:11.8px;font-weight:800;fill:${rCol};">Valley ${Math.round(vl.e * 3.28084)}ft</text>
         <polygon points="${tx.toFixed(1)},${(ty - 7).toFixed(1)} ${(tx - 5).toFixed(1)},${ty.toFixed(1)} ${(tx + 5).toFixed(1)},${ty.toFixed(1)}" fill="${rCol}"/>
-        <text x="${(tx - 6).toFixed(1)}" y="${(ty - 10).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:${rCol};">Telham ${Math.round(tp.e * 3.28084)}ft</text>
+        <text x="${(tx - 6).toFixed(1)}" y="${(ty - 10).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:12px;font-weight:800;fill:${rCol};">Telham ${telhamFt}ft</text>
         <text x="${ix + iw / 2}" y="${iy + ih - 9}" text-anchor="middle" style="font-family:Georgia,serif;font-size:11.5px;font-style:italic;fill:#52525b;">Real East Sussex DEM · 1:1 horiz. · ×6 vert.</text>
       </g>`;
   }
@@ -523,12 +530,13 @@ async function buildHastingsPhase2(browser) {
       ${isQuiz ? '' : `
         <text x="${(PAD_L + 30).toFixed(1)}" y="${(PAD_T + 148).toFixed(1)}" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;font-style:italic;fill:${mono ? '#222' : '#3a4f2f'};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Anderida Weald (Woodland)</text>
         <text x="${(calX - 18).toFixed(1)}" y="${(calY + 28).toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:16.5px;font-weight:700;fill:${ink};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Caldbec Hill (Dawn Muster)</text>
-        <text x="${abbX.toFixed(1)}" y="${(abbY - 34).toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:18px;font-weight:700;fill:${saxCol};paint-order:stroke fill;stroke:${halo};stroke-width:5.5px;">Housecarl Shieldwall · Senlac Ridge</text>
+        <rect x="${(abbX - 156).toFixed(1)}" y="${(abbY - 56).toFixed(1)}" width="312" height="25" rx="3" fill="${mono ? '#ffffff' : '#f4eedf'}" opacity="0.92" stroke="${mono ? '#d4d4d8' : '#d6c8ac'}" stroke-width="0.8"/>
+        <text x="${abbX.toFixed(1)}" y="${(abbY - 38).toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:17.5px;font-weight:700;fill:${saxCol};">Housecarl Shieldwall · Senlac Ridge</text>
         <text x="${(malX - 18).toFixed(1)}" y="${(malY + 4).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${watCol};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Marshy Stream</text>
         <text x="${(brX - 4).toFixed(1)}" y="${(brY + 34).toFixed(1)}" text-anchor="end" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Bretons</text>
         <text x="${(noX).toFixed(1)}" y="${(noY + 36).toFixed(1)}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:15px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Normans (William)</text>
         <text x="${(ffX + 26).toFixed(1)}" y="${(ffY + 34).toFixed(1)}" text-anchor="start" style="font-family:'Inter',Arial,sans-serif;font-size:14.5px;font-weight:800;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Franco-Flemings</text>
-        <text x="${(telX - 8).toFixed(1)}" y="${(telY + 34).toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:17px;font-weight:700;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Telham Hill (339 ft)</text>
+        <text x="${(telX - 8).toFixed(1)}" y="${(telY + 34).toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:17px;font-weight:700;fill:${norStr};paint-order:stroke fill;stroke:${halo};stroke-width:5px;">Telham Hill (${telhamFt} ft)</text>
         <text x="${(telX - 8).toFixed(1)}" y="${(telY + 53).toFixed(1)}" text-anchor="middle" style="font-family:'Inter',Arial,sans-serif;font-size:13px;font-weight:700;fill:#27272a;paint-order:stroke fill;stroke:${halo};stroke-width:4.5px;">Dawn march from Hastings</text>
         ${pinBadge(abbX, abbY, '1', saxCol, 12.5)}
         ${pinBadge(malX, malY - 2, '2', watCol, 12.5)}
@@ -622,19 +630,26 @@ async function buildHastingsPhase3(browser) {
         <text x="${ix + iw / 2}" y="${iy + 210}" text-anchor="middle" style="font-family:Georgia,serif;font-size:12.2px;font-style:italic;fill:#3f3f46;">Combined arms broke the wall; Harold fell late afternoon.</text>
       </g>`;
 
+    const marchChev = (p1, p2) => {
+      const mx = (p1[0] + p2[0]) / 2, my = (p1[1] + p2[1]) / 2;
+      const ang = Math.atan2(p2[1] - p1[1], p2[0] - p1[0]) * 180 / Math.PI;
+      return `<g transform="translate(${mx.toFixed(1)},${my.toFixed(1)}) rotate(${ang.toFixed(1)})"><polygon points="8,0 -6,-6 -3,0 -6,6" fill="${norCol}" stroke="#ffffff" stroke-width="1.4"/></g>`;
+    };
     const body = `
       ${renderRegionalGraticule({ proj, lons: [-2, -1, 0, 1], lats: [51, 52], mono })}
       <path d="${winD}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
       <path d="${winD}" fill="none" stroke="${winCol}" stroke-width="3.2" stroke-dasharray="8,5" stroke-linecap="round"/>
       <path d="${marchD}" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/>
       <path d="${marchD}" fill="none" stroke="${norCol}" stroke-width="4.2" stroke-linecap="round"/>
+      ${marchChev(pt(-0.58, 51.24), pt(-1.12, 51.60))}
+      ${marchChev(pt(-0.90, 51.72), pt(-0.56, 51.76))}
 
       <text x="${chX.toFixed(1)}" y="${chY.toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:18px;font-style:italic;letter-spacing:2.4px;fill:${mono ? '#3f3f46' : '#2a5875'};">English Channel</text>
 
       ${isQuiz ? '' : `
         ${cityMark(doX, doY, 'Dover (Fort)', { dx: 12, dy: 5, anchor: 'start', color: norCol, halo })}
         ${cityMark(caX, caY, 'Canterbury', { dx: 12, dy: -10, anchor: 'start', color: '#111', halo })}
-        ${cityMark(soX, soY, 'Southwark', { dx: 16, dy: 24, anchor: 'start', color: norCol, halo, sub: 'burned', subDy: 16 })}
+        ${cityMark(soX, soY, 'Southwark', { dx: -18, dy: 2, anchor: 'end', color: norCol, halo, sub: 'burned', subDy: 15 })}
         ${cityMark(waX, waY, 'Wallingford', { dx: -14, dy: 4, anchor: 'end', color: norCol, halo, sub: 'Thames crossing', subDy: 17 })}
         ${cityMark(wiX, wiY, 'Winchester', { dx: -14, dy: 6, anchor: 'end', color: winCol, halo, sub: 'royal treasury', subDy: 17 })}
         ${cityMark(beX, beY, 'Berkhamsted', { dx: 16, dy: -10, anchor: 'start', color: winCol, halo, sub: 'surrender', subDy: 17 })}
@@ -743,8 +758,8 @@ async function buildArmadaPhase1(browser) {
         ${cityMark(coX, coY, 'Corunna', { dx: 12, dy: 6, anchor: 'start', color: spCol, halo, sub: '22 Jul · ~130 ships', subDy: 17 })}
         ${cityMark(liX, liY, 'Lizard Pt', { dx: -16, dy: -6, anchor: 'end', color: spCol, halo, sub: '29 Jul sighted', subDy: 17 })}
         ${cityMark(plX, plY, 'Plymouth', { dx: -18, dy: -26, anchor: 'end', color: enCol, halo, sub: '30 Jul breakout', subDy: 16 })}
-        ${cityMark(poX, poY, 'Portland Bill', { dx: -4, dy: -28, anchor: 'middle', color: enCol, halo, sub: '2 Aug', subDy: 16 })}
-        ${cityMark(iwX, iwY, 'Isle of Wight', { dx: 20, dy: -16, anchor: 'start', color: enCol, halo, sub: '3–4 Aug repulse', subDy: 17 })}
+        ${cityMark(poX, poY, 'Portland Bill', { dx: -16, dy: -36, anchor: 'middle', color: enCol, halo, sub: '2 Aug', subDy: 16 })}
+        ${cityMark(iwX, iwY, 'Isle of Wight', { dx: 16, dy: -32, anchor: 'start', color: enCol, halo, sub: '3–4 Aug repulse', subDy: 16 })}
         ${pinBadge(plX, plY + 4, '1', enCol, 12.5)}
         ${pinBadge(crX, crY + 4, '2', spCol, 12.5)}
         ${pinBadge(iwX, iwY + 4, '3', enCol, 12.5)}
@@ -845,9 +860,9 @@ async function buildArmadaPhase2(browser) {
 
       ${isQuiz ? '' : `
         ${cityMark(doX, doY, 'Dover', { dx: -14, dy: -6, anchor: 'end', color: enCol, halo })}
-        ${cityMark(calX, calY, 'Calais Roads', { dx: -16, dy: 28, anchor: 'end', color: spCol, halo, sub: '8 fireships · 7–8 Aug', subDy: 18 })}
+        ${cityMark(calX, calY, 'Calais Roads', { dx: -26, dy: 30, anchor: 'end', color: spCol, halo, sub: '8 fireships · 7–8 Aug', subDy: 18 })}
         ${cityMark(grX, grY, 'Gravelines', { dx: 12, dy: 26, anchor: 'start', color: enCol, halo, sub: '8 Aug broadsides', subDy: 17 })}
-        ${cityMark(duX, duY, 'Dunkirk', { dx: 14, dy: 4, anchor: 'start', color: duCol, halo, sub: 'Parma trapped (~17k–20k)', subDy: 17 })}
+        ${cityMark(duX, duY, 'Dunkirk', { dx: 14, dy: 4, anchor: 'start', color: duCol, halo, sub: 'Parma trapped (~17,000)', subDy: 17 })}
         ${cityMark(niX, niY, 'Nieuport', { dx: 12, dy: 6, anchor: 'start', color: duCol, halo, sub: 'Sea Beggars blockade', subDy: 17 })}
         ${pinBadge(calX, calY - 6, '1', mono ? '#000' : '#ea580c', 12.5)}
         ${pinBadge(pt(2.52, 51.18)[0], pt(2.52, 51.18)[1], '2', duCol, 12.5)}
@@ -914,7 +929,7 @@ async function buildArmadaPhase3(browser) {
       return `<g transform="translate(${wx.toFixed(1)},${wy.toFixed(1)})"><circle r="6.8" fill="#fff" stroke="${wrCol}" stroke-width="1.4"/><line x1="-4" y1="-4" x2="4" y2="4" stroke="${wrCol}" stroke-width="2.2"/><line x1="4" y1="-4" x2="-4" y2="4" stroke="${wrCol}" stroke-width="2.2"/></g>`;
     }).join('');
     const [grX, grY] = pt(2.13, 51.00), [tiX, tiY] = pt(0.37, 51.46), [saX, saY] = pt(-3.80, 43.46);
-    const [irX, irY] = pt(-9.55, 54.05), [scX, scY] = pt(-4.2, 56.8), [enX, enY] = pt(-1.6, 52.7);
+    const [irX, irY] = pt(-9.55, 54.05), [scX, scY] = pt(-3.8, 57.0), [enX, enY] = pt(-1.6, 52.7);
     const [nsX, nsY] = pt(3.2, 55.6), [atX, atY] = pt(-10.5, 48.2);
 
     const body = `
@@ -932,7 +947,7 @@ async function buildArmadaPhase3(browser) {
       <text x="${pt(-8.0, 53.3)[0].toFixed(1)}" y="${pt(-8.0, 53.3)[1].toFixed(1)}" text-anchor="middle" style="font-family:Georgia,serif;font-size:14.5px;font-weight:700;letter-spacing:1.2px;fill:#222;paint-order:stroke fill;stroke:${halo};stroke-width:4px;">IRELAND</text>
       ${isQuiz ? '' : `
         ${cityMark(grX, grY, 'Gravelines', { dx: 14, dy: 4, anchor: 'start', color: spCol, halo, sub: '8 Aug broadsides', subDy: 17 })}
-        ${cityMark(tiX, tiY, 'Tilbury Fort', { dx: -20, dy: -16, anchor: 'end', color: enCol, halo, sub: '9 Aug OS / 19 Aug NS', subDy: 17 })}
+        ${cityMark(tiX, tiY, 'Tilbury Fort', { dx: -26, dy: -22, anchor: 'end', color: enCol, halo, sub: '9 Aug OS / 19 Aug NS', subDy: 17 })}
         ${cityMark(saX, saY, 'Santander', { dx: 14, dy: 6, anchor: 'start', color: spCol, halo, sub: '~67 of 130 return', subDy: 17 })}
         ${cityMark(irX, irY, '25+ Shipwrecks', { dx: -18, dy: 6, anchor: 'end', color: wrCol, halo, sub: 'Scotland & Ireland gales', subDy: 17 })}
         <text x="${pt(2.3, 54.2)[0].toFixed(1)}" y="${pt(2.3, 54.2)[1].toFixed(1)}" style="font-family:'Inter',Arial,sans-serif;font-size:13.8px;font-weight:800;fill:${mono ? '#111' : '#0369a1'};paint-order:stroke fill;stroke:${seaHalo};stroke-width:4px;">“Protestant Wind” ↗</text>

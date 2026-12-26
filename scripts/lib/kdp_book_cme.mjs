@@ -22,6 +22,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import puppeteer from 'puppeteer';
 import { createRequire } from 'node:module';
 import { selectCuratedKdpQuizSections, CME_QUIZ_CURATION } from './kdp_quiz_curation.mjs';
 
@@ -436,39 +437,108 @@ export async function prepareCmeAtlasImages(rootDir) {
     .card-body { font-size: 12px !important; }
     .sans.halo { paint-order: stroke fill !important; stroke: #ffffff !important; stroke-width: 3.8px !important; stroke-linejoin: round !important; }
   `;
-  const out = {};
-  for (const sp of specs) {
-    let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
-    svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
-    // Trim top dark 68px header slab so the portrait map prints ~8% larger with zero wasted ink block
-    if (/viewBox="0 0 860 980"/.test(svg)) {
-      svg = svg.replace(/viewBox="0 0 860 980"/, 'viewBox="0 68 860 912"').replace(/height="980"/, 'height="912"');
-    } else if (/viewBox="0 0 860 960"/.test(svg)) {
-      svg = svg.replace(/viewBox="0 0 860 960"/, 'viewBox="0 68 860 892"').replace(/height="960"/, 'height="892"');
-    }
-    if (sp.replacePattern) {
-      svg = svg.replace(sp.replacePattern.re, sp.replacePattern.value);
-    }
-    if (sp.defs) {
-      if (/<defs>/i.test(svg)) {
-        svg = svg.replace(/<defs>/i, `<defs>${sp.defs}`);
-      } else {
-        svg = svg.replace(/<svg([^>]*)>/i, `<svg$1><defs>${sp.defs}</defs>`);
+  const compactScale1967 = `
+    <g id="atlas-north-scale">
+      <rect x="632" y="886" width="212" height="52" rx="6" fill="#ffffff" fill-opacity="0.96" stroke="#334155" stroke-width="1.3" />
+      <g transform="translate(656, 913)">
+        <polygon points="0,-13 5.5,6 0,2.5" fill="#0f172a" />
+        <polygon points="0,-13 -5.5,6 0,2.5" fill="#94a3b8" stroke="#0f172a" stroke-width="0.6" />
+        <text x="0" y="16" text-anchor="middle" class="sans" font-size="9.5" font-weight="800" fill="#0f172a">N</text>
+      </g>
+      <line x1="674" y1="895" x2="674" y2="929" stroke="#cbd5e1" stroke-width="1" />
+      <g transform="translate(690, 915)">
+        <rect x="0" y="0" width="65.4" height="5.5" fill="#0f172a" stroke="#0f172a" stroke-width="0.8"/>
+        <rect x="65.4" y="0" width="65.4" height="5.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.8"/>
+        <line x1="0" y1="-2" x2="0" y2="7.5" stroke="#0f172a" stroke-width="1.1"/>
+        <line x1="65.4" y1="-2" x2="65.4" y2="7.5" stroke="#0f172a" stroke-width="1.1"/>
+        <line x1="130.9" y1="-2" x2="130.9" y2="7.5" stroke="#0f172a" stroke-width="1.1"/>
+        <text x="0" y="-6" text-anchor="middle" class="sans" font-size="9.2" font-weight="700" fill="#1e293b">0</text>
+        <text x="65.4" y="-6" text-anchor="middle" class="sans" font-size="9.2" font-weight="700" fill="#1e293b">50</text>
+        <text x="130.9" y="-6" text-anchor="middle" class="sans" font-size="9.2" font-weight="700" fill="#0f172a">100 km</text>
+      </g>
+    </g>`;
+
+  // Balanced <g id="..."> remover so nested <g> elements never leave orphan tags
+  function replaceSvgGroupById(src, targetId, replacement = '') {
+    const startRe = new RegExp(`<g\\s+id="${targetId}"[^>]*>`, 'i');
+    const m = src.match(startRe);
+    if (!m) return src;
+    const startIdx = m.index;
+    let depth = 0;
+    const tagRe = /<\/?g(?:\s[^>]*)?>/gi;
+    tagRe.lastIndex = startIdx;
+    let tm;
+    while ((tm = tagRe.exec(src)) !== null) {
+      if (tm[0].startsWith('</')) {
+        depth--;
+        if (depth === 0) {
+          return src.slice(0, startIdx) + replacement + src.slice(tm.index + tm[0].length);
+        }
+      } else if (!tm[0].endsWith('/>')) {
+        depth++;
       }
     }
-    svg = svg.replace(/<\/defs>/i, `</defs><style>${cmePrintBoostCss}</style>`);
-    for (const [from, to, mode = 'both'] of sp.swaps) {
-      const attr = mode === 'fill' ? 'fill' : mode === 'stroke' ? 'stroke' : '(?:fill|stroke)';
-      const re = new RegExp(`(${attr})="${from}"`, 'gi');
-      svg = svg.replace(re, `$1="${to}"`);
+    return src;
+  }
+
+  const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox'] });
+  const out = {};
+  try {
+    for (const sp of specs) {
+      let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
+      svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
+      let renderW = 860;
+      let renderH = 828;
+      if (sp.key === 'map1967') {
+        // Replace full 1967 legend card with compact Scale Bar + North Arrow matching Maps 1, 2 & 4
+        svg = replaceSvgGroupById(svg, 'gcse-legend-1967', compactScale1967);
+        svg = svg.replace(/viewBox="0 0 860 960"/, 'viewBox="0 68 860 892"').replace(/height="960"/, 'height="892"');
+        svg = svg.replace(/<rect x="0\.75" y="0\.75" width="858\.5" height="958\.5"[^>]*\/>/, '<rect x="0.75" y="68.75" width="858.5" height="890.5" fill="none" stroke="#111827" stroke-width="1.5"/>');
+        renderH = 892;
+      } else {
+        // Strip duplicate bottom legend strip & top-left floating stats card on Maps 1, 2 & 4
+        svg = replaceSvgGroupById(svg, 'atlas-legend', '');
+        for (const cid of ['land-split-card', 'armistice-outcome-card', 'oslo-breakdown-card']) {
+          svg = replaceSvgGroupById(svg, cid, '');
+        }
+        svg = svg.replace(/viewBox="0 0 860 980"/, 'viewBox="0 68 860 828"').replace(/height="980"/, 'height="828"');
+        renderH = 828;
+      }
+      // Strip top header bar inside the SVG (HTML .cme-map-row-meta holds the title)
+      svg = replaceSvgGroupById(svg, 'atlas-header', '');
+      if (sp.replacePattern) {
+        svg = svg.replace(sp.replacePattern.re, sp.replacePattern.value);
+      }
+      if (sp.defs) {
+        if (/<defs>/i.test(svg)) {
+          svg = svg.replace(/<defs>/i, `<defs>${sp.defs}`);
+        } else {
+          svg = svg.replace(/<svg([^>]*)>/i, `<svg$1><defs>${sp.defs}</defs>`);
+        }
+      }
+      svg = svg.replace(/<\/defs>/i, `</defs><style>${cmePrintBoostCss}</style>`);
+      for (const [from, to, mode = 'both'] of sp.swaps) {
+        const attr = mode === 'fill' ? 'fill' : mode === 'stroke' ? 'stroke' : '(?:fill|stroke)';
+        const re = new RegExp(`(${attr})="${from}"`, 'gi');
+        svg = svg.replace(re, `$1="${to}"`);
+      }
+      svg = svg.replace(/fill-opacity="0\.(?:88|85|82|78|72)"/g, 'fill-opacity="1"');
+
+      // Render via headless Chromium to preserve CSS paint-order: stroke fill halos cleanly
+      const page = await browser.newPage();
+      await page.setViewport({ width: renderW, height: renderH, deviceScaleFactor: 2 });
+      await page.setContent(`<!doctype html><html><body style="margin:0;padding:0;background:#fff;overflow:hidden;">${svg}</body></html>`, { waitUntil: 'load' });
+      const rawPng = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: renderW, height: renderH } });
+      await page.close();
+      const buf = await sharp(rawPng)
+        .resize({ width: 1200, fit: 'inside' })
+        .grayscale()
+        .png({ compressionLevel: 9 })
+        .toBuffer();
+      out[sp.key] = `data:image/png;base64,${buf.toString('base64')}`;
     }
-    svg = svg.replace(/fill-opacity="0\.(?:88|85|82|78|72)"/g, 'fill-opacity="1"');
-    const buf = await sharp(Buffer.from(svg))
-      .resize({ width: 1200, fit: 'inside' })
-      .grayscale()
-      .png({ compressionLevel: 9 })
-      .toBuffer();
-    out[sp.key] = `data:image/png;base64,${buf.toString('base64')}`;
+  } finally {
+    await browser.close();
   }
   return out;
 }
@@ -2740,8 +2810,8 @@ export const CME_EXTRA_CSS = `
     .cme-rm-key > div { display: flex; align-items: center; gap: 1.6mm; }
     .cme-rm-key i { display: inline-block; width: 4.5mm; height: 2.9mm; border: 0.65pt solid #111827; flex-shrink: 0; border-radius: 0.3mm; }
     .cme-rm-key i.sw-light { background: #e5e7eb; }
-    .cme-rm-key i.sw-hatch { background: repeating-linear-gradient(45deg, #ffffff 0, #ffffff 1.2mm, #111827 1.2mm, #111827 1.75mm); }
-    .cme-rm-key i.sw-hatch2 { background: repeating-linear-gradient(-45deg, #ffffff 0, #ffffff 1.15mm, #374151 1.15mm, #374151 1.65mm); }
+    .cme-rm-key i.sw-hatch { background: repeating-linear-gradient(-45deg, #ffffff 0, #ffffff 0.85mm, #111827 0.85mm, #111827 1.3mm); }
+    .cme-rm-key i.sw-hatch2 { background: repeating-linear-gradient(45deg, #ffffff 0, #ffffff 0.85mm, #374151 0.85mm, #374151 1.25mm); }
     .cme-rm-key i.sw-dark { background: #374151; }
     .cme-rm-key i.sw-line { border: none; border-top: 1.4pt dashed #111827; height: 0; border-radius: 0; }
     .cme-rm-exam {
