@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "l6_restoration_plague_fire_1689_sE": {
+      "hash": "c8d050e0b9f991ca",
+      "bytes": 73389,
+      "voiceKey": "female_historian",
+      "badge": "The Battle of the Boyne (July 1690)",
+      "updatedAt": "2026-12-26T21:37:20.223Z"
+    },
+    "l5_cromwell_ireland_and_republic_sE": {
+      "hash": "c1fc619b7fb80058",
+      "bytes": 141837,
+      "voiceKey": "male_historian",
+      "badge": "Two Summarised Verdicts on Olive…",
+      "updatedAt": "2026-12-26T21:37:24.948Z"
+    },
+    "l6_restoration_plague_fire_1689_sB": {
+      "hash": "8a617660f2959442",
+      "bytes": 84429,
+      "voiceKey": "male_historian",
+      "badge": "Samuel Pepys Watches the Great F…",
+      "updatedAt": "2026-12-26T21:37:25.306Z"
+    },
+    "l6_restoration_plague_fire_1689_sD": {
+      "hash": "f0af951bd3660fee",
+      "bytes": 103821,
+      "voiceKey": "male_historian",
+      "badge": "The Bill of Rights",
+      "updatedAt": "2026-12-26T21:37:25.686Z"
+    },
+    "l3_world_turned_upside_down_sE": {
+      "hash": "992976b1de245b2b",
+      "bytes": 94605,
+      "voiceKey": "female_historian",
+      "badge": "Gerrard Winstanley",
+      "updatedAt": "2026-12-26T21:37:26.183Z"
+    },
+    "l4_witchcraft_craze_1645_1647_sC": {
+      "hash": "f19786076fd51818",
+      "bytes": 128397,
+      "voiceKey": "female_historian",
+      "badge": "Matthew Hopkins (1647)",
+      "updatedAt": "2026-12-26T21:37:27.141Z"
+    },
+    "l4_witchcraft_craze_1645_1647_sE": {
+      "hash": "e88febeddf998408",
+      "bytes": 90573,
+      "voiceKey": "female_historian",
+      "badge": "Ralph Gardiner on Newcastle’s Wi…",
+      "updatedAt": "2026-12-26T21:37:27.539Z"
+    },
+    "l6_restoration_plague_fire_1689_sA": {
+      "hash": "825f56b09d849c07",
+      "bytes": 94605,
+      "voiceKey": "female_historian",
+      "badge": "London Bill of Mortality",
+      "updatedAt": "2026-12-26T21:37:28.610Z"
+    },
+    "l6_restoration_plague_fire_1689_sC": {
+      "hash": "c8c4418f615f5ae3",
+      "bytes": 67437,
+      "voiceKey": "female_historian",
+      "badge": "The Trial of the Seven Bishops (…",
+      "updatedAt": "2026-12-26T21:37:28.945Z"
+    },
+    "l3_world_turned_upside_down_sD": {
+      "hash": "ac9c9aa3dcc8e6f5",
+      "bytes": 66381,
+      "voiceKey": "male_historian",
+      "badge": "Death Warrant of King Charles I…",
+      "updatedAt": "2026-12-26T21:37:29.758Z"
+    },
+    "l4_witchcraft_craze_1645_1647_sA": {
+      "hash": "541cdb9e85ad8627",
+      "bytes": 58797,
+      "voiceKey": "male_historian",
+      "badge": "James VI & I",
+      "updatedAt": "2026-12-26T21:37:30.004Z"
+    },
+    "l4_witchcraft_craze_1645_1647_sB": {
+      "hash": "278e2ac0487c6084",
+      "bytes": 80205,
+      "voiceKey": "male_historian",
+      "badge": "Examination of Elizabeth Clarke…",
+      "updatedAt": "2026-12-26T21:37:30.315Z"
+    },
+    "l4_witchcraft_craze_1645_1647_sD": {
+      "hash": "d7960bf2905e7754",
+      "bytes": 71277,
+      "voiceKey": "male_historian",
+      "badge": "Rev. John Gaule (1646)",
+      "updatedAt": "2026-12-26T21:37:30.712Z"
+    },
+    "l5_cromwell_ireland_and_republic_sA": {
+      "hash": "6d517cb74e04aa1d",
+      "bytes": 60237,
+      "voiceKey": "male_historian",
+      "badge": "Oliver Cromwell on Drogheda",
+      "updatedAt": "2026-12-26T21:37:31.181Z"
+    },
+    "l5_cromwell_ireland_and_republic_sB": {
+      "hash": "9bc19de2eb946f33",
+      "bytes": 90477,
+      "voiceKey": "male_historian",
+      "badge": "Summary of the 1652 Act for the…",
+      "updatedAt": "2026-12-26T21:37:31.603Z"
+    },
+    "l5_cromwell_ireland_and_republic_sC": {
+      "hash": "ede4f023c33178bb",
+      "bytes": 93933,
+      "voiceKey": "male_historian",
+      "badge": "Frontispiece of Thomas Hobbes’s…",
+      "updatedAt": "2026-12-26T21:37:31.978Z"
+    },
+    "l5_cromwell_ireland_and_republic_sD": {
+      "hash": "9cd2bacc8e380cfa",
+      "bytes": 87021,
+      "voiceKey": "male_historian",
+      "badge": "Jewish Resettlement Petition",
+      "updatedAt": "2026-12-26T21:37:32.529Z"
+    },
+    "l1_james_vi_gunpowder_plot_sE": {
+      "hash": "f36efc2e8b70f5c0",
+      "bytes": 96909,
+      "voiceKey": "female_historian",
+      "badge": "Summary of the 1609 Ulster Plant…",
+      "updatedAt": "2026-12-26T21:37:34.859Z"
+    },
+    "l2_wars_of_three_kingdoms_sC": {
+      "hash": "c7c3b993f0bdb179",
+      "bytes": 80589,
+      "voiceKey": "female_historian",
+      "badge": "The National Covenant",
+      "updatedAt": "2026-12-26T21:37:35.320Z"
+    },
+    "l2_wars_of_three_kingdoms_sE": {
+      "hash": "ec19605a8774f0ce",
+      "bytes": 67437,
+      "voiceKey": "female_historian",
+      "badge": "The Grand Remonstrance",
+      "updatedAt": "2026-12-26T21:37:35.617Z"
+    },
+    "l3_world_turned_upside_down_sA": {
+      "hash": "6d0ef9d2ef44421c",
+      "bytes": 69069,
+      "voiceKey": "female_historian",
+      "badge": "An Agreement of the People (1647)",
+      "updatedAt": "2026-12-26T21:37:36.212Z"
+    },
+    "l3_world_turned_upside_down_sC": {
+      "hash": "5c5cedd52f2c2b7f",
+      "bytes": 75981,
+      "voiceKey": "female_historian",
+      "badge": "The Leveller Women’s Petition (M…",
+      "updatedAt": "2026-12-26T21:37:36.456Z"
+    },
+    "l1_james_vi_gunpowder_plot_sA": {
+      "hash": "6b3db50b3255c7f4",
+      "bytes": 112269,
+      "voiceKey": "male_historian",
+      "badge": "The Monteagle Letter",
+      "updatedAt": "2026-12-26T21:37:37.353Z"
+    },
+    "l1_james_vi_gunpowder_plot_sB": {
+      "hash": "e4d263a7475db593",
+      "bytes": 91437,
+      "voiceKey": "male_historian",
+      "badge": "Guy Fawkes’s Signature Before an…",
+      "updatedAt": "2026-12-26T21:37:37.661Z"
+    },
+    "l1_james_vi_gunpowder_plot_sC": {
+      "hash": "2e67a50f21f4aa2a",
+      "bytes": 57357,
+      "voiceKey": "male_historian",
+      "badge": "King James I Addresses Parliamen…",
+      "updatedAt": "2026-12-26T21:37:37.978Z"
+    },
+    "l1_james_vi_gunpowder_plot_sD": {
+      "hash": "a0827bfcdc052d9e",
+      "bytes": 85965,
+      "voiceKey": "male_historian",
+      "badge": "The Commons Protestation",
+      "updatedAt": "2026-12-26T21:37:38.264Z"
+    },
+    "l2_wars_of_three_kingdoms_sA": {
+      "hash": "e249cc48aa2d87ac",
+      "bytes": 78285,
+      "voiceKey": "male_historian",
+      "badge": "Charles I in Three Positions by…",
+      "updatedAt": "2026-12-26T21:37:38.529Z"
+    },
+    "l2_wars_of_three_kingdoms_sB": {
+      "hash": "8260a8d3e4d79703",
+      "bytes": 65517,
+      "voiceKey": "male_historian",
+      "badge": "John Hampden (1637)",
+      "updatedAt": "2026-12-26T21:37:38.809Z"
+    },
+    "l2_wars_of_three_kingdoms_sD": {
+      "hash": "c7016299c384b0ac",
+      "bytes": 80109,
+      "voiceKey": "male_historian",
+      "badge": "Grievances of the Ulster Rebelli…",
+      "updatedAt": "2026-12-26T21:37:39.211Z"
+    },
+    "l3_world_turned_upside_down_sB": {
+      "hash": "f16edbc404299c05",
+      "bytes": 75117,
+      "voiceKey": "male_historian",
+      "badge": "Colonel Thomas Rainsborough at P…",
+      "updatedAt": "2026-12-26T21:37:39.535Z"
+    }
+  }
+}

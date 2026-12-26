@@ -1,0 +1,364 @@
+{
+  "l1_james_vi_gunpowder_plot_sA": {
+    "dur": 27.97,
+    "sentences": [
+      [
+        0.08,
+        6.38
+      ],
+      [
+        7.22,
+        14.24
+      ],
+      [
+        15.15,
+        27.67
+      ]
+    ]
+  },
+  "l1_james_vi_gunpowder_plot_sB": {
+    "dur": 22.75,
+    "sentences": [
+      [
+        0.08,
+        6.72
+      ],
+      [
+        7.69,
+        22.39
+      ]
+    ]
+  },
+  "l1_james_vi_gunpowder_plot_sC": {
+    "dur": 14.24,
+    "sentences": [
+      [
+        0.08,
+        13.94
+      ]
+    ]
+  },
+  "l1_james_vi_gunpowder_plot_sD": {
+    "dur": 21.39,
+    "sentences": [
+      [
+        0.08,
+        11.7
+      ],
+      [
+        12.61,
+        18.63
+      ],
+      [
+        19.03,
+        21.05
+      ]
+    ]
+  },
+  "l1_james_vi_gunpowder_plot_sE": {
+    "dur": 24.13,
+    "sentences": [
+      [
+        0.08,
+        10.58
+      ],
+      [
+        11.18,
+        23.76
+      ]
+    ]
+  },
+  "l2_wars_of_three_kingdoms_sA": {
+    "dur": 19.47,
+    "sentences": [
+      [
+        0.08,
+        19.13
+      ]
+    ]
+  },
+  "l2_wars_of_three_kingdoms_sB": {
+    "dur": 16.27,
+    "sentences": [
+      [
+        0.08,
+        15.88
+      ]
+    ]
+  },
+  "l2_wars_of_three_kingdoms_sC": {
+    "dur": 20.06,
+    "sentences": [
+      [
+        0.35,
+        19.71
+      ]
+    ]
+  },
+  "l2_wars_of_three_kingdoms_sD": {
+    "dur": 19.94,
+    "sentences": [
+      [
+        0.08,
+        19.61
+      ]
+    ]
+  },
+  "l2_wars_of_three_kingdoms_sE": {
+    "dur": 16.75,
+    "sentences": [
+      [
+        0.28,
+        16.41
+      ]
+    ]
+  },
+  "l3_world_turned_upside_down_sA": {
+    "dur": 17.17,
+    "sentences": [
+      [
+        0.3,
+        16.83
+      ]
+    ]
+  },
+  "l3_world_turned_upside_down_sB": {
+    "dur": 18.67,
+    "sentences": [
+      [
+        0.08,
+        18.36
+      ]
+    ]
+  },
+  "l3_world_turned_upside_down_sC": {
+    "dur": 18.9,
+    "sentences": [
+      [
+        0.08,
+        18.56
+      ]
+    ]
+  },
+  "l3_world_turned_upside_down_sD": {
+    "dur": 16.5,
+    "sentences": [
+      [
+        0.08,
+        8.85
+      ],
+      [
+        9.33,
+        16.16
+      ]
+    ]
+  },
+  "l3_world_turned_upside_down_sE": {
+    "dur": 23.56,
+    "sentences": [
+      [
+        0.08,
+        14.52
+      ],
+      [
+        14.91,
+        23.24
+      ]
+    ]
+  },
+  "l4_witchcraft_craze_1645_1647_sA": {
+    "dur": 14.59,
+    "sentences": [
+      [
+        0.24,
+        9.78
+      ],
+      [
+        10.37,
+        14.28
+      ]
+    ]
+  },
+  "l4_witchcraft_craze_1645_1647_sB": {
+    "dur": 19.96,
+    "sentences": [
+      [
+        0.08,
+        19.63
+      ]
+    ]
+  },
+  "l4_witchcraft_craze_1645_1647_sC": {
+    "dur": 31.99,
+    "sentences": [
+      [
+        0.08,
+        5.11
+      ],
+      [
+        5.65,
+        23.49
+      ],
+      [
+        24.26,
+        26.05
+      ],
+      [
+        26.27,
+        28.28
+      ],
+      [
+        28.76,
+        31.65
+      ]
+    ]
+  },
+  "l4_witchcraft_craze_1645_1647_sD": {
+    "dur": 17.72,
+    "sentences": [
+      [
+        0.08,
+        7.2
+      ],
+      [
+        7.54,
+        13.3
+      ],
+      [
+        14.17,
+        17.4
+      ]
+    ]
+  },
+  "l4_witchcraft_craze_1645_1647_sE": {
+    "dur": 22.55,
+    "sentences": [
+      [
+        0.08,
+        12.75
+      ],
+      [
+        13.37,
+        22.24
+      ]
+    ]
+  },
+  "l5_cromwell_ireland_and_republic_sA": {
+    "dur": 14.97,
+    "sentences": [
+      [
+        0.08,
+        14.63
+      ]
+    ]
+  },
+  "l5_cromwell_ireland_and_republic_sB": {
+    "dur": 22.53,
+    "sentences": [
+      [
+        0.25,
+        10.89
+      ],
+      [
+        11.63,
+        22.23
+      ]
+    ]
+  },
+  "l5_cromwell_ireland_and_republic_sC": {
+    "dur": 23.38,
+    "sentences": [
+      [
+        0.08,
+        12.31
+      ],
+      [
+        13.06,
+        23.08
+      ]
+    ]
+  },
+  "l5_cromwell_ireland_and_republic_sD": {
+    "dur": 21.65,
+    "sentences": [
+      [
+        0.08,
+        11.04
+      ],
+      [
+        11.74,
+        21.33
+      ]
+    ]
+  },
+  "l5_cromwell_ireland_and_republic_sE": {
+    "dur": 35.35,
+    "sentences": [
+      [
+        0.08,
+        16.97
+      ],
+      [
+        18.19,
+        35.01
+      ]
+    ]
+  },
+  "l6_restoration_plague_fire_1689_sA": {
+    "dur": 23.55,
+    "sentences": [
+      [
+        0.08,
+        15.06
+      ],
+      [
+        15.66,
+        23.25
+      ]
+    ]
+  },
+  "l6_restoration_plague_fire_1689_sB": {
+    "dur": 21.01,
+    "sentences": [
+      [
+        0.25,
+        13.79
+      ],
+      [
+        14.74,
+        19.26
+      ]
+    ]
+  },
+  "l6_restoration_plague_fire_1689_sC": {
+    "dur": 16.77,
+    "sentences": [
+      [
+        0.08,
+        16.48
+      ]
+    ]
+  },
+  "l6_restoration_plague_fire_1689_sD": {
+    "dur": 25.85,
+    "sentences": [
+      [
+        0.08,
+        13.72
+      ],
+      [
+        13.88,
+        24.55
+      ]
+    ]
+  },
+  "l6_restoration_plague_fire_1689_sE": {
+    "dur": 18.25,
+    "sentences": [
+      [
+        0.08,
+        17.96
+      ]
+    ]
+  }
+}

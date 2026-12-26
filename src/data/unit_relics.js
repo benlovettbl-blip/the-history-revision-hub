@@ -750,6 +750,291 @@ export const UNIT_RELIC_COLLECTIONS = {
     ],
   },
 
+
+  stuarts_civil_war: {
+    unitId: 'stuarts_civil_war',
+    title: 'A World Turned Upside Down',
+    era: '1603–1689',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Did 1603–1689 Break Royal Power for Good?',
+      prompt:
+        'Using the six physical objects, prints, and portraits below rather than speeches alone, pair one relic showing fierce conflict with one showing lasting change—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'royal speeches',
+      claimA: {
+        label: 'Claim A · Faith, Force & Fragile Order',
+        text: 'Across 1603–1689, fear of betrayal, weapons, and rival churches drove Britain repeatedly toward brutal civil conflict.',
+      },
+      claimB: {
+        label: 'Claim B · New Limits on the Crown',
+        text: 'From soldiers’ pocket faith to a king on trial and a signed coronation, ordinary defiance steadily put Parliament beside the throne.',
+      },
+      synthesis:
+        'Together, these six relics capture both turmoil and lasting limits. A marked matchlock musket, battered cavalry helmet, and 1643 propaganda woodcut prove how fiercely Britain fractured—while a pocket Bible, Charles I’s trial portrait, and the 1689 joint coronation trace power moving permanently toward law and Parliament.',
+    },
+    exhibits: [
+      {
+        id: 'scw_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'Matchlock Musket & Powder Flask (“MH”)',
+        date: 'c. 1640s',
+        lessonLink: 'Enquiry 1 · Two Crowns & Gunpowder',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/warfare_british_society/l05_cameo_matchlock_musket.jpg',
+        archive: 'Photo: Thomas Quine / Wikimedia Commons (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Wooden gunstock paired with curved horn powder flask' },
+          { label: 'Detail', value: 'Initials “MH” scratched firmly onto the lower butt' },
+          { label: 'Use', value: 'Loaded slowly with loose black powder and burning cord' },
+        ],
+        mysteryPrompt:
+          'Ordinary foot soldiers carried heavy matchlocks like this alongside a loose flask of explosive black powder. Why did a soldier bother scratching “MH” into his weapon?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Royal nobles engraved crests before leaving weapons in castles',
+            isMatch: false,
+            note: 'Expensive noble pistols bore family coats of arms—plain scratched initials belonged to ordinary musketeers guarding their gear.',
+          },
+          {
+            id: 'b',
+            text: 'Ordinary musketeers marked issued gear to keep track on march',
+            isMatch: true,
+            note: 'Correct — clumsy black-powder weapons had to be guarded and returned in camp, so foot soldiers scratched simple initials into wooden stocks.',
+          },
+          {
+            id: 'c',
+            text: 'Parliament paid Spanish makers to stamp export codes on stocks',
+            isMatch: false,
+            note: '“MH” are personal initials rather than a foreign workshop mark.',
+          },
+        ],
+        placard:
+          'Fired with glowing slow-match beside an open horn of black powder, this matchlock musket puts an ordinary soldier’s daily danger straight into our hands. Scratched initials remind us civil war depended on thousands of named farmhands and townsmen—not just famous generals.',
+        revealHeading: 'From Secret Cellar to Open War',
+        revealText: 'In 1605 gunpowder stayed hidden beneath Westminster; forty years later, black powder filled wooden flasks strapped across ordinary soldiers’ chests across all Three Kingdoms.',
+        debateSide: 'claimA',
+      },
+      {
+        id: 'scw_02',
+        tier: 1,
+        lessonIndex: 1,
+        name: 'Excavated Lobster-Tail Pot Helmet',
+        date: 'c. 1645–1650',
+        lessonLink: 'Enquiry 2 · Wars of Three Kingdoms',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg',
+        archive: 'Lincolnshire County Council / PAS (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Two riveted iron plates shaped to guard skull and neck' },
+          { label: 'Condition', value: 'Heavily rusted; face-guard bars missing from the visor' },
+          { label: 'Discovery', value: 'Found buried in English soil after the Civil War' },
+        ],
+        mysteryPrompt:
+          'This battered iron helmet was dug up in Lincolnshire without its face bars. What does cheap, two-piece riveted iron reveal about fighting in the 1640s?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Armies needed cheap, mass-made helmets for fast cavalry riders',
+            isMatch: true,
+            note: 'Correct — overlapping neck plates protected riders from sword cuts while riveted two-piece iron stayed far cheaper than gilded Tudor armour.',
+          },
+          {
+            id: 'b',
+            text: 'Wealthy knights wore it solely for royal jousting tournaments',
+            isMatch: false,
+            note: 'Plain iron pots were built for brutal battlefield survival, never decorative palace jousts.',
+          },
+          {
+            id: 'c',
+            text: 'Scottish bishops wore iron caps inside St Giles’ Cathedral',
+            isMatch: false,
+            note: 'This was a cavalry rider’s pot helmet designed to deflect blades on horseback.',
+          },
+        ],
+        placard:
+          'Known as a “lobster-tail” pot because overlapping iron plates fanned across the back of the neck, this helmet guarded Civil War cavalry against sabre cuts. Rusted and torn from Lincolnshire earth, it shows practical wartime gear replacing older aristocratic plate.',
+        revealHeading: 'Built to Work, Not Impress',
+        revealText: 'Mass-produced two-piece iron helped Parliament equip disciplined riders quickly—linking directly to why the New Model Army outlasted Charles I’s forces.',
+        debateSide: 'claimA',
+      },
+      {
+        id: 'scw_03',
+        tier: 2,
+        lessonIndex: 2,
+        name: 'The Souldiers Pocket Bible (August 1643)',
+        date: '1643',
+        lessonLink: 'Enquiry 3 · Civil War & Regicide',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg',
+        archive: 'Printed in London by G.B. & R.W., 1643 (Public Domain)',
+        mysteryClues: [
+          { label: 'Format', value: 'Thin sixteen-page pamphlet small enough to fit inside a coat' },
+          { label: 'Date', value: 'Printed in London on 3 August 1643 during fierce fighting' },
+          { label: 'Audience', value: 'Issued for foot soldiers fighting “before, in, and after” battle' },
+        ],
+        mysteryPrompt:
+          'Full leather Bibles were bulky and pricey—so London printers stitched this tiny sixteen-page booklet for soldiers’ coats. Why did Parliament’s leaders think it mattered?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Soldiers used the blank reverse pages to record weekly horse feed',
+            isMatch: false,
+            note: 'Every page held selected scripture verses chosen to steel morale in camp and combat.',
+          },
+          {
+            id: 'b',
+            text: 'It listed secret Scottish border bridges for King Charles’s riders',
+            isMatch: false,
+            note: 'Printed in London with Puritan approval, it carried Bible verses for Parliament’s troops.',
+          },
+          {
+            id: 'c',
+            text: 'Short verses convinced troops their hard cause carried God’s backing',
+            isMatch: true,
+            note: 'Correct — cheap pocket scripture taught soldiers they fought “the Lord’s battles,” hardening morale and bold political conviction.',
+          },
+        ],
+        placard:
+          'Printed in London in August 1643, The Souldiers Pocket Bible condensed fighting scripture into sixteen light pages tucked right inside a redcoat’s pocket. Belief that they served God’s justice helped explain both their discipline at Naseby and their bold demands at Putney.',
+        revealHeading: 'Faith Inside the Ranks',
+        revealText: 'Pay kept troops fed; shared scripture convinced them they had earned a real voice in how victorious England should be ruled.',
+        debateSide: 'claimB',
+      },
+      {
+        id: 'scw_04',
+        tier: 2,
+        lessonIndex: 3,
+        name: 'Prince Rupert Attacking Birmingham Woodcut',
+        date: '1643',
+        lessonLink: 'Enquiry 4 · Witchcraft Trials (1645–1647)',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/warfare_british_society/l07_b3_17c_plunder_broadside.jpg',
+        archive: 'Parliamentarian Pamphlet Frontispiece, 1643 (Public Domain)',
+        mysteryClues: [
+          { label: 'Medium', value: 'Cheap black-and-white woodcut on a folded news sheet' },
+          { label: 'Scene', value: 'Armed horseman riding beside burning houses labelled “Brimidgham”' },
+          { label: 'Lower corner', value: 'A shaggy dog walking right beneath the charging hooves' },
+        ],
+        mysteryPrompt:
+          'This cheap 1643 woodcut shows a Royalist general attacking a town—with his pet dog trotting beneath the horse. Why did hostile pamphlets obsess over that animal?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Royal painters added the poodle simply to advertise fine hunting dogs',
+            isMatch: false,
+            note: 'This was a hostile Parliamentarian news sheet attacking Rupert’s “barbarous cruelty,” not a noble hunting print.',
+          },
+          {
+            id: 'b',
+            text: 'Rival prints hinted the dog might act as a magical witch familiar',
+            isMatch: true,
+            note: 'Correct — wartime propaganda blurred battlefield fear with witchcraft rumours, claiming Prince Rupert’s dog Boye guarded him with evil magic.',
+          },
+          {
+            id: 'c',
+            text: 'Scottish merchants printed it to advertise wool dogs at markets',
+            isMatch: false,
+            note: 'Burning “Brimidgham” in the background proves it was fierce wartime propaganda.',
+          },
+        ],
+        placard:
+          'In 1643 Parliamentarian pamphlets turned Prince Rupert’s dog Boye into a sinister “familiar” protecting his master from bullets. Seeing war destruction and animal-imp rumours side by side shows how effortlessly cheap print fed England’s 1645 witchcraft panic.',
+        revealHeading: 'Propaganda Meets Panic',
+        revealText: 'Long before Matthew Hopkins sold his 1647 woodcut of “Vinegar Tom,” wartime news sheets had already taught ordinary readers to suspect evil behind pets.',
+        debateSide: 'claimA',
+      },
+      {
+        id: 'scw_05',
+        tier: 2,
+        lessonIndex: 4,
+        name: 'Charles I at His Trial (Edward Bower)',
+        date: 'January 1649',
+        lessonLink: 'Enquiry 5 · Cromwell & The Republic',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/warfare_british_society/l07_src_d_english_civil_war_tax.jpg',
+        archive: 'All Souls College, Oxford / Wikimedia Commons (Public Domain)',
+        mysteryClues: [
+          { label: 'Artist', value: 'Edward Bower, who sketched inside Westminster Hall in 1649' },
+          { label: 'Clothing', value: 'Dark mourning-like cloak, blue ribbon, and tall black hat' },
+          { label: 'Hands', value: 'Holding folded court papers while facing straight at the viewer' },
+        ],
+        mysteryPrompt:
+          'Painted during January 1649, Charles I sits straight-backed wearing his tall black hat indoors. What silent message did keeping his hat on send to the judges?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'He hoped wool felt would block fierce winter rain inside Westminster',
+            isMatch: false,
+            note: 'Westminster Hall was roofed; in 17th-century etiquette, men removed hats to honour superiors.',
+          },
+          {
+            id: 'b',
+            text: 'He dressed plainly to pretend he backed the Leveller army leaders',
+            isMatch: false,
+            note: 'The royal blue Garter ribbon across his chest fiercely signalled his kingly rank.',
+          },
+          {
+            id: 'c',
+            text: 'He refused to show respect to a court he believed lacked authority',
+            isMatch: true,
+            note: 'Correct — keeping his hat firmly on rejected the court’s right to judge an anointed king, backing his demand “by what power I am called hither.”',
+          },
+        ],
+        placard:
+          'Edward Bower sketched Charles I directly from life during his January 1649 trial inside Westminster Hall. Clad in black with his hat stubbornly unremoved, the King silently defied a revolutionary court—setting up both the shock of regicide and the divided verdicts of Cromwell’s republic.',
+        revealHeading: 'Even Hats Spoke Politics',
+        revealText: 'Removing a hat admitted a court sat higher than you; Charles kept his on to the end, forcing Parliament to claim law stood above the Crown.',
+        debateSide: 'claimB',
+      },
+      {
+        id: 'scw_06',
+        tier: 3,
+        isSynthesisExhibit: true,
+        lessonIndex: 5,
+        name: 'Coronation of William & Mary (Romeyn de Hooghe)',
+        date: 'April 1689',
+        lessonLink: 'Enquiry 6 · Plague, Fire & 1689',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg',
+        archive: 'Rijksmuseum, Amsterdam RP-P-OB-67.721 (CC0 1.0)',
+        mysteryClues: [
+          { label: 'Medium', value: 'Detailed copperplate etching printed in the Dutch Republic' },
+          { label: 'Scene D', value: 'Monarchs taking a solemn oath over an open Bible' },
+          { label: 'Figures', value: 'Not one ruler—a joint king and queen crowned side by side' },
+        ],
+        mysteryPrompt:
+          'Inspect this Dutch etching of Westminster Abbey in April 1689 carefully. Unlike James I riding alone in 1603, what extraordinary change sits right at the centre?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Parliament crowned joint monarchs who swore to obey signed laws',
+            isMatch: true,
+            note: 'Correct — invited by English nobles, William and Mary shared the throne on Parliament’s terms, swearing to govern by statutes rather than Divine Right.',
+          },
+          {
+            id: 'b',
+            text: 'Oliver Cromwell returned to accept a golden crown inside London',
+            isMatch: false,
+            note: 'Cromwell died in 1658 after refusing the crown in 1657.',
+          },
+          {
+            id: 'c',
+            text: 'The Dutch fleet burned Westminster Abbey to punish English traders',
+            isMatch: false,
+            note: 'Scene D shows orderly ceremony, royal oaths, and Westminster cheering.',
+          },
+        ],
+        placard:
+          'Printed in Amsterdam after William of Orange sailed across the Channel, Romeyn de Hooghe’s etching celebrates an unprecedented joint coronation on 11 April 1689. Placing two monarchs beside Westminster’s open Bible closed the 86-year struggle begun under James I—ending unchecked Divine Right for good.',
+        revealHeading: 'Completing the 1603–1689 Arc',
+        revealText: 'James I claimed God placed kings above laws; eighty-six years later, William and Mary accepted a crown bound openly by Parliament’s written limits.',
+        debateSide: 'claimB',
+      },
+    ],
+  },
+
   medieval_world_connected: {
     unitId: 'medieval_world_connected',
     title: 'The Medieval World Connected',

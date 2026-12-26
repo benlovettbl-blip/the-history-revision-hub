@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clips": {
+    "l4_witchcraft_craze_1645_1647_prologue": {
+      "hash": "2337757edc51b744",
+      "bytes": 87981,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T21:37:26.652Z"
+    },
+    "l5_cromwell_ireland_and_republic_prologue": {
+      "hash": "5588727c5a2e98a0",
+      "bytes": 79821,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T21:37:27.827Z"
+    },
+    "l6_restoration_plague_fire_1689_prologue": {
+      "hash": "b21d2cb6f8974308",
+      "bytes": 76077,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T21:37:28.198Z"
+    },
+    "l1_james_vi_gunpowder_plot_prologue": {
+      "hash": "f1637f5a8d40554b",
+      "bytes": 94317,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T21:37:34.602Z"
+    },
+    "l2_wars_of_three_kingdoms_prologue": {
+      "hash": "e6a6384ac50cba15",
+      "bytes": 85869,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T21:37:35.090Z"
+    },
+    "l3_world_turned_upside_down_prologue": {
+      "hash": "b91a6e6e88deb0db",
+      "bytes": 89037,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-26T21:37:35.932Z"
+    }
+  }
+}

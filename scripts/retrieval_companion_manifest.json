@@ -1513,6 +1513,27 @@
       "minQuestionPt": 10.4,
       "minAnswerPt": 9.8
     },
+    "stuarts_civil_war": {
+      "unit": "stuarts_civil_war",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689",
+      "pdf": "pdfs/stuarts_civil_war_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/stuarts_civil_war_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/stuarts_civil_war/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/stuarts_civil_war/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "the_shoah": {
       "unit": "the_shoah",
       "variant": "main",
@@ -1667,5 +1688,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-26T19:21:21.034Z"
+  "generatedAt": "2026-12-26T21:36:58.070Z"
 }

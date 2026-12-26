@@ -521,7 +521,7 @@ const CAROUSELS = [
   },
   {
     id: 'carousel_04_free_site_plus_amazon_books',
-    caption: `How HistoryStep works — simple, calm, and built by a practising UK History teacher:\n\n1. Free digital revision at historystep.co.uk — KS1 to GCSE lessons, British Studio read-aloud audio, verified museum sources & interactive quizzes (zero student logins, zero ads).\n2. Matching print books rolling out gradually on Amazon UK — A4 active-recall & blurt paperbacks paired with free QR audio.\n\n100% Verified Museum Archives • Zero AI Art.\n\nFirst paperback live now (Edexcel GCSE Medicine Through Time): https://www.amazon.co.uk/dp/B0HXW6L6RT\nExplore free online: https://historystep.co.uk\n\n#UKHistory #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
+    caption: `How HistoryStep works — simple, calm, and built by a practising UK History teacher:\n\n1. Free digital revision at historystep.co.uk — KS1 to GCSE lessons, British Studio read-aloud audio, verified museum sources & interactive quizzes (zero student logins, zero ads).\n2. Matching print books rolling out gradually on Amazon UK — A4 active-recall & blurt paperbacks paired with free QR audio.\n\n100% Verified Museum Archives • Zero AI Art.\n\nGCSE Revision Series (Medicine & Weimar live now): https://www.amazon.co.uk/dp/B0HXX81V6V\nExplore free online: https://historystep.co.uk\n\n#UKHistory #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
     slides: [
       {
         eyebrow: 'PINNED GUIDE • HOW HISTORYSTEP WORKS',

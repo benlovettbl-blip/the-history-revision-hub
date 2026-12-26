@@ -135727,7 +135727,7 @@
       "key_stage": "KS3",
       "exam_board": "UK National Curriculum Key Stage 3 History",
       "total_lessons": 6,
-      "total_sources": 39,
+      "total_sources": 45,
       "sources": [
         {
           "asset_id": "scw_1",
@@ -135743,7 +135743,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Dutch School painting of the Great Fire of London, September 1666, showing Old St Paul’s burning beside London Bridge and the Tower of London (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg"
         },
         {
           "asset_id": "scw_2",
@@ -135759,7 +135760,8 @@
           "copyright_basis": "Original HistoryStep GIS SVG built on Natural Earth 1:50m PD coastlines",
           "attribution": "The Three Kingdoms & Stuart Britain Atlas (1603–1689)",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/maps/scw_era_atlas_three_kingdoms_1603_1689.svg"
         },
         {
           "asset_id": "scw_3",
@@ -135775,7 +135777,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Contemporary engraving of the Gunpowder Plot conspirators by Crispijn van de Passe the Elder, 1605, naming Guy Fawkes, Robert Catesby, Thomas Percy, and five fellow plotters (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_gunpowder_conspirators_1605.jpg"
         },
         {
           "asset_id": "scw_4",
@@ -135791,7 +135794,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Portrait of King James VI and I by John de Critz, c. 1605 (National Portrait Gallery, Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l5_b2_king_james_i_decritz_npg.jpg"
         },
         {
           "asset_id": "scw_5",
@@ -135807,7 +135811,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Contemporary 1606 engraving by Claes Jansz. Visscher showing the execution of eight Gunpowder Plot conspirators in London (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg"
         },
         {
           "asset_id": "scw_6",
@@ -135823,7 +135828,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Anonymous warning letter delivered to William Parker, Lord Monteagle, 26 October 1605. Held by The National Archives (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg"
         },
         {
           "asset_id": "scw_7",
@@ -135839,7 +135845,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Signatures of Guy Fawkes from the Gunpowder Plot examinations, November 1605. Held by The National Archives (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/crime_punishment/kt2_guy_fawkes_signature_torture.jpg"
         },
         {
           "asset_id": "scw_8",
@@ -135855,7 +135862,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Nineteenth-century painting depicting Scots signing the National Covenant in Greyfriars Kirkyard, Edinburgh, 1638, under the banner “for God and the Covenant” (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_national_covenant_1638.jpg"
         },
         {
           "asset_id": "scw_9",
@@ -135871,7 +135879,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Archbishop William Laud of Canterbury, c. 1638, after Anthony van Dyck (National Portrait Gallery / Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l4_b1_archbishop_william_laud_vandyck.jpg"
         },
         {
           "asset_id": "scw_10",
@@ -135887,7 +135896,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Early woodcut illustrating the 1637 prayer-book riot inside St Giles’ Cathedral, Edinburgh (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg"
         },
         {
           "asset_id": "scw_11",
@@ -135903,7 +135913,8 @@
           "copyright_basis": "Original HistoryStep GIS SVG built on Natural Earth 1:50m PD coastlines",
           "attribution": "Reference Map: One King, Three Rebellions (1637–1642) — crises erupting across Scotland, Ireland, and England.",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/maps/scw_map_l2_three_kingdoms_1637_1642.svg"
         },
         {
           "asset_id": "scw_12",
@@ -135919,7 +135930,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Study for Charles I Demanding the Five Members in the House of Commons by John Singleton Copley, c. 1785 (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg"
         },
         {
           "asset_id": "scw_13",
@@ -135935,7 +135947,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Anthony van Dyck, Charles I in Three Positions, 1635–1636. Royal Collection Trust (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l4_s0_charles_i_three_positions_vandyck.jpg"
         },
         {
           "asset_id": "scw_14",
@@ -135951,7 +135964,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Engraved portrait of John Hampden (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/monarchy_religion_power/john_hampden_portrait.jpg"
         },
         {
           "asset_id": "scw_15",
@@ -135967,7 +135981,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "1792 engraving reproducing Joshua Sprigge’s 1647 battle map of Naseby (14 June 1645), showing King Charles I’s Royalist army facing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_naseby_battle_map_1792.jpg"
         },
         {
           "asset_id": "scw_16",
@@ -135983,7 +135998,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Sir Thomas Fairfax, commander-in-chief of the New Model Army at Naseby, mid-17th century (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l4_b2_sir_thomas_fairfax_portrait.jpg"
         },
         {
           "asset_id": "scw_17",
@@ -135999,7 +136015,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "The Declaration and Standard of the Levellers of England, April 1649, reporting the Diggers’ meeting with General Fairfax (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_diggers_declaration_1649.jpg"
         },
         {
           "asset_id": "scw_18",
@@ -136015,7 +136032,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Nineteenth-century engraving of the Trial of Charles I in Westminster Hall, January 1649 (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg"
         },
         {
           "asset_id": "scw_19",
@@ -136031,7 +136049,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Contemporary 1649 broadsheet showing the execution of Charles I outside Whitehall Banqueting House, with portraits of Fairfax, Charles, and Cromwell (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg"
         },
         {
           "asset_id": "scw_20",
@@ -136047,7 +136066,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "An Agreement of the People, printed London, 1647 (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg"
         },
         {
           "asset_id": "scw_21",
@@ -136063,7 +136083,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Death Warrant of Charles I, 29 January 1649. Held by Parliamentary Archives (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg"
         },
         {
           "asset_id": "scw_22",
@@ -136079,7 +136100,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Title page of King James VI and I’s book Daemonologie (1603 London edition, first published in Edinburgh in 1597), naming him King of England, Scotland, France, and Ireland (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/crime_punishment/kt2_daemonologie_james_i.jpg"
         },
         {
           "asset_id": "scw_23",
@@ -136095,7 +136117,8 @@
           "copyright_basis": "Creative Commons commercial-cleared with attribution",
           "attribution": "Seventeenth-century Bellarmine stoneware bottle, a vessel type often filled with pins and buried under hearths to ward off witchcraft (CC BY-SA 4.0).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg"
         },
         {
           "asset_id": "scw_24",
@@ -136111,7 +136134,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Engraving from Ralph Gardiner’s England’s Grievance Discovered (1655) condemning the Newcastle witchfinder trials of 1650 (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/crime_punishment/cinema/kt2_newcastle_witches_hanged_1655.png"
         },
         {
           "asset_id": "scw_25",
@@ -136127,7 +136151,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Matthew Hopkins, The Discovery of Witches (London, printed for R. Royston, May 1647). Public Domain.",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg"
         },
         {
           "asset_id": "scw_26",
@@ -136143,7 +136168,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Cromwell at Dunbar by Andrew Carrick Gow, 1886, showing Oliver Cromwell’s cavalry after defeating the Scottish Covenanter army on 3 September 1650 (Tate / Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg"
         },
         {
           "asset_id": "scw_27",
@@ -136159,7 +136185,8 @@
           "copyright_basis": "Creative Commons commercial-cleared with attribution",
           "attribution": "St Laurence’s Gate on Drogheda’s historic town wall, Ireland, standing since the 1200s and witnessing the siege of 1649 (CC BY-SA 4.0).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_drogheda_laurence_gate.jpg"
         },
         {
           "asset_id": "scw_28",
@@ -136175,7 +136202,8 @@
           "copyright_basis": "Original HistoryStep GIS SVG built on Natural Earth 1:50m PD coastlines",
           "attribution": "Reference Map: Cromwell’s Campaigns Across Three Kingdoms (1649–1651).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/maps/scw_map_l5_cromwell_campaigns_1649_1651.svg"
         },
         {
           "asset_id": "scw_29",
@@ -136191,7 +136219,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Portrait of Oliver Cromwell in armour, after Samuel Cooper, mid-17th century (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/ki_oliver_cromwell.jpg"
         },
         {
           "asset_id": "scw_30",
@@ -136207,7 +136236,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Abraham Bosse, frontispiece to Thomas Hobbes, Leviathan (London, 1651). Public Domain.",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg"
         },
         {
           "asset_id": "scw_31",
@@ -136223,7 +136253,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Coronation portrait of King Charles II by John Michael Wright, c. 1661–1676 (Royal Collection Trust / Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_charles_ii_coronation_wright.jpg"
         },
         {
           "asset_id": "scw_32",
@@ -136239,7 +136270,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Nine-panel broadside by John Dunstall showing London during the 1665 Great Plague, from shut houses to families fleeing by coach and boat (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg"
         },
         {
           "asset_id": "scw_33",
@@ -136255,7 +136287,8 @@
           "copyright_basis": "Creative Commons commercial-cleared with attribution",
           "attribution": "Sir Christopher Wren’s 1666 plan for rebuilding London after the Great Fire—rejected to preserve landowners’ old plots (Wellcome Collection, CC BY 4.0).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_wren_london_plan_1666_wellcome.jpg"
         },
         {
           "asset_id": "scw_34",
@@ -136271,7 +136304,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "King James II in armour, portrait from the studio of Sir Godfrey Kneller (National Portrait Gallery / Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_james_ii_npg.jpg"
         },
         {
           "asset_id": "scw_35",
@@ -136287,7 +136321,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Jan Wyck, William III Landing at Brixham, Torbay, 5 November 1688 (Royal Museums Greenwich / Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_william_landing_brixham_1688.jpg"
         },
         {
           "asset_id": "scw_36",
@@ -136303,7 +136338,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "London Bill of Mortality, 12–19 September 1665 (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/upgraded/ks3-early/was_l3_s4_bill_of_mortality_sept_1665_r.jpg"
         },
         {
           "asset_id": "scw_37",
@@ -136319,7 +136355,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Historical depiction of the Trial of the Seven Bishops, June 1688 (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg"
         },
         {
           "asset_id": "scw_38",
@@ -136335,7 +136372,8 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "The Bill of Rights, 16 December 1689, printed text (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg"
         },
         {
           "asset_id": "scw_39",
@@ -136351,17 +136389,120 @@
           "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
           "attribution": "Jan van Huchtenburg (attr.), Battle of the Boyne, 1690. Rijksmuseum, Amsterdam (Public Domain).",
           "verified_date": "2026-12-26",
-          "eyes_first_inspected": true
+          "eyes_first_inspected": true,
+          "asset_path": "/images/stuarts_civil_war/scw_battle_of_boyne_1690_rijksmuseum.jpg"
+        },
+        {
+          "asset_id": "scw_m1",
+          "lesson": 1,
+          "role": "museum_relic",
+          "title": "Unexpected Museum: Matchlock Musket & Powder Case (Carved “MH”)",
+          "file_path": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg",
+          "source_type": "archival_image",
+          "creator": "Thomas Quine (photo)",
+          "repository": "Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "commercial_use_permitted": true,
+          "copyright_basis": "Creative Commons Attribution 2.0 Generic (commercial use permitted)",
+          "attribution": "Matchlock musket and curved powder flask carved with soldier initials “MH”, c. 1640s (Thomas Quine, CC BY 2.0).",
+          "verified_date": "2026-12-26",
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/l05_cameo_matchlock_musket.jpg"
+        },
+        {
+          "asset_id": "scw_m2",
+          "lesson": 2,
+          "role": "museum_relic",
+          "title": "Unexpected Museum: Excavated Civil War Lobster-Tail Pot Helmet",
+          "file_path": "/images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg",
+          "source_type": "archival_image",
+          "creator": "Adam Daubney / Lincolnshire County Council (FindID 910862-1020619)",
+          "repository": "Portable Antiquities Scheme / Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "commercial_use_permitted": true,
+          "copyright_basis": "Creative Commons Attribution 2.0 Generic (commercial use permitted)",
+          "attribution": "Iron “lobster pot” cavalry helmet excavated from the English Civil War era, c. 1645–1650 (Lincolnshire County Council / PAS, CC BY 2.0).",
+          "verified_date": "2026-12-26",
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/l06_b3_lobster_helmet_ironside.jpg"
+        },
+        {
+          "asset_id": "scw_m3",
+          "lesson": 3,
+          "role": "museum_relic",
+          "title": "Unexpected Museum: The Souldiers Pocket Bible (August 1643)",
+          "file_path": "/images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg",
+          "source_type": "archival_image",
+          "creator": "Printed in London by G.B. and R.W., 3 August 1643",
+          "repository": "Wikimedia Commons",
+          "license": "Public Domain",
+          "commercial_use_permitted": true,
+          "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
+          "attribution": "Title page of The Souldiers Pocket Bible, London, August 1643 (Public Domain).",
+          "verified_date": "2026-12-26",
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/l06_src_c_soldiers_pocket_bible.jpg"
+        },
+        {
+          "asset_id": "scw_m4",
+          "lesson": 4,
+          "role": "museum_relic",
+          "title": "Unexpected Museum: Prince Rupert Attacking Birmingham Woodcut (1643)",
+          "file_path": "/images/warfare_british_society/l07_b3_17c_plunder_broadside.jpg",
+          "source_type": "archival_image",
+          "creator": "Unknown Parliamentarian woodcut artist (1643)",
+          "repository": "Wikimedia Commons",
+          "license": "Public Domain",
+          "commercial_use_permitted": true,
+          "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
+          "attribution": "Frontispiece woodcut of A True Relation of Prince Rupert’s Barbarous Cruelty Against the Towne of Brumingham, 1643 (Public Domain).",
+          "verified_date": "2026-12-26",
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/l07_b3_17c_plunder_broadside.jpg"
+        },
+        {
+          "asset_id": "scw_m5",
+          "lesson": 5,
+          "role": "museum_relic",
+          "title": "Unexpected Museum: King Charles I at His Trial (Edward Bower, Jan 1649)",
+          "file_path": "/images/warfare_british_society/l07_src_d_english_civil_war_tax.jpg",
+          "source_type": "archival_image",
+          "creator": "Edward Bower (1597–1667, attributed)",
+          "repository": "All Souls College, Oxford (ASC-019) / Wikimedia Commons",
+          "license": "Public Domain",
+          "commercial_use_permitted": true,
+          "copyright_basis": "Pre-1929 / Public Domain faithful reproduction",
+          "attribution": "Edward Bower, Charles I as He Sat at His Trial in Westminster Hall, January 1649 (All Souls College, Oxford, Public Domain).",
+          "verified_date": "2026-12-26",
+          "eyes_first_inspected": true,
+          "asset_path": "/images/warfare_british_society/l07_src_d_english_civil_war_tax.jpg"
+        },
+        {
+          "asset_id": "scw_m6",
+          "lesson": 6,
+          "role": "museum_relic",
+          "title": "Unexpected Museum: Joint Coronation of William III & Mary II (April 1689)",
+          "file_path": "/images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg",
+          "source_type": "archival_image",
+          "creator": "Romeyn de Hooghe (1645–1708)",
+          "repository": "Rijksmuseum, Amsterdam (RP-P-OB-67.721) / Wikimedia Commons",
+          "license": "Public Domain / CC0 1.0",
+          "commercial_use_permitted": true,
+          "copyright_basis": "Rijksmuseum Open Data CC0 1.0 Universal (artist died 1708)",
+          "attribution": "Romeyn de Hooghe, Coronation of King William III and Queen Mary II in Westminster Abbey, April 1689 (Rijksmuseum RP-P-OB-67.721, CC0).",
+          "verified_date": "2026-12-26",
+          "eyes_first_inspected": true,
+          "asset_path": "/images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg"
         }
       ]
     }
   },
   "total_units": 86,
-  "total_sources": 9632,
+  "total_sources": 9721,
   "total_lessons": 762,
   "total_registered_sources": 9632,
   "last_audit": "2026-12-24",
-  "total_verified_assets": 9632,
-  "total_sources_documented": 9632,
+  "total_verified_assets": 9721,
+  "total_sources_documented": 9721,
   "last_updated": "2026-12-26"
 }

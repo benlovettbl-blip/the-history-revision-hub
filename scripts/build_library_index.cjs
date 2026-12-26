@@ -35,6 +35,7 @@ const UNIT_META = {
   ks3_migration_britain: { era: 'medieval', sort: 155, shortTitle: 'Migration to Britain', year: 'KS3 · Y7', dates: 'c. AD 43 – 1905' },
   medieval_world_connected: { era: 'medieval', sort: 160, shortTitle: 'A Connected Medieval World', year: 'KS3 · Y8', dates: 'c. 1000 – 1500' },
   monarchy_religion_power: { era: 'early_modern', sort: 210, shortTitle: 'Monarchy, Religion & Power', year: 'KS3 · Y8', dates: '1509 – 1689' },
+  stuarts_civil_war: { era: 'early_modern', sort: 215, shortTitle: 'Stuarts, Civil War & 1689', year: 'KS3 · Y8', dates: '1603 – 1689' },
   first_british_empire: { era: 'early_modern', sort: 220, shortTitle: 'First British Empire', year: 'KS3 · Y8', dates: '1607 – 1807' },
   age_of_revolutions: { era: 'early_modern', sort: 230, shortTitle: 'Age of Revolutions', year: 'KS3 · Y8', dates: '1776 – 1848' },
   industrialisation_and_empire: { era: 'early_modern', sort: 240, shortTitle: 'Industrialisation & Empire', year: 'KS3 · Y8', dates: '1750 – 1900' },

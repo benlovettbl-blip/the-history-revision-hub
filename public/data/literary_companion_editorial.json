@@ -1871,5 +1871,76 @@
     "coverPullQuote": "“A true-born Englishman’s a contradiction, in speech an irony, in fact a fiction.”",
     "coverPullAttribution": "Daniel Defoe · London, 1701",
     "coverHook": "Roman frontier love, a Tudor trumpeter’s pay letter, a 1774 voter, and Defoe’s sharp 1701 rhyme."
+  },
+  "stuarts_civil_war": {
+    "tone": "ks3",
+    "eraSceneSetter": "Stand beside rain-soaked guards beneath Westminster’s House of Lords, dodge flying stools inside St Giles’ Cathedral, hear soldiers debate democracy in Putney church, listen to a brave vicar defy a witchfinder, read Milton’s praise beside Drogheda’s silence, and watch London burn through Samuel Pepys’s eyes.",
+    "coverHighlights": [
+      "Sir Thomas Knyvet catches “John Johnson” beside thirty-six gunpowder barrels",
+      "Edinburgh worshippers hurl folding stools before signing the 1638 Covenant",
+      "William Clarke’s shorthand saves the afternoon soldiers argued for votes",
+      "Samuel Pepys weeps at London’s mile-long fire—and buries his Parmesan cheese"
+    ],
+    "stories": [
+      {
+        "teaser": "Minutes before midnight on 4 November 1605, lanterns swing open a damp cellar door beneath Parliament.",
+        "printCredit": "State Papers & Monteagle Letter · 1605",
+        "sceneLead": "Nine days after an unsigned warning reached Lord Monteagle, guards searched Westminster’s cellars in rain.",
+        "sparkSummary": "One failed plot left harsh laws for peaceful Catholics—and bonfires lit across centuries.",
+        "coverQuote": "“A **terrible blow**” waited beneath firewood and black coal.",
+        "coverSpeaker": "The Monteagle Warning · 1605"
+      },
+      {
+        "teaser": "When a new prayer book opens inside Edinburgh’s kirk, folding wooden stools whistle straight through the air.",
+        "printCredit": "Scottish Kirk Accounts · 1637–1638",
+        "sceneLead": "Scotland’s rebellion did not begin in Westminster—it exploded inside one crowded Edinburgh church.",
+        "sparkSummary": "Popular legend names Jenny Geddes, while surviving ink proves the 1638 National Covenant was real.",
+        "coverQuote": "Row after row signed the **National Covenant** on flat gravestones.",
+        "coverSpeaker": "Greyfriars Kirkyard · 1638"
+      },
+      {
+        "teaser": "Inside Putney’s riverside church, a colonel and a general clash over whether poor men deserve a vote.",
+        "printCredit": "William Clarke’s Shorthand · Oct 1647",
+        "sceneLead": "Hidden in an Oxford library for 200 years, one clerk’s notes preserved England’s boldest army debate.",
+        "sparkSummary": "Rainsborough’s claim for consent still collides with Ireton’s defence of property.",
+        "coverQuote": "“The **poorest he** that is in England hath a life to live.”",
+        "coverSpeaker": "Thomas Rainsborough · Putney, 1647"
+      },
+      {
+        "teaser": "Refusing to keep silent, one country vicar warns judges how sleepless nights break innocent old women.",
+        "printCredit": "Rev. John Gaule · 1646",
+        "sceneLead": "When Matthew Hopkins threatened Great Staughton, vicar John Gaule preached back in open defiance.",
+        "sparkSummary": "Gaule’s thin protest proves not everyone in the 1640s swallowed Hopkins’s panic.",
+        "coverQuote": "They keep her awake “till she is **weary of her life**.”",
+        "coverSpeaker": "Rev. John Gaule · 1646"
+      },
+      {
+        "teaser": "Poet John Milton cheers Cromwell’s Scottish wins in 1652—yet leaves Ireland completely out of every line.",
+        "printCredit": "John Milton · May 1652",
+        "sceneLead": "Milton worked inside Cromwell’s government, turning victories at Dunbar and Worcester into gleaming verse.",
+        "sparkSummary": "Notice what Milton celebrates—and what his silence hides across the Irish Sea.",
+        "coverQuote": "“**Peace hath her victories**, no less renowned than war.”",
+        "coverSpeaker": "John Milton · London, 1652"
+      },
+      {
+        "teaser": "Woken at three in the morning by his maid Jane, Samuel Pepys watches London turn into an arch of flame.",
+        "printCredit": "Samuel Pepys’s Diary · Sept 1666",
+        "sceneLead": "Roofs burn, pigeons hover blindly, and a navy clerk hides his papers, wine, and cheese underground.",
+        "sparkSummary": "Small everyday details carry disaster far more sharply than cold numbers alone.",
+        "coverQuote": "“One **entire arch of fire**... it made me weep to see it.”",
+        "coverSpeaker": "Samuel Pepys · 2 September 1666"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 35%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he.”",
+    "coverPullAttribution": "Thomas Rainsborough · Putney, 1647",
+    "coverHook": "Gunpowder lanterns, flying stools, Putney votes, a brave vicar, Milton’s silence, and London burning."
   }
 }

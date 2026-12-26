@@ -1,0 +1,186 @@
+{
+  "unitId": "stuarts_civil_war",
+  "voiceKey": "female_historian",
+  "blocks": {
+    "l1_james_vi_gunpowder_plot_b1": {
+      "hash": "a82105cc2cd4d2de",
+      "bytes": 202797,
+      "words": 95,
+      "updatedAt": "2026-12-26T21:40:12.243Z"
+    },
+    "l1_james_vi_gunpowder_plot_b2": {
+      "hash": "c869761aa81dee32",
+      "bytes": 190989,
+      "words": 96,
+      "updatedAt": "2026-12-26T21:40:13.047Z"
+    },
+    "l1_james_vi_gunpowder_plot_b3": {
+      "hash": "d8994ac721bdd539",
+      "bytes": 205197,
+      "words": 100,
+      "updatedAt": "2026-12-26T21:40:13.688Z"
+    },
+    "l1_james_vi_gunpowder_plot_b4": {
+      "hash": "12bdf73b1cc3975f",
+      "bytes": 175149,
+      "words": 92,
+      "updatedAt": "2026-12-26T21:40:14.253Z"
+    },
+    "l1_james_vi_gunpowder_plot_b5": {
+      "hash": "e815f555c8d50f29",
+      "bytes": 251757,
+      "words": 117,
+      "updatedAt": "2026-12-26T21:40:15.116Z"
+    },
+    "l2_wars_of_three_kingdoms_b1": {
+      "hash": "5fd5708d78d83f30",
+      "bytes": 195981,
+      "words": 93,
+      "updatedAt": "2026-12-26T21:40:15.899Z"
+    },
+    "l2_wars_of_three_kingdoms_b2": {
+      "hash": "439c01a9b59588dd",
+      "bytes": 211629,
+      "words": 102,
+      "updatedAt": "2026-12-26T21:40:16.693Z"
+    },
+    "l2_wars_of_three_kingdoms_b3": {
+      "hash": "05e3f47e73745f4e",
+      "bytes": 193197,
+      "words": 100,
+      "updatedAt": "2026-12-26T21:40:17.183Z"
+    },
+    "l2_wars_of_three_kingdoms_b4": {
+      "hash": "4119e15b5689b13d",
+      "bytes": 197901,
+      "words": 101,
+      "updatedAt": "2026-12-26T21:40:17.957Z"
+    },
+    "l2_wars_of_three_kingdoms_b5": {
+      "hash": "668a9173880ad1ed",
+      "bytes": 214317,
+      "words": 114,
+      "updatedAt": "2026-12-26T21:40:18.768Z"
+    },
+    "l3_world_turned_upside_down_b1": {
+      "hash": "e433e5bda3f0b62b",
+      "bytes": 192909,
+      "words": 97,
+      "updatedAt": "2026-12-26T21:40:20.405Z"
+    },
+    "l3_world_turned_upside_down_b2": {
+      "hash": "6a17d2c7230f0cd8",
+      "bytes": 194157,
+      "words": 97,
+      "updatedAt": "2026-12-26T21:40:21.685Z"
+    },
+    "l3_world_turned_upside_down_b3": {
+      "hash": "b1270c997482b2a7",
+      "bytes": 191853,
+      "words": 101,
+      "updatedAt": "2026-12-26T21:40:22.443Z"
+    },
+    "l3_world_turned_upside_down_b4": {
+      "hash": "5ff1b12b42bcbc23",
+      "bytes": 209229,
+      "words": 100,
+      "updatedAt": "2026-12-26T21:40:23.394Z"
+    },
+    "l3_world_turned_upside_down_b5": {
+      "hash": "d82058e707d0ca55",
+      "bytes": 223149,
+      "words": 114,
+      "updatedAt": "2026-12-26T21:40:24.767Z"
+    },
+    "l4_witchcraft_craze_1645_1647_b1": {
+      "hash": "8e4420703711d6c8",
+      "bytes": 199917,
+      "words": 96,
+      "updatedAt": "2026-12-26T21:40:27.938Z"
+    },
+    "l4_witchcraft_craze_1645_1647_b2": {
+      "hash": "1cd830c5c048b93e",
+      "bytes": 213837,
+      "words": 102,
+      "updatedAt": "2026-12-26T21:40:28.820Z"
+    },
+    "l4_witchcraft_craze_1645_1647_b3": {
+      "hash": "f8d12808df0aca27",
+      "bytes": 205101,
+      "words": 96,
+      "updatedAt": "2026-12-26T21:40:30.152Z"
+    },
+    "l4_witchcraft_craze_1645_1647_b4": {
+      "hash": "fc44ebe2bf9e16ad",
+      "bytes": 200205,
+      "words": 98,
+      "updatedAt": "2026-12-26T21:40:30.928Z"
+    },
+    "l4_witchcraft_craze_1645_1647_b5": {
+      "hash": "f9feea4578aca7c9",
+      "bytes": 248301,
+      "words": 110,
+      "updatedAt": "2026-12-26T21:40:32.002Z"
+    },
+    "l5_cromwell_ireland_and_republic_b1": {
+      "hash": "d48d85185a46d60e",
+      "bytes": 205965,
+      "words": 97,
+      "updatedAt": "2026-12-26T21:40:33.262Z"
+    },
+    "l5_cromwell_ireland_and_republic_b2": {
+      "hash": "e0086fec394ef985",
+      "bytes": 212397,
+      "words": 97,
+      "updatedAt": "2026-12-26T21:40:33.815Z"
+    },
+    "l5_cromwell_ireland_and_republic_b3": {
+      "hash": "292f53ef17fa6e7b",
+      "bytes": 206733,
+      "words": 105,
+      "updatedAt": "2026-12-26T21:40:34.859Z"
+    },
+    "l5_cromwell_ireland_and_republic_b4": {
+      "hash": "51c8164bbcbda9c4",
+      "bytes": 211917,
+      "words": 103,
+      "updatedAt": "2026-12-26T21:40:35.687Z"
+    },
+    "l5_cromwell_ireland_and_republic_b5": {
+      "hash": "23ad0415ccfb11b9",
+      "bytes": 208653,
+      "words": 111,
+      "updatedAt": "2026-12-26T21:40:36.986Z"
+    },
+    "l6_restoration_plague_fire_1689_b1": {
+      "hash": "f22a3b43c4255109",
+      "bytes": 212685,
+      "words": 102,
+      "updatedAt": "2026-12-26T21:40:37.864Z"
+    },
+    "l6_restoration_plague_fire_1689_b2": {
+      "hash": "d0e4dcb93859fef5",
+      "bytes": 218349,
+      "words": 96,
+      "updatedAt": "2026-12-26T21:40:39.552Z"
+    },
+    "l6_restoration_plague_fire_1689_b3": {
+      "hash": "bf77b1c82a9b57eb",
+      "bytes": 207501,
+      "words": 103,
+      "updatedAt": "2026-12-26T21:40:40.507Z"
+    },
+    "l6_restoration_plague_fire_1689_b4": {
+      "hash": "9b2d581777dc8c82",
+      "bytes": 217197,
+      "words": 99,
+      "updatedAt": "2026-12-26T21:40:41.059Z"
+    },
+    "l6_restoration_plague_fire_1689_b5": {
+      "hash": "b0cb9204a808613c",
+      "bytes": 248301,
+      "words": 108,
+      "updatedAt": "2026-12-26T21:40:41.550Z"
+    }
+  }
+}

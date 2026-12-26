@@ -1,0 +1,53 @@
+{
+  "unitId": "stuarts_civil_war",
+  "clips": {
+    "r5": {
+      "hash": "f174d80eec72a4b2b37969ab",
+      "bytes": 299277,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 202,
+      "updatedAt": "2026-12-26T21:37:24.996Z"
+    },
+    "r2": {
+      "hash": "4dd04f15fc2895536c55272c",
+      "bytes": 317421,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 196,
+      "updatedAt": "2026-12-26T21:37:32.948Z"
+    },
+    "r3": {
+      "hash": "578dca41bdff40c62c7f6279",
+      "bytes": 348429,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 195,
+      "updatedAt": "2026-12-26T21:37:33.936Z"
+    },
+    "r4": {
+      "hash": "ee60b18772ff7f7305244212",
+      "bytes": 395853,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Classic Literature",
+      "words": 202,
+      "updatedAt": "2026-12-26T21:37:37.481Z"
+    },
+    "r0": {
+      "hash": "34be34e518773d774547ff23",
+      "bytes": 352173,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 202,
+      "updatedAt": "2026-12-26T21:37:40.332Z"
+    },
+    "r1": {
+      "hash": "c23521613443e5ca5838d9cf",
+      "bytes": 355533,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 216,
+      "updatedAt": "2026-12-26T21:37:41.289Z"
+    }
+  }
+}

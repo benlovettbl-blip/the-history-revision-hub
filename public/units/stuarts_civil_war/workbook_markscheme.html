@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Copy — A World Turned Upside Down: Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #7f1d1d 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #7f1d1d; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7f1d1d; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #7f1d1d; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #7f1d1d; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #7f1d1d; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: #7f1d1d; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=stuarts_civil_war&view=lessons" style="color: #7f1d1d; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to A World Turned Upside Down: Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689) Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          A World Turned Upside Down: Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
+      </div>
+
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">Enq 1</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: Two Crowns &amp; The Gunpowder Plot (1603–1625)</td>
+          <td>James soon urged English MPs to unite Scottish and English laws into one kingdom called Great Britain</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">Enq 2</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: One King, Three Kingdoms: The Slide to Civil War (1625–1642)</td>
+          <td>Meanwhile, Archbishop William Laud sparked Puritan fury by moving communion tables to the east end behind wooden rails</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">Enq 3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: Civil War, Levellers &amp; Regicide (1642–1649)</td>
+          <td>Civil war tore neighbours, market towns, and even brothers apart across England, Wales, Scotland, and Ireland after <strong>1642</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">Enq 4</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Fear in the Villages: Witchcraft Trials (1645–1647)</td>
+          <td>Frightened villagers searched close to home for invisible enemies and tried to shield their cottages quietly</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">Enq 5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: Cromwell, Ireland &amp; The Republic (1649–1660)</td>
+          <td>Weeks after Charles I’s execution in <strong>January 1649</strong>, England’s young republic stood ringed by hostile armies</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">Enq 6</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 6: Plague, Fire &amp; 1689: How Far Did Britain Change? (1660–1689)</td>
+          <td>Tired of army rule after Richard Cromwell’s weak government collapsed, General George Monck helped arrange the <strong>Restoration</strong></td>
+        </tr></tbody>
+        </table>
+      </div>
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; A World Turned Upside Down: Stuarts, Civil War, Witchcraft &amp; 1689 (1603–1689) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+      </div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Enquiry 1</span>
+        <span class="spec-pill">Enquiry 1 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 1: Two Crowns &amp; The Gunpowder Plot (1603–1625)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did English MPs refuse to unite laws with Scotland in 1603?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>James soon urged English MPs to unite Scottish and English laws into one kingdom called Great Britain</li><li>Lawmakers firmly refused, fearing northern courtiers would take royal jobs and weaken old English customs</li><li>Scottish nobles resented losing their king’s daily court in Edinburgh, leaving three proud, wary realms sharing one crown</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did James disappoint English and Irish Catholics by 1609?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Across English manor houses, Catholic families quietly hoped James would soften the harsh rules passed under Queen Elizabeth</li><li>Losing ancestral land sowed bitter anger across Ulster</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What exposed the Gunpowder Plot before Parliament opened?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Robert Catesby, a Warwickshire gentleman drained by fines, gambled his life on destroying King and Parliament together</li><li>Late in <strong>October 1605</strong>, an anonymous letter to Lord Monteagle warned that Parliament would “receive a terrible blow” unseen</li><li>That narrow escape saved James’s life, yet left Protestant England terrified of Catholic plots</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Divine Right cause fierce rows with MPs from 1610?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>“The state of monarchy is the supremest thing upon earth,” King James warned English MPs in <strong>March 1610</strong></li><li>At the heart of Stuart rule stood the <strong>Divine Right</strong> of kings</li><li>He claimed God placed rulers above judges, laws, and elected chambers</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1606 Act and 1621 clash deepen mistrust by 1625?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>January 1606</strong>, Parliament answered the failed cellar plot by passing the Observance of 5 November Act</li><li>Parish churches across England were ordered to ring thanksgiving bells every autumn to recall their narrow escape</li><li>Sweeping new laws also fined Catholics heavily and barred them from voting, public office, and many professions</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Right-Page Enquiry Task Guide &bull; Why Did Trust Break Down Under James VI &amp; I (1603–1625)?</span>
+        <span class="tariff-chip">CAUSAL WEB • THREE KINGDOMS &amp; MISTRUST</span>
+      </div>
+      
+      <div class="stem-line">Why Did Trust Break Down Under James VI &amp; I (1603–1625)?</div>
+      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>[object Object]</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>[object Object]</td></tr></tbody></table>
+      <div class="clue-box" style="margin-bottom: 0;">[object Object]</div>
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voice • King James I (1610):</strong> “The state of monarchy is the supremest thing upon earth... kings are not only God’s lieutenants upon earth...”<div style="margin-top: 3px; font-weight: 700;">Prompt: How did this belief directly threaten MPs’ claim to historic free speech and tax control?</div></div>
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Causation • Why Stuart Rule Bred Mistrust (1603–1625)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Uniting Scotland and England under one king in 1603 failed to stop mistrust because each kingdom kept separate laws and rival faiths. English Catholics hoped for softer rules, yet James restored recusant fines in 1604, pushing Catesby and Fawkes toward the 1605 Gunpowder Plot. Harsh 1606 laws and the 1609 Ulster plantation then deepened anger.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Divine Right also broke trust with Parliament. In 1610, James claimed kings ruled directly under God. When MPs defended free speech in the 1621 Protestation, James tore out the page, passing deep doubt to Charles I.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial)</th>
+              <th style="width: 33%;">Developing (Clear)</th>
+              <th style="width: 34%;">Mastery (Exemplar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><strong></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did MPs reject James’s plan for a single Great Britain parliament?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Enquiry 2</span>
+        <span class="spec-pill">Enquiry 2 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 2: One King, Three Kingdoms: The Slide to Civil War (1625–1642)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Ship Money and Laud’s church rules anger England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Meanwhile, Archbishop William Laud sparked Puritan fury by moving communion tables to the east end behind wooden rails</li><li>In <strong>1637</strong>, Buckinghamshire landowner John Hampden risked prison by refusing twenty shillings of <strong>Ship Money</strong></li><li>Seven judges backed the King while five opposed him, turning English taxpayers fiercely against Charles</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Scottish Covenanters force Charles back to Parliament?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Later tradition credited market trader Jenny Geddes with hurling the first wooden seat</li><li>Disciplined Scottish Covenanters beat Charles’s troops in the Bishops’ Wars of <strong>1639</strong> and <strong>1640</strong></li><li>Crushing war debt broke his <strong>Personal Rule</strong> and forced him back to Parliament</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the 1641 Ulster uprising panic English MPs in London?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Long-running anger over seized farmland soon flared across the Irish Sea</li><li>Rebels fought to reclaim family estates, equal rights, and safe Catholic worship</li><li>As terrified refugees reached Dublin and English ports, cheap London pamphlets multiplied the bloodshed far beyond reality</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What happened when Charles marched into the Commons in 1642?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By late <strong>1641</strong>, the House of Commons split down the middle</li><li>In a midnight row where MPs nearly drew swords, John Pym’s supporters passed the <strong>Grand Remonstrance</strong> by eleven votes</li><li>It blamed “a malignant and pernicious design” for harming English laws and faith</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How were the Scottish, Irish, and English rebellions alike or different?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Gale winds blew the banner flat that night, leaving uneasy soldiers fearing bad omens</li><li>Looking across all <strong>Three Kingdoms</strong> shows why the <strong>1603</strong> union had finally cracked</li><li>In every realm, subjects resisted a distant king who altered religion without local consent and leaned on distrusted advisers</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Right-Page Enquiry Task Guide &bull; Comparing Scotland, Ireland, and England Against Charles I</span>
+        <span class="tariff-chip">COMPARISON MATRIX • THREE KINGDOMS (1637–1642)</span>
+      </div>
+      
+      <div class="stem-line">Complete all nine boxes, then explain whether religion, land, or law was the biggest shared spark.</div>
+      <table class="level-table"><thead><tr><th>Scotland (1637–40)</th><th>Ireland (1641)</th><th>England (1629–42)</th></tr></thead><tbody><tr><td style="font-weight: 700;">Main spark?</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
+<tr><td style="font-weight: 700;">How did they act?</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
+<tr><td style="font-weight: 700;">Impact on Charles?</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Similarity &amp; Difference • Three Kingdoms in Revolt (1637–1642)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Scotland, Ireland, and England all resisted Charles I for forcing religious changes without local consent. Scots feared the 1637 prayer book, Irish Catholics feared English ministers, and English Puritans hated Laud’s stone altars.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Yet their aims differed sharply. Scotland’s 1638 National Covenant united a nation to guard its kirk and beat Charles in the Bishops’ Wars. Ireland’s October 1641 uprising sought lost Ulster plantation land. England fought mainly over Ship Money, the Grand Remonstrance, and army control, pushing war to Nottingham in 1642.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial)</th>
+              <th style="width: 33%;">Developing (Clear)</th>
+              <th style="width: 34%;">Mastery (Exemplar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><strong></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did the same king trigger three separate rebellions in five years?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Enquiry 3</span>
+        <span class="spec-pill">Enquiry 3 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 3: Civil War, Levellers &amp; Regicide (1642–1649)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the New Model Army win decisively at Naseby in 1645?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Civil war tore neighbours, market towns, and even brothers apart across England, Wales, Scotland, and Ireland after <strong>1642</strong></li><li>Bloody battles dragged on until Parliament built a full-time force in <strong>1645</strong></li><li>Clad in matching red coats, its psalm-singing soldiers shattered Charles’s main army at Naseby on <strong>14 June 1645</strong></li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What bold ideas did Levellers and Diggers push after victory?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Mud-stained soldiers who had risked death to beat the King now demanded a say in England’s future</li><li>At the <strong>Putney Debates</strong> in <strong>October 1647</strong>, radical <strong>Levellers</strong> confronted army generals inside a Thames-side church</li><li>General Henry Ireton warned that giving landless men the vote would endanger private estates</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did London women claim a public voice in May 1649?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ordinary women stepped just as boldly into wartime politics, turning old ideas of obedience upside down</li><li>They demanded freedom for jailed leaders and equal legal protection</li><li>MPs scoffed and told them to go home and wash dishes</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did soldiers purge Parliament and put Charles I on trial?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From captivity in <strong>1648</strong>, he secretly backed a Scottish invasion to ignite a second civil war across Britain</li><li>Bitter army chiefs now called him “that man of blood,” convinced the King would never keep peace</li><li>Wasting no time, soldiers seized control of Parliament itself</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What immediate shockwaves followed Charles I’s death in 1649?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>A stunned groan rolled across the packed crowd</li><li>Shockwaves raced across Britain and royal courts in Europe, where killing an anointed king seemed unthinkable</li><li>Parliament abolished both the monarchy and the House of Lords, proclaiming England a <strong>Commonwealth</strong> republic ruled without a king</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Right-Page Enquiry Task Guide &bull; How Did Parliament’s Victory Turn Britain Upside Down?</span>
+        <span class="tariff-chip">CONSEQUENCE SHOCKWAVE • 1645–1649</span>
+      </div>
+      
+      <div class="stem-line">Complete both shockwave columns and weigh which consequence lasted longest after 1649.</div>
+      <table class="level-table"><thead><tr><th>Concentric Ring</th><th>Expected Historical Fallout</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Ring 1 • 1645: New Model Army Victory at Naseby</td><td>Paid, skill-based army defeats Royalist forces.</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Ring 2 • 1647–1649: Putney, Diggers &amp; Women’s Petition</td><td>Ordinary soldiers, poor farmers, and women claim public rights.</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">Ring 3 • Jan 1649: Regicide &amp; Commonwealth Republic</td><td>King executed; monarchy and Lords abolished; fresh Scottish crisis.</td></tr></tbody></table>
+      
+      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">Final Verdict: Did radical groups fail in 1649, or did they plant ideas that still mattered later?</div></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Consequence • A World Turned Upside Down (1645–1649)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>After Naseby in June 1645, Parliament’s victory sparked bold new political claims below. At the 1647 Putney Debates, Thomas Rainsborough sought voting consent for ordinary men, while Gerrard Winstanley’s Diggers dug shared land in 1649. London women also sent the May 1649 Leveller petition, though rich leaders rejected both demands.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>For Charles I, defeat brought regicide. After Pride’s Purge, fifty-nine commissioners signed his warrant. Executed on 30 January 1649, England became a Commonwealth without king or Lords, sparking fresh Scottish resistance.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial)</th>
+              <th style="width: 33%;">Developing (Clear)</th>
+              <th style="width: 34%;">Mastery (Exemplar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><strong></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did promoting officers on skill encourage soldiers to debate politics?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Enquiry 4</span>
+        <span class="spec-pill">Enquiry 4 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 4: Fear in the Villages: Witchcraft Trials (1645–1647)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did civil war make East Anglian villages quick to blame witches?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Frightened villagers searched close to home for invisible enemies and tried to shield their cottages quietly</li><li>Many buried brown glazed “witch bottles” packed with bent pins and hair beneath hearths to block bad luck</li><li>As fiery preachers warned that the Devil walked free in wartime, old neighbourly grudges turned into deadly fear</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did James VI’s book shape witchcraft laws in Scotland and England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Long before East Anglia panicked in <strong>1645</strong>, fear of witchcraft carried powerful backing straight from the throne</li><li>When James inherited England in <strong>1603</strong>, London printers quickly reprinted his book</li><li>Parliament followed in <strong>1604</strong> with a stricter Witchcraft Act making pacts with evil spirits a hanging crime</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What harsh methods pushed Elizabeth Clarke to name animal imps?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Calling themselves expert witchfinders, they took cash fees plus food and lodgings from frightened town councils</li><li>Their hunts targeted poor, elderly, single women lacking money or family defenders</li><li>Cold, hungry, and broken, Clarke named animal familiars and local neighbours, spreading fresh panic down nearby roads</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did cheap print and fees keep hunts going even after 1647?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Cheap printed pamphlets quickly turned local village gossip into dramatic national pictures</li><li>Its woodcut showed horned imps named “Vinegar Tom” and “Pyewackett” beside seated women to convince doubtful readers</li><li>Even after Hopkins died of illness in <strong>August 1647</strong>, paid hunts did not disappear across Britain</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What do pamphlets reveal—and hide—about the 1645–1647 trials?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Across <strong>1645</strong> to <strong>1647</strong>, over one hundred people died in England’s worst witchcraft panic, far beyond normal peacetime trials</li><li>Surviving pamphlets show wartime fear, cheap print, and paid hunters across England and Scotland</li><li>Yet forced words still silence the true voices of frightened, innocent villagers who never wrote their own story</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Right-Page Enquiry Task Guide &bull; Examining Matthew Hopkins’s Discovery of Witches</span>
+        <span class="tariff-chip">SOURCE DETECTIVE HALO • PRINT &amp; PROPAGANDA (1647)</span>
+      </div>
+      
+      <div class="stem-line">Examining Matthew Hopkins’s Discovery of Witches</div>
+      <div class="clue-box" style="margin-bottom: 6px;">
+        <strong>Centrepiece Source:</strong> Matthew Hopkins, The Discovery of Witches, 1647 (Public Domain) — Source C.
+        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>:</strong> </li><li><strong>:</strong> </li><li><strong>:</strong> </li><li><strong>:</strong> </li></ul>
+      </div>
+      
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Counter-Voice • Rev. John Gaule (1646):</strong> “Every old woman with a wrinkled face... is pronounced for a witch... They keep her from sleep till she is weary of her life.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Write two lines explaining what Hopkins leaves out that Gaule makes crystal clear.</div></div>
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Using Evidence • Witchcraft Trials (1645–1647)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>James VI’s Daemonologie (1597, London 1603) and the 1604 Act gave royal backing to witch hunts across Scotland and England. Hopkins’s 1647 pamphlet, showing named imps beside Exodus 22:18, reveals how cheap print sold wartime fear and town fees as God’s work.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Cross-checking with critics reveals what print hides. John Gaule (1646) proved sleepless watching broke poor old women like Elizabeth Clarke, while Newcastle’s 1650 pricker earned twenty shillings per guilty verdict. Pamphlets show accusers’ fear, not innocent victims’ real voices.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial)</th>
+              <th style="width: 33%;">Developing (Clear)</th>
+              <th style="width: 34%;">Mastery (Exemplar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><strong></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did Hopkins print both animal names and Exodus 22:18 on one opening?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Enquiry 5</span>
+        <span class="spec-pill">Enquiry 5 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 5: Cromwell, Ireland &amp; The Republic (1649–1660)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Parliament send Cromwell to Ireland in August 1649?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Weeks after Charles I’s execution in <strong>January 1649</strong>, England’s young republic stood ringed by hostile armies</li><li>Scotland proclaimed his son Charles II king, while Irish Royalists joined Catholic Confederate troops across the Irish Sea</li><li>Parliament feared a royalist army pouring out of Ireland back into England</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What happened at Drogheda and under the 1652 Irish Settlement Act?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Heavy siege cannons battered Ireland’s eastern towns through autumn <strong>1649</strong></li><li>On 11 September, Cromwell stormed Drogheda and ordered no quarter once its walls fell</li><li>Roughly three thousand <strong>garrison</strong> troops, surrendering men, priests, and townsfolk died</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Dunbar and Worcester unite all Three Kingdoms by 1651?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Cromwell marched north in summer <strong>1650</strong> to stop Charles II invading England</li><li>By the sword, London achieved the union James I had failed to win peacefully in <strong>1603</strong></li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did Cromwell govern England as Lord Protector after 1653?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Back in London, angry army chiefs lost patience with the slow Rump Parliament</li><li>His <strong>Protectorate</strong> later policed England’s counties through strict army Major-Generals</li><li>Yet Cromwell refused the crown in <strong>1657</strong> and widened <strong>toleration</strong> for Baptists and Quakers</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why do later accounts disagree so sharply about Cromwell’s rule?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Days after a fierce storm battered London, Cromwell died on <strong>3 September 1658</strong>, the anniversary of Dunbar and Worcester</li><li>Power passed to his son Richard, whose weak <strong>Protectorate</strong> fell apart by <strong>May 1659</strong></li><li>Watching England’s republic collapse in eight months helps explain why every later <strong>interpretation</strong> splits so sharply</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Right-Page Enquiry Task Guide &bull; Why Do Two Views Read Cromwell So Differently?</span>
+        <span class="tariff-chip">HISTORIAN AUDIT • DEBATING OLIVER CROMWELL</span>
+      </div>
+      
+      <div class="stem-line">Why Do Two Views Read Cromwell So Differently?</div>
+      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">View 1 • Critical Verdict<div style="font-weight: 600; color: #475569; margin-top: 2px;"></div></td><td>Presents Cromwell as a military tyrant whose armies killed thousands at Drogheda and Wexford, seized Catholic land in 1652, and shut down Parliament.</td></tr>
+<tr><td style="width: 30%; font-weight: 700;">View 2 • Sympathetic Verdict<div style="font-weight: 600; color: #475569; margin-top: 2px;"></div></td><td>Presents Cromwell as a reluctant defender who refused the crown in 1657, kept order after civil war, and opened religious toleration for Protestants and Jews.</td></tr></tbody></table>
+      
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Historical Interpretations • Debating Oliver Cromwell (1649–1660)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Historians disagree sharply about Oliver Cromwell because different views weigh very different parts of his rule across three kingdoms. Critics—especially in Irish memory and Royalist writing—brand him a harsh dictator. They stress the brutal September 1649 storming of Drogheda, where roughly three thousand soldiers and townsfolk died, Wexford’s fall, and the 1652 Act stripping Catholic land west to Connaught. They also highlight closing the Rump Parliament with troops in 1653 and ruling through strict Major-Generals.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Defenders select different evidence to paint a reluctant reformer. They stress Cromwell turning down the crown in 1657, trying a written constitution as Lord Protector, widening Protestant toleration, and letting Jewish families worship openly in London in 1656. Both views use real facts, yet place decides the verdict.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial)</th>
+              <th style="width: 33%;">Developing (Clear)</th>
+              <th style="width: 34%;">Mastery (Exemplar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><strong></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did England’s new republic feel forced to fight in both Ireland and Scotland?</div>
+    </div>
+    <div class="q-card enquiry-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook Enquiry 6</span>
+        <span class="spec-pill">Enquiry 6 of 6 &bull; Year 8</span>
+      </div>
+      <div class="q-title">Enquiry 6: Plague, Fire &amp; 1689: How Far Did Britain Change? (1660–1689)</div>
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
+        <strong>Big Enquiry Question:</strong> How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">What returned in May 1660—and what power did Parliament keep?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Tired of army rule after Richard Cromwell’s weak government collapsed, General George Monck helped arrange the <strong>Restoration</strong></li><li>Inside his Declaration of Breda, Charles promised generous pardon to most former enemies</li><li>Parliament restored the House of Lords, bishops, and lively playhouses shut since the 1640s</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did wealth shape who suffered most during the 1665 plague?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Bold red crosses and the words “Lord have mercy upon us” warned Londoners past locked doors in summer <strong>1665</strong></li><li>Plague swept through cramped, warm lanes across the city</li><li>Rich nobles fled west to Oxford, while poor families stayed trapped inside London’s walls</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1667 Rebuilding Act change London after the Fire?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Before dawn on <strong>2 September 1666</strong>, sparks leapt from Thomas Farriner’s bakery in Pudding Lane</li><li>Dry wood, stored tar, and a fierce east wind drove flames across London for four days</li><li>When smoke cleared, <strong>13,200</strong> houses and 87 churches lay in ruins, including Old St Paul’s Cathedral</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">Why did English nobles invite William of Orange in 1688?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>When Charles II died, his Catholic brother James II kept a peacetime army and appointed Catholic officers</li><li>He used royal declarations to bypass Parliament’s anti-Catholic laws, alarming Protestants across Britain</li><li>First, his queen bore a Catholic son, threatening a lasting Catholic line</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;"></div></td>
+          <td style="width: 33%; font-weight: 700;">How far did Britain change between 1660 and December 1689?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Eight months earlier, Scotland passed its own <strong>Claim of Right</strong> in <strong>April 1689</strong>, ending royal bishops there</li><li>Outside Westminster, however, bloody fighting struck Highland Scotland and Ireland at the Boyne in <strong>1690</strong></li><li>Weighing <strong>1660</strong> against <strong>1689</strong> reveals major change standing beside deep continuity</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Right-Page Enquiry Task Guide &bull; How Far Did Unchecked Royal Power Fall by 1689?</span>
+        <span class="tariff-chip">LIVING GRAPH • ROYAL POWER VS PARLIAMENT (1660–1689)</span>
+      </div>
+      
+      <div class="stem-line"></div>
+      <table class="level-table"><thead><tr><th>Stage Anchor</th><th>Living Graph Turning Point (Unchecked Royal Power (0–10))</th></tr></thead><tbody><tr><td style="width: 24%; font-weight: 800;"></td><td>Restoration of Charles II</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>Great Plague &amp; Court Flees</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>Rebuilding Act Passed</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>Seven Bishops Freed</td></tr>
+<tr><td style="width: 24%; font-weight: 800;"></td><td>Bill of Rights Signed</td></tr></tbody></table>
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voice • Bill of Rights (16 Dec 1689):</strong> “Illegal... suspending of laws... levying money... without grant of Parliament... raising a standing army in time of peace...”<div style="margin-top: 3px; font-weight: 700;">Prompt: Note one major change locked in by 1689, plus one continuity that stayed across Britain or Ireland.</div></div>
+      
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Change &amp; Continuity • Restoration to Bill of Rights (1660–1689)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?</div>
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>Between 1660 and 1689, Britain changed decisively in both city design and supreme power. Following the 1665 Great Plague—when Bills of Mortality listed 68,596 official deaths—and the 1666 Great Fire burning 13,200 homes, the 1667 Rebuilding Act replaced wooden fronts with brick, stone, and wider streets. Government shifted even further. After James II lost the 1688 Seven Bishops trial and fled before William of Orange, the December 1689 Bill of Rights barred royal taxes, suspended laws, and peacetime armies without Parliament. Scotland’s Claim of Right set matching limits.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>Yet strong continuities remained beneath these shifts. Parliament brought back a king, Lords, and bishops in 1660, and old owners blocked Wren’s grid plan to keep historic plots. Wealthy elites still controlled politics, while ordinary men and women stayed without votes.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Overall, Britain changed greatly at the top by ending unchecked Divine Right forever. However, deep inequality and religious division survived, exploding into war at Killiecrankie in 1689 and the Boyne in Ireland in 1690.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial)</th>
+              <th style="width: 33%;">Developing (Clear)</th>
+              <th style="width: 34%;">Mastery (Exemplar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td><strong></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Where was the sharpest drop in royal unchecked power?</div>
+    </div>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
+</body>
+</html>

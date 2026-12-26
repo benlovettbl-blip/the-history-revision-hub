@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T20:04:03.460Z",
+  "updatedAt": "2026-12-26T21:41:03.462Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -281094,6 +281094,531 @@
       "bytes": 27693,
       "mtimeMs": 1798312725287,
       "uploadedAt": "2026-12-26T19:24:28.287Z"
+    },
+    "audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_b1.mp3": {
+      "sha256": "d710c684fc4115bc7da8953b39f0213db7ed2a438d1581c196a8659f078fcc3c",
+      "md5": "030e42869cb22fdf1b06d3f19b86f672",
+      "bytes": 202797,
+      "mtimeMs": 1798321212232,
+      "uploadedAt": "2026-12-26T21:41:02.677Z"
+    },
+    "audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_b1.mp3": {
+      "sha256": "beaa1fee667f58115a8a9254383b5be1a581d066933b954fa73221d96ed11d1b",
+      "md5": "988dd6042363f9a2765b8aa8e36dc6b2",
+      "bytes": 192909,
+      "mtimeMs": 1798321220390,
+      "uploadedAt": "2026-12-26T21:41:02.684Z"
+    },
+    "audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_b1.mp3": {
+      "sha256": "8458b1905c1ada4807890e44fec237eee9d7f9a1c88aa56c27d56e3a99ba9948",
+      "md5": "5595c7ced7004fb2409af9a3b596c00c",
+      "bytes": 195981,
+      "mtimeMs": 1798321215886,
+      "uploadedAt": "2026-12-26T21:41:02.695Z"
+    },
+    "audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_prologue.mp3": {
+      "sha256": "7bfbcb5f8d0df73f6fc5febb376a9d04908c253c07d1fc8cb6e9713a0c1dea38",
+      "md5": "a4fc6dcd19e1c50e992dbf7e207218f4",
+      "bytes": 85869,
+      "mtimeMs": 1798321055082,
+      "uploadedAt": "2026-12-26T21:41:02.698Z"
+    },
+    "audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_b3.mp3": {
+      "sha256": "094a40cf7a75f6c8a7295a0158a0ce8cfc773be7096bc8879dca12885963dfc1",
+      "md5": "2a80259506c850f7aa3b7d211873df5b",
+      "bytes": 205197,
+      "mtimeMs": 1798321213678,
+      "uploadedAt": "2026-12-26T21:41:02.702Z"
+    },
+    "audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_b2.mp3": {
+      "sha256": "655e2366db572326adaefcaad84846a972c2b83d9c231066c9a224cd666047b0",
+      "md5": "c4d037a64abb362aac3fad089447bc22",
+      "bytes": 190989,
+      "mtimeMs": 1798321213033,
+      "uploadedAt": "2026-12-26T21:41:02.726Z"
+    },
+    "audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_b3.mp3": {
+      "sha256": "647838371d86640414c2d11507687da7d2795be4782fd90d96dca8a881ef75d4",
+      "md5": "371102dae716b80e7cbe0c60f6fb9d47",
+      "bytes": 191853,
+      "mtimeMs": 1798321222431,
+      "uploadedAt": "2026-12-26T21:41:02.741Z"
+    },
+    "audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_b2.mp3": {
+      "sha256": "5b5bcfa2c967bdf97a6b6303656a0a00252d5daa77781e7fabb3be8765344c2c",
+      "md5": "a06a933eb73382bc227f1e9bc20bb39f",
+      "bytes": 211629,
+      "mtimeMs": 1798321216681,
+      "uploadedAt": "2026-12-26T21:41:02.746Z"
+    },
+    "audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_b2.mp3": {
+      "sha256": "f84fb9fe9754a7eff90f6af323a45dccfea13bc1f357b32e31a18a2ed873d603",
+      "md5": "fda3094c62b56c2181d0172244c85704",
+      "bytes": 194157,
+      "mtimeMs": 1798321221667,
+      "uploadedAt": "2026-12-26T21:41:02.751Z"
+    },
+    "audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_prologue.mp3": {
+      "sha256": "36621ce60ed2d032c0d6f518c9638ccd7d06fb80a132a3e305278a8e7e2eaee1",
+      "md5": "ba8ec0244d83bd42358fa0f0f48a39f8",
+      "bytes": 94317,
+      "mtimeMs": 1798321054596,
+      "uploadedAt": "2026-12-26T21:41:02.768Z"
+    },
+    "audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_b3.mp3": {
+      "sha256": "aaae68b45a782b91612106cd56880afed0c7cfdf4c27f896356f23e88ef8b882",
+      "md5": "ba3238d332589276e00e130c344e7a72",
+      "bytes": 193197,
+      "mtimeMs": 1798321217172,
+      "uploadedAt": "2026-12-26T21:41:02.777Z"
+    },
+    "audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_b4.mp3": {
+      "sha256": "191deac2e7111e3e08001ebe0bfdec6ef3f771d0cc3ca1a7d89ed56e498861ef",
+      "md5": "a0bb59e942d14c913b4db2b663772d5f",
+      "bytes": 197901,
+      "mtimeMs": 1798321217945,
+      "uploadedAt": "2026-12-26T21:41:02.783Z"
+    },
+    "audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_b5.mp3": {
+      "sha256": "57bea60be5985a39eaa535982cf98955f4aa0d09361be4b463de016faa5a1e24",
+      "md5": "b547d81543d71bd3aaa0f9422e03fe6d",
+      "bytes": 251757,
+      "mtimeMs": 1798321215101,
+      "uploadedAt": "2026-12-26T21:41:02.788Z"
+    },
+    "audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_b5.mp3": {
+      "sha256": "166bfeac60ccf0586af64c4947fe2eba6a82edd90b89c88bc31e51146822a786",
+      "md5": "81741732177662e071425812ce4b11f9",
+      "bytes": 214317,
+      "mtimeMs": 1798321218755,
+      "uploadedAt": "2026-12-26T21:41:02.791Z"
+    },
+    "audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_b1.mp3": {
+      "sha256": "21423ffce69f3b132a20a3c2d4b12e0a58573b2b5df92786c58bf7c922dbafdb",
+      "md5": "d407521e3c51bc0fbc2c577274e442da",
+      "bytes": 199917,
+      "mtimeMs": 1798321227924,
+      "uploadedAt": "2026-12-26T21:41:02.817Z"
+    },
+    "audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_prologue.mp3": {
+      "sha256": "e84193d3d3c83451ccac8c62b6b8f5eb887c536f89abc07747923ac71f9513dc",
+      "md5": "0f37c385aac0aec7c325a69925e1249a",
+      "bytes": 89037,
+      "mtimeMs": 1798321055921,
+      "uploadedAt": "2026-12-26T21:41:02.834Z"
+    },
+    "audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_b4.mp3": {
+      "sha256": "4fb36e91220b720391a4f8f6db4d06f9aa4fa419f556c2b188ba2b989965d3b3",
+      "md5": "4f0b4701c45544b774741a45ab2b0002",
+      "bytes": 175149,
+      "mtimeMs": 1798321214242,
+      "uploadedAt": "2026-12-26T21:41:02.837Z"
+    },
+    "audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_b2.mp3": {
+      "sha256": "c403d9b4c6846333dfac083f02aa137e6bd10a5ee30d2f3ab3b705e7e2fc02fc",
+      "md5": "6aa097286912731a4ec8bea189250fc7",
+      "bytes": 213837,
+      "mtimeMs": 1798321228797,
+      "uploadedAt": "2026-12-26T21:41:02.840Z"
+    },
+    "audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_b3.mp3": {
+      "sha256": "b0c7f1772bc7b8b7bda2c3a67d730f67111c90768f70001db25de4114946b20d",
+      "md5": "efbb0b2aa2ceda959727e5cb07b8d854",
+      "bytes": 205101,
+      "mtimeMs": 1798321230139,
+      "uploadedAt": "2026-12-26T21:41:02.875Z"
+    },
+    "audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_b3.mp3": {
+      "sha256": "bd85ae239e839f4fd48417cfbc5bb56a49c0a54fee68aa93ec64e53414cb9495",
+      "md5": "4f18196519fb60de897ce8e50357bc01",
+      "bytes": 206733,
+      "mtimeMs": 1798321234837,
+      "uploadedAt": "2026-12-26T21:41:02.904Z"
+    },
+    "audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_b4.mp3": {
+      "sha256": "fe961babcd5d716e7d287496f87f4de79468ae63ee54a972119c03dc4150dea6",
+      "md5": "b624e05d44421b7b5fb1ee4a2c0e1dbf",
+      "bytes": 200205,
+      "mtimeMs": 1798321230914,
+      "uploadedAt": "2026-12-26T21:41:02.906Z"
+    },
+    "audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_b5.mp3": {
+      "sha256": "fc4ff829748fbe8d4681eb45531872883b5952127a73eb5bded7ec60e14fcc30",
+      "md5": "f5d604e5b7b2cb039de1331d733a9488",
+      "bytes": 223149,
+      "mtimeMs": 1798321224696,
+      "uploadedAt": "2026-12-26T21:41:02.911Z"
+    },
+    "audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_prologue.mp3": {
+      "sha256": "1307ba579e707615dfc0798ef0a94759b67ab8cc54d4d4bd65c1b62797ab16ce",
+      "md5": "931766b33313384ce5736538f5928a6d",
+      "bytes": 79821,
+      "mtimeMs": 1798321047817,
+      "uploadedAt": "2026-12-26T21:41:02.923Z"
+    },
+    "audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_b4.mp3": {
+      "sha256": "d34ca221b66dfe2b90ff634d3a4d6ff72e727afe67fbd65d433c1e9a28f0549f",
+      "md5": "1d4a461cceae77ca005fe9343ef4dd41",
+      "bytes": 211917,
+      "mtimeMs": 1798321235663,
+      "uploadedAt": "2026-12-26T21:41:02.927Z"
+    },
+    "audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_b1.mp3": {
+      "sha256": "6a9205bff7d9e5db058be79cb45a2eddc5aed5057634383f18707459b4fbeb6e",
+      "md5": "b3b89cc061a1d66e4186da2357eab94b",
+      "bytes": 212685,
+      "mtimeMs": 1798321237851,
+      "uploadedAt": "2026-12-26T21:41:02.942Z"
+    },
+    "audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_b2.mp3": {
+      "sha256": "d0ac3479fb298c5298ccc1e14c875ead01dec2b1fdca0fec9bb8acb59bdedb0e",
+      "md5": "881d2ec91a3e30fdc23ac00b1934da32",
+      "bytes": 212397,
+      "mtimeMs": 1798321233805,
+      "uploadedAt": "2026-12-26T21:41:02.951Z"
+    },
+    "audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_b5.mp3": {
+      "sha256": "ee246ddd2f6f631d08bc3da1cd7de3a0370a57f25d17da27d3bfc55286de6752",
+      "md5": "ebfae7de5f31459265563508f15f34c7",
+      "bytes": 208653,
+      "mtimeMs": 1798321236962,
+      "uploadedAt": "2026-12-26T21:41:02.957Z"
+    },
+    "audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_prologue.mp3": {
+      "sha256": "6433adafba78c91453bbbeda6443ab833c005df85b227d7e0211141982824d22",
+      "md5": "56a95cf5cec427594b5977da2ed79bf9",
+      "bytes": 87981,
+      "mtimeMs": 1798321046628,
+      "uploadedAt": "2026-12-26T21:41:02.991Z"
+    },
+    "audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_b1.mp3": {
+      "sha256": "e9499191f7c417002cac96a79ab8aa027f5e847505b49ffe780150d5554365b1",
+      "md5": "a8f9221f48463d7fde3110197e5d412b",
+      "bytes": 205965,
+      "mtimeMs": 1798321233253,
+      "uploadedAt": "2026-12-26T21:41:02.993Z"
+    },
+    "audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_b4.mp3": {
+      "sha256": "b0e85a559c682e259132430c3ee8e375ea94f557c606683354a2043ee0327150",
+      "md5": "a2d30af7283e4ae80b06d5886a292262",
+      "bytes": 217197,
+      "mtimeMs": 1798321241052,
+      "uploadedAt": "2026-12-26T21:41:03.010Z"
+    },
+    "audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_b5.mp3": {
+      "sha256": "7aac3801c2e8d5d5f02d69ad1600a1b122625b9139210ce15b2f1943d47a2153",
+      "md5": "9e347b5d98270b80dee14476349e87da",
+      "bytes": 248301,
+      "mtimeMs": 1798321231958,
+      "uploadedAt": "2026-12-26T21:41:03.017Z"
+    },
+    "audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_b4.mp3": {
+      "sha256": "318383d9a7b49272f5c8cfc06e8bf07ef66b3463e150c5e85fa377ff03e73aea",
+      "md5": "3c50e1ff6748984ffd2d0a29d1bd4cf5",
+      "bytes": 209229,
+      "mtimeMs": 1798321223378,
+      "uploadedAt": "2026-12-26T21:41:03.019Z"
+    },
+    "audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_b3.mp3": {
+      "sha256": "291757353c3724e579ec389a044dd8b3fc4ae7467379ff7168905363add32fe6",
+      "md5": "389aa81015bd6d564611c1ac2c70993a",
+      "bytes": 207501,
+      "mtimeMs": 1798321240495,
+      "uploadedAt": "2026-12-26T21:41:03.021Z"
+    },
+    "audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_prologue.mp3": {
+      "sha256": "bbc514662954aa1e328ee53aebf7a406f2c4df172ec2036ce24c3ef99ec6036a",
+      "md5": "4433f1276bc8aa2d464ac48a982c4799",
+      "bytes": 76077,
+      "mtimeMs": 1798321048185,
+      "uploadedAt": "2026-12-26T21:41:03.024Z"
+    },
+    "audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_b2.mp3": {
+      "sha256": "d7a17a7c3c211f5d4e0b92b6adb91b750332526a7a124e0d5a47f4c2445d249c",
+      "md5": "649c5eb0e5dcc93212eb65ec160a3de0",
+      "bytes": 218349,
+      "mtimeMs": 1798321239454,
+      "uploadedAt": "2026-12-26T21:41:03.040Z"
+    },
+    "audio/lessons/stuarts_civil_war/timings.json": {
+      "sha256": "fc0a7cb84e8f8d26049ce0c48d6cf21bd44f30496c0a1333aa816188c2739a61",
+      "md5": "c07116366a75670ac01a3be59d5c8512",
+      "bytes": 12350,
+      "mtimeMs": 1798321247791,
+      "uploadedAt": "2026-12-26T21:41:03.062Z"
+    },
+    "audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_b5.mp3": {
+      "sha256": "4d95e2ed5e3e81619586fe422f805e80ab4c58c5669ec5e036ca7214bed7a792",
+      "md5": "1ceb0b7623750ae5eec1a29f2a59a87e",
+      "bytes": 248301,
+      "mtimeMs": 1798321241543,
+      "uploadedAt": "2026-12-26T21:41:03.072Z"
+    },
+    "audio/reading/stuarts_civil_war/r3.mp3": {
+      "sha256": "c8cb6fd11cb9b54e9fa303d06f0d4a1d0ce477695f3c27bb35ce833f092ef91c",
+      "md5": "fe32b8e57e6e050c1baf6144c20beb36",
+      "bytes": 348429,
+      "mtimeMs": 1798321053921,
+      "uploadedAt": "2026-12-26T21:41:03.091Z"
+    },
+    "audio/reading/stuarts_civil_war/r1.mp3": {
+      "sha256": "36577ee48bf9ae56efc0d23abe51aa40cc28e796c26150ea6dcfe0ba96bd607c",
+      "md5": "d486cbfcf8fa7b9591cd3eb5e41949aa",
+      "bytes": 355533,
+      "mtimeMs": 1798321061279,
+      "uploadedAt": "2026-12-26T21:41:03.093Z"
+    },
+    "audio/reading/stuarts_civil_war/r0.mp3": {
+      "sha256": "7a84c84bd895ba0af677ae565ff17ccee91873d4755480dec9cba08974229646",
+      "md5": "fd9ba04a98358d60e58d55363ed72e99",
+      "bytes": 352173,
+      "mtimeMs": 1798321060300,
+      "uploadedAt": "2026-12-26T21:41:03.106Z"
+    },
+    "audio/reading/stuarts_civil_war/r5.mp3": {
+      "sha256": "4b431e4bf2a0f487c19c89a997a24524ed030524800e2a9bdf8fbc495c7881ae",
+      "md5": "84e90fb456f5d0101cb705c5ec8d8723",
+      "bytes": 299277,
+      "mtimeMs": 1798321044980,
+      "uploadedAt": "2026-12-26T21:41:03.108Z"
+    },
+    "audio/reading/stuarts_civil_war/r2.mp3": {
+      "sha256": "d5ebf289180a86e0829ea5ed4ec8e2488cd214d98f7c15e1d65582e03bb19579",
+      "md5": "55b9484d1193ed4d1a629430cd200bd9",
+      "bytes": 317421,
+      "mtimeMs": 1798321052924,
+      "uploadedAt": "2026-12-26T21:41:03.116Z"
+    },
+    "audio/reading/stuarts_civil_war/r4.mp3": {
+      "sha256": "c70df78a7c62d73d78122fccdc8ee8992e98abbd9c619f5d4620755033cc6be6",
+      "md5": "dc815f4520edb97314172ce40218cc57",
+      "bytes": 395853,
+      "mtimeMs": 1798321057472,
+      "uploadedAt": "2026-12-26T21:41:03.118Z"
+    },
+    "audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sA.mp3": {
+      "sha256": "c9a813f3507ad9887e5de1caff63a6d5919c9616f316946204c93537a5f79845",
+      "md5": "c612faefcb6e95e317829441b874ded8",
+      "bytes": 112269,
+      "mtimeMs": 1798321057342,
+      "uploadedAt": "2026-12-26T21:41:03.133Z"
+    },
+    "audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sA.mp3": {
+      "sha256": "809d951fc885b0b0aa4501c210aebcf7a4abac60020da6aadfc3a66ef681e8f9",
+      "md5": "c52629b809aae974d4fc44bbbf237dd6",
+      "bytes": 78285,
+      "mtimeMs": 1798321058519,
+      "uploadedAt": "2026-12-26T21:41:03.148Z"
+    },
+    "audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sD.mp3": {
+      "sha256": "4eac0db9a96386f238a4c7272950ab57f23f43b7548b20b35ade466163e980ef",
+      "md5": "fb600d73014ce5b58747ce27d57cd14e",
+      "bytes": 85965,
+      "mtimeMs": 1798321058255,
+      "uploadedAt": "2026-12-26T21:41:03.155Z"
+    },
+    "audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sB.mp3": {
+      "sha256": "75dd4e48dbb9976ab108a00e45e3e174cc261311eca73ae04ff53069cf174270",
+      "md5": "812476628b5168c19da90c3acacd513b",
+      "bytes": 91437,
+      "mtimeMs": 1798321057647,
+      "uploadedAt": "2026-12-26T21:41:03.165Z"
+    },
+    "audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sE.mp3": {
+      "sha256": "c7d1b4633d39d73ce9907e25d333ab7624aa037c9b3450acbe8069708060417e",
+      "md5": "1111cadd2a4fbf456438c443bdc3b6fe",
+      "bytes": 96909,
+      "mtimeMs": 1798321054851,
+      "uploadedAt": "2026-12-26T21:41:03.183Z"
+    },
+    "audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sD.mp3": {
+      "sha256": "dfb587e263311ff8ed315fb4d7110cdfddfea005eb2a4019ced044cd34132573",
+      "md5": "7f083ca1773ee4d70bb469f29b6ab64d",
+      "bytes": 80109,
+      "mtimeMs": 1798321059198,
+      "uploadedAt": "2026-12-26T21:41:03.192Z"
+    },
+    "audio/reading/stuarts_civil_war/timings.json": {
+      "sha256": "0afab5f3f13057e195530ba6ab7e20006333fd7b847b8a62300627d7bb0e4f59",
+      "md5": "25a941a6231597cf14d5db88d47fd4ab",
+      "bytes": 4273,
+      "mtimeMs": 1798321062176,
+      "uploadedAt": "2026-12-26T21:41:03.194Z"
+    },
+    "audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sB.mp3": {
+      "sha256": "4e66a2f1070976685d278c4b7d127479409520cce3324668fb48f247d5fdd23d",
+      "md5": "20d366efac74ca1bd9c72db125adb64e",
+      "bytes": 65517,
+      "mtimeMs": 1798321058794,
+      "uploadedAt": "2026-12-26T21:41:03.204Z"
+    },
+    "audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sC.mp3": {
+      "sha256": "9e7b898d2ce715bf04f7bdfd9c3fbeaa3a67f1f85670c58b627530854c1d209e",
+      "md5": "bae771c25f5df438501be822154b0a2f",
+      "bytes": 57357,
+      "mtimeMs": 1798321057965,
+      "uploadedAt": "2026-12-26T21:41:03.229Z"
+    },
+    "audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sC.mp3": {
+      "sha256": "7379f69d8cfc0207baf22262ce2985a2c05afd47ef6bb1515bc10d392e460f06",
+      "md5": "f9c53dd791c51369aca587deb3cfce47",
+      "bytes": 80589,
+      "mtimeMs": 1798321055313,
+      "uploadedAt": "2026-12-26T21:41:03.235Z"
+    },
+    "audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sA.mp3": {
+      "sha256": "cea668c69a4f3133f4a8906b34a245aa65c1a992fb47c37b4c25ca458f1f976f",
+      "md5": "45defc2c394538cb678fcd3866c7fd00",
+      "bytes": 69069,
+      "mtimeMs": 1798321056204,
+      "uploadedAt": "2026-12-26T21:41:03.237Z"
+    },
+    "audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sE.mp3": {
+      "sha256": "8df3ef2326b2c95c5d276566cb30b7e60fe597cf368856c7598efd3ca70e4ef3",
+      "md5": "f2ad23b6dfe9f7ad52e9e4ec38db88f8",
+      "bytes": 94605,
+      "mtimeMs": 1798321046165,
+      "uploadedAt": "2026-12-26T21:41:03.247Z"
+    },
+    "audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sC.mp3": {
+      "sha256": "d48e6a50b4968ada78afc70dc1bca113408465eeabac79542171fc002bc0bd07",
+      "md5": "a388a4a87f692afbcaf709d9cf7d5eb4",
+      "bytes": 75981,
+      "mtimeMs": 1798321056447,
+      "uploadedAt": "2026-12-26T21:41:03.271Z"
+    },
+    "audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sB.mp3": {
+      "sha256": "971931315604e0d25fcc97267d15d492b07d4199b2353e14aaa1965ffa9914c5",
+      "md5": "0f06b2e00fd7ddd731c88d9b6cd80867",
+      "bytes": 80205,
+      "mtimeMs": 1798321050305,
+      "uploadedAt": "2026-12-26T21:41:03.273Z"
+    },
+    "audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sD.mp3": {
+      "sha256": "8b10bb540f6c32a0a6c47ff23a35b4aceeccc1a0b7a3c3290f7aaf6b470fddd2",
+      "md5": "6ae421beb0e68257d7a17b64b23a7841",
+      "bytes": 71277,
+      "mtimeMs": 1798321050690,
+      "uploadedAt": "2026-12-26T21:41:03.283Z"
+    },
+    "audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sB.mp3": {
+      "sha256": "d297f306bf637d03bbce876f64db87f27cdf2637c337db5c29cd1352dd62e440",
+      "md5": "b3ae682ce82d86b5b426f3820ebfe5ae",
+      "bytes": 90477,
+      "mtimeMs": 1798321051583,
+      "uploadedAt": "2026-12-26T21:41:03.301Z"
+    },
+    "audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sB.mp3": {
+      "sha256": "c20159177dd20b8786249159cea20fede5971ece53e03ffdff5214594e5f75e1",
+      "md5": "2be7f8c4e0e055aac0609bd4c938e70b",
+      "bytes": 75117,
+      "mtimeMs": 1798321059526,
+      "uploadedAt": "2026-12-26T21:41:03.303Z"
+    },
+    "audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sC.mp3": {
+      "sha256": "6b585cb8601d3ab1ade744c8737e63b9adc623da2bfd6dff7044c6c1aeeef1cc",
+      "md5": "8403cb359082d36210b35110cf3a3cec",
+      "bytes": 128397,
+      "mtimeMs": 1798321047119,
+      "uploadedAt": "2026-12-26T21:41:03.304Z"
+    },
+    "audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sE.mp3": {
+      "sha256": "44d3fea3675760fe8576f3eb3d195dc1dfff1b97dea7c41d6f8e3c41409b5681",
+      "md5": "60eaa80c6827597cffd6197f4e8afa8d",
+      "bytes": 90573,
+      "mtimeMs": 1798321047530,
+      "uploadedAt": "2026-12-26T21:41:03.304Z"
+    },
+    "audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sA.mp3": {
+      "sha256": "7b5a015a16363fbb7cddec20bd3fc477e0697cb1d670e6b0b85a47bed8785d50",
+      "md5": "a7b6629fdfaa74ebbaaae152625f155d",
+      "bytes": 58797,
+      "mtimeMs": 1798321049993,
+      "uploadedAt": "2026-12-26T21:41:03.308Z"
+    },
+    "audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sD.mp3": {
+      "sha256": "2cf1fd7c1b2d5c56a2cd3afc07db2ea97463de853bcb17bd33c827c7ed4c2427",
+      "md5": "0a1852e6b4816a7c65078f495d27b34a",
+      "bytes": 66381,
+      "mtimeMs": 1798321049749,
+      "uploadedAt": "2026-12-26T21:41:03.318Z"
+    },
+    "audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sE.mp3": {
+      "sha256": "7c4ceaa29216c187ebdd8f5cf3ca5598c4ccd8c2dae0182ec7711a28ae805b42",
+      "md5": "cdfc125c1632b8cfe27f5e7bfd38dfa8",
+      "bytes": 67437,
+      "mtimeMs": 1798321055606,
+      "uploadedAt": "2026-12-26T21:41:03.318Z"
+    },
+    "audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sD.mp3": {
+      "sha256": "9694d0e328e262e8af611117a1fed131e332d3ba4cfc66678fc4a7daf24b0482",
+      "md5": "8014f9bb4db115a93c96692614b2f6a7",
+      "bytes": 87021,
+      "mtimeMs": 1798321052515,
+      "uploadedAt": "2026-12-26T21:41:03.352Z"
+    },
+    "audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sA.mp3": {
+      "sha256": "571119630906213e8da47022ea6be58529f2ccee9479be8e10897fd5f6e640bb",
+      "md5": "eb1f876a8b8701247a15c9859695c4e4",
+      "bytes": 60237,
+      "mtimeMs": 1798321051166,
+      "uploadedAt": "2026-12-26T21:41:03.352Z"
+    },
+    "audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sA.mp3": {
+      "sha256": "1c302314861f29c3a262fdc37fc3ab9e0be131dca88d11f11192cf526def5aeb",
+      "md5": "0aa97b38ffe2ee3bcc3b68f86e52d639",
+      "bytes": 94605,
+      "mtimeMs": 1798321048594,
+      "uploadedAt": "2026-12-26T21:41:03.352Z"
+    },
+    "audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sC.mp3": {
+      "sha256": "eff15c0b3bbfac839219eb91328c65fd75b667a7e3d533450eb9ae9a057709d9",
+      "md5": "9678921cf4caab6016413ee84b7c60ea",
+      "bytes": 93933,
+      "mtimeMs": 1798321051970,
+      "uploadedAt": "2026-12-26T21:41:03.367Z"
+    },
+    "audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sE.mp3": {
+      "sha256": "38bc4ad379c770ae02301f34077723e18b865502c876e8d9ce338f3da0eef417",
+      "md5": "61a27069871e17f847d04a96fdd74235",
+      "bytes": 141837,
+      "mtimeMs": 1798321044937,
+      "uploadedAt": "2026-12-26T21:41:03.367Z"
+    },
+    "audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sB.mp3": {
+      "sha256": "632b1d56afa8cb95e553b143fcd421f954603eaf5ce6ed3d184e7196bd53a2f1",
+      "md5": "1da2c3e74e3ff6be1965b0415fd2fb40",
+      "bytes": 84429,
+      "mtimeMs": 1798321045292,
+      "uploadedAt": "2026-12-26T21:41:03.377Z"
+    },
+    "audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sC.mp3": {
+      "sha256": "3fd0303334fe5dc70cd9809c838a4bd44df782fcf2cd97bb74cbf192f95865ce",
+      "md5": "000866ff192e40b14bad316da6704006",
+      "bytes": 67437,
+      "mtimeMs": 1798321048932,
+      "uploadedAt": "2026-12-26T21:41:03.391Z"
+    },
+    "audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sE.mp3": {
+      "sha256": "9b4a8074a1e7e8ac1f6e7afe891ff4547a1d847fe866c09098b3f75719262995",
+      "md5": "23cfda6832910c0b23f2ff014c5ec8d6",
+      "bytes": 73389,
+      "mtimeMs": 1798321040212,
+      "uploadedAt": "2026-12-26T21:41:03.431Z"
+    },
+    "audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sD.mp3": {
+      "sha256": "2d013f90f735972cc15004e7e6859aed82ec6fa1d11795f77d737fbb5d37980f",
+      "md5": "71e6e9d4d998b6c08de34db5b9f87eb3",
+      "bytes": 103821,
+      "mtimeMs": 1798321045671,
+      "uploadedAt": "2026-12-26T21:41:03.448Z"
+    },
+    "audio/sources/stuarts_civil_war/timings.json": {
+      "sha256": "45cc47063838456f4beac5aa5d491fdd2ece2e4075c3935ef4f2dbb788cd56c0",
+      "md5": "22b1ef439710d1dd3bff449bca7061ba",
+      "bytes": 4983,
+      "mtimeMs": 1798321063359,
+      "uploadedAt": "2026-12-26T21:41:03.461Z"
     }
   }
 }

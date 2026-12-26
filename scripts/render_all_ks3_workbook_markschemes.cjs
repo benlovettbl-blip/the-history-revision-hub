@@ -39,6 +39,7 @@ const ALL_KS3_UNITS = [
   { id: 'medieval_world_connected', year: 'KS3', accent: '#163a5f', light: '#f8fafc', border: '#cbd5e1', label: 'The Medieval World Connected (c. 900–1500)' },
   { id: 'ks3_migration_britain', year: 'Year 7', accent: '#1e3a5f', light: '#f8fafc', border: '#cbd5e1', label: 'Migration to Britain Through Time (c. AD 43–1905)' },
   { id: 'monarchy_religion_power', year: 'Year 8', accent: '#6d28d9', light: '#f5f3ff', border: '#ddd6fe', label: 'Crown, Church, or Parliament?' },
+  { id: 'stuarts_civil_war', year: 'Year 8', accent: '#7f1d1d', light: '#fef2f2', border: '#fecaca', label: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)' },
   { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
   { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },
   { id: 'age_of_revolutions', year: 'Year 8/9', accent: '#1e3a8a', light: '#eff6ff', border: '#bfdbfe', label: 'Age of Revolutions & Votes for Women (1789–1928)' },

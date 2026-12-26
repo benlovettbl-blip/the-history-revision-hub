@@ -567,6 +567,22 @@ const UNIT_ANTHOLOGY_CONFIG = {
     heroCaption: 'Claes Jansz. Visscher’s 1616 panoramic engraving of London Bridge and the River Thames (Public Domain).',
     expectedPages: 8,
   },
+  stuarts_civil_war: {
+    stage: 'KS3',
+    unitWord: 'Enquiry',
+    stageLabel: 'Key Stage 3 · Year 8 Literary & Eyewitness Anthology',
+    cleanTitle: 'A World Turned Upside Down',
+    dates: '1603 – 1689',
+    subtitle: 'Gunpowder Plot, St Giles’ Stool, Putney Voices, John Gaule, Milton’s Sonnet & Pepys’s Fire',
+    accent: '#7f1d1d',
+    accentDark: '#450a0a',
+    accentSoft: '#fee2e2',
+    accentTint: '#fef2f2',
+    heroBg: '#1c1917',
+    heroImage: '/images/stuarts_civil_war/scw_great_fire_london_1666.jpg',
+    heroCaption: 'The Great Fire of London, 1666 (Dutch School, Museum of London, Public Domain).',
+    expectedPages: 8,
+  },
 };
 
 const ALL_UNIT_IDS = Object.keys(UNIT_ANTHOLOGY_CONFIG);

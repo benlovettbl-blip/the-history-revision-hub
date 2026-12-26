@@ -2461,6 +2461,7 @@ async function renderRegister() {
     'interwar_ww2',
     'medieval_world_connected',
     'ks3_migration_britain',
+    'stuarts_civil_war',
     'age_of_revolutions',
     'us_civil_rights',
     'step_into_ypres',

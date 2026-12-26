@@ -34,7 +34,7 @@ window.UNIT_DATA = {
       "enquiry_question": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
       "enquiryQuestion": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
       "disciplinary_focus": "causation",
-      "prologue": "In April 1603, King James VI of Scotland rode south along muddy English roads to claim a second crown. Crowds cheered the peaceful end of Tudor rule, yet old religious fears and fierce fights over royal power travelled right beside him.",
+      "prologue": "Between 1603 and 1625, one Stuart monarch inherited England, Scotland, and Ireland without shared laws or a single church. Over two decades, broken hopes, gunpowder fears, and arguments over royal authority chipped away at trust between Crown and Parliament.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner two separate causes—one about religion and one about money or power—that strained trust under James VI and I.",
       "pair_share": "Did the 1605 Gunpowder Plot do more to frighten English Protestants or to trap English Catholics under harsher laws?",
       "video": null,
@@ -239,7 +239,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 3,
           "evidential_move": "Analyses secret phrasing inside a surviving intelligence letter",
-          "story_bridge": "Pairs with Stage 3’s discovery of the gunpowder barrels."
+          "story_bridge": "Pairs with Stage 3’s discovery of the gunpowder barrels.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sA.mp3",
+          "studio_voice_label": "The Monteagle Letter"
         },
         {
           "id": "l1_scw_src_b",
@@ -262,7 +264,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 3,
           "evidential_move": "Uses physical handwriting change to prove state coercion",
-          "story_bridge": "Shows how fear of treason drove harsh royal action in Stage 3."
+          "story_bridge": "Shows how fear of treason drove harsh royal action in Stage 3.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sB.mp3",
+          "studio_voice_label": "Guy Fawkes’s Signature Before an…"
         },
         {
           "id": "l1_scw_src_c",
@@ -283,7 +287,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Connects Divine Right wording to the 1610 tax dispute",
-          "story_bridge": "Directly matches James’s claim in Stage 4."
+          "story_bridge": "Directly matches James’s claim in Stage 4.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sC.mp3",
+          "studio_voice_label": "King James I Addresses Parliamen…"
         },
         {
           "id": "l1_scw_src_d",
@@ -304,7 +310,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 5,
           "evidential_move": "Contrasts Parliamentary birthright against royal prerogative",
-          "story_bridge": "Grounds the 1621 clash in Stage 5."
+          "story_bridge": "Grounds the 1621 clash in Stage 5.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sD.mp3",
+          "studio_voice_label": "The Commons Protestation"
         },
         {
           "id": "l1_scw_src_e",
@@ -325,7 +333,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Connects 1609 Ulster land seizure to 1641 crisis",
-          "story_bridge": "Bridges Stage 2 straight into Enquiry 2."
+          "story_bridge": "Bridges Stage 2 straight into Enquiry 2.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l1_james_vi_gunpowder_plot_sE.mp3",
+          "studio_voice_label": "Summary of the 1609 Ulster Plant…"
         }
       ],
       "comprehension": [
@@ -491,7 +501,7 @@ window.UNIT_DATA = {
         "archetype": "chronological_causal_web",
         "kicker": "Causal Web • Three Kingdoms & Mistrust",
         "title": "Why Did Trust Break Down Under James VI & I (1603–1625)?",
-        "cornellBridge": "Connect three linked causes [1.1–1.5] showing how separate laws, religious fear, and Divine Right fed mistrust.",
+        "cornellBridge": "Connect three linked causes showing how separate laws, religious fear, and Divine Right fed mistrust.",
         "step1Heading": "Step 1 • Connect the Three Causal Steps",
         "canvasPrompt": "Write one clear cause inside each box and label the arrow linking each step to the next:",
         "milestones": [
@@ -830,7 +840,9 @@ window.UNIT_DATA = {
             "summary": "Penal laws and the torn 1621 Protestation passed mistrust to Charles I."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/stuarts_civil_war/l1_james_vi_gunpowder_plot_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_wars_of_three_kingdoms",
@@ -846,7 +858,7 @@ window.UNIT_DATA = {
       "enquiry_question": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
       "enquiryQuestion": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
       "disciplinary_focus": "similarity_difference",
-      "prologue": "On 23 July 1637, angry worshippers filled St Giles’ Cathedral in Edinburgh as a dean opened a new English-style prayer book. Within five years, rebellion spread from Scotland to Ireland and finally shattered England into civil war.",
+      "prologue": "Across 1625 to 1642, religious friction and tax disputes turned a single king’s three separate realms against him at once. Rebellion flared first north of the border and across the Irish Sea before finally pulling England into open civil war.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner one similarity shared by Scotland, Ireland, and England against Charles I, and one sharp difference.",
       "pair_share": "Why do modern historians call 1637–1642 the start of the Wars of the Three Kingdoms rather than just an English Civil War?",
       "video": null,
@@ -1106,7 +1118,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 1,
           "evidential_move": "Connects court image-making to Personal Rule suspicion",
-          "story_bridge": "Illustrates Charles’s rule in Stage 1."
+          "story_bridge": "Illustrates Charles’s rule in Stage 1.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sA.mp3",
+          "studio_voice_label": "Charles I in Three Positions by…"
         },
         {
           "id": "l2_scw_src_b",
@@ -1129,7 +1143,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 1,
           "evidential_move": "Connects one test case to wider English constitutional anger",
-          "story_bridge": "Anchors Ship Money resistance in Stage 1."
+          "story_bridge": "Anchors Ship Money resistance in Stage 1.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sB.mp3",
+          "studio_voice_label": "John Hampden (1637)"
         },
         {
           "id": "l2_scw_src_c",
@@ -1150,7 +1166,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Shows religious oath mobilising broad Scottish resistance",
-          "story_bridge": "Matches Stage 2’s Greyfriars scene."
+          "story_bridge": "Matches Stage 2’s Greyfriars scene.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sC.mp3",
+          "studio_voice_label": "The National Covenant"
         },
         {
           "id": "l2_scw_src_d",
@@ -1171,7 +1189,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 3,
           "evidential_move": "Balances Irish rebel claims against English panic pamphlets",
-          "story_bridge": "Deepens the Ireland comparison in Stage 3."
+          "story_bridge": "Deepens the Ireland comparison in Stage 3.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sD.mp3",
+          "studio_voice_label": "Grievances of the Ulster Rebelli…"
         },
         {
           "id": "l2_scw_src_e",
@@ -1192,7 +1212,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Explains why moderate MPs split sharply by December 1641",
-          "story_bridge": "Leads directly into the Five Members attempt in Stage 4."
+          "story_bridge": "Leads directly into the Five Members attempt in Stage 4.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l2_wars_of_three_kingdoms_sE.mp3",
+          "studio_voice_label": "The Grand Remonstrance"
         }
       ],
       "comprehension": [
@@ -1358,7 +1380,7 @@ window.UNIT_DATA = {
         "archetype": "regime_comparison_matrix",
         "kicker": "Comparison Matrix • Three Kingdoms (1637–1642)",
         "title": "Comparing Scotland, Ireland, and England Against Charles I",
-        "cornellBridge": "Compare Scotland [2.2], Ireland [2.3], and England [2.1, 2.4–2.5] using your Lesson Notes.",
+        "cornellBridge": "Compare Scotland, Ireland, and England using your Lesson Notes.",
         "question": "Complete all nine boxes, then explain whether religion, land, or law was the biggest shared spark.",
         "columns": [
           "Scotland (1637–40)",
@@ -1702,7 +1724,9 @@ window.UNIT_DATA = {
             "summary": "Nottingham turned three connected crises into open civil war."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/stuarts_civil_war/l2_wars_of_three_kingdoms_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_world_turned_upside_down",
@@ -1718,7 +1742,7 @@ window.UNIT_DATA = {
       "enquiry_question": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
       "enquiryQuestion": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
       "disciplinary_focus": "consequence",
-      "prologue": "In June 1645, red-coated soldiers of Parliament’s new disciplined army broke King Charles’s line across the green ridges of Naseby. Victory did not restore calm—it unleashed bold new ideas about voting, equality, and whether a king could be put on trial.",
+      "prologue": "Victory on the battlefield rarely settles what comes next. Between 1642 and 1649, defeating Charles I shattered old hierarchies, invited soldiers and ordinary women into public debate, and led England to execute its own monarch.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner which consequence of Parliament’s victory shocked people most—demands for voting rights, women petitioning Parliament, or putting Charles I on trial.",
       "pair_share": "Why did winning a civil war turn out to be even harder for Parliament than fighting it?",
       "video": null,
@@ -1929,7 +1953,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Connects printed manifesto to democratic pressure inside the army",
-          "story_bridge": "Sets up the Putney clash in Stage 2."
+          "story_bridge": "Sets up the Putney clash in Stage 2.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sA.mp3",
+          "studio_voice_label": "An Agreement of the People (1647)"
         },
         {
           "id": "l3_scw_src_b",
@@ -1950,7 +1976,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Evaluates both radical reach and gender limits of 1647 debate",
-          "story_bridge": "Core quote inside Stage 2."
+          "story_bridge": "Core quote inside Stage 2.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sB.mp3",
+          "studio_voice_label": "Colonel Thomas Rainsborough at P…"
         },
         {
           "id": "l3_scw_src_c",
@@ -1971,7 +1999,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 3,
           "evidential_move": "Highlights working women’s agency using religious equality arguments",
-          "story_bridge": "Directly anchors Stage 3."
+          "story_bridge": "Directly anchors Stage 3.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sC.mp3",
+          "studio_voice_label": "The Leveller Women’s Petition (M…"
         },
         {
           "id": "l3_scw_src_d",
@@ -1994,7 +2024,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Reads legal parchment as evidence of unprecedented regicide",
-          "story_bridge": "Links Stage 4’s trial to Stage 5’s scaffold."
+          "story_bridge": "Links Stage 4’s trial to Stage 5’s scaffold.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sD.mp3",
+          "studio_voice_label": "Death Warrant of King Charles I…"
         },
         {
           "id": "l3_scw_src_e",
@@ -2015,7 +2047,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Distinguishes Leveller voting reforms from Digger land equality",
-          "story_bridge": "Extends Stage 2’s radical ideas."
+          "story_bridge": "Extends Stage 2’s radical ideas.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sE.mp3",
+          "studio_voice_label": "Gerrard Winstanley"
         }
       ],
       "comprehension": [
@@ -2182,7 +2216,7 @@ window.UNIT_DATA = {
         "live_lab": false,
         "kicker": "Consequence Shockwave • 1645–1649",
         "title": "How Did Parliament’s Victory Turn Britain Upside Down?",
-        "cornellBridge": "Map three expanding waves of consequence [3.1–3.5] after the Battle of Naseby (14 June 1645).",
+        "cornellBridge": "Map three expanding waves of consequence after the Battle of Naseby (14 June 1645).",
         "question": "Complete both shockwave columns and weigh which consequence lasted longest after 1649.",
         "splitColumns": [
           {
@@ -2519,7 +2553,9 @@ window.UNIT_DATA = {
             "summary": "Regicide created the Commonwealth and angered Scotland and Ireland."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/stuarts_civil_war/l3_world_turned_upside_down_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_witchcraft_craze_1645_1647",
@@ -2535,7 +2571,7 @@ window.UNIT_DATA = {
       "enquiry_question": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
       "enquiryQuestion": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
       "disciplinary_focus": "evidence",
-      "prologue": "In March 1645, a one-legged widow named Elizabeth Clarke stood accused of keeping evil animal imps in Manningtree, Essex. Within two years, fear fed by war, cheap print, and travelling witchfinders put hundreds on trial across eastern England.",
+      "prologue": "Warfare broke more than royal armies; it disrupted the everyday courts and parish routines that kept village disputes calm. Between 1645 and 1647, local fears, cheap printed woodcuts, and paid hunters drove England’s largest witchcraft panic.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner one thing Matthew Hopkins’s 1647 woodcut reveals about wartime fear, and one crucial voice it leaves out.",
       "pair_share": "Why do historians need a critic like John Gaule alongside Hopkins’s own pamphlet to uncover what really happened in 1645?",
       "video": null,
@@ -2741,7 +2777,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Links royal authorship to public acceptance of witch beliefs",
-          "story_bridge": "Anchors Stage 2’s cross-border link."
+          "story_bridge": "Anchors Stage 2’s cross-border link.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sA.mp3",
+          "studio_voice_label": "James VI & I"
         },
         {
           "id": "l4_scw_src_b",
@@ -2762,7 +2800,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 3,
           "evidential_move": "Identifies physical exhaustion and vulnerability undermining confession validity",
-          "story_bridge": "Grounds Stage 3’s Manningtree case."
+          "story_bridge": "Grounds Stage 3’s Manningtree case.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sB.mp3",
+          "studio_voice_label": "Examination of Elizabeth Clarke…"
         },
         {
           "id": "l4_scw_src_c",
@@ -2785,7 +2825,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Analyses visual propaganda and biblical authority side by side",
-          "story_bridge": "Mirrors the Thinking Lab halo exactly."
+          "story_bridge": "Mirrors the Thinking Lab halo exactly.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sC.mp3",
+          "studio_voice_label": "Matthew Hopkins (1647)"
         },
         {
           "id": "l4_scw_src_d",
@@ -2806,7 +2848,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 5,
           "evidential_move": "Cross-checks Hopkins’s propaganda against a contemporary critic",
-          "story_bridge": "Balances Stage 5’s final judgement."
+          "story_bridge": "Balances Stage 5’s final judgement.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sD.mp3",
+          "studio_voice_label": "Rev. John Gaule (1646)"
         },
         {
           "id": "l4_scw_src_e",
@@ -2827,7 +2871,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Exposes financial conflict of interest inside trial testimony",
-          "story_bridge": "Extends Stage 4’s Newcastle link."
+          "story_bridge": "Extends Stage 4’s Newcastle link.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l4_witchcraft_craze_1645_1647_sE.mp3",
+          "studio_voice_label": "Ralph Gardiner on Newcastle’s Wi…"
         }
       ],
       "comprehension": [
@@ -2993,7 +3039,7 @@ window.UNIT_DATA = {
         "archetype": "centrepiece_source_halo",
         "kicker": "Source Detective Halo • Print & Propaganda (1647)",
         "title": "Examining Matthew Hopkins’s Discovery of Witches",
-        "cornellBridge": "Inspect four clues on Hopkins’s 1647 opening [4.3–4.4], then weigh it against John Gaule (1646) below.",
+        "cornellBridge": "Inspect four clues on Hopkins’s 1647 opening, then weigh it against John Gaule (1646) below.",
         "stepHeading": "Step 1 • Examine Four Clues on the 1647 Title Opening",
         "annotatePrompt": "Annotate four numbered clues showing how Hopkins persuaded readers to trust him:",
         "image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
@@ -3004,16 +3050,19 @@ window.UNIT_DATA = {
         "imageMaxHeightMm": 78,
         "qrLabel": "Source View",
         "annotateCues": [
-          "1. Matthew Hopkins title",
-          "2. Accused women speech",
-          "3. Named animal imps",
-          "4. Exodus 22:18 quote"
+          "1. Title at top left: Why give himself this grand name?",
+          "2. Speech ribbons: How do these make confessions look calm?",
+          "3. Creatures below: What do these names turn pets into?",
+          "4. Bible verse bottom right: Why add scripture here?"
         ],
-        "bottomSource": {
-          "heading": "Counter-Voice • Rev. John Gaule (1646)",
-          "extract": "“Every old woman with a wrinkled face... is pronounced for a witch... They keep her from sleep till she is weary of her life.”",
-          "prompt": "Write two lines explaining what Hopkins leaves out that Gaule makes crystal clear."
-        }
+        "pairedExtract": {
+          "heading": "Step 2 • Counter-Voice: Rev. John Gaule (1646)",
+          "text": "“Every old woman with a wrinkled face... is pronounced for a witch... They keep her from sleep till she is weary of her life.”",
+          "attribution": "Select Cases of Conscience (1646) • Source D"
+        },
+        "closingStepHeading": "Step 3 • Combine Both Sources",
+        "closingQuestion": "What crucial facts does Hopkins’s 1647 woodcut hide that vicar John Gaule makes crystal clear?",
+        "closingLines": 5
       },
       "quiz": [
         {
@@ -3324,7 +3373,9 @@ window.UNIT_DATA = {
             "summary": "Gaule exposed cruelty; pamphlets show fear yet silence victims."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/stuarts_civil_war/l4_witchcraft_craze_1645_1647_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_cromwell_ireland_and_republic",
@@ -3340,7 +3391,7 @@ window.UNIT_DATA = {
       "enquiry_question": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
       "enquiryQuestion": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
       "disciplinary_focus": "interpretations",
-      "prologue": "In September 1649, Oliver Cromwell’s cannons battered the stone walls of Drogheda in Ireland. Today, bronze statues honour him outside Parliament in Westminster—while his name still raises bitter anger across much of Ireland.",
+      "prologue": "Replacing a king proved far harder than removing one. From 1649 to 1660, Oliver Cromwell forged one republic across Ireland, Scotland, and England—leaving behind sharply divided memories depending on which side of the Irish Sea you ask.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner why someone living in Ireland remembers Cromwell very differently from someone studying Protestant freedom in London.",
       "pair_share": "Which single piece of evidence challenges the view of Cromwell as either a pure hero OR a pure tyrant?",
       "video": null,
@@ -3598,7 +3649,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Tests Cromwell’s own justification against military and civilian reality",
-          "story_bridge": "Directly anchors Stage 2’s siege."
+          "story_bridge": "Directly anchors Stage 2’s siege.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sA.mp3",
+          "studio_voice_label": "Oliver Cromwell on Drogheda"
         },
         {
           "id": "l5_scw_src_b",
@@ -3619,7 +3672,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Traces long-term economic dispossession in Ireland",
-          "story_bridge": "Extends Stage 2 into lasting Irish memory."
+          "story_bridge": "Extends Stage 2 into lasting Irish memory.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sB.mp3",
+          "studio_voice_label": "Summary of the 1652 Act for the…"
         },
         {
           "id": "l5_scw_src_c",
@@ -3642,7 +3697,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Connects visual political theory to war-weary support for strong rule",
-          "story_bridge": "Illuminates Stage 4’s Protectorate appeal."
+          "story_bridge": "Illuminates Stage 4’s Protectorate appeal.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sC.mp3",
+          "studio_voice_label": "Frontispiece of Thomas Hobbes’s…"
         },
         {
           "id": "l5_scw_src_d",
@@ -3663,7 +3720,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Tests one-sided stereotypes with contradicting evidence",
-          "story_bridge": "Complicates Stage 4’s verdict."
+          "story_bridge": "Complicates Stage 4’s verdict.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sD.mp3",
+          "studio_voice_label": "Jewish Resettlement Petition"
         },
         {
           "id": "l5_scw_src_e",
@@ -3684,7 +3743,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 5,
           "evidential_move": "Explains how evidence selection creates clashing interpretations",
-          "story_bridge": "Mirrors Stage 5 and the Thinking Lab."
+          "story_bridge": "Mirrors Stage 5 and the Thinking Lab.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sE.mp3",
+          "studio_voice_label": "Two Summarised Verdicts on Olive…"
         }
       ],
       "comprehension": [
@@ -3850,16 +3911,16 @@ window.UNIT_DATA = {
         "archetype": "historian_extract_audit",
         "kicker": "Historian Audit • Debating Oliver Cromwell",
         "title": "Why Do Two Views Read Cromwell So Differently?",
-        "cornellBridge": "Read both summarised viewpoints [5.2–5.5] carefully, then test which facts each writer selects or leaves out.",
+        "cornellBridge": "Read both summarised viewpoints carefully, then test which facts each writer selects or leaves out.",
         "extracts": [
           {
             "label": "View 1 • Critical Verdict",
-            "citation": "Summary of Royalist & Irish-critical historical accounts",
+            "author": "Summary of Royalist & Irish-critical accounts",
             "text": "Presents Cromwell as a military tyrant whose armies killed thousands at Drogheda and Wexford, seized Catholic land in 1652, and shut down Parliament."
           },
           {
             "label": "View 2 • Sympathetic Verdict",
-            "citation": "Summary of constitutional & religious-liberty accounts",
+            "author": "Summary of constitutional & liberty accounts",
             "text": "Presents Cromwell as a reluctant defender who refused the crown in 1657, kept order after civil war, and opened religious toleration for Protestants and Jews."
           }
         ],
@@ -3869,23 +3930,25 @@ window.UNIT_DATA = {
           "View 1 • Tyrant",
           "View 2 • Reformer"
         ],
-        "rows": [
+        "auditRows": [
           {
-            "label": "Best fact it picks?",
-            "cells": [
-              "Drogheda & 1652 Act",
-              "1656 Jewish return"
-            ]
+            "dim": "Best Fact Chosen",
+            "prompt": "Which real event best backs this view?",
+            "lines": 3
           },
           {
-            "label": "Key fact it hides?",
-            "cells": [
-              "1656–57 toleration",
-              "Drogheda & Rump"
-            ]
+            "dim": "Key Fact Left Out",
+            "prompt": "Which event does this view hide or downplay?",
+            "lines": 3
+          },
+          {
+            "dim": "Whose View?",
+            "prompt": "Where in Britain or Ireland would this ring truest?",
+            "lines": 3
           }
         ],
-        "bottomPrompt": "Verdict • In two sentences, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland."
+        "verdictPrompt": "In two sentences, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland.",
+        "closingQuestion": "In two sentences, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland."
       },
       "quiz": [
         {
@@ -4196,7 +4259,9 @@ window.UNIT_DATA = {
             "summary": "1659 collapse exposed two clashing verdicts on tyrant vs reformer."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/stuarts_civil_war/l5_cromwell_ireland_and_republic_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l6_restoration_plague_fire_1689",
@@ -4212,7 +4277,7 @@ window.UNIT_DATA = {
       "enquiry_question": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
       "enquiryQuestion": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
       "disciplinary_focus": "change_continuity",
-      "prologue": "In May 1660, crowds lined London’s streets to welcome King Charles II back from exile, reopening theatres banned under Cromwell. Within thirty years, plague, fire, and one stubborn Catholic king forced Britain to write lasting limits onto the Crown.",
+      "prologue": "When the monarchy returned in 1660, old royal authority did not come back unchanged. Across three turbulent decades of plague, fire, and constitutional crisis, Britain’s rulers and Parliament fought to settle where ultimate power should sit.",
       "oracy_prompt": "Partner Talk (60s): Tell your partner one thing that stayed surprisingly similar between 1660 and 1689, and one major change locked in by the 1689 Bill of Rights.",
       "pair_share": "Was 1688–1689 truly a “Glorious Revolution” across Ireland and Scotland, or did it look very different outside Westminster?",
       "video": null,
@@ -4426,7 +4491,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 2,
           "evidential_move": "Extracts quantitative impact directly from a 1665 printed table",
-          "story_bridge": "Directly proves Stage 2’s peak figure."
+          "story_bridge": "Directly proves Stage 2’s peak figure.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sA.mp3",
+          "studio_voice_label": "London Bill of Mortality"
         },
         {
           "id": "l6_scw_src_b",
@@ -4447,7 +4514,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 3,
           "evidential_move": "Reads class inequality inside a private eyewitness diary",
-          "story_bridge": "Pairs directly with Stage 3’s fire scene."
+          "story_bridge": "Pairs directly with Stage 3’s fire scene.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sB.mp3",
+          "studio_voice_label": "Samuel Pepys Watches the Great F…"
         },
         {
           "id": "l6_scw_src_c",
@@ -4470,7 +4539,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 4,
           "evidential_move": "Connects courtroom defiance to elite invitation of William",
-          "story_bridge": "Marks the tipping point inside Stage 4."
+          "story_bridge": "Marks the tipping point inside Stage 4.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sC.mp3",
+          "studio_voice_label": "The Trial of the Seven Bishops (…"
         },
         {
           "id": "l6_scw_src_d",
@@ -4493,7 +4564,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 5,
           "evidential_move": "Verifies exact statutory shift from Divine Right to parliamentary law",
-          "story_bridge": "Anchors Stage 5’s final turning point."
+          "story_bridge": "Anchors Stage 5’s final turning point.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sD.mp3",
+          "studio_voice_label": "The Bill of Rights"
         },
         {
           "id": "l6_scw_src_e",
@@ -4516,7 +4589,9 @@ window.UNIT_DATA = {
           },
           "target_stage": 5,
           "evidential_move": "Uses Irish battlefield painting to challenge English-only label",
-          "story_bridge": "Balances Stage 5 across all three kingdoms."
+          "story_bridge": "Balances Stage 5 across all three kingdoms.",
+          "studio_audio": "/audio/sources/stuarts_civil_war/l6_restoration_plague_fire_1689_sE.mp3",
+          "studio_voice_label": "The Battle of the Boyne (July 1690)"
         }
       ],
       "comprehension": [
@@ -4682,7 +4757,7 @@ window.UNIT_DATA = {
         "archetype": "living_graph",
         "kicker": "Living Graph • Royal Power vs Parliament (1660–1689)",
         "title": "How Far Did Unchecked Royal Power Fall by 1689?",
-        "cornellBridge": "Score each dated moment from 0 (Parliament strictly in charge) to 10 (unchecked royal power) using [6.1–6.5].",
+        "cornellBridge": "Score each dated moment from 0 (Parliament strictly in charge) to 10 (unchecked royal power) using your Lesson Notes.",
         "yAxisTitle": "Unchecked Royal Power (0–10)",
         "pinStepLabel": "Step 1 • Plot all five events, join with a line, and label the sharpest drop:",
         "events": [
@@ -5022,7 +5097,9 @@ window.UNIT_DATA = {
             "summary": "1689 laws ended Divine Right, while war hit Ireland and Highland Scotland."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/stuarts_civil_war/l6_restoration_plague_fire_1689_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "guided_reading": [
@@ -5039,15 +5116,15 @@ window.UNIT_DATA = {
       "is_adapted": false,
       "book_title": "The Lantern Beneath the Firewood: Midnight on 4 November 1605",
       "author": "HistoryStep · Grounded in State Papers & The Monteagle Letter",
-      "provenance_note": "Original narrative grounded in the surviving 1605 Monteagle Letter and Tower of London interrogation records.",
-      "author_context": "Nine days after Lord Monteagle received a strange unsigned warning, Sir Thomas Knyvet climbed quietly down into a rented Westminster cellar late at night.",
+      "provenance_note": "Original narrative grounded in the surviving 1605 Monteagle Letter and Tower of London records.",
+      "author_context": "Nine days after Lord Monteagle received a strange unsigned warning, Sir Thomas Knyvet climbed down into a rented Westminster cellar late at night.",
       "cover_image": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg",
       "cover_caption": "The surviving unsigned Monteagle Letter, 26 October 1605.",
       "vocabVault": [
         {
           "term": "Cellar",
           "pronunciation": "SEL-uh",
-          "def": "A ground-floor stone vault rented directly beneath the House of Lords."
+          "def": "A stone vault rented right beneath the House of Lords."
         },
         {
           "term": "Faggots",
@@ -5057,42 +5134,71 @@ window.UNIT_DATA = {
         {
           "term": "Treason",
           "pronunciation": "TREE-zun",
-          "def": "The crime of trying to kill or overthrow the monarch."
-        }
-      ],
-      "extract": "Just past eleven at night on 4 November 1605, rain dripped off the stone eaves of Westminster. Sir Thomas Knyvet stepped slowly toward a wooden cellar door tucked beneath the House of Lords. Beside the door stood a tall bearded man wrapped in a dark cloak, boots buckled for a fast ride out of London.\n\nThe man claimed his name was John Johnson, servant to Thomas Percy, watching winter firewood. Yet inside Knyvet’s pocket sat the folded warning sent nine days earlier to Lord Monteagle—promising “a terrible blow this Parliament.” Guards pushed past the stranger with lanterns raised.\n\nUnder neatly piled faggots and black coal lay thirty-six wooden barrels packed tight with gunpowder. Searching the prisoner’s pockets, officers pulled out a pocket watch, slow matches, and touchwood ready for a single spark. Hours later, racked in the Tower of London, “John Johnson” wrote a faint, trembling name before finally signing clearly as Guido Fawkes.\n\nNext morning, London’s church bells rang across the fog. A tiny plot had failed by hours, yet its shadow stretched across centuries of law, suspicion, and 5 November bonfires.",
-      "parent_discussion": [
-        {
-          "question": "Why did Guy Fawkes carry a pocket watch into the dark cellar?",
-          "answer": "He needed to time the fuse precisely for when the King, Lords, and MPs gathered overhead."
+          "def": "The crime of trying to kill or overthrow the king or queen."
         },
         {
-          "question": "Why was it unfair that the 1606 laws punished ordinary Catholics across England?",
-          "answer": "Only a tiny handful of plotters joined the conspiracy; most Catholics stayed peaceful and loyal."
+          "term": "Lantern",
+          "pronunciation": "LAN-tun",
+          "def": "A metal lamp carried in dark rooms to hold a shielded candle."
+        }
+      ],
+      "extract": "Just past eleven at night on 4 November 1605, cold rain dripped off Westminster’s stone roofs. Sir Thomas Knyvet crept toward a heavy wooden cellar door tucked beneath the House of Lords. Beside the frame stood a tall, bearded man in a dark cloak. His boots were buckled tight for a fast ride out of London.\n\nHe claimed his name was John Johnson, a servant watching firewood for Thomas Percy. Yet folded inside Knyvet’s pocket lay the unsigned warning sent nine days earlier to Lord Monteagle. It promised “a terrible blow” that Parliament would never see coming. Guards pushed past the stranger with lanterns lifted high.\n\nBeneath neat piles of faggots and black coal sat thirty-six oak barrels packed with gunpowder. Officers searched the prisoner’s pockets. They pulled out a pocket watch, slow fuses, and dry touchwood ready for one spark. Hours later, hurt in the Tower of London, “John Johnson” scratched a shaky line before signing his true name: Guido Fawkes.\n\nBy dawn, church bells rang out across London fog. A tiny plot had failed by hours. Yet its harsh backlash in 1606 struck peaceful English Catholics across the realm and lit 5 November bonfires for centuries.",
+      "parent_discussion": [
+        {
+          "question": "Why did Guy Fawkes carry a pocket watch into the cellar?",
+          "answer": "He needed to time the fuse so the blast struck while the King and MPs sat overhead."
+        },
+        {
+          "question": "What clue in the story shows Fawkes planned to flee London quickly?",
+          "answer": "His boots were buckled tight for a fast ride out of the city."
+        },
+        {
+          "question": "Why was it unfair that the 1606 backlash punished Catholics across England?",
+          "answer": "Only a tiny group planned the plot; most Catholics had nothing to do with it."
         }
       ],
       "story_check": [
         {
-          "question": "What false name did Guy Fawkes give when caught?",
+          "question": "What false name did Guy Fawkes give inside the cellar?",
           "options": [
             "John Johnson",
             "Thomas Percy",
             "Robert Cecil",
             "William Parker"
           ],
-          "answer": "John Johnson"
+          "correctIndex": 0,
+          "feedback": "Fawkes claimed to be John Johnson, a servant guarding winter firewood."
         },
         {
-          "question": "How many days passed between the Monteagle Letter and the cellar search?",
+          "question": "How many days passed between the Monteagle warning and the search?",
           "options": [
-            "Nine days",
             "One hour",
-            "Two years",
-            "Six weeks"
+            "Nine days",
+            "Six weeks",
+            "Two years"
           ],
-          "answer": "Nine days"
+          "correctIndex": 1,
+          "feedback": "Lord Monteagle received the note nine days before Knyvet searched the cellar."
+        },
+        {
+          "question": "What items did guards find inside Fawkes’s pockets?",
+          "options": [
+            "Gold coins and maps",
+            "Keys and a sword",
+            "A watch, fuses, and touchwood",
+            "Letters from Spain"
+          ],
+          "correctIndex": 2,
+          "feedback": "The watch, slow fuses, and touchwood proved he waited to light the powder."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Which false name did Guy Fawkes give Sir Thomas Knyvet on 4 November 1605?",
+        "answer": "John Johnson."
+      },
+      "studio_audio": "/audio/reading/stuarts_civil_war/r0.mp3",
+      "studio_voice_label": "Studio Female Historian · Storied History",
+      "audio_file": "/audio/reading/stuarts_civil_war/r0.mp3"
     },
     {
       "lesson_index": 1,
@@ -5107,8 +5213,8 @@ window.UNIT_DATA = {
       "is_adapted": false,
       "book_title": "Bibles, Stools, and Ink: The Day Edinburgh Said No",
       "author": "HistoryStep · Grounded in 1637–1638 Scottish Kirk Records",
-      "provenance_note": "Original narrative grounded in eye-witness accounts of the July 1637 St Giles’ riot and the February 1638 National Covenant.",
-      "author_context": "In Scotland, churches belonged to plain preaching and elected elders. When Charles I sent an English-style prayer book north in 1637, ordinary worshippers filled the stone aisles of St Giles’ Cathedral.",
+      "provenance_note": "Original narrative grounded in eye-witness accounts of the July 1637 St Giles’ riot and February 1638 Covenant.",
+      "author_context": "In Scotland, churches relied on plain preaching and elected elders. When Charles I sent an English-style prayer book north in 1637, crowds packed St Giles’ Cathedral.",
       "cover_image": "/images/stuarts_civil_war/scw_jenny_geddes_st_giles.jpg",
       "cover_caption": "Early woodcut showing the 1637 prayer-book uproar inside St Giles’ Cathedral.",
       "vocabVault": [
@@ -5120,47 +5226,76 @@ window.UNIT_DATA = {
         {
           "term": "Creepie-stool",
           "pronunciation": "KREE-pee stool",
-          "def": "A small three-legged folding wooden stool worshippers carried to church."
+          "def": "A small folding wooden stool people carried to church."
         },
         {
           "term": "Covenant",
           "pronunciation": "KUV-uh-nunt",
           "def": "A solemn written promise made together before God."
-        }
-      ],
-      "extract": "Wooden stools scraped loudly across the flagstones of St Giles’ Cathedral on 23 July 1637. Families brought their own small folding seats because the old stone kirk held no long rows of pews. Everyone waited tensely for the dean to open the new red-ink prayer book sent down from King Charles’s court in England.\n\nAt the very first sentence, shouting burst from the back stalls. Voices cried out that the new words sounded like the old Catholic Mass. Wooden stools flew whistling toward the pulpit while ministers hurried out through locked doors before angry crowds threw mud at the Bishop of Edinburgh’s carriage.\n\nLater generations loved naming a fiery market trader, Jenny Geddes, as the woman who threw the first stool. Historians admit no sure proof survives for her name—yet what followed was unmistakably real. Seven months later, nobles, craftsmen, and townsfolk packed Greyfriars Kirkyard to sign the National Covenant on flat gravestones, swearing to protect their Scottish kirk.\n\nA storm that shook London’s throne did not start in Westminster at all. It began inside one crowded Scottish church.",
-      "parent_discussion": [
-        {
-          "question": "Why should we be honest that Jenny Geddes’s exact name comes from later stories?",
-          "answer": "Good history separates proven facts (the 1637 riot and 1638 Covenant) from popular legend."
         },
         {
-          "question": "Why did signing a single parchment together feel so powerful to Scots in 1638?",
-          "answer": "It proved ordinary citizens and nobles stood united across the entire nation."
+          "term": "Dean",
+          "pronunciation": "DEEN",
+          "def": "The senior church leader reading the new prayer book aloud."
+        }
+      ],
+      "extract": "Wooden stools scraped across the cold stone floor of St Giles’ Cathedral on 23 July 1637. Families carried their own folding seats because the old Scottish kirk had no rows of pews. Crowds waited tensely as the dean opened a red-ink prayer book sent north from King Charles in England.\n\nAt the very first line, angry shouts burst from the back. Worshippers cried that the new words sounded like the old Catholic Mass. Small wooden stools whistled through the air toward the pulpit. Ministers ran for locked doors while crowds pelted the Bishop of Edinburgh’s coach with street mud.\n\nLater stories loved naming a fiery market trader, Jenny Geddes, as the first stool-thrower. Careful historians note no sure proof survives for her name. Yet the uproar that followed was real enough. In February 1638, nobles and townsfolk crowded Greyfriars Kirkyard to sign the National Covenant on flat stone graves.\n\nRow after row signed in thick dark ink, swearing to guard their kirk against royal bishops. A storm that shook London’s throne did not start in Westminster at all. It broke out inside one crowded Edinburgh church, where ordinary worshippers dared to defy a distant monarch’s ink. Within months, thousands of Scottish men raised disciplined armies to guard those flat gravestone signatures across the border.",
+      "parent_discussion": [
+        {
+          "question": "Why did people in Edinburgh already have wooden stools in their hands?",
+          "answer": "The old kirk had no fixed pews, so families brought their own folding seats to church."
+        },
+        {
+          "question": "Why should we tell readers that Jenny Geddes comes from later stories?",
+          "answer": "Good history separates proven facts from popular tales that lack firm proof."
+        },
+        {
+          "question": "Why did signing the 1638 National Covenant together feel so powerful?",
+          "answer": "Nobles and ordinary townsfolk stood side by side to defy the king in one oath."
         }
       ],
       "story_check": [
         {
-          "question": "Why did worshippers have wooden stools inside St Giles’ Cathedral?",
+          "question": "Why did worshippers bring wooden stools inside St Giles’ Cathedral?",
           "options": [
-            "They brought seats because pews were missing",
+            "The kirk had no rows of pews",
             "Soldiers handed them out as weapons",
-            "Charles ordered every family to buy one",
+            "Charles ordered each family to buy one",
             "They were gifts from Ireland"
           ],
-          "answer": "They brought seats because pews were missing"
+          "correctIndex": 0,
+          "feedback": "Old Scottish kirks had no fixed pews, so families carried folding creepie-stools."
         },
         {
-          "question": "Where did thousands sign the National Covenant seven months later?",
+          "question": "What sparked the shouting on 23 July 1637?",
           "options": [
-            "Greyfriars Kirkyard",
+            "A new tax on Edinburgh fish",
+            "A new English-style prayer book",
+            "Soldiers arresting Scottish nobles",
+            "A fire on the High Street"
+          ],
+          "correctIndex": 1,
+          "feedback": "Worshippers feared the red-ink prayer book sounded like the old Catholic Mass."
+        },
+        {
+          "question": "Where did Scots gather in February 1638 to sign the National Covenant?",
+          "options": [
             "Westminster Hall",
             "Nottingham Castle",
-            "St Paul’s"
+            "Greyfriars Kirkyard",
+            "Old St Paul’s"
           ],
-          "answer": "Greyfriars Kirkyard"
+          "correctIndex": 2,
+          "feedback": "Townsfolk and nobles signed the Covenant on flat stones in Greyfriars Kirkyard."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Where did Scottish nobles and townsfolk sign the National Covenant in February 1638?",
+        "answer": "Greyfriars Kirkyard in Edinburgh."
+      },
+      "studio_audio": "/audio/reading/stuarts_civil_war/r1.mp3",
+      "studio_voice_label": "Studio Female Historian · Storied History",
+      "audio_file": "/audio/reading/stuarts_civil_war/r1.mp3"
     },
     {
       "lesson_index": 2,
@@ -5172,63 +5307,92 @@ window.UNIT_DATA = {
       "source_type": "intimate_eyewitness",
       "source_type_label": "Eyewitness Shorthand · Putney Debates (Oct 1647)",
       "is_primary": true,
-      "is_adapted": false,
+      "is_adapted": true,
       "book_title": "The Poorest He: Recorded Inside Putney Church (1647)",
       "author": "Colonel Thomas Rainsborough & Henry Ireton (Clarke Papers)",
-      "provenance_note": "Public-domain verbatim extracts taken down in shorthand by army clerk William Clarke on 29 October 1647.",
-      "author_context": "In October 1647, Parliament’s generals sat around a plain table inside St Mary’s Church, Putney, arguing face to face with elected ordinary soldiers over who should vote in England.",
+      "provenance_note": "Public-domain speeches from William Clarke’s shorthand on 29 October 1647, lightly punctuated for oral read-aloud.",
+      "author_context": "In October 1647, Parliament’s generals sat inside St Mary’s Church, Putney, arguing face to face with elected soldiers over who should vote in England.",
       "cover_image": "/images/warfare_british_society/l06_src_a_putney_debates_pamphlet.jpg",
       "cover_caption": "An Agreement of the People, 1647 (Public Domain).",
       "vocabVault": [
         {
           "term": "Consent",
           "pronunciation": "kun-SENT",
-          "def": "Agreement given freely to be governed by chosen laws."
+          "def": "Agreement given freely to live under chosen laws."
         },
         {
           "term": "Estate",
           "pronunciation": "iss-TAYT",
-          "def": "Owned land or property—required to vote under old rules."
+          "def": "Owned land or wealth needed to vote under old rules."
         },
         {
           "term": "Shorthand",
           "pronunciation": "SHAWRT-hand",
-          "def": "Fast symbol writing used by clerks to capture live speeches."
-        }
-      ],
-      "extract": "Colonel Thomas Rainsborough stood among cavalry boots and quiet generals inside Putney church:\n\n“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it is clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”\n\nGeneral Henry Ireton answered immediately from across the table, defending property owners:\n\n“I think that no person hath a right to an interest or share in the disposing of the affairs of the kingdom... that hath not a permanent fixed interest in this kingdom.”\n\nQuietly in the corner, young clerk William Clarke scratched those clashing voices down in tiny shorthand symbols. Forgotten inside an Oxford library for over two hundred years, his notes preserved the afternoon ordinary soldiers asked whether freedom belonged only to the rich.",
-      "parent_discussion": [
-        {
-          "question": "Why did Ireton insist voters needed a “permanent fixed interest” like land?",
-          "answer": "He feared men without property would vote to take or divide wealthy landowners’ estates."
+          "def": "Fast symbol writing used to record live speeches."
         },
         {
-          "question": "Why did William Clarke’s hidden notebook matter so much centuries later?",
-          "answer": "Without his shorthand record, we would barely know ordinary soldiers argued for democracy in 1647."
+          "term": "Bound",
+          "pronunciation": "BOWND",
+          "def": "Expected or forced to obey a law or ruler."
+        }
+      ],
+      "extract": "In October 1647, boots scraped inside Putney’s small riverside church. Soldiers who beat the King wanted a voice in England’s laws. Colonel Thomas Rainsborough rose first to speak for ordinary men.\n\n“For really I think that the poorest he that is in England hath a life to live, as the greatest he. Every man that is to live under a government ought first by his own consent to put himself under it. The poorest man is not at all bound to a government that he hath not had a voice in.”\n\nGeneral Henry Ireton hit back across the wooden table. He spoke sharply for wealthy landowners who feared losing their estates.\n\n“No person hath a right to a share in disposing the affairs of the kingdom, unless he hath a permanent fixed interest in this kingdom.”\n\nQuietly in the corner sat a young clerk named William Clarke. His pen raced in tiny shorthand symbols across spare paper. Hidden inside an Oxford library for over two centuries, his leather notebook saved the rainy afternoon when ordinary soldiers argued that every man deserved a vote. Their fierce question still echoes whenever citizens ask who belongs inside a parliament.",
+      "parent_discussion": [
+        {
+          "question": "In your own words, what did Rainsborough say every poor man still owned?",
+          "answer": "A life to live, just like the richest lord—so he should consent to laws."
+        },
+        {
+          "question": "Why did Ireton warn voters needed a “permanent fixed interest” like land?",
+          "answer": "He feared poor men without property might vote to break up rich men’s estates."
+        },
+        {
+          "question": "Why did William Clarke’s lost 1647 notebook matter so much to historians?",
+          "answer": "It saved the exact spoken clash showing ordinary soldiers asked for voting rights."
         }
       ],
       "story_check": [
         {
-          "question": "Who wrote down the Putney speeches in shorthand?",
+          "question": "Who scribbled down the October 1647 Putney speeches in shorthand?",
           "options": [
-            "William Clarke",
             "Samuel Pepys",
+            "William Clarke",
             "John Gaule",
             "Robert Catesby"
           ],
-          "answer": "William Clarke"
+          "correctIndex": 1,
+          "feedback": "Army clerk William Clarke captured the speeches in tiny shorthand marks."
         },
         {
-          "question": "What did Ireton argue voters needed to own?",
+          "question": "Who argued that “the poorest he” in England deserved a voice?",
           "options": [
-            "A fixed interest such as land",
-            "A ship on the Thames",
-            "A seat in Scotland",
-            "A printing press"
+            "General Henry Ireton",
+            "King Charles I",
+            "Thomas Rainsborough",
+            "Lord Monteagle"
           ],
-          "answer": "A fixed interest such as land"
+          "correctIndex": 2,
+          "feedback": "Leveller-sympathising officer Thomas Rainsborough defended voting by consent."
+        },
+        {
+          "question": "What did Ireton insist voters must hold inside England?",
+          "options": [
+            "A permanent fixed interest",
+            "A horse and red coat",
+            "A seat in Scotland",
+            "A printing shop"
+          ],
+          "correctIndex": 0,
+          "feedback": "Ireton believed only men with land or lasting property should vote."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Whose shorthand notes saved the 1647 Putney Debates for future historians?",
+        "answer": "Army clerk William Clarke."
+      },
+      "studio_audio": "/audio/reading/stuarts_civil_war/r2.mp3",
+      "studio_voice_label": "Studio Female Historian · Archival Reading",
+      "audio_file": "/audio/reading/stuarts_civil_war/r2.mp3"
     },
     {
       "lesson_index": 3,
@@ -5240,63 +5404,92 @@ window.UNIT_DATA = {
       "source_type": "intimate_eyewitness",
       "source_type_label": "Primary Eyewitness Protest · Huntingdonshire (1646)",
       "is_primary": true,
-      "is_adapted": false,
+      "is_adapted": true,
       "book_title": "A Brave Vicar’s Warning: John Gaule Against the Witchfinder",
       "author": "Rev. John Gaule, Select Cases of Conscience (1646)",
-      "provenance_note": "Public-domain verbatim extract from John Gaule’s 1646 book challenging Matthew Hopkins’s methods.",
-      "author_context": "When Matthew Hopkins wrote to warn Great Staughton in 1646 that he might visit soon, parish vicar John Gaule preached fearlessly against him—and printed this sharp protest.",
+      "provenance_note": "Public-domain extract from John Gaule’s 1646 protest against Matthew Hopkins, lightly split for oral reading.",
+      "author_context": "When Matthew Hopkins wrote warning Great Staughton in 1646 that he might visit, vicar John Gaule preached against him and printed this bold protest.",
       "cover_image": "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
       "cover_caption": "Matthew Hopkins’s 1647 defence written after critics like Gaule spoke out.",
       "vocabVault": [
         {
           "term": "Weary",
           "pronunciation": "WEER-ee",
-          "def": "Completely worn out from exhaustion or fear."
-        },
-        {
-          "term": "Scandal",
-          "pronunciation": "SKAN-dul",
-          "def": "Harmful gossip or false accusation ruining a neighbour’s name."
+          "def": "Worn out completely from lack of sleep or fear."
         },
         {
           "term": "Vicar",
           "pronunciation": "VIK-uh",
-          "def": "A local parish church minister serving one town or village."
-        }
-      ],
-      "extract": "Rev. John Gaule wrote directly to warn magistrates how easily ordinary neighbours turned harmless poverty into “proof” of witchcraft:\n\n“Every old woman with a wrinkled face, a furred brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a rugged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not only suspected, but pronounced for a witch.”\n\nHe then exposed the cruel trick used after arrest:\n\n“Having taken the suspected witch, she is placed in the middle of a room upon a stool or table, cross-legged, or in some other uneasy posture... And in this sort they keep her from sleep till she is weary of her life, and ready to confess anything.”\n\nAt a time when staying silent felt far safer, one country minister refused to look away—leaving historians vital proof that not everyone in the 1640s accepted Hopkins’s panic.",
-      "parent_discussion": [
-        {
-          "question": "Notice how many everyday signs of old age or poverty Gaule lists—what does that tell us?",
-          "answer": "Neighbours targeted lonely, ageing women who simply looked different or needed charity."
+          "def": "A local church minister serving one town or village."
         },
         {
-          "question": "Why was it brave for Gaule to speak against Hopkins in 1646?",
-          "answer": "Critics risked being accused of defending witches themselves during a frightened war."
+          "term": "Posture",
+          "pronunciation": "POS-chuh",
+          "def": "A stiff or painful way of sitting or holding the body."
+        },
+        {
+          "term": "Magistrate",
+          "pronunciation": "MAJ-iss-trayt",
+          "def": "A local judge who heard crimes and ordered trials."
+        }
+      ],
+      "extract": "In 1646, country vicar John Gaule heard witchfinder Matthew Hopkins planned to visit Great Staughton. Refusing to stay quiet, Gaule wrote straight to local magistrates. He showed local readers how ordinary old age became deadly “proof” in court.\n\n“Every old woman with a wrinkled face or a furred brow is suspected. If she has a squint eye, a squeaking voice, or a scolding tongue, neighbours point. Add a worn coat, a spinning spindle, and a dog or cat beside her. Soon she is pronounced a witch.”\n\nNext, Gaule exposed the cruel trick used right after a woman’s arrest.\n\n“She is set on a stool in the middle of a room, cross-legged in some uneasy posture. In this sort they keep her from sleep. They watch her till she is weary of her life, and ready to confess anything.”\n\nSpeaking out in 1646 took real courage. Critics risked blame themselves during a scared civil war. Hopkins eventually dropped his plans to hunt inside Gaule’s village. Today, that thin printed book gives historians clear proof that brave neighbours questioned the panic while it raged. Gaule’s sermons show how parish faith could defend vulnerable villagers against paid fear-mongers.",
+      "parent_discussion": [
+        {
+          "question": "Which everyday things made neighbours suspect an old woman in Gaule’s list?",
+          "answer": "Wrinkles, a loud or squeaky voice, a worn coat, a spindle, and a pet dog or cat."
+        },
+        {
+          "question": "Why did keeping suspects awake make false confessions likely?",
+          "answer": "People exhausted by sleepless watching would say anything just to rest and stop the pain."
+        },
+        {
+          "question": "Why was John Gaule brave to print his 1646 protest during a civil war?",
+          "answer": "Speaking against a famous witchfinder risked rumours turning back onto him."
         }
       ],
       "story_check": [
         {
-          "question": "Where did Rev. John Gaule serve as parish vicar?",
+          "question": "In which parish did Rev. John Gaule preach in 1646?",
           "options": [
-            "Great Staughton",
             "Manningtree",
             "Edinburgh",
+            "Great Staughton",
             "Drogheda"
           ],
-          "answer": "Great Staughton"
+          "correctIndex": 2,
+          "feedback": "Gaule was the parish vicar of Great Staughton in Huntingdonshire."
         },
         {
-          "question": "What cruel practice did Gaule say made suspects “weary of her life”?",
+          "question": "What cruel method made accused women “weary of her life”?",
           "options": [
             "Keeping them from sleep",
-            "Refusing them church music",
-            "Moving them to Ireland",
-            "Making them pay Ship Money"
+            "Refusing church songs",
+            "Sending them overseas",
+            "Taking away winter wood"
           ],
-          "answer": "Keeping them from sleep"
+          "correctIndex": 0,
+          "feedback": "Sleep deprivation broke elderly suspects until they confessed anything."
+        },
+        {
+          "question": "Who did Gaule write to in order to challenge Hopkins?",
+          "options": [
+            "King Charles I",
+            "Local magistrates",
+            "London printers",
+            "Scottish nobles"
+          ],
+          "correctIndex": 1,
+          "feedback": "Gaule addressed magistrates directly to stop cruel trials in his county."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Why did Rev. John Gaule say sleepless watching produced false confessions in 1646?",
+        "answer": "It wore suspects out until they felt weary of life and ready to confess anything."
+      },
+      "studio_audio": "/audio/reading/stuarts_civil_war/r3.mp3",
+      "studio_voice_label": "Studio Female Historian · Archival Reading",
+      "audio_file": "/audio/reading/stuarts_civil_war/r3.mp3"
     },
     {
       "lesson_index": 4,
@@ -5311,60 +5504,89 @@ window.UNIT_DATA = {
       "is_adapted": false,
       "book_title": "To the Lord General Cromwell (May 1652)",
       "author": "John Milton (1608–1674)",
-      "provenance_note": "Public-domain poem written by poet and Commonwealth official John Milton in May 1652—an admiring voice to read critically beside Drogheda.",
-      "author_context": "Poet John Milton worked directly for Oliver Cromwell’s government. Reading his admiring 1652 sonnet side by side with Cromwell’s brutal 1649 Irish letters shows pupils why interpretations clash so sharply.",
+      "provenance_note": "Public-domain sonnet written by poet and Commonwealth official John Milton in May 1652.",
+      "author_context": "Poet John Milton worked directly for Cromwell’s government. Read his glowing 1652 verse beside Cromwell’s 1649 Irish campaign to spot what gets praised—and what gets left out.",
       "cover_image": "/images/ks3_mrp/mrp_l4_card_cromwell_at_dunbar_gow.jpg",
       "cover_caption": "Cromwell at Dunbar (1886) — Milton praises “Dunbar field” inside line 8.",
       "vocabVault": [
         {
-          "term": "Guided",
-          "pronunciation": "GY-did",
-          "def": "Steered firmly through danger—Milton praises Cromwell’s skill in battle."
+          "term": "Fortitude",
+          "pronunciation": "FOR-ti-tyood",
+          "def": "Steady courage in the face of pain or danger."
         },
         {
           "term": "Trophies",
           "pronunciation": "TROH-feez",
-          "def": "Prizes of victory; Milton warns peace needs mercy and fairness too."
+          "def": "Prizes or signs of hard-won victory."
         },
         {
           "term": "Conscience",
           "pronunciation": "KON-shuns",
-          "def": "A person’s inner sense of moral and religious belief."
-        }
-      ],
-      "extract": "Cromwell, our chief of men, who through a cloud\nNot of war only, but detractions rude,\nGuided by faith and matchless fortitude,\nTo peace and truth thy glorious way hast ploughed,\nAnd on the neck of crownèd Fortune proud\nHast reared God’s trophies, and his work pursued,\nWhile Darwen stream with blood of Scots imbrued,\nAnd Dunbar field resounds thy praises loud,\nAnd Worcester’s laureate wreath; yet much remains\nTo conquer still; peace hath her victories\nNo less renowned than war, new foes arise\nThreatening to bind our souls with secular chains:\nHelp us to save free conscience from the paw\nOf hireling wolves whose gospel is their maw.",
-      "parent_discussion": [
-        {
-          "question": "Notice Milton praises Dunbar and Worcester—what campaign does he leave completely unmentioned?",
-          "answer": "Milton omits the brutal sieges of Drogheda and Wexford in Ireland, showing how admirers selected glorious moments."
+          "def": "A person’s inner sense of right, wrong, and faith."
         },
         {
-          "question": "What famous line in the poem reminds us peace matters just as much as winning battles?",
-          "answer": "“Peace hath her victories / No less renowned than war.”"
+          "term": "Imbrued",
+          "pronunciation": "im-BROOD",
+          "def": "Stained deeply—here describing blood after battle."
+        }
+      ],
+      "extract": "In May 1652, blind poet John Milton worked inside Cromwell’s own London offices. He worked as Secretary for Foreign Tongues, drafting letters to European rulers. In praise of the general, he sent this glowing sonnet.\n\n<div class=\"reading-stanza\">Cromwell, our chief of men, who through a cloud<br>Not of war only, but detractions rude,<br>Guided by faith and matchless fortitude,<br>To peace and truth thy glorious way hast ploughed,<br>And on the neck of crownèd Fortune proud<br>Hast reared God’s trophies, and his work pursued,<br>While Darwen stream with blood of Scots imbrued,<br>And Dunbar field resounds thy praises loud,<br>And Worcester’s laureate wreath; yet much remains<br>To conquer still; peace hath her victories<br>No less renowned than war, new foes arise<br>Threatening to bind our souls with secular chains:<br>Help us to save free conscience from the paw<br>Of hireling wolves whose gospel is their maw.</div>\n\nNotice how carefully Milton chose his memories. He cheered Scottish victories at Dunbar and Worcester. Yet Ireland—and the blood shed at Drogheda in 1649—never appears in a single line. That silence tells us half the story. Reading admiring poems beside Irish eyewitness records teaches historians to test who wrote each line and why they stayed silent.",
+      "parent_discussion": [
+        {
+          "question": "Which two battles does Milton celebrate by name in his 1652 poem?",
+          "answer": "He celebrates Cromwell’s victories at Dunbar and Worcester."
+        },
+        {
+          "question": "What harsh 1649 campaign does Milton leave completely out of his poem?",
+          "answer": "He never mentions Ireland or the deadly siege of Drogheda."
+        },
+        {
+          "question": "Why does knowing Milton worked for Cromwell change how we read his praise?",
+          "answer": "Paid supporters naturally spotlight victories and leave out uncomfortable cruelty."
         }
       ],
       "story_check": [
         {
-          "question": "Why was John Milton especially likely to praise Oliver Cromwell?",
+          "question": "Why was John Milton likely to admire Oliver Cromwell in 1652?",
           "options": [
             "He worked inside Cromwell’s government",
             "He was an Irish Royalist",
-            "He fought beside Charles II",
+            "He backed Charles II",
             "He wrote after 1700"
           ],
-          "answer": "He worked inside Cromwell’s government"
+          "correctIndex": 0,
+          "feedback": "Milton served Cromwell’s Commonwealth offices in London."
         },
         {
-          "question": "Which two battles does Milton celebrate in lines 8–9?",
+          "question": "Which two battles does Milton cheer inside lines 8 and 9?",
           "options": [
-            "Dunbar and Worcester",
             "Naseby and Boyne",
             "Hastings and York",
+            "Dunbar and Worcester",
             "Edgehill and London"
           ],
-          "answer": "Dunbar and Worcester"
+          "correctIndex": 2,
+          "feedback": "Lines 8–9 name “Dunbar field” and “Worcester’s laureate wreath.”"
+        },
+        {
+          "question": "What does Milton urge Cromwell to defend in peace?",
+          "options": [
+            "Gold taxes",
+            "Free conscience",
+            "Royal bishops",
+            "Latin books"
+          ],
+          "correctIndex": 1,
+          "feedback": "He warns “peace hath her victories” and asks Cromwell to guard “free conscience.”"
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "Which famous 1649 campaign does John Milton leave out of his 1652 sonnet?",
+        "answer": "Cromwell’s brutal Irish campaign (Drogheda and Wexford)."
+      },
+      "studio_audio": "/audio/reading/stuarts_civil_war/r4.mp3",
+      "studio_voice_label": "Studio Female Historian · Classic Literature",
+      "audio_file": "/audio/reading/stuarts_civil_war/r4.mp3"
     },
     {
       "lesson_index": 5,
@@ -5376,11 +5598,11 @@ window.UNIT_DATA = {
       "source_type": "intimate_eyewitness",
       "source_type_label": "Intimate Eyewitness Diary · London (2–4 Sept 1666)",
       "is_primary": true,
-      "is_adapted": false,
+      "is_adapted": true,
       "book_title": "One Entire Arch of Fire: Samuel Pepys’s Diary (September 1666)",
       "author": "Samuel Pepys (1633–1703)",
-      "provenance_note": "Public-domain diary entries recorded in London on 2 and 4 September 1666.",
-      "author_context": "Woken at three in the morning by his maid Jane shouting that fire lit the sky, navy official Samuel Pepys rowed down the Thames—and even buried his expensive Parmesan cheese in his garden to save it.",
+      "provenance_note": "Public-domain diary entries recorded on 2 and 4 September 1666, lightly split into oral sentences.",
+      "author_context": "Woken at three in the morning by his maid Jane, navy official Samuel Pepys rowed down the Thames—and buried his best Parmesan cheese in his garden.",
       "cover_image": "/images/pepys.jpg",
       "cover_caption": "Portrait of Samuel Pepys by John Hayls, 1666 (Public Domain).",
       "vocabVault": [
@@ -5392,47 +5614,76 @@ window.UNIT_DATA = {
         {
           "term": "Lamentable",
           "pronunciation": "LAM-en-tuh-bul",
-          "def": "Deeply sad, shocking, and disastrous."
+          "def": "Deeply sad, shocking, and terrible to watch."
         },
         {
-          "term": "Pigeons",
-          "pronunciation": "PIJ-unz",
-          "def": "Pepys noticed startled rooftop pigeons fluttering blindly around the flames."
+          "term": "Loth",
+          "pronunciation": "LOHTH",
+          "def": "Unwilling—here describing pigeons scared to leave their nests."
+        },
+        {
+          "term": "Parmesan",
+          "pronunciation": "PAR-muh-zan",
+          "def": "An expensive hard Italian cheese Pepys treasured."
         }
       ],
-      "extract": "2 September 1666 (Lord’s day): “Some of our maids sitting up late last night... Jane called us up about three in the morning, to tell us of a great fire they saw in the City. So I rose and slipped on my nightgown, and went to her window... I saw a lamentable fire.\n\n“Everybody endeavouring to remove their goods, and flinging into the river or bringing them into lighters that lay off; poor people staying in their houses as long as till the very fire touched them, and then running into boats... And among other things, the poor pigeons, I perceive, were loth to leave their houses, but hovered about the windows and balconies till they were some of them burned, their wings, and fell down.\n\n“We stayed till, it being darkish, we saw the fire as only one entire arch of fire from this to the other side the bridge, and in a bow up the hill for an arch of above a mile long: it made me weep to see it.”\n\nTwo days later, Pepys dug a pit in his own garden to hide his precious wine, official papers—and one giant wheel of Parmesan cheese.",
+      "extract": "Early on Sunday, 2 September 1666, London woke beneath a strange orange sky. Navy clerk Samuel Pepys later opened his secret shorthand diary to record what he saw.\n\n“Jane called us up about three in the morning. She told us of a great fire they saw in the City. I rose, slipped on my nightgown, and went to her window. I saw a lamentable fire.\n\n“Everybody worked to move goods, flinging them into the river or onto lighters. Poor people stayed in their homes until the very fire touched them. Then they ran into boats. Even the poor pigeons were loth to leave their houses. They hovered about the windows till some burned their wings and fell down.\n\n“When night came, it looked like one entire arch of fire across the bridge. It stretched up the hill for above a mile long. It made me weep to see it.”\n\nTwo days later, flames crept closer. Worried flames would reach his street near the Tower, Pepys dug a deep pit in his garden. Inside, he buried fine wine, navy office papers, and one big wheel of Parmesan cheese. His tiny domestic worry sits right beside the burning of a great city.",
       "parent_discussion": [
         {
-          "question": "Why does noticing the pigeons and the hidden cheese make Pepys feel so real to readers today?",
-          "answer": "Small personal details bring disaster alive far better than bare numbers alone."
+          "question": "Why did noticing the pigeons make Pepys’s 1666 diary entry feel so real?",
+          "answer": "Small living details help readers picture the terror better than numbers alone."
         },
         {
-          "question": "How did escaping the 1666 Fire differ between rich officials like Pepys and poor families?",
-          "answer": "Wealthy residents hired carts and gardens outside the flames, while poor families clung to belongings until the fire reached them."
+          "question": "How did fleeing the fire look different for poor families compared with Pepys?",
+          "answer": "Poorer families waited until flames hit their doors; Pepys had a garden to bury valuables."
+        },
+        {
+          "question": "Why are diaries written on the exact day so valuable to historians?",
+          "answer": "They catch raw sights and feelings before later memories smooth or reshape them."
         }
       ],
       "story_check": [
         {
           "question": "Who woke Samuel Pepys at three in the morning on 2 September 1666?",
           "options": [
-            "His maid Jane",
             "King Charles II",
-            "Sir Christopher Wren",
+            "His maid Jane",
+            "Christopher Wren",
             "Thomas Farriner"
           ],
-          "answer": "His maid Jane"
+          "correctIndex": 1,
+          "feedback": "His maid Jane called him up to look out her window at the flames."
         },
         {
-          "question": "What unusual food did Pepys bury in his garden on 4 September to save it?",
+          "question": "What small creatures did Pepys see refusing to leave burning roofs?",
           "options": [
-            "Parmesan cheese",
-            "Dried salted fish",
-            "Apple pies",
-            "Roast mutton"
+            "Pigeons",
+            "Stray dogs",
+            "Cart horses",
+            "River swans"
           ],
-          "answer": "Parmesan cheese"
+          "correctIndex": 0,
+          "feedback": "Pepys noticed pigeons fluttering near windows until flames singed their wings."
+        },
+        {
+          "question": "What food did Pepys bury in his garden to keep it safe?",
+          "options": [
+            "Salted fish",
+            "Apple pies",
+            "Roast beef",
+            "Parmesan cheese"
+          ],
+          "correctIndex": 3,
+          "feedback": "Alongside wine and papers, Pepys buried a prized wheel of Parmesan cheese."
         }
-      ]
+      ],
+      "monday_cold_call": {
+        "question": "What unusual luxury food did Samuel Pepys bury in his garden during the Great Fire?",
+        "answer": "A wheel of Parmesan cheese."
+      },
+      "studio_audio": "/audio/reading/stuarts_civil_war/r5.mp3",
+      "studio_voice_label": "Studio Male Historian · Archival Reading",
+      "audio_file": "/audio/reading/stuarts_civil_war/r5.mp3"
     }
   ],
   "key_individuals": [
@@ -5613,4 +5864,3 @@ window.UNIT_DATA = {
     }
   ]
 };
-if (typeof module !== 'undefined' && module.exports) module.exports = window.UNIT_DATA;

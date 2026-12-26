@@ -21,7 +21,7 @@
 
 | Wk | Week Ending (Sun) | Live Titles (PB / eB) | Units PB | Units Kindle | Royalty PB (£) | Royalty Kindle (£) | Kindle Share % | Top Seller | Cumul. Net (£) | Gate / Next Action |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- |
-| **0** | 2026-12-27 | 2 / 2 *(Med PB LIVE `B0HXW6L6RT` 26 Dec; Wei)* | — | — | £0.00 | £0.00 | — | — | £0.00 | Launch Wk 1 (`eee`, `gcse_cold_war`) |
+| **0** | 2026-12-27 | 2 / 2 *(Med PB LIVE `B0HXW6L6RT` & Wei PB LIVE `B0HXWMJVKF`; Series `B0HXX81V6V`)* | — | — | £0.00 | £0.00 | — | — | £0.00 | Launch Wk 1 (`eee`, `gcse_cold_war`) |
 | **1** | 2027-01-03 | 4 / 4 | — | — | — | — | — | — | — | Launch Wk 2 (`cme_new`, `crime_punishment`) |
 | **2** | 2027-01-10 | 6 / 6 | — | — | — | — | — | — | — | Launch Wk 3 (AQA 2027 Armada & Hastings) |
 | **3** | 2027-01-17 | 8 / 8 | — | — | — | — | — | — | — | **🚦 GATE 1:** PB vs Kindle `< 10%` check |
