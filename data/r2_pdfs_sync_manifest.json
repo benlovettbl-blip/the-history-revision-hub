@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T15:56:57.982Z",
+  "updatedAt": "2026-12-26T16:50:54.717Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -6927,11 +6927,11 @@
       "uploadedAt": "2026-12-11T10:23:46.544Z"
     },
     "pdfs/medieval_england_pupil_workbook.pdf": {
-      "sha256": "785772440f9c269ce734d6ce3794f34adb980ef58f370f6a5a861c35e9df59d3",
-      "md5": "f5d147606d6ad86e8badad6c8e86c5a5",
-      "bytes": 1987553,
-      "mtimeMs": 1797692337318,
-      "uploadedAt": "2026-12-19T15:06:55.341Z"
+      "sha256": "ee745211dc274a9c6b426ef0271afd27df2c764f544290279ea5de7b5a79ac5f",
+      "md5": "9293bb170a58ffb91c61ad9efbc782b5",
+      "bytes": 4473001,
+      "mtimeMs": 1798303847743,
+      "uploadedAt": "2026-12-26T16:50:54.717Z"
     },
     "pdfs/medieval_england_retrieval_companion.pdf": {
       "sha256": "3d98e79f1545c6fec62367c046948a3077b6da76ad4b30f57884aae32f952091",
@@ -6962,18 +6962,18 @@
       "uploadedAt": "2026-12-09T23:55:26.628Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_02_workbook.pdf": {
-      "sha256": "6021f7ba84211900957e13278224bb57f24514f621edbd3dfa206fafe1f869a1",
-      "md5": "4bd570db751d3cf59b54786d8710ea2d",
-      "bytes": 365375,
-      "mtimeMs": 1797692346927,
-      "uploadedAt": "2026-12-19T15:06:55.283Z"
+      "sha256": "bcea85c3fd71fb677069fe210b3c8f7f283237e97388c2ff56b77a51483d7cc5",
+      "md5": "b7267493ec6829ec8ef5b65aa627b8ed",
+      "bytes": 635111,
+      "mtimeMs": 1798303849661,
+      "uploadedAt": "2026-12-26T16:50:54.220Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_01_workbook.pdf": {
-      "sha256": "16142ec123d70127ce82f1278112cb612ed73c7a1798bc7fe2ec7193894dfa7f",
-      "md5": "c3b01ca4c79d85dce05adf5e7827bb6b",
-      "bytes": 418584,
-      "mtimeMs": 1797692346506,
-      "uploadedAt": "2026-12-19T15:06:55.264Z"
+      "sha256": "dab06f1259833f83cd4bfaa15f3d2c6d440985c1441596903ca54f9f33b87a8b",
+      "md5": "40b9e1ca2cd989e27c5d7e080d2ce1a0",
+      "bytes": 670212,
+      "mtimeMs": 1798303849161,
+      "uploadedAt": "2026-12-26T16:50:54.260Z"
     },
     "pdfs/master_provenance_copyright_register.pdf": {
       "sha256": "77bb99d96d9db816bceff90ab87f9d6401e9b49eb5a8e24ad0a3b276f07c4867",
@@ -6983,25 +6983,25 @@
       "uploadedAt": "2026-12-24T16:59:28.932Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_03_workbook.pdf": {
-      "sha256": "f36c7a4c5b3bdf03d970551b45c54540d025ec5b4137e2a123f1b1e1dc509bba",
-      "md5": "acd52c61a2fbde0efb4f4617d13f1d66",
-      "bytes": 372787,
-      "mtimeMs": 1797692347323,
-      "uploadedAt": "2026-12-19T15:06:55.385Z"
+      "sha256": "4ef50d68377eafa94299eedbdf4d56ceaa5f39640e204241e4d8db76e43207ac",
+      "md5": "c321c3a9cb179d9a8c16af717cdc6b8a",
+      "bytes": 1232331,
+      "mtimeMs": 1798303850140,
+      "uploadedAt": "2026-12-26T16:50:54.316Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_04_workbook.pdf": {
-      "sha256": "585eddb772d9c1a22aaec1a52ee3f3c0fd9f8312ff93a44e1def8853e5287428",
-      "md5": "ad1eba3a23b923408222f1b5cc5021a0",
-      "bytes": 396658,
-      "mtimeMs": 1797692347763,
-      "uploadedAt": "2026-12-19T15:06:55.455Z"
+      "sha256": "eedca4039bc8648fb5493124adc15fbe54621f536001f63be72235f4555da770",
+      "md5": "44500324bdc735e7126af13edd2b68d4",
+      "bytes": 718302,
+      "mtimeMs": 1798303850758,
+      "uploadedAt": "2026-12-26T16:50:54.231Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_05_workbook.pdf": {
-      "sha256": "65f8cf3c09f3ab5838276a7ec6386471525b7b603f422d6421f7078c09641e41",
-      "md5": "a837ba13578956b4e8b37e6f3c4aef4a",
-      "bytes": 419255,
-      "mtimeMs": 1797692348250,
-      "uploadedAt": "2026-12-19T15:06:55.468Z"
+      "sha256": "07779f3821ef72371a69c6d7277c7fc2bb2009eea31f9d6d8c6e5a34a1dda494",
+      "md5": "9300041fdaca56ef9b69d2c5c205eda3",
+      "bytes": 629258,
+      "mtimeMs": 1798303851236,
+      "uploadedAt": "2026-12-26T16:50:54.231Z"
     },
     "pdfs/medieval_england/medieval_england_source_bibliography.pdf": {
       "sha256": "c226f7a5d9da24915ec01b2bc68b278717ad46e29e59954e4f6bb630cacdc9d0",
@@ -17901,6 +17901,13 @@
       "bytes": 270168,
       "mtimeMs": 1798201919691,
       "uploadedAt": "2026-12-25T12:33:14.634Z"
+    },
+    "pdfs/medieval_england/medieval_england_pupil_workbook.pdf": {
+      "sha256": "ee745211dc274a9c6b426ef0271afd27df2c764f544290279ea5de7b5a79ac5f",
+      "md5": "9293bb170a58ffb91c61ad9efbc782b5",
+      "bytes": 4473001,
+      "mtimeMs": 1798303847743,
+      "uploadedAt": "2026-12-26T16:50:54.582Z"
     }
   }
 }

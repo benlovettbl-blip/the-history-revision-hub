@@ -1,0 +1,268 @@
+{
+  "unitId": "medieval_england",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: Why did Edward’s death on 5 January 1066 trigger an immediate crisis?",
+          "check": "Edward the Confessor died childless after 24 years; the Witan swiftly elected Harold Godwinson, angering foreign rivals."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2–1.3]",
+          "hint": "Check [1.2–1.3]: How far did Harold march in September 1066, and what happened at Pevensey Bay?",
+          "check": "Harold marched 190 miles north to crush Hardrada at Stamford Bridge (25 Sept), leaving the south unguarded when William landed at Pevensey Bay."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.4]",
+          "hint": "Check [1.4]: Who formed the interlocking shield wall on Senlac Hill, and how long did it hold?",
+          "check": "Housecarls with two-handed axes and fyrd foot soldiers locked round wooden shields uphill and held Norman charges off for five hours."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: What broke the shield wall, and how did the battle end at dusk?",
+          "check": "William rallied panicked troops with his helmet raised, used feigned retreats to lure fyrd downhill, and Harold fell at dusk (traditionally arrow in the eye)."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Edward’s childless death brought both Hardrada and William claiming the crown—forcing Harold into a two-front trap."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Exhausting marches north and 250 miles south drained Harold’s best troops before forming the shield wall on Senlac Hill."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Because the ridge shield wall refused to crack head-on, William switched to feigned retreats to lure tired fyrd onto flat ground."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.3–1.4]",
+          "hint": "Recall Harold’s northern losses and 250-mile forced march before Hastings.",
+          "check": "Without Stamford Bridge, Harold could have guarded southern beaches directly with fresh, full-strength housecarls—giving William a far harder landing."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.3–1.5]",
+          "hint": "Weigh unlucky September timing against William’s helmet rally and feigned retreats.",
+          "check": "Both mattered: Stamford Bridge handed William an unopposed landing and exhausted opponents, yet William still had to break a five-hour shield wall through bold leadership and feigned retreats."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.3]",
+          "hint": "Notice how stubbornly the English fought—and what victory cost before William landed.",
+          "check": "Winning the \"field of slaughter\" against Hardrada drained Harold’s best fighters and distracted his army in Yorkshire just as William struck Pevensey Bay."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.1, 2.3]",
+          "hint": "Check [2.1, 2.3]: How quickly were timber motte-and-bailey castles built, and why were stone keeps added?",
+          "check": "Over 500 timber motte-and-bailey castles rose in 8–14 days to guard roads and rivers; fireproof stone keeps (like Portchester) replaced rotting wood after 1070."
+        },
+        "r0_c2": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: What sparked William’s winter 1069–70 march north, and how did troops fight?",
+          "check": "After York rebels killed a Norman garrison in 1069, William burned crops, slaughtered livestock, and salted fields to crush rebellion through deliberate famine."
+        },
+        "r0_c3": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: Why did William order the Gloucester audit in Christmas 1085?",
+          "check": "Threatened by King Cnut IV of Denmark, William surveyed every shire to tax manors fairly and lock 200 loyal Norman tenants-in-chief into feudal service."
+        },
+        "r1_c1": {
+          "stageRef": "[2.1, 2.3]",
+          "hint": "Check [2.1]: Who actually built the castles, and what did stone keeps like Portchester signal?",
+          "check": "Forced Saxon labour built the mounds and timber walls; towering stone keeps watched over everyday trade and warned towns Normans stayed permanently."
+        },
+        "r1_c2": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: What figure did chronicler Orderic Vitalis report for northern starvation?",
+          "check": "Orderic Vitalis wrote that over 100,000 civilians starved to death in the deliberate winter famine, breaking northern defiance for generations."
+        },
+        "r1_c3": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: What happened to native thegns and villagers in Domesday entries like Fareham?",
+          "check": "Over 80% of land passed from Saxon thegns to ~200 Norman barons; villagers stayed tied to manors while clerks counted \"not one ox, nor one cow, nor one pig\"."
+        },
+        "r2_c1": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: How did Portchester’s four-storey limestone keep guard Normandy links?",
+          "check": "Permanent stone keeps resisted fire and guarded coastal supply lines like Portsmouth Harbour for centuries."
+        },
+        "r2_c2": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: Why was wasteland a limit as well as a weapon?",
+          "check": "Devastated Yorkshire stopped rebelling for generations—yet ruined farmland could not supply crops or royal taxes."
+        },
+        "r2_c3": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.5]: Why did parchment outlast terror after 1086?",
+          "check": "Domesday stopped lords hiding wealth, gave the Crown steady tax money, and bound the entire ruling class to William in law."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[2.1–2.5]",
+          "hint": "Compare immediate intimidation (sword/fire) with permanent taxation and legal landownership.",
+          "check": "Castles held ground and the Harrying broke northern revolt fast, yet Domesday parchment lasted longest because it taxed every manor and legally replaced Saxon elites with loyal Norman barons."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[2.1, 2.4–2.5]",
+          "hint": "Notice castles, heavy gold/silver taxes, and total obedience in the Peterborough Chronicle.",
+          "check": "The chronicler links castle-building directly with crushing taxes and land loss—ordinary villagers had to obey William’s will simply to keep their homes or lives."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 30,
+          "yPct": 50,
+          "label": "Four Armed Knights",
+          "stageRef": "[3.4]",
+          "hint": "Look left: chainmail, shields, and raised blades bursting into Canterbury Cathedral.",
+          "check": "Four royal knights took Henry II’s furious outburst literally and struck down an archbishop inside sacred sanctuary on 29 December 1170."
+        },
+        {
+          "num": 2,
+          "xPct": 45,
+          "yPct": 62,
+          "label": "Becket Kneeling Unarmed",
+          "stageRef": "[3.2, 3.4]",
+          "hint": "Look at Becket’s plain monastic clothes and severed cap below his knee.",
+          "check": "By picturing Becket unarmed in humble grey robes kneeling peacefully, the c. 1250 Church artist casts him as a defenceless martyr."
+        },
+        {
+          "num": 3,
+          "xPct": 62,
+          "yPct": 48,
+          "label": "Edward Grim & Altar Cross",
+          "stageRef": "[3.4]",
+          "hint": "Notice the monk behind the altar clutching the processional cross as a sword reaches across.",
+          "check": "Monk Edward Grim raised his arm in vain to shield Becket beside St Benedict’s altar—later writing an admiring eyewitness biography."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[3.2, 3.4]",
+          "hint": "Compare Grim’s 1162 hairshirt description with the peaceful kneeling Becket in Harley 5102—and note Grim’s loyalty.",
+          "check": "Both portray Becket as utterly devoted to God against an earthly king; yet Grim was Becket’s wounded supporter and Harley 5102 was painted for a Church audience, so both sharpen his martyr image."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[4.1–4.3]",
+          "hint": "Check [4.1–4.3]: List baronial grievances before 1215—Normandy, Interdict, Bouvines, and scutage.",
+          "check": "Barons lost French estates in 1204, hated endless scutage after Bouvines (1214), and seized London under Robert Fitzwalter to protect their own wealth."
+        },
+        "r0_c2": {
+          "stageRef": "[4.2, 4.4]",
+          "hint": "Check [4.2, 4.4]: Why did John’s unchecked rule alarm the wider kingdom as well as barons?",
+          "check": "Five years of Papal Interdict (£100,000 seized) and arbitrary fines showed unchecked royal power threatened law and Church life across England."
+        },
+        "r1_c1": {
+          "stageRef": "[4.4]",
+          "hint": "Check [4.4]: Who was included—and left out—by \"free man\" in 1215?",
+          "check": "Clause 39 protected wealthy barons and free men—leaving unfree peasant villeins outside most promises in 1215."
+        },
+        "r1_c2": {
+          "stageRef": "[4.4]",
+          "hint": "Check [4.4]: Why did Clauses 7, 39, and 40 still break brand-new ground?",
+          "check": "Written clauses placed even the king beneath the law of the land and protected widows’ inheritance and forty-day home rights."
+        },
+        "r2_c1": {
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: How fast did Runnymede collapse into civil war?",
+          "check": "Within ten weeks Pope Innocent III annulled Magna Carta, triggering the First Barons’ War and Prince Louis’s 1216 invasion."
+        },
+        "r2_c2": {
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: What turned a failed 1215 truce into lasting law?",
+          "check": "After John died in October 1216, regent William Marshal reissued Magna Carta for nine-year-old Henry III, embedding it permanently."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[4.3–4.5]",
+          "hint": "Pair elite baronial motives in 1215 with the lasting written limits reissued in 1216.",
+          "check": "A blend fits best: barons acted to save their own lands and taxes (Holt), yet binding the Crown to written law created a lasting legacy (Carpenter)."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[4.4]",
+          "hint": "Notice both elite property (\"marriage portion and inheritance\") AND a clear written curb stopping royal extortion.",
+          "check": "Clause 7 backs both: it guarded wealthy noble widows’ estates (Holt), while stopping the king from squeezing money through forced remarriages (Carpenter)."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "consequence_shockwave_audit",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[5.1–5.2]",
+          "hint": "Check [5.1–5.2]: How much of England died by 1350, and how did wages respond?",
+          "check": "35%–50% died; rotting crops left lords desperate, letting surviving villeins demand double pay and leave harsh estates."
+        },
+        {
+          "index": 1,
+          "stageRef": "[5.3–5.5]",
+          "hint": "Check [5.3–5.5]: Trace 1351 wage freeze → 1363 clothes ban → 12d Poll Taxes → Brentwood → Smithfield.",
+          "check": "Statute of Labourers (1351, brand \"F\"), Sumptuary Laws (1363), and flat 12d Poll Taxes sparked the 30 May 1381 Brentwood clash and Wat Tyler’s London march."
+        },
+        {
+          "index": 2,
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: Balance Wat Tyler’s death and hangings against Poll Taxes and serfdom.",
+          "check": "Though Tyler was killed and royal promises broken in June 1381, Poll Taxes ended forever and English serfdom slowly withered away."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "split_0",
+          "stageRef": "[5.2]",
+          "hint": "Cover rotting crops/labour shortage and double wages/walking off estates.",
+          "check": "1) Scarce farmhands meant crops rotted unless lords competed for labour; 2) Surviving villeins demanded double pay and weakened feudal ties."
+        },
+        {
+          "id": "split_1",
+          "stageRef": "[5.3–5.4]",
+          "hint": "Link 1351 wage caps, 1363 clothes limits, and the flat 12d Poll Tax.",
+          "check": "Parliament froze wages at pre-plague levels (brand \"F\"), restricted clothing, and imposed three unfair flat 12d Poll Taxes—driving Essex villagers to chase out John Bampton."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.5]",
+          "hint": "Focus on John Ball’s opening question: \"When Adam delved and Eve span, Who was then the gentleman?\"",
+          "check": "Ball argued all people were born equal before God, transforming anger over wages and taxes into a moral challenge against feudal bondage itself."
+        }
+      ]
+    }
+  }
+}

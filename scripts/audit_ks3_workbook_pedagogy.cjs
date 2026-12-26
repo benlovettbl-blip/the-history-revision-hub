@@ -21,6 +21,7 @@ const CORE_V2_UNITS = [
   'great_war',
   'industrialisation_and_empire',
   'interwar_ww2',
+  'medieval_england',
   'medieval_world_connected',
   'post_war_britain',
   'second_british_empire',

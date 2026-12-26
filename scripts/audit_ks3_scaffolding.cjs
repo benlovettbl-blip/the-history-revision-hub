@@ -21,6 +21,7 @@ const CORE_V2_UNITS = [
   'great_war',
   'industrialisation_and_empire',
   'interwar_ww2',
+  'medieval_england',
   'medieval_world_connected',
   'post_war_britain',
   'second_british_empire',
@@ -32,7 +33,6 @@ const FORBIDDEN_UNITS = [
   'the_shoah',
   'great_war_part2',
   'monarchy_religion_power',
-  'medieval_england',
 ];
 
 const errors = [];
@@ -245,5 +245,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `✅ KS3 Scaffolding Audit PASSED: ${CORE_V2_UNITS.length}/12 units | ${totalLessonsChecked} lessons | ${totalPinsChecked} map pins | ${totalHotspotsChecked} halo hotspots | ${totalGraphPtsChecked} graph points | 0 errors.`,
+  `✅ KS3 Scaffolding Audit PASSED: ${CORE_V2_UNITS.length}/${CORE_V2_UNITS.length} units | ${totalLessonsChecked} lessons | ${totalPinsChecked} map pins | ${totalHotspotsChecked} halo hotspots | ${totalGraphPtsChecked} graph points | 0 errors.`,
 );
