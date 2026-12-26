@@ -252,6 +252,7 @@ const UNIT_TIMESCALE_META = {
   medieval_world_connected: { study_type: 'ks3_enquiry', start: 900, end: 1500, span: 600 },
   migrants_britain: { study_type: 'thematic', start: 800, end: 2025, span: 1225 },
   monarchy_religion_power: { study_type: 'ks3_enquiry', start: 1517, end: 1689, span: 172 },
+  stuarts_civil_war: { study_type: 'ks3_enquiry', start: 1603, end: 1689, span: 86 },
   ocr_alexander: { study_type: 'depth', start: -356, end: -323, span: 33 },
   ocr_cleopatra: { study_type: 'depth', start: -69, end: -30, span: 39 },
   ocr_foundations_of_rome: { study_type: 'thematic', start: -753, end: -440, span: 313 },
@@ -497,6 +498,7 @@ function getKeyStage(unitId, unitData) {
   const ks3Ids = new Set([
     'medieval_england',
     'monarchy_religion_power',
+    'stuarts_civil_war',
     'water_and_sanitation',
     'first_british_empire',
     'second_british_empire',
@@ -515,7 +517,7 @@ function getBoardFamily(unitId) {
   if (unitId === 'edexcel_medicine' || unitId === 'aqa_health_people' || unitId === 'water_and_sanitation') {
     return 'health_medicine';
   }
-  if (unitId === 'aqa_power_people' || unitId === 'monarchy_religion_power') {
+  if (unitId === 'aqa_power_people' || unitId === 'monarchy_religion_power' || unitId === 'stuarts_civil_war') {
     return 'power_protest';
   }
   if (unitId === 'migrants_britain' || unitId === 'aqa_migration_empires' || unitId === 'first_british_empire' || unitId === 'second_british_empire') {

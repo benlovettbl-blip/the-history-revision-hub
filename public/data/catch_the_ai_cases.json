@@ -11779,6 +11779,208 @@
           "correctedSentence": "Pennsylvania’s 1780 Gradual Abolition Act signalled shifting northern attitudes linked to revolutionary rhetoric, yet plantation slavery persisted widely across southern states after the War of Independence."
         }
       ]
+    },
+    {
+      "id": "scw_union_three_kingdoms_1603_1642",
+      "unitId": "stuarts_civil_war",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Stuarts, Civil War & 1689",
+      "lessonIndex": 1,
+      "lessonId": "l2_wars_of_three_kingdoms",
+      "lessonLabel": "L1 & L2: Two Crowns to Three-Kingdom Crisis",
+      "title": "Did Stuart Union Bring Peace Across England, Scotland, and Ireland?",
+      "examLink": "KS3 Enquiry: Divine Right, Covenant & Ulster Grievances",
+      "missingVoicesPrompt": "Notice how royal speeches, parliamentary records, and official oaths come from kings, MPs, and elites—leaving ordinary families’ private reactions largely silent.",
+      "sourceUids": [
+        "stuarts_civil_war::0::A",
+        "stuarts_civil_war::0::C",
+        "stuarts_civil_war::0::D",
+        "stuarts_civil_war::1::C",
+        "stuarts_civil_war::1::D",
+        "stuarts_civil_war::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "James I called monarchy “the supremest thing upon earth” in 1610, while the 1621 Commons Protestation claimed free parliamentary debate as England’s ancient birthright.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "stuarts_civil_war::0::C",
+            "stuarts_civil_war::0::D"
+          ],
+          "historianNote": "Supported! Source C (L1) records James I’s 21 March 1610 speech, and Source D (L1) records the 18 December 1621 Commons Protestation claiming ancient liberties and free speaking."
+        },
+        {
+          "id": "s2",
+          "text": "In December 1641, the Grand Remonstrance praised Charles I’s government for keeping religion and justice safe across all three kingdoms, while the 1638 National Covenant welcomed royal church changes.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "stuarts_civil_war::1::C",
+            "stuarts_civil_war::1::E"
+          ],
+          "historianNote": "Contradicted! The Grand Remonstrance blamed “a malignant and pernicious design” harming religion and justice (Source E, L2), while the February 1638 National Covenant swore to resist contrary errors and corruptions (Source C, L2).",
+          "correctedSentence": "Both the 1638 Scottish National Covenant and the 1641 Grand Remonstrance strongly opposed royal church changes and threats to law and religion."
+        },
+        {
+          "id": "s3",
+          "text": "Because Gaelic Irish leaders declared loyalty to the King in 1641, Ireland had no serious complaints against English rule or lost estates.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "stuarts_civil_war::1::D"
+          ],
+          "historianNote": "Overstated! Source D (L2) shows Ulster leaders protested that anti-Catholic English ministers had seized their ancestors’ land, excluded Catholics from high office, and threatened ruin against Ireland’s religion.",
+          "correctedSentence": "Even while claiming loyalty to the King in late 1641, Gaelic Irish leaders protested seized ancestral land, exclusion from office, and threats to Catholic worship."
+        },
+        {
+          "id": "s4",
+          "text": "The Monteagle Letter, royal speeches, and parliamentary records let us hear the direct everyday voices of ordinary English, Scottish, and Irish villagers responding to Stuart rule.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "stuarts_civil_war::0::A",
+            "stuarts_civil_war::0::C",
+            "stuarts_civil_war::0::D",
+            "stuarts_civil_war::1::E"
+          ],
+          "historianNote": "Beyond the Archive! Sources A, C, and D (L1) and Source E (L2) record lords, kings, and MPs—ordinary farmers and townsfolk are absent from these documents.",
+          "correctedSentence": "Warning letters, royal speeches, and Commons records reflect kings, lords, and MPs while leaving ordinary villagers’ private voices unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "scw_radical_voices_witchcraft_1645_1649",
+      "unitId": "stuarts_civil_war",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Stuarts, Civil War & 1689",
+      "lessonIndex": 3,
+      "lessonId": "l4_witchcraft_craze_1645_1647",
+      "lessonLabel": "L3 & L4: Radical Politics & Witchcraft Trials",
+      "title": "Did Wartime Print and Witch Trials Speak for Ordinary People?",
+      "examLink": "KS3 Enquiry: Evidence, Print & Voices From Below",
+      "missingVoicesPrompt": "Notice how witchcraft confessions were forced by sleepless watching and printed by hunters—hiding the true private voices of accused women.",
+      "sourceUids": [
+        "stuarts_civil_war::2::B",
+        "stuarts_civil_war::2::C",
+        "stuarts_civil_war::2::D",
+        "stuarts_civil_war::3::B",
+        "stuarts_civil_war::3::C",
+        "stuarts_civil_war::3::D"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "At Putney in October 1647, Colonel Thomas Rainsborough argued that “the poorest he” ought to live under government only by his own consent.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "stuarts_civil_war::2::B"
+          ],
+          "historianNote": "Supported! Source B (L3) quotes Rainsborough on 29 October 1647 defending every man’s life and consent to government."
+        },
+        {
+          "id": "s2",
+          "text": "King Charles I’s January 1649 death warrant was signed only by Oliver Cromwell alone, while Matthew Hopkins refused to use any Bible verses in his 1647 booklet.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "stuarts_civil_war::2::D",
+            "stuarts_civil_war::3::C"
+          ],
+          "historianNote": "Contradicted! Source D (L3) shows fifty-nine commissioners including John Bradshaw and Oliver Cromwell signed the warrant, and Source C (L4) prints Exodus 22:18 on Hopkins’s 1647 title page.",
+          "correctedSentence": "Fifty-nine commissioners signed Charles I’s January 1649 death warrant, and Matthew Hopkins’s 1647 booklet quoted Exodus 22:18 to justify executing witches."
+        },
+        {
+          "id": "s3",
+          "text": "Everyone across England in the 1640s accepted witchfinders’ pamphlets without question, proving nobody challenged sleepless watching.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "stuarts_civil_war::3::D"
+          ],
+          "historianNote": "Overstated! In 1646, Rev. John Gaule (Source D, L4) openly criticised how poor old women were kept from sleep until they were “weary of her life.”",
+          "correctedSentence": "While pamphlets fuelled fear, critics like Rev. John Gaule openly challenged witchfinders’ use of sleep deprivation in 1646."
+        },
+        {
+          "id": "s4",
+          "text": "The 1645 examination pamphlet and Hopkins’s 1647 woodcut reveal Elizabeth Clarke’s free, honest thoughts about keeping animal imps.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "stuarts_civil_war::3::B",
+            "stuarts_civil_war::3::C",
+            "stuarts_civil_war::3::D"
+          ],
+          "historianNote": "Beyond the Archive! Source B (L4) notes Clarke was kept awake for three days and nights, and Source D (L4) warns sleep deprivation broke suspects—so forced printed confessions silence her true voice.",
+          "correctedSentence": "Trial pamphlets and Hopkins’s woodcut preserve coerced words extracted through sleepless watching, leaving Elizabeth Clarke’s unforced voice silent."
+        }
+      ]
+    },
+    {
+      "id": "scw_cromwell_and_1689_limits",
+      "unitId": "stuarts_civil_war",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Stuarts, Civil War & 1689",
+      "lessonIndex": 5,
+      "lessonId": "l6_restoration_plague_fire_1689",
+      "lessonLabel": "L5 & L6: Cromwell, London Disasters & 1689",
+      "title": "Did Cromwell’s Rule and 1689 Settle Power Peacefully Across Britain and Ireland?",
+      "examLink": "KS3 Enquiry: Interpretations, Plague, Fire & 1689 Limits",
+      "missingVoicesPrompt": "Notice how official bills, statutes, and commander reports miss the everyday suffering of ordinary Londoners locked inside plague homes or Irish civilians in 1649 and 1690.",
+      "sourceUids": [
+        "stuarts_civil_war::4::A",
+        "stuarts_civil_war::4::D",
+        "stuarts_civil_war::5::A",
+        "stuarts_civil_war::5::B",
+        "stuarts_civil_war::5::D",
+        "stuarts_civil_war::5::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "One weekly September 1665 Bill of Mortality counted 7,165 plague deaths out of 8,297 burials, with 126 infected parishes and only 4 clear.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "stuarts_civil_war::5::A"
+          ],
+          "historianNote": "Supported! Source A (L6) records 7,165 plague deaths out of 8,297 burials across 126 infected parishes and 4 clear parishes."
+        },
+        {
+          "id": "s2",
+          "text": "In December 1689, England’s Bill of Rights allowed monarchs to keep peacetime armies and raise taxes without Parliament, and Cromwell banned Jewish families from leasing a London synagogue in 1656.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "stuarts_civil_war::4::D",
+            "stuarts_civil_war::5::D"
+          ],
+          "historianNote": "Contradicted! The 1689 Bill of Rights declared levying money and keeping peacetime standing armies without Parliament illegal (Source D, L6), and Cromwell quietly allowed London’s Jewish community to lease a synagogue in 1656 (Source D, L5).",
+          "correctedSentence": "The 1689 Bill of Rights barred royal taxes and peacetime standing armies without Parliament, while Cromwell quietly let London’s Jewish community lease a synagogue in 1656."
+        },
+        {
+          "id": "s3",
+          "text": "After William III arrived and the 1689 Bill of Rights passed, the handover stayed completely peaceful and bloodless across both Britain and Ireland.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "stuarts_civil_war::5::E"
+          ],
+          "historianNote": "Overstated! Source E (L6) depicts William III clashing with James II’s French-backed army at the River Boyne in Ireland in July 1690—hardly a bloodless settlement across all realms.",
+          "correctedSentence": "Although Westminster celebrated a peaceful English handover, bitter war broke out in Ireland at the River Boyne in July 1690."
+        },
+        {
+          "id": "s4",
+          "text": "Oliver Cromwell’s 17 September 1649 letter and the weekly 1665 Bill of Mortality capture the personal grief and fears of Irish townspeople and locked-in London families.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "stuarts_civil_war::4::A",
+            "stuarts_civil_war::5::A"
+          ],
+          "historianNote": "Beyond the Archive! Source A (L5) gives Cromwell’s victorious military justification at Drogheda, and Source A (L6) counts burials in cold numbers—neither gives ordinary victims’ voices.",
+          "correctedSentence": "Cromwell’s Drogheda dispatch reflects a victorious commander and the Bill of Mortality counts deaths in figures, leaving ordinary victims’ feelings unrecorded."
+        }
+      ]
     }
   ]
 }

@@ -53,6 +53,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "russia_soviet_union",
   "second_british_empire",
   "spain_new_world",
+  "stuarts_civil_war",
   "the_shoah",
   "us_civil_rights",
   "usa",
@@ -1373,5 +1374,29 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "british_america::15": {
     "id": "ba_kt3_yorktown_paris_loyalists",
     "label": "Evidence Audit: Did the 1783 Peace of Paris Deliver Equal Freedom and Fair Land to Everyone?"
+  },
+  "stuarts_civil_war::1": {
+    "id": "scw_union_three_kingdoms_1603_1642",
+    "label": "Evidence Audit: Did Stuart Union Bring Peace Across England, Scotland, and Ireland?"
+  },
+  "stuarts_civil_war::0": {
+    "id": "scw_union_three_kingdoms_1603_1642",
+    "label": "Evidence Audit: Did Stuart Union Bring Peace Across England, Scotland, and Ireland?"
+  },
+  "stuarts_civil_war::3": {
+    "id": "scw_radical_voices_witchcraft_1645_1649",
+    "label": "Evidence Audit: Did Wartime Print and Witch Trials Speak for Ordinary People?"
+  },
+  "stuarts_civil_war::2": {
+    "id": "scw_radical_voices_witchcraft_1645_1649",
+    "label": "Evidence Audit: Did Wartime Print and Witch Trials Speak for Ordinary People?"
+  },
+  "stuarts_civil_war::5": {
+    "id": "scw_cromwell_and_1689_limits",
+    "label": "Evidence Audit: Did Cromwell’s Rule and 1689 Settle Power Peacefully Across Britain and Ireland?"
+  },
+  "stuarts_civil_war::4": {
+    "id": "scw_cromwell_and_1689_limits",
+    "label": "Evidence Audit: Did Cromwell’s Rule and 1689 Settle Power Peacefully Across Britain and Ireland?"
   }
 };

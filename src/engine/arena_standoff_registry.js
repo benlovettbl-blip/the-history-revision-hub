@@ -35,6 +35,7 @@ import { EDEXCEL_MEDICINE_STANDOFFS } from './arena_standoffs/edexcel_medicine.j
 import { CRIME_PUNISHMENT_STANDOFFS } from './arena_standoffs/crime_punishment.js';
 import { MEDIEVAL_ENGLAND_STANDOFFS } from './arena_standoffs/medieval_england.js';
 import { MONARCHY_RELIGION_POWER_STANDOFFS } from './arena_standoffs/monarchy_religion_power.js';
+import { STUARTS_CIVIL_WAR_STANDOFFS } from './arena_standoffs/stuarts_civil_war.js';
 import { INDUSTRIALISATION_AND_EMPIRE_STANDOFFS } from './arena_standoffs/industrialisation_and_empire.js';
 import { GREAT_WAR_STANDOFFS } from './arena_standoffs/great_war.js';
 import { GREAT_WAR_PART2_STANDOFFS } from './arena_standoffs/great_war_part2.js';
@@ -108,6 +109,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   crime_punishment: CRIME_PUNISHMENT_STANDOFFS,
   medieval_england: MEDIEVAL_ENGLAND_STANDOFFS,
   monarchy_religion_power: MONARCHY_RELIGION_POWER_STANDOFFS,
+  stuarts_civil_war: STUARTS_CIVIL_WAR_STANDOFFS,
   industrialisation_and_empire: INDUSTRIALISATION_AND_EMPIRE_STANDOFFS,
   great_war: GREAT_WAR_STANDOFFS,
   great_war_part2: GREAT_WAR_PART2_STANDOFFS,

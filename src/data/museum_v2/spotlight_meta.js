@@ -40,6 +40,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "kmb_06": {
     "hook": "On the corner of Princelet Street and Wilkes Street in Spitalfields stands the home of English silk designer Anna Maria Garthwaite (1688–1763)."
   },
+  "scw_01": {
+    "hook": "Fired with glowing slow-match beside an open horn of black powder, this matchlock musket puts an ordinary soldier’s daily danger straight into our hands."
+  },
+  "scw_02": {
+    "hook": "Known as a “lobster-tail” pot because overlapping iron plates fanned across the back of the neck, this helmet guarded Civil War cavalry against sabre cuts."
+  },
+  "scw_03": {
+    "hook": "Printed in London in August 1643, The Souldiers Pocket Bible condensed fighting scripture into sixteen light pages tucked right inside a redcoat’s pocket."
+  },
+  "scw_04": {
+    "hook": "In 1643 Parliamentarian pamphlets turned Prince Rupert’s dog Boye into a sinister “familiar” protecting his master from bullets."
+  },
+  "scw_05": {
+    "hook": "Edward Bower sketched Charles I directly from life during his January 1649 trial inside Westminster Hall."
+  },
+  "scw_06": {
+    "hook": "Printed in Amsterdam after William of Orange sailed across the Channel, Romeyn de Hooghe’s etching celebrates an unprecedented joint coronation on 11 April 1689."
+  },
   "mwc_01": {
     "hook": "Why Fatimid market inspectors checked gold coins with fragile green glass."
   },
