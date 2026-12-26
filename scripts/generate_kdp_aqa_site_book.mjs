@@ -724,6 +724,7 @@ h1.pg-h1 {
 .blurt-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
 .blurt-lbl { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.05em; color: #333333; margin-top: 0.3mm; }
 .blurt-line { height: 8.5mm; border-bottom: 0.5pt solid #808080; }
+.qc-lines .blurt-line { border-bottom: 0.7pt solid #444444; }
 .blurt-bot { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.6mm; }
 .blurt-panel { border: 0.9pt solid #000000; padding: 1.7mm 2.5mm 1.8mm; }
 .blurt-panel h4 { font-size: 7pt; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 0.7pt solid #000000; padding-bottom: 0.7mm; margin-bottom: 0.7mm; }
@@ -1446,12 +1447,12 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           </figure>`;
         }).join('')}
         ${gallery.length % 2 === 1 && !gallery.some((g) => g.size === 'wide-span')
-          ? `<div class="gal-card" style="justify-content:space-between;padding:2.8mm 3mm;background:#f7f7f7;">
+          ? `<div class="gal-card" style="justify-content:space-between;padding:2.8mm 3mm;background:#ffffff;">
               <div>
                 <b style="margin-top:0;font-size:8.2pt;border-bottom:0.7pt solid #000;padding-bottom:0.8mm;display:block;">Visual Clue Quick-Check (AO1 &rarr; AO2)</b>
                 <p style="font-size:7.6pt;margin-top:1.1mm;line-height:1.38;">Pick one plate on this page. Note <b>two concrete physical details</b> and link them to wider context:</p>
               </div>
-              <div>${ruledLines(4, 'blurt-line')}</div>
+              <div class="qc-lines">${ruledLines(4, 'blurt-line')}</div>
             </div>`
           : ''}
       </div>
@@ -2296,9 +2297,9 @@ function buildWrapCoverHtml({ meta, colorUri }) {
         <div class="bk-sec-lbl">What&rsquo;s Inside This 60-Page A4 2027 Masterclass</div>
         <div class="bk-feat-grid">
           <div class="bk-fcard"><h3>7 Facing Blurt Spreads</h3><p>All 7 AQA criteria mapped onto calm Left Notes &amp; Right 8.5 mm active-recall blurt sheets with &ldquo;so what?&rdquo; prompts.</p></div>
-          <div class="bk-fcard gold"><h3>3 Natural Earth Maps</h3><p>Phase-by-phase monochrome campaign maps paired with hotspot blurt prompts &amp; 7 Public Domain archival plates.</p></div>
+          <div class="bk-fcard gold"><h3>3 Tactical Phase Maps</h3><p>Phase-by-phase monochrome campaign maps paired with hotspot blurt prompts &amp; 7 Public Domain archival plates.</p></div>
           <div class="bk-fcard gold"><h3>60 Quiz Qs + Answer Key</h3><p>Rapid-recall open-ended questions across all 7 criteria with bolded mark-bearing keywords at the back for solo or parent testing.</p></div>
-          <div class="bk-fcard"><h3>6 Grade 9 Essays + 6 Lines</h3><p>3 Worked Models (M1&ndash;M3) + 3 Unseen 16m Practice Packs (U1&ndash;U3), each 350&ndash;435 words, 0 SPaG, with 6 full 8.5 mm writing pages.</p></div>
+          <div class="bk-fcard"><h3>6 Grade 9 Essays + 6 Pages</h3><p>3 Worked Models (M1&ndash;M3) + 3 Unseen 16m Practice Packs (U1&ndash;U3), each 350&ndash;435 words, 0 SPaG, with 6 full 8.5 mm writing pages.</p></div>
         </div>
         <div class="bk-sec-lbl">How Every 2-Page Facing Spread Works</div>
         <div class="bk-spread-wrap">
@@ -2452,7 +2453,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 <p>Because AQA rotates its specified site every summer, this dedicated <b>60-page A4 monochrome workbook</b> strips out 2028/2029 clutter so every single page prepares you for <b>${meta.displayTitle}</b> on <b>${meta.examDateHint}</b>.</p>
 <ul>
   <li><b>All 7 AQA Criteria Facing Spreads:</b> Location, Function, Structure, Design, Key People, Culture/Values/Fashions &amp; Wider Events &mdash; Notes Left, 8.5&nbsp;mm Blurt Right.</li>
-  <li><b>3 Tactical Phase Maps &amp; 7 Public Domain Plates:</b> Natural Earth monochrome maps paired with &ldquo;so what?&rdquo; hotspot blurt sheets plus a Feature-to-Context Linker &amp; 18-Row Re-Test List.</li>
+  <li><b>3 Tactical Phase Maps &amp; 7 Public Domain Plates:</b> Monochrome tactical phase maps paired with &ldquo;so what?&rdquo; hotspot blurt sheets plus a Feature-to-Context Linker &amp; 18-Row Re-Test List.</li>
   <li><b>60 Rapid-Recall Quiz Questions + Answer Key:</b> Open-ended recall with bolded mark-bearing keywords at the back &mdash; ideal for solo or parent testing.</li>
   <li><b>Beat the Tour-Guide Trap:</b> AQA Level 1&ndash;4 Matrix (AO1:8 / AO2:8, 0 SPaG), Weak-to-Strong Upgrade Lab, Who&rsquo;s Who &amp; 12 Anchor Dates.</li>
   <li><b>6 Calibrated Grade 9 Q4 Essays (350–435w):</b> 3 Worked Models (M1&ndash;M3) + 3 Zero-Overlap Unseen Practice Packs (U1&ndash;U3) with <b>6 full 8.5&nbsp;mm ruled writing pages</b> &amp; self-mark checklists.</li>
@@ -2553,6 +2554,55 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
 
   const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ meta, colorUri });
   fs.writeFileSync(path.join(tmpDir, 'cover.html'), coverHtml, 'utf8');
+
+  // HARD GATE 3: Permanent Pre-Press Provenance, Credits & Copy/Unit Sanity Gate
+  const prepressErrors = [];
+  if (/The History Revision Hub/i.test(creditsHtml) || /The History Revision Hub/i.test(interiorHtml) || /The History Revision Hub/i.test(coverHtml)) {
+    prepressErrors.push('Legacy brand "The History Revision Hub" detected in credits, interior, or cover HTML.');
+  }
+  const seenAccessions = new Map();
+  for (const im of rightsAudit.images) {
+    const asset = im.assetPath || im.asset_path || im.role || '';
+    const repo = String(im.repository || '').trim();
+    const srcUrl = String(im.sourceUrl || im.source_url || '').trim();
+    if (/^https?:\/\//i.test(repo)) {
+      prepressErrors.push(`Raw URL used as repository on ${asset}: ${repo}`);
+    }
+    if (/https?:\/\/[^\s"]+-$/i.test(repo) || /https?:\/\/[^\s"]+-$/i.test(srcUrl)) {
+      prepressErrors.push(`Truncated URL detected on ${asset}`);
+    }
+    if (/\.svg$/i.test(asset) && /Wikimedia Commons/i.test(repo)) {
+      prepressErrors.push(`Hub IP SVG incorrectly lists Wikimedia Commons as repository: ${asset}`);
+    }
+    const acc = String(im.accessionId || im.accession_id || '').trim();
+    if (acc && acc.length > 3) {
+      const prev = seenAccessions.get(acc);
+      if (prev && prev !== asset) {
+        prepressErrors.push(`Duplicate accession ID "${acc}" shared by distinct assets: ${prev} & ${asset}`);
+      } else {
+        seenAccessions.set(acc, asset);
+      }
+    }
+  }
+  const plainInt = interiorHtml.replace(/<[^>]+>/g, ' ');
+  const plainCov = coverHtml.replace(/<[^>]+>/g, ' ');
+  const copyChecks = [
+    ['Cover "+ N Lines" typo', plainCov, /\+\s*\d+\s*Lines\b/i],
+    ['Ambiguous miles ("m N/S")', plainInt + ' ' + plainCov, /\b\d+m\s+[NS]\b/],
+    ['JS undefined artifact', plainInt + ' ' + plainCov, /\bundefined\b/],
+    ['JS NaN artifact', plainInt + ' ' + plainCov, /\bNaN\b/],
+    ['JS [object Object] artifact', plainInt + ' ' + plainCov, /\[object Object\]/],
+    ['Unresolved TODO marker', plainInt + ' ' + plainCov, /\bTODO\b/],
+    ['Truncated URL in HTML', creditsHtml, /https?:\/\/[^\s<"]+-(\s|<|$)/],
+  ];
+  for (const [label, haystack, rx] of copyChecks) {
+    const m = haystack.match(rx);
+    if (m) prepressErrors.push(`${label}: "${m[0].trim()}"`);
+  }
+  if (prepressErrors.length) {
+    throw new Error(`PRE-PRESS SANITY GATE FAILED for ${meta.siteId}:\n- ${prepressErrors.join('\n- ')}`);
+  }
+  console.log(`[AQA KDP] ✅ Pre-press provenance & copy gate PASSED (0 legacy brands, 0 duplicate IDs, 0 truncated URLs, 0 typos)`);
 
   const interiorFile = `${meta.fileBase}-Interior-${TOTAL_PAGES}p.pdf`;
   const coverFile = `${meta.fileBase}-Cover-${TOTAL_PAGES}p.pdf`;
@@ -2659,6 +2709,22 @@ async function compileSite(siteId, { outDirOverride = null, previewDir = null } 
         pg.querySelectorAll('.retest-table tbody td').forEach((td) => {
           const mm = Number(((td.getBoundingClientRect().height * 25.4) / 96).toFixed(2));
           if (mm < 8.4) badRetestCells.push({ page: pNo, mm });
+        });
+
+        // Gate C: Writable Quick-Check boxes must have >= 3 crisp visible 8.5mm ruled lines
+        pg.querySelectorAll('.gal-card').forEach((gc) => {
+          if (/Quick-Check/i.test(gc.innerText || '')) {
+            const qLines = Array.from(gc.querySelectorAll('.blurt-line'));
+            const validLines = qLines.filter((ql) => {
+              const qr = ql.getBoundingClientRect();
+              const qcs = getComputedStyle(ql);
+              const hmm = (qr.height * 25.4) / 96;
+              return qr.width > 100 && hmm >= 8.4 && hmm <= 8.6 && parseFloat(qcs.borderBottomWidth) >= 0.5;
+            });
+            if (validLines.length < 3) {
+              badLines.push({ page: pNo, reason: `Quick-Check valid ruled lines ${validLines.length}/3+` });
+            }
+          }
         });
       }
 

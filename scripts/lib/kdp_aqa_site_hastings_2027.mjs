@@ -837,7 +837,7 @@ export const HASTINGS_2027_UNSEEN_PACKS = [
     planPrompts: [
       'Factor 1 (Logistics & Prep): St-Valery muster, horses/timber kit, papal banner, Pevensey Roman walls (28 Sept), Hastings motte-and-bailey.',
       'Factor 2 (Battlefield Tactics & Terrain): Senlac ~275 ft ASL held ~6 hrs; helmet rally, Telham archery & feigned retreats broke deadlock.',
-      'Factor 3 (English Weaknesses): 8 Sept fyrd release, Stamford Bridge (~190m N / ~250m S), missing Edwin & Morcar, Harold’s dusk fall.',
+      'Factor 3 (English Weaknesses): 8 Sept fyrd release, Stamford Bridge (~190 mi N / ~250 mi S), missing Edwin & Morcar, Harold’s dusk fall.',
       'Sustained Verdict: Did preparation win the battle, or just bring William intact to Senlac Ridge?',
     ],
     paragraphs: [
@@ -861,7 +861,7 @@ export const HASTINGS_2027_UNSEEN_PACKS = [
     planPrompts: [
       'Factor 1 (Norman Military Edge): Combined arms (archers, infantry, knights), nasal helmets/hauberks/kite shields, feigned retreats, timber forts.',
       'Factor 2 (Anglo-Saxon Strengths): Housecarls held ~6 hrs, Danish axes broke lances, 19 days earlier crushed Hardrada at Stamford Bridge.',
-      'Factor 3 (Conditions Explaining Break): Forced march (~250m), missing archers & Edwin/Morcar, undisciplined fyrd chasing down Telham slope.',
+      'Factor 3 (Conditions Explaining Break): Forced march (~250 mi), missing archers & Edwin/Morcar, undisciplined fyrd chasing down Telham slope.',
       'Sustained Verdict: Was the Saxon system outdated, or just stretched past breaking by 1066?',
     ],
     paragraphs: [
