@@ -24,6 +24,7 @@ const CORE_V2_UNITS = [
   'interwar_ww2',
   'medieval_england',
   'medieval_world_connected',
+  'monarchy_religion_power',
   'post_war_britain',
   'second_british_empire',
   'us_civil_rights',

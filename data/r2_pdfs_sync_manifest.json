@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T17:05:15.835Z",
+  "updatedAt": "2026-12-26T17:17:34.927Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -8866,11 +8866,11 @@
       "uploadedAt": "2026-12-12T13:56:27.558Z"
     },
     "pdfs/monarchy_religion_power_pupil_workbook.pdf": {
-      "sha256": "474cab57dc4a0039540129a93aaf5ffe72dd5868bef05a6f5af883ebbfda1a80",
-      "md5": "2ba8ea2ea560aea7d8a311c471757764",
-      "bytes": 2009653,
-      "mtimeMs": 1797692608265,
-      "uploadedAt": "2026-12-19T15:06:55.819Z"
+      "sha256": "fb011cee10e97ad3d80bc58cb5742c551bc3ef46731de29150885601108b6efd",
+      "md5": "5aed0408473e2120f90ce0ef8a6c4323",
+      "bytes": 5285632,
+      "mtimeMs": 1798305445603,
+      "uploadedAt": "2026-12-26T17:17:34.804Z"
     },
     "pdfs/monarchy_religion_power_retrieval_companion.pdf": {
       "sha256": "bf990c095ddee4f7ab2a954d0a5b783682769f8c6a252849b1e9a5006dc72c6d",
@@ -8894,18 +8894,18 @@
       "uploadedAt": "2026-12-19T15:06:55.886Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_lesson_01_workbook.pdf": {
-      "sha256": "7e92a84fdec7e8ac508a4e8e67fec9ac4f3e80f27f176ed63ba1b63b9c6b9431",
-      "md5": "41f949403e8015b1edb66b579e9f1828",
-      "bytes": 362821,
-      "mtimeMs": 1797692615841,
-      "uploadedAt": "2026-12-19T15:06:55.826Z"
+      "sha256": "072b89e59acca1ac5fe48168d615a40011775990a763ef59f1f9338b7aad283f",
+      "md5": "fcfc0136cfe4163ba4b48ba2b07334dc",
+      "bytes": 680037,
+      "mtimeMs": 1798305447103,
+      "uploadedAt": "2026-12-26T17:17:34.248Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_lesson_02_workbook.pdf": {
-      "sha256": "cb9e36d3de1abd814f440ac1b96fef4203004a9c039c7b4506ee8c5ddcca06e8",
-      "md5": "c36b319625393abf022898a378fd3b33",
-      "bytes": 396797,
-      "mtimeMs": 1797692616157,
-      "uploadedAt": "2026-12-19T15:06:55.914Z"
+      "sha256": "35ed322d0dc1fabe3c23581d2367661c155eafe349224c318cff84db91a1a3f6",
+      "md5": "1bdf772d84319176f9298094ff7a9cee",
+      "bytes": 650660,
+      "mtimeMs": 1798305447582,
+      "uploadedAt": "2026-12-26T17:17:34.213Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_Guided_Quick_Story_Pack.pdf": {
       "sha256": "01a6b62b736ab34792aeb9631a3eeeee64caf057b5c945e87ba41d97d1aca08c",
@@ -8915,18 +8915,18 @@
       "uploadedAt": "2026-12-09T23:55:35.855Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_lesson_04_workbook.pdf": {
-      "sha256": "54af87ef74c1904adf2c892c3eb642ad8adddbdaeb064ae5490ea5c5ca1382ea",
-      "md5": "bc5aea0c8202cdbc21012ac42aecc490",
-      "bytes": 362991,
-      "mtimeMs": 1797692616774,
-      "uploadedAt": "2026-12-19T15:06:55.988Z"
+      "sha256": "0d569292b23b5b52b42ae3e2c0b33d0bbd6039d0c9bf7b5a5988b77bc577e3f1",
+      "md5": "d7e0d4e4c3b7ca2692b7cfb0900f612d",
+      "bytes": 735196,
+      "mtimeMs": 1798305448706,
+      "uploadedAt": "2026-12-26T17:17:34.247Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_lesson_03_workbook.pdf": {
-      "sha256": "466d3b8be61f1fe9173313f7b5fcae48b808cffc7af1f9310b796eb06d746dad",
-      "md5": "86f508ace0d0ec32f8bc7c1341067f28",
-      "bytes": 425706,
-      "mtimeMs": 1797692616458,
-      "uploadedAt": "2026-12-19T15:06:55.939Z"
+      "sha256": "d48b90a1e01c5b6aa83363bc80ce405c8b355c754fcb6cad5d3d416383da79eb",
+      "md5": "0fa964d0b4a9044feb6a846dd1e1dacd",
+      "bytes": 658808,
+      "mtimeMs": 1798305448066,
+      "uploadedAt": "2026-12-26T17:17:34.180Z"
     },
     "pdfs/ocr_alexander_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "390d068c4e362d4c3ffb1d04d6bdb6aed5d63570753e25d97f4d775e5cd9c294",
@@ -8943,11 +8943,11 @@
       "uploadedAt": "2026-12-24T02:44:02.114Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_lesson_05_workbook.pdf": {
-      "sha256": "788a04235f1f9153ccae9bf2f139405c6562fcae04a13968904682cd5ecb7559",
-      "md5": "09b9ad4a472a5919c0dd1541149bb0f6",
-      "bytes": 397187,
-      "mtimeMs": 1797692617076,
-      "uploadedAt": "2026-12-19T15:06:55.989Z"
+      "sha256": "0d0cd4c72c274ae48a4fe3ccd14f83612d008ffbdc5301e7f97c845c8e82ed9e",
+      "md5": "d2d6969bb8bd15d62fcbbbe8c6408c82",
+      "bytes": 1313160,
+      "mtimeMs": 1798305449096,
+      "uploadedAt": "2026-12-26T17:17:34.310Z"
     },
     "pdfs/ocr_alexander_pupil_workbook_KT1.pdf": {
       "sha256": "c7ac4d2a222008fb16a241196d70028e0154ee279c3e39035fdea7091ce9488a",
@@ -17915,6 +17915,13 @@
       "bytes": 4960277,
       "mtimeMs": 1798304707255,
       "uploadedAt": "2026-12-26T17:05:15.835Z"
+    },
+    "pdfs/monarchy_religion_power/monarchy_religion_power_pupil_workbook.pdf": {
+      "sha256": "fb011cee10e97ad3d80bc58cb5742c551bc3ef46731de29150885601108b6efd",
+      "md5": "5aed0408473e2120f90ce0ef8a6c4323",
+      "bytes": 5285632,
+      "mtimeMs": 1798305445603,
+      "uploadedAt": "2026-12-26T17:17:34.927Z"
     }
   }
 }

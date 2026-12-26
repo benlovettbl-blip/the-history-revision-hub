@@ -1,0 +1,285 @@
+{
+  "unitId": "monarchy_religion_power",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: Why did Luther protest in October 1517, and what title did Henry VIII win in 1521?",
+          "check": "Martin Luther attacked paid indulgences with 95 Theses in 1517; loyal Henry VIII defended Catholic sacraments and won the title Defender of the Faith (1521)."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2–1.3]",
+          "hint": "Check [1.2–1.3]: Why did Henry seek an annulment—and why was Pope Clement VII trapped in May 1527?",
+          "check": "With only Princess Mary surviving, Henry sought to marry Anne Boleyn; Emperor Charles V held Clement VII prisoner in Rome, blocking the annulment."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.4]",
+          "hint": "Check [1.4]: How did Thomas Cromwell use Parliament between 1529 and 1533?",
+          "check": "Cromwell halted papal taxes and passed the 1533 Act in Restraint of Appeals, enabling Archbishop Cranmer to end Henry’s marriage and crown Anne Boleyn."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: What happened under the 1534 Act of Supremacy and between 1536 and 1540?",
+          "check": "Henry became Supreme Head of the Church (executing Sir Thomas More in 1535) and dissolved 800+ monasteries, selling land to local gentry."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Luther’s Reformation gave critics new weapons against papal power just as Henry hit a crisis over his heir in 1527."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Because Charles V blocked Rome from granting an annulment, Henry turned to Thomas Cromwell and English statute law."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Outlawing papal appeals opened the door to full Royal Supremacy in 1534 and selling off 800+ monasteries to lock in gentry support."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.1–1.3]",
+          "hint": "Remember Henry won Defender of the Faith in 1521 before the 1527 Sack of Rome.",
+          "check": "Without Charles V trapping Clement VII, Henry might have stayed loyal to Rome after receiving a quiet annulment—just as other medieval kings had."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.1–1.5]",
+          "hint": "Contrast Henry’s 1521 Catholic loyalty with his 1527–1540 heir crisis, Anne Boleyn, and monastery gold.",
+          "check": "Dynastic urgency and royal greed drove the split far more than Protestant doctrine, since Henry remained Catholic-minded in 1521 and seized monastic estates for cash."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.5]",
+          "hint": "Notice the rebels swear fidelity to \"Holy Church militant\" and \"Almighty God\".",
+          "check": "The 1536 oath proves northern villagers were fiercely defending traditional Catholic faith and local monasteries—not just complaining about taxes."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[2.1]",
+          "score": 7,
+          "label": "Nov 1558 Divided Realm",
+          "hint": "Check [2.1]: Recall nearly 300 Protestants burned under Mary I and returning Calvinist Puritans.",
+          "check": "Score ~7: Deep anger after Mary’s burnings left England dangerously close to religious civil war."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[2.2–2.3]",
+          "score": 3,
+          "label": "May 1559 Middle Way",
+          "hint": "Check [2.2–2.3]: Supreme Governor, shared prayer book, robes, 12d fine, \"no windows into men’s souls\".",
+          "check": "Score ~3: Cautious Via Media lowered immediate tension by welcoming outward conformity."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[2.4]",
+          "score": 6,
+          "label": "1568 Mary Arrives",
+          "hint": "Check [2.4]: Catholic cousin Mary, Queen of Scots fled Scotland into England.",
+          "check": "Score ~6: Handed English Catholics a rival royal claimant inside England’s own borders."
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[2.4]",
+          "score": 8,
+          "label": "1569–70 Earls & Bull",
+          "hint": "Check [2.4]: Northern Earls seized Durham Cathedral; Pope Pius V excommunicated Elizabeth.",
+          "check": "Score ~8 (Turning Point): Turned quiet private faith into suspected treason backed by Rome.",
+          "isTurningPoint": true
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[2.5]",
+          "score": 10,
+          "label": "1586–87 Babington Plot",
+          "hint": "Check [2.5]: Coded beer-barrel letters cracked by Walsingham led to Fotheringhay.",
+          "check": "Score ~10: Mary Stuart’s execution (Feb 1587) gave Catholic Spain its open excuse for war."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[2.2–2.3]",
+          "hint": "Contrast \"Supreme Governor\" + shared prayer book + 12d fine against Mary I’s stakes.",
+          "check": "Elizabeth kept Catholic-style robes, softened her royal title, fined absence rather than burning secret beliefs, and asked only for outward conformity."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[2.4–2.5]",
+          "hint": "Link 1568 rival claimant → 1570 Papal Bull calling Elizabeth a heretic → Walsingham’s spies → 1587 execution.",
+          "check": "Once the Pope told Catholics to overthrow Elizabeth, Mary became a lethal magnet for plots—pushing Elizabeth into espionage and signing the 1587 death warrant."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[3.3]",
+          "hint": "Check [3.3]: Describe Hawkins’ race-built galleons and long-range culverins.",
+          "check": "Lower, faster race-built galleons avoided boarding and fired rapid long-range brass culverin broadsides."
+        },
+        "r0_c2": {
+          "stageRef": "[3.3]",
+          "hint": "Check [3.3]: Describe the 130-ship crescent formation and boarding plan.",
+          "check": "Tall heavy warships held a tight crescent, trying to grapple and board English decks with Spanish soldiers."
+        },
+        "r0_c3": {
+          "stageRef": "[3.4–3.5]",
+          "hint": "Check [3.4–3.5]: Notice how Calais panic and Atlantic storms changed the battle.",
+          "check": "Open Calais anchorages exposed ships to eight fireships; Channel blockage forced damaged hulls into lethal northern gales."
+        },
+        "r1_c1": {
+          "stageRef": "[3.2–3.3]",
+          "hint": "Check [3.2–3.3]: Note Drake’s bold 1587 Cadiz raid and Channel leadership.",
+          "check": "Aggressive commanders (Howard and Drake) struck Cadiz early in 1587, delaying Spain a full year."
+        },
+        "r1_c2": {
+          "stageRef": "[3.2, 3.4]",
+          "hint": "Check [3.2, 3.4]: What rotted Spanish rations—and where was the Duke of Parma?",
+          "check": "Green-wood barrels rotted food and water; seasick Medina Sidonia failed to link with Parma’s delayed Flanders army."
+        },
+        "r1_c3": {
+          "stageRef": "[3.2, 3.5]",
+          "hint": "Check [3.2]: Recall Cadiz dockyard fires and leaky water casks.",
+          "check": "Loss of seasoned dry oak left Spanish ships leaking drinking water before reaching northern storms."
+        },
+        "r2_c1": {
+          "stageRef": "[3.4–3.5]",
+          "hint": "Check [3.4–3.5]: Midnight hellburners + close Gravelines broadsides.",
+          "check": "Fireships shattered the crescent off Calais; Gravelines broadsides crippled hulls and pushed Spain north."
+        },
+        "r2_c2": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: How many of 130 Spanish ships limped home?",
+          "check": "Only 67 damaged Spanish vessels returned home after heavy wrecks off Scotland and Ireland."
+        },
+        "r2_c3": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: Why did Elizabeth’s medal celebrate the \"Protestant Wind\"?",
+          "check": "Fierce Atlantic storms finished off crippled Spanish ships—though Howard’s Margate men died of sickness."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[3.2–3.5]",
+          "hint": "Pair English long-range guns/fireships with Spanish rotting barrels and Parma’s delay.",
+          "check": "Nimble culverin broadsides defeated boarding tactics, while Drake’s Cadiz barrel raid and Calais fireships left Spain vulnerable when storms hit."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[3.5]",
+          "hint": "Look at Howard’s phrase: English sailors \"die in the streets\" at Margate.",
+          "check": "Howard’s private despair exposes miserable sickness and unpaid neglect behind the triumphant \"God blew\" propaganda medal."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[4.1–4.2]",
+          "hint": "Check [4.1–4.2]: Inland Ship Money (John Hampden, 1637) and arresting Five MPs (Jan 1642).",
+          "check": "Charles dismissed MPs for eleven years, demanded illegal inland Ship Money, and marched armed guards into the Commons."
+        },
+        "r0_c2": {
+          "stageRef": "[4.2]",
+          "hint": "Check [4.2]: What sparked the 1640 Scottish rebellion?",
+          "check": "Scottish outrage over Charles imposing royal prayer books triggered war, bankrupting the Crown and forcing Parliament’s recall."
+        },
+        "r1_c1": {
+          "stageRef": "[4.3–4.4]",
+          "hint": "Check [4.3–4.4]: Meritocratic New Model Army, Putney equality claims, and High Court trial.",
+          "check": "Promotions by merit (Naseby 1645), Rainsborough’s voting rights speech, and trying Charles for treason against his people."
+        },
+        "r1_c2": {
+          "stageRef": "[4.4]",
+          "hint": "Check [4.4]: Why did army leaders brand Charles a \"man of blood\" in 1648?",
+          "check": "Puritan army leaders saw Charles’s Second Civil War as defying God’s judgement on the battlefield."
+        },
+        "r2_c1": {
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: What legal rule did the February 1689 Bill of Rights lock in?",
+          "check": "Barred monarchs from raising taxes or overriding laws without Parliament’s consent, killing absolute monarchy."
+        },
+        "r2_c2": {
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: Why did seven nobles invite William of Orange in 1688?",
+          "check": "Deep Protestant dread of Catholic King James II drove nobles to invite Dutch Protestant William at Torbay."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[4.1–4.5]",
+          "hint": "Pair religious sparks (1640 Scotland, 1688 Catholic James II) with constitutional outcomes (Ship Money, 1689 Bill of Rights).",
+          "check": "A blend fits best: religious fear sparked both explosions (Morrill), yet constitutional clashes over taxes and law shaped lasting parliamentary rule (Hill)."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[4.3–4.4]",
+          "hint": "Look at \"every man that is to live under a government ought first by his own consent\".",
+          "check": "Rainsborough’s demand for popular consent directly backs Christopher Hill’s focus on social equality and political rights."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 47,
+          "yPct": 21,
+          "label": "Body of Tiny Citizens",
+          "stageRef": "[5.4–5.5]",
+          "hint": "Look closely inside the giant monarch’s armour and arms.",
+          "check": "Hundreds of tiny citizens form the sovereign’s body—suggesting state power flows from collective agreement, not bloodline alone."
+        },
+        {
+          "num": 2,
+          "xPct": 12,
+          "yPct": 26,
+          "label": "Sword & Secular State",
+          "stageRef": "[5.1, 5.4]",
+          "hint": "Read the left panel symbols beneath the raised sword: castle, crown, cannon, battle.",
+          "check": "Represents civil, military, and tax power contested from Henry VIII’s statutes through Naseby and the 1689 Bill of Rights."
+        },
+        {
+          "num": 3,
+          "xPct": 79,
+          "yPct": 18,
+          "label": "Crozier & Church Power",
+          "stageRef": "[5.1–5.2]",
+          "hint": "Compare the right panel symbols beneath the bishop’s staff: church, mitre, excommunication bolts.",
+          "check": "Shows spiritual authority merged with the Crown after 1534—fueling fierce religious wars until 1689."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.4–5.5]",
+          "hint": "Compare Hobbes’s citizen-built sovereign with Astell’s question about women’s freedom.",
+          "check": "1689 ended absolute kingship for propertied men in Parliament, yet Astell exposes that women remained excluded from equal legal freedom."
+        }
+      ]
+    }
+  }
+}

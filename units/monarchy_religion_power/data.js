@@ -16,7 +16,7 @@ export default {
   "cover_image": "/images/family_of_henry_viii_c1545.jpg",
   "cover_image_position": "centre 12%",
   "is_ks3": true,
-  "year_group": "Key Stage 3",
+  "year_group": "Year 8",
   "timeline": [
     {
       "year": "1517",
@@ -937,81 +937,46 @@ export default {
       },
       "tasks": [
         {
-          "id": "mrp_l1_q1_explain_why",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why King Henry VIII broke with the Roman Catholic Church in the period 1527–1534.",
-          "stimulus": [
-            "The succession and Catherine of Aragon",
-            "Crown finances and monastic wealth"
-          ],
+          "badge": "KS3 ENQUIRY WRITING • 2 ANALYTICAL PARAGRAPHS",
+          "tariff": "12 mins",
+          "title": "Explain Why Henry VIII Broke With Rome (1527–1540)",
+          "disciplinary_focus": "causation",
+          "question": "Explain why King Henry VIII broke with the Roman Catholic Church and dissolved England’s monasteries between 1527 and 1540.",
           "scaffolding": {
-            "guidance": "Write two clear PEEL paragraphs explaining two key reasons why Henry VIII broke with Rome between 1527 and 1534.",
+            "oracy_prompt": "Tell your partner which drove the Break with Rome more—Henry’s hunt for a male heir and Anne Boleyn, or Pope Clement VII’s trap under Charles V—using one exact fact.",
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Need for a Male Heir & Annulment Crisis",
-                "prompt": "Explain why Catherine of Aragon having no surviving son—and Pope Clement VII refusing an annulment under Charles V’s pressure—drove Henry to marry Anne Boleyn [1.2, 1.3]."
+                "col": "Paragraph 1 — Dynastic Crisis & Roman Deadlock",
+                "prompt": "Claim how Henry’s need for a male heir sparked the clash, back with Catherine of Aragon, Anne Boleyn, Leviticus, Charles V trapping Pope Clement VII (May 1527), and Wolsey’s fall."
               },
               {
-                "col": "PEEL Paragraph 2: Royal Power & Church Wealth",
-                "prompt": "Explain how Thomas Cromwell’s 1534 Act of Supremacy gave Henry full royal control over the English Church while unlocking rich church taxes and monastic lands [1.4, 1.5]."
+                "col": "Paragraph 2 — Cromwell’s Law & Monastic Wealth",
+                "prompt": "Claim how Thomas Cromwell turned desperation into permanent power, back with the 1533 Act in Restraint of Appeals, 1534 Act of Supremacy, More’s execution (1535), and dissolving 800+ monasteries (1536–40)."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
-              "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
-            ],
-            "word_bank": [
-              "Royal Supremacy",
-              "Act of Supremacy (1534)",
-              "annulment",
-              "Catherine of Aragon",
-              "Anne Boleyn",
-              "Thomas Cromwell",
-              "Pope Clement VII",
-              "Emperor Charles V",
-              "Act in Restraint of Appeals (1533)"
+              "The immediate trigger that pushed Henry VIII away from Rome in 1527 was his urgent need for a male heir combined with papal politics...",
+              "Once Rome blocked his annulment, Thomas Cromwell reshaped the dispute through Parliament and dissolved the monasteries because...",
+              "Linking both causes together, Henry shattered centuries of papal rule not through Protestant faith alone, but because..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "As a result,",
+              "Crucially,",
+              "Because Rome refused,",
+              "Consequently,",
+              "Together,"
+            ],
+            "word_bank": [
+              "Indulgences",
+              "Annulment",
+              "Reformation Parliament",
+              "Act of Supremacy",
+              "Thomas Cromwell",
+              "Dissolution"
             ]
           },
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ],
-          "model_answer": "One key reason King Henry VIII broke with the Roman Catholic Church was his urgent need for a male heir. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. He wanted an annulment to marry Anne Boleyn, but Emperor Charles V—Catherine’s nephew—held Pope Clement VII prisoner in Rome and blocked it. Therefore, Henry broke with the Roman Catholic Church to secure a new marriage and a son.\n\nAnother key reason was Henry’s desire for royal power and Church wealth. Guided by Thomas Cromwell, Parliament halted church taxes called annates paid to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. As a result, keeping Church taxes and opening the way to seize monastery wealth drove Henry to break with Rome between 1527 and 1534.",
-          "model": "One key reason King Henry VIII broke with the Roman Catholic Church was his urgent need for a male heir. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. He wanted an annulment to marry Anne Boleyn, but Emperor Charles V—Catherine’s nephew—held Pope Clement VII prisoner in Rome and blocked it. Therefore, Henry broke with the Roman Catholic Church to secure a new marriage and a son.\n\nAnother key reason was Henry’s desire for royal power and Church wealth. Guided by Thomas Cromwell, Parliament halted church taxes called annates paid to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. As a result, keeping Church taxes and opening the way to seize monastery wealth drove Henry to break with Rome between 1527 and 1534.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One reason Henry VIII broke with Rome was because he wanted a son. His wife Catherine of Aragon only had a daughter called Mary, and Henry wanted to marry Anne Boleyn instead. The Pope said no to ending the marriage, so Henry got angry.\n\nAnother reason was money and power. Henry wanted to be in charge of the English Church and take its wealth instead of paying the Pope.",
-              "verdict": "You clearly state Henry's wish for a son and for Church money. To move up to Developing, add specific dates and names such as Pope Clement VII, Emperor Charles V, and the 1534 Act of Supremacy."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One reason Henry VIII broke with Rome was his need for a male heir. By 1527, Catherine of Aragon only had a daughter, Princess Mary, and Henry wanted to marry Anne Boleyn. However, Pope Clement VII refused an annulment because Catherine’s nephew, Emperor Charles V, held him prisoner in Rome.\n\nAnother reason was royal power and Church money. Thomas Cromwell used Parliament to stop church taxes going to Rome and passed the 1534 Act of Supremacy. This made Henry Supreme Head of the Church of England instead of the Pope, giving the Crown control over Church wealth.",
-              "verdict": "Strong Year 7 detail on Catherine of Aragon, Emperor Charles V, Thomas Cromwell, and the 1534 Act of Supremacy. To reach Top Model, finish both paragraphs with an explicit 'Therefore...' or 'As a result...' link back to why Henry broke with Rome."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key reason King Henry VIII broke with the Roman Catholic Church was his urgent need for a male heir. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. He wanted an annulment to marry Anne Boleyn, but Emperor Charles V—Catherine’s nephew—held Pope Clement VII prisoner in Rome and blocked it. Therefore, Henry broke with the Roman Catholic Church to secure a new marriage and a son.\n\nAnother key reason was Henry’s desire for royal power and Church wealth. Guided by Thomas Cromwell, Parliament halted church taxes called annates paid to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. As a result, keeping Church taxes and opening the way to seize monastery wealth drove Henry to break with Rome between 1527 and 1534.",
-              "verdict": "Full marks! Two focused Year 7 PEEL paragraphs backed up with 1527–1534 dates, key figures (Charles V, Pope Clement VII, Thomas Cromwell), and explicit wrap-up links back to the question."
-            }
-          }
+          "model_answer": "The immediate cause of the Break with Rome was Henry VIII’s urgent succession crisis combined with international politics in Europe. Having been crowned Defender of the Faith for attacking Martin Luther in 1521, Henry initially stayed loyal to Catholic belief. Yet by 1527, Queen Catherine of Aragon was past forty with only Princess Mary surviving, leaving Henry fearful of fresh civil war without a male heir—and deeply in love with Anne Boleyn. When he appealed to Rome using the Book of Leviticus, Pope Clement VII was held captive by Catherine’s nephew, Emperor Charles V, after the May 1527 Sack of Rome. Unable to shame his aunt, Clement blocked the London trial, ending Cardinal Wolsey’s career.\n\nFrom 1529 onward, shrewd lawyer Thomas Cromwell turned Henry’s blocked annulment into a permanent legal revolution. Using the Reformation Parliament, Cromwell passed the 1533 Act in Restraint of Appeals and the November 1534 Act of Supremacy, making Henry Supreme Head of the Church of England—executing refusers like Sir Thomas More in 1535. Between 1536 and 1540, Cromwell dissolved over 800 monasteries, filling the royal treasury and selling estates to local gentry so wealthy families had a financial stake in defending the break. Thus, dynastic urgency, papal deadlock, and royal greed shattered Rome’s rule far more directly than Lutheran theology."
         }
       ],
       "right_page_task": {
@@ -2062,7 +2027,34 @@ export default {
           "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome.",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "causation",
+      "workbook_recto": {
+        "archetype": "chronological_causal_web",
+        "live_lab": false,
+        "kicker": "Causation Web & Pilgrimage of Grace Oath",
+        "title": "Why Did Henry VIII Break With Rome & Dissolve the Monasteries?",
+        "cornellBridge": "Connect your Lesson Notes on p. 2 to trace how religious ideas, succession fears, and papal politics collided between 1517 and 1540.",
+        "step1Heading": "Step 1 • Open Causation Web (Annotate Around & Draw Causal Arrows)",
+        "canvasPrompt": "Note key facts around these four turning points from p. 2, then draw arrows showing how each pushed England further from Rome:",
+        "milestones": [
+          "1. Oct 1517: Luther’s 95 Theses",
+          "2. 1527–29: Heir Crisis & Roman Deadlock",
+          "3. 1529–33: Cromwell’s Parliament",
+          "4. 1534–40: Supremacy & 800+ Monasteries"
+        ],
+        "counterfactual": "What If Check: Suppose Pope Clement VII had not been trapped by Charles V’s troops in 1527—would Henry VIII still have broken with Rome?",
+        "verdictPrompt": "My Verdict: Was the English Break with Rome driven more by Henry’s desperate hunt for a male heir or by Protestant religious belief?",
+        "bottomSource": {
+          "heading": "Source B • The Pilgrimage of Grace Oath (October 1536)",
+          "accessNote": "Inspect the 1539 Great Bible title page on Whiteboard or scan QR at home",
+          "tourId": "mrp_l1_src",
+          "qrLabel": "Great Bible",
+          "extract": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof...”",
+          "attribution": "Rebel oath taken during the Pilgrimage of Grace, northern England, October 1536",
+          "prompt": "How does this rebel oath prove that closing monasteries sparked deep religious anger alongside political protest?"
+        }
+      }
     },
     {
       "id": "lesson_2",
@@ -2698,146 +2690,50 @@ export default {
       },
       "tasks": [
         {
-          "id": "mrp_l2_q1_difference",
           "type": "extended_writing",
-          "tariff": "Short Comparison • Key Difference (1 PEEL Paragraph • 5 mins)",
-          "title": "Short Comparison • Key Difference (1 PEEL Paragraph • 5 mins)",
-          "topic": "Short Comparison • Key Difference (1 PEEL Paragraph • 5 mins)",
-          "question": "Explain one way in which Elizabeth I’s religious policy in 1559 was different from Mary I’s religious policy (1553–1558).",
-          "prompt": "Compare how state religious enforcement shifted from Mary I’s active Catholic heresy burnings to Elizabeth I’s moderate Protestant compromise demanding outward legal conformity.",
+          "badge": "KS3 JUDGEMENT ESSAY • BALANCED + VERDICT",
+          "tariff": "15 mins",
+          "title": "Evaluate Change in Elizabethan Religious Policy (1559–1587)",
+          "disciplinary_focus": "change_continuity",
+          "question": "How far did Elizabeth I’s religious policy change from cautious compromise in 1559 to harsh confrontation by 1587?",
           "scaffolding": {
-            "guidance": "Write one concise comparative paragraph: state the key difference, give specific factual detail on Mary I (1553–1558), and contrast it directly with Elizabeth I’s 1559 Settlement.",
+            "oracy_prompt": "Tell your partner which event ended Elizabeth’s calm 1559 ‘Middle Way’—Mary arriving in 1568, the 1569 Northern Earls, or the 1570 Papal Bull—and why.",
             "structure_strip": [
               {
-                "col": "1. Identify Difference",
-                "prompt": "State a clear difference in royal church authority or treatment of religious dissenters [2.1, 2.2]."
+                "col": "Paragraph 1 — Cautious Compromise (1559)",
+                "prompt": "Explain how Elizabeth calmed Mary I’s fractured realm using ‘Supreme Governor’, the Act of Uniformity’s Via Media prayer book, modest 12d recusancy fines, and refusing ‘windows into men’s souls’."
               },
               {
-                "col": "2. Mary I vs Elizabeth I Detail",
-                "prompt": "Contrast Mary restoring papal authority and burning nearly 300 Protestants with Elizabeth’s 1559 Via Media and 12d recusancy fines [2.1–2.3]."
+                "col": "Paragraph 2 — Escalation & Confrontation (1568–1587)",
+                "prompt": "Contrast 1559 calm with Mary, Queen of Scots (1568), Northern Earls seizing Durham Cathedral (1569), Pope Pius V’s 1570 Papal Bull, Walsingham’s beer-barrel spies, Babington (1586), and Fotheringhay (Feb 1587)."
+              },
+              {
+                "col": "Final Verdict (2–3 sentences)",
+                "prompt": "Weigh how far Elizabeth’s core 1559 Church stayed intact (continuity) while security enforcement hardened dramatically (change)."
               }
             ],
             "sentence_starters": [
-              "One key difference was...",
-              "In the earlier period, ...",
-              "In contrast, ..."
-            ],
-            "word_bank": [
-              "Mary I",
-              "Papal authority",
-              "heresy burnings",
-              "Via Media (Middle Way)",
-              "Supreme Governor",
-              "Act of Uniformity (1559)",
-              "12d recusancy fines",
-              "English prayer book"
+              "In 1559, Elizabeth I deliberately built a cautious religious compromise designed to avoid civil war because...",
+              "However, between 1568 and 1587, domestic revolt and foreign threats forced a sharp shift toward strict security and execution...",
+              "Overall, while Elizabeth preserved her moderate 1559 prayer book, her enforcement changed dramatically from..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
-            ]
-          },
-          "hints": [
-            "Point: Identify one clear policy difference (e.g. treatment of religious dissenters or royal vs papal authority over the Church).",
-            "Evidence (Mary I, 1553–1558): Cite Mary restoring the Pope’s authority, reviving heresy laws, and burning nearly 300 Protestants at the stake.",
-            "Explanation (Elizabeth I, 1559): Contrast this with Elizabeth taking the moderate title 'Supreme Governor' and imposing 12d Sunday recusancy fines rather than burning dissenters, seeking outward conformity rather than 'windows into men’s souls'."
-          ],
-          "model_answer": "One clear difference was how the two queens treated religious opponents. Between 1553 and 1558, Queen Mary I restored the Pope’s authority and burned almost three hundred Protestants at the stake as heretics. In contrast, Elizabeth I’s 1559 Religious Settlement created a Protestant Middle Way (Via Media): she took the calmer title of Supreme Governor, kept traditional robes, and fined Catholic recusants 12 pence for missing Sunday church instead of executing them. Therefore, Elizabeth’s policy in 1559 aimed for outward obedience rather than Mary’s harsh burnings.",
-          "model": "One clear difference was how the two queens treated religious opponents. Between 1553 and 1558, Queen Mary I restored the Pope’s authority and burned almost three hundred Protestants at the stake as heretics. In contrast, Elizabeth I’s 1559 Religious Settlement created a Protestant Middle Way (Via Media): she took the calmer title of Supreme Governor, kept traditional robes, and fined Catholic recusants 12 pence for missing Sunday church instead of executing them. Therefore, Elizabeth’s policy in 1559 aimed for outward obedience rather than Mary’s harsh burnings.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "Mary I was a Catholic who burned Protestants who did not agree with her. In contrast, Elizabeth I was a Protestant who let people have their own private beliefs as long as they came to church on Sundays.",
-              "verdict": "You spot a clear difference between Mary I and Elizabeth I. To reach Developing, add exact facts such as how many Protestants Mary burned and the title or fine Elizabeth used in 1559."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One difference was how the two queens treated people with different religious beliefs. Under Mary I (1553–1558), England returned to the Pope’s rule and almost three hundred Protestants were burned at the stake as heretics. In contrast, Elizabeth I’s 1559 Settlement used a Middle Way with an English prayer book and fined Catholics 12 pence for missing Sunday church instead of burning them.",
-              "verdict": "Good comparison using exact numbers (almost 300 burned, 12-pence fine) and the Middle Way. To hit Top Model, include Elizabeth's 'Supreme Governor' title and finish with a clear final link explaining how this differed from Mary's policy."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One clear difference was how the two queens treated religious opponents. Between 1553 and 1558, Queen Mary I restored the Pope’s authority and burned almost three hundred Protestants at the stake as heretics. In contrast, Elizabeth I’s 1559 Religious Settlement created a Protestant Middle Way (Via Media): she took the calmer title of Supreme Governor, kept traditional robes, and fined Catholic recusants 12 pence for missing Sunday church instead of executing them. Therefore, Elizabeth’s policy in 1559 aimed for outward obedience rather than Mary’s harsh burnings.",
-              "verdict": "Full marks! One tight comparative PEEL paragraph contrasting Mary I’s papal rule and burnings with Elizabeth’s 1559 Via Media, Supreme Governor title, and 12-pence fines, ending with a clear link to the question."
-            }
-          }
-        },
-        {
-          "id": "mrp_l2_q2_importance",
-          "type": "extended_writing",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "question": "Explain the importance of the Elizabethan Religious Settlement (1559) for religious stability in England.",
-          "scaffolding": {
-            "guidance": "Write two structured PEEL paragraphs explaining two distinct ways the 1559 Religious Settlement shaped religious stability in England.",
-            "structure_strip": [
-              {
-                "col": "1. Theological Compromise",
-                "prompt": "Analyse how choosing 'Supreme Governor', keeping traditional vestments, and using ambiguous communion wording in the 1559 Book of Common Prayer defused rebellion [2.2, 2.3]."
-              },
-              {
-                "col": "2. Enforcement & Conformity",
-                "prompt": "Evaluate how loyalty oaths and moderate 12d recusancy fines secured outward obedience and prevented immediate religious civil war [2.2, 2.3]."
-              }
-            ],
-            "sentence_starters": [
-              "One reason this was important was...",
-              "For example, ...",
-              "As a result, ...",
-              "Another reason it mattered was..."
+              "Initially,",
+              "Yet after 1568,",
+              "In response,",
+              "By contrast,",
+              "Overall,"
             ],
             "word_bank": [
+              "Supreme Governor",
               "Via Media",
-              "Act of Supremacy (1559)",
-              "Supreme Governor",
-              "Act of Uniformity",
-              "Book of Common Prayer",
-              "recusancy fines (12d)",
-              "English prayer book"
-            ],
-            "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Recusant",
+              "Northern Earls",
+              "Papal Bull",
+              "Walsingham"
             ]
           },
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ],
-          "model_answer": "First, the 1559 Religious Settlement was vital for religious stability in England because its Middle Way (Via Media) united most worshippers after Mary I’s harsh rule. Through the 1559 Act of Uniformity, Elizabeth introduced one shared English prayer book with careful communion wording, while keeping traditional robes and ornaments so Protestants and moderate Catholics could kneel side by side. Therefore, this compromise prevented rebellion and brought religious stability to English parishes.\n\nSecond, the Settlement mattered because Elizabeth enforced it firmly without pushing moderates into revolt. In the 1559 Act of Supremacy, she took the calmer title Supreme Governor instead of Supreme Head, replaced bishops who refused loyalty oaths, and fined Catholic recusants 12 pence for missing Sunday church rather than policing private thoughts. As a result, most subjects accepted outward obedience, strengthening religious stability in England.",
-          "model": "First, the 1559 Religious Settlement was vital for religious stability in England because its Middle Way (Via Media) united most worshippers after Mary I’s harsh rule. Through the 1559 Act of Uniformity, Elizabeth introduced one shared English prayer book with careful communion wording, while keeping traditional robes and ornaments so Protestants and moderate Catholics could kneel side by side. Therefore, this compromise prevented rebellion and brought religious stability to English parishes.\n\nSecond, the Settlement mattered because Elizabeth enforced it firmly without pushing moderates into revolt. In the 1559 Act of Supremacy, she took the calmer title Supreme Governor instead of Supreme Head, replaced bishops who refused loyalty oaths, and fined Catholic recusants 12 pence for missing Sunday church rather than policing private thoughts. As a result, most subjects accepted outward obedience, strengthening religious stability in England.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "The 1559 Religious Settlement was important because it helped stop a civil war between Catholics and Protestants. Elizabeth made a Middle Way so both sides had things they liked in church, like keeping priests’ robes.\n\nIt was also important because Catholics were not burned at the stake like before. They just had to pay a fine if they skipped church on Sunday.",
-              "verdict": "You give two simple reasons why the 1559 Settlement calmed England. To move up to Developing, name the two 1559 Acts, Elizabeth's 'Supreme Governor' title, and the 12-pence recusant fine."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "The 1559 Religious Settlement was important for religious stability because it offered a careful compromise called the Middle Way. Through the Act of Uniformity, Elizabeth introduced an English prayer book with careful communion wording while keeping traditional robes and church ornaments, helping both Protestants and moderate Catholics worship together.\n\nIt was also important because Elizabeth enforced the Settlement calmly. Under the Act of Supremacy, she chose the title Supreme Governor rather than Supreme Head, and fined Catholic recusants 12 pence for missing Sunday services instead of policing secret thoughts or burning heretics.",
-              "verdict": "Strong knowledge of the Middle Way, the 1559 Acts, and the 12-pence fine. To reach Top Model, end both paragraphs with an explicit 'Therefore...' or 'As a result...' sentence linking directly to religious stability in England."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "First, the 1559 Religious Settlement was vital for religious stability in England because its Middle Way (Via Media) united most worshippers after Mary I’s harsh rule. Through the 1559 Act of Uniformity, Elizabeth introduced one shared English prayer book with careful communion wording, while keeping traditional robes and ornaments so Protestants and moderate Catholics could kneel side by side. Therefore, this compromise prevented rebellion and brought religious stability to English parishes.\n\nSecond, the Settlement mattered because Elizabeth enforced it firmly without pushing moderates into revolt. In the 1559 Act of Supremacy, she took the calmer title Supreme Governor instead of Supreme Head, replaced bishops who refused loyalty oaths, and fined Catholic recusants 12 pence for missing Sunday church rather than policing private thoughts. As a result, most subjects accepted outward obedience, strengthening religious stability in England.",
-              "verdict": "Full marks! Two balanced Year 7 PEEL paragraphs showing how both the Middle Way compromise and measured 12-pence fines secured religious stability in England, with explicit links at the end of each paragraph."
-            }
-          }
+          "model_answer": "At the start of her reign in 1559, Elizabeth I worked carefully to build a cautious compromise rather than repeat Mary I’s burnings of nearly 300 Protestants. Through the Act of Supremacy, she chose the calmer title Supreme Governor instead of Supreme Head, while the Act of Uniformity’s Via Media kept traditional church robes and careful communion wording alongside one English prayer book. Though Catholic recusants who skipped Sunday church faced a 12d fine, Elizabeth famously refused to \"make windows into men’s souls,\" hoping outward conformity would keep peace.\n\nYet that calm changed sharply after Mary, Queen of Scots arrived in England in 1568. When northern Catholic lords held an outlawed Mass in Durham Cathedral during the 1569 Northern Earls Rebellion, and Pope Pius V’s 1570 Papal Bull ordered English Catholics to overthrow Elizabeth as a heretic, private faith became entangled with treason. Sir Francis Walsingham built a cipher-breaking spy network, intercepting coded beer-barrel letters during the 1586 Babington Plot and leading reluctant Elizabeth to sign Mary’s death warrant at Fotheringhay Castle in February 1587. Overall, the core 1559 Church settlement showed real continuity, yet Elizabeth’s stance toward Catholic rivals shifted drastically from quiet toleration to ruthless state survival."
         }
       ],
       "right_page_task": {
@@ -3877,7 +3773,51 @@ export default {
       "enquiryQuestion": "How did Elizabeth I try to settle England’s religious divisions after 1558?",
       "banner_caption": "Contemporary College of Arms manuscript drawing of Queen Elizabeth I’s coronation procession through London (14 January 1559), carried in an open royal litter beneath a canopy of state.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "disciplinary_focus": "change_continuity",
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": false,
+        "kicker": "Living Graph & Papal Excommunication",
+        "title": "How Did Elizabeth’s Religious Settlement Shift From 1558 to 1587?",
+        "cornellBridge": "Plot how sharply religious tension and threats to Elizabeth changed across five turning points from your notes on p. 4.",
+        "yAxisTitle": "RELIGIOUS TENSION & THREAT (0–10)",
+        "pinStepLabel": "Circle the Sharpest Turning Point",
+        "events": [
+          {
+            "stage": "Nov 1558",
+            "label": "Divided Realm"
+          },
+          {
+            "stage": "May 1559",
+            "label": "Middle Way"
+          },
+          {
+            "stage": "1568",
+            "label": "Mary Arrives"
+          },
+          {
+            "stage": "1569–70",
+            "label": "Earls & Bull"
+          },
+          {
+            "stage": "1586–87",
+            "label": "Babington Plot"
+          }
+        ],
+        "bottomSource": {
+          "heading": "Step 2 • Papal Bull & Fotheringhay Tour",
+          "accessNote": "Inspect Mary Stuart’s 1587 execution image on Whiteboard or scan QR at home",
+          "tourId": "mrp_l2_src",
+          "qrLabel": "Fotheringhay",
+          "extract": "“We do out of the fullness of our Apostolic power declare the aforesaid Elizabeth to be a heretic... and all subjects absolved from any manner of duty, allegiance, and obedience.”",
+          "attribution": "Pope Pius V, Papal Bull Regnans in Excelsis, 25 February 1570",
+          "q1Title": "1559 Compromise vs Defiance",
+          "q1Text": "How did the 1559 Act of Supremacy (‘Supreme Governor’) and Via Media try to calm tension compared to Mary I’s burnings?",
+          "q2Title": "Turning Point (1568–1587)",
+          "q2Text": "Explain how Mary’s arrival (1568) and the 1570 Papal Bull pushed Elizabeth from quiet compromise toward Walsingham’s spies and Fotheringhay (1587):"
+        }
+      }
     },
     {
       "id": "lesson_3",
@@ -4374,7 +4314,37 @@ export default {
               "image_alt": "1588 English Armada commemorative medal depicting Noah’s Ark riding stormy waves inscribed SAEVAS TRANQVILLA PER VNDAS",
               "caption": "Elizabethan Armada Medal (1588, Metropolitan Museum of Art): Showing Noah’s Ark riding stormy seas beneath the motto \"SAEVAS TRANQVILLA PER VNDAS\" (\"Calm Amidst Savage Waves\")."
             }
-          ]
+          ],
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Armada Campaign • 1587–1588",
+            "title": "Why Did the 1588 Spanish Armada Fail?",
+            "cards": [
+              {
+                "badge": "April 1587",
+                "title": "Drake’s Cadiz Raid",
+                "summary": "Drake destroyed thirty warships and seasoned oak barrel staves; green-wood casks rotted Spanish food and water."
+              },
+              {
+                "badge": "July 1588",
+                "title": "English Fleet Tactics",
+                "summary": "Hawkins’ faster race-built galleons fired long-range culverin broadsides, denying Spaniards close boarding fights."
+              },
+              {
+                "badge": "7–8 Aug",
+                "title": "Calais Fireships",
+                "summary": "Eight midnight hellburners panicked crews into cutting anchors while Parma’s Flanders army stayed delayed inland."
+              },
+              {
+                "badge": "Aug–Sept",
+                "title": "Gravelines & Gales",
+                "summary": "Close broadsides and fierce Atlantic storms wrecked fleets off Scotland and Ireland; only 67 ships returned."
+              }
+            ],
+            "discussion_prompt": "Which mattered more in defeating Spain’s 130-ship Armada—English ships and tactics, or Spanish mistakes and Atlantic storms?",
+            "prose_hash": "fd08f0181931"
+          }
         }
       ],
       "sources": [
@@ -4602,152 +4572,46 @@ export default {
       },
       "tasks": [
         {
-          "id": "mrp_l3_q1_feature",
           "type": "extended_writing",
-          "tariff": "Short Historical Focus • Key Feature (1 Short Paragraph • 5 mins)",
-          "title": "Short Historical Focus • Key Feature (1 Short Paragraph • 5 mins)",
-          "topic": "Short Historical Focus • Key Feature (1 Short Paragraph • 5 mins)",
-          "question": "Describe one key feature of the English race-built warships designed by Sir John Hawkins.",
-          "prompt": "Identify one clear architectural or gunnery feature of Sir John Hawkins’s race-built galleons and develop it with precise supporting historical detail.",
+          "badge": "KS3 ENQUIRY WRITING • 2 ANALYTICAL PARAGRAPHS",
+          "tariff": "12 mins",
+          "title": "Compare Reasons the Spanish Armada Failed (1588)",
+          "disciplinary_focus": "similarity_difference",
+          "question": "Compare how English naval tactics, Spanish weaknesses, and Atlantic storms combined to defeat the Spanish Armada in 1588.",
           "scaffolding": {
-            "guidance": "Identify one specific feature in your first sentence, then add 2–3 sentences of supporting technical and tactical detail.",
+            "oracy_prompt": "Compare aloud with your partner: give one advantage of English race-built galleons versus Spanish galleons, and one setback neither fleet could control.",
             "structure_strip": [
               {
-                "col": "1. Identify Feature",
-                "prompt": "Name a specific design feature such as sleeker, lower-profile hulls or long-range culverin gun decks."
+                "col": "Paragraph 1 — English Tactics vs Spanish Design",
+                "prompt": "Contrast Hawkins’ nimble race-built galleons and long-range culverin broadsides against Medina Sidonia’s high crescent fleet hoping to grapple and board."
               },
               {
-                "col": "2. Supporting Detail",
-                "prompt": "Explain how removing high bow and stern castles increased speed and manoeuvrability, letting English ships fire broadsides from afar without being boarded."
+                "col": "Paragraph 2 — Supply Failures, Calais & Atlantic Weather",
+                "prompt": "Compare Drake’s 1587 Cadiz raid (rotting green-wood casks) and Parma’s delayed army off Calais with the eight fireships, Gravelines, and storms wrecking ships past Scotland and Ireland (67 survivors)."
               }
             ],
             "sentence_starters": [
-              "One key feature was...",
-              "For example, ...",
-              "This meant that..."
-            ],
-            "word_bank": [
-              "Sir John Hawkins",
-              "race-built galleons",
-              "low forecastles",
-              "faster, lower hulls",
-              "culverin cannons",
-              "long-range broadsides"
+              "In the English Channel in July 1588, the English and Spanish fleets fought with sharply contrasting ships and tactics...",
+              "Beyond warship design, Spanish logistical failures interacted directly with English aggression and fierce Atlantic weather...",
+              "Comparing all three factors shows that England survived not simply through luck, because..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
-            ]
-          },
-          "hints": [
-            "Point: Identify one clear feature of Hawkins’s race-built galleons (streamlined hull profile or long-range artillery configuration).",
-            "Evidence: Cite the removal of towering medieval forecastles, longer narrower keels, and heavy long-range culverin cannons mounted on four-wheeled carriages.",
-            "Explanation: Show how this let English captains out-sail heavier Spanish galleons, stay out of grappling range, and reload broadsides rapidly."
-          ],
-          "model_answer": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.",
-          "model": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One key feature was that Sir John Hawkins’s race-built warships were lower and much faster than tall Spanish galleons.",
-              "verdict": "You accurately name one feature of the race-built ships. To reach Developing, add a second sentence explaining how this design helped English sailors in battle."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hulls. Because they had no towering castles, nimble English galleons could turn quickly in the Channel and stay safely away from Spanish boarding parties.",
-              "verdict": "Clear feature with good supporting detail on speed and dodging Spanish boarding. To reach Top Model, also name their long-range brass culverin cannons and rapid broadsides."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.",
-              "verdict": "Full marks! Crisp, accurate Year 7 prose identifying the lower, faster race-built design and backing it up with specific detail on staying out of boarding range and firing long-range brass culverins."
-            }
-          }
-        },
-        {
-          "id": "mrp_l3_q2_narrative",
-          "type": "narrative_account",
-          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing the key events of the Spanish Armada campaign in the summer of 1588.",
-          "stimulus": [
-            "The crescent formation in the Channel",
-            "The fireships at Calais"
-          ],
-          "scaffolding": {
-            "guidance": "Write a chronological 3-paragraph analytical narrative (Beginning -> Turning Point -> Outcome), using causal connectives to show how each stage led to the next.",
-            "structure_strip": [
-              {
-                "col": "1. Initial Engagements",
-                "prompt": "Analyse how Medina Sidonia’s 130-ship crescent formation sailed up the Channel under English long-range standoff gunnery before anchoring at Calais [3.3, 3.4]."
-              },
-              {
-                "col": "2. Tactical Turning Point",
-                "prompt": "Evaluate how eight midnight fireships at Calais forced Spanish captains to cut their anchor cables in panic, scattering their defensive formation."
-              },
-              {
-                "col": "3. Retreat & Adverse Conditions",
-                "prompt": "Explain how close-range English broadsides at Gravelines and fierce North Sea and Atlantic gales wrecked the anchorless fleet around Scotland and Ireland."
-              }
-            ],
-            "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
+              "By contrast,",
+              "Whereas",
+              "Meanwhile,",
+              "Unlike",
+              "Together,"
             ],
             "word_bank": [
-              "Spanish Armada",
-              "Medina Sidonia",
-              "crescent formation",
-              "Calais",
-              "fireships (hellburners)",
-              "Battle of Gravelines",
-              "race-built galleons",
-              "culverins",
+              "Cadiz Raid",
+              "Race-Built Galleon",
+              "Culverin",
+              "Fireships",
+              "Gravelines",
               "Protestant Wind"
-            ],
-            "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
             ]
           },
-          "hints": [
-            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
-            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
-            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
-          ],
-          "model_answer": "First, on 29 July 1588, the Duke of Medina Sidonia led 130 Spanish Armada ships into the English Channel in a tight crescent formation to collect the Duke of Parma’s army from the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the fleet beyond boarding reach until it anchored off Calais.\n\nBecause Parma’s troops were delayed, a decisive turning point came at midnight on 7–8 August when Drake launched eight blazing fireships packed with pitch and gunpowder. Panicked Spanish captains cut their anchor ropes and scattered into the North Sea, shattering their protective crescent.\n\nAs a result, English warships battered the scattered galleons at close range at Gravelines on 8 August. Driven north with no anchors, the crippled fleet fled around Scotland and Ireland, where fierce Atlantic storms wrecked dozens of ships and left only sixty-seven to limp home.",
-          "model": "First, on 29 July 1588, the Duke of Medina Sidonia led 130 Spanish Armada ships into the English Channel in a tight crescent formation to collect the Duke of Parma’s army from the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the fleet beyond boarding reach until it anchored off Calais.\n\nBecause Parma’s troops were delayed, a decisive turning point came at midnight on 7–8 August when Drake launched eight blazing fireships packed with pitch and gunpowder. Panicked Spanish captains cut their anchor ropes and scattered into the North Sea, shattering their protective crescent.\n\nAs a result, English warships battered the scattered galleons at close range at Gravelines on 8 August. Driven north with no anchors, the crippled fleet fled around Scotland and Ireland, where fierce Atlantic storms wrecked dozens of ships and left only sixty-seven to limp home.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "First, in July 1588, the Spanish Armada sailed into the English Channel in a crescent shape, and English ships shot at them from far away.\n\nNext, the Spanish stopped at Calais, where Francis Drake sent eight burning fireships into their fleet at night, making the Spanish ships scatter in panic.\n\nFinally, the English fought them at Gravelines and big storms wrecked Spanish ships around Scotland and Ireland.",
-              "verdict": "You put the three main events of 1588 in the right order. To move up to Developing, add exact dates, commanders such as Medina Sidonia and Lord Howard, and explain how one event caused the next."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "First, on 29 July 1588, 130 Spanish ships led by the Duke of Medina Sidonia entered the English Channel in a protective crescent formation. English captains used faster race-built galleons and culverin cannons to attack from afar before the Armada anchored off Calais.\n\nThis led to a turning point on the night of 7 August when Sir Francis Drake sent eight blazing fireships toward Calais. Terrified Spanish captains cut their anchor ropes and scattered, breaking their crescent formation.\n\nAs a result, English ships battered the disorganised fleet at the Battle of Gravelines on 8 August, before fierce storms wrecked dozens of vessels off Scotland and Ireland.",
-              "verdict": "Well-ordered 3-paragraph story with strong facts (130 ships, Medina Sidonia, 7–8 August, Gravelines). To hit Top Model, include the Duke of Parma's delayed army and show how cut anchors left Spain helpless against Atlantic storms."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "First, on 29 July 1588, the Duke of Medina Sidonia led 130 Spanish Armada ships into the English Channel in a tight crescent formation to collect the Duke of Parma’s army from the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the fleet beyond boarding reach until it anchored off Calais.\n\nBecause Parma’s troops were delayed, a decisive turning point came at midnight on 7–8 August when Drake launched eight blazing fireships packed with pitch and gunpowder. Panicked Spanish captains cut their anchor ropes and scattered into the North Sea, shattering their protective crescent.\n\nAs a result, English warships battered the scattered galleons at close range at Gravelines on 8 August. Driven north with no anchors, the crippled fleet fled around Scotland and Ireland, where fierce Atlantic storms wrecked dozens of ships and left only sixty-seven to limp home.",
-              "verdict": "Full marks! Three tightly linked chronological paragraphs tracing the campaign from the 29 July Channel crescent to the Calais fireships and Gravelines, using exact commanders, dates, and clear cause-and-effect links."
-            }
-          }
+          "model_answer": "English and Spanish commanders entered the Channel in July 1588 with sharply contrasting warships and fighting plans. Duke of Medina Sidonia’s 130 tall Spanish vessels sailed in a defensive crescent hoping to grapple enemy hulls and board with soldiers. By contrast, Lord Howard and Sir Francis Drake deployed faster, lower \"race-built\" galleons designed by Sir John Hawkins. Staying safely beyond boarding reach, nimble English ships battered Spanish hulls with rapid broadsides from long-range brass culverins, turning close-quarter strategy useless.\n\nLogistical weaknesses and Atlantic storms widened that tactical gap decisively. Drake’s April 1587 raid on Cadiz had already burned thirty ships and seasoned oak barrel staves, forcing Spanish coopers to store food and water in leaky green wood that rotted rations. When the Duke of Parma’s troops were delayed inland on 7 August, eight midnight English fireships panicked Spanish crews off Calais into cutting anchors and breaking formation. Battered at Gravelines on 8 August and blocked from the Channel, leaking ships forced round Scotland and Ireland suffered deadly gales—only sixty-seven vessels limped home. Comparing all three factors proves storms delivered the final blow only because English tactics and Spanish supply flaws had already crippled the Armada."
         }
       ],
       "right_page_task": {
@@ -5780,7 +5644,53 @@ export default {
           "block_index": 5,
           "moment": "After Block 5"
         }
-      ]
+      ],
+      "disciplinary_focus": "similarity_difference",
+      "workbook_recto": {
+        "archetype": "regime_comparison_matrix",
+        "live_lab": false,
+        "kicker": "Comparison Matrix & Howard’s Dispatch",
+        "title": "How Did Fleet Tactics, Spanish Mistakes & Weather Compare in 1588?",
+        "cornellBridge": "Pull exact facts from your Lesson Notes on p. 6 to compare English strengths, Spanish flaws, and Atlantic conditions.",
+        "question": "Complete the 3-column comparison matrix from your Lesson Notes, then explain which contrast proved most decisive off Calais and Gravelines.",
+        "columns": [
+          "Dimension",
+          "English Fleet (Howard & Drake)",
+          "Spanish Armada (Medina Sidonia)",
+          "Logistics & Atlantic Weather"
+        ],
+        "rows": [
+          {
+            "label": "Ships, Weapons & Tactics",
+            "c1": "",
+            "c2": "",
+            "c3": ""
+          },
+          {
+            "label": "Planning, Supplies & Leadership",
+            "c1": "",
+            "c2": "",
+            "c3": ""
+          },
+          {
+            "label": "Decisive Impact in July–Sept 1588",
+            "c1": "",
+            "c2": "",
+            "c3": ""
+          }
+        ],
+        "synthesisHeading": "Step 2 • Comparing Skill, Supply Failure & Storm",
+        "synthesisPrompt": "Compare one key English advantage with one devastating Spanish flaw—and note what Lord Howard’s dispatch reveals about English suffering:",
+        "bottomSource": {
+          "heading": "Source E • Lord Howard of Effingham on Starving Sailors (10 Aug 1588)",
+          "accessNote": "Inspect Robert Adams’s 1590 Armada Chart on Whiteboard or scan QR at home",
+          "tourId": "mrp_l3_src",
+          "qrLabel": "Armada Chart",
+          "extract": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets... It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
+          "attribution": "Lord Howard of Effingham, English naval commander, 10 August 1588",
+          "prompt": "How does Howard’s private letter challenge the proud Armada medal slogan “God blew and they were scattered”?"
+        }
+      }
     },
     {
       "id": "lesson_4",
@@ -6181,7 +6091,37 @@ export default {
               "image_alt": "Round cobalt-blue and white Delftware earthenware charger painted with two crowned figures—William III in a long curled wig and Mary II in ringlets—standing side by side beneath a parted curtain above K W D 3 and M S K G.",
               "caption": "Delftware Double-Portrait Charger of William III & Mary II (c. 1690): Two crowned heads painted at equal height—celebrating 1689 conditional monarchy on a parlour dish."
             }
-          ]
+          ],
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Stuart Crisis • 1629–1689",
+            "title": "From Divine Right to Constitutional Monarchy",
+            "cards": [
+              {
+                "badge": "1629–1640",
+                "title": "Personal Rule & Taxes",
+                "summary": "Charles I ruled eleven years without MPs, collecting inland Ship Money until Scottish prayer-book rebellion bankrupted him."
+              },
+              {
+                "badge": "1645",
+                "title": "New Model Army",
+                "summary": "Fairfax and Cromwell built a disciplined merit-based army that crushed Royalist forces at Naseby."
+              },
+              {
+                "badge": "30 Jan 1649",
+                "title": "Trial & Regicide",
+                "summary": "After Pride’s Purge, the High Court tried Charles for treason, executing him outside Whitehall and forming a republic."
+              },
+              {
+                "badge": "1688–1689",
+                "title": "Glorious Revolution",
+                "summary": "Invited William of Orange replaced Catholic James II; the 1689 Bill of Rights ended unapproved royal taxes."
+              }
+            ],
+            "discussion_prompt": "Did Charles I lose his throne more because of illegal taxes and MPs’ anger, or because of fierce religious fear?",
+            "prose_hash": "3796e5ceeb20"
+          }
         }
       ],
       "sources": [
@@ -6411,83 +6351,50 @@ export default {
       },
       "tasks": [
         {
-          "id": "mrp_l4_q1_explain_why",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why Parliament put King Charles I on trial and executed him in January 1649.",
-          "stimulus": [
-            "Charles I’s refusal to accept constitutional limits",
-            "The outbreak of the Second Civil War (1648)"
-          ],
+          "badge": "KS3 JUDGEMENT ESSAY • BALANCED + VERDICT",
+          "tariff": "15 mins",
+          "title": "Weigh Hill vs Morrill on the Stuart Crisis (1629–1689)",
+          "disciplinary_focus": "interpretations",
+          "question": "Historians disagree over whether England’s 17th-century crisis was driven mainly by clashes over taxes, power, and rights (Christopher Hill) or by bitter religious fear (John Morrill). How far do you agree that religion was the main driver of the collapse of Stuart royal power between 1629 and 1689?",
           "scaffolding": {
-            "guidance": "Write two clear PEEL paragraphs explaining two key reasons why Parliament tried and executed Charles I in January 1649.",
+            "oracy_prompt": "Summarise Hill’s view versus Morrill’s view in one sentence each aloud before telling your partner your final verdict.",
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Divine Right & Refusal to Compromise",
-                "prompt": "Explain how Charles I’s belief in Divine Right, eleven-year Personal Rule, Ship Money, and stalling peace talks after Naseby convinced MPs he could not be trusted [4.1, 4.2]."
+                "col": "Paragraph 1 — Supporting Morrill (Religious Fear)",
+                "prompt": "Use the 1640 Scottish rebellion against royal prayer books, hatred of Archbishop Laud’s reforms, and English fear of Catholic King James II inviting William of Orange in 1688."
               },
               {
-                "col": "PEEL Paragraph 2: The 1648 Second Civil War & Army Purge",
-                "prompt": "Explain how Charles’s secret Scottish pact restarted bloodshed in 1648—branding him a \"man of blood\"—leading the New Model Army and Pride’s Purge to put him on trial [4.3–4.5]."
+                "col": "Paragraph 2 — Supporting Hill (Taxes, Power & Rights)",
+                "prompt": "Use Charles I’s 1629–40 Personal Rule, John Hampden refusing inland Ship Money (1637), the Five MPs (1642), the meritocratic New Model Army, Putney consent demands (1647), and the 1689 Bill of Rights."
+              },
+              {
+                "col": "Final Verdict (2–3 sentences)",
+                "prompt": "Judge whether religious fear sparked the crises while parliamentary clashes over taxes and law shaped their lasting constitutional outcome."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
-              "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
-            ],
-            "word_bank": [
-              "Divine Right of Kings",
-              "Personal Rule (1629–1640)",
-              "Ship Money",
-              "Oliver Cromwell",
-              "New Model Army",
-              "Battle of Naseby",
-              "‘Man of Blood’",
-              "Second Civil War (1648)",
-              "Pride’s Purge",
-              "Rump Parliament",
-              "Regicide (30 Jan 1649)"
+              "John Morrill makes a compelling case that bitter religious fear repeatedly triggered England’s 17th-century crises because...",
+              "On the other hand, Christopher Hill demonstrates that clashes over taxes, constitutional law, and popular rights drove the conflict much further...",
+              "Overall, I partly agree with Morrill: religious fear ignited the explosions of 1640 and 1688, yet..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "According to Morrill,",
+              "Conversely,",
+              "Hill highlights that",
+              "Even so,",
+              "Overall,"
+            ],
+            "word_bank": [
+              "Divine Right",
+              "Ship Money",
+              "New Model Army",
+              "Pride’s Purge",
+              "Glorious Revolution",
+              "Bill of Rights"
             ]
           },
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ],
-          "model_answer": "One key reason Parliament put Charles I on trial and executed him was his refusal to share power under the law. Convinced of the Divine Right of Kings, Charles ruled without MPs for eleven years from 1629, taxed inland towns with Ship Money, and marched guards into Parliament in January 1642 to arrest Five MPs. Even after Oliver Cromwell’s New Model Army crushed him at Naseby in 1645, Charles resisted clear limits. Therefore, MPs came to believe he could never be trusted as king.\n\nAnother decisive reason was Charles’s betrayal in starting the 1648 Second Civil War. Secretly plotting with Scottish allies to restart bloodshed convinced army leaders he was a guilty “man of blood”. Consequently, Colonel Pride purged moderate MPs in December 1648, leaving the Rump Parliament to convict Charles of high treason and execute him outside Whitehall on 30 January 1649.",
-          "model": "One key reason Parliament put Charles I on trial and executed him was his refusal to share power under the law. Convinced of the Divine Right of Kings, Charles ruled without MPs for eleven years from 1629, taxed inland towns with Ship Money, and marched guards into Parliament in January 1642 to arrest Five MPs. Even after Oliver Cromwell’s New Model Army crushed him at Naseby in 1645, Charles resisted clear limits. Therefore, MPs came to believe he could never be trusted as king.\n\nAnother decisive reason was Charles’s betrayal in starting the 1648 Second Civil War. Secretly plotting with Scottish allies to restart bloodshed convinced army leaders he was a guilty “man of blood”. Consequently, Colonel Pride purged moderate MPs in December 1648, leaving the Rump Parliament to convict Charles of high treason and execute him outside Whitehall on 30 January 1649.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One reason Parliament executed Charles I was because he ruled without Parliament for eleven years and made people pay Ship Money. He also tried to arrest Five MPs in 1642, which started the Civil War.\n\nAnother reason was that Charles kept fighting even after he lost. Parliament thought he could not be trusted, so they put him on trial in 1649.",
-              "verdict": "You give two valid reasons why Parliament turned against Charles I. To reach Developing, include the Divine Right of Kings, the 1648 Second Civil War, and Pride's Purge."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One reason Parliament put Charles I on trial was his refusal to accept limits on his power. Believing in the Divine Right of Kings, he ruled without MPs for eleven years from 1629, forced inland towns to pay Ship Money, and marched guards into Parliament in 1642 to arrest Five MPs.\n\nAnother reason was the 1648 Second Civil War. Even after losing at the Battle of Naseby in 1645, Charles secretly plotted with Scottish allies to restart fighting. Angry army leaders called him a “man of blood”, used Pride’s Purge to clear moderate MPs, and convicted him of treason.",
-              "verdict": "Good explanation covering Divine Right, Ship Money, Naseby, and Pride's Purge. To hit Top Model, end both paragraphs with an explicit 'Therefore...' or 'Consequently...' link back to why Parliament put Charles on trial and executed him in January 1649."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key reason Parliament put Charles I on trial and executed him was his refusal to share power under the law. Convinced of the Divine Right of Kings, Charles ruled without MPs for eleven years from 1629, taxed inland towns with Ship Money, and marched guards into Parliament in January 1642 to arrest Five MPs. Even after Oliver Cromwell’s New Model Army crushed him at Naseby in 1645, Charles resisted clear limits. Therefore, MPs came to believe he could never be trusted as king.\n\nAnother decisive reason was Charles’s betrayal in starting the 1648 Second Civil War. Secretly plotting with Scottish allies to restart bloodshed convinced army leaders he was a guilty “man of blood”. Consequently, Colonel Pride purged moderate MPs in December 1648, leaving the Rump Parliament to convict Charles of high treason and execute him outside Whitehall on 30 January 1649.",
-              "verdict": "Full marks! Two crisp Year 7 PEEL paragraphs connecting Charles’s refusal to accept limits and his 1648 Second Civil War betrayal directly to his trial and execution on 30 January 1649."
-            }
-          }
+          "model_answer": "Historians supporting John Morrill have persuasive evidence that bitter religious fear ignited the collapse of Stuart monarchy twice in fifty years. Eleven years of Charles I’s Personal Rule might have dragged on longer had Scottish Protestants not rebelled in 1640 against forced royal prayer books, bankrupting the Crown and forcing Charles to recall angry MPs. Forty-five years later, the 1660 Restoration cracked for the exact same reason: fear that Catholic King James II would dismantle Protestant England led seven leading nobles in 1688 to invite Dutch Protestant William of Orange to land at Torbay.\n\nConversely, Christopher Hill convincingly shows that money, power, and radical rights shaped what people actually fought for. Inland towns outraged by Ship Money rallied behind John Hampden in 1637, while Charles marching armed guards to arrest the Five MPs in January 1642 turned distrust into civil war. After the meritocratic New Model Army smashed Royalists at Naseby (1645), Colonel Rainsborough at Putney demanded government by consent, and Parliament’s 1649 trial executed Charles before the 1689 Bill of Rights banned unapproved royal taxes forever. Overall, I partly agree with Morrill: religious alarm lit the fuses in 1640 and 1688, yet Hill best explains why England permanently replaced Divine Right with parliamentary law."
         }
       ],
       "right_page_task": {
@@ -7537,7 +7444,60 @@ export default {
           "publish_at": "2026-12-20T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "interpretations",
+      "workbook_recto": {
+        "archetype": "historian_extract_audit",
+        "live_lab": false,
+        "kicker": "Historians’ Debate & Putney Speech",
+        "title": "Was the 17th-Century Crisis Driven by Taxes & Power, or Religion?",
+        "cornellBridge": "Test both named historians against your Lesson Notes on p. 10 covering 1629–1689.",
+        "extracts": [
+          {
+            "label": "Interpretation A • Constitutional & Social Revolt",
+            "author": "Christopher Hill, The World Turned Upside Down (1972)",
+            "text": "Argues that the 1640s crisis grew from deep clashes over power, unapproved Ship Money taxes, and bold popular challenges—from the meritocratic New Model Army to Putney demands for equal voting rights."
+          },
+          {
+            "label": "Interpretation B • War of Religion",
+            "author": "John Morrill, The Nature of the English Revolution (1993)",
+            "text": "Argues that England’s civil war was driven above all by bitter religious fear—ignited by Scottish prayer-book rebellion, hatred of Archbishop Laud’s reforms, and lasting dread of Catholic monarchs from Charles I to James II."
+          }
+        ],
+        "step1Heading": "Step 1 • Audit Both Historians Against Your Notes",
+        "colHeaders": [
+          "1629–1689 Test",
+          "Proof Backing Hill (1972)",
+          "Proof Backing Morrill (1993)"
+        ],
+        "auditRows": [
+          {
+            "dim": "1629–1642 Breakdown",
+            "prompt": "Balance Ship Money & Five MPs against Scottish prayer-book war.",
+            "lines": 3
+          },
+          {
+            "dim": "1645–1649 Army & Regicide",
+            "prompt": "Weigh meritocratic New Model Army & Putney vs \"man of blood\" trial.",
+            "lines": 3
+          },
+          {
+            "dim": "1685–1689 Glorious Revolution",
+            "prompt": "Compare Catholic James II fear against the 1689 Bill of Rights.",
+            "lines": 3
+          }
+        ],
+        "verdictPrompt": "My Verdict: Which historian captures the stronger driver across 1629–1689—Hill, Morrill, or a blend of both?",
+        "bottomSource": {
+          "heading": "Source B • Colonel Thomas Rainsborough, Putney Debates (29 Oct 1647)",
+          "accessNote": "Inspect Charles I’s 1649 Death Warrant on Whiteboard or scan QR at home",
+          "tourId": "mrp_l4_src",
+          "qrLabel": "Death Warrant",
+          "extract": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government...”",
+          "attribution": "Colonel Thomas Rainsborough, New Model Army debate at Putney, 29 October 1647",
+          "prompt": "Does Rainsborough’s demand for equal consent back Hill’s focus on power and rights, Morrill’s focus on religion, or both?"
+        }
+      }
     },
     {
       "id": "lesson_5",
@@ -8153,149 +8113,46 @@ export default {
       },
       "tasks": [
         {
-          "id": "mrp_l5_q1_consequence",
           "type": "extended_writing",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "question": "Explain one consequence of the Bill of Rights passed by Parliament in 1689.",
-          "prompt": "Explain one direct consequence of the 1689 Bill of Rights on the balance of sovereign power between Crown and Parliament.",
-          "hints": [
-            "Point: State the permanent transfer of sovereign authority over taxation, standing armies, and legislative suspension to the elected assembly.",
-            "Evidence: Cite specific statutory terms: the Crown could not suspend laws, levy taxes without parliamentary grant, or maintain a standing army in peacetime.",
-            "Explanation: Explain how this permanently bound William and Mary (and all future monarchs) to rule through regular parliamentary sessions, creating a constitutional monarchy."
-          ],
+          "badge": "KS3 ENQUIRY WRITING • 2 ANALYTICAL PARAGRAPHS",
+          "tariff": "12 mins",
+          "title": "Test Primary Sources on Shifting Power (1534–1700)",
+          "disciplinary_focus": "evidence",
+          "question": "What do primary sources from 1534 to 1700—the Act of Supremacy, James I’s 1610 speech, Hobbes’s 1651 Leviathan engraving, and Mary Astell’s critique—reveal about how power shifted between Crown, Church, and Parliament?",
           "scaffolding": {
-            "sentence_starters": [
-              "One consequence of this was...",
-              "For example, ...",
-              "As a result, ..."
-            ],
-            "word_bank": [
-              "Bill of Rights (1689)",
-              "Parliamentary Sovereignty",
-              "Constitutional Monarchy",
-              "taxation by consent",
-              "ending the royal veto",
-              "William and Mary"
-            ],
-            "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
-            ],
+            "oracy_prompt": "Tell your partner one clue from Hobbes’s 1651 Leviathan engraving and one line from Mary Astell’s 1700 quote showing both how power changed and who stayed excluded.",
             "structure_strip": [
               {
-                "col": "Step 1: Point & Evidence",
-                "prompt": "State one major consequence of the 1689 Bill of Rights: monarchs could no longer suspend laws, tax without Parliament, or keep a peacetime army."
+                "col": "Paragraph 1 — Crown, Church & Absolutist Claims (1534–1651)",
+                "prompt": "Analyse what the 1534 Act of Supremacy (statute law naming Henry Supreme Head), James I’s 1610 Divine Right speech, and Hobbes’s 1651 giant (sword + crozier + citizen torso) reveal about competing theories of rule."
               },
               {
-                "col": "Step 2: Explain & Link",
-                "prompt": "Explain how binding William III and Mary II to these legal rules ended Divine Right and created a lasting constitutional monarchy."
-              }
-            ]
-          },
-          "model_answer": "One major consequence of the 1689 Bill of Rights was that it created a lasting constitutional monarchy in Britain. Parliament offered the crown to William III and Mary II only on condition that they accepted strict rules banning monarchs from suspending laws, raising taxes without MPs’ consent, keeping a peacetime army, or blocking Parliament with the royal veto. As a result, Divine Right ended forever and Parliament became the supreme lawmaking power in Britain.",
-          "model": "One major consequence of the 1689 Bill of Rights was that it created a lasting constitutional monarchy in Britain. Parliament offered the crown to William III and Mary II only on condition that they accepted strict rules banning monarchs from suspending laws, raising taxes without MPs’ consent, keeping a peacetime army, or blocking Parliament with the royal veto. As a result, Divine Right ended forever and Parliament became the supreme lawmaking power in Britain.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One consequence of the 1689 Bill of Rights was that the king and queen lost a lot of power. They were no longer allowed to charge taxes whenever they wanted without asking Parliament first.",
-              "verdict": "You correctly identify that monarchs lost control over taxes. To move up to Developing, name William and Mary, list other powers removed by the 1689 Bill of Rights, and explain how it ended Divine Right."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One consequence of the 1689 Bill of Rights was that monarchs could no longer rule on their own. Parliament only gave the crown to William III and Mary II when they agreed not to suspend laws, raise taxes without Parliament’s agreement, or keep a peacetime army. This ended the Divine Right of Kings in Britain.",
-              "verdict": "Clear explanation naming William III and Mary II and key rules in the Bill of Rights. To hit Top Model, include 'constitutional monarchy' and 'royal veto', and finish with a clear link back to the question."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One major consequence of the 1689 Bill of Rights was that it created a lasting constitutional monarchy in Britain. Parliament offered the crown to William III and Mary II only on condition that they accepted strict rules banning monarchs from suspending laws, raising taxes without MPs’ consent, keeping a peacetime army, or blocking Parliament with the royal veto. As a result, Divine Right ended forever and Parliament became the supreme lawmaking power in Britain.",
-              "verdict": "Full marks! Crisp Year 7 PEEL paragraph naming William III and Mary II, exact Bill of Rights limits, and linking cleanly to how it shifted real power to Parliament."
-            }
-          }
-        },
-        {
-          "id": "mrp_l5_q2_turning_point",
-          "type": "extended_writing",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Balanced Essay + Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (Balanced Essay + Verdict • 15 mins)",
-          "topic": "Judgement Essay • Agree, Disagree & Verdict (Balanced Essay + Verdict • 15 mins)",
-          "question": "‘The execution of Charles I in 1649 was the most significant turning point in the struggle between Crown and Parliament.’ How far do you agree?",
-          "prompt": "Weigh whether the radical trial and execution of Charles I (1649) or the permanent statutory settlement of the Bill of Rights (1689) was the more decisive turning point in the struggle between Crown and Parliament.",
-          "scaffolding": {
-            "acronym": "PEEL Evaluative Essay Framework",
-            "acronym_title": "KS3 Balanced Judgement Standard",
-            "structure_strip": [
-              {
-                "col": "PEEL Paragraph 1 (Agree): Shock of the 1649 Regicide",
-                "prompt": "Explain how putting an anointed king on public trial for treason, executing Charles I, and creating a republic shattered Divine Right [4.4, 4.5]."
-              },
-              {
-                "col": "PEEL Paragraph 2 (Disagree): Lasting 1689 Bill of Rights",
-                "prompt": "Challenge the statement: Cromwell’s republic collapsed in 1660, whereas the 1688 Glorious Revolution and 1689 Bill of Rights permanently bound monarchs beneath Parliament [5.3–5.5]."
-              },
-              {
-                "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and weigh the dramatic short-term shock of 1649 against the permanent legal settlement of 1689."
+                "col": "Paragraph 2 — 1689 Victory & Who Was Left Out (Astell, 1700)",
+                "prompt": "Show how the 1689 Declaration/Bill of Rights subjected monarchs to King-in-Parliament—yet Mary Astell’s 1700 critique exposes that women remained excluded from ‘free’ citizenship."
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree because...",
-              "For example, ...",
-              "On the other hand, I disagree because...",
-              "Overall, I mostly [agree / disagree] because..."
-            ],
-            "word_bank": [
-              "Regicide (1649)",
-              "Divine Right of Kings",
-              "High Court of Justice",
-              "Glorious Revolution (1688)",
-              "Bill of Rights (1689)",
-              "William and Mary",
-              "Constitutional Monarchy",
-              "Parliamentary Sovereignty"
+              "Read in sequence from 1534 to 1651, these primary clues expose a fierce tug-of-war over who held supreme authority over Church and state...",
+              "Yet Mary Astell’s sharp 1700 critique reminds historians to weigh the real limits of 1689 because...",
+              "Taken together, all four sources prove that while Britain ended absolute royal rule, freedom after 1689..."
             ],
             "connective_bank": [
-              "On the one hand...",
-              "For example...",
-              "This meant that...",
-              "On the other hand...",
-              "Overall, I mostly..."
+              "Read together,",
+              "By contrast,",
+              "Revealingly,",
+              "Even after 1689,",
+              "Taken together,"
+            ],
+            "word_bank": [
+              "Act of Supremacy",
+              "King-in-Parliament",
+              "Divine Right",
+              "Leviathan",
+              "Constitutional Monarchy",
+              "Bill of Rights"
             ]
           },
-          "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
-            "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
-          ],
-          "model_answer": "On the one hand, the public trial and execution of Charles I on 30 January 1649 was a shocking turning point. By convicting an anointed king of high treason against his own people and replacing the Crown with the Commonwealth republic, Parliament shattered the old belief in the Divine Right of Kings and proved rulers had to answer to the law.\n\nOn the other hand, the changes of 1649 proved temporary compared with 1689. After Cromwell died, the monarchy returned in the 1660 Restoration, and James II once again threatened Parliament’s authority. Only after the 1688 Glorious Revolution did the 1689 Bill of Rights bind William III and Mary II to written law, banning monarchs from suspending laws, raising taxes, or keeping a peacetime army without Parliament’s consent.\n\nOverall, I mostly disagree that 1649 was the single most important turning point. While executing Charles I set a bold warning that tyrants could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights created the permanent constitutional monarchy that still governs Britain.",
-          "model": "On the one hand, the public trial and execution of Charles I on 30 January 1649 was a shocking turning point. By convicting an anointed king of high treason against his own people and replacing the Crown with the Commonwealth republic, Parliament shattered the old belief in the Divine Right of Kings and proved rulers had to answer to the law.\n\nOn the other hand, the changes of 1649 proved temporary compared with 1689. After Cromwell died, the monarchy returned in the 1660 Restoration, and James II once again threatened Parliament’s authority. Only after the 1688 Glorious Revolution did the 1689 Bill of Rights bind William III and Mary II to written law, banning monarchs from suspending laws, raising taxes, or keeping a peacetime army without Parliament’s consent.\n\nOverall, I mostly disagree that 1649 was the single most important turning point. While executing Charles I set a bold warning that tyrants could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights created the permanent constitutional monarchy that still governs Britain.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "On the one hand, executing Charles I in 1649 was a massive event because Parliament had never killed a king in public before. It showed that kings could not do whatever they liked.\n\nOn the other hand, England got a king again later in 1660. Then in 1689, William and Mary signed the Bill of Rights, which stopped kings taxing without Parliament.\n\nOverall, I disagree because 1689 lasted longer than 1649.",
-              "verdict": "You give both sides and reach a simple verdict. To move up to Developing, add exact facts such as the Commonwealth republic, the 1660 Restoration under Charles II, and the 1688 Glorious Revolution, and explain why 1689 lasted longer."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "On the one hand, executing Charles I in January 1649 was a dramatic turning point. Putting an anointed king on public trial for treason and turning England into a Commonwealth republic shattered the idea of the Divine Right of Kings.\n\nOn the other hand, the changes of 1649 did not last. After Oliver Cromwell died, Charles II returned in the 1660 Restoration, and kings clashed with Parliament again. It took the 1688 Glorious Revolution and the 1689 Bill of Rights to ban monarchs from raising taxes or keeping armies without MPs’ consent.\n\nOverall, I mostly disagree with the statement because Cromwell’s republic collapsed in 1660, while the 1689 Bill of Rights created lasting rules that limited the monarch forever.",
-              "verdict": "Strong two-sided essay with clear facts on 1649, 1660, and 1689. To hit Top Model, sharpen how both events connect—showing that 1649 set the warning example, while 1689 locked Parliament's victory into permanent written law."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "On the one hand, the public trial and execution of Charles I on 30 January 1649 was a shocking turning point. By convicting an anointed king of high treason against his own people and replacing the Crown with the Commonwealth republic, Parliament shattered the old belief in the Divine Right of Kings and proved rulers had to answer to the law.\n\nOn the other hand, the changes of 1649 proved temporary compared with 1689. After Cromwell died, the monarchy returned in the 1660 Restoration, and James II once again threatened Parliament’s authority. Only after the 1688 Glorious Revolution did the 1689 Bill of Rights bind William III and Mary II to written law, banning monarchs from suspending laws, raising taxes, or keeping a peacetime army without Parliament’s consent.\n\nOverall, I mostly disagree that 1649 was the single most important turning point. While executing Charles I set a bold warning that tyrants could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights created the permanent constitutional monarchy that still governs Britain.",
-              "verdict": "Full marks! Balanced three-paragraph Year 7 essay weighing the dramatic warning of the 1649 execution against the permanent written laws of the 1689 Bill of Rights, reaching a clear, justified verdict."
-            }
-          }
+          "model_answer": "Read in sequence from 1534 to 1651, these primary sources reveal a dramatic struggle over whether kings, God, or Parliament held ultimate power. The 1534 Act of Supremacy made Henry VIII Supreme Head of the Church—yet crucially did so \"by authority of this present Parliament,\" giving MPs a permanent role in national law. By contrast, King James I’s 1610 speech dismissed limits by declaring monarchs \"God’s lieutenants upon earth.\" Published right after Charles I’s 1649 execution, Abraham Bosse’s 1651 Leviathan engraving captures the tension visually: the crowned sovereign grips both sword (secular state) and bishop’s crozier (Church), yet his entire torso is composed of tiny citizens—hinting that power ultimately rested on human consent.\n\nYet comparing the 1689 Bill of Rights with Mary Astell’s 1700 critique exposes both triumph and deep limits. After the Glorious Revolution, William and Mary accepted parliamentary supremacy, ending unapproved royal taxes and the royal veto after 170 years of turmoil. Still, Astell’s biting question—\"If all Men are born Free, how is it that all Women are born Slaves?\"—proves that constitutional liberty in 1689 empowered propertied men inside Westminster while leaving women subject to unequal laws. Taken together, these sources prove absolute monarchy died by 1689, yet true universal freedom lay far ahead."
         }
       ],
       "right_page_task": {
@@ -9329,14 +9186,54 @@ export default {
           "publish_at": "2027-01-17T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "evidence",
+      "workbook_recto": {
+        "archetype": "centrepiece_source_halo",
+        "live_lab": false,
+        "kicker": "Centrepiece Engraving Halo & Mary Astell Critique",
+        "title": "What Do 1534–1700 Sources Reveal About Shifting Power & Freedom?",
+        "cornellBridge": "Cross-reference your Lesson Notes on p. 12 with Abraham Bosse’s 1651 Leviathan engraving and Mary Astell’s 1700 critique.",
+        "stepHeading": "Step 1 • Annotate Hobbes’s 1651 Leviathan Frontispiece in the Open Margins",
+        "annotatePrompt": "Circle 3 details on the 1651 engraving below and draw arrows outward explaining what each reveals about power:",
+        "image": "/images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg",
+        "imageAlt": "Frontispiece engraving of Thomas Hobbes’ Leviathan by Abraham Bosse, 1651, showing a crowned giant composed of hundreds of citizens holding a sword and a bishop’s crozier over town and church",
+        "caption": "Abraham Bosse, frontispiece to Thomas Hobbes’s Leviathan (1651, PD)",
+        "centerWidthMm": 88,
+        "haloHeightMm": 70,
+        "imageMaxHeightMm": 62,
+        "tourId": "mrp_l5_src",
+        "qrLabel": "Leviathan 1651",
+        "annotateCues": [
+          {
+            "label": "1. Body of Citizens",
+            "hint": "Look closely inside the giant’s torso and arms—who makes up the ruler’s body?"
+          },
+          {
+            "label": "2. Right Hand (Sword)",
+            "hint": "Scan the left-hand column below the sword: castle, crown, cannon, battle"
+          },
+          {
+            "label": "3. Left Hand (Crozier)",
+            "hint": "Scan the right-hand column below the crozier: church, mitre, religious courts"
+          }
+        ],
+        "pairedExtract": {
+          "heading": "Source D • Mary Astell, Some Reflections upon Marriage (1700 / 1706)",
+          "text": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery?”",
+          "attribution": "Mary Astell, early English critique following the 1689 settlement (1700 / 1706)"
+        },
+        "closingStepHeading": "Step 2 • Sovereignty & Limits Cross-Check",
+        "closingQuestion": "Compare Hobbes’s 1651 vision of supreme sovereignty with Mary Astell’s 1700 critique: who truly gained freedom after 1689—and who was still left out?",
+        "closingLines": 6
+      }
     }
   ],
   "homepage_background": "/images/family_of_henry_viii_c1545.jpg",
   "edition": "2026.1",
   "keyStage": "KS3",
   "key_stage": "KS3",
-  "yearGroup": "Key Stage 3",
+  "yearGroup": "Year 8",
   "category": "KS3",
   "key_individuals": [
     {
@@ -10086,5 +9983,6 @@ export default {
     "curriculum_focus": "KS3 National Curriculum: The development of Church, state and society in Britain 1509–1745 (Reformation, Elizabethan Settlement, English Civil War, Regicide, and Constitutional Monarchy).",
     "disciplinary_threads": "Multi-Causal Explanation, Historical Significance, Constitutional Change & Continuity, and Visual/Statutory Evidential Scrutiny.",
     "non_specialist_summary": "This Year 8 unit charts the dramatic 170-year transformation of authority in Britain from Henry VIII's Break with Rome (1534) to the Bill of Rights (1689). Pupils see how Tudor monarchs broke papal power by partnering with Parliament through statute law, before Stuart claims to the absolute Divine Right of Kings collided with MPs over religion and taxation—culminating in Civil War, the 1649 trial and execution of Charles I, and the birth of constitutional monarchy."
-  }
+  },
+  "ks3_standard": "v3"
 };
