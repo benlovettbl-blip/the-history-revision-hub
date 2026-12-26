@@ -507,6 +507,7 @@ function buildRussiaTextbookHtml() {
 
     const buildSideBlocks = (lesson, blockIndices, refPrefix) => {
       const spStages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+      const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
       const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
       return blockIndices.map((bIdx, i) => {
         const b = rawBlocks[bIdx];
@@ -515,11 +516,14 @@ function buildRussiaTextbookHtml() {
           .replace(/^\d+\.\s*/, '')
           .trim();
         const date = b.period || (spStages[bIdx] && spStages[bIdx].date) || '';
+        const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (spStages[bIdx] && spStages[bIdx].question) || b.question || '';
+        const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
         return {
           ref: `${refPrefix}.${i + 1}`,
           date,
           title: rawTitle,
           paras: extractParagraphs(b.text),
+          question,
         };
       });
     };
@@ -542,6 +546,7 @@ function buildRussiaTextbookHtml() {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => '<p class="prose-p">' + formatMarkdown(p) + '</p>').join('')}
+        ${b.question ? '<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">' + esc(b.question) + '</span></div>' : ''}
       </section>`;
 
     spreadsHtml += `
@@ -770,6 +775,9 @@ function buildRussiaTextbookHtml() {
     .quiz-q-item { display: flex; align-items: baseline; gap: 3px; font-size: 7.5pt; line-height: 1.13; color: #1e293b; }
     .q-num { font-weight: 700; color: #7f1d1d; min-width: 15px; text-align: right; font-size: 7.5pt; }
     .q-text { flex: 1; }
+    .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f8fafc; border-left: 2.5px solid #991b1b; padding: 2.5px 6px; margin: 3.5px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 4.5px; line-height: 1.22; }
+    .spread-stage-q .sq-kicker { font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; color: #991b1b; background: #fee2e2; padding: 0.8px 3.8px; border-radius: 2px; flex-shrink: 0; }
+    .spread-stage-q .sq-text { font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 700; color: #0f172a; line-height: 1.22; text-align: left; }
   </style>
 </head>
 <body>
@@ -1029,7 +1037,7 @@ function buildRussiaTextbookHtml() {
     function autoFitSpreadTypography() {
       const measureLeafBottom = (root) => {
         let maxB = 0;
-        const leaves = root.querySelectorAll('p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li');
+        const leaves = root.querySelectorAll('p, h2, h3, h4, .block-header, .sec-head, .block-hdr, .spread-stage-q, li');
         for (const el of leaves) {
           for (const r of el.getClientRects()) {
             if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;

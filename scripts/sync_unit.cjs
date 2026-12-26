@@ -796,6 +796,11 @@ async function runSync(preferDataJs = false) {
         ]) {
           execSync(`node scripts/${medScript}`, { stdio: 'inherit', cwd: ROOT_DIR });
         }
+        console.log(`\n📘 Auto-compiling 5-Era Pure Narrative Textbooks for [edexcel_medicine]...`);
+        execSync(`node scripts/render_medicine_master_textbook.cjs all`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
       }
 
       // Unified Full-Colour Textbook Auto-Sync: Any unit (or multi-KT GCSE unit) registered in
@@ -803,6 +808,51 @@ async function runSync(preferDataJs = false) {
       const hasRegisteredTextbook =
         Boolean(TEXTBOOK_UNIT_REGISTRY[unitId]) ||
         Object.values(TEXTBOOK_UNIT_REGISTRY).some((c) => c.unitId === unitId);
+      const BESPOKE_TEXTBOOK_COMPILERS = {
+        british_america: ['node scripts/render_british_america_master_textbook.cjs'],
+        spain_new_world: ['node scripts/render_spain_new_world_master_textbook.cjs'],
+        aqa_power_people: ['node scripts/render_aqa_power_people_era_textbooks.cjs'],
+        aqa_migration_empires: ['node scripts/render_aqa_migration_empires_era_textbooks.cjs'],
+        maos_china: [
+          'node scripts/render_maos_china_era_textbooks.cjs',
+          'node scripts/render_maos_china_28page_master_textbook.cjs',
+        ],
+        ocr_persian_empire: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_persian_empire'],
+        ocr_alexander: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_alexander'],
+        ocr_foundations_of_rome: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_foundations_of_rome'],
+        ocr_cleopatra: ['node scripts/render_ocr_28page_master_textbooks.cjs ocr_cleopatra'],
+        aqa_america_opportunity: ['node scripts/render_aqa_america_opportunity_28page_master_textbook.cjs'],
+        aqa_cold_war: ['node scripts/render_aqa_cold_war_28page_master_textbook.cjs'],
+        aqa_conflict_asia: ['node scripts/render_aqa_conflict_asia_28page_master_textbook.cjs'],
+        aqa_conflict_interwar: ['node scripts/render_aqa_conflict_interwar_28page_master_textbook.cjs'],
+        aqa_conflict_ww1: ['node scripts/render_aqa_conflict_ww1_28page_master_textbook.cjs'],
+        aqa_germany: ['node scripts/render_aqa_germany_28page_master_textbook.cjs'],
+        anglo_saxon_norman: ['node scripts/render_anglo_saxon_norman_28page_master_textbook.cjs'],
+        henry_viii_ministers: ['node scripts/render_henry_viii_ministers_28page_master_textbook.cjs'],
+        richard_and_john: ['node scripts/render_richard_and_john_28page_master_textbook.cjs'],
+        warfare_british_society: ['node scripts/render_warfare_british_society_textbooks.cjs'],
+        cie_20c_core: ['node scripts/render_cie_20c_core_28page_master_textbook.cjs'],
+        cie_germany: ['node scripts/render_cie_depth_28page_textbook.cjs cie_germany'],
+        cie_russia: ['node scripts/render_cie_depth_28page_textbook.cjs cie_russia'],
+        cie_usa: ['node scripts/render_cie_depth_28page_textbook.cjs cie_usa'],
+        cie_ww1: ['node scripts/render_cie_depth_28page_textbook.cjs cie_ww1'],
+        igcse_edexcel_cold_war: ['node scripts/render_igcse_edexcel_28page_textbook.cjs igcse_edexcel_cold_war'],
+        igcse_edexcel_germany: ['node scripts/render_igcse_edexcel_28page_textbook.cjs igcse_edexcel_germany'],
+        igcse_edexcel_medicine: ['node scripts/render_igcse_edexcel_28page_textbook.cjs igcse_edexcel_medicine'],
+        igcse_edexcel_usa: ['node scripts/render_igcse_edexcel_28page_textbook.cjs igcse_edexcel_usa'],
+        igcse_edexcel_ussr: ['node scripts/render_igcse_edexcel_28page_textbook.cjs igcse_edexcel_ussr'],
+        igcse_edexcel_ww1: ['node scripts/render_igcse_edexcel_28page_textbook.cjs igcse_edexcel_ww1'],
+      };
+      const EXTRA_MASTER_TEXTBOOK_COMPILERS = {
+        aqa_elizabethan_england: 'node scripts/render_aqa_elizabethan_england_28page_master_textbook.cjs',
+        aqa_norman_england: 'node scripts/render_aqa_norman_england_28page_master_textbook.cjs',
+        crime_punishment: 'node scripts/render_crime_punishment_28page_master_textbook.cjs',
+        american_west: 'node scripts/render_american_west_28page_master_textbook.cjs',
+        cme_new: 'node scripts/render_cme_28page_master_textbook.cjs',
+        eee: 'node scripts/render_eee_28page_master_textbook.cjs',
+        russia_soviet_union: 'node scripts/render_russia_28page_master_textbook.cjs',
+      };
+
       if (unitId.startsWith('ks2_')) {
         console.log(`\n📘 Auto-compiling KS2 Illustrated Classroom Textbook v4 for [${unitId}]...`);
         execSync(`node scripts/render_ks2_illustrated_textbook.cjs ${unitId}`, {
@@ -815,6 +865,18 @@ async function runSync(preferDataJs = false) {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });
+        if (EXTRA_MASTER_TEXTBOOK_COMPILERS[unitId]) {
+          console.log(`\n📘 Auto-compiling 28p Master Textbook for [${unitId}]...`);
+          execSync(EXTRA_MASTER_TEXTBOOK_COMPILERS[unitId], {
+            stdio: 'inherit',
+            cwd: ROOT_DIR,
+          });
+        }
+      } else if (BESPOKE_TEXTBOOK_COMPILERS[unitId]) {
+        console.log(`\n📘 Auto-compiling Evergreen Pure-Narrative Textbook(s) for [${unitId}]...`);
+        for (const cmd of BESPOKE_TEXTBOOK_COMPILERS[unitId]) {
+          execSync(cmd, { stdio: 'inherit', cwd: ROOT_DIR });
+        }
       }
 
       console.log(`✅ Pupil workbooks and PDFs exported and verified in public/pdfs/.`);

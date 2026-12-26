@@ -194,10 +194,10 @@ function extractTemplateParts() {
     </style>`,
   );
   const tunedScript = scriptMatch[0]
-    .replace('let fs = 6.5;\n      let pad = 3.5;\n      let gap = 4.0;', 'let fs = 7.7;\n      let pad = 2.6;\n      let gap = 3.5;')
+    .replace(/let fs = 6\.5;\r?\n\s*let pad = 3\.5;\r?\n\s*let gap = 4\.0;/, 'let fs = 7.7;\n      let pad = 2.6;\n      let gap = 3.5;')
     .replace('qs.forEach(q => { q.style.fontSize = (f - 0.65).toFixed(2) + \'pt\'; });', 'qs.forEach(q => { q.style.fontSize = Math.max(7.5, f - 0.2).toFixed(2) + \'pt\'; });')
     .replace('&& fs > 5.0)', '&& fs > 7.5)')
-    .replace('let fs = 8.8;\n      while (page.scrollHeight > page.clientHeight && fs > 6.0)', 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)');
+    .replace(/let fs = 8\.8;\r?\n\s*while \(page\.scrollHeight > page\.clientHeight && fs > 6\.0\)/, 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)');
   return { styleBlock: themedStyle, scriptBlock: tunedScript };
 }
 
@@ -237,17 +237,21 @@ function buildAqaGermanyTextbookHtml() {
     const versoPage = num * 2 + 2;
     const rectoPage = versoPage + 1;
     const spStages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+    const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
     const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
     const parsedBlocks = rawBlocks.map((b, bIdx) => {
       const rawTitle = String(b.heading || b.theme_heading || b.title || (spStages[bIdx] && spStages[bIdx].title) || 'Section')
         .replace(/^\d+\.\s*/, '')
         .trim();
       const date = b.period || (spStages[bIdx] && spStages[bIdx].date) || '';
+      const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (spStages[bIdx] && spStages[bIdx].question) || b.question || '';
+      const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
       return {
         stageBadge: `Stage ${bIdx + 1}`,
         date,
         title: rawTitle,
         paras: extractParagraphs(b.text),
+        question,
       };
     });
 
@@ -259,6 +263,7 @@ function buildAqaGermanyTextbookHtml() {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => '<p class="prose-p">' + formatMarkdown(p) + '</p>').join('')}
+        ${b.question ? '<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">' + esc(b.question) + '</span></div>' : ''}
       </section>`;
 
     spreadsHtml += `
@@ -278,7 +283,7 @@ function buildAqaGermanyTextbookHtml() {
           <span class="eq-text">${esc(config.enquiryQuestion)}</span>
         </div>
       </div>
-      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 3).map(renderBlock).join('')}</div></div>
+      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 2).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
         <span>Germany, 1890&ndash;1945 (AQA 8145/1A/B) &bull; Enquiry ${String(num).padStart(2, '0')} Part I</span>
         <span class="page-num">${versoPage}</span>
@@ -300,7 +305,7 @@ function buildAqaGermanyTextbookHtml() {
           <span class="anchor-text">${esc(config.rectoAnchor)}</span>
         </div>
       </div>
-      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(3, 5).map(renderBlock).join('')}</div></div>
+      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(2, 5).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
         <span>Germany, 1890&ndash;1945 (AQA 8145/1A/B) &bull; Enquiry ${String(num).padStart(2, '0')} Part II</span>
         <span class="page-num">${rectoPage}</span>
@@ -656,11 +661,13 @@ async function main() {
     const mb = (fs.statSync(pdfPath).size / (1024 * 1024)).toFixed(2);
     console.log(`✅ Compiled & Verified 28-Page Master Textbook (${parsed.numpages}/28p, ${mb} MB) -> ${pdfPath}`);
 
-    registerKtBookletsInMemory(unitData);
-    for (const ktKey of ['aqa_germany_KT1', 'aqa_germany_KT2', 'aqa_germany_KT3']) {
-      await compileUnit(ktKey, browser);
-      const qaDir = path.join(__dirname, 'qa_screenshots', ktKey);
-      if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+    if (!process.argv.includes('--master-only')) {
+      registerKtBookletsInMemory(unitData);
+      for (const ktKey of ['aqa_germany_KT1', 'aqa_germany_KT2', 'aqa_germany_KT3']) {
+        await compileUnit(ktKey, browser);
+        const qaDir = path.join(__dirname, 'qa_screenshots', ktKey);
+        if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+      }
     }
   } finally {
     await browser.close();

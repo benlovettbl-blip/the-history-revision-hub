@@ -323,8 +323,8 @@ function extractDateFromParen(title) {
               ? `
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; ${cleanBlockTitle(block1.title)}</h3>
-            ${q1 ? `<div class="block-workbook-question"><span class="bwq-text">&ldquo;${q1}&rdquo;</span></div>` : ''}
             ${formatBlockParas(block1, 1)}
+            ${q1 ? `<div class="block-workbook-question"><span class="bwq-kicker">Check</span><span class="bwq-text">${q1}</span></div>` : ''}
           </div>`
               : ''
           }
@@ -334,8 +334,8 @@ function extractDateFromParen(title) {
               ? `
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; ${cleanBlockTitle(block2.title)}</h3>
-            ${q2 ? `<div class="block-workbook-question"><span class="bwq-text">&ldquo;${q2}&rdquo;</span></div>` : ''}
             ${formatBlockParas(block2, 2)}
+            ${q2 ? `<div class="block-workbook-question"><span class="bwq-kicker">Check</span><span class="bwq-text">${q2}</span></div>` : ''}
           </div>`
               : ''
           }
@@ -381,8 +381,8 @@ function extractDateFromParen(title) {
               ? `
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; ${cleanBlockTitle(block3.title)}</h3>
-            ${q3 ? `<div class="block-workbook-question"><span class="bwq-text">&ldquo;${q3}&rdquo;</span></div>` : ''}
             ${formatBlockParas(block3, 3)}
+            ${q3 ? `<div class="block-workbook-question"><span class="bwq-kicker">Check</span><span class="bwq-text">${q3}</span></div>` : ''}
           </div>`
               : ''
           }
@@ -392,8 +392,8 @@ function extractDateFromParen(title) {
               ? `
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; ${cleanBlockTitle(block4.title)}</h3>
-            ${q4 ? `<div class="block-workbook-question"><span class="bwq-text">&ldquo;${q4}&rdquo;</span></div>` : ''}
             ${formatBlockParas(block4, 4)}
+            ${q4 ? `<div class="block-workbook-question"><span class="bwq-kicker">Check</span><span class="bwq-text">${q4}</span></div>` : ''}
           </div>`
               : ''
           }
@@ -403,8 +403,8 @@ function extractDateFromParen(title) {
               ? `
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; ${cleanBlockTitle(block5.title)}</h3>
-            ${q5 ? `<div class="block-workbook-question"><span class="bwq-text">&ldquo;${q5}&rdquo;</span></div>` : ''}
             ${formatBlockParas(block5, 5)}
+            ${q5 ? `<div class="block-workbook-question"><span class="bwq-kicker">Check</span><span class="bwq-text">${q5}</span></div>` : ''}
           </div>`
               : ''
           }
@@ -772,11 +772,23 @@ function extractDateFromParen(title) {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
       font-family: 'Inter', sans-serif;
       font-size: 6.8pt;
       color: #64748b;
       flex-shrink: 0;
       white-space: nowrap;
+    }
+
+    .page-footer .footer-left {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .page-footer .footer-mid,
+    .page-footer .footer-right {
+      flex-shrink: 0;
     }
 
     /* ==========================================================================
@@ -1409,23 +1421,40 @@ function extractDateFromParen(title) {
 
     .block-workbook-question {
       break-inside: avoid;
-      break-after: avoid;
+      break-before: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 3.5px 7px;
-      margin: 2.5px 0 6px 0;
-      border-radius: 0 2px 2px 0;
-      line-height: 1.26;
+      padding: 4px 7.5px;
+      margin: 6px 0 0 0;
+      border-radius: 0 3px 3px 0;
+      line-height: 1.28;
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+
+    .block-workbook-question .bwq-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #1e3a8a;
+      background: #dbeafe;
+      padding: 1px 4.5px;
+      border-radius: 2px;
+      flex-shrink: 0;
     }
 
     .block-workbook-question .bwq-text {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-style: italic;
-      font-weight: 600;
-      font-size: 8.4pt;
+      font-family: 'Inter', sans-serif;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 8.1pt;
       color: #1e3a8a;
-      line-height: 1.26;
+      line-height: 1.28;
       display: block;
+      text-align: left;
     }
 
     .prose-p {
@@ -2060,7 +2089,12 @@ function extractDateFromParen(title) {
           paras.forEach(p => {
             p.style.fontSize = pt.toFixed(2) + 'pt';
             p.style.lineHeight = lh.toFixed(2);
-            p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px';
+            const nextIsQ = p.nextElementSibling && p.nextElementSibling.classList.contains('block-workbook-question');
+            p.style.marginBottom = nextIsQ
+              ? Math.max(4.5, pMb * 0.72).toFixed(1) + 'px'
+              : p.nextElementSibling
+                ? pMb.toFixed(1) + 'px'
+                : '0px';
           });
           blocks.forEach((b, idx) => {
             b.style.marginBottom = idx < blocks.length - 1 ? sMb.toFixed(1) + 'px' : '0px';
@@ -2072,13 +2106,13 @@ function extractDateFromParen(title) {
             qt.style.fontSize = qFs.toFixed(2) + 'pt';
           });
           qBoxes.forEach(q => {
-            q.style.padding = isRecto ? '3px 6.5px' : '3.5px 7px';
-            q.style.margin = isRecto ? '2px 0 5px 0' : '2.5px 0 6px 0';
+            q.style.padding = isRecto ? '3.5px 7px' : '4.5px 8px';
+            q.style.margin = '0';
           });
         };
 
-        const minPt = isRecto ? 10.5 : 11.0;
-        const maxPt = isRecto ? 14.2 : 14.4;
+        const minPt = isRecto ? 10.5 : 11.2;
+        const maxPt = isRecto ? 13.4 : 13.2;
         let best = null;
 
         for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
@@ -2241,7 +2275,12 @@ async function renderEra(eraKey, unitData, browser) {
   if (fs.existsSync(fontsCssPath)) {
     const fontsDirUrl = 'file:///' + path.join(ROOT_DIR, 'public', 'fonts').replace(/\\/g, '/') + '/';
     const localFontsCss = fs.readFileSync(fontsCssPath, 'utf8').replace(/url\(\/fonts\//g, `url(${fontsDirUrl}`);
-    await page.addStyleTag({ content: localFontsCss });
+    await page.evaluate((cssText) => {
+      const st = document.createElement('style');
+      st.id = 'puppeteer-local-fonts-temp';
+      st.textContent = cssText;
+      document.head.appendChild(st);
+    }, localFontsCss);
   }
 
   try {
@@ -2266,6 +2305,28 @@ async function renderEra(eraKey, unitData, browser) {
   printSpaceAuditReport(auditReport);
   if (auditReport.hasErrors) {
     throw new Error(`Page budget audit failed with errors for ${eraKey}`);
+  }
+
+  // Bake Puppeteer-calibrated inline typography directly into the published HTML files
+  // so the Digital Flipbook Reader renders 1:1 with the printed PDF (zero bottom voids)
+  const calibratedHtml = await page.evaluate(() => {
+    const tmp = document.getElementById('puppeteer-local-fonts-temp');
+    const saved = tmp ? tmp.textContent : null;
+    if (tmp) tmp.remove();
+    const out = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    if (saved !== null) {
+      const re = document.createElement('style');
+      re.id = 'puppeteer-local-fonts-temp';
+      re.textContent = saved;
+      document.head.appendChild(re);
+    }
+    return out;
+  });
+  if (!calibratedHtml.includes('file:///')) {
+    fs.writeFileSync(pubHtmlPath, calibratedHtml, 'utf8');
+    fs.writeFileSync(pubAltHtmlPath, calibratedHtml, 'utf8');
+    fs.writeFileSync(rootHtmlPath, calibratedHtml, 'utf8');
+    console.log(`[HTML] Baked calibrated spread typography into 3 HTML targets (0 file:/// leaks).`);
   }
 
   // Compile PDF (Canonical single-PDF standard)

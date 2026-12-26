@@ -184,13 +184,17 @@ function extractTemplateParts() {
     .inside-spec-row { padding: 3px 6px !important; }
     .inside-kt-group { margin-bottom: 4px !important; }
     .isr-blurb { font-size: 7.4pt !important; line-height: 1.24 !important; }
+    .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f8fafc; border-left: 2.5px solid #0f766e; padding: 3px 6.5px; margin: 4px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 5px; line-height: 1.24; }
+    .spread-stage-q .sq-kicker { font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; color: #0f766e; background: #ccfbf1; padding: 1px 4px; border-radius: 2px; flex-shrink: 0; }
+    .spread-stage-q .sq-text { font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 700; color: #0f172a; line-height: 1.24; text-align: left; }
     </style>`,
   );
   const tunedScript = scriptMatch[0]
     .replace('let fs = 6.5;\n      let pad = 3.5;\n      let gap = 4.0;', 'let fs = 7.7;\n      let pad = 2.6;\n      let gap = 3.5;')
     .replace("qs.forEach(q => { q.style.fontSize = (f - 0.65).toFixed(2) + 'pt'; });", "qs.forEach(q => { q.style.fontSize = Math.max(7.5, f - 0.2).toFixed(2) + 'pt'; });")
     .replace('&& fs > 5.0)', '&& fs > 7.5)')
-    .replace('let fs = 8.8;\n      while (page.scrollHeight > page.clientHeight && fs > 6.0)', 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)');
+    .replace('let fs = 8.8;\n      while (page.scrollHeight > page.clientHeight && fs > 6.0)', 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)')
+    .replace("'p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li'", "'p, h2, h3, h4, .block-header, .sec-head, .block-hdr, .spread-stage-q, li'");
   return { styleBlock: themedStyle, scriptBlock: tunedScript };
 }
 
@@ -241,19 +245,27 @@ function buildCie20cCoreTextbookHtml() {
       const versoP = idx * 2 + 4;
       const rectoP = versoP + 1;
       const blocks = l.narrative_blocks;
-      const versoBlocks = blocks.slice(0, 3);
-      const rectoBlocks = blocks.slice(3, 5);
+      const versoBlocks = blocks.slice(0, 2);
+      const rectoBlocks = blocks.slice(2, 5);
       const cleanT = l.title.replace(/^KT\s*\d+\.\d+:\s*/, '');
+      const wbStages = Array.isArray(l.workbook_stages) ? l.workbook_stages : [];
+      const cdStages = Array.isArray(l.causal_domino_spine?.stages) ? l.causal_domino_spine.stages : [];
 
-      const renderBlock = (b) => `
+      const renderBlock = (b, bIdx) => {
+        const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (cdStages[bIdx] && cdStages[bIdx].question) || b.question || '';
+        const q = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
+        const qHtml = q ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(q)}</span></div>` : '';
+        return `
       <section class="narrative-block">
         <div class="block-header">
-          <span class="block-ref">Stage ${b.stage_num}</span>
+          <span class="block-ref">Stage ${b.stage_num || bIdx + 1}</span>
           <span class="block-date">${esc(b.date)}</span>
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${extractParagraphs(b.text).map((p) => `<p class="prose-p">${p}</p>`).join('\n')}
+        ${qHtml}
       </section>`;
+      };
 
       const rectoAnchor = l.narrative_blocks[4]?.desc || l.enquiry;
 
@@ -274,7 +286,7 @@ function buildCie20cCoreTextbookHtml() {
             <span class="eq-text">${esc(l.enquiry)}</span>
           </div>
         </div>
-        <div class="prose-body"><div class="prose-columns">${versoBlocks.map(renderBlock).join('\n')}</div></div>
+        <div class="prose-body"><div class="prose-columns">${versoBlocks.map((b, i) => renderBlock(b, i)).join('\n')}</div></div>
         <footer class="page-running-footer">
           <span>The Twentieth Century Core, 1919&ndash;1989 (CIE 0470/0977) &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part I</span>
           <span class="page-num">${versoP}</span>
@@ -295,7 +307,7 @@ function buildCie20cCoreTextbookHtml() {
             <span class="anchor-text">${esc(rectoAnchor)}</span>
           </div>
         </div>
-        <div class="prose-body"><div class="prose-columns">${rectoBlocks.map(renderBlock).join('\n')}</div></div>
+        <div class="prose-body"><div class="prose-columns">${rectoBlocks.map((b, i) => renderBlock(b, i + 2)).join('\n')}</div></div>
         <footer class="page-running-footer">
           <span>HistoryStep &bull; Independent Publication (Not Endorsed by Cambridge)</span>
           <span class="page-num">${rectoP}</span>
@@ -623,11 +635,13 @@ async function main() {
     const mb = (fs.statSync(pdfPath).size / (1024 * 1024)).toFixed(2);
     console.log(`✅ Compiled & Verified 28-Page Master Textbook (${parsed.numpages}/28p, ${mb} MB) -> ${pdfPath}`);
 
-    registerKtBookletsInMemory(unitData);
-    for (const ktKey of [`${UNIT_ID}_KT1`, `${UNIT_ID}_KT2`, `${UNIT_ID}_KT3`]) {
-      await compileUnit(ktKey, browser);
-      const qaDir = path.join(__dirname, 'qa_screenshots', ktKey);
-      if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+    if (!process.argv.includes('--master-only')) {
+      registerKtBookletsInMemory(unitData);
+      for (const ktKey of [`${UNIT_ID}_KT1`, `${UNIT_ID}_KT2`, `${UNIT_ID}_KT3`]) {
+        await compileUnit(ktKey, browser);
+        const qaDir = path.join(__dirname, 'qa_screenshots', ktKey);
+        if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+      }
     }
   } finally {
     await browser.close();

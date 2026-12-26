@@ -224,9 +224,15 @@ function baseCss() {
     .pill { font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(255,255,255,0.18); color: #fff; padding: 1mm 2.2mm; border-radius: 3px; }
     .eq-box { background: var(--accent-tint); border-left: 3.5px solid var(--accent); padding: 2.2mm 3.5mm; margin-bottom: 3.5mm; font-size: 9pt; line-height: 1.35; }
     .eq-lbl { font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent-dark); display: block; margin-bottom: 0.6mm; }
-    .nar-cols { flex: 1; column-count: 2; column-gap: 7mm; column-rule: 0.6px solid #e2e8f0; min-height: 0; overflow: hidden; }
-    .blk-head { break-after: avoid; font-family: 'Cinzel', Georgia, serif; font-size: 9.8pt; font-weight: 800; color: var(--accent-dark); border-bottom: 1.5px solid var(--accent-soft); padding-bottom: 0.8mm; margin: 2.5mm 0 1.4mm; }
-    .nar-p { font-size: 11.4pt; line-height: 1.56; text-align: left; margin-bottom: 2.4mm; color: #1e293b; }
+    .nar-cols { flex: 1; column-count: 2; column-gap: 7mm; column-rule: 0.6px solid #e2e8f0; column-fill: balance; min-height: 0; overflow: hidden; }
+    .blk-section { break-inside: auto; margin-bottom: 3.5mm; }
+    .blk-section:last-child { margin-bottom: 0; }
+    .blk-head { break-after: avoid; break-inside: avoid; font-family: 'Cinzel', Georgia, serif; font-size: 9.8pt; font-weight: 800; color: var(--accent-dark); border-bottom: 1.5px solid var(--accent-soft); padding-bottom: 0.8mm; margin: 0 0 1.4mm; }
+    .nar-p { font-size: 11.4pt; line-height: 1.56; text-align: left; margin-bottom: 2.2mm; color: #1e293b; }
+    .nar-p:last-child { margin-bottom: 0; }
+    .spread-stage-q { break-inside: avoid; break-before: avoid; background: var(--accent-tint); border-left: 2.5px solid var(--accent-dark); padding: 3.5px 7px; margin: 4.5px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 5px; line-height: 1.26; }
+    .spread-stage-q .sq-kicker { font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-dark); background: #bae6fd; padding: 1px 4.5px; border-radius: 2px; flex-shrink: 0; }
+    .spread-stage-q .sq-text { font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 700; color: var(--accent-dark); line-height: 1.26; text-align: left; }
     .cov-top { background: var(--accent-dark); color: #fff; padding: 4mm 12mm; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; letter-spacing: 0.8px; display: flex; justify-content: space-between; border-bottom: 3px solid var(--gold); }
     .cov-body { flex: 1; padding: 5.5mm 12mm 4.5mm; display: flex; flex-direction: column; min-height: 0; }
     .cov-hero { background: #0f172a; padding: 2.6mm; border-radius: 5px; text-align: center; margin: 3mm 0 1.8mm; }
@@ -300,12 +306,20 @@ function renderSpinePage(ktFilter, pNum, totalPages, bookLabel) {
 function renderSpreadPages(lesson, lessonNum, pLeft, totalPages, bookLabel) {
   const pRight = pLeft + 1;
   const blocks = lesson.narrative_blocks || [];
-  const renderBlock = (b) => {
-    const paras = extractParagraphs(b.text || b.content).map((p) => `<p class="nar-p">${p}</p>`).join('');
-    return `<div class="blk-head">[${lessonNum}.${b.act}] ${esc(b.title)}</div>${paras}`;
+  const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+  const cdStages = Array.isArray(lesson.causal_domino_spine?.stages) ? lesson.causal_domino_spine.stages : [];
+  const getStageQ = (idx, b) => {
+    const raw = (wbStages[idx] && wbStages[idx].question) || (cdStages[idx] && cdStages[idx].question) || b?.question || '';
+    return String(raw).replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
   };
-  const leftHtml = blocks.slice(0, 3).map(renderBlock).join('');
-  const rightHtml = blocks.slice(3).map(renderBlock).join('');
+  const renderBlock = (b, idx) => {
+    const paras = extractParagraphs(b.text || b.content).map((p) => `<p class="nar-p">${p}</p>`).join('');
+    const q = getStageQ(idx, b);
+    const qHtml = q ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(q)}</span></div>` : '';
+    return `<section class="blk-section"><div class="blk-head">[${lessonNum}.${b.act || idx + 1}] ${esc(b.title)}</div>${paras}${qHtml}</section>`;
+  };
+  const leftHtml = blocks.slice(0, 3).map((b, i) => renderBlock(b, i)).join('');
+  const rightHtml = blocks.slice(3).map((b, i) => renderBlock(b, i + 3)).join('');
   return `
   <div class="a4-page" id="page-${pLeft}"><div class="interior-pad verso-pad">
     <div class="run-head"><span>${esc(bookLabel)}</span><span>Enquiry ${lessonNum} • Part I</span></div>
@@ -495,11 +509,45 @@ function autoFitScript() {
         }
       });
       document.querySelectorAll('[data-spread-cols]').forEach(col => {
-        let fs = 11.4, lh = 1.54;
-        const apply = () => col.querySelectorAll('.nar-p').forEach(p => { p.style.fontSize = fs.toFixed(2) + 'pt'; p.style.lineHeight = lh.toFixed(2); });
-        apply();
-        while ((col.scrollHeight > col.clientHeight + 1 || col.scrollWidth > col.clientWidth + 1) && fs > 9.4) {
-          fs -= 0.2; lh = Math.max(1.36, lh - 0.02); apply();
+        const paras = Array.from(col.querySelectorAll('.nar-p'));
+        const secs = Array.from(col.querySelectorAll('.blk-section'));
+        const qTexts = Array.from(col.querySelectorAll('.spread-stage-q .sq-text'));
+        if (!paras.length) return;
+        const apply = (fs, lh, pMb, sMb, qFs) => {
+          paras.forEach(p => {
+            p.style.fontSize = fs.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(2);
+            const nextIsQ = p.nextElementSibling && p.nextElementSibling.classList.contains('spread-stage-q');
+            p.style.marginBottom = nextIsQ ? Math.max(4, pMb * 0.7).toFixed(1) + 'px' : (p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px');
+          });
+          secs.forEach((s, i) => { s.style.marginBottom = i < secs.length - 1 ? sMb.toFixed(1) + 'px' : '0px'; });
+          qTexts.forEach(qt => { qt.style.fontSize = qFs.toFixed(2) + 'pt'; });
+        };
+        const getGap = () => {
+          const limit = col.getBoundingClientRect().bottom;
+          let maxB = 0;
+          col.querySelectorAll('.nar-p, .blk-head, .spread-stage-q').forEach(el => {
+            for (const r of el.getClientRects()) { if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom; }
+          });
+          return limit - maxB;
+        };
+        const fits = () => col.scrollHeight <= col.clientHeight + 1 && col.scrollWidth <= col.clientWidth + 2 && getGap() >= 6;
+        let best = null;
+        for (let fs = 9.4; fs <= 13.0 + 0.001; fs += 0.08) {
+          const t = (fs - 9.4) / 3.6;
+          const p = { fs, lh: 1.40 + t * 0.34, pMb: 4.5 + t * 7.5, sMb: 7.5 + t * 13.0, qFs: 7.5 + t * 1.1 };
+          apply(p.fs, p.lh, p.pMb, p.sMb, p.qFs);
+          if (fits()) best = { ...p, gap: getGap() };
+        }
+        if (best) {
+          let cur = { ...best };
+          for (let step = 0; step < 18 && cur.gap > 22; step++) {
+            const nxt = { ...cur, lh: Math.min(1.88, cur.lh + 0.015), pMb: Math.min(18, cur.pMb + 0.8), sMb: Math.min(30, cur.sMb + 2.0) };
+            apply(nxt.fs, nxt.lh, nxt.pMb, nxt.sMb, nxt.qFs);
+            if (fits()) cur = { ...nxt, gap: getGap() };
+            else break;
+          }
+          apply(cur.fs, cur.lh, cur.pMb, cur.sMb, cur.qFs);
         }
       });
       document.querySelectorAll('[data-autofit-page]').forEach(pad => {
@@ -563,8 +611,20 @@ async function compileBook(browser, { label, html, htmlNames, pdfName, expectedP
     fs.writeFileSync(path.join(ROOT_UNIT_DIR, name), html, 'utf8');
   }
   const page = await browser.newPage();
-  await page.setViewport({ width: 1200, height: 1697, deviceScaleFactor: 2 });
+  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+  await page.emulateMediaType('print');
   await page.goto('file:///' + primaryHtml.replace(/\\/g, '/'), { waitUntil: ['load', 'networkidle0'], timeout: 60000 });
+  const fontsCssPath = path.resolve(__dirname, '..', 'public', 'fonts', 'editorial-fonts.css');
+  if (fs.existsSync(fontsCssPath)) {
+    const fontsDirUrl = 'file:///' + path.resolve(__dirname, '..', 'public', 'fonts').replace(/\\/g, '/') + '/';
+    const localFontsCss = fs.readFileSync(fontsCssPath, 'utf8').replace(/url\(\/fonts\//g, `url(${fontsDirUrl}`);
+    await page.evaluate((cssText) => {
+      const st = document.createElement('style');
+      st.id = 'puppeteer-local-fonts-temp';
+      st.textContent = cssText;
+      document.head.appendChild(st);
+    }, localFontsCss);
+  }
   await page.evaluateHandle('document.fonts.ready');
   await page.evaluate(() => { if (typeof window.runAutoFit === 'function') window.runAutoFit(); });
   await new Promise((r) => setTimeout(r, 350));
@@ -575,16 +635,28 @@ async function compileBook(browser, { label, html, htmlNames, pdfName, expectedP
     });
     return out;
   });
-  const pdfPath = path.join(PDF_DIR, pdfName);
-  await page.pdf({ path: pdfPath, format: 'A4', printBackground: true, preferCSSPageSize: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
-  if (screenshotPages && screenshotPages.length) {
-    const qaDir = 'C:/Users/fives/.gemini/antigravity/brain/0616245d-7a45-4917-82f6-d47f148bff96/scratch/wave3_qa';
-    fs.mkdirSync(qaDir, { recursive: true });
-    for (const pNum of screenshotPages) {
-      const el = await page.$(`#page-${pNum}`);
-      if (el) await el.screenshot({ path: path.join(qaDir, `${label.toLowerCase()}_p${String(pNum).padStart(2, '0')}.png`) });
+  // Bake calibrated inline typography into published HTML targets so Flipbook matches PDF 1:1
+  const calibratedHtml = await page.evaluate(() => {
+    const tmp = document.getElementById('puppeteer-local-fonts-temp');
+    const saved = tmp ? tmp.textContent : null;
+    if (tmp) tmp.remove();
+    const out = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    if (saved !== null) {
+      const re = document.createElement('style');
+      re.id = 'puppeteer-local-fonts-temp';
+      re.textContent = saved;
+      document.head.appendChild(re);
+    }
+    return out;
+  });
+  if (!calibratedHtml.includes('file:///')) {
+    for (const name of htmlNames) {
+      fs.writeFileSync(path.join(PUB_UNIT_DIR, name), calibratedHtml, 'utf8');
+      fs.writeFileSync(path.join(ROOT_UNIT_DIR, name), calibratedHtml, 'utf8');
     }
   }
+  const pdfPath = path.join(PDF_DIR, pdfName);
+  await page.pdf({ path: pdfPath, format: 'A4', printBackground: true, preferCSSPageSize: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
   await page.close();
   const parsed = await pdfParse(fs.readFileSync(pdfPath));
   if (parsed.numpages !== expectedPages) throw new Error(`${label}: expected ${expectedPages}p, got ${parsed.numpages}p`);

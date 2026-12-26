@@ -693,11 +693,19 @@ function buildCmeHtml() {
       // Split paragraphs cleanly without nested <p> tags
       const paras = extractParagraphs(b.text);
 
+      const rawQ =
+        (wbStage && wbStage.question) ||
+        (stage && (stage.question || stage.workbook_question)) ||
+        b.question ||
+        '';
+      const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
+
       return {
         ref,
         date,
         title: rawTitle,
         paras,
+        question,
         rawText: paras.join(' '),
         rawOriginalText: b.text,
       };
@@ -721,6 +729,11 @@ function buildCmeHtml() {
             <h2 class="block-title">${b.title}</h2>
           </div>
           ${b.paras.map((p) => `<p class="prose-p">${formatMarkdown(p)}</p>`).join('')}
+          ${
+            b.question
+              ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(b.question)}</span></div>`
+              : ''
+          }
         </section>
       `;
     }
@@ -1638,6 +1651,40 @@ function buildCmeHtml() {
     .narrative-block {
       break-inside: auto;
       margin-bottom: 3.5mm;
+    }
+
+    .spread-stage-q {
+      break-inside: avoid;
+      break-before: avoid;
+      background: #f8fafc;
+      border-left: 2.5px solid var(--cme-blue-accent);
+      padding: 2.5px 6px;
+      margin: 3.5px 0 0 0;
+      border-radius: 0 3px 3px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 4.5px;
+      line-height: 1.22;
+    }
+    .spread-stage-q .sq-kicker {
+      font-family: var(--font-sans);
+      font-size: 5.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--cme-navy);
+      background: #e2e8f0;
+      padding: 0.8px 3.8px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .spread-stage-q .sq-text {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.22;
+      text-align: left;
     }
 
     .block-header {

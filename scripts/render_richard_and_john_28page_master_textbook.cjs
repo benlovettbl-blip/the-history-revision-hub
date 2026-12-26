@@ -251,17 +251,21 @@ function buildRjTextbookHtml() {
     const versoPage = num * 2 + 2;
     const rectoPage = versoPage + 1;
     const spStages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+    const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
     const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
     const parsedBlocks = rawBlocks.map((b, bIdx) => {
       const rawTitle = String(b.heading || b.theme_heading || b.title || (spStages[bIdx] && spStages[bIdx].title) || 'Section')
         .replace(/^\d+\.\s*/, '')
         .trim();
       const date = b.period || (spStages[bIdx] && spStages[bIdx].date) || '';
+      const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (spStages[bIdx] && spStages[bIdx].question) || b.question || '';
+      const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
       return {
         stageBadge: `Stage ${bIdx + 1}`,
         date,
         title: rawTitle,
         paras: extractParagraphs(b.text),
+        question,
       };
     });
 
@@ -273,6 +277,7 @@ function buildRjTextbookHtml() {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => '<p class="prose-p">' + formatMarkdown(p) + '</p>').join('')}
+        ${b.question ? '<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">' + esc(b.question) + '</span></div>' : ''}
       </section>`;
 
     spreadsHtml += `
@@ -292,7 +297,7 @@ function buildRjTextbookHtml() {
           <span class="eq-text">${esc(config.enquiryQuestion)}</span>
         </div>
       </div>
-      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 3).map(renderBlock).join('')}</div></div>
+      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 2).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
         <span>King Richard I &amp; King John (1189&ndash;1216) &bull; Enquiry ${String(num).padStart(2, '0')} Part I</span>
         <span class="page-num">${versoPage}</span>
@@ -314,7 +319,7 @@ function buildRjTextbookHtml() {
           <span class="anchor-text">${esc(config.rectoAnchor)}</span>
         </div>
       </div>
-      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(3, 5).map(renderBlock).join('')}</div></div>
+      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(2, 5).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
         <span>King Richard I &amp; King John (1189&ndash;1216) &bull; Enquiry ${String(num).padStart(2, '0')} Part II</span>
         <span class="page-num">${rectoPage}</span>
@@ -667,11 +672,13 @@ async function main() {
     }
     console.log(`✅ Compiled & Verified 28-Page Master Textbook (${parsed.numpages}/28p) -> ${pdfPath}`);
 
-    registerKtBookletsInMemory(unitData);
-    for (const ktKey of ['richard_and_john_KT1', 'richard_and_john_KT2', 'richard_and_john_KT3']) {
-      await compileUnit(ktKey, browser);
-      const qaDir = path.join(__dirname, 'qa_screenshots', ktKey);
-      if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+    if (!process.argv.includes('--master-only')) {
+      registerKtBookletsInMemory(unitData);
+      for (const ktKey of ['richard_and_john_KT1', 'richard_and_john_KT2', 'richard_and_john_KT3']) {
+        await compileUnit(ktKey, browser);
+        const qaDir = path.join(__dirname, 'qa_screenshots', ktKey);
+        if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+      }
     }
   } finally {
     await browser.close();

@@ -787,7 +787,12 @@ function buildTextbookHtml(unitData) {
       // Split paragraphs cleanly without nested <p> tags
       const paras = extractParagraphs(b.text);
 
-      const question = stage ? stage.question || stage.workbook_question : '';
+      const rawQuestion =
+        (wbStage && wbStage.question) ||
+        (stage && (stage.question || stage.workbook_question)) ||
+        b.question ||
+        '';
+      const question = String(rawQuestion).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
 
       return {
         ref: `${num}.${bIdx + 1}`,
@@ -812,17 +817,18 @@ function buildTextbookHtml(unitData) {
             ${b.date ? `<span class="block-date">${esc(b.date)}</span>` : ''}
             <h3 class="block-title">${b.title}</h3>
           </div>
-          ${
-            b.question
-              ? `
-          <div class="block-workbook-question">
-            <span class="bwq-text">&ldquo;${b.question}&rdquo;</span>
-          </div>`
-              : ''
-          }
           <div class="block-body">
             ${parasHtml}
           </div>
+          ${
+            b.question
+              ? `
+          <div class="block-workbook-question spread-stage-q spread-stage-q-bottom">
+            <span class="sq-kicker">Check</span>
+            <span class="bwq-text sq-text">${esc(b.question)}</span>
+          </div>`
+              : ''
+          }
         </section>
       `;
     }
@@ -1709,22 +1715,39 @@ function buildTextbookHtml(unitData) {
 
     .block-workbook-question {
       break-inside: avoid;
-      break-after: avoid;
+      break-before: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 1.5px 6px;
-      margin: 1.5px 0 2.5px 0;
-      border-radius: 0 2px 2px 0;
+      padding: 2.5px 6px;
+      margin: 4px 0 0 0;
+      border-radius: 0 3px 3px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
       line-height: 1.22;
     }
 
-    .block-workbook-question .bwq-text {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-style: italic;
-      font-weight: 600;
-      font-size: 7.2pt;
+    .block-workbook-question .sq-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 5.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
       color: #1e3a8a;
-      line-height: 1.2;
+      background: #dbeafe;
+      padding: 1px 4px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .block-workbook-question .bwq-text {
+      font-family: 'Inter', sans-serif;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 7.4pt;
+      color: #0f172a;
+      line-height: 1.22;
+      text-align: left;
       display: block;
     }
 

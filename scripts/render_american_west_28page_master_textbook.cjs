@@ -201,17 +201,21 @@ function buildAwTextbookHtml() {
     const versoPage = num * 2 + 2;
     const rectoPage = versoPage + 1;
     const spStages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
+    const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
     const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
     const parsedBlocks = rawBlocks.map((b, bIdx) => {
       const rawTitle = String(b.heading || b.theme_heading || b.title || (spStages[bIdx] && spStages[bIdx].title) || 'Section')
         .replace(/^\d+\.\s*/, '')
         .trim();
       const date = b.period || (spStages[bIdx] && spStages[bIdx].date) || '';
+      const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (spStages[bIdx] && spStages[bIdx].question) || b.question || '';
+      const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
       return {
         ref: num + '.' + (bIdx + 1),
         date,
         title: rawTitle,
         paras: extractParagraphs(b.text),
+        question,
       };
     });
 
@@ -223,6 +227,7 @@ function buildAwTextbookHtml() {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => '<p class="prose-p">' + formatMarkdown(p) + '</p>').join('')}
+        ${b.question ? '<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">' + esc(b.question) + '</span></div>' : ''}
       </section>`;
 
     spreadsHtml += `
@@ -242,7 +247,7 @@ function buildAwTextbookHtml() {
           <span class="eq-text">${esc(config.enquiryQuestion)}</span>
         </div>
       </div>
-      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 3).map(renderBlock).join('')}</div></div>
+      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(0, 2).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
         <span>The American West (c1835&ndash;c1895) &bull; Enquiry ${String(num).padStart(2, '0')} Part I</span>
         <span class="page-num">${versoPage}</span>
@@ -264,7 +269,7 @@ function buildAwTextbookHtml() {
           <span class="anchor-text">${esc(config.rectoAnchor)}</span>
         </div>
       </div>
-      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(3, 5).map(renderBlock).join('')}</div></div>
+      <div class="prose-body"><div class="prose-columns">${parsedBlocks.slice(2, 5).map(renderBlock).join('')}</div></div>
       <footer class="page-running-footer">
         <span>The American West (c1835&ndash;c1895) &bull; Enquiry ${String(num).padStart(2, '0')} Part II</span>
         <span class="page-num">${rectoPage}</span>
@@ -1312,6 +1317,42 @@ function buildAwTextbookHtml() {
     .q-text {
       flex: 1;
     }
+
+    .spread-stage-q {
+      break-inside: avoid;
+      break-before: avoid;
+      background: #f8fafc;
+      border-left: 2.5px solid var(--accent-primary, #1e3a5f);
+      padding: 2.5px 6px;
+      margin: 3.5px 0 0 0;
+      border-radius: 0 3px 3px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 4.5px;
+      line-height: 1.22;
+    }
+
+    .spread-stage-q .sq-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 5.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent-primary, #1e3a5f);
+      background: #e2e8f0;
+      padding: 0.8px 3.8px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .spread-stage-q .sq-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.22;
+      text-align: left;
+    }
   </style>
 </head>
 <body>
@@ -1619,7 +1660,7 @@ function buildAwTextbookHtml() {
     function autoFitSpreadTypography() {
       const measureLeafBottom = (root) => {
         let maxB = 0;
-        const leaves = root.querySelectorAll('p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li');
+        const leaves = root.querySelectorAll('p, h2, h3, h4, .block-header, .sec-head, .block-hdr, .spread-stage-q, li');
         for (const el of leaves) {
           for (const r of el.getClientRects()) {
             if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;
@@ -1747,17 +1788,17 @@ function buildAwTextbookHtml() {
 
             // 4. Micro-tuner Stage 2: Sparse-Page Editorial Measure (ONLY if clearance > 48px)
             step = 0;
-            while (step < 26) {
+            while (step < 36) {
               const curGap = footerTop - measureLeafBottom(prose);
-              if (curGap <= 48) break;
+              if (curGap <= 42) break;
               const nextState = {
                 ...bestState,
-                padX: Math.min(11.0, bestState.padX + 0.45),
-                colGap: Math.min(14.5, bestState.colGap + 0.25),
-                padTop: Math.min(12.0, bestState.padTop + 0.5),
-                lh: Math.min(1.94, bestState.lh + 0.01),
-                mb: Math.min(22.0, bestState.mb + 0.3),
-                blockMb: Math.min(32.0, bestState.blockMb + 0.4),
+                padX: Math.min(15.5, bestState.padX + 0.45),
+                colGap: Math.min(15.5, bestState.colGap + 0.25),
+                padTop: Math.min(28.0, bestState.padTop + 0.8),
+                lh: Math.min(2.04, bestState.lh + 0.015),
+                mb: Math.min(26.0, bestState.mb + 0.45),
+                blockMb: Math.min(38.0, bestState.blockMb + 0.6),
               };
               if (
                 nextState.padX === bestState.padX &&
@@ -1771,8 +1812,19 @@ function buildAwTextbookHtml() {
               if (fitsClean()) {
                 bestState = nextState;
               } else {
-                applySpread(bestState);
-                break;
+                // Try single-axis vertical settle if horizontal wrap caused column jump
+                const vState = { ...bestState, padTop: Math.min(36.0, bestState.padTop + 1.5), blockMb: Math.min(44.0, bestState.blockMb + 1.5) };
+                if (vState.padTop === bestState.padTop && vState.blockMb === bestState.blockMb) {
+                  applySpread(bestState);
+                  break;
+                }
+                applySpread(vState);
+                if (fitsClean()) {
+                  bestState = vState;
+                } else {
+                  applySpread(bestState);
+                  break;
+                }
               }
               step++;
             }
@@ -1878,6 +1930,8 @@ async function main() {
     const calibratedHtml = await page.content();
     fs.writeFileSync(htmlPath, calibratedHtml, 'utf8');
     fs.writeFileSync(rootHtmlPath, calibratedHtml, 'utf8');
+    fs.writeFileSync(path.join(htmlOutputDir, 'textbook.html'), calibratedHtml, 'utf8');
+    fs.writeFileSync(path.join(rootHtmlOutputDir, 'textbook.html'), calibratedHtml, 'utf8');
 
     const auditResults = await auditPageBudget(page, {
       maxPages: 28,

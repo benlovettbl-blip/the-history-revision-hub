@@ -622,11 +622,14 @@ function buildMaster28PageHtml(unitData) {
           const st = wbStages[bIdx] || cdsStages[bIdx] || {};
           const dateStr = String(blk.period || blk.dates || blk.date || st.date || st.dates || '').trim();
           const bTitle = cleanBlockTitle(blk.title || blk.heading || st.title || `Section ${secCounter}`);
+          const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (cdsStages[bIdx] && cdsStages[bIdx].question) || blk.question || '';
+          const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
           out.push({
             ref: `${sp.num}.${secCounter}`,
             date: dateStr,
             title: bTitle,
             paras: extractParagraphs(blk),
+            question,
           });
           secCounter++;
         });
@@ -645,6 +648,7 @@ function buildMaster28PageHtml(unitData) {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => `<p class="prose-p">${p}</p>`).join('\n')}
+        ${b.question ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(b.question)}</span></div>` : ''}
       </section>`;
 
     spreadsHtml += `
@@ -1449,6 +1453,40 @@ function buildMaster28PageHtml(unitData) {
       hyphens: auto;
     }
 
+    .spread-stage-q {
+      break-inside: avoid;
+      break-before: avoid;
+      background: #f8fafc;
+      border-left: 2.5px solid #1e3a8a;
+      padding: 2.5px 6px;
+      margin: 3.5px 0 0 0;
+      border-radius: 0 3px 3px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 4.5px;
+      line-height: 1.22;
+    }
+    .spread-stage-q .sq-kicker {
+      font-family: var(--font-sans);
+      font-size: 5.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #1e3a8a;
+      background: #dbeafe;
+      padding: 0.8px 3.8px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .spread-stage-q .sq-text {
+      font-family: var(--font-sans);
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      line-height: 1.22;
+      text-align: left;
+    }
+
     .narrative-block {
       break-inside: auto;
       margin-bottom: 3mm;
@@ -1940,9 +1978,12 @@ function buildMaster28PageHtml(unitData) {
         if (!prose || !footer || !paragraphs.length) return;
 
         const footerTop = footer.getBoundingClientRect().top;
+        const qBoxes = Array.from(page.querySelectorAll('.spread-stage-q'));
+        const qTexts = Array.from(page.querySelectorAll('.spread-stage-q .sq-text'));
         const getLowest = () => {
           let low = prose.getBoundingClientRect().bottom;
           paragraphs.forEach(p => { low = Math.max(low, p.getBoundingClientRect().bottom); });
+          qBoxes.forEach(q => { low = Math.max(low, q.getBoundingClientRect().bottom); });
           return low;
         };
 
@@ -1950,7 +1991,8 @@ function buildMaster28PageHtml(unitData) {
           paragraphs.forEach(p => {
             p.style.fontSize = fs.toFixed(2) + 'pt';
             p.style.lineHeight = lh.toFixed(2);
-            p.style.marginBottom = p.nextElementSibling ? mb.toFixed(1) + 'px' : '0px';
+            const nextIsQ = p.nextElementSibling && p.nextElementSibling.classList.contains('spread-stage-q');
+            p.style.marginBottom = nextIsQ ? Math.max(2.5, mb * 0.6).toFixed(1) + 'px' : (p.nextElementSibling ? mb.toFixed(1) + 'px' : '0px');
           });
           blocks.forEach((b, idx) => {
             b.style.marginBottom = idx === blocks.length - 1 ? '0px' : bmb.toFixed(1) + 'px';
@@ -1958,9 +2000,11 @@ function buildMaster28PageHtml(unitData) {
           blockHeaders.forEach(bh => {
             bh.style.marginBottom = hmb.toFixed(1) + 'px';
           });
+          const qFs = Math.max(6.8, Math.min(8.0, 7.2 + (fs - 10.5) * 0.3));
+          qTexts.forEach(qt => { qt.style.fontSize = qFs.toFixed(2) + 'pt'; });
         };
 
-        // Strict >= 11.5pt Lora & >= 1.58 line-height floor
+        // Strict >= 11.5pt Lora floor: tighten margins & line-height first so dense 3-block spreads keep >= 11.5pt Lora with bottom Check bars
         let fs = 11.5, lh = 1.58, mb = 7.0, bmb = 10.0, hmb = 5.0;
         apply(fs, lh, mb, bmb, hmb);
 
@@ -1968,6 +2012,25 @@ function buildMaster28PageHtml(unitData) {
           mb = Math.max(1.5, mb - 0.5);
           bmb = Math.max(3.0, bmb - 0.8);
           hmb = Math.max(2.0, hmb - 0.4);
+          apply(fs, lh, mb, bmb, hmb);
+        }
+        // Step 2: tighten Check bar & banner margins slightly while holding 11.5pt Lora
+        if (getLowest() > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) {
+          qBoxes.forEach(qb => { qb.style.padding = '1.8px 5px'; qb.style.marginTop = '2px'; });
+          qTexts.forEach(qt => { qt.style.fontSize = '6.9pt'; qt.style.lineHeight = '1.16'; });
+          const banner = page.querySelector('.enquiry-title-banner, .recto-header-banner');
+          if (banner) banner.style.marginBottom = '1.5mm';
+          apply(fs, lh, mb, bmb, hmb);
+        }
+        // Step 3: tighten line-height down to 1.40 while keeping Lora >= 11.5pt
+        while ((getLowest() > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && lh > 1.40) {
+          lh = Math.max(1.40, lh - 0.02);
+          apply(fs, lh, mb, bmb, hmb);
+        }
+        // Step 4: last-resort gentle font step only if still overflowing
+        while ((getLowest() > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && fs > 9.4) {
+          fs -= 0.1;
+          lh = Math.max(1.36, lh - 0.015);
           apply(fs, lh, mb, bmb, hmb);
         }
 

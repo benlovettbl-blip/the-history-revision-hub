@@ -228,7 +228,22 @@ const CSS = `
       font-family: 'Lora', Georgia, serif; font-size: 11.4pt; line-height: 1.50; color: #0f172a;
     }
     .prose-col p { margin: 0 0 6px 0; text-align: justify; hyphens: none; }
+    .prose-col p:last-child { margin-bottom: 0; }
     .prose-col strong { color: #0f284e; font-weight: 700; }
+    .spread-stage-q {
+      background: #f8fafc; border-left: 2.8px solid #0f284e; padding: 3.5px 8px;
+      margin: 4px 0 2px 0; border-radius: 0 3px 3px 0;
+      display: flex; align-items: baseline; gap: 6px; line-height: 1.26; flex-shrink: 0;
+    }
+    .spread-stage-q .sq-kicker {
+      font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      color: #0f284e; background: #dbeafe; padding: 1px 5px; border-radius: 2px; flex-shrink: 0;
+    }
+    .spread-stage-q .sq-text {
+      font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 700;
+      color: #0f284e; line-height: 1.26; text-align: left;
+    }
     .sec-hdr {
       font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900;
       color: #0f284e; text-transform: uppercase; letter-spacing: 0.35px;
@@ -389,12 +404,24 @@ function renderLessonSpread(kt, lessonIdx, spreadIdx) {
   const vImg = imgBlocks[0] ? { img: getBase64Image(imgBlocks[0].image), cap: imgBlocks[0].caption || lesson.banner?.caption } : (lesson.banner?.image ? { img: getBase64Image(lesson.banner.image), cap: lesson.banner.caption || cleanTitle } : null);
   const rImg = imgBlocks[1] ? { img: getBase64Image(imgBlocks[1].image), cap: imgBlocks[1].caption || '' } : vImg;
 
-  const renderSection = (b, bIdx) => `
+  const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+  const cdStages = Array.isArray(lesson.causal_domino_spine?.stages) ? lesson.causal_domino_spine.stages : [];
+  const getStageQ = (idx, b) => {
+    const raw = (wbStages[idx] && wbStages[idx].question) || (cdStages[idx] && cdStages[idx].question) || b?.question || '';
+    return String(raw).replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
+  };
+
+  const renderSection = (b, bIdx) => {
+    const q = getStageQ(bIdx, b);
+    const qHtml = q ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(q)}</span></div>` : '';
+    return `
     <div class="sec-hdr">[${kt.ktNum}.${bIdx + 1}] ${esc(b.date)} &mdash; ${esc(b.title)}</div>
-    <div class="prose-col">${cleanPureProse(b.text)}</div>`;
+    <div class="prose-col">${cleanPureProse(b.text)}</div>
+    ${qHtml}`;
+  };
 
   const versoHtml = `
-  <div class="page recto" id="page-${versoPage}">
+  <div class="page recto spread-lesson-page" id="page-${versoPage}">
     <div class="page-body" style="justify-content:flex-start;gap:5px;">
       <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;">
@@ -407,13 +434,12 @@ function renderLessonSpread(kt, lessonIdx, spreadIdx) {
       ${vImg ? `<div class="plate-card"><img src="${vImg.img}" class="plate-img" alt="Archival Plate"><div class="plate-cap">${esc(vImg.cap)}</div></div>` : ''}
       ${renderSection(blocks[0], 0)}
       ${renderSection(blocks[1], 1)}
-      <div style="margin-top:auto;"></div>
     </div>
     ${footer(versoPage, kt, `${ktCode} Pure Narrative • Read carefully alongside your Workbook`)}
   </div>`;
 
   const rectoHtml = `
-  <div class="page verso" id="page-${rectoPage}">
+  <div class="page verso spread-lesson-page" id="page-${rectoPage}">
     <div class="page-body" style="justify-content:flex-start;gap:5px;">
       <div style="border-bottom:2px solid #991b1b;padding-bottom:3px;display:flex;justify-content:space-between;align-items:baseline;">
         <span style="background:#991b1b;color:#fff;font-family:'Inter',sans-serif;font-size:6.9pt;font-weight:900;padding:1.5px 6px;border-radius:2px;">DECISIVE HISTORICAL MECHANISM &bull; ${esc(ktCode)}</span>
@@ -424,7 +450,6 @@ function renderLessonSpread(kt, lessonIdx, spreadIdx) {
       ${rImg ? `<div class="plate-card"><img src="${rImg.img}" class="plate-img" alt="Archival Plate"><div class="plate-cap">${esc(rImg.cap)}</div></div>` : ''}
       ${renderSection(blocks[3], 3)}
       ${renderSection(blocks[4], 4)}
-      <div style="margin-top:auto;"></div>
     </div>
     ${footer(rectoPage, kt, `${ktCode} Pure Narrative Complete`)}
   </div>`;
@@ -563,9 +588,55 @@ async function main() {
       fs.writeFileSync(srcHtml, html, 'utf8');
 
       const page = await browser.newPage();
-      await page.setViewport({ width: 1200, height: 1697, deviceScaleFactor: 2 });
+      await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+      await page.emulateMediaType('print');
       await page.goto(pathToFileURL(pubHtml).href, { waitUntil: 'networkidle0' });
       await page.evaluateHandle('document.fonts.ready');
+
+      await page.evaluate(() => {
+        document.querySelectorAll('.spread-lesson-page').forEach((pg) => {
+          const body = pg.querySelector('.page-body');
+          const footerEl = pg.querySelector('.footer');
+          const cols = Array.from(pg.querySelectorAll('.prose-col'));
+          const paras = Array.from(pg.querySelectorAll('.prose-col p'));
+          const qTexts = Array.from(pg.querySelectorAll('.spread-stage-q .sq-text'));
+          const qBoxes = Array.from(pg.querySelectorAll('.spread-stage-q'));
+          const plateImg = pg.querySelector('.plate-img');
+          if (!body || !footerEl || !cols.length) return;
+
+          const apply = (fs, lh, gapPx, pMb, imgMm, qFs) => {
+            cols.forEach((c) => { c.style.fontSize = fs.toFixed(2) + 'pt'; c.style.lineHeight = lh.toFixed(2); });
+            paras.forEach((p) => { p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px'; });
+            body.style.gap = gapPx.toFixed(1) + 'px';
+            qTexts.forEach((qt) => { qt.style.fontSize = qFs.toFixed(2) + 'pt'; });
+            qBoxes.forEach((qb) => { qb.style.padding = fs < 10.6 ? '2.5px 7px' : '3.5px 8px'; });
+            if (plateImg) plateImg.style.height = imgMm.toFixed(1) + 'mm';
+          };
+          const getGap = () => {
+            const kids = Array.from(body.children);
+            const last = kids[kids.length - 1];
+            return last ? footerEl.getBoundingClientRect().top - last.getBoundingClientRect().bottom : 0;
+          };
+          const fits = () => pg.scrollHeight <= pg.clientHeight + 1 && body.scrollHeight <= body.clientHeight + 1 && getGap() >= 6;
+          let best = null;
+          for (let fs = 9.4; fs <= 12.6 + 0.001; fs += 0.1) {
+            const t = (fs - 9.4) / 3.2;
+            const p = { fs, lh: 1.34 + t * 0.34, gapPx: 3.0 + t * 6.5, pMb: 3.5 + t * 5.5, imgMm: 29 + t * 19, qFs: 7.4 + t * 1.1 };
+            apply(p.fs, p.lh, p.gapPx, p.pMb, p.imgMm, p.qFs);
+            if (fits()) best = { ...p, gap: getGap() };
+          }
+          if (best) {
+            let cur = { ...best };
+            for (let s = 0; s < 16 && cur.gap > 24; s++) {
+              const nxt = { ...cur, lh: Math.min(1.86, cur.lh + 0.02), gapPx: Math.min(18, cur.gapPx + 1.4), imgMm: Math.min(62, cur.imgMm + 3.0) };
+              apply(nxt.fs, nxt.lh, nxt.gapPx, nxt.pMb, nxt.imgMm, nxt.qFs);
+              if (fits()) cur = { ...nxt, gap: getGap() };
+              else break;
+            }
+            apply(cur.fs, cur.lh, cur.gapPx, cur.pMb, cur.imgMm, cur.qFs);
+          }
+        });
+      });
 
       const over = await page.evaluate(() =>
         Array.from(document.querySelectorAll('.page')).map((p, i) => ({
@@ -576,6 +647,12 @@ async function main() {
       const bad = over.filter((x) => x.vOver > 0);
       if (bad.length > 0) {
         throw new Error(`Overflow in textbook_${kt.slug}: ${JSON.stringify(bad)}`);
+      }
+
+      const bakedHtml = await page.evaluate(() => '<!DOCTYPE html>\n' + document.documentElement.outerHTML);
+      if (!bakedHtml.includes('file:///')) {
+        fs.writeFileSync(pubHtml, bakedHtml, 'utf8');
+        fs.writeFileSync(srcHtml, bakedHtml, 'utf8');
       }
 
       const pdfPath = path.join(pdfDir, `${UNIT_ID}_textbook_${kt.slug}.pdf`);

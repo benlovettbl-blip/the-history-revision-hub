@@ -258,7 +258,7 @@ function buildSpecLessonBlurbs(specJson, unitLessons) {
         const joined = sub.points.join(' • ');
         blurbs[lIdx] = `<strong>Specification Focus (${esc(cleanSubT)}):</strong> ${esc(joined)}.`;
       } else if (unitLessons[lIdx]) {
-        blurbs[lIdx] = esc(stripTags(unitLessons[lIdx].subtitle || unitLessons[lIdx].enquiry_question || ''));
+        blurbs[lIdx] = esc(stripTags(unitLessons[lIdx].subtitle || unitLessons[lIdx].enquiry || unitLessons[lIdx].enquiryQuestion || unitLessons[lIdx].enquiry_question || ''));
       }
     }
   });
@@ -381,7 +381,7 @@ function buildTextbookHtml(cfg) {
       const startP = enqNum * 2 + 2;
       const endP = startP + 1;
       const cleanT = cleanLessonTitle(l.title);
-      const eq = stripTags(l.enquiry_question || l.inquiry_question || l.subtitle || '');
+      const eq = stripTags(l.enquiry || l.enquiryQuestion || l.enquiry_question || l.inquiry_question || l.subtitle || '');
       return `
         <div class="cover-enq-card">
           <div class="cec-top">
@@ -458,7 +458,7 @@ function buildTextbookHtml(cfg) {
     const versoPage = enqNum * 2 + 2;
     const rectoPage = versoPage + 1;
     const cleanT = cleanLessonTitle(lesson.title);
-    const eq = stripTags(lesson.enquiry_question || lesson.inquiry_question || lesson.subtitle || '');
+    const eq = stripTags(lesson.enquiry || lesson.enquiryQuestion || lesson.enquiry_question || lesson.inquiry_question || lesson.subtitle || '');
     const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
     const stages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
 
@@ -481,11 +481,17 @@ function buildTextbookHtml(cfg) {
     const versoBlocks = blocks.slice(0, splitAfter);
     const rectoBlocks = blocks.slice(splitAfter);
 
+    const cdStages = Array.isArray(lesson.causal_domino_spine?.stages) ? lesson.causal_domino_spine.stages : [];
     const renderBlock = (blk, bIdx) => {
       const st = stages[bIdx] || {};
       const dateStr = String(blk.dates || blk.date || st.date || st.dates || '').trim();
       const bTitle = cleanBlockTitle(blk.title || st.title || `Section ${bIdx + 1}`);
       const paras = extractParagraphs(blk);
+      const rawQ = st.question || (cdStages[bIdx] && cdStages[bIdx].question) || blk.question || '';
+      const cleanQ = stripTags(rawQ).replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
+      const qHtml = cleanQ
+        ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(cleanQ)}</span></div>`
+        : '';
       return `
         <section class="narrative-block">
           <div class="block-header">
@@ -494,6 +500,7 @@ function buildTextbookHtml(cfg) {
             <h2 class="block-title">${esc(bTitle)}</h2>
           </div>
           ${paras.map((p) => `<p class="prose-p">${p}</p>`).join('\n')}
+          ${qHtml}
         </section>`;
     };
 
@@ -1312,6 +1319,40 @@ function buildTextbookHtml(cfg) {
       hyphens: auto;
     }
 
+    .spread-stage-q {
+      break-inside: avoid;
+      break-before: avoid;
+      background: #f8fafc;
+      border-left: 2.5px solid var(--tb-accent);
+      padding: 3px 6.5px;
+      margin: 4px 0 0 0;
+      border-radius: 0 3px 3px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+      line-height: 1.24;
+    }
+    .spread-stage-q .sq-kicker {
+      font-family: var(--font-sans);
+      font-size: 6.0pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--tb-navy);
+      background: #e0f2fe;
+      padding: 1px 4px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .spread-stage-q .sq-text {
+      font-family: var(--font-sans);
+      font-size: 7.7pt;
+      font-weight: 700;
+      color: var(--tb-navy);
+      line-height: 1.24;
+      text-align: left;
+    }
+
     .narrative-block {
       break-inside: auto;
       margin-bottom: 3.5mm;
@@ -1773,9 +1814,12 @@ function buildTextbookHtml(cfg) {
         if (!prose || !footer || !paragraphs.length) return;
 
         const footerTop = footer.getBoundingClientRect().top;
+        const qBoxes = Array.from(page.querySelectorAll('.spread-stage-q'));
+        const qTexts = Array.from(page.querySelectorAll('.spread-stage-q .sq-text'));
         const getLowest = () => {
           let low = 0;
           paragraphs.forEach(p => { low = Math.max(low, p.getBoundingClientRect().bottom); });
+          qBoxes.forEach(q => { low = Math.max(low, q.getBoundingClientRect().bottom); });
           return low;
         };
 
@@ -1783,21 +1827,29 @@ function buildTextbookHtml(cfg) {
           paragraphs.forEach(p => {
             p.style.fontSize = fs.toFixed(2) + 'pt';
             p.style.lineHeight = lh.toFixed(2);
-            p.style.marginBottom = mb.toFixed(1) + 'px';
+            const nextIsQ = p.nextElementSibling && p.nextElementSibling.classList.contains('spread-stage-q');
+            p.style.marginBottom = nextIsQ ? Math.max(3.5, mb * 0.65).toFixed(1) + 'px' : mb.toFixed(1) + 'px';
           });
           blocks.forEach((b, idx) => {
             b.style.marginBottom = idx === blocks.length - 1 ? '0px' : bmb.toFixed(1) + 'px';
           });
+          const qFs = Math.max(7.2, Math.min(8.4, 7.5 + (fs - 11.0) * 0.35));
+          qTexts.forEach(qt => { qt.style.fontSize = qFs.toFixed(2) + 'pt'; });
         };
 
         // Start at mandated 11.5pt floor and scale UP to fill >=95% of page budget cleanly
         let fs = 11.5, lh = 1.58, mb = 8.0, bmb = 12.0;
         apply(fs, lh, mb, bmb);
 
-        // If 3 dense blocks exceed budget at 11.5pt/8px, tighten paragraph/block margins first while preserving >=11.5pt!
-        while ((getLowest() > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && mb > 3.0) {
+        // If 3 dense blocks exceed budget at 11.5pt/8px, tighten paragraph/block margins first, then gentle step down if needed
+        while ((getLowest() > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && mb > 2.5) {
           mb -= 0.5;
-          bmb = Math.max(5.0, bmb - 0.8);
+          bmb = Math.max(4.5, bmb - 0.8);
+          apply(fs, lh, mb, bmb);
+        }
+        while ((getLowest() > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && fs > 10.2) {
+          fs -= 0.1;
+          lh = Math.max(1.42, lh - 0.015);
           apply(fs, lh, mb, bmb);
         }
 

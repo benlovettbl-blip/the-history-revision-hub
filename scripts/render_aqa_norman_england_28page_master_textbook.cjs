@@ -286,6 +286,9 @@ function extractTemplateParts() {
     .spine-dot { border-color: #1b365d !important; }
     .quiz-card-head { border-bottom-color: #1b365d !important; }
     .quiz-card-title, .q-num { color: #1b365d !important; }
+    .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f0f9ff; border-left: 2.5px solid #1b365d; padding: 3px 6.5px; margin: 4px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 5px; line-height: 1.24; }
+    .spread-stage-q .sq-kicker { font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; color: #1b365d; background: #dbeafe; padding: 1px 4px; border-radius: 2px; flex-shrink: 0; }
+    .spread-stage-q .sq-text { font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 700; color: #1b365d; line-height: 1.24; text-align: left; }
     </style>`,
   );
   const patchedScript = scriptMatch[0]
@@ -293,7 +296,8 @@ function extractTemplateParts() {
     .replace('(f - 0.65).toFixed(2)', 'Math.max(7.55, f - 0.5).toFixed(2)')
     .replace('fs > 5.0', 'fs > 7.8')
     .replace('let fs = 8.8;', 'let fs = 9.2;')
-    .replace('fs > 6.0', 'fs > 9.0');
+    .replace('fs > 6.0', 'fs > 9.0')
+    .replace("'p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li'", "'p, h2, h3, h4, .block-header, .sec-head, .block-hdr, .spread-stage-q, li'");
   return { styleBlock: themedStyle, scriptBlock: patchedScript };
 }
 
@@ -335,6 +339,7 @@ function buildAqaNormanTextbookHtml() {
     const spStages = (lesson.causal_domino_spine && lesson.causal_domino_spine.stages) || [];
     const rawBlocks = (lesson.narrative_blocks || []).filter((b) => b.text && b.text.trim());
 
+    const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
     const parsedBlocks = rawBlocks.map((b, bIdx) => {
       const date = b.period || (spStages[bIdx] && spStages[bIdx].date) || '';
       let rawTitle = String((spStages[bIdx] && spStages[bIdx].title) || b.heading || b.theme_heading || b.title || 'Section')
@@ -343,11 +348,14 @@ function buildAqaNormanTextbookHtml() {
       if (date && rawTitle.toLowerCase().startsWith(date.toLowerCase() + ':')) {
         rawTitle = rawTitle.slice(date.length + 1).trim();
       }
+      const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (spStages[bIdx] && spStages[bIdx].question) || b.question || '';
+      const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
       return {
         stageBadge: `Stage ${bIdx + 1}`,
         date,
         title: rawTitle,
         paras: extractParagraphs(b.text),
+        question,
       };
     });
 
@@ -359,6 +367,7 @@ function buildAqaNormanTextbookHtml() {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => '<p class="prose-p">' + formatMarkdown(p) + '</p>').join('')}
+        ${b.question ? '<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">' + esc(b.question) + '</span></div>' : ''}
       </section>`;
 
     spreadsHtml += `

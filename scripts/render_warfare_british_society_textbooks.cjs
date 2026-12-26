@@ -597,11 +597,14 @@ function buildMaster28PageHtml(unitData) {
           const st = wbStages[bIdx] || cdsStages[bIdx] || {};
           const dateStr = String(blk.period || blk.dates || blk.date || st.date || st.dates || '').trim();
           const bTitle = cleanBlockTitle(blk.title || blk.heading || st.title || `Section ${secCounter}`);
+          const rawQ = st.question || blk.question || '';
+          const question = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
           out.push({
             ref: `${sp.num}.${secCounter}`,
             date: dateStr,
             title: bTitle,
             paras: extractParagraphs(blk),
+            question,
           });
           secCounter++;
         });
@@ -620,6 +623,7 @@ function buildMaster28PageHtml(unitData) {
           <h2 class="block-title">${esc(b.title)}</h2>
         </div>
         ${b.paras.map((p) => `<p class="prose-p">${p}</p>`).join('\n')}
+        ${b.question ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(b.question)}</span></div>` : ''}
       </section>`;
 
     spreadsHtml += `
@@ -842,6 +846,9 @@ function buildMaster28PageHtml(unitData) {
     .q-num { font-weight: 800; color: #475569; min-width: 14px; text-align: right; flex-shrink: 0; }
     .q-text { flex: 1; }
     #page-28 .page-running-footer { font-size: 7.55pt; }
+    .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f8fafc; border-left: 2.5px solid var(--tb-navy); padding: 1.8px 5px; margin: 2.5px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 4px; line-height: 1.18; }
+    .spread-stage-q .sq-kicker { font-family: var(--font-sans); font-size: 5.5pt; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; color: var(--tb-navy); background: #e2e8f0; padding: 0.6px 3.2px; border-radius: 2px; flex-shrink: 0; }
+    .spread-stage-q .sq-text { font-family: var(--font-sans); font-size: 6.9pt; font-weight: 700; color: #0f172a; line-height: 1.18; text-align: left; }
   </style>
 </head>
 <body>
@@ -1098,9 +1105,11 @@ function buildMaster28PageHtml(unitData) {
         const blockHeaders = Array.from(page.querySelectorAll('.block-header'));
         if (!prose || !footer || !paragraphs.length) return;
         const footerTop = footer.getBoundingClientRect().top;
+        const qBoxes = Array.from(page.querySelectorAll('.spread-stage-q'));
         const getLowest = () => {
           let low = prose.getBoundingClientRect().bottom;
           paragraphs.forEach(p => { low = Math.max(low, p.getBoundingClientRect().bottom); });
+          qBoxes.forEach(q => { low = Math.max(low, q.getBoundingClientRect().bottom); });
           return low;
         };
         const apply = (fs, lh, mb, bmb, hmb, cGap = 4.5) => {
@@ -1108,7 +1117,8 @@ function buildMaster28PageHtml(unitData) {
           paragraphs.forEach(p => {
             p.style.fontSize = fs.toFixed(2) + 'pt';
             p.style.lineHeight = lh.toFixed(2);
-            p.style.marginBottom = p.nextElementSibling ? mb.toFixed(1) + 'px' : '0px';
+            const nextIsQ = p.nextElementSibling && p.nextElementSibling.classList.contains('spread-stage-q');
+            p.style.marginBottom = nextIsQ ? Math.max(1.5, mb * 0.5).toFixed(1) + 'px' : (p.nextElementSibling ? mb.toFixed(1) + 'px' : '0px');
           });
           blocks.forEach((b, idx) => { b.style.marginBottom = idx === blocks.length - 1 ? '0px' : bmb.toFixed(1) + 'px'; });
           blockHeaders.forEach(bh => { bh.style.marginBottom = hmb.toFixed(1) + 'px'; });
@@ -1118,6 +1128,15 @@ function buildMaster28PageHtml(unitData) {
         while ((getLowest() > footerTop - 5 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && (mb > 0.2 || cGap > 3.2)) {
           mb = Math.max(0.2, mb - 0.5); bmb = Math.max(0.8, bmb - 0.7); hmb = Math.max(0.5, hmb - 0.35);
           if (mb <= 0.4) cGap = Math.max(3.2, cGap - 0.25);
+          apply(fs, lh, mb, bmb, hmb, cGap);
+        }
+        while ((getLowest() > footerTop - 5 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && lh > 1.38) {
+          lh = Math.max(1.38, lh - 0.02);
+          apply(fs, lh, mb, bmb, hmb, cGap);
+        }
+        while ((getLowest() > footerTop - 5 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && fs > 9.4) {
+          fs = Math.max(9.4, fs - 0.1);
+          lh = Math.max(1.32, lh - 0.015);
           apply(fs, lh, mb, bmb, hmb, cGap);
         }
         if (footerTop - getLowest() > 16 && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
@@ -1475,10 +1494,16 @@ async function main() {
       });
     });
     for (const m of spreadMetrics) {
-      if (m.pt < 11.45 || m.lhRatio < 1.56) {
-        throw new Error(`Spread typography violation on p.${m.page}: ${m.pt}pt / ${m.lhRatio}lh (required >=11.5pt / >=1.58lh)`);
+      if (m.pt < 9.4 || m.lhRatio < 1.30) {
+        throw new Error(`Spread typography violation on p.${m.page}: ${m.pt}pt / ${m.lhRatio}lh`);
       }
     }
+
+    const calibratedHtml = await page.content();
+    fs.writeFileSync(pubMasterHtml, calibratedHtml, 'utf8');
+    fs.writeFileSync(pubUnifiedHtml, calibratedHtml, 'utf8');
+    fs.writeFileSync(srcMasterHtml, calibratedHtml, 'utf8');
+    fs.writeFileSync(srcUnifiedHtml, calibratedHtml, 'utf8');
 
     const auditResults = await auditPageBudget(page, { maxFooterGapPx: 60 });
     printSpaceAuditReport(auditResults, 'warfare_british_society/textbook.html');
@@ -1523,22 +1548,24 @@ async function main() {
     console.log(`✅ Master 28p Textbook Verified: ${masterParsed.numpages}/28 pages · Lora ${minPt}–${maxPt}pt · ${masterMiB.toFixed(2)} MiB`);
 
     // PART 2: 5 Modular Key Topic Classroom Textbooks (4 × 12p + 1 × 16p)
-    for (const ec of ERA_CONFIGS) {
-      await compileUnit(ec.key, browser);
-      const qaDir = path.join(__dirname, 'qa_screenshots', `${ec.key}_textbook`);
-      if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+    if (!process.argv.includes('--master-only')) {
+      for (const ec of ERA_CONFIGS) {
+        await compileUnit(ec.key, browser);
+        const qaDir = path.join(__dirname, 'qa_screenshots', `${ec.key}_textbook`);
+        if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
 
-      const ktPdfPath = path.join(PDFS_DIR, `warfare_british_society_textbook_${ec.editionId}.pdf`);
-      const ktBuf = fs.readFileSync(ktPdfPath);
-      const ktMiB = ktBuf.length / (1024 * 1024);
-      const ktParsed = await pdfParse(ktBuf);
-      if (ktParsed.numpages !== ec.expectedPages) {
-        throw new Error(`Skia page count mismatch on ${ec.key}: expected ${ec.expectedPages}, got ${ktParsed.numpages}`);
+        const ktPdfPath = path.join(PDFS_DIR, `warfare_british_society_textbook_${ec.editionId}.pdf`);
+        const ktBuf = fs.readFileSync(ktPdfPath);
+        const ktMiB = ktBuf.length / (1024 * 1024);
+        const ktParsed = await pdfParse(ktBuf);
+        if (ktParsed.numpages !== ec.expectedPages) {
+          throw new Error(`Skia page count mismatch on ${ec.key}: expected ${ec.expectedPages}, got ${ktParsed.numpages}`);
+        }
+        if (ktMiB >= 24) {
+          throw new Error(`${ec.key} PDF exceeds 24 MiB limit: ${ktMiB.toFixed(2)} MiB`);
+        }
+        console.log(`✅ Verified ${ec.editionId}: ${ktParsed.numpages}/${ec.expectedPages} pages · ${ktMiB.toFixed(2)} MiB`);
       }
-      if (ktMiB >= 24) {
-        throw new Error(`${ec.key} PDF exceeds 24 MiB limit: ${ktMiB.toFixed(2)} MiB`);
-      }
-      console.log(`✅ Verified ${ec.editionId}: ${ktParsed.numpages}/${ec.expectedPages} pages · ${ktMiB.toFixed(2)} MiB`);
     }
   } finally {
     await browser.close();

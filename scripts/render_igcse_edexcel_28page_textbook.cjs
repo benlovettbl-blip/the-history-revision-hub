@@ -151,12 +151,16 @@ function extractTemplateParts() {
     .spine-card { flex: 1 !important; display: flex !important; flex-direction: column !important; justify-content: center !important; padding: 4px 10px !important; }
     .spine-title { font-size: 8.6pt !important; }
     .spine-desc { font-size: 7.8pt !important; line-height: 1.28 !important; }
+    .spread-stage-q { break-inside: avoid; break-before: avoid; background: #f8fafc; border-left: 2.5px solid ${CFG.accent}; padding: 3px 6.5px; margin: 4px 0 0 0; border-radius: 0 3px 3px 0; display: flex; align-items: baseline; gap: 5px; line-height: 1.24; }
+    .spread-stage-q .sq-kicker { font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; color: ${CFG.accent}; background: #e2e8f0; padding: 1px 4px; border-radius: 2px; flex-shrink: 0; }
+    .spread-stage-q .sq-text { font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 700; color: #0f172a; line-height: 1.24; text-align: left; }
     </style>`);
   const tunedScript = scriptMatch[0]
     .replace('let fs = 6.5;\n      let pad = 3.5;\n      let gap = 4.0;', 'let fs = 7.7;\n      let pad = 2.6;\n      let gap = 3.5;')
     .replace("qs.forEach(q => { q.style.fontSize = (f - 0.65).toFixed(2) + 'pt'; });", "qs.forEach(q => { q.style.fontSize = Math.max(7.5, f - 0.2).toFixed(2) + 'pt'; });")
     .replace('&& fs > 5.0)', '&& fs > 7.5)')
-    .replace('let fs = 8.8;\n      while (page.scrollHeight > page.clientHeight && fs > 6.0)', 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)');
+    .replace('let fs = 8.8;\n      while (page.scrollHeight > page.clientHeight && fs > 6.0)', 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)')
+    .replace("'p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li'", "'p, h2, h3, h4, .block-header, .sec-head, .block-hdr, .spread-stage-q, li'");
   return { styleBlock: themedStyle, scriptBlock: tunedScript };
 }
 
@@ -193,14 +197,22 @@ function buildHtml(unitData) {
   const spreadsHtml = unitData.lessons.map((l, idx) => {
     const versoP = idx * 2 + 4;
     const rectoP = versoP + 1;
-    const versoBlocks = l.narrative_blocks.slice(0, 3);
-    const rectoBlocks = l.narrative_blocks.slice(3, 5);
+    const versoBlocks = l.narrative_blocks.slice(0, 2);
+    const rectoBlocks = l.narrative_blocks.slice(2, 5);
     const cleanT = l.title.replace(/^KT\s*\d+\.\d+:\s*/, '');
-    const renderBlock = (b) => `
+    const wbStages = Array.isArray(l.workbook_stages) ? l.workbook_stages : [];
+    const cdStages = Array.isArray(l.causal_domino_spine?.stages) ? l.causal_domino_spine.stages : [];
+    const renderBlock = (b, bIdx) => {
+      const rawQ = (wbStages[bIdx] && wbStages[bIdx].question) || (cdStages[bIdx] && cdStages[bIdx].question) || b.question || '';
+      const q = String(rawQ).replace(/<[^>]+>/g, ' ').replace(/^["'“\s]+|["'”\s]+$/g, '').trim();
+      const qHtml = q ? `<div class="spread-stage-q spread-stage-q-bottom"><span class="sq-kicker">Check</span><span class="sq-text">${esc(q)}</span></div>` : '';
+      return `
       <section class="narrative-block">
-        <div class="block-header"><span class="block-ref">Stage ${b.stage_num}</span><span class="block-date">${esc(b.date)}</span><h2 class="block-title">${esc(b.title)}</h2></div>
+        <div class="block-header"><span class="block-ref">Stage ${b.stage_num || bIdx + 1}</span><span class="block-date">${esc(b.date)}</span><h2 class="block-title">${esc(b.title)}</h2></div>
         ${extractParagraphs(b.text).map((p) => `<p class="prose-p">${p}</p>`).join('\n')}
+        ${qHtml}
       </section>`;
+    };
     const rhFocus = l.key_topic.replace(/^Key\s*Topic\s*\d+:\s*/i, '').trim().toUpperCase();
     return `
       <div class="a4-page verso textbook-page spread-density-medium" data-page="${versoP}" id="page-${versoP}">
@@ -210,7 +222,7 @@ function buildHtml(unitData) {
           <h1 class="enquiry-main-title">${esc(cleanT)}</h1>
           <div class="enquiry-question-box"><span class="eq-badge">KEY ENQUIRY QUESTION</span><span class="eq-text">${esc(l.enquiry)}</span></div>
         </div>
-        <div class="prose-body"><div class="prose-columns">${versoBlocks.map(renderBlock).join('\n')}</div></div>
+        <div class="prose-body"><div class="prose-columns">${versoBlocks.map((b, i) => renderBlock(b, i)).join('\n')}</div></div>
         <footer class="page-running-footer"><span>${esc(CFG.runningFooterLeft)} &bull; Enquiry ${String(idx + 1).padStart(2, '0')} Part I</span><span class="page-num">${versoP}</span></footer>
       </div>
       <div class="a4-page recto textbook-page spread-density-medium" data-page="${rectoP}" id="page-${rectoP}">
@@ -219,7 +231,7 @@ function buildHtml(unitData) {
           <div class="recto-meta-row"><span class="recto-part-tag">${esc(l.prefix)} PART II: TURNING POINTS &amp; CONSEQUENCES</span><span class="recto-subhead">${esc(rectoBlocks.map((b) => b.title).join(' • '))}</span></div>
           <div class="recto-anchor-box"><span class="anchor-badge">DECISIVE HISTORICAL MECHANISM</span><span class="anchor-text">${esc(l.narrative_blocks[4]?.desc || l.enquiry)}</span></div>
         </div>
-        <div class="prose-body"><div class="prose-columns">${rectoBlocks.map(renderBlock).join('\n')}</div></div>
+        <div class="prose-body"><div class="prose-columns">${rectoBlocks.map((b, i) => renderBlock(b, i + 2)).join('\n')}</div></div>
         <footer class="page-running-footer"><span>HistoryStep &bull; Independent Publication (Not Endorsed by Pearson Edexcel)</span><span class="page-num">${rectoP}</span></footer>
       </div>`;
   }).join('\n');
@@ -379,12 +391,14 @@ async function main() {
     if (parsed.numpages !== 28) throw new Error(`Skia mismatch: expected 28p, got ${parsed.numpages}p`);
     console.log(`✅ Compiled 28p Master Textbook (${parsed.numpages}/28p, ${(fs.statSync(pdfPath).size / 1048576).toFixed(2)} MB) -> ${pdfPath}`);
 
-    registerKtBookletsInMemory(unitData);
-    for (const b of CFG.booklets) {
-      const key = `${UNIT_ID}_${b.key}`;
-      await compileUnit(key, browser);
-      const qaDir = path.join(__dirname, 'qa_screenshots', key);
-      if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+    if (!process.argv.includes('--master-only')) {
+      registerKtBookletsInMemory(unitData);
+      for (const b of CFG.booklets) {
+        const key = `${UNIT_ID}_${b.key}`;
+        await compileUnit(key, browser);
+        const qaDir = path.join(__dirname, 'qa_screenshots', key);
+        if (fs.existsSync(qaDir)) fs.rmSync(qaDir, { recursive: true, force: true });
+      }
     }
   } finally {
     await browser.close();

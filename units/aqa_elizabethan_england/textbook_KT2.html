@@ -577,33 +577,58 @@
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
+    }
+    .lesson-prologue {
+      margin-top: 5px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
+    }
+    .prologue-kicker {
+      display: inline;
+      font-size: 6.4pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      margin-right: 6px;
+    }
+    .prologue-txt {
+      display: inline;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #000000;
+      margin: 0;
     }
 
     .prose-wrap {
@@ -678,7 +703,7 @@
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -923,7 +948,7 @@
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
@@ -974,7 +999,7 @@
           <tr>
             <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
             <td class="dir-main" style="padding: 11.5px 10px;">
-              <div class="dir-title" style="font-size: 12.5pt;">A ‘Golden Age’? Living Standards, Gentry &amp; the Great Rebuilding</div>
+              <div class="dir-title" style="font-size: 12.5pt;">A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding</div>
               <div class="dir-eq" style="font-size: 10.9pt;">Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?</div>
             </td>
             <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1558–1603</td>
@@ -1016,7 +1041,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Independent Publication for AQA GCSE (Not Endorsed by AQA)</span>
+      <span>HistoryStep · Independent Publication for AQA GCSE (Not Endorsed by AQA)</span>
       <span class="pg">Page 1 / 12</span>
     </footer>
   </section>
@@ -1133,7 +1158,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Life in Elizabethan Times · Key Figures &amp; Terminology Dossier</span>
+      <span>HistoryStep · Life in Elizabethan Times · Key Figures &amp; Terminology Dossier</span>
       <span class="pg">Page 2 / 12</span>
     </footer>
   </section>
@@ -1287,7 +1312,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Life in Elizabethan Times · Master Chronological Spine</span>
+      <span>HistoryStep · Life in Elizabethan Times · Master Chronological Spine</span>
       <span class="pg">Page 3 / 12</span>
     </footer>
   </section>
@@ -1301,7 +1326,7 @@
         </div>
         <div class="hdr-tt">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">A ‘Golden Age’? Living Standards, Gentry &amp; the Great Rebuilding</h2>
+          <h2 class="hdr-h2">A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding</h2>
         </div>
         <div class="hdr-dt">1558–1603</div>
       </div>
@@ -1339,37 +1364,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Across England’s shires, sharp contrasts divided grand stone halls from cramped cottages with smoky earthen floors. Yet as abbey lands changed hands, rising fortunes raised hard questions about who truly shared in Tudor wealth.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.11pt;">The Great Chain of Being &amp; Living Standards</span>
+              <span class="block-title" style="font-size: 9.66pt;">The Great Chain of Being &amp; Living Standards</span>
               <span class="block-date">1558–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.7; margin-bottom: 12.3px;">Elizabethan people believed God ordered all creation inside a strict ladder called the <strong>Great Chain of Being</strong>. At the peak sat the Queen and roughly fifty titled noble families. Beneath this wealthy <strong>elite</strong> stood country gentlemen, yeomen farmers, craftsmen, and the vast mass of the <strong>labouring poor</strong>. Challenging one’s fixed rank was treated as sin against heaven itself.</p>
-<p class="prose-p" style="font-size: 13.5pt; line-height: 1.7; margin-bottom: 0px;">Everyday <strong>living standards</strong> reflected this steep social divide. Wealthy landowners dined on spiced venison, swan, roast beef, sweet marzipan, and imported wine while wearing velvet. By contrast, farm labourers lived in smoky two-room cottages. They ate coarse rye bread and pea pottage, drank weak ale, and rarely tasted fresh butchered meat.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.61; margin-bottom: 9px;">Elizabethan people believed God ordered all creation inside a strict ladder called the <strong>Great Chain of Being</strong>. At the peak sat the Queen and roughly fifty titled noble families. Beneath this wealthy <strong>elite</strong> stood country gentlemen, yeomen farmers, craftsmen, and the vast mass of the <strong>labouring poor</strong>. Challenging one’s fixed rank was treated as sin against heaven itself.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.61; margin-bottom: 0px;">Everyday <strong>living standards</strong> reflected this steep social divide. Wealthy landowners dined on spiced venison, swan, roast beef, sweet marzipan, and imported wine while wearing velvet. By contrast, farm labourers lived in smoky two-room cottages. They ate coarse rye bread and pea pottage, drank weak ale, and rarely tasted fresh butchered meat.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.82pt;"><strong>1.</strong> How did the Great Chain of Being divide Elizabethan living standards?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.8pt;"><strong>1.</strong> How did the Great Chain of Being divide Elizabethan living standards?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.11pt;">Growing Prosperity, Fashions &amp; the Rise of the Gentry</span>
+              <span class="block-title" style="font-size: 9.66pt;">Growing Prosperity, Fashions &amp; the Rise of the Gentry</span>
               <span class="block-date">1560s–1590s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.5pt; line-height: 1.7; margin-bottom: 12.3px;">Elizabeth’s reign saw unmistakable <strong>growing prosperity</strong> among landowners and town traders, led by the <strong>rise of the gentry</strong>. Unlike older titled barons, gentry families held no noble peerages, yet they bought former church estates sold off after Henry VIII closed monasteries. Farming wool and grain efficiently for England’s rising population multiplied gentry rents, while smart sons entered law, Parliament, and overseas trading ventures.</p>
-<p class="prose-p" style="font-size: 13.5pt; line-height: 1.7; margin-bottom: 0px;">Wealthy elites flaunted new money through extravagant <strong>fashions</strong>. Both men and women stiffened pleated linen collars called ruffs with starch, padded woollen doublets into sharp silhouettes, and wore Venetian lace and pearl embroidery. Alarmed that merchants were dressing like lords, Elizabeth enforced strict <strong>sumptuary laws</strong> stating which rank could legally wear purple silk, cloth of gold, or sable fur.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.61; margin-bottom: 9px;">Elizabeth’s reign saw unmistakable <strong>growing prosperity</strong> among landowners and town traders, led by the <strong>rise of the gentry</strong>. Unlike older titled barons, gentry families held no noble peerages, yet they bought former church estates sold off after Henry VIII closed monasteries. Farming wool and grain efficiently for England’s rising population multiplied gentry rents, while smart sons entered law, Parliament, and overseas trading ventures.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.61; margin-bottom: 0px;">Wealthy elites flaunted new money through extravagant <strong>fashions</strong>. Both men and women stiffened pleated linen collars called ruffs with starch, padded woollen doublets into sharp silhouettes, and wore Venetian lace and pearl embroidery. Alarmed that merchants were dressing like lords, Elizabeth enforced strict <strong>sumptuary laws</strong> stating which rank could legally wear purple silk, cloth of gold, or sable fur.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.82pt;"><strong>2.</strong> Why did the gentry grow richer and more powerful under Elizabeth I?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.8pt;"><strong>2.</strong> Why did the gentry grow richer and more powerful under Elizabeth I?</div>
           </div>
       </div>
     </div>
@@ -1377,7 +1407,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: The Great Rebuilding, Robert Smythson &amp; Hardwick Hall · Stage 4: Education, Grammar Schools &amp; Expanding Universities · Stage 5: The ‘Golden Age’ Debate: Myth vs Reality</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: A ‘Golden Age’? Living Standards, Gentry &amp; the Great Rebuilding</span>
+      <span>HistoryStep · Enquiry 01: A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding</span>
       <span class="pg">Page 4 / 12</span>
     </footer>
   </section>
@@ -1391,7 +1421,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">A ‘Golden Age’? Living Standards, Gentry &amp; the Great Rebuilding — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1570–1603</div>
       </div>
@@ -1400,52 +1430,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 8.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.57pt;">The Great Rebuilding, Robert Smythson &amp; Hardwick Hall</span>
+              <span class="block-title" style="font-size: 9.48pt;">The Great Rebuilding, Robert Smythson &amp; Hardwick Hall</span>
               <span class="block-date">1570–1597</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 5.7px;">Across peaceful counties, richer landowners launched what historians call the <strong>Great Rebuilding</strong>. Medieval barons had built thick defensive castles with narrow arrow slits. Under Elizabeth, gentry builders replaced cramped dark halls with symmetrical brick and limestone houses. These bright country homes boasted tall chimneys, warm oak panelling, and spacious long galleries.</p>
-<p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 0px;">No building summed up gentry ambition better than <strong>Hardwick Hall</strong> in Derbyshire. It was completed between 1590 and 1597 by England’s second-richest woman, <strong>Bess of Hardwick</strong>, and pioneer architect <strong>Robert Smythson</strong>. Local rhyme declared the mansion had "more glass than wall", proclaiming wealth when glass cost fortunes. Beneath her roofline initials, poorer yeomen also upgraded wooden halls with glass windows and brick hearths.</p>
+              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.53; margin-bottom: 5.3px;">Across peaceful counties, richer landowners launched what historians call the <strong>Great Rebuilding</strong>. Medieval barons had built thick defensive castles with narrow arrow slits. Under Elizabeth, gentry builders replaced cramped dark halls with symmetrical brick and limestone houses. These bright country homes boasted tall chimneys, warm oak panelling, and spacious long galleries.</p>
+<p class="prose-p" style="font-size: 11.95pt; line-height: 1.53; margin-bottom: 0px;">No building summed up gentry ambition better than <strong>Hardwick Hall</strong> in Derbyshire. It was completed between 1590 and 1597 by England’s second-richest woman, <strong>Bess of Hardwick</strong>, and pioneer architect <strong>Robert Smythson</strong>. Local rhyme declared the mansion had "more glass than wall", proclaiming wealth when glass cost fortunes. Beneath her roofline initials, poorer yeomen also upgraded wooden halls with glass windows and brick hearths.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.4pt;"><strong>3.</strong> What did Hardwick Hall and the Great Rebuilding show about changing society?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 11.95pt;"><strong>3.</strong> What did Hardwick Hall and the Great Rebuilding show about changing society?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 8.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.57pt;">Education, Grammar Schools &amp; Expanding Universities</span>
+              <span class="block-title" style="font-size: 9.48pt;">Education, Grammar Schools &amp; Expanding Universities</span>
               <span class="block-date">1560s–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 5.7px;">Alongside finer houses came a sharp expansion in formal schooling for middling and elite boys. Towns and charitable merchants founded over seventy new <strong>grammar schools</strong> across England, teaching Latin, Greek, debating, and Bible study from six in the morning until late afternoon. Bright yeomen’s sons sometimes won scholarships alongside gentleman boys, helping gentry families master royal law and estate accounting.</p>
-<p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 0px;">Higher up, <strong>Oxford</strong> and <strong>Cambridge</strong> doubled in student numbers, founding new colleges like Jesus College, Oxford in 1571. London’s Inns of Court functioned almost as a third university training future MPs and Justices of the Peace. Even so, schooling remained deeply unequal: parish poor children worked the fields from age seven, while girls—apart from wealthy heiresses educated by private tutors—learned only needlework and housekeeping.</p>
+              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.53; margin-bottom: 5.3px;">Alongside finer houses came a sharp expansion in formal schooling for middling and elite boys. Towns and charitable merchants founded over seventy new <strong>grammar schools</strong> across England, teaching Latin, Greek, debating, and Bible study from six in the morning until late afternoon. Bright yeomen’s sons sometimes won scholarships alongside gentleman boys, helping gentry families master royal law and estate accounting.</p>
+<p class="prose-p" style="font-size: 11.95pt; line-height: 1.53; margin-bottom: 0px;">Higher up, <strong>Oxford</strong> and <strong>Cambridge</strong> doubled in student numbers, founding new colleges like Jesus College, Oxford in 1571. London’s Inns of Court functioned almost as a third university training future MPs and Justices of the Peace. Even so, schooling remained deeply unequal: parish poor children worked the fields from age seven, while girls—apart from wealthy heiresses educated by private tutors—learned only needlework and housekeeping.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.4pt;"><strong>4.</strong> Who benefited from the expansion of grammar schools and universities?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 11.95pt;"><strong>4.</strong> Who benefited from the expansion of grammar schools and universities?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.57pt;">The ‘Golden Age’ Debate: Myth vs Reality</span>
+              <span class="block-title" style="font-size: 9.48pt;">The ‘Golden Age’ Debate: Myth vs Reality</span>
               <span class="block-date">1590s–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 5.7px;">Later writers praised Elizabeth’s reign as a romantic <strong>‘Golden Age’</strong> of peace, poetry, and national pride. Court festivals, portrait symbolism, and writers such as Edmund Spenser encouraged subjects to view Elizabeth as "Gloriana", bringing harmony after Mary I’s burnings. England genuinely escaped the bloody religious civil wars tearing France apart, while architecture, music, and drama scaled heights unmatched before.</p>
-<p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 0px;">Modern historians, however, stress how unevenly this wealth was shared. Rising population and falling silver value drove relentless food inflation, halving the real spending power of farm wages between 1550 and 1600. Deadly plague epidemics shut London streets repeatedly, religious dissenters faced heavy fines or execution, and 1590s famine starved northern parishes—making England a golden age chiefly for the <strong>wealthy elite</strong>.</p>
+              <p class="prose-p" style="font-size: 11.95pt; line-height: 1.53; margin-bottom: 5.3px;">Later writers praised Elizabeth’s reign as a romantic <strong>‘Golden Age’</strong> of peace, poetry, and national pride. Court festivals, portrait symbolism, and writers such as Edmund Spenser encouraged subjects to view Elizabeth as "Gloriana", bringing harmony after Mary I’s burnings. England genuinely escaped the bloody religious civil wars tearing France apart, while architecture, music, and drama scaled heights unmatched before.</p>
+<p class="prose-p" style="font-size: 11.95pt; line-height: 1.53; margin-bottom: 0px;">Modern historians, however, stress how unevenly this wealth was shared. Rising population and falling silver value drove relentless food inflation, halving the real spending power of farm wages between 1550 and 1600. Deadly plague epidemics shut London streets repeatedly, religious dissenters faced heavy fines or execution, and 1590s famine starved northern parishes—making England a golden age chiefly for the <strong>wealthy elite</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.4pt;"><strong>5.</strong> Why do modern historians question calling Elizabeth I’s reign a ‘Golden Age’?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 11.95pt;"><strong>5.</strong> Why do modern historians question calling Elizabeth I’s reign a ‘Golden Age’?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: A ‘Golden Age’? Living Standards, Gentry &amp; the Great Rebuilding</span>
+      <span>HistoryStep · Enquiry 01: A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding</span>
       <span class="pg">Page 5 / 12</span>
     </footer>
   </section>
@@ -1497,37 +1527,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did the Elizabethan theatre flourish despite fierce opposition?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In Tudor towns and London’s bustling streets, working people looked eagerly for lively escapes from hard labour. As noisy crowds flocked to travelling players, worried city rulers wondered how far public fun should go.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.17pt;">Everyday Pastimes, Music &amp; Blood Sports</span>
+              <span class="block-title" style="font-size: 9.84pt;">Everyday Pastimes, Music &amp; Blood Sports</span>
               <span class="block-date">1558–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Before purpose-built playhouses appeared, leisure in Elizabethan England reflected rank just as sharply as clothes and meals. Nobles and gentry filled private estates with costly deer hunts, falconry, fencing, real tennis, and evening lute music. Educated courtiers wrote love sonnets and danced energetic galliards at Whitehall festivals, treating refined leisure as proof of noble breeding.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">Working villagers and London apprentices sought noisy communal fun on holy days and Sunday afternoons. Men played chaotic village football across open fields, danced round maypoles, and crowded taverns to hear street ballads. Across the River Thames in Southwark’s Bankside—outside City magistrates’ reach—throngs gambled pennies watching mastiff dogs attack chained bears, bulls, and fighting cocks inside timber arenas.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 10.3px;">Before purpose-built playhouses appeared, leisure in Elizabethan England reflected rank just as sharply as clothes and meals. Nobles and gentry filled private estates with costly deer hunts, falconry, fencing, real tennis, and evening lute music. Educated courtiers wrote love sonnets and danced energetic galliards at Whitehall festivals, treating refined leisure as proof of noble breeding.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Working villagers and London apprentices sought noisy communal fun on holy days and Sunday afternoons. Men played chaotic village football across open fields, danced round maypoles, and crowded taverns to hear street ballads. Across the River Thames in Southwark’s Bankside—outside City magistrates’ reach—throngs gambled pennies watching mastiff dogs attack chained bears, bulls, and fighting cocks inside timber arenas.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>1.</strong> How did leisure pastimes differ between rich elites and ordinary workers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>1.</strong> How did leisure pastimes differ between rich elites and ordinary workers?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.17pt;">Birth of Permanent Theatres &amp; the Globe</span>
+              <span class="block-title" style="font-size: 9.84pt;">Birth of Permanent Theatres &amp; the Globe</span>
               <span class="block-date">1576–1599</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574. Instead of quitting, clever actor-manager James Burbage leased land just north of the City boundaries in Shoreditch and opened England’s first permanent purpose-built playhouse, simply named <strong>The Theatre</strong>, in 1576.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">Rival venues soon followed—the Curtain, the Rose, and the Swan—turning London into Europe’s liveliest drama capital. When Burbage’s Shoreditch lease expired over winter 1598, his sons and fellow actors dismantled The Theatre’s oak frame overnight and floated it across the frozen Thames. In summer 1599 they erected <strong>the Globe</strong> in freewheeling Southwark, welcoming up to three thousand spectators a day.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 10.3px;">Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574. Instead of quitting, clever actor-manager James Burbage leased land just north of the City boundaries in Shoreditch and opened England’s first permanent purpose-built playhouse, simply named <strong>The Theatre</strong>, in 1576.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Rival venues soon followed—the Curtain, the Rose, and the Swan—turning London into Europe’s liveliest drama capital. When Burbage’s Shoreditch lease expired over winter 1598, his sons and fellow actors dismantled The Theatre’s oak frame overnight and floated it across the frozen Thames. In summer 1599 they erected <strong>the Globe</strong> in freewheeling Southwark, welcoming up to three thousand spectators a day.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>2.</strong> Why did acting move into permanent buildings like the Globe?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>2.</strong> Why did acting move into permanent buildings like the Globe?</div>
           </div>
       </div>
     </div>
@@ -1535,7 +1570,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Inside the Theatre: Stagecraft &amp; Affordable Audiences · Stage 4: William Shakespeare, Acting Companies &amp; Noble Patrons · Stage 5: Attitudes to the Theatre: Court Support vs Bitter Opposition</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: Culture, Pastimes &amp; the Elizabethan Theatre</span>
+      <span>HistoryStep · Enquiry 02: Culture, Pastimes &amp; the Elizabethan Theatre</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1549,7 +1584,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">Culture, Pastimes &amp; the Elizabethan Theatre — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Culture, Pastimes &amp; the Elizabethan Theatre — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1587–1603</div>
       </div>
@@ -1558,52 +1593,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 9.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.7pt;">Inside the Theatre: Stagecraft &amp; Affordable Audiences</span>
+              <span class="block-title" style="font-size: 9.6pt;">Inside the Theatre: Stagecraft &amp; Affordable Audiences</span>
               <span class="block-date">1587–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Playhouses like the Rose and the Globe thrilled rich and poor side by side. Dropping one penny into a box let servants, soldiers, and market women enter the pit as <strong>groundlings</strong>. Exposed to wind and rain, they stood right against a raised wooden stage. Paying two or three pence bought covered benches inside three-tiered oak galleries, while rich gallants paid sixpence beside the stage.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Without electric lights or painted backdrops, performances began around two in the afternoon under hoisted flags and trumpet blasts. Companies spent fortunes on cast-off velvet noble costumes, fired real cannons, hoisted gods from painted "heavens" roofs, and sent ghosts rising through floor trapdoors. Women were legally barred from acting professionally, so skilled teenage boy apprentices played Juliet, Lady Macbeth, and Cleopatra.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 5.8px;">Playhouses like the Rose and the Globe thrilled rich and poor side by side. Dropping one penny into a box let servants, soldiers, and market women enter the pit as <strong>groundlings</strong>. Exposed to wind and rain, they stood right against a raised wooden stage. Paying two or three pence bought covered benches inside three-tiered oak galleries, while rich gallants paid sixpence beside the stage.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 0px;">Without electric lights or painted backdrops, performances began around two in the afternoon under hoisted flags and trumpet blasts. Companies spent fortunes on cast-off velvet noble costumes, fired real cannons, hoisted gods from painted "heavens" roofs, and sent ghosts rising through floor trapdoors. Women were legally barred from acting professionally, so skilled teenage boy apprentices played Juliet, Lady Macbeth, and Cleopatra.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>3.</strong> How were playhouses like the Globe shared by rich and poor?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.2pt;"><strong>3.</strong> How were playhouses like the Globe shared by rich and poor?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 9.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.7pt;">William Shakespeare, Acting Companies &amp; Noble Patrons</span>
+              <span class="block-title" style="font-size: 9.6pt;">William Shakespeare, Acting Companies &amp; Noble Patrons</span>
               <span class="block-date">1588–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Acting could easily cross the law without high-level protection. Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars. Leading <strong>acting companies</strong> therefore sought powerful noble <strong>patrons</strong> for legal safety. Leicester’s Men backed Robert Dudley, the Admiral’s Men starred Christopher Marlowe’s tragedies, and Elizabeth patronised the Queen’s Men.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Stratford glove-maker’s son <strong>William Shakespeare</strong> became shareholder, actor, and chief dramatist for the brilliant <strong>Lord Chamberlain’s Men</strong>, backed by Elizabeth’s cousin Lord Hunsdon. Across histories like <em>Henry V</em> and tragedies like <em>Hamlet</em>, Shakespeare mixed groundling slapstick with courtly poetry. He invented hundreds of everyday English phrases that people still speak today.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 5.8px;">Acting could easily cross the law without high-level protection. Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars. Leading <strong>acting companies</strong> therefore sought powerful noble <strong>patrons</strong> for legal safety. Leicester’s Men backed Robert Dudley, the Admiral’s Men starred Christopher Marlowe’s tragedies, and Elizabeth patronised the Queen’s Men.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 0px;">Stratford glove-maker’s son <strong>William Shakespeare</strong> became shareholder, actor, and chief dramatist for the brilliant <strong>Lord Chamberlain’s Men</strong>, backed by Elizabeth’s cousin Lord Hunsdon. Across histories like <em>Henry V</em> and tragedies like <em>Hamlet</em>, Shakespeare mixed groundling slapstick with courtly poetry. He invented hundreds of everyday English phrases that people still speak today.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>4.</strong> Why did actors need noble patrons, and what did Shakespeare achieve?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.2pt;"><strong>4.</strong> Why did actors need noble patrons, and what did Shakespeare achieve?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.7pt;">Attitudes to the Theatre: Court Support vs Bitter Opposition</span>
+              <span class="block-title" style="font-size: 9.6pt;">Attitudes to the Theatre: Court Support vs Bitter Opposition</span>
               <span class="block-date">1574–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Deeply split <strong>attitudes to the theatre</strong> ran straight down English society. Playhouses survived only through decisive <strong>support from court</strong>. Queen Elizabeth watched plays joyfully every Christmas at Whitehall, appointing her Master of the Revels to read scripts for loyalty before licensing companies. Ministers recognised that public plays glorifying English kings like <em>Henry V</em> stirred national pride cheaply—and allowed noble patrons to showcase prestige.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Outside court walls, fierce <strong>opposition from Puritans</strong> and fear among <strong>London authorities</strong> never faded. Puritan preachers condemned stages as dens of sin promoting Sabbath-breaking and cross-dressing boys. Meanwhile, London’s Lord Mayor hated apprentices skipping workshops and noisy crowds attracting pickpockets. Yet stages stayed open unless severe bubonic plague forced the Privy Council to pause plays.</p>
+              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 5.8px;">Deeply split <strong>attitudes to the theatre</strong> ran straight down English society. Playhouses survived only through decisive <strong>support from court</strong>. Queen Elizabeth watched plays joyfully every Christmas at Whitehall, appointing her Master of the Revels to read scripts for loyalty before licensing companies. Ministers recognised that public plays glorifying English kings like <em>Henry V</em> stirred national pride cheaply—and allowed noble patrons to showcase prestige.</p>
+<p class="prose-p" style="font-size: 12.2pt; line-height: 1.55; margin-bottom: 0px;">Outside court walls, fierce <strong>opposition from Puritans</strong> and fear among <strong>London authorities</strong> never faded. Puritan preachers condemned stages as dens of sin promoting Sabbath-breaking and cross-dressing boys. Meanwhile, London’s Lord Mayor hated apprentices skipping workshops and noisy crowds attracting pickpockets. Yet stages stayed open unless severe bubonic plague forced the Privy Council to pause plays.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>5.</strong> Why were attitudes to the theatre split between court and city?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.2pt;"><strong>5.</strong> Why were attitudes to the theatre split between court and city?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: Culture, Pastimes &amp; the Elizabethan Theatre</span>
+      <span>HistoryStep · Enquiry 02: Culture, Pastimes &amp; the Elizabethan Theatre</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1655,37 +1690,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">While rich landowners rebuilt fine homes, growing bands of hungry families tramped Tudor roads seeking work and bread. Fearing unrest, towns and rulers faced a stark choice between harsh punishment and organised care.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.17pt;">Population Growth, Inflation &amp; Bad Harvests</span>
+              <span class="block-title" style="font-size: 9.66pt;">Population Growth, Inflation &amp; Bad Harvests</span>
               <span class="block-date">1558–1597</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">Worse still, relentless <strong>inflation</strong> sent wheat and firewood prices soaring to roughly four times their 1520 levels. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 10.3px;">The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 0px;">Worse still, relentless <strong>inflation</strong> sent wheat and firewood prices soaring to roughly four times their 1520 levels. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>1.</strong> How did population growth, inflation, and bad harvests raise poverty?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.8pt;"><strong>1.</strong> How did population growth, inflation, and bad harvests raise poverty?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.17pt;">Enclosure, Cloth Troubles &amp; the Dissolution Legacy</span>
+              <span class="block-title" style="font-size: 9.66pt;">Enclosure, Cloth Troubles &amp; the Dissolution Legacy</span>
               <span class="block-date">1536–1590s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Changing farming practices deepened village distress. Seeking quick wool profits, greedy landowners enclosed shared open fields with hedges—a change called <strong>enclosure</strong>—and replaced crops with sheep. A single shepherd and dog could tend flocks across fields that once employed a dozen ploughmen, while landlords rack-rented remaining tenants off ancestral plots. When rows with Spain shut Antwerp cloth markets, cottage spinners lost spare income too.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">At the same time, England still felt the shock of the <strong>dissolution of monasteries</strong> carried out by Henry VIII in the 1530s. Abbeys had fed passing travellers, nursed sick elderly villagers, and handed bread at abbey gates. Without monastic relief—and with unpaid wounded soldiers drifting home from European wars—ordinary towns suddenly faced desperate homeless strangers knocking at every door.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 10.3px;">Changing farming practices deepened village distress. Seeking quick wool profits, greedy landowners enclosed shared open fields with hedges—a change called <strong>enclosure</strong>—and replaced crops with sheep. A single shepherd and dog could tend flocks across fields that once employed a dozen ploughmen, while landlords rack-rented remaining tenants off ancestral plots. When rows with Spain shut Antwerp cloth markets, cottage spinners lost spare income too.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.67; margin-bottom: 0px;">At the same time, England still felt the shock of the <strong>dissolution of monasteries</strong> carried out by Henry VIII in the 1530s. Abbeys had fed passing travellers, nursed sick elderly villagers, and handed bread at abbey gates. Without monastic relief—and with unpaid wounded soldiers drifting home from European wars—ordinary towns suddenly faced desperate homeless strangers knocking at every door.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>2.</strong> How did enclosure, cloth slumps, and closed monasteries worsen poverty?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.8pt;"><strong>2.</strong> How did enclosure, cloth slumps, and closed monasteries worsen poverty?</div>
           </div>
       </div>
     </div>
@@ -1693,7 +1733,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Attitudes to the Poor: Vagabondage, Pamphlets &amp; Fear · Stage 4: Local Innovation: Norwich, Ipswich &amp; Private Charity · Stage 5: Government Action &amp; the 1601 Elizabethan Poor Law</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Poverty, Attitudes to the Poor &amp; the 1601 Poor Law</span>
+      <span>HistoryStep · Enquiry 03: Poverty, Attitudes to the Poor &amp; the 1601 Poor Law</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1707,7 +1747,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">Poverty, Attitudes to the Poor &amp; the 1601 Poor Law — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Poverty, Attitudes to the Poor &amp; the 1601 Poor Law — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1567–1601</div>
       </div>
@@ -1716,52 +1756,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.86pt;">Attitudes to the Poor: Vagabondage, Pamphlets &amp; Fear</span>
+              <span class="block-title" style="font-size: 9.75pt;">Attitudes to the Poor: Vagabondage, Pamphlets &amp; Fear</span>
               <span class="block-date">1567–1598</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 6.9px;">Shifting <strong>attitudes to poverty</strong> mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the "impotent" or <strong>deserving poor</strong>—elderly widows, orphans, blind neighbours, and injured folk too weak to labour. By contrast, wandering able-bodied beggars without a master—known as <strong>vagabonds</strong> or the <strong>idle poor</strong>—horrified respectable householders who saw unemployment as laziness rather than economic bad luck.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 0px;">Lurid tracts like Kent magistrate Thomas Harman’s 1567 warning book fuelled panic about roaming "sturdy beggars". Stories claimed vagabonds faked sores with soap foam and spread plague. Fearing rising mobs like 1549’s Kett’s Rebellion, harsh early <strong>responses to poverty</strong> hardened. Parliament’s 1572 Vagabonds Act ordered caught vagrants whipped and ear-bored with hot iron, with hanging for repeat offenders.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 6.9px;">Shifting <strong>attitudes to poverty</strong> mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the "impotent" or <strong>deserving poor</strong>—elderly widows, orphans, blind neighbours, and injured folk too weak to labour. By contrast, wandering able-bodied beggars without a master—known as <strong>vagabonds</strong> or the <strong>idle poor</strong>—horrified respectable householders who saw unemployment as laziness rather than economic bad luck.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 0px;">Lurid tracts like Kent magistrate Thomas Harman’s 1567 warning book fuelled panic about roaming "sturdy beggars". Stories claimed vagabonds faked sores with soap foam and spread plague. Fearing rising mobs like 1549’s Kett’s Rebellion, harsh early <strong>responses to poverty</strong> hardened. Parliament’s 1572 Vagabonds Act ordered caught vagrants whipped and ear-bored with hot iron, with hanging for repeat offenders.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.62pt;"><strong>3.</strong> Why did attitudes to poverty divide ‘deserving’ and ‘idle’ poor?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>3.</strong> Why did attitudes to poverty divide ‘deserving’ and ‘idle’ poor?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.86pt;">Local Innovation: Norwich, Ipswich &amp; Private Charity</span>
+              <span class="block-title" style="font-size: 9.75pt;">Local Innovation: Norwich, Ipswich &amp; Private Charity</span>
               <span class="block-date">1570–1599</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 6.9px;">Before national law caught up, progressive Tudor towns proved punishment alone never fed hungry streets. In 1570, <strong>Norwich</strong> magistrates carried out a house-by-house Census of the Poor. Over two thousand townsfolk needed help—mostly poor female spinners and widows, not lazy rogues. Norwich launched local work <strong>schemes</strong> funded by compulsory weekly rich taxes, buying raw wool so jobless poor could spin yarn for wages.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 0px;">Other towns tested bold local <strong>responses</strong> too. <strong>Ipswich</strong> licensed honest beggars and opened a youth training hospital in 1569, while <strong>York</strong> gave beggars badges and ran weaving workshops. Wealthy statesmen also endowed brick refuges—like William Cecil’s 1597 <strong>Burghley’s Almshouses</strong> in Stamford sheltering twelve elderly men.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 6.9px;">Before national law caught up, progressive Tudor towns proved punishment alone never fed hungry streets. In 1570, <strong>Norwich</strong> magistrates carried out a house-by-house Census of the Poor. Over two thousand townsfolk needed help—mostly poor female spinners and widows, not lazy rogues. Norwich launched local work <strong>schemes</strong> funded by compulsory weekly rich taxes, buying raw wool so jobless poor could spin yarn for wages.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 0px;">Other towns tested bold local <strong>responses</strong> too. <strong>Ipswich</strong> licensed honest beggars and opened a youth training hospital in 1569, while <strong>York</strong> gave beggars badges and ran weaving workshops. Wealthy statesmen also endowed brick refuges—like William Cecil’s 1597 <strong>Burghley’s Almshouses</strong> in Stamford sheltering twelve elderly men.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.62pt;"><strong>4.</strong> How did towns like Norwich and York pioneer smarter responses to poverty?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>4.</strong> How did towns like Norwich and York pioneer smarter responses to poverty?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.86pt;">Government Action &amp; the 1601 Elizabethan Poor Law</span>
+              <span class="block-title" style="font-size: 9.75pt;">Government Action &amp; the 1601 Elizabethan Poor Law</span>
               <span class="block-date">1597–1601</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 6.9px;">By the late 1590s, the sheer <strong>seriousness of the problem</strong> forced bold national <strong>government action</strong>. Four bad harvests (1594–97) doubled wheat prices, wounded veterans begged along highways, and food riots broke out in Oxfordshire in 1596. Fearing revolt during Spanish war, Parliament codified 1597 measures into the <strong>1601 Elizabethan Poor Law</strong>.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.6; margin-bottom: 0px;">Copying Norwich nationwide, the 1601 Act ordered every parish to appoint unpaid Overseers collecting a mandatory poor rate. Deserving elderly and sick villagers received food or shelter. Able jobless adults received parish wool or flax to earn wages, while refusers faced Houses of Correction. This clear framework lasted until 1834.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 6.9px;">By the late 1590s, the sheer <strong>seriousness of the problem</strong> forced bold national <strong>government action</strong>. Four bad harvests (1594–97) doubled wheat prices, wounded veterans begged along highways, and food riots broke out in Oxfordshire in 1596. Fearing revolt during Spanish war, Parliament codified 1597 measures into the <strong>1601 Elizabethan Poor Law</strong>.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.6; margin-bottom: 0px;">Copying Norwich nationwide, the 1601 Act ordered every parish to appoint unpaid Overseers collecting a mandatory poor rate. Deserving elderly and sick villagers received food or shelter. Able jobless adults received parish wool or flax to earn wages, while refusers faced Houses of Correction. This clear framework lasted until 1834.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.62pt;"><strong>5.</strong> Why did the government act, and how did the 1601 Elizabethan Poor Law work?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.5pt;"><strong>5.</strong> Why did the government act, and how did the 1601 Elizabethan Poor Law work?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Poverty, Attitudes to the Poor &amp; the 1601 Poor Law</span>
+      <span>HistoryStep · Enquiry 03: Poverty, Attitudes to the Poor &amp; the 1601 Poor Law</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1813,37 +1853,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">For centuries, island sailors kept near home waters while rival empires claimed the world’s vast oceans. Now daring captains steered into uncharted seas, chasing silver and distant markets at a dark human price.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.4pt;">Motives, Printing &amp; Improved Ship Technology</span>
+              <span class="block-title" style="font-size: 9.84pt;">Motives, Printing &amp; Improved Ship Technology</span>
               <span class="block-date">1558–1580</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 14.5px;">Before Elizabeth’s reign, most English ships hugged European coasts carrying woollen cloth to Antwerp. When disputes with Catholic Spain disrupted Netherlands ports in the 1560s, London merchants urgently backed new <strong>voyages of discovery</strong> and trade. Seeking direct routes to Russia, Africa, and Asia, English gentlemen pooled risks inside joint-stock partnerships.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 0px;">Bold technology made ocean crossings survivable. Printed atlases such as Mercator and Ortelius maps replaced guesswork, while brass astrolabes measured sun latitude. Meanwhile, royal shipwright Matthew Baker built nimble <strong>race-built galleons</strong>. Their lower castles, longer keels, and heavy cannon decks outran and outgunned clumsier foreign vessels.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.69; margin-bottom: 11.2px;">Before Elizabeth’s reign, most English ships hugged European coasts carrying woollen cloth to Antwerp. When disputes with Catholic Spain disrupted Netherlands ports in the 1560s, London merchants urgently backed new <strong>voyages of discovery</strong> and trade. Seeking direct routes to Russia, Africa, and Asia, English gentlemen pooled risks inside joint-stock partnerships.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.69; margin-bottom: 0px;">Bold technology made ocean crossings survivable. Printed atlases such as Mercator and Ortelius maps replaced guesswork, while brass astrolabes measured sun latitude. Meanwhile, royal shipwright Matthew Baker built nimble <strong>race-built galleons</strong>. Their lower castles, longer keels, and heavy cannon decks outran and outgunned clumsier foreign vessels.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>1.</strong> Why could English sailors attempt long-distance ocean voyages?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>1.</strong> Why could English sailors attempt long-distance ocean voyages?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.4pt;">John Hawkins &amp; England’s Entry into the Transatlantic Slave Trade</span>
+              <span class="block-title" style="font-size: 9.84pt;">John Hawkins &amp; England’s Entry into the Transatlantic Slave Trade</span>
               <span class="block-date">1562–1569</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 14.5px;">Plymouth seaman <strong>John Hawkins</strong> first won royal investors by breaking violently into Spain’s American trade monopoly. Between 1562 and 1568, Hawkins led three armed slaving raids along West Africa’s Guinea coast. He launched England’s entry into the brutal <strong>transatlantic slave trade</strong>. Armed sailors burned towns and kidnapped over twelve hundred African men, women, and children.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 0px;">Packed into suffocating ship holds across the Atlantic, survivors were sold illegally for silver, hides, and pearls to Spanish Caribbean planters. Hawkins returned wealthy, and Elizabeth invested ships in his third voyage. Yet in 1568 a Spanish fleet trapped Hawkins’s squad at San Juan de Ulúa in Mexico. Sinking most ships, the ambush sparked lifelong hatred in young cousin Francis Drake.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.69; margin-bottom: 11.2px;">Plymouth seaman <strong>John Hawkins</strong> first won royal investors by breaking violently into Spain’s American trade monopoly. Between 1562 and 1568, Hawkins led three armed slaving raids along West Africa’s Guinea coast. He launched England’s entry into the brutal <strong>transatlantic slave trade</strong>. Armed sailors burned towns and kidnapped over twelve hundred African men, women, and children.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.69; margin-bottom: 0px;">Packed into suffocating ship holds across the Atlantic, survivors were sold illegally for silver, hides, and pearls to Spanish Caribbean planters. Hawkins returned wealthy, and Elizabeth invested ships in his third voyage. Yet in 1568 a Spanish fleet trapped Hawkins’s squad at San Juan de Ulúa in Mexico. Sinking most ships, the ambush sparked lifelong hatred in young cousin Francis Drake.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>2.</strong> What was John Hawkins’s role in the slave trade and Spanish tension?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>2.</strong> What was John Hawkins’s role in the slave trade and Spanish tension?</div>
           </div>
       </div>
     </div>
@@ -1851,7 +1896,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Francis Drake’s Circumnavigation (1577–1580) &amp; Privateering · Stage 4: Walter Raleigh &amp; the Failed Roanoke Colonies · Stage 5: Global Trading Companies &amp; the East India Company</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade</span>
+      <span>HistoryStep · Enquiry 04: English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1865,7 +1910,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">ELIZABETHAN ENGLAND, c1568–1603 · KT2 (c1568–1603)</div>
-          <h2 class="hdr-h2">English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1577–1600</div>
       </div>
@@ -1874,52 +1919,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.86pt;">Francis Drake’s Circumnavigation (1577–1580) &amp; Privateering</span>
+              <span class="block-title" style="font-size: 9.8pt;">Francis Drake’s Circumnavigation (1577–1580) &amp; Privateering</span>
               <span class="block-date">1577–1580</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.64; margin-bottom: 7.8px;">Seeking both glory and plunder, Plymouth captain <strong>Francis Drake</strong> sailed in November 1577 on the first English <strong>circumnavigation (1577–1580)</strong> of the world. Queen Elizabeth and Walsingham secretly backed his anti-Spanish <strong>privateering</strong>—state-approved raiding against rival shipping. Battling storms round South America cost four of five ships. Drake slipped alone into the Pacific aboard the renamed <em>Golden Hind</em>.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.64; margin-bottom: 0px;">Catching unguarded Spanish ports in Chile and Peru by surprise, Drake seized the massive treasure ship <em>Cacafuego</em> loaded with silver. Sailing north past California, Coast Miwok communities sheltered his crew at "Nova Albion". Drake then crossed the Pacific to buy spices, reaching Plymouth in 1580. Investors earned a 4,700 per cent profit, and Elizabeth knighted Drake—infuriating King Philip II.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 6.7px;">Seeking both glory and plunder, Plymouth captain <strong>Francis Drake</strong> sailed in November 1577 on the first English <strong>circumnavigation (1577–1580)</strong> of the world. Queen Elizabeth and Walsingham secretly backed his anti-Spanish <strong>privateering</strong>—state-approved raiding against rival shipping. Battling storms round South America cost four of five ships. Drake slipped alone into the Pacific aboard the renamed <em>Golden Hind</em>.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 0px;">Catching unguarded Spanish ports in Chile and Peru by surprise, Drake seized the massive treasure ship <em>Cacafuego</em> loaded with silver. Sailing north past California, Coast Miwok communities sheltered his crew at "Nova Albion". Drake then crossed the Pacific to buy spices, reaching Plymouth in 1580. Investors earned a 4,700 per cent profit, and Elizabeth knighted Drake—infuriating King Philip II.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.62pt;"><strong>3.</strong> Why did Drake’s 1577–1580 circumnavigation provoke King Philip II?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>3.</strong> Why did Drake’s 1577–1580 circumnavigation provoke King Philip II?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.86pt;">Walter Raleigh &amp; the Failed Roanoke Colonies</span>
+              <span class="block-title" style="font-size: 9.8pt;">Walter Raleigh &amp; the Failed Roanoke Colonies</span>
               <span class="block-date">1584–1590</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.64; margin-bottom: 7.8px;">While Drake chased silver, flamboyant courtier <strong>Sir Walter Raleigh</strong> championed permanent English settlement in North America. Elizabeth granted him a 1584 patent to plant a royal <strong>colony</strong> named "Virginia". Raleigh raised private funds and recruited farmers, artisans, and families. However, the Queen kept her favourite safely at Whitehall instead of sailing west.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.64; margin-bottom: 0px;">Both expeditions to marshy <strong>Roanoke Island</strong> (1585 and 1587) collapsed in disaster. Arriving too late for planting, settlers depended on Secotan and Croatoan peoples for corn. Impatient English soldiers soon stole grain and murdered Secotan chief Wingina, sparking fierce retaliation. Delayed three years by the 1588 Armada, John White returned in 1590 to empty huts marked "CROATOAN".</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 6.7px;">While Drake chased silver, flamboyant courtier <strong>Sir Walter Raleigh</strong> championed permanent English settlement in North America. Elizabeth granted him a 1584 patent to plant a royal <strong>colony</strong> named "Virginia". Raleigh raised private funds and recruited farmers, artisans, and families. However, the Queen kept her favourite safely at Whitehall instead of sailing west.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 0px;">Both expeditions to marshy <strong>Roanoke Island</strong> (1585 and 1587) collapsed in disaster. Arriving too late for planting, settlers depended on Secotan and Croatoan peoples for corn. Impatient English soldiers soon stole grain and murdered Secotan chief Wingina, sparking fierce retaliation. Delayed three years by the 1588 Armada, John White returned in 1590 to empty huts marked "CROATOAN".</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.62pt;"><strong>4.</strong> What was the role of Walter Raleigh, and why did his Roanoke colonies fail?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>4.</strong> What was the role of Walter Raleigh, and why did his Roanoke colonies fail?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.86pt;">Global Trading Companies &amp; the East India Company</span>
+              <span class="block-title" style="font-size: 9.8pt;">Global Trading Companies &amp; the East India Company</span>
               <span class="block-date">1600</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.64; margin-bottom: 7.8px;">Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic <strong>Muscovy Company</strong> (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.64; margin-bottom: 0px;">On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>
+              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 6.7px;">Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic <strong>Muscovy Company</strong> (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>
+<p class="prose-p" style="font-size: 12.6pt; line-height: 1.59; margin-bottom: 0px;">On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.62pt;"><strong>5.</strong> How did joint-stock companies and the 1600 East India Co. shift trade?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.6pt;"><strong>5.</strong> How did joint-stock companies and the 1600 East India Co. shift trade?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade</span>
+      <span>HistoryStep · Enquiry 04: English Sailors: Hawkins, Drake, Raleigh &amp; Global Trade</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>
@@ -1946,7 +1991,7 @@
         
         <div class="quiz-card" style="padding: 12.6px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: A ‘Golden Age’? Living Standards, Gentry &amp; the Great Rebuilding</span>
+            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: A ‘Golden Age’ — Living Standards, Gentry &amp; the Great Rebuilding</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 12pt; line-height: 1.53;">
@@ -1987,7 +2032,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Life in Elizabethan Times · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · Life in Elizabethan Times · Knowledge Retrieval Quiz</span>
       <span class="pg">Page 12 / 12</span>
     </footer>
   </section>
