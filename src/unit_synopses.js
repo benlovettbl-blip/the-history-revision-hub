@@ -213,6 +213,19 @@ export const unitSynopses = {
       'Pacific War, Hiroshima & 1945 Aftermath',
     ],
   },
+  ks3_migration_britain: {
+    period: 'c. AD 43 – 1905',
+    synopsis:
+      'Across nearly two thousand years before Windrush, Britain was shaped by arriving soldiers, farmers, merchants, refugees, and workers. Follow North African troops on Hadrian’s Wall, Regina and Barates at Arbeia, medieval Jewish and Flemish communities, Black Tudors like John Blanke, Dutch Strangers and Huguenot silk weavers, Olaudah Equiano, Ignatius Sancho, South Asian Ayahs and Lascars, Irish Famine arrivals, East End Jewish refugees, and the 1905 Aliens Act.',
+    tags: [
+      'Roman Forts, Saxons & Vikings (AD 43–1066)',
+      'Normans, Jewish Life & Flemish Weavers (1066–1500)',
+      'Black Tudors, Strangers & Huguenots (1500–1700)',
+      'Black Georgians, Ayahs & Lascars (1700–1850)',
+      'Irish Famine, East End Jews & 1905 Aliens Act',
+      'Welcoming or Hostile? Historian Debate',
+    ],
+  },
   medieval_world_connected: {
     period: 'c. 900 – 1500',
     synopsis:
@@ -1089,6 +1102,8 @@ export const UNIT_HOME_HOOKS = {
     'Follow the Great War from 1914 enlistment to industrial trench warfare on the Western Front and the Somme. Examine the global sacrifice of Empire troops, life on the Home Front, and the bitter 1919 peace at Versailles.',
   interwar_ww2:
     'Trace the rise of Mussolini, Stalin, and Hitler out of 1920s crisis, the fierce debate over appeasement, and Britain’s 1940 survival in the skies and Blitz shelters. Connect El Alamein, Stalingrad, the Atlantic, and D-Day alongside millions of Commonwealth soldiers and the solemn 1945 atomic aftermath.',
+  ks3_migration_britain:
+    'Journey from Roman frontier soldiers on Hadrian’s Wall and Viking Jorvik through medieval Jewish and Flemish England, Black Tudors, Huguenot silk weavers, Equiano, Sancho, South Asian Ayahs and Lascars, Irish Famine arrivals, East End Jewish refuge, and the 1905 Aliens Act.',
   medieval_world_connected:
     'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
   age_of_revolutions:

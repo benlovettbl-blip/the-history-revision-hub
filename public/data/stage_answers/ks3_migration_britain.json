@@ -1,0 +1,1038 @@
+{
+  "unit_id": "ks3_migration_britain",
+  "plain_english_verified": true,
+  "lessons": {
+    "l1_roman_anglo_saxon_viking": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Wooden fort letters",
+            "bullet": "Vindolanda letters prove soldiers came from Europe and North Africa"
+          },
+          {
+            "hint": "Aurelian Moors unit",
+            "bullet": "North African soldiers guarded Hadrian’s Wall beside local tribes"
+          },
+          {
+            "hint": "Mixed army fort",
+            "bullet": "Many tongues and foods shared one stone border fort"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Troops from Europe and North Africa manned northern stone forts."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Diverse Roman Garrison mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "1a9887a2f5",
+        "prose_fp": "e2219d03",
+        "question_hash": "eb30048213"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Regina’s stone",
+            "bullet": "Tombstone at Arbeia remembers British Regina and Syrian Barates"
+          },
+          {
+            "hint": "York ivory burial",
+            "bullet": "Bone tests show a rich young woman had North African roots"
+          },
+          {
+            "hint": "Families crossed borders",
+            "bullet": "Ordinary families mixed peacefully across Roman Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Merchants like Barates married local women such as Regina."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Mixed Frontier Families mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "63bb563fd0",
+        "prose_fp": "24abc294",
+        "question_hash": "c57aa71cdc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Rome left Britain",
+            "bullet": "Soldiers left Britain, opening sea lanes across the North Sea"
+          },
+          {
+            "hint": "Farming newcomers",
+            "bullet": "Anglo-Saxon families crossed seeking dry farmland and halls"
+          },
+          {
+            "hint": "West Stow clues",
+            "bullet": "Timber halls and loom weights prove lasting village life"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "After AD 410, North Sea families cleared farms and built halls."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Anglo-Saxon Settlement mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "e723a6dd83",
+        "prose_fp": "ba737400",
+        "question_hash": "d6ef0f9a6b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Lindisfarne raid",
+            "bullet": "Monks feared Viking attacks after the 793 raid on Lindisfarne"
+          },
+          {
+            "hint": "York turned Jorvik",
+            "bullet": "Danish settlers built a busy craft town inside the Danelaw"
+          },
+          {
+            "hint": "Local craft skill",
+            "bullet": "York’s Anglo-Saxon helmet shows skilled work thrived nearby"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "After 793 raids, Vikings turned York into Jorvik inside the Danelaw."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Raiders Into Builders mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "e65af69733",
+        "prose_fp": "1e6a7492",
+        "question_hash": "b8852f480a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Check both clues",
+            "bullet": "Monks focused on raids, while objects show quiet family life"
+          },
+          {
+            "hint": "Pre-1066 diversity",
+            "bullet": "Britain held mixed peoples long before the Norman Conquest"
+          },
+          {
+            "hint": "Full history picture",
+            "bullet": "Combining stone, soil, and ink beats reading one source alone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Mixing graves, crafts, and books reveals both conflict and home life."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Weighing Stone & Ink mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "86bceb9753",
+        "prose_fp": "7217b14f",
+        "question_hash": "4a7d66217c"
+      }
+    ],
+    "l2_normans_jewish_flemish": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Armed conquerors",
+            "bullet": "Normans arrived in 1066 to take land and rule England"
+          },
+          {
+            "hint": "White Tower built",
+            "bullet": "Caen stone castles stamped royal power above London"
+          },
+          {
+            "hint": "Domesday proof",
+            "bullet": "By 1086 Norman lords held nearly every great estate"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Armed conquerors took estates and built stone castles like the White Tower."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Norman Conquest Elite mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7d9cf5032d",
+        "prose_fp": "75e89f76",
+        "question_hash": "75a6b25259"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Invited by kings",
+            "bullet": "Jewish lenders came from Normandy to fund castles and abbeys"
+          },
+          {
+            "hint": "Christian loan rule",
+            "bullet": "Church rules barred Christians from lending silver for interest"
+          },
+          {
+            "hint": "York attack 1190",
+            "bullet": "Debts and hatred triggered a deadly mob attack in York"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Kings needed Jewish loans, yet debts and hatred sparked the 1190 York attack."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Jewish Life & York 1190 mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "fbca1145e1",
+        "prose_fp": "25a34a80",
+        "question_hash": "80dc05ef26"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Heavy tallage taxes",
+            "bullet": "Kings drained Jewish wealth to pay for medieval wars"
+          },
+          {
+            "hint": "Cloth badge law",
+            "bullet": "Laws forced Jewish people to wear a tablet-shaped badge"
+          },
+          {
+            "hint": "Expelled in 1290",
+            "bullet": "Edward I forced around 3,000 Jews to leave England"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Heavy tallage drained wealth until Edward I expelled all Jews in 1290."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Taxes & 1290 Expulsion mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "8aeffb0ce8",
+        "prose_fp": "6b3022e4",
+        "question_hash": "bf2a9d3aca"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Wool into cloth",
+            "bullet": "Edward III invited Flemish weaver John Kempe in 1331"
+          },
+          {
+            "hint": "German Steelyard",
+            "bullet": "Hanseatic merchants traded safely inside walled Thames docks"
+          },
+          {
+            "hint": "Growing wealth",
+            "bullet": "Holbein’s portrait shows how rich foreign traders grew"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Wool wealth led Edward III to protect Flemish weavers and Hanseatic docks."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Flemish & Hanseatic Trade mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "5e070fe4b4",
+        "prose_fp": "a8ca5880",
+        "question_hash": "070b07bcbb"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Power changed welcome",
+            "bullet": "Normans ruled by force, while others relied on royal charters"
+          },
+          {
+            "hint": "Guilds pushed back",
+            "bullet": "Local craft clubs sometimes resented skilled foreign rivals"
+          },
+          {
+            "hint": "Royal need decided",
+            "bullet": "Kings kept welcome only while skills or taxes helped them"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Power and royal usefulness shaped how safely each medieval group lived."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Royal Need & Welcome mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "eb4cdf0a60",
+        "prose_fp": "34f95018",
+        "question_hash": "66f624626b"
+      }
+    ],
+    "l3_black_tudors_huguenots": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Free Black Tudors",
+            "bullet": "Over 300 African people lived and worked across Tudor England"
+          },
+          {
+            "hint": "Blanke won equal pay",
+            "bullet": "Trumpeter John Blanke petitioned Henry VIII for double wages"
+          },
+          {
+            "hint": "Southwark silk weaver",
+            "bullet": "Reasonable Blackman raised his family beside English neighbours"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Sea trade brought free Black musicians and silk weavers to London."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Black Tudor Workers mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "252bcc7c04",
+        "prose_fp": "47793b0b",
+        "question_hash": "d61a634d11"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Wars across Europe",
+            "bullet": "Religious wars drove Protestant families out of France and Flanders"
+          },
+          {
+            "hint": "Boats sought safety",
+            "bullet": "Families crossed the Channel looking for peace as refugees"
+          },
+          {
+            "hint": "Struggling towns",
+            "bullet": "Norwich and Kent ports needed fresh cloth-making skills"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Religious conflict pushed Protestant families to risk small boats."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Wars Across the Sea mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "4f01fd1e9b",
+        "prose_fp": "69789767",
+        "question_hash": "edff975d3f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Elizabeth’s 1565 call",
+            "bullet": "The queen invited thirty Dutch weavers to revive Norwich"
+          },
+          {
+            "hint": "New Draperies cloth",
+            "bullet": "Brighter woollen fabrics brought fresh taxes and busy looms"
+          },
+          {
+            "hint": "Local grumbles",
+            "bullet": "Some apprentices still blamed Strangers when jobs felt tight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Elizabeth I invited Strangers to revive declining English cloth towns."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Norwich Strangers mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "509f700f26",
+        "prose_fp": "d5b51da6",
+        "question_hash": "84bf29c52e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Louis XIV ban 1685",
+            "bullet": "France ended safety for Protestants, forcing 50,000 to flee"
+          },
+          {
+            "hint": "Spitalfields attic lofts",
+            "bullet": "Wide top-floor windows lit Huguenot silk looms with sun"
+          },
+          {
+            "hint": "Skilled British boost",
+            "bullet": "Refugees raised quality in silk, clocks, and silver craft"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Louis XIV’s ban drove 50,000 skilled Huguenots into Spitalfields."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Huguenots & Silk mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "50531eb74c",
+        "prose_fp": "3fe1905c",
+        "question_hash": "ec39ff6017"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Sea trade links",
+            "bullet": "Global shipping opened London doors for Black Tudor workers"
+          },
+          {
+            "hint": "Push met pull",
+            "bullet": "Danger abroad pushed refugees while royal charters pulled them in"
+          },
+          {
+            "hint": "Lasting craft wealth",
+            "bullet": "By 1700 newcomer workshops powered rich English towns"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Fear pushed newcomers out while trade and charters pulled them in."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Push Meets Pull mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "2d586551f1",
+        "prose_fp": "e827a113",
+        "question_hash": "6091af2dab"
+      }
+    ],
+    "l4_georgian_empire_ayahs_lascars": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Georgian port cities",
+            "bullet": "About 10,000 Black Britons lived in London, Bristol, and Liverpool"
+          },
+          {
+            "hint": "Equiano’s freedom",
+            "bullet": "Equiano bought his freedom and wrote his 1789 bestseller"
+          },
+          {
+            "hint": "Push toward 1807",
+            "bullet": "His book strengthened public anger against the slave trade"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Freed sailor Equiano swayed British readers against the slave trade."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Equiano’s Book mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "70d09f1935",
+        "prose_fp": "203d7aed",
+        "question_hash": "22f32d02ed"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sancho’s Westminster shop",
+            "bullet": "Born on a slave ship, Sancho became a grocer and writer"
+          },
+          {
+            "hint": "Painted and admired",
+            "bullet": "Thomas Gainsborough painted his famous London portrait"
+          },
+          {
+            "hint": "First Black voter",
+            "bullet": "Renting his own shop let Sancho vote in 1774"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Grocer and writer Ignatius Sancho voted in Westminster in 1774."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Sancho’s Vote mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "5c13c7b252",
+        "prose_fp": "82b3d51b",
+        "question_hash": "52b0ddd31e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Somerset escaped 1772",
+            "bullet": "James Somerset fought against being forced back to Jamaica"
+          },
+          {
+            "hint": "Mansfield’s ruling",
+            "bullet": "Judges barred masters from dragging him out of England"
+          },
+          {
+            "hint": "Narrow legal limit",
+            "bullet": "Slavery still continued in Britain’s colonies until 1833"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Courts blocked forced removal of enslaved people from England."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Somerset Ruling mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "23348b8a24",
+        "prose_fp": "2f4f7f34",
+        "question_hash": "3496e6b6ef"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Lascar ship crews",
+            "bullet": "Asian sailors powered East India ships for much lower pay"
+          },
+          {
+            "hint": "Winter dock hardship",
+            "bullet": "Many Lascars waited cold and hungry between voyages"
+          },
+          {
+            "hint": "Ayahs’ Home shelter",
+            "bullet": "Hackney opened a refuge for stranded South Asian nannies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "East India ships brought South Asian sailors and nannies to docks."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Lascars & Ayahs Arrive mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7df6daead5",
+        "prose_fp": "f10d9950",
+        "question_hash": "5f97112fe5"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Empire built ports",
+            "bullet": "Global workers kept sugar and tea ships flowing into Britain"
+          },
+          {
+            "hint": "Voices changed law",
+            "bullet": "Equiano, Sancho, and Somerset shaped debates over freedom"
+          },
+          {
+            "hint": "Empire came home",
+            "bullet": "Asian and African lives mattered here long before 1948"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Global trade and voices reshaped Britain’s ports and freedom laws."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Empire Comes Home mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "3b7594fbdf",
+        "prose_fp": "5ac3f47b",
+        "question_hash": "40e04c9afa"
+      }
+    ],
+    "l5_irish_east_end_jewish": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Potato blight crisis",
+            "bullet": "Crop failure triggered a deadly famine from 1845 onwards"
+          },
+          {
+            "hint": "300,000 hit Liverpool",
+            "bullet": "Crowded steamboats dropped starving families on Mersey quays"
+          },
+          {
+            "hint": "Hard cellar homes",
+            "bullet": "Disease spread quickly while papers unfairly blamed newcomers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Potato blight pushed 300,000 starving arrivals onto Liverpool quays."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Irish Famine mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c4e012730a",
+        "prose_fp": "1a5cbaf7",
+        "question_hash": "798bb54e7b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Navvies built tracks",
+            "bullet": "Irish labourers dug railways, tunnels, and docks across Britain"
+          },
+          {
+            "hint": "Women worked mills",
+            "bullet": "Irish women powered spinning mills and city street markets"
+          },
+          {
+            "hint": "Pride despite bias",
+            "bullet": "Communities built lasting churches and schools amid prejudice"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Irish workers built railways and docks while facing rough jokes."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Navvies & Prejudice mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "c154d01c68",
+        "prose_fp": "7e85da66",
+        "question_hash": "7bcd4fff59"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Russian pogroms 1881",
+            "bullet": "Mob violence drove 120,000 Jewish refugees westward"
+          },
+          {
+            "hint": "Whitechapel crowding",
+            "bullet": "Families settled inside old Huguenot houses near Brick Lane"
+          },
+          {
+            "hint": "Sweatshop long hours",
+            "bullet": "Tailors stitched coats while children learned English at school"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "1881 pogroms drove 120,000 Jewish refugees to East End tailors."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Pogroms & Whitechapel mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "9c7591f39f",
+        "prose_fp": "8312393a",
+        "question_hash": "af82eec352"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Free soup kitchens",
+            "bullet": "Brune Street kitchen fed poor arrivals from 1902 onwards"
+          },
+          {
+            "hint": "Warm street culture",
+            "bullet": "Yiddish theatres and Sunday markets lit up East End life"
+          },
+          {
+            "hint": "Cruel press attacks",
+            "bullet": "Cartoons mocked sellers and blamed migrants for low wages"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Soup kitchens and markets thrived alongside growing press attacks."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Support vs Backlash mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "42aa0add73",
+        "prose_fp": "baa699bf",
+        "question_hash": "c728afe1a9"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1905 border checks",
+            "bullet": "Aliens Act allowed officers to block poor ship passengers"
+          },
+          {
+            "hint": "Asylum stayed alive",
+            "bullet": "MPs kept protection for refugees fleeing real danger"
+          },
+          {
+            "hint": "Door narrowed partly",
+            "bullet": "Britain changed sharply yet did not shut out everyone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Parliament added border checks yet preserved asylum for danger."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "The 1905 Aliens Act mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "0e8a7a3a37",
+        "prose_fp": "c0a8f409",
+        "question_hash": "c639ccd660"
+      }
+    ],
+    "l6_island_of_migrants_debate": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "One 1743 building",
+            "bullet": "Brick Lane hall served Huguenots, Jews, and Bangladeshi Muslims"
+          },
+          {
+            "hint": "Living street clue",
+            "bullet": "Three faiths in one doorway prove endless migration impact"
+          },
+          {
+            "hint": "Historians still debate",
+            "bullet": "Writers disagree about how warm Britain’s welcome really felt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "One 1743 East End hall served Huguenots, Jews, and Muslims in turn."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Brick Lane’s Three Faiths mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "689f091a3d",
+        "prose_fp": "84e3aa9d",
+        "question_hash": "cc8d7f2e7e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Winder’s open view",
+            "bullet": "Robert Winder highlights blending, crafts, and shared heritage"
+          },
+          {
+            "hint": "Gradual integration",
+            "bullet": "Towns mixed newcomers steadily into everyday English life"
+          },
+          {
+            "hint": "Tolerance stressed",
+            "bullet": "He argues quiet acceptance usually outweighed fear over time"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Winder emphasises mixing, tolerance, and lasting migrant heritage."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Winder’s Blending View mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "bc7f9566b3",
+        "prose_fp": "2c3571fe",
+        "question_hash": "8ac22a00dc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Panayi’s harder view",
+            "bullet": "Panikos Panayi argues hostility stayed beside welcome always"
+          },
+          {
+            "hint": "Harsh laws and riots",
+            "bullet": "Points to York 1190, 1290 expulsion, and 1905 border checks"
+          },
+          {
+            "hint": "Guild pushback",
+            "bullet": "Even Canterbury weavers faced protests when trade slowed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Panayi stresses expulsions, riots, low pay, and the 1905 Aliens Act."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Panayi’s Hostility View mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "7419a43a8d",
+        "prose_fp": "1f422774",
+        "question_hash": "4dc41a2998"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Same clues weighed",
+            "bullet": "Both historians study the same two thousand years of history"
+          },
+          {
+            "hint": "Culture vs laws",
+            "bullet": "Silks and theatres look warm, while riots and laws look harsh"
+          },
+          {
+            "hint": "Zangwill’s melting pot",
+            "bullet": "Insider writers hoped diverse groups would blend together"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Different clues—culture vs laws—lead writers to rival conclusions."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Why Historians Disagree mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "03c5b2d9cb",
+        "prose_fp": "3fec5c1f",
+        "question_hash": "690de4870f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Both views true",
+            "bullet": "Refuge and suspicion existed side by side before 1905"
+          },
+          {
+            "hint": "Long migrant imprint",
+            "bullet": "Newcomers reshaped words, food, laws, and streets for good"
+          },
+          {
+            "hint": "Next step 1948",
+            "bullet": "Empire Windrush opened the modern chapter after 1905"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wider link",
+            "bullet": "Both welcome and friction lasted forward into 1948 Windrush Britain."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY CLUE",
+            "stem": "Onward to Windrush mattered in Britain’s migration story because..."
+          }
+        ],
+        "watch_out": "",
+        "curated": true,
+        "prose_hash": "463488b8ec",
+        "prose_fp": "f6c67498",
+        "question_hash": "326501250b"
+      }
+    ]
+  }
+}

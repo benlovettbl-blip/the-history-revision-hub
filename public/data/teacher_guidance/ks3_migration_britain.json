@@ -1,0 +1,163 @@
+{
+  "unit_id": "ks3_migration_britain",
+  "title": "Migration to Britain Through Time (c. AD 43–1905)",
+  "year_group": "Year 7",
+  "overview": "A brand-new Evergreen KS3 v3 Year 7 breadth unit spanning Roman frontier diversity through the 1905 Aliens Act. Fulfills the England NC pre- and post-1066 bridge, embeds diverse voices without tokenism, rotates all 6 second-order disciplinary concepts (1 per lesson), and hands off cleanly to Empire Windrush (1948) in Year 9.",
+  "safeguarding_and_impartiality": [
+    "1190 York & 1290 Jewish Expulsion (Lesson 2): Teach with moral clarity and age-appropriate restraint; note William of Newburgh’s contemporary condemnation alongside economic debt motives.",
+    "1845–1852 Great Famine & 1881 Pogroms (Lesson 5): Avoid graphic imagery; foreground human dignity, mutual aid (Brune Street Soup Kitchen), and insider literature (Israel Zangwill).",
+    "1905 Aliens Act (Lessons 5–6): Teach neutrally and accurately through evidence, presenting both Arthur Balfour’s case for border controls and Sir Charles Dilke’s defence of asylum without partisan presentism."
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_roman_anglo_saxon_viking",
+      "title": "Enquiry 1: Early Migrants to Britain (c. AD 43–1066)",
+      "enquiry": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
+      "primer": "Establishes the DfE pre-11th-century bridge right in Lesson 1 of Year 7. Pupils step above KS2 Romans/Vikings by weighing different kinds of evidence side by side (ink letters, tombstones, ship hulls, and shocked monastic chronicles).",
+      "objectives": [
+        {
+          "objective": "Use Vindolanda letters and the Arbeia tombstone to show Roman Britain was connected to North Africa and Syria.",
+          "primer": "Pair Block [1.1]–[1.2] with Sources A and B.",
+          "question": "Why might a soldier’s wooden note surprise someone who only pictures stone castles?"
+        },
+        {
+          "objective": "Distinguish fearful monastic writing from settled farming and workshop archaeology.",
+          "primer": "Use the Lindisfarne gravestone (Source C) alongside the 876 Chronicle entry (Source D).",
+          "question": "How does comparing 793 and 876 change our judgement of Viking settlers?"
+        },
+        {
+          "objective": "Explain why historians combine written chronicles with physical artefacts.",
+          "primer": "Finish with the Gokstad hull (Source E) and the Lesson 1 Writing Plan.",
+          "question": "What does combining stone, soil, and ink reveal that one source alone hides?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers the Do Now baseline, reading Blocks [1.1]–[1.5] with the in-lesson GIS map, and Sources A–C. Lesson 1B completes Sources D–E, the Lindisfarne Halo on the workbook right page, and the Partner Talk + 2-paragraph Evidential Enquiry write-up."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_normans_jewish_flemish",
+      "title": "Enquiry 2: Medieval Migrants in England (1066–1500)",
+      "enquiry": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?",
+      "primer": "Teaches Similarity & Difference across three sharply distinct medieval newcomer groups (1066–1500), ensuring Year 7 sees that \"migrants\" were never one uniform group—some conquered, some were protected then expelled, and others were invited for craft skills.",
+      "objectives": [
+        {
+          "objective": "Contrast Norman land takeover with invited Jewish and Flemish communities.",
+          "primer": "Pair Block [2.1] and Source A against Sources C–D.",
+          "question": "Why is power the biggest difference between Normans and other medieval newcomers?"
+        },
+        {
+          "objective": "Explain the rise and 1290 expulsion of medieval England’s Jewish community accurately and sensitively.",
+          "primer": "Use Block [2.2]–[2.3] and Source B (noting William of Newburgh’s condemnation).",
+          "question": "How did debt, tallage taxes, and religious hatred combine in 1190 and 1290?"
+        },
+        {
+          "objective": "Evaluate how royal need shaped welcome and hostility across 1066–1500.",
+          "primer": "Synthesise on the Page 5 Regime Comparison Matrix.",
+          "question": "How similar were the experiences of Jewish and Flemish migrants when kings changed their minds?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A runs Do Now recall from L1, reading Blocks [2.1]–[2.5], and Sources A–C. Lesson 2B covers Sources D–E, the 3-column Comparison Matrix in the workbook, and the Partner Talk + 2-paragraph Comparison write-up."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_black_tudors_huguenots",
+      "title": "Enquiry 3: Black Tudors, Strangers & Huguenots (1500–1700)",
+      "enquiry": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?",
+      "primer": "Builds causal thinking across push and pull factors (1500–1700), pairing Black Tudor free agency (John Blanke, Reasonable Blackman) with religious refugees (Dutch Strangers, French Huguenots). Avoids graphic violence suitable for Year 7.",
+      "objectives": [
+        {
+          "objective": "Recognise free Black Tudor workers using John Blanke’s petition and Reasonable Blackman.",
+          "primer": "Use Block [3.1] and Source A.",
+          "question": "What does a signed pay petition tell us about Tudor Black agency?"
+        },
+        {
+          "objective": "Link religious persecution on the continent to royal economic pull in England.",
+          "primer": "Pair Block [3.2]–[3.3] with Source B.",
+          "question": "Why did Norwich need Strangers just as much as Strangers needed Norwich?"
+        },
+        {
+          "objective": "Trace the causal chain from the 1685 Edict revocation to Spitalfields silk workshops.",
+          "primer": "Use Sources C–E and the Page 7 Causal Web.",
+          "question": "How did push and pull factors work together after 1685?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A covers Do Now recall from L2, reading Blocks [3.1]–[3.5], and Sources A–B. Lesson 3B analyses Sources C–E, maps the 3-step Causal Web on Page 7, and completes the Partner Talk + 2-paragraph Causation write-up."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_georgian_empire_ayahs_lascars",
+      "title": "Enquiry 4: Black Georgians, Ayahs & Lascars (1700–1850)",
+      "enquiry": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?",
+      "primer": "Connects Britain’s overseas empire directly to domestic port streets (1700–1850) through Historical Significance. Foregrounding Equiano, Sancho, Somerset, Ayahs, and Lascars corrects myths that Asian and African communities arrived only in 1948.",
+      "objectives": [
+        {
+          "objective": "Weigh how Equiano’s writing and Sancho’s voting shaped British ideas of freedom.",
+          "primer": "Pair Blocks [4.1]–[4.2] with Sources A and B.",
+          "question": "Why was owning a voice in print and voting so significant in Georgian Britain?"
+        },
+        {
+          "objective": "Distinguish what the 1772 Somerset ruling changed from what it left untouched.",
+          "primer": "Use Block [4.3] and Source C.",
+          "question": "Why must historians avoid claiming 1772 freed every enslaved person across the empire?"
+        },
+        {
+          "objective": "Evaluate the colonial framing of South Asian Ayahs and the dockside struggles of Lascar crews.",
+          "primer": "Use Sources D–E and the Page 9 Blank Empire Ports Map.",
+          "question": "How did Britain’s trading wealth depend on workers it often neglected?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A runs Do Now recall from L3, reading Blocks [4.1]–[4.5] with the pre-1869 Cape Route map, and Sources A–C. Lesson 4B analyses Sources D–E, completes the blank monochrome d3-geo Ports Map in the workbook, and finishes the Partner Talk + 2-paragraph Significance write-up."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_irish_east_end_jewish",
+      "title": "Enquiry 5: Irish Famine, East End Jews & 1905 (1845–1905)",
+      "enquiry": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?",
+      "primer": "Tracks Change & Continuity across 1845–1905 with empathy and balance. Handles the Great Famine, pogroms, and Punch stereotyping thoughtfully, and teaches the 1905 Aliens Act strictly through evidence including its asylum clause.",
+      "objectives": [
+        {
+          "objective": "Contrast Irish Famine hardship with Irish contributions as navvies, dockers, and mill workers.",
+          "primer": "Pair Blocks [5.1]–[5.2] with Sources A and B.",
+          "question": "Why did Liverpool leaders feel both kindness and strain in 1847?"
+        },
+        {
+          "objective": "Compare insider Whitechapel voices with Punch stereotyping.",
+          "primer": "Pair Source C (Phil May) against Source D (Israel Zangwill).",
+          "question": "Why can an unfair cartoon still teach historians something useful?"
+        },
+        {
+          "objective": "Plot shifting welcome on the Living Graph and evaluate the 1905 Aliens Act.",
+          "primer": "Use Block [5.5], Source E, and Page 11 Living Graph.",
+          "question": "Did 1905 close Britain’s doors completely or only narrow them?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A covers Do Now recall from L4, reading Blocks [5.1]–[5.5], and Sources A–B. Lesson 5B compares Sources C–E, plots the 5-event Living Graph in the workbook, and writes the Partner Talk + 2-paragraph Change & Continuity essay."
+    },
+    {
+      "lesson_number": 6,
+      "id": "l6_island_of_migrants_debate",
+      "title": "Enquiry 6: Welcoming or Hostile? The Big Debate (c. AD 43–1905)",
+      "enquiry": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?",
+      "primer": "Caps the Year 7 migration unit with genuine Historical Interpretations (strictly indirect speech — zero invented quotes for Winder or Panayi!). Helps pupils see why historians disagree using the exact same archive, and hands off cleanly to Year 9 Windrush/post_war_britain.",
+      "objectives": [
+        {
+          "objective": "Contrast Robert Winder’s emphasis on mixing and tolerance with Panikos Panayi’s focus on hostility and limits.",
+          "primer": "Use Blocks [6.2]–[6.3] and the Page 13 Historian Audit table.",
+          "question": "Which clues from Lessons 1–5 back each writer most strongly?"
+        },
+        {
+          "objective": "Explain why historians reach different conclusions from the same two thousand years of evidence.",
+          "primer": "Pair Defoe (Source A) and Hogarth (Source C) with the 1905 debate (Source E).",
+          "question": "Why does selection of evidence shape a historian’s overall headline?"
+        },
+        {
+          "objective": "Build a balanced final judgement bridging AD 43–1905 forward to Empire Windrush in 1948.",
+          "primer": "Close with Brick Lane (Block [6.1]) and the Partner Talk + 2-paragraph Interpretations essay.",
+          "question": "Can Britain be both welcoming and hostile across the very same era?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Do Now recall from L5, reading Blocks [6.1]–[6.5], and Sources A–C. Lesson 6B analyses Sources D–E, completes the Indirect-Speech Historian Audit on Page 13, and writes the unit’s culminating 2-paragraph Interpretations verdict."
+    }
+  ]
+}

@@ -22,6 +22,7 @@ const CORE_V2_UNITS = [
   'great_war_part2',
   'industrialisation_and_empire',
   'interwar_ww2',
+  'ks3_migration_britain',
   'medieval_england',
   'medieval_world_connected',
   'monarchy_religion_power',

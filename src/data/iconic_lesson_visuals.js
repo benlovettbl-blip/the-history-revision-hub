@@ -582,6 +582,33 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  ks3_migration_britain: {
+    l1_roman_anglo_saxon_viking: {
+      cardImage: "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+      cardPosition: "center 40%",
+    },
+    l2_normans_jewish_flemish: {
+      cardImage: "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+      cardPosition: "center 35%",
+    },
+    l3_black_tudors_huguenots: {
+      cardImage: "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+      cardPosition: "center 25%",
+    },
+    l4_georgian_empire_ayahs_lascars: {
+      cardImage: "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
+      cardPosition: "center 20%",
+    },
+    l5_irish_east_end_jewish: {
+      cardImage: "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+      cardPosition: "center 35%",
+    },
+    l6_island_of_migrants_debate: {
+      cardImage: "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+      cardPosition: "center 30%",
+    },
+  },
+
   first_british_empire: {
     lesson_1: {
       cardImage: "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",

@@ -2324,6 +2324,37 @@ export const UNIT_RESOURCES_CATALOG = {
     ],
   },
 
+  ks3_migration_britain: {
+    unitTitle: 'Migration to Britain Through Time (c. AD 43–1905)',
+    specSubtitle: 'Key Stage 3 • Year 7 Breadth & Evidential Study',
+    stage: 'ks3',
+    eraAtlases: [
+      {
+        id: 'kmb_map_l1',
+        tabBadge: 'L1',
+        label: 'Early Migrants: Forts, Settlements & Jorvik (AD 43–1066)',
+        desc: 'Vindolanda, Arbeia, Lindisfarne, York/Jorvik, and West Stow across early Britain.',
+        svgUrl: '/images/ks3_migration_britain/maps/kmb_map_l1_roman_saxon_viking_britain.svg',
+        lessonRange: [0, 0],
+      },
+      {
+        id: 'kmb_map_l4',
+        tabBadge: 'L4',
+        label: 'Atlantic & Indian Ocean Ports (1700–1850)',
+        desc: 'Pre-1869 Cape route around Africa linking Bengal, Lascars, and Ayahs alongside Atlantic ports.',
+        svgUrl: '/images/ks3_migration_britain/maps/kmb_map_l4_atlantic_indian_ocean_britain.svg',
+        lessonRange: [3, 3],
+      },
+      {
+        id: 'kmb_map_overview',
+        tabBadge: 'Overview',
+        label: 'Migration to Britain Era Atlas (c. AD 43–1905)',
+        desc: 'European, Mediterranean, North African, and wider global routes shaping Britain before 1905.',
+        svgUrl: '/images/ks3_migration_britain/maps/kmb_era_atlas_migration_britain_43_1905.svg',
+      },
+    ],
+  },
+
   medieval_world_connected: {
     unitTitle: 'The Medieval World Connected (c. 900–1500)',
     specSubtitle: 'Key Stage 3 • Pre-Colonial World Depth Study',

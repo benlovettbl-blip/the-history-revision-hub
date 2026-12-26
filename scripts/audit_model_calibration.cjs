@@ -82,6 +82,7 @@ const IGCSE_EDEXCEL_UNITS = [
 
 const KS3_Y7_UNITS = new Set([
   'medieval_england',
+  'ks3_migration_britain',
   'medieval_world_connected',
   'monarchy_religion_power',
   'water_and_sanitation',

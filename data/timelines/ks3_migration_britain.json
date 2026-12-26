@@ -1,0 +1,560 @@
+{
+  "unitId": "ks3_migration_britain",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Migration to Britain Through Time (c. AD 43–1905)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEAR 7 MIGRATION CHRONOLOGY • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "era_1",
+      "code": "Part 1",
+      "badge": "PART 1 • AD 43–1066",
+      "pillLabel": "Roman, Saxon & Viking",
+      "title": "Part 1: Early Migrants to Britain (c. AD 43–1066)",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "era_2",
+      "code": "Part 2",
+      "badge": "PART 2 • 1066–1500",
+      "pillLabel": "Medieval Arrivals",
+      "title": "Part 2: Normans, Jewish Families & Flemish Weavers (1066–1500)",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era_3",
+      "code": "Part 3",
+      "badge": "PART 3 • 1500–1850",
+      "pillLabel": "Tudors to Georgians",
+      "title": "Part 3: Black Tudors, Huguenots, Ayahs & Lascars (1500–1850)",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era_4",
+      "code": "Part 4",
+      "badge": "PART 4 • 1845–1905",
+      "pillLabel": "Famine to 1905",
+      "title": "Part 4: Irish Famine, East End Jews & the 1905 Aliens Act",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "kmb_ms_1",
+      "era": "era_1",
+      "date": "AD 43–122",
+      "shortDate": "AD 43–122",
+      "shortTitle": "Roman Wall Garrisons",
+      "title": "Soldiers From Europe & North Africa Guard Britain",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+      "imageCaption": "Vindolanda Roman fort ruins near Hadrian’s Wall.",
+      "catalyst": "Rome conquered Britain in AD 43.",
+      "turningPoint": "Diverse auxiliary units including the **Aurelian Moors** guarded Hadrian’s Wall.",
+      "impact": "Frontier forts blended Latin, African, and European cultures.",
+      "bridgeToNext": "Families settled outside fort gates.",
+      "keyAgents": [
+        "Aurelian Moors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Garrison",
+          "definition": "Soldiers stationed to guard a fort or border."
+        }
+      ],
+      "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
+    },
+    {
+      "num": 2,
+      "id": "kmb_ms_2",
+      "era": "era_1",
+      "date": "2nd–4th C. AD",
+      "shortDate": "2nd–4th C.",
+      "shortTitle": "Regina & Barates",
+      "title": "Mixed Roman Families at Arbeia & York",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
+      "imageCaption": "Reconstructed gatehouse of Arbeia fort, South Shields.",
+      "catalyst": "Traders followed Roman supply routes to northern ports.",
+      "turningPoint": "Syrian merchant **Barates** remembered his British wife **Regina** in stone.",
+      "impact": "Graves reveal Britain was home to mixed families early.",
+      "bridgeToNext": "Rome withdrew around AD 410.",
+      "keyAgents": [
+        "Regina",
+        "Barates"
+      ],
+      "keyTerms": [
+        {
+          "term": "Archaeology",
+          "definition": "Studying past people through dug-up objects."
+        }
+      ],
+      "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
+    },
+    {
+      "num": 3,
+      "id": "kmb_ms_3",
+      "era": "era_1",
+      "date": "c. AD 450",
+      "shortDate": "c. AD 450",
+      "shortTitle": "West Stow Villages",
+      "title": "Anglo-Saxon Families Clear Farms in Britain",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
+      "imageCaption": "Reconstructed Anglo-Saxon halls at West Stow, Suffolk.",
+      "catalyst": "Roman legions left Britain around AD 410.",
+      "turningPoint": "North Sea families settled villages like **West Stow** to farm.",
+      "impact": "Shaped Old English speech, place names, and village life.",
+      "bridgeToNext": "New ships arrived in 793.",
+      "keyAgents": [
+        "Anglo-Saxon settlers"
+      ],
+      "keyTerms": [],
+      "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
+    },
+    {
+      "num": 4,
+      "id": "kmb_ms_4",
+      "era": "era_1",
+      "date": "793",
+      "shortDate": "793",
+      "shortTitle": "Lindisfarne Raid",
+      "title": "First Major Recorded Viking Raid",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
+      "imageCaption": "Ninth-century Lindisfarne carved gravestone.",
+      "catalyst": "Fast oak longships crossed the North Sea.",
+      "turningPoint": "Scandinavian raiders struck **Lindisfarne** monastery.",
+      "impact": "Monks wrote shocked chronicles of violent attack.",
+      "bridgeToNext": "Later Vikings settled down.",
+      "keyAgents": [
+        "Lindisfarne monks"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chronicle",
+          "definition": "A year-by-year written record kept by monks."
+        }
+      ],
+      "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
+    },
+    {
+      "num": 5,
+      "id": "kmb_ms_5",
+      "era": "era_1",
+      "date": "866–876",
+      "shortDate": "866–876",
+      "shortTitle": "Jorvik & Danelaw",
+      "title": "Vikings Become Town Builders & Farmers",
+      "specTag": "Enquiry 1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
+      "imageCaption": "Hull of the Gokstad ship showing clinker planks.",
+      "catalyst": "Great Army stayed across northern and eastern England.",
+      "turningPoint": "York became **Jorvik** (866) and settlers ploughed fields (876).",
+      "impact": "Workshops, combs, and river trade balanced early raid stories.",
+      "bridgeToNext": "1066 brought Norman conquerors.",
+      "keyAgents": [
+        "Halfdan"
+      ],
+      "keyTerms": [
+        {
+          "term": "Danelaw",
+          "definition": "Eastern England ruled under Danish law."
+        }
+      ],
+      "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
+    },
+    {
+      "num": 6,
+      "id": "kmb_ms_6",
+      "era": "era_2",
+      "date": "1066–1086",
+      "shortDate": "1066–1086",
+      "shortTitle": "Norman Takeover",
+      "title": "White Tower & Great Domesday Book",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+      "imageCaption": "The White Tower at the Tower of London.",
+      "catalyst": "Duke William won Hastings in 1066.",
+      "turningPoint": "Normans built stone keeps and logged estates in **Domesday Book**.",
+      "impact": "French-speaking lords ruled over English peasants.",
+      "bridgeToNext": "William invited Jewish lenders from Rouen.",
+      "keyAgents": [
+        "William I"
+      ],
+      "keyTerms": [],
+      "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
+    },
+    {
+      "num": 7,
+      "id": "kmb_ms_7",
+      "era": "era_2",
+      "date": "1070–1190",
+      "shortDate": "1070–1190",
+      "shortTitle": "Medieval Jewry & York",
+      "title": "Aaron of Lincoln & the 1190 York Attack",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+      "imageCaption": "Clifford’s Tower atop the mound in York.",
+      "catalyst": "Church law barred Christians from charging loan interest.",
+      "turningPoint": "Jewish lenders built wealth, yet debts sparked **1190** violence.",
+      "impact": "Mobs killed York’s Jewish community and burned debt bonds.",
+      "bridgeToNext": "Kings tightened taxes further.",
+      "keyAgents": [
+        "Aaron of Lincoln"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tallage",
+          "definition": "Heavy royal tax charged on Jewish communities."
+        }
+      ],
+      "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
+    },
+    {
+      "num": 8,
+      "id": "kmb_ms_8",
+      "era": "era_2",
+      "date": "1290",
+      "shortDate": "1290",
+      "shortTitle": "1290 Expulsion",
+      "title": "Edward I Expels England’s Jewish Community",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+      "imageCaption": "Twelfth-century Jews’ House, Lincoln.",
+      "catalyst": "Wars and heavy tallage drained Jewish wealth.",
+      "turningPoint": "**Edward I** forced around 3,000 Jews to leave England.",
+      "impact": "Ended open Jewish life in England for over 360 years.",
+      "bridgeToNext": "Forty years later kings welcomed weavers.",
+      "keyAgents": [
+        "Edward I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Expulsion",
+          "definition": "Forced removal from a country by law."
+        }
+      ],
+      "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
+    },
+    {
+      "num": 9,
+      "id": "kmb_ms_9",
+      "era": "era_2",
+      "date": "1331",
+      "shortDate": "1331",
+      "shortTitle": "Flemish Weavers",
+      "title": "Edward III Protects John Kempe",
+      "specTag": "Enquiry 2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
+      "imageCaption": "Flemish painting of sheep shearing and raw wool.",
+      "catalyst": "England wanted to weave its own woollen cloth.",
+      "turningPoint": "Charter welcomed Flemish weaver **John Kempe** to teach skills.",
+      "impact": "Boosted English cloth towns while Hanseatic traders grew rich.",
+      "bridgeToNext": "Tudor sea trade opened wider doors.",
+      "keyAgents": [
+        "John Kempe"
+      ],
+      "keyTerms": [
+        {
+          "term": "Charter",
+          "definition": "Written royal grant of rights or protection."
+        }
+      ],
+      "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
+    },
+    {
+      "num": 10,
+      "id": "kmb_ms_10",
+      "era": "era_3",
+      "date": "1507–1511",
+      "shortDate": "1507–1511",
+      "shortTitle": "John Blanke",
+      "title": "Black Tudor Trumpeter Wins Equal Pay",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+      "imageCaption": "John Blanke on the 1511 Westminster Tournament Roll.",
+      "catalyst": "Over 300 free Black Tudors worked across England.",
+      "turningPoint": "**John Blanke** petitioned Henry VIII for 16 pence a day and won.",
+      "impact": "Proves free Black workers held rights and voice at court.",
+      "bridgeToNext": "Religious wars drove refugees north.",
+      "keyAgents": [
+        "John Blanke",
+        "Reasonable Blackman"
+      ],
+      "keyTerms": [
+        {
+          "term": "Petition",
+          "definition": "Formal written request to a ruler."
+        }
+      ],
+      "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?"
+    },
+    {
+      "num": 11,
+      "id": "kmb_ms_11",
+      "era": "era_3",
+      "date": "1565",
+      "shortDate": "1565",
+      "shortTitle": "Norwich Strangers",
+      "title": "Elizabeth I Invites Dutch & Walloon Weavers",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+      "imageCaption": "Strangers’ Hall courtyard in Norwich.",
+      "catalyst": "Religious wars pushed Protestants out while Norwich declined.",
+      "turningPoint": "Thirty Dutch master weavers brought the **New Draperies**.",
+      "impact": "Revived eastern and Kent towns with lighter wool cloths.",
+      "bridgeToNext": "A bigger wave followed in 1685.",
+      "keyAgents": [
+        "Elizabeth I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Strangers",
+          "definition": "Tudor name for Dutch and Walloon refugees."
+        }
+      ],
+      "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?"
+    },
+    {
+      "num": 12,
+      "id": "kmb_ms_12",
+      "era": "era_3",
+      "date": "1685",
+      "shortDate": "1685",
+      "shortTitle": "Huguenot Refuge",
+      "title": "50,000 French Protestants Build Spitalfields Silk",
+      "specTag": "Enquiry 3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+      "imageCaption": "Brocaded floral Spitalfields silk (c. 1745).",
+      "catalyst": "Louis XIV revoked legal safety for French Protestants.",
+      "turningPoint": "**Huguenots** fled to London and built bright attic silk looms.",
+      "impact": "Reshaped English silk, clockmaking, and silversmithing.",
+      "bridgeToNext": "Empire ships brought African and Asian voices.",
+      "keyAgents": [
+        "Louis XIV"
+      ],
+      "keyTerms": [
+        {
+          "term": "Huguenot",
+          "definition": "French Protestant fleeing persecution."
+        }
+      ],
+      "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?"
+    },
+    {
+      "num": 13,
+      "id": "kmb_ms_13",
+      "era": "era_3",
+      "date": "1772–1774",
+      "shortDate": "1772–1774",
+      "shortTitle": "Somerset & Sancho",
+      "title": "Court Freedom & First Known Black Voter",
+      "specTag": "Enquiry 4",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
+      "imageCaption": "Portrait of Ignatius Sancho after Gainsborough.",
+      "catalyst": "Black Georgians shaped London shops, courts, and culture.",
+      "turningPoint": "**Somerset** ruling (1772) and **Sancho** voting (1774).",
+      "impact": "Expanded arguments over British citizenship and freedom.",
+      "bridgeToNext": "Equiano published his book in 1789.",
+      "keyAgents": [
+        "Ignatius Sancho",
+        "Lord Mansfield"
+      ],
+      "keyTerms": [
+        {
+          "term": "Voter",
+          "definition": "Citizen allowed to cast an election ballot."
+        }
+      ],
+      "enquiryQuestion": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?"
+    },
+    {
+      "num": 14,
+      "id": "kmb_ms_14",
+      "era": "era_3",
+      "date": "1789–1814",
+      "shortDate": "1789–1814",
+      "shortTitle": "Equiano & Lascars",
+      "title": "Equiano’s Book & East India Dock Workers",
+      "specTag": "Enquiry 4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/migrants_britain/ki_olaudah_equiano_1789.jpg",
+      "imageCaption": "Frontispiece of Equiano’s 1789 narrative.",
+      "catalyst": "Global ships linked plantations and Bengal straight to London.",
+      "turningPoint": "**Equiano** rallied abolitionists while **Lascars** and **Ayahs** faced winter dock hardship.",
+      "impact": "Slave trade banned 1807; Hackney later opened the Ayahs’ Home.",
+      "bridgeToNext": "1845 famine hit the Irish Sea.",
+      "keyAgents": [
+        "Olaudah Equiano"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lascar",
+          "definition": "Asian sailor working British merchant ships."
+        }
+      ],
+      "enquiryQuestion": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?"
+    },
+    {
+      "num": 15,
+      "id": "kmb_ms_15",
+      "era": "era_4",
+      "date": "1845–1852",
+      "shortDate": "1845–1852",
+      "shortTitle": "Irish Great Famine",
+      "title": "300,000 Arrive at Liverpool in 1847",
+      "specTag": "Enquiry 5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+      "imageCaption": "1847 engraving of the Great Famine in Skibbereen.",
+      "catalyst": "Potato blight ruined harvests across Ireland.",
+      "turningPoint": "Hungry families crossed to **Liverpool**; **navvies** built railways.",
+      "impact": "Irish workers powered Victorian cities despite rough prejudice.",
+      "bridgeToNext": "Pogroms drove Jewish refugees west.",
+      "keyAgents": [
+        "Edward Rushton"
+      ],
+      "keyTerms": [
+        {
+          "term": "Navvy",
+          "definition": "Labourer digging canals, tunnels, and railways."
+        }
+      ],
+      "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?"
+    },
+    {
+      "num": 16,
+      "id": "kmb_ms_16",
+      "era": "era_4",
+      "date": "1881–1902",
+      "shortDate": "1881–1902",
+      "shortTitle": "East End Refuge",
+      "title": "Pogroms, Whitechapel & Brune Street Kitchen",
+      "specTag": "Enquiry 5",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
+      "imageCaption": "Jewish Soup Kitchen facade on Brune Street (1902).",
+      "catalyst": "Deadly pogroms swept Jewish towns in Russia.",
+      "turningPoint": "120,000+ Jewish refugees built Whitechapel homes, markets, and theatres.",
+      "impact": "Mutual help thrived even as press cartoons mocked sellers.",
+      "bridgeToNext": "Parliament debated border limits.",
+      "keyAgents": [
+        "Israel Zangwill"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pogrom",
+          "definition": "Organised violent mob attack against Jews."
+        }
+      ],
+      "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?"
+    },
+    {
+      "num": 17,
+      "id": "kmb_ms_17",
+      "era": "era_4",
+      "date": "1905",
+      "shortDate": "1905",
+      "shortTitle": "1905 Aliens Act",
+      "title": "First Peacetime Border Checks Keep Asylum",
+      "specTag": "Enquiry 5",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      "imageCaption": "Crowds at Petticoat Lane Market, East End.",
+      "catalyst": "Rising newspaper campaigns targeted poor arrivals.",
+      "turningPoint": "**Aliens Act 1905** checked poor passengers while keeping **asylum**.",
+      "impact": "Narrowed Britain’s open door without slamming it shut.",
+      "bridgeToNext": "Two historians read this whole arc differently.",
+      "keyAgents": [
+        "Arthur Balfour",
+        "Sir Charles Dilke"
+      ],
+      "keyTerms": [
+        {
+          "term": "Asylum",
+          "definition": "Safe legal refuge from persecution."
+        }
+      ],
+      "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?"
+    },
+    {
+      "num": 18,
+      "id": "kmb_ms_18",
+      "era": "era_4",
+      "date": "AD 43 → 1948",
+      "shortDate": "To 1948",
+      "shortTitle": "Windrush Handoff",
+      "title": "Brick Lane Heritage & Next Chapter",
+      "specTag": "Enquiry 6",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+      "imageCaption": "Brick Lane’s 1743 building used by three faiths.",
+      "catalyst": "Winder and Panayi weigh welcome against hostility.",
+      "turningPoint": "Migration shaped Britain for 2,000 years before **Empire Windrush (1948)**.",
+      "impact": "Sets up Year 9 post-war Britain with deep long-term context.",
+      "bridgeToNext": "Continues in Year 9: Post-War Britain.",
+      "keyAgents": [
+        "Robert Winder",
+        "Panikos Panayi"
+      ],
+      "keyTerms": [
+        {
+          "term": "Interpretation",
+          "definition": "An argued historical viewpoint built from evidence."
+        }
+      ],
+      "enquiryQuestion": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?"
+    }
+  ]
+}

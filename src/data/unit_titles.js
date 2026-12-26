@@ -125,6 +125,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Medieval England',
     stage: 'ks3',
   },
+  ks3_migration_britain: {
+    title: 'Migration to Britain Through Time (c. AD 43–1905)',
+    shortTitle: 'Migration to Britain',
+    stage: 'ks3',
+  },
   monarchy_religion_power: {
     title: 'Crown, Church & Parliament (1517–1689)',
     shortTitle: 'Crown, Church & Parliament',

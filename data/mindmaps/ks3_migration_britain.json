@@ -1,0 +1,1133 @@
+{
+  "unitId": "ks3_migration_britain",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Migration to Britain Through Time, c. AD 43–1905",
+  "examDateBoundary": "c. AD 43–1905",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Migration to Britain",
+    "subLabel": "KS3 Year 7",
+    "dateChip": "c. AD 43–1905",
+    "gloss": "Roman frontier diversity, medieval arrivals, Black Tudors & Huguenots, Empire workers, Irish & Jewish communities, and the 1905 Aliens Act.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#991b1b",
+        "label": "Part 1: Early & Medieval Arrivals",
+        "dateChip": "AD 43–1500",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Hadrian",
+        "gloss": "Romans, Anglo-Saxons, Vikings, Normans, medieval Jews, and Flemish weavers.",
+        "children": [
+          {
+            "id": "kmb_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. Early Migrants",
+            "dateChip": "AD 43–1066",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Vindolanda",
+            "gloss": "Frontier forts, mixed graves, West Stow, Lindisfarne, and Jorvik.",
+            "children": [
+              {
+                "id": "kmb_l1_s1",
+                "tier": 3,
+                "label": "Diverse Roman Garrison",
+                "dateChip": "AD 43–1066",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Diverse",
+                "gloss": "Where did Roman soldiers guarding Hadrian’s Wall come from?",
+                "children": [
+                  {
+                    "id": "kmb_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Troops from Europe and North Africa manned",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Diverse",
+                    "gloss": "Troops from Europe and North Africa manned northern stone forts.",
+                    "children": [
+                      {
+                        "id": "kmb_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Troops from Europe and North Africa manned northern stone forts.",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Diverse",
+                        "gloss": "Troops from Europe and North Africa manned northern stone forts."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l1_s2",
+                "tier": 3,
+                "label": "Mixed Frontier Families",
+                "dateChip": "AD 43–1066",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Mixed",
+                "gloss": "What do frontier graves at Arbeia and York show about families?",
+                "children": [
+                  {
+                    "id": "kmb_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Merchants like Barates married local women",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Mixed",
+                    "gloss": "Merchants like Barates married local women such as Regina.",
+                    "children": [
+                      {
+                        "id": "kmb_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Merchants like Barates married local women such as Regina.",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Mixed",
+                        "gloss": "Merchants like Barates married local women such as Regina."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l1_s3",
+                "tier": 3,
+                "label": "Anglo-Saxon Settlement",
+                "dateChip": "AD 43–1066",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Anglo-Saxon",
+                "gloss": "Why did Anglo-Saxons cross the North Sea after Roman troops left?",
+                "children": [
+                  {
+                    "id": "kmb_l1_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "After AD 410, North Sea families cleared f",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Anglo-Saxon",
+                    "gloss": "After AD 410, North Sea families cleared farms and built halls.",
+                    "children": [
+                      {
+                        "id": "kmb_l1_s3_c1_t1",
+                        "tier": 5,
+                        "label": "After AD 410, North Sea families cleared farms and built halls.",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Anglo-Saxon",
+                        "gloss": "After AD 410, North Sea families cleared farms and built halls."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l1_s4",
+                "tier": 3,
+                "label": "Raiders Into Builders",
+                "dateChip": "AD 43–1066",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Raiders",
+                "gloss": "How did Viking life in Jorvik differ from the 793 Lindisfarne raid?",
+                "children": [
+                  {
+                    "id": "kmb_l1_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "After 793 raids, Vikings turned York into ",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Raiders",
+                    "gloss": "After 793 raids, Vikings turned York into Jorvik inside the Danelaw.",
+                    "children": [
+                      {
+                        "id": "kmb_l1_s4_c1_t1",
+                        "tier": 5,
+                        "label": "After 793 raids, Vikings turned York into Jorvik inside the Danelaw.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Raiders",
+                        "gloss": "After 793 raids, Vikings turned York into Jorvik inside the Danelaw."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l1_s5",
+                "tier": 3,
+                "label": "Weighing Stone & Ink",
+                "dateChip": "AD 43–1066",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "Weighing",
+                "gloss": "Why must historians combine physical objects with written chronicles?",
+                "children": [
+                  {
+                    "id": "kmb_l1_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Mixing graves, crafts, and books reveals b",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Weighing",
+                    "gloss": "Mixing graves, crafts, and books reveals both conflict and home life.",
+                    "children": [
+                      {
+                        "id": "kmb_l1_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Mixing graves, crafts, and books reveals both conflict and home life.",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Weighing",
+                        "gloss": "Mixing graves, crafts, and books reveals both conflict and home life."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kmb_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Medieval England",
+            "dateChip": "1066–1500",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Expulsion",
+            "gloss": "Normans, 1190 York & 1290 expulsion, Flemish weavers, and Steelyard.",
+            "children": [
+              {
+                "id": "kmb_l2_s1",
+                "tier": 3,
+                "label": "Norman Conquest Elite",
+                "dateChip": "1066–1500",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Norman",
+                "gloss": "How did Norman settlers gain land and power after 1066?",
+                "children": [
+                  {
+                    "id": "kmb_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Armed conquerors took estates and built st",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Norman",
+                    "gloss": "Armed conquerors took estates and built stone castles like the White Tower.",
+                    "children": [
+                      {
+                        "id": "kmb_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Armed conquerors took estates and built stone castles like the White Tower.",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Norman",
+                        "gloss": "Armed conquerors took estates and built stone castles like the White Tower."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l2_s2",
+                "tier": 3,
+                "label": "Jewish Life & York 1190",
+                "dateChip": "1066–1500",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Jewish",
+                "gloss": "Why were Jewish families invited, and what hit York in 1190?",
+                "children": [
+                  {
+                    "id": "kmb_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Kings needed Jewish loans, yet debts and h",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Jewish",
+                    "gloss": "Kings needed Jewish loans, yet debts and hatred sparked the 1190 York attack.",
+                    "children": [
+                      {
+                        "id": "kmb_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Kings needed Jewish loans, yet debts and hatred sparked the 1190 York attack.",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Jewish",
+                        "gloss": "Kings needed Jewish loans, yet debts and hatred sparked the 1190 York attack."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l2_s3",
+                "tier": 3,
+                "label": "Taxes & 1290 Expulsion",
+                "dateChip": "1066–1500",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Taxes",
+                "gloss": "What forced England’s Jewish community to leave in 1290?",
+                "children": [
+                  {
+                    "id": "kmb_l2_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Heavy tallage drained wealth until Edward ",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Taxes",
+                    "gloss": "Heavy tallage drained wealth until Edward I expelled all Jews in 1290.",
+                    "children": [
+                      {
+                        "id": "kmb_l2_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Heavy tallage drained wealth until Edward I expelled all Jews in 1290.",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Taxes",
+                        "gloss": "Heavy tallage drained wealth until Edward I expelled all Jews in 1290."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l2_s4",
+                "tier": 3,
+                "label": "Flemish & Hanseatic Trade",
+                "dateChip": "1066–1500",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Flemish",
+                "gloss": "Why did kings welcome Flemish weavers and German traders?",
+                "children": [
+                  {
+                    "id": "kmb_l2_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Wool wealth led Edward III to protect Flem",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Flemish",
+                    "gloss": "Wool wealth led Edward III to protect Flemish weavers and Hanseatic docks.",
+                    "children": [
+                      {
+                        "id": "kmb_l2_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Wool wealth led Edward III to protect Flemish weavers and Hanseatic docks.",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Flemish",
+                        "gloss": "Wool wealth led Edward III to protect Flemish weavers and Hanseatic docks."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l2_s5",
+                "tier": 3,
+                "label": "Royal Need & Welcome",
+                "dateChip": "1066–1500",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Royal",
+                "gloss": "What decides whether a medieval group stayed safe or lost support?",
+                "children": [
+                  {
+                    "id": "kmb_l2_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Power and royal usefulness shaped how safe",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Royal",
+                    "gloss": "Power and royal usefulness shaped how safely each medieval group lived.",
+                    "children": [
+                      {
+                        "id": "kmb_l2_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Power and royal usefulness shaped how safely each medieval group lived.",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Royal",
+                        "gloss": "Power and royal usefulness shaped how safely each medieval group lived."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1e3a8a",
+        "label": "Part 2: Early Modern & Empire",
+        "dateChip": "1500–1850",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Huguenot",
+        "gloss": "Black Tudors, Dutch Strangers, Huguenots, Black Georgians, Ayahs & Lascars.",
+        "children": [
+          {
+            "id": "kmb_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. Tudors & Huguenots",
+            "dateChip": "1500–1700",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Spitalfields",
+            "gloss": "John Blanke, Norwich Strangers (1565), and Spitalfields silk (1685).",
+            "children": [
+              {
+                "id": "kmb_l3_s1",
+                "tier": 3,
+                "label": "Black Tudor Workers",
+                "dateChip": "1500–1700",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Black",
+                "gloss": "What jobs and rights did John Blanke and Reasonable Blackman hold?",
+                "children": [
+                  {
+                    "id": "kmb_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Sea trade brought free Black musicians and",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Black",
+                    "gloss": "Sea trade brought free Black musicians and silk weavers to London.",
+                    "children": [
+                      {
+                        "id": "kmb_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Sea trade brought free Black musicians and silk weavers to London.",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Black",
+                        "gloss": "Sea trade brought free Black musicians and silk weavers to London."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l3_s2",
+                "tier": 3,
+                "label": "Wars Across the Sea",
+                "dateChip": "1500–1700",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Wars",
+                "gloss": "What dangers pushed Protestant families to cross to England?",
+                "children": [
+                  {
+                    "id": "kmb_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Religious conflict pushed Protestant famil",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Wars",
+                    "gloss": "Religious conflict pushed Protestant families to risk small boats.",
+                    "children": [
+                      {
+                        "id": "kmb_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Religious conflict pushed Protestant families to risk small boats.",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Wars",
+                        "gloss": "Religious conflict pushed Protestant families to risk small boats."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l3_s3",
+                "tier": 3,
+                "label": "Norwich Strangers (1565)",
+                "dateChip": "1500–1700",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Norwich",
+                "gloss": "Why did Elizabeth I welcome Dutch and Walloon Strangers to Norwich?",
+                "children": [
+                  {
+                    "id": "kmb_l3_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Elizabeth I invited Strangers to revive de",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Norwich",
+                    "gloss": "Elizabeth I invited Strangers to revive declining English cloth towns.",
+                    "children": [
+                      {
+                        "id": "kmb_l3_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Elizabeth I invited Strangers to revive declining English cloth towns.",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Norwich",
+                        "gloss": "Elizabeth I invited Strangers to revive declining English cloth towns."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l3_s4",
+                "tier": 3,
+                "label": "Huguenots & Silk (1685)",
+                "dateChip": "1500–1700",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Huguenots",
+                "gloss": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
+                "children": [
+                  {
+                    "id": "kmb_l3_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Louis XIV’s ban drove 50,000 skilled Hugue",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Huguenots",
+                    "gloss": "Louis XIV’s ban drove 50,000 skilled Huguenots into Spitalfields.",
+                    "children": [
+                      {
+                        "id": "kmb_l3_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Louis XIV’s ban drove 50,000 skilled Huguenots into Spitalfields.",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Huguenots",
+                        "gloss": "Louis XIV’s ban drove 50,000 skilled Huguenots into Spitalfields."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l3_s5",
+                "tier": 3,
+                "label": "Push Meets Pull",
+                "dateChip": "1500–1700",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Push",
+                "gloss": "How did push factors and royal pull factors combine by 1700?",
+                "children": [
+                  {
+                    "id": "kmb_l3_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Fear pushed newcomers out while trade and ",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Push",
+                    "gloss": "Fear pushed newcomers out while trade and charters pulled them in.",
+                    "children": [
+                      {
+                        "id": "kmb_l3_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Fear pushed newcomers out while trade and charters pulled them in.",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Push",
+                        "gloss": "Fear pushed newcomers out while trade and charters pulled them in."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kmb_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Empire’s Workers",
+            "dateChip": "1700–1850",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Equiano",
+            "gloss": "Equiano, Sancho’s vote, Somerset 1772, Lascars, and Ayahs’ Home.",
+            "children": [
+              {
+                "id": "kmb_l4_s1",
+                "tier": 3,
+                "label": "Equiano’s Book (1789)",
+                "dateChip": "1700–1850",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Equiano’s",
+                "gloss": "How did Olaudah Equiano challenge the Atlantic slave trade?",
+                "children": [
+                  {
+                    "id": "kmb_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Freed sailor Equiano swayed British reader",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Equiano’s",
+                    "gloss": "Freed sailor Equiano swayed British readers against the slave trade.",
+                    "children": [
+                      {
+                        "id": "kmb_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Freed sailor Equiano swayed British readers against the slave trade.",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Equiano’s",
+                        "gloss": "Freed sailor Equiano swayed British readers against the slave trade."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l4_s2",
+                "tier": 3,
+                "label": "Sancho’s Vote (1774)",
+                "dateChip": "1700–1850",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Sancho’s",
+                "gloss": "Why was Ignatius Sancho’s life in Westminster so unusual?",
+                "children": [
+                  {
+                    "id": "kmb_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Grocer and writer Ignatius Sancho voted in",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Sancho’s",
+                    "gloss": "Grocer and writer Ignatius Sancho voted in Westminster in 1774.",
+                    "children": [
+                      {
+                        "id": "kmb_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Grocer and writer Ignatius Sancho voted in Westminster in 1774.",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Sancho’s",
+                        "gloss": "Grocer and writer Ignatius Sancho voted in Westminster in 1774."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l4_s3",
+                "tier": 3,
+                "label": "Somerset Ruling (1772)",
+                "dateChip": "1700–1850",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Somerset",
+                "gloss": "What did Lord Mansfield’s 1772 Somerset judgement actually decide?",
+                "children": [
+                  {
+                    "id": "kmb_l4_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Courts blocked forced removal of enslaved ",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Somerset",
+                    "gloss": "Courts blocked forced removal of enslaved people from England.",
+                    "children": [
+                      {
+                        "id": "kmb_l4_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Courts blocked forced removal of enslaved people from England.",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Somerset",
+                        "gloss": "Courts blocked forced removal of enslaved people from England."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l4_s4",
+                "tier": 3,
+                "label": "Lascars & Ayahs Arrive",
+                "dateChip": "1700–1850",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "Lascars",
+                "gloss": "Why did many Indian Lascars and Ayahs face hardship in London?",
+                "children": [
+                  {
+                    "id": "kmb_l4_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "East India ships brought South Asian sailo",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Lascars",
+                    "gloss": "East India ships brought South Asian sailors and nannies to docks.",
+                    "children": [
+                      {
+                        "id": "kmb_l4_s4_c1_t1",
+                        "tier": 5,
+                        "label": "East India ships brought South Asian sailors and nannies to docks.",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Lascars",
+                        "gloss": "East India ships brought South Asian sailors and nannies to docks."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l4_s5",
+                "tier": 3,
+                "label": "Empire Comes Home",
+                "dateChip": "1700–1850",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "Empire",
+                "gloss": "Why were these newcomers so significant to Britain before 1850?",
+                "children": [
+                  {
+                    "id": "kmb_l4_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Global trade and voices reshaped Britain’s",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Empire",
+                    "gloss": "Global trade and voices reshaped Britain’s ports and freedom laws.",
+                    "children": [
+                      {
+                        "id": "kmb_l4_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Global trade and voices reshaped Britain’s ports and freedom laws.",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Empire",
+                        "gloss": "Global trade and voices reshaped Britain’s ports and freedom laws."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "Part 3: 1845–1905 & Big Debate",
+        "dateChip": "1845–1905",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Aliens Act",
+        "gloss": "Irish Famine, East End Jewish refuge, 1905 Aliens Act, and Winder vs Panayi.",
+        "children": [
+          {
+            "id": "kmb_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. Famine to 1905",
+            "dateChip": "1845–1905",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Whitechapel",
+            "gloss": "Liverpool 1847, navvies, 1881 pogroms, Brune St, and 1905 Aliens Act.",
+            "children": [
+              {
+                "id": "kmb_l5_s1",
+                "tier": 3,
+                "label": "Irish Famine (1847)",
+                "dateChip": "1845–1905",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Irish",
+                "gloss": "Why did huge crowds of Irish families land at Liverpool in 1847?",
+                "children": [
+                  {
+                    "id": "kmb_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Potato blight pushed 300,000 starving arri",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Irish",
+                    "gloss": "Potato blight pushed 300,000 starving arrivals onto Liverpool quays.",
+                    "children": [
+                      {
+                        "id": "kmb_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Potato blight pushed 300,000 starving arrivals onto Liverpool quays.",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Irish",
+                        "gloss": "Potato blight pushed 300,000 starving arrivals onto Liverpool quays."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l5_s2",
+                "tier": 3,
+                "label": "Navvies & Prejudice",
+                "dateChip": "1845–1905",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Navvies",
+                "gloss": "What work did Irish migrants do despite unfair prejudice?",
+                "children": [
+                  {
+                    "id": "kmb_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Irish workers built railways and docks whi",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Navvies",
+                    "gloss": "Irish workers built railways and docks while facing rough jokes.",
+                    "children": [
+                      {
+                        "id": "kmb_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Irish workers built railways and docks while facing rough jokes.",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Navvies",
+                        "gloss": "Irish workers built railways and docks while facing rough jokes."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l5_s3",
+                "tier": 3,
+                "label": "Pogroms & Whitechapel",
+                "dateChip": "1845–1905",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Pogroms",
+                "gloss": "Why did Jewish refugees crowd into London’s East End after 1881?",
+                "children": [
+                  {
+                    "id": "kmb_l5_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "1881 pogroms drove 120,000 Jewish refugees",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Pogroms",
+                    "gloss": "1881 pogroms drove 120,000 Jewish refugees to East End tailors.",
+                    "children": [
+                      {
+                        "id": "kmb_l5_s3_c1_t1",
+                        "tier": 5,
+                        "label": "1881 pogroms drove 120,000 Jewish refugees to East End tailors.",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Pogroms",
+                        "gloss": "1881 pogroms drove 120,000 Jewish refugees to East End tailors."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l5_s4",
+                "tier": 3,
+                "label": "Support vs Backlash",
+                "dateChip": "1845–1905",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Support",
+                "gloss": "How did older Jewish groups help arrivals while press backlash grew?",
+                "children": [
+                  {
+                    "id": "kmb_l5_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Soup kitchens and markets thrived alongsid",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Support",
+                    "gloss": "Soup kitchens and markets thrived alongside growing press attacks.",
+                    "children": [
+                      {
+                        "id": "kmb_l5_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Soup kitchens and markets thrived alongside growing press attacks.",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Support",
+                        "gloss": "Soup kitchens and markets thrived alongside growing press attacks."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l5_s5",
+                "tier": 3,
+                "label": "The 1905 Aliens Act",
+                "dateChip": "1845–1905",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "The",
+                "gloss": "How did the 1905 Aliens Act narrow entry while keeping asylum?",
+                "children": [
+                  {
+                    "id": "kmb_l5_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Parliament added border checks yet preserv",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "The",
+                    "gloss": "Parliament added border checks yet preserved asylum for danger.",
+                    "children": [
+                      {
+                        "id": "kmb_l5_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Parliament added border checks yet preserved asylum for danger.",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "The",
+                        "gloss": "Parliament added border checks yet preserved asylum for danger."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kmb_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. The Big Debate",
+            "dateChip": "AD 43–1905",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Winder",
+            "gloss": "Brick Lane, Defoe, Winder vs Panayi, and handoff to Windrush (1948).",
+            "children": [
+              {
+                "id": "kmb_l6_s1",
+                "tier": 3,
+                "label": "Brick Lane’s Three Faiths",
+                "dateChip": "AD 43–1905",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Brick",
+                "gloss": "How does Brick Lane’s 1743 building prove migration kept shaping Britain?",
+                "children": [
+                  {
+                    "id": "kmb_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "One 1743 East End hall served Huguenots, J",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Brick",
+                    "gloss": "One 1743 East End hall served Huguenots, Jews, and Muslims in turn.",
+                    "children": [
+                      {
+                        "id": "kmb_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "One 1743 East End hall served Huguenots, Jews, and Muslims in turn.",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Brick",
+                        "gloss": "One 1743 East End hall served Huguenots, Jews, and Muslims in turn."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l6_s2",
+                "tier": 3,
+                "label": "Winder’s Blending View",
+                "dateChip": "AD 43–1905",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Winder’s",
+                "gloss": "Why does Robert Winder emphasise tolerance and mixing over time?",
+                "children": [
+                  {
+                    "id": "kmb_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Winder emphasises mixing, tolerance, and l",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Winder’s",
+                    "gloss": "Winder emphasises mixing, tolerance, and lasting migrant heritage.",
+                    "children": [
+                      {
+                        "id": "kmb_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Winder emphasises mixing, tolerance, and lasting migrant heritage.",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Winder’s",
+                        "gloss": "Winder emphasises mixing, tolerance, and lasting migrant heritage."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l6_s3",
+                "tier": 3,
+                "label": "Panayi’s Hostility View",
+                "dateChip": "AD 43–1905",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Panayi’s",
+                "gloss": "What harsh evidence supports Panikos Panayi’s focus on hostility?",
+                "children": [
+                  {
+                    "id": "kmb_l6_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Panayi stresses expulsions, riots, low pay",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Panayi’s",
+                    "gloss": "Panayi stresses expulsions, riots, low pay, and the 1905 Aliens Act.",
+                    "children": [
+                      {
+                        "id": "kmb_l6_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Panayi stresses expulsions, riots, low pay, and the 1905 Aliens Act.",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Panayi’s",
+                        "gloss": "Panayi stresses expulsions, riots, low pay, and the 1905 Aliens Act."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l6_s4",
+                "tier": 3,
+                "label": "Why Historians Disagree",
+                "dateChip": "AD 43–1905",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Why",
+                "gloss": "How can two historians read the same centuries yet reach rival views?",
+                "children": [
+                  {
+                    "id": "kmb_l6_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Different clues—culture vs laws—lead write",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Why",
+                    "gloss": "Different clues—culture vs laws—lead writers to rival conclusions.",
+                    "children": [
+                      {
+                        "id": "kmb_l6_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Different clues—culture vs laws—lead writers to rival conclusions.",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Why",
+                        "gloss": "Different clues—culture vs laws—lead writers to rival conclusions."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kmb_l6_s5",
+                "tier": 3,
+                "label": "Onward to Windrush",
+                "dateChip": "AD 43–1905",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Onward",
+                "gloss": "What balanced verdict links Roman Britain to Empire Windrush in 1948?",
+                "children": [
+                  {
+                    "id": "kmb_l6_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Both welcome and friction lasted forward i",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Onward",
+                    "gloss": "Both welcome and friction lasted forward into 1948 Windrush Britain.",
+                    "children": [
+                      {
+                        "id": "kmb_l6_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Both welcome and friction lasted forward into 1948 Windrush Britain.",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Onward",
+                        "gloss": "Both welcome and friction lasted forward into 1948 Windrush Britain."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

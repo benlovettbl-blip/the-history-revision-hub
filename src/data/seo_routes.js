@@ -681,6 +681,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'ks3_migration_britain',
+    slug: 'migration-to-britain-through-time-ad-43-1905',
+    aliases: ['ks3-migration-britain', 'migration-britain-year-7'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Migration to Britain Through Time (c. AD 43–1905)',
+    seoTitle:
+      'Migration to Britain (c. AD 43–1905) | KS3 History Lessons & Sources | HistoryStep',
+    metaDescription:
+      'Interactive Year 7 UK Key Stage 3 History lessons, primary sources, Natural Earth GIS maps, and Core KS3 workbooks covering Roman frontier diversity, medieval arrivals, Black Tudors, Huguenots, Equiano, Sancho, Ayahs, Lascars, Irish Famine, East End Jewish refugees, and the 1905 Aliens Act.',
+    priority: '0.85',
+  },
+  {
     unitId: 'medieval_world_connected',
     slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
     aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],

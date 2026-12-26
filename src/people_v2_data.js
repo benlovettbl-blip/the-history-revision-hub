@@ -1863,6 +1863,33 @@ export const CURATED_COMPARE_PAIRS = {
     },
   ],
 
+  ks3_migration_britain: [
+    {
+      label: 'Regina vs John Blanke',
+      badge: 'Early & Tudor Presence',
+      a: 'Regina of Arbeia',
+      b: 'John Blanke',
+      takeaway:
+        'Regina’s Roman tombstone shows mixed families beside Hadrian’s Wall; John Blanke’s 1509 petition proves free Black workers earned wages and spoke up at Henry VIII’s court.',
+    },
+    {
+      label: 'Equiano vs Sancho',
+      badge: 'Black Georgian Voices',
+      a: 'Olaudah Equiano',
+      b: 'Ignatius Sancho',
+      takeaway:
+        'Equiano swayed readers against the slave trade through his 1789 narrative; Sancho ran a Westminster grocery shop and became Britain’s first known Black voter in 1774.',
+    },
+    {
+      label: 'Ayahs & Lascars vs Zangwill',
+      badge: '19th-Century London',
+      a: 'South Asian Ayahs & Lascar Sailors',
+      b: 'Israel Zangwill',
+      takeaway:
+        'Ayahs and Lascar crews powered empire ships into London’s docks; Zangwill captured immigrant East End life from inside to counter harsh Victorian caricatures.',
+    },
+  ],
+
   medieval_world_connected: [
     {
       label: 'Lubna vs Al-Biruni',

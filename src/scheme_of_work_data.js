@@ -1216,6 +1216,118 @@ const SOW_KS123 = {
       }
     ]
   },
+  "ks3_migration_britain": {
+    "unitId": "ks3_migration_britain",
+    "yearGroup": "Year 7",
+    "keyStage": "KS3",
+    "title": "Migration to Britain Through Time (c. AD 43–1905)",
+    "subtitle": "Roman Frontier Diversity, Medieval Arrivals, Black Tudors, Huguenots, Ayahs & Lascars, Irish Famine, East End Jews & 1905 Aliens Act",
+    "overarchingEnquiry": "How did migration shape Britain—and how far were newcomers welcomed—from Roman times to 1905?",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Early Migrants to Britain (c. AD 43–1066)",
+        "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
+        "disciplinaryFocus": "evidence",
+        "sources": "Reconstructed Twin-Tower Gate at Arbeia, South Shields; Fourth-Century Roman Army Register on the Aurelian Moors; The Ninth-Century Lindisfarne Grave Marker; The Anglo-Saxon Chronicle on 793 and 876; The Oak Hull of the Gokstad Ship (c. AD 890)",
+        "keyFigure": "Regina of Arbeia",
+        "figureRole": "Freed British Woman & Wife of Syrian Merchant Barates",
+        "vocabulary": [
+          "Garrison",
+          "Auxiliary",
+          "Archaeology",
+          "Chronicle",
+          "Danelaw",
+          "Jorvik"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Medieval Migrants in England (1066–1500)",
+        "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?",
+        "disciplinaryFocus": "similarity_difference",
+        "sources": "Entry From the Great Domesday Book (1086); William of Newburgh on the 1190 York Attack; Medieval Sheep Shearing (Flemish Calendar Scene); Edward III’s Charter to John Kempe of Flanders (1331); London’s German Steelyard on the Thames",
+        "keyFigure": "Aaron of Lincoln",
+        "figureRole": "Leading Medieval English Jewish Financier",
+        "vocabulary": [
+          "Moneylender",
+          "Charter",
+          "Expulsion",
+          "Guild",
+          "Steelyard",
+          "Tallage"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Black Tudors, Strangers & Huguenots (1500–1700)",
+        "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?",
+        "disciplinaryFocus": "causation",
+        "sources": "John Blanke Asks Henry VIII for Higher Pay (1509); Elizabeth I’s Letters Patent for Norwich (1565); Revocation of the Edict of Nantes (1685); Former Huguenot Weavers’ Houses, Fournier Street; Protestant Print Showing Persecution in France (1686)",
+        "keyFigure": "John Blanke",
+        "figureRole": "Free Black Tudor Royal Trumpeter",
+        "vocabulary": [
+          "Petition",
+          "Strangers",
+          "Huguenot",
+          "Refugee",
+          "Silk Loom",
+          "Denizen"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Black Georgians, Ayahs & Lascars (1700–1850)",
+        "enquiryQuestion": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?",
+        "disciplinaryFocus": "significance",
+        "sources": "Olaudah Equiano Appeals to Readers (1789); Letters of the Late Ignatius Sancho (1784 Edition); Lord Mansfield on Somerset v Stewart (1772); Group of Ayahs at the Hackney Hostel; Inquiry on Lascar Sailors in London (1814)",
+        "keyFigure": "Reasonable Blackman",
+        "figureRole": "Free Black Tudor Silk Weaver",
+        "vocabulary": [
+          "Abolitionist",
+          "Ayah",
+          "Lascar",
+          "Plantation",
+          "East India Company",
+          "Voter"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "Irish Famine, East End Jews & 1905 (1845–1905)",
+        "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?",
+        "disciplinaryFocus": "change_continuity",
+        "sources": "Vessels Entering Newly Opened Albert Dock, Liverpool; Liverpool Magistrate Edward Rushton (1847); Phil May’s “Petticoat Lane” in Punch Almanack (1897); Israel Zangwill, Children of the Ghetto (1892); Key Rules of the 1905 Aliens Act",
+        "keyFigure": "Olaudah Equiano",
+        "figureRole": "Formerly Enslaved Sailor, Writer & Abolitionist",
+        "vocabulary": [
+          "Famine",
+          "Navvy",
+          "Pogrom",
+          "Sweatshop",
+          "Aliens Act",
+          "Asylum"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Welcoming or Hostile? The Big Debate (c. AD 43–1905)",
+        "enquiryQuestion": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?",
+        "disciplinaryFocus": "interpretations",
+        "sources": "Daniel Defoe, The True-Born Englishman (1701); The Old Dutch House, King Street, Sandwich; William Hogarth, “Noon” (1738); The Pavilion Theatre, Whitechapel Road; Debating the Aliens Bill (1905)",
+        "keyFigure": "Ignatius Sancho",
+        "figureRole": "Shopkeeper, Composer, Writer & Voter",
+        "vocabulary": [
+          "Interpretation",
+          "Hostility",
+          "Integration",
+          "Tolerance",
+          "Heritage",
+          "Melting Pot"
+        ]
+      }
+    ]
+  },
   "medieval_world_connected": {
     "unitId": "medieval_world_connected",
     "yearGroup": "Key Stage 3",

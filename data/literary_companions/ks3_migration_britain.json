@@ -1,0 +1,542 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_roman_anglo_saxon_viking",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. Regina & Barates",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Arbeia (2nd Century AD)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The Banner Seller’s Stone: Regina and Barates on the Tyne",
+    "author": "HistoryStep · Grounded in the Arbeia Roman Tombstone (RIB 1065)",
+    "provenance_note": "Original narrative grounded in the surviving Latin and Palmyrene Aramaic inscription on Regina’s Roman tombstone at South Shields.",
+    "author_context": "Nearly two thousand years ago, Roman supply ships docked at Arbeia where the River Tyne met the cold North Sea. Among the traders living outside the fort walls was Barates, a man from Syria who carved a rare message for his British wife.",
+    "cover_image": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
+    "cover_caption": "Reconstructed west gateway of Arbeia Roman supply fort, South Shields.",
+    "vocabVault": [
+      {
+        "term": "Arbeia",
+        "pronunciation": "ar-BAY-uh",
+        "def": "The Roman supply fort beside the River Tyne at modern South Shields."
+      },
+      {
+        "term": "Palmyra",
+        "pronunciation": "pal-MY-ruh",
+        "def": "A rich caravan city in ancient Syria, Barates’s distant homeland."
+      },
+      {
+        "term": "Catuvellauni",
+        "pronunciation": "ka-too-vel-AW-nee",
+        "def": "The British tribe Regina came from in southern Britain."
+      },
+      {
+        "term": "Aramaic",
+        "pronunciation": "a-ruh-MAY-ik",
+        "def": "The everyday language Barates used in Syria and carved below the Latin line."
+      }
+    ],
+    "extract": "Wind off the North Sea rattled the wooden shutters outside Arbeia fort. Down by the quay, a merchant named Barates folded bright woollen army banners into neat dry stacks. He had travelled across sea and desert from Palmyra in Syria to trade on the coldest edge of Rome’s world.\n\nNear the fort lived Regina, a young woman from the British Catuvellauni tribe. Once enslaved inside Barates’s household, she won her freedom and married him. Friends saw her seated beside a wooden workbasket, spinning fine thread while Latin and Syrian voices drifted past the market door.\n\nWhen Regina died at just thirty years old, Barates paid a skilled mason to carve her likeness in stone. He showed her seated warmly in a high wicker chair, holding her wool basket and wearing carved necklaces. Beneath the formal Roman Latin words, Barates added one tender line in his own Syrian language: “Regina, freedwoman of Barates, alas.”\n\nCenturies after the last Roman ship sailed away, diggers uncovered that stone beside the Tyne. Without writing a single battle story, Barates left proof that love and migration shaped northern Britain long before England even had a name.",
+    "parent_discussion": [
+      {
+        "question": "Why did Barates pay to carve one extra line in his Syrian language beneath the Roman Latin?",
+        "answer": "Latin was the official army language, yet Aramaic was the language of his heart and childhood home."
+      },
+      {
+        "question": "What does Regina’s stone wool basket show about how Barates wanted her remembered?",
+        "answer": "He honoured her skill, warmth, and daily life rather than focusing on Roman soldiers or war."
+      },
+      {
+        "question": "Why is this tombstone such strong proof against the idea that Roman Britain was cut off from the world?",
+        "answer": "It links a British woman and a Syrian trader directly on the banks of the River Tyne."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Where did Barates travel from before settling near Arbeia fort?",
+        "options": [
+          "Denmark",
+          "Syria",
+          "Ireland",
+          "France"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yes — Barates came from Palmyra in Syria."
+      },
+      {
+        "question": "What was shown sitting beside Regina on her carved stone?",
+        "options": [
+          "A silver sword",
+          "A wool basket",
+          "A Viking axe",
+          "A silk loom"
+        ],
+        "correctIndex": 1,
+        "feedback": "Correct — the carving shows her wool basket and spindle."
+      },
+      {
+        "question": "Why did Barates add a second language at the bottom of the stone?",
+        "options": [
+          "To hide the cost",
+          "To speak from his homeland",
+          "To copy a monk",
+          "To name an emperor"
+        ],
+        "correctIndex": 1,
+        "feedback": "Right — he wrote his final farewell in his native Aramaic."
+      }
+    ]
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_normans_jewish_flemish",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. John Kempe (1331)",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Flanders to England (1331)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The Weaver With a King’s Seal: John Kempe Crosses the Sea",
+    "author": "HistoryStep · Grounded in Patent Rolls of Edward III (1331)",
+    "provenance_note": "Original narrative grounded in King Edward III’s 1331 Letter of Protection preserved in The National Archives.",
+    "author_context": "For centuries, English shepherds sold bags of raw wool abroad so skilled weavers in Flanders could turn it into rich cloth. In 1331, King Edward III decided to bring the secret straight home.",
+    "cover_image": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
+    "cover_caption": "Flemish manuscript painting of sheep shearing and raw wool baskets.",
+    "vocabVault": [
+      {
+        "term": "Flanders",
+        "pronunciation": "FLAN-duhz",
+        "def": "A rich cloth-making region across the North Sea in modern Belgium."
+      },
+      {
+        "term": "Royal Seal",
+        "pronunciation": "ROY-ul seel",
+        "def": "A stamped wax disc proving a letter truly came from the king himself."
+      },
+      {
+        "term": "Apprentice",
+        "pronunciation": "uh-PREN-tis",
+        "def": "A young worker learning a skilled craft beside a master."
+      },
+      {
+        "term": "Raw Wool",
+        "pronunciation": "raw wool",
+        "def": "Unspun sheep fleece exported by England before weaving turned it into cloth."
+      }
+    ],
+    "extract": "In the spring of 1331, wooden creaks echoed across a small quay facing the grey North Sea. Master weaver John Kempe checked his heavy oak crates stuffed with iron combs, shuttles, and dye pots. Tucked safely inside his leather coat lay a parchment sheet stamped with the wax seal of England’s young king.\n\nBack home in Flanders, war and angry town rules threatened small weaving shops. Yet in England, sheep outnumbered people in green river valleys, and Edward III hated watching rich wool profits sail away across the sea. So royal clerks sent word promising safety to any skilled weaver willing to cross.\n\nStepping ashore, Kempe brought servants and eager apprentices ready to teach English hands how to spin tight threads and dye broadcloth in deep madder red. Not every local guild smiled when foreign looms began clacking beside theirs. Still, the king’s wax seal kept Kempe’s workshop open—and slowly turned England from a wool seller into a great cloth maker.\n\nWhenever you spot old weavers’ halls in Suffolk or Kent today, remember a single master craftsman trusting a royal letter across a stormy sea.",
+    "parent_discussion": [
+      {
+        "question": "Why did Edward III want Flemish weavers to teach English workers instead of just selling raw wool?",
+        "answer": "Finished woollen cloth sold for far more silver than raw fleece and created skilled jobs in England."
+      },
+      {
+        "question": "How did the wax royal seal protect John Kempe once he landed?",
+        "answer": "It proved the king promised him legal safety against jealous rivals or unfair fines."
+      },
+      {
+        "question": "How does Kempe’s welcome in 1331 contrast with Jewish families expelled in 1290?",
+        "answer": "Kings welcomed groups whose skills suited royal plans, yet withdrew safety when it suited them."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which raw product made England wealthy in the Middle Ages?",
+        "options": [
+          "Silk thread",
+          "Raw wool",
+          "Tea leaves",
+          "Cotton bales"
+        ],
+        "correctIndex": 1,
+        "feedback": "Correct — English sheep produced prized raw wool."
+      },
+      {
+        "question": "What gave John Kempe legal safety inside England?",
+        "options": [
+          "A royal wax-sealed letter",
+          "A stone castle wall",
+          "A Viking oar",
+          "A guild badge"
+        ],
+        "correctIndex": 0,
+        "feedback": "Right — Edward III’s 1331 Letter of Protection guaranteed his safety."
+      },
+      {
+        "question": "Why did some local guilds frown at foreign weavers?",
+        "options": [
+          "They feared losing customers",
+          "They disliked sheep",
+          "They lacked water",
+          "They left for Spain"
+        ],
+        "correctIndex": 0,
+        "feedback": "Yes — guilds worried skilled newcomers would undercut local wages."
+      }
+    ]
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_black_tudors_huguenots",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. John Blanke (1509)",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Westminster (1509–1511)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Sixteen Pence a Day: John Blanke’s Bold Letter",
+    "author": "HistoryStep · Grounded in The National Archives SP 1/1 (1509)",
+    "provenance_note": "Original narrative grounded in John Blanke’s signed 1509 wage petition and the 1511 Westminster Tournament Roll.",
+    "author_context": "When young King Henry VIII took the English throne in 1509, royal fanfare announced every feast and joust. Riding right among the six court trumpeters was John Blanke—a free Black musician who knew his own worth.",
+    "cover_image": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+    "cover_caption": "John Blanke depicted on the 1511 Westminster Tournament Roll.",
+    "vocabVault": [
+      {
+        "term": "Petition",
+        "pronunciation": "puh-TISH-un",
+        "def": "A polite formal letter asking a ruler to fix an unfair pay or legal problem."
+      },
+      {
+        "term": "Sixteen Pence",
+        "pronunciation": "siks-teen pens",
+        "def": "A strong daily wage for a skilled Tudor court trumpeter in 1509."
+      },
+      {
+        "term": "Tournament Roll",
+        "pronunciation": "TUR-nuh-munt rohl",
+        "def": "A long painted parchment scroll showing Henry VIII’s 1511 royal parade."
+      },
+      {
+        "term": "Livery",
+        "pronunciation": "LIV-uh-ree",
+        "def": "Bright matching royal uniform clothes paid for by the king."
+      }
+    ],
+    "extract": "Brass horns glinted bright beneath the pale winter sun of Westminster in 1511. Crowds pressed against wooden fences as six royal trumpeters rode past on tall horses. In the middle sat John Blanke, dressed in matching grey and yellow Tudor livery with a woven turban wound neatly around his head.\n\nTwo years earlier, John Blanke had faced a quiet problem. Another royal trumpeter named Dominic had died, and Blanke knew Dominic earned sixteen pence every single day—twice Blanke’s own pay. So instead of keeping silent, Blanke had a clerk write a careful letter straight to eighteen-year-old King Henry VIII.\n\nIn polite Tudor words, Blanke reminded the king of his steady work for Henry’s father and asked fairly for equal pay. Then he waited. When the paper came back, the king had signed his royal approval right at the bottom: John Blanke would receive the full sixteen pence a day, backdated too.\n\nLater, Henry VIII even paid for a smart purple wedding gown when Blanke married. Five hundred years on, that signed page still speaks clearly: a free Black Tudor stood tall at England’s royal court and asked for what he had earned.",
+    "parent_discussion": [
+      {
+        "question": "What took courage about writing a pay petition directly to King Henry VIII?",
+        "answer": "Kings held absolute power over court jobs, so asking fairly for double pay required confidence and skill."
+      },
+      {
+        "question": "Why is the 1511 Tournament Roll so rare and important?",
+        "answer": "It is the only known painting showing a named Black Tudor worker by face and role."
+      },
+      {
+        "question": "How does Blanke’s story change what people sometimes assume about Tudor England?",
+        "answer": "It proves free Black workers lived, married, earned wages, and spoke up in London five centuries ago."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What instrument did John Blanke play at the Tudor court?",
+        "options": [
+          "Trumpet",
+          "Drum",
+          "Harp",
+          "Flute"
+        ],
+        "correctIndex": 0,
+        "feedback": "Correct — Blanke was one of six royal court trumpeters."
+      },
+      {
+        "question": "How much daily pay did Blanke ask for in 1509?",
+        "options": [
+          "Two pence",
+          "Sixteen pence",
+          "Fifty pence",
+          "One pound"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yes — he matched Dominic’s sixteen pence a day."
+      },
+      {
+        "question": "What did Henry VIII later pay for when John Blanke celebrated?",
+        "options": [
+          "A stone tower",
+          "A wedding gown",
+          "A wool loom",
+          "A merchant ship"
+        ],
+        "correctIndex": 1,
+        "feedback": "Right — royal accounts record a wedding gift gown for Blanke’s bride."
+      }
+    ]
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_georgian_empire_ayahs_lascars",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Ignatius Sancho",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "intimate_eyewitness",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Adapted Eyewitness Letters · Westminster (c. 1778)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Teacups, Politics & Pen: The Letters of Ignatius Sancho",
+    "author": "Ignatius Sancho (adapted lightly for Year 7)",
+    "provenance_note": "Lightly adapted excerpts reflecting the real voice of Ignatius Sancho’s published Letters (1782), written from his Westminster grocery shop.",
+    "author_context": "Born on a slave ship crossing the Atlantic around 1729, Ignatius Sancho grew up in England to become a writer, musician, devoted father, Westminster shopkeeper, and Britain’s first known Black voter.",
+    "cover_image": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
+    "cover_caption": "Engraved portrait of Ignatius Sancho after Thomas Gainsborough (1802).",
+    "vocabVault": [
+      {
+        "term": "Westminster",
+        "pronunciation": "WEST-min-stuh",
+        "def": "The busy London district home to Parliament and Sancho’s small grocer shop."
+      },
+      {
+        "term": "Subscriber",
+        "pronunciation": "sub-SKRY-buh",
+        "def": "A reader who paid in advance to help print an author’s book."
+      },
+      {
+        "term": "Abolition",
+        "pronunciation": "ab-uh-LISH-un",
+        "def": "The campaign to end the slave trade and free enslaved people."
+      },
+      {
+        "term": "Ballot",
+        "pronunciation": "BAL-ut",
+        "def": "A vote cast in a British election to choose a Member of Parliament."
+      }
+    ],
+    "extract": "Behind the wooden counter of Charles Street, Westminster, tea leaves smelled sharp inside blue tin jars. Between weighing brown sugar for neighbours, Ignatius Sancho dipped his quill pen to write funny, warm, and fearless letters to friends across London.\n\n“Thank you, my good friend, for sending your kind lines to a busy grocer,” he joked in one note. In another, he turned serious about liberty and cruel slavery, urging British writers to use their pens to wake sleeping hearts: “Think how many brothers and sisters suffer far beyond this parlour wall.”\n\nWhen election day arrived in 1774, Sancho locked his shop door for an hour and walked steadily to the hustings to cast his vote—a free householder claiming his right just like every other eligible man on his street.\n\nAfter his death in 1780, more than twelve hundred people—dukes, poets, and shopkeepers alike—paid in advance so his letters could be printed. Every crisp page reminded Georgian Britain that a man born in chains could speak with wit, wisdom, and full citizenship.",
+    "parent_discussion": [
+      {
+        "question": "How did running a grocery shop help Ignatius Sancho change minds in Westminster?",
+        "answer": "Neighbours of every class talked with him daily, and owning the lease let him cast a vote in 1774."
+      },
+      {
+        "question": "Why did Sancho mix humour with serious arguments against slavery?",
+        "answer": "Warmth and wit kept readers turning the page so his serious plea for kindness landed even harder."
+      },
+      {
+        "question": "What does 1,200 people paying to print Sancho’s letters show?",
+        "answer": "His voice earned wide respect across British society long before the 1807 slave trade ban."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What job supported Ignatius Sancho’s family in Westminster?",
+        "options": [
+          "Ship captain",
+          "Grocery shopkeeper",
+          "Royal judge",
+          "Silk weaver"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yes — Sancho ran a thriving grocer shop on Charles Street."
+      },
+      {
+        "question": "What historic step did Sancho take in 1774?",
+        "options": [
+          "Voted in an election",
+          "Sailed to Bengal",
+          "Founded Norwich",
+          "Built a castle"
+        ],
+        "correctIndex": 0,
+        "feedback": "Correct — he is the first known Black man to vote in a British election."
+      },
+      {
+        "question": "Roughly how many subscribers funded the first book of his letters?",
+        "options": [
+          "About twelve",
+          "Over 1,200",
+          "Only two",
+          "One million"
+        ],
+        "correctIndex": 1,
+        "feedback": "Right — over 1,200 readers backed his 1782 publication."
+      }
+    ]
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_irish_east_end_jewish",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Children of the Ghetto",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "intimate_eyewitness",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Classic Literature & Insider Memory · Whitechapel (1892)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "Songs Above the Sewing Machine: East End Whitechapel (1892)",
+    "author": "Adapted from Israel Zangwill, Children of the Ghetto (1892)",
+    "provenance_note": "Lightly adapted literary window grounded in Israel Zangwill’s acclaimed 1892 novel of London’s East End Jewish community.",
+    "author_context": "Born in 1864 to Eastern European Jewish parents in London, Israel Zangwill walked Petticoat Lane and Whitechapel every day. His stories let readers hear the laughter, strain, and dreams behind the tenement windows.",
+    "cover_image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+    "cover_caption": "Busy Sunday stalls and crowds at Petticoat Lane Market, London’s East End.",
+    "vocabVault": [
+      {
+        "term": "Tenement",
+        "pronunciation": "TEN-uh-munt",
+        "def": "A tall crowded building divided into tiny rented rooms for working families."
+      },
+      {
+        "term": "Yiddish",
+        "pronunciation": "YID-ish",
+        "def": "The warm everyday language spoken by Eastern European Jewish families."
+      },
+      {
+        "term": "Petticoat Lane",
+        "pronunciation": "PET-ee-koht layn",
+        "def": "The famous bustling Sunday clothes market in London’s East End."
+      },
+      {
+        "term": "Scholar",
+        "pronunciation": "SKOL-uh",
+        "def": "A student working hard at reading, maths, and learning."
+      }
+    ],
+    "extract": "On Sunday morning, Petticoat Lane woke up louder than a summer storm. Wooden stalls groaned under folded tweed jackets, shiny boots, brass kettles, and warm trays of sweet baked bread. Old friends greeted one another in Yiddish and broken English while children wove happily through the laughing crowd.\n\nTwo streets away, upstairs inside a narrow tenement room, a mother pressed heavy wool coats until steam curled past her nose. Her sewing machine hummed past dusk. Yet on the scarred kitchen table right beside the buttons sat her son’s neat English reader, propped wide open near a single brass candle.\n\nHostile papers far away in the West End only printed jokes about noisy stalls or crowded doors. They missed what Zangwill saw every single evening: tired parents saving pennies so their children might step from tiny sewing rooms into classrooms, bookshops, and bright open futures.\n\nThat quiet hope turned Whitechapel into more than a shelter from distant storms. It made London’s East End a ladder built by newcomers for the next generation.",
+    "parent_discussion": [
+      {
+        "question": "How does this scene differ from Phil May’s exaggerated Punch cartoon?",
+        "answer": "It shows warmth, hard work, and pride in education rather than mocking accents or faces."
+      },
+      {
+        "question": "Why was an English schoolbook resting right beside the sewing machine?",
+        "answer": "Parents worked long hours so their children could gain strong schooling and better jobs."
+      },
+      {
+        "question": "What does calling Whitechapel a \"ladder\" tell us about migrant life?",
+        "answer": "Hard beginnings gave the next generation a chance to climb into new careers and wider British life."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which famous East End market buzzed every Sunday morning?",
+        "options": [
+          "Petticoat Lane",
+          "West Stow",
+          "Royal Exchange",
+          "Albert Dock"
+        ],
+        "correctIndex": 0,
+        "feedback": "Correct — Petticoat Lane was the heart of East End trade."
+      },
+      {
+        "question": "Which everyday language did many 1881+ Jewish arrivals speak at home?",
+        "options": [
+          "Latin",
+          "Yiddish",
+          "Aramaic",
+          "Welsh"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yes — Yiddish shaped songs, markets, and Whitechapel theatre."
+      },
+      {
+        "question": "What sat open beside the mother’s sewing machine?",
+        "options": [
+          "A silver crown",
+          "An English reader",
+          "A stone map",
+          "A wool bale"
+        ],
+        "correctIndex": 1,
+        "feedback": "Right — schooling for the next generation was a deep family hope."
+      }
+    ]
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "l6_island_of_migrants_debate",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Defoe’s 1701 Poem",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Public-Domain Classic Verse · London (1701)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "The True-Born Englishman (1701)",
+    "author": "Daniel Defoe",
+    "provenance_note": "Public-domain verse excerpt from Daniel Defoe’s bestselling 1701 satirical poem defending Dutch-born King William III against anti-migrant attacks.",
+    "author_context": "In 1701, angry pamphlets attacked King William III simply because he was born in the Netherlands. Novelist and journalist Daniel Defoe answered with a sharp, funny rhyme that sold tens of thousands of copies across London.",
+    "cover_image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+    "cover_caption": "Panoramic engraving of Old London Bridge and the Thames (1616).",
+    "vocabVault": [
+      {
+        "term": "Satire",
+        "pronunciation": "SAT-ire",
+        "def": "Sharp humour used to mock unfair pride, prejudice, or foolish ideas."
+      },
+      {
+        "term": "Heterogeneous",
+        "pronunciation": "het-uh-ruh-JEE-nee-us",
+        "def": "Defoe’s poetic word meaning richly mixed from many different origins."
+      },
+      {
+        "term": "Contradiction",
+        "pronunciation": "kon-truh-DIK-shun",
+        "def": "A claim that argues against itself because the facts prove the opposite."
+      },
+      {
+        "term": "Pamphlet",
+        "pronunciation": "PAM-flit",
+        "def": "A short cheap printed booklet used to spread arguments quickly."
+      }
+    ],
+    "extract": "Thus from a mixture of all kinds began,\nThat heterogeneous thing, an Englishman:\nIn eager rapes, and furious lust begot,\nBetwixt a Painted Britain and a Scot:\nWhose gend’ring offspring quickly learn’d to bow,\nAnd yoke their heifers to the Roman plough:\nFrom whence a mongrel half-bred race there came,\nWith neither name nor nation, speech or fame;\nIn whose hot veins new mixtures quickly ran,\nInfus’d betwixt a Saxon and a Dane.\n\nWhile still the world’s bold wanderers landed here,\nNormans and Dutchmen brought their crafts and gear.\nA true-born Englishman’s a contradiction,\nIn speech an irony, in fact a fiction.\n\n(Final closing lines adapted lightly to keep language age-appropriate for Year 7; core famous couplets preserved verbatim from Defoe’s 1701 text.)",
+    "parent_discussion": [
+      {
+        "question": "Why did Defoe deliberately list Britons, Scots, Romans, Saxons, and Danes together?",
+        "answer": "To remind proud critics that English history had always blended many arriving peoples."
+      },
+      {
+        "question": "Why was calling a \"true-born Englishman\" a \"fiction\" so bold in 1701?",
+        "answer": "It turned an insult against the Dutch king right back onto the writers who used it."
+      },
+      {
+        "question": "Would historian Robert Winder or Panikos Panayi smile more while reading Defoe’s poem?",
+        "answer": "Winder would love its picture of constant blending—though Panayi would point out Defoe wrote it because anti-foreign pamphlets existed!"
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which Dutch-born king did Daniel Defoe defend in 1701?",
+        "options": [
+          "William III",
+          "Henry VIII",
+          "Edward I",
+          "Louis XIV"
+        ],
+        "correctIndex": 0,
+        "feedback": "Correct — Defoe replied to pamphlets attacking William III."
+      },
+      {
+        "question": "Which word best describes Defoe’s joking, biting writing style?",
+        "options": [
+          "Satire",
+          "Chronicle",
+          "Charter",
+          "Petition"
+        ],
+        "correctIndex": 0,
+        "feedback": "Yes — satire uses sharp humour to expose unfair thinking."
+      },
+      {
+        "question": "What is the main message of Defoe’s closing couplet?",
+        "options": [
+          "England blended many peoples",
+          "No migrants ever landed",
+          "Only Romans lived here",
+          "Borders closed in 1701"
+        ],
+        "correctIndex": 0,
+        "feedback": "Right — Defoe argued a \"pure\" unmixed Englishman never really existed."
+      }
+    ]
+  }
+]

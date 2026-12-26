@@ -67,6 +67,7 @@ const CANONICAL_UNITS = [
   'ks2_stone_to_iron_age',
   'ks2_ww2',
   'medieval_england',
+  'ks3_migration_britain',
   'medieval_world_connected',
   'monarchy_religion_power',
   'post_war_britain',

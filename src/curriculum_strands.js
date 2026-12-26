@@ -83,6 +83,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   // Key Stage 3 (12 Courses)
   { unitId: 'water_and_sanitation', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Water & Sanitation Through Time (1250–Present)' },
   { unitId: 'medieval_england', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Medieval England (1066–1485)' },
+  { unitId: 'ks3_migration_britain', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Migration to Britain Through Time (c. AD 43–1905)' },
   { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
   { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
@@ -804,6 +805,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Shelterers & Mass Observation → Ulric Cross, East African & Indian voices demanding freedom → Hibakusha memory (L3, L5, L6)',
       lessonsCovered: [3, 5, 6],
+    },
+  ],
+
+  ks3_migration_britain: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Royal Charters, Expulsions & Border Laws',
+      color: '#1e3a8a',
+      trajectory: 'Roman Wall garrisons → Norman Conquest & 1290 expulsion → Elizabeth’s 1565 invite & 1905 Aliens Act (L1, L2, L3, L5, L6)',
+      lessonsCovered: [1, 2, 3, 5, 6],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Wool, Silk, Ocean Ships & Industrial Labour',
+      color: '#0369a1',
+      trajectory: 'Jorvik & Steelyard trade → Norwich cloth & Spitalfields silk → EIC Cape route, Lascars & railway navvies (L1, L2, L3, L4, L5)',
+      lessonsCovered: [1, 2, 3, 4, 5],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Refuge, Prejudice & Debates Over Belonging',
+      color: '#b91c1c',
+      trajectory: '1190 York violence & religious wars → Defoe 1701 & Punch stereotyping → Winder vs Panayi debate (L2, L3, L5, L6)',
+      lessonsCovered: [2, 3, 5, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Newcomer Voices, Voting & Mutual Aid',
+      color: '#15803d',
+      trajectory: 'Regina & John Blanke’s petition → Equiano, Sancho’s 1774 vote & Somerset 1772 → Brune St & Zangwill (L1, L3, L4, L5, L6)',
+      lessonsCovered: [1, 3, 4, 5, 6],
     },
   ],
 

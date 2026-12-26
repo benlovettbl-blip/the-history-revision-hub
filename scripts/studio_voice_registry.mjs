@@ -472,6 +472,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   post_war_britain: 'female_historian',
   interwar_ww2: 'male_historian',
   medieval_world_connected: 'female_historian',
+  ks3_migration_britain: 'male_historian',
   age_of_revolutions: 'female_historian',
   us_civil_rights: 'male_historian',
   ks2_stone_to_iron_age: 'male_historian',

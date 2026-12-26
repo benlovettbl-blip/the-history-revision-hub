@@ -1,0 +1,379 @@
+{
+  "unitId": "ks3_migration_britain",
+  "version": 1,
+  "lessons": {
+    "l1_roman_anglo_saxon_viking": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 38,
+          "yPct": 24,
+          "label": "Raised swords & axes",
+          "stageRef": "[1.4]",
+          "hint": "Look at the weapons raised along the top: what impression did the carver want viewers to feel?",
+          "check": "Shows armed attackers rushing forward, making Vikings look purely violent and terrifying."
+        },
+        {
+          "num": 2,
+          "xPct": 50,
+          "yPct": 58,
+          "label": "Marching line of figures",
+          "stageRef": "[1.4]",
+          "hint": "Notice how all seven figures march the same way like a single war band.",
+          "check": "Creates a fearful image of an unstoppable group rather than showing ordinary farmers or families."
+        },
+        {
+          "num": 3,
+          "xPct": 76,
+          "yPct": 35,
+          "label": "Carved at Lindisfarne",
+          "stageRef": "[1.4]",
+          "hint": "Remember who owned this island monastery attacked in 793.",
+          "check": "Made at a raided Christian monastery, so the stone reflects real shock and anger."
+        },
+        {
+          "num": 4,
+          "xPct": 22,
+          "yPct": 72,
+          "label": "Missing everyday clues",
+          "stageRef": "[1.5]",
+          "hint": "Think about what Jorvik’s digs found—does this stone show crafts, trade, or farming?",
+          "check": "Leaves out bone combs, shoes, trading ships, and peaceful farming recorded by 876."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closing",
+          "stageRef": "[1.4–1.5]",
+          "hint": "Compare the carved warriors with the 876 Chronicle entry about ploughing fields.",
+          "check": "One stone shows only the shock of raiding; pairing it with the 876 farming record and Jorvik workshops reveals Vikings also settled peacefully as craftspeople and farmers."
+        }
+      ]
+    },
+    "l2_normans_jewish_flemish": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Why did William of Normandy cross the sea in 1066?",
+          "check": "Armed conquest to seize English land and rule."
+        },
+        "r0_c2": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: Who invited Jewish families after 1066 and why?",
+          "check": "Kings invited them from Normandy to lend silver legally."
+        },
+        "r0_c3": {
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: Why did Edward III welcome John Kempe in 1331?",
+          "check": "To teach weaving skills and turn English wool into cloth."
+        },
+        "r1_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: What kept Norman lords firmly in charge?",
+          "check": "Stone castles like the White Tower, armies, and Domesday estates."
+        },
+        "r1_c2": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: What legal link protected Jewish communities?",
+          "check": "Royal charters—leaving them exposed if royal favour turned."
+        },
+        "r1_c3": {
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: Where did German traders live and work in London?",
+          "check": "Royal charters and London’s walled riverside Steelyard."
+        },
+        "r2_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Did Normans stay outsiders or become the ruling class?",
+          "check": "Blended into England’s ruling landowners and nobles."
+        },
+        "r2_c2": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: What happened in 1290 under Edward I?",
+          "check": "Heavy tallage taxes, 1190 York attack, then total 1290 expulsion."
+        },
+        "r2_c3": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: Were Flemish weavers expelled like Jewish families?",
+          "check": "Local guilds resented rivals, yet Flemish weaving stayed welcome."
+        }
+      },
+      "prompts": [
+        {
+          "id": "synthesis",
+          "stageRef": "[2.5]",
+          "hint": "Compare what kings still needed in 1400 (cloth trade) with 1290 (taxes from Parliament).",
+          "check": "Royal need ruled welcome: Edward I traded Jewish protection for taxes in 1290, while later kings kept protecting Flemish cloth skills."
+        }
+      ]
+    },
+    "l3_black_tudors_huguenots": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[3.1]",
+          "hint": "Check [3.1]: Name John Blanke’s court role and Reasonable Blackman’s craft.",
+          "check": "Sea trade brought free Black Tudors like trumpeter John Blanke and silk weaver Reasonable Blackman into paid work."
+        },
+        {
+          "index": 1,
+          "stageRef": "[3.2–3.3]",
+          "hint": "Check [3.2–3.3]: Pair wars abroad with Norwich’s falling cloth trade.",
+          "check": "Religious war pushed Dutch Protestants out while Elizabeth I pulled them in to revive Norwich with New Draperies."
+        },
+        {
+          "index": 2,
+          "stageRef": "[3.4]",
+          "hint": "Check [3.4]: What 1685 French decision reshaped Spitalfields?",
+          "check": "Louis XIV revoked Protestant safety in 1685, driving 50,000 Huguenots to build Spitalfields silk workshops."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Expanding sea trade already linked Tudor England to overseas crafts and workers."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Earlier Strangers proved skilled refugees boosted English towns, warming English support in 1685."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[3.3–3.5]",
+          "hint": "Think about what Norwich and Spitalfields gained from foreign weaving skills.",
+          "check": "Shutting England’s ports would have left Norwich struggling and delayed Britain’s booming silk, clockmaking, and silversmith trades."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[3.3]",
+          "hint": "Notice the phrase \"fallen into decay\" in Elizabeth I’s 1565 letter.",
+          "check": "It proves economic need pulled Elizabeth to welcome skilled Dutch weavers just as religious danger pushed them away."
+        }
+      ]
+    },
+    "l4_georgian_empire_ayahs_lascars": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 700 290",
+        "pins": [
+          {
+            "id": "london",
+            "num": 1,
+            "x": 340,
+            "y": 42,
+            "label": "London Docks & Westminster",
+            "group": "primary",
+            "stageRef": "[4.2, 4.4]",
+            "hint": "Check [4.2, 4.4]: Sancho’s shop, Somerset’s court, Lascars, and Hackney Ayahs’ Home.",
+            "check": "London hosted Sancho’s vote (1774), Somerset’s trial (1772), Lascars, and the Ayahs’ Home.",
+            "mapLabel": "London",
+            "labelPos": "right"
+          },
+          {
+            "id": "liverpool",
+            "num": 2,
+            "x": 333,
+            "y": 35,
+            "label": "Liverpool & Bristol",
+            "group": "primary",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: Major Atlantic port cities on Britain’s west coast.",
+            "check": "Atlantic trade enriched Liverpool and Bristol, drawing African sailors and families.",
+            "mapLabel": "Liverpool & Bristol",
+            "labelPos": "left"
+          },
+          {
+            "id": "caribbean",
+            "num": 3,
+            "x": 102,
+            "y": 164,
+            "label": "Caribbean Plantations",
+            "group": "secondary",
+            "stageRef": "[4.1, 4.3]",
+            "hint": "Check [4.1, 4.3]: Sugar islands linked to Britain’s abolition struggle.",
+            "check": "Caribbean sugar plantations relied on forced labour exposed by Equiano’s 1789 book.",
+            "mapLabel": "Caribbean",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "west_africa",
+            "num": 4,
+            "x": 363,
+            "y": 207,
+            "label": "West Africa (Igboland)",
+            "group": "secondary",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: Olaudah Equiano’s childhood homeland.",
+            "check": "Equiano remembered West Africa before surviving enslavement and writing his narrative.",
+            "mapLabel": "West Africa",
+            "labelPos": "right"
+          },
+          {
+            "id": "bengal",
+            "num": 5,
+            "x": 612,
+            "y": 147,
+            "label": "Calcutta & Bengal",
+            "group": "primary",
+            "stageRef": "[4.4]",
+            "hint": "Check [4.4]: East India Company port sending Lascars and Ayahs around Africa.",
+            "check": "Bengal launched East India ships crewed by Lascars and carrying returning Ayahs.",
+            "mapLabel": "Bengal",
+            "labelPos": "bottom"
+          }
+        ],
+        "routes": [
+          {
+            "id": "atlantic_sugar",
+            "d": "M 333 35 Q 210 90 102 164",
+            "label": "Atlantic Sugar & Port Trade",
+            "style": "dashed",
+            "color": "#991b1b",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: Sugar trade linking Caribbean and west-coast ports.",
+            "check": "Connected plantations to Liverpool, Bristol, and abolition debates."
+          },
+          {
+            "id": "equiano_link",
+            "d": "M 363 207 Q 290 120 340 42",
+            "label": "Equiano’s Journey & Voice",
+            "style": "solid",
+            "color": "#1d4ed8",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: West Africa to London print shops.",
+            "check": "Equiano’s 1789 book carried his voice straight into British politics."
+          },
+          {
+            "id": "cape_route",
+            "d": "M 612 147 Q 490 278 390 272 Q 300 265 300 130 Q 305 60 340 42",
+            "label": "Pre-1869 Cape Route (EIC)",
+            "style": "dashed",
+            "color": "#0f766e",
+            "stageRef": "[4.4]",
+            "hint": "Check [4.4]: Ships sailed around South Africa before 1869.",
+            "check": "Carried Asian goods, Lascar crews, and Ayahs from Bengal to London."
+          }
+        ]
+      },
+      "cells": {
+        "sig_0": {
+          "stageRef": "[4.1]",
+          "hint": "Check [4.1]: What 1807 law did Equiano’s book help achieve?",
+          "check": "Equiano’s bestselling 1789 book helped push Britain to ban the slave trade in 1807."
+        },
+        "sig_1": {
+          "stageRef": "[4.2–4.3]",
+          "hint": "Check [4.2–4.3]: Remember Sancho’s 1774 vote and Somerset’s 1772 court victory.",
+          "check": "Sancho proved Black Britons voted; Somerset stopped forced removal from England."
+        },
+        "sig_2": {
+          "stageRef": "[4.4]",
+          "hint": "Check [4.4]: How did Lascars and Ayahs shape Britain’s docks and shelters?",
+          "check": "Lascars kept East India ships sailing; Ayahs cared for children and sparked the Hackney shelter."
+        },
+        "split_0": {
+          "stageRef": "[4.1–4.3]",
+          "hint": "Check [4.1–4.3]: Pick two actions across print, voting, or law.",
+          "check": "Equiano’s 1789 book, Sancho’s 1774 vote, and the 1772 Somerset ruling."
+        },
+        "split_1": {
+          "stageRef": "[4.4]",
+          "hint": "Check [4.4]: Compare how important they were with how they were paid/treated.",
+          "check": "Essential to shipping and childcare, yet underpaid or stranded in London without return tickets."
+        }
+      },
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[4.4]",
+          "hint": "Notice \"without warm clothing, proper lodging\" in Parliament’s 1814 report.",
+          "check": "Trading firms gained huge wealth using Asian crews yet failed to provide basic winter shelter in London."
+        }
+      ]
+    },
+    "l5_irish_east_end_jewish": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "score": 7,
+          "hint": "Check [5.1]: No border law stopped Irish arrivals in 1847, though conditions were harsh.",
+          "check": "Score ~7 (open entry legally, though tough cellars and press blame tempered welcome)."
+        },
+        {
+          "score": 6,
+          "hint": "Check [5.2]: Navvies built vital railways, yet faced jokes and rough prejudice.",
+          "check": "Score ~6 (strong demand for hard labour alongside unfair Victorian stereotypes)."
+        },
+        {
+          "score": 8,
+          "hint": "Check [5.3]: Britain still kept open peacetime borders for 1881+ pogrom refugees.",
+          "check": "Score ~8 (free entry for 120,000+ fleeing violence, even as housing grew tight)."
+        },
+        {
+          "score": 4,
+          "hint": "Check [5.4]: Soup kitchens helped, yet Punch jokes and press blame grew loud.",
+          "check": "Score ~4 (rising hostility in papers despite warm mutual help inside Whitechapel)."
+        },
+        {
+          "score": 5,
+          "hint": "Check [5.5]: 1905 added border checks, yet KEPT asylum for real danger.",
+          "check": "Score ~5 (door narrowed for poor passengers, yet NOT 0 because asylum survived)."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.5]",
+          "hint": "Check the \"EXCEPT\" clause in the 1905 Aliens Act.",
+          "check": "Scores above 0 because MPs forced the law to keep asylum for refugees fleeing religious or political danger."
+        }
+      ]
+    },
+    "l6_island_of_migrants_debate": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[6.1–6.2]",
+          "hint": "Check [6.2]: Pick silk, Sandwich houses, Sancho, or Brick Lane heritage.",
+          "check": "Dutch gables in Sandwich, Huguenot silk, Brick Lane’s three faiths, or Defoe’s 1701 poem."
+        },
+        "r0_c2": {
+          "stageRef": "[6.3]",
+          "hint": "Check [6.3]: Pick expulsions, attacks, neglect, or border laws.",
+          "check": "1190 York attack, 1290 Jewish expulsion, neglected Lascars, Punch jokes, or 1905 Aliens Act."
+        },
+        "r1_c1": {
+          "stageRef": "[6.3]",
+          "hint": "Check [6.3]: What harsh facts does Winder’s positive tone downplay?",
+          "check": "Downplays riots, 1290 expulsion, unequal Lascar pay, and the 1905 border checks."
+        },
+        "r1_c2": {
+          "stageRef": "[6.2, 6.4]",
+          "hint": "Check [6.2, 6.4]: What warm cultural clues does Panayi’s tougher view leave softer?",
+          "check": "Softens everyday integration, thriving Yiddish theatre, silk crafts, and preserved asylum."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[6.4–6.5]",
+          "hint": "Hold BOTH welcome and hostility together across AD 43–1905.",
+          "check": "Both writers are partly right: newcomers reshaped Britain through refuge and work, yet faced real suspicion and limits in every century."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[6.2]",
+          "hint": "Look at Defoe calling a \"true-born Englishman\" a fiction.",
+          "check": "Supports Robert Winder’s focus on long-term mixing, while reminding us Defoe wrote to push back against real anti-Dutch bias."
+        }
+      ]
+    }
+  }
+}
