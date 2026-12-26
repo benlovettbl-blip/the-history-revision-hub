@@ -1,7 +1,7 @@
 /**
  * scripts/lib/kdp_book_cme.mjs
  *
- * Unit-specific data, 92-page map, 4-map Natural Earth monochrome atlas prep,
+ * Unit-specific data, 94-page map, 2-page 4-map Natural Earth monochrome atlas prep,
  * neutral terminology & UN resolutions reference, 120-question retrieval selector,
  * Who's Who dossier (20 balanced figures & institutions + 15 anchor dates),
  * 2026+ Paper 2 Period Study (Option P5) Exam Technique, 4 Annotated Grade 9 Models,
@@ -41,7 +41,7 @@ function renderExamLines(count, cls = '') {
 }
 
 // =========================================================================
-// BOOK METADATA (EXACT 92-PAGE EVEN LAYOUT · SPINE 5.262 mm · £2.15 UK TIER)
+// BOOK METADATA (EXACT 94-PAGE EVEN LAYOUT · SPINE 5.377 mm · £2.15 UK TIER)
 // =========================================================================
 
 export const CME_META = {
@@ -112,7 +112,7 @@ export const CME_META = {
   practiceFullBlurb:
     '4-Map Territorial Atlas, Dual-Perspective Glossary, 4 Annotated Models, TWO full 32-mark Unseen Paper 2P Mocks + Writing Pages & Feedback QRs.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 2 (Option P5)</b> in one calm, balanced 92-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option P5)</b> in one calm, balanced 94-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 2-page 4-map atlas, 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Impartiality compliant with Education Act 1996 ss.406&ndash;407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393, Public Domain.',
   backCoverKts: [
@@ -130,7 +130,7 @@ export const CME_META = {
   backCoverQuizBlurb:
     'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes total</b> (55 mins Period Study + 55 mins British Depth Study), split <b>Q1(a) &amp; Q1(b)</b> (4 + 4 marks), <b>Q2</b> 3-aspect Level 3 rule, and zero SPaG marks.</p><p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on page 42 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
+    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes total</b> (55 mins Period Study + 55 mins British Depth Study), split <b>Q1(a) &amp; Q1(b)</b> (4 + 4 marks), <b>Q2</b> 3-aspect Level 3 rule, and zero SPaG marks.</p><p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on pages 42&ndash;43 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
   backInsideMockBullet:
     '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 Period Study under authentic 55-minute timing.',
   contentsMidWidgetHtml: `
@@ -153,15 +153,16 @@ export const CME_META = {
     <div><b>p. 38</b> &mdash; Connecting the 3 Key Topics</div>
     <div><b>p. 39</b> &mdash; My Re-Test List (25 Rows)</div>
     <div><b>pp. 40&ndash;41</b> &mdash; Who&rsquo;s Who &amp; 15 Anchor Dates</div>
-    <div><b>pp. 42&ndash;43</b> &mdash; 4-Map Atlas &amp; Treaties / Terms</div>
-    <div><b>pp. 44&ndash;55</b> &mdash; 120 Quick-Fire Quiz Questions</div>
-    <div><b>pp. 56&ndash;57</b> &mdash; Technique, Caps &amp; Glossary</div>
-    <div><b>pp. 58&ndash;61</b> &mdash; 4 Grade 9 Worked Model Answers</div>
-    <div><b>pp. 62&ndash;68</b> &mdash; Unseen Paper 2A + Writing Pages</div>
-    <div><b>pp. 69&ndash;73</b> &mdash; Paper 2A Answers &amp; Feedback QR</div>
-    <div><b>pp. 74&ndash;80</b> &mdash; Unseen Paper 2B + Writing Pages</div>
-    <div><b>pp. 81&ndash;85</b> &mdash; Paper 2B Answers &amp; Progress QR</div>
-    <div><b>pp. 86&ndash;92</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
+    <div><b>pp. 42&ndash;43</b> &mdash; 4-Map Territorial Atlas Spread</div>
+    <div><b>pp. 44&ndash;45</b> &mdash; UN Treaties &amp; Balanced Language</div>
+    <div><b>pp. 46&ndash;57</b> &mdash; 120 Quick-Fire Quiz Questions</div>
+    <div><b>pp. 58&ndash;59</b> &mdash; Technique, Caps &amp; Glossary</div>
+    <div><b>pp. 60&ndash;63</b> &mdash; 4 Grade 9 Worked Model Answers</div>
+    <div><b>pp. 64&ndash;70</b> &mdash; Unseen Paper 2A + Writing Pages</div>
+    <div><b>pp. 71&ndash;75</b> &mdash; Paper 2A Answers &amp; Feedback QR</div>
+    <div><b>pp. 76&ndash;82</b> &mdash; Unseen Paper 2B + Writing Pages</div>
+    <div><b>pp. 83&ndash;87</b> &mdash; Paper 2B Answers &amp; Progress QR</div>
+    <div><b>pp. 88&ndash;94</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
@@ -222,43 +223,45 @@ export const CME_META = {
 };
 
 // =========================================================================
-// 92-PAGE EVEN MAP (EXACT L/R PARITY)
+// 94-PAGE EVEN MAP (EXACT L/R PARITY)
 // =========================================================================
 
 export function buildCmePageMap(lessonCount) {
-  // Expected lessonCount = 16 -> totalPages = 92
+  // Expected lessonCount = 16 -> totalPages = 94
   const spreadStart = 6;
   const spreadEnd = 5 + lessonCount * 2; // 37
   const bigPicture = spreadEnd + 1; // 38 (L)
   const retest = spreadEnd + 2; // 39 (R)
   const whosWho1 = spreadEnd + 3; // 40 (L)
   const whosWho2 = spreadEnd + 4; // 41 (R)
-  const atlasPage = spreadEnd + 5; // 42 (L)
-  const termsPage = spreadEnd + 6; // 43 (R)
-  const quizStart = spreadEnd + 7; // 44 (L)
-  const quizEnd = quizStart + 11; // 55 (R)
-  const examTech = quizEnd + 1; // 56 (L)
-  const capsGloss = quizEnd + 2; // 57 (R)
-  const modelsStart = quizEnd + 3; // 58 (L)
-  const modelsEnd = modelsStart + 3; // 61 (R)
-  // Practice Paper 2A (12p: 62-73)
-  const practiceASec = modelsEnd + 1; // 62 (L)
-  const practiceAWriteStart = practiceASec + 1; // 63 (R)
-  const practiceAWriteEnd = practiceAWriteStart + 5; // 68 (L)
-  const practiceAModelsStart = practiceAWriteEnd + 1; // 69 (R)
-  const practiceAModelsEnd = practiceAModelsStart + 3; // 72 (L)
-  const practiceASelfMark = practiceAModelsEnd + 1; // 73 (R)
-  // Practice Paper 2B (12p: 74-85)
-  const practiceBSec = practiceASelfMark + 1; // 74 (L)
-  const practiceBWriteStart = practiceBSec + 1; // 75 (R)
-  const practiceBWriteEnd = practiceBWriteStart + 5; // 80 (L)
-  const practiceBModelsStart = practiceBWriteEnd + 1; // 81 (R)
-  const practiceBModelsEnd = practiceBModelsStart + 3; // 84 (L)
-  const practiceBSelfMark = practiceBModelsEnd + 1; // 85 (R)
-  // Answer Key (6p: 86-91) + Back Inside (92)
-  const quizAnsStart = practiceBSelfMark + 1; // 86 (L)
-  const quizAnsEnd = quizAnsStart + 5; // 91 (R)
-  const backInside = quizAnsEnd + 1; // 92 (L)
+  const atlasPage1 = spreadEnd + 5; // 42 (L)
+  const atlasPage2 = spreadEnd + 6; // 43 (R)
+  const treatiesPage = spreadEnd + 7; // 44 (L)
+  const termsPage = spreadEnd + 8; // 45 (R)
+  const quizStart = spreadEnd + 9; // 46 (L)
+  const quizEnd = quizStart + 11; // 57 (R)
+  const examTech = quizEnd + 1; // 58 (L)
+  const capsGloss = quizEnd + 2; // 59 (R)
+  const modelsStart = quizEnd + 3; // 60 (L)
+  const modelsEnd = modelsStart + 3; // 63 (R)
+  // Practice Paper 2A (12p: 64-75)
+  const practiceASec = modelsEnd + 1; // 64 (L)
+  const practiceAWriteStart = practiceASec + 1; // 65 (R)
+  const practiceAWriteEnd = practiceAWriteStart + 5; // 70 (L)
+  const practiceAModelsStart = practiceAWriteEnd + 1; // 71 (R)
+  const practiceAModelsEnd = practiceAModelsStart + 3; // 74 (L)
+  const practiceASelfMark = practiceAModelsEnd + 1; // 75 (R)
+  // Practice Paper 2B (12p: 76-87)
+  const practiceBSec = practiceASelfMark + 1; // 76 (L)
+  const practiceBWriteStart = practiceBSec + 1; // 77 (R)
+  const practiceBWriteEnd = practiceBWriteStart + 5; // 82 (L)
+  const practiceBModelsStart = practiceBWriteEnd + 1; // 83 (R)
+  const practiceBModelsEnd = practiceBModelsStart + 3; // 86 (L)
+  const practiceBSelfMark = practiceBModelsEnd + 1; // 87 (R)
+  // Answer Key (6p: 88-93) + Back Inside (94)
+  const quizAnsStart = practiceBSelfMark + 1; // 88 (L)
+  const quizAnsEnd = quizAnsStart + 5; // 93 (R)
+  const backInside = quizAnsEnd + 1; // 94 (L)
   return {
     lessonCount,
     spreadStart,
@@ -267,7 +270,10 @@ export function buildCmePageMap(lessonCount) {
     retest,
     whosWho1,
     whosWho2,
-    atlasPage,
+    atlasPage: atlasPage1,
+    atlasPage1,
+    atlasPage2,
+    treatiesPage,
     termsPage,
     quizStart,
     quizEnd,
@@ -337,25 +343,28 @@ export async function prepareCmeAtlasImages(rootDir) {
       file: 'public/images/cme_gcse_map_1949_green_line.svg',
       defs: `<pattern id="kdpHatchWB49" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#111827" stroke-width="2.1"/></pattern>`,
       swaps: [
-        ['#f7b733', '#e5e7eb'],
-        ['#34c38f', 'url(#kdpHatchWB49)'],
-        ['#fb7a8e', '#374151'],
-        ['#fb7185', '#111827'],
-        ['#cbe8fb', '#f3f4f6'],
-        ['#ede9df', '#f8fafc'],
-        ['#f59e0b', '#111827'],
-        ['#10b981', '#111827'],
-        ['#15803d', '#111827'],
-        ['#166534', '#000000'],
-        ['#be123c', '#000000'],
-        ['#9f1239', '#000000'],
-        ['#064e3b', '#000000'],
-        ['#065f46', '#000000'],
-        ['#78350f', '#000000'],
-        ['#92400e', '#000000'],
-        ['#b45309', '#111827'],
-        ['#047857', '#111827'],
-        ['#fbbf24', '#6b7280'],
+        ['#f7b733', '#e5e7eb', 'fill'],
+        ['#f59e0b', '#e5e7eb', 'fill'],
+        ['#34c38f', 'url(#kdpHatchWB49)', 'fill'],
+        ['#10b981', 'url(#kdpHatchWB49)', 'fill'],
+        ['#fb7a8e', '#374151', 'fill'],
+        ['#fb7185', '#374151', 'fill'],
+        ['#cbe8fb', '#f3f4f6', 'both'],
+        ['#ede9df', '#f8fafc', 'both'],
+        ['#f59e0b', '#111827', 'stroke'],
+        ['#10b981', '#111827', 'stroke'],
+        ['#fb7185', '#111827', 'stroke'],
+        ['#15803d', '#111827', 'both'],
+        ['#166534', '#000000', 'both'],
+        ['#be123c', '#000000', 'both'],
+        ['#9f1239', '#000000', 'both'],
+        ['#064e3b', '#000000', 'both'],
+        ['#065f46', '#000000', 'both'],
+        ['#78350f', '#000000', 'both'],
+        ['#92400e', '#000000', 'both'],
+        ['#b45309', '#111827', 'both'],
+        ['#047857', '#111827', 'both'],
+        ['#fbbf24', '#6b7280', 'both'],
       ],
     },
     {
@@ -414,10 +423,29 @@ export async function prepareCmeAtlasImages(rootDir) {
     },
   ];
 
+  const cmePrintBoostCss = `
+    .city-lbl, .zone-lbl, .country-lbl, .lake-lbl {
+      paint-order: stroke fill !important;
+      stroke: #ffffff !important;
+      stroke-width: 3.4px !important;
+      stroke-linejoin: round !important;
+    }
+    .city-lbl { font-size: 13px !important; font-weight: 800 !important; }
+    .city-sub, .legend-sub { font-size: 11px !important; }
+    .legend-txt { font-size: 12.2px !important; }
+    .card-body { font-size: 12px !important; }
+    .sans.halo { paint-order: stroke fill !important; stroke: #ffffff !important; stroke-width: 3.8px !important; stroke-linejoin: round !important; }
+  `;
   const out = {};
   for (const sp of specs) {
     let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
     svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
+    // Trim top dark 68px header slab so the portrait map prints ~8% larger with zero wasted ink block
+    if (/viewBox="0 0 860 980"/.test(svg)) {
+      svg = svg.replace(/viewBox="0 0 860 980"/, 'viewBox="0 68 860 912"').replace(/height="980"/, 'height="912"');
+    } else if (/viewBox="0 0 860 960"/.test(svg)) {
+      svg = svg.replace(/viewBox="0 0 860 960"/, 'viewBox="0 68 860 892"').replace(/height="960"/, 'height="892"');
+    }
     if (sp.replacePattern) {
       svg = svg.replace(sp.replacePattern.re, sp.replacePattern.value);
     }
@@ -428,14 +456,15 @@ export async function prepareCmeAtlasImages(rootDir) {
         svg = svg.replace(/<svg([^>]*)>/i, `<svg$1><defs>${sp.defs}</defs>`);
       }
     }
+    svg = svg.replace(/<\/defs>/i, `</defs><style>${cmePrintBoostCss}</style>`);
     for (const [from, to, mode = 'both'] of sp.swaps) {
       const attr = mode === 'fill' ? 'fill' : mode === 'stroke' ? 'stroke' : '(?:fill|stroke)';
       const re = new RegExp(`(${attr})="${from}"`, 'gi');
       svg = svg.replace(re, `$1="${to}"`);
     }
-    svg = svg.replace(/fill-opacity="0\.(?:88|78|72)"/g, 'fill-opacity="1"');
+    svg = svg.replace(/fill-opacity="0\.(?:88|85|82|78|72)"/g, 'fill-opacity="1"');
     const buf = await sharp(Buffer.from(svg))
-      .resize({ width: 1050, fit: 'inside' })
+      .resize({ width: 1200, fit: 'inside' })
       .grayscale()
       .png({ compressionLevel: 9 })
       .toBuffer();
@@ -834,63 +863,276 @@ export function renderCmeBigPicturePage({ meta, pageNo, totalPages }) {
 }
 
 // =========================================================================
-// PERIOD STUDY VISUAL TOOLKIT: 4-MAP ATLAS (p. 42) & TERMS/TREATIES (p. 43)
+// PERIOD STUDY VISUAL TOOLKIT: 2-PAGE 4-MAP ATLAS (pp. 42–43),
+// UN TREATIES (p. 44) & BALANCED LANGUAGE (p. 45)
 // =========================================================================
 
-export function renderCmeAtlasPage({ meta, atlasUris, pageNo, totalPages }) {
-  const maps = [
-    {
-      uri: atlasUris.map1947,
-      title: '1. UN Partition Plan (Nov 1947)',
-      cap: 'Res 181 proposed 56% Jewish state (light grey), 43% Arab state (hatched), and 1% UN zone around Jerusalem (dark). Accepted by Jewish Agency; rejected by Arab leaders.',
-    },
-    {
-      uri: atlasUris.map1949,
-      title: '2. 1949 Armistice Lines (“Green Line”)',
-      cap: 'Temporary Rhodes ceasefires: Israel held ~78% (light grey); Jordan held the West Bank & East Jerusalem (hatched); Egypt ran Gaza (dark). Not permanent borders.',
-    },
-    {
-      uri: atlasUris.map1967,
-      title: '3. Six-Day War & Occupied Territories (1967)',
-      cap: 'In June 1967 Israel captured Sinai & Gaza from Egypt, the West Bank & East Jerusalem from Jordan, and the Golan Heights from Syria (hatched zones).',
-    },
-    {
-      uri: atlasUris.map1995,
-      title: '4. Oslo II: Areas A, B & C (Sept 1995)',
-      cap: 'Interim West Bank split: Area A 18% PA control (dark), Area B 22% shared (hatched), Area C 60% Israeli control (light grey). Borders & Jerusalem deferred.',
-    },
-  ];
-
+function renderCmeAtlasSpreadPage({ sideCls, pageNo, totalPages, partLabel, heading, lead, maps, footRule }) {
   return `
-  <section class="page verso info-page cme-atlas-page" data-page="${pageNo}" data-kind="cme-atlas">
+  <section class="page ${sideCls} info-page cme-atlas-page cme-atlas-2up" data-page="${pageNo}" data-kind="cme-atlas">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; 4-Map Territorial Shift Atlas</div>
+      <div class="brand">HistoryStep &middot; 4-Map Territorial Shift Atlas (${esc(partLabel)})</div>
       <div class="mini-right">1947&ndash;1995 &middot; Natural Earth Base</div>
     </header>
 
-    <div class="htu-head" style="margin-bottom:2.4mm;">
-      <h1>How Borders &amp; Control Shifted Across 1947&ndash;1995</h1>
-      <p>Use these four matched maps to anchor every Paper 2P answer in exact geography &mdash; never confuse <b>UN Res 181 (1947)</b>, the <b>1949 Green Line</b>, <b>June 1967 occupied territories</b>, and <b>Oslo II Areas A, B &amp; C (1995)</b>.</p>
+    <div class="htu-head" style="margin-bottom:2.2mm;">
+      <h1>${esc(heading)}</h1>
+      <p>${lead}</p>
     </div>
 
-    <div class="cme-map-grid">
+    <div class="cme-map-stack">
       ${maps
         .map(
           (m) => `
-        <figure class="cme-map-card">
-          <div class="cme-map-img"><img src="${m.uri}" alt="${esc(m.title)}"></div>
-          <figcaption><b>${esc(m.title)}</b><span>${esc(m.cap)}</span></figcaption>
-        </figure>`,
+        <article class="cme-map-row">
+          <div class="cme-map-row-img"><img src="${m.uri}" alt="${esc(m.title)}"></div>
+          <div class="cme-map-row-meta">
+            <div class="cme-rm-tag">${esc(m.dateTag)}</div>
+            <h2>${esc(m.title)}</h2>
+            <p class="cme-rm-cap">${esc(m.cap)}</p>
+            <div class="cme-rm-stats">
+              ${m.stats.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}
+            </div>
+            <div class="cme-rm-key">
+              <div class="cme-rm-kh">PRINT SHADING KEY</div>
+              ${m.keys.map(([cls, lbl]) => `<div><i class="${cls}"></i><span>${esc(lbl)}</span></div>`).join('')}
+            </div>
+            <div class="cme-rm-exam"><b>EXAM POINT:</b> ${esc(m.exam)}</div>
+          </div>
+        </article>`,
         )
         .join('')}
     </div>
 
-    <div class="cme-atlas-foot">
-      <b>EXAM GEOGRAPHY RULE:</b> Never write that the 1949 Green Line was a &ldquo;permanent peace border&rdquo;, never mix up <b>Sinai</b> (returned to Egypt in 1982) with the <b>Golan Heights</b> (Syrian land occupied in 1967), and remember <b>Oslo II did NOT create an independent Palestinian state</b>.
+    <div class="cme-atlas-foot" style="margin-top:auto;">
+      ${footRule}
     </div>
 
     <footer class="footer">
       <span>HistoryStep &middot; Original Hub Cartography (Natural Earth Public Domain Base) &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+export function renderCmeAtlasPage1({ meta, atlasUris, pageNo, totalPages }) {
+  return renderCmeAtlasSpreadPage({
+    sideCls: 'verso',
+    pageNo,
+    totalPages,
+    partLabel: '1 of 2 · 1947–1949',
+    heading: 'UN Partition (1947) & The 1949 Green Line',
+    lead: 'Compare <b>UN Resolution 181</b> (proposed, never implemented) directly with the <b>1949 Rhodes Armistice Lines</b> created after the 1948–49 Arab-Israeli War.',
+    maps: [
+      {
+        uri: atlasUris.map1947,
+        dateTag: '29 November 1947 · UNGA Res 181',
+        title: '1. UN Partition Plan',
+        cap: 'Passed 33 for, 13 against, 10 abstain. Proposed two states plus an international Jerusalem zone. Accepted by the Jewish Agency; rejected by Arab leaders.',
+        stats: [
+          ['Jewish State', '56% (~1/3 pop.)'],
+          ['Arab State', '43% (~2/3 pop.)'],
+          ['UN Zone', '1% (Jerusalem)'],
+        ],
+        keys: [
+          ['sw-light', 'Proposed Jewish state (light grey)'],
+          ['sw-hatch', 'Proposed Arab state (diagonal hatch)'],
+          ['sw-dark', 'UN Corpus Separatum (dark grey)'],
+        ],
+        exam: 'Much of the proposed Jewish state’s 56% share was arid Negev desert, while Jaffa formed an Arab enclave inside the coastal plain.',
+      },
+      {
+        uri: atlasUris.map1949,
+        dateTag: 'Feb–July 1949 · Rhodes Armistices',
+        title: '2. 1949 Armistice Lines (“Green Line”)',
+        cap: 'Temporary military ceasefire lines signed separately with Egypt, Lebanon, Jordan, and Syria after the 1948–49 war — NOT permanent peace borders.',
+        stats: [
+          ['Israel Held', '≈78% of Mandate'],
+          ['West Bank', '~21% (Jordan)'],
+          ['Gaza Strip', '~1% (Egypt)'],
+        ],
+        keys: [
+          ['sw-light', 'State of Israel (light grey)'],
+          ['sw-hatch', 'Jordanian-held West Bank (hatch)'],
+          ['sw-dark', 'Egyptian-administered Gaza (dark)'],
+        ],
+        exam: 'Over 700,000 Palestinians fled or were expelled (al-Nakba), while hundreds of thousands of Jewish refugees arrived from Europe and Arab states.',
+      },
+    ],
+    footRule:
+      '<b>EXAM GEOGRAPHY RULE (1947 vs 1949):</b> Never say the <b>1949 Green Line</b> was a &ldquo;final peace treaty border&rdquo;. Notice Jerusalem was <b>international</b> under UN Res 181, then <b>divided</b> in 1949 (West: Israel; East &amp; Old City: Jordan).',
+  });
+}
+
+export function renderCmeAtlasPage2({ meta, atlasUris, pageNo, totalPages }) {
+  return renderCmeAtlasSpreadPage({
+    sideCls: 'recto',
+    pageNo,
+    totalPages,
+    partLabel: '2 of 2 · 1967–1995',
+    heading: 'Six-Day War (1967) & Oslo II Zones (1995)',
+    lead: 'Track how <b>June 1967</b> redrew regional control — and why <b>Oslo II (Sept 1995)</b> left the West Bank divided into interim Areas A, B &amp; C.',
+    maps: [
+      {
+        uri: atlasUris.map1967,
+        dateTag: '5–10 June 1967 · Pre-Emptive Strikes',
+        title: '3. Six-Day War & Occupied Territories',
+        cap: 'Following UNEF withdrawal and the Straits of Tiran blockade (22 May), Israel struck Egyptian airfields on 5 June (07:45) and captured four territories in six days.',
+        stats: [
+          ['From Egypt', 'Sinai & Gaza'],
+          ['From Jordan', 'W. Bank & E. Jlm'],
+          ['From Syria', 'Golan Heights'],
+        ],
+        keys: [
+          ['sw-light', 'Pre-1967 Israel (1949 Green Line)'],
+          ['sw-hatch', 'Occupied June 1967 (diagonal hatch)'],
+          ['sw-line', 'Air strikes (dashed) / advances (solid)'],
+        ],
+        exam: 'Sinai was returned to Egypt by 1982 (1979 Treaty of Washington). The Golan Heights and West Bank remained under Israeli control past 1995.',
+      },
+      {
+        uri: atlasUris.map1995,
+        dateTag: '28 September 1995 · Oslo II (Taba)',
+        title: '4. Oslo II: Areas A, B & C',
+        cap: 'Interim five-year arrangement dividing the West Bank after the 1993 Oslo I handshake and May 1994 Gaza–Jericho self-rule accord.',
+        stats: [
+          ['Area A (PA)', '18% (6 cities + Jericho)'],
+          ['Area B (Shared)', '22% (rural villages)'],
+          ['Area C (Israel)', '60% (roads & Jordan V.)'],
+        ],
+        keys: [
+          ['sw-dark', 'Area A — full PA control (dark grey)'],
+          ['sw-hatch2', 'Area B — shared security (hatch)'],
+          ['sw-light', 'Area C — full Israeli control (light)'],
+        ],
+        exam: 'Hebron was excluded from the 1995 handover (split in 1997). Final-status issues — Jerusalem, borders, refugees, settlements, water — were deferred.',
+      },
+    ],
+    footRule:
+      '<b>EXAM GEOGRAPHY RULE (1967 vs 1995):</b> Never confuse <b>Sinai</b> (returned 1982) with the <b>Golan Heights</b> (Syrian plateau), and remember <b>Oslo II did NOT create an independent Palestinian state</b> &mdash; Area C stayed 60% under Israeli control.',
+  });
+}
+
+export function renderCmeAtlasPage(args) {
+  return renderCmeAtlasPage1(args);
+}
+
+export function renderCmeTreatiesPage({ meta, pageNo, totalPages }) {
+  const treaties = [
+    ['UN Res 181', 'Nov 1947', 'UN General Assembly partition plan: 56% Jewish state, 43% Arab state, international Jerusalem. Sparked civil war.'],
+    ['UN Res 194', 'Dec 1948', 'Called for Palestinian refugees wishing to live in peace to return home or receive compensation; still cited on Right of Return.'],
+    ['Rhodes Armistices', 'Feb–Jul 1949', 'Temporary military ceasefire lines (“Green Line”) between Israel and Egypt, Lebanon, Jordan & Syria — no peace treaty.'],
+    ['UN Res 242', 'Nov 1967', '“Land for peace” framework. English omitted “the” before “territories”; French included “des” — sparking decades of dispute.'],
+    ['UN Res 338', 'Oct 1973', 'Ceasefire ending the Yom Kippur War and urging urgent talks to implement Resolution 242.'],
+    ['Camp David Accords', 'Sep 1978', 'Carter, Begin & Sadat frameworks: Sinai return for Egypt–Israel peace, plus vague autonomy talks for Palestinians.'],
+    ['Treaty of Washington', 'Mar 1979', 'First peace treaty between Israel and an Arab state. Egypt regained Sinai by 1982; Egypt suspended from Arab League.'],
+    ['Oslo I (DoP)', 'Sep 1993', 'Mutual PLO–Israel recognition and 5-year interim self-rule under the Palestinian National Authority (PNA).'],
+    ['Israel–Jordan Treaty', 'Oct 1994', 'Second Israel–Arab peace treaty, signed by Yitzhak Rabin and King Hussein after Oslo opened diplomatic space.'],
+    ['Oslo II (Taba)', 'Sep 1995', 'Divided West Bank into Areas A (18%), B (22%), and C (60%). Deferred final-status issues beyond 1995.'],
+  ];
+
+  const decoders = [
+    ['UN Res 181 (1947)', 'Partition', 'Rejected by Arab states; basis for Israeli Declaration of Independence (14 May 1948).'],
+    ['UN Res 194 (1948)', 'Refugees', 'Basis for Palestinian Right of Return claims; disputed over implementation & compensation.'],
+    ['UN Res 242 (1967)', 'Land for Peace', '“from territories” (EN) vs “des territoires” (FR) — core legal deadlock after Six-Day War.'],
+    ['UN Res 338 (1973)', 'Ceasefire', 'Directly linked ending the 1973 Yom Kippur War back to negotiating Res 242.'],
+  ];
+
+  return `
+  <section class="page verso info-page cme-terms-page cme-treaties-full" data-page="${pageNo}" data-kind="cme-treaties">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; UN Resolutions &amp; Peace Agreements</div>
+      <div class="mini-right">1947&ndash;1995 &middot; Paper 2P Reference</div>
+    </header>
+
+    <div class="htu-head" style="margin-bottom:3mm;">
+      <h1>10 Essential UN Resolutions &amp; Peace Agreements</h1>
+      <p>Quote exact resolution numbers, months, and core compromises in <b>Q1, Q2, and Q3</b> answers — examiners reward distinguishing <i>ceasefires</i> (1949) from <i>peace treaties</i> (1979, 1994) and <i>interim accords</i> (1993–95).</p>
+    </div>
+
+    <div class="cg-sec">
+      <table class="cme-ref-tbl cme-treaty-spacious">
+        <thead><tr><th style="width:23%;">Agreement</th><th style="width:14%;">Date</th><th>Key Terms &amp; Exam Significance</th></tr></thead>
+        <tbody>
+          ${treaties.map(([a, d, b]) => `<tr><td><b>${esc(a)}</b></td><td><b>${esc(d)}</b></td><td>${esc(b)}</td></tr>`).join('')}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cg-sec" style="margin-top:4mm;">
+      <div class="sec-h">Don’t Mix Up the 4 UN Resolution Numbers <span>Common Paper 2P exam slip</span></div>
+      <div class="cme-res-grid">
+        ${decoders.map(([n, tag, txt]) => `<div class="cme-res-card"><div class="cme-res-top"><b>${esc(n)}</b><span>${esc(tag)}</span></div><p>${esc(txt)}</p></div>`).join('')}
+      </div>
+    </div>
+
+    <div class="ex-check-strip" style="margin-top:auto;">
+      <b>QUICK MEMORY CHECK:</b> Cover the Date column above and recite <b>181 &rarr; 194 &rarr; Rhodes &rarr; 242 &rarr; 338 &rarr; Camp David &rarr; Washington &rarr; Oslo I &rarr; Jordan Treaty &rarr; Oslo II</b> in order!
+    </div>
+
+    <footer class="footer">
+      <span>HistoryStep &middot; Aligned to Pearson Edexcel 1HI0/P5 &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+export function renderCmeBalancedTermsPage({ meta, pageNo, totalPages }) {
+  const terms = [
+    ['1948–49 War', 'War of Independence (survival against 5 Arab armies).', 'al-Nakba (“Catastrophe”: 700,000+ fled or expelled).', 'Use “1948–49 Arab-Israeli War” and explain BOTH terms clearly.'],
+    ['Post-1967 Land', 'Often called “Disputed Territories” by post-1977 Likud govts.', 'Occupied Palestinian Territories under international law.', 'Use Edexcel’s “occupied territories” and note the legal dispute neutrally.'],
+    ['West Bank', 'Religious Zionists use biblical “Judea and Samaria”.', 'West Bank & East Jerusalem (claimed for future state).', 'Use “West Bank / East Jerusalem”; quote “Judea & Samaria” only for Gush Emunim.'],
+    ['1948 Militias', 'Haganah seen as defence; Irgun/Lehi forced British out.', 'All seen as violent colonial militias (e.g. Deir Yassin).', 'Name the exact group: Haganah, Irgun, or Lehi (“Stern Gang”).'],
+    ['Armed Factions', 'Fedayeen, PFLP, Black September & Hamas = terrorism.', 'Often framed early PLO/Fatah as armed resistance.', 'Name actors directly; attribute “terrorist” & cite exact Edexcel P5 phrasing.'],
+    ['Settlements', 'Security buffers (Allon Plan) or ancestral return.', 'Illegal colonies breaking West Bank land contiguity.', '“Israeli settlements — widely seen as illegal internationally, disputed by Israel.”'],
+    ['First Intifada', 'Riots/unrest met with IDF “Iron Fist” policing.', 'Grassroots “shaking off” via strikes, boycotts & stones.', '“First Palestinian Intifada (1987–93)”, noting local UNLU & Hamas origins.'],
+    ['Oslo II Areas', 'Staged security handover keeping Area C open.', 'Fragmented enclaves without stopping settlements.', 'Note interim PNA self-rule & deferred Jerusalem, borders, refugees, settlements.'],
+  ];
+
+  return `
+  <section class="page recto info-page cme-terms-page cme-balance-full" data-page="${pageNo}" data-kind="cme-terms">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Balanced Exam Language Guide</div>
+      <div class="mini-right">Education Act 1996 Impartial Standard</div>
+    </header>
+
+    <div class="htu-head" style="margin-bottom:3mm;">
+      <h1>8 Contested Terms: Balanced GCSE Wording</h1>
+      <p>Paper 2P rewards calm, precise historical phrasing. Explain <b>why</b> Israeli and Palestinian perspectives differ — never adopt partisan slogans or treat either population as a single group.</p>
+    </div>
+
+    <div class="cg-sec">
+      <table class="cme-ref-tbl cme-term-tbl cme-term-spacious">
+        <thead><tr><th style="width:15%;">Term</th><th style="width:26%;">Israeli / Zionist Framing</th><th style="width:27%;">Palestinian / Arab Framing</th><th>Neutral GCSE Wording</th></tr></thead>
+        <tbody>
+          ${terms.map(([t, i, p, n]) => `<tr><td><b>${esc(t)}</b></td><td>${esc(i)}</td><td>${esc(p)}</td><td>${esc(n)}</td></tr>`).join('')}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cme-impartial-box">
+      <div class="cme-ib-h">3 Rules for Calm, Top-Band Analytical Writing</div>
+      <div class="cme-ib-grid">
+        <div><b>1. Name exact actors:</b> Write <i>&ldquo;the Irgun&rdquo;</i>, <i>&ldquo;Nasser&rsquo;s government&rdquo;</i>, <i>&ldquo;Likud&rdquo;</i>, <i>&ldquo;the PFLP&rdquo;</i>, or <i>&ldquo;Hamas&rdquo;</i> &mdash; never sweeping labels like &ldquo;all Israelis&rdquo; or &ldquo;all Arabs&rdquo;.</div>
+        <div><b>2. Attribute labels:</b> Instead of taking sides yourself, write <i>&ldquo;Israel viewed&hellip; as a vital buffer&rdquo;</i> or <i>&ldquo;Palestinians saw&hellip; as a catastrophe (al-Nakba)&rdquo;</i>.</div>
+        <div><b>3. Stay inside 1945&ndash;95:</b> All Edexcel Paper 2P answers end at <b>Oslo II (1995)</b> &mdash; never drift into post-1995 events or current news.</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-mini">
+      <div class="cme-um-h">Loaded vs Balanced: Sample Sentence Upgrades (Top-Band AO2 Style)</div>
+      <div class="cme-um-grid">
+        <div class="cme-um-col"><b>Avoid One-Sided Wording</b>&ldquo;The UN unfairly gave Palestine away&rdquo; &mdash; or &mdash; &ldquo;Arab armies invaded to destroy peace for no reason.&rdquo;</div>
+        <div class="cme-um-col"><b>Use Calm, Balanced Wording</b>&ldquo;Jewish leaders accepted UN Res 181 as a viable state after the Holocaust, whereas Arab leaders rejected giving 56% of the Mandate to one-third of the population.&rdquo;</div>
+      </div>
+    </div>
+
+    <div class="ex-check-strip" style="margin-top:auto;">
+      <b>STATUTORY IMPARTIALITY NOTE:</b> Aligned with Sections 406&ndash;407 of the Education Act 1996 &amp; DfE guidance (updated March 2025). Every viewpoint is presented factually, fairly, and without advocacy.
+    </div>
+
+    <footer class="footer">
+      <span>HistoryStep &middot; Aligned to Pearson Edexcel 1HI0/P5 &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -2354,9 +2596,9 @@ export const CME_EXTRA_CSS = `
       border: 1.1pt solid #000000;
       border-left: 3.2pt solid #000000;
       border-radius: 1.3mm;
-      padding: 3.2mm 3.8mm;
+      padding: 2.1mm 3.4mm;
       background: #f8fafc;
-      margin: 3.2mm 0 2.6mm;
+      margin: 1.4mm 0 1.4mm;
       flex-shrink: 0;
     }
     .cme-sc-head {
@@ -2366,8 +2608,8 @@ export const CME_EXTRA_CSS = `
       text-transform: uppercase;
       color: #000000;
       border-bottom: 0.8pt solid #000000;
-      padding-bottom: 1.1mm;
-      margin-bottom: 2.1mm;
+      padding-bottom: 0.9mm;
+      margin-bottom: 1.4mm;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
@@ -2377,27 +2619,201 @@ export const CME_EXTRA_CSS = `
       display: flex;
       gap: 6mm;
       font-size: 8pt;
-      margin-bottom: 2.4mm;
+      margin-bottom: 1.5mm;
       color: #111827;
     }
     .cme-sc-top > div { display: flex; align-items: flex-end; gap: 1.8mm; flex: 1; }
-    .cme-sc-line { display: inline-block; flex: 1; border-bottom: 0.85pt solid #000000; height: 3.8mm; }
+    .cme-sc-line { display: inline-block; flex: 1; border-bottom: 0.85pt solid #000000; height: 3.4mm; }
     .cme-sc-grid {
       display: grid;
       grid-template-columns: repeat(6, 1fr);
-      gap: 2mm;
+      gap: 1.8mm;
     }
     .cme-sc-cell {
       border: 0.8pt solid #000000;
       border-radius: 0.9mm;
       background: #ffffff;
-      padding: 2mm 1.1mm;
+      padding: 1.4mm 1mm;
       text-align: center;
     }
     .cme-sc-cell span { display: block; font-size: 6.1pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #4b5563; margin-bottom: 0.8mm; }
     .cme-sc-cell b { display: block; font-size: 8.2pt; font-weight: 800; color: #000000; }
 
-    /* p. 43 Resolutions & Contested Terms balanced fill */
+    /* Facing 2-page 4-Map Atlas Spread (pp. 42-43) — 2x larger portrait maps */
+    .cme-map-stack {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 3.4mm;
+      min-height: 0;
+      margin-bottom: 2.2mm;
+    }
+    .cme-map-row {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 112mm minmax(0, 1fr);
+      gap: 3mm;
+      border: 1pt solid #000000;
+      border-radius: 1.3mm;
+      padding: 1.9mm;
+      background: #ffffff;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .cme-map-row-img {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8fafc;
+      border: 0.6pt solid #cbd5e1;
+      overflow: hidden;
+      min-height: 0;
+    }
+    .cme-map-row-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .cme-map-row-meta {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.6mm;
+      min-height: 0;
+      padding: 0.5mm 0.4mm;
+    }
+    .cme-rm-tag {
+      font-size: 6.3pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: #111827;
+      color: #ffffff;
+      padding: 1mm 1.8mm;
+      border-radius: 0.8mm;
+      align-self: flex-start;
+    }
+    .cme-map-row-meta h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11.4pt;
+      line-height: 1.18;
+      color: #000000;
+      margin: 0;
+    }
+    .cme-rm-cap {
+      font-size: 7.35pt;
+      line-height: 1.36;
+      color: #1f2937;
+      margin: 0;
+    }
+    .cme-rm-stats {
+      border-top: 0.7pt solid #cbd5e1;
+      border-bottom: 0.7pt solid #cbd5e1;
+      padding: 1.6mm 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1mm;
+    }
+    .cme-rm-stats > div {
+      display: flex;
+      justify-content: space-between;
+      gap: 2mm;
+      font-size: 7.15pt;
+      line-height: 1.25;
+    }
+    .cme-rm-stats span { color: #4b5563; font-weight: 600; }
+    .cme-rm-stats b { color: #000000; font-weight: 800; text-align: right; }
+    .cme-rm-key {
+      background: #f8fafc;
+      border: 0.65pt solid #cbd5e1;
+      border-radius: 0.9mm;
+      padding: 1.6mm 2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.05mm;
+      font-size: 6.85pt;
+      line-height: 1.25;
+      color: #111827;
+    }
+    .cme-rm-kh { font-size: 5.9pt; font-weight: 800; letter-spacing: 0.06em; color: #374151; margin-bottom: 0.2mm; }
+    .cme-rm-key > div { display: flex; align-items: center; gap: 1.6mm; }
+    .cme-rm-key i { display: inline-block; width: 4.5mm; height: 2.9mm; border: 0.65pt solid #111827; flex-shrink: 0; border-radius: 0.3mm; }
+    .cme-rm-key i.sw-light { background: #e5e7eb; }
+    .cme-rm-key i.sw-hatch { background: repeating-linear-gradient(45deg, #ffffff 0, #ffffff 1.2mm, #111827 1.2mm, #111827 1.75mm); }
+    .cme-rm-key i.sw-hatch2 { background: repeating-linear-gradient(-45deg, #ffffff 0, #ffffff 1.15mm, #374151 1.15mm, #374151 1.65mm); }
+    .cme-rm-key i.sw-dark { background: #374151; }
+    .cme-rm-key i.sw-line { border: none; border-top: 1.4pt dashed #111827; height: 0; border-radius: 0; }
+    .cme-rm-exam {
+      font-size: 7.05pt;
+      line-height: 1.34;
+      background: #f3f4f6;
+      border-left: 2.4pt solid #000000;
+      padding: 1.6mm 2mm;
+      color: #111827;
+    }
+
+    /* Full-page Treaties (p. 44) & Balanced Language (p. 45) */
+    .cme-treaty-spacious td { padding: 3.45mm 2.4mm !important; font-size: 8.2pt; line-height: 1.4; }
+    .cme-treaty-spacious th { padding: 2.6mm 2.4mm !important; font-size: 7.15pt; }
+    .cme-res-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.8mm;
+      margin-top: 2mm;
+    }
+    .cme-res-card {
+      border: 0.9pt solid #000000;
+      border-radius: 1.1mm;
+      padding: 3.1mm 3mm;
+      background: #f8fafc;
+    }
+    .cme-res-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.2mm; border-bottom: 0.6pt solid #cbd5e1; padding-bottom: 0.9mm; }
+    .cme-res-top b { font-size: 8.5pt; color: #000000; }
+    .cme-res-top span { font-size: 6.4pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; background: #111827; color: #fff; padding: 0.5mm 1.5mm; border-radius: 0.6mm; }
+    .cme-res-card p { font-size: 7.65pt; line-height: 1.4; color: #1f2937; margin: 0; }
+
+    .cme-term-spacious td { padding: 4.05mm 2.4mm !important; font-size: 8.05pt; line-height: 1.38; }
+    .cme-term-spacious th { padding: 2.5mm 2.4mm !important; font-size: 7.1pt; }
+    .cme-impartial-box {
+      margin-top: 3mm;
+      border: 1pt solid #000000;
+      border-radius: 1.2mm;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+    .cme-ib-h {
+      background: #111827;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 1.8mm 2.8mm;
+      border-radius: 0.9mm 0.9mm 0 0;
+    }
+    .cme-ib-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.8mm;
+      padding: 2.8mm 2.8mm;
+      font-size: 7.55pt;
+      line-height: 1.4;
+      color: #111827;
+    }
+    .cme-upgrade-mini {
+      margin-top: 2.8mm;
+      border: 0.9pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2.4mm 2.8mm;
+      background: #f8fafc;
+      flex-shrink: 0;
+    }
+    .cme-um-h { font-size: 6.7pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 0.7pt solid #000; padding-bottom: 0.9mm; margin-bottom: 1.8mm; }
+    .cme-um-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.8mm; font-size: 7.55pt; line-height: 1.38; color: #111827; }
+    .cme-um-col b { display: block; font-size: 7pt; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.7mm; }
+
+    /* p. 43 legacy hook (used only if compact terms layout renders) */
     .cme-terms-page .cme-ref-tbl td { padding: 2.55mm 2mm; }
     .cme-terms-page .cme-term-tbl td { padding: 2.45mm 1.9mm; }
     .cme-terms-page .ex-check-strip { margin-top: auto; margin-bottom: 2.4mm; padding: 2.6mm 3.2mm; }
@@ -2634,7 +3050,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 1. Click **Request Printed Proof** at the bottom of Tab 2 (~£2.15 + ~£3 UK shipping).
 2. Inspect the physical copy in daylight:
-   - Check ink contrast on the 4-Map Territorial Atlas (p. 42 hatching), Left Page \`7.25pt\` sub-cards, and \`13mm\` QR codes (scan 2 QRs with your phone!).
+   - Check ink contrast on the 2-page 4-Map Territorial Atlas (pp. 42–43 hatching & swatch match), Left Page \`7.25pt\` sub-cards, and \`13mm\` QR codes (scan 2 QRs with your phone!).
    - Check that the \`14mm\` inside glue-binding gutter leaves plenty of room on the \`8.5mm\` blurt lines and timed writing pages.
    - Check front-cover 1978 Camp David Accords signing (NARA 181393) colour sharpness, printed spine centring, and back-cover barcode alignment.
 3. Once happy, click **Publish** and film a 15-second flip-through clip for Facebook, Instagram & YouTube!

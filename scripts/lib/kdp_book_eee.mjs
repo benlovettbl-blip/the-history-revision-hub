@@ -362,16 +362,17 @@ export async function prepareEeeAtlasImages(rootDir) {
         paint-order: stroke fill !important; stroke: #f3f4f6 !important;
         stroke-width: 3.6px !important; stroke-linejoin: round !important;
       }
-      .riv-lbl { opacity: 0.48 !important; paint-order: stroke fill !important; stroke: #ffffff !important; stroke-width: 3px !important; }
-      .leg-title { font-size: 10.6px !important; }
-      .leg-sub { font-size: 8.9px !important; }
+      .riv-lbl { opacity: 0.78 !important; paint-order: stroke fill !important; stroke: #ffffff !important; stroke-width: 3.4px !important; }
+      .leg-title { font-size: 11.4px !important; }
+      .leg-sub { font-size: 9.8px !important; }
   `;
 
   const commonSwaps = [
     ['#cbe7f9', '#f3f4f6', 'both'],
     ['#ece7dc', '#ffffff', 'fill'],
     ['#dbeafe', '#dfe3e8', 'fill'],
-    ['#93c5fd', '#d1d5db', 'fill'],
+    ['#93c5fd', '#e5e7eb', 'fill'],
+    ['#dcfce7', 'url(#eeeDots)', 'fill'],
     ['#fde68a', 'url(#eeeHatchDiag)', 'fill'],
     ['#fecdd3', 'url(#eeeHatchRev)', 'fill'],
     ['#fed7aa', 'url(#eeeDots)', 'fill'],

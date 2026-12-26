@@ -72,8 +72,10 @@ import {
   CME_ANCHOR_DATES,
   renderCmeRoadmapPage,
   renderCmeBigPicturePage,
-  renderCmeAtlasPage,
-  renderCmeTerminologyPage,
+  renderCmeAtlasPage1,
+  renderCmeAtlasPage2,
+  renderCmeTreatiesPage,
+  renderCmeBalancedTermsPage,
   renderCmeExamTechniquePage,
   renderCmeCapsGlossaryPage,
   renderCmeModelsPage1,
@@ -3287,8 +3289,10 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
     pages.push(renderWhosWhoPage({ meta, items: CME_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
     pages.push(renderWhosWhoPage({ meta, items: CME_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: CME_ANCHOR_DATES }));
-    pages.push(renderCmeAtlasPage({ meta, atlasUris, pageNo: pm.atlasPage, totalPages }));
-    pages.push(renderCmeTerminologyPage({ meta, pageNo: pm.termsPage, totalPages }));
+    pages.push(renderCmeAtlasPage1({ meta, atlasUris, pageNo: pm.atlasPage1, totalPages }));
+    pages.push(renderCmeAtlasPage2({ meta, atlasUris, pageNo: pm.atlasPage2, totalPages }));
+    pages.push(renderCmeTreatiesPage({ meta, pageNo: pm.treatiesPage, totalPages }));
+    pages.push(renderCmeBalancedTermsPage({ meta, pageNo: pm.termsPage, totalPages }));
   } else if (isWeimar) {
     pages.push(renderWeimarBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
     pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
@@ -7448,7 +7452,9 @@ async function compileBook(args) {
               ]
             : isCme
               ? [
-                  [pm.atlasPage, `p${pm.atlasPage}_atlas.png`],
+                  [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
+                  [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
+                  [pm.treatiesPage, `p${pm.treatiesPage}_treaties.png`],
                   [pm.termsPage, `p${pm.termsPage}_terms.png`],
                 ]
               : []),

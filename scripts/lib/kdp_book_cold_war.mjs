@@ -333,19 +333,33 @@ export async function prepareColdWarAtlasImages(rootDir) {
     .hdr-title { fill: #ffffff !important; }
     .hdr-pill { fill: #ffffff !important; }
     .inset-hdr { fill: #ffffff !important; }
-    .sea-lbl, .sea-lbl-sm, .sea-lbl-xs, .riv-lbl { fill: #374151 !important; stroke: #f3f4f6 !important; }
-    .lbl-ctx, .lbl-ctx-sm { fill: #4b5563 !important; }
+    .sea-lbl, .sea-lbl-sm, .sea-lbl-xs, .riv-lbl { fill: #374151 !important; stroke: none !important; }
+    .lbl-ctx, .lbl-ctx-sm { fill: #374151 !important; stroke: none !important; }
     .lbl-west, .lbl-west-sm, .lbl-truman, .lbl-sat, .lbl-sat-sm, .lbl-ussr, .lbl-pact, .lbl-pact-sm, .lbl-yugo,
+    .lbl-russia, .lbl-baltic, .lbl-country, .lbl-afg, .lbl-gdr,
     .zone-lbl-uk, .zone-lbl-us, .zone-lbl-fr, .zone-lbl-su, .pol-lbl, .curtain-lbl, .sec-lbl,
-    .city-lbl, .city-lbl-maj, .inset-city, .leg-title { fill: #000000 !important; }
-    .lbl-sub, .leg-sub, .grat-lbl, .grat-lbl text { fill: #1f2937 !important; }
+    .city-lbl, .city-lbl-maj, .inset-city, .leg-title {
+      fill: #000000 !important;
+      stroke: none !important;
+    }
+    .lbl-sub, .leg-sub, .grat-lbl, .grat-lbl text {
+      fill: #1f2937 !important;
+      stroke: none !important;
+    }
+    .city-lbl { font-size: 9.6px !important; font-weight: 700 !important; }
+    .city-lbl-maj { font-size: 10.1px !important; font-weight: 800 !important; }
+    .lbl-sub { font-size: 9.2px !important; }
+    .leg-title { font-size: 11.2px !important; font-weight: 800 !important; }
+    .leg-sub { font-size: 9.4px !important; }
+    .lbl-baltic { font-size: 9.6px !important; }
+    .lbl-pact-sm, .lbl-sat-sm, .lbl-west-sm { font-size: 9.8px !important; font-weight: 800 !important; }
   `;
 
-  const hatchFine = `<pattern id="kdpHatchFine" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#4b5563" stroke-width="1.05"/></pattern>`;
-  const hatchMed = `<pattern id="kdpHatchMed" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e5e7eb"/><line x1="0" y1="0" x2="0" y2="7" stroke="#374151" stroke-width="1.1"/></pattern>`;
-  const hatchRev = `<pattern id="kdpHatchRev" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#4b5563" stroke-width="1.15"/></pattern>`;
-  const cross = `<pattern id="kdpCross" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#e5e7eb"/><path d="M0,0 L7,7 M7,0 L0,7" stroke="#1f2937" stroke-width="1.05"/></pattern>`;
-  const dots = `<pattern id="kdpDots" width="6.5" height="6.5" patternUnits="userSpaceOnUse"><rect width="6.5" height="6.5" fill="#ffffff"/><circle cx="3.25" cy="3.25" r="1.05" fill="#4b5563"/></pattern>`;
+  const hatchFine = `<pattern id="kdpHatchFine" width="5.2" height="5.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5.2" height="5.2" fill="#f5f5f5"/><line x1="0" y1="0" x2="0" y2="5.2" stroke="#374151" stroke-width="1.05"/></pattern>`;
+  const hatchMed = `<pattern id="kdpHatchMed" width="6.2" height="6.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6.2" height="6.2" fill="#e5e7eb"/><line x1="0" y1="0" x2="0" y2="6.2" stroke="#374151" stroke-width="1.05"/></pattern>`;
+  const hatchRev = `<pattern id="kdpHatchRev" width="6.2" height="6.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="6.2" height="6.2" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6.2" stroke="#4b5563" stroke-width="1.05"/></pattern>`;
+  const cross = `<pattern id="kdpCross" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#f3f4f6"/><path d="M0,0 L9,9 M9,0 L0,9" stroke="#6b7280" stroke-width="0.78"/></pattern>`;
+  const dots = `<pattern id="kdpDots" width="6.8" height="6.8" patternUnits="userSpaceOnUse"><rect width="6.8" height="6.8" fill="#ffffff"/><circle cx="3.4" cy="3.4" r="1.0" fill="#4b5563"/></pattern>`;
 
   const specs = [
     {
@@ -464,7 +478,8 @@ export async function prepareColdWarAtlasImages(rootDir) {
         ['#cbe7f9', '#f3f4f6', 'fill'],
         ['#bae6fd', '#e5e7eb', 'fill'],
         ['#0284c7', '#000000', 'stroke'],
-        ['#38bdf8', '#4b5563', 'both'],
+        ['#38bdf8', '#e5e7eb', 'fill'],
+        ['#38bdf8', '#111827', 'stroke'],
         ['#ece7dc', '#fafafa', 'fill'],
         ['#ffe4e6', 'url(#kdpHatchFine)', 'fill'],
         ['#fde68a', '#d1d5db', 'fill'],
@@ -508,6 +523,8 @@ export async function prepareColdWarAtlasImages(rootDir) {
   for (const sp of specs) {
     let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
     svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
+    // Trim 58px top dark slab so all 6 Cold War maps print ~16% larger & cleaner without heavy black ink bars
+    svg = svg.replace(/viewBox="0 0 1080 740"/, 'viewBox="0 58 1080 682"').replace(/height="740"/, 'height="682"');
     if (sp.defs) {
       if (/<defs>/i.test(svg)) {
         svg = svg.replace(/<defs>/i, `<defs>${sp.defs}`);

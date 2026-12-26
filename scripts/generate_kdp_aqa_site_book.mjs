@@ -218,7 +218,9 @@ async function prepareMonoPlate(relUrl, maxW = 1000) {
 
 function loadMonoMapDataUri(relUrl) {
   const abs = resolvePublicAbs(relUrl);
-  const svg = fs.readFileSync(abs, 'utf8');
+  const monoCandidate = abs.replace(/\.svg$/i, '_mono.svg');
+  const chosen = fs.existsSync(monoCandidate) ? monoCandidate : abs;
+  const svg = fs.readFileSync(chosen, 'utf8');
   return `data:image/svg+xml;base64,${Buffer.from(svg, 'utf8').toString('base64')}`;
 }
 

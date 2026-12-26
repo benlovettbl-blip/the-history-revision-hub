@@ -72353,7 +72353,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -72369,7 +72371,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -72385,7 +72389,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -73729,7 +73735,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -73809,7 +73817,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -73857,7 +73867,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -74543,7 +74555,9 @@
           "rights_status": "Hub Original Work (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.webp"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_elizabethan_england",
@@ -74559,7 +74573,9 @@
           "rights_status": "Hub Original Work (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.webp"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74573,7 +74589,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.webp"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74587,7 +74605,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent_quiz.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent_quiz.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74601,7 +74621,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent_quiz.webp"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent_quiz.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74615,7 +74637,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships_quiz.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships_quiz.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74629,7 +74653,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships_quiz.webp"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships_quiz.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74643,7 +74669,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route_quiz.svg"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route_quiz.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -74657,7 +74685,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route_quiz.webp"
+          "asset_path": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route_quiz.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         }
       ]
     },
@@ -82405,7 +82435,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march.svg"
+          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_norman_england",
@@ -82437,7 +82469,9 @@
           "rights_status": "HistoryStep IP (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg"
+          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_norman_england",
@@ -82933,7 +82967,9 @@
           "rights_status": "Hub Original Work (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march.webp"
+          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_norman_england",
@@ -82949,7 +82985,9 @@
           "rights_status": "HistoryStep IP (Original Topographic Plan & Elevation Profile — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://historystep.co.uk/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg"
+          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Elevation relief: SRTM / Copernicus / OS Terrain 50 via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "unit_id": "aqa_norman_england",
@@ -82965,7 +83003,9 @@
           "rights_status": "Hub Original Work (Natural Earth Public Domain Base — 100% Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.webp"
+          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -82979,7 +83019,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.webp"
+          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Elevation relief: SRTM / Copernicus / OS Terrain 50 via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -82993,7 +83035,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march_quiz.svg"
+          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march_quiz.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -83007,7 +83051,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march_quiz.webp"
+          "asset_path": "/images/aqa_norman_england/hastings_phase1_landing_march_quiz.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -83021,7 +83067,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall_quiz.svg"
+          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall_quiz.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Elevation relief: SRTM / Copernicus / OS Terrain 50 via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -83035,7 +83083,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall_quiz.webp"
+          "asset_path": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall_quiz.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Elevation relief: SRTM / Copernicus / OS Terrain 50 via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -83049,7 +83099,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory_quiz.svg"
+          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory_quiz.svg",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         },
         {
           "lesson_num": 13,
@@ -83063,7 +83115,9 @@
           "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory_quiz.webp"
+          "asset_path": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory_quiz.webp",
+          "notes": "Original HistoryStep Real-DEM Engraved Military Atlas (Hub IP). Coastlines: Natural Earth 1:10m (Public Domain). Elevation relief: SRTM / Copernicus via AWS Terrain Terrarium (Public Domain / OGL v3.0).",
+          "author_creator": "HistoryStep Cartography (Hub IP)"
         }
       ]
     },

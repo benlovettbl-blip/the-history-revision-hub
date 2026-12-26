@@ -565,51 +565,55 @@ export function renderCrimeWhitechapelMapPage({ meta, pageNo, totalPages }) {
 
         <!-- Road Labels -->
         <g opacity="1" font-family="sans-serif" font-weight="700" fill="#111" font-size="8.2">
-          <text x="505" y="186" transform="rotate(-5 505 186)" text-anchor="middle">WHITECHAPEL ROAD</text>
-          <text x="184" y="96" transform="rotate(-87 184 96)" text-anchor="middle">COMMERCIAL ST</text>
-          <text x="394" y="94" transform="rotate(-88 394 94)" text-anchor="middle">BRICK LANE (Jewish tailors)</text>
-          <text x="488" y="302" transform="rotate(11 488 302)" text-anchor="middle">COMMERCIAL ROAD</text>
+          <text x="505" y="186" transform="rotate(-5 505 186)" text-anchor="middle" font-size="8.6">WHITECHAPEL ROAD</text>
+          <text x="275" y="210" transform="rotate(-5 275 210)" text-anchor="middle" font-size="7.8">HIGH ST</text>
+          <text x="184" y="96" transform="rotate(-87 184 96)" text-anchor="middle" font-size="8.6">COMMERCIAL ST</text>
+          <text x="394" y="94" transform="rotate(-88 394 94)" text-anchor="middle" font-size="8.6">BRICK LANE (Jewish tailors)</text>
+          <text x="488" y="302" transform="rotate(11 488 302)" text-anchor="middle" font-size="8.6">COMMERCIAL ROAD</text>
+          <text x="290" y="378" text-anchor="middle" font-size="7.6">ROYAL MINT ST (SOUTH)</text>
         </g>
 
-        <!-- Landmark Pins (zero overlap!) -->
+        <!-- Landmark Pins (zero overlap! Historically accurate north/south of Whitechapel High St) -->
         <g opacity="1" font-family="sans-serif">
           <!-- Mitre Square (City side!) -->
           <circle cx="116" cy="238" r="7" fill="#0f243e"/>
-          <text x="116" y="241" font-size="8" font-weight="800" fill="#fff" text-anchor="middle">M</text>
-          <rect x="12" y="250" width="122" height="32" rx="3" fill="#fff" stroke="#0f243e" stroke-width="1"/>
-          <text x="73" y="263" font-size="8" font-weight="800" fill="#0f243e" text-anchor="middle">Mitre Square (30 Sep)</text>
-          <text x="73" y="275" font-size="7.2" fill="#333" text-anchor="middle">City Force — border clash!</text>
+          <text x="116" y="241" font-size="8.4" font-weight="800" fill="#fff" text-anchor="middle">M</text>
+          <rect x="10" y="250" width="126" height="33" rx="3" fill="#fff" stroke="#0f243e" stroke-width="1"/>
+          <text x="73" y="263" font-size="8.6" font-weight="800" fill="#0f243e" text-anchor="middle">Mitre Square (30 Sep)</text>
+          <text x="73" y="276" font-size="7.8" fill="#333" text-anchor="middle">City Force — border clash!</text>
 
-          <!-- Peabody Estate -->
-          <rect x="262" y="232" width="142" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
-          <text x="333" y="245" font-size="8.2" font-weight="800" fill="#111" text-anchor="middle">1. Peabody Estate (1881)</text>
-          <text x="333" y="257" font-size="7.2" fill="#333" text-anchor="middle">286 model flats · 3s–6s rent</text>
+          <!-- Goulston St / Graffiti — ACCURATE: NORTH of Whitechapel High St between City border & Commercial St -->
+          <circle cx="170" cy="214" r="3.4" fill="#0f243e"/>
+          <line x1="170" y1="214" x2="108" y2="178" stroke="#0f243e" stroke-width="1" stroke-dasharray="2.5,1.8"/>
+          <rect x="10" y="146" width="126" height="34" rx="2.5" fill="#f2efe8" stroke="#111" stroke-width="1"/>
+          <text x="73" y="160" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">Goulston St (N. High St)</text>
+          <text x="73" y="173" font-size="7.8" fill="#333" text-anchor="middle">Warren wiped chalk</text>
 
           <!-- Whitechapel Workhouse -->
-          <rect x="498" y="96" width="164" height="38" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
-          <text x="580" y="110" font-size="8.2" font-weight="800" fill="#111" text-anchor="middle">2. Whitechapel Workhouse</text>
-          <text x="580" y="122" font-size="7.2" fill="#333" text-anchor="middle">Baker’s Row / South Grove</text>
-          <text x="580" y="131" font-size="6.9" fill="#444" text-anchor="middle">Casual Ward · harsh deterrent</text>
+          <rect x="492" y="96" width="174" height="40" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+          <text x="579" y="110" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">2. Whitechapel Workhouse</text>
+          <text x="579" y="122" font-size="7.8" fill="#333" text-anchor="middle">Baker’s Row / South Grove</text>
+          <text x="579" y="132" font-size="7.7" fill="#444" text-anchor="middle">Casual Ward · harsh deterrent</text>
 
           <!-- H Division HQ Leman St -->
-          <rect x="242" y="302" width="150" height="38" rx="3" fill="#0f243e"/>
-          <text x="317" y="317" font-size="8.3" font-weight="800" fill="#fff" text-anchor="middle">3. H Division HQ (Leman St)</text>
-          <text x="317" y="330" font-size="7.2" fill="#f5e6c8" text-anchor="middle">575 officers · Abberline’s base</text>
+          <rect x="242" y="246" width="160" height="38" rx="3" fill="#0f243e"/>
+          <text x="322" y="261" font-size="8.7" font-weight="800" fill="#fff" text-anchor="middle">3. H Division HQ (Leman St)</text>
+          <text x="322" y="274" font-size="7.8" fill="#f5e6c8" text-anchor="middle">575 officers · Abberline’s base</text>
+
+          <!-- Peabody Estate (1881) — ACCURATE: south along Royal Mint St / Leman St corridor -->
+          <rect x="242" y="328" width="160" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+          <text x="322" y="341" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">1. Peabody Estate (1881)</text>
+          <text x="322" y="354" font-size="7.8" fill="#333" text-anchor="middle">Royal Mint St · 286 flats</text>
 
           <!-- Berner Street / Socialist & Jewish Clubs -->
-          <rect x="462" y="318" width="186" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
-          <text x="555" y="331" font-size="8" font-weight="800" fill="#111" text-anchor="middle">4. Berner St &amp; Docks Zone</text>
-          <text x="555" y="343" font-size="7.2" fill="#333" text-anchor="middle">Radical clubs · Irish dockers</text>
+          <rect x="462" y="318" width="186" height="35" rx="3" fill="#fff" stroke="#111" stroke-width="1.2"/>
+          <text x="555" y="331" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">4. Berner St &amp; Docks Zone</text>
+          <text x="555" y="344" font-size="7.8" fill="#333" text-anchor="middle">Radical clubs · Irish dockers</text>
 
           <!-- Spitalfields Market / Tenements -->
-          <rect x="228" y="24" width="138" height="32" rx="3" fill="#fff" stroke="#111" stroke-width="1.1"/>
-          <text x="297" y="37" font-size="8" font-weight="800" fill="#111" text-anchor="middle">5. Spitalfields &amp; Alley Maze</text>
-          <text x="297" y="49" font-size="7.1" fill="#333" text-anchor="middle">Dim gas lamps · narrow escapes</text>
-
-          <!-- Goulston St / Graffiti -->
-          <rect x="148" y="276" width="84" height="30" rx="2" fill="#f2efe8" stroke="#111" stroke-width="0.9"/>
-          <text x="190" y="289" font-size="7.2" font-weight="800" fill="#111" text-anchor="middle">Goulston St</text>
-          <text x="190" y="300" font-size="6.7" fill="#333" text-anchor="middle">Warren wiped chalk</text>
+          <rect x="226" y="24" width="144" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="1.1"/>
+          <text x="298" y="37" font-size="8.6" font-weight="800" fill="#111" text-anchor="middle">5. Spitalfields &amp; Alley Maze</text>
+          <text x="298" y="50" font-size="7.8" fill="#333" text-anchor="middle">Dim gas lamps · escapes</text>
         </g>
 
         <!-- Compass & Legend -->

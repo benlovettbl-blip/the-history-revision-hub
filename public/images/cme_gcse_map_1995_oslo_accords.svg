@@ -373,7 +373,7 @@
     </g>
 
     <!-- Jordan Valley Area C Label (Placed cleanly below Pin 3 at 35.435E, 32.065N -> y=357.8!) -->
-    <g transform="translate(658, 398)">
+    <g transform="translate(642, 398)">
       <text x="0" y="0" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9.8" font-weight="800" fill="#991b1b" paint-order="stroke" stroke="#ffffff" stroke-width="3">JORDAN VALLEY</text>
       <text x="0" y="12" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="2.8">(Area C · Israeli Control)</text>
     </g>
@@ -449,7 +449,7 @@
       <!-- Area A -->
       <rect x="32" y="128" width="14" height="14" rx="3" fill="#15803d" stroke="#064e3b" stroke-width="1" />
       <text x="53" y="139" class="card-body" font-weight="800" fill="#064e3b">Area A — 18% (Full PA Control)</text>
-      <text x="53" y="152" font-family="'Inter', Arial, sans-serif" font-size="9.4" fill="#64748b">PA civil rule &amp; police in 8 disconnected Palestinian cities</text>
+      <text x="53" y="152" font-family="'Inter', Arial, sans-serif" font-size="9.4" fill="#64748b">PA civil rule in 6 cities + Jericho (Hebron 1997)</text>
 
       <!-- Area B -->
       <rect x="32" y="164" width="14" height="14" rx="3" fill="#fbbf24" stroke="#d97706" stroke-width="1" />
@@ -500,7 +500,7 @@
   <g id="atlas-header">
     <rect x="0" y="0" width="860" height="68" fill="#0f172a" />
     <line x1="0" y1="67" x2="860" y2="67" stroke="#f59e0b" stroke-width="2" />
-    <text x="22" y="24" class="banner-overline">THE HISTORY REVISION HUB · PAPER 2 CARTOGRAPHY</text>
+    <text x="22" y="24" class="banner-overline">HISTORYSTEP · FOR EDEXCEL PAPER 2 · CARTOGRAPHY</text>
     <text x="22" y="50" class="banner-title">The Oslo Accords: Gaza &amp; West Bank Areas A, B &amp; C</text>
     <rect x="606.8" y="20" width="231.2" height="28" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
     <text x="722.4" y="38" text-anchor="middle" class="banner-pill-text">1993–1995 (OSLO I &amp; II)</text>
