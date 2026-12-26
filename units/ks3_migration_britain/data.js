@@ -269,10 +269,10 @@ export default {
         },
         {
           "act": 5,
-          "title": "Putting Stone, Soil & Ink Together (c. 900–1066)",
-          "theme_heading": "Putting Stone, Soil & Ink Together (c. 900–1066)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> A frightened monk’s <strong>chronicle</strong> rarely showed quiet neighbours. Written pages turned every newcomer into an enemy with fire and sword. Buried objects told a richer human tale. Regina’s stone at Arbeia, West Stow’s timber halls, and Jorvik’s antler combs carried voices books left out.</p><p class=\"prose-p\">Long before <strong>1066</strong>, Romans, North Africans, Syrians, Anglo-Saxons, and Vikings had already shaped Britain side by side. Reading stone, soil, and ink together revealed the full story of early arrivals.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> A frightened monk’s <strong>chronicle</strong> rarely showed quiet neighbours. Written pages turned every newcomer into an enemy with fire and sword. Buried objects told a richer human tale. Regina’s stone at Arbeia, West Stow’s timber halls, and Jorvik’s antler combs carried voices books left out.</p><p class=\"prose-p\">Long before <strong>1066</strong>, Romans, North Africans, Syrians, Anglo-Saxons, and Vikings had already shaped Britain side by side. Reading stone, soil, and ink together revealed the full story of early arrivals.</p>",
+          "title": "Written Chronicles vs Buried Objects (c. AD 43–1066)",
+          "theme_heading": "Written Chronicles vs Buried Objects (c. AD 43–1066)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Most surviving books from early Britain were written by monks inside monasteries. Because monks wrote their <strong>chronicle</strong> entries mainly during raids, written accounts often painted newcomers as violent enemies.</p><p class=\"prose-p\">Objects dug from the ground show the missing side of daily life. Regina’s carved gravestone at Arbeia, the timber halls at West Stow, and the antler combs at Jorvik prove that migrants also married, farmed, and traded. Wave after wave before <strong>1066</strong>, Romans, North Africans, Syrians, Anglo-Saxons, and Vikings each left their mark on Britain. Historians must read written books beside buried objects to see the full picture.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Most surviving books from early Britain were written by monks inside monasteries. Because monks wrote their <strong>chronicle</strong> entries mainly during raids, written accounts often painted newcomers as violent enemies.</p><p class=\"prose-p\">Objects dug from the ground show the missing side of daily life. Regina’s carved gravestone at Arbeia, the timber halls at West Stow, and the antler combs at Jorvik prove that migrants also married, farmed, and traded. Wave after wave before <strong>1066</strong>, Romans, North Africans, Syrians, Anglo-Saxons, and Vikings each left their mark on Britain. Historians must read written books beside buried objects to see the full picture.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -298,7 +298,7 @@ export default {
               }
             ],
             "discussion_prompt": "Which type of evidence gives the fairest picture of everyday migrant life—a monk’s chronicle or a grave find?",
-            "prose_hash": "8e6106f84651"
+            "prose_hash": "4c7676d2de89"
           }
         }
       ],
@@ -459,7 +459,7 @@ export default {
           {
             "objective": "Explain why historians combine written chronicles with physical artefacts.",
             "primer": "Finish with the Gokstad hull (Source E) and the Lesson 1 Writing Plan.",
-            "question": "What does combining stone, soil, and ink reveal that one source alone hides?"
+            "question": "What does comparing written chronicles with buried objects reveal that one source alone misses?"
           }
         ],
         "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers the Do Now baseline, reading Blocks [1.1]–[1.5] with the in-lesson GIS map, and Sources A–C. Lesson 1B completes Sources D–E, the Lindisfarne Halo on the workbook right page, and the Partner Talk + 2-paragraph Evidential Enquiry write-up."
@@ -497,7 +497,7 @@ export default {
         },
         {
           "stage": 5,
-          "title": "Weighing Stone & Ink",
+          "title": "Books vs Buried Objects",
           "para_ref": "[1.5]",
           "question": "Why must we read old objects beside written books?",
           "questionHeading": "Why must we read old objects beside written books?"
@@ -527,7 +527,7 @@ export default {
           },
           {
             "stage": 5,
-            "title": "Weighing Stone & Ink",
+            "title": "Books vs Buried Objects",
             "link": "Mixing graves, crafts, and books reveals both conflict and home life."
           }
         ]
@@ -645,7 +645,7 @@ export default {
         "spokenTitle": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
         "thumbUrl": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
         "provenanceNote": "Wikimedia Commons, Museum Collections & Public-Domain Archives (Zero AI Imagery)",
-        "takeaway": "Stone, soil, and ink reveal that Roman, African, Syrian, Anglo-Saxon, and Viking newcomers all shaped Britain before 1066.",
+        "takeaway": "Comparing written chronicles with buried objects shows that Roman, North African, Syrian, Anglo-Saxon, and Viking newcomers each shaped Britain before 1066.",
         "bridges": [
           "Arbeia & York",
           "AD 410 Pullout",
@@ -734,9 +734,9 @@ export default {
             "heading": "Mixed Roots Before 1066",
             "date": "c. AD 43–1066",
             "img": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
-            "stat": "AD 43–1066 • Stone, Soil & Ink",
-            "html": "Stone, soil, and ink reveal that Roman, African, Syrian, Anglo-Saxon, and Viking newcomers all shaped Britain before 1066.",
-            "spoken": "Stone, soil, and ink reveal that Roman, African, Syrian, Anglo-Saxon, and Viking newcomers all shaped Britain before 1066.",
+            "stat": "AD 43–1066 • Books & Objects",
+            "html": "Comparing written chronicles with buried objects shows that Roman, North African, Syrian, Anglo-Saxon, and Viking newcomers each shaped Britain before 1066.",
+            "spoken": "Comparing written chronicles with buried objects shows that Roman, North African, Syrian, Anglo-Saxon, and Viking newcomers each shaped Britain before 1066.",
             "connective": "Next, armed conquerors crossed the Channel in 1066."
           }
         ]
@@ -1216,8 +1216,8 @@ export default {
           "act": 5,
           "title": "Power, Wealth & Royal Need (1066–1500)",
           "theme_heading": "Power, Wealth & Royal Need (1066–1500)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Medieval welcomes carried a sharp price. Norman lords seized power by the sword across conquered shires. By contrast, Jewish bankers and Flemish weavers stayed safe only while kings needed their silver or cloth skills. Whenever trade dipped or debts soared, a jealous local <strong>guild</strong> or angry mob turned fast on foreign workers.</p><p class=\"prose-p\">That harsh rule peaked in <strong>1290</strong>, when Edward I traded away Jewish safety for fresh taxes from Parliament. Across medieval England, royal need decided who stayed protected and who lost support.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Medieval welcomes carried a sharp price. Norman lords seized power by the sword across conquered shires. By contrast, Jewish bankers and Flemish weavers stayed safe only while kings needed their silver or cloth skills. Whenever trade dipped or debts soared, a jealous local <strong>guild</strong> or angry mob turned fast on foreign workers.</p><p class=\"prose-p\">That harsh rule peaked in <strong>1290</strong>, when Edward I traded away Jewish safety for fresh taxes from Parliament. Across medieval England, royal need decided who stayed protected and who lost support.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> In medieval England, migrants stayed safe only while rulers needed them. Norman lords held power by force across conquered counties. By contrast, Jewish bankers and Flemish weavers kept royal protection only while kings wanted their silver or cloth skills. Whenever trade slowed or debts rose, a jealous local <strong>guild</strong> or angry crowd quickly turned against foreign workers.</p><p class=\"prose-p\">That pattern reached its worst point in <strong>1290</strong>, when Edward I expelled England’s Jewish communities in return for fresh taxes from Parliament. Across medieval England, royal need decided which groups stayed protected and which lost support.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> In medieval England, migrants stayed safe only while rulers needed them. Norman lords held power by force across conquered counties. By contrast, Jewish bankers and Flemish weavers kept royal protection only while kings wanted their silver or cloth skills. Whenever trade slowed or debts rose, a jealous local <strong>guild</strong> or angry crowd quickly turned against foreign workers.</p><p class=\"prose-p\">That pattern reached its worst point in <strong>1290</strong>, when Edward I expelled England’s Jewish communities in return for fresh taxes from Parliament. Across medieval England, royal need decided which groups stayed protected and which lost support.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -1248,7 +1248,7 @@ export default {
             ],
             "outcome": "Royal need decided who stayed safe and who was forced out.",
             "discussion_prompt": "Why were Flemish weavers welcomed in 1400 after Jews were expelled in 1290?",
-            "prose_hash": "89ac398589cf"
+            "prose_hash": "369130aab813"
           }
         }
       ],
@@ -2176,8 +2176,8 @@ export default {
           "act": 5,
           "title": "Push Factors Meet Pull Factors (1500–1700)",
           "theme_heading": "Push Factors Meet Pull Factors (1500–1700)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Fear pushed newcomers out of Europe, yet royal ambition pulled them straight into Britain. Between 1500 and <strong>1700</strong>, sea trade carried free Black Tudors into paid courts and workshops while religious persecution drove Protestant families across the Channel.</p><p class=\"prose-p\">Push factors never worked alone. Tudor and Stuart rulers granted town charters and <strong>denizen</strong> rights because England wanted bright cloth, fine silk, and busy ports.</p><p class=\"prose-p\">By 1700, refugee workshops stood right at the heart of English wealth, even as older fears waited nearby.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Fear pushed newcomers out of Europe, yet royal ambition pulled them straight into Britain. Between 1500 and <strong>1700</strong>, sea trade carried free Black Tudors into paid courts and workshops while religious persecution drove Protestant families across the Channel.</p><p class=\"prose-p\">Push factors never worked alone. Tudor and Stuart rulers granted town charters and <strong>denizen</strong> rights because England wanted bright cloth, fine silk, and busy ports.</p><p class=\"prose-p\">By 1700, refugee workshops stood right at the heart of English wealth, even as older fears waited nearby.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Danger forced many migrants to leave Europe, while royal plans encouraged them to settle in Britain. Between 1500 and <strong>1700</strong>, sea trade brought free Black Tudors to royal courts and workshops, while religious persecution drove Protestant families across the Channel.</p><p class=\"prose-p\">Push factors never worked alone. Tudor and Stuart rulers granted town charters and <strong>denizen</strong> rights because England wanted skilled cloth makers, fine silk, and busier ports.</p><p class=\"prose-p\">By 1700, refugee workshops produced a major share of English wealth, even though local suspicion never fully disappeared.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Danger forced many migrants to leave Europe, while royal plans encouraged them to settle in Britain. Between 1500 and <strong>1700</strong>, sea trade brought free Black Tudors to royal courts and workshops, while religious persecution drove Protestant families across the Channel.</p><p class=\"prose-p\">Push factors never worked alone. Tudor and Stuart rulers granted town charters and <strong>denizen</strong> rights because England wanted skilled cloth makers, fine silk, and busier ports.</p><p class=\"prose-p\">By 1700, refugee workshops produced a major share of English wealth, even though local suspicion never fully disappeared.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -2203,7 +2203,7 @@ export default {
               }
             ],
             "discussion_prompt": "Which mattered more in bringing Huguenots to London—being pushed out of France or pulled in by England?",
-            "prose_hash": "fd86838631a3"
+            "prose_hash": "aded49428edd"
           }
         }
       ],
@@ -3213,8 +3213,8 @@ export default {
           "act": 5,
           "title": "Why These Voices Mattered Long Term",
           "theme_heading": "Why These Voices Mattered Long Term",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Empire never stayed safely across distant oceans. Long before Victorian factories peaked, South Asian <strong>lascar</strong> crews and Indian nannies kept East India cargoes and colonial households moving between Bengal and London. Their labour shaped everyday city streets right inside Britain.</p><p class=\"prose-p\">Equiano, Sancho, and James Somerset went even further before <strong>1850</strong>. Through books, ballots, and courtroom fights, newcomers forced Britain to test its own proud claims of liberty from within.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Empire never stayed safely across distant oceans. Long before Victorian factories peaked, South Asian <strong>lascar</strong> crews and Indian nannies kept East India cargoes and colonial households moving between Bengal and London. Their labour shaped everyday city streets right inside Britain.</p><p class=\"prose-p\">Equiano, Sancho, and James Somerset went even further before <strong>1850</strong>. Through books, ballots, and courtroom fights, newcomers forced Britain to test its own proud claims of liberty from within.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Britain’s empire did not stay far away across distant oceans. Long before Victorian factories grew, South Asian <strong>lascar</strong> crews and Indian nannies kept East India Company ships and British households running between Bengal and London. Their daily work shaped Britain’s ports and city streets.</p><p class=\"prose-p\">Olaudah Equiano, Ignatius Sancho, and James Somerset went even further before <strong>1850</strong>. Through books, voting, and courtroom battles, they challenged slavery and unfair treatment. Their actions forced British lawmakers and readers to ask whether Britain truly lived up to its claim of freedom.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Britain’s empire did not stay far away across distant oceans. Long before Victorian factories grew, South Asian <strong>lascar</strong> crews and Indian nannies kept East India Company ships and British households running between Bengal and London. Their daily work shaped Britain’s ports and city streets.</p><p class=\"prose-p\">Olaudah Equiano, Ignatius Sancho, and James Somerset went even further before <strong>1850</strong>. Through books, voting, and courtroom battles, they challenged slavery and unfair treatment. Their actions forced British lawmakers and readers to ask whether Britain truly lived up to its claim of freedom.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -3240,7 +3240,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did the Ayahs’ Home in Hackney need to exist if British families had promised return passages?",
-            "prose_hash": "f08391002970"
+            "prose_hash": "627822a4d329"
           }
         }
       ],
@@ -5118,8 +5118,8 @@ export default {
           "act": 4,
           "title": "Why Historians Reach Different Views",
           "theme_heading": "Why Historians Reach Different Views",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Same two thousand years, opposite verdicts. Historians read identical British records yet built sharply rival accounts. Every historical <strong>interpretation</strong> shifted depending on which clues a writer placed front and centre.</p><p class=\"prose-p\">Stress Spitalfields silk, quiet <strong>integration</strong>, and Dutch houses in Sandwich. Add <strong>Israel Zangwill</strong>’s dream of a <strong>melting pot</strong>, and Britain looked warm and open. Stress riots, cruel cartoons, and tough border laws, and the same island looked far harsher.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Same two thousand years, opposite verdicts. Historians read identical British records yet built sharply rival accounts. Every historical <strong>interpretation</strong> shifted depending on which clues a writer placed front and centre.</p><p class=\"prose-p\">Stress Spitalfields silk, quiet <strong>integration</strong>, and Dutch houses in Sandwich. Add <strong>Israel Zangwill</strong>’s dream of a <strong>melting pot</strong>, and Britain looked warm and open. Stress riots, cruel cartoons, and tough border laws, and the same island looked far harsher.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Two historians can study the exact same two thousand years yet reach opposite conclusions. That happens because every historical <strong>interpretation</strong> depends on which evidence a writer chooses to put first.</p><p class=\"prose-p\">A historian who focuses on Spitalfields silk workshops, steady <strong>integration</strong>, and Dutch houses in Sandwich paints Britain as open and welcoming. Adding <strong>Israel Zangwill</strong>’s vision of a shared <strong>melting pot</strong> makes that hopeful view stronger still. By contrast, a writer who focuses on riots, mocking cartoons, and strict border laws makes the same country look far harsher.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Two historians can study the exact same two thousand years yet reach opposite conclusions. That happens because every historical <strong>interpretation</strong> depends on which evidence a writer chooses to put first.</p><p class=\"prose-p\">A historian who focuses on Spitalfields silk workshops, steady <strong>integration</strong>, and Dutch houses in Sandwich paints Britain as open and welcoming. Adding <strong>Israel Zangwill</strong>’s vision of a shared <strong>melting pot</strong> makes that hopeful view stronger still. By contrast, a writer who focuses on riots, mocking cartoons, and strict border laws makes the same country look far harsher.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/ki_israel_zangwill_1905.jpg",
@@ -5130,8 +5130,8 @@ export default {
           "act": 5,
           "title": "From Roman Forts to Windrush (1948)",
           "theme_heading": "From Roman Forts to Windrush (1948)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hate told Britain’s whole story before 1905. From rain-swept forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met doubt at the door. Even so, they reshaped Britain’s laws, streets, words, and everyday foods.</p><p class=\"prose-p\">That long human journey did not close when Parliament passed the 1905 Aliens Act. Older doors narrowed, yet safe refuge stayed alive.</p><p class=\"prose-p\">In June <strong>1948</strong>, the ship <em>Empire Windrush</em> steamed from the Caribbean to Tilbury Docks. That arrival opened the next great chapter of British history.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hate told Britain’s whole story before 1905. From rain-swept forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met doubt at the door. Even so, they reshaped Britain’s laws, streets, words, and everyday foods.</p><p class=\"prose-p\">That long human journey did not close when Parliament passed the 1905 Aliens Act. Older doors narrowed, yet safe refuge stayed alive.</p><p class=\"prose-p\">In June <strong>1948</strong>, the ship <em>Empire Windrush</em> steamed from the Caribbean to Tilbury Docks. That arrival opened the next great chapter of British history.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hostility explains Britain’s whole story before 1905. From Roman forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met suspicion alongside kindness. Even so, migrants helped shape Britain’s laws, streets, words, and everyday food.</p><p class=\"prose-p\">That long story did not end when Parliament passed the 1905 Aliens Act. Border rules grew stricter, yet Britain still kept the right of refuge for people fleeing danger.</p><p class=\"prose-p\">In June <strong>1948</strong>, the ship <em>Empire Windrush</em> sailed from the Caribbean to Tilbury Docks. Its arrival began the next major chapter of British migration history.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Neither pure welcome nor pure hostility explains Britain’s whole story before 1905. From Roman forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met suspicion alongside kindness. Even so, migrants helped shape Britain’s laws, streets, words, and everyday food.</p><p class=\"prose-p\">That long story did not end when Parliament passed the 1905 Aliens Act. Border rules grew stricter, yet Britain still kept the right of refuge for people fleeing danger.</p><p class=\"prose-p\">In June <strong>1948</strong>, the ship <em>Empire Windrush</em> sailed from the Caribbean to Tilbury Docks. Its arrival began the next major chapter of British migration history.</p>",
           "isReversed": false,
           "sources": [],
           "concept_widget": {
@@ -5177,7 +5177,7 @@ export default {
               }
             ],
             "discussion_prompt": "How do both Robert Winder (blending & heritage) and Panikos Panayi (hostility & limits) read these exact same numbers differently?",
-            "prose_hash": "e08240a7f80a"
+            "prose_hash": "45c63d34dfd5"
           }
         }
       ],

@@ -59,7 +59,18 @@ const SLIP_PATTERNS = [
   ['uk_abbrev', /\bUK\b/],
   ['ampersand', /&/],
   ['gloss_dash', /—[^—]{3,40}—/],
+  ['imperative_prose_opener', /(?:^|[.!?]\s+)(?:Stress|Add|Compare|Notice|Consider|Remember|Picture|Imagine)\s+[A-Z]/],
+  ['figurative_compression', /\b(carried voices|told a richer human tale|carried a sharp price|met doubt at the door|pages turned every|stone,\s*soil,\s*and\s*ink)\b/i],
 ];
+
+const VERB_HINT_RX = /\b(was|were|is|are|had|have|has|did|came|went|made|built|wrote|read|left|turned|grew|rose|fell|drove|kept|held|sent|paid|lived|died|took|gave|fled|met|showed|proved|shaped|forced|pushed|pulled|passed|ruled|struck|won|lost|used|began|ended|stayed|stood|worked|carried|moved|signed|named|called|helped|fought|brought|found|opened|closed|broke|killed|saved|stopped|started|became|remained|reached|crossed|settled|created|claimed|argued|focused|depended|warned|joked|traced|pointed|stressed|seized|traded|granted|produced|challenged|sailed|steamed|captured|burned|carved|stitched|farmed|married|spoke|borrowed|invited|locked|arrested|operated|transformed|bought|rented|discharged|escaped|unloaded|relied|waited|sacked|sliced|dug|laid|packed|bent|learned|warmed|filled|buzzed|blamed|ignored|changed|explained|allowed|could|would|should|can|will|may|might)\b/i;
+
+function isVerblessSloganOpener(s1) {
+  const clean = s1.replace(/[.!?]+$/, '').trim();
+  if (!/[,:—–]/.test(clean)) return false;
+  const words = clean.split(/\s+/).filter(Boolean);
+  return words.length > 0 && words.length <= 8 && !VERB_HINT_RX.test(clean);
+}
 
 function isAdjNounPastVerbOpener(s1) {
   const words = s1.split(/\s+/).filter(Boolean);
@@ -124,6 +135,11 @@ function auditUnit(unitId, { strict = false } = {}) {
       if (/[“”"]/.test(plain)) primaryQuotes++;
 
       // 3. Opener & wording checks
+      if (isVerblessSloganOpener(s1)) {
+        const msg = `${bLabel}: Flag [verbless_slogan_opener] -> "${s1}"`;
+        if (strict) errors.push(msg);
+        else warnings.push(msg);
+      }
       for (const [tag, rx] of SLIP_PATTERNS) {
         if (tag === 'why_meta_opener') {
           if (rx.test(s1)) errors.push(`${bLabel}: Rhetorical "${s1.slice(0, 48)}" opener banned`);

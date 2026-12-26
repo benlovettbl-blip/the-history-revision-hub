@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T19:24:28.287Z",
+  "updatedAt": "2026-12-26T20:04:03.460Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -280333,11 +280333,11 @@
       "uploadedAt": "2026-12-26T19:24:27.228Z"
     },
     "audio/lessons/ks3_migration_britain/l2_normans_jewish_flemish_b5.mp3": {
-      "sha256": "d1331fe1491184e12cacc1bb8165e1615d59bc35b0b69ccdd6c2302a53fc099b",
-      "md5": "1786eeea2faabfffd0c1bdcb1949e633",
-      "bytes": 155373,
-      "mtimeMs": 1798313044092,
-      "uploadedAt": "2026-12-26T19:24:27.230Z"
+      "sha256": "08a946b30a18c325d6f40b26249c34d2cc2978a7d0ed6bf4d6b102f148269e2a",
+      "md5": "786f8bea4dfd32bcb573d2ad16eef3b9",
+      "bytes": 185997,
+      "mtimeMs": 1798315363318,
+      "uploadedAt": "2026-12-26T20:04:03.368Z"
     },
     "audio/lessons/ks3_migration_britain/l1_roman_anglo_saxon_viking_b4.mp3": {
       "sha256": "4e5a87534aa1c93d5b364e286806afcfac70247fa7d394eec58cc77134d27ad7",
@@ -280354,11 +280354,11 @@
       "uploadedAt": "2026-12-26T19:24:27.235Z"
     },
     "audio/lessons/ks3_migration_britain/l1_roman_anglo_saxon_viking_b5.mp3": {
-      "sha256": "91a0e5817c2c050bd689ea6c8c00103b699dc631ed0713d12816c4021cd911a2",
-      "md5": "5a5cdeb722b95383b258838a55489929",
-      "bytes": 151917,
-      "mtimeMs": 1798313042171,
-      "uploadedAt": "2026-12-26T19:24:27.245Z"
+      "sha256": "b6e5f0f8590c16490fa60d06af0c8d0c39884b4f73e3e0fd09e8aecac5c7631a",
+      "md5": "3a2f3aaca91ccc07395ea88908ac918c",
+      "bytes": 196557,
+      "mtimeMs": 1798315362951,
+      "uploadedAt": "2026-12-26T20:04:03.370Z"
     },
     "audio/lessons/ks3_migration_britain/l2_normans_jewish_flemish_b1.mp3": {
       "sha256": "afbf5a3380dbf141099271d59d08804900c342d4252515e551a233b6b71f357b",
@@ -280403,11 +280403,11 @@
       "uploadedAt": "2026-12-26T19:24:27.356Z"
     },
     "audio/lessons/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_b5.mp3": {
-      "sha256": "152b5ea29c6476dbb4e00a6d2738d3d44d531b72e8282b3b051cb8fd8ad1e430",
-      "md5": "5c8cee7c0d03d4b08983b2940946e3d8",
-      "bytes": 140109,
-      "mtimeMs": 1798313035005,
-      "uploadedAt": "2026-12-26T19:24:27.361Z"
+      "sha256": "dbcb2c64b2b21cd7d6d01615e8f4f6de63fdbd0d496a302b1a4c7584567b8bd3",
+      "md5": "0b722a3ca6cdbdf220883f2bc6e0736b",
+      "bytes": 172461,
+      "mtimeMs": 1798315364021,
+      "uploadedAt": "2026-12-26T20:04:03.456Z"
     },
     "audio/lessons/ks3_migration_britain/l5_irish_east_end_jewish_b1.mp3": {
       "sha256": "84934ba8349924862d56b57f12f2b2a04ec2eb9d416f1b54c0bdfbd73addcb19",
@@ -280438,11 +280438,11 @@
       "uploadedAt": "2026-12-26T19:24:27.382Z"
     },
     "audio/lessons/ks3_migration_britain/l3_black_tudors_huguenots_b5.mp3": {
-      "sha256": "3dc69e4dafe25edabf48c695a62753af4da471fc33c00408e217151e3bbba726",
-      "md5": "d269b7fefeb3f9eb3e6911e8ff461fef",
-      "bytes": 159213,
-      "mtimeMs": 1798313046218,
-      "uploadedAt": "2026-12-26T19:24:27.385Z"
+      "sha256": "37b2ac377b99ca4f9c0b0f4dd3414e366194527296b69299bcb22773f459c791",
+      "md5": "3eb03df885e75ecad847ecb43b93a3ea",
+      "bytes": 167277,
+      "mtimeMs": 1798315363672,
+      "uploadedAt": "2026-12-26T20:04:03.391Z"
     },
     "audio/lessons/ks3_migration_britain/l4_georgian_empire_ayahs_lascars_b3.mp3": {
       "sha256": "d9cff000d358cd6132698d43126a059455d21f104ca9d812f4eef16354569cc0",
@@ -280494,11 +280494,11 @@
       "uploadedAt": "2026-12-26T19:24:27.459Z"
     },
     "audio/lessons/ks3_migration_britain/l6_island_of_migrants_debate_b4.mp3": {
-      "sha256": "8b5582251b1a8bdad968611a0f99e16c4fd9d4fc6848c7e4f19a9a06d8443913",
-      "md5": "24773a1285b7e452c05a2f7673a6a2a7",
-      "bytes": 144237,
-      "mtimeMs": 1798313038565,
-      "uploadedAt": "2026-12-26T19:24:27.478Z"
+      "sha256": "d22c42b5f9821cfe49a6f165099040aad95ce295bb79bc661e0ecbe82cd0c4b2",
+      "md5": "7e438c0d2dd996a9d6bafbe139184990",
+      "bytes": 163149,
+      "mtimeMs": 1798315364364,
+      "uploadedAt": "2026-12-26T20:04:03.409Z"
     },
     "audio/lessons/ks3_migration_britain/l6_island_of_migrants_debate_b1.mp3": {
       "sha256": "616eb90c1758adbd81a0a0b149ac419797c02524eeb706dc09ebe12b92d7e5cd",
@@ -280515,11 +280515,11 @@
       "uploadedAt": "2026-12-26T19:24:27.483Z"
     },
     "audio/lessons/ks3_migration_britain/l6_island_of_migrants_debate_b5.mp3": {
-      "sha256": "3d109f7b5af0680f8e78556efd074a79777b4ae2037bfc2614acbcc9f59342bc",
-      "md5": "7df7950a9cf6345446bad53bc62c6f3f",
-      "bytes": 176589,
-      "mtimeMs": 1798313038974,
-      "uploadedAt": "2026-12-26T19:24:27.489Z"
+      "sha256": "2f3e0f196a9137a7a28e824dc29e5e5c8a6f77c80ec0afbfbd38a560b41c94f7",
+      "md5": "99e373a6f22ccd343e8e306121550953",
+      "bytes": 196557,
+      "mtimeMs": 1798315364785,
+      "uploadedAt": "2026-12-26T20:04:03.460Z"
     },
     "audio/reading/ks3_migration_britain/r2.mp3": {
       "sha256": "30b6a37a2436da899d0cb30f5025a3712319ad223fe3d2c40040691539e28114",
@@ -280571,11 +280571,11 @@
       "uploadedAt": "2026-12-26T19:24:27.579Z"
     },
     "audio/lessons/ks3_migration_britain/timings.json": {
-      "sha256": "0218318eb81d1c3998d66d2ed7a0cb7c2f16cfc08808fc9851cbf9eac9ce6a9d",
-      "md5": "fb18c1b79102a167775e4fb61fee870b",
-      "bytes": 10861,
-      "mtimeMs": 1798313049758,
-      "uploadedAt": "2026-12-26T19:24:27.581Z"
+      "sha256": "4b15df526c78a1bcb8ccee479d8de1285692516115ea14cebcda73b94e57e462",
+      "md5": "69429fcaa430f80433a96dde5b4ff532",
+      "bytes": 10872,
+      "mtimeMs": 1798315368199,
+      "uploadedAt": "2026-12-26T20:04:03.373Z"
     },
     "audio/reading/ks3_migration_britain/r3.mp3": {
       "sha256": "a93ab48eb7b838cd38ee3cbc14b2413570f3c3bb6524df063c03ad332ecd3148",
@@ -280830,11 +280830,11 @@
       "uploadedAt": "2026-12-26T19:24:27.916Z"
     },
     "audio/visual_sheets/ks3_migration_britain/l01_takeaway.mp3": {
-      "sha256": "96490c81ca206aa0f2f9cbcc0bb6b9803e317a2ceb49f9800d12cb69fdca1908",
-      "md5": "95a8abae077efb45c0bd142ef8903eb2",
-      "bytes": 62253,
-      "mtimeMs": 1798312716882,
-      "uploadedAt": "2026-12-26T19:24:27.942Z"
+      "sha256": "cbe6115bd812f7c42d4676bf7918d2209efdcdbf8a8b96b6ac12c943403d6cf4",
+      "md5": "28b6c756ad718abca0b0b92201d1f9e8",
+      "bytes": 68781,
+      "mtimeMs": 1798315362555,
+      "uploadedAt": "2026-12-26T20:04:03.397Z"
     },
     "audio/visual_sheets/ks3_migration_britain/l02_s1.mp3": {
       "sha256": "91ddec6cd9050fcd8ff23c996fdeb203b595b0b28d3c358ccea2ba3cbed91a4f",
@@ -280914,11 +280914,11 @@
       "uploadedAt": "2026-12-26T19:24:28.012Z"
     },
     "audio/visual_sheets/ks3_migration_britain/l01_s6.mp3": {
-      "sha256": "eb602395d7c885bbeaf4cba701dac0da8646cb913f6b299fd2cb45ef1069c251",
-      "md5": "13e66f321bcbadf76fb425dcc375378c",
-      "bytes": 69069,
-      "mtimeMs": 1798312716628,
-      "uploadedAt": "2026-12-26T19:24:28.013Z"
+      "sha256": "f61061a90124c00dce573e4712e639d4cf801be4d9ec5308eb5146045ae8d19b",
+      "md5": "18c2f9679fe64911382cdfb82db94f19",
+      "bytes": 71373,
+      "mtimeMs": 1798315362331,
+      "uploadedAt": "2026-12-26T20:04:03.383Z"
     },
     "audio/visual_sheets/ks3_migration_britain/l02_s4.mp3": {
       "sha256": "ff92adc8f3c970fcbff6fc3a54e31068cdcd28af56d78cd256d4380a1d3e4b95",

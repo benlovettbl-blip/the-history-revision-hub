@@ -152,7 +152,7 @@
           },
           {
             "hint": "Full history picture",
-            "bullet": "Combining stone, soil, and ink beats reading one source alone"
+            "bullet": "Comparing written chronicles with buried objects beats reading one source alone"
           }
         ],
         "context": [
@@ -164,13 +164,13 @@
         "stems": [
           {
             "badge": "KEY CLUE",
-            "stem": "Weighing Stone & Ink mattered in Britain’s migration story because..."
+            "stem": "Comparing written books with buried objects mattered in Britain’s migration story because..."
           }
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "9aef5cc8f9",
-        "prose_fp": "8158befd",
+        "prose_hash": "fde5b90ebe",
+        "prose_fp": "5ae7391c",
         "question_hash": "4a7d66217c"
       }
     ],
@@ -341,8 +341,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "9099c9636b",
-        "prose_fp": "df4e18fa",
+        "prose_hash": "4ffc1caa6d",
+        "prose_fp": "edfe0840",
         "question_hash": "d2e1547704"
       }
     ],
@@ -492,7 +492,7 @@
           },
           {
             "hint": "Push met pull",
-            "bullet": "Danger abroad pushed refugees while royal charters pulled them in"
+            "bullet": "Danger in Europe pushed refugees out while royal charters encouraged them to settle"
           },
           {
             "hint": "Lasting craft wealth",
@@ -502,7 +502,7 @@
         "context": [
           {
             "hint": "Wider link",
-            "bullet": "Fear pushed newcomers out while trade and charters pulled them in."
+            "bullet": "Danger abroad pushed refugees out while trade and charters encouraged settlement."
           }
         ],
         "stems": [
@@ -513,8 +513,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "b5d071300e",
-        "prose_fp": "b4e005b6",
+        "prose_hash": "01119b071b",
+        "prose_fp": "617aa8df",
         "question_hash": "6091af2dab"
       }
     ],
@@ -685,8 +685,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "ff911907ef",
-        "prose_fp": "cc24f797",
+        "prose_hash": "29f27e641b",
+        "prose_fp": "bdcae2ae",
         "question_hash": "40e04c9afa"
       }
     ],
@@ -995,8 +995,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "8ee044573c",
-        "prose_fp": "4d7edec6",
+        "prose_hash": "91279231ca",
+        "prose_fp": "3e97db9e",
         "question_hash": "690de4870f"
       },
       {
@@ -1029,8 +1029,8 @@
         ],
         "watch_out": "",
         "curated": true,
-        "prose_hash": "90198600f7",
-        "prose_fp": "45ca97b7",
+        "prose_hash": "9503df664a",
+        "prose_fp": "9d83727d",
         "question_hash": "326501250b"
       }
     ]
