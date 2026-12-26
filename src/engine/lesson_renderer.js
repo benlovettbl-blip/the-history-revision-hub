@@ -7269,7 +7269,7 @@ export function renderLesson(lesson) {
                 ? scaf.structure_strip
                 : task.hints && task.hints.length > 0
                   ? task.hints.map((h) => ({
-                    col: h.label || 'PEEL Step',
+                    col: h.label || (isLocalKs3 ? 'Analytical Step' : 'PEEL Step'),
                     prompt: h.prompt || h.text || h,
                   }))
                   : (scaf.matrix || []).map((m) => ({ col: m.col, prompt: m.text || m.prompt }));
@@ -7335,6 +7335,16 @@ export function renderLesson(lesson) {
               }
 
                 ${scaf.guidance ? `<p style="font-size: 0.95rem; color: #334155; margin-top: 0; margin-bottom: 16px; line-height: 1.5;">${scaf.guidance}</p>` : ''}
+
+                ${isLocalKs3 && scaf.oracy_prompt
+                ? `
+                  <div class="ks3-oracy-rehearsal-bar" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; margin-bottom: 14px; font-size: 0.85rem; color: #14532d; line-height: 1.45; display: flex; align-items: flex-start; gap: 8px;">
+                    <i class="fa-solid fa-comments" style="color: #15803d; margin-top: 2px; flex-shrink: 0;"></i>
+                    <div><strong>Partner Talk (Rehearse Aloud):</strong> ${window.formatBold ? window.formatBold(scaf.oracy_prompt) : scaf.oracy_prompt}</div>
+                  </div>
+                `
+                : ''
+              }
 
                 ${structureStrip.length > 0
                 ? `
@@ -8233,10 +8243,10 @@ export function renderLesson(lesson) {
                   ? task.type === 'narrative_account' || task.type === 'narrative_account_8m'
                     ? 'KS3 CHRONOLOGICAL NARRATIVE &bull; 3 STEPS'
                     : isEvaluativeKs3
-                      ? 'KS3 JUDGEMENT ESSAY &bull; 2 PEELs + VERDICT'
+                      ? 'KS3 JUDGEMENT ESSAY &bull; BALANCED + VERDICT'
                       : isShortSingleParaKs3
-                        ? 'KS3 SHORT EXPLANATION &bull; 1 PEEL PARAGRAPH'
-                        : 'KS3 ENQUIRY WRITING &bull; 2 PEEL PARAGRAPHS'
+                        ? 'KS3 SHORT EXPLANATION &bull; 1 ANALYTICAL PARAGRAPH'
+                        : 'KS3 ENQUIRY WRITING &bull; 2 ANALYTICAL PARAGRAPHS'
                   : 'GCSE Analytical Masterclass');
             const questionPrompt = task.question || task.text || task.prompt || '';
             const hints = Array.isArray(task.hints) ? task.hints : [];
@@ -8438,18 +8448,17 @@ export function renderLesson(lesson) {
 
             let scaffoldingItemsHtml = '';
 
-            // 1. KS3 Writing Target Banner (1-line content-neutral structure rule)
+            // 1. KS3 Writing Target Banner & Partner Talk (Oracy Rehearsal)
             if (isLocalKs3 && structureStrip.length > 0) {
-              const stripRawJson = JSON.stringify(structureStrip);
               const isNarrativeKs3 = task.type === 'narrative_account' || task.type === 'narrative_account_8m';
               const targetSummary = isEvaluativeKs3 && structureStrip.length === 3
-                ? '<strong>Writing Target:</strong> Write <strong>1 Agree PEEL</strong> + <strong>1 Disagree PEEL</strong> + a <strong>2–3 sentence Final Verdict</strong> (come off the 50/50 fence — no introduction needed).'
-                : structureStrip.length === 2 && /PEEL/i.test(stripRawJson)
-                  ? '<strong>Writing Target:</strong> Choose <strong>any 2 factors</strong> from your lesson notes and write <strong>2 PEEL paragraphs</strong> (Point, Evidence, Explain, Link — no intro or conclusion).'
-                  : isNarrativeKs3
-                    ? '<strong>Writing Target:</strong> Write <strong>3 short chronological paragraphs</strong> (Beginning &rarr; Turning Point &rarr; Outcome) using causal links.'
-                    : isShortSingleParaKs3
-                      ? '<strong>Writing Target:</strong> Write <strong>1 crisp PEEL paragraph</strong> with specific evidence from the lesson.'
+                ? '<strong>Writing Target:</strong> Write <strong>1 Supporting Argument</strong> + <strong>1 Counter-Argument</strong> + a <strong>2–3 sentence Final Verdict</strong> (weigh both sides — no introduction needed).'
+                : isNarrativeKs3
+                  ? '<strong>Writing Target:</strong> Write <strong>3 short chronological paragraphs</strong> (Beginning &rarr; Turning Point &rarr; Outcome) using clear causal links.'
+                  : isShortSingleParaKs3
+                    ? '<strong>Writing Target:</strong> Write <strong>1 crisp analytical paragraph</strong> (Claim &rarr; Selected Evidence &rarr; Analytical Link).'
+                    : structureStrip.length === 2
+                      ? '<strong>Writing Target:</strong> Write <strong>2 analytical paragraphs</strong> (Claim &rarr; Selected Evidence &rarr; Analytical Link — no intro or conclusion).'
                       : '<strong>Writing Target:</strong> Structure your answer cleanly using specific evidence from the lesson.';
               scaffoldingItemsHtml += `
                 <div style="background: #f0f9ff; border: 1px solid #bae6fd; border-left: 4px solid #0284c7; border-radius: 6px; padding: 8px 12px; font-size: 0.85rem; color: #0c4a6e; line-height: 1.45;">
@@ -8458,7 +8467,7 @@ export function renderLesson(lesson) {
               `;
             }
 
-            // 2. Sentence Starters (Content-Neutral PEEL Stems — Visible First)
+            // 2. Sentence Starters (Content-Neutral Analytical Stems — Visible First)
             if (sentenceStarters.length > 0) {
               scaffoldingItemsHtml += `
                 <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px;">
@@ -8564,7 +8573,7 @@ export function renderLesson(lesson) {
               scaffoldingItemsHtml += `
                 <div>
                   <div style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; color: #0284c7; letter-spacing: 0.5px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-layer-group"></i> ${isKs2 ? 'Historian Writing Scaffolds' : task.type === 'narrative_account' ? 'Chronological Narrative Sequence (Beginning, Middle, End)' : 'PEEL Analytical Writing Steps'}
+                    <i class="fa-solid fa-layer-group"></i> ${isKs2 ? 'Historian Writing Scaffolds' : task.type === 'narrative_account' ? 'Chronological Narrative Sequence (Beginning, Middle, End)' : isLocalKs3 ? 'Analytical Writing Steps' : 'PEEL Analytical Writing Steps'}
                   </div>
                   ${peelHtml}
                 </div>
@@ -8679,11 +8688,20 @@ export function renderLesson(lesson) {
 
             const ks3ModelDrawerHtml = buildKs3ModelBoxHtml(`ks3-model-${ks3TaskUid}`, task, modelAnswer, isLocalKs3);
 
+            const ks3OracyBarHtml =
+              isLocalKs3 && taskScaf.oracy_prompt
+                ? `<div class="ks3-oracy-rehearsal-bar" style="background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #15803d; border-radius: 6px; padding: 8px 12px; margin-bottom: 10px; font-size: 0.85rem; color: #14532d; line-height: 1.45; display: flex; align-items: flex-start; gap: 8px;">
+                    <i class="fa-solid fa-comments" style="color: #15803d; margin-top: 2px; flex-shrink: 0;"></i>
+                    <div><strong>Partner Talk (Rehearse Aloud):</strong> ${formatBold ? formatBold(taskScaf.oracy_prompt) : taskScaf.oracy_prompt}</div>
+                  </div>`
+                : '';
+
             htmlTasks += `
               <div class="task-box extended-writing-task-card" style="margin-bottom: 2px; background: #ffffff;">
                 ${stimulusHtml}
 
                 <div class="peel-scaffolding-drawer no-print">
+                  ${ks3OracyBarHtml}
                   <div class="wb-unified-control-bar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 2px;">
                     <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 7px;">
                       ${ks3WbBtnHtml}

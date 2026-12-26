@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-25T20:03:53.145Z",
+  "updatedAt": "2026-12-26T15:56:57.982Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -10637,18 +10637,18 @@
       "uploadedAt": "2026-12-11T13:18:10.816Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_02_workbook.pdf": {
-      "sha256": "ef99df601529001826f524e51671e8d741fffb9e803f2f5cc2d1a9e8d757ab6f",
-      "md5": "ac7ca91182bd0a58a4025ea2506ffb55",
-      "bytes": 1076612,
-      "mtimeMs": 1797695687406,
-      "uploadedAt": "2026-12-19T15:56:27.566Z"
+      "sha256": "bee8b6d6707cb2d90ab8cb5fbfb4f68e9bc065cfdadbe482cb31a09a00a06d95",
+      "md5": "2443b677ad95a94da9300c8c1f5eb186",
+      "bytes": 1071424,
+      "mtimeMs": 1798300603485,
+      "uploadedAt": "2026-12-26T15:56:57.479Z"
     },
     "pdfs/the_shoah_pupil_workbook.pdf": {
-      "sha256": "fb4a0c71b33845cd21d15143522ece474d3f10f8a42777ddc2ce0aa83b14e018",
-      "md5": "61b63e81cd786e54a47c1f254df8ce48",
-      "bytes": 5581920,
-      "mtimeMs": 1797695683678,
-      "uploadedAt": "2026-12-19T15:56:27.580Z"
+      "sha256": "4c08bef3d1a44fba201cabd22a3495d9441f507494737001b2cb23b364d99c1e",
+      "md5": "cef3c17a095e70d22fd602bd8c43d091",
+      "bytes": 5517785,
+      "mtimeMs": 1798300600124,
+      "uploadedAt": "2026-12-26T15:56:57.982Z"
     },
     "pdfs/the_shoah/the_shoah_Guided_Quick_Story_Pack.pdf": {
       "sha256": "c0b9484788cf65d6c338b5c6d9eb1e82181467ddf3395ffc8ae88c83e1ebeef8",
@@ -10658,25 +10658,25 @@
       "uploadedAt": "2026-12-09T23:55:53.583Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_04_workbook.pdf": {
-      "sha256": "df56f3fcf8b0703618496cdb1d1b3e3f6e21222beadefc70c4dc85efa4b0dcbf",
-      "md5": "fbdbb7ac0f798e8401c30581e21e483a",
-      "bytes": 1062616,
-      "mtimeMs": 1797695689375,
-      "uploadedAt": "2026-12-19T15:56:27.758Z"
+      "sha256": "e39385eb58785a890218b371c05a8ecb005eba52df589d8cc6f83bd9738b729a",
+      "md5": "b1f673aac2bc2a38fdbadfe1ff4e4a9d",
+      "bytes": 1057337,
+      "mtimeMs": 1798300605296,
+      "uploadedAt": "2026-12-26T15:56:57.587Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_03_workbook.pdf": {
-      "sha256": "c3e4644f84ebb40921a5bb2c068f297ce7f8279899bc5bbed6a264180a64c496",
-      "md5": "0d948388319b7ed42653a7d3266b9051",
-      "bytes": 1052771,
-      "mtimeMs": 1797695688390,
-      "uploadedAt": "2026-12-19T15:56:27.608Z"
+      "sha256": "8c753ee88a2a83691586a345672420d1b96568926d223b815b9dc398f75d2b8d",
+      "md5": "d80b7fe44c04911f3ef03689cf462b50",
+      "bytes": 1047484,
+      "mtimeMs": 1798300604380,
+      "uploadedAt": "2026-12-26T15:56:57.571Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_05_workbook.pdf": {
-      "sha256": "94d85953a90af7a1ff33f434695e7de55b21f85ee01be4ef5414dcbd9edfd012",
-      "md5": "93e304f0a1f2bcbe32a444aad746a0cb",
-      "bytes": 1133372,
-      "mtimeMs": 1797695690374,
-      "uploadedAt": "2026-12-19T15:56:27.458Z"
+      "sha256": "5401593786fd493f5c63d6b66f77b3309904ce3849addf02ad46bf6b95358804",
+      "md5": "a716f1157f0ab895fe21aa0eb2842105",
+      "bytes": 1142543,
+      "mtimeMs": 1798300606310,
+      "uploadedAt": "2026-12-26T15:56:57.479Z"
     },
     "pdfs/the_shoah_textbook.pdf": {
       "sha256": "77d5347b182fcdfae9c495bf411bf5b40dbca53cf61ecce00edc3fec1255674e",
@@ -10686,18 +10686,18 @@
       "uploadedAt": "2026-12-19T15:56:27.480Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_01_workbook.pdf": {
-      "sha256": "0d0603878284839dfea88f28a688758970bd2cc0702e5f186d0751c33949e97f",
-      "md5": "e630da9dad631e2fbfe923cfdef78cff",
-      "bytes": 1072209,
-      "mtimeMs": 1797695686475,
-      "uploadedAt": "2026-12-19T15:56:27.557Z"
+      "sha256": "0cf012243b924480eed79b07f516b4293bccb5488ba9924c68f1820f1f954450",
+      "md5": "c5750d70bef1f55fbe0a75866e3dd793",
+      "bytes": 1081565,
+      "mtimeMs": 1798300602537,
+      "uploadedAt": "2026-12-26T15:56:57.579Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_06_workbook.pdf": {
-      "sha256": "de5d51c2fba013c42ae6ddb0fd7ff55967a39363d1bbcf9928236ab6ab2435fa",
-      "md5": "306e132a6b01eed940825a7df6b470bc",
-      "bytes": 1082985,
-      "mtimeMs": 1797695691392,
-      "uploadedAt": "2026-12-19T15:56:27.821Z"
+      "sha256": "3e1ebc08841ed73422e4195bb52ee25793e59a6059930e7383e28d055b2e6cae",
+      "md5": "ccecc4cbaf6781c0aedd8e9764126dc6",
+      "bytes": 1077716,
+      "mtimeMs": 1798300607304,
+      "uploadedAt": "2026-12-26T15:56:57.510Z"
     },
     "pdfs/the_shoah/the_shoah_source_bibliography.pdf": {
       "sha256": "a6aef6f305a5a195b3fe070d6d3d9a63ead3159efe11a6eb8411e8ef68e1533b",
@@ -10707,11 +10707,11 @@
       "uploadedAt": "2026-12-24T16:59:20.836Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_07_workbook.pdf": {
-      "sha256": "7c0c17e14ea8dfc07e7225c19835990190f545bf1480ed88d8218d535a9463d4",
-      "md5": "5a38103f38d878de9b7918371db7e288",
-      "bytes": 1042926,
-      "mtimeMs": 1797695692190,
-      "uploadedAt": "2026-12-19T15:56:27.694Z"
+      "sha256": "6aeef49fc1d1ca1b46f3a7b167d7b61296345c7d4b88e203c70315f5adaa96a4",
+      "md5": "da174ebed8eea829f9e11c98adb3e583",
+      "bytes": 1037635,
+      "mtimeMs": 1798300608059,
+      "uploadedAt": "2026-12-26T15:56:57.605Z"
     },
     "pdfs/usa_mastery_KT2.pdf": {
       "sha256": "5784728ad21088059f64616c0aa73dca766ec8d565e0293d7c7cee5cc62ce918",

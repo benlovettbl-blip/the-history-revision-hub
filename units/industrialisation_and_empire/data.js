@@ -1359,8 +1359,8 @@ export default {
         {
           "id": "ie_l1_explain_why_cort",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
           "question": "Explain why Henry Cort achieved his metallurgical breakthrough in wrought iron production at Funtley in 1784.",
           "stimulus": [
             "The urgent naval demand for tough iron from Portsmouth Royal Dockyard",
@@ -1375,11 +1375,11 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Urgent Royal Navy Demand",
+                "col": "Analytical Paragraph 1: Urgent Royal Navy Demand",
                 "prompt": "Explain how timber shortages and risky reliance on imported Swedish iron drove Portsmouth Royal Dockyard and the Admiralty to seek tough British wrought iron [1.1, 1.5]."
               },
               {
-                "col": "PEEL Paragraph 2: Cort’s Funtley Technical Breakthrough",
+                "col": "Analytical Paragraph 2: Cort’s Funtley Technical Breakthrough",
                 "prompt": "Explain how Henry Cort combined his coal-fired puddling furnace (burning off impurities) with water-driven grooved rollers to shape iron 15 times faster than hammers [1.3, 1.4]."
               }
             ],
@@ -1408,28 +1408,29 @@ export default {
               "Royal Navy",
               "Swedish Orgrounds iron",
               "purifying coal-smelted metal"
-            ]
+            ],
+            "oracy_prompt": "Explain to your partner how urgent Navy demand and Cort’s puddling furnace worked together to transform iron."
           },
           "model_answer": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason Henry Cort succeeded at Funtley was because Britain needed strong iron for Royal Navy ships. Wood for charcoal was running out, and ordinary coal made weak iron that broke easily.\n\nAnother reason was that Cort invented new ways to clean and shape the metal. He used a special furnace and heavy rollers to turn bad iron into strong wrought iron in 1784.",
+              "text": "One reason Henry Cort succeeded at Funtley was because Britain needed strong iron for Royal Navy ships. Wood for charcoal was running out, and ordinary coal made weak iron that broke easily. Another reason was that Cort invented new ways to clean and shape the metal. He used a special furnace and heavy rollers to turn bad iron into strong wrought iron in 1784.",
               "verdict": "Gives two simple reasons for Cort’s success, but lacks specific facts like Swedish imports, the puddling furnace, or grooved rollers, and does not explain how they caused the breakthrough."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason Henry Cort made his breakthrough was the Royal Navy’s urgent need for strong iron. Britain’s oak forests had been cut down for charcoal, and cheap coal made brittle pig iron that snapped. Portsmouth Dockyard needed tough anchors, so Britain had to buy 50,000 tons of expensive Swedish iron every year.\n\nAnother reason was Cort’s new machines at Funtley. His 1784 puddling furnace used a curved brick roof to keep coal smoke off the molten iron while workers stirred out impurities. He also built water-powered grooved rollers on the River Meon that squeezed out waste fifteen times faster than hammers.",
+              "text": "One reason Henry Cort made his breakthrough was the Royal Navy’s urgent need for strong iron. Britain’s oak forests had been cut down for charcoal, and cheap coal made brittle pig iron that snapped. Portsmouth Dockyard needed tough anchors, so Britain had to buy 50,000 tons of expensive Swedish iron every year. Another reason was Cort’s new machines at Funtley. His 1784 puddling furnace used a curved brick roof to keep coal smoke off the molten iron while workers stirred out impurities. He also built water-powered grooved rollers on the River Meon that squeezed out waste fifteen times faster than hammers.",
               "verdict": "Includes clear, accurate details from the lesson, such as 50,000 tons of Swedish iron, the 1784 puddling furnace, and grooved rollers, but needs explicit \"Therefore...\" or \"As a result...\" links back to why Cort succeeded at Funtley."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784.",
-              "verdict": "Two clear PEEL paragraphs grounded in specific lesson facts (50,000 tons of Swedish iron, Portsmouth Dockyard, 1784 puddling furnace, and 1783 grooved rollers), each closing with an explicit causal link back to the question."
+              "text": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784. Another crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784.",
+              "verdict": "Two clear analytical paragraphs grounded in specific lesson facts (50,000 tons of Swedish iron, Portsmouth Dockyard, 1784 puddling furnace, and 1783 grooved rollers), each closing with an explicit causal link back to the question."
             }
           },
           "model": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784.",
@@ -2808,10 +2809,10 @@ export default {
         {
           "id": "ie_l2_explain_why_factory_act",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why Parliament eventually passed the 1833 Factory Act despite resistance from mill owners.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Similarity & Difference • Before & After the 1833 Factory Act",
+          "topic": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "question": "Compare factory life before and after the 1833 Factory Act across mill owners, child workers, and inspectors to judge how far daily work really changed.",
           "stimulus": [
             "Matthew Crabtree’s 1832 testimony to Michael Sadler’s parliamentary committee",
             "Lord Ashley’s campaign and the appointment of four statutory factory inspectors"
@@ -2825,63 +2826,59 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Shocking Evidence of Mill Cruelty",
-                "prompt": "Explain how child scavengers under spinning mules, cotton-dust byssinosis, leather-strap beatings, and Matthew Crabtree’s 1832 Sadler Committee testimony shocked MPs [2.2–2.4]."
+                "col": "Paragraph 1: Harsh Continuity (Owners & Shifts)",
+                "prompt": "Compare unregulated fourteen-hour shifts, pauper apprentices, and Matthew Crabtree’s testimony with why only four inspectors struggled to check thousands of mills."
               },
               {
-                "col": "PEEL Paragraph 2: Parliamentary Campaigning & Enforcement",
-                "prompt": "Explain how Lord Ashley, Earl of Shaftesbury, turned public shame into the 1833 Factory Act, banning under-nines and appointing four statutory factory inspectors [2.5]."
+                "col": "Paragraph 2: Real Legal Shift (Limits & Inspections)",
+                "prompt": "Show how Lord Shaftesbury’s 1833 Factory Act finally broke pure freedom for mill owners by introducing age bans, schooling hours, and state inspectors."
               }
             ],
             "sentence_starters": [
-              "One major reason Parliament passed the 1833 Factory Act was...",
-              "For example, ...",
-              "This shocked MPs into acting because...",
-              "Another decisive reason was..."
+              "For many child workers, life before 1833 differed starkly from rural cottage weaving because...",
+              "Comparing 1832 testimony with the reality after 1833 reveals both limits and progress..."
             ],
             "connective_bank": [
-              "One reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Before 1833,",
+              "In comparison,",
+              "Even after 1833,",
+              "Nevertheless,",
+              "Overall,"
             ],
             "word_bank": [
-              "1833 Factory Act",
-              "Michael Sadler",
+              "Factory Clock",
+              "Pauper Apprentices",
               "Matthew Crabtree",
+              "Michael Sadler",
               "Lord Shaftesbury",
-              "spinning mules",
-              "pauper apprentices",
-              "overlookers",
-              "byssinosis",
-              "leather strap",
-              "four factory inspectors"
-            ]
+              "Four Factory Inspectors"
+            ],
+            "oracy_prompt": "Compare one continuity and one real legal change before and after the 1833 Factory Act with your partner."
           },
-          "model_answer": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules.\n\nAnother decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
+          "model_answer": "Life inside steam textile mills differed harshly from older rural cottage weaving. Families once set their own pace, whereas mill hands obeyed the factory clock across gruelling fourteen-hour shifts under strict fines and violence. Pauper apprentices sent from poorhouses had no parents nearby to defend them, as Matthew Crabtree testified to the 1832 Sadler Committee. Even after the law changed, only four factory inspectors covered roughly four thousand mills, so many owners still dodged checks.\n\nYet comparing Britain before and after 1833 still shows a vital legal shift. Before Lord Shaftesbury’s campaign, Parliament rarely interfered inside private mills. After 1833, laws finally capped hours by age, required daily schooling, and placed paid government inspectors above profit-seeking owners for the first time. Daily change was uneven at first, but the principle of state protection had broken through.",
           "model": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules.\n\nAnother decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason Parliament passed the 1833 Factory Act was because people heard how badly young children were treated inside noisy cotton mills. Workers told MPs about long shifts and dangerous machines.\n\nAnother reason was that politicians wanted to put rules on factory bosses. The new law stopped very young children from working and brought in inspectors to check mills.",
+              "text": "One reason Parliament passed the 1833 Factory Act was because people heard how badly young children were treated inside noisy cotton mills. Workers told MPs about long shifts and dangerous machines. Another reason was that politicians wanted to put rules on factory bosses. The new law stopped very young children from working and brought in inspectors to check mills.",
               "verdict": "Identifies two basic reasons (harsh treatment and new rules), but needs named facts like Michael Sadler, Matthew Crabtree, Lord Shaftesbury, and exact age or hour limits."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason Parliament passed the 1833 Factory Act was the evidence heard by Michael Sadler’s 1832 committee. Matthew Crabtree told MPs about starting at age eight for sixteen-hour days where overlookers beat exhausted children with leather straps, while pauper apprentices risked injury crawling beneath moving spinning mules.\n\nAnother reason was Lord Shaftesbury’s campaign inside Westminster. He overcame mill owners’ objections by backing a law that banned children under nine, restricted shifts to eight hours with two hours of daily schooling, and appointed four statutory inspectors to police textile mills.",
+              "text": "One reason Parliament passed the 1833 Factory Act was the evidence heard by Michael Sadler’s 1832 committee. Matthew Crabtree told MPs about starting at age eight for sixteen-hour days where overlookers beat exhausted children with leather straps, while pauper apprentices risked injury crawling beneath moving spinning mules. Another reason was Lord Shaftesbury’s campaign inside Westminster. He overcame mill owners’ objections by backing a law that banned children under nine, restricted shifts to eight hours with two hours of daily schooling, and appointed four statutory inspectors to police textile mills.",
               "verdict": "Uses accurate lesson facts (Sadler Committee, Crabtree, Shaftesbury, under-nines ban, 4 inspectors), though adding byssinosis and explaining how these broke laissez-faire objections would sharpen the causal link."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules.\n\nAnother decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
-              "verdict": "Two crisp PEEL paragraphs grounded in exact lesson testimony and statute law (Sadler 1832, Matthew Crabtree, pauper apprentices, byssinosis, Lord Shaftesbury, under-9 ban, 4 inspectors) with clear causal links."
+              "text": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules. Another decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
+              "verdict": "Two crisp analytical paragraphs grounded in exact lesson testimony and statute law (Sadler 1832, Matthew Crabtree, pauper apprentices, byssinosis, Lord Shaftesbury, under-9 ban, 4 inspectors) with clear causal links."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "prologue": "By 1800, iron machines were pulling British textile work into tall brick mills. Inside those loud halls, bosses drove young hands hard with few rules to shield them.",
@@ -3292,7 +3289,8 @@ export default {
           "prompt": "Underline two phrases showing fear of the factory clock, then explain why four inspectors across four thousand mills could not end mill abuse overnight:",
           "lines": 4
         }
-      }
+      },
+      "disciplinary_focus": "similarity_difference"
     },
     {
       "id": "lesson_3",
@@ -4323,9 +4321,9 @@ export default {
         {
           "id": "ie_l3_explain_why_sanitary_reform",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
           "question": "Explain why politicians eventually abandoned laissez-faire and funded major sanitary reform in Victorian cities between 1831 and 1865.",
           "stimulus": [
             "Asiatic cholera outbreaks (from 1831) and Edwin Chadwick’s 1842 Sanitary Report",
@@ -4340,11 +4338,11 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Cholera Fear & Chadwick’s Financial Proof",
+                "col": "Analytical Paragraph 1: Cholera Fear & Chadwick’s Financial Proof",
                 "prompt": "Explain how Asiatic cholera struck affluent districts alongside slums, while Edwin Chadwick’s 1842 Sanitary Report proved poor sanitation drained Poor Law taxes [3.3, 3.4]."
               },
               {
-                "col": "PEEL Paragraph 2: The July 1858 Great Stink & Parliament’s Vote",
+                "col": "Analytical Paragraph 2: The July 1858 Great Stink & Parliament’s Vote",
                 "prompt": "Explain how raw Thames sewage drove MPs from Westminster Palace in July 1858, prompting a £3 million vote in eighteen days for Joseph Bazalgette’s sewers [3.5]."
               }
             ],
@@ -4372,7 +4370,8 @@ export default {
               "Great Stink",
               "£3 million",
               "Joseph Bazalgette"
-            ]
+            ],
+            "oracy_prompt": "Tell your partner why cholera statistics alone did not force Parliament to act before the 1858 Great Stink."
           },
           "model_answer": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives.\n\nA second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
           "model": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives.\n\nA second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
@@ -4380,20 +4379,20 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason politicians paid for clean towns was because deadly cholera spread from dirty slums into richer neighbourhoods, making leaders frightened for their own families.\n\nAnother reason was the Great Stink of 1858, when the River Thames smelled so terrible that MPs finally agreed to pay for new underground sewers.",
+              "text": "One reason politicians paid for clean towns was because deadly cholera spread from dirty slums into richer neighbourhoods, making leaders frightened for their own families. Another reason was the Great Stink of 1858, when the River Thames smelled so terrible that MPs finally agreed to pay for new underground sewers.",
               "verdict": "Identifies two valid reasons (cholera reaching rich areas and the 1858 Great Stink), but lacks named figures, statistics, and exact dates like Chadwick, Sunderland, £3 million, or Bazalgette."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason politicians abandoned laissez-faire was fear of cholera alongside Edwin Chadwick’s 1842 Sanitary Report. After reaching Sunderland in October 1831, cholera spread into wealthy districts, while Chadwick used grave statistics to show Manchester workers lived nineteen years on average and cost ratepayers heavy Poor Law taxes.\n\nAnother turning point was the July 1858 Great Stink in London. When fermenting sewage in the River Thames filled Westminster Palace with terrible fumes, terrified MPs voted £3 million in eighteen days for Joseph Bazalgette to build new brick interceptor tunnels.",
+              "text": "One reason politicians abandoned laissez-faire was fear of cholera alongside Edwin Chadwick’s 1842 Sanitary Report. After reaching Sunderland in October 1831, cholera spread into wealthy districts, while Chadwick used grave statistics to show Manchester workers lived nineteen years on average and cost ratepayers heavy Poor Law taxes. Another turning point was the July 1858 Great Stink in London. When fermenting sewage in the River Thames filled Westminster Palace with terrible fumes, terrified MPs voted £3 million in eighteen days for Joseph Bazalgette to build new brick interceptor tunnels.",
               "verdict": "Strong chronological evidence (1831 Sunderland, Chadwick 1842, nineteen years, 1858 Great Stink, £3 million, Bazalgette), though expanding on Bazalgette’s tunnel network and why laissez-faire broke down reaches the top tier."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives.\n\nA second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
-              "verdict": "Two rigorous PEEL paragraphs uniting medical panic, economic arguments (Chadwick’s 1842 data and Poor Law taxes), and the 1858 Great Stink turning point (£3 million in 18 days, Bazalgette’s 82-mile network)."
+              "text": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives. A second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
+              "verdict": "Two rigorous analytical paragraphs uniting medical panic, economic arguments (Chadwick’s 1842 data and Poor Law taxes), and the 1858 Great Stink turning point (£3 million in 18 days, Bazalgette’s 82-mile network)."
             }
           },
           "inWorkbook": false
@@ -5922,10 +5921,10 @@ export default {
       "tasks": [
         {
           "id": "ie_l4_narrative_account_protest",
-          "type": "narrative_account",
+          "type": "extended_writing",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing the key events leading from the Peterloo Massacre (1819) and Hampshire Swing Riots (1830) to the Tolpuddle Martyrs (1834).",
+          "title": "Historical Significance • Protest & State Force (1811–1834)",
+          "question": "Evaluate the historical significance of the Luddites, Peterloo (1819), the Swing Riots (1830), and the Tolpuddle Martyrs (1834) in challenging rulers’ power.",
           "stimulus": [
             "The cavalry charge at St Peter’s Field, Manchester (1819)",
             "The destruction of threshing machines across Hampshire (1830)"
@@ -5938,69 +5937,60 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1 (Beginning — 1819): Peterloo & the Six Acts",
-                "prompt": "Describe the cavalry charge on 60,000 peaceful reformers at St Peter’s Field, Manchester, and the repressive Six Acts that followed."
+                "col": "Paragraph 1: Immediate Repression & Fear",
+                "prompt": "Show how rulers answered machine-breakers, peaceful families at Peterloo, and Hampshire Swing rioters with soldiers, the Six Acts, and Winchester gallows."
               },
               {
-                "col": "Step 2 (Turning Point — 1830): Hampshire Swing Riots",
-                "prompt": "Explain how winter hunger and threshing machines sparked \"Captain Swing\" machine-breaking, met by hangings and transportation at Winchester [4.3, 4.4]."
-              },
-              {
-                "col": "Step 3 (Outcome — 1834): The Tolpuddle Martyrs",
-                "prompt": "Show how harsh repression led Dorset farmworkers under George Loveless to form a peaceful union, whose transportation sparked mass petitions and full pardons."
+                "col": "Paragraph 2: Lasting Significance for Trade Unions",
+                "prompt": "Explain why the peaceful Tolpuddle Martyrs (1834) mattered long-term by turning harsh punishment into nationwide outrage and defence of workers’ right to organise."
               }
             ],
             "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
+              "Protests from 1811 to 1830 were highly significant because they exposed...",
+              "In the longer term, the 1834 Tolpuddle Martyrs proved even more significant when..."
             ],
             "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
+              "Crucially,",
+              "At the time,",
+              "In the long term,",
+              "Because of this,",
+              "Overall,"
             ],
             "word_bank": [
-              "Peterloo Massacre (1819)",
-              "St Peter’s Field",
-              "Manchester Yeomanry",
+              "General Ned Ludd",
+              "Peterloo",
               "Six Acts",
-              "Captain Swing (1830)",
-              "threshing machines",
+              "Captain Swing",
               "Winchester Special Assizes",
-              "Henry Cook",
-              "penal transportation",
-              "Tolpuddle Martyrs (1834)",
-              "George Loveless",
-              "unlawful secret oaths"
-            ]
+              "Tolpuddle Martyrs"
+            ],
+            "oracy_prompt": "Judge with your partner which protest—Peterloo, Swing, or Tolpuddle—carried the sharpest long-term impact."
           },
-          "model_answer": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836.",
+          "model_answer": "Between 1811 and 1830, protests by northern weavers and southern farm labourers exposed how fiercely Britain’s rulers feared unrest. When powerlooms cut Luddite wages, Parliament sent troops; when sixty thousand peaceful families rallied at St Peter’s Field in August 1819, cavalry attacked at Peterloo and MPs passed the Six Acts; and after Captain Swing broke iron threshing machines in Hampshire (1830), Special Assize judges in Winchester punished hungry villagers with hangings and transportation despite zero landlord deaths.\n\nViewed over time, the Tolpuddle Martyrs of 1834 held even deeper significance for British democracy. Unlike machine-breakers, George Loveless and five Dorset labourers injured no property and broke no just law—they simply formed a peaceful union for fair pay. Their exile shocked working people nationwide, forging the enduring trade-union solidarity that later helped win rights at work and in Parliament.",
           "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "First, in 1819, a huge crowd met peacefully in Manchester to ask for the vote, but soldiers on horses attacked them and killed eighteen people at Peterloo.\n\nNext, in 1830, poor farmworkers in Hampshire smashed new threshing machines because they were hungry, and many were sent to Australia.\n\nFinally, in 1834, six farmworkers in Tolpuddle started a peaceful union, were sent to Australia too, and later got pardoned.",
+              "text": "First, in 1819, a huge crowd met peacefully in Manchester to ask for the vote, but soldiers on horses attacked them and killed eighteen people at Peterloo. Next, in 1830, poor farmworkers in Hampshire smashed new threshing machines because they were hungry, and many were sent to Australia. Finally, in 1834, six farmworkers in Tolpuddle started a peaceful union, were sent to Australia too, and later got pardoned.",
               "verdict": "Covers all three events in the right order, but leaves out key names, places, and explanations showing how each crackdown led to the next step."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "First, in August 1819, sixty thousand peaceful people gathered at St Peter’s Field in Manchester to demand the vote. Cavalry soldiers charged with swords, killing eighteen people in the Peterloo Massacre, and the government passed the Six Acts to ban big rallies.\n\nFollowing this, in 1830, starving southern farmworkers launched the Swing Riots. Sending letters signed \"Captain Swing\", they smashed threshing machines, so judges at Winchester hanged Henry Cook and transported hundreds to Australia.\n\nFinally, in 1834, six Dorset workers under George Loveless formed a peaceful union in Tolpuddle, were transported under an old law, and won pardons after huge marches.",
+              "text": "First, in August 1819, sixty thousand peaceful people gathered at St Peter’s Field in Manchester to demand the vote. Cavalry soldiers charged with swords, killing eighteen people in the Peterloo Massacre, and the government passed the Six Acts to ban big rallies. Following this, in 1830, starving southern farmworkers launched the Swing Riots. Sending letters signed \"Captain Swing\", they smashed threshing machines, so judges at Winchester hanged Henry Cook and transported hundreds to Australia. Finally, in 1834, six Dorset workers under George Loveless formed a peaceful union in Tolpuddle, were transported under an old law, and won pardons after huge marches.",
               "verdict": "Shows a clear chronological story across all three events with accurate dates and names, though stronger links explaining how state repression shaped later peaceful protest would reach the top level."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836.",
+              "text": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies. Because open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia. Seeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836.",
               "verdict": "Three well-linked chronological paragraphs showing how violent repression at Peterloo and Winchester pushed workers toward peaceful unionism at Tolpuddle, where mass public protest finally forced a royal pardon."
             }
           },
           "model": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "significance"
         }
       ],
       "prologue": "After 1810, high food costs and shrinking pay squeezed working homes across towns and farms. When angry crowds spoke out for fair rights, fearful leaders faced a choice between change and force.",
@@ -6388,7 +6378,8 @@ export default {
           "q2Title": "Winchester Terror vs 1836 Pardons",
           "q2Text": "Compare how judges answered protest at Winchester (1830) with why the Crown pardoned the Tolpuddle Martyrs in 1836."
         }
-      }
+      },
+      "disciplinary_focus": "significance"
     },
     {
       "id": "lesson_5",
@@ -7567,85 +7558,81 @@ export default {
       "tasks": [
         {
           "id": "ie_l5_evaluative_essay_reform_act",
-          "type": "extended_writing",
+          "type": "evaluative_essay",
           "tariff": "Judgement Essay • Agree, Disagree & Verdict (Balanced Arguments + Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (Balanced Arguments + Verdict • 15 mins)",
-          "question": "“The 1832 Great Reform Act was passed because the ruling aristocracy feared violent revolution, rather than from a desire for democratic justice.” How far do you agree with this statement? Explain your answer.",
+          "title": "Historical Interpretations • Thompson vs Gash (1832–1872)",
+          "question": "Historians disagree over whether British voting reform (1832–1872) was forced from below by working-class protest (E. P. Thompson) or managed carefully from above (Norman Gash). How far do you agree?",
           "stimulus": [
             "The burning of Bristol and the \"Days of May\" run on the Bank of England (1831–1832)",
             "Earl Grey’s £10 property qualification deliberately excluding the working class"
           ],
           "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree): Fear of Riots & Bank Run",
-                "prompt": "Explain how the Bristol riots, burning Nottingham Castle, and the May 1832 \"Stop the Duke, Go for Gold!\" bank run terrified rulers into passing the Act [5.2]."
+                "col": "Supporting Thompson (Pressure From Below)",
+                "prompt": "Use riots, banking panic, Chartist millions, and workers’ protests to explain why historians argue ordinary people forced elite concessions."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree): Preserving Elite Power (\"£10 Vote\")",
-                "prompt": "Challenge the statement: Earl Grey aimed to \"reform in order to preserve\", giving middle-class £10 householders the vote to detach them from working-class radicals [5.1, 5.3]."
+                "col": "Supporting Gash (Elite Management)",
+                "prompt": "Show how the 1832 Act kept £10 property rules, why MPs rejected the Charter in 1848, and how politicians still controlled the timing of reform up to the 1872 Secret Ballot."
               },
               {
                 "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain how fear of revolution triggered an Act deliberately shaped to protect landowner power, not full democracy."
+                "prompt": "Weigh both interpretations: did protest or political calculation drive the expansion of voting rights?"
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree because...",
-              "For example, ...",
-              "On the other hand, I disagree because...",
-              "Overall, I mostly [agree / disagree] because..."
+              "E. P. Thompson’s interpretation highlights pressure from below, pointing to...",
+              "Conversely, Norman Gash’s view emphasises elite management, showing that...",
+              "Comparing both interpretations, voting reform between 1832 and 1872 is best explained by..."
             ],
             "connective_bank": [
-              "On the one hand...",
-              "For example...",
-              "This meant that...",
-              "On the other hand...",
-              "Overall, I mostly..."
+              "According to this view,",
+              "Conversely,",
+              "Evidence supports",
+              "Even so,",
+              "Overall,"
             ],
             "word_bank": [
-              "Earl Grey",
-              "Great Reform Act (1832)",
-              "rotten boroughs",
-              "Old Sarum",
-              "Bristol Reform Riots",
-              "Days of May",
-              "Francis Place (\"Go for Gold\")",
-              "£10 property qualification",
-              "Great Betrayal",
-              "People’s Charter (1838)",
-              "Secret Ballot Act (1872)"
-            ]
+              "E. P. Thompson",
+              "Norman Gash",
+              "1832 Great Reform Act",
+              "Chartism",
+              "1867 Reform Act",
+              "1872 Secret Ballot"
+            ],
+            "oracy_prompt": "Summarise Thompson’s view versus Gash’s view in one sentence each aloud before choosing your judgement."
           },
-          "model_answer": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
+          "model_answer": "Historian E. P. Thompson’s interpretation stresses pressure from below as the decisive engine of reform. Fear of riots and runs on banks helped push reluctant lords to pass the 1832 Great Reform Act, while huge Chartist rallies kept democracy impossible to erase from public debate. Without working-class persistence, elites had little reason to surrender sole control of Westminster.\n\nBy contrast, Norman Gash argues that politicians steered reform carefully from above to protect stability and existing power. The 1832 Act gave votes to wealthier £10 property holders rather than labourers, MPs turned away Chartist petitions through 1848, and Parliament only added the 1872 Secret Ballot once MPs themselves accepted open hustings caused bribery and intimidation.\n\nOverall, neither interpretation works alone. Working-class protest supplied the unstoppable urgency from below, while Westminster elites decided the timing and limits of every Act passed between 1832 and 1872.",
           "topic": "Judgement Essay • Agree, Disagree & Verdict (Balanced Arguments + Verdict • 15 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, I agree because rich leaders were scared of angry crowds. People rioted and burned buildings in Bristol, and tried to take their gold out of the bank, which made the lords worried about a revolution.\n\nOn the other hand, the 1832 Reform Act did change some unfair things by taking votes away from empty villages and giving MPs to big cities.\n\nOverall, I mostly agree because they mainly passed the law to stop trouble.",
+              "text": "On the one hand, I agree because rich leaders were scared of angry crowds. People rioted and burned buildings in Bristol, and tried to take their gold out of the bank, which made the lords worried about a revolution. On the other hand, the 1832 Reform Act did change some unfair things by taking votes away from empty villages and giving MPs to big cities. Overall, I mostly agree because they mainly passed the law to stop trouble.",
               "verdict": "Shows a simple balanced structure with a basic verdict, but needs exact names, places, and facts like Earl Grey, Old Sarum, Francis Place, and the £10 rule."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, I agree that fear of revolution pushed the 1832 Great Reform Act through Parliament. When the House of Lords rejected Earl Grey’s bill, angry crowds rioted in Bristol and burned the Bishop’s Palace. During the Days of May in 1832, Francis Place encouraged people to drain gold from the Bank of England, scaring the Lords into giving way.\n\nOn the other hand, the Act did bring some real fairness to the voting map. Parliament abolished fifty-six empty rotten boroughs like Old Sarum and finally gave MPs to big factory towns like Manchester and Birmingham.\n\nOverall, I mostly agree because the £10 property rule still blocked ordinary workers from voting, showing rulers mostly acted to keep control rather than bring full democracy.",
+              "text": "On the one hand, I agree that fear of revolution pushed the 1832 Great Reform Act through Parliament. When the House of Lords rejected Earl Grey’s bill, angry crowds rioted in Bristol and burned the Bishop’s Palace. During the Days of May in 1832, Francis Place encouraged people to drain gold from the Bank of England, scaring the Lords into giving way. On the other hand, the Act did bring some real fairness to the voting map. Parliament abolished fifty-six empty rotten boroughs like Old Sarum and finally gave MPs to big factory towns like Manchester and Birmingham. Overall, I mostly agree because the £10 property rule still blocked ordinary workers from voting, showing rulers mostly acted to keep control rather than bring full democracy.",
               "verdict": "Good two-sided answer with accurate evidence (Bristol riots, Francis Place, Old Sarum, and the £10 rule), though the counter-argument and final weighing could be developed slightly further."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
+              "text": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender. On the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time. Overall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
               "verdict": "Strong balanced Year 8 essay weighing both sides with exact lesson evidence (Bristol, Days of May, Old Sarum, Manchester, £10 property rule) and sustaining a clear, well-reasoned verdict."
             }
           },
           "model": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "interpretations"
         }
       ],
       "prologue": "By 1829, years of street unrest made working Britons ask who really picked their rulers. Yet rich lords still controlled Parliament, sparking a long fight over who deserved a voice.",
@@ -8093,7 +8080,8 @@ export default {
           "lines": 3
         },
         "auditLineRows": 3
-      }
+      },
+      "disciplinary_focus": "interpretations"
     }
   ],
   "glossary": [
@@ -8744,7 +8732,7 @@ export default {
   "edition": "2026.1",
   "keyStage": "KS3",
   "yearGroup": "Key Stage 3",
-  "year_group": "Key Stage 3",
+  "year_group": "Year 8",
   "category": "KS3",
   "key_stage": "KS3",
   "is_ks3": true,
@@ -8752,5 +8740,6 @@ export default {
     "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Britain as the first industrial nation, local history depth study, factory reform, public health, working-class protest, and franchise extension).",
     "disciplinary_threads": "Causation & Consequence, Local-to-National Historical Significance, Evidential Provenance Scrutiny, and Change & Continuity.",
     "non_specialist_summary": "This Year 8 unit investigates how coal, rotary steam engines, and Hampshire wrought iron turned rural Britain into the world's first industrial powerhouse between 1750 and 1900—and at what human cost. Grounded locally in Henry Cort's Funtley Ironworks, Portsmouth Dockyard, and the 1830 Hampshire Swing Riots alongside northern cotton mills and Manchester slums, pupils trace how ordinary working people campaigned, protested, and organised from Peterloo and Tolpuddle to the 1833 Factory Act and 1872 Secret Ballot."
-  }
+  },
+  "ks3_standard": "v3"
 };

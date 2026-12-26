@@ -6,7 +6,9 @@ description: Comprehensive curriculum orchestration standard and automated sync 
 # Key Stage 3 Publishing & Unit Orchestration Engine
 
 ## Trigger
-Activate this skill whenever creating, updating, refactoring, or syncing a Key Stage 3 unit or lesson (Years 7, 8, or 9: `medieval_england`, `water_and_sanitation`, `early_modern_world`, `monarchy_religion_power`, `first_british_empire`, `second_british_empire`, `industrialisation_and_empire`, `australia`, `great_war`, `great_war_part2`, `the_shoah`, `cold_war`, `post_war_britain`).
+Activate this skill whenever creating, updating, refactoring, or syncing a Key Stage 3 unit or lesson (Years 7, 8, or 9 — all 16 existing units: `medieval_england`, `water_and_sanitation`, `medieval_world_connected`, `monarchy_religion_power`, `first_british_empire`, `age_of_revolutions`, `industrialisation_and_empire`, `second_british_empire`, `australia`, `great_war`, `great_war_part2`, `interwar_ww2`, `the_shoah`, `cold_war`, `us_civil_rights`, `post_war_britain`, plus all 7 planned new units: `ks3_migration_britain`, `stuarts_civil_war`, `ks3_local_history_detective`, `pre_1066_britain`, `medieval_lives_and_wars`, `early_modern_empires`, `russia_china_revolutions`).
+
+> **Evergreen KS3 v3 & DfE 2026–2028 No-Regret Rule:** Bake timeless historical breadth (Pre/Post-11th C. bridges, Four-Nations British Isles union & devolution, wider worlds & indigenous societies, material/oral/landscape/media evidence, Oracy, and embedded diversity) organically into units—never hard-code unconfirmed DfE draft labels into voiced narrative audio. Keep official NC badges strictly in swappable front-matter/metadata.
 
 ## Delegation to Companion Skills
 - **KS3 Companion Textbooks:** Must strictly follow `ks3-classroom-textbook-engine` (**100% pure narrative reading anthologies**—zero primary source boxes, zero vocabulary ribbons, zero exam rubrics, zero in-prose `para-ref` pills).
@@ -37,23 +39,28 @@ To guarantee teachers and pupils can immediately match the 5 workbook enquiry st
 
 ---
 
-## 2. Spiral Curriculum Strands & Second-Order Disciplinary Rotation
+## 2. Spiral Curriculum Strands, Uniform Per-Unit Skill Rotation & Evergreen KS3 v3 Writing Standard
 1. **Thematic Strands (`src/curriculum_strands.cjs`):**
    Every KS3 unit maps to the 4 spiral storylines rendered on Page 1 covers:
    - *Sovereignty, State & Power*
    - *Trade, Technology & Empire*
    - *Ideology, Faith & Causation*
    - *Resistance, Agency & Rights*
-2. **Rotating Historical Skills:**
-   Enquiries across each unit systematically rotate second-order concepts (*Change & Continuity*, *Source Utility*, *Causation & Consequence*, *Historical Significance*, *Historiographical Interpretations*, *Turning Point Analysis*) so pupils build balanced disciplinary fluency without repetitive task fatigue.
-3. **KS3 Age-Appropriate Disciplinary Phrasing & Unified Writing Ladder (`scripts/audit_ks3_writing_engine.cjs`):**
-   - Avoid intimidating post-16 academic labels like *"orthodox critique"*, *"revisionist defense"*, or *"Carthaginian Peace"* in pupil-facing prompts; use clear classroom phrasing such as *"The Traditional View"* vs *"The Modern View"*.
-   - **Zero GCSE Exam Codes on KS3 Tasks:** Never include `[4 marks]`, `[8 marks]`, `[12 marks]`, or `Question 2:` / `Question 3(b):` prefixes on KS3 `lesson.tasks`.
-   - **Uniform KS3 Paragraph Progression (`{ col, prompt }` objects, `1–4` short sentence starters max, zero `Introduction` boxes, `PEEL` not `PEE`):**
-     - **Causal / Importance (`Explain why...` / `Explain the importance...`):** Strictly **2 PEEL Paragraphs** (`0` intro, `0` conclusion; 2-paragraph `model_answer`) — stepping up cleanly to **3 PEEL Paragraphs** at GCSE (`12m`).
-     - **Judgement Essay (`"...How far do you agree?"`):** Strictly **3 Boxes** — `PEEL Paragraph 1 (Agree)` + `PEEL Paragraph 2 (Disagree)` + `Final Verdict (2–3 Sentences)` getting pupils off the 50/50 fence (`0` intro; 3-part `model_answer`).
-     - **Chronological Narrative (`Write a narrative account...`):** Strictly **3 Steps** (`Beginning`, `Turning Point`, `Outcome`; 3-paragraph `model_answer`).
-     - **Short 1-Paragraph (`Explain one consequence/difference/feature`):** **2 PEEL Steps** (`Point & Evidence`, `Explain & Link`; 1-paragraph `model_answer`).
+2. **Uniform Per-Unit Disciplinary Rotation (Zero Compensatory Skew):**
+   Every `5–7` lesson KS3 unit (existing or new) organically spans **4–6 distinct second-order concepts** governed by the history itself (`1–2` Causation/Consequence, `1` Evidential Enquiry, `1` Historical Interpretations, `1` Change & Continuity *or* Similarity & Difference, `1` Historical Significance / Turning-Point judgement). Never overload new units to compensate for older ones.
+3. **3-Way Lesson Alignment Lock (`audit_ks3_writing_engine.cjs --strict-v3`):**
+   Inside every Core KS3 v2/v3 lesson, **Headline Enquiry Question ↔ Right-Page Thinking Lab (`public/data/ks3_scaffolding/<unit>.json`) ↔ Extended Writing Task (`lesson.tasks`)** MUST target the **same** second-order concept (zero split-brain Historian Audit → `Explain why...` mismatches).
+4. **Evergreen KS3 v3 Writing Standard (Zero `PEEL`, Zero GCSE Backwash, Oracy-Ready):**
+   - **Zero `PEEL` / `PEE` Acronyms:** Retire formulaic `"PEEL"` labels (Ofsted 2023; Foster & Gadd, *TH* 152). Use authentic disciplinary paragraph functions inside `{ col, prompt }` structure strips (`1–4` concise sentence starters max, zero `Introduction` boxes, zero `"In conclusion..."`).
+   - **Zero GCSE Exam Codes & Zero `two_features`:** Strictly **1 focused extended writing task per lesson** (`tasks.length === 1`), zero `[4/8/12 marks]` tags, zero `Question 2:` prefixes, and zero legacy `Describe two features` tasks.
+   - **Disciplinary Task Architectures (All 7 Concepts Supported):**
+     - **Causation / Consequence / Significance / Comparison / Change & Continuity:** `2–3` linked analytical paragraphs (*Claim → Selected Evidence → Weighing / Analytical Link*; matching `2–3`-paragraph `model_answer`).
+     - **Evaluative Judgement (`"...How far do you agree?"`):** `3` boxes — *Supporting Argument* + *Counter-Argument* + *Final Verdict* (`0` intro; 3-part `model_answer`).
+     - **Explanatory Narrative:** `3` turning-point steps (*Opening Condition → Decisive Turning Point → Consequence/Shift*; 3-paragraph `model_answer`).
+     - **Evidential Enquiry & Historical Interpretations:** `2–3` structured analytical steps examining provenance/context/inference or historian claims/tone/evidence selection (`2–3`-paragraph `model_answer`).
+     - **Partner Talk / Oracy Rehearsal (`oracy_prompt`):** Include a concise 1-line accountable peer-talk cue (`scaffolding.oracy_prompt` or `lesson.oracy_prompt`) to rehearse the core argument orally before drafting.
+   - **Clear Classroom Historiography:** Use accessible phrasing (*"The Traditional View"* vs *"The Modern View"*, or named historians in Y8–9) rather than intimidating post-16 jargon (*"orthodox critique"*, *"Carthaginian Peace"*).
+   - **Uniform Metadata & Furniture:** Explicit `year_group` (`Year 7`, `Year 8`, `Year 9`, or `Modular KS3 (Years 7–9)`), `"ks3_standard": "v3"` once upgraded/built, and `100%` `concept_widget` coverage (`the_shoah` retains its Solemn Witness Edition with `0` gamified Thinking Labs while stripping legacy `PEEL`/`two_features` task labels).
 
 ---
 
@@ -85,6 +92,8 @@ node scripts/sync_unit_studio_media.mjs <unit_id>   # Required whenever narrativ
 node scripts/sync_unit.cjs <unit_id>
 node scripts/compile_master_textbook.cjs <unit_id>  # Re-compile Full-Colour Master Textbook AFTER sync_unit.cjs!
 node scripts/build_database.cjs                     # Syncs public/data/<unit_id>.json + database_index.json slugs
+node scripts/audit_ks3_writing_engine.cjs <unit_id> --strict-v3
+node scripts/audit_ks3_workbook_pedagogy.cjs <unit_id>
 node scripts/check_overflows.cjs --unit=<unit_id> --strict
 npm run audit:stages
 node scripts/verify_sanitization.cjs

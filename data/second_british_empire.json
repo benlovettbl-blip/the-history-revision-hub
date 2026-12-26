@@ -18,7 +18,7 @@
   "cover_caption": "The Imperial Federation Map of the World (1886), illustrating the worldwide territories of the British Empire at its Victorian peak.",
   "period": "1783–1965",
   "is_ks3": true,
-  "year_group": "Key Stage 3",
+  "year_group": "Year 8",
   "workbooks": [
     {
       "id": "full",
@@ -1346,7 +1346,8 @@
               "naval supremacy",
               "Admiral Lord Nelson (Trafalgar)",
               "HMS Victory"
-            ]
+            ],
+            "oracy_prompt": "Tell your partner how naval bases and industrial dockyards worked together to protect global trade."
           },
           "model_answer": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy ruled the oceans for a century. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
           "topic": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
@@ -1354,19 +1355,19 @@
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Britain needed a strong navy to keep its empire safe and protect trade ships. Under the Navigation Acts, goods like sugar and cotton had to travel on British ships, so the Royal Navy stopped other countries from trading there.\n\nPortsmouth Dockyard also helped by building and fixing warships quickly so Britain could keep control of the seas.",
+              "text": "Britain needed a strong navy to keep its empire safe and protect trade ships. Under the Navigation Acts, goods like sugar and cotton had to travel on British ships, so the Royal Navy stopped other countries from trading there. Portsmouth Dockyard also helped by building and fixing warships quickly so Britain could keep control of the seas.",
               "verdict": "Makes basic points about trade protection and Portsmouth Dockyard, but lacks dates, named figures, and explicit causal links back to the question."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason naval supremacy mattered was that the Royal Navy protected British trade routes around the world. After Admiral Lord Nelson defeated the French and Spanish fleets at Trafalgar in 1805, Britain controlled the oceans and enforced the Navigation Acts so colonial sugar and cotton went to British ports.\n\nAnother reason was that industrial dockyards kept the fleet ahead of rivals. At Portsmouth Royal Dockyard, over ten thousand workers built ships, and Marc Brunel’s 1803 steam block mills made pulleys by machine. Later, ironclads like HMS Warrior in 1860 kept Britain stronger than other empires.",
+              "text": "One reason naval supremacy mattered was that the Royal Navy protected British trade routes around the world. After Admiral Lord Nelson defeated the French and Spanish fleets at Trafalgar in 1805, Britain controlled the oceans and enforced the Navigation Acts so colonial sugar and cotton went to British ports. Another reason was that industrial dockyards kept the fleet ahead of rivals. At Portsmouth Royal Dockyard, over ten thousand workers built ships, and Marc Brunel’s 1803 steam block mills made pulleys by machine. Later, ironclads like HMS Warrior in 1860 kept Britain stronger than other empires.",
               "verdict": "Explains two clear reasons with accurate dates and examples from the lesson, though it needs explicit wrap-up links back to the question and the 1889 Two-Power Standard."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy ruled the oceans for a century. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
+              "text": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy ruled the oceans for a century. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire. Another reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
               "verdict": "Develops two clear explanation paragraphs packed with exact lesson evidence (Trafalgar 1805, Navigation Acts, Two-Power Standard, Portsmouth, Brunel, HMS Warrior) and closes both with explicit causal links."
             }
           },
@@ -2867,8 +2868,8 @@
           "id": "sbe_l2_explain_why_deindustrialisation",
           "type": "extended_writing",
           "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
-          "question": "Explain why the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850.",
+          "title": "Similarity & Difference • Mughal Cloth vs Colonial Tariffs",
+          "question": "Compare how trade conditions differed for Bengali handloom weavers before 1750 versus under East India Company tax rule and Lancashire steam competition (1765–1850).",
           "stimulus": [
             "British protective tariffs on imported Indian calicos and muslins",
             "Mass-produced cotton goods from steam-powered mills in Lancashire"
@@ -2882,61 +2883,59 @@
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Unfair British Tariffs & One-Way Free Trade",
-                "prompt": "Explain how Parliament put heavy 70–80% import taxes on fine Indian muslins and calicos entering Britain while forcing Indian ports to take British cloth tax-free [2.1, 2.2]."
+                "col": "Paragraph 1: Before 1750 (Mughal Strength)",
+                "prompt": "Describe Bengali muslin’s world lead and how English wool makers had to lobby for Calico Acts (1700–1721) because they could not beat Indian quality fairly."
               },
               {
-                "col": "Paragraph 2: Cheap Steam-Powered Lancashire Cloth",
-                "prompt": "Explain how mechanised cotton mills in Manchester and Lancashire flooded Indian markets with cheap factory cloth, ruining handloom weaving cities like Dhaka [2.3–2.5]."
+                "col": "Paragraph 2: After 1765 (Reversed Rules & Collapse)",
+                "prompt": "Contrast that strength with the 1765 Diwani tax takeover, 70% tariffs on Indian cloth, cheap Lancashire steam cotton, and Dhaka shrinking from 150,000 to under 30,000."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
-              "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
+              "Before 1750, Bengal’s position in world trade differed completely because...",
+              "After the 1765 Treaty of Allahabad, Company rule reversed those conditions through..."
             ],
             "connective_bank": [
-              "Consequently...",
-              "In contrast...",
-              "Ultimately..."
+              "Before 1750,",
+              "In stark contrast,",
+              "Under Company rule,",
+              "Consequently,",
+              "Overall,"
             ],
             "word_bank": [
-              "de-industrialisation",
-              "calico",
-              "Dhaka muslin",
-              "Lancashire cotton mills",
-              "tariffs",
-              "free trade",
-              "handloom weavers",
-              "raw cotton export",
-              "Manchester",
-              "East India Company"
-            ]
+              "Mughal India",
+              "Calico Acts",
+              "1765 Diwani",
+              "Lancashire Steam Mills",
+              "70% Tariff",
+              "Dhaka"
+            ],
+            "oracy_prompt": "Compare Bengal cloth before 1750 with 1800–1835 tariffs aloud: why was steam alone not the whole story?"
           },
-          "model_answer": "One reason the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850 was unfair British tariffs and Company control. After the 1765 Diwani of Bengal, the East India Company bought cloth using local taxes and forced weavers into low-paid contracts. Britain then put a 70% import tariff on Indian cottons, while British cloth entered India almost tax-free. Therefore, unfair tariffs blocked Indian sales and caused rapid de-industrialisation.\n\nAnother reason was cheap factory cloth from Lancashire’s steam-powered mills. Between 1800 and 1835, Lancashire mills flooded Indian bazaars with low-priced machine cotton that village handlooms could not match. Bustling weaving cities like Dhaka shrank from 150,000 people to under 30,000, prompting Governor-General William Bentinck to warn in 1834 of starving weavers. Consequently, Lancashire’s steam mills ruined local cloth makers and sped up de-industrialisation by 1850.",
+          "model_answer": "Before 1750, Mughal India led the world in fine cotton production rather than importing foreign cloth. Bengali weavers produced muslin prized as “woven air,” out-competing European makers on price and quality alike. English wool and silk weavers grew so alarmed that Parliament passed the protectionist Calico Acts (1700–1721) to block Indian cotton from domestic shops.\n\nAfter the 1765 Treaty of Allahabad handed Bengal’s taxes to the East India Company, trade conditions turned upside down. Westminster taxed Indian cloth entering Britain at seventy percent while forcing cheap, steam-powered Lancashire cotton into India with minimal duties. Skilled weavers could not survive rigged rules alongside machines, triggering sharp de-industrialisation in which Dhaka plunged from 150,000 people to under 30,000. Comparing both eras proves political power—not steam alone—broke India’s textile lead.",
           "topic": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Indian cloth makers lost their jobs because British factories started making cotton much faster with steam machines. British cloth was sold very cheaply in India, so handloom weavers could not compete.\n\nBritain also put taxes on Indian cloth coming into Britain, which made it too expensive for people in Europe to buy.",
+              "text": "Indian cloth makers lost their jobs because British factories started making cotton much faster with steam machines. British cloth was sold very cheaply in India, so handloom weavers could not compete. Britain also put taxes on Indian cloth coming into Britain, which made it too expensive for people in Europe to buy.",
               "verdict": "Identifies factory competition and taxes in simple terms, but misses specific dates, places like Lancashire and Dhaka, and clear causal explanation."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the Indian textile industry declined was unfair British laws and taxes. After gaining the Diwani of Bengal in 1765, the East India Company used local taxes to buy Indian cloth cheaply. Parliament also placed a 70% import tax on Indian cottons entering Britain while letting British cloth enter India almost tax-free.\n\nAnother reason was new machine competition from northern England. Between 1800 and 1835, steam-powered mills in Lancashire produced millions of yards of cheap cloth, undercutting Indian handloom weavers in places like Dhaka.",
+              "text": "One reason the Indian textile industry declined was unfair British laws and taxes. After gaining the Diwani of Bengal in 1765, the East India Company used local taxes to buy Indian cloth cheaply. Parliament also placed a 70% import tax on Indian cottons entering Britain while letting British cloth enter India almost tax-free. Another reason was new machine competition from northern England. Between 1800 and 1835, steam-powered mills in Lancashire produced millions of yards of cheap cloth, undercutting Indian handloom weavers in places like Dhaka.",
               "verdict": "Covers both unfair tariffs and Lancashire steam mills with good factual detail, but leaves the impact on Dhaka and explicit question links underdeveloped."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850 was unfair British tariffs and Company control. After the 1765 Diwani of Bengal, the East India Company bought cloth using local taxes and forced weavers into low-paid contracts. Britain then put a 70% import tariff on Indian cottons, while British cloth entered India almost tax-free. Therefore, unfair tariffs blocked Indian sales and caused rapid de-industrialisation.\n\nAnother reason was cheap factory cloth from Lancashire’s steam-powered mills. Between 1800 and 1835, Lancashire mills flooded Indian bazaars with low-priced machine cotton that village handlooms could not match. Bustling weaving cities like Dhaka shrank from 150,000 people to under 30,000, prompting Governor-General William Bentinck to warn in 1834 of starving weavers. Consequently, Lancashire’s steam mills ruined local cloth makers and sped up de-industrialisation by 1850.",
+              "text": "One reason the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850 was unfair British tariffs and Company control. After the 1765 Diwani of Bengal, the East India Company bought cloth using local taxes and forced weavers into low-paid contracts. Britain then put a 70% import tariff on Indian cottons, while British cloth entered India almost tax-free. Therefore, unfair tariffs blocked Indian sales and caused rapid de-industrialisation. Another reason was cheap factory cloth from Lancashire’s steam-powered mills. Between 1800 and 1835, Lancashire mills flooded Indian bazaars with low-priced machine cotton that village handlooms could not match. Bustling weaving cities like Dhaka shrank from 150,000 people to under 30,000, prompting Governor-General William Bentinck to warn in 1834 of starving weavers. Consequently, Lancashire’s steam mills ruined local cloth makers and sped up de-industrialisation by 1850.",
               "verdict": "Pairs two clear explanation paragraphs with exact evidence (1765 Diwani, 70% tariff, Lancashire mills, Dhaka population drop, Bentinck 1834) and explicit wrap-up links to de-industrialisation."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "workbook_recto": {
@@ -3364,7 +3363,8 @@
       "enquiryQuestion": "How did East India Company rule ruin India’s world-leading textile industry?",
       "banner_caption": "Calcutta from the Garden Reach (Thomas & William Daniell, 1797): East India Company merchant vessels crowded the Hooghly River as Company tax extraction and unequal tariffs transformed Bengal’s economy.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "disciplinary_focus": "similarity_difference"
     },
     {
       "id": "lesson_3",
@@ -4584,8 +4584,8 @@
           "id": "sbe_l3_judgement_1857_mutiny",
           "type": "evaluative_essay",
           "tariff": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
-          "title": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
-          "question": "‘The events of 1857 were only a limited army mutiny over rifle cartridges.’ How far do you agree?",
+          "title": "Evidential Enquiry • Testing Voices on 1857",
+          "question": "What do primary perspectives from 1857—British officer reports versus sepoy grievances and Rani Lakshmibai’s stand at Jhansi—reveal about whether 1857 was a limited mutiny or a wider uprising?",
           "stimulus": [
             "Military trigger: Pattern 1853 Enfield rifle cartridges and the Meerut mutiny (May 1857)",
             "Wider uprising: Dalhousie’s Doctrine of Lapse, Awadh annexation, Bahadur Shah Zafar, and Rani Lakshmibai"
@@ -4598,65 +4598,64 @@
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Agree: Cartridge Trigger & Sepoy Mutiny",
-                "prompt": "Explain why 1857 started inside army garrisons over greased Enfield cartridges at Meerut [3.2, 3.3]."
+                "col": "Paragraph 1: Evidence of Army Spark (Mutiny)",
+                "prompt": "Show how the greased Enfield rifle cartridges and the jailing of 85 sepoys at Meerut (May 1857) explain British accounts calling it an army mutiny."
               },
               {
-                "col": "Disagree: Annexations, Rulers & Wider Resistance",
-                "prompt": "Explain why the Doctrine of Lapse, Awadh’s seizure, Delhi’s Emperor, and Rani Lakshmibai made this wider than soldiers alone [3.1, 3.3, 3.4]."
+                "col": "Paragraph 2: Evidence of Wider Rebellion",
+                "prompt": "Use Dalhousie’s Doctrine of Lapse, marches on Delhi, and Queen Rani Lakshmibai’s defence of Jhansi to reveal deep political and royal resistance."
               },
               {
-                "col": "Final Verdict: Limited Mutiny or Wider Uprising?",
-                "prompt": "State your judgement clearly, weighing military sparks against deeper political grievances and the 1858 transfer to Crown rule [3.5]."
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "Judge what combining both perspectives reveals—and explain why Parliament ended Company rule with the 1858 Act."
               }
             ],
             "sentence_starters": [
-              "To an extent, 1857 began as a mutiny because...",
-              "For example, ...",
-              "However, the uprising went far beyond soldiers because...",
-              "Overall, I agree to a [small/moderate/large] extent because..."
+              "Military records from Meerut help explain why British officials claimed...",
+              "However, political decrees and accounts of Rani Lakshmibai reveal far wider anger...",
+              "Reading both sets of voices together shows that 1857 was..."
             ],
             "connective_bank": [
-              "Consequently...",
-              "However...",
-              "Ultimately..."
+              "At first sight,",
+              "Yet wider evidence reveals",
+              "Crucially,",
+              "Together,",
+              "Overall,"
             ],
             "word_bank": [
               "Doctrine of Lapse",
-              "Lord Dalhousie",
-              "Awadh",
-              "Enfield rifle",
-              "greased cartridges",
-              "sepoys",
+              "Enfield Rifle",
               "Meerut",
-              "Bahadur Shah Zafar",
               "Rani Lakshmibai",
+              "Jhansi",
               "Government of India Act 1858"
-            ]
+            ],
+            "oracy_prompt": "Share one clue pointing to a cartridge mutiny and one proving wider royal rebellion in 1857."
           },
-          "model_answer": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers.\n\nOn the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike.\n\nOverall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
+          "model_answer": "Military records from early 1857 make it easy to see why British officials tried to label the conflict a limited “sepoy mutiny.” Issuing the Pattern 1853 Enfield rifle with greased paper cartridges sparked fierce religious alarm among Hindu and Muslim soldiers. When British officers chained eighty-five sepoys in irons at Meerut, comrades broke free on 10 May 1857 and began an armed revolt inside the army.\n\nYet wider political evidence proves the crisis went far beyond rifle grease. Lord Dalhousie’s Doctrine of Lapse had seized Indian states by banning traditional adoption of heirs, pushing rulers and communities alike toward defiance. Rebel troops marched on Delhi to rally around the Mughal throne, while twenty-two-year-old widowed queen Rani Lakshmibai fought to defend Jhansi from British siege.\n\nCombining both sets of voices reveals that rifle cartridges lit the fuse, but years of Company annexation turned a mutiny into a major northern uprising—so severe that Parliament passed the Government of India Act 1858 to establish direct British Raj rule.",
           "topic": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, the 1857 rebellion started because Indian soldiers were angry about new rifle cartridges. Rumours said the paper tubes were greased with cow and pig fat, which went against Hindu and Muslim religious beliefs.\n\nOn the other hand, some Indian rulers were also angry with the East India Company for taking their land away. Overall, I partly agree because the cartridges started the fighting, even though other people joined in later.",
+              "text": "On the one hand, the 1857 rebellion started because Indian soldiers were angry about new rifle cartridges. Rumours said the paper tubes were greased with cow and pig fat, which went against Hindu and Muslim religious beliefs. On the other hand, some Indian rulers were also angry with the East India Company for taking their land away. Overall, I partly agree because the cartridges started the fighting, even though other people joined in later.",
               "verdict": "Shows awareness of both the cartridge spark and land grievances, but lacks named people, places, dates, and a developed final verdict."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, there is evidence that 1857 began as a military mutiny. When Indian sepoys were given the 1853 Enfield rifle, they had to bite greased paper cartridges rumoured to contain cow and pig fat. At Meerut in May 1857, eighty-five soldiers refused to use them and were jailed, which sparked a mutiny by their comrades.\n\nOn the other hand, wider political anger made the uprising bigger than an army protest. Lord Dalhousie had used the Doctrine of Lapse to seize states like Jhansi and annexed Awadh in 1856. Rebels marched to Delhi to support Mughal Emperor Bahadur Shah Zafar, and Rani Lakshmibai fought British forces at Jhansi.\n\nOverall, I disagree that it was only a mutiny because many rulers and ordinary people joined the fight against British rule.",
+              "text": "On the one hand, there is evidence that 1857 began as a military mutiny. When Indian sepoys were given the 1853 Enfield rifle, they had to bite greased paper cartridges rumoured to contain cow and pig fat. At Meerut in May 1857, eighty-five soldiers refused to use them and were jailed, which sparked a mutiny by their comrades. On the other hand, wider political anger made the uprising bigger than an army protest. Lord Dalhousie had used the Doctrine of Lapse to seize states like Jhansi and annexed Awadh in 1856. Rebels marched to Delhi to support Mughal Emperor Bahadur Shah Zafar, and Rani Lakshmibai fought British forces at Jhansi. Overall, I disagree that it was only a mutiny because many rulers and ordinary people joined the fight against British rule.",
               "verdict": "Balances both sides with accurate names and dates, though the final verdict is brief and does not weigh regional limits or the 1858 Government of India Act."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers.\n\nOn the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike.\n\nOverall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
+              "text": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers. On the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike. Overall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
               "verdict": "Delivers a balanced, evidence-rich essay weighing the Enfield cartridge spark against wider political annexations and resistance, ending with a nuanced judgement."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "evidence"
         }
       ],
       "workbook_recto": {
@@ -5069,7 +5068,8 @@
       "enquiryQuestion": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
       "banner_caption": "The Relief of Lucknow, November 1857 (Thomas Jones Barker, 1859, National Portrait Gallery): Fierce fighting raged across northern and central India during the 1857–1858 Uprising before Parliament dissolved the East India Company.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "disciplinary_focus": "evidence"
     },
     {
       "id": "lesson_4",
@@ -6271,8 +6271,8 @@
           "id": "sbe_l4_explain_why_scramble_africa",
           "type": "extended_writing",
           "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
-          "question": "Explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914.",
+          "title": "Historical Significance • Partitioning Africa (1884–1908)",
+          "question": "Evaluate the significance of the Berlin Conference (1884–1885), modern weapons and quinine, and imperial ideology in enabling the Scramble for Africa.",
           "stimulus": [
             "Technological superiority such as the Maxim machine gun and steam gunboats",
             "The Berlin Conference (1884–85) and the principle of effective occupation"
@@ -6286,61 +6286,59 @@
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Industrial Weapons, Steamboats & Quinine",
-                "prompt": "Explain how the Maxim machine gun (1884), river steamboats, and malaria-preventing quinine gave small European forces a huge military and medical edge [4.1, 4.2]."
+                "col": "Paragraph 1: Diplomacy & Technology (Berlin, Maxim, Quinine)",
+                "prompt": "Weigh how Bismarck’s Berlin Conference rules (“Effective Occupation”) combined with quinine and Maxim guns to shatter African defences."
               },
               {
-                "col": "Paragraph 2: Berlin Conference Rules & Raw Material Greed",
-                "prompt": "Explain how the 1884–1885 Berlin Conference (\"effective occupation\") let rival European powers carve up African rubber, gold, and copper without fighting each other [4.3–4.5]."
+                "col": "Paragraph 2: Ideology & Human Cost (Kipling & Congo)",
+                "prompt": "Explain the significance of excuses like Kipling’s “White Man’s Burden” alongside E. D. Morel’s exposure of brutal extraction in Leopold’s Congo."
               }
             ],
             "sentence_starters": [
-              "One important reason was...",
-              "For example, ...",
-              "This mattered because...",
-              "Another key reason was..."
+              "Together, the Berlin Conference and new technologies proved decisively significant because...",
+              "Equally significant was the imperial language used to justify conquest, seen when..."
             ],
             "connective_bank": [
-              "Consequently...",
-              "Furthermore...",
-              "Ultimately..."
+              "Decisively,",
+              "Crucially,",
+              "Alongside force,",
+              "As Morel revealed,",
+              "Overall,"
             ],
             "word_bank": [
-              "Scramble for Africa",
-              "Berlin Conference (1884–85)",
-              "Maxim machine gun",
-              "quinine",
-              "effective occupation",
-              "Cecil Rhodes",
-              "King Leopold II",
-              "Congo Free State",
-              "steam gunboats",
-              "Battle of Omdurman"
-            ]
+              "Berlin Conference",
+              "Effective Occupation",
+              "Quinine",
+              "Maxim Gun",
+              "White Man’s Burden",
+              "E. D. Morel"
+            ],
+            "oracy_prompt": "Explain to your partner how Berlin’s rules, quinine, and Maxim guns combined to speed African conquest."
           },
-          "model_answer": "One reason European powers could partition and conquer 90% of Africa between 1884 and 1914 was superior medicine and weapons. Daily doses of quinine protected European troops from deadly malaria inland. Columns also carried Hiram Maxim’s machine gun, firing six hundred rounds per minute; at Omdurman in 1898, British Maxim guns killed over ten thousand Sudanese warriors for just forty-eight British deaths. Therefore, quinine and machine guns let small European armies conquer African lands rapidly.\n\nAnother reason was the 1884–85 Berlin Conference hosted by German Chancellor Otto von Bismarck. Fourteen Western nations drew borders with zero Africans invited and set the Principle of Effective Occupation, requiring real troops, flags, and tax posts inland to claim territory. As a result, Berlin’s rules sparked an armed race that partitioned 90% of Africa by 1914.",
+          "model_answer": "The 1884–1885 Berlin Conference and new industrial tools were decisively significant in accelerating conquest. Fourteen Western envoys carved Africa on paper without inviting a single African ruler, setting the rule of “Effective Occupation” that pushed rivals inland. Daily quinine stripped malaria of its role as Africa’s natural shield, while the Maxim machine gun created brutal firepower imbalance over kingdoms that had previously resisted coastal traders.\n\nImperial ideology mattered nearly as much because voters back home needed moral cover for violent plunder. Rudyard Kipling’s 1899 poem “The White Man’s Burden” framed invasion as noble duty rather than greed. Yet Antwerp clerk E. D. Morel’s cargo ledgers around 1900 exposed the stark reality in King Leopold II’s Congo Free State—rubber and ivory streaming out while only guns and chains sailed back.",
           "topic": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "European countries conquered most of Africa because they had much stronger weapons, like the Maxim machine gun, which could shoot far faster than African spears and older guns.\n\nEuropean leaders also met in Berlin in 1884 to share out African land on a map so they could take over countries without fighting each other.",
+              "text": "European countries conquered most of Africa because they had much stronger weapons, like the Maxim machine gun, which could shoot far faster than African spears and older guns. European leaders also met in Berlin in 1884 to share out African land on a map so they could take over countries without fighting each other.",
               "verdict": "Identifies the Maxim gun and the 1884 Berlin meeting simply, without medical factors, specific battles, effective occupation, or explicit question links."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason European powers conquered 90% of Africa was superior weapons and medicine. Hiram Maxim’s machine gun fired six hundred rounds a minute, which helped British troops defeat over ten thousand Sudanese warriors at Omdurman in 1898. Doctors also used quinine medicine to protect European soldiers from catching deadly malaria.\n\nAnother reason was the 1884–85 Berlin Conference organised by German Chancellor Bismarck. Fourteen Western nations drew borders across Africa and agreed to the rule of effective occupation, meaning empires had to send troops inland to claim land before rivals did.",
+              "text": "One reason European powers conquered 90% of Africa was superior weapons and medicine. Hiram Maxim’s machine gun fired six hundred rounds a minute, which helped British troops defeat over ten thousand Sudanese warriors at Omdurman in 1898. Doctors also used quinine medicine to protect European soldiers from catching deadly malaria. Another reason was the 1884–85 Berlin Conference organised by German Chancellor Bismarck. Fourteen Western nations drew borders across Africa and agreed to the rule of effective occupation, meaning empires had to send troops inland to claim land before rivals did.",
               "verdict": "Explains both technology and the Berlin Conference with exact facts from the lesson, though each paragraph needs an explicit wrap-up link back to the question."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason European powers could partition and conquer 90% of Africa between 1884 and 1914 was superior medicine and weapons. Daily doses of quinine protected European troops from deadly malaria inland. Columns also carried Hiram Maxim’s machine gun, firing six hundred rounds per minute; at Omdurman in 1898, British Maxim guns killed over ten thousand Sudanese warriors for just forty-eight British deaths. Therefore, quinine and machine guns let small European armies conquer African lands rapidly.\n\nAnother reason was the 1884–85 Berlin Conference hosted by German Chancellor Otto von Bismarck. Fourteen Western nations drew borders with zero Africans invited and set the Principle of Effective Occupation, requiring real troops, flags, and tax posts inland to claim territory. As a result, Berlin’s rules sparked an armed race that partitioned 90% of Africa by 1914.",
+              "text": "One reason European powers could partition and conquer 90% of Africa between 1884 and 1914 was superior medicine and weapons. Daily doses of quinine protected European troops from deadly malaria inland. Columns also carried Hiram Maxim’s machine gun, firing six hundred rounds per minute; at Omdurman in 1898, British Maxim guns killed over ten thousand Sudanese warriors for just forty-eight British deaths. Therefore, quinine and machine guns let small European armies conquer African lands rapidly. Another reason was the 1884–85 Berlin Conference hosted by German Chancellor Otto von Bismarck. Fourteen Western nations drew borders with zero Africans invited and set the Principle of Effective Occupation, requiring real troops, flags, and tax posts inland to claim territory. As a result, Berlin’s rules sparked an armed race that partitioned 90% of Africa by 1914.",
               "verdict": "Develops two tight explanation paragraphs using exact evidence (quinine, Maxim gun, Omdurman 1898, Bismarck, Effective Occupation) and closes both with explicit causal links."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "significance"
         }
       ],
       "workbook_recto": {
@@ -6769,7 +6767,8 @@
       "enquiryQuestion": "How did European industrial powers partition Africa, and how was conquest justified?",
       "banner_caption": "The Defence of Rorke’s Drift, January 1879 (Alphonse de Neuville, 1880, Art Gallery of New South Wales): Fierce Zulu resistance during the 1879 Anglo-Zulu War preceded the 1884–1885 Berlin Conference and the Maxim-gun partition of Africa.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "disciplinary_focus": "significance"
     },
     {
       "id": "lesson_5",
@@ -7744,7 +7743,8 @@
               "Drain of Wealth",
               "Dadabhai Naoroji",
               "Swadeshi"
-            ]
+            ],
+            "oracy_prompt": "Contrast one optimist claim about empire with Dadabhai Naoroji’s extraction evidence aloud."
           },
           "model_answer": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade.\n\nOn the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth.\n\nOverall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price.",
           "topic": "Enquiry Writing • Capstone Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
@@ -7752,19 +7752,19 @@
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, the British Empire built useful things like railways, canals, and telegraph wires across India. The 1851 Great Exhibition in London also showed off clever British steam machines.\n\nOn the other hand, many Indian people suffered badly during famines while food was sent away to Britain. Overall, I disagree with the statement because Britain took a lot of money out of India and treated people unfairly.",
+              "text": "On the one hand, the British Empire built useful things like railways, canals, and telegraph wires across India. The 1851 Great Exhibition in London also showed off clever British steam machines. On the other hand, many Indian people suffered badly during famines while food was sent away to Britain. Overall, I disagree with the statement because Britain took a lot of money out of India and treated people unfairly.",
               "verdict": "Recognises both British engineering and Indian famines, but lacks specific dates, figures, Naoroji’s Drain Theory, and a weighed final verdict."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, supporters argued that Britain brought modern progress between 1851 and 1914. The 1851 Great Exhibition in the Crystal Palace displayed advanced steam engines, and in India engineers and Indian labourers built 25,000 miles of railways, irrigation canals, and telegraph wires.\n\nOn the other hand, British rule caused terrible harm through economic extraction. During the 1876–1878 Great Famines, Viceroy Lytton refused to stop grain exports to Britain while ten million Indians starved. Dadabhai Naoroji also showed through his Drain of Wealth theory that Indian taxes paid for British wars and pensions.\n\nOverall, I mostly disagree because British railways were mainly used to take goods out of India rather than help ordinary Indian people.",
+              "text": "On the one hand, supporters argued that Britain brought modern progress between 1851 and 1914. The 1851 Great Exhibition in the Crystal Palace displayed advanced steam engines, and in India engineers and Indian labourers built 25,000 miles of railways, irrigation canals, and telegraph wires. On the other hand, British rule caused terrible harm through economic extraction. During the 1876–1878 Great Famines, Viceroy Lytton refused to stop grain exports to Britain while ten million Indians starved. Dadabhai Naoroji also showed through his Drain of Wealth theory that Indian taxes paid for British wars and pensions. Overall, I mostly disagree because British railways were mainly used to take goods out of India rather than help ordinary Indian people.",
               "verdict": "Presents clear evidence for both sides (1851 Exhibition, 25,000 rail miles, 1876–78 Famines, Naoroji), though the verdict is brief and omits Swadeshi protest."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade.\n\nOn the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth.\n\nOverall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price.",
+              "text": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade. On the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth. Overall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price.",
               "verdict": "Weighs engineering achievements against famine policy, Naoroji’s Drain of Wealth, and Swadeshi boycotts in clear Year 8 prose, finishing with a sharp, sustained verdict."
             }
           },
@@ -9289,8 +9289,8 @@
           "id": "sbe_l6_explain_why_decolonisation",
           "type": "extended_writing",
           "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
-          "question": "Explain why Britain’s empire in Asia and Africa ended so rapidly between 1947 and 1965.",
+          "title": "Similarity & Difference • Decolonisation (1947–1965)",
+          "question": "Compare how British decolonisation unfolded across India (1947), Egypt’s Suez Crisis (1956), and Ghana and Kenya (1957–1963) to weigh internal resistance against British weakness.",
           "stimulus": [
             "Mass anti-colonial protest from Gandhi’s Salt March to Nkrumah in Ghana and resistance in Kenya",
             "Britain’s 1945 war debt, Clement Attlee’s Labour government, and US pressure during the 1956 Suez Crisis"
@@ -9304,61 +9304,59 @@
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Anti-Colonial Protest & Resistance",
-                "prompt": "Explain how Mahatma Gandhi’s 1930 Salt March, Kwame Nkrumah in Ghana (1957), and resistance in Kenya made colonial rule impossible to hold [6.1, 6.4]."
+                "col": "Paragraph 1: India & Suez (Contrasting Exits)",
+                "prompt": "Compare mass protest and rushed Partition in India (1947) with President Nasser’s seizure of the Suez Canal (1956) ending Britain’s superpower illusion."
               },
               {
-                "col": "Paragraph 2: Post-War Debt & The 1956 Suez Crisis",
-                "prompt": "Explain how WWII bankruptcy under Clement Attlee (1945–47) and President Eisenhower’s threat at Suez (1956) forced Britain’s rapid retreat [6.1, 6.3, 6.4]."
+                "col": "Paragraph 2: Africa’s “Wind of Change” (1957–1965)",
+                "prompt": "Compare Kwame Nkrumah’s peaceful transition in Ghana (1957) with harsher struggle in Kenya and the wider turn to the Commonwealth."
               }
             ],
             "sentence_starters": [
-              "One major reason Britain’s empire ended so rapidly was mass anti-colonial resistance because...",
-              "For example, ...",
-              "A second crucial factor was Britain’s post-war economic weakness and the 1956 Suez Crisis because...",
-              "This meant that Britain had to dismantle its empire rapidly by 1965."
+              "Decolonisation took different forms in India (1947) and Suez (1956), yet both exposed...",
+              "Across Africa after 1957, Ghana and Kenya revealed both shared momentum and sharp differences..."
             ],
             "connective_bank": [
-              "Consequently...",
-              "Furthermore...",
-              "Ultimately..."
+              "Whereas",
+              "Similarly,",
+              "In contrast,",
+              "Following Suez,",
+              "Overall,"
             ],
             "word_bank": [
               "Mahatma Gandhi",
-              "1947 Partition",
-              "Clement Attlee",
+              "Partition",
+              "Gamal Abdel Nasser",
               "Suez Crisis",
-              "Eisenhower",
               "Kwame Nkrumah",
-              "Ghana 1957",
-              "Wind of Change",
-              "Kenya Emergency",
               "Commonwealth"
-            ]
+            ],
+            "oracy_prompt": "Compare India’s 1947 exit with Ghana’s 1957 transition aloud: what similarity linked both?"
           },
-          "model_answer": "One reason Britain’s empire ended so rapidly between 1947 and 1965 was mass anti-colonial resistance that destroyed colonial consent. In India, Mahatma Gandhi’s 1930 Salt March and cloth boycotts united millions alongside Congress, while over 2.5 million Indian troops served in WWII. Across Africa, Kwame Nkrumah led Ghana to freedom in March 1957, and fierce Kenyan resistance forced negotiations with Jomo Kenyatta by 1963. This meant Britain could no longer hold colonies cheaply or peacefully.\n\nA second factor was Britain’s post-war bankruptcy and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee rushed Britain’s 1947 exit from India amid Partition violence. Later, when Nasser seized the Suez Canal in 1956, US President Eisenhower threatened to crash the British pound, forcing Eden to retreat. Consequently, Harold Macmillan acknowledged Africa’s “wind of change” in 1960 as colonies joined the voluntary Commonwealth.",
+          "model_answer": "Britain’s exits from India in 1947 and Egypt in 1956 looked very different on the surface, yet exposed the same underlying reality. Years of mass resistance led by figures like Mahatma Gandhi, combined with wartime debt, forced Mountbatten into a rushed five-week Partition line leaving tragic upheaval. Nine years later, Egypt’s President Nasser seized the Suez Canal, and Britain’s failed attempt to intervene ended any lingering illusion that London could command global power alone.\n\nAcross Africa’s “Wind of Change,” colonies shared unstoppable momentum toward freedom while travelling distinct paths. In March 1957, Kwame Nkrumah won self-rule for Ghana as Britain’s first Black African colony to become independent through political campaigning, whereas other territories such as Kenya faced intense conflict before independence. By 1965, most former colonies lowered the Union flag and joined the Commonwealth as equal states.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Britain’s empire ended quickly after 1945 because people in India and Africa protested for independence. Mahatma Gandhi led the Salt March in 1930, and India won freedom in 1947 alongside Pakistan.\n\nBritain was also nearly bankrupt after the Second World War. In 1956, the United States forced Britain to retreat from the Suez Canal crisis, showing it could no longer rule colonies by force.",
+              "text": "Britain’s empire ended quickly after 1945 because people in India and Africa protested for independence. Mahatma Gandhi led the Salt March in 1930, and India won freedom in 1947 alongside Pakistan. Britain was also nearly bankrupt after the Second World War. In 1956, the United States forced Britain to retreat from the Suez Canal crisis, showing it could no longer rule colonies by force.",
               "verdict": "Identifies anti-colonial protest and post-war economic weakness simply with accurate dates, though detail on Ghana, Kenya, and causal links is brief."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the empire ended rapidly was determined resistance from colonised peoples. Gandhi’s 1930 Salt March and cloth boycotts united millions across India, while Kwame Nkrumah led Ghana to independence in 1957 and resistance during the 1952–1960 Kenya Emergency pressured Britain to negotiate with Jomo Kenyatta.\n\nAnother reason was Britain’s war debt and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee left India in August 1947. When Anthony Eden invaded Egypt in 1956, President Eisenhower threatened the pound, forcing a retreat that led to Macmillan’s 1960 “Wind of Change” speech.",
+              "text": "One reason the empire ended rapidly was determined resistance from colonised peoples. Gandhi’s 1930 Salt March and cloth boycotts united millions across India, while Kwame Nkrumah led Ghana to independence in 1957 and resistance during the 1952–1960 Kenya Emergency pressured Britain to negotiate with Jomo Kenyatta. Another reason was Britain’s war debt and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee left India in August 1947. When Anthony Eden invaded Egypt in 1956, President Eisenhower threatened the pound, forcing a retreat that led to Macmillan’s 1960 “Wind of Change” speech.",
               "verdict": "Explains both anti-colonial pressure and British economic/diplomatic limits with accurate Year 8 evidence across India, Suez, Ghana, and Kenya."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason Britain’s empire ended so rapidly between 1947 and 1965 was mass anti-colonial resistance that destroyed colonial consent. In India, Mahatma Gandhi’s 1930 Salt March and cloth boycotts united millions alongside Congress, while over 2.5 million Indian troops served in WWII. Across Africa, Kwame Nkrumah led Ghana to freedom in March 1957, and fierce Kenyan resistance forced negotiations with Jomo Kenyatta by 1963. This meant Britain could no longer hold colonies cheaply or peacefully.\n\nA second factor was Britain’s post-war bankruptcy and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee rushed Britain’s 1947 exit from India amid Partition violence. Later, when Nasser seized the Suez Canal in 1956, US President Eisenhower threatened to crash the British pound, forcing Eden to retreat. Consequently, Harold Macmillan acknowledged Africa’s “wind of change” in 1960 as colonies joined the voluntary Commonwealth.",
-              "verdict": "Develops two tight PEEL paragraphs connecting Gandhi, Nkrumah, and Kenyatta with Attlee’s 1945 debt and US financial pressure at Suez."
+              "text": "One reason Britain’s empire ended so rapidly between 1947 and 1965 was mass anti-colonial resistance that destroyed colonial consent. In India, Mahatma Gandhi’s 1930 Salt March and cloth boycotts united millions alongside Congress, while over 2.5 million Indian troops served in WWII. Across Africa, Kwame Nkrumah led Ghana to freedom in March 1957, and fierce Kenyan resistance forced negotiations with Jomo Kenyatta by 1963. This meant Britain could no longer hold colonies cheaply or peacefully. A second factor was Britain’s post-war bankruptcy and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee rushed Britain’s 1947 exit from India amid Partition violence. Later, when Nasser seized the Suez Canal in 1956, US President Eisenhower threatened to crash the British pound, forcing Eden to retreat. Consequently, Harold Macmillan acknowledged Africa’s “wind of change” in 1960 as colonies joined the voluntary Commonwealth.",
+              "verdict": "Develops two tight analytical paragraphs connecting Gandhi, Nkrumah, and Kenyatta with Attlee’s 1945 debt and US financial pressure at Suez."
             }
           },
           "topic": "Decolonisation (1947–1965)",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "workbook_recto": {
@@ -9707,7 +9705,8 @@
         }
       ],
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "disciplinary_focus": "similarity_difference"
     }
   ],
   "glossary": [
@@ -10438,5 +10437,6 @@
     "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Naval supremacy, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, and contested legacies of empire).",
     "disciplinary_threads": "Multi-Causal Explanation, Economic & Military Interdependence, Evidential & Ideological Critique, and Historical Debate.",
     "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history between 1783 and 1914—and how colonised peoples experienced, resisted, and critiqued it. Starting locally at Portsmouth Royal Dockyard and HMS Warrior, pupils examine how British tariffs and Lancashire steam mills ruined Bengal's handloom weavers, why the 1857 Rebellion ended East India Company rule to create the Crown's Raj, how Maxim guns and the 1884 Berlin Conference partitioned Africa, and why historians from Dadabhai Naoroji to Niall Ferguson and Shashi Tharoor debate the Empire's legacy today."
-  }
+  },
+  "ks3_standard": "v3"
 }

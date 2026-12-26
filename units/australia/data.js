@@ -17,7 +17,7 @@ export default {
   "description": "From 65,000 years of continuous First Nations custodianship and Captain Cook’s voyage to the First Fleet, frontier wars, convict labour, the Gold Rush, and Aboriginal resistance, investigate how colonisation built modern Australia through dispossession and struggle.",
   "cover_image_position": "center 50%",
   "is_ks3": true,
-  "year_group": "Key Stage 3",
+  "year_group": "Year 8",
   "timeline": [
     {
       "year": "1770",
@@ -1557,8 +1557,8 @@ export default {
         {
           "id": "aus_l1_explain_why_terra_nullius",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
           "question": "Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.",
           "stimulus": [
             "Secret Admiralty instructions to locate the Great Southern Land",
@@ -1573,11 +1573,11 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Naval Rivalry & Pacific Strategy",
+                "col": "Analytical Paragraph 1: Naval Rivalry & Pacific Strategy",
                 "prompt": "Explain how competition with France, secret Admiralty orders, and Joseph Banks’s reports of Botany Bay drove Britain to claim a Pacific base [1.1–1.3]."
               },
               {
-                "col": "PEEL Paragraph 2: The Myth of Terra Nullius",
+                "col": "Analytical Paragraph 2: The Myth of Terra Nullius",
                 "prompt": "Explain how British officials ignored 65,000 years of First Nations land care because there were no European-style fences or stone towns, claiming the land as \"nobody’s land\" [1.4, 1.5]."
               }
             ],
@@ -1635,28 +1635,29 @@ export default {
                 "term": "dispossession",
                 "def": "The systematic removal of First Nations from ancestral lands, denying their customary law, ownership, and sovereignty."
               }
-            ]
+            ],
+            "oracy_prompt": "Explain aloud to your partner why declaring eastern Australia “terra nullius” was both convenient and false."
           },
           "model_answer": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia.\n\nAnother reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Britain claimed eastern Australia because it wanted to find new land in the Pacific before rival countries like France did. Captain James Cook sailed there on HMS <em>Endeavour</em> and put up the British flag to claim it for the king.\n\nBritain also called the land <em>terra nullius</em> because British officials thought nobody owned it. Indigenous people did not build stone towns or farms with fences, so Britain took the land without signing any treaties.",
+              "text": "Britain claimed eastern Australia because it wanted to find new land in the Pacific before rival countries like France did. Captain James Cook sailed there on HMS <em>Endeavour</em> and put up the British flag to claim it for the king. Britain also called the land <em>terra nullius</em> because British officials thought nobody owned it. Indigenous people did not build stone towns or farms with fences, so Britain took the land without signing any treaties.",
               "verdict": "Identifies European rivalry and the idea of 'nobody's land' simply, but lacks 1768–1770 dates, secret Admiralty orders, named places like Possession Island, and explicit causal links."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason Britain claimed eastern Australia was competition with France in the Pacific. Although Lieutenant James Cook sailed aboard HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, he carried secret Admiralty orders to search for the Great Southern Land. In August 1770, Cook raised the Union Jack on Possession Island and claimed the east coast for King George III.\n\nAnother reason was British ideas about land ownership. Even though Gweagal warriors met Cook at Botany Bay in 1770, European property law judged ownership by iron ploughs, fences, and permanent towns. Because First Nations peoples did not farm that way, London lawyers declared Australia <em>terra nullius</em>.",
+              "text": "One reason Britain claimed eastern Australia was competition with France in the Pacific. Although Lieutenant James Cook sailed aboard HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, he carried secret Admiralty orders to search for the Great Southern Land. In August 1770, Cook raised the Union Jack on Possession Island and claimed the east coast for King George III. Another reason was British ideas about land ownership. Even though Gweagal warriors met Cook at Botany Bay in 1770, European property law judged ownership by iron ploughs, fences, and permanent towns. Because First Nations peoples did not farm that way, London lawyers declared Australia <em>terra nullius</em>.",
               "verdict": "Explains imperial rivalry and European property law using accurate dates and details, though each paragraph needs an explicit wrap-up link and mention of the Admiralty consent rule."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia.\n\nAnother reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>.",
-              "verdict": "Develops two clear PEEL paragraphs grounded in lesson evidence (1768 secret Admiralty orders, Tupaia, Botany Bay, Possession Island 1770, European property law) and ends both with explicit causal links."
+              "text": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia. Another reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>.",
+              "verdict": "Develops two clear analytical paragraphs grounded in lesson evidence (1768 secret Admiralty orders, Tupaia, Botany Bay, Possession Island 1770, European property law) and ends both with explicit causal links."
             }
           },
           "model": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia.\n\nAnother reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>.",
@@ -3542,9 +3543,9 @@ export default {
         {
           "id": "aus_l2_explain_why_first_fleet_survival",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why Britain launched the First Fleet in 1787 and why survival at Sydney Cove proved so difficult between 1788 and 1790.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Historical Significance • The 1788 First Fleet Landing",
+          "question": "Evaluate the historical significance of the 1788 First Fleet landing at Sydney Cove from both British convict-colony and Gadigal/Eora First Nations perspectives.",
           "stimulus": [
             "Overcrowded Thames prison hulks after Britain lost the American colonies in 1783 [2.1]",
             "Poor soils, broken tools, wrecked stores on HMS Guardian, and ration cuts at Sydney Cove [2.3–2.4]"
@@ -3558,89 +3559,59 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Why Britain Launched the First Fleet",
-                "prompt": "Explain how the Bloody Code, the 1783 loss of American prisons, and typhus on rotting Thames hulks led Prime Minister William Pitt and Captain Arthur Phillip to sail in 1787 [2.1–2.2]."
+                "col": "Paragraph 1: British Imperial Perspective",
+                "prompt": "Explain why sending 750 convicts and 250 marines aboard eleven ships mattered to a crowded Britain running out of prisons and losing America."
               },
               {
-                "col": "PEEL Paragraph 2: Why Survival at Sydney Cove Was Difficult",
-                "prompt": "Explain why shallow sandy Botany Bay failed, why urban convicts lacked farming skills with snapped tools at Sydney Cove, and how the 1789 wreck of HMS Guardian forced ration cuts [2.3–2.4]."
+                "col": "Paragraph 2: First Nations Perspective",
+                "prompt": "Weigh the far deeper, permanent rupture caused to Eora clans at Kamay and Sydney Cove—starvation, land loss, and uninvited settlement."
               }
             ],
             "sentence_starters": [
-              "One major reason Britain launched the First Fleet was...",
-              "This forced officials to act because...",
-              "Once the fleet reached Sydney Cove, survival proved difficult because...",
-              "This crisis deepened when..."
+              "For Britain’s rulers in 1787–1788, the First Fleet was significant because...",
+              "From the perspective of Gadigal and Eora peoples, however, January 1788 marked..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "For Britain,",
+              "By stark contrast,",
+              "Long-term,",
+              "Significantly,",
+              "Overall,"
             ],
             "word_bank": [
-              {
-                "term": "Bloody Code",
-                "def": "Harsh eighteenth-century British legal system imposing transportation or death for over two hundred minor crimes."
-              },
-              {
-                "term": "Thames hulks",
-                "def": "Old dismasted warships anchored along the River Thames as overcrowded, typhus-ridden floating prisons."
-              },
-              {
-                "term": "William Pitt",
-                "def": "British Prime Minister who approved the remote Botany Bay penal colony to clear overflowing domestic jails."
-              },
-              {
-                "term": "Captain Arthur Phillip",
-                "def": "Royal Navy officer appointed founding Governor of New South Wales who commanded the eleven-ship First Fleet."
-              },
-              {
-                "term": "First Fleet",
-                "def": "Convoy of eleven ships sailing from Portsmouth in May 1787 carrying 750 convicts and 250 marines."
-              },
-              {
-                "term": "Sydney Cove",
-                "def": "Deep-water harbour inside Port Jackson on Gadigal land at Warrane settled on 26 January 1788."
-              },
-              {
-                "term": "HMS Guardian",
-                "def": "British relief supply ship that struck an Antarctic iceberg in December 1789, ruining vital flour stores."
-              },
-              {
-                "term": "Norfolk Island",
-                "def": "Fertile Pacific outpost to which Governor Phillip sent two hundred convicts to ease starvation."
-              },
-              {
-                "term": "emancipists",
-                "def": "Freed convicts who completed sentences and received thirty-acre land grants, like wheat farmer James Ruse."
-              }
-            ]
+              "Bloody Code",
+              "Thames Hulks",
+              "Captain Arthur Phillip",
+              "Kamay",
+              "Sydney Cove",
+              "Starvation Years"
+            ],
+            "oracy_prompt": "State one reason 1788 mattered to Britain and a very different reason it transformed Eora lives."
           },
-          "model_answer": "One key reason Britain launched the First Fleet in 1787 was a prison crisis after losing North America. Britain’s Bloody Code packed county jails and rotting Thames hulks with prisoners dying of typhus. Therefore, after 1783 independence blocked Atlantic transportation, Prime Minister William Pitt ordered Captain Arthur Phillip to sail eleven ships to Botany Bay.\n\nOnce ashore at Sydney Cove on 26 January 1788, survival proved hard because environment and supplies failed the settlement. Urban convicts lacked farming skills, cheap tools snapped against dense hardwood roots, and damp English grain rotted in sandy soil. Consequently, when HMS Guardian struck an iceberg in 1789, Phillip slashed rations and sent prisoners to Norfolk Island until James Ruse grew wheat.",
+          "model_answer": "For the British government, launching the First Fleet in May 1787 mattered primarily as a drastic solution to domestic crisis. With the Bloody Code filling rotting Thames prison hulks and American independence closing old exile routes, Captain Arthur Phillip sailed eleven ships carrying around 750 convicts and 250 marines to build a distant penal outpost. The Starvation Years of 1788–1790 showed how fragile and poorly equipped that imperial gamble truly was.\n\nFrom the perspective of First Nations clans at Kamay and Sydney Cove, January 1788 carried far deeper and more lasting significance. It was not the birth of an empty frontier, but the sudden arrival of permanent armed outsiders claiming ancestral lands under false reports. Understanding 1788’s true significance requires holding both perspectives together: desperate convict survival alongside profound Indigenous dispossession.",
           "model": "One key reason Britain launched the First Fleet in 1787 was a prison crisis after losing North America. Britain’s Bloody Code packed county jails and rotting Thames hulks with prisoners dying of typhus. Therefore, after 1783 independence blocked Atlantic transportation, Prime Minister William Pitt ordered Captain Arthur Phillip to sail eleven ships to Botany Bay.\n\nOnce ashore at Sydney Cove on 26 January 1788, survival proved hard because environment and supplies failed the settlement. Urban convicts lacked farming skills, cheap tools snapped against dense hardwood roots, and damp English grain rotted in sandy soil. Consequently, when HMS Guardian struck an iceberg in 1789, Phillip slashed rations and sent prisoners to Norfolk Island until James Ruse grew wheat.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Britain sent the First Fleet in 1787 because British prisons and Thames ships were full after America became independent. Captain Arthur Phillip sailed eleven ships to Botany Bay and moved to Sydney Cove.\n\nSurvival at Sydney Cove was hard because the soil was sandy, British tools broke on trees, and food ran dangerously short after a supply ship sank.",
+              "text": "Britain sent the First Fleet in 1787 because British prisons and Thames ships were full after America became independent. Captain Arthur Phillip sailed eleven ships to Botany Bay and moved to Sydney Cove. Survival at Sydney Cove was hard because the soil was sandy, British tools broke on trees, and food ran dangerously short after a supply ship sank.",
               "verdict": "Identifies key reasons for launching the fleet and early hunger, though specific names, dates (1783, 1788, 1789), and deeper explanation of causes are needed."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One key reason Britain launched the First Fleet in 1787 was overcrowded prisons. After losing the American colonies in 1783, Britain could no longer ship convicts across the Atlantic, so typhus-ridden Thames hulks filled rapidly. Prime Minister William Pitt therefore sent Captain Arthur Phillip with eleven ships and 750 convicts.\n\nOnce anchored at Sydney Cove in January 1788, survival proved very difficult because the sandy soil ruined crops and cheap tools broke against hardwood roots. Following the wreck of HMS Guardian in December 1789, Governor Phillip slashed food rations until emancipists grew wheat at Rose Hill.",
+              "text": "One key reason Britain launched the First Fleet in 1787 was overcrowded prisons. After losing the American colonies in 1783, Britain could no longer ship convicts across the Atlantic, so typhus-ridden Thames hulks filled rapidly. Prime Minister William Pitt therefore sent Captain Arthur Phillip with eleven ships and 750 convicts. Once anchored at Sydney Cove in January 1788, survival proved very difficult because the sandy soil ruined crops and cheap tools broke against hardwood roots. Following the wreck of HMS Guardian in December 1789, Governor Phillip slashed food rations until emancipists grew wheat at Rose Hill.",
               "verdict": "Explains both parts clearly using specific evidence (Bloody Code, Thames hulks, William Pitt, HMS Guardian), though connecting sentences explicitly back to survival limits sharpens the link."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One key reason Britain launched the First Fleet in 1787 was a prison crisis after losing North America. Britain’s Bloody Code packed county jails and rotting Thames hulks with prisoners dying of typhus. Therefore, after 1783 independence blocked Atlantic transportation, Prime Minister William Pitt ordered Captain Arthur Phillip to sail eleven ships to Botany Bay.\n\nOnce ashore at Sydney Cove on 26 January 1788, survival proved hard because environment and supplies failed the settlement. Urban convicts lacked farming skills, cheap tools snapped against dense hardwood roots, and damp English grain rotted in sandy soil. Consequently, when HMS Guardian struck an iceberg in 1789, Phillip slashed rations and sent prisoners to Norfolk Island until James Ruse grew wheat.",
-              "verdict": "Two crisp PEEL paragraphs uniting 1783–87 imperial causes with 1788–91 survival failures using precise historical evidence and explicit causal links."
+              "text": "One key reason Britain launched the First Fleet in 1787 was a prison crisis after losing North America. Britain’s Bloody Code packed county jails and rotting Thames hulks with prisoners dying of typhus. Therefore, after 1783 independence blocked Atlantic transportation, Prime Minister William Pitt ordered Captain Arthur Phillip to sail eleven ships to Botany Bay. Once ashore at Sydney Cove on 26 January 1788, survival proved hard because environment and supplies failed the settlement. Urban convicts lacked farming skills, cheap tools snapped against dense hardwood roots, and damp English grain rotted in sandy soil. Consequently, when HMS Guardian struck an iceberg in 1789, Phillip slashed rations and sent prisoners to Norfolk Island until James Ruse grew wheat.",
+              "verdict": "Two crisp analytical paragraphs uniting 1783–87 imperial causes with 1788–91 survival failures using precise historical evidence and explicit causal links."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "significance"
         }
       ],
       "quiz": [
@@ -4161,7 +4132,8 @@ export default {
           "tourId": "aus_l2_src",
           "qrLabel": "Sydney Plan"
         }
-      }
+      },
+      "disciplinary_focus": "significance"
     },
     {
       "id": "lesson_3",
@@ -5349,10 +5321,10 @@ export default {
       "tasks": [
         {
           "id": "aus_l3_narrative_account_resistance",
-          "type": "narrative_account",
+          "type": "extended_writing",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.",
+          "title": "Evidential Enquiry • Peace or Frontier War? (1788–1802)",
+          "question": "What do early Sydney Cove accounts—of the 1789 smallpox outbreak, Bennelong, and Pemulwuy—reveal about why Britain’s claim of “amity and kindness” broke down?",
           "hints": [
             "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
             "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
@@ -5361,93 +5333,60 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1 (Beginning, 1788–1790): Land Loss & Smallpox",
-                "prompt": "Describe how British settlement cut off Eora fishing coves and how the 1789 smallpox outbreak devastated coastal clans [3.1, 3.2]."
+                "col": "Paragraph 1: Disease & Forced Diplomacy",
+                "prompt": "Show what the 1789 smallpox catastrophe (gal-galla) and Bennelong’s capture in chains reveal about unequal encounters inside Sydney Cove."
               },
               {
-                "col": "Step 2 (Turning Point, 1790–1797): Pemulwuy’s Raids",
-                "prompt": "Explain how Bidjigal warrior Pemulwuy led guerrilla raids on settler crops, peaking at the 1797 Battle of Parramatta [3.3, 3.4]."
-              },
-              {
-                "col": "Step 3 (Outcome, 1797–1802): Colonial Retaliation",
-                "prompt": "Show how Governor King outlawed Pemulwuy, leading to his killing in 1802 and continued British expansion inland [3.4, 3.5]."
+                "col": "Paragraph 2: Open Frontier Resistance",
+                "prompt": "Contrast diplomatic hopes with evidence of Bidjigal warrior Pemulwuy’s twelve-year guerrilla resistance along the Georges and Hawkesbury rivers."
               }
             ],
             "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
+              "Accounts of the 1789 smallpox outbreak and Bennelong’s capture reveal...",
+              "Records of Pemulwuy’s resistance after 1790 show even more starkly that..."
             ],
             "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
+              "These accounts reveal",
+              "Meanwhile,",
+              "However,",
+              "By 1790,",
+              "Taken together,"
             ],
             "word_bank": [
-              {
-                "term": "Pemulwuy",
-                "def": "Bidjigal warrior and resistance leader who waged a 12-year guerrilla campaign against British colonial expansion along the Georges and Hawkesbury rivers."
-              },
-              {
-                "term": "Bidjigal clan",
-                "def": "Eora clan of the Dharawal language group, renowned for their sustained armed resistance against British occupation led by Pemulwuy."
-              },
-              {
-                "term": "smallpox epidemic (1789)",
-                "def": "Devastating outbreak of gal-galla (smallpox) that killed 50–70% of the Indigenous population around Sydney Cove in early 1789."
-              },
-              {
-                "term": "Bennelong",
-                "def": "Wangal elder captured on Phillip’s orders who served as an intercultural diplomat, travelled to London in 1792, and navigated two conflicting worlds."
-              },
-              {
-                "term": "Governor Arthur Phillip",
-                "def": "First Governor of New South Wales (1788–1792) who established Sydney Cove and attempted to manage convict survival and early Aboriginal relations."
-              },
-              {
-                "term": "Battle of Parramatta (1797)",
-                "def": "Armed clash where Pemulwuy led ~100 warriors into Parramatta to challenge British garrison troops, surviving multiple gunshot wounds."
-              },
-              {
-                "term": "guerrilla warfare",
-                "def": "Tactical armed resistance using surprise raids, hit-and-run attacks, and burning of settler crops and storehouses."
-              },
-              {
-                "term": "Hawkesbury River",
-                "def": "Dyarubbin, fertile river valley invaded by European farmers, triggering fierce frontier warfare with Darug and Bidjigal warriors."
-              },
-              {
-                "term": "Frontier Wars",
-                "def": "Decades of violent conflict across Australia between First Nations defending ancestral lands and armed British soldiers, police, and squatters."
-              }
-            ]
+              "Gal-galla",
+              "Woollarawarre Bennelong",
+              "Governor Phillip",
+              "Pemulwuy",
+              "Bidjigal",
+              "Hawkesbury River"
+            ],
+            "oracy_prompt": "Share one clue from 1788–1802 showing how “amity and kindness” broke down into resistance."
           },
-          "model_answer": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland.\n\nConsequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter.\n\nAs settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland.",
+          "model_answer": "Early colonial records reveal that Britain’s talk of “amity and kindness” cracked almost immediately. In April 1789, smallpox—called gal-galla by Eora clans—devastated coastal communities and left empty bark canoes drifting in calm coves. Later that year, marines dragged Wangal warrior Woollarawarre Bennelong off Manly beach and chained him at Government House to force cultural contact. Even diplomacy began in coercion rather than equal partnership.\n\nEvidence from outside the brick settlement confirms open frontier war quickly replaced uneasy contact. From 1790 to 1802, Bidjigal warrior Pemulwuy united Eora, Dharug, and neighbouring fighters in sustained raids resisting the seizure of hunting and farming land along the Georges and Hawkesbury rivers. Together, the sources show that 1788–1802 was shaped by disease, forced mediation, and determined Indigenous resistance.",
           "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "First, British settlers took land around Sydney in 1788, and a bad smallpox sickness killed many Eora people in 1789.\n\nNext, a warrior named Pemulwuy fought back against the British by attacking farms and burning settler crops for many years.\n\nFinally, the British governor told settlers to shoot Pemulwuy, and soldiers killed him in 1802 so settlers kept taking more land.",
+              "text": "First, British settlers took land around Sydney in 1788, and a bad smallpox sickness killed many Eora people in 1789. Next, a warrior named Pemulwuy fought back against the British by attacking farms and burning settler crops for many years. Finally, the British governor told settlers to shoot Pemulwuy, and soldiers killed him in 1802 so settlers kept taking more land.",
               "verdict": "Outlines the sequence in three short paragraphs, but lacks key dates, named places like Parramatta and the Hawkesbury River, and causal links between events."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "First, British arrival at Sydney Cove in 1788 pushed Eora clans from their coast, while the 1789 smallpox outbreak killed over half the harbour population. Governor Phillip kidnapped Wangal man Bennelong to help translate, though peaceful talks could not stop settlers spreading inland.\n\nThis led to armed fighting from 1790, when Bidjigal warrior Pemulwuy united local clans in guerrilla raids. In March 1797, he led a hundred warriors at the Battle of Parramatta, surviving seven gunshot wounds and escaping hospital.\n\nAs fighting spread along the Hawkesbury River, Governor King outlawed Pemulwuy in 1801 and ordered settlers to shoot him on sight. Soldiers ambushed and killed him in June 1802.",
+              "text": "First, British arrival at Sydney Cove in 1788 pushed Eora clans from their coast, while the 1789 smallpox outbreak killed over half the harbour population. Governor Phillip kidnapped Wangal man Bennelong to help translate, though peaceful talks could not stop settlers spreading inland. This led to armed fighting from 1790, when Bidjigal warrior Pemulwuy united local clans in guerrilla raids. In March 1797, he led a hundred warriors at the Battle of Parramatta, surviving seven gunshot wounds and escaping hospital. As fighting spread along the Hawkesbury River, Governor King outlawed Pemulwuy in 1801 and ordered settlers to shoot him on sight. Soldiers ambushed and killed him in June 1802.",
               "verdict": "Tells the chronological story accurately with names and dates (1789 smallpox, Bennelong, Parramatta 1797, Governor King 1801), though causal links between phases could be developed further."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland.\n\nConsequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter.\n\nAs settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland.",
+              "text": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland. Consequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter. As settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland.",
               "verdict": "Three tight chronological paragraphs tracing 1788–1802 from smallpox and Bennelong through Pemulwuy’s Parramatta raid to King’s 1801 outlaw order, linked clearly by cause and effect."
             }
           },
           "model": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland.\n\nConsequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter.\n\nAs settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "evidence"
         }
       ],
       "quiz": [
@@ -5986,7 +5925,8 @@ export default {
         "closingStepHeading": "Step 2 • Weigh Phillip’s “Amity and Kindness” Orders",
         "closingQuestion": "Judging by Bennelong’s isolation, Patyegarang’s warning, and Pemulwuy’s war on p. 6, how far did British policy honour “amity and kindness” by 1802?",
         "closingLines": 5
-      }
+      },
+      "disciplinary_focus": "evidence"
     },
     {
       "id": "lesson_4",
@@ -7351,8 +7291,8 @@ export default {
             "Truganini’s peace diplomacy, Wybalenna relocation, and Keith Windschuttle’s minor-skirmishes argument [4.3–4.4]"
           ],
           "hints": [
-            "Agree / Nuance (PEEL): Weigh why some colonists or Windschuttle claimed conflict was limited, citing diplomacy, sheep farming expansion, or Myall Creek arrests.",
-            "Disagree / Evidence (PEEL): Use specific dates and flashpoints (Risdon Cove 1804, martial law 1828, Black Line 1830, Myall Creek 1838) showing organised conflict.",
+            "Agree / Nuance (Analytical Explanation): Weigh why some colonists or Windschuttle claimed conflict was limited, citing diplomacy, sheep farming expansion, or Myall Creek arrests.",
+            "Disagree / Evidence (Analytical Explanation): Use specific dates and flashpoints (Risdon Cove 1804, martial law 1828, Black Line 1830, Myall Creek 1838) showing organised conflict.",
             "Verdict (1 Paragraph): Reach a clear \"overall, how far do you agree\" judgement comparing Reynolds and Windschuttle."
           ],
           "scaffolding": {
@@ -7415,7 +7355,8 @@ export default {
                 "term": "Myall Creek",
                 "def": "New South Wales station where eleven stockmen murdered 28 Wirrayaraay people in 1838; seven killers were hanged."
               }
-            ]
+            ],
+            "oracy_prompt": "Test one claim of “peaceful settlement” against Van Diemen’s Land frontier conflict aloud with your partner."
           },
           "model_answer": "On the one hand, some writers argue conflict was limited, pointing to diplomacy, pastoral farming, and rare trials. Between 1830 and 1835, George Augustus Robinson and Palawa diplomat Truganini arranged truces across Van Diemen’s Land, while British squatters drove Merino sheep onto inland plains for wool. Furthermore, after 28 Wirrayaraay people were murdered at Myall Creek in 1838, courts hanged seven white killers, leading Keith Windschuttle to claim violent warfare was overstated.\n\nOn the other hand, clear evidence shows systematic frontier warfare over land and survival. Soldiers fired cannons on Palawa hunters at Risdon Cove in 1804, and fighting grew until Governor George Arthur declared martial law in 1828 and marched 2,200 men on the 1830 Black Line. Across the mainland, Merino flocks destroyed staple yam daisies and sparked armed raids, while broken truce promises trapped Palawa exiles at Wybalenna.\n\nOverall, I strongly disagree that colonisation between 1803 and 1840 was peaceful. Official court lists missed secret poisonings after Myall Creek, confirming Henry Reynolds’s conclusion that First Nations clans fought a sustained frontier war.",
           "model": "On the one hand, some writers argue conflict was limited, pointing to diplomacy, pastoral farming, and rare trials. Between 1830 and 1835, George Augustus Robinson and Palawa diplomat Truganini arranged truces across Van Diemen’s Land, while British squatters drove Merino sheep onto inland plains for wool. Furthermore, after 28 Wirrayaraay people were murdered at Myall Creek in 1838, courts hanged seven white killers, leading Keith Windschuttle to claim violent warfare was overstated.\n\nOn the other hand, clear evidence shows systematic frontier warfare over land and survival. Soldiers fired cannons on Palawa hunters at Risdon Cove in 1804, and fighting grew until Governor George Arthur declared martial law in 1828 and marched 2,200 men on the 1830 Black Line. Across the mainland, Merino flocks destroyed staple yam daisies and sparked armed raids, while broken truce promises trapped Palawa exiles at Wybalenna.\n\nOverall, I strongly disagree that colonisation between 1803 and 1840 was peaceful. Official court lists missed secret poisonings after Myall Creek, confirming Henry Reynolds’s conclusion that First Nations clans fought a sustained frontier war.",
@@ -7423,19 +7364,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Some people say British settlement was mostly about sheep farming and peaceful talks like Truganini helping George Augustus Robinson. Seven white men were also hanged for the Myall Creek murders.\n\nHowever, there was heavy violence in Tasmania and New South Wales. Soldiers attacked Palawa hunters at Risdon Cove and marched on the Black Line.\n\nOverall, I disagree because violent fighting happened across the frontier.",
+              "text": "Some people say British settlement was mostly about sheep farming and peaceful talks like Truganini helping George Augustus Robinson. Seven white men were also hanged for the Myall Creek murders. However, there was heavy violence in Tasmania and New South Wales. Soldiers attacked Palawa hunters at Risdon Cove and marched on the Black Line. Overall, I disagree because violent fighting happened across the frontier.",
               "verdict": "Recognises both sides and gives a clear verdict, but needs exact dates (1804, 1828, 1830, 1838) and sharper contrast between Reynolds and Windschuttle."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, Keith Windschuttle argues frontier violence consisted of small criminal skirmishes rather than war. Between 1830 and 1835, Truganini and George Augustus Robinson negotiated truces across Van Diemen’s Land without pitch battles, squatters focused on Merino sheep, and courts hanged seven killers after the 1838 Myall Creek massacre.\n\nOn the other hand, British forces fought an organised conflict to seize Country. Soldiers shot Palawa hunters at Risdon Cove in 1804, and Governor George Arthur declared martial law in 1828 before deploying 2,200 armed men on the 1830 Black Line across Tasmania.\n\nOverall, I strongly disagree that settlement was peaceful. Forced exile to Wybalenna and widespread mainland frontier fighting prove colonisation involved sustained warfare.",
+              "text": "On the one hand, Keith Windschuttle argues frontier violence consisted of small criminal skirmishes rather than war. Between 1830 and 1835, Truganini and George Augustus Robinson negotiated truces across Van Diemen’s Land without pitch battles, squatters focused on Merino sheep, and courts hanged seven killers after the 1838 Myall Creek massacre. On the other hand, British forces fought an organised conflict to seize Country. Soldiers shot Palawa hunters at Risdon Cove in 1804, and Governor George Arthur declared martial law in 1828 before deploying 2,200 armed men on the 1830 Black Line across Tasmania. Overall, I strongly disagree that settlement was peaceful. Forced exile to Wybalenna and widespread mainland frontier fighting prove colonisation involved sustained warfare.",
               "verdict": "Balances both views with strong dates and examples; explaining how settler secrecy hid later deaths makes the verdict even stronger."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, some writers argue conflict was limited, pointing to diplomacy, pastoral farming, and rare trials. Between 1830 and 1835, George Augustus Robinson and Palawa diplomat Truganini arranged truces across Van Diemen’s Land, while British squatters drove Merino sheep onto inland plains for wool. Furthermore, after 28 Wirrayaraay people were murdered at Myall Creek in 1838, courts hanged seven white killers, leading Keith Windschuttle to claim violent warfare was overstated.\n\nOn the other hand, clear evidence shows systematic frontier warfare over land and survival. Soldiers fired cannons on Palawa hunters at Risdon Cove in 1804, and fighting grew until Governor George Arthur declared martial law in 1828 and marched 2,200 men on the 1830 Black Line. Across the mainland, Merino flocks destroyed staple yam daisies and sparked armed raids, while broken truce promises trapped Palawa exiles at Wybalenna.\n\nOverall, I strongly disagree that colonisation between 1803 and 1840 was peaceful. Official court lists missed secret poisonings after Myall Creek, confirming Henry Reynolds’s conclusion that First Nations clans fought a sustained frontier war.",
+              "text": "On the one hand, some writers argue conflict was limited, pointing to diplomacy, pastoral farming, and rare trials. Between 1830 and 1835, George Augustus Robinson and Palawa diplomat Truganini arranged truces across Van Diemen’s Land, while British squatters drove Merino sheep onto inland plains for wool. Furthermore, after 28 Wirrayaraay people were murdered at Myall Creek in 1838, courts hanged seven white killers, leading Keith Windschuttle to claim violent warfare was overstated. On the other hand, clear evidence shows systematic frontier warfare over land and survival. Soldiers fired cannons on Palawa hunters at Risdon Cove in 1804, and fighting grew until Governor George Arthur declared martial law in 1828 and marched 2,200 men on the 1830 Black Line. Across the mainland, Merino flocks destroyed staple yam daisies and sparked armed raids, while broken truce promises trapped Palawa exiles at Wybalenna. Overall, I strongly disagree that colonisation between 1803 and 1840 was peaceful. Official court lists missed secret poisonings after Myall Creek, confirming Henry Reynolds’s conclusion that First Nations clans fought a sustained frontier war.",
               "verdict": "Three balanced paragraphs weighing colonial sheep expansion, diplomacy, and rare convictions against 1804–38 warfare and secret violence."
             }
           },
@@ -9195,116 +9136,74 @@ export default {
           "id": "aus_l5_evaluative_essay_eureka",
           "type": "extended_writing",
           "tariff": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
-          "question": "‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.",
+          "title": "Similarity & Difference • Who Shared in Goldfields Democracy?",
+          "question": "Compare how the 1851 Gold Rush, the Eureka Stockade (1854), and Federation (1901) changed rights differently for European miners, Chinese miners, and First Nations peoples.",
           "stimulus": [
             "The Ballarat gold rush, democratic manhood suffrage, and the Southern Cross flag",
             "Pastoral wool expansion, the Frontier Wars, and First Nations dispossession"
           ],
           "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree): Gold Rush & Eureka Democracy",
-                "prompt": "Explain how the 1851 gold rush trebled population and how the 1854 Eureka Stockade rebellion won the vote for male miners and transformed Melbourne [5.1–5.3]."
+                "col": "Paragraph 1: Expanding Rights for White Diggers",
+                "prompt": "Show how digger hunts and Peter Lalor’s 1854 Eureka Stockade won cheaper miner’s rights and expanded democracy for European settlers."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree): Wool Boom & Dispossession",
-                "prompt": "Challenge the statement by explaining how squatter sheep stations and the Frontier Wars seized millions of acres of First Nations land across the whole century [4.1, 5.4]."
-              },
-              {
-                "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and justify whether democratic reform or permanent Indigenous land loss was the deeper turning point."
+                "col": "Paragraph 2: Exclusion & Survival (Chinese & First Nations)",
+                "prompt": "Contrast those gains with racism targeting 40,000 Chinese miners, the White Australia Policy, and First Nations dispossession—leading later to Mabo."
               }
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree because...",
-              "For example, ...",
-              "On the other hand, I disagree because...",
-              "Overall, I mostly [agree / disagree] because..."
+              "For European gold-diggers, Eureka marked a turning point in democracy because...",
+              "By sharp contrast, the same decades brought exclusion rather than equal rights for..."
             ],
             "connective_bank": [
-              "On the one hand...",
-              "For example...",
-              "This meant that...",
-              "On the other hand...",
-              "Overall, I mostly..."
+              "For white settlers,",
+              "In stark contrast,",
+              "Meanwhile,",
+              "Despite this,",
+              "Overall,"
             ],
             "word_bank": [
-              {
-                "term": "Edward Hargraves",
-                "def": "Gold prospector who claimed the first official discovery of payable gold near Bathurst in 1851, sparking the Australian Gold Rush."
-              },
-              {
-                "term": "Ballarat",
-                "def": "Victorian goldfield town that became the centre of the 1854 digger rebellion and site of the Eureka Stockade."
-              },
-              {
-                "term": "30-shilling licence",
-                "def": "Oppressive monthly tax levied on all gold diggers regardless of whether they found gold, enforced through violent police raids."
-              },
-              {
-                "term": "Southern Cross flag",
-                "def": "Flag featuring the Crux constellation flown by rebelling diggers at Eureka Stockade as a symbol of colonial democracy and anti-tyranny."
-              },
-              {
-                "term": "Peter Lalor",
-                "def": "Irish digger and elected commander of the Eureka Stockade who led the oath of resistance and was later elected to the Victorian Parliament."
-              },
-              {
-                "term": "manhood suffrage",
-                "def": "Democratic right of all adult males to vote, won by miners following the Royal Commission into the Eureka uprising."
-              },
-              {
-                "term": "squatter pastoralists",
-                "def": "Wealthy British pastoralists who illegally occupied millions of acres of Indigenous grassland to graze merino sheep, driving violent frontier conflict."
-              },
-              {
-                "term": "Merino wool",
-                "def": "High-grade wool produced on pastoral stations that became 19th-century Australia's most valuable export to British textile mills."
-              },
-              {
-                "term": "Myall Creek",
-                "def": "Site of the 1838 massacre of 28 unarmed Wirrayaraay people; historic because seven white stockmen were convicted and hanged."
-              },
-              {
-                "term": "terra nullius",
-                "def": "The legal fiction of 'nobody's land', falsely asserting that Aboriginal Australians had no property rights because they did not fence or farm fields."
-              },
-              {
-                "term": "First Nations survival",
-                "def": "Enduring cultural and political resilience of Indigenous Australians despite dispossession, massacres, and assimilation policies."
-              }
-            ]
+              "Ballarat",
+              "Digger Hunts",
+              "Peter Lalor",
+              "Eureka Stockade",
+              "Chinese Miners",
+              "White Australia Policy"
+            ],
+            "oracy_prompt": "Tell your partner one group who gained rights after Eureka and one group excluded under White Australia."
           },
-          "model_answer": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights.\n\nOn the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations.\n\nOverall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling.",
+          "model_answer": "For European miners at Ballarat and Bendigo, the Gold Rush and 1854 Eureka Stockade genuinely widened democratic rights. Furious over harsh twice-weekly licence hunts and flat 30-shilling monthly fees, diggers led by Peter Lalor rallied behind the Southern Cross flag in November 1854. Though troops crushed the stockade, reforms swiftly replaced expensive licences with cheaper miner’s rights and boosted voting access for colonial men.\n\nYet comparing experiences reveals a glaring contradiction beneath Australia’s democratic story. Over 40,000 Chinese miners sifted tailings alongside white diggers, only to face hostile taxes and eventually the 1901 White Australia Policy. Meanwhile, First Nations communities suffered deep dispossession from Wadawurrung and neighbouring lands across the gold boom, surviving to fight long legal battles culminating in the Mabo legacy. Gold expanded settler freedom while leaving deep racial exclusions intact.",
           "topic": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, the 1851 gold rush brought lots of new people to Australia, and the 1854 Eureka Stockade helped miners stop unfair licence fees and win the vote for men.\n\nOn the other hand, wealthy sheep farmers took huge amounts of Aboriginal land in the Frontier Wars, which changed who owned the whole country.\n\nOverall, I mostly disagree because taking Indigenous land affected Australia for much longer than the gold rush did.",
+              "text": "On the one hand, the 1851 gold rush brought lots of new people to Australia, and the 1854 Eureka Stockade helped miners stop unfair licence fees and win the vote for men. On the other hand, wealthy sheep farmers took huge amounts of Aboriginal land in the Frontier Wars, which changed who owned the whole country. Overall, I mostly disagree because taking Indigenous land affected Australia for much longer than the gold rush did.",
               "verdict": "Shows basic awareness of both Eureka democracy and Indigenous land loss with a simple verdict, but lacks specific dates, names like Peter Lalor and Myall Creek, and developed explanation."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade brought huge change. After gold was found at Ballarat and Bendigo, half a million free migrants arrived and Melbourne grew rich. When Peter Lalor led diggers beneath the Southern Cross flag against the 30-shilling licence fee in December 1854, public sympathy later won male voting rights and the secret ballot.\n\nOn the other hand, sheep farming and the Frontier Wars transformed Australia even more deeply. Wealthy British squatters drove millions of Merino sheep onto First Nations lands, destroying yam daisies and sparking violent clashes like the 1838 Myall Creek massacre.\n\nOverall, I mostly disagree because losing their land and rights affected First Nations peoples far longer than gold mining reshaped settler politics.",
+              "text": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade brought huge change. After gold was found at Ballarat and Bendigo, half a million free migrants arrived and Melbourne grew rich. When Peter Lalor led diggers beneath the Southern Cross flag against the 30-shilling licence fee in December 1854, public sympathy later won male voting rights and the secret ballot. On the other hand, sheep farming and the Frontier Wars transformed Australia even more deeply. Wealthy British squatters drove millions of Merino sheep onto First Nations lands, destroying yam daisies and sparking violent clashes like the 1838 Myall Creek massacre. Overall, I mostly disagree because losing their land and rights affected First Nations peoples far longer than gold mining reshaped settler politics.",
               "verdict": "Balances Eureka’s democratic reforms against squatter land seizure with accurate evidence (Ballarat, Peter Lalor, 30-shilling licence, Merino sheep, Myall Creek), though the verdict needs more depth on 1901 limits."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights.\n\nOn the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations.\n\nOverall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling.",
+              "text": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights. On the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations. Overall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling.",
               "verdict": "Weighs Gold Rush wealth and Eureka’s democratic reforms against squatter land seizure, Lambing Flat, the 1901 White Australia Policy, and Stolen Generations, ending with a clear weighed verdict."
             }
           },
           "model": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights.\n\nOn the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations.\n\nOverall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "quiz": [
@@ -9847,7 +9746,8 @@ export default {
           "tourId": "aus_l5_src",
           "qrLabel": "1938 Protest"
         }
-      }
+      },
+      "disciplinary_focus": "similarity_difference"
     }
   ],
   "edition": "2026.1",
@@ -10550,5 +10450,6 @@ export default {
     "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire — Britain, 1745–1901 (settler colonialism, First Nations custodianship, penal transportation, frontier resistance, and democratic Federation).",
     "disciplinary_threads": "Causation and Consequence, Evidential Source Scrutiny, Historical Interpretations, and Significance.",
     "non_specialist_summary": "This five-enquiry sequence traces how over 65,000 years of continuous First Nations custodianship collided with British imperial expansion after James Cook's 1770 coastal claim and the 1788 arrival of the First Fleet. Pupils investigate convict life, epidemic disease, diplomatic mediation and armed resistance across the Sydney Basin and Van Diemen's Land, and the Merino wool land grab. The unit concludes with the 1851 Gold Rush, the 1854 Eureka Stockade, the 1901 White Australia Policy, and First Nations civil rights campaigning culminating in the 1992 Mabo ruling."
-  }
+  },
+  "ks3_standard": "v3"
 };

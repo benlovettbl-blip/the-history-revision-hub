@@ -939,17 +939,17 @@ export default {
         {
           "id": "pwb_l1_explain_why_suffrage_1918",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • Year 9)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • Year 9)",
           "question": "Explain why British women over the age of thirty were granted the parliamentary vote in 1918.",
           "topic": "Votes for Women (1897–1918)",
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Pre-1914 Campaigns)",
+                "col": "Analytical Paragraph 1 (Pre-1914 Campaigns)",
                 "prompt": "Explain how Fawcett’s peaceful NUWSS and Pankhurst’s militant WSPU built long-term pressure before 1914."
               },
               {
-                "col": "PEEL Paragraph 2 (1914–18 War Work & Reform)",
+                "col": "Analytical Paragraph 2 (1914–18 War Work & Reform)",
                 "prompt": "Show why women’s war service (Canary Girls, farms) and fear of renewed protest clinched the 1918 Act."
               }
             ],
@@ -973,7 +973,8 @@ export default {
               "In addition,",
               "Even more decisively,",
               "As a result,"
-            ]
+            ],
+            "oracy_prompt": "Explain aloud to your partner how pre-1914 campaigning and WWI work combined to win the 1918 vote."
           },
           "word_bank": [
             "Millicent Fawcett",
@@ -987,25 +988,25 @@ export default {
             "Representation of the People Act 1918"
           ],
           "model_answer": "One major reason British women over thirty were granted the parliamentary vote in 1918 was their vital service during the First World War. When war began in August 1914, suffrage groups paused protests and over 1.5 million women entered farms, hospitals, and munitions factories like Chilwell, where \"Canary Girls\" filled shells that stained their skin yellow. This sacrifice swept away old claims that women were unfit for public duty. As a result, war work helped persuade Parliament that British women over thirty should be granted the parliamentary vote in 1918.\n\nAnother decisive reason was that pre-war campaigning had already made reform unavoidable. Millicent Fawcett’s 50,000 peaceful Suffragists (NUWSS) built support through petitions and lobbying, while Emmeline Pankhurst’s militant Suffragettes (WSPU) kept votes for women on front pages through Holloway hunger strikes and Emily Wilding Davison’s 1913 Derby protest. Fearing renewed unrest, MPs passed the Representation of the People Act in February 1918. Therefore, campaigning ensured women over thirty were granted the parliamentary vote in 1918.",
-          "title": "Causal Explanation (2 PEEL Paragraphs)",
+          "title": "Causal Explanation (2 Analytical Paragraphs)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason women over thirty got the vote in 1918 was because of the work they did in the First World War. Women worked in dangerous weapons factories and on farms while men fought abroad, which showed they deserved to vote.\n\nAnother reason was that women had campaigned for a long time before the war. Peaceful Suffragists and militant Suffragettes held protests and marches so politicians could not ignore them anymore.",
+              "text": "One reason women over thirty got the vote in 1918 was because of the work they did in the First World War. Women worked in dangerous weapons factories and on farms while men fought abroad, which showed they deserved to vote. Another reason was that women had campaigned for a long time before the war. Peaceful Suffragists and militant Suffragettes held protests and marches so politicians could not ignore them anymore.",
               "verdict": "Identifies wartime work and pre-war campaigning simply, but needs specific names, dates, facts like the Canary Girls, and explicit links back to the 1918 vote."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason British women over thirty were granted the vote in 1918 was their vital work during the First World War. From August 1914, over 1.5 million women worked in factories, farms, and hospitals. At places like Chilwell, female \"Canary Girls\" handled poisonous explosives that stained their skin yellow, proving women could handle tough national duties.\n\nAnother reason was decades of pre-war campaigning by women’s groups. Millicent Fawcett’s peaceful NUWSS had built up over 50,000 members lobbying MPs, while Emmeline Pankhurst’s militant WSPU chained themselves to railings and endured prison hunger strikes. These campaigns kept female suffrage in the public eye until Parliament finally acted in 1918.",
+              "text": "One reason British women over thirty were granted the vote in 1918 was their vital work during the First World War. From August 1914, over 1.5 million women worked in factories, farms, and hospitals. At places like Chilwell, female \"Canary Girls\" handled poisonous explosives that stained their skin yellow, proving women could handle tough national duties. Another reason was decades of pre-war campaigning by women’s groups. Millicent Fawcett’s peaceful NUWSS had built up over 50,000 members lobbying MPs, while Emmeline Pankhurst’s militant WSPU chained themselves to railings and endured prison hunger strikes. These campaigns kept female suffrage in the public eye until Parliament finally acted in 1918.",
               "verdict": "Explains both wartime service and pre-war campaigns with accurate facts like 1.5 million workers, Chilwell Canary Girls, Fawcett, and Pankhurst, though adding explicit wrap-up links and the 1918 Act details would lift it to the top level."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major reason British women over thirty were granted the parliamentary vote in 1918 was their vital service during the First World War. When war began in August 1914, suffrage groups paused protests and over 1.5 million women entered farms, hospitals, and munitions factories like Chilwell, where \"Canary Girls\" filled shells that stained their skin yellow. This sacrifice swept away old claims that women were unfit for public duty. As a result, war work helped persuade Parliament that British women over thirty should be granted the parliamentary vote in 1918.\n\nAnother decisive reason was that pre-war campaigning had already made reform unavoidable. Millicent Fawcett’s 50,000 peaceful Suffragists (NUWSS) built support through petitions and lobbying, while Emmeline Pankhurst’s militant Suffragettes (WSPU) kept votes for women on front pages through Holloway hunger strikes and Emily Wilding Davison’s 1913 Derby protest. Fearing renewed unrest, MPs passed the Representation of the People Act in February 1918. Therefore, campaigning ensured women over thirty were granted the parliamentary vote in 1918.",
-              "verdict": "Two crisp Year 9 PEEL paragraphs combining First World War service (1.5 million workers, Chilwell Canary Girls) and pre-war NUWSS/WSPU campaigns (Fawcett, Pankhurst, 1918 Act), each closing with an explicit causal link back to the question."
+              "text": "One major reason British women over thirty were granted the parliamentary vote in 1918 was their vital service during the First World War. When war began in August 1914, suffrage groups paused protests and over 1.5 million women entered farms, hospitals, and munitions factories like Chilwell, where \"Canary Girls\" filled shells that stained their skin yellow. This sacrifice swept away old claims that women were unfit for public duty. As a result, war work helped persuade Parliament that British women over thirty should be granted the parliamentary vote in 1918. Another decisive reason was that pre-war campaigning had already made reform unavoidable. Millicent Fawcett’s 50,000 peaceful Suffragists (NUWSS) built support through petitions and lobbying, while Emmeline Pankhurst’s militant Suffragettes (WSPU) kept votes for women on front pages through Holloway hunger strikes and Emily Wilding Davison’s 1913 Derby protest. Fearing renewed unrest, MPs passed the Representation of the People Act in February 1918. Therefore, campaigning ensured women over thirty were granted the parliamentary vote in 1918.",
+              "verdict": "Two crisp Year 9 analytical paragraphs combining First World War service (1.5 million workers, Chilwell Canary Girls) and pre-war NUWSS/WSPU campaigns (Fawcett, Pankhurst, 1918 Act), each closing with an explicit causal link back to the question."
             }
           },
           "model": "One major reason British women over thirty were granted the parliamentary vote in 1918 was their vital service during the First World War. When war began in August 1914, suffrage groups paused protests and over 1.5 million women entered farms, hospitals, and munitions factories like Chilwell, where \"Canary Girls\" filled shells that stained their skin yellow. This sacrifice swept away old claims that women were unfit for public duty. As a result, war work helped persuade Parliament that British women over thirty should be granted the parliamentary vote in 1918.\n\nAnother decisive reason was that pre-war campaigning had already made reform unavoidable. Millicent Fawcett’s 50,000 peaceful Suffragists (NUWSS) built support through petitions and lobbying, while Emmeline Pankhurst’s militant Suffragettes (WSPU) kept votes for women on front pages through Holloway hunger strikes and Emily Wilding Davison’s 1913 Derby protest. Fearing renewed unrest, MPs passed the Representation of the People Act in February 1918. Therefore, campaigning ensured women over thirty were granted the parliamentary vote in 1918.",
@@ -2805,41 +2806,40 @@ export default {
         {
           "id": "pwb_l2_importance_ww2_nhs",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Importance (2 PEEL Paragraphs • Year 9)",
-          "question": "Explain the importance of the Second World War and Labour’s 1945 victory for creating the Welfare State and the NHS.",
+          "tariff": "Enquiry Writing • Causal Importance (2 Analytical Paragraphs • Year 9)",
+          "question": "Compare how Labour’s post-war reforms confronted different social problems—abolishing Poor Law workhouses, launching the NHS, and tackling Beveridge’s Five Giants—to judge where change went deepest.",
           "topic": "Welfare State & The NHS (1939–1948)",
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Wartime Shock & Beveridge)",
-                "prompt": "Explain how 1939 evacuation, Blitz solidarity, and the 1942 Beveridge Report built national demand to slay the Five Giants."
+                "col": "Paragraph 1: Wartime Unity & Comparing Priorities",
+                "prompt": "Compare how evacuation (Operation Pied Piper) and Beveridge’s 1942 Five Giants shaped Labour’s 1945 landslide against Churchill’s wartime popularity."
               },
               {
-                "col": "PEEL Paragraph 2 (1945 Landslide & Bevan’s NHS)",
-                "prompt": "Explain how Attlee’s 1945 mandate and Bevan’s 1946–48 laws ended Poor Law workhouses and opened the free NHS."
+                "col": "Paragraph 2: Abolishing Workhouses vs Building the NHS",
+                "prompt": "Compare how National Insurance replaced Victorian Poor Law workhouses with Aneurin Bevan overcoming BMA resistance to open the free NHS on 5 July 1948."
               }
             ],
             "word_bank": [
               "Operation Pied Piper",
-              "Blitz solidarity",
               "William Beveridge",
               "Five Giants",
               "Clement Attlee",
-              "1945 landslide",
-              "Poor Law workhouses",
-              "Aneurin Bevan",
-              "5 July 1948"
+              "Poor Law Workhouses",
+              "Aneurin Bevan"
             ],
             "sentence_starters": [
-              "The Second World War was vital in creating the Welfare State because shared danger and evacuation...",
-              "Labour’s July 1945 election landslide then turned wartime ideals into permanent law when..."
+              "Wartime hardship transformed public expectations across all Five Giants because...",
+              "Comparing Labour’s reforms after 1945 shows change going deepest in..."
             ],
             "connective_bank": [
-              "As a result,",
-              "Crucially,",
-              "Building on this,",
-              "Therefore,"
-            ]
+              "Across Britain,",
+              "Comparing both reforms,",
+              "Whereas",
+              "Most famously,",
+              "Overall,"
+            ],
+            "oracy_prompt": "Compare abolishing Poor Law workhouses with launching the free NHS aloud: which felt like the bigger shift?"
           },
           "word_bank": [
             "Operation Pied Piper",
@@ -2852,30 +2852,31 @@ export default {
             "Aneurin Bevan",
             "5 July 1948"
           ],
-          "model_answer": "One decisive reason the Second World War shaped the Welfare State was that shared wartime danger made pre-war poverty unacceptable. When Operation Pied Piper evacuated 1.5 million urban children to rural villages in 1939, wealthy hosts saw slums, lice, and malnutrition firsthand, while Blitz air raids and rationing built cross-class solidarity. As a result, families bought 630,000 copies of Sir William Beveridge’s December 1942 report promising to slay Want, Disease, Ignorance, Squalor, and Idleness.\n\nLabour’s July 1945 landslide was equally vital because Clement Attlee’s 146-seat majority turned Beveridge’s blueprint into British law. Parliament passed the 1946 National Insurance Act and 1948 National Assistance Act, abolishing Victorian Poor Law workhouses forever. Minister Aneurin Bevan then overcame British Medical Association opposition by permitting paid private beds. Therefore, the NHS opened on 5 July 1948, guaranteeing free care for all citizens.",
-          "title": "Causal Explanation (2 PEEL Paragraphs)",
+          "model_answer": "Shared wartime shock exposed deep inequalities that fuelled Labour’s sweeping July 1945 landslide. Operation Pied Piper brought evacuation into comfortable homes, while Sir William Beveridge’s December 1942 report naming the Five Giants flew off shelves. Even voters who admired Winston Churchill’s wartime leadership turned away from his party because they remembered interwar hardship and demanded bold rebuilding.\n\nAttlee’s government tackled different Giants with distinct tools that reshaped everyday life. National Insurance abolished Victorian Poor Law workhouses that had split poor families apart for over a century. Even more visibly, Health Minister Aneurin Bevan overcame fierce doctor opposition inside the BMA to launch the free National Health Service on 5 July 1948—delivering universal care free at the point of need, the deepest transformation of post-war British society.",
+          "title": "Similarity & Difference • Tackling Beveridge’s Five Giants (1945–1948)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The Second World War was important because bombing and child evacuation showed richer Britons how bad urban poverty really was. Millions agreed Britain needed fairer healthcare after the war ended.\n\nLabour’s 1945 election win was also vital because Clement Attlee promised a Welfare State. As a result, Aneurin Bevan opened the free NHS in July 1948.",
+              "text": "The Second World War was important because bombing and child evacuation showed richer Britons how bad urban poverty really was. Millions agreed Britain needed fairer healthcare after the war ended. Labour’s 1945 election win was also vital because Clement Attlee promised a Welfare State. As a result, Aneurin Bevan opened the free NHS in July 1948.",
               "verdict": "Identifies wartime unity and Attlee’s 1945 win clearly, but needs named details such as Operation Pied Piper, the Beveridge Report’s Five Giants, and the Poor Law Acts."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One major reason the Second World War led to the Welfare State was shared national hardship. In 1939, Operation Pied Piper sent 1.5 million city schoolchildren into country villages, shocking wealthy hosts with rickets and hunger, while Blitz shelters built cross-class unity. As a result, Sir William Beveridge’s 1942 report against five giants sold over 630,000 copies.\n\nLabour’s July 1945 landslide turned that wartime demand into permanent laws. Clement Attlee won a 146-seat majority promising jobs and homes, passing the 1946 Insurance Act and 1948 Assistance Act to shut workhouses. Therefore, Health Minister Aneurin Bevan launched the free NHS on 5 July 1948.",
+              "text": "One major reason the Second World War led to the Welfare State was shared national hardship. In 1939, Operation Pied Piper sent 1.5 million city schoolchildren into country villages, shocking wealthy hosts with rickets and hunger, while Blitz shelters built cross-class unity. As a result, Sir William Beveridge’s 1942 report against five giants sold over 630,000 copies. Labour’s July 1945 landslide turned that wartime demand into permanent laws. Clement Attlee won a 146-seat majority promising jobs and homes, passing the 1946 Insurance Act and 1948 Assistance Act to shut workhouses. Therefore, Health Minister Aneurin Bevan launched the free NHS on 5 July 1948.",
               "verdict": "Explains both wartime social solidarity and Attlee’s 1945 mandate using strong dates and figures; adding doctors’ BMA negotiation detail lifts it to the top band."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One decisive reason the Second World War shaped the Welfare State was that shared wartime danger made pre-war poverty unacceptable. When Operation Pied Piper evacuated 1.5 million urban children to rural villages in 1939, wealthy hosts saw slums, lice, and malnutrition firsthand, while Blitz air raids and rationing built cross-class solidarity. As a result, families bought 630,000 copies of Sir William Beveridge’s December 1942 report promising to slay Want, Disease, Ignorance, Squalor, and Idleness.\n\nLabour’s July 1945 landslide was equally vital because Clement Attlee’s 146-seat majority turned Beveridge’s blueprint into British law. Parliament passed the 1946 National Insurance Act and 1948 National Assistance Act, abolishing Victorian Poor Law workhouses forever. Minister Aneurin Bevan then overcame British Medical Association opposition by permitting paid private beds. Therefore, the NHS opened on 5 July 1948, guaranteeing free care for all citizens.",
-              "verdict": "Two crisp Year 9 PEEL paragraphs linking wartime evacuation and Beveridge’s Five Giants to Attlee’s 1945 landslide, workhouse abolition, and Bevan’s 1948 NHS launch."
+              "text": "One decisive reason the Second World War shaped the Welfare State was that shared wartime danger made pre-war poverty unacceptable. When Operation Pied Piper evacuated 1.5 million urban children to rural villages in 1939, wealthy hosts saw slums, lice, and malnutrition firsthand, while Blitz air raids and rationing built cross-class solidarity. As a result, families bought 630,000 copies of Sir William Beveridge’s December 1942 report promising to slay Want, Disease, Ignorance, Squalor, and Idleness. Labour’s July 1945 landslide was equally vital because Clement Attlee’s 146-seat majority turned Beveridge’s blueprint into British law. Parliament passed the 1946 National Insurance Act and 1948 National Assistance Act, abolishing Victorian Poor Law workhouses forever. Minister Aneurin Bevan then overcame British Medical Association opposition by permitting paid private beds. Therefore, the NHS opened on 5 July 1948, guaranteeing free care for all citizens.",
+              "verdict": "Two crisp Year 9 analytical paragraphs linking wartime evacuation and Beveridge’s Five Giants to Attlee’s 1945 landslide, workhouse abolition, and Bevan’s 1948 NHS launch."
             }
           },
           "model": "One decisive reason the Second World War shaped the Welfare State was that shared wartime danger made pre-war poverty unacceptable. When Operation Pied Piper evacuated 1.5 million urban children to rural villages in 1939, wealthy hosts saw slums, lice, and malnutrition firsthand, while Blitz air raids and rationing built cross-class solidarity. As a result, families bought 630,000 copies of Sir William Beveridge’s December 1942 report promising to slay Want, Disease, Ignorance, Squalor, and Idleness.\n\nLabour’s July 1945 landslide was equally vital because Clement Attlee’s 146-seat majority turned Beveridge’s blueprint into British law. Parliament passed the 1946 National Insurance Act and 1948 National Assistance Act, abolishing Victorian Poor Law workhouses forever. Minister Aneurin Bevan then overcame British Medical Association opposition by permitting paid private beds. Therefore, the NHS opened on 5 July 1948, guaranteeing free care for all citizens.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "quiz": [
@@ -4001,7 +4002,8 @@ export default {
           "tourId": "pwb_l2_src",
           "qrLabel": "1948 NHS"
         }
-      }
+      },
+      "disciplinary_focus": "similarity_difference"
     },
     {
       "id": "lesson_3",
@@ -4844,7 +4846,8 @@ export default {
               "Nevertheless,",
               "For example,",
               "Overall,"
-            ]
+            ],
+            "oracy_prompt": "Test Peter Fryer’s view against positive community evidence aloud before stating your Windrush verdict."
           },
           "word_bank": [
             "British Nationality Act 1948",
@@ -4863,19 +4866,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, Peter Fryer is right that Windrush pioneers faced terrible racism in the 1950s. Landlords put up racist signs in windows and white gangs attacked Black homes in Notting Hill in 1958.\n\nOn the other hand, Sheila Patterson shows Britain needed Caribbean workers in hospitals and buses, and the 1948 law made them British citizens.\n\nOverall, I agree more with Peter Fryer because everyday prejudice hurt families despite their legal rights.",
+              "text": "On the one hand, Peter Fryer is right that Windrush pioneers faced terrible racism in the 1950s. Landlords put up racist signs in windows and white gangs attacked Black homes in Notting Hill in 1958. On the other hand, Sheila Patterson shows Britain needed Caribbean workers in hospitals and buses, and the 1948 law made them British citizens. Overall, I agree more with Peter Fryer because everyday prejudice hurt families despite their legal rights.",
               "verdict": "Balances both historians cleanly in three paragraphs, but needs specific quotes, dates, and examples such as pardner clubs, HMT Empire Windrush, and Claudia Jones."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, strong evidence backs Peter Fryer’s view that Windrush arrivals suffered widespread hostility in 1950s Britain. Private landlords displayed “No Blacks, No Dogs, No Irish” signs, forcing families into cramped rooms, while banks refused mortgages. Hostility turned violent in the August 1958 Notting Hill riots, when Teddy Boy gangs attacked Black homes.\n\nOn the other hand, Sheila Patterson highlights real citizenship rights and urgent work opportunities. Under the British Nationality Act 1948, 800 million Commonwealth people held citizenship and voting rights, while the NHS and London Transport actively recruited passengers arriving on HMT Empire Windrush in June 1948.\n\nOverall, I largely agree with Fryer because without anti-racism laws, everyday prejudice shaped daily life despite legal equality.",
+              "text": "On the one hand, strong evidence backs Peter Fryer’s view that Windrush arrivals suffered widespread hostility in 1950s Britain. Private landlords displayed “No Blacks, No Dogs, No Irish” signs, forcing families into cramped rooms, while banks refused mortgages. Hostility turned violent in the August 1958 Notting Hill riots, when Teddy Boy gangs attacked Black homes. On the other hand, Sheila Patterson highlights real citizenship rights and urgent work opportunities. Under the British Nationality Act 1948, 800 million Commonwealth people held citizenship and voting rights, while the NHS and London Transport actively recruited passengers arriving on HMT Empire Windrush in June 1948. Overall, I largely agree with Fryer because without anti-racism laws, everyday prejudice shaped daily life despite legal equality.",
               "verdict": "Clear three-part evaluation contrasting 1950s housing bans and Notting Hill violence against the 1948 Nationality Act and NHS jobs; adding community resilience like pardner clubs and Carnival reaches the top band."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, powerful evidence supports Peter Fryer’s view that hostility and exclusion shaped much of 1950s Windrush life. Private landlords pinned “No Blacks, No Dogs, No Irish” cards in windows, pushing Caribbean pioneers into damp, overpriced rooms while banks refused loans. Hatred peaked during the August 1958 Notting Hill riots, when armed white Teddy Boy gangs attacked Black homes and police often arrested residents defending themselves.\n\nOn the other hand, Sheila Patterson rightly stresses that newcomers arrived with firm legal status and vital jobs. Under the British Nationality Act 1948, all 800 million Commonwealth subjects held Citizens of the UK and Colonies rights and immediate votes, while the NHS, London Transport, and railways recruited 492 pioneers aboard HMT Empire Windrush in June 1948. Moreover, communities fought back positively using pooled “pardner” savings clubs and Claudia Jones’s 1959 Caribbean Carnival.\n\nOverall, I mostly agree with Fryer: legal citizenship opened Britain’s door in 1948, yet daily racism forced pioneers to defend and organise their own dignity.",
+              "text": "On the one hand, powerful evidence supports Peter Fryer’s view that hostility and exclusion shaped much of 1950s Windrush life. Private landlords pinned “No Blacks, No Dogs, No Irish” cards in windows, pushing Caribbean pioneers into damp, overpriced rooms while banks refused loans. Hatred peaked during the August 1958 Notting Hill riots, when armed white Teddy Boy gangs attacked Black homes and police often arrested residents defending themselves. On the other hand, Sheila Patterson rightly stresses that newcomers arrived with firm legal status and vital jobs. Under the British Nationality Act 1948, all 800 million Commonwealth subjects held Citizens of the UK and Colonies rights and immediate votes, while the NHS, London Transport, and railways recruited 492 pioneers aboard HMT Empire Windrush in June 1948. Moreover, communities fought back positively using pooled “pardner” savings clubs and Claudia Jones’s 1959 Caribbean Carnival. Overall, I mostly agree with Fryer: legal citizenship opened Britain’s door in 1948, yet daily racism forced pioneers to defend and organise their own dignity.",
               "verdict": "Top-band three-paragraph judgement accurately weighing Peter Fryer (colour bar, 1958 riots) against Sheila Patterson (1948 Act, NHS recruitment) plus pardner finance and Claudia Jones’s Carnival."
             }
           },
@@ -6665,17 +6668,17 @@ export default {
         {
           "id": "pwb_l4_importance_boycott_law",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • Year 9)",
+          "tariff": "Enquiry Writing • Historical Importance (2 Analytical Paragraphs • Year 9)",
           "question": "Explain the importance of the 1963 Bristol Bus Boycott for ending workplace colour bars and winning Britain’s first Race Relations Acts.",
           "topic": "The 1963 Bristol Bus Boycott (1963–1968)",
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Exposing & Defeating the Colour Bar)",
+                "col": "Analytical Paragraph 1 (Exposing & Defeating the Colour Bar)",
                 "prompt": "Explain how Paul Stephenson, Guy Bailey’s test, Roy Hackett’s boycott, and student marches forced Bristol buses to end the ban on 28 August 1963."
               },
               {
-                "col": "PEEL Paragraph 2 (National Law: 1965 & 1968 Acts)",
+                "col": "Analytical Paragraph 2 (National Law: 1965 & 1968 Acts)",
                 "prompt": "Explain how Tony Benn’s backing and Harold Wilson’s pledge turned Bristol’s win into the Race Relations Acts 1965 and 1968."
               }
             ],
@@ -6700,7 +6703,8 @@ export default {
               "Consequently,",
               "Beyond Bristol,",
               "Overall,"
-            ]
+            ],
+            "oracy_prompt": "Explain aloud how a local bus boycott in Bristol helped spark national Race Relations laws."
           },
           "word_bank": [
             "Paul Stephenson",
@@ -6715,25 +6719,25 @@ export default {
             "Race Relations Act 1968"
           ],
           "model_answer": "The 1963 Bristol Bus Boycott was vital locally because peaceful economic pressure broke an entrenched workplace colour bar. Despite 200 vacancies, manager Ian Patey and local TGWU crews blocked Black drivers and conductors. Once Paul Stephenson and Guy Bailey proved in April 1963 that qualified Black applicants were rejected by phone, Roy Hackett and the West Indian Development Council led 3,000 residents and Bristol University students in a four-month boycott. Consequently, falling ticket sales forced crews to lift the ban on 28 August 1963, opening jobs for Raghbir Singh and Norman Samuels.\n\nBeyond Bristol, the boycott reshaped British civil rights law. Public backing from local MP Tony Benn and cricketer Learie Constantine pushed Labour leader Harold Wilson to pledge national reform. As a result, Prime Minister Wilson passed the Race Relations Act 1965 banning discrimination in public venues, followed by the 1968 Act covering housing and employment.",
-          "title": "Causal Explanation (2 PEEL Paragraphs)",
+          "title": "Causal Explanation (2 Analytical Paragraphs)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The 1963 Bristol Bus Boycott was important because it stopped an unfair ban on Black bus crews. When thousands of people stopped buying bus tickets for four months, bosses had to end the colour bar.\n\nIt also mattered because politicians in London noticed the protest. Consequently, Parliament later passed the 1965 Race Relations Act to ban racism in public places.",
+              "text": "The 1963 Bristol Bus Boycott was important because it stopped an unfair ban on Black bus crews. When thousands of people stopped buying bus tickets for four months, bosses had to end the colour bar. It also mattered because politicians in London noticed the protest. Consequently, Parliament later passed the 1965 Race Relations Act to ban racism in public places.",
               "verdict": "Identifies both local boycott victory and national 1965 legislation clearly; add exact organisers (Paul Stephenson, Guy Bailey, Roy Hackett), 28 August 1963, Tony Benn, and Harold Wilson."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "The 1963 Bristol Bus Boycott was important locally because it exposed and ended an open racial ban. After youth worker Paul Stephenson and Guy Bailey proved the Bristol Omnibus Company rejected Black candidates over the phone, Roy Hackett led 3,000 residents and university students to boycott buses for four months. As a result, crews lifted the colour bar on 28 August 1963, allowing Raghbir Singh to start work.\n\nBeyond Bristol, the boycott drove national civil rights reform. Local MP Tony Benn backed the picket, while Labour leader Harold Wilson pledged anti-bias laws. Therefore, Prime Minister Wilson passed the Race Relations Acts of 1965 and 1968 outlawing discrimination.",
+              "text": "The 1963 Bristol Bus Boycott was important locally because it exposed and ended an open racial ban. After youth worker Paul Stephenson and Guy Bailey proved the Bristol Omnibus Company rejected Black candidates over the phone, Roy Hackett led 3,000 residents and university students to boycott buses for four months. As a result, crews lifted the colour bar on 28 August 1963, allowing Raghbir Singh to start work. Beyond Bristol, the boycott drove national civil rights reform. Local MP Tony Benn backed the picket, while Labour leader Harold Wilson pledged anti-bias laws. Therefore, Prime Minister Wilson passed the Race Relations Acts of 1965 and 1968 outlawing discrimination.",
               "verdict": "Strong two-paragraph causal explanation with named activists and dates; specifying what the 1965 and 1968 Acts outlawed lifts it into the top band."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "The 1963 Bristol Bus Boycott was vital locally because peaceful economic pressure broke an entrenched workplace colour bar. Despite 200 vacancies, manager Ian Patey and local TGWU crews blocked Black drivers and conductors. Once Paul Stephenson and Guy Bailey proved in April 1963 that qualified Black applicants were rejected by phone, Roy Hackett and the West Indian Development Council led 3,000 residents and Bristol University students in a four-month boycott. Consequently, falling ticket sales forced crews to lift the ban on 28 August 1963, opening jobs for Raghbir Singh and Norman Samuels.\n\nBeyond Bristol, the boycott reshaped British civil rights law. Public backing from local MP Tony Benn and cricketer Learie Constantine pushed Labour leader Harold Wilson to pledge national reform. As a result, Prime Minister Wilson passed the Race Relations Act 1965 banning discrimination in public venues, followed by the 1968 Act covering housing and employment.",
-              "verdict": "Two concise Year 9 PEEL paragraphs tying Stephenson, Bailey, and Hackett’s 1963 economic victory directly to Tony Benn, Harold Wilson, and the 1965–68 Race Relations Acts."
+              "text": "The 1963 Bristol Bus Boycott was vital locally because peaceful economic pressure broke an entrenched workplace colour bar. Despite 200 vacancies, manager Ian Patey and local TGWU crews blocked Black drivers and conductors. Once Paul Stephenson and Guy Bailey proved in April 1963 that qualified Black applicants were rejected by phone, Roy Hackett and the West Indian Development Council led 3,000 residents and Bristol University students in a four-month boycott. Consequently, falling ticket sales forced crews to lift the ban on 28 August 1963, opening jobs for Raghbir Singh and Norman Samuels. Beyond Bristol, the boycott reshaped British civil rights law. Public backing from local MP Tony Benn and cricketer Learie Constantine pushed Labour leader Harold Wilson to pledge national reform. As a result, Prime Minister Wilson passed the Race Relations Act 1965 banning discrimination in public venues, followed by the 1968 Act covering housing and employment.",
+              "verdict": "Two concise Year 9 analytical paragraphs tying Stephenson, Bailey, and Hackett’s 1963 economic victory directly to Tony Benn, Harold Wilson, and the 1965–68 Race Relations Acts."
             }
           },
           "model": "The 1963 Bristol Bus Boycott was vital locally because peaceful economic pressure broke an entrenched workplace colour bar. Despite 200 vacancies, manager Ian Patey and local TGWU crews blocked Black drivers and conductors. Once Paul Stephenson and Guy Bailey proved in April 1963 that qualified Black applicants were rejected by phone, Roy Hackett and the West Indian Development Council led 3,000 residents and Bristol University students in a four-month boycott. Consequently, falling ticket sales forced crews to lift the ban on 28 August 1963, opening jobs for Raghbir Singh and Norman Samuels.\n\nBeyond Bristol, the boycott reshaped British civil rights law. Public backing from local MP Tony Benn and cricketer Learie Constantine pushed Labour leader Harold Wilson to pledge national reform. As a result, Prime Minister Wilson passed the Race Relations Act 1965 banning discrimination in public venues, followed by the 1968 Act covering housing and employment.",
@@ -8681,7 +8685,8 @@ export default {
               "For example,",
               "In contrast,",
               "Overall,"
-            ]
+            ],
+            "oracy_prompt": "Tell your partner one peak of nuclear fear in Britain and one limit to protest before 1983."
           },
           "word_bank": [
             "Operation Hurricane",
@@ -8701,19 +8706,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, I partly agree because nuclear fear led many people to join peace protests. Thousands of people marched to Aldermaston with CND, and women protested outside Greenham Common against American missiles.\n\nOn the other hand, I disagree that it completely changed everyday home life. Most families did not build underground shelters and simply carried on with work and school as normal.\n\nOverall, I mostly disagree because nuclear fear changed protest movements more than ordinary family routines.",
+              "text": "On the one hand, I partly agree because nuclear fear led many people to join peace protests. Thousands of people marched to Aldermaston with CND, and women protested outside Greenham Common against American missiles. On the other hand, I disagree that it completely changed everyday home life. Most families did not build underground shelters and simply carried on with work and school as normal. Overall, I mostly disagree because nuclear fear changed protest movements more than ordinary family routines.",
               "verdict": "Follows a clear three-part balanced structure with a simple verdict, but needs exact dates, names (Bertrand Russell, Gerald Holtom, E. P. Thompson), and details like Protect and Survive and the York Bunker."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, fear of nuclear war clearly transformed British protest movements and Cold War culture. After Britain tested its hydrogen bomb in 1957, Bertrand Russell and Canon Collins helped launch CND in 1958 beneath Gerald Holtom’s peace symbol, inspiring huge Easter marches to Aldermaston. Later, the government’s 1980 Protect and Survive booklet and E. P. Thompson’s Protest and Survive sparked 30,000 women to surround RAF Greenham Common in 1982.\n\nOn the other hand, saying nuclear fear \"completely transformed\" domestic life goes too far. While volunteers staffed secret centres like the 1961 York Cold War Bunker, ordinary households had no public blast shelters and many laughed off advice to hide beneath wooden doors.\n\nOverall, I partly agree: nuclear dread reshaped protest culture and youth activism, even though daily family routines largely continued.",
+              "text": "On the one hand, fear of nuclear war clearly transformed British protest movements and Cold War culture. After Britain tested its hydrogen bomb in 1957, Bertrand Russell and Canon Collins helped launch CND in 1958 beneath Gerald Holtom’s peace symbol, inspiring huge Easter marches to Aldermaston. Later, the government’s 1980 Protect and Survive booklet and E. P. Thompson’s Protest and Survive sparked 30,000 women to surround RAF Greenham Common in 1982. On the other hand, saying nuclear fear \"completely transformed\" domestic life goes too far. While volunteers staffed secret centres like the 1961 York Cold War Bunker, ordinary households had no public blast shelters and many laughed off advice to hide beneath wooden doors. Overall, I partly agree: nuclear dread reshaped protest culture and youth activism, even though daily family routines largely continued.",
               "verdict": "Good two-sided essay with accurate evidence (CND 1958, Aldermaston, Protect and Survive, York Bunker, Greenham Common); developing the counter-argument and weighing the final verdict slightly further will reach the top band."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane in 1952 and Operation Grapple in 1957, Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament, or CND, in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like the one built at York in 1961.\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
+              "text": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane in 1952 and Operation Grapple in 1957, Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament, or CND, in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982. On the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like the one built at York in 1961. Overall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
               "verdict": "Balanced, Year-9-calibrated essay weighing mass protest and civil defence evidence (Operation Hurricane/Grapple, CND, Aldermaston, Protect and Survive, York Bunker, Greenham Common) against everyday domestic continuity to reach a clear final verdict."
             }
           },
@@ -10364,47 +10369,44 @@ export default {
           "id": "pwb_l6_capstone_grassroots_essay",
           "type": "evaluative_essay",
           "tariff": "Synoptic Capstone • Balanced Judgement Essay (Agree, Disagree & Verdict • Year 9)",
-          "question": "“Grassroots protest from ordinary people was the main driver of civil rights progress in Britain between 1900 and 1995.” How far do you agree? Explain your answer.",
+          "question": "“Equality laws in Britain between 1967 and 1995 were simply modernising gifts handed down by Parliament.” How far do you agree?",
           "topic": "Equal Rights, Solidarity & Unit Capstone (1900–1995)",
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1 (Agree: Grassroots Strikes & Direct Action)",
-                "prompt": "Prove how Ford Dagenham (1968), Grunwick, DAN wheelchair blockades, Bristol, and Suffragettes forced action from below."
+                "col": "Supporting Grassroots Agency (Challenging Myth)",
+                "prompt": "Show how Ford Dagenham women (1968), Jayaben Desai at Grunwick (1976), LGSM solidarity (1984), and disabled campaigners forced change from below."
               },
               {
-                "col": "Paragraph 2 (Disagree: Parliament, War & Limits of Protest)",
-                "prompt": "Weigh politicians and shocks: Barbara Castle (1970 Act), 1967 reform, Attlee/Bevan after WWII, and union defeat in 1984–85."
+                "col": "Evaluating Parliament’s Role & Setbacks",
+                "prompt": "Weigh how laws like the 1967 Sexual Offences Act, 1970 Equal Pay Act, and 1995 Disability Act still mattered—while setbacks like Section 28 prove progress was never automatic."
               },
               {
-                "col": "Paragraph 3 (Overall Verdict 1900–1995)",
-                "prompt": "Judge how grassroots pressure usually sparked reform before Westminster ministers turned demands into lasting Acts."
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "Conclude clearly: why does the myth of generous “gifts from Westminster” distort how rights were won in modern Britain?"
               }
             ],
             "word_bank": [
               "Ford Dagenham",
-              "Barbara Castle",
               "Equal Pay Act 1970",
               "Sexual Offences Act 1967",
-              "Pride march",
               "Section 28",
               "Jayaben Desai",
-              "Grunwick",
-              "LGSM",
-              "DAN",
-              "Disability Discrimination Act 1995"
+              "LGSM"
             ],
             "sentence_starters": [
-              "There is powerful evidence to agree that grassroots protest drove British equality because ordinary citizens repeatedly forced leaders to act, seen when...",
-              "However, protest alone could not rewrite the law without government allies and wider crises, shown by...",
-              "Overall, looking from 1900 to 1995, ordinary protesters usually lit the fuse before Westminster passed..."
+              "Evidence from workplaces and street campaigns sharply challenges that myth because...",
+              "At the same time, Parliament still shaped the pace and limits of change through...",
+              "Overall, the claim that rights were simply handed down ignores..."
             ],
             "connective_bank": [
-              "Equally important,",
-              "On the other hand,",
-              "Nevertheless,",
+              "Contrary to that myth,",
+              "For example,",
+              "Yet Parliament also",
+              "Significantly,",
               "Overall,"
-            ]
+            ],
+            "oracy_prompt": "Challenge the “Westminster gift” myth aloud using one grassroots strike or campaign between 1967 and 1995."
           },
           "word_bank": [
             "Ford Dagenham",
@@ -10419,30 +10421,31 @@ export default {
             "DAN",
             "Disability Discrimination Act 1995"
           ],
-          "model_answer": "On the one hand, ordinary grassroots campaigners repeatedly forced reluctant leaders to expand British civil rights. Following earlier Suffragettes and Bristol bus boycotters, 187 female machinists halted Ford Dagenham car lines in June 1968 for equal pay, while East African Asian women led by Jayaben Desai drew 20,000 pickets to Grunwick in 1976. Similarly, gay activists marched openly at Britain’s first Pride in July 1972, Mark Ashton’s LGSM united Londoners with Welsh pit villages in 1984, and DAN wheelchair blockades chanting “Rights not charity” shamed Westminster into passing the 1995 Disability Discrimination Act.\n\nOn the other hand, protest alone could not change statute without parliamentary allies and favourable circumstances. Employment Secretary Barbara Castle steered the Equal Pay Act 1970 after Dagenham, while MPs passed partial reform in the Sexual Offences Act 1967. Moreover, Margaret Thatcher’s coal stocks and union laws defeated 140,000 miners in 1985, and Section 28 passed in 1988.\n\nOverall, I largely agree that grassroots pressure was the primary spark: ordinary people created public crises that Westminster eventually wrote into law.",
-          "title": "Synoptic Judgement Essay (Agree, Disagree & Verdict)",
+          "model_answer": "Viewing post-war equality laws as generous gifts from Parliament ignores the relentless courage of ordinary campaigners. In June 1968, 187 women machinists at Ford Dagenham struck over being paid 15 per cent less than unskilled men, winning the 1970 Equal Pay Act. In 1976, Jayaben Desai led East African Asian women out of Grunwick to defend worker dignity; in 1984–1985, LGSM activists built solidarity with striking miners; and disabled campaigners rallied around “Rights Not Charity” to press for equality.\n\nAt the same time, Parliament played an essential—though uneven—role in turning pressure into enforceable law. Acts such as partial decriminalisation in 1967, Equal Pay in 1970, and the 1995 Disability Discrimination Act required MPs’ votes to reshape courts and workplaces. Yet harsh setbacks like Section 28 (1988) prove Westminster could restrict rights just as readily as expand them.\n\nOverall, the “Westminster gift” myth flattens modern British history. Progress between 1967 and 1995 happened when determined grassroots movements forced Parliament to catch up.",
+          "title": "Historical Interpretations • Challenging the “Westminster Gift” Myth",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, ordinary people forced many rights changes through strikes and protests. Female workers at Ford Dagenham won equal pay in 1968, and disabled protesters blocked London buses in 1993.\n\nOn the other hand, politicians in Parliament still had to pass the new laws, and striking coal miners were defeated in 1985.\n\nOverall, I mostly agree because ordinary campaigners started almost every big change before MPs wrote new laws.",
+              "text": "On the one hand, ordinary people forced many rights changes through strikes and protests. Female workers at Ford Dagenham won equal pay in 1968, and disabled protesters blocked London buses in 1993. On the other hand, politicians in Parliament still had to pass the new laws, and striking coal miners were defeated in 1985. Overall, I mostly agree because ordinary campaigners started almost every big change before MPs wrote new laws.",
               "verdict": "Clear three-part judgement balancing protest and Parliament; weave in named leaders (Barbara Castle, Jayaben Desai, Mark Ashton) and Acts (1967, 1970, Section 28, 1995)."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, grassroots protest clearly triggered major equality breakthroughs between 1900 and 1995. Just as Suffragettes and Bristol bus boycotters forced change earlier, 187 female machinists at Ford Dagenham halted car output in June 1968 for equal pay, while Jayaben Desai’s Grunwick pickets and DAN’s 1993 wheelchair bus blockades pushed discrimination onto front pages.\n\nOn the other hand, street action could fail without supportive ministers or state consent. Employment Secretary Barbara Castle piloted the Equal Pay Act 1970 through Parliament, whereas in 1985 Thatcher’s coal stocks beat 140,000 striking miners and Parliament passed Section 28 in 1988.\n\nOverall, I strongly agree: grassroots disruption lit the fuse before Westminster lawmakers drafted lasting Acts.",
+              "text": "On the one hand, grassroots protest clearly triggered major equality breakthroughs between 1900 and 1995. Just as Suffragettes and Bristol bus boycotters forced change earlier, 187 female machinists at Ford Dagenham halted car output in June 1968 for equal pay, while Jayaben Desai’s Grunwick pickets and DAN’s 1993 wheelchair bus blockades pushed discrimination onto front pages. On the other hand, street action could fail without supportive ministers or state consent. Employment Secretary Barbara Castle piloted the Equal Pay Act 1970 through Parliament, whereas in 1985 Thatcher’s coal stocks beat 140,000 striking miners and Parliament passed Section 28 in 1988. Overall, I strongly agree: grassroots disruption lit the fuse before Westminster lawmakers drafted lasting Acts.",
               "verdict": "Well-structured Year 9 essay citing Dagenham, Grunwick, DAN, Barbara Castle, and 1980s limits; adding LGBTQ+ visibility (1967 Act, 1972 Pride, LGSM) completes the unit capstone."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, ordinary grassroots campaigners repeatedly forced reluctant leaders to expand British civil rights. Following earlier Suffragettes and Bristol bus boycotters, 187 female machinists halted Ford Dagenham car lines in June 1968 for equal pay, while East African Asian women led by Jayaben Desai drew 20,000 pickets to Grunwick in 1976. Similarly, gay activists marched openly at Britain’s first Pride in July 1972, Mark Ashton’s LGSM united Londoners with Welsh pit villages in 1984, and DAN wheelchair blockades chanting “Rights not charity” shamed Westminster into passing the 1995 Disability Discrimination Act.\n\nOn the other hand, protest alone could not change statute without parliamentary allies and favourable circumstances. Employment Secretary Barbara Castle steered the Equal Pay Act 1970 after Dagenham, while MPs passed partial reform in the Sexual Offences Act 1967. Moreover, Margaret Thatcher’s coal stocks and union laws defeated 140,000 miners in 1985, and Section 28 passed in 1988.\n\nOverall, I largely agree that grassroots pressure was the primary spark: ordinary people created public crises that Westminster eventually wrote into law.",
+              "text": "On the one hand, ordinary grassroots campaigners repeatedly forced reluctant leaders to expand British civil rights. Following earlier Suffragettes and Bristol bus boycotters, 187 female machinists halted Ford Dagenham car lines in June 1968 for equal pay, while East African Asian women led by Jayaben Desai drew 20,000 pickets to Grunwick in 1976. Similarly, gay activists marched openly at Britain’s first Pride in July 1972, Mark Ashton’s LGSM united Londoners with Welsh pit villages in 1984, and DAN wheelchair blockades chanting “Rights not charity” shamed Westminster into passing the 1995 Disability Discrimination Act. On the other hand, protest alone could not change statute without parliamentary allies and favourable circumstances. Employment Secretary Barbara Castle steered the Equal Pay Act 1970 after Dagenham, while MPs passed partial reform in the Sexual Offences Act 1967. Moreover, Margaret Thatcher’s coal stocks and union laws defeated 140,000 miners in 1985, and Section 28 passed in 1988. Overall, I largely agree that grassroots pressure was the primary spark: ordinary people created public crises that Westminster eventually wrote into law.",
               "verdict": "Outstanding synoptic Year 9 judgement linking Dagenham, Pride, Grunwick, LGSM, and DAN with Barbara Castle and 1980s state resistance."
             }
           },
           "model": "On the one hand, ordinary grassroots campaigners repeatedly forced reluctant leaders to expand British civil rights. Following earlier Suffragettes and Bristol bus boycotters, 187 female machinists halted Ford Dagenham car lines in June 1968 for equal pay, while East African Asian women led by Jayaben Desai drew 20,000 pickets to Grunwick in 1976. Similarly, gay activists marched openly at Britain’s first Pride in July 1972, Mark Ashton’s LGSM united Londoners with Welsh pit villages in 1984, and DAN wheelchair blockades chanting “Rights not charity” shamed Westminster into passing the 1995 Disability Discrimination Act.\n\nOn the other hand, protest alone could not change statute without parliamentary allies and favourable circumstances. Employment Secretary Barbara Castle steered the Equal Pay Act 1970 after Dagenham, while MPs passed partial reform in the Sexual Offences Act 1967. Moreover, Margaret Thatcher’s coal stocks and union laws defeated 140,000 miners in 1985, and Section 28 passed in 1988.\n\nOverall, I largely agree that grassroots pressure was the primary spark: ordinary people created public crises that Westminster eventually wrote into law.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "interpretations"
         }
       ],
       "pair_share": {
@@ -11240,13 +11243,14 @@ export default {
           "q": "Which landmark Act passed in November 1995 made disability access a legal right in Britain?",
           "a": "Disability Discrimination Act 1995"
         }
-      ]
+      ],
+      "disciplinary_focus": "interpretations"
     }
   ],
   "edition": "2026.1",
   "keyStage": "KS3",
   "yearGroup": "Key Stage 3",
-  "year_group": "Key Stage 3",
+  "year_group": "Year 9",
   "category": "KS3",
   "key_stage": "KS3",
   "guided_reading": [
@@ -12003,5 +12007,6 @@ export default {
       "definition": "The argument championed by DAN activists in the 1990s that people are disabled by physical, legal, and social barriers built by society—not by their medical impairments—leading to the Disability Discrimination Act 1995."
     }
   ],
-  "cover_image_position": "center 48%"
+  "cover_image_position": "center 48%",
+  "ks3_standard": "v3"
 };

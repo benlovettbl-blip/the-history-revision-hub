@@ -2009,8 +2009,8 @@ export default {
         {
           "id": "cold_war_l1_causal_origins_1945",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
           "topic": "Enquiry 1: Ideological Clash & 1945 Rivalry",
           "question": "Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.",
           "word_bank": [
@@ -2026,11 +2026,11 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1",
+                "col": "Analytical Paragraph 1",
                 "prompt": "Explain how opposite economic and political systems—plus 1917–1939 mistrust—prevented lasting post-war cooperation."
               },
               {
-                "col": "PEEL Paragraph 2",
+                "col": "Analytical Paragraph 2",
                 "prompt": "Explain how America’s July 1945 Alamogordo test and Hiroshima bombs triggered Soviet fear and a nuclear arms race across Europe’s power vacuum."
               }
             ],
@@ -2055,27 +2055,28 @@ export default {
               "Alamogordo test (July 1945)",
               "nuclear monopoly",
               "power vacuum"
-            ]
+            ],
+            "oracy_prompt": "Summarise aloud why rival systems plus the 1945 atomic monopoly made post-war distrust hard to avoid."
           },
           "model_answer": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility.\n\nA second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason East and West became enemies was that America believed in capitalism and voting, while the USSR was a communist dictatorship. After Hitler was defeated in 1945, they no longer had the same enemy, so arguments started straight away.\n\nAnother reason was the atomic bomb in 1945. America tested and dropped it on Japan first, which worried Stalin and made both countries build weapons.",
+              "text": "One reason East and West became enemies was that America believed in capitalism and voting, while the USSR was a communist dictatorship. After Hitler was defeated in 1945, they no longer had the same enemy, so arguments started straight away. Another reason was the atomic bomb in 1945. America tested and dropped it on Japan first, which worried Stalin and made both countries build weapons.",
               "verdict": "Identifies capitalism vs communism and atomic fear simply, but needs specific 1917–1945 examples and explicit causal explanation to reach Developing."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the USA and USSR became enemies after 1945 was their clash over capitalism and communism. America had free-market capitalism and multi-party voting, while Moscow ran a one-party dictatorship where the state owned every farm and factory. Old betrayals such as the 1939 Nazi-Soviet Pact made both capitals suspicious. Therefore, peace in Europe quickly exposed deep ideological mistrust.\n\nA second reason was America’s atomic bomb in July and August 1945. Truman used new weapons at Hiroshima and Nagasaki while ruined countries left a huge power vacuum across Central Europe. Consequently, Stalin feared Western attack and rushed Soviet scientists to build their own bomb.",
+              "text": "One reason the USA and USSR became enemies after 1945 was their clash over capitalism and communism. America had free-market capitalism and multi-party voting, while Moscow ran a one-party dictatorship where the state owned every farm and factory. Old betrayals such as the 1939 Nazi-Soviet Pact made both capitals suspicious. Therefore, peace in Europe quickly exposed deep ideological mistrust. A second reason was America’s atomic bomb in July and August 1945. Truman used new weapons at Hiroshima and Nagasaki while ruined countries left a huge power vacuum across Central Europe. Consequently, Stalin feared Western attack and rushed Soviet scientists to build their own bomb.",
               "verdict": "Clear explanation covering capitalist/communist differences, the 1939 Nazi-Soviet Pact, and 1945 atomic suspicion. Add 1918 intervention, Alamogordo, and the River Elbe power vacuum to reach Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility.\n\nA second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race.",
-              "verdict": "Top Model! Links ideological contrast, 1918–1939 betrayals, Alamogordo/Hiroshima atomic power, and Europe’s 1945 vacuum across two clear PEEL paragraphs."
+              "text": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility. A second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race.",
+              "verdict": "Top Model! Links ideological contrast, 1918–1939 betrayals, Alamogordo/Hiroshima atomic power, and Europe’s 1945 vacuum across two clear analytical paragraphs."
             }
           },
           "model": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility.\n\nA second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race.",
@@ -3775,10 +3776,10 @@ export default {
       "tasks": [
         {
           "id": "cold_war_l2_narrative_account_1945",
-          "type": "narrative_account",
+          "type": "extended_writing",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing how relations between the Grand Alliance broke down between Yalta and Potsdam (February–August 1945).",
+          "title": "Similarity & Difference • Yalta (Feb) vs Potsdam (Jul 1945)",
+          "question": "Compare aims, leaders, and agreements at Yalta (February 1945) versus Potsdam (July 1945) to show how wartime cooperation fractured into rivalry.",
           "stimulus": [
             "The agreements reached at the Yalta Conference (February 1945)",
             "The successful Trinity nuclear test and the Potsdam Conference (July–August 1945)"
@@ -3791,61 +3792,55 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1 (Beginning — Feb 1945): Yalta Cooperation",
-                "prompt": "Describe the wartime compromises reached by Churchill, Roosevelt, and Stalin at Yalta over four German zones, the UN, and free elections [2.1]."
+                "col": "Paragraph 1: Leadership & Leverage Changes",
+                "prompt": "Contrast Roosevelt, Churchill, and Stalin at Yalta against blunt Truman, Attlee, and America’s successful 16 July Trinity atomic test at Potsdam."
               },
               {
-                "col": "Step 2 (Turning Point — Spring 1945): Poland & Truman",
-                "prompt": "Explain how Stalin installing the pro-Soviet Lublin regime in Poland and Truman replacing Roosevelt after April 1945 soured relations [2.2, 2.3]."
-              },
-              {
-                "col": "Step 3 (Outcome — July–Aug 1945): Potsdam Deadlock",
-                "prompt": "Show how the US Trinity atomic test and clashes over German reparations at Potsdam left Europe divided into rival camps [2.4, 2.5]."
+                "col": "Paragraph 2: Polish Borders & German Reparations",
+                "prompt": "Compare warm wartime declarations at Yalta with fierce deadlock at Potsdam over Poland and Stalin’s $20 billion reparations demand."
               }
             ],
             "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
+              "In February 1945 at Yalta, the Big Three preserved fragile warmth because...",
+              "By July 1945 at Potsdam, both leaders and diplomatic leverage had shifted sharply..."
             ],
             "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
+              "At Yalta,",
+              "By Potsdam,",
+              "In stark contrast,",
+              "Crucially,",
+              "Overall,"
             ],
             "word_bank": [
-              "Yalta Conference (Feb 1945)",
-              "Declaration on Liberated Europe",
-              "Lublin Poles",
+              "Big Three",
+              "Yalta",
+              "Potsdam",
               "Harry S. Truman",
-              "Clement Attlee",
-              "Trinity atomic test",
-              "Potsdam Conference",
-              "reparations"
-            ]
+              "Trinity Test",
+              "Reparations"
+            ],
+            "oracy_prompt": "Compare Yalta and Potsdam in two sentences aloud: what changed between February and July 1945?"
           },
-          "model_answer": "In February 1945, Roosevelt, Churchill, and Stalin stayed cooperative at the Yalta Conference because Nazi Germany remained undefeated. The Big Three agreed to split Germany and Berlin into four occupation zones, join the new United Nations, and sign the Declaration on Liberated Europe promising free elections.\n\nHowever, trust quickly broke down over Poland. Having lost twenty-seven million Soviet citizens, Stalin demanded a friendly buffer zone, so Soviet police arrested sixteen non-communist London Polish leaders and backed the Lublin Communist Government. This deepened tension after Roosevelt died in April 1945, when new President Harry S. Truman scolded Foreign Minister Molotov over broken Yalta promises.\n\nWith Hitler dead and Clement Attlee replacing Churchill midway through the July 1945 Potsdam Conference, wartime unity vanished. On 16 July, America’s successful Trinity atomic test convinced Stalin that Truman intended to bully Moscow. Fierce arguments over Stalin’s demand for $10 billion in German reparations split Germany’s economy by zone, ending the Grand Alliance.",
+          "model_answer": "Comparing Yalta and Potsdam shows how quickly the defeat of Nazi Germany dissolved Allied unity. At Yalta in February 1945, Roosevelt, Churchill, and Stalin still needed one another to finish the war and maintained public warmth while promising liberated Europe. By Potsdam in July, Roosevelt had died, Attlee replaced Churchill, and blunt President Truman arrived armed with news of the 16 July Trinity nuclear test—giving America sharper diplomatic leverage.\n\nDisagreements over borders and money hardened just as sharply. Yalta’s polite Polish compromises hid deep distrust: Britain wanted Polish freedom, whereas Stalin insisted on a loyal buffer after 27 million Soviet war dead. At Potsdam, bitter rows erupted over Soviet troops stripping eastern Germany and Stalin’s demand for $20 billion in reparations. Comparing the two summits exposes the exact moment allies became Cold War rivals.",
           "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "model": "In February 1945, Roosevelt, Churchill, and Stalin stayed cooperative at the Yalta Conference because Nazi Germany remained undefeated. The Big Three agreed to split Germany and Berlin into four occupation zones, join the new United Nations, and sign the Declaration on Liberated Europe promising free elections.\n\nHowever, trust quickly broke down over Poland. Having lost twenty-seven million Soviet citizens, Stalin demanded a friendly buffer zone, so Soviet police arrested sixteen non-communist London Polish leaders and backed the Lublin Communist Government. This deepened tension after Roosevelt died in April 1945, when new President Harry S. Truman scolded Foreign Minister Molotov over broken Yalta promises.\n\nWith Hitler dead and Clement Attlee replacing Churchill midway through the July 1945 Potsdam Conference, wartime unity vanished. On 16 July, America’s successful Trinity atomic test convinced Stalin that Truman intended to bully Moscow. Fierce arguments over Stalin’s demand for $10 billion in German reparations split Germany’s economy by zone, ending the Grand Alliance.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "At first, Churchill, Roosevelt, and Stalin met at Yalta in February 1945 and agreed to split Germany into four zones and hold free elections in Europe.\n\nHowever, relations got worse when Stalin broke his promise in Poland and backed a communist government instead. Then Roosevelt died in April 1945, and the new President Truman was much tougher on Stalin.\n\nFinally, at Potsdam in summer 1945, Truman and Stalin argued over money from Germany and America’s new atomic bomb, ending their wartime friendship.",
+              "text": "At first, Churchill, Roosevelt, and Stalin met at Yalta in February 1945 and agreed to split Germany into four zones and hold free elections in Europe. However, relations got worse when Stalin broke his promise in Poland and backed a communist government instead. Then Roosevelt died in April 1945, and the new President Truman was much tougher on Stalin. Finally, at Potsdam in summer 1945, Truman and Stalin argued over money from Germany and America’s new atomic bomb, ending their wartime friendship.",
               "verdict": "Follows the three-stage chronology from Yalta to Potsdam, but needs exact details on the London Poles, Molotov, Attlee, Trinity, and $10 billion reparations."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "At the Yalta Conference in February 1945, Roosevelt, Churchill, and Stalin still worked together because Germany was not yet defeated. They agreed to divide Germany and Berlin into four zones, join the United Nations, and allow free elections under the Declaration on Liberated Europe.\n\nSoon after, mistrust grew when Stalin arrested sixteen non-communist Polish leaders and backed the pro-Soviet Lublin government to protect his borders. When Roosevelt died in April 1945, new President Harry S. Truman took a harder line and scolded Soviet minister Molotov over broken Polish promises.\n\nBy the Potsdam Conference in July 1945, Clement Attlee had replaced Churchill and the US had tested its first atomic bomb. Truman’s secret weapon and arguments over German reparations ended Allied unity.",
+              "text": "At the Yalta Conference in February 1945, Roosevelt, Churchill, and Stalin still worked together because Germany was not yet defeated. They agreed to divide Germany and Berlin into four zones, join the United Nations, and allow free elections under the Declaration on Liberated Europe. Soon after, mistrust grew when Stalin arrested sixteen non-communist Polish leaders and backed the pro-Soviet Lublin government to protect his borders. When Roosevelt died in April 1945, new President Harry S. Truman took a harder line and scolded Soviet minister Molotov over broken Polish promises. By the Potsdam Conference in July 1945, Clement Attlee had replaced Churchill and the US had tested its first atomic bomb. Truman’s secret weapon and arguments over German reparations ended Allied unity.",
               "verdict": "Covers the key turning points cleanly with accurate names and dates. Add Soviet wartime losses, the 16 July Trinity test, and Stalin’s $10 billion reparations demand for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "In February 1945, Roosevelt, Churchill, and Stalin stayed cooperative at the Yalta Conference because Nazi Germany remained undefeated. The Big Three agreed to split Germany and Berlin into four occupation zones, join the new United Nations, and sign the Declaration on Liberated Europe promising free elections.\n\nHowever, trust quickly broke down over Poland. Having lost twenty-seven million Soviet citizens, Stalin demanded a friendly buffer zone, so Soviet police arrested sixteen non-communist London Polish leaders and backed the Lublin Communist Government. This deepened tension after Roosevelt died in April 1945, when new President Harry S. Truman scolded Foreign Minister Molotov over broken Yalta promises.\n\nWith Hitler dead and Clement Attlee replacing Churchill midway through the July 1945 Potsdam Conference, wartime unity vanished. On 16 July, America’s successful Trinity atomic test convinced Stalin that Truman intended to bully Moscow. Fierce arguments over Stalin’s demand for $10 billion in German reparations split Germany’s economy by zone, ending the Grand Alliance.",
+              "text": "In February 1945, Roosevelt, Churchill, and Stalin stayed cooperative at the Yalta Conference because Nazi Germany remained undefeated. The Big Three agreed to split Germany and Berlin into four occupation zones, join the new United Nations, and sign the Declaration on Liberated Europe promising free elections. However, trust quickly broke down over Poland. Having lost twenty-seven million Soviet citizens, Stalin demanded a friendly buffer zone, so Soviet police arrested sixteen non-communist London Polish leaders and backed the Lublin Communist Government. This deepened tension after Roosevelt died in April 1945, when new President Harry S. Truman scolded Foreign Minister Molotov over broken Yalta promises. With Hitler dead and Clement Attlee replacing Churchill midway through the July 1945 Potsdam Conference, wartime unity vanished. On 16 July, America’s successful Trinity atomic test convinced Stalin that Truman intended to bully Moscow. Fierce arguments over Stalin’s demand for $10 billion in German reparations split Germany’s economy by zone, ending the Grand Alliance.",
               "verdict": "Top Model! Three clear chronological paragraphs linking Yalta, broken promises in Poland, Truman’s arrival, the Trinity test, and Potsdam reparations in confident Year 9 prose."
             }
           },
@@ -3859,7 +3854,8 @@ export default {
             "Potsdam Conference",
             "reparations"
           ],
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "teacher_notes": {
@@ -4043,7 +4039,8 @@ export default {
           "q2Title": "Breaking the Grand Alliance",
           "q2Text": "Which dispute wrecked trust fastest after Germany’s surrender: Soviet arrests in Poland or zonal reparations?"
         }
-      }
+      },
+      "disciplinary_focus": "similarity_difference"
     },
     {
       "id": "lesson_3",
@@ -5743,10 +5740,10 @@ export default {
         {
           "id": "cold_war_l3_causal_containment_berlin",
           "type": "extended_writing",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 12 mins)",
+          "title": "Historical Significance • Containment & Berlin (1946–1949)",
           "topic": "Enquiry 3: Iron Curtain, Containment & Berlin Blockade",
-          "question": "Explain why American containment and the Berlin Blockade (1948–1949) divided Europe into permanent rival blocs.",
+          "question": "Evaluate the historical significance of US containment (Truman Doctrine and Marshall Plan) and the 1948–1949 Berlin Airlift in permanently dividing Europe.",
           "word_bank": [
             "Iron Curtain",
             "Truman Doctrine",
@@ -5760,60 +5757,59 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1",
-                "prompt": "Explain how Soviet salami tactics, Churchill’s Iron Curtain warning, the Truman Doctrine, and $13bn Marshall Aid sparked Cominform and split Europe economically and politically."
+                "col": "Paragraph 1: Containment & Satellite Consolidation (1946–1947)",
+                "prompt": "Weigh how the Truman Doctrine, Marshall Aid, salami tactics, and Cominform turned ideological distrust into two sealed economic and political camps."
               },
               {
-                "col": "PEEL Paragraph 2",
-                "prompt": "Explain how the 1948 Deutsche Mark triggered Stalin’s Berlin Blockade, how Operation Vittles defeated it peacefully, and why Germany and Europe hardened into FRG, GDR, NATO, and the Warsaw Pact."
+                "col": "Paragraph 2: Berlin Airlift & Permanent Armed Blocs (1948–1955)",
+                "prompt": "Show why Stalin’s failed Berlin Blockade produced two separate Germanys (FRG and GDR) and rival alliances (NATO and the Warsaw Pact)."
               }
             ],
             "sentence_starters": [
-              "Firstly, American containment hardened Europe’s political split because...",
-              "Specifically, the 1947 Truman Doctrine and Marshall Plan meant...",
-              "Secondly, Stalin’s 1948 Berlin Blockade turned temporary occupation zones into permanent rivals when...",
-              "As a direct result, by 1949–1955 Europe stood divided between..."
+              "US containment policies in 1947 proved highly significant because they...",
+              "Even more decisive was the 1948–1949 Berlin Airlift, which locked division into..."
             ],
             "connective_bank": [
-              "Consequently",
-              "In response",
-              "Furthermore",
-              "Ultimately"
+              "Significantly,",
+              "In response,",
+              "More permanently,",
+              "Without this,",
+              "Overall,"
             ],
             "word_bank": [
-              "Iron Curtain",
+              "Salami Tactics",
               "Truman Doctrine",
               "Marshall Plan",
               "Cominform",
-              "Deutsche Mark",
-              "Berlin Blockade (1948–49)",
-              "Operation Vittles",
-              "NATO (1949)"
-            ]
+              "Berlin Airlift",
+              "NATO"
+            ],
+            "oracy_prompt": "Tell your partner which step hardened Europe’s split most: Marshall Aid or the Berlin Airlift."
           },
-          "model_answer": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems.\n\nSecondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs.",
+          "model_answer": "Between 1946 and 1947, US containment and Soviet consolidation turned wartime suspicions into rival European systems. As Stalin used salami tactics to build loyal satellite states, President Truman answered Britain’s 1947 withdrawal from Greece and Turkey with the Truman Doctrine and Marshall Plan aid. Stalin barred Eastern Europe from accepting US cash and formed Cominform, hardening an economic and political wall across the continent.\n\nThe 1948–1949 Berlin Blockade carried even greater long-term significance because it transformed temporary zones into permanent states and alliances. When Stalin sealed West Berlin after Trizonia formed, Operation Vittles kept two million citizens fed with cargo planes landing every ninety seconds. Stalin’s defeat led directly to the rival Federal Republic of Germany (FRG) and German Democratic Republic (GDR), NATO in 1949, and later the Warsaw Pact—locking Europe into two armed camps for forty years.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "First, the USA tried to stop communism spreading through the 1947 Truman Doctrine and Marshall Plan, which offered money to rebuild Western Europe. Stalin stopped Eastern countries from taking this help and kept strict control.\n\nSecond, in 1948 Stalin blocked roads and trains into West Berlin, so Western planes flew in food and coal during the Berlin Airlift. Soon after, Germany split in two and NATO was created.",
+              "text": "First, the USA tried to stop communism spreading through the 1947 Truman Doctrine and Marshall Plan, which offered money to rebuild Western Europe. Stalin stopped Eastern countries from taking this help and kept strict control. Second, in 1948 Stalin blocked roads and trains into West Berlin, so Western planes flew in food and coal during the Berlin Airlift. Soon after, Germany split in two and NATO was created.",
               "verdict": "Describes Marshall Aid and the Berlin Airlift simply, but needs exact terms (Cominform, Deutsche Mark, FRG/GDR) and causal links explaining how zones hardened into rival blocs."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Firstly, American containment hardened Europe’s division between 1946 and 1948. After Churchill warned of an \"iron curtain\", the 1947 Truman Doctrine promised aid to free nations and the Marshall Plan shipped $13 billion to Western Europe. Stalin refused this aid and set up Cominform to control Eastern parties. As a result, Eastern and Western Europe pulled sharply apart.\n\nSecondly, the 1948–1949 Berlin Blockade made the split permanent. Stalin blocked roads and railways into West Berlin after the West created the Deutsche Mark, so Operation Vittles kept the city fed by air for 324 days. Therefore, Germany split into West and East Germany, and twelve states formed NATO in 1949.",
+              "text": "Firstly, American containment hardened Europe’s division between 1946 and 1948. After Churchill warned of an \"iron curtain\", the 1947 Truman Doctrine promised aid to free nations and the Marshall Plan shipped $13 billion to Western Europe. Stalin refused this aid and set up Cominform to control Eastern parties. As a result, Eastern and Western Europe pulled sharply apart. Secondly, the 1948–1949 Berlin Blockade made the split permanent. Stalin blocked roads and railways into West Berlin after the West created the Deutsche Mark, so Operation Vittles kept the city fed by air for 324 days. Therefore, Germany split into West and East Germany, and twelve states formed NATO in 1949.",
               "verdict": "Good causal explanation connecting the Truman Doctrine, Marshall Plan, Cominform, Operation Vittles, and NATO. Add the Prague Coup (1948), 2.3 million tons, and the 1955 Warsaw Pact for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems.\n\nSecondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs.",
+              "text": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems. Secondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs.",
               "verdict": "Top Model! Explains clearly how containment, Cominform, the Berlin Blockade, and twin 1949–1955 alliances divided Europe permanently."
             }
           },
           "model": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems.\n\nSecondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs.",
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "significance"
         }
       ],
       "teacher_notes": {
@@ -5980,7 +5976,8 @@ export default {
           "q2Title": "From Airlift to Permanent Split",
           "q2Text": "Explain how Stalin’s failed 324-day blockade sped up two German states and two rival military pacts by 1955."
         }
-      }
+      },
+      "disciplinary_focus": "significance"
     },
     {
       "id": "lesson_4",
@@ -7680,18 +7677,18 @@ export default {
             "Khrushchev’s decision to dismantle Soviet missile sites and the Moscow-Washington hotline"
           ],
           "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree): Kennedy’s Naval Quarantine",
+                "col": "Supporting Argument (1 — ): Kennedy’s Naval Quarantine",
                 "prompt": "Explain how Kennedy overruled military chiefs demanding airstrikes on Cuba and chose a naval quarantine that bought vital time for talks [4.2, 4.3]."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree): Khrushchev & Secret Turkey Swap",
+                "col": "Counter-Argument (2 — ): Khrushchev & Secret Turkey Swap",
                 "prompt": "Challenge the statement by explaining Khrushchev’s willingness to pull back and Robert Kennedy’s secret deal removing US Jupiter missiles from Turkey, driven by shared fear of nuclear war [4.4, 4.5]."
               },
               {
@@ -7721,7 +7718,8 @@ export default {
               "Vasili Arkhipov (B-59)",
               "Jupiter missiles (Turkey)",
               "Moscow-Washington Hotline"
-            ]
+            ],
+            "oracy_prompt": "Ask your partner whether Kennedy’s blockade or Khrushchev’s secret swap did more to avoid nuclear war."
           },
           "model_answer": "On the one hand, Kennedy’s restraint and naval quarantine were vital for avoiding immediate war in October 1962. When Major Richard Heyser’s U-2 photos revealed Soviet missiles at San Cristóbal, military chiefs on ExComm urged airstrikes and invasion. Kennedy refused, fearing raids would kill Russian crews and spark a Soviet attack on West Berlin. His 22 October naval quarantine stopped Soviet weapon ships without declaring war, buying crucial time even at DEFCON 2.\n\nOn the other hand, the blockade alone could not end the crisis without Soviet restraint and mutual compromise. On “Black Saturday”, 27 October, Vasili Arkhipov calmly refused permission to fire a nuclear torpedo from submarine B-59. That night, Robert Kennedy and Ambassador Anatoly Dobrynin struck a deal: Khrushchev withdrew Cuban missiles under UN checks in exchange for an American pledge not to invade Cuba and a secret withdrawal of Jupiter missiles from Turkey.\n\nOverall, I only partly agree. While Kennedy’s quarantine prevented an immediate clash, peace was ultimately secured by shared nuclear terror, Arkhipov’s nerve, and the two-way missile swap between Washington and Moscow.",
           "topic": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
@@ -7730,19 +7728,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, President Kennedy’s naval quarantine helped keep the peace because he chose to block ships around Cuba instead of bombing the missile sites straight away.\n\nOn the other hand, Nikita Khrushchev also agreed to take the Soviet missiles out of Cuba because neither leader wanted a nuclear war.\n\nOverall, I partly agree, because Kennedy’s blockade gave both sides time to talk instead of fighting.",
+              "text": "On the one hand, President Kennedy’s naval quarantine helped keep the peace because he chose to block ships around Cuba instead of bombing the missile sites straight away. On the other hand, Nikita Khrushchev also agreed to take the Soviet missiles out of Cuba because neither leader wanted a nuclear war. Overall, I partly agree, because Kennedy’s blockade gave both sides time to talk instead of fighting.",
               "verdict": "Balances Kennedy’s blockade against Khrushchev’s pullback in three clear paragraphs, but needs exact details on ExComm, B-59, and the secret Turkey missile deal."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, President Kennedy’s leadership helped prevent nuclear war in October 1962. When U-2 spy planes spotted Soviet missiles in Cuba, military chiefs wanted airstrikes and an invasion. Instead, Kennedy announced a naval quarantine on 22 October, stopping Soviet weapon ships without killing Russian soldiers or starting war.\n\nOn the other hand, Kennedy’s blockade could not solve the crisis alone. Both leaders feared nuclear destruction, and Soviet submarine officer Vasili Arkhipov refused to fire a nuclear torpedo. Peace was only agreed on 27 October when Robert Kennedy promised to remove US Jupiter missiles from Turkey in return for Khrushchev withdrawing missiles from Cuba.\n\nOverall, I partly agree, because Kennedy bought vital time, yet the secret missile swap actually ended the standoff.",
+              "text": "On the one hand, President Kennedy’s leadership helped prevent nuclear war in October 1962. When U-2 spy planes spotted Soviet missiles in Cuba, military chiefs wanted airstrikes and an invasion. Instead, Kennedy announced a naval quarantine on 22 October, stopping Soviet weapon ships without killing Russian soldiers or starting war. On the other hand, Kennedy’s blockade could not solve the crisis alone. Both leaders feared nuclear destruction, and Soviet submarine officer Vasili Arkhipov refused to fire a nuclear torpedo. Peace was only agreed on 27 October when Robert Kennedy promised to remove US Jupiter missiles from Turkey in return for Khrushchev withdrawing missiles from Cuba. Overall, I partly agree, because Kennedy bought vital time, yet the secret missile swap actually ended the standoff.",
               "verdict": "Covers both sides with strong dates and names (U-2, 22 October, Arkhipov, Jupiter missiles). Add ExComm, West Berlin, and a sharper weighed verdict for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, Kennedy’s restraint and naval quarantine were vital for avoiding immediate war in October 1962. When Major Richard Heyser’s U-2 photos revealed Soviet missiles at San Cristóbal, military chiefs on ExComm urged airstrikes and invasion. Kennedy refused, fearing raids would kill Russian crews and spark a Soviet attack on West Berlin. His 22 October naval quarantine stopped Soviet weapon ships without declaring war, buying crucial time even at DEFCON 2.\n\nOn the other hand, the blockade alone could not end the crisis without Soviet restraint and mutual compromise. On “Black Saturday”, 27 October, Vasili Arkhipov calmly refused permission to fire a nuclear torpedo from submarine B-59. That night, Robert Kennedy and Ambassador Anatoly Dobrynin struck a deal: Khrushchev withdrew Cuban missiles under UN checks in exchange for an American pledge not to invade Cuba and a secret withdrawal of Jupiter missiles from Turkey.\n\nOverall, I only partly agree. While Kennedy’s quarantine prevented an immediate clash, peace was ultimately secured by shared nuclear terror, Arkhipov’s nerve, and the two-way missile swap between Washington and Moscow.",
+              "text": "On the one hand, Kennedy’s restraint and naval quarantine were vital for avoiding immediate war in October 1962. When Major Richard Heyser’s U-2 photos revealed Soviet missiles at San Cristóbal, military chiefs on ExComm urged airstrikes and invasion. Kennedy refused, fearing raids would kill Russian crews and spark a Soviet attack on West Berlin. His 22 October naval quarantine stopped Soviet weapon ships without declaring war, buying crucial time even at DEFCON 2. On the other hand, the blockade alone could not end the crisis without Soviet restraint and mutual compromise. On “Black Saturday”, 27 October, Vasili Arkhipov calmly refused permission to fire a nuclear torpedo from submarine B-59. That night, Robert Kennedy and Ambassador Anatoly Dobrynin struck a deal: Khrushchev withdrew Cuban missiles under UN checks in exchange for an American pledge not to invade Cuba and a secret withdrawal of Jupiter missiles from Turkey. Overall, I only partly agree. While Kennedy’s quarantine prevented an immediate clash, peace was ultimately secured by shared nuclear terror, Arkhipov’s nerve, and the two-way missile swap between Washington and Moscow.",
               "verdict": "Top Model! Weighs Kennedy’s ExComm restraint and quarantine against Arkhipov’s B-59 decision and the secret Dobrynin-Turkey missile swap in clear, well-judged Year 9 prose."
             }
           },
@@ -9626,10 +9624,10 @@ export default {
       "tasks": [
         {
           "id": "cold_war_l5_narrative_account_vietnam",
-          "type": "narrative_account",
+          "type": "extended_writing",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.",
+          "title": "Historical Significance • Korea & Vietnam Proxy Wars",
+          "question": "Evaluate the historical significance of the Korean (1950–1953) and Vietnam (1955–1975) Wars in globalising the Cold War and exposing the limits of superpower force.",
           "stimulus": [
             "The 1954 Geneva Accords and the division of Vietnam",
             "The Gulf of Tonkin Incident (1964) and the launch of Operation Rolling Thunder"
@@ -9642,61 +9640,55 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1 (Beginning, 1954–1960): Geneva & Domino Theory",
-                "prompt": "Describe Vietnam’s division along the 17th Parallel in 1954 and why Eisenhower funded Ngo Dinh Diem in South Vietnam under the Domino Theory [5.1]."
+                "col": "Paragraph 1: Globalising Containment in Korea (1949–1953)",
+                "prompt": "Explain how the 1949 Soviet bomb and China turning communist led the US to fight across the 38th Parallel—halting expansion yet ending in stalemate."
               },
               {
-                "col": "Step 2 (Turning Point, 1961–1964): Advisers & Gulf of Tonkin",
-                "prompt": "Explain how Kennedy sent 16,000 military advisers and how the August 1964 Gulf of Tonkin Incident gave President Johnson open war powers [5.2, 5.3]."
-              },
-              {
-                "col": "Step 3 (Outcome, 1965–1968): Rolling Thunder & Ground War",
-                "prompt": "Show how Johnson launched Operation Rolling Thunder and sent over 500,000 US combat troops, culminating in the shock of the 1968 Tet Offensive [5.4, 5.5]."
+                "col": "Paragraph 2: Exposing Limits in Vietnam (1954–1968)",
+                "prompt": "Weigh how Dien Bien Phu, Vietcong asymmetric warfare (Cu Chi tunnels, Ho Chi Minh Trail), and the 1968 Tet Offensive proved firepower alone could not win hearts or wars."
               }
             ],
             "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
+              "The Korean War marked a hugely significant shift because it proved...",
+              "Vietnam exposed an even sharper lesson about superpower limits when..."
             ],
             "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
+              "Following 1949,",
+              "Crucially,",
+              "Even more strikingly,",
+              "As Tet revealed,",
+              "Overall,"
             ],
             "word_bank": [
-              "Dien Bien Phu (1954)",
-              "Geneva Accords (1954)",
-              "17th Parallel",
               "Domino Theory",
-              "Ho Chi Minh & Viet Minh",
-              "Gulf of Tonkin Incident (1964)",
-              "Operation Rolling Thunder",
-              "Tet Offensive (1968)"
-            ]
+              "38th Parallel",
+              "Dien Bien Phu",
+              "Ho Chi Minh Trail",
+              "Cu Chi Tunnels",
+              "Tet Offensive"
+            ],
+            "oracy_prompt": "Explain aloud one reason superpower firepower failed to deliver easy victory in Korea or Vietnam."
           },
-          "model_answer": "American involvement began after Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in May 1954. That summer’s Geneva Accords temporarily split Vietnam along the 17th parallel. Fearing Ho would win unity elections and trigger the Domino Theory across Southeast Asia, Washington backed an anti-communist government in South Vietnam.\n\nA decisive turning point arrived in August 1964 during the Gulf of Tonkin incident. Following naval clashes off North Vietnam, Congress granted President Lyndon B. Johnson sweeping war powers, transforming financial backing into direct American combat escalation.\n\nAs a result, over 500,000 US combat troops were soon fighting Vietcong guerrillas hidden in jungle trails and the Cu Chi tunnels. American forces answered with helicopter raids, napalm firebombs, and Agent Orange, driving angry villagers toward the rebels. Escalation peaked with the January 1968 Tet Offensive across over a hundred cities; although US troops retook every town, televised fighting inside the US Embassy shattered support in Washington.",
+          "model_answer": "The Korean War (1950–1953) was deeply significant because it turned a European standoff into a deadly Asian shooting war. Alarmed by the Soviet atomic test and Mao Zedong’s victory in China in late 1949, Washington embraced the Domino Theory. When North Korean forces crossed the 38th Parallel in June 1950, US-led UN troops fought fiercely—yet massive intervention left Korea divided, proving containment carried enormous human cost.\n\nVietnam revealed the limits of superpower military strength even more starkly. After Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in 1954, American forces faced Vietcong fighters supplied along the Ho Chi Minh Trail and hidden in 250km of Cu Chi tunnels. Although US troops retook cities after the January 1968 Tet Offensive, television images broke public support at home—proving helicopters and bombs could not defeat determined local resistance.",
           "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "model": "American involvement began after Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in May 1954. That summer’s Geneva Accords temporarily split Vietnam along the 17th parallel. Fearing Ho would win unity elections and trigger the Domino Theory across Southeast Asia, Washington backed an anti-communist government in South Vietnam.\n\nA decisive turning point arrived in August 1964 during the Gulf of Tonkin incident. Following naval clashes off North Vietnam, Congress granted President Lyndon B. Johnson sweeping war powers, transforming financial backing into direct American combat escalation.\n\nAs a result, over 500,000 US combat troops were soon fighting Vietcong guerrillas hidden in jungle trails and the Cu Chi tunnels. American forces answered with helicopter raids, napalm firebombs, and Agent Orange, driving angry villagers toward the rebels. Escalation peaked with the January 1968 Tet Offensive across over a hundred cities; although US troops retook every town, televised fighting inside the US Embassy shattered support in Washington.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "First, Vietnam was split in half in 1954 after France lost, and America supported South Vietnam to stop communism spreading across Asia.\n\nNext, after naval clashes in the Gulf of Tonkin in 1964, President Johnson got permission to send many more American soldiers to Vietnam.\n\nFinally, the United States used heavy bombing and over 500,000 troops, until the surprise Tet Offensive in 1968 shocked Americans at home.",
+              "text": "First, Vietnam was split in half in 1954 after France lost, and America supported South Vietnam to stop communism spreading across Asia. Next, after naval clashes in the Gulf of Tonkin in 1964, President Johnson got permission to send many more American soldiers to Vietnam. Finally, the United States used heavy bombing and over 500,000 troops, until the surprise Tet Offensive in 1968 shocked Americans at home.",
               "verdict": "Outlines the three main stages from 1954 to 1968, but needs key terms like Dien Bien Phu, the Geneva Accords, Domino Theory, napalm, and the Vietcong."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "After Viet Minh fighters led by Ho Chi Minh defeated France at Dien Bien Phu in May 1954, the Geneva Accords split Vietnam along the 17th parallel. Guided by the Domino Theory, America backed anti-communist South Vietnam to stop neighbouring countries falling to communism.\n\nFollowing naval clashes in the August 1964 Gulf of Tonkin incident, Congress gave President Lyndon B. Johnson sweeping war powers. This allowed Washington to replace limited aid with full-scale American military action.\n\nSoon over 500,000 US troops were fighting Vietcong guerrillas using helicopter raids, napalm, and Agent Orange. However, the January 1968 Tet Offensive shocked television viewers when fighters stormed the US Embassy compound, shattering support in Washington.",
+              "text": "After Viet Minh fighters led by Ho Chi Minh defeated France at Dien Bien Phu in May 1954, the Geneva Accords split Vietnam along the 17th parallel. Guided by the Domino Theory, America backed anti-communist South Vietnam to stop neighbouring countries falling to communism. Following naval clashes in the August 1964 Gulf of Tonkin incident, Congress gave President Lyndon B. Johnson sweeping war powers. This allowed Washington to replace limited aid with full-scale American military action. Soon over 500,000 US troops were fighting Vietcong guerrillas using helicopter raids, napalm, and Agent Orange. However, the January 1968 Tet Offensive shocked television viewers when fighters stormed the US Embassy compound, shattering support in Washington.",
               "verdict": "Builds a clear three-stage narrative with key dates and turning points. Expand how the 1968 Tet Offensive affected US support despite military retaking of towns for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "American involvement began after Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in May 1954. That summer’s Geneva Accords temporarily split Vietnam along the 17th parallel. Fearing Ho would win unity elections and trigger the Domino Theory across Southeast Asia, Washington backed an anti-communist government in South Vietnam.\n\nA decisive turning point arrived in August 1964 during the Gulf of Tonkin incident. Following naval clashes off North Vietnam, Congress granted President Lyndon B. Johnson sweeping war powers, transforming financial backing into direct American combat escalation.\n\nAs a result, over 500,000 US combat troops were soon fighting Vietcong guerrillas hidden in jungle trails and the Cu Chi tunnels. American forces answered with helicopter raids, napalm firebombs, and Agent Orange, driving angry villagers toward the rebels. Escalation peaked with the January 1968 Tet Offensive across over a hundred cities; although US troops retook every town, televised fighting inside the US Embassy shattered support in Washington.",
+              "text": "American involvement began after Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in May 1954. That summer’s Geneva Accords temporarily split Vietnam along the 17th parallel. Fearing Ho would win unity elections and trigger the Domino Theory across Southeast Asia, Washington backed an anti-communist government in South Vietnam. A decisive turning point arrived in August 1964 during the Gulf of Tonkin incident. Following naval clashes off North Vietnam, Congress granted President Lyndon B. Johnson sweeping war powers, transforming financial backing into direct American combat escalation. As a result, over 500,000 US combat troops were soon fighting Vietcong guerrillas hidden in jungle trails and the Cu Chi tunnels. American forces answered with helicopter raids, napalm firebombs, and Agent Orange, driving angry villagers toward the rebels. Escalation peaked with the January 1968 Tet Offensive across over a hundred cities; although US troops retook every town, televised fighting inside the US Embassy shattered support in Washington.",
               "verdict": "Top Model! Three tightly linked chronological paragraphs tracing 1954–1968 with exact Lesson 5 names, dates, and tactics from Dien Bien Phu to the Tet Offensive."
             }
           },
@@ -9710,7 +9702,8 @@ export default {
             "Operation Rolling Thunder",
             "Tet Offensive (1968)"
           ],
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "significance"
         }
       ],
       "teacher_notes": {
@@ -9887,7 +9880,8 @@ export default {
           "q2Title": "Korea vs Vietnam Outcomes",
           "q2Text": "Why did fighting freeze at the 38th Parallel in 1953 while US troops exited Saigon completely by 1975?"
         }
-      }
+      },
+      "disciplinary_focus": "significance"
     },
     {
       "id": "lesson_6",
@@ -11458,18 +11452,18 @@ export default {
             "Economic stagnation in the USSR and the rise of Solidarity in Poland"
           ],
           "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree): Gorbachev’s Reforms & Sinatra Doctrine",
+                "col": "Supporting Argument (1 — ): Gorbachev’s Reforms & Sinatra Doctrine",
                 "prompt": "Explain how Glasnost (\"openness\"), Perestroika (\"restructuring\"), and ending the Brezhnev Doctrine meant Soviet tanks no longer crushed Eastern European protests [6.1, 6.2]."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree): Economic Bankruptcy & People Power",
+                "col": "Counter-Argument (2 — ): Economic Bankruptcy & People Power",
                 "prompt": "Challenge the statement by showing how Soviet economic shortages, the costly Afghan war, and Poland’s Solidarity union had already hollowed out communist rule [6.3–6.5]."
               },
               {
@@ -11499,7 +11493,8 @@ export default {
               "Lech Wałęsa",
               "Strategic Defence Initiative (SDI)",
               "Fall of the Berlin Wall (9 Nov 1989)"
-            ]
+            ],
+            "oracy_prompt": "Weigh Gorbachev’s reforms against economic decay and people power aloud before judging 1991."
           },
           "model_answer": "On the one hand, Mikhail Gorbachev’s reforms after March 1985 removed the fear holding the Soviet bloc together. Glasnost, meaning openness, permitted honest debate and criticism, while Perestroika, meaning restructuring, disrupted state supplies and weakened Party control. Most decisively, Gorbachev scrapped the Brezhnev Doctrine for the “Sinatra Doctrine”, letting satellite nations choose their own path without Soviet tanks.\n\nOn the other hand, Gorbachev only attempted reform because Soviet power was already hollowed out by economic crisis and popular defiance. Years of Brezhnev-era stagnation, a quarter of national wealth spent on weapons, the ten-year Afghanistan war against US-armed mujahideen, and Reagan’s 1983 Strategic Defence Initiative, nicknamed “Star Wars”, left Moscow overstretched. Meanwhile, Lech Wałęsa’s Solidarity won Poland’s June 1989 elections, Hungary cut its Austrian border fence, and crowds breached the Berlin Wall on 9 November 1989 after Günter Schabowski’s accidental television announcement.\n\nOverall, I mostly agree with the statement. Long-term bankruptcy and brave protestors created the crisis, yet Eastern Europe’s regimes only fell swiftly and peacefully in 1989 because Gorbachev refused to send in the Red Army.",
           "topic": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
@@ -11508,19 +11503,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, Mikhail Gorbachev’s new ideas of Glasnost and Perestroika gave people more freedom to speak out, and he promised not to send Soviet tanks to stop protests.\n\nOn the other hand, the Soviet Union had already run out of money because of food shortages and the war in Afghanistan, while people marched in Poland and East Germany.\n\nOverall, I mostly agree because once people knew the army would not stop them, communist rule collapsed.",
+              "text": "On the one hand, Mikhail Gorbachev’s new ideas of Glasnost and Perestroika gave people more freedom to speak out, and he promised not to send Soviet tanks to stop protests. On the other hand, the Soviet Union had already run out of money because of food shortages and the war in Afghanistan, while people marched in Poland and East Germany. Overall, I mostly agree because once people knew the army would not stop them, communist rule collapsed.",
               "verdict": "Covers both Gorbachev’s reforms and economic pressure with a clear verdict, but needs exact dates, the Brezhnev and Sinatra Doctrines, Solidarity, and the 1989 Berlin Wall."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, Gorbachev’s reforms after 1985 triggered the collapse of Soviet control in Eastern Europe. Glasnost allowed open criticism of communist rule, while Perestroika disrupted state supplies. Most importantly, ending the Brezhnev Doctrine under the “Sinatra Doctrine” removed the fear of Red Army tanks crushing protests.\n\nOn the other hand, Soviet power was already failing before 1985. Years of food shortages, the costly ten-year war in Afghanistan, and Reagan’s “Star Wars” defence race left Moscow bankrupt. At the same time, Lech Wałęsa’s Solidarity won free elections in Poland in June 1989, and crowds helped bring down the Berlin Wall on 9 November 1989.\n\nOverall, I mostly agree because economic weakness and Solidarity built the pressure, yet Gorbachev’s refusal to use force let revolutions succeed peacefully.",
+              "text": "On the one hand, Gorbachev’s reforms after 1985 triggered the collapse of Soviet control in Eastern Europe. Glasnost allowed open criticism of communist rule, while Perestroika disrupted state supplies. Most importantly, ending the Brezhnev Doctrine under the “Sinatra Doctrine” removed the fear of Red Army tanks crushing protests. On the other hand, Soviet power was already failing before 1985. Years of food shortages, the costly ten-year war in Afghanistan, and Reagan’s “Star Wars” defence race left Moscow bankrupt. At the same time, Lech Wałęsa’s Solidarity won free elections in Poland in June 1989, and crowds helped bring down the Berlin Wall on 9 November 1989. Overall, I mostly agree because economic weakness and Solidarity built the pressure, yet Gorbachev’s refusal to use force let revolutions succeed peacefully.",
               "verdict": "Strong two-sided argument with accurate dates and key policies. Add exact figures on Soviet military spending, Hungary’s border cut, and Günter Schabowski for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, Mikhail Gorbachev’s reforms after March 1985 removed the fear holding the Soviet bloc together. Glasnost, meaning openness, permitted honest debate and criticism, while Perestroika, meaning restructuring, disrupted state supplies and weakened Party control. Most decisively, Gorbachev scrapped the Brezhnev Doctrine for the “Sinatra Doctrine”, letting satellite nations choose their own path without Soviet tanks.\n\nOn the other hand, Gorbachev only attempted reform because Soviet power was already hollowed out by economic crisis and popular defiance. Years of Brezhnev-era stagnation, a quarter of national wealth spent on weapons, the ten-year Afghanistan war against US-armed mujahideen, and Reagan’s 1983 Strategic Defence Initiative, nicknamed “Star Wars”, left Moscow overstretched. Meanwhile, Lech Wałęsa’s Solidarity won Poland’s June 1989 elections, Hungary cut its Austrian border fence, and crowds breached the Berlin Wall on 9 November 1989 after Günter Schabowski’s accidental television announcement.\n\nOverall, I mostly agree with the statement. Long-term bankruptcy and brave protestors created the crisis, yet Eastern Europe’s regimes only fell swiftly and peacefully in 1989 because Gorbachev refused to send in the Red Army.",
+              "text": "On the one hand, Mikhail Gorbachev’s reforms after March 1985 removed the fear holding the Soviet bloc together. Glasnost, meaning openness, permitted honest debate and criticism, while Perestroika, meaning restructuring, disrupted state supplies and weakened Party control. Most decisively, Gorbachev scrapped the Brezhnev Doctrine for the “Sinatra Doctrine”, letting satellite nations choose their own path without Soviet tanks. On the other hand, Gorbachev only attempted reform because Soviet power was already hollowed out by economic crisis and popular defiance. Years of Brezhnev-era stagnation, a quarter of national wealth spent on weapons, the ten-year Afghanistan war against US-armed mujahideen, and Reagan’s 1983 Strategic Defence Initiative, nicknamed “Star Wars”, left Moscow overstretched. Meanwhile, Lech Wałęsa’s Solidarity won Poland’s June 1989 elections, Hungary cut its Austrian border fence, and crowds breached the Berlin Wall on 9 November 1989 after Günter Schabowski’s accidental television announcement. Overall, I mostly agree with the statement. Long-term bankruptcy and brave protestors created the crisis, yet Eastern Europe’s regimes only fell swiftly and peacefully in 1989 because Gorbachev refused to send in the Red Army.",
               "verdict": "Top Model! Balances Gorbachev’s Glasnost, Perestroika, and Sinatra Doctrine against Soviet stagnation, Afghanistan, SDI, Solidarity, and 9 November 1989 with a sharp, sustained verdict."
             }
           },
@@ -13280,18 +13275,18 @@ export default {
             "Nuclear deterrence (MAD), arms limitation treaties (SALT, INF), and summit diplomacy"
           ],
           "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree): Deadly Proxy Wars Across the Globe",
+                "col": "Supporting Argument (1 — ): Deadly Proxy Wars Across the Globe",
                 "prompt": "Explain how superpower rivalry fuelled devastating wars in Korea (3m dead), Vietnam (3.8m dead), and Afghanistan (1.5m dead), plus covert coups across Asia, Africa, and Latin America [7.1–7.3]."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree): Nuclear Deterrence & Arms Treaties",
+                "col": "Counter-Argument (2 — ): Nuclear Deterrence & Arms Treaties",
                 "prompt": "Challenge the statement by explaining how Mutually Assured Destruction (MAD), the 1963 Hotline, SALT I (1972), and the INF Treaty (1987) prevented World War Three between the USA and USSR [7.4, 7.5]."
               },
               {
@@ -13321,7 +13316,8 @@ export default {
               "Mutually Assured Destruction (MAD)",
               "SALT I (1972)",
               "INF Treaty (1987)"
-            ]
+            ],
+            "oracy_prompt": "Test the label “Cold War” aloud using one global proxy war and one Europe-focused arms treaty."
           },
           "model_answer": "On the one hand, modern global historians show that calling this era peaceful is a Eurocentric view focused too narrowly on Europe. Across Asia, Africa, the Middle East, and Latin America between 1945 and 1991, superpower proxy wars killed over twenty million people—including three million in Korea and over two million in Vietnam, alongside wars from Angola to Afghanistan. Behind the scenes, the CIA’s 1953 Operation Ajax coup in Iran, Guatemala in 1954, Latin America’s “Dirty Wars”, and East Germany’s Stasi scarred millions of lives.\n\nOn the other hand, traditional historians like John Lewis Gaddis call the era the “Long Peace” because American and Soviet armies never fired on each other across Europe. Terror of Mutually Assured Destruction, known as MAD, turned direct superpower war into collective suicide, encouraging 1970s détente talks, the 1972 SALT I agreement, and the 1987 INF Treaty limiting nuclear missiles.\n\nOverall, I strongly agree with the statement. Nuclear deterrence kept Europe cold for forty-six years, yet that superpower peace was bought by turning much of the wider world into a bloody battlefield.",
           "topic": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
@@ -13330,19 +13326,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, the Cold War caused terrible violence in countries outside Europe, such as deadly wars in Korea and Vietnam where millions of people died.\n\nOn the other hand, America and the Soviet Union never fought each other directly because both sides were scared of nuclear weapons.\n\nOverall, I mostly agree because millions died in fighting around the world even if Europe stayed peaceful.",
+              "text": "On the one hand, the Cold War caused terrible violence in countries outside Europe, such as deadly wars in Korea and Vietnam where millions of people died. On the other hand, America and the Soviet Union never fought each other directly because both sides were scared of nuclear weapons. Overall, I mostly agree because millions died in fighting around the world even if Europe stayed peaceful.",
               "verdict": "Makes a sensible judgement contrasting foreign wars with nuclear fear in Europe, but needs exact figures, named covert coups, MAD, and the ‘Long Peace’ debate."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, superpower rivalry caused huge bloodshed across the Global South between 1945 and 1991. Over twenty million people died in proxy wars, including three million in Korea and over two million in Vietnam, while the CIA and KGB backed coups and military dictatorships from Iran to Latin America.\n\nOn the other hand, historians like John Lewis Gaddis call this era the “Long Peace” because American and Soviet soldiers never fought directly in Europe. Fear of Mutually Assured Destruction, known as MAD, forced both capitals back from nuclear war, leading to 1970s détente talks and treaties like SALT I in 1972.\n\nOverall, I mostly agree, because avoiding war in Europe only happened while millions suffered in proxy wars across the wider world.",
+              "text": "On the one hand, superpower rivalry caused huge bloodshed across the Global South between 1945 and 1991. Over twenty million people died in proxy wars, including three million in Korea and over two million in Vietnam, while the CIA and KGB backed coups and military dictatorships from Iran to Latin America. On the other hand, historians like John Lewis Gaddis call this era the “Long Peace” because American and Soviet soldiers never fought directly in Europe. Fear of Mutually Assured Destruction, known as MAD, forced both capitals back from nuclear war, leading to 1970s détente talks and treaties like SALT I in 1972. Overall, I mostly agree, because avoiding war in Europe only happened while millions suffered in proxy wars across the wider world.",
               "verdict": "Strong balanced argument citing Gaddis, MAD, 1970s détente, and proxy casualties. Add the Eurocentric criticism, Operation Ajax, Dirty Wars, and the 1987 INF Treaty for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, modern global historians show that calling this era peaceful is a Eurocentric view focused too narrowly on Europe. Across Asia, Africa, the Middle East, and Latin America between 1945 and 1991, superpower proxy wars killed over twenty million people—including three million in Korea and over two million in Vietnam, alongside wars from Angola to Afghanistan. Behind the scenes, the CIA’s 1953 Operation Ajax coup in Iran, Guatemala in 1954, Latin America’s “Dirty Wars”, and East Germany’s Stasi scarred millions of lives.\n\nOn the other hand, traditional historians like John Lewis Gaddis call the era the “Long Peace” because American and Soviet armies never fired on each other across Europe. Terror of Mutually Assured Destruction, known as MAD, turned direct superpower war into collective suicide, encouraging 1970s détente talks, the 1972 SALT I agreement, and the 1987 INF Treaty limiting nuclear missiles.\n\nOverall, I strongly agree with the statement. Nuclear deterrence kept Europe cold for forty-six years, yet that superpower peace was bought by turning much of the wider world into a bloody battlefield.",
+              "text": "On the one hand, modern global historians show that calling this era peaceful is a Eurocentric view focused too narrowly on Europe. Across Asia, Africa, the Middle East, and Latin America between 1945 and 1991, superpower proxy wars killed over twenty million people—including three million in Korea and over two million in Vietnam, alongside wars from Angola to Afghanistan. Behind the scenes, the CIA’s 1953 Operation Ajax coup in Iran, Guatemala in 1954, Latin America’s “Dirty Wars”, and East Germany’s Stasi scarred millions of lives. On the other hand, traditional historians like John Lewis Gaddis call the era the “Long Peace” because American and Soviet armies never fired on each other across Europe. Terror of Mutually Assured Destruction, known as MAD, turned direct superpower war into collective suicide, encouraging 1970s détente talks, the 1972 SALT I agreement, and the 1987 INF Treaty limiting nuclear missiles. Overall, I strongly agree with the statement. Nuclear deterrence kept Europe cold for forty-six years, yet that superpower peace was bought by turning much of the wider world into a bloody battlefield.",
               "verdict": "Top Model! Weighs Gaddis’s ‘Long Peace’ and nuclear deterrence against the global toll of proxy wars and covert coups with exact Lesson 7 evidence and a sharp final verdict."
             }
           },
@@ -13558,7 +13554,7 @@ export default {
   "keyStage": "KS3",
   "key_stage": "KS3",
   "yearGroup": "Key Stage 3",
-  "year_group": "Key Stage 3",
+  "year_group": "Year 9",
   "category": "KS3",
   "guided_reading": [
     {
@@ -14300,5 +14296,6 @@ export default {
     "disciplinary_threads": "Causation and Consequence, Evidential Source Scrutiny, Global vs Eurocentric Interpretations, and Synoptic Significance.",
     "non_specialist_summary": "This seven-enquiry Year 9 course explains how the wartime Grand Alliance between the United States and the Soviet Union fractured after 1945 into a forty-six-year global struggle without direct superpower battle. Pupils examine the ideological divide, Yalta and Potsdam, the Berlin Blockade and NATO, the 1962 Cuban Missile Crisis, deadly Asian proxy wars in Korea and Vietnam, and the 1989–1991 collapse of the Berlin Wall and USSR. The final enquiry challenges Eurocentric 'Long Peace' narratives against twenty million proxy-war deaths across the Global South."
   },
-  "synopsis": "When Nazi Germany surrendered in 1945, the uneasy wartime alliance between capitalist America and the communist Soviet Union fractured almost overnight. Across forty-six tense years, rival superpowers raced to build thermonuclear stockpiles, divided Europe behind an Iron Curtain, pushed humanity to the nuclear brink in Cuba, and fought devastating proxy wars in Korea and Vietnam—before popular courage and Soviet reform dissolved the Eastern Bloc by 1991."
+  "synopsis": "When Nazi Germany surrendered in 1945, the uneasy wartime alliance between capitalist America and the communist Soviet Union fractured almost overnight. Across forty-six tense years, rival superpowers raced to build thermonuclear stockpiles, divided Europe behind an Iron Curtain, pushed humanity to the nuclear brink in Cuba, and fought devastating proxy wars in Korea and Vietnam—before popular courage and Soviet reform dissolved the Eastern Bloc by 1991.",
+  "ks3_standard": "v3"
 };

@@ -16,7 +16,7 @@ export default {
   "cover_image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
   "cover_image_position": "center 52%",
   "is_ks3": true,
-  "year_group": "Key Stage 3",
+  "year_group": "Year 8",
   "timeline": [
     {
       "year": "1600",
@@ -1338,7 +1338,8 @@ export default {
               "Because of this,",
               "Consequently,",
               "Ultimately,"
-            ]
+            ],
+            "oracy_prompt": "Walk your partner through the single step that turned London merchants into Bengal’s tax rulers by 1765."
           },
           "word_bank": [
             "Royal Charter (1600)",
@@ -1356,19 +1357,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The East India Company began with the 1600 Royal Charter and coastal factories in India. After the Mughal Empire weakened following 1707, local rulers like Nawab Siraj ud-Daulah were easier to challenge.\n\nAt the Battle of Plassey in 1757, Robert Clive bribed Mir Jafar to betray Siraj ud-Daulah. Using sepoy soldiers and cannons, the Company won control and took Bengal taxes through the 1765 Diwani.",
+              "text": "The East India Company began with the 1600 Royal Charter and coastal factories in India. After the Mughal Empire weakened following 1707, local rulers like Nawab Siraj ud-Daulah were easier to challenge. At the Battle of Plassey in 1757, Robert Clive bribed Mir Jafar to betray Siraj ud-Daulah. Using sepoy soldiers and cannons, the Company won control and took Bengal taxes through the 1765 Diwani.",
               "verdict": "Identifies Mughal decline, Plassey bribery, and the 1765 Diwani clearly across two paragraphs; adding dates and Jagat Seth links sharpens depth."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "The East India Company could only move from trading to ruling because Mughal decline weakened India’s rulers. In 1615, Emperor Jahangir kept English traders strictly inside coastal factories like Surat, yet after 1707 rival provinces split apart and left Nawab Siraj ud-Daulah surrounded by enemies by 1756.\n\nEven with Mughal weakness, the Company needed Clive’s plot and sepoy firepower in 1757–1765 to seize power. Working with Jagat Seth bankers, Clive bribed Mir Jafar to keep his army still at the Battle of Plassey so British artillery won, unlocking the Treaty of Allahabad and the 1765 Diwani.",
+              "text": "The East India Company could only move from trading to ruling because Mughal decline weakened India’s rulers. In 1615, Emperor Jahangir kept English traders strictly inside coastal factories like Surat, yet after 1707 rival provinces split apart and left Nawab Siraj ud-Daulah surrounded by enemies by 1756. Even with Mughal weakness, the Company needed Clive’s plot and sepoy firepower in 1757–1765 to seize power. Working with Jagat Seth bankers, Clive bribed Mir Jafar to keep his army still at the Battle of Plassey so British artillery won, unlocking the Treaty of Allahabad and the 1765 Diwani.",
               "verdict": "Clear two-paragraph causal explanation linking 1600–1707 openings to Plassey bribery and 1765 tax powers."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "A London trading company could only challenge Bengal after long-term changes left regional rulers exposed. Under Elizabeth I’s 1600 Royal Charter, traders begged Mughal Emperor Jahangir for coastal factories like Surat in 1615. Once Mughal rule fractured after 1707, Nawab Siraj ud-Daulah stood isolated at Calcutta in 1756. As a result, political weakness created the opening for British armed interference.\n\nCrucially, commercial ambition became military rule through bribery and battlefield force between 1757 and 1765. Backing Jagat Seth bankers, Robert Clive bribed general Mir Jafar to hold back his forces at the Battle of Plassey in June 1757 while Company sepoys and dry cannons shattered Siraj’s army. Therefore, following the 1765 Treaty of Allahabad, the Company seized the Diwani to tax Bengal directly.",
+              "text": "A London trading company could only challenge Bengal after long-term changes left regional rulers exposed. Under Elizabeth I’s 1600 Royal Charter, traders begged Mughal Emperor Jahangir for coastal factories like Surat in 1615. Once Mughal rule fractured after 1707, Nawab Siraj ud-Daulah stood isolated at Calcutta in 1756. As a result, political weakness created the opening for British armed interference. Crucially, commercial ambition became military rule through bribery and battlefield force between 1757 and 1765. Backing Jagat Seth bankers, Robert Clive bribed general Mir Jafar to hold back his forces at the Battle of Plassey in June 1757 while Company sepoys and dry cannons shattered Siraj’s army. Therefore, following the 1765 Treaty of Allahabad, the Company seized the Diwani to tax Bengal directly.",
               "verdict": "Precisely explains how structural Mughal weakness combined with Plassey conspiracy and sepoy force to secure the 1765 Diwani."
             }
           },
@@ -3366,7 +3367,8 @@ export default {
               "This reveals that",
               "Moreover,",
               "As a result,"
-            ]
+            ],
+            "oracy_prompt": "Read one phrase from the Zong ruling aloud to your partner and explain what it reveals about English law."
           },
           "word_bank": [
             "Chattel Slavery",
@@ -3384,19 +3386,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "In 1783, John Lee called enslaved Africans “chattels or goods” like “wood or horses”, denying their humanity.\n\nBecause the Zong case only settled insurance money after 133 captives were drowned in 1781, it shows English law protected profits ahead of African lives.",
+              "text": "In 1783, John Lee called enslaved Africans “chattels or goods” like “wood or horses”, denying their humanity. Because the Zong case only settled insurance money after 133 captives were drowned in 1781, it shows English law protected profits ahead of African lives.",
               "verdict": "Quotes two key phrases accurately across two paragraphs and links them to the 1781 Zong drownings and insurance claim."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "John Lee stripped captive Africans of humanity by calling them “goods and property” and comparing their deaths to losing “wood or horses”, arguing drowning captives could not count as murder.\n\nIn 1781, the Zong captain drowned 133 captives so owners could claim £30 per person in insurance. Because the 1783 court only debated insurance despite Equiano and Granville Sharp’s protests, English law protected slave-trading profits.",
+              "text": "John Lee stripped captive Africans of humanity by calling them “goods and property” and comparing their deaths to losing “wood or horses”, arguing drowning captives could not count as murder. In 1781, the Zong captain drowned 133 captives so owners could claim £30 per person in insurance. Because the 1783 court only debated insurance despite Equiano and Granville Sharp’s protests, English law protected slave-trading profits.",
               "verdict": "Strong two-paragraph analysis connecting courtroom wording directly to the 1781–1783 insurance context."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Solicitor General John Lee’s May 1783 courtroom speech reveals how English law treated enslaved Africans as insured cargo rather than people. Lee told King’s Bench judges that drowning captives was merely “a case of chattels or goods” and equated human beings to “wood or horses”, rejecting murder charges as “madness”.\n\nPlaced in the context of the 1781 Zong massacre, Lee’s language exposes a legal system guarding merchant fortunes. Captain Luke Collingwood had ordered 133 chained captives drowned so Liverpool owners could claim £30 each in marine insurance. Even after Olaudah Equiano alerted Granville Sharp, Lord Mansfield ruled only on insurance rather than murder, proving law protected profits over lives.",
+              "text": "Solicitor General John Lee’s May 1783 courtroom speech reveals how English law treated enslaved Africans as insured cargo rather than people. Lee told King’s Bench judges that drowning captives was merely “a case of chattels or goods” and equated human beings to “wood or horses”, rejecting murder charges as “madness”. Placed in the context of the 1781 Zong massacre, Lee’s language exposes a legal system guarding merchant fortunes. Captain Luke Collingwood had ordered 133 chained captives drowned so Liverpool owners could claim £30 each in marine insurance. Even after Olaudah Equiano alerted Granville Sharp, Lord Mansfield ruled only on insurance rather than murder, proving law protected profits over lives.",
               "verdict": "Precision forensic breakdown of Lee’s legal language paired with the 1781 Zong massacre and 1783 King’s Bench outcome."
             }
           },
@@ -5090,7 +5092,8 @@ export default {
               "By contrast,",
               "Significantly,",
               "Overall, I disagree because"
-            ]
+            ],
+            "oracy_prompt": "Weigh with your partner: did Maroon treaties show limited resistance or a remarkable victory against planters?"
           },
           "word_bank": [
             "Sugar Cane",
@@ -5108,19 +5111,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, Lowell Ragatz says British soldiers and harsh laws kept enslaved sugar workers controlled, and the 1739 treaty made Maroons catch new runaways.\n\nOn the other hand, Hilary Beckles says enslaved people resisted daily by breaking tools, while Queen Nanny used guerrilla warfare in the Blue Mountains to defeat British soldiers.\n\nOverall, I disagree because Queen Nanny won freedom and land for her people in 1739 even though plantation slavery continued.",
+              "text": "On the one hand, Lowell Ragatz says British soldiers and harsh laws kept enslaved sugar workers controlled, and the 1739 treaty made Maroons catch new runaways. On the other hand, Hilary Beckles says enslaved people resisted daily by breaking tools, while Queen Nanny used guerrilla warfare in the Blue Mountains to defeat British soldiers. Overall, I disagree because Queen Nanny won freedom and land for her people in 1739 even though plantation slavery continued.",
               "verdict": "Presents Ragatz, Beckles, and a clear three-paragraph judgement; adding specific facts like gang labour and sovereign land will raise precision."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, Lowell Ragatz in 1928 highlights clear limits on enslaved resistance. Sugar cane estates enforced strict gang labour under armed militias and harsh laws, while the 1739 Peace Treaty forced Maroons like Cudjoe to return future escapees to planters.\n\nOn the other hand, Hilary Beckles in 2004 shows enslaved people never accepted bondage. Workers slowed harvests and broke tools daily, while Queen Nanny used camouflaged guerrilla warfare in the Blue Mountains to defeat British soldiers.\n\nOverall, I disagree to a large extent because forcing the British Empire to grant legal freedom and 1,500 acres of land in 1739 was a major African achievement, even alongside that bitter runaway clause.",
+              "text": "On the one hand, Lowell Ragatz in 1928 highlights clear limits on enslaved resistance. Sugar cane estates enforced strict gang labour under armed militias and harsh laws, while the 1739 Peace Treaty forced Maroons like Cudjoe to return future escapees to planters. On the other hand, Hilary Beckles in 2004 shows enslaved people never accepted bondage. Workers slowed harvests and broke tools daily, while Queen Nanny used camouflaged guerrilla warfare in the Blue Mountains to defeat British soldiers. Overall, I disagree to a large extent because forcing the British Empire to grant legal freedom and 1,500 acres of land in 1739 was a major African achievement, even alongside that bitter runaway clause.",
               "verdict": "Well-balanced comparison contrasting Ragatz and Beckles with solid Jamaican evidence and a sustained verdict."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, there is evidence supporting Lowell Ragatz’s 1928 claim that colonial power kept plantations running despite resistance. Across Jamaican sugar cane estates, brutal gang labour under armed overseers, slave codes, and British militias enforced harsh control. Even the 1739 Peace Treaty contained a painful clause forcing Leeward Maroons like Cudjoe to return future escapees, which Ragatz claims turned former rebels into rural auxiliaries protecting the plantation system.\n\nOn the other hand, Hilary Beckles in 2004 powerfully disproves the view that resistance failed. On plantations, enslaved workers used covert resistance every day—slowing gang labour, breaking tools, and preserving Akan songs and Obeah traditions despite fearsome punishments. Above all, in the Blue Mountains, Queen Nanny used abeng horns and camouflaged guerrilla warfare to defeat British regiments, forcing Governor Trelawny to recognise Maroon freedom and Nanny Town land in 1739.\n\nOverall, I strongly disagree that resistance achieved little lasting success. While the 1739 Peace Treaty could not end plantation slavery for everyone and forced bitter compromises, Queen Nanny and Jamaica’s Maroons forced the British Empire to sign sovereign treaties on African terms and kept freedom alive in the mountains.",
+              "text": "On the one hand, there is evidence supporting Lowell Ragatz’s 1928 claim that colonial power kept plantations running despite resistance. Across Jamaican sugar cane estates, brutal gang labour under armed overseers, slave codes, and British militias enforced harsh control. Even the 1739 Peace Treaty contained a painful clause forcing Leeward Maroons like Cudjoe to return future escapees, which Ragatz claims turned former rebels into rural auxiliaries protecting the plantation system. On the other hand, Hilary Beckles in 2004 powerfully disproves the view that resistance failed. On plantations, enslaved workers used covert resistance every day—slowing gang labour, breaking tools, and preserving Akan songs and Obeah traditions despite fearsome punishments. Above all, in the Blue Mountains, Queen Nanny used abeng horns and camouflaged guerrilla warfare to defeat British regiments, forcing Governor Trelawny to recognise Maroon freedom and Nanny Town land in 1739. Overall, I strongly disagree that resistance achieved little lasting success. While the 1739 Peace Treaty could not end plantation slavery for everyone and forced bitter compromises, Queen Nanny and Jamaica’s Maroons forced the British Empire to sign sovereign treaties on African terms and kept freedom alive in the mountains.",
               "verdict": "Sharp historiographical contrast evaluating tone, evidence, and omitted costs across three structured paragraphs."
             }
           },
@@ -7286,7 +7289,8 @@ export default {
               "Despite repeal,",
               "Crucially, by 1773,",
               "Consequently,"
-            ]
+            ],
+            "oracy_prompt": "Retell the escalation from 1763 to 1774 in three crisp turning points with your partner."
           },
           "word_bank": [
             "Proclamation of 1763",
@@ -7304,19 +7308,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "After 1763, Britain owed £133m war debt and passed the 1765 Stamp Act, sparking protests over taxes without MPs before repealing it in 1766.\n\nIn March 1770, redcoats killed five protesters in Boston, and the 1773 Tea Act renewed colonial anger.\n\nIn December 1773, the Sons of Liberty dumped 342 tea chests, and Britain’s 1774 Coercive Acts closed Boston’s port and united colonists.",
+              "text": "After 1763, Britain owed £133m war debt and passed the 1765 Stamp Act, sparking protests over taxes without MPs before repealing it in 1766. In March 1770, redcoats killed five protesters in Boston, and the 1773 Tea Act renewed colonial anger. In December 1773, the Sons of Liberty dumped 342 tea chests, and Britain’s 1774 Coercive Acts closed Boston’s port and united colonists.",
               "verdict": "Clear three-stage chronological narrative; naming Crispus Attucks, Paul Revere, and Boston port closure deepens causation."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Tension emerged after 1763 when Britain’s £133m war debt led to the Proclamation of 1763 and the 1765 Stamp Act. Colonists protested “No Taxation Without Representation”, yet repeal in 1766 temporarily calmed anger.\n\nHostility deepened at the March 1770 Boston Massacre, where redcoats killed Crispus Attucks and Paul Revere spread propaganda, followed by anger over the 1773 Tea Act.\n\nCompromise died in December 1773 when the Sons of Liberty dumped 342 chests of tea. Parliament’s 1774 Coercive Acts closed Boston’s port and pushed colonies into resistance.",
+              "text": "Tension emerged after 1763 when Britain’s £133m war debt led to the Proclamation of 1763 and the 1765 Stamp Act. Colonists protested “No Taxation Without Representation”, yet repeal in 1766 temporarily calmed anger. Hostility deepened at the March 1770 Boston Massacre, where redcoats killed Crispus Attucks and Paul Revere spread propaganda, followed by anger over the 1773 Tea Act. Compromise died in December 1773 when the Sons of Liberty dumped 342 chests of tea. Parliament’s 1774 Coercive Acts closed Boston’s port and pushed colonies into resistance.",
               "verdict": "Strong causal narrative linking early compromises (1766) with rising violence (1770) and irreversible rupture (1773–1774)."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Friction began in 1763 when Britain’s £133m war debt prompted the Proclamation of 1763 and the 1765 Stamp Act. Sons of Liberty protests under “No Taxation Without Representation” forced boycotts, yet Westminster stepped back and repealed the tax in 1766, keeping compromise alive.\n\nTensions sharpened once redcoats arrived in Boston. In March 1770, troops killed five colonists including Crispus Attucks in the Boston Massacre, turned into anti-British propaganda by Paul Revere. Soon after, the May 1773 Tea Act sparked fears of an East India Company trade monopoly.\n\nCompromise finally snapped in December 1773 when activists dumped 342 chests of tea into Boston Harbour. Parliament answered with the harsh 1774 Coercive Acts, shutting Boston’s port and uniting the thirteen colonies in open resistance.",
+              "text": "Friction began in 1763 when Britain’s £133m war debt prompted the Proclamation of 1763 and the 1765 Stamp Act. Sons of Liberty protests under “No Taxation Without Representation” forced boycotts, yet Westminster stepped back and repealed the tax in 1766, keeping compromise alive. Tensions sharpened once redcoats arrived in Boston. In March 1770, troops killed five colonists including Crispus Attucks in the Boston Massacre, turned into anti-British propaganda by Paul Revere. Soon after, the May 1773 Tea Act sparked fears of an East India Company trade monopoly. Compromise finally snapped in December 1773 when activists dumped 342 chests of tea into Boston Harbour. Parliament answered with the harsh 1774 Coercive Acts, shutting Boston’s port and uniting the thirteen colonies in open resistance.",
               "verdict": "Seamless three-paragraph turning-point account showing why earlier disputes resolved while 1773–1774 made compromise impossible."
             }
           },
@@ -9142,23 +9146,19 @@ export default {
       ],
       "tasks": [
         {
-          "type": "evaluative_essay",
-          "title": "Milestone Essay: Why Did Britain Lose America? (15 mins)",
+          "type": "extended_writing",
+          "title": "Similarity & Difference • Who Won Liberty in 1776–1783?",
           "badge": "KS3 MILESTONE ESSAY • BALANCED EVALUATIVE JUDGEMENT",
-          "question": "Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?",
+          "question": "Compare how the outcomes of the American Revolution differed between white Patriots, enslaved Africans, and the Black Loyalists listed in the 1783 Book of Negroes.",
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1 — Case FOR French Intervention (1778–1781):",
-                "prompt": "Explain how France supplied crucial money, troops under Rochambeau, and Admiral de Grasse’s battleship fleet that sealed Chesapeake Bay and trapped Cornwallis at **Yorktown (October 1781)**."
+                "col": "Paragraph 1: White Patriots & The 1776 Paradox",
+                "prompt": "Compare the political liberty won by white Patriot leaders in 1776 and 1783 with Thomas Jefferson keeping enslaved workers like Robert Hemings."
               },
               {
-                "col": "Paragraph 2 — Case FOR Patriot Resistance & Colonial Endurance (1775–1777):",
-                "prompt": "Explain how Minutemen at Lexington, Paine’s *Common Sense*, Washington’s survival, and the Patriot victory over Burgoyne at **Saratoga (1777)** kept the revolution alive and *convinced* France to ally."
-              },
-              {
-                "col": "Paragraph 3 — Sustained Verdict Linking Both:",
-                "prompt": "Weigh how Patriot endurance created the opportunity, while French sea power turned a colonial rebellion into an unwinnable global war for Britain."
+                "col": "Paragraph 2: Enslaved People & Black Loyalists",
+                "prompt": "Show how Black experiences split between continued plantation slavery in the new USA and the roughly 3,000 Black Loyalists who sailed to freedom via New York in 1783."
               }
             ],
             "evaluative_criteria": [
@@ -9167,34 +9167,30 @@ export default {
               "**Wider Imperial Strain:** Mention how French entry forced Britain to defend sugar islands in the Caribbean and forts in India simultaneously."
             ],
             "sentence_starters": [
-              "On the one hand, I partly agree because...",
-              "For example, ...",
-              "On the other hand, I disagree because...",
-              "Overall, I mostly [agree / disagree] because..."
+              "For white Patriots, the American Revolution secured...",
+              "By sharp contrast, the outcomes for enslaved people and Black Loyalists show..."
             ],
             "word_bank": [
-              "Lexington (1775)",
-              "Common Sense",
-              "Declaration of Independence (1776)",
-              "Lord Dunmore’s Proclamation",
-              "Battle of Saratoga (1777)",
-              "French Alliance",
-              "Siege of Yorktown (1781)",
-              "Treaty of Paris (1783)",
+              "Declaration of Independence",
+              "Robert Hemings",
+              "Lord Cornwallis",
+              "Yorktown",
+              "Sir Guy Carleton",
               "Book of Negroes"
             ],
             "connective_bank": [
-              "On the one hand...",
-              "For example...",
-              "This meant that...",
-              "On the other hand...",
-              "Overall, I mostly..."
-            ]
+              "For white Patriots,",
+              "By sharp contrast,",
+              "Meanwhile,",
+              "Unlike them,",
+              "Overall,"
+            ],
+            "oracy_prompt": "Tell your partner how 1783 meant freedom for white Patriots, bondage for most enslaved people, and escape for Black Loyalists."
           },
-          "model_answer": "On the one hand, French intervention after 1777 was the decisive military blow that broke Britain’s grip on America. Once King Louis XVI joined the war in 1778, Britain had to pull vital Royal Navy ships away to guard valuable Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay to block any sea escape while George Washington trapped Lord Cornwallis on land, forcing 8,000 British troops to surrender.\n\nOn the other hand, French intervention would never have happened without determined Patriot resistance first. From Lexington and Concord in 1775 and Thomas Paine’s Common Sense in 1776 to Lord Dunmore’s Proclamation pushing southern planters toward rebellion, Americans denied Britain an easy victory. Crucially, trapping a British army at Saratoga in October 1777 proved the colonists could win and convinced France to join.\n\nOverall, I mostly agree with the statement. Patriot endurance kept the war alive and earned the French alliance at Saratoga, yet Britain’s navy could have kept fighting until French warships sealed the coast at Yorktown and forced the 1783 Treaty of Paris.",
+          "model_answer": "For white Patriot elites, the American Revolution brought dramatic political freedom from British rule. Inspired by Thomas Paine’s Common Sense and backed by France after 1777, Patriot forces trapped Lord Cornwallis at Yorktown in 1781 and won full independence in September 1783. Yet the 1776 Declaration of Independence exposed a sharp paradox: Thomas Jefferson wrote that all men were equal while keeping enslaved teenager Robert Hemings in service.\n\nFor Black people across the colonies, outcomes diverged sharply from white Patriots. George Washington demanded the return of escaped captives in 1783, and slavery remained legal across much of the new United States. However, British commander Sir Guy Carleton refused to break wartime promises to Black Loyalists, recording them in the Book of Negroes as they sailed out of New York Harbour for hard-won freedom abroad. Independence therefore meant triumph for Patriots, enduring bondage for most enslaved people, and a narrow escape for Black Loyalists.",
           "hints": [
-            "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
-            "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
+            "Supporting Argument (1 — ): Build the strongest case FOR the statement using specific evidence from the lesson.",
+            "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
           "mins": 15,
@@ -9202,23 +9198,24 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, France helped America win the war after 1778. French King Louis XVI sent warships and soldiers, and at Yorktown in 1781 French Admiral de Grasse blocked Chesapeake Bay so Cornwallis had to surrender.\n\nOn the other hand, American Patriots fought bravely from Lexington in 1775, read Common Sense, and won a major victory at Saratoga in October 1777 that proved Britain could be beaten.\n\nOverall, I mostly agree because French warships sealed British defeat at Yorktown, though Patriot endurance kept the rebellion alive long enough for France to join.",
+              "text": "On the one hand, France helped America win the war after 1778. French King Louis XVI sent warships and soldiers, and at Yorktown in 1781 French Admiral de Grasse blocked Chesapeake Bay so Cornwallis had to surrender. On the other hand, American Patriots fought bravely from Lexington in 1775, read Common Sense, and won a major victory at Saratoga in October 1777 that proved Britain could be beaten. Overall, I mostly agree because French warships sealed British defeat at Yorktown, though Patriot endurance kept the rebellion alive long enough for France to join.",
               "verdict": "Covers both French help and Patriot fighting with basic facts, but needs deeper explanation and a clearer weighed verdict."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, French help after 1778 was crucial to Britain’s defeat. King Louis XVI sent warships and soldiers, forcing Britain to move Royal Navy ships away to guard rich Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse’s twenty-four warships blocked the sea while George Washington attacked on land, trapping Cornwallis and 8,000 British troops.\n\nOn the other hand, Patriot resistance kept the rebellion alive before France joined. Minutemen fought at Lexington in April 1775, Thomas Paine’s Common Sense persuaded colonists to reject the king, and victory at Saratoga in October 1777 proved America could defeat a British army.\n\nOverall, I mostly agree because French warships turned the war into a defeat at Yorktown, though Patriot resistance started the fight.",
+              "text": "On the one hand, French help after 1778 was crucial to Britain’s defeat. King Louis XVI sent warships and soldiers, forcing Britain to move Royal Navy ships away to guard rich Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse’s twenty-four warships blocked the sea while George Washington attacked on land, trapping Cornwallis and 8,000 British troops. On the other hand, Patriot resistance kept the rebellion alive before France joined. Minutemen fought at Lexington in April 1775, Thomas Paine’s Common Sense persuaded colonists to reject the king, and victory at Saratoga in October 1777 proved America could defeat a British army. Overall, I mostly agree because French warships turned the war into a defeat at Yorktown, though Patriot resistance started the fight.",
               "verdict": "Balances French naval power and Patriot resistance with strong evidence, though the final verdict needs to explain how the two causes depended on each other."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, French intervention after 1777 was the decisive military blow that broke Britain’s grip on America. Once King Louis XVI joined the war in 1778, Britain had to pull vital Royal Navy ships away to guard valuable Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay to block any sea escape while George Washington trapped Lord Cornwallis on land, forcing 8,000 British troops to surrender.\n\nOn the other hand, French intervention would never have happened without determined Patriot resistance first. From Lexington and Concord in 1775 and Thomas Paine’s Common Sense in 1776 to Lord Dunmore’s Proclamation pushing southern planters toward rebellion, Americans denied Britain an easy victory. Crucially, trapping a British army at Saratoga in October 1777 proved the colonists could win and convinced France to join.\n\nOverall, I mostly agree with the statement. Patriot endurance kept the war alive and earned the French alliance at Saratoga, yet Britain’s navy could have kept fighting until French warships sealed the coast at Yorktown and forced the 1783 Treaty of Paris.",
+              "text": "On the one hand, French intervention after 1777 was the decisive military blow that broke Britain’s grip on America. Once King Louis XVI joined the war in 1778, Britain had to pull vital Royal Navy ships away to guard valuable Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay to block any sea escape while George Washington trapped Lord Cornwallis on land, forcing 8,000 British troops to surrender. On the other hand, French intervention would never have happened without determined Patriot resistance first. From Lexington and Concord in 1775 and Thomas Paine’s Common Sense in 1776 to Lord Dunmore’s Proclamation pushing southern planters toward rebellion, Americans denied Britain an easy victory. Crucially, trapping a British army at Saratoga in October 1777 proved the colonists could win and convinced France to join. Overall, I mostly agree with the statement. Patriot endurance kept the war alive and earned the French alliance at Saratoga, yet Britain’s navy could have kept fighting until French warships sealed the coast at Yorktown and forced the 1783 Treaty of Paris.",
               "verdict": "Three balanced paragraphs weighing French naval power against Patriot endurance, closing with a clear judgement showing how Saratoga unlocked Yorktown."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "disciplinary_focus": "similarity_difference"
         }
       ],
       "quiz": [
@@ -10262,7 +10259,8 @@ export default {
           "publish_at": "2027-02-07T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "disciplinary_focus": "similarity_difference"
     },
     {
       "id": "lesson_6",
@@ -11491,7 +11489,8 @@ export default {
               "Without this pressure,",
               "Consequently,",
               "Together,"
-            ]
+            ],
+            "oracy_prompt": "Agree with your partner on the strongest interaction linking Haiti’s revolt, British boycotts, and the 1807 Act."
           },
           "word_bank": [
             "Thomas Clarkson",
@@ -11511,19 +11510,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "In the Caribbean, enslaved people in Saint-Domingue rose up in 1791 under Toussaint Louverture and beat European armies to form independent Haiti in 1804, which scared British politicians.\n\nMeanwhile in Britain, Thomas Clarkson toured with the Brookes diagram, Olaudah Equiano published his 1789 book, 300,000 families boycotted slave sugar, and William Wilberforce led bills in Parliament until the 1807 Abolition Act passed.",
+              "text": "In the Caribbean, enslaved people in Saint-Domingue rose up in 1791 under Toussaint Louverture and beat European armies to form independent Haiti in 1804, which scared British politicians. Meanwhile in Britain, Thomas Clarkson toured with the Brookes diagram, Olaudah Equiano published his 1789 book, 300,000 families boycotted slave sugar, and William Wilberforce led bills in Parliament until the 1807 Abolition Act passed.",
               "verdict": "Connects Saint-Domingue/Haiti with British campaigning clearly across two paragraphs; adding Wilberforce’s 11 prior defeats and 40,000 casualties sharpens analysis."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Upheaval in Saint-Domingue between 1791 and 1804 changed how MPs calculated risk. William Wilberforce’s bills failed eleven times while planters defended trade profits, yet Toussaint Louverture’s forces and disease cost Britain 40,000 soldiers and created independent Haiti in 1804, leaving MPs afraid new captives would trigger revolt in Jamaica.\n\nOverseas fear combined with sustained public pressure across Britain. Equiano’s 1789 autobiography, Sons of Africa letters, Clarkson’s Brookes posters, and 300,000 families backing the 1791 Sugar Boycott swung public sympathy against slave ships, enabling James Stephen and Wilberforce to pass the 1807 Abolition Act.",
+              "text": "Upheaval in Saint-Domingue between 1791 and 1804 changed how MPs calculated risk. William Wilberforce’s bills failed eleven times while planters defended trade profits, yet Toussaint Louverture’s forces and disease cost Britain 40,000 soldiers and created independent Haiti in 1804, leaving MPs afraid new captives would trigger revolt in Jamaica. Overseas fear combined with sustained public pressure across Britain. Equiano’s 1789 autobiography, Sons of Africa letters, Clarkson’s Brookes posters, and 300,000 families backing the 1791 Sugar Boycott swung public sympathy against slave ships, enabling James Stephen and Wilberforce to pass the 1807 Abolition Act.",
               "verdict": "Clear two-paragraph causal explanation linking Haitian fear with British petitions, boycotts, and 1806–07 parliamentary strategy."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Caribbean upheaval broke twenty years of Westminster deadlock by making the slave trade militarily dangerous. Planters defeated William Wilberforce’s bills eleven times while slave ships enriched merchants. After enslaved rebels rose in Saint-Domingue under Toussaint Louverture, fighting and yellow fever killed or crippled 40,000 British troops and founded Haiti in 1804. Consequently, MPs feared fresh captives would ignite revolt across Jamaica.\n\nThis overseas crisis became law because British campaigning transformed public feeling. Olaudah Equiano’s 1789 memoir and the Sons of Africa exposed Middle Passage cruelty, while Thomas Clarkson’s Brookes poster, 519 petitions, and the 300,000-family Sugar Boycott turned public opinion. Therefore, when James Stephen linked abolition to weakening France in 1806–1807, Parliament passed the 1807 Abolition Act.",
+              "text": "Caribbean upheaval broke twenty years of Westminster deadlock by making the slave trade militarily dangerous. Planters defeated William Wilberforce’s bills eleven times while slave ships enriched merchants. After enslaved rebels rose in Saint-Domingue under Toussaint Louverture, fighting and yellow fever killed or crippled 40,000 British troops and founded Haiti in 1804. Consequently, MPs feared fresh captives would ignite revolt across Jamaica. This overseas crisis became law because British campaigning transformed public feeling. Olaudah Equiano’s 1789 memoir and the Sons of Africa exposed Middle Passage cruelty, while Thomas Clarkson’s Brookes poster, 519 petitions, and the 300,000-family Sugar Boycott turned public opinion. Therefore, when James Stephen linked abolition to weakening France in 1806–1807, Parliament passed the 1807 Abolition Act.",
               "verdict": "Shows precisely how Haitian defeat and wartime bills intersected with grassroots campaigning to pass the 1807 Act."
             }
           },
@@ -12964,7 +12963,8 @@ export default {
               "By contrast,",
               "Even after 1833,",
               "Overall, I largely agree"
-            ]
+            ],
+            "oracy_prompt": "Explain to your partner why the £20m payout complicates simple stories of 1833 emancipation."
           },
           "word_bank": [
             "West Africa Squadron",
@@ -12984,19 +12984,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "On the one hand, Parliament wrote the 1833 Slavery Abolition Act after the 1832 Reform Act reduced the power of rich sugar planters, and MP Thomas Fowell Buxton worked to pass it through Westminster.\n\nOn the other hand, enslaved people like Deacon Samuel Sharpe led 60,000 strikers in Jamaica in 1831, and Elizabeth Heyrick’s groups helped gather 1.3 million British signatures forcing MPs to act.\n\nOverall, I agree that emancipation was mostly forced from below because enslaved rebels and ordinary campaigners pushed Parliament to grant full freedom on 1 August 1838.",
+              "text": "On the one hand, Parliament wrote the 1833 Slavery Abolition Act after the 1832 Reform Act reduced the power of rich sugar planters, and MP Thomas Fowell Buxton worked to pass it through Westminster. On the other hand, enslaved people like Deacon Samuel Sharpe led 60,000 strikers in Jamaica in 1831, and Elizabeth Heyrick’s groups helped gather 1.3 million British signatures forcing MPs to act. Overall, I agree that emancipation was mostly forced from below because enslaved rebels and ordinary campaigners pushed Parliament to grant full freedom on 1 August 1838.",
               "verdict": "Three balanced paragraphs covering Parliament, Samuel Sharpe, petitions, and 1838; adding the £20m compensation and James Williams strengthens evaluation."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, freedom required laws passed from above at Westminster. After the 1832 Great Reform Act took 56 rotten boroughs away from rich sugar planters, MP Thomas Fowell Buxton led Parliament to pass the Slavery Abolition Act in August 1833.\n\nOn the other hand, Parliament only acted because of huge pressure from below. In December 1831, Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, showing slavery could not hold by force, while Elizabeth Heyrick’s women’s groups helped gather 1.3 million petition signatures.\n\nOverall, emancipation was mostly forced from below because enslaved rebels and ordinary campaigners pushed MPs into ending slavery by 1838.",
+              "text": "On the one hand, freedom required laws passed from above at Westminster. After the 1832 Great Reform Act took 56 rotten boroughs away from rich sugar planters, MP Thomas Fowell Buxton led Parliament to pass the Slavery Abolition Act in August 1833. On the other hand, Parliament only acted because of huge pressure from below. In December 1831, Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, showing slavery could not hold by force, while Elizabeth Heyrick’s women’s groups helped gather 1.3 million petition signatures. Overall, emancipation was mostly forced from below because enslaved rebels and ordinary campaigners pushed MPs into ending slavery by 1838.",
               "verdict": "Balances parliamentary reform with Samuel Sharpe’s strike and mass petitions, though adding the £20 million payout and James Williams’s 1837 evidence would make the verdict stronger."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, emancipation required laws passed from above by Westminster. Once the 1832 Great Reform Act stripped fifty-six rotten boroughs from sugar barons, MP Thomas Fowell Buxton could finally pass the Slavery Abolition Act in August 1833. Yet Parliament protected slaveholders even then, borrowing £20 million to pay 46,000 owners like John Gladstone while paying enslaved people nothing and forcing them into unpaid Apprenticeship.\n\nOn the other hand, MPs only acted because pressure from below made slavery impossible to keep. In 1823, 10,000 workers protested in Demerara, and in December 1831 Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, convincing missionary William Knibb and ministers that Britain could lose Jamaica. At home, Elizabeth Heyrick’s women’s groups helped collect 1.3 million signatures, and in 1837 teenage apprentice James Williams exposed brutal treadmills alongside fresh strikes and half a million signatures.\n\nOverall, emancipation was overwhelmingly forced from below. Parliament wrote the laws in 1833 and 1838, but Caribbean rebels, apprentices like James Williams, and ordinary British petitioners forced Westminster to grant full freedom on 1 August 1838.",
+              "text": "On the one hand, emancipation required laws passed from above by Westminster. Once the 1832 Great Reform Act stripped fifty-six rotten boroughs from sugar barons, MP Thomas Fowell Buxton could finally pass the Slavery Abolition Act in August 1833. Yet Parliament protected slaveholders even then, borrowing £20 million to pay 46,000 owners like John Gladstone while paying enslaved people nothing and forcing them into unpaid Apprenticeship. On the other hand, MPs only acted because pressure from below made slavery impossible to keep. In 1823, 10,000 workers protested in Demerara, and in December 1831 Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, convincing missionary William Knibb and ministers that Britain could lose Jamaica. At home, Elizabeth Heyrick’s women’s groups helped collect 1.3 million signatures, and in 1837 teenage apprentice James Williams exposed brutal treadmills alongside fresh strikes and half a million signatures. Overall, emancipation was overwhelmingly forced from below. Parliament wrote the laws in 1833 and 1838, but Caribbean rebels, apprentices like James Williams, and ordinary British petitioners forced Westminster to grant full freedom on 1 August 1838.",
               "verdict": "Three balanced paragraphs weighing Westminster statutes and the £20 million payout against Caribbean uprisings, petitions, and James Williams’s 1837 exposure to justify a clear final verdict."
             }
           },
@@ -14277,5 +14277,6 @@ export default {
       "title": "Complete Unit (20-Page Core KS3 Pupil Workbook)",
       "file": "pupil_workbook.html"
     }
-  ]
+  ],
+  "ks3_standard": "v3"
 };
