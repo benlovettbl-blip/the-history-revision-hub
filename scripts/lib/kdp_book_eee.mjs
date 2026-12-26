@@ -118,9 +118,9 @@ export const EEE_META = {
   practiceTitle: '2 Unseen Paper 2B Mocks (32m)',
   practiceShortTitle: '2 Unseen Papers + 4-Map Atlas',
   practiceFullBlurb:
-    '2-Page 4-Map Atlas, Plots & Laws Reference Matrices, 2024+ 3-Aspect Upgrade Labs, TWO full 32-mark Unseen Paper 2B Mocks + Writing Pages & Feedback QRs.',
+    '4-Page Engraved Atlas & Blurts (incl. 90° Virginia Hero Plate), Plots & Laws Matrices, 2024+ 3-Aspect Upgrade Labs, TWO full 32-mark Unseen Paper 2B Mocks + Writing Pages & Feedback QRs.',
   backCoverLead:
-    'Everything you need <b>for Edexcel Paper 2 (Option B4)</b> in one calm 92-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
+    'Everything you need <b>for Edexcel Paper 2 (Option B4)</b> in one calm 94-page workbook &mdash; fully updated for 2024+/2026+ mark schemes, with 12 blurt spreads, 4 engraved maps, 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
     'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option B4, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: Queen Elizabeth I, the Armada Portrait (c. 1588), Woburn Abbey version, English School, Public Domain (PD-Old-100).',
   backCoverKts: [
@@ -132,28 +132,28 @@ export const EEE_META = {
   howToUseTip3Prefix: 'Check Who’s Who, 4-Map Atlas, Matrices, Quizzes & 2 Unseen Papers at the back:',
   howToUseMixTitle: 'Mix Across Topics',
   howToUseExamText:
-    'a <b>2-page 4-Map Atlas</b>, Plots &amp; Religion Reference Matrices, Paper 2B exam technique (updated for the 2024+ 3-Aspect rule), Grade 9 worked models &amp; upgrade labs, and <b>TWO full Unseen Practice Papers (32 marks each)</b> with ruled writing pages.',
+    'a <b>4-Page Engraved Atlas &amp; Blurts</b>, Plots &amp; Religion Reference Matrices, Paper 2B exam technique (updated for the 2024+ 3-Aspect rule), Grade 9 worked models &amp; upgrade labs, and <b>TWO full Unseen Practice Papers (32 marks each)</b> with ruled writing pages.',
   howToUseLadderPreExam:
     'Jump between KT 1–KT 3 randomly to practise 4m features, 12m causation, and 16m 3-aspect essays.',
   backCoverQuizBlurb:
     'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Accuracy Notice:</b> Written strictly within Pearson Edexcel&rsquo;s 1558&ndash;1588 examined window (excluding post-1588 late-Elizabethan content such as the 1601 Poor Law, 1601 Essex Rebellion, or 1599 Globe Theatre) and aligned to the June 2024+ mark scheme (3-aspect threshold for 12&ndash;16/16; zero SPaG marks on Paper 2B).</p><p><b>Archival &amp; Cartographic Provenance:</b> All four historical maps on pages 34&ndash;35 (1558 Foreign Threats, 1569 Northern Earls Revolt, 1588 Spanish Armada Campaign, and 1584&ndash;90 Raleigh &amp; Roanoke) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork).</p>',
+    '<p><b>Specification Accuracy Notice:</b> Written strictly within Pearson Edexcel&rsquo;s 1558&ndash;1588 examined window (excluding post-1588 late-Elizabethan content such as the 1601 Poor Law, 1601 Essex Rebellion, or 1599 Globe Theatre) and aligned to the June 2024+ mark scheme (3-aspect threshold for 12&ndash;16/16; zero SPaG marks on Paper 2B).</p><p><b>Archival &amp; Cartographic Provenance:</b> All four historical maps on pages 34&ndash;37 (1558 Foreign Threats, 1569 Northern Earls Revolt, 1588 Spanish Armada Campaign, and 1584&ndash;90 Raleigh &amp; Roanoke 90&deg; hero plate) are original HistoryStep Real-DEM engraved cartographic plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork).</p>',
   backInsideMockBullet:
     '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 British Depth under authentic 55-minute timing.',
   contentsBackmatterHtml: `
     <div><b>p. 30</b> &mdash; Connecting the 3 Key Topics</div>
     <div><b>p. 31</b> &mdash; My Re-Test List (25 Rows)</div>
     <div><b>pp. 32&ndash;33</b> &mdash; Who&rsquo;s Who &amp; 15 Anchor Dates</div>
-    <div><b>pp. 34&ndash;35</b> &mdash; 4-Map Elizabethan Atlas</div>
-    <div><b>pp. 36&ndash;37</b> &mdash; Plots, Religion &amp; Society Matrices</div>
-    <div><b>pp. 38&ndash;39</b> &mdash; Turning Points &amp; 16m Essay Lab</div>
-    <div><b>pp. 40&ndash;51</b> &mdash; 120 Quick-Fire Quiz Questions</div>
-    <div><b>pp. 52&ndash;53</b> &mdash; Technique, Caps &amp; Glossary</div>
-    <div><b>pp. 54&ndash;59</b> &mdash; Grade 9 Models &amp; Upgrade Labs</div>
-    <div><b>pp. 60&ndash;71</b> &mdash; Unseen Mock 1 + Answers &amp; QR</div>
-    <div><b>pp. 72&ndash;83</b> &mdash; Unseen Mock 2 + Answers &amp; QR</div>
-    <div><b>pp. 84&ndash;92</b> &mdash; Exam Countdown, Quiz Key &amp; Hub</div>`,
+    <div><b>pp. 34&ndash;37</b> &mdash; 4-Map Engraved Atlas &amp; Blurts</div>
+    <div><b>pp. 38&ndash;39</b> &mdash; Plots, Religion &amp; Society Matrices</div>
+    <div><b>pp. 40&ndash;41</b> &mdash; Turning Points &amp; 16m Essay Lab</div>
+    <div><b>pp. 42&ndash;53</b> &mdash; 120 Quick-Fire Quiz Questions</div>
+    <div><b>pp. 54&ndash;55</b> &mdash; Technique, Caps &amp; Glossary</div>
+    <div><b>pp. 56&ndash;61</b> &mdash; Grade 9 Models &amp; Upgrade Labs</div>
+    <div><b>pp. 62&ndash;73</b> &mdash; Unseen Mock 1 + Answers &amp; QR</div>
+    <div><b>pp. 74&ndash;85</b> &mdash; Unseen Mock 2 + Answers &amp; QR</div>
+    <div><b>pp. 86&ndash;94</b> &mdash; Exam Countdown, Quiz Key &amp; Hub</div>`,
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
@@ -225,39 +225,41 @@ export function buildEeePageMap(lessonCount) {
   const retest = spreadEnd + 2; // 31 (R)
   const whosWho1 = spreadEnd + 3; // 32 (L)
   const whosWho2 = spreadEnd + 4; // 33 (R)
-  const atlasPage1 = spreadEnd + 5; // 34 (L)
-  const atlasPage2 = spreadEnd + 6; // 35 (R)
-  const matrixPage1 = spreadEnd + 7; // 36 (L)
-  const matrixPage2 = spreadEnd + 8; // 37 (R)
-  const turningPointsPage = spreadEnd + 9; // 38 (L)
-  const essayLabPage = spreadEnd + 10; // 39 (R)
-  const quizStart = spreadEnd + 11; // 40 (L)
-  const quizEnd = quizStart + 11; // 51 (R)
-  const examTech = quizEnd + 1; // 52 (L)
-  const capsGloss = quizEnd + 2; // 53 (R)
-  const modelsStart = quizEnd + 3; // 54 (L)
-  const modelsEnd = modelsStart + 5; // 59 (R) — 6 pages of Models & Upgrade Labs
-  // Unseen Practice Paper 2B — Mock 1 (12p: 60–71)
-  const practiceASec = modelsEnd + 1; // 60 (L)
-  const practiceAWriteStart = practiceASec + 1; // 61 (R)
-  const practiceAWriteEnd = practiceAWriteStart + 5; // 66 (L)
-  const practiceAModelsStart = practiceAWriteEnd + 1; // 67 (R)
-  const practiceAModelsEnd = practiceAModelsStart + 3; // 70 (L)
-  const practiceASelfMark = practiceAModelsEnd + 1; // 71 (R)
-  // Unseen Practice Paper 2B — Mock 2 (12p: 72–83)
-  const practiceBSec = practiceASelfMark + 1; // 72 (L)
-  const practiceBWriteStart = practiceBSec + 1; // 73 (R)
-  const practiceBWriteEnd = practiceBWriteStart + 5; // 78 (L)
-  const practiceBModelsStart = practiceBWriteEnd + 1; // 79 (R)
-  const practiceBModelsEnd = practiceBModelsStart + 3; // 82 (L)
-  const practiceBSelfMark = practiceBModelsEnd + 1; // 83 (R)
-  // Exam-Week Countdown & Night-Before Evidence Sheet (2p: 84–85)
-  const countdownPage = practiceBSelfMark + 1; // 84 (L)
-  const evidenceSheetPage = countdownPage + 1; // 85 (R)
-  // Answer Key (6p: 86–91) + Back Inside (92)
-  const quizAnsStart = evidenceSheetPage + 1; // 86 (L)
-  const quizAnsEnd = quizAnsStart + 5; // 91 (R)
-  const backInside = quizAnsEnd + 1; // 92 (L)
+  const atlasPage1 = spreadEnd + 5; // 34 (L) — 1558 Foreign Threats + Blurt
+  const atlasPage2 = spreadEnd + 6; // 35 (R) — 1569 Northern Earls + Blurt
+  const atlasPage3 = spreadEnd + 7; // 36 (L) — 1588 Armada + Blurt
+  const atlasPage4 = spreadEnd + 8; // 37 (R) — 90° Hero Plate: Raleigh Virginia
+  const matrixPage1 = spreadEnd + 9; // 38 (L)
+  const matrixPage2 = spreadEnd + 10; // 39 (R)
+  const turningPointsPage = spreadEnd + 11; // 40 (L)
+  const essayLabPage = spreadEnd + 12; // 41 (R)
+  const quizStart = spreadEnd + 13; // 42 (L)
+  const quizEnd = quizStart + 11; // 53 (R)
+  const examTech = quizEnd + 1; // 54 (L)
+  const capsGloss = quizEnd + 2; // 55 (R)
+  const modelsStart = quizEnd + 3; // 56 (L)
+  const modelsEnd = modelsStart + 5; // 61 (R) — 6 pages of Models & Upgrade Labs
+  // Unseen Practice Paper 2B — Mock 1 (12p: 62–73)
+  const practiceASec = modelsEnd + 1; // 62 (L)
+  const practiceAWriteStart = practiceASec + 1; // 63 (R)
+  const practiceAWriteEnd = practiceAWriteStart + 5; // 68 (L)
+  const practiceAModelsStart = practiceAWriteEnd + 1; // 69 (R)
+  const practiceAModelsEnd = practiceAModelsStart + 3; // 72 (L)
+  const practiceASelfMark = practiceAModelsEnd + 1; // 73 (R)
+  // Unseen Practice Paper 2B — Mock 2 (12p: 74–85)
+  const practiceBSec = practiceASelfMark + 1; // 74 (L)
+  const practiceBWriteStart = practiceBSec + 1; // 75 (R)
+  const practiceBWriteEnd = practiceBWriteStart + 5; // 80 (L)
+  const practiceBModelsStart = practiceBWriteEnd + 1; // 81 (R)
+  const practiceBModelsEnd = practiceBModelsStart + 3; // 84 (L)
+  const practiceBSelfMark = practiceBModelsEnd + 1; // 85 (R)
+  // Exam-Week Countdown & Night-Before Evidence Sheet (2p: 86–87)
+  const countdownPage = practiceBSelfMark + 1; // 86 (L)
+  const evidenceSheetPage = countdownPage + 1; // 87 (R)
+  // Answer Key (6p: 88–93) + Back Inside (94)
+  const quizAnsStart = evidenceSheetPage + 1; // 88 (L)
+  const quizAnsEnd = quizAnsStart + 5; // 93 (R)
+  const backInside = quizAnsEnd + 1; // 94 (L)
 
   return {
     lessonCount,
@@ -269,6 +271,8 @@ export function buildEeePageMap(lessonCount) {
     whosWho2,
     atlasPage1,
     atlasPage2,
+    atlasPage3,
+    atlasPage4,
     matrixPage1,
     matrixPage2,
     turningPointsPage,
@@ -308,182 +312,25 @@ export function buildEeePageMap(lessonCount) {
 }
 
 // =========================================================================
-// IN-MEMORY MONOCHROME HATCH RASTERISER FOR THE 4 NATURAL EARTH EEE SVGs
+// REAL-DEM ENGRAVED MONOCHROME ATLAS LOADER (4 FULL-PAGE PLATES, pp. 34–37)
 // =========================================================================
 
 export async function prepareEeeAtlasImages(rootDir) {
-  const sharedPatterns = `
-    <pattern id="eeeHatchDiag" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="10" height="10" fill="#ffffff"/>
-      <line x1="0" y1="0" x2="0" y2="10" stroke="#6b7280" stroke-width="1.05"/>
-    </pattern>
-    <pattern id="eeeHatchRev" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
-      <rect width="10" height="10" fill="#f5f5f5"/>
-      <line x1="0" y1="0" x2="0" y2="10" stroke="#4b5563" stroke-width="1.15"/>
-    </pattern>
-    <pattern id="eeeDots" width="9" height="9" patternUnits="userSpaceOnUse">
-      <rect width="9" height="9" fill="#ffffff"/>
-      <circle cx="2.5" cy="2.5" r="1.05" fill="#6b7280"/>
-      <circle cx="7" cy="7" r="1.05" fill="#6b7280"/>
-    </pattern>`;
-
-  const printClarityCss = `
-      /* Print-only legibility & white label halo boost (zero mutation of web SVGs) */
-      .ev-red, .ev-amber, .ev-orange, .ev-navy, .ev-purple, .ev-green, .pin-title {
-        font-size: 10.6px !important; font-weight: 800 !important;
-        paint-order: stroke fill !important; stroke: #ffffff !important;
-        stroke-width: 5.2px !important; stroke-linejoin: round !important;
-      }
-      .ev-sub, .pin-sub {
-        font-size: 8.9px !important; font-weight: 600 !important;
-        paint-order: stroke fill !important; stroke: #ffffff !important;
-        stroke-width: 4.5px !important; stroke-linejoin: round !important;
-      }
-      .lbl-eng, .lbl-sct, .lbl-sct-ind, .lbl-fra, .lbl-esp, .lbl-spn, .lbl-spn-sm, .lbl-ned, .lbl-irl, .lbl-rebel-zone {
-        font-size: 11px !important; font-weight: 800 !important;
-        paint-order: stroke fill !important; stroke: #ffffff !important;
-        stroke-width: 5.4px !important; stroke-linejoin: round !important;
-      }
-      .lbl-sub {
-        font-size: 8.4px !important;
-        paint-order: stroke fill !important; stroke: #ffffff !important;
-        stroke-width: 4.2px !important; stroke-linejoin: round !important;
-      }
-      .city-lbl, .city-lbl-maj {
-        font-size: 9.2px !important;
-        paint-order: stroke fill !important; stroke: #ffffff !important;
-        stroke-width: 4.5px !important; stroke-linejoin: round !important;
-      }
-      .frontier-lbl {
-        font-size: 9.2px !important;
-        paint-order: stroke fill !important; stroke: #ffffff !important;
-        stroke-width: 4.6px !important; stroke-linejoin: round !important;
-      }
-      .sea-lbl, .sea-lbl-sm, .sea-lbl-xs {
-        paint-order: stroke fill !important; stroke: #f3f4f6 !important;
-        stroke-width: 3.6px !important; stroke-linejoin: round !important;
-      }
-      .riv-lbl { opacity: 0.78 !important; paint-order: stroke fill !important; stroke: #ffffff !important; stroke-width: 3.4px !important; }
-      .leg-title { font-size: 11.4px !important; }
-      .leg-sub { font-size: 9.8px !important; }
-  `;
-
-  const commonSwaps = [
-    ['#cbe7f9', '#f3f4f6', 'both'],
-    ['#ece7dc', '#ffffff', 'fill'],
-    ['#dbeafe', '#dfe3e8', 'fill'],
-    ['#93c5fd', '#e5e7eb', 'fill'],
-    ['#dcfce7', 'url(#eeeDots)', 'fill'],
-    ['#fde68a', 'url(#eeeHatchDiag)', 'fill'],
-    ['#fecdd3', 'url(#eeeHatchRev)', 'fill'],
-    ['#fed7aa', 'url(#eeeDots)', 'fill'],
-    ['#bbf7d0', 'url(#eeeHatchDiag)', 'fill'],
-    ['#d1fae5', 'url(#eeeHatchDiag)', 'fill'],
-    ['#fef3c7', 'url(#eeeHatchDiag)', 'fill'],
-    ['#be123c', '#000000', 'both'],
-    ['#9f1239', '#000000', 'both'],
-    ['#991b1b', '#000000', 'both'],
-    ['#881337', '#000000', 'both'],
-    ['#ef4444', '#111827', 'both'],
-    ['#7f1d1d', '#000000', 'both'],
-    ['#1d4ed8', '#111827', 'both'],
-    ['#1e40af', '#000000', 'both'],
-    ['#1e3a8a', '#000000', 'both'],
-    ['#0369a1', '#374151', 'both'],
-    ['#0284c7', '#4b5563', 'both'],
-    ['#0c4a6e', '#111827', 'both'],
-    ['#b45309', '#111827', 'both'],
-    ['#d97706', '#1f2937', 'both'],
-    ['#92400e', '#000000', 'both'],
-    ['#9a3412', '#000000', 'both'],
-    ['#c2410c', '#111827', 'both'],
-    ['#6b21a8', '#111827', 'both'],
-    ['#7c3aed', '#111827', 'both'],
-    ['#3730a3', '#111827', 'both'],
-    ['#047857', '#1f2937', 'both'],
-    ['#065f46', '#000000', 'both'],
-    ['#0f766e', '#111827', 'both'],
-    ['#166534', '#111827', 'both'],
-  ];
-
-  const specs = [
-    { key: 'map1558', file: 'public/images/eee/kt1/eee_map_l1_england_foreign_threats_1558.svg' },
-    { key: 'map1569', file: 'public/images/eee/kt2/eee_map_l5_northern_earls_revolt_1569.svg' },
-    { key: 'map1588', file: 'public/images/eee/kt2/eee_map_l8_spanish_armada_campaign_1588.svg' },
-    { key: 'mapVirginia', file: 'public/images/eee/kt3/eee_map_l12_raleigh_roanoke_virginia_1584_90.svg' },
-  ];
-
+  const dir = path.join(rootDir, 'temp_backups', 'kdp_engraved_edexcel_maps');
+  const mapping = {
+    map1558: 'eee_1558.png',
+    map1569: 'eee_1569.png',
+    map1588: 'eee_1588.png',
+    mapVirginia: 'eee_virginia.png',
+  };
   const out = {};
-  const svgsToRender = [];
-  for (const sp of specs) {
-    let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
-    // Trim top dark navy banner (y=0..58) so the map fills the print frame cleanly without an ink slab
-    svg = svg.replace(/viewBox="0 0 1080 740"/, 'viewBox="0 58 1080 682"');
-    svg = svg.replace(/height="740"/, 'height="682"');
-    // Unify minor date/number wording with the Left Knowledge Sheets
-    svg = svg.replace(/\(9 Aug\)/g, '(Aug 1588)');
-    svg = svg.replace(/Lane’s 107-Man Garrison &amp; White’s 118 Settlers/g, 'Lane’s 108 Men (1585) &amp; White’s 115 Settlers (1587)');
-    svg = svg.replace(/Lane's 107-Man Garrison &amp; White's 118 Settlers/g, 'Lane’s 108 Men (1585) &amp; White’s 115 Settlers (1587)');
-    svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
-    // Inject monochrome hatch patterns
-    if (/<defs>/i.test(svg)) {
-      svg = svg.replace(/<defs>/i, `<defs>${sharedPatterns}`);
-    } else {
-      svg = svg.replace(/<svg([^>]*)>/i, `<svg$1><defs>${sharedPatterns}</defs>`);
+  for (const [key, file] of Object.entries(mapping)) {
+    const abs = path.join(dir, file);
+    if (!fs.existsSync(abs)) {
+      throw new Error(`Missing engraved EEE plate: ${abs}. Run: node scripts/compile_engraved_edexcel_kdp_maps.cjs --book=eee`);
     }
-    // Soften graticule lines so grid never competes with arrows/labels
-    svg = svg.replace(/stroke-opacity="0\.16"/g, 'stroke-opacity="0.08"');
-    // Lighten Map 2's built-in rebel-hatch pattern for crisp B&W readability
-    svg = svg.replace(
-      /<pattern id="rebel-hatch"[\s\S]*?<\/pattern>/,
-      `<pattern id="rebel-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="10" height="10" fill="#f3f4f6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#4b5563" stroke-width="1.15" stroke-opacity="0.55"/></pattern>`,
-    );
-    // Note: coordinate declutters are now synced directly inside the canonical web SVGs.
-    if (sp.key === 'map1569') {
-      // Soften river label clutter next to rebel arrows in dense monochrome print
-      svg = svg.replace(/>R\. Tyne</g, ' style="opacity:0.4">R. Tyne<').replace(/>R\. Tees</g, ' style="opacity:0.4">R. Tees<');
-    } else if (sp.key === 'mapVirginia') {
-      svg = svg.replace(/#e2e8f0/g, '#e5e7eb');
-    }
-    // Convert CSS style block colours to crisp print grayscale, then inject print halo/size overrides
-    svg = svg.replace(/fill:\s*#[0-9a-fA-F]{3,6}/gi, (m) => {
-      const hex = m.split(':')[1].trim().toLowerCase();
-      if (['#ffffff', '#f8fafc', '#e0f2fe'].includes(hex)) return m;
-      if (['#64748b', '#475569', '#0369a1', '#0284c7'].includes(hex)) return 'fill: #374151';
-      if (hex === '#334155') return 'fill: #1f2937';
-      return 'fill: #000000';
-    });
-    svg = svg.replace(/\]\]><\/style>/, `${printClarityCss}\n  ]]></style>`);
-    svg = svg.replace(/rgba\(203,\s*231,\s*249,\s*0\.\d+\)/g, 'rgba(241,245,249,0.92)');
-    // Swap inline fill/stroke attributes
-    for (const [from, to, mode = 'both'] of commonSwaps) {
-      const attr = mode === 'fill' ? 'fill' : mode === 'stroke' ? 'stroke' : '(?:fill|stroke)';
-      const re = new RegExp(`(${attr})="${from}"`, 'gi');
-      svg = svg.replace(re, `$1="${to}"`);
-    }
-    // Keep crisp border around cropped viewport
-    svg = svg.replace(
-      /<rect x="0\.75" y="0\.75" width="1078\.5" height="738\.5"[^>]*\/>/,
-      '<rect x="0.75" y="58.75" width="1078.5" height="680.5" fill="none" stroke="#000000" stroke-width="1.5" />',
-    );
-    svgsToRender.push({ key: sp.key, svg });
-  }
-  const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox', '--disable-setuid-sandbox'] });
-  try {
-    const page = await browser.newPage();
-    await page.setViewport({ width: 1080, height: 682, deviceScaleFactor: 2 });
-    for (const item of svgsToRender) {
-      await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#fff;overflow:hidden;}svg{display:block;width:1080px;height:682px;}</style></head><body>${item.svg}</body></html>`, { waitUntil: 'load' });
-      const shot = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: 1080, height: 682 } });
-      const buf = await sharp(shot)
-        .resize({ width: 1500, fit: 'inside' })
-        .grayscale()
-        .png({ compressionLevel: 9 })
-        .toBuffer();
-      out[item.key] = `data:image/png;base64,${buf.toString('base64')}`;
-    }
-  } finally {
-    await browser.close();
+    const buf = fs.readFileSync(abs);
+    out[key] = `data:image/png;base64,${buf.toString('base64')}`;
   }
   return out;
 }
@@ -880,65 +727,102 @@ export function renderEeeBigPicturePage({ meta, pageNo, totalPages }) {
 // 2-PAGE 4-MAP ELIZABETHAN HISTORICAL ATLAS (pp. 34–35 · 2 LARGE MAPS/PAGE)
 // =========================================================================
 
-export function renderEeeAtlasPage1({ meta, atlasUris, pageNo, totalPages }) {
+function renderEeeUprightAtlasBlurtPage({ sideCls, pageNo, totalPages, partLabel, heading, lead, uri, cap, prompts, ruleHtml }) {
   return `
-  <section class="page verso info-page eee-atlas-page" data-page="${pageNo}" data-kind="eee-atlas-1">
+  <section class="page ${sideCls} info-page eee-atlas-page eng-atlas-blurt" data-page="${pageNo}" data-kind="eee-atlas">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; 4-Map Elizabethan Atlas (1 of 2)</div>
-      <div class="mini-right">KT 1 &amp; KT 2 &middot; Natural Earth Base</div>
+      <div class="brand">HistoryStep &middot; Engraved Elizabethan Atlas (${esc(partLabel)})</div>
+      <div class="mini-right">Real-DEM &amp; Natural Earth &middot; &ge;7.1 pt Print</div>
     </header>
-
-    <div class="htu-head" style="margin-bottom:2mm;">
-      <h1>Geography of Threat: 1558 Encirclement &amp; 1569 Northern Revolt</h1>
-      <p>Anchor KT 1 and KT 2 answers in real Tudor geography &mdash; spot why the <b>Auld Alliance</b> scared Elizabeth more than Spain in 1558, and why the <b>1569 Northern Earls</b> failed without Spanish ships at Hartlepool.</p>
+    <div class="htu-head" style="margin-bottom:1.8mm;">
+      <h1 style="font-size:15.5pt;margin-bottom:0.5mm;">${esc(heading)}</h1>
+      <p style="font-size:7.8pt;">${lead}</p>
     </div>
-
-    <div class="eee-map-stack">
-      <figure class="eee-map-card">
-        <div class="eee-map-img"><img src="${atlasUris.map1558}" alt="Foreign Threats in 1558-60"></div>
-        <figcaption><b>Map 1 &middot; Foreign Threats on Accession (1558&ndash;60):</b> France held Calais (Jan 1558) and troops in Scotland under Mary of Guise, forming an Auld Alliance pincer, while Philip II controlled England&rsquo;s vital Antwerp cloth market.</figcaption>
-      </figure>
-
-      <figure class="eee-map-card">
-        <div class="eee-map-img"><img src="${atlasUris.map1569}" alt="Revolt of the Northern Earls 1569"></div>
-        <figcaption><b>Map 2 &middot; Revolt of the Northern Earls (Nov&ndash;Dec 1569):</b> 4,600 rebels restored Latin Mass at Durham and took Hartlepool, yet Alba sent no Spanish troops, Mary was hurried south to Coventry, and Sussex&rsquo;s royal army crushed the rising.</figcaption>
-      </figure>
+    <figure class="eng-up-plate">
+      <div class="eng-up-img"><img src="${uri}" alt="${esc(heading)}"></div>
+      <figcaption>${cap}</figcaption>
+    </figure>
+    <div class="eng-blurt-box">
+      <div class="eng-blurt-h">2-MINUTE ACTIVE MAP BLURT <span>Cover the key or write from memory in exam phrases</span></div>
+      ${prompts.map(([p, lines]) => `
+        <div class="eng-bp-item">
+          <div class="eng-bp-q">${p}</div>
+          <div class="eng-bp-lines">${'<div class="eng-rline"></div>'.repeat(lines)}</div>
+        </div>`).join('')}
     </div>
-
+    <div class="cme-atlas-foot" style="margin-top:0;margin-bottom:2mm;">${ruleHtml}</div>
     <footer class="footer">
-      <span>HistoryStep &middot; Original Hub Cartography (Natural Earth Public Domain Base) &middot; historystep.co.uk</span>
+      <span>HistoryStep &middot; Original Hub Cartography (Real-DEM &amp; Natural Earth PD) &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
 }
 
+export function renderEeeAtlasPage1({ meta, atlasUris, pageNo, totalPages }) {
+  return renderEeeUprightAtlasBlurtPage({
+    sideCls: 'verso', pageNo, totalPages, partLabel: '1 of 4 · KT 1',
+    heading: 'Foreign Threats on Accession (1558–60)',
+    lead: 'Trace pins <b>&#x2460;&ndash;&#x2464;</b> to explain why the Franco-Scottish <b>Auld Alliance</b> scared Elizabeth more than Spain in 1558.',
+    uri: atlasUris.map1558,
+    cap: '<b>Map 1 &middot; 1558&ndash;60 Encirclement:</b> France held Calais (Jan 1558) and troops in Scotland under Mary of Guise, while Philip II controlled England&rsquo;s vital Antwerp cloth market.',
+    prompts: [
+      ['1. Using pins <b>&#x2460;&ndash;&#x2461;</b>, explain why Mary of Guise in Scotland was Elizabeth&rsquo;s most urgent 1558 threat (ended by July 1560):', 3],
+      ['2. What did losing <b>Calais</b> (pin <b>&#x2462;</b>) in Jan 1558 cost England &mdash; and what did Cateau-Cambr&eacute;sis (1559) decide?', 3],
+      ['3. Why couldn&rsquo;t Elizabeth afford to anger <b>Philip II</b> in 1558 (pin <b>&#x2463;</b>, Antwerp)?', 3],
+    ],
+    ruleHtml: '<b>EXAM RULE (1558):</b> Never claim Spain was Elizabeth&rsquo;s main enemy in 1558 &mdash; <b>France</b> (plus Scotland) was the immediate invasion threat; Spain initially wanted peace.',
+  });
+}
+
 export function renderEeeAtlasPage2({ meta, atlasUris, pageNo, totalPages }) {
+  return renderEeeUprightAtlasBlurtPage({
+    sideCls: 'recto', pageNo, totalPages, partLabel: '2 of 4 · KT 2',
+    heading: 'Revolt of the Northern Earls (Nov–Dec 1569)',
+    lead: 'Use pins <b>&#x2460;&ndash;&#x2465;</b> to explain why Northumberland &amp; Westmorland failed before Alba&rsquo;s Spanish troops ever sailed.',
+    uri: atlasUris.map1569,
+    cap: '<b>Map 2 &middot; Northern Earls (1569):</b> 4,600 rebels restored Latin Mass at Durham and took Hartlepool, yet Sir George Bowes held Barnard Castle 11 days while Sussex raised 12,000 royal troops.',
+    prompts: [
+      ['1. Give <b>two</b> religious or political motives behind pin <b>&#x2460;</b> (Durham Cathedral, 14 Nov 1569):', 3],
+      ['2. Why did seizing <b>Hartlepool</b> (pin <b>&#x2461;</b>) and halting at <b>Bramham Moor</b> (pin <b>&#x2463;</b>) doom the rising?', 3],
+      ['3. Explain why Elizabeth moving <b>Mary, Queen of Scots</b> south (pin <b>&#x2464;</b>) + executing ~450 rebels mattered:', 3],
+    ],
+    ruleHtml: '<b>EXAM RULE (1569):</b> Remember the <b>1570 Papal Bull</b> came <i>after</i> the revolt collapsed &mdash; never say it triggered the Northern Earls in Nov 1569!',
+  });
+}
+
+export function renderEeeAtlasPage3({ meta, atlasUris, pageNo, totalPages }) {
+  return renderEeeUprightAtlasBlurtPage({
+    sideCls: 'verso', pageNo, totalPages, partLabel: '3 of 4 · KT 2',
+    heading: 'Spanish Armada Campaign (May–Oct 1588)',
+    lead: 'Explain why Spain&rsquo;s link-up off Flanders failed <b>before</b> Atlantic storms struck Scotland and Ireland (pins <b>&#x2460;&ndash;&#x2466;</b>).',
+    uri: atlasUris.map1588,
+    cap: '<b>Map 3 &middot; 1588 Armada:</b> Spanish galleons held their crescent to Calais, but Parma lacked a deep-water port, 8 fireships broke formation, Gravelines drove Spain north, and gales wrecked 25+ ships.',
+    prompts: [
+      ['1. Why did the <b>English Channel</b> weather gauge (pins <b>&#x2461;&ndash;&#x2462;</b>) and <b>8 Calais fireships</b> (pin <b>&#x2463;</b>) break the Armada?', 3],
+      ['2. Explain why <b>Parma</b> could not embark his 27,000 troops from Dunkirk/Flanders:', 3],
+      ['3. Give <b>two</b> consequences of <b>Gravelines</b> (pin <b>&#x2464;</b>) &amp; the northern storm retreat (pins <b>&#x2465;&ndash;&#x2466;</b>):', 3],
+    ],
+    ruleHtml: '<b>SPEC FIREWALL:</b> Edexcel Option B4 ends in <b>1588</b>. Focus on <i>command, ship design, fireships &amp; weather</i> &mdash; do not drift into 1590s campaigns.',
+  });
+}
+
+export function renderEeeAtlasPage4({ meta, atlasUris, pageNo, totalPages }) {
   return `
-  <section class="page recto info-page eee-atlas-page" data-page="${pageNo}" data-kind="eee-atlas-2">
+  <section class="page recto info-page eee-atlas-page eng-rot-page" data-page="${pageNo}" data-kind="eee-atlas-hero">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; 4-Map Elizabethan Atlas (2 of 2)</div>
-      <div class="mini-right">KT 2 &amp; KT 3 &middot; Natural Earth Base</div>
+      <div class="brand">HistoryStep &middot; Engraved Hero Plate (4 of 4 &middot; Rotate Book Clockwise)</div>
+      <div class="mini-right">1584&ndash;1590 &middot; KT 3 &middot; &ge;7.9 pt Print</div>
     </header>
-
-    <div class="htu-head" style="margin-bottom:2mm;">
-      <h1>Armada Defeat (1588) &amp; Raleigh&rsquo;s Virginia Colonies (1584&ndash;90)</h1>
-      <p>Use these two plates to explain <b>why Spain&rsquo;s link-up off Flanders failed before storms struck</b>, and <b>how geography and the 1588 Armada sealed Roanoke&rsquo;s fate</b>.</p>
+    <div class="eng-rot-stage">
+      <div class="eng-rot-box">
+        <img src="${atlasUris.mapVirginia}" alt="Raleigh Virginia Colonies 1584-90" class="eng-rot-img">
+      </div>
     </div>
-
-    <div class="eee-map-stack">
-      <figure class="eee-map-card">
-        <div class="eee-map-img"><img src="${atlasUris.map1588}" alt="Defeat of the Spanish Armada 1588"></div>
-        <figcaption><b>Map 3 &middot; Spanish Armada Campaign (May&ndash;Oct 1588):</b> Spanish galleons held their crescent to Calais, but Parma lacked a deep-water port, 8 fireships broke formation, Gravelines guns drove Spain north, and Atlantic gales wrecked 25+ ships off Ireland.</figcaption>
-      </figure>
-
-      <figure class="eee-map-card">
-        <div class="eee-map-img"><img src="${atlasUris.mapVirginia}" alt="Raleigh Colonisation of Virginia 1584-90"></div>
-        <figcaption><b>Map 4 &middot; Raleigh&rsquo;s Virginia Colonies (1584&ndash;90):</b> <i>The Tiger</i> grounded at Ocracoke Inlet ruining seed corn (1585), violence at Aquascogoc &amp; Dasamonquepeuc ended Secotan maize trade (1586), and the 1588 Armada delayed John White&rsquo;s return until 1590.</figcaption>
-      </figure>
+    <div class="cme-atlas-foot" style="margin-top:0;margin-bottom:2mm;font-size:7.3pt;">
+      <b>Raleigh&rsquo;s Virginia Colonies (1584&ndash;90):</b> <i>The Tiger</i> flooded seed stores (1585), violence with Chief Wingina ended food trade (1586), and the 1588 Armada blocked relief until Aug 1590 (&ldquo;CROATOAN&rdquo;).
     </div>
-
     <footer class="footer">
-      <span>HistoryStep &middot; Original Hub Cartography (Natural Earth Public Domain Base) &middot; historystep.co.uk</span>
+      <span>HistoryStep &middot; Real-DEM &amp; Natural Earth PD Engraved Atlas &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -2654,12 +2538,12 @@ export function renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
 
 export function renderEeeCountdownPage({ meta, pm, pageNo, totalPages }) {
   const days = [
-    ['DAY 7 (KT 1)', 'Re-blurt spreads KT 1.1 & 1.2 (pp. 6–9) + test Q1–Q10 (p. 40). Check 1559 Acts & Injunctions on p. 36.'],
-    ['DAY 6 (KT 1)', 'Re-blurt KT 1.3 & 1.4 (pp. 10–13) + test Q11–Q20 (p. 41). Contrast Puritans vs Catholics & Mary’s 1568 dilemma.'],
-    ['DAY 5 (KT 2)', 'Re-blurt KT 2.1 & 2.2 (pp. 14–17) + check the 4-Plot Matrix (p. 36). Drill Ridolfi, Throckmorton & Babington backers.'],
-    ['DAY 4 (KT 2)', 'Re-blurt KT 2.3 & 2.4 (pp. 18–21) + trace Map 3 Armada (p. 35). Review Q2 PEEL Bookend Model (p. 55).'],
-    ['DAY 3 (KT 3)', 'Re-blurt KT 3.1 & 3.2 (pp. 22–25) + check Poor Laws (1563/72/76) on p. 37. Ban all post-1588 AQA facts!'],
-    ['DAY 2 (KT 3)', 'Re-blurt KT 3.3 & 3.4 (pp. 26–29) + trace Map 4 Virginia (p. 35). Practise Mixed-KT Quiz C (pp. 50–51).'],
+    ['DAY 7 (KT 1)', 'Re-blurt spreads KT 1.1 & 1.2 (pp. 6–9) + test Q1–Q10 (p. 42). Check 1559 Acts & Injunctions on p. 38.'],
+    ['DAY 6 (KT 1)', 'Re-blurt KT 1.3 & 1.4 (pp. 10–13) + test Q11–Q20 (p. 43). Contrast Puritans vs Catholics & Mary’s 1568 dilemma.'],
+    ['DAY 5 (KT 2)', 'Re-blurt KT 2.1 & 2.2 (pp. 14–17) + check the 4-Plot Matrix (p. 38). Drill Ridolfi, Throckmorton & Babington backers.'],
+    ['DAY 4 (KT 2)', 'Re-blurt KT 2.3 & 2.4 (pp. 18–21) + trace Map 3 Armada (p. 36). Review Q2 PEEL Bookend Model (p. 57).'],
+    ['DAY 3 (KT 3)', 'Re-blurt KT 3.1 & 3.2 (pp. 22–25) + check Poor Laws (1563/72/76) on p. 39. Ban all post-1588 AQA facts!'],
+    ['DAY 2 (KT 3)', 'Re-blurt KT 3.3 & 3.4 (pp. 26–29) + trace Map 4 Virginia hero plate (p. 37). Practise Mixed-KT Quiz C (pp. 52–53).'],
     ['NIGHT BEFORE', `NO CRAMMING! Spend 15 mins scanning Who’s Who (pp. 32–33), 15 Anchor Dates & Killer Evidence Sheet (p. ${pm.evidenceSheetPage}). Sleep early!`],
   ];
 
@@ -2843,7 +2727,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 <ul>
   <li>All <b>3 Key Topics strictly within 1558–1588</b> (zero post-1588 AQA bleed): Queen, Government &amp; Religion (1558–69), Challenges at Home &amp; Abroad (1569–88), and Elizabethan Society &amp; Exploration (1558–88).</li>
   <li><b>${data.lessons.length} facing spreads</b> (${data.lessons.length * 9} explained specifics + causal links) with a <b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready), <b>30-Year Roadmap</b>, <b>25-Row Re-Test List</b>, and <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
-  <li><b>2-Page 4-Map Elizabethan Historical Atlas</b> (1558 Foreign Threats, 1569 Northern Earls, 1588 Spanish Armada, 1584–90 Raleigh &amp; Roanoke) + <b>2-Page Master Reference Matrices</b> (Government, 1559 Settlement, All 4 Catholic Plots Compared, Poor Laws 1563–76 &amp; Virginia Failure Taxonomy) + <b>Synoptic Turning Points &amp; 16-Mark Essay Planning Lab</b>.</li>
+  <li><b>4-Page Engraved Elizabethan Historical Atlas</b> (1558 Foreign Threats, 1569 Northern Earls, 1588 Spanish Armada + 2-Minute Blurts, plus a 90° rotated 1584–90 Raleigh &amp; Roanoke hero plate) + <b>2-Page Master Reference Matrices</b> (Government, 1559 Settlement, All 4 Catholic Plots Compared, Poor Laws 1563–76 &amp; Virginia Failure Taxonomy) + <b>Synoptic Turning Points &amp; 16-Mark Essay Planning Lab</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> across KT 1–KT 3 plus three Mixed-KT Challenges with a <b>complete 6-page Answer Key</b> at the back.</li>
   <li><b>2024+/2026+ Paper 2B Exam Technique Cheat Sheet</b> (explicitly teaching the 3-Aspect rule, PEEL Bookends &amp; zero SPaG), Top 8 Mark Caps, 10-Term Glossary &amp; <b>6 Pages of Grade 9 Worked Models + Examiner Upgrade Labs</b>.</li>
   <li><b>TWO Full Unseen 32-Mark Practice Paper 2B Mocks</b> + 6 ruled timed writing pages apiece (12 total) + complete Grade 9 worked answers (covering Q1, Q2, AND BOTH Q3 &amp; Q4) + Self-Marking Guides wired to free <b>1-Click Mock Review Studio QRs</b> + 7-Day Exam Countdown &amp; Night-Before Killer Evidence Sheet.</li>
@@ -2891,7 +2775,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 1. Click **Request Printed Proof** at the bottom of Tab 2 (~£2.15 + ~£3 UK shipping).
 2. Inspect the physical copy in daylight:
-   - Check ink contrast on the Left Page \`7.25pt\` sub-cards, 2-page 4-Map Atlas (pp. 34–35), and \`13mm\` QR codes (scan Page 2 + one spread QR + Mock 1/2 Feedback QRs!).
+   - Check ink contrast on the Left Page \`7.25pt\` sub-cards, 4-page Engraved Atlas (pp. 34–37, incl. rotated 90° Virginia plate on p. 37), and \`13mm\` QR codes (scan Page 2 + one spread QR + Mock 1/2 Feedback QRs!).
    - Check that the \`14mm\` inside glue-binding gutter leaves plenty of room when writing on the Right Page \`8.5mm\` blurt lines.
    - Check front-cover Armada Portrait sharpness, spine text centering (\`>= 1.59 mm\` safe margin each side), and back-cover barcode alignment.
 3. Once happy, click **Publish** and upload \`promo_qr_companion.png\` into Amazon A+ Content / social ads!
@@ -3429,4 +3313,17 @@ export const EEE_EXTRA_CSS = `
       color: #1f2937;
       display: block;
     }
+    /* Shared Engraved 1-per-page Blurt & 90° Rotated Hero Plate CSS */
+    .eng-up-plate { border: 0.9pt solid #000000; border-radius: 1.4mm; padding: 1.4mm; background: #fff; margin: 0 0 2mm; }
+    .eng-up-img img { width: 100%; height: auto; max-height: 104mm; object-fit: contain; display: block; margin: 0 auto; }
+    .eng-up-plate figcaption { font-size: 7.6pt; line-height: 1.36; color: #111827; padding: 1.6mm 1.6mm 0.4mm; border-top: 0.5pt solid #d1d5db; margin-top: 1.4mm; }
+    .eng-blurt-box { border: 0.95pt solid #000000; border-radius: 1.6mm; padding: 2.2mm 3.2mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 1.8mm; }
+    .eng-blurt-h { font-size: 8.2pt; font-weight: 900; letter-spacing: 0.04em; border-bottom: 0.9pt solid #000000; padding-bottom: 1.2mm; margin-bottom: 1.8mm; display: flex; justify-content: space-between; align-items: baseline; }
+    .eng-blurt-h span { font-size: 6.9pt; font-weight: 600; color: #4b5563; letter-spacing: 0; }
+    .eng-bp-item { margin-bottom: 0.9mm; }
+    .eng-bp-q { font-size: 7.7pt; line-height: 1.32; color: #111827; margin-bottom: 0.6mm; }
+    .eng-rline { height: 8.5mm; border-bottom: 0.6pt solid #9ca3af; }
+    .eng-rot-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .eng-rot-box { width: 174mm; height: 248mm; display: flex; align-items: center; justify-content: center; overflow: visible; }
+    .eng-rot-img { width: 246mm; max-width: none; height: auto; max-height: 172mm; object-fit: contain; transform: rotate(-90deg); transform-origin: center center; display: block; flex-shrink: 0; }
 `;

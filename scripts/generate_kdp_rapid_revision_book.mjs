@@ -74,6 +74,8 @@ import {
   renderCmeBigPicturePage,
   renderCmeAtlasPage1,
   renderCmeAtlasPage2,
+  renderCmeAtlasPage3,
+  renderCmeAtlasPage4,
   renderCmeTreatiesPage,
   renderCmeBalancedTermsPage,
   renderCmeExamTechniquePage,
@@ -112,9 +114,13 @@ import {
   renderColdWarAtlasPage1,
   renderColdWarAtlasPage2,
   renderColdWarAtlasPage3,
+  renderColdWarAtlasPage4,
+  renderColdWarAtlasPage5,
+  renderColdWarAtlasPage6,
   renderColdWarSummitsPage,
   renderColdWarLeadersWavePage,
   renderColdWarTrapBusterPage,
+  renderColdWarGeoBlurtPage,
   renderColdWarRecallLab1,
   renderColdWarRecallLab2,
   renderColdWarExamTechniquePage,
@@ -154,6 +160,8 @@ import {
   renderEeeBigPicturePage,
   renderEeeAtlasPage1,
   renderEeeAtlasPage2,
+  renderEeeAtlasPage3,
+  renderEeeAtlasPage4,
   renderEeeMatrixPage1,
   renderEeeMatrixPage2,
   renderEeeTurningPointsPage,
@@ -3268,6 +3276,8 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderWhosWhoPage({ meta, items: EEE_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: EEE_ANCHOR_DATES }));
     pages.push(renderEeeAtlasPage1({ meta, atlasUris, pageNo: pm.atlasPage1, totalPages }));
     pages.push(renderEeeAtlasPage2({ meta, atlasUris, pageNo: pm.atlasPage2, totalPages }));
+    pages.push(renderEeeAtlasPage3({ meta, atlasUris, pageNo: pm.atlasPage3, totalPages }));
+    pages.push(renderEeeAtlasPage4({ meta, atlasUris, pageNo: pm.atlasPage4, totalPages }));
     pages.push(renderEeeMatrixPage1({ meta, pageNo: pm.matrixPage1, totalPages }));
     pages.push(renderEeeMatrixPage2({ meta, pageNo: pm.matrixPage2, totalPages }));
     pages.push(renderEeeTurningPointsPage({ meta, pageNo: pm.turningPointsPage, totalPages }));
@@ -3280,9 +3290,13 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderColdWarAtlasPage1({ atlasUris, pageNo: pm.atlasPage1, totalPages }));
     pages.push(renderColdWarAtlasPage2({ atlasUris, pageNo: pm.atlasPage2, totalPages }));
     pages.push(renderColdWarAtlasPage3({ atlasUris, pageNo: pm.atlasPage3, totalPages }));
+    pages.push(renderColdWarAtlasPage4({ atlasUris, pageNo: pm.atlasPage4, totalPages }));
+    pages.push(renderColdWarAtlasPage5({ atlasUris, pageNo: pm.atlasPage5, totalPages }));
+    pages.push(renderColdWarAtlasPage6({ atlasUris, pageNo: pm.atlasPage6, totalPages }));
     pages.push(renderColdWarSummitsPage({ pageNo: pm.summitsPage, totalPages }));
     pages.push(renderColdWarLeadersWavePage({ pageNo: pm.leadersPage, totalPages }));
     pages.push(renderColdWarTrapBusterPage({ pageNo: pm.trapsPage, totalPages }));
+    pages.push(renderColdWarGeoBlurtPage({ pageNo: pm.geoBlurtPage, totalPages }));
     pages.push(renderColdWarRecallLab1({ pageNo: pm.recallLab1, totalPages }));
     pages.push(renderColdWarRecallLab2({ pageNo: pm.recallLab2, totalPages }));
   } else if (isCme) {
@@ -3292,6 +3306,8 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderWhosWhoPage({ meta, items: CME_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: CME_ANCHOR_DATES }));
     pages.push(renderCmeAtlasPage1({ meta, atlasUris, pageNo: pm.atlasPage1, totalPages }));
     pages.push(renderCmeAtlasPage2({ meta, atlasUris, pageNo: pm.atlasPage2, totalPages }));
+    pages.push(renderCmeAtlasPage3({ meta, atlasUris, pageNo: pm.atlasPage3, totalPages }));
+    pages.push(renderCmeAtlasPage4({ meta, atlasUris, pageNo: pm.atlasPage4, totalPages }));
     pages.push(renderCmeTreatiesPage({ meta, pageNo: pm.treatiesPage, totalPages }));
     pages.push(renderCmeBalancedTermsPage({ meta, pageNo: pm.termsPage, totalPages }));
   } else if (isWeimar) {
@@ -7436,6 +7452,8 @@ async function compileBook(args) {
           ? [
               [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
               [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
+              [pm.atlasPage3, `p${pm.atlasPage3}_atlas_3.png`],
+              [pm.atlasPage4, `p${pm.atlasPage4}_atlas_4.png`],
               [pm.matrixPage1, `p${pm.matrixPage1}_matrix_1.png`],
               [pm.matrixPage2, `p${pm.matrixPage2}_matrix_2.png`],
               [pm.turningPointsPage, `p${pm.turningPointsPage}_turning_points.png`],
@@ -7446,9 +7464,13 @@ async function compileBook(args) {
                 [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
                 [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
                 [pm.atlasPage3, `p${pm.atlasPage3}_atlas_3.png`],
+                [pm.atlasPage4, `p${pm.atlasPage4}_atlas_4.png`],
+                [pm.atlasPage5, `p${pm.atlasPage5}_atlas_5.png`],
+                [pm.atlasPage6, `p${pm.atlasPage6}_atlas_6.png`],
                 [pm.summitsPage, `p${pm.summitsPage}_summits_doctrines.png`],
                 [pm.leadersPage, `p${pm.leadersPage}_leaders_wave.png`],
                 [pm.trapsPage, `p${pm.trapsPage}_trap_buster.png`],
+                [pm.geoBlurtPage, `p${pm.geoBlurtPage}_geo_blurt.png`],
                 [pm.recallLab1, `p${pm.recallLab1}_recall_lab_1.png`],
                 [pm.recallLab2, `p${pm.recallLab2}_recall_lab_2.png`],
               ]
@@ -7456,6 +7478,8 @@ async function compileBook(args) {
               ? [
                   [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
                   [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
+                  [pm.atlasPage3, `p${pm.atlasPage3}_atlas_3.png`],
+                  [pm.atlasPage4, `p${pm.atlasPage4}_atlas_4.png`],
                   [pm.treatiesPage, `p${pm.treatiesPage}_treaties.png`],
                   [pm.termsPage, `p${pm.termsPage}_terms.png`],
                 ]

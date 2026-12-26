@@ -131,7 +131,7 @@ export const COLD_WAR_META = {
   backCoverQuizBlurb:
     'Quick-fire recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes</b> total exam time (55 minutes for Option P4 Period Study), split <b>Q1(a) &amp; Q1(b)</b> consequence stems (4 + 4 marks), removal of the Q2 Level 2 stimulus cap while enforcing the 3-aspect requirement for Level 3, and zero SPaG marks.</p><p><b>Archival &amp; Cartographic Provenance:</b> All six maps on pages 34&ndash;36 (1945 Four Zones, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuban Missile Crisis, 1979 Afghanistan &amp; Carter Doctrine, and 1989&ndash;91 Collapse) plus the Tension Wave on page 38 are original HistoryStep plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork).</p>',
+    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes</b> total exam time (55 minutes for Option P4 Period Study), split <b>Q1(a) &amp; Q1(b)</b> consequence stems (4 + 4 marks), removal of the Q2 Level 2 stimulus cap while enforcing the 3-aspect requirement for Level 3, and zero SPaG marks.</p><p><b>Archival &amp; Cartographic Provenance:</b> All six maps on pages 34&ndash;39 (1945 Four Zones 90&deg; hero plate, 1955 NATO vs Warsaw Pact, 1961 Berlin Wall, 1962 Cuban Missile Crisis, 1979 Afghanistan &amp; Carter Doctrine, and 1989&ndash;91 Collapse 90&deg; hero plate) plus the Tension Wave on page 41 are original HistoryStep Real-DEM engraved plates rendered from Natural Earth public-domain coastlines and open Terrarium elevation tiles (100% commercial Hub IP; zero AI artwork).</p>',
   backInsideMockBullet:
     '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 Period Study under authentic 55-minute timing.',
   contentsMidWidgetHtml: `
@@ -154,15 +154,15 @@ export const COLD_WAR_META = {
     <div><b>p. 30</b> &mdash; Connecting the 3 Key Topics</div>
     <div><b>p. 31</b> &mdash; My Re-Test List (25 Rows)</div>
     <div><b>pp. 32&ndash;33</b> &mdash; Who&rsquo;s Who &amp; 15 Anchor Dates</div>
-    <div><b>pp. 34&ndash;36</b> &mdash; 6-Map Cold War Crisis Atlas</div>
-    <div><b>pp. 37&ndash;39</b> &mdash; Summits, Leaders &amp; Trap Buster</div>
-    <div><b>pp. 40&ndash;41</b> &mdash; Q2 Chain &amp; Q3 Link Recall Lab</div>
-    <div><b>pp. 42&ndash;53</b> &mdash; 120 Quick-Fire Quiz Questions</div>
-    <div><b>pp. 54&ndash;59</b> &mdash; Technique, Caps &amp; 4 Models</div>
-    <div><b>pp. 60&ndash;71</b> &mdash; Unseen Paper 2A, Key &amp; QR</div>
-    <div><b>pp. 72&ndash;83</b> &mdash; Unseen Paper 2B, Key &amp; QR</div>
-    <div><b>pp. 84&ndash;85</b> &mdash; 7-Day Countdown &amp; 18 Killer Facts</div>
-    <div><b>pp. 86&ndash;92</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
+    <div><b>pp. 34&ndash;39</b> &mdash; 6-Map Engraved Atlas &amp; Blurts</div>
+    <div><b>pp. 40&ndash;43</b> &mdash; Summits, Leaders, Traps &amp; Geo Blurt</div>
+    <div><b>pp. 44&ndash;45</b> &mdash; Q2 Chain &amp; Q3 Link Recall Lab</div>
+    <div><b>pp. 46&ndash;57</b> &mdash; 120 Quick-Fire Quiz Questions</div>
+    <div><b>pp. 58&ndash;63</b> &mdash; Technique, Caps &amp; 4 Models</div>
+    <div><b>pp. 64&ndash;75</b> &mdash; Unseen Paper 2A, Key &amp; QR</div>
+    <div><b>pp. 76&ndash;87</b> &mdash; Unseen Paper 2B, Key &amp; QR</div>
+    <div><b>pp. 88&ndash;89</b> &mdash; 7-Day Countdown &amp; 18 Killer Facts</div>
+    <div><b>pp. 90&ndash;96</b> &mdash; Quiz Answer Key &amp; Audio Hub</div>`,
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
@@ -223,55 +223,60 @@ export const COLD_WAR_META = {
 };
 
 // =========================================================================
-// 92-PAGE EVEN MAP (EXACT L/R PARITY · 12 SPREADS + 6 MAPS + 2 UNSEEN MOCKS)
+// 96-PAGE EVEN MAP (EXACT L/R PARITY · 12 SPREADS + 6 ENGRAVED PLATES + 2 MOCKS)
 // =========================================================================
 
 export function buildColdWarPageMap(lessonCount) {
-  // Expected lessonCount = 12 -> totalPages = 92
+  // Expected lessonCount = 12 -> totalPages = 96
   const spreadStart = 6;
   const spreadEnd = 5 + lessonCount * 2; // 29
   const bigPicture = spreadEnd + 1; // 30 (L)
   const retest = spreadEnd + 2; // 31 (R)
   const whosWho1 = spreadEnd + 3; // 32 (L)
   const whosWho2 = spreadEnd + 4; // 33 (R)
-  // Visual Atlas & Reference Toolkit (6p: 34–39) + Active Recall Lab (2p: 40–41)
-  const atlasPage1 = spreadEnd + 5; // 34 (L)
-  const atlasPage2 = spreadEnd + 6; // 35 (R)
-  const atlasPage3 = spreadEnd + 7; // 36 (L)
-  const summitsPage = spreadEnd + 8; // 37 (R)
-  const leadersPage = spreadEnd + 9; // 38 (L)
-  const trapsPage = spreadEnd + 10; // 39 (R)
-  const recallLab1 = spreadEnd + 11; // 40 (L)
-  const recallLab2 = spreadEnd + 12; // 41 (R)
-  // 120 Quick-Fire Quiz Questions (12p: 42–53)
-  const quizStart = recallLab2 + 1; // 42 (L)
-  const quizEnd = quizStart + 11; // 53 (R)
-  // Technique & 4 Grade 9 Models (6p: 54–59)
-  const examTech = quizEnd + 1; // 54 (L)
-  const capsGloss = quizEnd + 2; // 55 (R)
-  const modelsStart = quizEnd + 3; // 56 (L)
-  const modelsEnd = modelsStart + 3; // 59 (R)
-  // Unseen Practice Paper 2A (12p: 60–71 — 6p proportional writing booklet)
-  const practiceASec = modelsEnd + 1; // 60 (L)
-  const practiceAWriteStart = practiceASec + 1; // 61 (R)
-  const practiceAWriteEnd = practiceAWriteStart + 5; // 66 (L)
-  const practiceAModelsStart = practiceAWriteEnd + 1; // 67 (R)
-  const practiceAModelsEnd = practiceAModelsStart + 3; // 70 (L)
-  const practiceASelfMark = practiceAModelsEnd + 1; // 71 (R)
-  // Unseen Practice Paper 2B (12p: 72–83 — 6p proportional writing booklet)
-  const practiceBSec = practiceASelfMark + 1; // 72 (L)
-  const practiceBWriteStart = practiceBSec + 1; // 73 (R)
-  const practiceBWriteEnd = practiceBWriteStart + 5; // 78 (L)
-  const practiceBModelsStart = practiceBWriteEnd + 1; // 79 (R)
-  const practiceBModelsEnd = practiceBModelsStart + 3; // 82 (L)
-  const practiceBSelfMark = practiceBModelsEnd + 1; // 83 (R)
-  // Exam-Week Countdown & 18-Fact Night-Before Sheet (2p: 84–85)
-  const countdown1 = practiceBSelfMark + 1; // 84 (L)
-  const countdown2 = countdown1 + 1; // 85 (R)
-  // Complete Quiz Answer Key (6p: 86–91) + Back Inside (92)
-  const quizAnsStart = countdown2 + 1; // 86 (L)
-  const quizAnsEnd = quizAnsStart + 5; // 91 (R)
-  const backInside = quizAnsEnd + 1; // 92 (L)
+  // 6-Page Engraved Cold War Atlas (pp. 34–39: p.34 & p.39 90° hero plates; pp.35–38 upright + 2-min blurts)
+  const atlasPage1 = spreadEnd + 5; // 34 (L — 90° Hero 1945)
+  const atlasPage2 = spreadEnd + 6; // 35 (R — 1955 + Blurt)
+  const atlasPage3 = spreadEnd + 7; // 36 (L — 1961 + Blurt)
+  const atlasPage4 = spreadEnd + 8; // 37 (R — 1962 + Blurt)
+  const atlasPage5 = spreadEnd + 9; // 38 (L — 1979 + Blurt)
+  const atlasPage6 = spreadEnd + 10; // 39 (R — 90° Hero 1989–91)
+  // Reference Toolkit & Geo Blurt (4p: 40–43) + Active Recall Lab (2p: 44–45)
+  const summitsPage = spreadEnd + 11; // 40 (L)
+  const leadersPage = spreadEnd + 12; // 41 (R)
+  const trapsPage = spreadEnd + 13; // 42 (L)
+  const geoBlurtPage = spreadEnd + 14; // 43 (R)
+  const recallLab1 = spreadEnd + 15; // 44 (L)
+  const recallLab2 = spreadEnd + 16; // 45 (R)
+  // 120 Quick-Fire Quiz Questions (12p: 46–57)
+  const quizStart = recallLab2 + 1; // 46 (L)
+  const quizEnd = quizStart + 11; // 57 (R)
+  // Technique & 4 Grade 9 Models (6p: 58–63)
+  const examTech = quizEnd + 1; // 58 (L)
+  const capsGloss = quizEnd + 2; // 59 (R)
+  const modelsStart = quizEnd + 3; // 60 (L)
+  const modelsEnd = modelsStart + 3; // 63 (R)
+  // Unseen Practice Paper 2A (12p: 64–75 — 6p proportional writing booklet)
+  const practiceASec = modelsEnd + 1; // 64 (L)
+  const practiceAWriteStart = practiceASec + 1; // 65 (R)
+  const practiceAWriteEnd = practiceAWriteStart + 5; // 70 (L)
+  const practiceAModelsStart = practiceAWriteEnd + 1; // 71 (R)
+  const practiceAModelsEnd = practiceAModelsStart + 3; // 74 (L)
+  const practiceASelfMark = practiceAModelsEnd + 1; // 75 (R)
+  // Unseen Practice Paper 2B (12p: 76–87 — 6p proportional writing booklet)
+  const practiceBSec = practiceASelfMark + 1; // 76 (L)
+  const practiceBWriteStart = practiceBSec + 1; // 77 (R)
+  const practiceBWriteEnd = practiceBWriteStart + 5; // 82 (L)
+  const practiceBModelsStart = practiceBWriteEnd + 1; // 83 (R)
+  const practiceBModelsEnd = practiceBModelsStart + 3; // 86 (L)
+  const practiceBSelfMark = practiceBModelsEnd + 1; // 87 (R)
+  // Exam-Week Countdown & 18-Fact Night-Before Sheet (2p: 88–89)
+  const countdown1 = practiceBSelfMark + 1; // 88 (L)
+  const countdown2 = countdown1 + 1; // 89 (R)
+  // Complete Quiz Answer Key (6p: 90–95) + Back Inside (96)
+  const quizAnsStart = countdown2 + 1; // 90 (L)
+  const quizAnsEnd = quizAnsStart + 5; // 95 (R)
+  const backInside = quizAnsEnd + 1; // 96 (L)
 
   return {
     lessonCount,
@@ -284,9 +289,13 @@ export function buildColdWarPageMap(lessonCount) {
     atlasPage1,
     atlasPage2,
     atlasPage3,
+    atlasPage4,
+    atlasPage5,
+    atlasPage6,
     summitsPage,
     leadersPage,
     trapsPage,
+    geoBlurtPage,
     recallLab1,
     recallLab2,
     quizStart,
@@ -324,233 +333,27 @@ export function buildColdWarPageMap(lessonCount) {
 }
 
 // =========================================================================
-// IN-MEMORY MONOCHROME HATCH RASTERISER FOR 6 NATURAL EARTH COLD WAR SVGs
+// REAL-DEM ENGRAVED MONOCHROME ATLAS LOADER (6 FULL-PAGE PLATES, pp. 34–39)
 // =========================================================================
 
 export async function prepareColdWarAtlasImages(rootDir) {
-  const monoCssOverride = `
-    .hdr-eyebrow { fill: #ffffff !important; }
-    .hdr-title { fill: #ffffff !important; }
-    .hdr-pill { fill: #ffffff !important; }
-    .inset-hdr { fill: #ffffff !important; }
-    .sea-lbl, .sea-lbl-sm, .sea-lbl-xs, .riv-lbl { fill: #374151 !important; stroke: none !important; }
-    .lbl-ctx, .lbl-ctx-sm { fill: #374151 !important; stroke: none !important; }
-    .lbl-west, .lbl-west-sm, .lbl-truman, .lbl-sat, .lbl-sat-sm, .lbl-ussr, .lbl-pact, .lbl-pact-sm, .lbl-yugo,
-    .lbl-russia, .lbl-baltic, .lbl-country, .lbl-afg, .lbl-gdr,
-    .zone-lbl-uk, .zone-lbl-us, .zone-lbl-fr, .zone-lbl-su, .pol-lbl, .curtain-lbl, .sec-lbl,
-    .city-lbl, .city-lbl-maj, .inset-city, .leg-title {
-      fill: #000000 !important;
-      stroke: none !important;
-    }
-    .lbl-sub, .leg-sub, .grat-lbl, .grat-lbl text {
-      fill: #1f2937 !important;
-      stroke: none !important;
-    }
-    .city-lbl { font-size: 9.6px !important; font-weight: 700 !important; }
-    .city-lbl-maj { font-size: 10.1px !important; font-weight: 800 !important; }
-    .lbl-sub { font-size: 9.2px !important; }
-    .leg-title { font-size: 11.2px !important; font-weight: 800 !important; }
-    .leg-sub { font-size: 9.4px !important; }
-    .lbl-baltic { font-size: 9.6px !important; }
-    .lbl-pact-sm, .lbl-sat-sm, .lbl-west-sm { font-size: 9.8px !important; font-weight: 800 !important; }
-  `;
-
-  const hatchFine = `<pattern id="kdpHatchFine" width="5.2" height="5.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5.2" height="5.2" fill="#f5f5f5"/><line x1="0" y1="0" x2="0" y2="5.2" stroke="#374151" stroke-width="1.05"/></pattern>`;
-  const hatchMed = `<pattern id="kdpHatchMed" width="6.2" height="6.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6.2" height="6.2" fill="#e5e7eb"/><line x1="0" y1="0" x2="0" y2="6.2" stroke="#374151" stroke-width="1.05"/></pattern>`;
-  const hatchRev = `<pattern id="kdpHatchRev" width="6.2" height="6.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="6.2" height="6.2" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6.2" stroke="#4b5563" stroke-width="1.05"/></pattern>`;
-  const cross = `<pattern id="kdpCross" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#f3f4f6"/><path d="M0,0 L9,9 M9,0 L0,9" stroke="#6b7280" stroke-width="0.78"/></pattern>`;
-  const dots = `<pattern id="kdpDots" width="6.8" height="6.8" patternUnits="userSpaceOnUse"><rect width="6.8" height="6.8" fill="#ffffff"/><circle cx="3.4" cy="3.4" r="1.0" fill="#4b5563"/></pattern>`;
-
-  const specs = [
-    {
-      key: 'map1945',
-      file: 'public/images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg',
-      defs: `${hatchMed}${hatchRev}${dots}`,
-      swaps: [
-        ['#0f172a', '#000000', 'fill'],
-        ['#1e293b', '#111827', 'fill'],
-        ['#cbe7f9', '#f3f4f6', 'fill'],
-        ['#f1f5f9', '#f3f4f6', 'fill'],
-        ['#ece7dc', '#ffffff', 'fill'],
-        ['#bfdbfe', '#d1d5db', 'fill'],
-        ['#93c5fd', '#d1d5db', 'fill'],
-        ['#dbeafe', 'url(#kdpDots)', 'fill'],
-        ['#bae6fd', 'url(#kdpDots)', 'fill'],
-        ['#7dd3fc', 'url(#kdpDots)', 'fill'],
-        ['#e0e7ff', 'url(#kdpHatchRev)', 'fill'],
-        ['#c7d2fe', 'url(#kdpHatchRev)', 'fill'],
-        ['#fecdd3', 'url(#kdpHatchMed)', 'fill'],
-        ['#fee2e2', 'url(#kdpHatchMed)', 'fill'],
-        ['#ffe4e6', 'url(#kdpHatchMed)', 'fill'],
-        ['#fda4af', 'url(#kdpHatchMed)', 'fill'],
-        ['#fef3c7', '#e5e7eb', 'fill'],
-        ['#fef08a', '#e5e7eb', 'fill'],
-        ['#dc2626', '#000000', 'both'],
-        ['#881337', '#000000', 'both'],
-        ['#1e3a8a', '#000000', 'both'],
-        ['#312e81', '#000000', 'both'],
-        ['#0c4a6e', '#000000', 'both'],
-        ['#1d4ed8', '#000000', 'both'],
-        ['#4338ca', '#000000', 'both'],
-        ['#0369a1', '#000000', 'both'],
-        ['#be123c', '#000000', 'both'],
-        ['#f59e0b', '#000000', 'stroke'],
-        ['#d97706', '#000000', 'stroke'],
-        ['#94a3b8', '#64748b', 'stroke'],
-      ],
-    },
-    {
-      key: 'map1955',
-      file: 'public/images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg',
-      defs: `${hatchFine}${cross}`,
-      swaps: [
-        ['#0f172a', '#000000', 'fill'],
-        ['#1e293b', '#111827', 'fill'],
-        ['#cbe7f9', '#f8fafc', 'fill'],
-        ['#ece7dc', '#ffffff', 'fill'],
-        ['#dbeafe', '#d1d5db', 'fill'],
-        ['url(#frg-nato-hatch)', 'url(#kdpCross)', 'fill'],
-        ['#fda4af', 'url(#kdpHatchFine)', 'fill'],
-        ['#fecdd3', '#9ca3af', 'fill'],
-        ['#dc2626', '#000000', 'both'],
-        ['#881337', '#000000', 'both'],
-        ['#9f1239', '#000000', 'both'],
-        ['#1d4ed8', '#000000', 'stroke'],
-        ['#1e40af', '#000000', 'stroke'],
-        ['#94a3b8', '#64748b', 'stroke'],
-      ],
-    },
-    {
-      key: 'map1961',
-      file: 'public/images/gcse_cold_war/kt2/cw_map_l5_berlin_wall_sectors_1961.svg',
-      defs: `${hatchFine}`,
-      swaps: [
-        ['#0f172a', '#000000', 'fill'],
-        ['#1e293b', '#111827', 'fill'],
-        ['#fed7aa', '#e5e7eb', 'fill'],
-        ['#c7d2fe', '#ffffff', 'fill'],
-        ['#bae6fd', '#f8fafc', 'fill'],
-        ['#93c5fd', '#f1f5f9', 'fill'],
-        ['#7dd3fc', '#d1d5db', 'fill'],
-        ['#fecdd3', 'url(#kdpHatchFine)', 'fill'],
-        ['#fef08a', '#ffffff', 'stroke'],
-        ['#dc2626', '#000000', 'both'],
-        ['#991b1b', '#000000', 'both'],
-        ['#881337', '#000000', 'both'],
-        ['#450a0a', '#000000', 'both'],
-        ['#be123c', '#000000', 'both'],
-        ['#ea580c', '#000000', 'both'],
-        ['#1d4ed8', '#000000', 'both'],
-        ['#1e40af', '#000000', 'both'],
-        ['#1e3a8a', '#000000', 'both'],
-        ['#312e81', '#000000', 'both'],
-        ['#0c4a6e', '#000000', 'both'],
-      ],
-    },
-    {
-      key: 'map1962',
-      file: 'public/images/gcse_cold_war/kt2/cw_map_l6_cuban_missile_crisis_ranges_1962.svg',
-      defs: '',
-      swaps: [
-        ['#0f172a', '#000000', 'fill'],
-        ['#1e293b', '#111827', 'fill'],
-        ['#cbe7f9', '#e8edf2', 'fill'],
-        ['#ece7dc', '#f5f5f4', 'fill'],
-        ['#eff6ff', '#ffffff', 'fill'],
-        ['#dbeafe', '#ffffff', 'fill'],
-        ['#fecdd3', '#374151', 'fill'],
-        ['#be123c', '#000000', 'both'],
-        ['#dc2626', '#000000', 'both'],
-        ['#991b1b', '#000000', 'both'],
-        ['#ef4444', '#000000', 'both'],
-        ['#1d4ed8', '#000000', 'both'],
-        ['#f59e0b', '#374151', 'both'],
-        ['#94a3b8', '#64748b', 'stroke'],
-      ],
-    },
-    {
-      key: 'map1979',
-      file: 'public/images/gcse_cold_war/kt3/cw_map_l10_soviet_invasion_afghanistan_1979.svg',
-      defs: `${hatchFine}${dots}`,
-      swaps: [
-        ['#0f172a', '#000000', 'fill'],
-        ['#1e293b', '#111827', 'fill'],
-        ['#cbe7f9', '#f3f4f6', 'fill'],
-        ['#bae6fd', '#e5e7eb', 'fill'],
-        ['#0284c7', '#000000', 'stroke'],
-        ['#38bdf8', '#e5e7eb', 'fill'],
-        ['#38bdf8', '#111827', 'stroke'],
-        ['#ece7dc', '#fafafa', 'fill'],
-        ['#ffe4e6', 'url(#kdpHatchFine)', 'fill'],
-        ['#fde68a', '#d1d5db', 'fill'],
-        ['#e9d5ff', 'url(#kdpDots)', 'fill'],
-        ['#d1fae5', '#ffffff', 'fill'],
-        ['#be123c', '#000000', 'both'],
-        ['#dc2626', '#000000', 'both'],
-        ['#047857', '#000000', 'both'],
-        ['#1d4ed8', '#000000', 'both'],
-        ['#b45309', '#000000', 'both'],
-        ['#6b21a8', '#000000', 'both'],
-        ['#94a3b8', '#64748b', 'stroke'],
-      ],
-    },
-    {
-      key: 'map1989',
-      file: 'public/images/gcse_cold_war/kt3/cw_map_l12_collapse_eastern_bloc_ussr_1989_91.svg',
-      defs: `${hatchRev}${cross}`,
-      swaps: [
-        ['#0f172a', '#000000', 'fill'],
-        ['#1e293b', '#111827', 'fill'],
-        ['#cbe7f9', '#f8fafc', 'fill'],
-        ['#ece7dc', '#f3f4f6', 'fill'],
-        ['#dbeafe', '#ffffff', 'fill'],
-        ['#fde68a', 'url(#kdpHatchRev)', 'fill'],
-        ['url(#gdr-reunify-hatch)', 'url(#kdpCross)', 'fill'],
-        ['#fbbf24', '#9ca3af', 'fill'],
-        ['#ffe4e6', '#e5e7eb', 'fill'],
-        ['#fecdd3', '#e5e7eb', 'fill'],
-        ['#881337', '#000000', 'both'],
-        ['#9f1239', '#000000', 'both'],
-        ['#dc2626', '#000000', 'both'],
-        ['#b45309', '#000000', 'both'],
-        ['#92400e', '#000000', 'both'],
-        ['#94a3b8', '#64748b', 'stroke'],
-      ],
-    },
-  ];
-
+  const dir = path.join(rootDir, 'temp_backups', 'kdp_engraved_edexcel_maps');
+  const mapping = {
+    map1945: 'cw_1945.png',
+    map1955: 'cw_1955.png',
+    map1961: 'cw_1961.png',
+    map1962: 'cw_1962.png',
+    map1979: 'cw_1979.png',
+    map1989: 'cw_1989.png',
+  };
   const out = {};
-  for (const sp of specs) {
-    let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
-    svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
-    // Trim 58px top dark slab so all 6 Cold War maps print ~16% larger & cleaner without heavy black ink bars
-    svg = svg.replace(/viewBox="0 0 1080 740"/, 'viewBox="0 58 1080 682"').replace(/height="740"/, 'height="682"');
-    if (sp.defs) {
-      if (/<defs>/i.test(svg)) {
-        svg = svg.replace(/<defs>/i, `<defs>${sp.defs}`);
-      } else {
-        svg = svg.replace(/<svg([^>]*)>/i, `<svg$1><defs>${sp.defs}</defs>`);
-      }
+  for (const [key, file] of Object.entries(mapping)) {
+    const abs = path.join(dir, file);
+    if (!fs.existsSync(abs)) {
+      throw new Error(`Missing engraved Cold War plate: ${abs}. Run: node scripts/compile_engraved_edexcel_kdp_maps.cjs --book=cw`);
     }
-    if (/\]\]><\/style>/i.test(svg)) {
-      svg = svg.replace(/\]\]><\/style>/i, `\n${monoCssOverride}\n]]></style>`);
-    } else if (/<\/style>/i.test(svg)) {
-      svg = svg.replace(/<\/style>/i, `\n${monoCssOverride}\n</style>`);
-    }
-    for (const [from, to, mode = 'both'] of sp.swaps) {
-      const attr = mode === 'fill' ? 'fill' : mode === 'stroke' ? 'stroke' : '(?:fill|stroke)';
-      const escapedFrom = from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const re = new RegExp(`(${attr})="${escapedFrom}"`, 'gi');
-      svg = svg.replace(re, `$1="${to}"`);
-    }
-    svg = svg.replace(/fill-opacity="0\.(?:8|85|88|9)"/g, 'fill-opacity="1"');
-    const buf = await sharp(Buffer.from(svg))
-      .resize({ width: 1600, fit: 'inside' })
-      .grayscale()
-      .sharpen(0.5)
-      .png({ compressionLevel: 9 })
-      .toBuffer();
-    out[sp.key] = `data:image/png;base64,${buf.toString('base64')}`;
+    const buf = fs.readFileSync(abs);
+    out[key] = `data:image/png;base64,${buf.toString('base64')}`;
   }
   return out;
 }
@@ -983,83 +786,169 @@ function renderColdWarAtlasSpreadPage({ pageNo, sideCls, partLabel, heading, lea
   </section>`;
 }
 
+function renderCwRotatedHeroPage({ pageNo, totalPages, sideCls, partLabel, title, mapUri, alt, note }) {
+  return `
+  <section class="page ${sideCls} info-page eng-rot-page" data-page="${pageNo}" data-kind="cw-atlas-hero">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Engraved Cold War Atlas (${esc(partLabel)})</div>
+      <div class="mini-right">Turn Book 90&deg; Clockwise &rarr;</div>
+    </header>
+    <div class="eng-rot-stage">
+      <div class="eng-rot-box">
+        <img class="eng-rot-img" src="${mapUri}" alt="${esc(alt)}">
+      </div>
+    </div>
+    <div class="cme-atlas-foot" style="margin-top:0;margin-bottom:2mm;font-size:7.3pt;">
+      <b>${esc(title)}:</b> ${note}
+    </div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Real-DEM &amp; Natural Earth PD Engraved Atlas &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderCwUprightBlurtPage({ pageNo, totalPages, sideCls, partLabel, heading, lead, mapUri, caption, blurtPrompts, footRule }) {
+  return `
+  <section class="page ${sideCls} info-page eng-atlas-blurt" data-page="${pageNo}" data-kind="cw-atlas">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Engraved Cold War Atlas (${esc(partLabel)})</div>
+      <div class="mini-right">Map Plate + Active Recall Blurt</div>
+    </header>
+    <div class="htu-head" style="margin-bottom:1.6mm;">
+      <h1 style="font-size:15.5pt;margin-bottom:0.5mm;">${esc(heading)}</h1>
+      <p style="font-size:7.8pt;">${lead}</p>
+    </div>
+    <figure class="eng-up-plate">
+      <div class="eng-up-img"><img src="${mapUri}" alt="${esc(heading)}"></div>
+      <figcaption>${caption}</figcaption>
+    </figure>
+    <div class="eng-blurt-box">
+      <div class="eng-blurt-h">2-MINUTE ACTIVE MAP BLURT <span>Cover the plate above &amp; answer from memory (8.5 mm lines)</span></div>
+      ${blurtPrompts
+        .map(
+          (q, i) => `
+      <div class="eng-bp-item">
+        <div class="eng-bp-q"><b>${i + 1}.</b> ${q}</div>
+        <div class="eng-rline"></div>
+        <div class="eng-rline"></div>
+        <div class="eng-rline"></div>
+      </div>`,
+        )
+        .join('')}
+    </div>
+    <div class="cme-atlas-foot" style="margin-top:0;margin-bottom:2mm;">${footRule}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Real-DEM &amp; Natural Earth PD Engraved Atlas &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
 export function renderColdWarAtlasPage1({ atlasUris, pageNo, totalPages }) {
-  return renderColdWarAtlasSpreadPage({
+  return renderCwRotatedHeroPage({
     pageNo,
-    sideCls: 'verso',
-    partLabel: '1 of 3 · Origins & Blocs',
-    heading: 'Divided Germany (1945) & Europe’s Armed Blocs (1955)',
-    lead: 'Track how four temporary Allied occupation zones hardened into two armed military alliances facing one another across the Iron Curtain.',
-    maps: [
-      {
-        uri: atlasUris.map1945,
-        title: 'Map 1 · Four-Zone Germany & Berlin (1945)',
-        cap: 'West Berlin lay 100 miles inside the Soviet Zone (hatched), so Stalin’s 1948 blockade forced the Western Airlift down three Allied air corridors.',
-      },
-      {
-        uri: atlasUris.map1955,
-        title: 'Map 2 · NATO (1949–55) vs Warsaw Pact (May 1955)',
-        cap: 'West Germany joining NATO triggered Moscow’s rival Warsaw Pact days later, locking Europe into two armed alliances across the Iron Curtain.',
-      },
-    ],
-    ruleHtml:
-      '<b>EXAM GEOGRAPHY RULE:</b> Never confuse <b>West Germany (FRG, capital Bonn)</b> with <b>West Berlin</b> (an exposed enclave 100 miles inside East Germany). That exact geography made Berlin Stalin&rsquo;s easiest 1948 pressure point!',
     totalPages,
+    sideCls: 'verso',
+    partLabel: 'Plate 1 of 6 · 90° Hero',
+    title: 'Four-Zone Germany & Berlin (1945)',
+    mapUri: atlasUris.map1945,
+    alt: 'Four-Zone Germany and Berlin 1945 Engraved Atlas',
+    note: 'West Berlin lay 100 miles inside the Soviet Zone (hatched). Trace the 3 Allied air corridors that defeated Stalin&rsquo;s 1948&ndash;49 blockade.',
   });
 }
 
 export function renderColdWarAtlasPage2({ atlasUris, pageNo, totalPages }) {
-  return renderColdWarAtlasSpreadPage({
+  return renderCwUprightBlurtPage({
     pageNo,
-    sideCls: 'recto',
-    partLabel: '2 of 3 · Peak Brinkmanship',
-    heading: 'The Berlin Wall (1961) & Cuban Missile Crisis (1962)',
-    lead: 'Two flashpoints brought the superpowers closest to war — sealing West Berlin’s 155 km ring and confronting Soviet missile sites 90 miles from Florida.',
-    maps: [
-      {
-        uri: atlasUris.map1961,
-        title: 'Map 3 · Berlin Wall Sectors & Checkpoint Charlie (1961)',
-        cap: 'Built overnight on 13 Aug 1961 to halt the skilled refugee drain, sealing West Berlin inside the GDR and sparking the October tank standoff.',
-      },
-      {
-        uri: atlasUris.map1962,
-        title: 'Map 4 · Cuban Missile Ranges & US Quarantine (Oct 1962)',
-        cap: 'Soviet nuclear sites 90 miles from Florida threatened major US cities until Kennedy’s naval quarantine and the secret Turkey missile swap.',
-      },
-    ],
-    ruleHtml:
-      '<b>EXAM GEOGRAPHY RULE:</b> The Berlin Wall did <i>not</i> run along the West German border — it surrounded <b>West Berlin</b> inside the GDR. And in Cuba, remember the secret swap traded Soviet missiles in Cuba for US <b>Jupiter missiles in Turkey</b>!',
     totalPages,
+    sideCls: 'recto',
+    partLabel: 'Plate 2 of 6 · Armed Blocs',
+    heading: 'NATO (1949–55) vs Warsaw Pact (May 1955)',
+    lead: 'West Germany joining NATO triggered Moscow&rsquo;s rival Warsaw Pact days later, hardening Europe&rsquo;s Iron Curtain into two armed camps.',
+    mapUri: atlasUris.map1955,
+    caption: '<b>Figure 2:</b> Compare the NATO alliance (1949, enlarged by FRG in May 1955), Soviet-led Warsaw Pact states, and neutral Austria/Yugoslavia.',
+    blurtPrompts: [
+      'Why did Stalin (and later Khrushchev) treat Eastern Europe as a vital &ldquo;buffer zone&rdquo;?',
+      'Which single 1955 event pushed the USSR to create the Warsaw Pact days later?',
+      'State Article 5 of NATO and explain why Hungary&rsquo;s 1956 exit announcement crossed Moscow&rsquo;s red line:',
+    ],
+    footRule: '<b>EXAM GEOGRAPHY RULE:</b> Never mix up <b>West Germany (FRG, capital Bonn)</b> with <b>West Berlin</b> (an enclave 100 miles inside East Germany).',
   });
 }
 
 export function renderColdWarAtlasPage3({ atlasUris, pageNo, totalPages }) {
-  return renderColdWarAtlasSpreadPage({
+  return renderCwUprightBlurtPage({
     pageNo,
-    sideCls: 'verso',
-    partLabel: '3 of 3 · Freeze & Collapse',
-    heading: 'Afghanistan (1979) & Collapse of the Eastern Bloc (1989–91)',
-    lead: 'Compare Moscow’s fatal 1979 overstretch into Central Asia with the rapid dismantling of Soviet control across Eastern Europe and the USSR’s 15 republics.',
-    maps: [
-      {
-        uri: atlasUris.map1979,
-        title: 'Map 5 · Soviet Invasion of Afghanistan & Carter Doctrine (1979–80)',
-        cap: 'Moscow’s Dec 1979 move into Kabul ended Détente: fearing for Gulf oil, Carter pulled SALT 2 and armed Mujahideen rebels through Pakistan.',
-      },
-      {
-        uri: atlasUris.map1989,
-        title: 'Map 6 · 1989 Revolutions, German Unity (1990) & USSR End (1991)',
-        cap: 'Dropping the Brezhnev Doctrine freed six Eastern Bloc states in 1989; Germany reunited in 1990 and 15 republics left the USSR by Dec 1991.',
-      },
-    ],
-    ruleHtml:
-      '<b>EXAM GEOGRAPHY RULE:</b> Separate the <b>Eastern Bloc satellite states</b> (Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria — freed in 1989) from the <b>15 Soviet republics inside the USSR</b> (Baltics, Ukraine, Russia, Kazakhstan — dissolved Dec 1991)!',
     totalPages,
+    sideCls: 'verso',
+    partLabel: 'Plate 3 of 6 · Berlin Wall',
+    heading: 'The Berlin Wall & Sectors (13 August 1961)',
+    lead: 'Built overnight to halt East Germany&rsquo;s skilled refugee drain, sealing 2.5 million West Berliners behind 155 km of concrete and barbed wire.',
+    mapUri: atlasUris.map1961,
+    caption: '<b>Figure 3:</b> Four divided city sectors inside the GDR. Note Checkpoint Charlie (Friedrichstra&szlig;e), site of the October 1961 tank standoff.',
+    blurtPrompts: [
+      'Explain why Khrushchev issued the 1958 Berlin Ultimatum and why 2.7 million+ fled west by 1961:',
+      'State two consequences of building the Berlin Wall (August 1961) for ordinary Berliners and JFK:',
+      'Where did the Wall stand — along the inner-German border OR right around West Berlin? Explain why that mattered:',
+    ],
+    footRule: '<b>EXAM GEOGRAPHY RULE:</b> The Wall ringed <b>West Berlin</b> inside the GDR; it did <i>not</i> run down the border between FRG and GDR.',
+  });
+}
+
+export function renderColdWarAtlasPage4({ atlasUris, pageNo, totalPages }) {
+  return renderCwUprightBlurtPage({
+    pageNo,
+    totalPages,
+    sideCls: 'recto',
+    partLabel: 'Plate 4 of 6 · Cuba 1962',
+    heading: 'Cuban Missile Crisis & Ranges (October 1962)',
+    lead: 'Soviet MRBM/IRBM sites 90 miles from Florida threatened major US cities until Kennedy&rsquo;s naval quarantine and the secret Turkey missile swap.',
+    mapUri: atlasUris.map1962,
+    caption: '<b>Figure 4:</b> SS-4 (2,000 km) and SS-5 (4,500 km) strike arcs from Cuba plus the 500-mile US naval quarantine perimeter (22–28 Oct 1962).',
+    blurtPrompts: [
+      'Why did Khrushchev place nuclear missiles in Cuba in 1962? (Give two reasons — think Turkey &amp; Bay of Pigs!)',
+      'Why did Kennedy call his blockade a &ldquo;quarantine&rdquo; instead of an act of war?',
+      'Name two public AND one secret outcome of the 13-day crisis (treaties &amp; the Hotline):',
+    ],
+    footRule: '<b>EXAM GEOGRAPHY RULE:</b> In the secret October 1962 swap, the US agreed to remove <b>Jupiter missiles in Turkey</b> within six months.',
+  });
+}
+
+export function renderColdWarAtlasPage5({ atlasUris, pageNo, totalPages }) {
+  return renderCwUprightBlurtPage({
+    pageNo,
+    totalPages,
+    sideCls: 'verso',
+    partLabel: 'Plate 5 of 6 · Afghanistan 1979',
+    heading: 'Soviet Invasion of Afghanistan (December 1979)',
+    lead: 'Moscow&rsquo;s move into Kabul shattered 1970s D&eacute;tente: fearing for Persian Gulf oil, Carter pulled SALT 2 and backed Mujahideen rebels.',
+    mapUri: atlasUris.map1979,
+    caption: '<b>Figure 5:</b> Red Army pincer routes from the USSR into Kabul, Mujahideen supply paths through Pakistan, and proximity to the Strait of Hormuz.',
+    blurtPrompts: [
+      'Why did Brezhnev send 100,000 Soviet troops into Afghanistan in December 1979?',
+      'State two key responses in Jimmy Carter&rsquo;s January 1980 &ldquo;Carter Doctrine&rdquo;:',
+      'Explain why Afghanistan ended D&eacute;tente and drained the USSR during the 1980s:',
+    ],
+    footRule: '<b>EXAM GEOGRAPHY RULE:</b> Show examiners the <b>oil geography</b> — Afghanistan sat between the USSR and the Persian Gulf / Strait of Hormuz.',
+  });
+}
+
+export function renderColdWarAtlasPage6({ atlasUris, pageNo, totalPages }) {
+  return renderCwRotatedHeroPage({
+    pageNo,
+    totalPages,
+    sideCls: 'recto',
+    partLabel: 'Plate 6 of 6 · 90° Hero',
+    title: 'Collapse of the Eastern Bloc & USSR (1989–91)',
+    mapUri: atlasUris.map1989,
+    alt: 'Collapse of Eastern Bloc and USSR 1989-91 Engraved Atlas',
+    note: 'Dropping the Brezhnev Doctrine freed 6 Eastern Bloc satellites in 1989; Germany reunited in Oct 1990 and 15 Soviet republics left the USSR by Dec 1991.',
   });
 }
 
 // =========================================================================
-// SUMMITS, TREATIES & DOCTRINES MATRIX (p. 37)
+// SUMMITS, TREATIES & DOCTRINES MATRIX (p. 40)
 // =========================================================================
 
 export function renderColdWarSummitsPage({ pageNo, totalPages }) {
@@ -1090,7 +979,7 @@ export function renderColdWarSummitsPage({ pageNo, totalPages }) {
   ];
 
   return `
-  <section class="page recto info-page cme-terms-page cw-summits-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-summits">
+  <section class="page verso info-page cme-terms-page cw-summits-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-summits">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Summits, Treaties &amp; Doctrines Matrix</div>
       <div class="mini-right">1943&ndash;1991 Reference Sheet</div>
@@ -1201,7 +1090,7 @@ export function renderColdWarLeadersWavePage({ pageNo, totalPages }) {
   </svg>`;
 
   return `
-  <section class="page verso info-page cw-leaders-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-leaders">
+  <section class="page recto info-page cw-leaders-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-leaders">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Superpower Leaders &amp; Tension Wave</div>
       <div class="mini-right">Eliminate Chronology Errors</div>
@@ -1263,7 +1152,7 @@ export function renderColdWarTrapBusterPage({ pageNo, totalPages }) {
   ];
 
   return `
-  <section class="page recto info-page cw-traps-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-trap-buster">
+  <section class="page verso info-page cw-traps-page cw-tight-foot" data-page="${pageNo}" data-kind="cw-trap-buster">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Examiner Trap Buster &amp; Spec Firewall</div>
       <div class="mini-right">2024&ndash;2026 Examiner Report Fixes</div>
@@ -1330,8 +1219,50 @@ export function renderColdWarTrapBusterPage({ pageNo, totalPages }) {
   </section>`;
 }
 
+export function renderColdWarGeoBlurtPage({ pageNo, totalPages }) {
+  const prompts = [
+    ['1. Four-Zone Germany &amp; Berlin (1945 — Plate 1, p. 34)', 'Name all 4 occupying powers, explain where Berlin sat geographically, and name the 3 routes used in the 1948–49 Airlift:'],
+    ['2. Eastern Bloc vs USSR (1989–91 — Plate 6, p. 39)', 'List 4 Eastern Bloc satellite states freed in 1989 and distinguish them from 3 Soviet republics that left the USSR in 1991:'],
+    ['3. Three Berlin Crises (1948 vs 1961 vs 1989)', 'Match each Berlin crisis to its exact US/Soviet leaders and one turning-point trigger:'],
+    ['4. Key Strategic Chokepoints (Cuba, Turkey &amp; Hormuz)', 'Explain in one crisp sentence each why Turkey (1962) and the Strait of Hormuz (1979) shaped US Cold War policy:'],
+    ['5. Final Synoptic Judgement (Geography &amp; Brinkmanship)', 'Which single Cold War flashpoint owed the MOST to its map location — Berlin, Cuba, or Afghanistan? Justify with 2 facts:'],
+  ];
+  return `
+  <section class="page recto info-page eng-atlas-blurt" data-page="${pageNo}" data-kind="cw-geo-blurt">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Rapid Geo-Recall Blurt Sheet</div>
+      <div class="mini-right">Anchoring Hero Plates 1 &amp; 6</div>
+    </header>
+    <div class="htu-head" style="margin-bottom:2mm;">
+      <h1 style="font-size:15.5pt;margin-bottom:0.5mm;">Cold War Map &amp; Geography Blurt Check</h1>
+      <p style="font-size:7.8pt;">Close Plates 1 (p. 34) &amp; 6 (p. 39) and test the two 90&deg; hero maps plus Europe&rsquo;s key flashpoints from memory on <b>8.5&nbsp;mm ruled lines</b>.</p>
+    </div>
+    <div class="eng-blurt-box" style="flex:1;justify-content:space-between;">
+      <div class="eng-blurt-h">FIVE-STEP COLD WAR GEOGRAPHY RECALL <span>No peeking! Fix every gap in green pen afterwards</span></div>
+      ${prompts
+        .map(
+          ([title, q]) => `
+      <div class="eng-bp-item" style="margin-bottom:2.2mm;">
+        <div class="eng-bp-q" style="font-size:8pt;"><b>${title}:</b> ${q}</div>
+        <div class="eng-rline"></div>
+        <div class="eng-rline"></div>
+        <div class="eng-rline"></div>
+      </div>`,
+        )
+        .join('')}
+    </div>
+    <div class="ex-check-strip" style="margin-top:0;margin-bottom:2.2mm;">
+      <b>SELF-CHECK KEY:</b> Plate 1 (p. 34): US, UK, France, USSR &bull; West Berlin 100 mi inside Soviet Zone &bull; 3 Air Corridors (North/Central/South). Plate 6 (p. 39): <b>Satellites (1989):</b> Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria &bull; <b>Soviet republics (1991):</b> Estonia, Latvia, Lithuania, Ukraine, Belarus, Russia, Kazakhstan, etc.
+    </div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Aligned to Pearson Edexcel 1HI0/P4 &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
 // =========================================================================
-// ACTIVE RECALL DRILL LAB: Q2 CAUSAL CHAINS (p. 40) & Q3 LINKS (p. 41)
+// ACTIVE RECALL DRILL LAB: Q2 CAUSAL CHAINS (p. 44) & Q3 LINKS (p. 45)
 // =========================================================================
 
 export function renderColdWarRecallLab1({ pageNo, totalPages }) {
@@ -1377,7 +1308,7 @@ export function renderColdWarRecallLab1({ pageNo, totalPages }) {
     </div>
 
     <footer class="footer">
-      <span>HistoryStep &middot; Check against Spreads pp. 6&ndash;29 &amp; Models pp. 56&ndash;59</span>
+      <span>HistoryStep &middot; Check against Spreads pp. 6&ndash;29 &amp; Models pp. 60&ndash;63</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -1423,7 +1354,7 @@ export function renderColdWarRecallLab2({ pageNo, totalPages }) {
     </div>
 
     <footer class="footer">
-      <span>HistoryStep &middot; Ready for 120 Quick-Fire Quiz Questions next (pp. 42&ndash;53)!</span>
+      <span>HistoryStep &middot; Ready for 120 Quick-Fire Quiz Questions next (pp. 46&ndash;57)!</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -2779,7 +2710,7 @@ export function renderColdWarPracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalP
       <div class="sec-h">My Final Pre-Exam Action Plan <span>Read this the night before Paper 2!</span></div>
       <div class="sm-target-box"><div class="sm-t-lbl">1. Question habit I improved MOST between Paper 2A and Paper 2B:</div><div class="line"></div><div class="line"></div></div>
       <div class="sm-target-box"><div class="sm-t-lbl">2. One final weak Key Topic or spread number to review during exam week:</div><div class="line"></div><div class="line"></div></div>
-      <div class="sm-target-box"><div class="sm-t-lbl">3. Two exact dates, leaders, or treaties I will double-check on pp. 37&ndash;39:</div><div class="line"></div><div class="line"></div></div>
+      <div class="sm-target-box"><div class="sm-t-lbl">3. Two exact dates, leaders, or treaties I will double-check on pp. 40&ndash;42:</div><div class="line"></div><div class="line"></div></div>
     </div>
 
     <div class="sm-retest-strip">
@@ -2799,12 +2730,12 @@ export function renderColdWarPracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalP
 
 export function renderColdWarCountdownPage1({ pm, pageNo, totalPages }) {
   const days = [
-    ['Day 7 (Mon)', 'KT 1 Spreads (pp. 6–13)', 'Re-blurt KT 1.1–1.4 + check 1945 & 1955 Atlas maps (p. 34) + Quiz Q1–Q20.'],
-    ['Day 6 (Tue)', 'KT 2 Spreads (pp. 14–21)', 'Re-blurt KT 2.1–2.4 + check Berlin 61 & Cuba 62 maps (p. 35) + Quiz Q21–Q40.'],
-    ['Day 5 (Wed)', 'KT 3 Spreads (pp. 22–29)', 'Re-blurt KT 3.1–3.4 + check Kabul 79 & Collapse 89–91 maps (p. 36) + Q41–Q60.'],
-    ['Day 4 (Thu)', 'Leaders, Treaties & Traps', 'Cover & self-test Summits (p. 37), Leaders Wave (p. 38) & Trap Buster (p. 39).'],
-    ['Day 3 (Fri)', 'Mixed Quiz Sprint', 'Sit Mixed Challenges A, B & C (pp. 48–53) under 20-min timer; fix gaps in green.'],
-    ['Day 2 (Sat)', 'Timed Paper 2P Practice', 'Re-read Models (pp. 56–59) & re-sit your 2 weakest questions from Paper 2A/2B.'],
+    ['Day 7 (Mon)', 'KT 1 Spreads (pp. 6–13)', 'Re-blurt KT 1.1–1.4 + check 1945 & 1955 Atlas maps (pp. 34–35) + Quiz Q1–Q20.'],
+    ['Day 6 (Tue)', 'KT 2 Spreads (pp. 14–21)', 'Re-blurt KT 2.1–2.4 + check Berlin 61 & Cuba 62 maps (pp. 36–37) + Quiz Q21–Q40.'],
+    ['Day 5 (Wed)', 'KT 3 Spreads (pp. 22–29)', 'Re-blurt KT 3.1–3.4 + check Kabul 79 & Collapse 89–91 maps (pp. 38–39) + Q41–Q60.'],
+    ['Day 4 (Thu)', 'Leaders, Treaties & Traps', 'Cover & self-test Summits (p. 40), Leaders Wave (p. 41) & Trap Buster (p. 42).'],
+    ['Day 3 (Fri)', 'Mixed Quiz Sprint', 'Sit Mixed Challenges A, B & C (pp. 52–57) under 20-min timer; fix gaps in green.'],
+    ['Day 2 (Sat)', 'Timed Paper 2P Practice', 'Re-read Models (pp. 60–63) & re-sit your 2 weakest questions from Paper 2A/2B.'],
     ['Day 1 (Eve)', 'Calm 20-Min Audio Blitz', `Scan QR on p. ${pm.backInside}, listen to 1-Min Studio Audio on weak spreads & check p. 31 Re-Test List.`],
   ];
 
@@ -2854,7 +2785,7 @@ export function renderColdWarCountdownPage1({ pm, pageNo, totalPages }) {
     <div class="cw-routine-box" style="margin-top:auto;margin-bottom:2.6mm;">
       <div class="cw-rt-h">NIGHT-BEFORE 10-MINUTE CALM ROUTINE</div>
       <div class="cw-rt-grid">
-        <div><b>1. Trap Buster Scan (4 mins):</b> Re-read p. 39 (Berlin &times;3, Hungary vs Prague, 5 Leader Pairs, Zero Korea).</div>
+        <div><b>1. Trap Buster Scan (4 mins):</b> Re-read p. 42 (Berlin &times;3, Hungary vs Prague, 5 Leader Pairs, Zero Korea).</div>
         <div><b>2. Weakest 3 Audio Clips (4 mins):</b> Scan p. ${pm.backInside} QR for 1-Min Studio Audio on any red/amber spread.</div>
         <div><b>3. Pack &amp; Sleep (2 mins):</b> Black pens, watch, water &amp; 8 hours sleep &mdash; tired brains mix up dates!</div>
       </div>
@@ -3343,6 +3274,20 @@ export const COLD_WAR_EXTRA_CSS = `
       color: #1f2937;
       display: block;
     }
+
+    /* Shared Engraved 1-per-page Blurt & 90° Rotated Hero Plate CSS */
+    .eng-up-plate { border: 0.9pt solid #000000; border-radius: 1.4mm; padding: 1.4mm; background: #fff; margin: 0 0 2.6mm; }
+    .eng-up-img img { width: 100%; height: auto; max-height: 112mm; object-fit: contain; display: block; margin: 0 auto; }
+    .eng-up-plate figcaption { font-size: 7.6pt; line-height: 1.36; color: #111827; padding: 1.6mm 1.6mm 0.4mm; border-top: 0.5pt solid #d1d5db; margin-top: 1.4mm; }
+    .eng-blurt-box { border: 0.95pt solid #000000; border-radius: 1.6mm; padding: 2.8mm 3.4mm; background: #fff; flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 2.4mm; }
+    .eng-blurt-h { font-size: 8.2pt; font-weight: 900; letter-spacing: 0.04em; border-bottom: 0.9pt solid #000000; padding-bottom: 1.2mm; margin-bottom: 1.8mm; display: flex; justify-content: space-between; align-items: baseline; }
+    .eng-blurt-h span { font-size: 6.9pt; font-weight: 600; color: #4b5563; letter-spacing: 0; }
+    .eng-bp-item { margin-bottom: 1.4mm; }
+    .eng-bp-q { font-size: 7.7pt; line-height: 1.32; color: #111827; margin-bottom: 0.6mm; }
+    .eng-rline { height: 8.5mm; border-bottom: 0.6pt solid #9ca3af; }
+    .eng-rot-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .eng-rot-box { width: 174mm; height: 248mm; display: flex; align-items: center; justify-content: center; overflow: visible; }
+    .eng-rot-img { width: 246mm; max-width: none; height: auto; max-height: 172mm; object-fit: contain; transform: rotate(-90deg); transform-origin: center center; display: block; flex-shrink: 0; }
 `;
 
 // =========================================================================
@@ -3433,7 +3378,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 
 1. Click **Request Printed Proof** at the bottom of Tab 2 (~£2.15 + ~£3 UK shipping).
 2. Inspect the physical copy in daylight:
-   - Check ink contrast on the 6 full-width monochrome Atlas maps (pp. 34–36) and the Tension Wave (p. 38).
+   - Check ink contrast on the 6-page Engraved Atlas (pp. 34–39, incl. rotated 90° hero plates on p. 34 & p. 39) and the Tension Wave (p. 41).
    - Scan 2 spread QRs + Paper 2A/2B Mock Review Studio QRs with your phone!
    - Check the \`14mm\` inside glue-binding gutter when writing on Right Page \`8.5mm\` lines and Ruled Exam Writing pages.
    - Check front-cover Reagan & Gorbachev INF Treaty photo sharpness (NARA 198588) and spine text centering (\`${dims.spineMm} mm\`).

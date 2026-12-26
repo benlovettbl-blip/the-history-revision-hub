@@ -506,63 +506,11 @@ export function renderCrimeBigPicturePage({ meta, pageNo, totalPages }) {
 // =========================================================================
 
 export async function prepareCrimeWhitechapelImage(rootDir) {
-  const svgPath = path.join(rootDir, 'public/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg');
-  let svg = fs.readFileSync(svgPath, 'utf8');
-  svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
-  // Crop dark top header banner (y=0..62) so the GIS street map prints cleanly inside p. 52
-  svg = svg.replace(/viewBox="0 0 1400 840"/, 'viewBox="0 62 1400 778"').replace(/height="840"/, 'height="778"');
-  // Inject diagonal hatch pattern for the Rookery zone
-  const rookeryHatch = `<pattern id="wcRookeryHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#111827" stroke-width="1.5"/></pattern>`;
-  svg = svg.replace(/<defs>/i, `<defs>${rookeryHatch}`);
-  // Strip top dark banner elements (y=0..62)
-  svg = svg.replace(/<rect x="0" y="0" width="1400" height="62" fill="#0f172a"\s*\/>/i, '');
-  svg = svg.replace(/<rect x="18" y="14" width="299\.2" height="34" rx="5" fill="#4338ca"\s*\/>/i, '');
-  svg = svg.replace(/<text[^>]*>SECTION A • WHITECHAPEL[\s\S]*?<\/text>/i, '');
-  svg = svg.replace(/<text[^>]*>Historic Environment Street Atlas:[\s\S]*?<\/text>/i, '');
-  svg = svg.replace(/<text[^>]*>Rookery Alleys, 4d Lodging Houses[\s\S]*?<\/text>/i, '');
-  // Convert dark footer bar (y=788..840) to crisp monochrome print legend strip
-  svg = svg.replace(
-    /<rect x="0" y="788" width="1400" height="52" fill="#0f172a"\s*\/>/i,
-    '<rect x="0" y="788" width="1400" height="52" fill="#f8fafc"/><line x1="0" y1="788" x2="1400" y2="788" stroke="#000000" stroke-width="1.8"/>',
-  );
-  svg = svg.replace(/fill="#94a3b8" letter-spacing="0\.3"/g, 'fill="#1f2937" letter-spacing="0.3"');
-  svg = svg.replace(/fill="#e2e8f0"/g, 'fill="#000000"');
-  svg = svg.replace(/fill="rgba\(153,27,27,0\.22\)" stroke="#991b1b"/g, 'fill="url(#wcRookeryHatch)" stroke="#000000"');
-  // Map interior colour fills & strokes to crisp high-contrast monochrome
-  svg = svg.replace(/fill="#f1f5f9"/g, 'fill="#fafafa"');
-  svg = svg.replace(/fill="#ebe2ce"/g, 'fill="#efefef"');
-  svg = svg.replace(/stroke="#dcd0b8"/g, 'stroke="#cbd5e1"');
-  svg = svg.replace(/fill="rgba\(153,27,27,0\.17\)"\s+stroke="#991b1b" stroke-width="1\.8"/g, 'fill="url(#wcRookeryHatch)" stroke="#000000" stroke-width="2.2"');
-  svg = svg.replace(/fill="#bfdbfe"/g, 'fill="#e5e7eb"');
-  svg = svg.replace(/stroke="#60a5fa"/g, 'stroke="#374151"');
-  // Callout borders, leader lines & pins -> crisp #000000
-  const calloutColors = ['#991b1b', '#7e22ce', '#b45309', '#475569', '#1d4ed8', '#be123c', '#dc2626', '#059669', '#d97706', '#0f766e'];
-  for (const hex of calloutColors) {
-    const escHex = hex.replace('#', '\\#');
-    svg = svg.replace(new RegExp(`stroke="${escHex}" stroke-width="1\\.7"`, 'gi'), 'stroke="#000000" stroke-width="2"');
-    svg = svg.replace(new RegExp(`stroke="${escHex}"`, 'gi'), 'stroke="#000000"');
-    svg = svg.replace(new RegExp(`fill="${escHex}"`, 'gi'), 'fill="#111827"');
+  const pngPath = path.join(rootDir, 'temp_backups/kdp_engraved_edexcel_maps/crime_whitechapel.png');
+  if (!fs.existsSync(pngPath)) {
+    throw new Error(`Missing Engraved Whitechapel plate (${pngPath}). Run: node scripts/compile_engraved_edexcel_kdp_maps.cjs --only=crime_whitechapel`);
   }
-  // Watermark zone labels -> crisp readable dark grey
-  svg = svg.replace(/fill="#1e3a8a" fill-opacity="0\.35"/g, 'fill="#374151" fill-opacity="0.78"');
-  svg = svg.replace(/fill="#dc2626" fill-opacity="0\.58"/g, 'fill="#1f2937" fill-opacity="0.82"');
-  svg = svg.replace(/fill="#7c2d12" fill-opacity="0\.28"/g, 'fill="#374151" fill-opacity="0.76"');
-  svg = svg.replace(/fill="#1e40af" fill-opacity="0\.6[58]"/g, 'fill="#1f2937" fill-opacity="0.82"');
-  // Crisp outer neatline
-  svg = svg.replace(/<\/svg>\s*$/i, '<rect x="0.75" y="62.75" width="1398.5" height="776.5" fill="none" stroke="#000000" stroke-width="1.5"/></svg>');
-
-  const browser = await puppeteer.launch({ headless: 'new', args: ['--no-sandbox'] });
-  try {
-    const page = await browser.newPage();
-    await page.setViewport({ width: 1400, height: 778, deviceScaleFactor: 2 });
-    await page.setContent(`<!doctype html><html><body style="margin:0;padding:0;background:#fff;overflow:hidden;">${svg}</body></html>`, { waitUntil: 'load' });
-    const rawPng = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: 1400, height: 778 } });
-    await page.close();
-    const buf = await sharp(rawPng).grayscale().png({ compressionLevel: 9 }).toBuffer();
-    return `data:image/png;base64,${buf.toString('base64')}`;
-  } finally {
-    await browser.close();
-  }
+  return `data:image/png;base64,${fs.readFileSync(pngPath).toString('base64')}`;
 }
 
 // =========================================================================

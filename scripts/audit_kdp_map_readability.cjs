@@ -37,28 +37,28 @@ const STRICT = process.argv.includes('--strict');
 const JSON_OUT = process.argv.includes('--json');
 
 const MAP_INVENTORY = [
-  // Conflict in the Middle East (4 maps across facing spread pp. 42–43; 68px top dark slab & duplicate SVG legends trimmed)
-  { book: 'cme_new', id: 'cme_1947', pageAttr: 'data-kind="cme-atlas', imgIdx: 0, altMatch: 'UN Partition Plan', svg: 'public/images/cme_gcse_map_1947_partition.svg', viewBoxW: 860, headerCropY: 68, bottomCropY: 896, stripIds: ['atlas-header', 'atlas-legend', 'land-split-card'] },
-  { book: 'cme_new', id: 'cme_1949', pageAttr: 'data-kind="cme-atlas', imgIdx: 1, altMatch: 'Armistice Lines', svg: 'public/images/cme_gcse_map_1949_green_line.svg', viewBoxW: 860, headerCropY: 68, bottomCropY: 896, stripIds: ['atlas-header', 'atlas-legend', 'armistice-outcome-card'] },
-  { book: 'cme_new', id: 'cme_1967', pageAttr: 'data-kind="cme-atlas', imgIdx: 2, altMatch: 'Six-Day War', svg: 'public/images/cme_gcse_map_1967_six_day_war.svg', viewBoxW: 860, headerCropY: 68, stripIds: ['atlas-header', 'gcse-legend-1967'] },
-  { book: 'cme_new', id: 'cme_1995', pageAttr: 'data-kind="cme-atlas', imgIdx: 3, altMatch: 'Oslo II', svg: 'public/images/cme_gcse_map_1995_oslo_accords.svg', viewBoxW: 860, headerCropY: 68, bottomCropY: 896, stripIds: ['atlas-header', 'atlas-legend', 'oslo-breakdown-card'] },
+  // Conflict in the Middle East (4 full-page engraved upright plates pp. 42–45)
+  { book: 'cme_new', id: 'cme_1947', page: 42, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cme_1947.svg', viewBoxW: 1740, headerCropY: 0 },
+  { book: 'cme_new', id: 'cme_1949', page: 43, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cme_1949.svg', viewBoxW: 1740, headerCropY: 0 },
+  { book: 'cme_new', id: 'cme_1967', page: 44, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cme_1967.svg', viewBoxW: 1740, headerCropY: 0 },
+  { book: 'cme_new', id: 'cme_1995', page: 45, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cme_1995.svg', viewBoxW: 1740, headerCropY: 0 },
 
-  // Cold War (6 maps — 58px top dark slab trimmed)
-  { book: 'gcse_cold_war', id: 'cw_1945', page: 34, imgIdx: 0, svg: 'public/images/gcse_cold_war/kt1/cw_map_l1_germany_berlin_four_zones_1945.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'gcse_cold_war', id: 'cw_1955', page: 34, imgIdx: 1, svg: 'public/images/gcse_cold_war/kt1/cw_map_l3_nato_vs_warsaw_pact_1955.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'gcse_cold_war', id: 'cw_1961', page: 35, imgIdx: 0, svg: 'public/images/gcse_cold_war/kt2/cw_map_l5_berlin_wall_sectors_1961.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'gcse_cold_war', id: 'cw_1962', page: 35, imgIdx: 1, svg: 'public/images/gcse_cold_war/kt2/cw_map_l6_cuban_missile_crisis_ranges_1962.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'gcse_cold_war', id: 'cw_1979', page: 36, imgIdx: 0, svg: 'public/images/gcse_cold_war/kt3/cw_map_l10_soviet_invasion_afghanistan_1979.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'gcse_cold_war', id: 'cw_1989', page: 36, imgIdx: 1, svg: 'public/images/gcse_cold_war/kt3/cw_map_l12_collapse_eastern_bloc_ussr_1989_91.svg', viewBoxW: 1080, headerCropY: 58 },
+  // Cold War (6 engraved plates pp. 34–39; p.34 & p.39 rotated 90° full-page hero plates)
+  { book: 'gcse_cold_war', id: 'cw_1945', page: 34, imgIdx: 0, rotated: true, svg: 'temp_backups/kdp_engraved_edexcel_maps/cw_1945.svg', viewBoxW: 2500, headerCropY: 0 },
+  { book: 'gcse_cold_war', id: 'cw_1955', page: 35, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cw_1955.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'gcse_cold_war', id: 'cw_1961', page: 36, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cw_1961.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'gcse_cold_war', id: 'cw_1962', page: 37, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cw_1962.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'gcse_cold_war', id: 'cw_1979', page: 38, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/cw_1979.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'gcse_cold_war', id: 'cw_1989', page: 39, imgIdx: 0, rotated: true, svg: 'temp_backups/kdp_engraved_edexcel_maps/cw_1989.svg', viewBoxW: 2500, headerCropY: 0 },
 
-  // Early Elizabethan England (4 maps — banner trimmed to viewBox="0 58 1080 682")
-  { book: 'eee', id: 'eee_1558', page: 34, imgIdx: 0, svg: 'public/images/eee/kt1/eee_map_l1_england_foreign_threats_1558.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'eee', id: 'eee_1569', page: 34, imgIdx: 1, svg: 'public/images/eee/kt2/eee_map_l5_northern_earls_revolt_1569.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'eee', id: 'eee_1588', page: 35, imgIdx: 0, svg: 'public/images/eee/kt2/eee_map_l8_spanish_armada_campaign_1588.svg', viewBoxW: 1080, headerCropY: 58 },
-  { book: 'eee', id: 'eee_virginia', page: 35, imgIdx: 1, svg: 'public/images/eee/kt3/eee_map_l12_raleigh_roanoke_virginia_1584_90.svg', viewBoxW: 1080, headerCropY: 58 },
+  // Early Elizabethan England (4 engraved plates pp. 34–37; p.37 rotated 90° Virginia hero plate)
+  { book: 'eee', id: 'eee_1558', page: 34, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/eee_1558.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'eee', id: 'eee_1569', page: 35, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/eee_1569.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'eee', id: 'eee_1588', page: 36, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/eee_1588.svg', viewBoxW: 1820, headerCropY: 0 },
+  { book: 'eee', id: 'eee_virginia', page: 37, imgIdx: 0, rotated: true, svg: 'temp_backups/kdp_engraved_edexcel_maps/eee_virginia.svg', viewBoxW: 2500, headerCropY: 0 },
 
-  // Crime & Punishment — GIS Whitechapel street atlas on p. 52 (dark top banner cropped at y=62)
-  { book: 'crime_punishment', id: 'cp_whitechapel', page: 52, imgIdx: 0, svg: 'public/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg', viewBoxW: 1400, headerCropY: 62 },
+  // Crime & Punishment — Engraved Whitechapel street atlas on p. 52
+  { book: 'crime_punishment', id: 'cp_whitechapel', page: 52, imgIdx: 0, svg: 'temp_backups/kdp_engraved_edexcel_maps/crime_whitechapel.svg', viewBoxW: 1820, headerCropY: 0 },
 
   // AQA 2027 Battle of Hastings (3 maps — dedicated KDP monochrome plates)
   { book: 'aqa_he_norman_2027_battle_of_hastings', id: 'hastings_p1', page: 20, imgIdx: 0, svg: 'public/images/aqa_norman_england/hastings_phase1_landing_march_mono.svg', viewBoxW: 1400, headerCropY: 0 },
@@ -107,14 +107,18 @@ async function measureBookRenderedBoxes(browser, bookId, specs) {
       let drawW = r.width;
       let drawH = r.height;
       if (target.tagName.toLowerCase() === 'img' && target.naturalWidth && target.naturalHeight) {
+        // For CSS-rotated 90° hero plates, bounding rect axes are swapped relative to the SVG viewBox
+        const isRot = Boolean(s.rotated);
+        const effW = isRot ? r.height : r.width;
+        const effH = isRot ? r.width : r.height;
         const natRatio = target.naturalWidth / target.naturalHeight;
-        const boxRatio = r.width / Math.max(1, r.height);
+        const boxRatio = effW / Math.max(1, effH);
         if (natRatio > boxRatio) {
-          drawW = r.width;
-          drawH = r.width / natRatio;
+          drawW = effW;
+          drawH = effW / natRatio;
         } else {
-          drawH = r.height;
-          drawW = r.height * natRatio;
+          drawH = effH;
+          drawW = effH * natRatio;
         }
       }
       const parentPage = target.closest('section.page');
