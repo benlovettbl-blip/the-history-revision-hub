@@ -1091,7 +1091,7 @@ function htmlAqaModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
           <div class="scard"><div class="simg"><img src="${coverUri}"></div><b>${esc(cfg.shortTitle)}</b><span>This Book &middot; 60p</span></div>
           <div class="scard"><div class="simg"><img src="${otherCoverUri}"></div><b>${esc(cfg.otherTitle)}</b><span>${esc(cfg.otherMeta)}</span></div>
         </div>
-        <div class="snote"><b>For Schools:</b> Class sets (30+ copies) available direct at <b>&pound;5.50/copy</b> via <b>historystep.co.uk/schools/</b>.</div>
+        <div class="snote"><b>Independent &amp; Exam-Ready:</b> Crisp A4 black-and-white interior with authentic 8.5 mm writing lines, zero clutter, and free QR Studio audio.</div>
       </div>
     </div>
     <footer class="foot"><span>${esc(cfg.nonEndorse)}</span><span><b>historystep.co.uk</b></span></footer>

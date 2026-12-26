@@ -280,7 +280,7 @@ Every gate logs directly into [KDP_ROI_SCORECARD.md](file:///c:/Projects/the-his
 
 **Explicitly Cut / Parked from Pre-Easter Calendar (Protects High-ROI Slots):**
 - **CUT:** Standalone Museum / Painting / Walking eBooks (*40 Objects*, *Museum Detectives*, *40 Paintings*, *Walk Through Time*) — kept as **free website/YouTube moat + QR bonuses inside GCSE books**.
-- **DEFERRED (Post-Easter Apr+):** KS3 Year 7–9 Home-Ed Workbooks (year-round demand, heavy Collins/CGP £5.99–£7.50 competition, no May exam deadline), remaining KS2/KS1 workbooks, remaining Edexcel/AQA long-tail units, and *Test Your Teenager: 500 Quiz*.
+- **DEFERRED (Post-Easter Apr+):** **KS3 Year 7–9 "Living Textbook" Series + Matching Workbooks** (see **§5.4** below — year-round Home-Ed + Sept 2028 NC school refresh demand, no May 2027 exam cliff), remaining KS2/KS1 workbooks, remaining Edexcel/AQA long-tail units, and *Test Your Teenager: 500 Quiz*.
 - **HELD FOR GATE 3 (`£400+` Net Royalties):** All Hardcovers (`£387` Nielsen UK 100-ISBN pack), IngramSpark library editions, UKIPO Trademark (`£170`), paid Amazon Ads, and Q4 2027 boxed flashcards.
 
 ### 5.3 Automated Weekly Pre-Launch Quality & Website Audit Gate (`kdp-weekly-prelaunch-qa`)
@@ -291,6 +291,32 @@ Every gate logs directly into [KDP_ROI_SCORECARD.md](file:///c:/Projects/the-his
   2. **`T+11 days`** (following Sunday's early-warning polish gate — e.g. **Wed 30 Dec 2026** automatically audits **AQA 2027 Spanish Armada & Battle of Hastings** 11 days ahead of their Sun 10 Jan 2027 launch!).
 - **Read-Only Audit Coverage:** Checks unit data completeness, spec-window accuracy, copy-paste/factual errors, image existence & provenance (`verify_images.cjs`), workbook/app question parity (`audit_all_workbook_app_questions.cjs`), exam authenticity (`audit_kdp_exam_authenticity.cjs --all`), commercial rights (`audit_kdp_commercial_rights.cjs --scan-all-kdp`), security/privacy/sanitization, and live app/UI renderer files (e.g. AQA Historic Environment Studio, 8p PDF packs, audio manifests, mobile layout).
 - **Output Deliverable:** Dated Go/No-Go report written to `audits/kdp_prelaunch_qa/YYYY-MM-DD_prelaunch_qa.md` with `GREEN / AMBER / RED` status per title, exact file/line findings, and a numbered fix checklist requiring user sign-off before editing prose, pushing live, or compiling paid books.
+
+### 5.4 Post-Easter Roadmap: KS3 "Living Textbook" Series (Years 7, 8 & 9 — Target Launch: Summer 2027)
+
+> **Strategic Positioning:** While GCSE History drives urgent pre-May cashflow (`~261k` Edexcel+AQA entries), KS3 History is compulsory across **~1.9–2.0M UK Year 7–9 pupils** plus a rapidly growing **Elective Home Education** market (**126,000** autumn 2025 census / **175,900** full-year 2024/25 in England, **~70% secondary age**, heavily SEND/EBSA-driven). With the **DfE revised National Curriculum publishing Summer 2027** (*first teaching Sept 2028*, emphasising disciplinary thinking, interpretations, diversity, and local history), building a monochrome A4 **3-book Year 7 / 8 / 9 Living Textbook Series** positions HistoryStep ahead of Oxford/Hodder/Collins right before the **Aug–Sep 2027 Home-Ed wave** and **2028 school textbook budget refresh**.
+
+#### A. Mandatory Pre-ISBN Structural Lock (Zero Mid-Year Pagination Drift!)
+- **Hard Rule (KDP 10% Page-Count & School Top-Up Parity):** NEVER publish a Year-Group book until all constituent units are **unfrozen and structurally finished** (avoiding KDP's `>10%` forced New Edition / lost reviews and ensuring schools buying 10 top-up copies match existing class sets page-for-page).
+- **Pre-Launch Prerequisites:**
+  1. Unfreeze & complete **`monarchy_religion_power` 5 → 7 lesson expansion** ([`monarchy_religion_power_7_lesson_blueprint.md`](file:///c:/Projects/the-history-revision-hub/.agents/monarchy_religion_power_7_lesson_blueprint.md)) plus finish any Phase 3 upgrades (`medieval_england`, `great_war_part2`).
+  2. Cross-check final **DfE Revised KS3 National Curriculum** (Summer 2027 publication) before locking ISBNs.
+  3. Clear all **16 unit-opener images** (`1` photo per unit) through `audit_kdp_commercial_rights.cjs` (`0` `CC BY-SA` / `0` BM 3D-object photos) and enforce **strictly solemn framing** on `the_shoah` (zero playful HistoryStep copy in Book 3).
+
+#### B. 3-Volume Architecture & Curriculum Gap Fixes
+
+| Volume | Units & Curriculum Additions | Approx. Length / Print | Retail / Net Royalty (60%) |
+| :--- | :--- | :---: | :---: |
+| **Book 1 — Year 7:** *Medieval & Early Modern Worlds (1066–1689)* | **4-page *"Think Like a Historian" & Pre-1066 Timeline* opener** + `medieval_england` (5L) + `medieval_world_connected` (6L) + `monarchy_religion_power` (**7L expanded!**) + `water_and_sanitation` (6L) = **24 lessons** | `~112–120p` A4 B&W (`£2.15–£2.29`) | **£9.99–£10.99** (`£3.84–£4.30`) |
+| **Book 2 — Year 8:** *Empire, Movement, Revolution & Industry (1600–1914)* | `first_british_empire` (7L — **explicit TOC & cover spotlight on Transatlantic Slavery, Resistance & Abolition!**) + `age_of_revolutions` (7L) + `industrialisation_and_empire` (5L) + `second_british_empire` (6L) + `australia` (5L) + **Optional Planned Unit: KS3 Migration to Britain (c. 43–1900, 5–6L)** *(placed in Book 2 for page-count balance & thematic fit with empire/industrial movement, handing off cleanly to Windrush/`post_war_britain` in Book 3 without overlap)* = **30–36 lessons** | `~132–156p` A4 B&W (`£2.43–£2.72`) | **£10.99–£11.99** (`£4.16–£4.47`) |
+| **Book 3 — Year 9:** *The Modern World — War, Crisis & Rights (1914–Present)* | `great_war` (6L) + `great_war_part2` (5L) + `interwar_ww2` (6L) + `the_shoah` (7L — *strictly solemn*) + `cold_war` (7L) + `post_war_britain` (6L) + `us_civil_rights` (7L) = **44 lessons** | `~164–176p` A4 B&W (`£2.82–£2.96`) | **£11.99–£12.99** (`£4.37–£4.83`) |
+
+#### C. Commercial "Living Textbook" USP Features (What Beats Collins, Oxford & CGP)
+1. **2-Tier Evergreen QR Architecture (Zero QR Clutter, Forever Updatable Online):**
+   - **Unit Opener QR:** Launches the unit's **60-Second Opening Cinema Quick Story** (*"Watch before you read"* hook for reluctant/Home-Ed teens) + full-colour Museum Artefact Gallery + Unit Quiz Hub.
+   - **Single Per-Lesson Corner QR (`historystep.co.uk/ks3/<unit>/l<n>`):** Opens one stable mobile **Lesson Companion Hub** with 4 giant tap buttons: **(1) Studio British Audio Read-Along** (dyslexia/EAL/SEND powerhouse, `£0` extra TTS), **(2) Homework Read-Aloud Literary Companion**, **(3) 20-Question Self-Marking Interactive Quiz & Arcade**, and **(4) See Primary Sources in Full Colour** (turns calm B&W print into a deliberate feature).
+2. **1-Page "Unit Tracker & Digital Passport" (Front of Every Unit):** Clean checklist per lesson (`[ ] Read in Book` · `[ ] Watched Cinema Opener` · `[ ] Listened / Read-Aloud` · `[ ] Scored 80%+ on Web Quiz`), turning each textbook into a zero-prep, self-contained weekly scheme of work for Home-Ed parents.
+3. **Home-Ed & School Conversion Essentials:** Full **printed Retrieval Quiz Answer Keys** at the back (mandatory for Amazon reviews), monochrome Hub-owned **`d3-geo` chapter maps**, **2-page *"How to Use This Book (For Parents, Home Educators & Teachers)"*** opener, **Inside-Back-Cover B2B Class-Set Box** (`30+` direct Author Copies @ `£6.50–£7.50/copy` = `£105–£135` net/class set + `historystep.co.uk/schools/` upsell), and later **paired Y7/Y8/Y9 Workbooks** (`~£20` Amazon "Frequently Bought Together" basket).
 
 ---
 
@@ -354,7 +380,7 @@ Under **UK Digital Markets, Competition and Consumers (DMCC) Act 2024, Schedule 
 | **5** | **`scripts/generate_kdp_aqa_site_book.mjs`** *(Wave 1 Wk 3 — Urgent 2027!)* | Compiles **56–64p A4 `FOR 2027 EXAMS`** Masterclass paperbacks (`£7.99`) for **Spanish Armada (2027)** & **Battle of Hastings (2027)** from existing `aqa_historic_environments/*.json` + 47 Studio audios (after Wed 30 Dec QA audit!) | 1 session |
 | **6** | **`scripts/generate_kdp_mock_book.mjs`** *(Wave 2 Wk 4 — Feb Mocks!)* | Compiles **104–108p A4 Unseen Mock Paper Books** (`4` full unseen papers + Source Booklet + Grade 9 WAGOLLs + Self-Mark QR) — *Medicine* & *Weimar* first | 1–2 sessions |
 | **7** | **OCR `J198` + iGCSE (`4HI1`/`0470`) + AQA `8145` Blueprints** *(Waves 2–3)* | Combined OCR P1/P2 books (`£9.99`), flagship `4HI1` & `0470` books, plus AQA Big 4 `data/rapid_recap/aqa_*.json` & `PAPER_RULES` in `audit_kdp_exam_authenticity.cjs` | 3–4 sessions |
-| **8** | **`scripts/generate_kdp_ks3_year_workbook.mjs`** *(Wave 3 Wks 11–12)* | Compiles **Year 7 / Year 8 / Year 9 Complete Home-Ed Workbooks** (`104–110p`, monochrome + Parent Answer Keys + QR Read-Aloud) from 16 existing KS3 units | 1–2 sessions |
+| **8** | **`scripts/generate_kdp_ks3_year_textbook.mjs` & `generate_kdp_ks3_year_workbook.mjs`** *(Post-Easter Summer 2027)* | Compiles **Year 7 / 8 / 9 "Living Textbooks"** (see **§5.4**: Unit Trackers, 2-tier Cinema/Read-Aloud/Quiz QRs, `d3-geo` maps, Answer Keys, 4p Historian opener, solemn `the_shoah` lock — strictly *after* Phase 3 freeze lift + `monarchy_religion_power` 7L expansion + Summer 2027 DfE NC check!) + matching **Home-Ed Workbooks** | 2–3 sessions |
 | **9** | **`scripts/generate_kdp_hardcover_treasury.mjs` & `5-Min True Stories`** | **`6×9"` Regular Trim cream-paper** gift/compendium compiler (after Step 3 Literary Companion copyright fixes + Nielsen UK 100-ISBN pack!) — pilot *5-Minute True History Stories (Ages 7–11)* & *Treasury of Ancient Worlds* | 1–2 sessions |
 | **10** | **`scripts/generate_kdp_museum_companion.mjs` & `500-Quiz` / `KS2 Detective`** | Dual Print (`QR`) + Kindle (`< 5 MB` audio) Museum books (`40 Objects`, `Museum Detectives`, `40 Paintings`), *Test Your Teenager: 500 Quiz*, and *KS2 Detective & Escape* | 2 sessions |
 | **11** | **Nielsen UK ISBN Block + Author Central Setup + UKIPO Trademark** | Free KDP ISBNs for Phase 1 paperbacks; buy **Nielsen UK 100-pack (`£387`)** before Hardcovers & IngramSpark; claim `author.amazon.co.uk`; **£170 UKIPO Trademark** (Classes 16 & 41) post-profit for Brand Registry | Manual |

@@ -3200,7 +3200,7 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
     </div>
 
     <div class="bi-feedback">
-      <b>Spotted a typo or want another exam-board unit?</b> Email <b>contact@historystep.co.uk</b> &mdash; every suggestion helps us improve future editions. Parents, tutors &amp; teachers can also download free sample spreads and whole-school resources at <b>historystep.co.uk/schools</b>.
+      <b>Spotted a typo or want another exam-board unit?</b> Email <b>contact@historystep.co.uk</b> &mdash; every suggestion helps us improve future editions. Explore free online audio, interactive quizzes, and revision tools at <b>historystep.co.uk</b>.
     </div>
     <div class="bi-signoff">Curator&rsquo;s sign-off: If you&rsquo;ve actually worked through all ${totalPages} pages, you&rsquo;re already ahead of 90% of the exam hall. Now close the book and get some sleep.</div>
 

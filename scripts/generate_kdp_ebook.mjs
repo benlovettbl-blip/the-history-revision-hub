@@ -2500,7 +2500,7 @@ function buildCompanionBody(cfg, lessonCount) {
     <p><strong>${xmlEscText(HONEST_REVIEW_NOTE)}</strong></p>
   </div>
 
-  <p class="k-muted"><strong>Spotted a typo or want another exam-board edition?</strong> Email <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>. Parents, tutors &amp; teachers can view free sample spreads at <a href="https://historystep.co.uk/schools">historystep.co.uk/schools</a>.</p>`;
+  <p class="k-muted"><strong>Spotted a typo or want another exam-board edition?</strong> Email <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>. Explore free online audio and revision tools at <a href="https://historystep.co.uk">historystep.co.uk</a>.</p>`;
 }
 
 // =========================================================================
