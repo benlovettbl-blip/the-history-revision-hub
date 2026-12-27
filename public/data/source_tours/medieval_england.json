@@ -81,7 +81,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 13.4,
           "durSec": 13.4,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 42,
           "originY": 40,
@@ -121,7 +120,6 @@
           "speechStartSec": 23.85,
           "speechEndSec": 34.64,
           "durSec": 10.93,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 50,
           "originY": 36,
@@ -154,10 +152,6 @@
           "speechStartSec": 35.36,
           "speechEndSec": 47.47,
           "durSec": 12.17,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Wait—don’t just trust royal parchment. Medieval tax clerks also used split, notched sticks of timber. Why carve notches when clerks could already write?"
         },
         {
@@ -169,17 +163,17 @@
           "image": "/images/ks3_med7/med7_l3_s4_becket_murder_harley_5102.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.08,
-          "objectPosition": "42% 58%",
+          "objectPosition": "50% 50%",
           "startScale": 1.03,
           "startSec": 47.51,
           "speechStartSec": 47.57,
           "speechEndSec": 58.45,
           "durSec": 10.94,
-          "isPullBack": false,
           "scale": 1.15,
           "originX": 46,
           "originY": 55,
-          "subtitle": "Even crowned kings hit fierce limits. When Henry II clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral."
+          "subtitle": "Even crowned kings hit fierce limits. When Henry II clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral.",
+          "fit": "contain"
         },
         {
           "id": "b6",
@@ -197,7 +191,6 @@
           "speechStartSec": 58.53,
           "speechEndSec": 68.4,
           "durSec": 9.93,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
@@ -218,7 +211,6 @@
           "speechStartSec": 68.52,
           "speechEndSec": 79.06,
           "durSec": 10.6,
-          "isPullBack": false,
           "scale": 1.32,
           "originX": 50,
           "originY": 74,
@@ -251,10 +243,6 @@
           "speechStartSec": 79.16,
           "speechEndSec": 89.65,
           "durSec": 10.55,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Royal charters carried the king’s heavy seal. Yet why does a thimble-sized brass object with a scratched star sit beside this bright red disc?"
         },
         {
@@ -283,10 +271,6 @@
           "speechStartSec": 89.79,
           "speechEndSec": 100.12,
           "durSec": 10.39,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When the Black Death killed over a third of England, survivors defied old feudal rules. Why stitch calfskin into a pointed spike awkward on stairs?"
         },
         {
@@ -306,7 +290,6 @@
           "speechStartSec": 100.92,
           "speechEndSec": 114.03,
           "durSec": 13.43,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,

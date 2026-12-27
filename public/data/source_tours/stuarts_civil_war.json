@@ -86,7 +86,6 @@
           "speechStartSec": 2.4,
           "speechEndSec": 13.92,
           "durSec": 13.92,
-          "isPullBack": false,
           "scale": 1.42,
           "originX": 65,
           "originY": 42,
@@ -107,7 +106,6 @@
           "speechStartSec": 14.02,
           "speechEndSec": 21.89,
           "durSec": 7.93,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 50,
           "originY": 56,
@@ -128,7 +126,6 @@
           "speechStartSec": 22.01,
           "speechEndSec": 30.8,
           "durSec": 8.91,
-          "isPullBack": false,
           "scale": 1.22,
           "originX": 58,
           "originY": 46,
@@ -161,10 +158,6 @@
           "speechStartSec": 31.45,
           "speechEndSec": 41.09,
           "durSec": 9.7,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "War tore neighbours apart from Edinburgh to Ulster to Naseby’s ridge, raising radical questions once whispered only in secret."
         },
         {
@@ -182,7 +175,6 @@
           "speechStartSec": 41.21,
           "speechEndSec": 52.55,
           "durSec": 11.4,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 34,
           "originY": 48,
@@ -203,7 +195,6 @@
           "speechStartSec": 52.67,
           "speechEndSec": 62.32,
           "durSec": 9.71,
-          "isPullBack": false,
           "scale": 1.22,
           "originX": 38,
           "originY": 58,
@@ -224,7 +215,6 @@
           "speechStartSec": 62.46,
           "speechEndSec": 70.85,
           "durSec": 8.45,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 54,
           "originY": 56,
@@ -245,7 +235,6 @@
           "speechStartSec": 70.99,
           "speechEndSec": 83.03,
           "durSec": 12.1,
-          "isPullBack": false,
           "scale": 1.26,
           "originX": 46,
           "originY": 52,
@@ -277,10 +266,6 @@
           "speechStartSec": 83.15,
           "speechEndSec": 92.04,
           "durSec": 8.95,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In 1688, William of Orange landed with a Dutch fleet—opening bloodless change in London, yet bitter fighting in Ireland and Scotland."
         },
         {
@@ -291,7 +276,7 @@
           "voiceKey": "female_historian",
           "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
           "pauseAfterSec": 0.2,
-          "objectPosition": "50% 34%",
+          "objectPosition": "50% 50%",
           "startSec": 92.21,
           "speechStartSec": 92.76,
           "speechEndSec": 104.37,
@@ -300,7 +285,8 @@
           "scale": 1.04,
           "originX": 50,
           "originY": 34,
-          "subtitle": "By 1689, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours."
+          "subtitle": "By 1689, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours.",
+          "fit": "contain"
         }
       ]
     },

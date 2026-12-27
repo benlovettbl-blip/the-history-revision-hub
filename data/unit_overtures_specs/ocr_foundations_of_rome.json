@@ -252,7 +252,7 @@
       "voiceKey": "male_historian",
       "style": "commanding, vivid British documentary narrator capturing the plebeian strike, steady energetic broadcast volume, zero whispering",
       "image": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
-      "objectPosition": "46% 48%",
+      "objectPosition": "50% 50%",
       "startScale": 1.04,
       "scale": 1.2,
       "originX": 46,
@@ -260,7 +260,8 @@
       "cutMode": "hard",
       "pauseAfterSec": 0.78,
       "text": "Yet victory brought crushing debt and patrician monopoly. In 494 BC plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people.",
-      "ttsText": "Yet victory brought crushing debt and patrician monopoly. In four ninety-four B C plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people."
+      "ttsText": "Yet victory brought crushing debt and patrician monopoly. In four ninety-four B C plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people.",
+      "fit": "contain"
     },
     {
       "id": "b10",

@@ -91,7 +91,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 14.02,
           "durSec": 14.02,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 56,
           "originY": 70,
@@ -131,7 +130,6 @@
           "speechStartSec": 24.87,
           "speechEndSec": 36.61,
           "durSec": 11.88,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 50,
           "originY": 44,
@@ -148,7 +146,7 @@
             {
               "image": "/images/age_of_revolutions/l02_src_d_toussaint_louverture.jpg",
               "label": "Saint-Domingue, 1794",
-              "objectPosition": "50% 14%"
+              "fit": "contain"
             },
             {
               "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
@@ -163,10 +161,6 @@
           "speechStartSec": 37.33,
           "speechEndSec": 47.74,
           "durSec": 10.47,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "While enslaved fighters in Saint-Domingue forced France to abolish slavery in 1794, why did French families buy cheap dinner plates painted with this rosette?"
         },
         {
@@ -184,7 +178,6 @@
           "speechStartSec": 47.84,
           "speechEndSec": 57.6,
           "durSec": 9.82,
-          "isPullBack": false,
           "scale": 1.26,
           "originX": 52,
           "originY": 62,
@@ -206,7 +199,6 @@
           "speechStartSec": 57.68,
           "speechEndSec": 68.4,
           "durSec": 10.78,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
@@ -227,7 +219,6 @@
           "speechStartSec": 68.52,
           "speechEndSec": 80.62,
           "durSec": 12.16,
-          "isPullBack": false,
           "scale": 1.28,
           "originX": 50,
           "originY": 54,
@@ -259,10 +250,6 @@
           "speechStartSec": 80.72,
           "speechEndSec": 92.47,
           "durSec": 11.81,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "When polite petitions failed, suffragettes packed Hyde Park—and even sold a parlour board game. Why bring bitter political battle onto family tea tables?"
         },
         {
@@ -291,10 +278,6 @@
           "speechStartSec": 92.61,
           "speechEndSec": 104.06,
           "durSec": 11.51,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Soon came smashed windows, prison cells, and women filling wartime munitions floors. Yet why did campaigners pin this silver chained gate onto their coats?"
         },
         {
@@ -314,7 +297,6 @@
           "speechStartSec": 104.86,
           "speechEndSec": 119.8,
           "durSec": 15.26,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,

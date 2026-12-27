@@ -36,11 +36,31 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Parish Faith, Calendars & Lived Belief" },
-      { "index": 1, "num": "2", "title": "Medieval Women: Agency, Power & Voice" },
-      { "index": 2, "num": "3", "title": "Four Nations: Edward I, Wales & Scotland" },
-      { "index": 3, "num": "4", "title": "Hundred Years’ War, Agincourt & Joan of Arc" },
-      { "index": 4, "num": "5", "title": "Wars of the Roses & Bosworth 1485" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Parish Faith, Calendars & Lived Belief"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Medieval Women: Agency, Power & Voice"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Four Nations: Edward I, Wales & Scotland"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Hundred Years’ War, Agincourt & Joan of Arc"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Wars of the Roses & Bosworth 1485"
+      }
     ]
   },
   "beats": [
@@ -70,8 +90,16 @@
       "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
       "objectPosition": "50% 44%",
       "compareImages": [
-        { "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg", "label": "Doom Mural", "objectPosition": "50% 42%" },
-        { "image": "/images/medieval_lives_and_wars/mlw_l1_src_e_misericord.jpg", "label": "Oak Swan", "objectPosition": "50% 50%" }
+        {
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_a_doom_salisbury.jpg",
+          "label": "Doom Mural",
+          "objectPosition": "50% 42%"
+        },
+        {
+          "image": "/images/medieval_lives_and_wars/mlw_l1_src_e_misericord.jpg",
+          "label": "Oak Swan",
+          "objectPosition": "50% 50%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
@@ -85,14 +113,15 @@
       "voiceKey": "male_historian",
       "style": "crisp, appreciative British male narrator introducing three fearless medieval women",
       "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
-      "objectPosition": "50% 48%",
+      "objectPosition": "50% 50%",
       "startScale": 1.16,
       "scale": 1.02,
       "originX": 50,
       "originY": 48,
       "cutMode": "crossfade",
       "pauseAfterSec": 0.14,
-      "text": "A queen ruled at sixty-seven, a townswoman argued with bishops, and a Norfolk mother ordered crossbows and almonds."
+      "text": "A queen ruled at sixty-seven, a townswoman argued with bishops, and a Norfolk mother ordered crossbows and almonds.",
+      "fit": "contain"
     },
     {
       "id": "b4",
@@ -104,8 +133,16 @@
       "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
       "objectPosition": "50% 46%",
       "compareImages": [
-        { "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg", "label": "Harlech Castle", "objectPosition": "50% 46%" },
-        { "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg", "label": "Arbroath 1320", "objectPosition": "50% 50%" }
+        {
+          "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
+          "label": "Harlech Castle",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg",
+          "label": "Arbroath 1320",
+          "objectPosition": "50% 50%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.14,

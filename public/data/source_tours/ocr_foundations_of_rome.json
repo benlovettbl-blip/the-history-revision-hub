@@ -70,7 +70,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 17.09,
           "durSec": 17.09,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 34,
           "originY": 40,
@@ -121,10 +120,6 @@
           "speechStartSec": 30.63,
           "speechEndSec": 44.77,
           "durSec": 14.28,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Between Aeneas’ Trojan myth and eighth-century Palatine hut post-holes, Rome’s first four kings blended war with Sabine treaties, Numa’s priesthoods, and expansion to the sea."
         },
         {
@@ -153,10 +148,6 @@
           "speechStartSec": 45.49,
           "speechEndSec": 58.57,
           "durSec": 13.14,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Then Etruscan ambition remade the city. Guided by Queen Tanaquil’s omens, Tarquinius Priscus drained the marshy Forum with the Cloaca Maxima and laid out the Circus Maximus."
         },
         {
@@ -185,10 +176,6 @@
           "speechStartSec": 58.67,
           "speechEndSec": 70.73,
           "durSec": 12.12,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Servius Tullius divided citizens by wealth into census classes and hoplite ranks along Rome’s eastern wall—though Vulci’s tomb paintings recall him as Mastarna, an Etruscan warlord."
         },
         {
@@ -218,10 +205,6 @@
           "speechStartSec": 70.83,
           "speechEndSec": 87.31,
           "durSec": 16.54,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Livy paints Tarquinius Superbus as a tyrant ruling by terror and forced labour. Yet beneath the Forum, the sixth-century Lapis Niger stone and Pyrgi Gold Tablets confirm real archaic kingship."
         },
         {
@@ -250,10 +233,6 @@
           "speechStartSec": 87.43,
           "speechEndSec": 100.24,
           "durSec": 12.87,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "After Lucretia’s tragedy in 509 BC, Brutus swore never again to suffer a king. Two annual consuls replaced the monarch, guarding liberty beside the Temple of Saturn’s treasury."
         },
         {
@@ -283,10 +262,6 @@
           "speechStartSec": 100.36,
           "speechEndSec": 113.24,
           "durSec": 12.94,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "The young Republic fought Lars Porsena and beat the Latins at Lake Regillus—while the Satricum stone names Publius Valerius’ armed companions in archaic Latin."
         },
         {
@@ -298,17 +273,17 @@
           "image": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.78,
-          "objectPosition": "46% 48%",
+          "objectPosition": "50% 50%",
           "startScale": 1.04,
           "startSec": 113.3,
           "speechStartSec": 113.36,
           "speechEndSec": 127.75,
           "durSec": 14.45,
-          "isPullBack": false,
           "scale": 1.2,
           "originX": 46,
           "originY": 48,
-          "subtitle": "Yet victory brought crushing debt and patrician monopoly. In 494 BC plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people."
+          "subtitle": "Yet victory brought crushing debt and patrician monopoly. In 494 BC plebeian soldiers marched out to the Sacred Mount, forcing Rome to grant sacrosanct Tribunes to protect the people.",
+          "fit": "contain"
         },
         {
           "id": "b10",
@@ -327,7 +302,6 @@
           "speechStartSec": 128.53,
           "speechEndSec": 148.84,
           "durSec": 20.63,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 50,

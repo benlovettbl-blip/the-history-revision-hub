@@ -135,7 +135,7 @@
         {
           "image": "/images/age_of_revolutions/l02_src_d_toussaint_louverture.jpg",
           "label": "Saint-Domingue, 1794",
-          "objectPosition": "50% 14%"
+          "fit": "contain"
         },
         {
           "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",

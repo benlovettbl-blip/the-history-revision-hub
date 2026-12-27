@@ -250,14 +250,15 @@
       "voiceKey": "female_historian",
       "style": "resonant, poised British female curator landing the final open question cleanly, steady warm broadcast volume, zero whispering",
       "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
-      "objectPosition": "50% 34%",
+      "objectPosition": "50% 50%",
       "scale": 1.04,
       "originX": 50,
       "originY": 34,
       "isPullBack": true,
       "pauseAfterSec": 0.2,
       "text": "By 1689, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours.",
-      "ttsText": "By sixteen eighty-nine, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours."
+      "ttsText": "By sixteen eighty-nine, printed law bound the throne to Parliament. Who truly reshaped Britain across these violent decades? That verdict is yours.",
+      "fit": "contain"
     }
   ]
 }

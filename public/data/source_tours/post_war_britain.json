@@ -86,7 +86,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 13.88,
           "durSec": 13.88,
-          "isPullBack": false,
           "scale": 1.94,
           "originX": 85,
           "originY": 70,
@@ -126,7 +125,6 @@
           "speechStartSec": 27.15,
           "speechEndSec": 40.65,
           "durSec": 13.64,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 42,
           "originY": 44,
@@ -158,10 +156,6 @@
           "speechStartSec": 41.37,
           "speechEndSec": 51.66,
           "durSec": 10.35,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Wait—don’t only watch VE Day crowds. Look at this 1942 ration book from Ealing. How did coupon queues prepare Britain for the welfare state of 1945?"
         },
         {
@@ -179,7 +173,6 @@
           "speechStartSec": 51.76,
           "speechEndSec": 63.17,
           "durSec": 11.47,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 56,
           "originY": 56,
@@ -201,7 +194,6 @@
           "speechStartSec": 63.25,
           "speechEndSec": 72.27,
           "durSec": 9.08,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
@@ -216,17 +208,17 @@
           "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "objectPosition": "44% 44%",
+          "objectPosition": "50% 50%",
           "startScale": 1,
           "startSec": 72.33,
           "speechStartSec": 72.39,
           "speechEndSec": 82.32,
           "durSec": 9.99,
-          "isPullBack": false,
           "scale": 1.08,
           "originX": 38,
           "originY": 48,
-          "subtitle": "In 1963, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts."
+          "subtitle": "In 1963, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts.",
+          "fit": "contain"
         },
         {
           "id": "b8",
@@ -254,10 +246,6 @@
           "speechStartSec": 82.42,
           "speechEndSec": 93.44,
           "durSec": 11.08,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "While nuclear bombers scrambled and CND marched from Aldermaston to Greenham, why did secret underground bunkers depend on curved gridded paper cards?"
         },
         {
@@ -286,10 +274,6 @@
           "speechStartSec": 93.58,
           "speechEndSec": 107.11,
           "durSec": 13.59,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "From Dagenham car plants and Grunwick’s picket line to Pride and 1995 disability protests—why does a 1984 miners’ badge sit beside equality laws?"
         },
         {
@@ -309,7 +293,6 @@
           "speechStartSec": 107.91,
           "speechEndSec": 120.99,
           "durSec": 13.4,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,

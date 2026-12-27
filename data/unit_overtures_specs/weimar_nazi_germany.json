@@ -181,7 +181,7 @@
       "voiceKey": "male_historian",
       "style": "urgent, solemn British documentary narrator conveying danger and speed with crisp clarity, steady warm broadcast volume, zero whispering",
       "image": "/images/weimar_nazi_germany/kt3/wng_l9_b0_reichstag_fire_27feb1933.jpg",
-      "objectPosition": "50% 26%",
+      "objectPosition": "50% 50%",
       "startScale": 1.04,
       "scale": 1.2,
       "originX": 50,
@@ -189,7 +189,8 @@
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
       "text": "Once appointed Chancellor, Hitler moved ruthlessly. Fire gutted parliament in February 1933, emergency decrees ended freedoms, and Gestapo terror crushed opposition.",
-      "ttsText": "Once appointed Chancellor, Hitler moved ruthlessly. Fire gutted parliament in February nineteen thirty-three, emergency decrees ended freedoms, and Gestapo terror crushed opposition."
+      "ttsText": "Once appointed Chancellor, Hitler moved ruthlessly. Fire gutted parliament in February nineteen thirty-three, emergency decrees ended freedoms, and Gestapo terror crushed opposition.",
+      "fit": "contain"
     },
     {
       "id": "b8",

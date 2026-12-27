@@ -81,7 +81,6 @@
           "speechStartSec": 2.2,
           "speechEndSec": 11.7,
           "durSec": 11.7,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 48,
@@ -113,10 +112,6 @@
           "speechStartSec": 11.82,
           "speechEndSec": 19.87,
           "durSec": 8.11,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Medieval chapel walls sit inside modern parks beside Victorian rail lines and Roman Watling Street."
         },
         {
@@ -134,7 +129,6 @@
           "speechStartSec": 20.01,
           "speechEndSec": 26.73,
           "durSec": 6.86,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 38,
@@ -155,7 +149,6 @@
           "speechStartSec": 26.87,
           "speechEndSec": 35.66,
           "durSec": 8.85,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 44,
@@ -176,11 +169,11 @@
           "speechStartSec": 35.8,
           "speechEndSec": 44.54,
           "durSec": 8.88,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Across Belfast, parish tablets and plain bronze plaques carried First World War grief straight to ordinary doors."
+          "subtitle": "Across Belfast, parish tablets and plain bronze plaques carried First World War grief straight to ordinary doors.",
+          "fit": "contain"
         },
         {
           "id": "b6",
@@ -197,7 +190,6 @@
           "speechStartSec": 44.79,
           "speechEndSec": 54.75,
           "durSec": 10.02,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 52,
           "originY": 54,
@@ -229,10 +221,6 @@
           "speechStartSec": 54.97,
           "speechEndSec": 63.37,
           "durSec": 8.46,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Behind Cardiff’s coal docks, Tiger Bay elders used tape recorders to save memories council minutes left blank."
         },
         {
@@ -250,7 +238,6 @@
           "speechStartSec": 63.53,
           "speechEndSec": 71.98,
           "durSec": 8.61,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 52,
@@ -282,10 +269,6 @@
           "speechStartSec": 72.14,
           "speechEndSec": 79.14,
           "durSec": 7.06,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Bristol moved bronze into a museum. Edinburgh kept stone outdoors beside a sharper historical plaque."
         },
         {
@@ -303,7 +286,6 @@
           "speechStartSec": 79.34,
           "speechEndSec": 89.97,
           "durSec": 10.83,
-          "isPullBack": false,
           "scale": 1,
           "originX": 48,
           "originY": 52,

@@ -36,11 +36,31 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Milton Keynes: Peeling Back the Map" },
-      { "index": 1, "num": "2", "title": "Dundee: Adopt a House & School Logbooks" },
-      { "index": 2, "num": "3", "title": "Belfast: Names in Stone & April 1941" },
-      { "index": 3, "num": "4", "title": "Cardiff: Oral History in Tiger Bay" },
-      { "index": 4, "num": "5", "title": "Bristol & Edinburgh: Contested Public Memory" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Milton Keynes: Peeling Back the Map"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Dundee: Adopt a House & School Logbooks"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Belfast: Names in Stone & April 1941"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Cardiff: Oral History in Tiger Bay"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Bristol & Edinburgh: Contested Public Memory"
+      }
     ]
   },
   "beats": [
@@ -70,8 +90,16 @@
       "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
       "objectPosition": "46% 46%",
       "compareImages": [
-        { "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg", "label": "Bradwell Abbey", "objectPosition": "48% 45%" },
-        { "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_map.jpg", "label": "1880s OS Map", "objectPosition": "50% 50%" }
+        {
+          "image": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+          "label": "Bradwell Abbey",
+          "objectPosition": "48% 45%"
+        },
+        {
+          "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_map.jpg",
+          "label": "1880s OS Map",
+          "objectPosition": "50% 50%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
@@ -126,7 +154,8 @@
       "originY": 50,
       "cutMode": "crossfade",
       "pauseAfterSec": 0.25,
-      "text": "Across Belfast, parish tablets and plain bronze plaques carried First World War grief straight to ordinary doors."
+      "text": "Across Belfast, parish tablets and plain bronze plaques carried First World War grief straight to ordinary doors.",
+      "fit": "contain"
     },
     {
       "id": "b6",
@@ -155,8 +184,16 @@
       "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
       "objectPosition": "46% 48%",
       "compareImages": [
-        { "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg", "label": "Pierhead Docks", "objectPosition": "48% 48%" },
-        { "image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg", "label": "Field Tape Recorder", "objectPosition": "50% 48%" }
+        {
+          "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+          "label": "Pierhead Docks",
+          "objectPosition": "48% 48%"
+        },
+        {
+          "image": "/images/ks3_local_history_detective/lhd_l4_oral_history_recorder.jpg",
+          "label": "Field Tape Recorder",
+          "objectPosition": "50% 48%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.16,
@@ -189,8 +226,16 @@
       "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
       "objectPosition": "50% 50%",
       "compareImages": [
-        { "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg", "label": "Bristol M Shed", "objectPosition": "50% 50%" },
-        { "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg", "label": "St Andrew Square", "objectPosition": "50% 40%" }
+        {
+          "image": "/images/ks3_local_history_detective/lhd_l5_colston_mshed.jpg",
+          "label": "Bristol M Shed",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg",
+          "label": "St Andrew Square",
+          "objectPosition": "50% 40%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.2,
@@ -206,7 +251,7 @@
       "image": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
       "objectPosition": "48% 52%",
       "startScale": 1.08,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 48,
       "originY": 52,
       "scoreDrop": true,

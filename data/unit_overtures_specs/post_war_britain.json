@@ -192,7 +192,7 @@
       "voiceKey": "male_historian",
       "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
       "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
-      "objectPosition": "44% 44%",
+      "objectPosition": "50% 50%",
       "startScale": 1,
       "scale": 1.08,
       "originX": 38,
@@ -200,7 +200,8 @@
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
       "text": "In 1963, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts.",
-      "ttsText": "In nineteen sixty-three, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts."
+      "ttsText": "In nineteen sixty-three, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts.",
+      "fit": "contain"
     },
     {
       "id": "b8",

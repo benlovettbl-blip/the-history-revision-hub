@@ -76,7 +76,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 12.37,
           "durSec": 12.37,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 83,
           "originY": 26,
@@ -116,7 +115,6 @@
           "speechStartSec": 21,
           "speechEndSec": 30.77,
           "durSec": 9.91,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 34,
           "originY": 38,
@@ -148,10 +146,6 @@
           "speechStartSec": 31.49,
           "speechEndSec": 42.69,
           "durSec": 11.26,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Yet by 1923, Berliners traded fistfuls of cash for one loaf. Stranger still—why did Hamburg issue 1921 clay tram coins?"
         },
         {
@@ -169,7 +163,6 @@
           "speechStartSec": 42.79,
           "speechEndSec": 52.52,
           "durSec": 9.79,
-          "isPullBack": false,
           "scale": 1.26,
           "originX": 48,
           "originY": 60,
@@ -191,7 +184,6 @@
           "speechStartSec": 52.6,
           "speechEndSec": 64.76,
           "durSec": 12.22,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
@@ -206,17 +198,17 @@
           "image": "/images/weimar_nazi_germany/kt3/wng_l9_b0_reichstag_fire_27feb1933.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "objectPosition": "50% 26%",
+          "objectPosition": "50% 50%",
           "startScale": 1.04,
           "startSec": 64.82,
           "speechStartSec": 64.88,
           "speechEndSec": 76.46,
           "durSec": 11.64,
-          "isPullBack": false,
           "scale": 1.2,
           "originX": 50,
           "originY": 44,
-          "subtitle": "Once appointed Chancellor, Hitler moved ruthlessly. Fire gutted parliament in February 1933, emergency decrees ended freedoms, and Gestapo terror crushed opposition."
+          "subtitle": "Once appointed Chancellor, Hitler moved ruthlessly. Fire gutted parliament in February 1933, emergency decrees ended freedoms, and Gestapo terror crushed opposition.",
+          "fit": "contain"
         },
         {
           "id": "b8",
@@ -244,10 +236,6 @@
           "speechStartSec": 76.56,
           "speechEndSec": 86.64,
           "durSec": 10.14,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Searchlights and loudspeakers dazzled crowds at home. Yet why did armaments giant Krupp forge the first Olympic relay torch in 1936?"
         },
         {
@@ -276,10 +264,6 @@
           "speechStartSec": 86.78,
           "speechEndSec": 98.84,
           "durSec": 12.12,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Youth movements, new highways, and state holidays remade daily life. Yet why did collectors watch winter coats for this 1935 charity pin?"
         },
         {
@@ -299,7 +283,6 @@
           "speechStartSec": 99.64,
           "speechEndSec": 116.9,
           "durSec": 17.58,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,

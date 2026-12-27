@@ -200,14 +200,15 @@
       "voiceKey": "male_historian",
       "style": "commanding, clear British documentary narrator linking empire wealth and human voices, steady warm broadcast volume, zero whispering",
       "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
-      "objectPosition": "46% 48%",
+      "objectPosition": "50% 50%",
       "startScale": 1.06,
       "scale": 1.24,
       "originX": 46,
       "originY": 48,
       "cutMode": "hard",
       "pauseAfterSec": 0.12,
-      "text": "Overseas trade brought Black voters, writers against slavery, South Asian ayahs, and Lascar sailors working beneath London’s grand facades."
+      "text": "Overseas trade brought Black voters, writers against slavery, South Asian ayahs, and Lascar sailors working beneath London’s grand facades.",
+      "fit": "contain"
     },
     {
       "id": "b8",

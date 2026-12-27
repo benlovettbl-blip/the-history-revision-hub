@@ -81,7 +81,6 @@
           "speechStartSec": 2.1,
           "speechEndSec": 11.17,
           "durSec": 11.17,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 48,
@@ -113,10 +112,6 @@
           "speechStartSec": 11.31,
           "speechEndSec": 20.78,
           "durSec": 9.53,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Overhead, painted devils warned of judgement. Below, church-ales, candles, and carved jokes made parish life hum."
         },
         {
@@ -128,17 +123,17 @@
           "image": "/images/medieval_lives_and_wars/mlw_l2_banner.jpg",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.14,
-          "objectPosition": "50% 48%",
+          "objectPosition": "50% 50%",
           "startScale": 1.16,
           "startSec": 20.78,
           "speechStartSec": 20.92,
           "speechEndSec": 29.14,
           "durSec": 8.36,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 48,
-          "subtitle": "A queen ruled at sixty-seven, a townswoman argued with bishops, and a Norfolk mother ordered crossbows and almonds."
+          "subtitle": "A queen ruled at sixty-seven, a townswoman argued with bishops, and a Norfolk mother ordered crossbows and almonds.",
+          "fit": "contain"
         },
         {
           "id": "b4",
@@ -151,7 +146,7 @@
             {
               "image": "/images/medieval_lives_and_wars/mlw_l3_banner.jpg",
               "label": "Harlech Castle",
-              "objectPosition": "50% 46%"
+              "fit": "contain"
             },
             {
               "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg",
@@ -166,10 +161,6 @@
           "speechStartSec": 29.28,
           "speechEndSec": 38.87,
           "durSec": 9.65,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Sea-supplied castles locked down northern Wales, yet Scottish spears and wax-sealed ink defied England’s kings."
         },
         {
@@ -187,7 +178,6 @@
           "speechStartSec": 39.01,
           "speechEndSec": 45.36,
           "durSec": 6.49,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 46,
@@ -208,7 +198,6 @@
           "speechStartSec": 45.52,
           "speechEndSec": 53.85,
           "durSec": 8.49,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 48,

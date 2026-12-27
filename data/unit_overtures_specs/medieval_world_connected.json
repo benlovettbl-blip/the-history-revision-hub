@@ -152,14 +152,15 @@
       "voiceKey": "male_historian",
       "style": "crisp, energetic British documentary narrator with rising rhythmic momentum, steady normal volume, zero whispering",
       "image": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
-      "objectPosition": "48% 54%",
+      "objectPosition": "50% 50%",
       "startScale": 1.06,
       "scale": 1.26,
       "originX": 48,
       "originY": 56,
       "cutMode": "hard",
       "pauseAfterSec": 0.08,
-      "text": "And forget a single Silk Road. Monsoon dhows and steppe caravans stitched oceans and deserts into one vast web—carrying ideas, medicine, and paper."
+      "text": "And forget a single Silk Road. Monsoon dhows and steppe caravans stitched oceans and deserts into one vast web—carrying ideas, medicine, and paper.",
+      "fit": "contain"
     },
     {
       "id": "b6",
@@ -187,14 +188,15 @@
       "voiceKey": "male_historian",
       "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady volume, zero whispering",
       "image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
-      "objectPosition": "48% 42%",
+      "objectPosition": "50% 50%",
       "startScale": 1.12,
       "scale": 1.32,
       "originX": 48,
       "originY": 42,
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Connection wasn’t always peaceful. Mongol armies tore down Baghdad in 1258—yet their passports opened Eurasia wider than ever."
+      "text": "Connection wasn’t always peaceful. Mongol armies tore down Baghdad in 1258—yet their passports opened Eurasia wider than ever.",
+      "fit": "contain"
     },
     {
       "id": "b8",

@@ -85,7 +85,6 @@
           "speechStartSec": 1.8,
           "speechEndSec": 13.82,
           "durSec": 13.82,
-          "isPullBack": false,
           "scale": 1.44,
           "originX": 38,
           "originY": 45,
@@ -105,10 +104,7 @@
           "speechStartSec": 14.37,
           "speechEndSec": 25.11,
           "durSec": 10.8,
-          "isPullBack": false,
           "scale": 1.03,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "People once called these the Dark Ages—yet this Isle of Wight brooch glows with gold and red garnets. Where did those gems travel from?"
         },
         {
@@ -122,7 +118,7 @@
             {
               "image": "/units/ks2_anglo_saxons_vikings/assets/lindisfarne_priory_holy_island.jpg",
               "label": "Lindisfarne Priory",
-              "objectPosition": "50% 48%"
+              "fit": "contain"
             },
             {
               "image": "/images/ks2_anglo_saxons_vikings/museum/museum_03_soderala_ship_weathervane.jpg",
@@ -135,10 +131,6 @@
           "speechStartSec": 25.66,
           "speechEndSec": 38.25,
           "durSec": 12.65,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "In 793, Viking longships struck Lindisfarne. Look at this golden bronze ship vane—how did it help Norse crews steer whole fleets?"
         },
         {
@@ -155,7 +147,6 @@
           "speechStartSec": 38.8,
           "speechEndSec": 49.71,
           "durSec": 10.97,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 50,
           "originY": 50,
@@ -172,7 +163,7 @@
             {
               "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_statue_winchester.jpg",
               "label": "Winchester, Wessex Capital",
-              "objectPosition": "50% 42%"
+              "fit": "contain"
             },
             {
               "image": "/images/ks2_anglo_saxons_vikings/museum/museum_04_fuller_brooch_five_senses.jpg",
@@ -185,10 +176,6 @@
           "speechStartSec": 50.26,
           "speechEndSec": 63.27,
           "durSec": 13.07,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "On this hammered silver brooch, five tiny figures see, touch, smell, taste, and listen. Why pin all five senses onto a cloak?"
         },
         {
@@ -205,10 +192,7 @@
           "speechStartSec": 63.82,
           "speechEndSec": 74.45,
           "durSec": 10.69,
-          "isPullBack": false,
           "scale": 1.03,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Vikings weren’t just raiders—they settled busy towns like Jorvik and even strapped polished horse bones under boots to skate on frozen rivers!"
         },
         {

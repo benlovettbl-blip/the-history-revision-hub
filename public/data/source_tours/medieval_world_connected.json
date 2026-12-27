@@ -86,7 +86,6 @@
           "speechStartSec": 2.6,
           "speechEndSec": 10.94,
           "durSec": 10.94,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 38,
           "originY": 31,
@@ -126,7 +125,6 @@
           "speechStartSec": 22.03,
           "speechEndSec": 35.11,
           "durSec": 13.22,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 55,
           "originY": 46,
@@ -158,10 +156,6 @@
           "speechStartSec": 35.83,
           "speechEndSec": 46.67,
           "durSec": 10.9,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Wait—don’t just trust the royal chronicles. Look at this fingernail-sized disc of stamped green glass from Cairo. What everyday problem did it solve?"
         },
         {
@@ -173,17 +167,17 @@
           "image": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.08,
-          "objectPosition": "48% 54%",
+          "objectPosition": "50% 50%",
           "startScale": 1.06,
           "startSec": 46.71,
           "speechStartSec": 46.77,
           "speechEndSec": 58.62,
           "durSec": 11.91,
-          "isPullBack": false,
           "scale": 1.26,
           "originX": 48,
           "originY": 56,
-          "subtitle": "And forget a single Silk Road. Monsoon dhows and steppe caravans stitched oceans and deserts into one vast web—carrying ideas, medicine, and paper."
+          "subtitle": "And forget a single Silk Road. Monsoon dhows and steppe caravans stitched oceans and deserts into one vast web—carrying ideas, medicine, and paper.",
+          "fit": "contain"
         },
         {
           "id": "b6",
@@ -201,7 +195,6 @@
           "speechStartSec": 58.7,
           "speechEndSec": 66.08,
           "durSec": 7.44,
-          "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
@@ -216,17 +209,17 @@
           "image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "objectPosition": "48% 42%",
+          "objectPosition": "50% 50%",
           "startScale": 1.12,
           "startSec": 66.14,
           "speechStartSec": 66.2,
           "speechEndSec": 75.63,
           "durSec": 9.49,
-          "isPullBack": false,
           "scale": 1.32,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Connection wasn’t always peaceful. Mongol armies tore down Baghdad in 1258—yet their passports opened Eurasia wider than ever."
+          "subtitle": "Connection wasn’t always peaceful. Mongol armies tore down Baghdad in 1258—yet their passports opened Eurasia wider than ever.",
+          "fit": "contain"
         },
         {
           "id": "b8",
@@ -254,10 +247,6 @@
           "speechStartSec": 75.73,
           "speechEndSec": 86.09,
           "durSec": 10.42,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "And while Crusading knights fought over Jerusalem and fortress walls, why did a broken dinner bowl from a Crusader port blend Christian and Islamic craft?"
         },
         {
@@ -286,10 +275,6 @@
           "speechStartSec": 86.23,
           "speechEndSec": 97.64,
           "durSec": 11.47,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "From Timbuktu’s libraries and Benin’s brass-casters to Great Zimbabwe’s granite towers—African kingdoms traded with the world on their own terms."
         },
         {
@@ -308,7 +293,6 @@
           "speechStartSec": 98.44,
           "speechEndSec": 113.13,
           "durSec": 15.01,
-          "isPullBack": false,
           "scale": 1.72,
           "originX": 50,
           "originY": 66,

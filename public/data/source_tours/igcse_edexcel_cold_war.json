@@ -100,7 +100,7 @@
           "image": "/images/aqa_cold_war/l01_b5_hiroshima_cloud_1945.jpg",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.72,
-          "objectPosition": "50% 34%",
+          "objectPosition": "50% 50%",
           "startScale": 1.04,
           "startSec": 32.11,
           "speechStartSec": 32.25,
@@ -109,7 +109,8 @@
           "scale": 1.2,
           "originX": 50,
           "originY": 34,
-          "subtitle": "From Hiroshima’s atomic cloud in August 1945 to Moscow’s SALT 1 signing in May 1972, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war."
+          "subtitle": "From Hiroshima’s atomic cloud in August 1945 to Moscow’s SALT 1 signing in May 1972, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war.",
+          "fit": "contain"
         },
         {
           "id": "b4",

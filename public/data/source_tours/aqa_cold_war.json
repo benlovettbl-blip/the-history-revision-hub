@@ -98,7 +98,7 @@
           "image": "/images/aqa_cold_war/l01_b5_hiroshima_cloud_1945.jpg",
           "cutMode": "crossfade",
           "pauseAfterSec": 0.72,
-          "objectPosition": "50% 34%",
+          "objectPosition": "50% 50%",
           "startScale": 1.04,
           "startSec": 31.11,
           "speechStartSec": 31.25,
@@ -107,7 +107,8 @@
           "scale": 1.2,
           "originX": 50,
           "originY": 34,
-          "subtitle": "From Hiroshima’s atomic flash in August 1945 to Moscow’s SALT I table in May 1972, East and West fought nearly thirty years of fierce rivalry—everything short of direct superpower war."
+          "subtitle": "From Hiroshima’s atomic flash in August 1945 to Moscow’s SALT I table in May 1972, East and West fought nearly thirty years of fierce rivalry—everything short of direct superpower war.",
+          "fit": "contain"
         },
         {
           "id": "b4",

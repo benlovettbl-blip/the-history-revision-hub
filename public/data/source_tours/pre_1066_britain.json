@@ -81,7 +81,6 @@
           "speechStartSec": 2.1,
           "speechEndSec": 11.81,
           "durSec": 11.81,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 48,
@@ -113,10 +112,6 @@
           "speechStartSec": 11.95,
           "speechEndSec": 18.6,
           "durSec": 6.71,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Roman generals wrote boasts; bronze shields and muddy Bath curse tablets tell what they skipped."
         },
         {
@@ -134,7 +129,6 @@
           "speechStartSec": 18.74,
           "speechEndSec": 27.44,
           "durSec": 8.84,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 50,
@@ -166,10 +160,6 @@
           "speechStartSec": 27.58,
           "speechEndSec": 34.84,
           "durSec": 7.32,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Alfred and Æthelflæd built walled towns and translated books, slowly forging one Kingdom of England."
         },
         {
@@ -187,7 +177,6 @@
           "speechStartSec": 34.98,
           "speechEndSec": 43.68,
           "durSec": 8.84,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 44,
@@ -202,17 +191,17 @@
           "image": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg",
           "scoreDrop": true,
           "pauseAfterSec": 0.18,
-          "objectPosition": "50% 42%",
+          "objectPosition": "50% 50%",
           "startScale": 1.14,
           "startSec": 43.68,
           "speechStartSec": 43.84,
           "speechEndSec": 50.55,
           "durSec": 6.87,
-          "isPullBack": false,
           "scale": 1.02,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Queen Emma hired monks to defend her name, linking England tightly to Normandy and Denmark."
+          "subtitle": "Queen Emma hired monks to defend her name, linking England tightly to Normandy and Denmark.",
+          "fit": "contain"
         },
         {
           "id": "b7",

@@ -147,7 +147,7 @@
       "voiceKey": "male_historian",
       "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
       "image": "/images/ks3_med7/med7_l3_s4_becket_murder_harley_5102.jpg",
-      "objectPosition": "42% 58%",
+      "objectPosition": "50% 50%",
       "startScale": 1.03,
       "scale": 1.15,
       "originX": 46,
@@ -155,7 +155,8 @@
       "cutMode": "hard",
       "pauseAfterSec": 0.08,
       "text": "Even crowned kings hit fierce limits. When Henry II clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral.",
-      "ttsText": "Even crowned kings hit fierce limits. When Henry the Second clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral."
+      "ttsText": "Even crowned kings hit fierce limits. When Henry the Second clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral.",
+      "fit": "contain"
     },
     {
       "id": "b6",

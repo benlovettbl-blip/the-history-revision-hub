@@ -110,7 +110,7 @@
         {
           "image": "/units/ks2_anglo_saxons_vikings/assets/lindisfarne_priory_holy_island.jpg",
           "label": "Lindisfarne Priory",
-          "objectPosition": "50% 48%"
+          "fit": "contain"
         },
         {
           "image": "/images/ks2_anglo_saxons_vikings/museum/museum_03_soderala_ship_weathervane.jpg",
@@ -149,7 +149,7 @@
         {
           "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_statue_winchester.jpg",
           "label": "Winchester, Wessex Capital",
-          "objectPosition": "50% 42%"
+          "fit": "contain"
         },
         {
           "image": "/images/ks2_anglo_saxons_vikings/museum/museum_04_fuller_brooch_five_senses.jpg",

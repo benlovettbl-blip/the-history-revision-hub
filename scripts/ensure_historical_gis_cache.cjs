@@ -22,6 +22,34 @@ fs.mkdirSync(GIS_CACHE, { recursive: true });
 
 const DATASETS = [
   {
+    file: 'world_bc500.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_bc500.geojson',
+  },
+  {
+    file: 'world_bc323.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_bc323.geojson',
+  },
+  {
+    file: 'world_bc1.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_bc1.geojson',
+  },
+  {
+    file: 'world_1492.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1492.geojson',
+  },
+  {
+    file: 'world_1530.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1530.geojson',
+  },
+  {
+    file: 'world_1715.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1715.geojson',
+  },
+  {
+    file: 'world_1783.geojson',
+    url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1783.geojson',
+  },
+  {
     file: 'world_1914.geojson',
     url: 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_1914.geojson',
   },

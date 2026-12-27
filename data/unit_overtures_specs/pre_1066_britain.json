@@ -36,11 +36,31 @@
       "label": "Bonus: Unit Museum"
     },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Iron Age Power & Roman Voices" },
-      { "index": 1, "num": "2", "title": "Kingdoms, Faith & Global Links" },
-      { "index": 2, "num": "3", "title": "Alfred, Æthelflæd & Making England" },
-      { "index": 3, "num": "4", "title": "Raiders, Traders & the Dark Ages Myth" },
-      { "index": 4, "num": "5", "title": "Emma, Godwin & the Prize of 1066" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Iron Age Power & Roman Voices"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Kingdoms, Faith & Global Links"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Alfred, Æthelflæd & Making England"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Raiders, Traders & the Dark Ages Myth"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Emma, Godwin & the Prize of 1066"
+      }
     ]
   },
   "beats": [
@@ -70,8 +90,16 @@
       "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg",
       "objectPosition": "50% 48%",
       "compareImages": [
-        { "image": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg", "label": "Battersea Shield", "objectPosition": "50% 45%" },
-        { "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg", "label": "Bath Curse Tablet", "objectPosition": "50% 48%" }
+        {
+          "image": "/images/pre_1066_britain/pre1066_l1_battersea_shield.jpg",
+          "label": "Battersea Shield",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/pre_1066_britain/pre1066_l1_bath_curse_tablet.jpg",
+          "label": "Bath Curse Tablet",
+          "objectPosition": "50% 48%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
@@ -104,8 +132,16 @@
       "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
       "objectPosition": "50% 52%",
       "compareImages": [
-        { "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg", "label": "Walled Burhs", "objectPosition": "50% 52%" },
-        { "image": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg", "label": "Alfred Jewel", "objectPosition": "50% 45%" }
+        {
+          "image": "/images/pre_1066_britain/pre1066_l3_wareham_burh.jpg",
+          "label": "Walled Burhs",
+          "objectPosition": "50% 52%"
+        },
+        {
+          "image": "/images/pre_1066_britain/pre1066_l3_alfred_jewel.jpg",
+          "label": "Alfred Jewel",
+          "objectPosition": "50% 45%"
+        }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
@@ -136,14 +172,15 @@
       "voiceKey": "male_historian",
       "style": "poised, analytical British male historian shifting into late Anglo-Saxon intrigue",
       "image": "/images/pre_1066_britain/pre1066_l5_encomium_emmae.jpg",
-      "objectPosition": "50% 42%",
+      "objectPosition": "50% 50%",
       "startScale": 1.14,
       "scale": 1.02,
       "originX": 50,
       "originY": 42,
       "scoreDrop": true,
       "pauseAfterSec": 0.18,
-      "text": "Queen Emma hired monks to defend her name, linking England tightly to Normandy and Denmark."
+      "text": "Queen Emma hired monks to defend her name, linking England tightly to Normandy and Denmark.",
+      "fit": "contain"
     },
     {
       "id": "b7",

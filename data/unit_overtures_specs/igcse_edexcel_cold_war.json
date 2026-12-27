@@ -92,7 +92,7 @@
       "voiceKey": "male_historian",
       "style": "engaged, vivid British documentary narrator widening the canvas across three decades, steady warm broadcast volume, zero whispering",
       "image": "/images/aqa_cold_war/l01_b5_hiroshima_cloud_1945.jpg",
-      "objectPosition": "50% 34%",
+      "objectPosition": "50% 50%",
       "startScale": 1.04,
       "scale": 1.2,
       "originX": 50,
@@ -100,7 +100,8 @@
       "cutMode": "crossfade",
       "pauseAfterSec": 0.72,
       "text": "From Hiroshima’s atomic cloud in August 1945 to Moscow’s SALT 1 signing in May 1972, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war.",
-      "ttsText": "From Hiroshima’s atomic cloud in August nineteen forty-five to Moscow’s SALT One signing in May nineteen seventy-two, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war."
+      "ttsText": "From Hiroshima’s atomic cloud in August nineteen forty-five to Moscow’s SALT One signing in May nineteen seventy-two, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war.",
+      "fit": "contain"
     },
     {
       "id": "b4",

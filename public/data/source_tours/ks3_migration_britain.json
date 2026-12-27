@@ -86,7 +86,6 @@
           "speechStartSec": 2.4,
           "speechEndSec": 13.51,
           "durSec": 13.51,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 38,
           "originY": 42,
@@ -117,10 +116,6 @@
           "speechStartSec": 13.63,
           "speechEndSec": 23.4,
           "durSec": 9.83,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Wooden ink notes, farming villages, and oak longships reveal newcomers who raided at first—then farmed, traded, and built towns."
         },
         {
@@ -138,7 +133,6 @@
           "speechStartSec": 23.54,
           "speechEndSec": 34.23,
           "durSec": 10.83,
-          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 50,
@@ -169,10 +163,6 @@
           "speechStartSec": 34.88,
           "speechEndSec": 46.71,
           "durSec": 11.89,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "After 1066, Norman lords raised stone keeps while Jewish lenders lived by royal charter—until heavy taxes ended in 1290 expulsion."
         },
         {
@@ -190,7 +180,6 @@
           "speechStartSec": 46.85,
           "speechEndSec": 57.92,
           "durSec": 11.13,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 64,
           "originY": 52,
@@ -221,10 +210,6 @@
           "speechStartSec": 58.04,
           "speechEndSec": 68.8,
           "durSec": 10.82,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Weavers revived fading Norwich workshops and filled bright Spitalfields attics with shimmering patterned silk—earning Britain’s welcome through skill."
         },
         {
@@ -236,17 +221,17 @@
           "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
           "cutMode": "hard",
           "pauseAfterSec": 0.12,
-          "objectPosition": "46% 48%",
+          "objectPosition": "50% 50%",
           "startScale": 1.06,
           "startSec": 68.86,
           "speechStartSec": 68.92,
           "speechEndSec": 79.38,
           "durSec": 10.52,
-          "isPullBack": false,
           "scale": 1.24,
           "originX": 46,
           "originY": 48,
-          "subtitle": "Overseas trade brought Black voters, writers against slavery, South Asian ayahs, and Lascar sailors working beneath London’s grand facades."
+          "subtitle": "Overseas trade brought Black voters, writers against slavery, South Asian ayahs, and Lascar sailors working beneath London’s grand facades.",
+          "fit": "contain"
         },
         {
           "id": "b8",
@@ -263,7 +248,6 @@
           "speechStartSec": 79.5,
           "speechEndSec": 89.03,
           "durSec": 9.59,
-          "isPullBack": false,
           "scale": 1.2,
           "originX": 50,
           "originY": 48,
@@ -294,10 +278,6 @@
           "speechStartSec": 89.17,
           "speechEndSec": 99.92,
           "durSec": 10.81,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
           "subtitle": "Irish famine ships packed Liverpool docks in 1847, then Russian pogroms drove Jewish families into Whitechapel kitchens, schools, and crowded markets."
         },
         {
@@ -315,7 +295,6 @@
           "speechStartSec": 100.62,
           "speechEndSec": 112.44,
           "durSec": 12.37,
-          "isPullBack": false,
           "scale": 1.14,
           "originX": 52,
           "originY": 52,
