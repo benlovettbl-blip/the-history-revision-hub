@@ -146,6 +146,165 @@ function shortenLabel(s, max = 66) {
   return cleanTrim(s, max);
 }
 
+function trimCompleteSentences(s, max = 240) {
+  const t = stripTags(s).replace(/\s+/g, ' ').trim();
+  if (!t) return '';
+  if (t.length <= max) return t;
+  // Split into sentences without breaking common abbreviations like "c.", "St.", "Dr.", "attr.", "p.", "pp."
+  const sentences = [];
+  let start = 0;
+  for (let i = 0; i < t.length; i++) {
+    if (t[i] === '.' || t[i] === '!' || t[i] === '?') {
+      const next = t[i + 1];
+      if (next === undefined || next === ' ') {
+        const cand = t.slice(start, i + 1).trim();
+        const opens = (cand.match(/\(/g) || []).length;
+        const closes = (cand.match(/\)/g) || []).length;
+        const isAbbr = /\b(?:c|ca|st|dr|mr|mrs|no|vol|fig|p|pp|vs|attr|e\.g|i\.e)\.$/i.test(cand);
+        if (opens === closes && !isAbbr) {
+          sentences.push(cand);
+          start = i + 1;
+        }
+      }
+    }
+  }
+  const tail = t.slice(start).trim();
+  if (tail) sentences.push(tail);
+  if (!sentences.length) return t;
+  let out = sentences[0];
+  for (let i = 1; i < sentences.length; i++) {
+    if ((out + ' ' + sentences[i]).length <= max) {
+      out += ' ' + sentences[i];
+    } else {
+      break;
+    }
+  }
+  return out;
+}
+
+function findTopLevelChar(str, target, minIdx = 0, maxIdx = str.length) {
+  let depth = 0;
+  const limit = Math.min(str.length, maxIdx);
+  for (let i = 0; i < limit; i++) {
+    const ch = str[i];
+    if (ch === '(') depth++;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    else if (depth === 0 && i >= minIdx && ch === target) {
+      if (target === '.') {
+        const next = str[i + 1];
+        if (next !== ' ') continue;
+        const before = str.slice(0, i + 1);
+        if (/\b(?:c|ca|st|dr|mr|mrs|no|vol|fig|p|pp|vs|attr|e\.g|i\.e)\.$/i.test(before)) continue;
+      }
+      return i;
+    }
+  }
+  return -1;
+}
+
+function extractCompactTitleFromPrefix(rawTitle) {
+  const cleaned = rawTitle.replace(/\s+/g, ' ').replace(/[.:\s]+$/, '').trim();
+  // Separate trailing parenthetical metadata e.g. "(engraved by Pieter van der Borcht, c. 1581)"
+  let main = cleaned;
+  let parenMeta = '';
+  const pm = cleaned.match(/^(.*?)\s*\(([^()]+)\)\s*$/);
+  if (pm) {
+    main = pm[1].trim();
+    parenMeta = pm[2].trim();
+  }
+  // Extract a short historical year/date tag (1400–1899 ONLY, never catalogue IDs like RP-P-1987-34-16!)
+  let dateTag = '';
+  if (parenMeta && !/(?<![A-Za-z0-9-])1[4-8]\d{2}(?![0-9-])/.test(main)) {
+    const dm = parenMeta.match(/(?<![A-Za-z0-9-])((?:c\.\s*)?1[4-8]\d{2}(?:[–-](?:\d{2}|\d{4}))?)(?![0-9-])/i);
+    if (dm) dateTag = dm[1].replace(/\s+/g, ' ').trim();
+  }
+  // Strip verbose leading format prefixes so the artwork's actual subject name leads cleanly
+  let formatPrefix = '';
+  const fmtMatch = main.match(/^(Hand-coloured frontispiece of the|Contemporary Eyewitness Drawing of the|Title Page of the)\s+(.+)$/i);
+  if (fmtMatch) {
+    formatPrefix = fmtMatch[1].replace(/\s+of\s+the$/i, '').trim();
+    main = fmtMatch[2].trim();
+  }
+  // Also strip verbose parenthetical gloss like " (Exchange)" inside main when keeping title crisp
+  const mainNoGloss = main.replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  let candidate = mainNoGloss;
+  if (dateTag && `${candidate} (${dateTag})`.length <= 76) {
+    candidate = `${candidate} (${dateTag})`;
+  }
+  if (!formatPrefix && cleaned.length <= 76 && !/folio edition|British Library|Met Museum|Rijksmuseum|National Archives|Royal Collection|Plate [IVX]+|after |engraved by |attributed to |by Clerk|Woodcut from|Title Page of/i.test(parenMeta)) {
+    return { title: cleaned, extraMeta: '' };
+  }
+  if (candidate.length <= 76) {
+    const metaParts = [];
+    if (parenMeta && parenMeta !== dateTag) metaParts.push(parenMeta);
+    return { title: candidate, extraMeta: metaParts.join(', '), formatPrefix };
+  }
+  // If still > 76 chars (e.g. "Artist after Artist, Work Title"), strip leading attribution before ", " if remainder is clear
+  const commaIdx = candidate.indexOf(', ');
+  if (commaIdx > 6 && commaIdx < candidate.length - 16) {
+    const afterComma = candidate.slice(commaIdx + 2).trim();
+    const leadArtist = candidate.slice(0, commaIdx).trim();
+    if (afterComma.length <= 76 && !/^(?:Earl|Duke|7th|Queen|King|Lord|Sir)\b/i.test(afterComma)) {
+      const extraMeta = [leadArtist, parenMeta].filter(Boolean).join(', ');
+      return { title: afterComma, extraMeta, formatPrefix };
+    }
+  }
+  // Last resort: shorten at word boundary cleanly (never mid-word)
+  const cut = candidate.slice(0, 74);
+  const sp = cut.lastIndexOf(' ');
+  const finalTitle = (sp > 28 ? cut.slice(0, sp) : cut).replace(/[,:;—–-]+$/, '').trim();
+  return { title: finalTitle, extraMeta: parenMeta, formatPrefix };
+}
+
+function capFirst(s) {
+  const t = String(s || '').trim();
+  return t ? t[0].toUpperCase() + t.slice(1) : '';
+}
+
+function extractFigureTitleAndBody(caption, stageTitle = '') {
+  const full = stripTags(caption).replace(/\s+/g, ' ').trim();
+  if (!full) return { title: stageTitle || 'Historical Illustration', body: '' };
+
+  // Case 1: Top-level colon prefix between chars 8 and 155
+  const colonIdx = findTopLevelChar(full, ':', 8, 155);
+  if (colonIdx > 0) {
+    const rawPrefix = full.slice(0, colonIdx).trim();
+    const rest = full.slice(colonIdx + 1).trim();
+    if (rest.length >= 20) {
+      const { title, extraMeta, formatPrefix } = extractCompactTitleFromPrefix(rawPrefix);
+      const lead = formatPrefix ? `${capFirst(formatPrefix)} — ${rest}` : rest;
+      const body = extraMeta ? `${lead} (${capFirst(extraMeta)})` : lead;
+      return { title, body };
+    }
+  }
+
+  // Case 2: Sentence-title prefix (unless it opens with generic descriptive prose)
+  const startsDescriptive = /^(?:Contemporary|Depicting|Showing|Illustrating|A\s|An\s|The\s+early)\b/i.test(full);
+  if (!startsDescriptive) {
+    const dotIdx = findTopLevelChar(full, '.', 10, 155);
+    if (dotIdx > 0) {
+      const rawPrefix = full.slice(0, dotIdx).trim();
+      const rest = full.slice(dotIdx + 1).trim();
+      if (rest.length >= 20) {
+        const { title, extraMeta, formatPrefix } = extractCompactTitleFromPrefix(rawPrefix);
+        const lead = formatPrefix ? `${capFirst(formatPrefix)} — ${rest}` : rest;
+        const body = extraMeta ? `${lead} (${capFirst(extraMeta)})` : lead;
+        return { title, body };
+      }
+    }
+  }
+
+  // Case 3: Pure descriptive caption — derive clean title from stageTitle (+ historical year 1400–1899 if present)
+  let fallback = stripTags(stageTitle || 'Historical Illustration').replace(/\s+/g, ' ').trim();
+  if (fallback && !/(?<![A-Za-z0-9-])1[4-8]\d{2}(?![0-9-])/.test(fallback)) {
+    const ym = full.match(/(?<![A-Za-z0-9-])(1[4-8]\d{2}(?:[–-](?:\d{2}|\d{4}))?)(?![0-9-])/);
+    if (ym && `${fallback} (${ym[1]})`.length <= 76) fallback = `${fallback} (${ym[1]})`;
+  }
+  return { title: fallback, body: full };
+}
+
+const PRINTED_FIG_TITLES = [];
+
 // =========================================================================
 // DATA LOADING & RIGHTS / DIMENSION INDEXES
 // =========================================================================
@@ -628,7 +787,7 @@ async function renderSourceCard(src, chNum, compact = false, imgMaxH = 165) {
     </div>
     ${inner}
     <div class="src-prov">${prov}</div>
-    <div class="src-q"><strong>Source ${esc(src.letter)} Question:</strong> ${qText}</div>
+    <div class="src-q"><strong>Question:</strong> ${qText}</div>
   </div>`;
 }
 
@@ -640,14 +799,13 @@ async function renderFigureBox(fig, chNum, maxH = 160) {
   const uri = toDataUri(fig.image);
   const meta = await getImageMeta(fig.image);
   const fit = meta.ratio < 1.15 ? 'contain' : 'cover';
-  const r = getRights(fig.image);
-  const credit = shortCredit(r?.rights_status || 'Public Domain');
+  const cleanCap = trimCompleteSentences(fig.caption, 240);
   return `
   <figure class="fig-box">
     <div class="fig-img-wrap" style="height:${maxH}px;">
       <img src="${uri}" alt="${esc(fig.caption)}" style="object-fit:${fit};${fit === 'cover' ? ' object-position: center 22%;' : ''}" />
     </div>
-    <figcaption><strong>Figure ${fig.figNum}:</strong> ${esc(cleanTrim(fig.caption, 210))} <span class="fig-credit">(${esc(credit)})</span></figcaption>
+    <figcaption><strong>Figure ${fig.figNum}:</strong> ${esc(cleanCap)}</figcaption>
   </figure>`;
 }
 
@@ -664,6 +822,7 @@ async function pickChapterFigures(lesson, curatedSources, chNum) {
     if (!isCommercialCleared(b.image)) return;
     candidates.push({
       stage: bi + 1,
+      stageTitle: b.title || '',
       image: b.image,
       caption: b.image_caption || b.caption || `${b.title} (contemporary visual record)`,
     });
@@ -727,7 +886,6 @@ async function renderFrontMatter() {
         <img src="${coverUri}" alt="Queen Elizabeth I, the Armada Portrait (c. 1588)" />
         <div class="cover-caption">
           <span>Queen Elizabeth I, the <em>Armada Portrait</em> (c. 1588), Woburn Abbey version, English School</span>
-          <span>Public Domain</span>
         </div>
       </div>
       <div class="cover-tagline-bar">
@@ -873,11 +1031,11 @@ async function renderFrontMatter() {
     ${tocSectionHtml}
 
     <div class="toc-back-grid">
-      <div class="toc-back-card"><span>pp. 62&ndash;65</span><strong>Who&rsquo;s Who Directory</strong><p>20 key Tudor, Spanish &amp; Indigenous figures with PD portraits.</p></div>
+      <div class="toc-back-card"><span>pp. 62&ndash;65</span><strong>Who&rsquo;s Who Directory</strong><p>20 key Tudor, Spanish &amp; Indigenous figures with historical portraits.</p></div>
       <div class="toc-back-card"><span>pp. 66&ndash;69</span><strong>A&ndash;Z Historical Glossary</strong><p>All 70 essential Elizabethan terms with pronunciation guides.</p></div>
       <div class="toc-back-card"><span>pp. 70&ndash;71</span><strong>Synoptic Exam Bank</strong><p>3-KT matrix + 12 unseen practice questions &amp; revision tracker.</p></div>
       <div class="toc-back-card"><span>pp. 72&ndash;77</span><strong>Complete Answer Key</strong><p>All Stage Checks, Sources A&ndash;C &amp; Fast Recall Sprints (Ch 1&ndash;12).</p></div>
-      <div class="toc-back-card"><span>p. 78</span><strong>Map Answers &amp; Provenance</strong><p>9 Atlas answers + complete PD/CC0/Hub-IP rights register.</p></div>
+      <div class="toc-back-card"><span>p. 78</span><strong>Map Answers &amp; Provenance</strong><p>9 Atlas answers + complete archival &amp; cartographic rights register.</p></div>
       <div class="toc-back-card"><span>p. 79</span><strong>Digital Companion Hub</strong><p>Chapter audio QR, Sources D&ndash;E &amp; interactive recall tools.</p></div>
     </div>
     ${c3.ftr}
@@ -1107,7 +1265,7 @@ function renderKtSpread(ktNum) {
       <div class="kt-inline-map kt-inline-pano">
         <div class="kt-im-cap"><strong>Historical Panorama &middot; Elizabeth I&rsquo;s Coronation Procession (January 1559)</strong> &mdash; Projecting unity across London before Parliament debated the Religious Settlement</div>
         <img src="${toDataUri(pImg)}" alt="Queen Elizabeth I’s Coronation Procession, January 1559" />
-        <div class="kt-im-credit">16th-century manuscript drawing &middot; Public Domain (Term Expired)</div>
+        <div class="kt-im-credit">16th-century manuscript drawing (British Library)</div>
       </div>
       <div class="kt-big-q"><span>Key Topic 1 Overarching Question</span><strong>How did Elizabeth survive her fragile 1558 accession and build a workable Religious Settlement by 1569?</strong></div>`;
   } else if (ktNum === 2) {
@@ -1115,7 +1273,7 @@ function renderKtSpread(ktNum) {
       <div class="kt-inline-map">
         <div class="kt-im-cap"><strong>Atlas Plate 2a &middot; Revolt of the Northern Earls (Nov&ndash;Dec 1569)</strong> &mdash; Durham Cathedral, Hartlepool &amp; Mary&rsquo;s transfer south</div>
         <img src="${ATLAS_URIS.p1569}" alt="Engraved map of the Revolt of the Northern Earls, 1569" />
-        <div class="kt-im-credit">HistoryStep Original Real-DEM Engraved Plate &middot; Natural Earth Public Domain</div>
+        <div class="kt-im-credit">HistoryStep Original Engraved Cartography</div>
       </div>
       <div class="kt-big-q"><span>Key Topic 2 Overarching Question</span><strong>How did Catholic plots at home and Spanish power abroad turn rivalry into open war and the 1588 Armada?</strong></div>`;
   } else {
@@ -1125,7 +1283,7 @@ function renderKtSpread(ktNum) {
       <div class="kt-inline-map kt-inline-pano">
         <div class="kt-im-cap"><strong>Historical Panorama &middot; Ortelius&rsquo;s World Atlas (1570)</strong> &mdash; The global horizon opening to English navigators, traders, and colonists across 1558&ndash;1588</div>
         <img src="${toDataUri(pImg)}" alt="Abraham Ortelius, Theatrum Orbis Terrarum World Map, 1570" />
-        <div class="kt-im-credit">Abraham Ortelius, Antwerp (1570) &middot; Public Domain (Author Life + 70 Years Expired)</div>
+        <div class="kt-im-credit">Abraham Ortelius, Theatrum Orbis Terrarum, Antwerp (1570)</div>
       </div>
       <div class="kt-big-q"><span>Key Topic 3 Overarching Question</span><strong>How far did education, leisure, poor relief, and overseas exploration transform Elizabethan society between 1558 and 1588?</strong></div>`;
   }
@@ -1205,7 +1363,7 @@ function renderKtSpread(ktNum) {
 
     <div class="atlas-frame">
       <img src="${atlasConfig.uri}" alt="${esc(atlasConfig.title)}" />
-      <div class="atlas-credit">HistoryStep Original Real-DEM Engraved Plate &middot; Natural Earth 1:50m coastlines &amp; open Terrarium elevation relief &middot; Hub IP (100% commercial clearance)</div>
+      <div class="atlas-credit">HistoryStep Original Engraved Cartography &middot; Relief from Natural Earth 1:50m elevation data</div>
     </div>
 
     <div class="atlas-qs-box">
@@ -1267,11 +1425,11 @@ function buildStageHtml(lesson, sIdx, extra = {}) {
       )
       .join('');
     return `
-    <div class="stage-band stage-with-vocab">
+    <div class="stage-band stage-with-vocab-band">
       ${stageBlock}
-      <aside class="vocab-sidebar">
-        <div class="vs-head">Key Terms &middot; Ch ${extra.chNum}</div>
-        ${termsHtml}
+      <aside class="vocab-band">
+        <div class="vb-head"><span>Key Terms &middot; Chapter ${extra.chNum}</span><span class="vb-sub">Essential vocabulary for this enquiry</span></div>
+        <div class="vb-grid">${termsHtml}</div>
       </aside>
     </div>`;
   }
@@ -1295,17 +1453,18 @@ async function renderPlateBand(fig, chNum, maxH = 165) {
   const uri = toDataUri(fig.image);
   const meta = await getImageMeta(fig.image);
   const fit = meta.ratio < 1.15 ? 'contain' : 'cover';
-  const r = getRights(fig.image);
-  const credit = shortCredit(r?.rights_status || 'Public Domain');
+  const { title, body } = extractFigureTitleAndBody(fig.caption, fig.stageTitle);
+  if (TRACK_ASSETS) {
+    PRINTED_FIG_TITLES.push({ chNum, figNum: fig.figNum, title, bodyPreview: body.slice(0, 72) });
+  }
   return `
   <figure class="plate-band">
     <div class="pb-img-wrap" style="height:${maxH}px;">
-      <img src="${uri}" alt="${esc(fig.caption)}" style="object-fit:${fit};${fit === 'cover' ? ' object-position: center 22%;' : ''}" />
+      <img src="${uri}" alt="${esc(title)}" style="object-fit:${fit};${fit === 'cover' ? ' object-position: center 22%;' : ''}" />
     </div>
     <figcaption class="pb-cap">
-      <div class="pb-kicker">Figure ${fig.figNum} &middot; Archival Context Plate</div>
-      <div class="pb-text">${esc(stripTags(fig.caption))}</div>
-      <div class="pb-credit">${esc(credit)}</div>
+      <div class="pb-kicker">Figure ${fig.figNum} &middot; ${esc(title)}</div>
+      <div class="pb-text">${esc(body)}</div>
     </figcaption>
   </figure>`;
 }
@@ -2180,7 +2339,7 @@ body {
 .cover-subtitle { font-family: 'Lora', serif; font-style: italic; font-size: 16.2px; line-height: 1.46; color: #334155; max-width: 660px; }
 .cover-frame { background: #FFFFFF; border: 1.5px solid #D5C8B0; padding: 13px 13px 11px; box-shadow: 0 14px 34px rgba(20,35,60,0.10); }
 .cover-frame img { width: 100%; height: 525px; object-fit: cover; object-position: center 14%; display: block; border: 1px solid #E5DFD3; }
-.cover-caption { font-family: 'Inter', sans-serif; font-size: 10px; color: var(--muted); margin-top: 8px; display: flex; justify-content: space-between; gap: 12px; }
+.cover-caption { font-family: 'Inter', sans-serif; font-size: 10px; color: var(--muted); margin-top: 8px; display: flex; justify-content: center; text-align: center; gap: 12px; }
 .cover-tagline-bar {
   display: flex; justify-content: space-between; align-items: center; border-top: 1.5px solid #D5C8B0;
   padding-top: 13px; font-family: 'Inter', sans-serif; font-size: 9.7px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--navy); white-space: nowrap; gap: 8px;
@@ -2455,7 +2614,9 @@ body {
 .qr-lbl { font-family: 'Inter', sans-serif; font-size: 9.5px; font-weight: 700; color: var(--navy); line-height: 1.18; margin-top: 3px; }
 
 .stage-band { display: block; }
-.stage-with-vocab { display: grid; grid-template-columns: 1fr 226px; gap: 13px; align-items: start; }
+.stage-with-vocab-band { display: flex; flex-direction: column; gap: 8px; }
+.ch-plush .stage-with-vocab-band { gap: 11px; }
+.ch-compact .stage-with-vocab-band { gap: 6px; }
 .stage-with-fig.fig-right { display: grid; grid-template-columns: 1fr 240px; gap: 13px; align-items: start; }
 .stage-with-fig.fig-left { display: grid; grid-template-columns: 240px 1fr; gap: 13px; align-items: start; }
 
@@ -2476,12 +2637,15 @@ body {
 .ch-compact .stage-check { margin-top: 4px; padding: 4.5px 8px; }
 .stage-check strong { color: var(--tudor); }
 
-.vocab-sidebar { background: var(--ivory); border: 1px solid #DCD4C5; border-top: 3px solid var(--gold); padding: 8px 10px; }
-.vs-head { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); border-bottom: 1px solid #DFD7C8; padding-bottom: 4px; margin-bottom: 6px; }
-.kt-item { margin-bottom: 6px; }
-.kt-item:last-child { margin-bottom: 0; }
-.kt-term { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; color: var(--tudor); line-height: 1.2; }
-.kt-def { font-family: 'Inter', sans-serif; font-size: 9.8px; line-height: 1.28; color: #334155; }
+.vocab-band { background: var(--ivory); border: 1px solid #DCD4C5; border-top: 3px solid var(--gold); padding: 7.5px 10px; }
+.ch-plush .vocab-band { padding: 9.5px 12px; }
+.ch-compact .vocab-band { padding: 6px 9px; }
+.vb-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); border-bottom: 1px solid #DFD7C8; padding-bottom: 4px; margin-bottom: 6px; }
+.vb-sub { color: var(--muted); font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 9.4px; }
+.vb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 12px; align-items: start; }
+.kt-item { min-width: 0; }
+.kt-term { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; color: var(--tudor); line-height: 1.2; margin-bottom: 1px; }
+.kt-def { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.26; color: #334155; }
 
 .fig-box { border: 1px solid #D5C8B0; background: #FFFFFF; padding: 6px; }
 .fig-img-wrap { width: 100%; background: #F4F1EA; overflow: hidden; display: flex; align-items: center; justify-content: center; border: 1px solid #E5DFD3; }
@@ -2923,14 +3087,18 @@ async function main() {
         const addC = (o) => cands.push(o);
         if (pIdx === 0) {
           if (bandFig) {
-            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 315, figMaxH: 215, srcMaxH: 215 });
-            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 255, figMaxH: 210, srcMaxH: 210 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 330, figMaxH: 215, srcMaxH: 215 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 285, figMaxH: 210, srcMaxH: 205 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 245, figMaxH: 205, srcMaxH: 195 });
             addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 210, figMaxH: 200, srcMaxH: 190 });
-            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 195, figMaxH: 185, srcMaxH: 175 });
-            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 165, figMaxH: 165, srcMaxH: 155 });
-            addC({ density: 'compact', showPrologue: true, extraBandFig: bandFig, bandH: 150, figMaxH: 150, srcMaxH: 145 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 250, figMaxH: 190, srcMaxH: 185 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 210, figMaxH: 185, srcMaxH: 175 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 180, figMaxH: 175, srcMaxH: 165 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 155, figMaxH: 160, srcMaxH: 150 });
+            addC({ density: 'compact', showPrologue: true, extraBandFig: bandFig, bandH: 145, figMaxH: 150, srcMaxH: 145 });
             addC({ density: 'normal', showPrologue: false, extraBandFig: bandFig, bandH: 190, figMaxH: 175, srcMaxH: 165 });
             addC({ density: 'compact', showPrologue: false, extraBandFig: bandFig, bandH: 155, figMaxH: 150, srcMaxH: 140 });
+            addC({ density: 'compact', showPrologue: false, extraBandFig: bandFig, bandH: 130, figMaxH: 140, srcMaxH: 130 });
           }
           addC({ density: 'plush', showPrologue: true, figMaxH: 195, srcMaxH: 195 });
           addC({ density: 'normal', showPrologue: true, figMaxH: 175, srcMaxH: 175 });
@@ -2941,10 +3109,10 @@ async function main() {
           const fm1 = new Map();
           if (stageFig) fm1.set(freeSideStage, { fig: stageFig, asBand: false });
           if (stageFig && bandFig) {
-            addC({ density: 'plush', figMap: fm1, extraBandFig: bandFig, bandH: 195, figMaxH: 195, srcMaxH: 180 });
-            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 180, srcMaxH: 165 });
-            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 155, figMaxH: 160, srcMaxH: 145 });
-            addC({ density: 'compact', figMap: fm1, extraBandFig: bandFig, bandH: 145, figMaxH: 150, srcMaxH: 135 });
+            addC({ density: 'plush', figMap: fm1, extraBandFig: bandFig, bandH: 195, figMaxH: 225, srcMaxH: 180 });
+            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 220, srcMaxH: 165 });
+            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 155, figMaxH: 205, srcMaxH: 145 });
+            addC({ density: 'compact', figMap: fm1, extraBandFig: bandFig, bandH: 145, figMaxH: 195, srcMaxH: 135 });
           }
           if (bandFig) {
             addC({ density: 'plush', extraBandFig: bandFig, bandH: 205, figMaxH: 185, srcMaxH: 175 });
@@ -3155,12 +3323,39 @@ async function main() {
       const allGaps = [];
       const fontViolations = [];
       const srcByCh = {};
+      const inlinePdIssues = [];
+      const figEllipsisIssues = [];
+      const sideMismatches = [];
 
       for (const s of secs) {
         const pg = Number(s.getAttribute('data-page'));
         const kind = s.getAttribute('data-kind');
         const ovf = Math.round(s.scrollHeight - s.clientHeight);
         if (ovf > 1) overflows.push({ pg, kind, ovf });
+
+        // Regression check: zero inline Public Domain / CC0 labels outside p.2 (Imprint), p.78 (Provenance), p.80 (Back Cover legal line)
+        if (![2, 78, 80].includes(pg)) {
+          const txt = s.innerText || '';
+          const m = txt.match(/\b(?:Public Domain|CC0(?:\s+1\.0)?)\b/i);
+          if (m) inlinePdIssues.push({ pg, kind, match: m[0] });
+        }
+
+        // Regression check: zero mid-sentence ellipsis cuts on .fig-box figcaption
+        s.querySelectorAll('.fig-box figcaption').forEach((fc) => {
+          const t = (fc.innerText || '').trim();
+          if (/(?:…|\.{3})$/.test(t)) figEllipsisIssues.push({ pg, text: t.slice(-60) });
+        });
+
+        // Side figure vs prose height balance telemetry
+        s.querySelectorAll('.stage-with-fig').forEach((row) => {
+          const proseEl = row.querySelector('.stage-prose-col');
+          const figEl = row.querySelector('.fig-box');
+          if (proseEl && figEl) {
+            const pH = Math.round(proseEl.getBoundingClientRect().height);
+            const fH = Math.round(figEl.getBoundingClientRect().height);
+            sideMismatches.push({ pg, pH, fH, diff: Math.abs(pH - fH) });
+          }
+        });
 
         // TRUE leaf gap check on ALL 78 interior pages (pp. 2–79)!
         if (s.classList.contains('interior-page')) {
@@ -3230,15 +3425,41 @@ async function main() {
         }
       }
 
+      const archivalPlateHits = (document.body.innerText.match(/Archival Context Plate/gi) || []).length;
+      const redundantSrcQHits = (document.body.innerText.match(/Source\s+[A-E]\s+Question:/gi) || []).length;
       const minGap = Math.min(...allGaps);
       const maxGap = Math.max(...allGaps);
       const avgGap = Math.round(allGaps.reduce((a, b) => a + b, 0) / allGaps.length);
-      return { pageCount: secs.length, overflows, largeGaps, gapStats: { minGap, avgGap, maxGap }, fontViolations, orderIssues };
+      return {
+        pageCount: secs.length,
+        overflows,
+        largeGaps,
+        gapStats: { minGap, avgGap, maxGap },
+        fontViolations,
+        orderIssues,
+        archivalPlateHits,
+        redundantSrcQHits,
+        inlinePdIssues,
+        figEllipsisIssues,
+        sideMismatches,
+      };
     });
 
     // Gate 7: Zero KDP Mock Stem Overlap
     const kdpSrc = fs.readFileSync(path.join(ROOT, 'scripts', 'lib', 'kdp_book_eee.mjs'), 'utf8').toLowerCase();
     const stemOverlaps = SYNOPTIC_BANK.filter((s) => kdpSrc.includes(s.q.toLowerCase().slice(0, 42)));
+
+    console.log('\n=== WIDE FIGURE BAND TITLES (ALL PRINTED) ===');
+    for (const ft of PRINTED_FIG_TITLES) {
+      console.log(`  Ch ${String(ft.chNum).padStart(2, '0')} · Figure ${ft.figNum} · ${ft.title}`);
+    }
+    if (audit.sideMismatches.length) {
+      const worstSide = [...audit.sideMismatches].sort((a, b) => b.diff - a.diff);
+      console.log(`\n=== SIDE-FIGURE HEIGHT BALANCE (${worstSide.length} pairs | max diff=${worstSide[0].diff}px) ===`);
+      for (const sm of worstSide.slice(0, 6)) {
+        console.log(`  p.${sm.pg}: prose=${sm.pH}px vs fig=${sm.fH}px (diff=${sm.diff}px)`);
+      }
+    }
 
     console.log('\n=== AUTOMATED QUALITY GATES ===');
     console.log(`  1. Copyright Gate:        PASS (${USED_ASSETS.size} unique cleared assets; 0 CC BY-SA / NC / ND)`);
@@ -3248,11 +3469,15 @@ async function main() {
     console.log(`  5. A→B→C Source Order:    ${audit.orderIssues.length === 0 ? 'PASS' : 'FAIL'} (${audit.orderIssues.length} issues)`, audit.orderIssues);
     console.log(`  6. Hard Font Floors:      ${audit.fontViolations.length === 0 ? 'PASS' : 'FAIL'} (${audit.fontViolations.length} violations)`, audit.fontViolations.slice(0, 10));
     console.log(`  7. Zero KDP Mock Overlap: ${stemOverlaps.length === 0 ? 'PASS' : 'FAIL'} (${stemOverlaps.length} overlaps)`, stemOverlaps);
+    console.log(`  8. No Archival-Plate Tag: ${audit.archivalPlateHits === 0 ? 'PASS' : 'FAIL'} (${audit.archivalPlateHits} hits)`);
+    console.log(`  9. No "Source X Question":${audit.redundantSrcQHits === 0 ? 'PASS' : 'FAIL'} (${audit.redundantSrcQHits} hits)`);
+    console.log(` 10. No Inline PD/CC0 Tag:  ${audit.inlinePdIssues.length === 0 ? 'PASS' : 'FAIL'} (${audit.inlinePdIssues.length} hits)`, audit.inlinePdIssues);
+    console.log(` 11. No Side-Cap Ellipsis:  ${audit.figEllipsisIssues.length === 0 ? 'PASS' : 'FAIL'} (${audit.figEllipsisIssues.length} hits)`, audit.figEllipsisIssues);
 
     // Optional Preview PNG Screenshots BEFORE exiting
     if (ARGS.previewDir) {
       fs.mkdirSync(ARGS.previewDir, { recursive: true });
-      const previewPages = [1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 17, 26, 27, 42, 44, 45, 52, 56, 57, 62, 66, 69, 70, 71, 72, 78, 79, 80];
+      const previewPages = [1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 17, 18, 26, 27, 42, 44, 45, 52, 56, 57, 62, 66, 69, 70, 71, 72, 78, 79, 80];
       for (const pgNo of previewPages) {
         const el = await page.$(`.page[data-page="${pgNo}"]`);
         if (el) {
@@ -3262,7 +3487,18 @@ async function main() {
       console.log(`  Preview PNGs saved to: ${ARGS.previewDir} (${previewPages.length} pages)`);
     }
 
-    if (audit.pageCount !== 80 || audit.overflows.length > 0 || audit.largeGaps.length > 0 || audit.orderIssues.length > 0 || audit.fontViolations.length > 0 || stemOverlaps.length > 0) {
+    if (
+      audit.pageCount !== 80 ||
+      audit.overflows.length > 0 ||
+      audit.largeGaps.length > 0 ||
+      audit.orderIssues.length > 0 ||
+      audit.fontViolations.length > 0 ||
+      stemOverlaps.length > 0 ||
+      audit.archivalPlateHits > 0 ||
+      audit.redundantSrcQHits > 0 ||
+      audit.inlinePdIssues.length > 0 ||
+      audit.figEllipsisIssues.length > 0
+    ) {
       process.exitCode = 1;
       console.error('\n❌ ONE OR MORE HARD GATES FAILED — aborting final PDF write.');
       return;
