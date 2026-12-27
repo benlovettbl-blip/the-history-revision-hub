@@ -16,7 +16,7 @@ export const EEE_TEXTBOOK_CONFIG = {
   specCode: '1HI0/B4',
   specFile: 'public/data/specifications/paper2_b4_early_elizabethan_england.json',
   accent: '#6E1D2F', // Tudor Burgundy
-  accentWash: '#FBF5F6', // ~4% Tudor Burgundy borderless strip for Q1–Q5
+  accentWash: '#F3E3E7', // Visible ~12% Tudor Rose task panel for Q1–Q5 & Source Q1–Q2
   navy: '#14233C',
   gold: '#9E7630',
   green: '#1B5E3A',

@@ -649,7 +649,7 @@ async function renderSourceBand(src, chNum, sourceQNum = 1, compactBand = false)
         <h3 class="src-title">${esc(titleClean)}</h3>
         ${cap ? `<p class="src-cap">${esc(cap)}</p>` : ''}
         <div class="src-prov">${prov}</div>
-        <div class="src-q"><b>Source Q${sourceQNum}:</b> ${qText}</div>
+        <div class="src-q"><b>Source Q${sourceQNum}</b> ${qText}</div>
       </div>
     </section>`;
   }
@@ -668,7 +668,7 @@ async function renderSourceBand(src, chNum, sourceQNum = 1, compactBand = false)
     <h3 class="src-title">${esc(titleClean)}</h3>
     ${bodyHtml}
     <div class="src-prov">${prov}</div>
-    <div class="src-q"><b>Source Q${sourceQNum}:</b> ${qText}</div>
+    <div class="src-q"><b>Source Q${sourceQNum}</b> ${qText}</div>
   </section>`;
 }
 
@@ -731,29 +731,22 @@ async function renderFrontMatter() {
   <section class="page recto cover-page" data-page="1" data-kind="cover">
     <div class="cover-top-band">
       <div class="cover-brand">HISTORY<span>STEP</span></div>
-      <div class="cover-pill">For ${esc(CFG.boardLabel)}</div>
+      <div class="cover-pill">For Edexcel GCSE (9&ndash;1)</div>
     </div>
     <div class="cover-body">
-      <div>
-        <div class="cover-series-eyebrow">GCSE History Student Textbook</div>
+      <div class="cover-title-block">
+        <div class="cover-series-eyebrow">GCSE History &middot; British Depth Study &middot; Paper 2B (${esc(CFG.specCode)})</div>
         <h1 class="cover-title">${esc(CFG.title)}</h1>
         <div class="cover-years">${esc(CFG.years)}</div>
-        <p class="cover-subtitle">A calm, trade-standard narrative, visual concept &amp; primary-source textbook for the Edexcel British Depth Study &mdash; synced word-for-word with HistoryStep audio and digital archives.</p>
+        <div class="cover-accent-rule"></div>
       </div>
       <div class="cover-frame">
         <img src="${coverUri}" alt="Queen Elizabeth I, the Armada Portrait (c. 1588)" />
-        <div class="cover-caption"><span>Queen Elizabeth I, the <em>Armada Portrait</em> (c. 1588), Woburn Abbey version, English School</span></div>
-      </div>
-      <div class="cover-tagline-bar">
-        <span>12 Enquiry Chapters</span><span class="dot">&bull;</span>
-        <span>Visual Concept Breakdowns</span><span class="dot">&bull;</span>
-        <span>Margin-Annotated Exam Workshops</span><span class="dot">&bull;</span>
-        <span>Complete Answer Key</span>
       </div>
     </div>
     <div class="cover-footer">
-      <div class="cover-footer-left"><b>STANDARD EDITORIAL COLOUR EDITION</b><br>Aligned strictly to Pearson Edexcel GCSE (9&ndash;1) History, 1558&ndash;1588</div>
-      <div class="cover-footer-badge">80 Pages &middot; With Answers</div>
+      <div class="cover-footer-left"><b>STUDENT TEXTBOOK &middot; WITH COMPLETE ANSWERS</b><br>Includes Free Studio Audio, Quizzes &amp; Extra Sources Online</div>
+      <div class="cover-footer-badge">historystep.co.uk</div>
     </div>
   </section>`;
 
@@ -770,7 +763,7 @@ async function renderFrontMatter() {
       </div>
 
       <div class="htu-list">
-        <div class="htu-row"><div class="htu-num">01</div><div><h3>Stages 1&ndash;5 &amp; Q1&ndash;Q5 Checks</h3><p>Each chapter moves forward across five crisp reading stages on white paper. Directly underneath every stage sits a soft rose-blush strip (<strong>Q1</strong>&ndash;<strong>Q5</strong>) matching the exact question on the HistoryStep website and Pupil Workbook.</p></div></div>
+        <div class="htu-row"><div class="htu-num">01</div><div><h3>Stages 1&ndash;5 &amp; Q1&ndash;Q5 Checks</h3><p>Each chapter moves forward across five crisp reading stages on white paper. Directly underneath every stage sits a tinted Tudor Rose task panel with a burgundy <strong>Q1</strong>&ndash;<strong>Q5</strong> badge matching the exact question on the HistoryStep website and Pupil Workbook.</p></div></div>
         <div class="htu-row"><div class="htu-num">02</div><div><h3>Margin Context &amp; Why It Matters</h3><p>Outer page margins carry curated Tudor portraits, <strong>Why It Matters</strong> insights for teachers and independent readers, key figures, and dated 4-step sequences &mdash; keeping the main story uncluttered and easy to follow.</p></div></div>
         <div class="htu-row"><div class="htu-num">03</div><div><h3>Primary Sources (Source Q1 &amp; Q2) &amp; Concept Diagrams</h3><p>Every chapter highlights its strongest contemporary source (<strong>Source A</strong>, plus <strong>Source B</strong> where helpful) inside a warm parchment band with <strong>Source Q1</strong>. Verbatim 16th-century extracts appear in <em>italic serif</em> with quotation marks; plain-English summaries are clearly labelled with zero quotation marks. One open editorial diagram breaks down each chapter&rsquo;s trickiest concept.</p></div></div>
         <div class="htu-row"><div class="htu-num">04</div><div><h3>Margin-Annotated Exam Workshops</h3><p>Page 4 of every chapter pairs four Fast Recall questions with a real Edexcel Paper 2B Workshop &mdash; rotating evenly across <strong>Q1(a)/(b)</strong>, <strong>Q2 (12m)</strong>, and <strong>Q3 (16m)</strong> &mdash; showing side-by-side examiner margin notes and a non-consumable 3-step checklist for your exercise book.</p></div></div>
@@ -1152,7 +1145,7 @@ function buildStageBlock(b, wsStage, sNum, addDropCap = false) {
       <h2 class="stage-title">${esc(b.title || `Stage ${sNum}`)}</h2>
     </div>
     ${formatProseHtml(b.text, addDropCap)}
-    <div class="stage-check"><strong>Q${sNum}:</strong> ${esc(wsStage?.question || '')}</div>
+    <div class="stage-check"><strong>Q${sNum}</strong> ${esc(wsStage?.question || '')}</div>
   </article>`;
 }
 
@@ -1960,13 +1953,18 @@ body {
 .prose-p:last-child { margin-bottom: 0; }
 .dropcap { float: left; font-family: 'Cinzel', serif; font-size: 42px; font-weight: 800; line-height: 0.82; color: var(--tudor); padding-right: 7px; padding-top: 3px; }
 
-/* Borderless rose-blush Q1-Q5 strip (~4% Tudor burgundy, zero outer border!) */
+/* Distinct tinted Tudor Rose Q1-Q5 task panel (~12% burgundy wash + solid pill badge) */
 .stage-check {
-  margin-top: 9px; padding: 6.5px 11px; background: var(--q-wash);
-  border-left: 3px solid var(--tudor); font-family: 'Inter', sans-serif;
-  font-size: 11.9px; line-height: 1.38; color: var(--navy);
+  margin-top: 10px; padding: 7.5px 12px; background: var(--q-wash);
+  border-left: 4px solid var(--tudor); border-bottom: 0.75px solid #DEC0C8;
+  font-family: 'Inter', sans-serif; font-size: 11.9px; line-height: 1.40; color: var(--navy);
+  font-weight: 500;
 }
-.stage-check strong { color: var(--tudor); font-weight: 800; margin-right: 4px; }
+.stage-check strong {
+  display: inline-block; background: var(--tudor); color: #FFFFFF;
+  font-size: 10.3px; font-weight: 800; letter-spacing: 0.04em;
+  padding: 1.5px 6.5px; border-radius: 2px; margin-right: 6px; vertical-align: 0.5px;
+}
 
 /* ============ FIGURES & MARGIN NOTES (HARD FLOOR >= 11.3px!) ============ */
 .book-fig img { width: 100%; height: auto; display: block; border: 0.65px solid #C8C0B0; }
@@ -2024,10 +2022,15 @@ body {
 .src-summary-text { font-family: 'Inter', sans-serif; font-size: 12.1px; line-height: 1.44; color: #253141; margin-bottom: 7px; }
 .src-prov { font-family: 'Inter', sans-serif; font-size: 10.2px; font-style: italic; color: var(--muted); padding-bottom: 9px; margin-bottom: 9px; border-bottom: 0.75px solid #DCD2C0; }
 .src-q {
-  padding: 6px 11px; background: var(--q-wash); border-left: 3px solid var(--tudor);
-  font-family: 'Inter', sans-serif; font-size: 11.9px; line-height: 1.38; color: var(--navy);
+  padding: 7.5px 12px; background: var(--q-wash); border-left: 4px solid var(--tudor);
+  border-bottom: 0.75px solid #DEC0C8; font-family: 'Inter', sans-serif;
+  font-size: 11.9px; line-height: 1.40; color: var(--navy); font-weight: 500;
 }
-.src-q b { font-size: 11.3px; font-weight: 800; color: var(--tudor); margin-right: 4px; }
+.src-q b {
+  display: inline-block; background: var(--tudor); color: #FFFFFF;
+  font-size: 10.1px; font-weight: 800; letter-spacing: 0.03em;
+  padding: 1.5px 6.5px; border-radius: 2px; margin-right: 6px; vertical-align: 0.5px;
+}
 .src-b-wrap .source-band { margin: 16px 0 0; }
 .sb-compact { margin: 11px 0 11px; padding: 10px 14px; gap: 15px; }
 .sb-compact .src-title { font-size: 14.5px; margin-bottom: 4px; }
@@ -2311,20 +2314,17 @@ body {
 .cover-brand { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 900; letter-spacing: 0.14em; color: #FFFFFF; }
 .cover-brand span { color: #E2BE78; }
 .cover-pill { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F8E6BD; border: 1px solid #C89B4D; padding: 5px 12px; }
-.cover-body { flex: 1; padding: 30px 46px 20px; display: flex; flex-direction: column; justify-content: space-between; }
-.cover-series-eyebrow { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: #E2BE78; margin-bottom: 10px; }
-.cover-title { font-family: 'Cinzel', serif; font-size: 46px; font-weight: 900; line-height: 1.06; color: #FFFFFF; margin-bottom: 4px; }
-.cover-years { font-family: 'Cinzel', serif; font-size: 32px; font-weight: 700; color: #E2BE78; letter-spacing: 0.08em; margin-bottom: 13px; }
-.cover-subtitle { font-family: 'Lora', serif; font-size: 15px; line-height: 1.5; color: #E2E8F0; max-width: 630px; }
-.cover-frame { margin: 16px 0; background: #0E182B; border: 2px solid #C89B4D; padding: 10px; box-shadow: 0 18px 42px rgba(0,0,0,0.45); }
-.cover-frame img { width: 100%; height: 472px; object-fit: contain; display: block; background: #1A1614; }
-.cover-caption { text-align: center; padding-top: 7px; font-family: 'Inter', sans-serif; font-size: 9.8px; color: #CBD5E1; }
-.cover-tagline-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 700; letter-spacing: 0.04em; color: #F8E6BD; padding: 10px 0; border-top: 1px solid rgba(200,155,77,0.45); border-bottom: 1px solid rgba(200,155,77,0.45); }
-.cover-tagline-bar .dot { color: #C89B4D; }
-.cover-footer { background: var(--tudor); border-top: 4px solid var(--gold); padding: 17px 46px; display: flex; justify-content: space-between; align-items: center; }
-.cover-footer-left { font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.45; color: #FDEEEF; }
+.cover-body { flex: 1; padding: 32px 46px 32px; display: flex; flex-direction: column; justify-content: space-between; }
+.cover-series-eyebrow { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #E2BE78; margin-bottom: 12px; }
+.cover-title { font-family: 'Cinzel', serif; font-size: 48px; font-weight: 900; line-height: 1.05; color: #FFFFFF; margin-bottom: 6px; }
+.cover-years { font-family: 'Cinzel', serif; font-size: 34px; font-weight: 700; color: #E2BE78; letter-spacing: 0.08em; }
+.cover-accent-rule { width: 72px; height: 2.5px; background: #C89B4D; margin-top: 12px; }
+.cover-frame { margin: 0; background: #0E182B; border: 2px solid #C89B4D; padding: 0; box-shadow: 0 20px 44px rgba(0,0,0,0.48); }
+.cover-frame img { width: 100%; height: auto; display: block; }
+.cover-footer { background: var(--tudor); border-top: 4px solid var(--gold); padding: 18px 46px; display: flex; justify-content: space-between; align-items: center; }
+.cover-footer-left { font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.48; color: #FDEEEF; }
 .cover-footer-left b { color: #F8E6BD; letter-spacing: 0.06em; }
-.cover-footer-badge { font-family: 'Cinzel', serif; font-size: 12px; font-weight: 800; color: #14233C; background: #F8E6BD; padding: 7px 14px; }
+.cover-footer-badge { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: #14233C; background: #F8E6BD; padding: 8px 16px; }
 
 .back-cover-page { background: var(--ivory); padding: 40px 54px 36px; justify-content: space-between; }
 .bc-top-rule { height: 6px; background: linear-gradient(90deg, var(--navy) 0%, var(--tudor) 58%, var(--gold) 100%); margin-bottom: 24px; }
