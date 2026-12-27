@@ -31,7 +31,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 - **New Units (KS1–KS5 Master Blueprint):** `new-unit-master-engine/SKILL.md`
 - **KS2 Textbooks & Safeguarding:** `ks2-classroom-textbook-engine/SKILL.md`
 - **KS3 Textbooks (`8p/12p`) & Sync:** `ks3-classroom-textbook-engine/SKILL.md` & `ks3-publishing-engine/SKILL.md`
-- **GCSE 28p Master Textbooks (Zero Maps p.3):** `gcse-classroom-textbook-engine/SKILL.md`
+- **GCSE Textbooks (28p Pure / 80p Colour):** `gcse-classroom-textbook-engine/SKILL.md`, `student-textbook-engine/SKILL.md`
 - **Exam Spec Word-Lock:** `exam-specification-word-lock-engine/SKILL.md`
 - **Workbooks, Retrieval & Literary Companions:** `pupil-workbook-engine/SKILL.md`, `retrieval-companion-engine/SKILL.md`, `literary-companion-engine/SKILL.md`
 - **Source, Cinema & Atlas Tours:** `guided-source-tour-engine/SKILL.md`, `cinema-quick-story-engine/SKILL.md`, `ocr-ancient-atlas-tour-engine/SKILL.md`
