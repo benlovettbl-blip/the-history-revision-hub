@@ -20,6 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
+const sharp = require('sharp');
 
 const ROOT = path.resolve(__dirname, '..');
 const SPECS_DIR = path.join(ROOT, 'data', 'unit_overtures_specs');
@@ -102,8 +103,8 @@ async function main() {
     const unitId = spec.unitId || path.basename(file, '.json');
     const beats = Array.isArray(spec.beats) ? spec.beats : [];
 
-    // Filter out Gen-1 short trailers unless explicitly targeted
-    if (!targetUnit && beats.length < 10) continue;
+    // Filter out Gen-1/1.5 short trailers (< 11 beats) unless explicitly targeted
+    if (!targetUnit && beats.length < 11) continue;
     gen2Count += 1;
 
     // 1. Hard structural checks
@@ -194,7 +195,7 @@ async function main() {
       }
     }
 
-    // 5. Wave 1+ Visual/Motion Hygiene Advisories (non-breaking until Waves 3–5 image sweep finishes)
+    // 5. Wave 1+ Visual/Motion Hygiene & Image Aspect/Resolution Gates
     for (let i = 0; i < beats.length; i++) {
       const b = beats[i];
       const prev = i > 0 ? beats[i - 1] : null;
@@ -209,6 +210,30 @@ async function main() {
       }
       if (isDip && b.cutMode === 'dip-black') {
         advisories.push(`[${unitId}] (${b.id}) dip-black diptych (motion kept live by engine E4 fix)`);
+      }
+      // Check full-bleed single-image beats for portrait crops or microscopic thumbnails
+      if (!isDip && b.image && b.fit !== 'contain' && !/\.svg$/i.test(b.image)) {
+        const absImg = path.join(PUBLIC_DIR, normPath(b.image));
+        if (fs.existsSync(absImg)) {
+          try {
+            const meta = await sharp(absImg).metadata();
+            const w = meta.width || 0;
+            const h = meta.height || 0;
+            if (w > 0 && h > 0) {
+              const ar = w / h;
+              if (ar < 0.85) {
+                hardErrors.push(`[${unitId}] (${b.id}) portrait full-bleed image (${w}x${h}, ar=${ar.toFixed(2)}) risks cropping heads/text — set fit: "contain" or use landscape plate: ${b.image}`);
+              }
+              if (w < 400) {
+                hardErrors.push(`[${unitId}] (${b.id}) microscopic full-bleed image (${w}x${h}): ${b.image}`);
+              } else if (w < 800) {
+                advisories.push(`[${unitId}] (${b.id}) low-res full-bleed image (${w}x${h}; zoom capped by engine E7): ${b.image}`);
+              }
+            }
+          } catch (err) {
+            advisories.push(`[${unitId}] (${b.id}) could not read image metadata (${err.message}): ${b.image}`);
+          }
+        }
       }
     }
   }

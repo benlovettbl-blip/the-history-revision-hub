@@ -16,8 +16,16 @@ const fs = require('fs');
 const path = require('path');
 const topojson = require('topojson-client');
 const h = require('./gis_atlas_helper.cjs');
+const {
+  smoothClosedRing,
+  loadHistWorld,
+  byNames,
+  loadRivers10m,
+} = require('./lib/era_atlas_kit.cjs');
 
 const { ROOT, d3Geo, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
+const W1530 = loadHistWorld('1530');
+const RIVERS_10M = loadRivers10m();
 
 const OUT_ATLAS_DIR = path.join(ROOT, 'public', 'images', 'henry_viii_ministers', 'atlas');
 const RENDERS_DIR =
@@ -92,11 +100,36 @@ function renderLandClippedZone(proj, clipId, ringCoords, fill, stroke, width = 1
     ringCoords[0][1] === ringCoords[ringCoords.length - 1][1]
       ? ringCoords
       : [...ringCoords, ringCoords[0]];
+  const smoothed = closed.length >= 4 ? smoothClosedRing(closed, 2) : closed;
   const pathGen = d3Geo.geoPath(proj);
-  const geom = rewindForD3({ type: 'Polygon', coordinates: [closed] });
+  const geom = rewindForD3({ type: 'Polygon', coordinates: [smoothed] });
   const d = cleanPath(pathGen(geom));
   if (!d) return '';
   return `<g clip-path="url(#${clipId})"><path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}"${dash ? ` stroke-dasharray="${dash}"` : ''}/></g>`;
+}
+
+function renderNeRivers(proj, maxScaleRank = 7, color = '#5280a3', width = 1.25) {
+  const pg = d3Geo.geoPath(proj);
+  return RIVERS_10M.features
+    .filter((f) => Number(f.properties?.scalerank ?? f.properties?.SCALERANK ?? 99) <= maxScaleRank)
+    .map((f) => {
+      const d = cleanPath(pg(f), 0.65);
+      return d ? `<path d="${d}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" opacity="0.78"/>` : '';
+    })
+    .filter(Boolean)
+    .join('');
+}
+
+function renderHistFeatures(proj, feats, fill, stroke, width = 1.1, dash = '', opacity = 0.72) {
+  const pg = d3Geo.geoPath(proj);
+  return feats
+    .map((f) => {
+      const d = cleanPath(pg(f), 0.55);
+      if (!d) return '';
+      const da = dash ? ` stroke-dasharray="${dash}"` : '';
+      return `<path d="${d}" fill="${fill}" fill-opacity="${opacity}" stroke="${stroke}" stroke-width="${width}" stroke-linejoin="round"${da}/>`;
+    })
+    .join('');
 }
 
 const ANGLO_SCOTTISH_BORDER = [
@@ -170,7 +203,7 @@ function renderBaseCanvas({ mapId, proj, eyebrow, title, pillText, footerLeft, f
 
   const graticule = d3Geo.geoGraticule().step([2, 2])();
   const gratD = cleanPath(pathGen(graticule), 0.8);
-  const riversSvg = UK_RIVERS.map((r) => renderPolyLine(proj, r.coords, '#60a5fa', 1.5)).join('');
+  const riversSvg = renderNeRivers(proj, mapId === 'h8m1' ? 6 : 8, '#5280a3', 1.2);
 
   return {
     frameClipId,
@@ -306,25 +339,12 @@ function buildMap1() {
   });
 
   const zonesSvg = [
-    // England & Wales (strictly north of English Channel so zero bleed onto Picardy)
-    renderLandClippedZone(
-      proj,
-      base.landClipId,
-      [
-        [-5.8, 49.95],
-        [-1.0, 50.45],
-        [0.95, 50.82],
-        [1.55, 51.18],
-        [1.95, 52.8],
-        [1.5, 55.7],
-        [-2.0, 55.7],
-        [-3.25, 55.0],
-        [-5.8, 50.0],
-      ],
-      '#fef08a',
-      'none',
-      0,
-    ),
+    // Authentic world_1530.geojson sovereign borders (replaces crude straight-line boxes!)
+    renderHistFeatures(proj, byNames(W1530, ['England and Ireland']), '#fef08a', '#92400e', 1.0, '', 0.72),
+    renderHistFeatures(proj, byNames(W1530, ['Scotland']), '#e8e0cc', '#64748b', 0.9, '4,2', 0.55),
+    renderHistFeatures(proj, byNames(W1530, ['France']), '#bbf7d0', '#15803d', 1.2, '', 0.58),
+    renderHistFeatures(proj, byNames(W1530, ['Spain', 'Habsburg Netherlands', 'Milan', 'Naples', 'Holy Roman Empire']), '#fed7aa', '#c2410c', 1.15, '', 0.62),
+    renderHistFeatures(proj, byNames(W1530, ['Papal States']), '#e9d5ff', '#7e22ce', 1.1, '', 0.65),
     // English Pale of Calais
     renderLandClippedZone(
       proj,
@@ -338,55 +358,6 @@ function buildMap1() {
       '#fde047',
       '#b91c1c',
       1.4,
-    ),
-    // France
-    renderLandClippedZone(
-      proj,
-      base.landClipId,
-      [
-        [-5.0, 42.7],
-        [3.1, 42.5],
-        [6.8, 45.5],
-        [5.5, 49.5],
-        [2.12, 50.85],
-        [1.55, 50.75],
-        [-5.0, 48.5],
-      ],
-      'rgba(187,247,208,0.58)',
-      '#15803d',
-      1.3,
-      '4,3',
-    ),
-    // Habsburg Spain + Low Countries + Holy Roman Empire
-    renderLandClippedZone(
-      proj,
-      base.landClipId,
-      [
-        [-9.5, 36.5],
-        [3.3, 36.5],
-        [3.1, 42.6],
-        [-2.0, 43.5],
-        [-9.5, 43.8],
-      ],
-      'rgba(254,215,170,0.68)',
-      '#c2410c',
-      1.3,
-      '4,3',
-    ),
-    renderLandClippedZone(
-      proj,
-      base.landClipId,
-      [
-        [2.5, 50.3],
-        [15.5, 54.5],
-        [15.8, 45.8],
-        [6.8, 45.8],
-        [5.5, 49.5],
-      ],
-      'rgba(254,215,170,0.62)',
-      '#c2410c',
-      1.5,
-      '5,3',
     ),
   ].join('\n');
 

@@ -15,8 +15,10 @@ const fs = require('fs');
 const path = require('path');
 const topojson = require('topojson-client');
 const h = require('./gis_atlas_helper.cjs');
+const { smoothClosedRing, smoothOpenLine, loadRivers10m } = require('./lib/era_atlas_kit.cjs');
 
 const { ROOT, d3Geo, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
+const RIVERS_10M = loadRivers10m();
 
 const OUT_ATLAS_DIR = path.join(ROOT, 'public', 'images', 'richard_and_john', 'atlas');
 const RENDERS_DIR =
@@ -77,9 +79,22 @@ function makeProjection(lonMin, latMin, lonMax, latMax, centerLon = 0, parallels
 
 function renderPolyLine(proj, coords, color, width = 2.8, dash = '', markerEnd = '') {
   const pathGen = d3Geo.geoPath(proj);
-  const d = cleanPath(pathGen({ type: 'LineString', coordinates: coords }));
+  const smoothed = coords.length >= 3 ? smoothOpenLine(coords, 1) : coords;
+  const d = cleanPath(pathGen({ type: 'LineString', coordinates: smoothed }));
   if (!d) return '';
   return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"${dash ? ` stroke-dasharray="${dash}"` : ''}${markerEnd ? ` marker-end="url(#${markerEnd})"` : ''}/>`;
+}
+
+function renderNeRivers(proj, maxScaleRank = 8, color = '#5280a3', width = 1.2) {
+  const pg = d3Geo.geoPath(proj);
+  return RIVERS_10M.features
+    .filter((f) => Number(f.properties?.scalerank ?? f.properties?.SCALERANK ?? 99) <= maxScaleRank)
+    .map((f) => {
+      const d = cleanPath(pg(f), 0.6);
+      return d ? `<path d="${d}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" opacity="0.76"/>` : '';
+    })
+    .filter(Boolean)
+    .join('');
 }
 
 function renderLandClippedZone(proj, clipId, ringCoords, fill, stroke, width = 1.8, dash = '') {
@@ -88,8 +103,9 @@ function renderLandClippedZone(proj, clipId, ringCoords, fill, stroke, width = 1
     ringCoords[0][1] === ringCoords[ringCoords.length - 1][1]
       ? ringCoords
       : [...ringCoords, ringCoords[0]];
+  const smoothed = closed.length >= 4 ? smoothClosedRing(closed, 2) : closed;
   const pathGen = d3Geo.geoPath(proj);
-  const geom = rewindForD3({ type: 'Polygon', coordinates: [closed] });
+  const geom = rewindForD3({ type: 'Polygon', coordinates: [smoothed] });
   const d = cleanPath(pathGen(geom));
   if (!d) return '';
   return `<g clip-path="url(#${clipId})"><path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}"${dash ? ` stroke-dasharray="${dash}"` : ''}/></g>`;
@@ -186,7 +202,7 @@ function renderBaseCanvas({ mapId, proj, eyebrow, title, pillText, footerLeft, f
 
   const graticule = d3Geo.geoGraticule().step([2, 2])();
   const gratD = cleanPath(pathGen(graticule), 0.8);
-  const riversSvg = RIVERS.map((r) => renderPolyLine(proj, r.coords, '#60a5fa', 1.45)).join('');
+  const riversSvg = renderNeRivers(proj, mapId === 'rj2' ? 6 : 8, '#5280a3', 1.2);
 
   return {
     frameClipId,

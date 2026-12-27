@@ -8,8 +8,10 @@
 const fs = require('fs');
 const path = require('path');
 const h = require('./gis_atlas_helper.cjs');
+const { smoothClosedRing, loadRivers10m } = require('./lib/era_atlas_kit.cjs');
 
 const { ROOT, d3Geo, topojson, loadWorld50mWith1991Crimea, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
+const RIVERS_10M = loadRivers10m();
 
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'medieval_world_connected', 'maps');
 const SHOT_DIR = path.join(ROOT, 'temp_qa_screenshots', 'medieval_world_connected_maps');
@@ -37,16 +39,38 @@ function geoBoxFeature(minLon, minLat, maxLon, maxLat) {
   return { type: 'MultiPoint', coordinates: pts };
 }
 
+function boundsIntersectsBbox(b, bbox, pad = 2) {
+  const [west, south, east, north] = bbox;
+  const [[bMinLon, bMinLat], [bMaxLon, bMaxLat]] = b;
+  if (bMaxLat < south - pad || bMinLat > north + pad) return false;
+  const fIntervals = bMinLon <= bMaxLon
+    ? [[bMinLon, bMaxLon]]
+    : [[bMinLon, 180], [-180, bMaxLon]];
+  const w = west - pad;
+  const e = east + pad;
+  let bIntervals;
+  if (e - w >= 360) {
+    bIntervals = [[-180, 180]];
+  } else if (e > 180) {
+    bIntervals = [[Math.max(-180, w), 180], [-180, e - 360]];
+  } else if (w < -180) {
+    bIntervals = [[-180, Math.min(180, e)], [w + 360, 180]];
+  } else {
+    bIntervals = [[w, e]];
+  }
+  for (const [a0, a1] of fIntervals) {
+    for (const [c0, c1] of bIntervals) {
+      if (a1 >= c0 && a0 <= c1) return true;
+    }
+  }
+  return false;
+}
+
 function getSeamlessRegionLand(detail, bounds, pad = 12) {
   const topo = detail === '50m' ? TOPO_50M : TOPO_10M;
-  const [minLon, minLat, maxLon, maxLat] = bounds;
   const geoms = topo.objects.countries.geometries.filter((g) => {
     const feat = topojson.feature(topo, g);
-    const [[bMinLon, bMinLat], [bMaxLon, bMaxLat]] = d3Geo.geoBounds(feat);
-    if (bMinLon < -170 && bMaxLon > 170) {
-      return maxLat + pad > 41;
-    }
-    return bMaxLon >= minLon - pad && bMinLon <= maxLon + pad && bMaxLat >= minLat - pad && bMinLat <= maxLat + pad;
+    return boundsIntersectsBbox(d3Geo.geoBounds(feat), bounds, pad);
   });
   return rewindForD3(topojson.merge(topo, geoms));
 }
@@ -76,7 +100,8 @@ function renderStyledMap(cfg) {
 
   const regionZonesSvg = (cfg.zones || [])
     .map((z) => {
-      const pts = z.coords.map((c) => proj(c)).filter(Boolean);
+      const smoothed = z.coords.length >= 4 ? smoothClosedRing(z.coords, 2) : z.coords;
+      const pts = smoothed.map((c) => proj(c)).filter(Boolean);
       if (pts.length < 3) return '';
       const d = `M${pts.map((p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('L')}Z`;
       const lx = z.labelLonLat ? proj(z.labelLonLat) : null;
@@ -86,7 +111,17 @@ function renderStyledMap(cfg) {
     })
     .join('\n');
 
-  const riversSvg = (cfg.rivers || [])
+  const neRiversSvg = cfg.id === 'l4'
+    ? RIVERS_10M.features
+        .filter((f) => Number(f.properties?.scalerank ?? f.properties?.SCALERANK ?? 99) <= 8 && boundsIntersectsBbox(d3Geo.geoBounds(f), cfg.bounds, 1.5))
+        .map((f) => {
+          const d = cleanPath(pathGen(f), 0.5);
+          return d ? `<path d="${d}" fill="none" stroke="#60a5fa" stroke-width="1.55" stroke-linecap="round" opacity="0.75"/>` : '';
+        })
+        .join('')
+    : '';
+
+  const riversSvg = neRiversSvg + (cfg.rivers || [])
     .map((r) => {
       const d = cleanPath(pathGen({ type: 'LineString', coordinates: r.coords }), 0.3);
       if (!d) return '';
