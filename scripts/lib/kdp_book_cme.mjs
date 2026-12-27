@@ -212,7 +212,7 @@ export const CME_META = {
     { title: 'Migrants in Britain, c800–present', meta: 'Paper 1 · Option 13' },
   ],
   kdpSubtitle:
-    'For Edexcel Paper 2 (1HI0/P5): 1945–95 — 16 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
+    'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95 — 4 Maps, 120 Qs & 2 Mocks',
   kdpKeywords: [
     'edexcel gcse history middle east blurt book',
     'conflict in the middle east 1945 95 revision',
@@ -865,15 +865,15 @@ export function renderCmeAtlasPage4({ meta, atlasUris, pageNo, totalPages }) {
     stats: [
       ['Area A (PA)', '18% (6 cities + Jericho)'],
       ['Area B (Shared)', '22% (rural villages)'],
-      ['Area C (Israel)', '60% (roads & Jordan V.)'],
+      ['Area C (Israel)', '~60–73% (roads/Jordan V.)'],
     ],
     keys: [
       ['sw-dark', 'Area A — full PA control (dark grey)'],
       ['sw-hatch2', 'Area B — shared security (hatch)'],
       ['sw-light', 'Area C — full Israeli control (light)'],
     ],
-    exam: 'Oslo II left the West Bank fragmented into unconnected islands of Palestinian self-rule (Area A). <b>Hebron</b> was excluded from the 1995 handover (split in 1997). Inside Gaza, two small <b>Israeli-controlled settlement blocs</b> (including Gush Katif) stayed under Israeli military control until 2005 alongside Area C in the West Bank. Crucial final-status issues &mdash; <b>Jerusalem, permanent borders, refugees, settlements, and water</b> &mdash; were all deferred for five years.',
-    footRule: '<b>EXAM GEOGRAPHY RULE:</b> <b>Oslo II did NOT create an independent Palestinian state.</b> Area C (60%, including Jewish settlements and the Jordan Valley) stayed under full Israeli control.',
+    exam: 'Oslo II left the West Bank fragmented into unconnected islands of Palestinian self-rule (Area A), with <b>Hebron</b> under separate special arrangements. Inside Gaza, two small <b>Israeli-controlled settlement blocs</b> (including Gush Katif) stayed under Israeli military control alongside Area C (initially ~73% in Sept 1995, settling toward ~60% under phased handovers). Crucial final-status issues &mdash; <b>Jerusalem, permanent borders, refugees, settlements, and water</b> &mdash; were all deferred for five years.',
+    footRule: '<b>EXAM GEOGRAPHY RULE:</b> <b>Oslo II did NOT create an independent Palestinian state.</b> Area C (~60&ndash;73%, including Israeli settlements and the Jordan Valley) stayed under full Israeli control.',
   });
 }
 
@@ -892,7 +892,7 @@ export function renderCmeTreatiesPage({ meta, pageNo, totalPages }) {
     ['Treaty of Washington', 'Mar 1979', 'First peace treaty between Israel and an Arab state. Egypt regained Sinai by 1982; Egypt suspended from Arab League.'],
     ['Oslo I (DoP)', 'Sep 1993', 'Mutual PLO–Israel recognition and 5-year interim self-rule under the Palestinian National Authority (PNA).'],
     ['Israel–Jordan Treaty', 'Oct 1994', 'Second Israel–Arab peace treaty, signed by Yitzhak Rabin and King Hussein after Oslo opened diplomatic space.'],
-    ['Oslo II (Taba)', 'Sep 1995', 'Divided West Bank into Areas A (18%), B (22%), and C (60%). Deferred final-status issues beyond 1995.'],
+    ['Oslo II (Taba)', 'Sep 1995', 'Divided West Bank into Areas A, B, and C (~73% Area C initially; ~60% after phased handovers). Deferred final-status issues beyond 1995.'],
   ];
 
   const decoders = [
@@ -1013,7 +1013,7 @@ export function renderCmeTerminologyPage({ meta, pageNo, totalPages }) {
     ['Treaty of Washington', 'Mar 1979', 'First peace treaty between Israel and an Arab state. Egypt regained Sinai by 1982; Egypt suspended from Arab League.'],
     ['Oslo I (DoP)', 'Sep 1993', 'Mutual PLO–Israel recognition and 5-year interim self-rule under the Palestinian National Authority (PNA).'],
     ['Israel–Jordan Treaty', 'Oct 1994', 'Second Israel–Arab peace treaty, signed by Yitzhak Rabin and King Hussein after Oslo opened diplomatic space.'],
-    ['Oslo II (Taba)', 'Sep 1995', 'Divided West Bank into Areas A (18%), B (22%), and C (60%). Deferred final-status issues beyond 1995.'],
+    ['Oslo II (Taba)', 'Sep 1995', 'Divided West Bank into Areas A, B, and C (~73% Area C initially; ~60% after phased handovers). Deferred final-status issues beyond 1995.'],
   ];
 
   const terms = [
@@ -2898,7 +2898,7 @@ export function buildCmeListingSheetMd({ meta, data, dims, interiorFile, coverFi
 | :--- | :--- |
 | **Language** | English |
 | **Book Title** | \`Conflict in the Middle East: The 1-Min Knowledge & Blurt Revision Book\` |
-| **Subtitle** | \`For Edexcel Paper 2 (1HI0/P5): 1945–95 — 16 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers\` |
+| **Subtitle** | \`${meta.kdpSubtitle}\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -2913,7 +2913,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 ### Ready-to-Paste Amazon Book Description (HTML Supported by KDP)
 \`\`\`html
 <p><b>Most GCSE History students know they should revise — fewer know how to make facts, dates, treaties, and calm balanced analysis stick until exam day.</b></p>
-<p>The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets inside one calm, strictly impartial A4 paperback. Every single topic sits on a matched <b>2-page facing spread</b>:</p>
+<p><b>One complete A4 book replaces a separate revision guide and practice workbook.</b> The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets inside one calm, strictly impartial A4 paperback on matched <b>2-page facing spreads</b>:</p>
 <ul>
   <li><b>Left Page (Knowledge Sheet):</b> 3 core pillars, 9 explained specifics with bolded dates and names, causal <b>&rarr;</b> links, Verdict, <i>Or argue</i> counter-point, and offline Going Deeper clues.</li>
   <li><b>Right Page (Recall Blurt Sheet):</b> Cover the left page, write what you remember on spacious 8.5&nbsp;mm ruled lines, uncover immediately, and fix every gap in green pen — zero phone needed.</li>

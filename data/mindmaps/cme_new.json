@@ -458,16 +458,16 @@
                     "lessonIndex": 1,
                     "stageIndex": 4,
                     "searchTerm": "UN Resolution 181",
-                    "gloss": "55% Jewish state; 45% Arab state; Jerusalem placed under UN international rule.",
+                    "gloss": "56% Jewish state; 45% Arab state; Jerusalem placed under UN international rule.",
                     "children": [
                       {
                         "id": "kt1_1_s4_e1_t1",
                         "tier": 5,
-                        "label": "55% Jewish state; 45% Arab state",
+                        "label": "56% Jewish state; 45% Arab state",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "UN Resolution 181",
-                        "gloss": "55% Jewish state; 45% Arab state"
+                        "gloss": "56% Jewish state; 45% Arab state"
                       },
                       {
                         "id": "kt1_1_s4_e1_t2",
@@ -2451,7 +2451,7 @@
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "one million Palestinians",
-                    "gloss": "Military curfews, permits & land seizures; Early Jewish settlements planted on ridges.",
+                    "gloss": "Military curfews, permits & land seizures; Early Israeli settlements planted on ridges.",
                     "children": [
                       {
                         "id": "kt2_2_s2_q2_t1",
@@ -2465,11 +2465,11 @@
                       {
                         "id": "kt2_2_s2_q2_t2",
                         "tier": 5,
-                        "label": "Early Jewish settlements planted on ridges",
+                        "label": "Early Israeli settlements planted on ridges",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "one million Palestinians",
-                        "gloss": "Early Jewish settlements planted on ridges"
+                        "gloss": "Early Israeli settlements planted on ridges"
                       }
                     ]
                   },
@@ -2927,7 +2927,7 @@
                 "lessonIndex": 6,
                 "stageIndex": 3,
                 "searchTerm": "settlements",
-                "gloss": "Israel’s consolidation of control of the occupied territories built perimeter military defences, annexed East Jerusalem, and planted permanent Jewish settlements.",
+                "gloss": "Israel’s consolidation of control of the occupied territories built perimeter military defences, annexed East Jerusalem, and planted permanent Israeli settlements.",
                 "children": [
                   {
                     "id": "kt2_3_s2_c1",
@@ -2963,7 +2963,7 @@
                     "id": "kt2_3_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Jewish Settlements Built in 4 Lands",
+                    "label": "Israeli Settlements Built in 4 Lands",
                     "lessonIndex": 6,
                     "stageIndex": 3,
                     "searchTerm": "Israeli settlements",

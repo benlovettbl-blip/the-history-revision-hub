@@ -1997,7 +1997,7 @@ export default {
           "context": "The Exodus affair in July 1947 won sympathy for a Jewish state. In November 1947 the UN voted to partition Palestine.",
           "question_badge": "Competing Perspectives",
           "question_type": "Competing Perspectives",
-          "model_answer": "Jewish Agency leaders accepted Resolution 181 reluctantly — even though Jerusalem was placed under international control, much of their ~55–56% share of Mandate Palestine was Negev desert, and Revisionists like the Irgun rejected partition — because it offered internationally recognised statehood able to admit Holocaust survivors like those on the Exodus. By contrast, the Arab Higher Committee rejected giving over half the land to roughly one-third of the population, noting that Palestinian Arabs formed the two-thirds majority and lived across and owned much of the land inside the proposed Jewish state; with Britain refusing to enforce a plan rejected by Arab leaders, inter-communal fighting broke out within days and escalated into civil war.",
+          "model_answer": "Jewish Agency leaders accepted Resolution 181 reluctantly — even though Jerusalem was placed under international control, much of their ~56% share of Mandate Palestine was Negev desert, and Revisionists like the Irgun rejected partition — because it offered internationally recognised statehood able to admit Holocaust survivors like those on the Exodus. By contrast, the Arab Higher Committee rejected giving over half the land to roughly one-third of the population, noting that Palestinian Arabs formed the two-thirds majority and lived across and owned much of the land inside the proposed Jewish state; with Britain refusing to enforce a plan rejected by Arab leaders, inter-communal fighting broke out within days and escalated into civil war.",
           "teacher_notes": {
             "source_context": "Britain's decision to send the Exodus passengers back to Germany caused international outrage. Britain had already handed the Palestine problem to the UN, whose committee (UNSCOP) recommended partition. On 29 November 1947 the UN General Assembly passed Resolution 181, dividing Palestine into a Jewish state, an Arab state and an international zone around Jerusalem. **Hinge Question:** Why did the UN vote of 29 November 1947 lead immediately to civil war in Palestine?",
             "hinge_question": "Why did the UN vote of 29 November 1947 lead immediately to civil war in Palestine?"
@@ -2021,7 +2021,7 @@ export default {
               "provenance": "Summary of the Arab Higher Committee's stated position at the UN and in Palestine, autumn 1947."
             }
           },
-          "question": "The UN gave about 55% of Palestine to a Jewish state. Why did Jewish and Arab leaders react so differently?",
+          "question": "The UN gave about 56% of Palestine to a Jewish state. Why did Jewish and Arab leaders react so differently?",
           "target_stage": 5,
           "evidential_move": "Links Naval Intercept to UN Partition",
           "story_bridge": "Connect the intercepted refugee ship in Haifa harbour with the fierce clash between Jewish and Arab leaders over UN partition."
@@ -2301,7 +2301,7 @@ export default {
           },
           {
             "objective": "Analyse the key events leading to the end of the British Mandate, partition and the creation of Israel, including the significance of the bombing of the King David Hotel and UN Resolution 181.",
-            "primer": "Highlight the disproportionate land split (55% to 33% of the population). Use the map to show why this would lead to immediate civil war upon British withdrawal.",
+            "primer": "Highlight the disproportionate land split (56% to 33% of the population). Use the map to show why this would lead to immediate civil war upon British withdrawal.",
             "question": "Why did the Arab League immediately reject UN Resolution 181?"
           },
           {
@@ -2363,8 +2363,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 on Britain’s £100 million garrison burden, the July 1947 Sergeants Affair in Netanya, the Royal Navy interception of SS Exodus 1947, and UN Resolution 181 (November 1947 partition: ~55–56% Jewish state, ~43% Arab state, international Jerusalem), interrogating Sources C, D, and E.",
-                "instruction": "Read Stages 4–5 on Britain’s £100 million garrison burden, the July 1947 Sergeants Affair in Netanya, the Royal Navy interception of SS Exodus 1947, and UN Resolution 181 (November 1947 partition: ~55–56% Jewish state, ~43% Arab state, international Jerusalem), interrogating Sources C, D, and E."
+                "activity": "Read Stages 4–5 on Britain’s £100 million garrison burden, the July 1947 Sergeants Affair in Netanya, the Royal Navy interception of SS Exodus 1947, and UN Resolution 181 (November 1947 partition: ~56% Jewish state, ~43% Arab state, international Jerusalem), interrogating Sources C, D, and E.",
+                "instruction": "Read Stages 4–5 on Britain’s £100 million garrison burden, the July 1947 Sergeants Affair in Netanya, the Royal Navy interception of SS Exodus 1947, and UN Resolution 181 (November 1947 partition: ~56% Jewish state, ~43% Arab state, international Jerusalem), interrogating Sources C, D, and E."
               },
               {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
@@ -2623,7 +2623,7 @@ export default {
               "context": "The Exodus affair in July 1947 won sympathy for a Jewish state. In November 1947 the UN voted to partition Palestine.",
               "question_badge": "Competing Perspectives",
               "question_type": "Competing Perspectives",
-              "model_answer": "Jewish Agency leaders accepted Resolution 181 reluctantly — even though Jerusalem was placed under international control, much of their ~55–56% share of Mandate Palestine was Negev desert, and Revisionists like the Irgun rejected partition — because it offered internationally recognised statehood able to admit Holocaust survivors like those on the Exodus. By contrast, the Arab Higher Committee rejected giving over half the land to roughly one-third of the population, noting that Palestinian Arabs formed the two-thirds majority and lived across and owned much of the land inside the proposed Jewish state; with Britain refusing to enforce a plan rejected by Arab leaders, inter-communal fighting broke out within days and escalated into civil war.",
+              "model_answer": "Jewish Agency leaders accepted Resolution 181 reluctantly — even though Jerusalem was placed under international control, much of their ~56% share of Mandate Palestine was Negev desert, and Revisionists like the Irgun rejected partition — because it offered internationally recognised statehood able to admit Holocaust survivors like those on the Exodus. By contrast, the Arab Higher Committee rejected giving over half the land to roughly one-third of the population, noting that Palestinian Arabs formed the two-thirds majority and lived across and owned much of the land inside the proposed Jewish state; with Britain refusing to enforce a plan rejected by Arab leaders, inter-communal fighting broke out within days and escalated into civil war.",
               "teacher_notes": {
                 "source_context": "Britain's decision to send the Exodus passengers back to Germany caused international outrage. Britain had already handed the Palestine problem to the UN, whose committee (UNSCOP) recommended partition. On 29 November 1947 the UN General Assembly passed Resolution 181, dividing Palestine into a Jewish state, an Arab state and an international zone around Jerusalem. **Hinge Question:** Why did the UN vote of 29 November 1947 lead immediately to civil war in Palestine?",
                 "hinge_question": "Why did the UN vote of 29 November 1947 lead immediately to civil war in Palestine?"
@@ -2647,7 +2647,7 @@ export default {
                   "provenance": "Summary of the Arab Higher Committee's stated position at the UN and in Palestine, autumn 1947."
                 }
               },
-              "question": "The UN gave about 55% of Palestine to a Jewish state. Why did Jewish and Arab leaders react so differently?",
+              "question": "The UN gave about 56% of Palestine to a Jewish state. Why did Jewish and Arab leaders react so differently?",
               "target_stage": 5,
               "evidential_move": "Links Naval Intercept to UN Partition",
               "story_bridge": "Connect the intercepted refugee ship in Haifa harbour with the fierce clash between Jewish and Arab leaders over UN partition."
@@ -2906,8 +2906,8 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What tragic event on 22 July 1946 broke British civilian morale and accelerated their withdrawal from Palestine?",
-          "q": "What tragic event on 22 July 1946 broke British civilian morale and accelerated their withdrawal from Palestine?",
+          "question": "What bombing on 22 July 1946 broke British civilian morale and accelerated their withdrawal from Palestine?",
+          "q": "What bombing on 22 July 1946 broke British civilian morale and accelerated their withdrawal from Palestine?",
           "options": [
             "The sinking of the SS Exodus off Haifa",
             "The assassination of the British High Commissioner",
@@ -3300,11 +3300,11 @@ export default {
             "It decreed that Palestine remain under permanent British military trusteeship until the year 2000.",
             "It mandated creating a single unitary binational state with equal parliamentary seats for Jews and Arabs.",
             "It transferred all mandatory lands to the Kingdom of Transjordan, granting autonomous municipal status to Tel Aviv.",
-            "It recommended ending the British Mandate and partitioning Palestine into a Jewish state (55% of land) and an Arab state (45%), with Jerusalem as an international corpus separatum under UN administration."
+            "It recommended ending the British Mandate and partitioning Palestine into a Jewish state (56% of land) and an Arab state (43%), with Jerusalem as an international corpus separatum under UN administration."
           ],
-          "answer": "It recommended ending the British Mandate and partitioning Palestine into a Jewish state (55% of land) and an Arab state (45%), with Jerusalem as an international corpus separatum under UN administration.",
-          "a": "It recommended ending the British Mandate and partitioning Palestine into a Jewish state (55% of land) and an Arab state (45%), with Jerusalem as an international corpus separatum under UN administration.",
-          "explanation": "Resolution 181 passed the General Assembly by a 33–13 vote (with 10 abstentions), securing the necessary two-thirds majority. The Jewish state received 55% of the land (including the Negev and coastal plain), while the Arab state received 45%, leaving Jerusalem under international control."
+          "answer": "It recommended ending the British Mandate and partitioning Palestine into a Jewish state (56% of land) and an Arab state (43%), with Jerusalem as an international corpus separatum under UN administration.",
+          "a": "It recommended ending the British Mandate and partitioning Palestine into a Jewish state (56% of land) and an Arab state (43%), with Jerusalem as an international corpus separatum under UN administration.",
+          "explanation": "Resolution 181 passed the General Assembly by a 33–13 vote (with 10 abstentions), securing the necessary two-thirds majority. The Jewish state received 56% of the land (including the Negev and coastal plain), while the Arab state received 45%, leaving Jerusalem under international control."
         },
         {
           "question": "Explain one consequence of the conflicting reactions to UN Resolution 181 by the Jewish Agency and the Arab Higher Committee.",
@@ -3466,13 +3466,13 @@ export default {
           "question": "Explain one consequence of the territorial changes resulting from the Arab-Israeli war (1948–49).",
           "q": "Explain one consequence of the territorial changes resulting from the Arab-Israeli war (1948–49).",
           "options": [
-            "Israel expanded its territory from the 55% allocated under UN Resolution 181 to 79% of Mandatory Palestine, capturing western Galilee, the coastal plain, and the entire Negev.",
+            "Israel expanded its territory from the 56% allocated under UN Resolution 181 to 79% of Mandatory Palestine, capturing western Galilee, the coastal plain, and the entire Negev.",
             "Israel surrendered all territory outside the city limits of Tel Aviv and became an autonomous province of Jordan.",
             "The Arab state envisioned by the UN was expanded to cover 80% of Palestine, confining Israel to a narrow coastal strip.",
             "The entire territory of Mandatory Palestine was placed under permanent French and British military governance."
           ],
-          "answer": "Israel expanded its territory from the 55% allocated under UN Resolution 181 to 79% of Mandatory Palestine, capturing western Galilee, the coastal plain, and the entire Negev.",
-          "a": "Israel expanded its territory from the 55% allocated under UN Resolution 181 to 79% of Mandatory Palestine, capturing western Galilee, the coastal plain, and the entire Negev.",
+          "answer": "Israel expanded its territory from the 56% allocated under UN Resolution 181 to 79% of Mandatory Palestine, capturing western Galilee, the coastal plain, and the entire Negev.",
+          "a": "Israel expanded its territory from the 56% allocated under UN Resolution 181 to 79% of Mandatory Palestine, capturing western Galilee, the coastal plain, and the entire Negev.",
           "explanation": "Israeli military counter-offensives (Operations Yoav, Hiram, and Uvda) substantially enlarged the state’s footprint beyond partition borders. Israel absorbed 2,500 square miles of territory originally allocated to the proposed Arab state."
         },
         {
@@ -3884,7 +3884,7 @@ export default {
           ],
           [
             "3. UN Partition (181)",
-            "Nov 1947 UN vote splitting Palestine into Jewish (55%) and Arab (45%) states."
+            "Nov 1947 UN vote splitting Palestine into Jewish (56%) and Arab (43%) states."
           ]
         ]
       },
@@ -4043,7 +4043,7 @@ export default {
         "objectives": [
           {
             "objective": "Explain the territorial changes and their impact, including the refugee status of Palestinian Arabs.",
-            "primer": "Use the map to show how Israel expanded from 55% to 79%, and explain the fates of the West Bank (Jordan) and Gaza Strip (Egypt).",
+            "primer": "Use the map to show how Israel expanded from 56% to 78%, and explain the fates of the West Bank (Jordan) and Gaza Strip (Egypt).",
             "question": "Why was an independent Palestinian state not created after the 1948-49 war?"
           },
           {
@@ -4196,7 +4196,7 @@ export default {
             "connective": "Active battlefield combat was formally concluded by separate bilateral armistice agreements signed on the island of Rhodes...",
             "exam_link": "Q1 Consequence: Created the enduring refugee dilemma (Al-Nakba) that remains central to Arab-Israeli conflict.",
             "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
-            "prose_hash": "0243c7e21c"
+            "prose_hash": "72a3713b26"
           },
           {
             "step": 4,
@@ -4210,7 +4210,7 @@ export default {
             "connective": "With armistice borders established, Israel moved swiftly to populate vulnerable frontier zones with arriving immigrants...",
             "exam_link": "Q1 Consequence: Established the geopolitical map and borders of the Middle East that persisted until the 1967 Six-Day War.",
             "question": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
-            "prose_hash": "75516acd90"
+            "prose_hash": "047a425118"
           },
           {
             "step": 5,
@@ -4224,7 +4224,7 @@ export default {
             "connective": "The demographic consolidation of Israel and ongoing border tensions set the stage for escalating confrontation with Egypt...",
             "exam_link": "Q3 Explain the Importance: Crucial for understanding how demographic growth and military conscription secured Israel’s survival.",
             "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-            "prose_hash": "b3dd615548"
+            "prose_hash": "7a8ba0fb13"
           }
         ]
       },
@@ -4391,7 +4391,7 @@ export default {
           "image_alt": "Displaced Palestinian refugees evacuating with belongings during the 1948 Nakba",
           "caption": "A column of displaced Palestinian refugees evacuating their ancestral village along a rural highway during the 1948 war, an event commemorated in Arabic as Al-Nakba ('The Catastrophe').",
           "isReversed": true,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Fearing further attacks, whole families fled their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet fear drove whole families from their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
           "sources": [
             {
               "id": "cme_l3_source_c",
@@ -4439,9 +4439,9 @@ export default {
               "story_bridge": "Look at this family outside their UNRWA tent in Gaza to connect the military fighting with the permanent exile of the Nakba."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Fearing further attacks, whole families fled their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet fear drove whole families from their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Fearing further attacks, whole families fled their homes.",
+            "<span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet fear drove whole families from their homes.",
             "<span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority."
           ]
         },
@@ -4450,10 +4450,10 @@ export default {
           "theme_heading": "The 1949 Armistice Agreements (The Green Line)",
           "act": 4,
           "act_title": "Stage 4: The 1949 Armistice Agreements (The Green Line) — How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 55% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 56% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.",
-            "<span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 55% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza."
+            "<span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 56% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza."
           ],
           "sources": [
             {
@@ -4493,19 +4493,19 @@ export default {
               "image": "/images/cme_gcse_map_1949_green_line.svg",
               "label": "1949 Armistice Lines (Green Line)"
             },
-            "caption": "Drag the divider to see how the 1948–49 war redrew the UN map: Israel ended with about 78% of Mandatory Palestine instead of about 55%, Jordan held the West Bank and East Jerusalem, Egypt held Gaza — and no Palestinian Arab state was created."
+            "caption": "Drag the divider to see how the 1948–49 war redrew the UN map: Israel ended with about 78% of Mandatory Palestine instead of about 56%, Jordan held the West Bank and East Jerusalem, Egypt held Gaza — and no Palestinian Arab state was created."
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 55% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 56% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza.</p>"
         },
         {
           "title": "The Israeli Law of Return & Demographic Surge",
           "theme_heading": "The Israeli Law of Return & Demographic Surge",
           "act": 5,
           "act_title": "Stage 5: The Israeli Law of Return & Demographic Surge — How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts brought **Mizrahi Jewish refugees** from Yemen (**Operation Magic Carpet**), Iraq, and wider Arab states, doubling the Jewish population from 650,000 to over **1.4 million** by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.",
-            "<span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line."
+            "<span class=\"para-ref\">[5.2]</span> State airlifts brought **Mizrahi Jewish refugees** from Yemen (**Operation Magic Carpet**), Iraq, and wider Arab states, doubling the Jewish population from 650,000 to over **1.4 million** by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line."
           ],
           "sources": [
             {
@@ -4543,7 +4543,7 @@ export default {
           "image_alt": "Rows of canvas tents at the Beit Lid maabara immigrant transit camp in Israel in 1950",
           "caption": "Canvas tents stretching across the Beit Lid ma’abara (immigrant transit camp) in 1950, where tens of thousands of Holocaust survivors and Mizrahi Jewish refugees lived under strict rationing as the July 1950 Law of Return doubled Israel’s Jewish population.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts brought **Mizrahi Jewish refugees** from Yemen (**Operation Magic Carpet**), Iraq, and wider Arab states, doubling the Jewish population from 650,000 to over **1.4 million** by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -4567,7 +4567,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did the 1949 Rhodes armistices end open fighting without bringing lasting peace to the region?",
-            "prose_hash": "355271ae9ea6"
+            "prose_hash": "b2fd7c269069"
           }
         }
       ],
@@ -4783,14 +4783,14 @@ export default {
           "question": "What percentage of Mandatory Palestine did Israel control following the 1949 Rhodes Armistice Agreements (the Green Line)?",
           "q": "What percentage of Mandatory Palestine did Israel control following the 1949 Rhodes Armistice Agreements (the Green Line)?",
           "options": [
-            "55%",
+            "56%",
             "78%",
             "65%",
             "90%"
           ],
           "answer": "78%",
           "a": "78%",
-          "explanation": "Under the 1949 armistices negotiated by Ralph Bunche at Rhodes, Israel secured 78% of Mandatory Palestine, expanding significantly beyond the 55% allocated by UN Resolution 181."
+          "explanation": "Under the 1949 armistices negotiated by Ralph Bunche at Rhodes, Israel secured 78% of Mandatory Palestine, expanding significantly beyond the 56% allocated by UN Resolution 181."
         },
         {
           "stage": 4,
@@ -5791,7 +5791,7 @@ export default {
           "dates": "1948–1949",
           "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
           "questionHeading": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
-          "prose_hash": "0243c7e21c"
+          "prose_hash": "72a3713b26"
         },
         {
           "step": 4,
@@ -5822,7 +5822,7 @@ export default {
           "dates": "Feb–July 1949",
           "question": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
           "questionHeading": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
-          "prose_hash": "75516acd90"
+          "prose_hash": "047a425118"
         },
         {
           "step": 5,
@@ -5853,7 +5853,7 @@ export default {
           "dates": "1950–1954",
           "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
           "questionHeading": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "prose_hash": "b3dd615548"
+          "prose_hash": "7a8ba0fb13"
         }
       ],
       "slug": "kt1.2-1948-war-aftermath",
@@ -5960,9 +5960,9 @@ export default {
             "img": "/images/cme_palestinian_refugees_1948.jpg",
             "mode": "contain",
             "stat": "Over 700,000 Palestinian Arabs Displaced",
-            "html": "Panic after the <strong>Deir Yassin massacre</strong> (over 100 villagers killed) and IDF clearances forced <strong>700,000 Palestinians</strong> from 400+ villages. Palestinians call this catastrophe the <strong>Nakba</strong>.",
-            "spoken": "Fighting caused a massive refugee crisis. <short pause> Panic after the Deir Yassin massacre (over 100 villagers killed) and IDF clearances forced 700,000 Palestinians from 400+ villages. Palestinians call this catastrophe the Nakba .",
-            "paired_prose_hash": "0243c7e21c",
+            "html": "Panic after the <strong>Deir Yassin killings</strong> (over 100 villagers killed) and IDF clearances forced <strong>700,000 Palestinians</strong> from 400+ villages. Palestinians call this catastrophe the <strong>Nakba</strong>.",
+            "spoken": "Fighting caused a massive refugee crisis. <short pause> Panic after the Deir Yassin killings (over 100 villagers killed) and IDF clearances forced 700,000 Palestinians from 400+ villages. Palestinians call this catastrophe the Nakba .",
+            "paired_prose_hash": "72a3713b26",
             "connective": "Fighting caused a massive refugee crisis."
           },
           {
@@ -5983,10 +5983,10 @@ export default {
                 "<strong>Palestinian State:</strong> None created"
               ]
             },
-            "stat": "Israel Expands From 55% (UN Plan) to 78%",
+            "stat": "Israel Expands From 56% (UN Plan) to 78%",
             "html": "UN talks on <strong>Rhodes</strong> drew <strong>Green Line</strong> borders sealing major <strong>territorial changes</strong>: Israel held <strong>78% of Palestine</strong>, Jordan took the West Bank, and Egypt held Gaza with zero peace treaties.",
             "spoken": "Armistice talks redrew the map in 1949. <short pause> UN talks on Rhodes drew Green Line borders sealing major territorial changes: Israel held 78% of Palestine, Jordan took the West Bank, and Egypt held Gaza with zero peace treaties.",
-            "paired_prose_hash": "75516acd90",
+            "paired_prose_hash": "047a425118",
             "connective": "Armistice talks redrew the map in 1949."
           },
           {
@@ -5999,7 +5999,7 @@ export default {
             "stat": "Jewish Population Doubles to 1.4 Million + US Aid",
             "html": "Israel’s <strong>1950 Law of Return</strong> gave every Jewish person worldwide the right to citizenship. Backed by <strong>$100m in US loans</strong>, Israel’s population doubled while Palestinian refugees were barred from returning.",
             "spoken": "Mass Jewish migration transformed the new state. <short pause> Israel’s 1950 Law of Return gave every Jewish person worldwide the right to citizenship. Backed by 100 million dollars in US loans , Israel’s population doubled while Palestinian refugees were barred from returning.",
-            "paired_prose_hash": "4f29540794",
+            "paired_prose_hash": "7a8ba0fb13",
             "connective": "Mass Jewish migration transformed the new state."
           },
           {
@@ -8149,7 +8149,7 @@ export default {
             "stat": "Operation Black Arrow • 38 Egyptian Soldiers Killed",
             "html": "After fedayeen border raids from Gaza, Israeli paratroopers attacked an Egyptian base and <strong>killed 38 Egyptian soldiers</strong>. Humiliated, Egypt’s leader <strong>Gamal Abdel Nasser</strong> urgently sought modern weapons.",
             "spoken": "How did Nasser turn military defeat at Suez into a huge political victory? <short pause> After fedayeen border raids from Gaza, Israeli paratroopers attacked an Egyptian base and killed 38 Egyptian soldiers . Humiliated, Egypt’s leader Gamal Abdel Nasser urgently sought modern weapons.",
-            "paired_prose_hash": "9add9d8d52",
+            "paired_prose_hash": "5241e41552",
             "connective": "How did Nasser turn military defeat at Suez into a huge political victory?",
             "svgConfig": {
               "type": "flow",
@@ -8249,7 +8249,7 @@ export default {
             "stat": "UNEF Peacekeepers Placed in Sinai & Tiran Reopened",
             "html": "Furious US President <strong>Eisenhower</strong> threatened to crash the British pound, forcing Britain, France, and Israel to withdraw. <strong>UNEF peacekeepers</strong> patrolled Sinai and reopened the <strong>Straits of Tiran</strong>.",
             "spoken": "Furious American pressure forced a retreat. <short pause> Furious US President Eisenhower threatened to crash the British pound, forcing Britain, France, and Israel to withdraw. UNEF peacekeepers patrolled Sinai and reopened the Straits of Tiran .",
-            "paired_prose_hash": "0cacb7bacc",
+            "paired_prose_hash": "9766bf100b",
             "connective": "Furious American pressure forced a retreat."
           },
           {
@@ -12594,7 +12594,7 @@ export default {
             "eyebrow": "Deadlock • Sept–Nov 1967",
             "title": "Why “Land for Peace” Stalled After June 1967",
             "placement": "post_stage_5",
-            "prose_hash": "3eecf380ff58"
+            "prose_hash": "aabb33f2caf5"
           }
         },
         {
@@ -12666,12 +12666,12 @@ export default {
           "title": "The Beginning of Israeli Settlements",
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.",
-            "<span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Jewish settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state."
+            "<span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Israeli settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state."
           ],
           "act": 4,
           "act_title": "Stage 4: The Beginning of Israeli Settlements — How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
           "theme_heading": "The Beginning of Israeli Settlements",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Jewish settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Israeli settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state.</p>",
           "sources": [
             {
               "id": "cme_l7_source_d",
@@ -12704,7 +12704,7 @@ export default {
           "image_alt": "Hebrew entrance sign at Kfar Etzion in the occupied West Bank, re-established in September 1967",
           "caption": "The entrance gate to Kfar Etzion between Bethlehem and Hebron—re-established in September 1967 as the very first post-Six-Day War Israeli settlement in the occupied West Bank, foreshadowing wider religious-nationalist settlement expansion beyond the Allon Plan.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Jewish settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Israeli settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state.</p>"
         },
         {
           "title": "The Bar-Lev Line on the Suez Canal",
@@ -13103,9 +13103,9 @@ export default {
             "because": "The Israeli government sought security buffer zones, while religious settlers believed the land belonged to the historic Jewish homeland.",
             "therefore": "Created permanent Jewish communities inside Palestinian areas, establishing \"facts on the ground\" that made future territorial compromise far harder.",
             "connective": "Alongside West Bank settlements, Israel built massive military fortifications along the blocked Suez Canal...",
-            "exam_link": "Q1 Consequence: Created permanent Jewish settlements in Palestinian territory, which became a major barrier to a two-state solution.",
+            "exam_link": "Q1 Consequence: Created permanent Israeli settlements in Palestinian territory, which became a major barrier to a two-state solution.",
             "question": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
-            "prose_hash": "d3962d959d"
+            "prose_hash": "283b5a09c4"
           },
           {
             "step": 5,
@@ -13462,8 +13462,8 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which religious-nationalist movement established ideological Jewish settlements deep inside the West Bank?",
-          "q": "Which religious-nationalist movement established ideological Jewish settlements deep inside the West Bank?",
+          "question": "Which religious-nationalist movement established ideological Israeli settlements deep inside the West Bank?",
+          "q": "Which religious-nationalist movement established ideological Israeli settlements deep inside the West Bank?",
           "options": [
             "Gush Emunim",
             "Peace Now",
@@ -13634,7 +13634,7 @@ export default {
           "dates": "1967–1970",
           "question": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
           "questionHeading": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
-          "prose_hash": "d3962d959d"
+          "prose_hash": "283b5a09c4"
         },
         {
           "step": 5,
@@ -13785,14 +13785,14 @@ export default {
           },
           {
             "badge": "Stage 4",
-            "heading": "Jewish Settlements Expand",
+            "heading": "Israeli Settlements Expand",
             "date": "1967–1970",
             "img": "/images/cme_plate_kfar_etzion_settlement_1967.jpg",
             "mode": "caviglioli_svg",
             "stat": "Allon Security Buffers + Religious West Bank Towns",
-            "html": "Through the <strong>Allon Plan</strong> and permanent <strong>West Bank Jewish settlements</strong>, Israel’s <strong>consolidation of control of the occupied territories</strong> deepened every year, making future withdrawal far harder.",
-            "spoken": "Meanwhile, permanent settlements took root. <short pause> Through the Allon Plan and permanent West Bank Jewish settlements, Israel’s consolidation of control of the occupied territories deepened every year, making future withdrawal far harder.",
-            "paired_prose_hash": "d3962d959d",
+            "html": "Through the <strong>Allon Plan</strong> and permanent <strong>West Bank Israeli settlements</strong>, Israel’s <strong>consolidation of control of the occupied territories</strong> deepened every year, making future withdrawal far harder.",
+            "spoken": "Meanwhile, permanent settlements took root. <short pause> Through the Allon Plan and permanent West Bank Israeli settlements, Israel’s consolidation of control of the occupied territories deepened every year, making future withdrawal far harder.",
+            "paired_prose_hash": "283b5a09c4",
             "connective": "Meanwhile, permanent settlements took root.",
             "svgConfig": {
               "type": "flow",
@@ -14227,13 +14227,13 @@ export default {
         {
           "title": "The PFLP Airplane Hijacks at Dawson’s Field",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.",
+            "<span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international hijackings, condemned worldwide as terrorism, to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.",
             "<span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein."
           ],
           "act": 2,
           "act_title": "Stage 2: The PFLP Airplane Hijacks at Dawson’s Field — Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
           "theme_heading": "The PFLP Airplane Hijacks at Dawson’s Field",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international hijackings, condemned worldwide as terrorism, to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein.</p>",
           "sources": [
             {
               "id": "cme_l8_source_b",
@@ -14263,7 +14263,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international hijackings, condemned worldwide as terrorism, to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein.</p>",
           "stage_hook_map": {
             "id": "cme-l7-black-september-map",
             "title": "Karameh, Black September & PLO Relocation to Lebanon (1968–72)",
@@ -14363,7 +14363,7 @@ export default {
             "outcome": "Ten days of Black September killed thousands and expelled the PLO to Lebanon by mid-1971.",
             "title": "Why King Hussein Crushed Armed Palestinian Militias",
             "placement": "post_stage_5",
-            "prose_hash": "2cf94ea23dd1"
+            "prose_hash": "a7201f798e3f"
           },
           "image": "/images/cme_new/kt2/cme_l7_cameo_king_hussein_amman.jpg",
           "image_alt": "King Hussein of Jordan in military uniform speaking behind microphones at a press conference in Amman",
@@ -14828,7 +14828,7 @@ export default {
             "connective": "Furious at being humiliated in his own country, King Hussein ordered his army to crush the PLO...",
             "exam_link": "Q1 Consequence: Brought the Palestinian issue to global attention, but provoked King Hussein into launching military action against the PLO.",
             "question": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
-            "prose_hash": "011aefacfa"
+            "prose_hash": "a432f10427"
           },
           {
             "step": 3,
@@ -15097,8 +15097,8 @@ export default {
             4
           ],
           "tier": "schema",
-          "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international terror in Europe?",
-          "q": "How did the 1970 civil war in Jordan drive Palestinian militants toward international terror in Europe?",
+          "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international attacks in Europe?",
+          "q": "How did the 1970 civil war in Jordan drive Palestinian militants toward international attacks in Europe?",
           "options": [
             "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
             "King Hussein funded covert European cells to strike Syrian tank columns in Germany",
@@ -15340,7 +15340,7 @@ export default {
           "dates": "6 Sept 1970",
           "question": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
           "questionHeading": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
-          "prose_hash": "011aefacfa"
+          "prose_hash": "a432f10427"
         },
         {
           "step": 3,
@@ -15539,7 +15539,7 @@ export default {
             "stat": "3 Empty Passenger Jets Blown Up Live on TV",
             "html": "In the <strong>1970 PFLP airplane hijacks</strong>, militants seized four Western airliners and landed three at <strong>Dawson’s Field</strong> in Jordan, freeing hostages before blowing up the empty planes on TV.",
             "spoken": "Radical factions turned to dramatic hijackings. <short pause> In the 1970 PFLP airplane hijacks, militants seized four Western airliners and landed three at Dawson’s Field in Jordan, freeing hostages before blowing up the empty planes on TV.",
-            "paired_prose_hash": "011aefacfa",
+            "paired_prose_hash": "a432f10427",
             "connective": "Radical factions turned to dramatic hijackings."
           },
           {
@@ -15900,7 +15900,7 @@ export default {
           {
             "stage": 4,
             "tier": "schema",
-            "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international terror in Europe?",
+            "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international attacks in Europe?",
             "answer": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
             "explanation": "Crushed in Jordan and forced into Lebanon, Fatah intelligence chiefs launched Black September to retaliate globally."
           },
@@ -16763,7 +16763,7 @@ export default {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1 Top (Basic Statement)",
-                "text": "<p>Israel’s consolidation of control over the occupied territories was important because Israel annexed East Jerusalem, built Jewish settlements in the West Bank, and fortified the Suez Canal. This angered Egypt, Syria, and Palestinians and led to renewed fighting and guerrilla attacks between 1967 and 1973.</p>",
+                "text": "<p>Israel’s consolidation of control over the occupied territories was important because Israel annexed East Jerusalem, built Israeli settlements in the West Bank, and fortified the Suez Canal. This angered Egypt, Syria, and Palestinians and led to renewed fighting and guerrilla attacks between 1967 and 1973.</p>",
                 "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple generalisation lacking specific policies, dates, or explanation of how consolidation reshaped relations."
               },
               "tier_5m": {
@@ -17603,7 +17603,7 @@ export default {
             "stat": "World Oil Prices Quadruple (4x) • UN Resolution 338",
             "html": "Arab oil states in <strong>OPEC</strong> cut oil sales to America, <strong>quadrupling global oil prices</strong> and shocking Western economies. Urgent US-Soviet pressure imposed a ceasefire under <strong>UN Resolution 338</strong>.",
             "spoken": "Arab states then unleashed the oil weapon. <short pause> Arab oil states in OPEC cut oil sales to America, quadrupling global oil prices and shocking Western economies. Urgent US-Soviet pressure imposed a ceasefire under UN Resolution 338 .",
-            "paired_prose_hash": "7c57e48f8f",
+            "paired_prose_hash": "598235241f",
             "connective": "Arab states then unleashed the oil weapon."
           },
           {
@@ -17700,7 +17700,7 @@ export default {
           "Commanded the underground Zionist militia Irgun (1943–48)—designated a terrorist organisation by British Mandate authorities after ordering the July 1946 King David Hotel bombing (91 killed) and the 1947 hanging of two British sergeants, and whose fighters took part in the April 1948 Deir Yassin massacre.",
           "Won Israel’s May 1977 election at the head of the right-wing Likud bloc, ending 29 years of Labour dominance, and welcomed Egyptian President Anwar Sadat to Jerusalem in November 1977.",
           "Negotiated the September 1978 Camp David Accords and March 1979 Egypt–Israel Peace Treaty, returning the entire Sinai Peninsula and dismantling Israeli Sinai settlements while refusing Palestinian statehood in the West Bank and Gaza.",
-          "Authorised the June 1982 invasion of Lebanon alongside Ariel Sharon and expanded Jewish settlements across the West Bank before resigning in 1983."
+          "Authorised the June 1982 invasion of Lebanon alongside Ariel Sharon and expanded Israeli settlements across the West Bank before resigning in 1983."
         ],
         "significance": "Begin embodied a striking historical paradox: the former underground Irgun commander once hunted by Britain proved that a nationalist right-wing leader could trade all of Sinai for Israel’s first peace treaty with an Arab neighbour—yet simultaneously entrenched Israeli settlement rule in the West Bank and launched the polarising 1982 Lebanon War.",
         "origins": "Born in Brest-Litovsk (Poland), Begin was imprisoned in a Soviet gulag (1940–41) and lost his parents and brother in the Holocaust before reaching Palestine in 1942. Shaped by Revisionist Zionism, he viewed Jewish military strength and Jewish claims to biblical Judea and Samaria (the West Bank) as non-negotiable."
@@ -17948,8 +17948,8 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What tragic event occurred on 6 October 1981 during a military victory parade in Cairo?",
-          "q": "What tragic event occurred on 6 October 1981 during a military victory parade in Cairo?",
+          "question": "What assassination occurred on 6 October 1981 during a military victory parade in Cairo?",
+          "q": "What assassination occurred on 6 October 1981 during a military victory parade in Cairo?",
           "options": [
             "Anwar Sadat was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad",
             "Menachem Begin was assassinated by a right-wing extremist",
@@ -18104,7 +18104,7 @@ export default {
           },
           {
             "misconception": "Assuming Israeli Prime Minister Menachem Begin gave up Sinai out of enthusiasm for relinquishing all 1967 territories.",
-            "correction": "Former Irgun leader Menachem Begin traded non-biblical Sinai (dismantling Yamit) specifically to take Egypt's army permanently out of any Arab war coalition—freeing his Likud government to retain East Jerusalem and accelerate Jewish settlements in biblical 'Judea and Samaria' (the West Bank)."
+            "correction": "Former Irgun leader Menachem Begin traded non-biblical Sinai (dismantling Yamit) specifically to take Egypt's army permanently out of any Arab war coalition—freeing his Likud government to retain East Jerusalem and accelerate Israeli settlements in biblical 'Judea and Samaria' (the West Bank)."
           },
           {
             "misconception": "Overlooking Egyptian economic distress as a key domestic cause of Sadat's November 1977 Knesset visit.",
@@ -19118,7 +19118,7 @@ export default {
           ],
           "answer": "Menachem Begin’s right-wing Likud victory ended 29 years of Labour dominance, bringing to power a decisive nationalist leader with the political credibility to make historic concessions in Sinai.",
           "a": "Menachem Begin’s right-wing Likud victory ended 29 years of Labour dominance, bringing to power a decisive nationalist leader with the political credibility to make historic concessions in Sinai.",
-          "explanation": "Begin was a former Irgun underground commander with impeccable nationalist credentials. Just as only anti-communist Nixon could go to China, only a hardline Israeli hawk like Begin possessed the domestic authority to dismantle Jewish settlements in Sinai without triggering a right-wing revolt."
+          "explanation": "Begin was a former Irgun underground commander with impeccable nationalist credentials. Just as only anti-communist Nixon could go to China, only a hardline Israeli hawk like Begin possessed the domestic authority to dismantle Israeli settlements in Sinai without triggering a right-wing revolt."
         },
         {
           "question": "Explain the importance of Sadat’s visit to Israel (1977) for breaking the 30-year diplomatic deadlock.",
@@ -19372,7 +19372,7 @@ export default {
           "pathway": "Strategic Overview",
           "teacher_guidance": "Examines Jimmy Carter's 13-day mediation at Camp David in September 1978, the personal clashes between Begin and Sadat, and the resulting peace treaty. Recommended Watch Window: 00:00–03:45 • Lesson Phase: Guided Instruction & Dual-Coding. Tone Alert: Clear educational breakdown of the 13-day summit hosted by US President Jimmy Carter.",
           "viewing_task": "<ol><li><strong>[01:00] Recall:</strong> How many days did US President Jimmy Carter, Menachem Begin, and Anwar Sadat spend in total isolation negotiating the Camp David Accords in September 1978?</li><li><strong>[02:15] Explain:</strong> What were the two core reciprocal concessions made in the landmark 1979 Egyptian-Israeli Peace Treaty?</li><li><strong>[03:10] Challenge:</strong> Why was the second part of the Camp David framework—proposing autonomous self-governance for Palestinians in the West Bank and Gaza—criticized and ultimately abandoned?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Thirteen days (5–17 September 1978).</li><li><strong>Explain:</strong> Israel agreed to completely evacuate the Sinai Peninsula, dismantle its Jewish settlements (such as Yamit), hand back airbases and oilfields, and return sovereign territory to Egypt. In return, Egypt became the first Arab nation to sign a peace treaty, grant full diplomatic recognition to Israel, and open the Suez Canal to Israeli ships.</li><li><strong>Challenge:</strong> The Palestinian autonomy framework was negotiated without any Palestinian representatives present. Menachem Begin interpreted 'autonomy' as limited administrative self-rule for the people, while Israel retained sovereign control over the land and continued building settlements. Palestinian leaders rejected the plan as an attempt to legitimise permanent occupation.</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> Thirteen days (5–17 September 1978).</li><li><strong>Explain:</strong> Israel agreed to completely evacuate the Sinai Peninsula, dismantle its Israeli settlements (such as Yamit), hand back airbases and oilfields, and return sovereign territory to Egypt. In return, Egypt became the first Arab nation to sign a peace treaty, grant full diplomatic recognition to Israel, and open the Suez Canal to Israeli ships.</li><li><strong>Challenge:</strong> The Palestinian autonomy framework was negotiated without any Palestinian representatives present. Menachem Begin interpreted 'autonomy' as limited administrative self-rule for the people, while Israel retained sovereign control over the land and continued building settlements. Palestinian leaders rejected the plan as an attempt to legitimise permanent occupation.</li></ol>",
           "channel": "HISTORY"
         },
         {
@@ -19931,13 +19931,13 @@ export default {
         {
           "title": "Operation Peace for Galilee & Siege of Beirut",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the excuse three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.",
+            "<span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Using the attack as an immediate trigger three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.",
             "<span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**."
           ],
           "act": 3,
           "act_title": "Stage 3: Operation Peace for Galilee & Siege of Beirut — How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
           "theme_heading": "Operation Peace for Galilee & Siege of Beirut",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the excuse three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Using the attack as an immediate trigger three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**.</p>",
           "sources": [
             {
               "id": "cme_l11_source_c",
@@ -19969,7 +19969,7 @@ export default {
           "image": "/images/cme_gcse_map_1982_lebanon_invasion.svg",
           "image_alt": "Historical map of the 1982 Israeli invasion of Lebanon showing Sharon’s stated 40 km limit, IDF advances to West Beirut, the two-month siege, Sabra and Shatila, and the PLO sea evacuation to Tunis.",
           "caption": "Operation Peace for Galilee (June–September 1982): Israeli forces pushed past their stated 40 km limit to besiege West Beirut, forcing the PLO to evacuate by sea to Tunis.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the excuse three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Using the attack as an immediate trigger three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**.</p>"
         },
         {
           "title": "The Sabra and Shatila Massacres",
@@ -20292,7 +20292,7 @@ export default {
             }
           ],
           "questionHeading": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
-          "prose_hash": "bda1038942"
+          "prose_hash": "33b8fb89b4"
         },
         {
           "step": 4,
@@ -20376,7 +20376,7 @@ export default {
             "tag": "Siege & Evacuation",
             "question": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
             "summary": "After Israel’s London ambassador was shot in June 1982, Sharon besieged West Beirut for two months until US envoy Philip Habib oversaw the PLO’s sea removal to Tunis.",
-            "prose_hash": "bda1038942"
+            "prose_hash": "33b8fb89b4"
           },
           {
             "step": 4,
@@ -20927,7 +20927,7 @@ export default {
             "stat": "14,000 PLO Fighters Evacuated by Sea to Tunis",
             "html": "After Israel’s London ambassador was shot in June 1982, <strong>Ariel Sharon</strong> launched <strong>Operation Peace for Galilee</strong>, besieging <strong>West Beirut</strong> for two months until US mediation moved the PLO to <strong>Tunis</strong>.",
             "spoken": "In June 1982, after Israel’s ambassador in London was shot, Ariel Sharon launched Operation Peace for Galilee, besieging West Beirut for two months until US envoy Philip Habib oversaw the PLO’s sea evacuation to Tunis.",
-            "paired_prose_hash": "bda1038942"
+            "paired_prose_hash": "33b8fb89b4"
           },
           {
             "badge": "Stage 4",
@@ -21140,13 +21140,13 @@ export default {
           "question": "How did armed Palestinian bases in southern Lebanon contribute to the 1982 full-scale invasion?",
           "q": "How did armed Palestinian bases in southern Lebanon contribute to the 1982 full-scale invasion?",
           "options": [
-            "Rocket raids sparked Lebanese civil strife and gave Israeli hardliners an invasion excuse",
+            "Rocket raids sparked Lebanese civil strife and helped trigger Israel’s 1982 invasion",
             "UNIFIL peacekeepers invited Israeli tanks to occupy West Beirut in March 1978",
             "Jordanian army units crossed southern Lebanon to attack Christian Phalange towns",
             "PLO fighters surrendered all heavy weapons north of the Litani River before 1982"
           ],
-          "answer": "Rocket raids sparked Lebanese civil strife and gave Israeli hardliners an invasion excuse",
-          "a": "Rocket raids sparked Lebanese civil strife and gave Israeli hardliners an invasion excuse",
+          "answer": "Rocket raids sparked Lebanese civil strife and helped trigger Israel’s 1982 invasion",
+          "a": "Rocket raids sparked Lebanese civil strife and helped trigger Israel’s 1982 invasion",
           "explanation": "Armed PLO camps destabilised Lebanon and shelled northern Israel, prompting Sharon to use a London shooting to besiege Beirut."
         },
         {
@@ -21190,7 +21190,7 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What June 1982 attack gave Israel the excuse to launch Operation Peace for Galilee?",
+          "question": "What June 1982 attack served as Israel’s immediate trigger to launch Operation Peace for Galilee?",
           "options": [
             "Gunmen shot Israel’s ambassador in London",
             "Syrian tanks launched a raid across the Golan",
@@ -21352,7 +21352,7 @@ export default {
       "title": "KT 3.3: The Occupied Territories, First Intifada & 1988 UN Speech, 1987–1993",
       "enquiry": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
       "learning_objectives": [
-        "Explain why tension over military rule and Jewish settlements grew inside the Israeli occupied territories by 1987.",
+        "Explain why tension over military rule and Israeli settlements grew inside the Israeli occupied territories by 1987.",
         "Analyse the outbreak, methods, and consequences of the First Palestinian Intifada (1987–93) for Palestinians, Israelis, and international opinion.",
         "Evaluate the reasons for and significance of Arafat’s renunciation of terrorism at the UN in December 1988."
       ],
@@ -21406,12 +21406,12 @@ export default {
           "title": "Tension in the Israeli Occupied Territories",
           "paragraphs": [
             "<span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.",
-            "<span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully."
+            "<span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Israeli settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully."
           ],
           "act": 1,
           "act_title": "Stage 1: Tension in the Israeli Occupied Territories — Why had Palestinian anger boiled over in the occupied territories by 1987?",
           "theme_heading": "Tension in the Israeli Occupied Territories",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Israeli settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>",
           "sources": [
             {
               "id": "cme_l12_source_a",
@@ -21421,18 +21421,18 @@ export default {
               "image": "/images/cme_1967_occupied_territories_cia_map.png",
               "source": "/images/cme_1967_occupied_territories_cia_map.png",
               "image_alt": "Reference map showing Israel alongside the Israeli-occupied West Bank, Gaza Strip, East Jerusalem, and Golan Heights.",
-              "caption": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Jewish settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain).",
+              "caption": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Israeli settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain).",
               "desc": "US government cartographic reference map of Israel, the West Bank, and the Gaza Strip.",
               "provenance": "United States Central Intelligence Agency Cartographic Division (Public Domain, 17 U.S.C. § 105).",
               "citation": "Library of Congress Geography and Map Division (Public Domain).",
-              "source_context": "By 1987, Palestinians in Gaza and the West Bank had lived under Israeli military occupation for twenty years, facing daily checkpoints, house searches, curfews, and arrest without trial while subsidised Jewish settlements expanded on confiscated land.",
-              "context": "By 1987, twenty years of military rule, checkpoints, and expanding Jewish settlements across the West Bank and Gaza had created explosive resentment.",
+              "source_context": "By 1987, Palestinians in Gaza and the West Bank had lived under Israeli military occupation for twenty years, facing daily checkpoints, house searches, curfews, and arrest without trial while subsidised Israeli settlements expanded on confiscated land.",
+              "context": "By 1987, twenty years of military rule, checkpoints, and expanding Israeli settlements across the West Bank and Gaza had created explosive resentment.",
               "question_badge": "Historical Context",
               "question_type": "Historical Context",
-              "model_answer": "Source A highlights how densely crowded Gaza and the West Bank remained under tight Israeli military control twenty years after 1967. Checkpoints, detention without trial, and the steady confiscation of Arab land for subsidised Jewish settlements convinced Palestinians that military occupation was becoming permanent, fuelling the 1987 uprising.",
+              "model_answer": "Source A highlights how densely crowded Gaza and the West Bank remained under tight Israeli military control twenty years after 1967. Checkpoints, detention without trial, and the steady confiscation of Arab land for subsidised Israeli settlements convinced Palestinians that military occupation was becoming permanent, fuelling the 1987 uprising.",
               "teacher_notes": {
-                "source_context": "Israel maintained strict military rule over Gaza and the West Bank for security while encouraging Jewish settlers with tax breaks, subsidies, and religious claims to the Promised Land. **Class Discussion:** Why did the growth of Jewish settlements make daily life and future statehood seem hopeless to Palestinians by 1987?",
-                "hinge_question": "Why did the growth of Jewish settlements make daily life and future statehood seem hopeless to Palestinians by 1987?"
+                "source_context": "Israel maintained strict military rule over Gaza and the West Bank for security while encouraging Jewish settlers with tax breaks, subsidies, and religious claims to the Promised Land. **Class Discussion:** Why did the growth of Israeli settlements make daily life and future statehood seem hopeless to Palestinians by 1987?",
+                "hinge_question": "Why did the growth of Israeli settlements make daily life and future statehood seem hopeless to Palestinians by 1987?"
               },
               "question": "Using Source A and your own knowledge, why had tension risen so sharply inside the West Bank and Gaza Strip by December 1987?",
               "target_stage": 1,
@@ -21442,8 +21442,8 @@ export default {
           ],
           "image": "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
           "image_alt": "Long line of Palestinian cars and vans waiting at an Israeli military roadblock where a soldier checks documents in 1988.",
-          "caption": "Palestinian vehicles held up at an Israeli military roadblock, 1988. Daily checkpoints, searches, and expanding Jewish settlements across the West Bank and Gaza fuelled twenty years of mounting frustration (CC BY-SA 3.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>"
+          "caption": "Palestinian vehicles held up at an Israeli military roadblock, 1988. Daily checkpoints, searches, and expanding Israeli settlements across the West Bank and Gaza fuelled twenty years of mounting frustration (CC BY-SA 3.0).",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Israeli settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>"
         },
         {
           "title": "Outbreak of the First Palestinian Intifada",
@@ -21512,12 +21512,12 @@ export default {
           "title": "Israel’s Response & Consequences of the Intifada",
           "paragraphs": [
             "<span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.",
-            "<span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians."
+            "<span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing young protesters throwing stones at troops shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians."
           ],
           "act": 3,
           "act_title": "Stage 3: Israel’s Response & Consequences of the Intifada — How did Israel respond to the Intifada, and what were its main consequences?",
           "theme_heading": "Israel’s Response & Consequences of the Intifada",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing young protesters throwing stones at troops shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>",
           "sources": [
             {
               "id": "cme_l12_source_c",
@@ -21575,9 +21575,9 @@ export default {
                 "value_label": "160"
               }
             ],
-            "prose_hash": "f17cc81178dd"
+            "prose_hash": "cbd7d36b4b07"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing young protesters throwing stones at troops shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>"
         },
         {
           "title": "Arafat Renounces Terrorism at the UN (1988)",
@@ -21700,18 +21700,18 @@ export default {
           "image": "/images/cme_1967_occupied_territories_cia_map.png",
           "source": "/images/cme_1967_occupied_territories_cia_map.png",
           "image_alt": "Reference map showing Israel alongside the Israeli-occupied West Bank, Gaza Strip, East Jerusalem, and Golan Heights.",
-          "caption": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Jewish settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain).",
+          "caption": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Israeli settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain).",
           "desc": "US government cartographic reference map of Israel, the West Bank, and the Gaza Strip.",
           "provenance": "United States Central Intelligence Agency Cartographic Division (Public Domain, 17 U.S.C. § 105).",
           "citation": "Library of Congress Geography and Map Division (Public Domain).",
-          "source_context": "By 1987, Palestinians in Gaza and the West Bank had lived under Israeli military occupation for twenty years, facing daily checkpoints, house searches, curfews, and arrest without trial while subsidised Jewish settlements expanded on confiscated land.",
-          "context": "By 1987, twenty years of military rule, checkpoints, and expanding Jewish settlements across the West Bank and Gaza had created explosive resentment.",
+          "source_context": "By 1987, Palestinians in Gaza and the West Bank had lived under Israeli military occupation for twenty years, facing daily checkpoints, house searches, curfews, and arrest without trial while subsidised Israeli settlements expanded on confiscated land.",
+          "context": "By 1987, twenty years of military rule, checkpoints, and expanding Israeli settlements across the West Bank and Gaza had created explosive resentment.",
           "question_badge": "Historical Context",
           "question_type": "Historical Context",
-          "model_answer": "Source A highlights how densely crowded Gaza and the West Bank remained under tight Israeli military control twenty years after 1967. Checkpoints, detention without trial, and the steady confiscation of Arab land for subsidised Jewish settlements convinced Palestinians that military occupation was becoming permanent, fuelling the 1987 uprising.",
+          "model_answer": "Source A highlights how densely crowded Gaza and the West Bank remained under tight Israeli military control twenty years after 1967. Checkpoints, detention without trial, and the steady confiscation of Arab land for subsidised Israeli settlements convinced Palestinians that military occupation was becoming permanent, fuelling the 1987 uprising.",
           "teacher_notes": {
-            "source_context": "Israel maintained strict military rule over Gaza and the West Bank for security while encouraging Jewish settlers with tax breaks, subsidies, and religious claims to the Promised Land. **Class Discussion:** Why did the growth of Jewish settlements make daily life and future statehood seem hopeless to Palestinians by 1987?",
-            "hinge_question": "Why did the growth of Jewish settlements make daily life and future statehood seem hopeless to Palestinians by 1987?"
+            "source_context": "Israel maintained strict military rule over Gaza and the West Bank for security while encouraging Jewish settlers with tax breaks, subsidies, and religious claims to the Promised Land. **Class Discussion:** Why did the growth of Israeli settlements make daily life and future statehood seem hopeless to Palestinians by 1987?",
+            "hinge_question": "Why did the growth of Israeli settlements make daily life and future statehood seem hopeless to Palestinians by 1987?"
           },
           "question": "Using Source A and your own knowledge, why had tension risen so sharply inside the West Bank and Gaza Strip by December 1987?",
           "target_stage": 1,
@@ -21839,7 +21839,7 @@ export default {
               "clue": "Checkpoints, house searches, curfews, and arrest without trial across Gaza and the West Bank."
             },
             {
-              "term": "Jewish settlements",
+              "term": "Israeli settlements",
               "clue": "Subsidised settler towns built on confiscated Arab land for security and Promised Land beliefs."
             },
             {
@@ -21848,7 +21848,7 @@ export default {
             }
           ],
           "questionHeading": "Why had Palestinian anger boiled over in the occupied territories by 1987?",
-          "prose_hash": "3538617318"
+          "prose_hash": "462b5b2d26"
         },
         {
           "step": 2,
@@ -21896,7 +21896,7 @@ export default {
             }
           ],
           "questionHeading": "How did Israel respond to the Intifada, and what were its main consequences?",
-          "prose_hash": "8b4fbaefb5"
+          "prose_hash": "2d9a2e3f7b"
         },
         {
           "step": 4,
@@ -21959,8 +21959,8 @@ export default {
             "actor": "Israeli Military Rule & Settlers",
             "tag": "Checkpoints & Settlements",
             "question": "Why had Palestinian anger boiled over in the occupied territories by 1987?",
-            "summary": "Twenty years of checkpoints, detention without trial, and subsidised Jewish settlements on confiscated land built explosive resentment across Gaza and the West Bank.",
-            "prose_hash": "3538617318"
+            "summary": "Twenty years of checkpoints, detention without trial, and subsidised Israeli settlements on confiscated land built explosive resentment across Gaza and the West Bank.",
+            "prose_hash": "462b5b2d26"
           },
           {
             "step": 2,
@@ -21980,7 +21980,7 @@ export default {
             "tag": "Crackdown & TV Impact",
             "question": "How did Israel respond to the Intifada, and what were its main consequences?",
             "summary": "Harsh curfews, demolitions, and shootings hurt both economies, divided Israelis, saw Hamas emerge, and shifted US and global sympathy via television news.",
-            "prose_hash": "8b4fbaefb5"
+            "prose_hash": "2d9a2e3f7b"
           },
           {
             "step": 4,
@@ -22012,7 +22012,7 @@ export default {
           "pronunciation": "OK-yoo-pyde TEH-rih-tor-eez"
         },
         {
-          "term": "Jewish Settlements",
+          "term": "Israeli Settlements",
           "definition": "Israeli residential communities built across the occupied West Bank and Gaza with government subsidies, security roads, and land confiscations.",
           "phonetic": "JOO-ish SET-ul-ments",
           "pronunciation": "JOO-ish SET-ul-ments"
@@ -22042,11 +22042,11 @@ export default {
           "pronunciation": "TOO-stayt suh-LOO-shun"
         }
       ],
-      "vocab_cloze_text": "Twenty years of checkpoints and expanding [Jewish Settlements] inside the [Occupied Territories] sparked the [First Palestinian Intifada] in December 1987. While local committees in the [UNLU] organised boycotts and tax strikes, rival Islamists founded [Hamas] in Gaza. Determined not to be sidelined, Yasser Arafat backed a [Two-State Solution] and renounced terrorism at the UN in December 1988, opening official talks with the USA.",
+      "vocab_cloze_text": "Twenty years of checkpoints and expanding [Israeli Settlements] inside the [Occupied Territories] sparked the [First Palestinian Intifada] in December 1987. While local committees in the [UNLU] organised boycotts and tax strikes, rival Islamists founded [Hamas] in Gaza. Determined not to be sidelined, Yasser Arafat backed a [Two-State Solution] and renounced terrorism at the UN in December 1988, opening official talks with the USA.",
       "flashcards": [
         {
           "q": "Give two reasons Palestinians resented life in the occupied territories by 1987.",
-          "a": "Daily military checkpoints, searches, and arrest without trial, plus confiscated Arab land for subsidised Jewish settlements."
+          "a": "Daily military checkpoints, searches, and arrest without trial, plus confiscated Arab land for subsidised Israeli settlements."
         },
         {
           "q": "What event in December 1987 sparked the First Palestinian Intifada?",
@@ -22085,7 +22085,7 @@ export default {
           },
           {
             "stage": 3,
-            "question": "What June 1982 attack gave Israel the excuse to launch Operation Peace for Galilee?",
+            "question": "What June 1982 attack served as Israel’s immediate trigger to launch Operation Peace for Galilee?",
             "answer": "Gunmen shot Israel’s ambassador in London",
             "explanation": "On 3 June 1982 Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London."
           },
@@ -22130,7 +22130,7 @@ export default {
             "stage": 2,
             "tier": "schema",
             "question": "How did armed Palestinian bases in southern Lebanon contribute to the 1982 full-scale invasion?",
-            "answer": "Rocket raids sparked Lebanese civil strife and gave Israeli hardliners an invasion excuse",
+            "answer": "Rocket raids sparked Lebanese civil strife and helped trigger Israel’s 1982 invasion",
             "explanation": "Armed PLO camps destabilised Lebanon and shelled northern Israel, prompting Sharon to use a London shooting to besiege Beirut."
           },
           {
@@ -22147,8 +22147,8 @@ export default {
         "objectives": [
           {
             "objective": "Explain why resentment grew inside the Israeli occupied territories between 1967 and 1987.",
-            "primer": "Pair daily military restrictions (checkpoints, detention without trial) with land confiscations for subsidised Jewish settlements.",
-            "question": "Why did Jewish settlements and army checkpoints make occupation feel permanent to Palestinians?"
+            "primer": "Pair daily military restrictions (checkpoints, detention without trial) with land confiscations for subsidised Israeli settlements.",
+            "question": "Why did Israeli settlements and army checkpoints make occupation feel permanent to Palestinians?"
           },
           {
             "objective": "Analyse the methods and consequences of the First Palestinian Intifada (1987–93).",
@@ -22170,7 +22170,7 @@ export default {
             },
             {
               "phase": "2. Stages 1–2: Occupation & Outbreak (22 mins)",
-              "detail": "Examine checkpoints, Jewish settlements, the December 1987 Gaza crash, and UNLU strike leaflets (Sources A–B)."
+              "detail": "Examine checkpoints, Israeli settlements, the December 1987 Gaza crash, and UNLU strike leaflets (Sources A–B)."
             },
             {
               "phase": "3. Stage 3 Stepper & Media Shift (20 mins)",
@@ -22366,7 +22366,7 @@ export default {
                 "Significantly"
               ],
               "vocab_bank": [
-                "Gaza Strip & West Bank Jewish Settlements",
+                "Gaza Strip & West Bank Israeli Settlements",
                 "First Palestinian Intifada (Dec 1987)",
                 "Unified National Leadership (UNLU)",
                 "Boycotts of Israeli Goods & Tax Strikes",
@@ -22400,7 +22400,7 @@ export default {
           "pathway": "Core Historical Overview",
           "teacher_guidance": "Concise explainer introducing life under military occupation, the December 1987 Gaza spark, grassroots protests, and Israel’s military crackdown.",
           "viewing_task": "<ol><li><strong>Recall:</strong> What everyday grievances inside Gaza and the West Bank built up before December 1987?</li><li><strong>Explain:</strong> Why did the December 1987 Gaza lorry crash trigger a territory-wide uprising?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Military checkpoints, house searches, arrests without trial, land confiscations, and expanding Jewish settlements.</li><li><strong>Explain:</strong> Rumours that the fatal crash was deliberate acted as the spark after twenty years of frustration under military rule.</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> Military checkpoints, house searches, arrests without trial, land confiscations, and expanding Israeli settlements.</li><li><strong>Explain:</strong> Rumours that the fatal crash was deliberate acted as the spark after twenty years of frustration under military rule.</li></ol>",
           "channel": "NowThis"
         },
         {
@@ -22479,10 +22479,10 @@ export default {
             "mode": "landscape",
             "pos": "center 45%",
             "stat": "20 Years of Military Checkpoints & Expanding Settlements",
-            "html": "Across the <strong>Israeli occupied territories</strong> of Gaza and the West Bank, checkpoints, arrests without trial, and subsidised <strong>Jewish settlements</strong> on confiscated land built explosive resentment.",
-            "spoken": "How did the First Intifada open the door to peace talks? <short pause> Across the Israeli occupied territories of Gaza and the West Bank, twenty years of military checkpoints, arrests without trial, and subsidised Jewish settlements built explosive Palestinian resentment.",
+            "html": "Across the <strong>Israeli occupied territories</strong> of Gaza and the West Bank, checkpoints, arrests without trial, and subsidised <strong>Israeli settlements</strong> on confiscated land built explosive resentment.",
+            "spoken": "How did the First Intifada open the door to peace talks? <short pause> Across the Israeli occupied territories of Gaza and the West Bank, twenty years of military checkpoints, arrests without trial, and subsidised Israeli settlements built explosive Palestinian resentment.",
             "connective": "How did the First Intifada open the door to peace talks?",
-            "paired_prose_hash": "3538617318"
+            "paired_prose_hash": "462b5b2d26"
           },
           {
             "badge": "Stage 2",
@@ -22551,7 +22551,7 @@ export default {
                 "stroke": "#0284c7"
               }
             },
-            "paired_prose_hash": "8b4fbaefb5"
+            "paired_prose_hash": "2d9a2e3f7b"
           },
           {
             "badge": "Stage 4",
@@ -22643,7 +22643,7 @@ export default {
             "def": "Gaza and the West Bank governed under Israeli military rule since 1967."
           },
           {
-            "term": "Jewish Settlements",
+            "term": "Israeli Settlements",
             "def": "Subsidised Israeli communities built on confiscated land in Gaza and the West Bank."
           },
           {
@@ -22699,7 +22699,7 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why did expanding Jewish settlements across Gaza and the West Bank deepen Palestinian resentment?",
+          "question": "Why did expanding Israeli settlements across Gaza and the West Bank deepen Palestinian resentment?",
           "options": [
             "Arab land was seized for subsidised settler towns",
             "Settlers paid local taxes directly to the PLO in Tunis",
@@ -22818,7 +22818,7 @@ export default {
           ],
           "answer": "Children throwing stones at tanks shifted global sympathy",
           "a": "Children throwing stones at tanks shifted global sympathy",
-          "explanation": "Television broadcasts showing unarmed children throwing stones at tanks shocked viewers in Europe and the USA and divided Israelis."
+          "explanation": "Television broadcasts showing young protesters throwing stones at troops shocked viewers in Europe and the USA and divided Israelis."
         },
         {
           "stage": 3,
@@ -23265,7 +23265,7 @@ export default {
             "connective": "Territorial compromises provoked violent anger from extremists on both fringes...",
             "exam_link": "Q1 Consequence: Secured Israel’s eastern frontier with Jordan and established the three administrative zones in the West Bank.",
             "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-            "prose_hash": "769cc67663"
+            "prose_hash": "0f1a683a6a"
           },
           {
             "step": 5,
@@ -23528,12 +23528,12 @@ export default {
           "title": "Israel-Jordan Peace Treaty & Oslo II",
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.",
-            "<span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control."
+            "<span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank initially, settling around 60% after phased handovers, including Israeli settlements under full Israeli control."
           ],
           "act": 4,
           "act_title": "Stage 4: Israel-Jordan Peace Treaty & Oslo II — What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "theme_heading": "Israel-Jordan Peace Treaty & Oslo II",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank initially, settling around 60% after phased handovers, including Israeli settlements under full Israeli control.</p>",
           "sources": [
             {
               "id": "cme_l13_source_d",
@@ -23590,7 +23590,7 @@ export default {
           "image": "/images/cme_plate_israel_jordan_treaty_1994.jpg",
           "image_alt": "King Hussein of Jordan, US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin at the signing of the Israel–Jordan Peace Treaty in October 1994",
           "caption": "Israeli Prime Minister Yitzhak Rabin (left), US President Bill Clinton (centre), and Jordan’s King Hussein (right) wave at the Arava border crossing on 26 October 1994 after signing the Israel–Jordan Peace Treaty—making Jordan the second Arab state after Egypt to normalise relations with Israel.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank initially, settling around 60% after phased handovers, including Israeli settlements under full Israeli control.</p>",
           "stage_hook_map": {
             "id": "cme-l11-oslo-areas-map",
             "title": "The 1993–1995 Oslo Accords: Gaza & West Bank Areas A, B & C",
@@ -23927,7 +23927,7 @@ export default {
             "Dividing West Bank zones angered settlers and militants, sparking bus bombings and assassination",
             "King Hussein’s 1994 border treaty collapsed and sparked immediate Jordanian tank raids",
             "Palestinian police dismantled all Hamas networks and halted every attack across Jerusalem",
-            "Area C immediately transferred all Jewish settlements to full Palestinian National Authority rule"
+            "Area C immediately transferred all Israeli settlements to full Palestinian National Authority rule"
           ],
           "answer": "Dividing West Bank zones angered settlers and militants, sparking bus bombings and assassination",
           "a": "Dividing West Bank zones angered settlers and militants, sparking bus bombings and assassination",
@@ -24946,7 +24946,7 @@ export default {
             "The United Nations expelled all Jewish residents from the West Bank and deployed 50,000 peacekeepers.",
             "The Palestinian Authority declared war on Israel and launched an armored invasion of Jerusalem.",
             "A Jewish extremist opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
-            "The Israeli government voted to immediately dismantle all Jewish settlements across the West Bank and Gaza."
+            "The Israeli government voted to immediately dismantle all Israeli settlements across the West Bank and Gaza."
           ],
           "answer": "A Jewish extremist opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
           "a": "A Jewish extremist opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
@@ -24963,7 +24963,7 @@ export default {
           ],
           "answer": "The West Bank was divided into Area A (full Palestinian control, 3%), Area B (Palestinian civil and joint Israeli security control, 24%), and Area C (full Israeli civil and military control, 73%).",
           "a": "The West Bank was divided into Area A (full Palestinian control, 3%), Area B (Palestinian civil and joint Israeli security control, 24%), and Area C (full Israeli civil and military control, 73%).",
-          "explanation": "Oslo II (the Interim Agreement on the West Bank and the Gaza Strip) created a complex, fragmented patchwork of jurisdictional zones. While major Palestinian cities (Area A) gained self-rule, Israel retained absolute control over 73% of the West Bank (Area C), which included all Jewish settlements, bypass roads, and military bases."
+          "explanation": "Oslo II (the Interim Agreement on the West Bank and the Gaza Strip) created a complex, fragmented patchwork of jurisdictional zones. While major Palestinian cities (Area A) gained self-rule, Israel retained absolute control over 73% of the West Bank (Area C), which included all Israeli settlements, bypass roads, and military bases."
         },
         {
           "question": "Explain one consequence of the Oslo II (1995) decision to defer permanent status issues.",
@@ -25239,7 +25239,7 @@ export default {
           "dates": "1994–Sept 1995",
           "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "questionHeading": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-          "prose_hash": "769cc67663"
+          "prose_hash": "0f1a683a6a"
         },
         {
           "step": 5,
@@ -25425,7 +25425,7 @@ export default {
             "stat": "Jordan Signs Full Peace (1994) • West Bank Divided",
             "html": "Jordan’s <strong>King Hussein</strong> and Rabin signed the <strong>1994 Israel-Jordan peace treaty</strong>. In September 1995, <strong>Oslo II</strong> split the West Bank into <strong>Areas A, B, and C</strong>, leaving Israel holding 73%.",
             "spoken": "Jordan made peace and Oslo Two divided the West Bank. <short pause> Jordan’s King Hussein and Rabin signed the 1994 Israel-Jordan peace treaty. In September 1995, Oslo II split the West Bank into Areas A, B, and C, leaving Israel holding 73%.",
-            "paired_prose_hash": "7abf437296",
+            "paired_prose_hash": "0f1a683a6a",
             "connective": "Jordan made peace and Oslo Two divided the West Bank."
           },
           {
@@ -25538,7 +25538,7 @@ export default {
           "type": "importance_8",
           "marks": 8,
           "text": "Explain the importance of UN Resolution 181 (1947) for the creation of the state of Israel. (8 marks)",
-          "wagoll": "UN Resolution 181 was of vital importance for the creation of the state of Israel because **it provided the Zionist movement with crucial international legitimacy and a formal legal mandate for sovereign statehood**. Passed on 29 November 1947, the UN Partition Plan recommended dividing the British Mandate into separate Jewish and Arab states, with Jerusalem designated as an international zone. This vote, heavily backed by both the USA and the USSR, marked the first time the international community formally recognised the right of the Jewish people to establish a sovereign nation, which was a vital diplomatic victory in the shadow of the Holocaust. **This international endorsement meant that** when the British Mandate officially expired on 14 May 1948, David Ben-Gurion had the legal authority to proclaim the founding of the State of Israel \"by virtue of... the strength of the resolution of the United Nations General Assembly\".\n\n**Furthermore, UN Resolution 181 was highly important because it defined the strategic territorial boundaries and forced Jewish leaders to prepare for immediate governance and military defence**. Although the partition boundaries were geographically complex and left many Jewish settlements surrounded by Arab territory, the resolution allocated **55% of Palestine** to the proposed Jewish state, including fertile coastal plains and the Negev Desert. Palestinian Arabs and the Arab League completely rejected the partition plan as unjust, launching an immediate civil war to prevent its implementation. **This hostile rejection directly forced** the Jewish Agency and the Haganah to rapidly consolidate their military forces, mobilise their population, and establish state institutions. This preparation ensured they were structurally and militarily equipped to survive the subsequent invasion by five Arab state armies on 15 May 1948.",
+          "wagoll": "UN Resolution 181 was of vital importance for the creation of the state of Israel because **it provided the Zionist movement with crucial international legitimacy and a formal legal mandate for sovereign statehood**. Passed on 29 November 1947, the UN Partition Plan recommended dividing the British Mandate into separate Jewish and Arab states, with Jerusalem designated as an international zone. This vote, heavily backed by both the USA and the USSR, marked the first time the international community formally recognised the right of the Jewish people to establish a sovereign nation, which was a vital diplomatic victory in the shadow of the Holocaust. **This international endorsement meant that** when the British Mandate officially expired on 14 May 1948, David Ben-Gurion had the legal authority to proclaim the founding of the State of Israel \"by virtue of... the strength of the resolution of the United Nations General Assembly\".\n\n**Furthermore, UN Resolution 181 was highly important because it defined the strategic territorial boundaries and forced Jewish leaders to prepare for immediate governance and military defence**. Although the partition boundaries were geographically complex and left many Israeli settlements surrounded by Arab territory, the resolution allocated **55% of Palestine** to the proposed Jewish state, including fertile coastal plains and the Negev Desert. Palestinian Arabs and the Arab League completely rejected the partition plan as unjust, launching an immediate civil war to prevent its implementation. **This hostile rejection directly forced** the Jewish Agency and the Haganah to rapidly consolidate their military forces, mobilise their population, and establish state institutions. This preparation ensured they were structurally and militarily equipped to survive the subsequent invasion by five Arab state armies on 15 May 1948.",
           "structure_strip": {
             "starters": [
               "UN Resolution 181 was of vital importance for the creation of the state of Israel because ...",
@@ -26135,7 +26135,7 @@ export default {
           "type": "importance_8",
           "marks": 8,
           "text": "Explain the importance of the occupied territories for Arab-Israeli relations after the Six Day War (1967). (8 marks)",
-          "wagoll": "The capture of the occupied territories—the West Bank, East Jerusalem, Gaza Strip, Sinai Peninsula, and Golan Heights—was of critical importance because **it transformed the geopolitical map of the Middle East, replacing the old struggle over Israel's existence with a static, bitter dispute over land**. For Israel, these newly captured lands acted as vital military buffer zones: the Sinai kept Egyptian forces far from the Israeli heartland, the West Bank created a defensible border along the River Jordan, and the Golan Heights prevented Syria from shelling Galilee. **However, for Arab-Israeli relations, this territorial expansion entrenched deep hostility**, as the Arab states viewed the occupation of sovereign Arab lands as an intolerable humiliation. This stalemate culminated in the August 1967 Khartoum Summit, where Arab leaders issued the famous **\"Three Nos\"** (no peace, no recognition, and no negotiations), making direct diplomatic compromises impossible and setting the stage for the War of Attrition.\n\n**Furthermore, the occupied territories were highly important because they became the primary obstacle to peace, locking both sides into a diplomatic deadlock over the interpretation of UN Resolution 242**. Passed in November 1967, Resolution 242 established the \"land for peace\" formula, calling for the withdrawal of Israeli forces from occupied lands in exchange for Arab recognition of Israel’s secure borders. **This resolution directly worsened relations because** of a translation loophole: the English text demanded withdrawal from *\"territories occupied\"*—which Israel interpreted as allowing it to retain some strategic land—whereas the French text demanded withdrawal from *\"the territories\"*. This legal dispute prevented any meaningful peace negotiations for over a decade, as Israel began consolidating its control by building permanent Jewish settlements in the West Bank, while the displaced populations within the Gaza Strip and West Bank grew increasingly hostile to military rule.",
+          "wagoll": "The capture of the occupied territories—the West Bank, East Jerusalem, Gaza Strip, Sinai Peninsula, and Golan Heights—was of critical importance because **it transformed the geopolitical map of the Middle East, replacing the old struggle over Israel's existence with a static, bitter dispute over land**. For Israel, these newly captured lands acted as vital military buffer zones: the Sinai kept Egyptian forces far from the Israeli heartland, the West Bank created a defensible border along the River Jordan, and the Golan Heights prevented Syria from shelling Galilee. **However, for Arab-Israeli relations, this territorial expansion entrenched deep hostility**, as the Arab states viewed the occupation of sovereign Arab lands as an intolerable humiliation. This stalemate culminated in the August 1967 Khartoum Summit, where Arab leaders issued the famous **\"Three Nos\"** (no peace, no recognition, and no negotiations), making direct diplomatic compromises impossible and setting the stage for the War of Attrition.\n\n**Furthermore, the occupied territories were highly important because they became the primary obstacle to peace, locking both sides into a diplomatic deadlock over the interpretation of UN Resolution 242**. Passed in November 1967, Resolution 242 established the \"land for peace\" formula, calling for the withdrawal of Israeli forces from occupied lands in exchange for Arab recognition of Israel’s secure borders. **This resolution directly worsened relations because** of a translation loophole: the English text demanded withdrawal from *\"territories occupied\"*—which Israel interpreted as allowing it to retain some strategic land—whereas the French text demanded withdrawal from *\"the territories\"*. This legal dispute prevented any meaningful peace negotiations for over a decade, as Israel began consolidating its control by building permanent Israeli settlements in the West Bank, while the displaced populations within the Gaza Strip and West Bank grew increasingly hostile to military rule.",
           "structure_strip": {
             "starters": [
               "The capture of the occupied territories—the West Bank, East Jerusalem, Gaza Strip, Sinai Peninsula, and Golan Heights—was of critical importance because ...",
@@ -26503,7 +26503,7 @@ export default {
           "type": "importance_8",
           "marks": 8,
           "text": "Explain the importance of the Oslo Accords (1993) for attempts to find a solution to the Palestinian issue. (8 marks)",
-          "wagoll": "The Oslo Accords of 1993 were of historic importance for attempts to find a solution because **they shattered forty-five years of mutual denial by establishing formal, bilateral recognition between the State of Israel and the Palestine Liberation Organisation (PLO)**. Through the secret exchange of letters brokered in Norway, Yasser Arafat officially renounced the use of terrorism, rejected violence, and recognised Israel's right to exist in peace. In return, Yitzhak Rabin signed a document formally recognising the PLO as the sole legitimate representative of the Palestinian people. **This mutual recognition was highly important because it paved the way** for the establishment of the Palestinian National Authority (PNA), an interim self-governing body granted administrative control over the Gaza Strip and the West Bank town of Jericho. For the first time in history, Palestinians exercised direct, internationally recognised civil authority over their own territory.\n\n**However, the Oslo Accords were also highly important because their failure to address the core \"final status\" issues ultimately derailed the peace process and deepened internal divisions on both sides**. To secure a breakthrough, contentious issues—such as the final borders, the right of return for 1948 refugees, the dismantling of Jewish settlements, and the status of Jerusalem—were deferred to future permanent negotiations. **This postponement directly resulted in massive domestic backlashes**: many Palestinians grew frustrated as the West Bank was fragmented into Areas A, B, and C while settlement construction continued. Consequently, radical Islamist groups like Hamas rejected the accords and launched a campaign of devastating suicide bus bombings inside Israel to destroy the peace process. This escalating violence provoked a fierce right-wing Israeli backlash that culminated in the assassination of Prime Minister Yitzhak Rabin by a Jewish extremist on 4 November 1995, permanently crippling hopes for a negotiated two-state solution.",
+          "wagoll": "The Oslo Accords of 1993 were of historic importance for attempts to find a solution because **they shattered forty-five years of mutual denial by establishing formal, bilateral recognition between the State of Israel and the Palestine Liberation Organisation (PLO)**. Through the secret exchange of letters brokered in Norway, Yasser Arafat officially renounced the use of terrorism, rejected violence, and recognised Israel's right to exist in peace. In return, Yitzhak Rabin signed a document formally recognising the PLO as the sole legitimate representative of the Palestinian people. **This mutual recognition was highly important because it paved the way** for the establishment of the Palestinian National Authority (PNA), an interim self-governing body granted administrative control over the Gaza Strip and the West Bank town of Jericho. For the first time in history, Palestinians exercised direct, internationally recognised civil authority over their own territory.\n\n**However, the Oslo Accords were also highly important because their failure to address the core \"final status\" issues ultimately derailed the peace process and deepened internal divisions on both sides**. To secure a breakthrough, contentious issues—such as the final borders, the right of return for 1948 refugees, the dismantling of Israeli settlements, and the status of Jerusalem—were deferred to future permanent negotiations. **This postponement directly resulted in massive domestic backlashes**: many Palestinians grew frustrated as the West Bank was fragmented into Areas A, B, and C while settlement construction continued. Consequently, radical Islamist groups like Hamas rejected the accords and launched a campaign of devastating suicide bus bombings inside Israel to destroy the peace process. This escalating violence provoked a fierce right-wing Israeli backlash that culminated in the assassination of Prime Minister Yitzhak Rabin by a Jewish extremist on 4 November 1995, permanently crippling hopes for a negotiated two-state solution.",
           "structure_strip": {
             "starters": [
               "The Oslo Accords of 1993 were of historic importance for attempts to find a solution because ...",
@@ -26702,7 +26702,7 @@ export default {
     },
     {
       "word": "Area C",
-      "definition": "An administrative division of the West Bank established under the September 1995 Oslo II Accords. Covering roughly 70% of the territory, Area C contains all Jewish settlements, military installations, and bypass roads. Under the agreement, Israel retained complete civil and military security control, leaving the land fragmented for Palestinian self-rule."
+      "definition": "An administrative division of the West Bank established under the September 1995 Oslo II Accords. Covering roughly 70% of the territory, Area C contains all Israeli settlements, military installations, and bypass roads. Under the agreement, Israel retained complete civil and military security control, leaving the land fragmented for Palestinian self-rule."
     }
   ],
   "timeline": [
@@ -27498,7 +27498,7 @@ export default {
           "The British Mandate, formalised in 1923, faced a conflicting 'dual obligation' to establish a Jewish national home while protecting Arab civil and political rights.",
           "Zionist insurgent groups (Haganah, Irgun, Lehi) used violence to force British withdrawal and bypass immigration limits.",
           "On 22 July 1946, the Irgun bombed the British administrative headquarters at the King David Hotel, causing 91 deaths and pushing Britain to refer Palestine to the UN.",
-          "UN Resolution 181 (November 1947) proposed partitioning Palestine into a Jewish state (55% of land) and an Arab state (45% of land), with Jerusalem under international control.",
+          "UN Resolution 181 (November 1947) proposed partitioning Palestine into a Jewish state (56% of land) and an Arab state (43% of land), with Jerusalem under international control.",
           "Zionist leaders accepted the UN Partition Plan as a path to statehood, while Arab leaders completely rejected it as an unjust seizure of Arab-majority land.",
           "The British Mandate expired on 14 May 1948; David Ben-Gurion declared the creation of the State of Israel.",
           "On 15 May 1948, forces from five Arab nations (Egypt, Syria, Jordan, Lebanon, Iraq) invaded, sparking the first Arab-Israeli War."

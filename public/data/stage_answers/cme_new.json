@@ -560,7 +560,7 @@
           },
           {
             "hint": "Deir Yassin panic",
-            "bullet": "Irgun and Lehi’s April 1948 Deir Yassin massacre killed over 100 villagers → sparked mass flight"
+            "bullet": "Irgun and Lehi’s April 1948 Deir Yassin killings killed over 100 villagers → sparked mass flight"
           },
           {
             "hint": "Scale of Nakba",
@@ -596,8 +596,8 @@
           }
         ],
         "watch_out": "UNRWA was created specifically for Palestinian refugee relief in 1949—do not confuse it with UNSCOP or UNEF peacekeepers.",
-        "prose_hash": "4887952fe8",
-        "prose_fp": "3a060134",
+        "prose_hash": "474215bcf9",
+        "prose_fp": "258480c0",
         "question_hash": "b1654c7ab0"
       },
       {
@@ -605,7 +605,7 @@
         "passage": [
           {
             "hint": "Expanded Green Line",
-            "bullet": "Bunche’s Rhodes armistices drew the Green Line → expanded Israel from 55% to 78% of Palestine"
+            "bullet": "Bunche’s Rhodes armistices drew the Green Line → expanded Israel from 56% to 78% of Palestine"
           },
           {
             "hint": "Partitioned Arab remnants",
@@ -641,8 +641,8 @@
           }
         ],
         "watch_out": "The 1949 Rhodes Agreements were temporary military armistices, not peace treaties—Arab states still refused to recognise Israel.",
-        "prose_hash": "cfd02df953",
-        "prose_fp": "90681a4d",
+        "prose_hash": "7b4fd1d3eb",
+        "prose_fp": "d540d9ce",
         "question_hash": "eb0ced5c06"
       },
       {
@@ -686,8 +686,8 @@
           }
         ],
         "watch_out": "Half of Israel’s post-1948 immigrants arrived from Arab states like Iraq and Yemen via airlifts, not solely from Europe.",
-        "prose_hash": "fc3ed9f457",
-        "prose_fp": "d61041e4",
+        "prose_hash": "8931120f63",
+        "prose_fp": "7c32f552",
         "question_hash": "d90b8fb150"
       }
     ],
@@ -1553,8 +1553,8 @@
           }
         ],
         "watch_out": "Settlements began under Labour’s security-focused Allon Plan after 1967, then surged rapidly under Begin’s Likud government after 1977 for ideological reasons.",
-        "prose_hash": "0974e5e119",
-        "prose_fp": "9d5b47ce",
+        "prose_hash": "a1184e7707",
+        "prose_fp": "ee1258ad",
         "question_hash": "73a8f0b75b"
       },
       {
@@ -1690,8 +1690,8 @@
           }
         ],
         "watch_out": "Do not blame Yasser Arafat’s Fatah directly for Dawson’s Field—the hijackings were staged by Dr George Habash’s radical Marxist rival faction, the PFLP.",
-        "prose_hash": "768041a416",
-        "prose_fp": "06094b30",
+        "prose_hash": "ff9328176b",
+        "prose_fp": "76973e95",
         "question_hash": "0f5004c116"
       },
       {
@@ -2214,7 +2214,7 @@
           },
           {
             "hint": "Full peninsula evacuation",
-            "bullet": "Israel evacuated the entire Sinai Peninsula and oil fields → dismantled Jewish settlements including Yamit"
+            "bullet": "Israel evacuated the entire Sinai Peninsula and oil fields → dismantled Israeli settlements including Yamit"
           },
           {
             "hint": "Waterways and financial backing",
@@ -2440,8 +2440,8 @@
           }
         ],
         "watch_out": "Arafat’s PLO did not shoot Israel’s London ambassador — rival extremists did, yet Sharon used it to invade Lebanon.",
-        "prose_hash": "348cfeafbd",
-        "prose_fp": "92021d97",
+        "prose_hash": "92e27bd030",
+        "prose_fp": "5036a555",
         "question_hash": "1d9f7717f1"
       },
       {
@@ -2556,8 +2556,8 @@
             "bullet": "Israeli troops carried out frequent house searches, beatings, and arrest without trial → families endured crowded camps and economic limits"
           },
           {
-            "hint": "Subsidised Jewish settlements",
-            "bullet": "Backed by government subsidies, tax breaks, and Promised Land beliefs → Jewish settlements expanded steadily across occupied land"
+            "hint": "Subsidised Israeli settlements",
+            "bullet": "Backed by government subsidies, tax breaks, and Promised Land beliefs → Israeli settlements expanded steadily across occupied land"
           },
           {
             "hint": "Land loss and hopelessness",
@@ -2589,8 +2589,8 @@
           }
         ],
         "watch_out": "Explain both sides of settlement growth. Israeli governments backed settlements for security and religious claims, whereas Palestinians saw confiscation of future state land.",
-        "prose_hash": "a9215f21b6",
-        "prose_fp": "2693882b",
+        "prose_hash": "5451d77973",
+        "prose_fp": "1ab87eea",
         "question_hash": "190dad4ceb"
       },
       {
@@ -2687,8 +2687,8 @@
           }
         ],
         "watch_out": "Television images shifted US public sympathy, weakening uncritical backing for Israeli policy and pushing Washington to press for talks.",
-        "prose_hash": "ec6595180f",
-        "prose_fp": "ffd3955b",
+        "prose_hash": "00fa22a81f",
+        "prose_fp": "7faafed9",
         "question_hash": "3b0bab19e3"
       },
       {
@@ -2971,12 +2971,12 @@
           },
           {
             "badge": "AREA C MAJORITY",
-            "stem": "By contrast, the largest zone, ____________, left Jewish settlements and strategic roads under full ____________."
+            "stem": "By contrast, the largest zone, ____________, left Israeli settlements and strategic roads under full ____________."
           }
         ],
         "watch_out": "Do not reverse Areas A and C — Area A gave Palestinians full town control, whereas Area C kept most land under Israel.",
-        "prose_hash": "5bf7e87567",
-        "prose_fp": "12f6cc57",
+        "prose_hash": "c1a86ca34c",
+        "prose_fp": "96b52a84",
         "question_hash": "f7307f9276"
       },
       {

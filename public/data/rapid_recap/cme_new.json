@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 688.7,
+  "totalDurationSec": 688.2,
   "lessons": [
     {
       "id": "lesson_0",
@@ -199,14 +199,14 @@
       "lensLabel": "3 STEPS + TURNING POINT",
       "hookQuestion": "Why Did Britain Quit Palestine (1947)?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 42.31,
-      "avgWpm": 150.3,
+      "totalAudioDuration": 41.76,
+      "avgWpm": 152.3,
       "nodes": [
         {
           "tag": "1945–1946",
           "headline": "Refugee Cap & Militia Attacks",
           "chips": [
-            "Jews' entry demands",
+            "Jewish refugee demands",
             "100k British troops",
             "King David blast (1946)"
           ],
@@ -286,7 +286,7 @@
           "boostDetails": [
             {
               "title": "UNSCOP Recommends Partition (1947)",
-              "detail": "Unable to settle rival Jewish and Arab demands, Britain handed Palestine to the United Nations in February 1947. Its special committee, UNSCOP, advised splitting Palestine into separate Arab and Jewish states, with Jerusalem under international control.",
+              "detail": "Unable to settle conflicting demands of Jews and Arabs, Britain handed Palestine to the United Nations in February 1947. Its special committee, UNSCOP, advised splitting Palestine into separate Arab and Jewish states, with Jerusalem under international control.",
               "link": "This handover gave London an exit path from an impossible political and military deadlock."
             },
             {
@@ -313,57 +313,57 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.6,
-          "voiceEnd": 3.46,
+          "dur": 3.33,
+          "voiceEnd": 3.19,
           "spoken": "Why did Britain end its Palestine Mandate in 1947?"
         },
         {
           "stageIdx": 1,
-          "start": 3.6,
-          "dur": 6.677,
-          "voiceEnd": 6.552,
-          "spoken": "First, Britain refused demands from Jews for open entry, sparking underground attacks peaking in the King David Hotel bombing."
+          "start": 3.33,
+          "dur": 6.478,
+          "voiceEnd": 6.338,
+          "spoken": "First, Britain refused demands from displaced Jews for entry, sparking underground attacks peaking in the King David Hotel bombing."
         },
         {
           "stageIdx": 2,
-          "start": 10.277,
+          "start": 9.808,
           "dur": 6.78,
           "voiceEnd": 6.64,
           "spoken": "Second, the Sergeants Affair shocked Britain, while sending the SS Exodus refugees back ruined Britain's global image."
         },
         {
           "stageIdx": 3,
-          "start": 17.057,
-          "dur": 8.39,
-          "voiceEnd": 8.15,
+          "start": 16.588,
+          "dur": 8.3,
+          "voiceEnd": 8.06,
           "spoken": "Third, Britain passed Palestine to the UN; Resolution 181 proposed partition, accepted by Zionists but rejected by Arabs."
         },
         {
           "stageIdx": 4,
-          "start": 25.447,
+          "start": 24.888,
           "dur": 4.477,
           "voiceEnd": 4.337,
           "spoken": "Verdict: July 1947 was the turning point — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 29.925,
-          "dur": 3.985,
-          "voiceEnd": 3.845,
+          "start": 29.366,
+          "dur": 3.907,
+          "voiceEnd": 3.767,
           "spoken": "The King David blast killed ninety-one people and broke British confidence."
         },
         {
           "stageIdx": 6,
-          "start": 33.91,
-          "dur": 4.009,
-          "voiceEnd": 3.869,
+          "start": 33.273,
+          "dur": 4.077,
+          "voiceEnd": 3.937,
           "spoken": "Debt, backlash, and the Exodus scandal destroyed Britain's will to stay."
         },
         {
           "stageIdx": 7,
-          "start": 37.919,
-          "dur": 4.393,
-          "voiceEnd": 4.253,
+          "start": 37.35,
+          "dur": 4.407,
+          "voiceEnd": 4.267,
           "spoken": "Partition ended British rule yet immediately plunged Palestine into civil war."
         }
       ]
@@ -391,15 +391,15 @@
           "color": "#38BDF8",
           "judgementLine": "Outgunned Israel clung to desperate lines",
           "boost": [
-            "US & Soviet recognition",
+            "~6,000 Israelis killed",
             "No unified Arab command",
             "Short of tanks & jets"
           ],
           "boostDetails": [
             {
-              "title": "US and Soviet Recognition on Day One",
-              "detail": "On 14 May 1948, David Ben-Gurion proclaimed the independent State of Israel in Tel Aviv as British rule ended. Within hours, both American President Harry Truman and the Soviet Union formally recognised the new state.",
-              "link": "This quick backing boosted Israeli morale as five neighbouring armies prepared to attack."
+              "title": "War of Independence & Heavy Losses",
+              "detail": "Known in Israel as the War of Independence, the fighting claimed around 6,000 Israeli lives — nearly 1% of the Jewish population — alongside thousands of Arab soldiers and civilians, deepening trauma on every side.",
+              "link": "Heavy losses on every side turned battlefield survival into a defining memory for both peoples."
             },
             {
               "title": "Five Arab Armies Without One Command",
@@ -474,7 +474,7 @@
             },
             {
               "title": "The Green Line Ceasefire Boundary",
-              "detail": "Drawn on military maps in green crayon, the Green Line fixed ceasefire borders after Israel's 1948–49 offensives. Instead of the 55% proposed under UN partition, Israel emerged holding 78% of former Mandatory Palestine.",
+              "detail": "Drawn on military maps in green crayon, the Green Line fixed ceasefire borders after Israel's 1948–49 offensives. Instead of the 56% proposed under UN partition, Israel emerged holding 78% of former Mandatory Palestine.",
               "link": "That sweeping territorial expansion demonstrated how decisively Israel had won the first Arab-Israeli war."
             }
           ]
@@ -575,8 +575,8 @@
           ],
           "boostDetails": [
             {
-              "title": "Operation Magic Carpet Airlifts",
-              "detail": "Under the 1950 Law of Return, state airlifts including Operation Magic Carpet brought Jewish immigrants from Yemen and Iraq. Combined with European arrivals, Israel's Jewish population doubled from 650,000 to over 1.4 million by 1952.",
+              "title": "Mizrahi Refugee Airlifts (1949–52)",
+              "detail": "Under the 1950 Law of Return, state airlifts brought Mizrahi Jewish refugees from Yemen (Operation Magic Carpet), Iraq, and wider Arab states. Combined with European arrivals, Israel's Jewish population doubled from 650,000 to over 1.4 million by 1952.",
               "link": "This rapid demographic surge dramatically strengthened the young state inside its new ceasefire borders."
             },
             {
@@ -614,7 +614,7 @@
             },
             {
               "title": "Killings at Deir Yassin (9 Apr 1948)",
-              "detail": "On 9 April 1948, Irgun and Lehi fighters killed over 100 villagers at Deir Yassin, west of Jerusalem. News of the attack spread panic across Palestine, prompting whole families to abandon their homes fearing further violence.",
+              "detail": "On 9 April 1948, breakaway Irgun and Lehi fighters killed over 100 villagers at Deir Yassin, west of Jerusalem. Although mainstream Haganah and Jewish Agency leaders publicly condemned the attack, news spread panic and accelerated mass flight.",
               "link": "It accelerated the mass flight that left roughly 700,000 Palestinians displaced across the region."
             },
             {
@@ -637,7 +637,7 @@
           "boost": [
             "Jordan took West Bank",
             "Egypt held Gaza Strip",
-            "Up from 55% UN plan"
+            "Up from 56% UN plan"
           ],
           "boostDetails": [
             {
@@ -651,8 +651,8 @@
               "link": "It placed a concentrated refugee population right beside Israel under ongoing Egyptian oversight."
             },
             {
-              "title": "Israel Expanded From 55% to 78%",
-              "detail": "The 1949 Green Line confirmed Israel controlled 78% of former Mandatory Palestine instead of the 55% proposed under UN partition. Meanwhile, Egypt barred Israeli shipping from the Suez Canal, leaving armistice borders tense without peace.",
+              "title": "Israel Expanded From 56% to 78%",
+              "detail": "The 1949 Green Line confirmed Israel controlled 78% of former Mandatory Palestine instead of the 56% proposed under UN partition. Meanwhile, Egypt barred Israeli shipping from the Suez Canal, leaving armistice borders tense without peace.",
               "link": "That unresolved stalemate ensured the 1949 ceasefire set the stage for future wars."
             }
           ]
@@ -1109,9 +1109,9 @@
           ],
           "boostDetails": [
             {
-              "title": "UN Observers Found No Border Build-Up",
-              "detail": "On 13 May 1967, the Soviet Union falsely warned Cairo that Israel had massed brigades near Syria’s border. UN Truce observers checked the frontier and found no Israeli troop build-up there.",
-              "link": "This shows Egypt mobilised despite weak evidence, fearing humiliation inside the Pan-Arab movement."
+              "title": "UNTSO Patrols & Pan-Arab Radio Taunts",
+              "detail": "United Nations Truce Supervision Organisation inspectors patrolled northern Galilee without spotting offensive deployments. Yet bitter radio taunts from Amman and Damascus boxed Cairo into escalating despite dubious intelligence.",
+              "link": "Dubious intelligence paired with Pan-Arab rivalry left Cairo politically unable to step back."
             },
             {
               "title": "UN Secretary-General Removed Peacekeepers",
@@ -1309,7 +1309,7 @@
           "chips": [
             "Sinai & Gaza Strip",
             "West Bank & E. Jerusalem",
-            "Golan Heights won"
+            "Golan Heights captured"
           ],
           "color": "#F59E0B",
           "judgementLine": "Gave buffer zones, sparked new disputes",
@@ -2621,7 +2621,7 @@
         "winningNodeIndex": 2,
         "headline": "1988 UN Speech Opened Peace Talks",
         "sub": "Street protests forced diplomacy to begin",
-        "counter": "The TV images of children facing tanks mattered most by shifting Western opinion."
+        "counter": "The TV images of young protesters facing troops mattered most by shifting Western opinion."
       },
       "beats": [
         {
@@ -2733,7 +2733,7 @@
           "chips": [
             "1993 handshake & PNA",
             "Israel-Jordan treaty",
-            "Areas A, B & C (73% C)"
+            "Areas A, B & C (60–73%)"
           ],
           "color": "#F59E0B",
           "judgementLine": "First self-rule — core issues delayed",
@@ -2755,7 +2755,7 @@
             },
             {
               "title": "Final-Status Issues Delayed Five Years",
-              "detail": "Rather than resolving every dispute upfront, Oslo I postponed final-status issues for five years. Jerusalem, Palestinian refugees, Jewish settlements, and permanent borders remained unsettled throughout the interim self-rule period.",
+              "detail": "Rather than resolving every dispute upfront, Oslo I postponed final-status issues for five years. Jerusalem, Palestinian refugees, Israeli settlements, and permanent borders remained unsettled throughout the interim self-rule period.",
               "link": "This clever delay made agreement possible in 1993, yet left Oslo vulnerable to later collapse."
             }
           ]
@@ -2764,7 +2764,7 @@
           "tag": "1994–NOV 1995",
           "headline": "Extremist Violence & Rabin Shot",
           "chips": [
-            "Hebron attack (1994)",
+            "Hebron Massacre (1994)",
             "Hamas bus bombings",
             "Rabin killed (Nov 1995)"
           ],
@@ -2777,7 +2777,7 @@
           ],
           "boostDetails": [
             {
-              "title": "Baruch Goldstein's Hebron Attack (Feb 1994)",
+              "title": "Baruch Goldstein's Hebron Massacre (Feb 1994)",
               "detail": "In February 1994, radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers inside a Hebron mosque. His atrocity inflamed Palestinian grief and fuelled bitter opposition to the peace process.",
               "link": "It showed how violent extremists on either side could rapidly poison fragile post-Oslo trust."
             },
@@ -2798,7 +2798,7 @@
         "badge": "VERDICT • BIGGEST SHIFT",
         "winningNodeIndex": 1,
         "headline": "Oslo Created Historic Self-Rule",
-        "sub": "Broke taboo — core disputes & terror left open",
+        "sub": "Broke taboo — core disputes & extremism left open",
         "counter": "Rabin's murder mattered most, fatally stalling Oslo's five-year timetable."
       },
       "beats": [
