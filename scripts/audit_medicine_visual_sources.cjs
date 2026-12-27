@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const content = fs.readFileSync('c:/Projects/the-history-revision-hub/units/edexcel_medicine/data.js', 'utf8');
+const content = fs.readFileSync('c:/Projects/historystep/units/edexcel_medicine/data.js', 'utf8');
 const data = JSON.parse(content.replace(/^\s*export\s+default\s+/, '').replace(/;\s*$/, ''));
 
 console.log('========================================================================');
@@ -17,7 +17,7 @@ data.lessons.forEach((l, lIdx) => {
           if (s.type === 'visual' || s.image || s.image_url) {
             visualCount++;
             const imgPath = s.image || s.image_url;
-            const fullPath = path.join('c:/Projects/the-history-revision-hub/public', imgPath);
+            const fullPath = path.join('c:/Projects/historystep/public', imgPath);
             const exists = fs.existsSync(fullPath);
             console.log(`L${(lIdx+1).toString().padStart(2, ' ')} [Source ${s.letter || '?'}] Exists: ${exists ? '✅' : '❌'}`);
             console.log(`   Title:   ${s.title}`);

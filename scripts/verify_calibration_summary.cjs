@@ -15,7 +15,7 @@ async function checkAll() {
   let allZeroDuplicates = true;
 
   for (const u of units) {
-    const mod = (await import(`file:///C:/Projects/the-history-revision-hub/units/${u}/data.js`)).default;
+    const mod = (await import(`file:///C:/Projects/historystep/units/${u}/data.js`)).default;
     const seen = new Map();
     const dups = [];
     let count = 0;

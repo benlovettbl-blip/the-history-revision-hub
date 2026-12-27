@@ -1,4 +1,4 @@
-const d = require('C:/Projects/the-history-revision-hub/units/cme_new/data.js').default;
+const d = require('C:/Projects/historystep/units/cme_new/data.js').default;
 
 console.log('Total lessons:', d.lessons.length);
 d.lessons.forEach((l, idx) => {

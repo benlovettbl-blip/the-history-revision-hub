@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const dataFilePath = path.resolve('c:/Projects/the-history-revision-hub/data/the_shoah.json');
-const publicDataFilePath = path.resolve('c:/Projects/the-history-revision-hub/public/data/the_shoah.json');
+const dataFilePath = path.resolve('c:/Projects/historystep/data/the_shoah.json');
+const publicDataFilePath = path.resolve('c:/Projects/historystep/public/data/the_shoah.json');
 
 const raw = fs.readFileSync(dataFilePath, 'utf8');
 const data = JSON.parse(raw);

@@ -7,7 +7,7 @@ description: Official evidence-grounded pedagogical, epistemic-boundary, UK stat
 
 Use this standard whenever authoring, upgrading, or auditing any **Interactive Dual-Perspective Historical Graphic Novel / Narrative Chronicle** (such as `src/arcade/games/cme_courtyard/*` and any future episodic historical graphic-novel chronicles). **Do NOT apply escape-room mechanics** (`escape-room-engine/SKILL.md` timers, padlocks, hidden-object pixel-hunts, or XP/badges) to this genre.
 
-> **Research Basis:** Grounded in [deep_research_interactive_historical_chronicles.md](file:///c:/Projects/the-history-revision-hub/audits/deep_research/deep_research_interactive_historical_chronicles.md) (Chapman 2016; McCall 2011/2012/2020/2026; Šisler et al. 2014; Kolek et al. 2021/2023/2024; Wouters et al. 2013; Marsh, Butler & Umanath 2012; Johnson, Hashtroudi & Lindsay 1993; Lee & Shemilt 2011; Foster 2013; Wineburg 2001; Mayer 2021; Bar-On & Adwan 2006; Bekerman & Zembylas 2012; Barton & McCully 2012; Parallel Histories; HA T.E.A.C.H. 2007; Hanus & Fox 2015; Crookall 2010; Ofsted 2023; DfE *Political impartiality in schools* 2022; BDA 2023; W3C WCAG 2.2 AA/AAA).
+> **Research Basis:** Grounded in [deep_research_interactive_historical_chronicles.md](file:///c:/Projects/historystep/audits/deep_research/deep_research_interactive_historical_chronicles.md) (Chapman 2016; McCall 2011/2012/2020/2026; Šisler et al. 2014; Kolek et al. 2021/2023/2024; Wouters et al. 2013; Marsh, Butler & Umanath 2012; Johnson, Hashtroudi & Lindsay 1993; Lee & Shemilt 2011; Foster 2013; Wineburg 2001; Mayer 2021; Bar-On & Adwan 2006; Bekerman & Zembylas 2012; Barton & McCully 2012; Parallel Histories; HA T.E.A.C.H. 2007; Hanus & Fox 2015; Crookall 2010; Ofsted 2023; DfE *Political impartiality in schools* 2022; BDA 2023; W3C WCAG 2.2 AA/AAA).
 
 ---
 
@@ -66,5 +66,5 @@ Over 75% of learners reproduce factual errors from fiction even after vague disc
 ---
 
 ## 7. Ten-Point Quality Audit Rubric (`0–20 pts`) & Eight Automatic Fails
-Certify against [deep_research_interactive_historical_chronicles.md §7](file:///c:/Projects/the-history-revision-hub/audits/deep_research/deep_research_interactive_historical_chronicles.md) before publishing any chronicle (`18–20` = Gold Standard; `14–17` = Targeted Revisions; `<= 13` or ANY Red-Flag Anti-Pattern = **Automatic Fail**):
+Certify against [deep_research_interactive_historical_chronicles.md §7](file:///c:/Projects/historystep/audits/deep_research/deep_research_interactive_historical_chronicles.md) before publishing any chronicle (`18–20` = Gold Standard; `14–17` = Targeted Revisions; `<= 13` or ANY Red-Flag Anti-Pattern = **Automatic Fail**):
 1. Genre Integrity (Anti-Escape-Room) · 2. Epistemic Boundary (Marsh et al.) · 3. Evidence-Based Empathy (Lee & Shemilt) · 4. Dual-Narrative & Intra-Group Diversity · 5. UK Statutory Impartiality & Violence Ethics · 6. Hybrid Archival Integration · 7. 10–15 min Post-Instruction Pacing · 8. GCSE Paper 2 AO1/AO2 Transfer · 9. De-Gamification & Solemn 90–120s Debrief · 10. BDA (2023) & Touch/Keyboard Accessibility.

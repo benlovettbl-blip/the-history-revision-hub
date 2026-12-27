@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const dbPath = path.resolve('c:/Projects/the-history-revision-hub/public/database.json');
+const dbPath = path.resolve('c:/Projects/historystep/public/database.json');
 const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
 
 const issues = [];
@@ -142,6 +142,6 @@ issues.forEach((i) => {
 console.log('\nBreakdown by Unit:');
 console.log(JSON.stringify(byUnit, null, 2));
 
-const reportFile = 'c:/Projects/the-history-revision-hub/scripts/source_answerability_findings.json';
+const reportFile = 'c:/Projects/historystep/scripts/source_answerability_findings.json';
 fs.writeFileSync(reportFile, JSON.stringify(issues, null, 2));
 console.log(`\nDetailed findings saved to: ${reportFile}`);

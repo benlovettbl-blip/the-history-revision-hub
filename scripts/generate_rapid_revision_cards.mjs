@@ -771,19 +771,19 @@ function buildHtml({ data, meta, coverUri, sidecarLessons }) {
   const css = `
     @font-face {
       font-family: 'Lora';
-      src: url('file:///c:/Projects/the-history-revision-hub/public/fonts/lora-normal-latin-_JOuMwr7Iw.woff2') format('woff2');
+      src: url('file:///c:/Projects/historystep/public/fonts/lora-normal-latin-_JOuMwr7Iw.woff2') format('woff2');
       font-weight: 400 700;
       font-style: normal;
     }
     @font-face {
       font-family: 'Lora';
-      src: url('file:///c:/Projects/the-history-revision-hub/public/fonts/lora-italic-latin-OuMw_LIftL.woff2') format('woff2');
+      src: url('file:///c:/Projects/historystep/public/fonts/lora-italic-latin-OuMw_LIftL.woff2') format('woff2');
       font-weight: 400 700;
       font-style: italic;
     }
     @font-face {
       font-family: 'Inter';
-      src: url('file:///c:/Projects/the-history-revision-hub/public/fonts/inter-normal-latin-50SjIa1ZL7.woff2') format('woff2');
+      src: url('file:///c:/Projects/historystep/public/fonts/inter-normal-latin-50SjIa1ZL7.woff2') format('woff2');
       font-weight: 400 800;
       font-style: normal;
     }

@@ -1,7 +1,7 @@
 # Deep Research: Homepage Unit Card Presentation & Visual Grammar (Single Museum Plate vs. Diptych)
 
 > **Date:** 2026-12-14  
-> **Scope:** Companion research to [deep_research_home_dashboard_ux.md](file:///c:/Projects/the-history-revision-hub/.agents/deep_research_home_dashboard_ux.md) (which addressed macro dashboard layout, progressive filtering, and right-rail ergonomics). This brief evaluates **card-level visual grammar** across all 58 HistoryStep curriculum units: whether workbook-style dual-perspective diptychs belong on homepage cards, how badge overlays affect visual legibility, and what curatorial ethics govern unit cover selection.
+> **Scope:** Companion research to [deep_research_home_dashboard_ux.md](file:///c:/Projects/historystep/.agents/deep_research_home_dashboard_ux.md) (which addressed macro dashboard layout, progressive filtering, and right-rail ergonomics). This brief evaluates **card-level visual grammar** across all 58 HistoryStep curriculum units: whether workbook-style dual-perspective diptychs belong on homepage cards, how badge overlays affect visual legibility, and what curatorial ethics govern unit cover selection.
 
 ---
 

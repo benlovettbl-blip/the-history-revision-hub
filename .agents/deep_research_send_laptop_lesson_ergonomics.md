@@ -44,7 +44,7 @@ Because `.standard-narrative-container.is-unified-stage-card > .narrative-visual
 
 ## 3. Synchronising Laptop Mode (`Typing Mode`) With Option B2 & Spotlight Removal
 
-[writing_workspace.js](file:///c:/Projects/the-history-revision-hub/src/engine/writing_workspace.js#L507-L588) already reads `Hints`, `Keywords`, `Stems`, and `Watch Out` from the exact same `public/data/stage_answers/<unit>.json` bank. Removing `Spotlight` and moving the Stage Question to the bottom bar unifies Teacher-on-Board, Solo Reviser, and Laptop/SEND Pupil into **one synchronised engine**, provided these **4 exact code hooks** are updated:
+[writing_workspace.js](file:///c:/Projects/historystep/src/engine/writing_workspace.js#L507-L588) already reads `Hints`, `Keywords`, `Stems`, and `Watch Out` from the exact same `public/data/stage_answers/<unit>.json` bank. Removing `Spotlight` and moving the Stage Question to the bottom bar unifies Teacher-on-Board, Solo Reviser, and Laptop/SEND Pupil into **one synchronised engine**, provided these **4 exact code hooks** are updated:
 
 | # | File & Line | Current Behaviour | Required Sync Update |
 | :--- | :--- | :--- | :--- |

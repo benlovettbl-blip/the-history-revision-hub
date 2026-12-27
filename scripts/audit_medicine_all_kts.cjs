@@ -1,7 +1,7 @@
 const fs = require('fs');
 const vm = require('vm');
 
-let raw = fs.readFileSync('c:/Projects/the-history-revision-hub/units/edexcel_medicine/data.js', 'utf8');
+let raw = fs.readFileSync('c:/Projects/historystep/units/edexcel_medicine/data.js', 'utf8');
 raw = raw.replace(/^\s*export\s+default\s+data;?/m, 'medData = data;');
 const ctx = {};
 vm.createContext(ctx);
@@ -9,11 +9,11 @@ vm.runInContext(raw, ctx);
 const d = ctx.medData;
 
 const wbFiles = [
-  { name: 'KT1: Medieval', file: 'c:/Projects/the-history-revision-hub/scripts/render_medicine_medieval_twopage_workbook.cjs', varName: 'medievalConfigs' },
-  { name: 'KT2: Renaissance', file: 'c:/Projects/the-history-revision-hub/scripts/render_medicine_renaissance_twopage_workbook.cjs', varName: 'renaissanceConfigs' },
-  { name: 'KT3: 18th/19th C', file: 'c:/Projects/the-history-revision-hub/scripts/render_medicine_18th_19th_twopage_workbook.cjs', varName: 'eighteenthNineteenthConfigs' },
-  { name: 'KT4: Modern', file: 'c:/Projects/the-history-revision-hub/scripts/render_medicine_modern_twopage_workbook.cjs', varName: 'modernConfigs' },
-  { name: 'KT5: Western Front', file: 'c:/Projects/the-history-revision-hub/scripts/render_medicine_western_front_twopage_workbook.cjs', varName: 'wfConfigs' },
+  { name: 'KT1: Medieval', file: 'c:/Projects/historystep/scripts/render_medicine_medieval_twopage_workbook.cjs', varName: 'medievalConfigs' },
+  { name: 'KT2: Renaissance', file: 'c:/Projects/historystep/scripts/render_medicine_renaissance_twopage_workbook.cjs', varName: 'renaissanceConfigs' },
+  { name: 'KT3: 18th/19th C', file: 'c:/Projects/historystep/scripts/render_medicine_18th_19th_twopage_workbook.cjs', varName: 'eighteenthNineteenthConfigs' },
+  { name: 'KT4: Modern', file: 'c:/Projects/historystep/scripts/render_medicine_modern_twopage_workbook.cjs', varName: 'modernConfigs' },
+  { name: 'KT5: Western Front', file: 'c:/Projects/historystep/scripts/render_medicine_western_front_twopage_workbook.cjs', varName: 'wfConfigs' },
 ];
 
 console.log('=== EDEXCEL MEDICINE ALL-KT AUDIT ===\n');

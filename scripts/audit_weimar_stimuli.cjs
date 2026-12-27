@@ -1,5 +1,5 @@
 const fs = require('fs');
-const d = JSON.parse(fs.readFileSync('C:/Users/fives/the-history-revision-hub/data/weimar_nazi_germany.json', 'utf8'));
+const d = JSON.parse(fs.readFileSync('C:/Projects/historystep/data/weimar_nazi_germany.json', 'utf8'));
 
 console.log('=== WEIMAR EXAM STIMULI DEEP DIVE ===\n');
 

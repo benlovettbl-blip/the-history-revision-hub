@@ -148,7 +148,7 @@ function qrSvg(url) {
 }
 
 function fontFacesCss() {
-  const fontsDir = 'file:///c:/Projects/the-history-revision-hub/public/fonts';
+  const fontsDir = 'file:///c:/Projects/historystep/public/fonts';
   return `
   @font-face {
     font-family: 'Lora';

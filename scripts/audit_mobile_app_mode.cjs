@@ -30,7 +30,7 @@ function resolvePuppeteer() {
   const candidates = [
     'puppeteer',
     path.join(ROOT_DIR, 'node_modules', 'puppeteer'),
-    'C:\\Projects\\the-history-revision-hub\\node_modules\\puppeteer',
+    'C:\\Projects\\historystep\\node_modules\\puppeteer',
   ];
   for (const modPath of candidates) {
     try {

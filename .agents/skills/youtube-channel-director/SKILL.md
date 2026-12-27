@@ -19,7 +19,7 @@ description: Autonomous YouTube, Facebook & Instagram Channel Manager for Histor
 ---
 
 ## 2. Single Source of Truth Sync Procedure (Step 0)
-1. **Always sync first:** Run `node scripts/sync_youtube_channel_tracker.mjs` from `c:\Projects\the-history-revision-hub`. This refreshes:
+1. **Always sync first:** Run `node scripts/sync_youtube_channel_tracker.mjs` from `c:\Projects\historystep`. This refreshes:
    - `exports/youtube/CHANNEL_MASTER_TRACKER.md` (human-readable master ledger)
    - `exports/youtube/channel_master_state.json` (JSON snapshot for run-to-run deltas)
 2. **Check the Shorts Runway:** Inspect the latest scheduled Short publish date in `CHANNEL_MASTER_TRACKER.md`.

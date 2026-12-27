@@ -2,7 +2,7 @@
 
 > **Created:** 26 December 2026 · **Status:** Master Source of Truth (`0` Active Classroom Freezes)  
 > **Desktop Copy:** `C:\Users\fives\Desktop\HISTORYSTEP_KS3_MASTER_ROADMAP_2027.md`  
-> **Workspace Mirror:** `c:\Projects\the-history-revision-hub\.agents\KS3_MASTER_ROADMAP_2027.md`  
+> **Workspace Mirror:** `c:\Projects\historystep\.agents\KS3_MASTER_ROADMAP_2027.md`  
 > **Google Drive Mirror:** `G:\My Drive\Antigravity Projects\Deep Research\HISTORYSTEP_KS3_MASTER_ROADMAP_2027.md`  
 > **Archived Current-Class PDFs (All 9 Files):** `C:\Users\fives\Desktop\KS3_Current_Class_Backups_Dec2026\` **and** `G:\My Drive\Frozen Units\`
 

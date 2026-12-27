@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = 'C:/Projects/the-history-revision-hub';
+const ROOT = 'C:/Projects/historystep';
 
 const gcseUnits = [
   { id: 'weimar_nazi_germany', name: 'Weimar and Nazi Germany, 1918–39 (Paper 3)' },

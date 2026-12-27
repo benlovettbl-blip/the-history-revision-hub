@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const content = fs.readFileSync('C:/Projects/the-history-revision-hub/units/cme_new/data.js', 'utf8');
+const content = fs.readFileSync('C:/Projects/historystep/units/cme_new/data.js', 'utf8');
 
 const suspects = [
   'Allon',

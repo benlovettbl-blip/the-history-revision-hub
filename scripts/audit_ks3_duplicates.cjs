@@ -1,7 +1,7 @@
 const fs = require('fs');
 
 async function checkUnit(unitId) {
-  const mod = (await import(`file:///C:/Projects/the-history-revision-hub/units/${unitId}/data.js`)).default;
+  const mod = (await import(`file:///C:/Projects/historystep/units/${unitId}/data.js`)).default;
   console.log(`\n=== UNIT: ${unitId} ===`);
   const seen = new Map();
   const duplicates = [];

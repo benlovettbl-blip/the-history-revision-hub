@@ -7,7 +7,7 @@ description: Official v4 evidence-grounded pedagogical, ethical, accessibility, 
 
 Use this standard whenever authoring, upgrading, or auditing any **History Escape Room** or **Showcase Simulation** (`src/interactive_labs/*_escape.js`, `domesday_stubitone.js`, `ww2_homefront.js`, `elizabeth_mary_escape.js`, `american_west_gold_rush.js`, `ks2_*_lab.js`, and all future unit Escape Rooms).
 
-> **Research Basis:** Grounded in [deep_research_ks3_gcse_history_escape_rooms.md](file:///c:/Projects/the-history-revision-hub/audits/deep_research/deep_research_ks3_gcse_history_escape_rooms.md) (López-Pernas 2024; Buchner, Rüter & Kerres 2022; Veldkamp et al. 2020/2022; Mayer Coherence Principle; Wineburg 1991/2001/2021; Counsell 2011; Ofsted 2021/2023; BDA Style Guide 2023; Historical Association TEACH 2007; IHRA/USHMM/UCL Holocaust Education).
+> **Research Basis:** Grounded in [deep_research_ks3_gcse_history_escape_rooms.md](file:///c:/Projects/historystep/audits/deep_research/deep_research_ks3_gcse_history_escape_rooms.md) (López-Pernas 2024; Buchner, Rüter & Kerres 2022; Veldkamp et al. 2020/2022; Mayer Coherence Principle; Wineburg 1991/2001/2021; Counsell 2011; Ofsted 2021/2023; BDA Style Guide 2023; Historical Association TEACH 2007; IHRA/USHMM/UCL Holocaust Education).
 
 ---
 

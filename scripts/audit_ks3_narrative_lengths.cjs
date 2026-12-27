@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = 'C:/Projects/the-history-revision-hub';
+const ROOT = 'C:/Projects/historystep';
 
 const ks3Units = [
   { id: 'medieval_england', name: 'Medieval England, 1066–1509 (Year 7)' },

@@ -1,10 +1,10 @@
 const fs = require('fs');
 const path = require('path');
 
-const unitPath = path.resolve('the-history-revision-hub/data/great_war_part2.json');
+const unitPath = path.resolve('historystep/data/great_war_part2.json');
 const unit = JSON.parse(fs.readFileSync(unitPath, 'utf8'));
 
-['the-history-revision-hub/database.json', 'the-history-revision-hub/public/database.json'].forEach(dbPath => {
+['historystep/database.json', 'historystep/public/database.json'].forEach(dbPath => {
   const fullPath = path.resolve(dbPath);
   if (fs.existsSync(fullPath)) {
     const db = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
