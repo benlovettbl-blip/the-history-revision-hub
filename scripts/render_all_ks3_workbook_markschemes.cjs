@@ -607,7 +607,9 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel, rectoKey = null) {
   }
 
   const bottomSrcHtml = r.bottomSource
-    ? `<div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>${esc(stripTags(r.bottomSource.heading || 'Primary Source Focus'))}:</strong> ${esc(stripTags(r.bottomSource.caption || r.bottomSource.extract || ''))}${r.bottomSource.prompt ? `<div style="margin-top: 3px; font-weight: 700;">Prompt: ${esc(stripTags(r.bottomSource.prompt))}</div>` : ''}</div>`
+    ? typeof r.bottomSource === 'string'
+      ? `<div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 Task Prompt:</strong> ${esc(stripTags(r.bottomSource))}</div>`
+      : `<div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>${esc(stripTags(r.bottomSource.heading || 'Primary Source Focus'))}:</strong> ${esc(stripTags(r.bottomSource.caption || r.bottomSource.extract || ''))}${r.bottomSource.prompt ? `<div style="margin-top: 3px; font-weight: 700;">Prompt: ${esc(stripTags(r.bottomSource.prompt))}</div>` : ''}</div>`
     : '';
 
   const bridgeHtml = (r.evidentialFilter || r.verdictPrompt)
@@ -865,8 +867,8 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
     .recto-q-body { color: #1e293b; }
     .key-ans-tag { display: inline-block; background: ${unitMeta.light}; color: ${unitMeta.accent}; border: 1px solid ${unitMeta.border}; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
     .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
-    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: ${unitMeta.accent}; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: ${unitMeta.accent}; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; break-after: avoid; page-break-after: avoid; }
     .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid ${unitMeta.accent}; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
     .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: ${unitMeta.accent}; margin-bottom: 2px; }

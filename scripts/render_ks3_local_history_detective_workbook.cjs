@@ -75,7 +75,7 @@ function renderLhdCustomTaskBody(cfg, r, helpers) {
           </svg>
         </div>
       </div>
-      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; padding-bottom: 5px;">
         <div class="core-step-head">Step 2 &bull; Testing the Grid-City Myth</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
           ${esc(r.bottomSource || 'Explain why a straight 1967 boulevard does not erase AD 43–1886 history.')}
@@ -91,7 +91,7 @@ function renderLhdCustomTaskBody(cfg, r, helpers) {
       <div style="margin-bottom: 6px; flex-shrink: 0;">
         <div class="core-step-head">Step 1 &bull; Annotate Both Official Extracts in the Margins</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 5px;">
-          Circle concrete clues you <strong>can</strong> trust, underline official judgements, and jot what each record leaves silent.
+          Circle reliable facts, underline official judgements, and jot silent realities in the Margin Audit column.
         </div>
         ${extracts
           .map(
@@ -101,20 +101,22 @@ function renderLhdCustomTaskBody(cfg, r, helpers) {
               <div style="font-size: 9.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 2px;">${esc(ex.label)}</div>
               <div style="font-size: 7.9pt; font-style: italic; margin-bottom: 4px;">${esc(ex.attribution)}</div>
               ${(ex.lines || [])
-                .map(
-                  (ln) => `<div style="font-family: 'Lora', Georgia, serif; font-size: 9.6pt; line-height: 1.48; margin-bottom: 2px;">${esc(ln)}</div>`,
+                .map((ln) =>
+                  /^Task:/i.test(String(ln).trim())
+                    ? `<div style="margin-top: 6px; padding-top: 4px; border-top: 0.75px dashed #94a3b8; font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 800; line-height: 1.3; color: #000000;">${esc(ln)}</div>`
+                    : `<div style="font-family: 'Lora', Georgia, serif; font-size: 9.6pt; line-height: 1.48; margin-bottom: 2px;">${esc(ln)}</div>`,
                 )
                 .join('')}
             </div>
-            <div style="padding: 5px 6px; display: flex; flex-direction: column;">
+            <div style="padding: 5px 6px 8px; display: flex; flex-direction: column;">
               <div style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">Margin Audit</div>
-              ${renderRuledLines(5, false)}
+              ${renderRuledLines(4, false)}
             </div>
           </div>`,
           )
           .join('')}
       </div>
-      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; padding-bottom: 5px;">
         <div class="core-step-head">Step 2 &bull; Cross-Check Both Records Against Your Lesson Notes</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
           What does pairing a 1901 census schedule with a headteacher’s weekly logbook reveal that neither record shows alone?
@@ -132,16 +134,16 @@ function renderLhdCustomTaskBody(cfg, r, helpers) {
         ${rings
           .map(
             (ring, i) => `
-          <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: ${i < rings.length - 1 ? '4px' : '0'};">
+          <div style="border: 1.2px solid #000000; padding: 5px 8px 8px; margin-bottom: ${i < rings.length - 1 ? '4px' : '0'};">
             <div style="font-size: 9.2pt; font-weight: 900; margin-bottom: 1px;">${esc(ring.ring)}</div>
             <div data-pupil-text="true" style="font-size: 8.9pt; margin-bottom: 3px;">${esc(ring.prompt)}</div>
-            ${renderRuledLines(4, false)}
+            ${renderRuledLines(3, false)}
           </div>
           ${i < rings.length - 1 ? '<div style="text-align: center; font-size: 10.5pt; font-weight: 900; line-height: 1.05; margin: 1px 0;">&darr;</div>' : ''}`,
           )
           .join('')}
       </div>
-      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; padding-bottom: 5px;">
         <div class="core-step-head">Step 2 &bull; Longest-Lasting Consequence</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
           ${esc(r.verdictPrompt || 'Which ring reshaped Belfast families for longest — immediate destruction, displacement, or memory?')}
@@ -163,7 +165,7 @@ const LHD_CONFIG = {
   versoKickerMeta: 'Key Stage 3 History • Local History Detective Toolkit (AD 43 – Present)',
   overviewHeading: 'How Do Local Streets Test Big British & Irish History?',
   secondOverviewPara:
-    'Master five real detective methods across England, Scotland, Northern Ireland, and Wales — map regression, census linking, war memorials, oral history, and contested plinths.',
+    'Use each left-hand page for five-stage Lesson Notes and key terms, test each detective method on the right-hand task page, then finish with six real places inside the Unexpected Museum.',
   versoNoteRows: 23,
   showSharedWriteUpWithMuseum: true,
   showSharedWriteUpSpread: false,

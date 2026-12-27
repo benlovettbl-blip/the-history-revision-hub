@@ -1,0 +1,184 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "version": "1.0",
+  "lessons": {
+    "l1_milton_keynes_map_regression": {
+      "step1Heading": "Step 1 • Plot Landscape Change (0–10) & Surviving Clues (Teacher Answer Key)",
+      "tableCols": [
+        "Date Anchor",
+        "Suggested Score & Landscape Shift",
+        "Surviving Clue on the Ground"
+      ],
+      "tableRows": [
+        [
+          "1086",
+          "2–3 / 10 • Settled agrarian parishes",
+          "Domesday lists ploughlands, mills, and thirteen village names including Middleton and Bradwell."
+        ],
+        [
+          "1155",
+          "3–4 / 10 • Moderate monastic addition",
+          "Bradwell Abbey’s stone chapel and priory fishponds still sit inside modern parkland."
+        ],
+        [
+          "1811",
+          "5–6 / 10 • Georgian canal jump",
+          "Iron Trunk Aqueduct carries Grand Union Canal freight high across the River Great Ouse."
+        ],
+        [
+          "1838",
+          "7–8 / 10 • Victorian industrial rise",
+          "Wolverton Railway Works draws straight brick terraces and railway engineers."
+        ],
+        [
+          "1967",
+          "9–10 / 10 • Peak surface rebuilding",
+          "Grid roads cover 22,000 acres yet wrap around Watling Street (A5), abbey walls, and old villages."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Testing the Grid-City Myth",
+          "prompt": "Using your Living Graph and Lesson Notes, explain how far 1967 planning transformed Milton Keynes’s landscape — and give two specific examples of pre-1967 continuity (AD 43–1886) that survived beneath the new grid.",
+          "answer": "1967 planning sharply reshaped surface transport and housing across nearly 22,000 acres, yet did not erase older layers: Roman Watling Street (A5), Bradwell Abbey’s medieval chapel, thirteen Domesday villages, the 1811 Iron Trunk Aqueduct, and Wolverton’s 1838 railway town all survived beneath the grid."
+        }
+      ]
+    },
+    "l2_dundee_adopt_a_house": {
+      "step1Heading": "Step 1 • Paired Archival Margin Audit (Teacher Answer Key)",
+      "tableCols": [
+        "Archive Extract",
+        "Reliable Evidence",
+        "Bias or Archival Silence"
+      ],
+      "tableRows": [
+        [
+          "Extract 1 • 1901 Lochee Census Pattern",
+          "Proves female-led households, Irish migrant birthplaces (Co. Donegal, Co. Monaghan), and half-timer child employment.",
+          "Freezes one Sunday night every decade; omits unpaid housework, childcare, rent worries, and shifting seasonal jobs."
+        ],
+        [
+          "Extract 2 • Dundee School Board Report",
+          "Corroborates tired half-timer pupils falling behind in reading after morning mill shifts.",
+          "Reflects middle-class inspectors’ impatience with attendance passes rather than families’ urgent need for wages to pay rent."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Cross-Check Both Records",
+          "prompt": "What does pairing a 1901 census schedule with a headteacher’s weekly logbook reveal that neither record shows alone?",
+          "answer": "Pairing both books links one household’s structure and migration roots directly to a child’s exhausted weekday routine — exposing each archive’s blind spots (blank domestic lines in the census, official board judgement in the logbook)."
+        }
+      ]
+    },
+    "l3_belfast_total_war": {
+      "step1Heading": "Step 1 • 3-Ring Consequence Shockwave (Teacher Answer Key)",
+      "tableCols": [
+        "Concentric Ring",
+        "Expected Pupil Evidence From Lesson Notes"
+      ],
+      "tableRows": [
+        [
+          "Ring 1 — Immediate Street Loss (1916 & April 1941)",
+          "1 July 1916 Somme losses emptied streets across 36th (Ulster) and 10th/16th (Irish) Divisions; Easter Tuesday 1941 killed over 700 civilians and damaged half of Belfast’s homes."
+        ],
+        [
+          "Ring 2 — City Disruption, Ditchers & Aid (1941)",
+          "Half the city walked out nightly to Cavehill and Divis Mountain (“ditchers”); May raids slowed Harland & Wolff until autumn; neutral Ireland sent thirteen fire crews north."
+        ],
+        [
+          "Ring 3 — Rebuilt Streets & Commemoration (1919–Present)",
+          "Overseas CWGC headstones gave every rank equal burial abroad, prompting local stone war memorials, bronze next-of-kin plaques, and the Northern Ireland War Memorial."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "Longest-Lasting Consequence",
+          "prompt": "Which ring reshaped Belfast families most deeply over time — immediate street loss, wartime displacement, or lasting commemoration? Explain your judgement with two facts from your Lesson Notes.",
+          "answer": "Accept well-argued verdicts weighing acute 1941 destruction and displacement against multi-generational commemoration linking 1911 census streets to memorials, CWGC graves, and family memory."
+        }
+      ]
+    },
+    "l4_cardiff_butetown_oral_history": {
+      "step1Heading": "Step 1 • Official Archive vs Living Memory Matrix (Teacher Answer Key)",
+      "tableCols": [
+        "Theme",
+        "1960s Council / Press View",
+        "Butetown Oral History View"
+      ],
+      "tableRows": [
+        [
+          "Housing & Streets",
+          "Recorded genuine defects: damp Victorian walls, outside toilets, ageing drains, and overcrowded rooms.",
+          "Remembered unlocked doors, warm kitchens, shared stairs, and everyday neighbourly trust."
+        ],
+        [
+          "Community & Diversity",
+          "Outside papers often stereotyped Tiger Bay as rough, crowded, or isolated.",
+          "Celebrated over fifty nationalities (Somali, Yemeni, Caribbean, European, Welsh) living and trading together."
+        ],
+        [
+          "1960s Demolition",
+          "Framed slum clearance as modern progress delivering indoor plumbing and dry concrete flats.",
+          "Experienced as painful dispersal breaking lifelong bonds, corner shops, and informal childcare."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Side 1",
+          "label": "Official Facts (1960s Council Minutes)",
+          "prompt": "Note one physical fact council minutes got right.",
+          "answer": "Old Victorian terraces suffered genuine dampness, outside toilets, ageing drains, and cramped rooms."
+        },
+        {
+          "code": "Side 2",
+          "label": "Lived Memory (Butetown Oral History Tapes)",
+          "prompt": "Note one human truth residents’ tapes preserved.",
+          "answer": "Deep multicultural pride, everyday safety, and grief at losing lifelong street bonds during 1960s dispersal."
+        },
+        {
+          "code": "Verdict",
+          "label": "Why Historians Need Both",
+          "prompt": "Why do historians need both council minutes and residents’ oral histories when studying Tiger Bay?",
+          "answer": "Minutes accurately log pipes, sanitation, and dates while BHAC tapes preserve belonging and emotional loss — applying Portelli’s rule that diverging accounts reveal different historical truths."
+        }
+      ]
+    },
+    "l5_bristol_edinburgh_public_memory": {
+      "step1Heading": "Step 1 • Two-View Public-Memory Audit (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Question",
+        "View A: Move to Museum (Bristol M Shed)",
+        "View B: Retain & Explain (Edinburgh / Historic England)"
+      ],
+      "tableRows": [
+        [
+          "1. Problem",
+          "Removes civic pedestal honour from a Royal African Company official while teaching both 1895 and 2020 honestly.",
+          "Prevents loss of listed architectural history and keeps changing public values visible on the street."
+        ],
+        [
+          "2. Evidence",
+          "We Are Bristol History Commission (Feb 2022): 80% of Bristol respondents (nearly 14,000 replies) backed M Shed display.",
+          "Historic England guidance plus historians Tom Devine, Angela McCarthy, and Stephen Mullen warning against oversimplified slogans."
+        ],
+        [
+          "3. Risk",
+          "Fewer passers-by encounter the history once moved indoors; debate continues over the empty plinth.",
+          "Knee-high plaques struggle to balance a 150-foot column; wording rows can stall for years (as in 2018 Bristol)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Balanced Verdict (History vs Public Memory)",
+          "prompt": "Using View A, View B, and the difference between “history” and “public memory”, explain which approach handles contested monuments better — and why communities still disagree so sharply.",
+          "answer": "History tests primary evidence carefully while public memory decides whom streets honour. Both Bristol and Edinburgh rejected slavery yet split on outdoor vs indoor display because communities weigh civic honour, heritage preservation, and exact plaque wording differently."
+        }
+      ]
+    }
+  }
+}

@@ -814,6 +814,8 @@ const TEXTBOOK_UNIT_REGISTRY = {
     coverTitle: 'Local History Detective Toolkit',
     coverSubtitle: 'Landscapes, Archives, Total War, Oral History & Public Memory Across the Four Nations',
     period: 'AD 43 – Present',
+    vocabPageHeading: 'Key Historical Terms &amp; Detective Vocabulary',
+    vocabPageIntro: '<b>Speaking &amp; Writing Like a Historian:</b> Use these {count} key local-history terms accurately in classroom discussion and analytical writing.',
     accent: '#0369a1',
     accentDark: '#0c4a6e',
     accentSoft: '#e0f2fe',
@@ -840,7 +842,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     ],
     referencePage: {
       kicker: 'REFERENCE DOSSIER · KEY PLACES, METHODS & CONCEPTS',
-      heading: 'Four Nations Exemplars & Detective Terms (AD 43 – Present)',
+      heading: 'Four Nations Exemplars & Detective Terms',
       figures: [
         { name: 'W. G. Hoskins & 1967 Planners', role: 'Landscape History · England', detail: 'Taught historians to read hedges, lanes, and abbey walls beneath modern maps and new-town grids.' },
         { name: 'Lochee Jute Families & Half-Timers', role: 'Census & Logbooks · Scotland', detail: 'Irish migrant spinners and school-age mill children captured only when two separate archives are paired.' },

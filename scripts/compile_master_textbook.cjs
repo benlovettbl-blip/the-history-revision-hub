@@ -310,17 +310,22 @@ function renderKs2VocabPageHtml(cfg, lessons, pageNum, totalPages, isKs2 = true)
       break;
     }
   }
-  // Top up to 14 terms
-  for (let i = 0; i < lessons.length && terms.length < 14; i++) {
-    const vList = Array.isArray(lessons[i].vocab) ? lessons[i].vocab : [];
-    for (const v of vList) {
-      const word = stripTags(v.term || v.word || '');
-      const def = stripTags(v.definition || v.def || v.meaning || '');
-      const key = word.toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
-      if (!word || !def || seen.has(key)) continue;
-      seen.add(key);
-      terms.push({ word, def, lessonNum: i + 1 });
-      if (terms.length >= 14) break;
+  // Top up to 14 terms round-robin across enquiries so all enquiries stay balanced
+  let madeProgress = true;
+  while (terms.length < 14 && madeProgress) {
+    madeProgress = false;
+    for (let i = 0; i < lessons.length && terms.length < 14; i++) {
+      const vList = Array.isArray(lessons[i].vocab) ? lessons[i].vocab : [];
+      for (const v of vList) {
+        const word = stripTags(v.term || v.word || '');
+        const def = stripTags(v.definition || v.def || v.meaning || '');
+        const key = word.toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
+        if (!word || !def || seen.has(key)) continue;
+        seen.add(key);
+        terms.push({ word, def, lessonNum: i + 1 });
+        madeProgress = true;
+        break;
+      }
     }
   }
 
@@ -1179,7 +1184,7 @@ async function buildUnitHtml(cfg) {
       pageNum: 16,
       totalPages,
       totalQuestionsLabel: '30',
-      subTitleLabel: 'Master Knowledge Retrieval Quiz · Part II (Questions 19–30)',
+      subTitleLabel: 'Knowledge Retrieval Quiz · Part II (Questions 19–30)',
       pageLocatorFn: spreadLoc,
       questionsPerLesson: 6,
     });
@@ -2192,7 +2197,7 @@ async function buildUnitHtml(cfg) {
       white-space: nowrap;
     }
     .quiz-ol {
-      padding-left: 19px;
+      padding-left: 26px;
       font-family: 'Lora', Georgia, serif;
       font-size: 10.2pt;
       line-height: 1.46;
