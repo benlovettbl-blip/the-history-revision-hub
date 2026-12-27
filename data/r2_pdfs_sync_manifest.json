@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T02:49:22.069Z",
+  "updatedAt": "2026-12-27T03:09:22.178Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -18113,11 +18113,11 @@
       "uploadedAt": "2026-12-27T00:12:53.375Z"
     },
     "pdfs/ks3_local_history_detective_retrieval_answer_key.pdf": {
-      "sha256": "978d6895d1a4183e13937338be404452292f9c4996fbb75a44a55630dac9ac0f",
-      "md5": "d5c846a35690a796024bbc256027e0cb",
-      "bytes": 332499,
-      "mtimeMs": 1798339371762,
-      "uploadedAt": "2026-12-27T02:49:21.575Z"
+      "sha256": "8e570b296d79a6c33dee8031031a5e0f42e90dc56ab5c6286cfe68cf446a6bce",
+      "md5": "3b5c91e1d3ca63814b53ca1af1b68d0c",
+      "bytes": 330893,
+      "mtimeMs": 1798340960854,
+      "uploadedAt": "2026-12-27T03:09:22.046Z"
     },
     "pdfs/ks3_local_history_detective_pupil_workbook_markscheme.pdf": {
       "sha256": "d52aa8ce7948ef911ade21d3ccdfaddccfbd6a757ab713fc5d3f1b8a65fc8a6d",
@@ -18141,11 +18141,11 @@
       "uploadedAt": "2026-12-27T02:49:21.694Z"
     },
     "pdfs/ks3_local_history_detective_retrieval_companion.pdf": {
-      "sha256": "572592bcd14713f7a77d342a7ba93bb61e7d506290024315b43881c339749cb6",
-      "md5": "71411916d3ae54ebcbcde49a78d63d45",
+      "sha256": "d44c9b07ecc2947d12ef0cf0660adf49b020a4df8b4723adfa6a685b2ff8185f",
+      "md5": "ae66b75063f69b023b33a0e718528f59",
       "bytes": 1366929,
-      "mtimeMs": 1798339370468,
-      "uploadedAt": "2026-12-27T02:49:21.711Z"
+      "mtimeMs": 1798340959629,
+      "uploadedAt": "2026-12-27T03:09:22.178Z"
     },
     "pdfs/ks3_local_history_detective_textbook.pdf": {
       "sha256": "58dc94feb19a358a11b53c3c8f568991f3e0eda0a80b7aefd7bd1ed9bd698b00",

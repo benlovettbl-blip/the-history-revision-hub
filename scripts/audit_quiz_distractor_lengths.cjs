@@ -100,6 +100,7 @@ const LOCKED_CLEAN_UNITS = new Set([
   'great_war_part2',
   'industrialisation_and_empire',
   'interwar_ww2',
+  'ks3_local_history_detective',
   'medieval_england',
   'medieval_world_connected',
   'monarchy_religion_power',
