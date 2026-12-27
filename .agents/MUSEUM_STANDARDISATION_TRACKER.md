@@ -44,3 +44,11 @@
 - **Gates 1–7:** Two-speed word ceilings, zero boilerplate, disk & commercial rights clearance, valid lesson links, KS1/KS2 safeguarding isolation, solemn exhibit protections, zero third-party URLs.
 - **Gate 8:** Every cross-board bridge in `src/data/museum_v2/cross_board_bridges.js` (`21` total) maps exactly `6` distinct curated exhibits to valid `lessonIndex` targets with `0` KS1/KS2 safeguarding leaks.
 - **Gate 9:** Every canonical KS2/KS3/GCSE Museum unit (`48` standard) and every bridged KS4 Museum unit (`21`) has **100% (`6/6`)** of its Museum exhibits wired into in-lesson `narrative_blocks` plates/tabs (**`414 / 414`** slots, **`318 / 318`** curated exhibits & Studio Audio Close-Looks).
+
+---
+
+## Post-Phase-4 New-Unit Museum Additions
+
+| Unit ID | Date | Exhibits & Provenance | Audio Close-Looks | Quiz & QA Status |
+| :--- | :---: | :--- | :--- | :--- |
+| `pre_1066_britain` *(KS3 Y7)* | `27 Dec 2026` | **`6` genuinely unseen commercial-cleared exhibits** (`pre1066_01..06`: Snettisham Torc, Hoxne Pepper Pot, Franks Casket, Hunterston Brooch, Sittingbourne Seax, Fuller Brooch) kept outside `narrative_blocks` (parity with `ks3_migration_britain` & `stuarts_civil_war`). | **`6 / 6`** Gemini Studio Audio Close-Looks (`50/50 M/F`, `-16.9` to `-17.4 dB`, R2 synced). | `A:2 B:2 C:2` non-cyclic keys (`bcabac`), `pre1066_02` marked `isSynthesisExhibit: true`, `6/6` images loaded (`0` broken) in live Chromium QA; pushed `79310f4c3`. |
