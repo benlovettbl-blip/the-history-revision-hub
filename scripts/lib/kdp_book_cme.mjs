@@ -171,6 +171,7 @@ export const CME_META = {
   coverImage: '/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg',
   coverCaption:
     'Egyptian President Anwar Sadat, US President Jimmy Carter, and Israeli PM Menachem Begin at the Camp David Accords signing, White House, 17 September 1978 (NARA 181393, Public Domain)',
+  frontCoverCaption: 'Sadat, Carter & Begin — Camp David Accords (1978)',
   coverCreditFull:
     'Front cover plate: Egyptian President Anwar Sadat, US President Jimmy Carter, and Israeli Prime Minister Menachem Begin clasping hands at the Camp David Accords signing ceremony in the East Room of the White House, 17 September 1978. White House Staff Photographer, Jimmy Carter Presidential Library / U.S. National Archives (NAID 181393, catalog.archives.gov/id/181393). Public Domain (US Federal Government Work, 17 U.S.C. § 105).',
   sourceAImage: null,

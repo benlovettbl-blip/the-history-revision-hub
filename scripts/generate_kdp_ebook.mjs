@@ -263,8 +263,8 @@ function getUnitConfig(unitId) {
       ebookFileBase: 'HistoryStep-GCSE-Medicine-Through-Time-Kindle',
       boardBadge: 'EDX · P1 · 11',
       boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 1 (1HI0/11)',
-      ebookTitle: 'Medicine Through Time: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present & Western Front, 1914–18',
+      ebookTitle: 'Medicine Through Time: 1-Min Knowledge, Grade 9 & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present & Western Front',
       shortKindleSub: 'c1250–present & Western Front, 1914–18\nReflowable Phone, Tablet & Kindle Edition',
       coverPillars: ['27 TOPICS', '120 QUIZZES', 'GRADE 9 MODELS'],
       coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
@@ -272,7 +272,7 @@ function getUnitConfig(unitId) {
       paperMarks: '52 marks (+4 SPaG)',
       mockLabel: 'Unseen Practice Paper 1',
       coverPlateAlt: 'One of the Wards of the Hospital at Scutari, lithograph by William Simpson, 1856',
-      coverCaptionShort: 'Scutari Hospital Ward, William Simpson, 1856 (Wellcome / PD)',
+      coverCaptionShort: 'Hospital Ward at Scutari, Crimean War (1856)',
       images: [
         {
           id: 'cover',
@@ -381,8 +381,8 @@ function getUnitConfig(unitId) {
       ebookFileBase: 'HistoryStep-GCSE-Weimar-Nazi-Germany-Kindle',
       boardBadge: 'EDX · P3 · 31',
       boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 3 (1HI0/31)',
-      ebookTitle: 'Weimar & Nazi Germany: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'For Edexcel GCSE Paper 3 (1HI0/31): 1918–39, Audio Links & Unseen Paper',
+      ebookTitle: 'Weimar & Nazi Germany: 1-Min Knowledge, Grade 9 & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 3 (1HI0/31): 1918–39, Audio & Unseen Mock',
       shortKindleSub: '1918–1939\nReflowable Phone, Tablet & Kindle Edition',
       coverPillars: ['23 TOPICS', '120 QUIZZES', 'GRADE 9 MODELS'],
       coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
@@ -390,7 +390,7 @@ function getUnitConfig(unitId) {
       paperMarks: '52 marks (+4 SPaG)',
       mockLabel: 'Unseen Practice Paper 3',
       coverPlateAlt: 'Crowds outside the Reichstag during the proclamation of the German Republic, 9 November 1918',
-      coverCaptionShort: 'Reichstag, Berlin, 9 Nov 1918 (US NARA / Public Domain)',
+      coverCaptionShort: 'Proclamation of the German Republic, Reichstag (1918)',
       images: [
         {
           id: 'cover',
@@ -527,8 +527,8 @@ function getUnitConfig(unitId) {
       ebookFileBase: 'HistoryStep-GCSE-Early-Elizabethan-England-Kindle',
       boardBadge: 'EDX · P2 · B4',
       boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 2 (1HI0/B4)',
-      ebookTitle: 'Early Elizabethan England: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/B4): 1558–88, Audio Links & 2 Unseen Papers',
+      ebookTitle: 'Early Elizabethan England: 1-Min Knowledge, Grade 9 & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/B4): 1558–88, Audio & 2 Unseen Mocks',
       shortKindleSub: '1558–1588\nReflowable Phone, Tablet & Kindle Edition',
       coverPillars: ['12 TOPICS', '120 QUIZZES', '2 UNSEEN MOCKS'],
       coverBadgeText: 'KINDLE DIGITAL GUIDE · AUDIO + QUIZZES',
@@ -540,7 +540,7 @@ function getUnitConfig(unitId) {
       practicePaperSummaryBullet:
         '<b>TWO complete Unseen Practice Papers (32 marks each, 55 mins)</b> with full Grade 9 answers and Self-Mark Checklists.',
       coverPlateAlt: 'Queen Elizabeth I, the Armada Portrait (c. 1588), Woburn Abbey version, English School',
-      coverCaptionShort: 'Armada Portrait of Elizabeth I, c. 1588 (Woburn / PD)',
+      coverCaptionShort: 'Queen Elizabeth I — The Armada Portrait (c. 1588)',
       images: [
         {
           id: 'cover',
@@ -633,7 +633,7 @@ function getUnitConfig(unitId) {
       ebookFileBase: 'HistoryStep-GCSE-Cold-War-Kindle',
       boardBadge: 'EDX · P2 · P4',
       boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 2 (1HI0/P4)',
-      ebookTitle: 'The Cold War: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
+      ebookTitle: 'The Cold War: 1-Min Knowledge, Grade 9 & 120-Quiz Digital Guide',
       ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/P4): Superpower Relations 1941–91, Audio & 2 Mocks',
       shortKindleSub: 'Superpower Relations, 1941–1991\nReflowable Phone, Tablet & Kindle Edition',
       coverPillars: ['12 TOPICS', '120 QUIZZES', '2 UNSEEN MOCKS'],
@@ -646,7 +646,7 @@ function getUnitConfig(unitId) {
       practicePaperSummaryBullet:
         '<b>TWO complete Unseen Practice Papers (32 marks each, 55 mins)</b> with full Grade 9 answers and Self-Mark Checklists.',
       coverPlateAlt: 'Mikhail Gorbachev and Ronald Reagan signing the INF Treaty, White House, 8 December 1987',
-      coverCaptionShort: 'INF Treaty Signing, 8 Dec 1987 (US NARA 198588 / PD)',
+      coverCaptionShort: 'Reagan & Gorbachev Signing the INF Treaty (1987)',
       images: [
         {
           id: 'cover',
@@ -740,8 +740,8 @@ function getUnitConfig(unitId) {
       ebookFileBase: 'HistoryStep-GCSE-Conflict-Middle-East-Kindle',
       boardBadge: 'EDX · P2 · P5',
       boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 2 (1HI0/P5)',
-      ebookTitle: 'Conflict in the Middle East: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95, Audio Links & 2 Unseen Papers',
+      ebookTitle: 'Conflict in the Middle East: 1-Min Knowledge, Grade 9 & 120-Quiz Digital Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 2 (1HI0/P5): 1945–95, Audio & 2 Unseen Mocks',
       shortKindleSub: '1945–1995\nReflowable Phone, Tablet & Kindle Edition',
       coverTitleFontPx: '94px',
       coverPillars: ['16 TOPICS', '120 QUIZZES', '2 UNSEEN MOCKS'],
@@ -754,7 +754,7 @@ function getUnitConfig(unitId) {
       practicePaperSummaryBullet:
         '<b>TWO complete Unseen Practice Papers (32 marks each, 55 mins)</b> with full Grade 9 answers and Self-Mark Checklists.',
       coverPlateAlt: 'Anwar Sadat, Jimmy Carter, and Menachem Begin at the Camp David Accords signing, White House, 17 September 1978',
-      coverCaptionShort: 'Camp David Accords, 17 Sep 1978 (US NARA 181393 / PD)',
+      coverCaptionShort: 'Sadat, Carter & Begin — Camp David Accords (1978)',
       images: [
         {
           id: 'cover',
@@ -842,8 +842,8 @@ function getUnitConfig(unitId) {
       ebookFileBase: 'HistoryStep-GCSE-Crime-and-Punishment-Kindle',
       boardBadge: 'EDX · P1 · 10',
       boardBadgeLong: 'FOR EDEXCEL GCSE (9–1) · PAPER 1 (1HI0/10)',
-      ebookTitle: 'Crime & Punishment in Britain: The 1-Min Knowledge, Grade 9 Models & 120-Quiz Digital Guide',
-      ebookSubtitle: 'For Edexcel GCSE Paper 1 (1HI0/10): c1000–present & Whitechapel — 120 Qs & Unseen Mock',
+      ebookTitle: 'Crime & Punishment in Britain: 1-Min Knowledge, Grade 9 & 120-Quiz Guide',
+      ebookSubtitle: 'For Edexcel GCSE Paper 1 (1HI0/10): c1000–present, Whitechapel & Mock',
       shortKindleSub: 'c1000–present & Whitechapel, c1870–c1900\nReflowable Phone, Tablet & Kindle Edition',
       coverTitleFontPx: '94px',
       coverPillars: ['21 TOPICS', '120 QUIZZES', 'UNSEEN MOCK'],
@@ -852,7 +852,7 @@ function getUnitConfig(unitId) {
       paperMarks: '52 marks (+4 SPaG)',
       mockLabel: 'Unseen Practice Paper 1',
       coverPlateAlt: 'Bow Street Office hand-coloured aquatint by T. Rowlandson and A. Pugin, 1808',
-      coverCaptionShort: 'Bow Street Office, Rowlandson & Pugin, 1808 (BL / PD)',
+      coverCaptionShort: 'Bow Street Magistrates’ Court, London (1808)',
       images: [
         {
           id: 'cover',
@@ -1922,10 +1922,11 @@ async function renderKindleCoverJpeg({ cfg, coverSourceAbs, outPath }) {
     display: block;
   }
   .plate-cap {
-    font-size: 23px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 30px;
     font-style: italic;
-    color: #475569;
-    margin-top: 16px;
+    color: #1e293b;
+    margin-top: 18px;
   }
   .audio-chip {
     position: absolute;

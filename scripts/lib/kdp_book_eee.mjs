@@ -161,6 +161,7 @@ export const EEE_META = {
   coverImage: '/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
   coverCaption:
     'Queen Elizabeth I, the Armada Portrait (c. 1588), Woburn Abbey version, English School (Public Domain)',
+  frontCoverCaption: 'Queen Elizabeth I — The Armada Portrait (c. 1588)',
   coverCreditFull:
     'Front cover plate: Queen Elizabeth I, the Armada Portrait (c. 1588), oil on panel, Woburn Abbey version, anonymous 16th-century English School (formerly attributed to George Gower). Faithful 2D reproduction via Wikimedia Commons (File:Elizabeth I (Armada Portrait).jpg, PD-Art / PD-old-100-expired). Public Domain worldwide.',
   sourceAImage: null,
@@ -202,7 +203,7 @@ export const EEE_META = {
     { title: 'Migrants in Britain, c800–present', meta: 'Paper 1 · Option 13' },
   ],
   kdpSubtitle:
-    'For Edexcel Paper 2 (1HI0/B4): 1558–88 — 12 Blurt Spreads, 4 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
+    'For Edexcel GCSE Paper 2 (1HI0/B4): 1558–88 — 4 Maps, 120 Qs & 2 Unseen Mocks',
   kdpKeywords: [
     'edexcel gcse history early elizabethan england blurt',
     'early elizabethan england 1558 88 revision book',
@@ -1135,7 +1136,7 @@ export function renderEeeExamTechniquePage({ meta, pageNo, totalPages }) {
   <section class="page verso info-page exam-page cme-exam-tech eee-exam-tech" data-page="${pageNo}" data-kind="exam-technique">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2B Exam Technique Cheat Sheet</div>
-      <div class="mini-right">1HI0/B4 &middot; 2024+/2026+ Format</div>
+      <div class="mini-right">1HI0/B4 &middot; 2025/2026+ Format</div>
     </header>
 
     <div class="ex-banner">
@@ -1146,7 +1147,7 @@ export function renderEeeExamTechniquePage({ meta, pageNo, totalPages }) {
     </div>
 
     <div class="ex-timing-strip">
-      <div class="ex-tbox"><b>Q1 &middot; Two Features</b><span>2 crisp short paragraphs<br><b>4 marks &middot; 6 mins</b></span></div>
+      <div class="ex-tbox"><b>Q1(a) &amp; Q1(b) &middot; Split Features</b><span>2 crisp short paragraphs<br><b>4 marks &middot; 6 mins</b></span></div>
       <div class="ex-tbox"><b>Q2 &middot; Explain Why</b><span>3 PEEL paragraphs (3 aspects)<br><b>12 marks &middot; 18 mins</b></span></div>
       <div class="ex-tbox"><b>Q3 or Q4 &middot; Choose ONE</b><span>Intro + 3 PEELs + Verdict<br><b>16 marks &middot; 25 mins (+6m plan)</b></span></div>
     </div>
@@ -1257,11 +1258,11 @@ export function renderEeeModelsPage1({ meta, pageNo, totalPages }) {
   <section class="page verso info-page models-page cme-model-fill eee-q1-page" data-page="${pageNo}" data-kind="models-q1">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Grade 9 Worked Models (1 of 6)</div>
-      <div class="mini-right">Q1 &middot; Describe Two Features (4m)</div>
+      <div class="mini-right">Q1(a) &amp; Q1(b) &middot; Split Features (4m)</div>
     </header>
 
     <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Worked Model Q1: Describe Two Features (4 marks = 2 &times; 2m)</h1>
+      <h1>Worked Model Q1(a) &amp; Q1(b): Split Features (4 marks = 2 &times; 2m)</h1>
       <p>Notice how short genuine 2/2 answers are: roughly <b>25&ndash;36 words per feature</b>. Give one clear feature + one exact supporting detail, then stop immediately and save your minutes for Q2 and Q3/Q4!</p>
     </div>
 
@@ -1593,7 +1594,7 @@ export function renderEeeModelsPage6({ meta, pageNo, totalPages }) {
     </div>
 
     <footer class="footer">
-      <span>HistoryStep &middot; Ready for Unseen Mock 1 on page 60 &middot; historystep.co.uk</span>
+      <span>HistoryStep &middot; Ready for Unseen Mock 1 on page ${pageNo + 1} &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
@@ -1913,7 +1914,7 @@ export function renderEeePracticeAModels1({ pm, pageNo, totalPages }) {
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; 4 marks</div>
     </header>
     <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Unseen Mock 1 Answers: Q1 Describe Two Features (4 marks)</h1>
+      <h1>Unseen Mock 1 Answers: Q1(a) &amp; Q1(b) Split Features (4 marks)</h1>
       <p>Full 2/2 + 2/2 answers to Q1 from page ${pm.practiceASec}. Check yours with a green pen &mdash; did each feature include one specific Elizabethan fact?</p>
     </div>
 
@@ -2252,7 +2253,7 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; 4 marks</div>
     </header>
     <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Unseen Mock 2 Answers: Q1 Describe Two Features (4 marks)</h1>
+      <h1>Unseen Mock 2 Answers: Q1(a) &amp; Q1(b) Split Features (4 marks)</h1>
       <p>Full 2/2 + 2/2 answers to Q1 from page ${pm.practiceBSec}. Check for crisp supporting facts and zero unnecessary storytelling!</p>
     </div>
 
@@ -2526,7 +2527,7 @@ export function renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
       <div class="sec-h">My Final Pre-Exam Action Plan <span>Read this the night before Paper 2!</span></div>
       <div class="sm-target-box"><div class="sm-t-lbl">1. Exam habit I improved MOST between Mock 1 and Mock 2:</div><div class="line"></div><div class="line"></div></div>
       <div class="sm-target-box"><div class="sm-t-lbl">2. One final weak Key Topic or spread number to re-blurt during exam week:</div><div class="line"></div><div class="line"></div></div>
-      <div class="sm-target-box"><div class="sm-t-lbl">3. Two exact dates, plots, or laws I will double-check on pages 36&ndash;37:</div><div class="line"></div><div class="line"></div></div>
+      <div class="sm-target-box"><div class="sm-t-lbl">3. Two exact dates, plots, or laws I will double-check on pages ${pm.matrixPage1}&ndash;${pm.matrixPage2}:</div><div class="line"></div><div class="line"></div></div>
     </div>
 
     <div class="sm-retest-strip">
@@ -2726,7 +2727,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 ### Ready-to-Paste Amazon Book Description (HTML Supported by KDP)
 \`\`\`html
 <p><b>Most GCSE History students know they should revise — fewer know how to make Elizabethan laws, Catholic plots, Armada tactics, and Virginia specifics stick until exam day.</b></p>
-<p>The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets inside one calm A4 paperback. Every single topic sits on a matched <b>2-page facing spread</b>:</p>
+<p><b>One complete A4 book replaces a separate revision guide and practice workbook.</b> The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets on matched <b>2-page facing spreads</b>:</p>
 <ul>
   <li><b>Left Page (Knowledge Sheet):</b> 3 core pillars, 9 explained specifics with bolded dates and names, causal <b>&rarr;</b> links, Verdict, <i>Or argue</i> counter-point, and offline Going Deeper clues.</li>
   <li><b>Right Page (Recall Blurt Sheet):</b> Cover the left page, write what you remember on spacious 8.5&nbsp;mm ruled lines, uncover immediately, and fix every gap in green pen — zero phone needed.</li>

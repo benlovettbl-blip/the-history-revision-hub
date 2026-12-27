@@ -12,6 +12,7 @@ import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
+import { hasVerifiedStaffSession } from './engine/staff_auth.js';
 
 let searchIndex = [];
 let isInitialized = false;
@@ -658,6 +659,7 @@ export function buildKeywordSearchIndex(db) {
         resourceKind: 'booklet',
         pillarType,
         staffOnly: Boolean(staffOnly || doc.staffOnly),
+        passkeyOnly: Boolean(doc.passkeyOnly),
         term: titleText,
         subtitle: subtitleText,
         definition: visibleSnippet,
@@ -734,6 +736,7 @@ export function buildKeywordSearchIndex(db) {
     pushDoc(cat.retrieval, 'Retrieval Companion', 'RETRIEVAL');
     pushDoc(cat.rapidRevisionPack, '1-Min Revision Pack', 'REVISION_PACK');
     pushDoc(cat.rapidRevisionCards, '1-Min Revision Cards', 'REVISION_CARDS');
+    pushDoc(cat.visualAtlas, 'Visual Mind Map & Timeline Atlas', 'VISUAL_ATLAS', true);
     pushDoc(cat.literaryAnthology, 'Literary Companion Anthology', 'LITERARY_COMPANION');
     pushDoc(cat.revisionGuide, 'Condensed Revision Guide', 'REVISION_GUIDE');
     pushDoc(cat.schemeOfWork, 'Teacher Guide & Scheme of Work', 'SOW', true);
@@ -1064,6 +1067,7 @@ function searchCurriculumWithCounts(
   for (let i = 0; i < index.length; i++) {
     const item = index[i];
     if (item.staffOnly && !staffActive) continue;
+    if (item.passkeyOnly && !hasVerifiedStaffSession()) continue;
     if (item.unitId && !isUnitAllowedForSchool(item.unitId)) continue;
     // Infant Primary (KS1) Safeguarding Fence: strictly ONLY ks1_* items
     if (enforceKs1SafeguardFence) {

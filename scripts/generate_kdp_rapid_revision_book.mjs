@@ -268,6 +268,7 @@ const BOOK_META = {
     coverImage: '/images/med_banner_kt3_3_scutari_ward.jpg',
     coverCaption:
       'One of the Wards of the Hospital at Scutari, lithograph by William Simpson, 1856 (Public Domain)',
+    frontCoverCaption: 'Hospital Ward at Scutari, Crimean War (1856)',
     coverCreditFull:
       'Front cover plate: One of the Wards of the Hospital at Scutari (Crimean War), colour lithograph by William Simpson (lith. E. Walker), published by Paul & Dominic Colnaghi & Co., London, 21 April 1856 (Public Domain). Restored scan via Wellcome Collection (M0007724, restored by Adam Cuerden, CC BY 4.0).',
     ktSummaries: [
@@ -325,7 +326,7 @@ const BOOK_META = {
     sourceAImage: '/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg',
     practiceSourceAImage: '/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg',
     kdpSubtitle:
-      'For Edexcel Paper 1 (1HI0/11): 27 Knowledge & Blurt Spreads, Exam Technique, Unseen Practice Paper & Grade 9 Models',
+      'For Edexcel GCSE Paper 1 (1HI0/11): c1250–present, Western Front, 120 Qs & Mock',
     kdpKeywords: [
       'edexcel gcse history medicine blurt book',
       'gcse history medicine in britain western front',
@@ -6493,9 +6494,10 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .fr-plate figcaption {
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
-      font-size: 7.4pt;
-      color: #475569;
-      margin-top: 1.8mm;
+      font-size: 9pt;
+      line-height: 1.25;
+      color: #1e293b;
+      margin-top: 2mm;
     }
     .fr-usp-list {
       width: 100%;
@@ -6723,7 +6725,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
             <div class="fr-img-mat">
               <img src="${colorUri}" alt="${esc(meta.coverCaption)}">
             </div>
-            <figcaption>${esc(meta.coverCaption)}</figcaption>
+            <figcaption>${esc(meta.frontCoverCaption || meta.coverCaption)}</figcaption>
           </figure>
 
           <div class="fr-usp-list">
@@ -6779,7 +6781,7 @@ function buildListingSheetMd({ meta, data, dims, interiorFile, coverFile }) {
 | :--- | :--- |
 | **Language** | English |
 | **Book Title** | \`Medicine Through Time: The 1-Min Knowledge & Blurt Revision Book\` |
-| **Subtitle** | \`For Edexcel Paper 1 (1HI0/11): c1250–present & Western Front — 27 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
+| **Subtitle** | \`${meta.kdpSubtitle}\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -6794,7 +6796,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 ### Ready-to-Paste Amazon Book Description (HTML Supported by KDP)
 \`\`\`html
 <p><b>Most GCSE History students know they should revise — fewer know how to make facts actually stick until exam day.</b></p>
-<p>The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets inside one calm A4 paperback. Every single topic sits on a matched <b>2-page facing spread</b>:</p>
+<p><b>One complete A4 book replaces a separate revision guide and practice workbook.</b> The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets on matched <b>2-page facing spreads</b>:</p>
 <ul>
   <li><b>Left Page (Knowledge Sheet):</b> 3 core pillars, 9 explained specifics with bolded dates and names, causal <b>&rarr;</b> links, Verdict, <i>Or argue</i> counter-point, and offline Going Deeper clues.</li>
   <li><b>Right Page (Recall Blurt Sheet):</b> Cover the left page, write what you remember on spacious 8.5&nbsp;mm ruled lines, uncover immediately, and fix every gap in green pen — zero phone needed.</li>

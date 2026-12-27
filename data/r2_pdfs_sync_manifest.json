@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T20:31:09.208Z",
+  "updatedAt": "2026-12-27T22:49:41.509Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -18384,6 +18384,13 @@
       "bytes": 4088158,
       "mtimeMs": 1798399546247,
       "uploadedAt": "2026-12-27T19:27:21.332Z"
+    },
+    "pdfs/eee_visual_mindmap_atlas.pdf": {
+      "sha256": "e4fc67f5a51ba118bd35aa547c7d58fb2435f4822133cd97ec95b955fa2136e4",
+      "md5": "106014c2565643345c03d892cc943ef8",
+      "bytes": 12186427,
+      "mtimeMs": 1798411729378,
+      "uploadedAt": "2026-12-27T22:49:41.508Z"
     }
   }
 }

@@ -1,5 +1,6 @@
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { resolvePdfUrl } from './assets.js';
+import { hasVerifiedStaffSession } from './staff_auth.js';
 import {
   UNIT_RESOURCES_CATALOG,
   getUnitCatalogEntry,
@@ -217,6 +218,7 @@ export function openTextbookEditionPicker(unitId) {
 function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, staffActive) {
   if (!bucket) return '';
   if (bucket.staffOnly && !staffActive) return '';
+  if (bucket.passkeyOnly && !hasVerifiedStaffSession()) return '';
 
   const hasEditions = Array.isArray(bucket.editions) && bucket.editions.length > 1;
   const defaultItem = hasEditions ? bucket.editions[0] : bucket;
@@ -229,7 +231,9 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
   const hasPdf = Boolean(
     pdfUrl && (isVerifiedPdf(pdfUrl) || bucketKey === 'literaryAnthology' || bucket.optionalBadge),
   );
-  const badgeLabel = bucket.staffOnly
+  const badgeLabel = bucket.passkeyOnly
+    ? 'STAFF PASSKEY · SERIES 2'
+    : bucket.staffOnly
     ? 'STAFF GUIDE'
     : bucket.optionalBadge || (bucketKey === 'literaryAnthology' ? 'OPTIONAL ANTHOLOGY' : 'PDF BOOKLET');
 
@@ -428,6 +432,16 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           { ...cfg.rapidRevisionCards, optionalBadge: 'REVISION CARDS' },
           '#0f766e',
           'background:#f0fdfa;color:#115e59;border:1px solid #99f6e4;',
+          staffActive,
+        )
+      : '',
+    cfg.visualAtlas && cfg.visualAtlas.pdfUrl && isVerifiedPdf(cfg.visualAtlas.pdfUrl)
+      ? renderBookletCard(
+          unitId,
+          'visualAtlas',
+          { ...cfg.visualAtlas, optionalBadge: 'STAFF PASSKEY · SERIES 2' },
+          '#4338ca',
+          'background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe;',
           staffActive,
         )
       : '',

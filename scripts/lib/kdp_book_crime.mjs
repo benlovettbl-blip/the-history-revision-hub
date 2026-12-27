@@ -75,7 +75,7 @@ export const CRIME_META = {
   coverTag: 'FOR EDEXCEL GCSE (9–1) HISTORY · 2026 ONWARDS',
   bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
   kdpSubtitle:
-    'For Edexcel GCSE Paper 1 (1HI0/10): c1000–present & Whitechapel — 21 Blurt Spreads, 120 Qs & Unseen Mock',
+    'For Edexcel GCSE (1HI0/10): c1000–present, Whitechapel, 120 Qs & Mock',
   specCode: 'Option 10 (1HI0/10)',
   spineCode: 'P1 · 10',
   archiveStampRef: 'CATALOGUE REF: HS-P10-1000',
@@ -164,6 +164,7 @@ export const CRIME_META = {
   coverImage: '/images/crime_punishment/kt3_bow_street_public_office.jpg',
   coverCaption:
     'Bow Street Office, aquatint by T. Rowlandson & A. Pugin, Ackermann’s Microcosm of London (1808, Public Domain)',
+  frontCoverCaption: 'Bow Street Magistrates’ Court, London (1808)',
   coverCreditFull:
     'Front cover plate: Hand-coloured aquatint "Bow Street Office" showing magistrates examining suspects at No. 4 Bow Street, from Ackermann’s Microcosm of London, Plate 11 (1808). Thomas Rowlandson (1756–1827) & Augustus Charles Pugin (1762–1832). British Library / Wikimedia Commons (Public Domain worldwide).',
   sourceAImage: '/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg',
@@ -2005,7 +2006,7 @@ export function buildCrimeListingSheetMd({ meta, data, dims, interiorFile, cover
 | Field | Value to Paste |
 | :--- | :--- |
 | **Language** | English |
-| **Book Title** | \`Crime and Punishment in Britain: The 1-Min Knowledge & Blurt Revision Book\` |
+| **Book Title** | \`Crime & Punishment in Britain: The 1-Min Knowledge & Blurt Revision Book\` |
 | **Subtitle** | \`${meta.kdpSubtitle}\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
@@ -2021,7 +2022,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 ### Ready-to-Paste Amazon Book Description (HTML Supported by KDP)
 \`\`\`html
 <p><b>Most GCSE History students know they should revise — fewer know how to keep 1,000 years of laws, policing, prisons, and Whitechapel archives straight on exam day.</b></p>
-<p>The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> pairs explained revision notes AND spacious active-recall blurt sheets inside one calm 98-page A4 paperback:</p>
+<p><b>One complete A4 book replaces a separate revision guide and practice workbook.</b> The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> pairs explained revision notes AND spacious active-recall blurt sheets inside one calm 98-page A4 paperback:</p>
 <ul>
   <li><b>Left Page (Knowledge Sheet):</b> 3 core pillars, 9 explained specifics with bolded dates and names, causal <b>&rarr;</b> links, Verdict, <i>Or argue</i> counter-point, and offline Going Deeper clues.</li>
   <li><b>Right Page (Recall Blurt Sheet):</b> Cover the left page, blurt from memory on 8.5&nbsp;mm ruled lines, uncover straight away, and fix every gap in green pen — zero phone needed.</li>

@@ -1,6 +1,6 @@
 # HistoryStep Amazon Multi-Format Publishing & Copyright Master Plan
 
-> **Updated:** 25 December 2026 — **ROI & Amazon UK Market Audit Applied** (Medicine & Weimar `In review`; Waves 1 & 2 built; zero production web code or KDP quiz scripts touched in this update).  
+> **Updated:** 27 December 2026 — **Series 2 (`Option B: Visual Mind Maps, Timelines & Full-Colour Atlases`, `8.5" × 11"` Standard Colour) Added at Week 8 (Pilot #1) & Week 12 (Conditional Pilot #2 / Classic 4 Colour Atlas); Weeks 1–7 untouched.** *(Prior: 25 Dec 2026 ROI & Amazon UK Market Audit.)*  
 > **Scope:** Full workspace audit, commercial copyright architecture, 6-slot weekly KDP product matrix, Museum & Audio-Tour publishing line, 12-week Sunday launch calendar (aligned to May/June 2027 GCSEs), UK royalty & DMCC-compliant growth strategy, and ordered technical roadmap.  
 > **Artifact Copy:** [historystep_amazon_publishing_master_plan.md](file:///C:/Users/fives/.gemini/antigravity/brain/3d369f20-3ca6-48d7-924a-19abf09e3d14/historystep_amazon_publishing_master_plan.md)
 
@@ -214,6 +214,7 @@ flowchart LR
 | **Edexcel `1HI0` Core Units** (*Medicine, Weimar, Elizabeth, Cold War, Crime, Am West, A-S & Norman, USA, Warfare, Henry VIII*) | **~167,033** entries (2025) / **~175,302** (2024) = **56–57% UK market share** | **High demand, generic supply:** CGP & Pearson REVISE retail at **£5.99–£7.50** — **zero** 1-Min Blurt + free British Studio Audio guides | **S (Core Revenue)** | **BUILD — Wks 1–2, 7–8, 11** |
 | **GCSE Unseen Mock Practice Books** *(4 full unseen 2026+ papers + Source Booklet + Grade 9 models)* | Subset of **260,779** Edexcel + AQA candidates (peak Feb–Apr mock buying) | **Blue-ocean format:** General workbooks sell **£6.00–£11.00**, yet **zero** dedicated 4-paper 2026+ Unseen Mock Books at **£8.99** (£3.24 royalty) | **S (Peak Feb–Apr)** | **BUILD — Wk 4 + Wk 10** *(data-selected)* |
 | **AQA `8145` Big 5** (*Germany, Inter-War, Health, Elizabethan, Norman*) | **~93,746** entries (2025) / **~100,782** (2024) = **31–33% UK market share** | **High demand:** CGP/Oxford/Hodder at **£5.99–£7.99**; **zero** 1-Min Blurt + rotating 2027 QR Site Studio | **A (High Volume)** | **BUILD — Wks 5–7** *(moved UP 3 wks!)* |
+| **Series 2: Visual Mind Maps, Timelines & Full-Colour Atlases** (`8.5" × 11"` Standard Colour, 80–108p) | **~84k–142k** per top Edexcel unit (100% single-unit school compatibility; zero wasted pages) | **Blue-ocean visual tier:** zero full-colour GCSE 5-ring mind-map + facing vertical timeline + open blurt books on Amazon UK | **A (Series 2 Pilot — Wk 8)** | **PILOT — Wk 8** *(£8.99–£10.49; data-selected #1 Jan unit)* |
 | **Edexcel iGCSE (`4HI1`) & Cambridge IGCSE (`0470`)** | Global + UK independent schools *(boards don't publish global totals; major international humanities cohort)* | **High price ceiling:** Zero domestic CGP guides; Hodder/CUP books sell **£12–£22** → strong **£9.99** (£3.84 royalty) margin | **A– (High Margin)** | **BUILD — Wk 9** *(after UK core)* |
 | **Edexcel Classic 4 Mega-Omnibus** | Cross-sell basket for Medicine + Weimar + Elizabeth + Cold War buyers | **Low competition:** Few single-volume 4-unit revision bundles under £17 | **A– (High AOV)** | **BUILD — Wk 12** *(£15.99–£16.99)* |
 | **OCR Ancient History (`J198`)** | **~1,553** UK entries (2025) / **1,537** (2024); Wales funding ends Aug 2026 | Zero CGP competition (only Bloomsbury textbooks + Tes PDFs), **but tiny TAM (~1% of Edexcel!)** | **C (Tiny Niche)** | **DEMOTE → Wk 12 Optional Test** *(£9.99)* |
@@ -271,16 +272,16 @@ Every gate logs directly into [KDP_ROI_SCORECARD.md](file:///c:/Projects/history
 | **🚦 GATE 2** | — | **Late Jan (25–28 Jan)** | **CHECK:** AQA 2027 sites velocity vs. Edexcel | *If Edexcel beats AQA `>= 3:1` → pivot Wk 7 slot 2 to Edexcel!* | *Log in `audits/KDP_ROI_SCORECARD.md`* |
 | **AQA Big 5 #3–4** | **6** | **Sun 31 Jan 2027** | **AQA `8145` Health & the People** *(104p, £7.99)* | **AQA `8145` Elizabethan England** *(96p + 2027 Armada QR Studio)* | *Gate 1 conditional* |
 | **AQA #5 + Edx #6** | **7** | **Sun 7 Feb 2027** | **AQA `8145` Norman England** *(96p + 2027 Hastings QR Studio)* | **Edx P2/P3 American West** *(96p, £7.99)* | *Gate 1 conditional* |
-| **Edexcel Core** | **8** | **Sun 14 Feb 2027** | **Edx P2/B1 Anglo-Saxon & Norman** *(96p, £7.99)* | **Edx P3/33 USA 1954–75** *(96p, £7.99)* | *Gate 1 conditional* |
+| **Edexcel Core** | **8** | **Sun 14 Feb 2027** | **Edx P2/B1 Anglo-Saxon & Norman** *(96p, £7.99)* | **Series 2 Pilot #1: Visual Mind Maps, Timelines & Full-Colour Atlas** *(8.5" × 11" Standard Colour, 80–108p, £8.99–£10.49 — data-selected from #1 top-selling Jan KDP unit: Weimar / Medicine / Elizabeth)* | *Gate 1 conditional* |
 | **iGCSE Blue Ocean** | **9** | **Sun 21 Feb 2027** | **Cambridge IGCSE `0470` 20th-C Core** *(£9.99, £3.84 royalty)* | **Edexcel iGCSE `4HI1` Germany & Cold War** *(£9.99, £3.84 royalty)* | *Gate 1 conditional* |
 | **Mock Wave 2** | **10** | **Sun 28 Feb 2027** | **Unseen Mock Book #3** *(strictly our #3 top-selling unit!)* | **Unseen Mock Book #4** *(strictly our #4 top-selling unit!)* | *Data-selected from KDP Dashboard* |
 | **🚦 GATE 3** | — | **Early Mar (1–4 Mar)** | **CHECK:** Cumulative net KDP royalties `>= £400`? | *£0 personal cash for Nielsen ISBNs / Trademark / Ads until hit!* | *Log in `audits/KDP_ROI_SCORECARD.md`* |
 | **Edx P1/P2 Depth** | **11** | **Sun 7 Mar 2027** | **Edx P1/12 Warfare & British Society** *(104p, £7.99)* | **Edx P2/B3 Henry VIII & Ministers** *(96p; or Migrants in Britain)* | *Gate 1 conditional* |
-| **Pre-Easter Peak** | **12** | **Sun 14 Mar 2027** | **Edexcel Classic 4 Mega-Omnibus** *(£15.99–£16.99, ~£5.50–£6.15)* | **1× Niche Test:** OCR `J198` Combined *(£9.99)* **OR** KS2 *Detective / 5-Min Stories* *(£7.99)* | *Gate 1 conditional* |
+| **Pre-Easter Peak** | **12** | **Sun 14 Mar 2027** | **Edexcel Classic 4 Mega-Omnibus** *(£15.99–£16.99)* **OR Series 2 Pilot #2 / Classic 4 Colour Atlas** *(data-selected from Wk 8 Series 2 sales velocity!)* | **1× Niche Test:** OCR `J198` Combined *(£9.99)* **OR** KS2 *Detective / 5-Min Stories* *(£7.99)* | *Gate 1 conditional* |
 
 **Explicitly Cut / Parked from Pre-Easter Calendar (Protects High-ROI Slots):**
 - **CUT:** Standalone Museum / Painting / Walking eBooks (*40 Objects*, *Museum Detectives*, *40 Paintings*, *Walk Through Time*) — kept as **free website/YouTube moat + QR bonuses inside GCSE books**.
-- **DEFERRED (Post-Easter Apr+):** **KS3 Year 7–9 "Living Textbook" Series + Matching Workbooks** (see **§5.4** below — year-round Home-Ed + Sept 2028 NC school refresh demand, no May 2027 exam cliff), remaining KS2/KS1 workbooks, remaining Edexcel/AQA long-tail units, and *Test Your Teenager: 500 Quiz*.
+- **DEFERRED (Post-Easter Apr+):** **KS3 Year 7–9 "Living Textbook" Series + Paired Workbooks** (see **§5.4** below — year-round Home-Ed + Sept 2028 NC school refresh demand, no May 2027 exam cliff), **`Edx P3/33 USA 1954–75`** *(re-slotted from Wk 8 to open the Series 2 Pilot)*, remaining KS2/KS1 workbooks, remaining Edexcel/AQA long-tail units, and *Test Your Teenager: 500 Quiz*.
 - **HELD FOR GATE 3 (`£400+` Net Royalties):** All Hardcovers (`£387` Nielsen UK 100-ISBN pack), IngramSpark library editions, UKIPO Trademark (`£170`), paid Amazon Ads, and Q4 2027 boxed flashcards.
 
 ### 5.3 Automated Weekly Pre-Launch Quality & Website Audit Gate (`kdp-weekly-prelaunch-qa`)
@@ -334,6 +335,48 @@ Keep Workbooks **100% separate** from Textbooks so schools reuse Textbooks for 5
   - **Right Page (Recto — 100% Hub-IP Thinking Labs + QR-Anchored Source Challenges):** Blank monochrome **`d3-geo` outline maps** (route/empire/migration plotting), **Myth Refutation** exercises (debunking 3 historical myths from left-page notes), **Causation Chains, Living Graphs, Comparison Matrices, Mini-Essay Scaffolds**, AND **QR-Anchored Source Challenge Boxes** (*"Scan the QR to inspect the full-colour primary source & hear the British historian audio tour, then answer Q1–Q2 below"* — delivering authentic source analysis with **zero copyright exposure** in print!).
   - **Back Matter (`10–14p`):** Concise **Parent & Self-Mark Guide** (compiled directly from `stage_answers` + workbook mark schemes: bulleted model notes, map answers, and plain-English *"What a Strong Answer Includes"* checklists so any parent can mark in 2 minutes).
 
+### 5.5 Series 2: Visual Mind Maps, Timelines & Full-Colour Atlas Blueprint (Option B — Pilot: Week 8, Sun 14 Feb 2027)
+
+> **Purpose:** Launch a dedicated, visually unmistakable full-colour companion series **without** diluting Series 1's uniform A4 B&W *1-Min Knowledge & Blurt* architecture (or risking the 110p £2.15 flat print cliff). Built directly from our 72 spec-locked `data/mindmaps/<unit>.json` files. Prototype v2 (8p / 4-spread closed-book): [EEE_KT1_OptionB_v2_Complete_8p_Chapter_8.5x11.pdf](file:///c:/Projects/historystep/temp_backups/kdp_mindmap_prototype_eee/EEE_KT1_OptionB_v2_Complete_8p_Chapter_8.5x11.pdf).
+
+#### A. Trim, Colour Tier & Spine Lock
+- **Exact KDP Trim:** **`8.5" × 11"` (`215.9 × 279.4 mm`, `14 mm` mirrored inner gutters)** — **12 mm wider** across open double spreads than A4, and unlocks **KDP Standard Colour (`72–600p`) at `£0.85 + (£0.027 × pages)`**.
+- **Never A4 in Colour:** Exact A4 (`8.27" × 11.69"`) forces **Premium Colour** (`£0.85 + £0.0598/p` = `£6.83` at 100p), crushing margins.
+- **Spine & Billing Laws:** Keep **`>= 79p`** so spine text prints cleanly. KDP bills Standard Colour per page all-or-nothing, so colour-coded borders, tabs, and strip accents on blurt pages cost **£0 extra**.
+
+#### B. Locked 4-Spread Closed-Book Chapter Engine (Zero Peeking — v2 Polished!)
+1. **Spread 1 — Key Topic Reference Pair (`2p` per Key Topic):** *Left:* Full-colour vertical timeline (`8` dated milestones + accurate causal `↓` links). *Right:* Full-colour `d3-geo` Natural Earth `1:10m` geopolitical atlas + **2 verified PD/CC0 museum plates** *(integrated right inside every Key Topic instead of bolted to the back).*
+2. **Spread 2 — Turn Page → Closed-Book KT Recall (`2p` per Key Topic, Zero Peeking!):** *Left:* Vertical timeline blurt (`8.5 mm` lines, `2` dashed `DATE?` reverse-recall pills, clean dashed `↓` arrows with zero repeated grey filler text, and **`2–3` short write-on `LINK →` causal hinge blanks** on real causal turns). *Right:* **100% blank Natural Earth `d3-geo` outline map** (zero modern borders/dots/labels) + 4 numbered map-labelling & geopolitical causation tasks.
+3. **Spread 3 — Zoomed 5-Ring Colour Mind Map (`2p` per Sub-Topic):** **Asymmetric split centre shield** across the `14 mm` spine gutter (*Left:* Sub-Topic Title & Date | *Right:* Big Enquiry Question — zero duplicated title across the fold!), `~11.1 pt` headings / `~9.0 pt` Grade 9 facts (`data/mindmaps/<unit>.json`), **zero exam-tariff pills (`Q1/12m/16m`)**, **zero redundant header legend pills**, and **adaptive event-count spread layouts**:
+   - **2-event sub-topics (`8` cards):** Symmetrical `4 + 4` left/right cards + full-colour `d3-geo` map or PD/CC0 museum plate below.
+   - **3-event sub-topics (`12` cards):** `8` cards Left + `4` cards Top-Right + **2 full-colour PD/CC0 archival plates & compact 4-figure strip** Bottom-Right *(replaces repeated text bullets!)*.
+   - **4-event sub-topics (`16` cards):** Symmetrical `8 + 8` left/right cards (`2` events/page), shifting chronology/debate onto the KT Atlas spread.
+   - **5-event sub-topics (`gcse_cold_war`, `cme_new`):** Compact 2-column grouping or split across two facing sheets so zero cards shrink below legible print height.
+4. **Spread 4 — Turn Page → Pure Open `9.0 mm` Blurt + Upside-Down Cue Bank + Synoptic Judgement (`2p` per Sub-Topic):** 100% empty open write-on boxes (discreet outer `☐` checkbox, zero internal filler), a subtle **upside-down bottom-margin Cue Bank** (*"Stuck? Flip upside-down"* — breaks Grade 4–6 blank-page freeze without cluttering boxes!), and an 8-line Synoptic Judgement box linking two colour branches.
+
+#### C. Realistic Unit Page-Count, Pricing Scaling & Live `data/mindmaps/*.json` Readiness
+
+| Unit Tier (Edexcel `1HI0`) | Page Budget Recipe | Total Pages | KDP Print (`£0.85 + £0.027/p`) | Target UK Retail & 60% Net Royalty |
+| :--- | :--- | :---: | :---: | :--- |
+| **Paper 2 (`12` sub-topics)** — *Elizabeth, Am West, A-S & Norman* | `4p` front + `12p` closed-book KT timelines & atlases (`3×4p`) + `48p` maps/blurts + `10p` synoptic webs/plates + `6p` back | **`80p`** | **£3.01** | **£8.99 (`£2.38`)** / **£9.49 (`£2.68`)** |
+| **Paper 3 (`16` sub-topics)** — *Weimar & Nazi Germany* | `4p` front + `16p` closed-book KT timelines & atlases (`4×4p`) + `64p` maps/blurts + `6p` synoptic webs/plates + `6p` back | **`96p`** | **£3.44** | **£9.49 (`£2.25`)** / **£9.99 (`£2.55`)** |
+| **Paper 1 (`16–18` sub-topics)** — *Medicine / Crime* | `20p` closed-book KT timelines & atlases (`5×4p`) + `64p` grouped maps/blurts + `14p` Historic Env colour maps/plates + `10p` front/back | **`108p`** | **£3.77** | **£9.99 (`£2.22`)** / **£10.49 (`£2.52`)** |
+
+> **Live `data/mindmaps/*.json` Readiness Audit (Verified 27 Dec 2026):**
+> - **Ready for Week 8 Pilot:** `weimar_nazi_germany` (`16` STs / `180` cards, `EvsPerST: 2:4, 3:11, 4:1`), `edexcel_medicine` (`17` STs / `192` cards, `2:6, 3:8, 4:3`), and `eee` (`12` STs / `131` cards, `2:3, 3:8, 4:1`).
+> - **9-ST / 5-Event Units (Need `5`-Event Handler + Expanded Atlas Pages):** `gcse_cold_war` (`9` STs / `144` cards, `3:1, 4:7, 5:1`) and `cme_new` (`9` STs / `140` cards, `3:2, 4:6, 5:1`) — pad colour atlas/museum-plate spreads cleanly to stay **`>= 80p`** (`>= 79p` spine minimum).
+> - **Enrichment Prerequisite:** `crime_punishment` (`14` STs / `60` cards, `2:13, 4:1` — only `2` cards/event) must be enriched to ~120+ leaf cards before becoming a Series 2 volume.
+
+#### D. Strict Zero-Overlap Boundary vs. Series 1
+- **EXCLUDED from Series 2 (stays strictly in Series 1 A4 B&W):** Zero 1-Min Recap cards, zero 120-Q quiz banks, zero unseen mock papers, and zero worked essay models.
+- **EXCLUSIVE to Series 2:** Closed-book 4-page KT timeline + colour atlas/blank-map openers, zoomed 5-ring colour mind maps with asymmetric split shields, verified PD/CC0 museum plates, upside-down cue banks, and open `9.0 mm` blurt/judgement spreads.
+- **Commercial Rights Gate:** Every map, plate, and cover passes `scripts/audit_kdp_commercial_rights.cjs` (`0` `CC BY-SA`, `0` BM 3D `CC BY-NC-SA`, clean `9pt` plain-English front cover caption with zero `"Public Domain"` label).
+
+#### E. `55 lb` KDP Standard Colour Physical Print Safeguards
+- **Softened Solid Bars:** Standard Colour prints on uncoated `~80–90 gsm` (`55 lb`) white stock. Use softened heritage slate/navy (`#1e293b` / `#1e3a8a`) rather than heavy pure-black bars to prevent reverse-page ink ghosting.
+- **Pen-Friendly Pupil Guidance:** Include a calm footer / Page 2 note: ***"Best with ballpoint pen or pencil — avoid felt-tips"*** (wet markers bleed through to the colour mind map printed on the reverse sheet).
+- **Physical Proof Gate:** Always order and inspect a **physical KDP Printed Proof Copy (`~£3`)** of Pilot #1 before clicking Publish!
+
 ---
 
 ## 6. Commercial Growth, School Pilots, Pricing & Technical Roadmap
@@ -346,12 +389,19 @@ Keep Workbooks **100% separate** from Textbooks so schools reuse Textbooks for 5
 - **Formula:** `Royalty = (Rate × List Price) − Print Cost`
 - **Flat Print Cost (`24–110p`, B&W):** Regular Trim (`<= 6.12×9"`) = **£1.93** · Large Trim (A4 `8.27×11.69"`) = **£2.15**
 - **`111+ pages` (Regular Trim B&W):** `£0.85 + (£0.010 × pages)` *(e.g. 140p = £2.25; 180p = £2.65; 200p = £2.85)*
+- **`8.5" × 11"` Standard Colour (`72–600p`, Series 2 only):** `£0.85 + (£0.027 × pages)` *(never A4 in colour!)*
 
 | Format & Pages | Print Cost | Launch Drop `£4.99` (50%) | `£6.99` (50%) | **`£7.99` (60%!)** | **`£8.99` (60%)** | `£9.99` (60%) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **A4 Blurt Book (`96–104p`)** | **£2.15** | £0.35 *(£4.30 = £0)* | £1.35 | **£2.64** | **£3.24** | £3.84 |
 | **Pocket `6×9"` 500-Quiz (`110p`)** | **£1.93** | £0.57 *(£3.86 = £0)* | £1.57 | **£2.86** | **£3.46** | £4.06 |
 | **Pocket `6×9"` 500-Quiz (`140p`)** | **£2.25** | £0.25 | £1.25 | **£2.54** | **£3.14** | £3.74 |
+
+| Series 2 `8.5" × 11"` Standard Colour | Print Cost | **`£8.99` (60%)** | **`£9.49` (60%)** | **`£9.99` (60%)** | **`£10.49` (60%)** |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Series 2 Colour Atlas (`80p`, Paper 2)** | **£3.01** | **£2.38** | **£2.68** | £2.98 | £3.28 |
+| **Series 2 Colour Atlas (`96p`, Paper 3)** | **£3.44** | £1.95 | **£2.25** | **£2.55** | £2.85 |
+| **Series 2 Colour Atlas (`108p`, Paper 1)** | **£3.77** | £1.62 | £1.92 | **£2.22** | **£2.52** |
 
 #### B. Hardcovers (`Amazon.co.uk` — Cream/White B&W, Same Cost; No KDP Expanded Distribution)
 - **Regular `6×9"`:** `£4.15 + (£0.010 × pages)` · **Large `6.14×9.21"`:** `£4.15 + (£0.012 × pages)`
@@ -396,6 +446,7 @@ Under **UK Digital Markets, Competition and Consumers (DMCC) Act 2024, Schedule 
 | **5** | **`scripts/generate_kdp_aqa_site_book.mjs`** *(Wave 1 Wk 3 — Urgent 2027!)* | Compiles **56–64p A4 `FOR 2027 EXAMS`** Masterclass paperbacks (`£7.99`) for **Spanish Armada (2027)** & **Battle of Hastings (2027)** from existing `aqa_historic_environments/*.json` + 47 Studio audios (after Wed 30 Dec QA audit!) | 1 session |
 | **6** | **`scripts/generate_kdp_mock_book.mjs`** *(Wave 2 Wk 4 — Feb Mocks!)* | Compiles **104–108p A4 Unseen Mock Paper Books** (`4` full unseen papers + Source Booklet + Grade 9 WAGOLLs + Self-Mark QR) — *Medicine* & *Weimar* first | 1–2 sessions |
 | **7** | **OCR `J198` + iGCSE (`4HI1`/`0470`) + AQA `8145` Blueprints** *(Waves 2–3)* | Combined OCR P1/P2 books (`£9.99`), flagship `4HI1` & `0470` books, plus AQA Big 4 `data/rapid_recap/aqa_*.json` & `PAPER_RULES` in `audit_kdp_exam_authenticity.cjs` | 3–4 sessions |
+| **7b** | **`scripts/generate_kdp_visual_atlas.mjs`** *(Series 2 Pilot — Week 8, Sun 14 Feb 2027)* | Exact `8.5" × 11"` Standard Colour compiler: **4-spread closed-book v2 engine** (KT timeline+atlas → blurt+blank `d3-geo` map → zoomed mind map w/ asymmetric shield & 2 PD plates → open `9.0 mm` blurt w/ upside-down cue bank), `2/3/4/5`-event handler, `55 lb` paper safeguards + physical proof copy gate, and `audit_kdp_commercial_rights.cjs` *(zero Series 1 overlap)* | 1–2 sessions |
 | **8** | **`scripts/generate_kdp_ks3_year_textbook.mjs` & `generate_kdp_ks3_year_workbook.mjs`** *(Post-Easter Summer 2027)* | Compiles the **6-book KS3 Series** (see **§5.4**: **3 Year 7/8/9 "Living Textbooks"** + **3 Separate Paired Workbooks** `<= 110p` @ `£2.15` flat print; **Zero-Printed-Sources Copyright Shield** — 100% HistoryStep IP prose/`d3-geo` maps/Thinking Labs + 2-corner Cinema/Read-Aloud/QR Source Challenge hubs + Unit Trackers + Parent Mark Guides + solemn `the_shoah` lock — strictly *after* Phase 3 freeze lift + `monarchy_religion_power` 7L expansion + Summer 2027 DfE NC check!) | 2–3 sessions |
 | **9** | **`scripts/generate_kdp_hardcover_treasury.mjs` & `5-Min True Stories`** | **`6×9"` Regular Trim cream-paper** gift/compendium compiler (after Step 3 Literary Companion copyright fixes + Nielsen UK 100-ISBN pack!) — pilot *5-Minute True History Stories (Ages 7–11)* & *Treasury of Ancient Worlds* | 1–2 sessions |
 | **10** | **`scripts/generate_kdp_museum_companion.mjs` & `500-Quiz` / `KS2 Detective`** | Dual Print (`QR`) + Kindle (`< 5 MB` audio) Museum books (`40 Objects`, `Museum Detectives`, `40 Paintings`), *Test Your Teenager: 500 Quiz*, and *KS2 Detective & Escape* | 2 sessions |
@@ -414,3 +465,4 @@ Under **UK Digital Markets, Competition and Consumers (DMCC) Act 2024, Schedule 
 3. **Step 1 & All Three Paper 2 Books Tightened to `92p` — ✅ DONE (25 Dec 2026):** `scripts/audit_kdp_commercial_rights.cjs` built & wired into paperback and eBook compilers; `cover_gcse_cold_war_inf_1987.jpg` registered as `NARA NAID 198588 (C44071-15A)`; **all three Paper 2 paperbacks (`gcse_cold_war`, `eee`, `cme_new`) tightened `96p → 92p`** (`6p × 2` proportional writing booklets, spine `5.262 mm`, Cold War & Elizabeth Night-Before 18-Fact Sheets on `p. 85`, zero `"Official"` strings, `FOR EDEXCEL` covers, synced `kdp_book_mock_presets.json` + `mock_review_index/` + refreshed Paperback A+ packs, stale `96p` PDFs deleted from G: Drive). Page-budget rules codified in `SKILL.md` §4 (`8p` Paper 1/3, `6p`/mock Paper 2).
 4. **Book 6 (`crime_punishment`, Edexcel Paper 1 Option 10) — ✅ BUILT & VERIFIED (25 Dec 2026):** Compiled full **`98p` A4 Paperback** (`£2.15` flat print tier, spine `5.606 mm`, Whitechapel precinct schematic `p. 52`, Q2(b) Archive Matcher `p. 53`, 1,000-Year Matrix `p. 54`, Confusion Busters + SPaG bank `p. 55`, 120-Q quiz, 18 Who's Who + 15 anchor dates, 4 worked models, Unseen Paper 1 with approved Q1(b) rookeries/alleys/courts & Q5 science-and-technology policing swaps, `8p` writing booklet, 5 Grade 9 answer pages, 7-Day Countdown `p. 90`, Night-Before 18 Killer Facts Sheet `p. 91`), **Paperback A+ Pack** (`4 × 970×600` PNGs with real mobile `1-Min Recap` screenshot), **Wide Kindle EPUB3** (`1.15 MB`, `267` internal links, `120/120` Q↔A, `21` audio links, `1600×2560` cover), and **Kindle A+ Pack** (`4 × 970×600` PNGs). Live SEO slug verified as `gcse-crime-punishment-c1000-present`. Both **Wave 1 (Sun 27 Dec)** and **Wave 2 (Sun 3 Jan)** are now 100% built and ready!
 5. **ROI & Amazon UK Market Audit — ✅ LOCKED (25 Dec 2026):** Re-ranked the 12-week calendar using verified JCQ 2024–25 entry counts (**Edexcel ~167k**, **AQA ~94k** vs **OCR `J198` ~1,553**), promoted **AQA Big 5 to Weeks 5–7**, kept **AQA 2027 Spanish Armada & Battle of Hastings** at **Week 3**, demoted **OCR `J198`** to Week 12 / post-Easter test, **cut all 4 standalone Museum / *Walk Through Time* eBooks** from pre-Easter slots, added **3 Proof-Before-Scale ROI Gates** (`Mid-Jan PB vs Kindle`, `Late-Jan AQA vs Edexcel`, `£400+ cash-funded spend lock`), created [KDP_ROI_SCORECARD.md](file:///c:/Projects/historystep/audits/KDP_ROI_SCORECARD.md), and **mandated the Inside-Back-Cover B2B Class-Set Box (`30+` copies @ `£5.50` = `~£93` net/order, using `contact@historystep.co.uk` only — never `/schools/`) + Companion-Paper Cross-Sell Grid** on every book from Book 7 onward.
+6. **Series 2 (`Option B` v2 Visual Mind Maps, Timelines & Full-Colour Atlases) — ✅ SCHEDULED (27 Dec 2026):** Preserves **Weeks 1–7 untouched** and keeps Series 1 (A4 B&W) 100% uniform without mind maps inside it. Slots **Series 2 Pilot #1** (`8.5" × 11"` Standard Colour, `80–108p`, `£8.99–£10.49`, single top-selling Jan KDP unit) into **Week 8 (`Sun 14 Feb 2027`, Paperback #2)** — moving `Edx P3/33 USA 1954–75` to Post-Easter — with **Week 12 (`Sun 14 Mar 2027`, Paperback #1)** set to scale either into **Series 2 Pilot #2 / Classic 4 Colour Atlas** or the **Classic 4 Mega-Omnibus** based on Week 8 sales velocity. Enforces the locked **4-spread closed-book v2 architecture (§5.5)** (zero-peeking page turns, blank `d3-geo` recall maps, asymmetric split shields, PD/CC0 plates replacing repeated bullets, upside-down cue banks, `2/3/4/5`-event handling, softened `55 lb` paper ink bars + physical proof copy gate) with strict zero overlap vs Series 1.

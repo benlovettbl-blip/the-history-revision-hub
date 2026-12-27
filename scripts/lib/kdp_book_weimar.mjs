@@ -119,6 +119,7 @@ export const WEIMAR_META = {
   coverImage: '/images/weimar_nazi_germany/kdp_cover_reichstag_proclamation_1918.jpg',
   coverCaption:
     'Crowds outside the Reichstag during the proclamation of the German Republic, 9 November 1918 (Public Domain)',
+  frontCoverCaption: 'Proclamation of the German Republic, Reichstag (1918)',
   coverCreditFull:
     'Front cover plate: Crowds gathered outside the Reichstag building in Berlin during Philipp Scheidemann’s proclamation of the German Republic, 9 November 1918, International Film Service press photograph, US National Archives (NARA NAID 31478581, 165-WW-160A-35). Public Domain.',
   sourceAImage: '/images/weimar_nazi_germany/kt3/wng_l11_s1_volksempfaenger_ve301_hires.jpg',
@@ -170,7 +171,7 @@ export const WEIMAR_META = {
     { title: 'Warfare & British Society, c1250–present', meta: 'Paper 1 · Option 12' },
   ],
   kdpSubtitle:
-    'For Edexcel Paper 3 (1HI0/31): 1918–39 — 23 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models',
+    'For Edexcel GCSE Paper 3 (1HI0/31): 1918–39 — 120 Qs, Unseen Mock & Grade 9',
   kdpKeywords: [
     'edexcel gcse history weimar nazi germany blurt',
     'gcse history weimar and nazi germany 1918 39',
@@ -1873,7 +1874,7 @@ export function buildWeimarListingSheetMd({ meta, data, dims, interiorFile, cove
 | :--- | :--- |
 | **Language** | English |
 | **Book Title** | \`Weimar & Nazi Germany: The 1-Min Knowledge & Blurt Revision Book\` |
-| **Subtitle** | \`For Edexcel Paper 3 (1HI0/31): 1918–39 — 23 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
+| **Subtitle** | \`${meta.kdpSubtitle}\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -1888,7 +1889,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 ### Ready-to-Paste Amazon Book Description (HTML Supported by KDP)
 \`\`\`html
 <p><b>Most GCSE History students know they should revise — fewer know how to make facts, dates, and interpretation skills actually stick until exam day.</b></p>
-<p>The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets inside one calm A4 paperback. Every single topic sits on a matched <b>2-page facing spread</b>:</p>
+<p><b>One complete A4 book replaces a separate revision guide and practice workbook.</b> The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets on matched <b>2-page facing spreads</b>:</p>
 <ul>
   <li><b>Left Page (Knowledge Sheet):</b> 3 core pillars, 9 explained specifics with bolded dates and names, causal <b>&rarr;</b> links, Verdict, <i>Or argue</i> counter-point, and offline Going Deeper clues.</li>
   <li><b>Right Page (Recall Blurt Sheet):</b> Cover the left page, write what you remember on spacious 8.5&nbsp;mm ruled lines, uncover immediately, and fix every gap in green pen — zero phone needed.</li>

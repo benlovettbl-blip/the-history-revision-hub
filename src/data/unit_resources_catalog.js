@@ -3669,6 +3669,18 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Elizabethan_England_1Min_Revision_Cards.pdf',
       printSpec: PRINT_SPEC_A5_CARDS,
     },
+    visualAtlas: {
+      title: 'Early Elizabethan England Visual Mind Maps, Timelines & Full-Colour Atlas (80p)',
+      label: 'Visual Mind Map & Timeline Atlas',
+      pages: '80 Pages',
+      desc: 'Complete 80-page 8.5" × 11" full-colour Series 2 edition: closed-book KT1–KT3 vertical timelines, 1:10m Natural Earth atlases & blank recall maps, zoomed 5-ring mind maps, open 9.0 mm blurts, upside-down cue banks, portrait gallery & answer key.',
+      htmlUrl: '/pdfs/eee_visual_mindmap_atlas.pdf',
+      pdfUrl: '/pdfs/eee_visual_mindmap_atlas.pdf',
+      downloadName: 'HistoryStep_GCSE_Early_Elizabethan_England_Visual_Atlas_80p.pdf',
+      printSpec: 'KDP Series 2: 8.5" × 11" Standard Colour • 80 Pages • £3.01 Print',
+      staffOnly: true,
+      passkeyOnly: true,
+    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',

@@ -170,6 +170,7 @@ export const COLD_WAR_META = {
   coverImage: 'scripts/assets/kdp/cover_gcse_cold_war_inf_1987.jpg',
   coverCaption:
     'Mikhail Gorbachev and Ronald Reagan signing the INF Treaty, White House, 8 Dec 1987 (US NARA 198588, Public Domain)',
+  frontCoverCaption: 'Reagan & Gorbachev Signing the INF Treaty (1987)',
   coverCreditFull:
     'Front cover plate: Soviet General Secretary Mikhail Gorbachev (1931–2022) and US President Ronald Reagan (1911–2004) signing the Intermediate-Range Nuclear Forces (INF) Treaty in the East Room of the White House, 8 December 1987. White House Photographic Office, courtesy Ronald Reagan Presidential Library / U.S. National Archives (NAID / ARC Identifier 198588, c44071-15a). Public Domain (US Federal Government Work, 17 U.S.C. § 105).',
   sourceAImage: null,
@@ -211,7 +212,7 @@ export const COLD_WAR_META = {
     { title: 'Migrants in Britain, c800–present', meta: 'Paper 1 · Option 13' },
   ],
   kdpSubtitle:
-    'The 1-Min Knowledge & Blurt Revision Book — For Edexcel Paper 2 (1HI0/P4): 12 Blurt Spreads, 6 Maps, 120 Quiz Qs & 2 Unseen Practice Papers',
+    'For Edexcel GCSE Paper 2 (1HI0/P4): Superpower Relations 1941–91, 6 Maps, 120 Qs & 2 Mocks',
   kdpKeywords: [
     'edexcel gcse history cold war blurt book',
     'superpower relations cold war 1941 91 revision',
@@ -1476,8 +1477,8 @@ export function renderColdWarExamTechniquePage({ pageNo, totalPages }) {
 export function renderColdWarCapsGlossaryPage({ meta, pageNo, totalPages }) {
   const traps = [
     ['1. Writing Causes Instead of Consequences on Q1', 'Describing what caused the event or retelling the event itself caps Q1 at Level 1 (1–2/4). Focus 100% on what changed AFTERWARDS.'],
-    ['2. Confusing Hungary (1956) & Prague (1968)', 'Putting Dubček in Hungary or claiming Nagy wanted “socialism with a human face” destroys AO1 accuracy. Check page 39!'],
-    ['3. Wrong US President or Soviet Leader', 'Writing “JFK during the 1948 Berlin Blockade” or “Stalin built the 1961 Wall” loses examiner confidence fast. Memorise page 38.'],
+    ['2. Confusing Hungary (1956) & Prague (1968)', 'Putting Dubček in Hungary or claiming Nagy wanted “socialism with a human face” destroys AO1 accuracy. Check page 42!'],
+    ['3. Wrong US President or Soviet Leader', 'Writing “JFK during the 1948 Berlin Blockade” or “Stalin built the 1961 Wall” loses examiner confidence fast. Memorise page 41.'],
     ['4. Listing Q2 Events Without Causal Glue', '“Then… next… after that…” stalls in Level 2 (3–5/8). Prove HOW each step triggered the next using “as a result”, “in retaliation”, “consequently”.'],
     ['5. Using Only the 2 Stimulus Bullets on Q2', 'Even after the 2025 cap update, Level 3 (6–8/8) strictly requires 3+ distinct aspects of content. Always bring in own knowledge!'],
     ['6. Explaining “Why X Happened” on Q3', 'Q3 asks importance of X FOR Y — what difference it made afterwards. Narrating causes of X instead of impact on Y caps you at Level 2.'],
@@ -3318,8 +3319,8 @@ export function buildColdWarListingSheetMd({ meta, data, dims, interiorFile, cov
 | Field | Value to Paste |
 | :--- | :--- |
 | **Language** | English |
-| **Book Title** | \`The Cold War: Superpower Relations, 1941–1991\` |
-| **Subtitle** | \`The 1-Min Knowledge & Blurt Revision Book — For Edexcel Paper 2 (1HI0/P4): 12 Blurt Spreads, 6 Maps, 120 Quiz Qs & 2 Unseen Practice Papers\` |
+| **Book Title** | \`The Cold War: The 1-Min Knowledge & Blurt Revision Book\` |
+| **Subtitle** | \`${meta.kdpSubtitle}\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
 | **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
@@ -3334,7 +3335,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 ### Ready-to-Paste Amazon Book Description (HTML Supported by KDP)
 \`\`\`html
 <p><b>Most GCSE History students know they should revise — fewer know how to stop mixing up 1948 Berlin, 1961 Berlin, 1956 Hungary, 1968 Prague, and all the Cold War treaties under exam pressure.</b></p>
-<p>The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets inside one calm A4 paperback. Every single topic sits on a matched <b>2-page facing spread</b>:</p>
+<p><b>One complete A4 book replaces a separate revision guide and practice workbook.</b> The <b>HistoryStep 1-Min Knowledge &amp; Blurt Revision Book</b> combines explained revision notes AND structured active-recall blurt sheets on matched <b>2-page facing spreads</b>:</p>
 <ul>
   <li><b>Left Page (Knowledge Sheet):</b> 3 core pillars, 9 explained specifics with bolded dates and names, causal <b>&rarr;</b> links, Verdict, <i>Or argue</i> counter-point, and offline Going Deeper clues.</li>
   <li><b>Right Page (Recall Blurt Sheet):</b> Cover the left page, write what you remember on spacious 8.5&nbsp;mm ruled lines, uncover immediately, and fix every gap in green pen — zero phone needed.</li>
