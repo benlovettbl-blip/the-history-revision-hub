@@ -57,6 +57,21 @@ const sitemapPath = path.join(distDir, 'sitemap.xml');
 const headersPath = path.join(distDir, '_headers');
 const sitemap = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
 const headersTxt = fs.existsSync(headersPath) ? fs.readFileSync(headersPath, 'utf8') : '';
+const headerPatterns = headersTxt
+  .split(/\r?\n/)
+  .map((line) => line.trim())
+  .filter((line) => line.startsWith('/'));
+if (headerPatterns.length > 100) {
+  seoErrors.push(
+    `dist/_headers has ${headerPatterns.length} rules — exceeds Cloudflare 100-rule maximum [code 100324]!`,
+  );
+}
+const hasHeaderRule = (slug) =>
+  headerPatterns.some((pattern) => {
+    const escaped = pattern.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
+    const re = new RegExp(`^${escaped}$`);
+    return re.test(`/${slug}/`) || re.test(`/${slug}`);
+  });
 const slugSet = new Set(SEO_UNIT_ROUTES.map((r) => r.slug));
 
 if (!sitemap.includes(`<loc>${SITE_ORIGIN}/</loc>`)) {
@@ -103,7 +118,7 @@ for (const route of SEO_UNIT_ROUTES) {
   if (!sitemap.includes(`<loc>${expectedCanonical}</loc>`)) {
     seoErrors.push(`Missing from dist/sitemap.xml: ${expectedCanonical}`);
   }
-  if (!headersTxt.includes(`/${route.slug}*`)) {
+  if (!hasHeaderRule(route.slug)) {
     seoErrors.push(`Missing edge cache rule in _headers for /${route.slug}*`);
   }
 
@@ -157,7 +172,7 @@ if (!fs.existsSync(researchHubHtmlPath)) {
 if (!sitemap.includes(`<loc>${researchHubCanonical}</loc>`)) {
   seoErrors.push(`Missing from dist/sitemap.xml: ${researchHubCanonical}`);
 }
-if (!headersTxt.includes(`/${RESEARCH_LABS_HUB_SEO.slug}*`)) {
+if (!hasHeaderRule(RESEARCH_LABS_HUB_SEO.slug)) {
   seoErrors.push(`Missing edge cache rule in _headers for /${RESEARCH_LABS_HUB_SEO.slug}*`);
 }
 for (const lab of RESEARCH_LABS_SEO_PAGES) {
@@ -193,7 +208,7 @@ if (!fs.existsSync(escapeGalleryHtmlPath)) {
 if (!sitemap.includes(`<loc>${escapeGalleryCanonical}</loc>`)) {
   seoErrors.push(`Missing from dist/sitemap.xml: ${escapeGalleryCanonical}`);
 }
-if (!headersTxt.includes(`/${ESCAPE_ROOMS_GALLERY_SEO.slug}*`)) {
+if (!hasHeaderRule(ESCAPE_ROOMS_GALLERY_SEO.slug)) {
   seoErrors.push(`Missing edge cache rule in _headers for /${ESCAPE_ROOMS_GALLERY_SEO.slug}*`);
 }
 for (const item of ESCAPE_ROOMS_CATALOG) {
@@ -220,5 +235,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + /international/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + /international/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
 );
