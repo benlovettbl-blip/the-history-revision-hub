@@ -11981,6 +11981,243 @@
           "correctedSentence": "Cromwell’s Drogheda dispatch reflects a victorious commander and the Bill of Mortality counts deaths in figures, leaving ordinary victims’ feelings unrecorded."
         }
       ]
+    },
+    {
+      "id": "kmb_early_and_medieval_migrants",
+      "unitId": "ks3_migration_britain",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Migration to Britain",
+      "lessonIndex": 1,
+      "lessonId": "l2_normans_jewish_flemish",
+      "lessonLabel": "L1 & L2: Early & Medieval Migrants (AD 43–1500)",
+      "title": "Were Early and Medieval Migrants Always Violent Raiders or Securely Welcomed?",
+      "examLink": "KS3 Enquiry: Early Evidence, 1190 Attack & Royal Charters",
+      "missingVoicesPrompt": "Notice how army lists, royal land surveys, charters, and monks’ chronicles speak through rulers and churchmen—leaving ordinary frontier soldiers, villagers, and medieval Jewish families largely unheard directly.",
+      "sourceUids": [
+        "ks3_migration_britain::0::B",
+        "ks3_migration_britain::0::C",
+        "ks3_migration_britain::0::D",
+        "ks3_migration_britain::1::A",
+        "ks3_migration_britain::1::B",
+        "ks3_migration_britain::1::D"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The Roman army register places the troop of the Aurelian Moors at Aballava guarding the western line of Hadrian’s Wall, and the 1086 Domesday Book records English estates held by Archbishop Lanfranc after 1066.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks3_migration_britain::0::B",
+            "ks3_migration_britain::1::A"
+          ],
+          "historianNote": "Supported! Source B (L1) lists the Aurelian Moors guarding Aballava along the Wall, and Source A (L2) records land held by Archbishop Lanfranc in the 1086 Great Domesday Book."
+        },
+        {
+          "id": "s2",
+          "text": "The Anglo-Saxon Chronicle shows Vikings only destroyed churches and never farmed the land in Northumbria, while William of Newburgh praised debtors who attacked York’s Jewish community in 1190.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::0::D",
+            "ks3_migration_britain::1::B"
+          ],
+          "historianNote": "Contradicted! The 876 Chronicle entry (Source D, L1) records Halfdan sharing out Northumbria so Vikings began to plough and support themselves, and William of Newburgh (Source B, L2) condemned the 1190 York violence strongly.",
+          "correctedSentence": "While the 793 Chronicle entry described raiding at Lindisfarne, the 876 entry showed Vikings ploughing Northumbrian land, and William of Newburgh condemned the 1190 York attack on Jewish families."
+        },
+        {
+          "id": "s3",
+          "text": "Because Edward III granted safe protection to John Kempe of Flanders and his weavers in 1331, every migrant group in medieval England enjoyed permanent, unbreakable royal safety.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::1::D",
+            "ks3_migration_britain::1::B"
+          ],
+          "historianNote": "Overstated! Edward III’s 1331 charter (Source D, L2) protected Flemish weavers whose skills boosted cloth-making, yet Source B (L2) shows Jewish families inside a royal tower still suffered violent attack in 1190 when debts sparked hostility.",
+          "correctedSentence": "Although Edward III protected skilled Flemish weavers like John Kempe in 1331, royal protection depended on Crown interests and did not shield Jewish communities from attacks such as York in 1190."
+        },
+        {
+          "id": "s4",
+          "text": "The fourth-century Roman army register, the 1086 Domesday Book, and Edward III’s 1331 charter let us hear the direct personal diaries of ordinary African soldiers, English peasants, and Flemish apprentices.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::0::B",
+            "ks3_migration_britain::1::A",
+            "ks3_migration_britain::1::D"
+          ],
+          "historianNote": "Beyond the Archive! Army registers (Source B, L1), Domesday surveys (Source A, L2), and royal charters (Source D, L2) are official records of postings, estates, and grants—they leave personal diaries and feelings unrecorded.",
+          "correctedSentence": "Army registers, Domesday entries, and royal charters document official postings, landholding, and trade protection while leaving ordinary soldiers’, peasants’, and apprentices’ personal thoughts unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "kmb_tudors_huguenots_georgian_empire",
+      "unitId": "ks3_migration_britain",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Migration to Britain",
+      "lessonIndex": 3,
+      "lessonId": "l4_georgian_empire_ayahs_lascars",
+      "lessonLabel": "L3 & L4: Black Tudors, Huguenots & Georgian Empire (1500–1850)",
+      "title": "Did Royal Invitations and Court Rulings Bring Equal Fairness to Every Newcomer?",
+      "examLink": "KS3 Enquiry: Push, Pull, Law & Imperial Inequality (1500–1850)",
+      "missingVoicesPrompt": "Royal orders, judicial rulings, and parliamentary inquiries record rulers, judges, and MPs—meaning ordinary weavers, refugees, and Asian Lascar sailors rarely speak in their own words.",
+      "sourceUids": [
+        "ks3_migration_britain::2::A",
+        "ks3_migration_britain::2::B",
+        "ks3_migration_britain::2::E",
+        "ks3_migration_britain::3::A",
+        "ks3_migration_britain::3::C",
+        "ks3_migration_britain::3::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1509, Black trumpeter John Blanke petitioned Henry VIII for sixteen pence a day, and in 1565 Elizabeth I allowed thirty Dutch master weavers to settle in Norwich to make bays and says.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks3_migration_britain::2::A",
+            "ks3_migration_britain::2::B"
+          ],
+          "historianNote": "Supported! Source A (L3) preserves John Blanke’s 1509 pay petition to Henry VIII, and Source B (L3) records Elizabeth I’s 1565 letters patent inviting thirty Dutch master weavers to Norwich."
+        },
+        {
+          "id": "s2",
+          "text": "In 1772, Lord Mansfield ordered James Somerset sent back into slavery, and the 1814 parliamentary inquiry reported that Lascar sailors in London received warm coats and generous equal pay.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::3::C",
+            "ks3_migration_britain::3::E"
+          ],
+          "historianNote": "Contradicted! Lord Mansfield ruled Somerset must be discharged in 1772 (Source C, L4), and the 1814 inquiry (Source E, L4) found Lascars remained long ashore without warm clothing, proper lodging, or clear return dates.",
+          "correctedSentence": "Lord Mansfield ordered James Somerset discharged in 1772, whereas the 1814 inquiry exposed Lascar sailors stranded ashore without warm clothing, proper lodging, or return dates."
+        },
+        {
+          "id": "s3",
+          "text": "Because Elizabeth I welcomed Dutch weavers to Norwich in 1565 and Equiano published his 1789 book, foreign workers and Black Britons faced zero danger or unfair treatment anywhere in early modern Britain.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::2::B",
+            "ks3_migration_britain::2::E",
+            "ks3_migration_britain::3::A",
+            "ks3_migration_britain::3::E"
+          ],
+          "historianNote": "Overstated! The 1686 persecution print (Source E, L3) shows violent danger forcing Protestants into exile, Equiano condemned cruel family separations in the slave trade (Source A, L4), and Lascars faced harsh neglect and low wages (Source E, L4).",
+          "correctedSentence": "Although Elizabeth I invited skilled Dutch weavers and Equiano challenged slavery in print, refugees fled persecution and many workers like Lascar sailors still faced severe neglect and unequal pay."
+        },
+        {
+          "id": "s4",
+          "text": "Elizabeth I’s 1565 letters patent, Lord Mansfield’s 1772 ruling, and the 1814 parliamentary inquiry let us read the personal letters of ordinary Norwich apprentices and Lascar sailors themselves.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::2::B",
+            "ks3_migration_britain::3::C",
+            "ks3_migration_britain::3::E"
+          ],
+          "historianNote": "Beyond the Archive! Royal letters patent (Source B, L3), judicial rulings (Source C, L4), and parliamentary inquiries (Source E, L4) are official texts written by rulers, judges, and MPs—not direct letters from apprentices or sailors.",
+          "correctedSentence": "Royal grants, court rulings, and parliamentary inquiries capture official decisions and observations while leaving ordinary apprentices’ and Lascar sailors’ own letters unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "kmb_famine_1905_welcome_debate",
+      "unitId": "ks3_migration_britain",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Migration to Britain",
+      "lessonIndex": 5,
+      "lessonId": "l6_island_of_migrants_debate",
+      "lessonLabel": "L5 & L6: Famine, 1905 Aliens Act & The Big Debate (1845–1905)",
+      "title": "Did the 1905 Aliens Act Slam Britain’s Door Completely Shut?",
+      "examLink": "KS3 Enquiry: 1847 Famine, Backlash, Asylum & Interpretations",
+      "missingVoicesPrompt": "Magistrates’ letters, satirical Punch cartoons, statutes, and parliamentary speeches show leaders and publishers—making Israel Zangwill’s East End insight vital beside official views.",
+      "sourceUids": [
+        "ks3_migration_britain::4::B",
+        "ks3_migration_britain::4::C",
+        "ks3_migration_britain::4::D",
+        "ks3_migration_britain::4::E",
+        "ks3_migration_britain::5::A",
+        "ks3_migration_britain::5::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Liverpool magistrate Edward Rushton counted nearly 300,000 starving arrivals between January and June 1847, and Daniel Defoe’s 1701 poem called the idea of a “true-born Englishman” a contradiction and a fiction.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "ks3_migration_britain::4::B",
+            "ks3_migration_britain::5::A"
+          ],
+          "historianNote": "Supported! Source B (L5) preserves Rushton’s 1847 count of nearly 300,000 starving arrivals on Liverpool’s quays, and Source A (L6) quotes Defoe’s 1701 satire calling a true-born Englishman a contradiction and fiction."
+        },
+        {
+          "id": "s2",
+          "text": "The 1905 Aliens Act banned every single refugee fleeing religious or political punishment, while Prime Minister Arthur Balfour opposed any border checks on entering passengers.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::4::E",
+            "ks3_migration_britain::5::E"
+          ],
+          "historianNote": "Contradicted! Source E (L5) shows the 1905 Act kept an EXCEPT clause protecting refugees fleeing religious or political punishment, and Source E (L6) records Balfour defending Britain’s right to check who entered during crowded times.",
+          "correctedSentence": "Arthur Balfour defended border checks during crowded times, yet the final 1905 Aliens Act kept an asylum exception protecting refugees fleeing religious or political punishment."
+        },
+        {
+          "id": "s3",
+          "text": "Because Israel Zangwill described East End tailors singing above sewing machines and dreaming of English schools, late Victorian Jewish newcomers faced zero mocking cartoons or political hostility.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::4::D",
+            "ks3_migration_britain::4::C",
+            "ks3_migration_britain::4::E"
+          ],
+          "historianNote": "Overstated! While Zangwill (Source D, L5) highlights hope and culture inside Whitechapel, Phil May’s 1897 Punch cartoon (Source C, L5) used exaggerated caricatures and pressure grew strong enough to pass the 1905 Aliens Act (Source E, L5).",
+          "correctedSentence": "Even alongside the warmth and ambition described by Israel Zangwill, East End Jewish newcomers still encountered exaggerated Punch caricatures and rising demands leading to the 1905 Aliens Act."
+        },
+        {
+          "id": "s4",
+          "text": "Edward Rushton’s 1847 magistrate letter, the text of the 1905 Aliens Act, and parliamentary speeches by Balfour and Dilke give the direct personal memories of starving Irish families and poor East End tailors.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "ks3_migration_britain::4::B",
+            "ks3_migration_britain::4::E",
+            "ks3_migration_britain::5::E"
+          ],
+          "historianNote": "Beyond the Archive! Magistrate reports (Source B, L5), statute text (Source E, L5), and Commons speeches (Source E, L6) reflect officials and MPs—making East End literature like Zangwill’s (Source D, L5) essential for migrant perspectives.",
+          "correctedSentence": "Magistrates’ letters, Acts of Parliament, and Commons debates record official voices, leaving ordinary Irish famine arrivals and poor tailors unrecorded without community writing like Israel Zangwill’s."
+        }
+      ]
     }
   ]
 }

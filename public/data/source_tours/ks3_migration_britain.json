@@ -1,0 +1,1228 @@
+{
+  "unitId": "ks3_migration_britain",
+  "version": 1,
+  "tours": {
+    "kmb_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:10)",
+      "matchSourceIds": [
+        "ks3_migration_britain_unit_cover"
+      ],
+      "title": "Migration to Britain Through Time — The Big Story (c. AD 43–1905)",
+      "eyebrow": "KS3 BREADTH STUDY • c. AD 43–1905",
+      "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      "audio": "/audio/source_tours/kmb_unit_cover_voice.mp3",
+      "audioHash": "005043527bb9",
+      "scoreAudio": "/audio/source_tours/kmb_unit_cover_score.mp3",
+      "scoreHash": "81c2ed92bd18",
+      "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & archival plates: Hadrian’s Wall (CC BY-SA 2.0), Vindolanda (CC BY-SA 2.0), Gokstad Ship (CC BY-SA 2.0), Jews’ House Lincoln (CC BY-SA 4.0), White Tower (CC BY-SA 3.0), Strangers’ Hall Norwich, Spitalfields Silk (CC0), Jan Luyken 1685 (CC0), East India House, Ignatius Sancho 1784 (CC BY-SA 4.0), Albert Dock Liverpool, Brune Street Soup Kitchen (CC BY-SA 2.0), Petticoat Lane Market & Brick Lane Hall (CC BY 2.0)",
+      "durationSec": 130.3,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • c. AD 43–1905",
+        "title": "Migration to Britain Through Time",
+        "subtitle": "Soldiers, weavers, refugees, sailors, and voters across nearly two thousand years before Windrush."
+      },
+      "closingTitle": {
+        "eyebrow": "MIGRATION TO BRITAIN • c. AD 43–1905",
+        "title": "Across nearly two thousand years, was Britain mostly welcoming or hostile to newcomers?",
+        "tagline": "Six Enquiries • AD 43–1905 • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Across AD 43 to 1905, what shaped Britain’s welcome most—useful skills and trade, safety from danger, or fear in crowded times?",
+        "tip": "Pick one turning point you just glimpsed—Roman frontier forts, 1290, Spitalfields silk, Sancho’s letters, or 1905—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see how your judgement shifted.",
+        "museumCta": {
+          "unitId": "ks3_migration_britain",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Early Migrants to Britain (c. AD 43–1066)"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Medieval Migrants in England (1066–1500)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Black Tudors, Strangers & Huguenots (1500–1700)"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Black Georgians, Ayahs & Lascars (1700–1850)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Irish Famine, East End Jews & 1905 (1845–1905)"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Welcoming or Hostile? The Big Debate (AD 43–1905)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Frontier of Many Tongues",
+          "eraBadge": "ROMAN BRITAIN • AD 43–250",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "38% 42%",
+          "startScale": 1.48,
+          "startSec": 0,
+          "speechStartSec": 2.4,
+          "speechEndSec": 13.51,
+          "durSec": 13.51,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 38,
+          "originY": 42,
+          "subtitle": "Long before modern headlines, wind roared over Hadrian’s Wall—guarded by soldiers raised in Syria, Spain, and North Africa."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forts & Longships",
+          "eraBadge": "AD 43–1066",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+              "label": "Vindolanda Fort • c. AD 100",
+              "objectPosition": "50% 56%"
+            },
+            {
+              "image": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
+              "label": "Gokstad Ship • c. AD 890",
+              "objectPosition": "50% 56%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 13.57,
+          "speechStartSec": 13.63,
+          "speechEndSec": 23.4,
+          "durSec": 9.83,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Wooden ink notes, farming villages, and oak longships reveal newcomers who raided at first—then farmed, traded, and built towns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Across Two Millennia",
+          "eraBadge": "ROUTES INTO BRITAIN • AD 43–1905",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_migration_britain/maps/kmb_era_atlas_migration_britain_43_1905.svg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.65,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startSec": 23.4,
+          "speechStartSec": 23.54,
+          "speechEndSec": 34.23,
+          "durSec": 10.83,
+          "isPullBack": false,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "For nearly two thousand years, sea lanes connected Britain’s ports to Flanders, France, Ireland, Africa, India, and Eastern Europe."
+        },
+        {
+          "id": "b4",
+          "label": "4. Power vs Royal Need",
+          "eraBadge": "MEDIEVAL ENGLAND • 1066–1500",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+              "label": "Jews’ House, Lincoln • 12th C.",
+              "objectPosition": "50% 44%"
+            },
+            {
+              "image": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+              "label": "Norman White Tower • 1078+",
+              "objectPosition": "50% 42%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 34.82,
+          "speechStartSec": 34.88,
+          "speechEndSec": 46.71,
+          "durSec": 11.89,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After 1066, Norman lords raised stone keeps while Jewish lenders lived by royal charter—until heavy taxes ended in 1290 expulsion."
+        },
+        {
+          "id": "b5",
+          "label": "5. Flight From War",
+          "eraBadge": "TUDOR & STUART REFUGE • 1500–1700",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "64% 52%",
+          "startScale": 1.08,
+          "startSec": 46.79,
+          "speechStartSec": 46.85,
+          "speechEndSec": 57.92,
+          "durSec": 11.13,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 64,
+          "originY": 52,
+          "subtitle": "When European rulers crushed Protestant worship in 1685, fifty thousand French Huguenots joined earlier Dutch Strangers sailing for safety."
+        },
+        {
+          "id": "b6",
+          "label": "6. Looms That Rebuilt Towns",
+          "eraBadge": "CRAFT & SKILL • 1565–1745",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+          "compareImages": [
+            {
+              "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+              "label": "Strangers’ Hall, Norwich",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+              "label": "Spitalfields Silk • c. 1745",
+              "objectPosition": "55% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 57.98,
+          "speechStartSec": 58.04,
+          "speechEndSec": 68.8,
+          "durSec": 10.82,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Weavers revived fading Norwich workshops and filled bright Spitalfields attics with shimmering patterned silk—earning Britain’s welcome through skill."
+        },
+        {
+          "id": "b7",
+          "label": "7. Empire Comes Home",
+          "eraBadge": "GEORGIAN BRITAIN • 1700–1850",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "46% 48%",
+          "startScale": 1.06,
+          "startSec": 68.86,
+          "speechStartSec": 68.92,
+          "speechEndSec": 79.38,
+          "durSec": 10.52,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Overseas trade brought Black voters, writers against slavery, South Asian ayahs, and Lascar sailors working beneath London’s grand facades."
+        },
+        {
+          "id": "b8",
+          "label": "8. Books & Voices",
+          "eraBadge": "SANCHO & EQUIANO • 1772–1807",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 79.44,
+          "speechStartSec": 79.5,
+          "speechEndSec": 89.03,
+          "durSec": 9.59,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Published letters, court rulings, and bestselling memoirs pushed British law and public conscience far beyond the slave trade."
+        },
+        {
+          "id": "b9",
+          "label": "9. Famine & Refuge",
+          "eraBadge": "VICTORIAN BRITAIN • 1845–1902",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+              "label": "Albert Dock • c. 1846",
+              "objectPosition": "50% 54%"
+            },
+            {
+              "image": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
+              "label": "Brune St Kitchen • 1902",
+              "objectPosition": "50% 34%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.7,
+          "startSec": 89.11,
+          "speechStartSec": 89.17,
+          "speechEndSec": 99.92,
+          "durSec": 10.81,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Irish famine ships packed Liverpool docks in 1847, then Russian pogroms drove Jewish families into Whitechapel kitchens, schools, and crowded markets."
+        },
+        {
+          "id": "b10",
+          "label": "10. 1905: Narrowing the Door",
+          "eraBadge": "ALIENS ACT • 1905",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+          "cutMode": "crossfade",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.25,
+          "objectPosition": "52% 52%",
+          "startSec": 100.07,
+          "speechStartSec": 100.62,
+          "speechEndSec": 112.44,
+          "durSec": 12.37,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 52,
+          "originY": 52,
+          "subtitle": "Loud backlash triggered the 1905 Aliens Act—adding Britain’s first peacetime border checks while still keeping legal asylum alive for real refugees."
+        },
+        {
+          "id": "b11",
+          "label": "11. One Hall, Three Faiths",
+          "eraBadge": "AD 43–1905 → 1948",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+          "pauseAfterSec": 0.22,
+          "objectPosition": "48% 46%",
+          "startSec": 112.44,
+          "speechStartSec": 112.69,
+          "speechEndSec": 126.72,
+          "durSec": 14.28,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "From Brick Lane’s chapel, synagogue, and mosque back to Roman stone forts, Britain never stood still. Was that long history mostly welcoming or hostile? You decide."
+        }
+      ]
+    },
+    "kmb_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "watchQuestion": "Follow this stone wall across the bare ridge — who might have stood guard here thousands of miles from home?",
+      "matchSourceIds": [
+        "ks3_migration_britain_l1_roman_anglo_saxon_viking_banner"
+      ],
+      "title": "Hadrian’s Wall at Steel Rigg — Edge of a Mixed Empire (c. AD 122)",
+      "eyebrow": "ROMAN FRONTIER • NORTHUMBERLAND",
+      "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+      "audio": "/audio/source_tours/kmb_l1_banner.mp3",
+      "audioHash": "64d9b159d9885429",
+      "credit": "Hadrian’s Wall at Steel Rigg, Northumberland (CC BY-SA 2.0)",
+      "durationSec": 41.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ridge of Whinstone",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 20,
+          "originY": 38,
+          "subtitle": "Dark volcanic rock rises sharply along this northern cliff, forcing Roman builders to snake stone walling straight across bare hilltop ledges."
+        },
+        {
+          "id": "b2",
+          "label": "2. Into the Saddle",
+          "startSec": 10,
+          "scale": 1.72,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Where the ground dips low in the centre, wind cuts hard across the gap—the exact spot patrols watched for raiders after dusk."
+        },
+        {
+          "id": "b3",
+          "label": "3. Valley & Distant Farms",
+          "startSec": 20.5,
+          "scale": 1.48,
+          "originX": 74,
+          "originY": 34,
+          "subtitle": "Beyond the ridge, open valleys stretched north toward unconquered hills, yet troops inside nearby forts came from Spain, Syria, and North Africa."
+        },
+        {
+          "id": "b4",
+          "label": "4. Voices Behind Stone",
+          "startSec": 30.9,
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Stone alone hides who spoke, married, and worshipped here—only damp ink letters and buried graves reveal the real people on watch."
+        }
+      ]
+    },
+    "kmb_l1_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:32)",
+      "matchSourceIds": [
+        "l1_kmb_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l01_s1_lindisfarne_raider_stone.jpg"
+      ],
+      "title": "The Lindisfarne Grave Marker — Memory Carved in Sandstone (9th Century)",
+      "eyebrow": "CARVED GRAVE STONE • LINDISFARNE",
+      "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
+      "audio": "/audio/source_tours/kmb_l1_src_c.mp3",
+      "audioHash": "a8eaae8524759ddd",
+      "credit": "Lindisfarne ninth-century carved sandstone grave marker (CC0 1.0)",
+      "durationSec": 32.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blades Overhead",
+          "startSec": 0,
+          "scale": 1.82,
+          "originX": 58,
+          "originY": 24,
+          "subtitle": "Seven figures raise heavy broadswords and hooked battle axes straight above their heads, carved high against the curved sandstone rim."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Marching Line",
+          "startSec": 10.4,
+          "scale": 1.65,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Every tunic matches, every knee bends forward in unison, turning a raiding crew into one relentless wall of armed men."
+        },
+        {
+          "id": "b3",
+          "label": "3. What the Stone Omits",
+          "startSec": 20.8,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Monks carved this memory after the deadly 793 raid—leaving no room for the trading ships, combs, and farms built decades later."
+        }
+      ]
+    },
+    "kmb_l1_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "l1_kmb_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l04_b2_gokstad_longship_hull.jpg"
+      ],
+      "title": "The Gokstad Ship Hull — Built for Raiding and Trade (c. AD 890)",
+      "eyebrow": "ARCHAEOLOGICAL VESSEL • c. AD 890",
+      "image": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
+      "audio": "/audio/source_tours/kmb_l1_src_e.mp3",
+      "audioHash": "c752f544752e77ea",
+      "credit": "Oak hull of the Gokstad ship (CC BY-SA 2.0)",
+      "durationSec": 27.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flexible Oak Planks",
+          "startSec": 0,
+          "scale": 1.66,
+          "originX": 56,
+          "originY": 72,
+          "subtitle": "Overlapping oak planks curve cleanly up the side, riveted together so the hull bent with North Sea waves instead of snapping."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mast Block & Oars",
+          "startSec": 8.6,
+          "scale": 1.72,
+          "originX": 38,
+          "originY": 52,
+          "subtitle": "A thick upright timber braced the mast at the centre, while long spare oars lay ready along the deck for calm river rowing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shallow Enough to Land",
+          "startSec": 18,
+          "scale": 1.1,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Ships built like this carried silver raiders in 793—and wool, amber, and farming families to eastern England in the generations after."
+        }
+      ]
+    },
+    "kmb_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "Why would a Jewish family build in thick pale stone on Steep Hill—and why is it still standing after 1290?",
+      "matchSourceIds": [
+        "ks3_migration_britain_l2_normans_jewish_flemish_banner"
+      ],
+      "title": "Jews’ House, Steep Hill, Lincoln — Stone Surviving Nine Centuries",
+      "eyebrow": "MEDIEVAL TOWNHOUSE • 12th CENTURY",
+      "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+      "audio": "/audio/source_tours/kmb_l2_banner.mp3",
+      "audioHash": "2e5729e7a0ba7eaa",
+      "credit": "Jews’ House, Steep Hill, Lincoln (CC BY-SA 4.0)",
+      "durationSec": 40.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Upper Arches",
+          "startSec": 0,
+          "scale": 1.78,
+          "originX": 22,
+          "originY": 38,
+          "subtitle": "Look up at the rounded Norman arch framing that upper window—rare carved stone proving wealthy twelfth-century owners built to last."
+        },
+        {
+          "id": "b2",
+          "label": "2. Thick Stone Doorway",
+          "startSec": 10,
+          "scale": 1.78,
+          "originX": 56,
+          "originY": 64,
+          "subtitle": "Below the street plaque stands a heavy arched stone entrance, designed with thick walls against fire—and uncertain times."
+        },
+        {
+          "id": "b3",
+          "label": "3. Safe Until 1290",
+          "startSec": 18.9,
+          "scale": 1.56,
+          "originX": 56,
+          "originY": 44,
+          "subtitle": "Jewish lenders prospered beside royal charters here, yet when tax politics turned harsh, Edward the First forced every family out."
+        },
+        {
+          "id": "b4",
+          "label": "4. Silent Frontage",
+          "startSec": 28.9,
+          "scale": 1.08,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Only the stonework endured in Lincoln after 1290, inviting you to ask who held power—and who depended on a king’s changing need."
+        }
+      ]
+    },
+    "kmb_l2_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "l2_kmb_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_d_great_domesday_folio.jpg"
+      ],
+      "title": "Great Domesday Book — Recording Norman Land Transfers (1086)",
+      "eyebrow": "ROYAL SURVEY FACSIMILE • 1086",
+      "image": "/images/migrants_britain/l01_src_d_great_domesday_folio.jpg",
+      "audio": "/audio/source_tours/kmb_l2_src_a.mp3",
+      "audioHash": "db0f330008648fb0",
+      "credit": "Great Domesday Book entry for Croydon (OGL v3.0 / Public Domain)",
+      "durationSec": 31.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lanfranc’s Name",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 42,
+          "originY": 16,
+          "subtitle": "Barely twenty years after Hastings, clerks recorded Croydon under Archbishop Lanfranc—born in Italy, trained in Normandy, now holding vast English estates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Counting Every Asset",
+          "startSec": 10.3,
+          "scale": 1.78,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Abbreviated Latin counts hides, plough teams, villagers, one church, and a mill worth five shillings—every source of royal tax neatly mapped."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rising Estate Value",
+          "startSec": 20.5,
+          "scale": 1.7,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "Values climb from twelve pounds before the Conquest to twenty-seven pounds now, proving how sharply Norman rule shifted wealth and ownership."
+        }
+      ]
+    },
+    "kmb_l2_src_e": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "l2_kmb_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l02_b4_london_steelyard_engraving.jpg"
+      ],
+      "title": "London’s German Steelyard — A Walled Trade Base on the Thames",
+      "eyebrow": "RIVERSIDE ENGRAVING • AFTER MERIAN",
+      "image": "/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg",
+      "audio": "/audio/source_tours/kmb_l2_src_e.mp3",
+      "audioHash": "6959b07648a51d9a",
+      "credit": "The Steelyard in London, after Matthäus Merian (Public Domain)",
+      "durationSec": 32.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steep-Gabled Stores",
+          "startSec": 0,
+          "scale": 1.68,
+          "originX": 44,
+          "originY": 58,
+          "subtitle": "Crowded warehouses with timber cranes and steep tiled roofs hug the Thames wall, letting Hanseatic merchants unload foreign cargo straight ashore."
+        },
+        {
+          "id": "b2",
+          "label": "2. Busy River Traffic",
+          "startSec": 10.6,
+          "scale": 1.65,
+          "originX": 54,
+          "originY": 80,
+          "subtitle": "Small rowing wherries and high-masted ships pack the foreground water, carrying timber, furs, wax, and woven cloth across Northern Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Walled Yet Welcome",
+          "startSec": 20.6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "While Jewish families faced expulsion in 1290, German traders kept their walled Thames enclave for centuries—because monarchs prized their shipping and loans."
+        }
+      ]
+    },
+    "kmb_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "Spot the merchants chatting under these arches — what pulled foreign weavers, trumpeters, and refugees to trade here?",
+      "matchSourceIds": [
+        "ks3_migration_britain_l3_black_tudors_huguenots_banner"
+      ],
+      "title": "The Royal Exchange — Wenceslaus Hollar’s Tudor-Stuart Marketplace",
+      "eyebrow": "ENGRAVING • WENCESLAUS HOLLAR, c. 1644",
+      "image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+      "audio": "/audio/source_tours/kmb_l3_banner.mp3",
+      "audioHash": "4f688fd47433cfad",
+      "credit": "Wenceslaus Hollar • The Royal Exchange, London (Public Domain)",
+      "durationSec": 40,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Latin Title Ribbon",
+          "startSec": 0,
+          "scale": 1.72,
+          "originX": 52,
+          "originY": 12,
+          "subtitle": "A winged figure sweeps across the top holding a ribbon naming London’s Royal Exchange—built so English trade could rival Antwerp."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arched Colonnade",
+          "startSec": 9.8,
+          "scale": 1.72,
+          "originX": 40,
+          "originY": 58,
+          "subtitle": "Beneath stone arches and carved royal statues, merchants from Flanders, Venice, and beyond struck deals sheltered from London’s sudden rain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lively Courtyard",
+          "startSec": 19.6,
+          "scale": 1.66,
+          "originX": 30,
+          "originY": 80,
+          "subtitle": "Across the open flagstones, boys race with hoops and sticks beside small clusters of robed traders arguing over prices and cargo."
+        },
+        {
+          "id": "b4",
+          "label": "4. Trade Meets Refuge",
+          "startSec": 29.9,
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Bustling ports brought free Black workers, skilled Dutch Strangers, and French Huguenots—mixing new crafts straight into everyday city life."
+        }
+      ]
+    },
+    "kmb_l3_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:31)",
+      "matchSourceIds": [
+        "l3_kmb_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l08_b1_revocation_edict_nantes_1685.jpg"
+      ],
+      "title": "Revocation of the Edict of Nantes — One Decree That Emptied Towns (1685)",
+      "eyebrow": "DUTCH ETCHING • JAN LUYKEN, 1685",
+      "image": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
+      "audio": "/audio/source_tours/kmb_l3_src_c.mp3",
+      "audioHash": "02ba0168a7eda802",
+      "credit": "Jan Luyken • Revocation of the Edict of Nantes, 1685 (CC0)",
+      "durationSec": 30.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beneath the Canopy",
+          "startSec": 0,
+          "scale": 1.78,
+          "originX": 68,
+          "originY": 54,
+          "subtitle": "King Louis the Fourteenth sits crowned under sweeping velvet drapes on the right, his court towering over every figure across the chamber."
+        },
+        {
+          "id": "b2",
+          "label": "2. Papers at the Table",
+          "startSec": 10.7,
+          "scale": 1.76,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "At the crowded central desk, ministers present the decree ending nearly ninety years of legal safety for French Protestant worship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Exile Across the Sea",
+          "startSec": 20.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Dutch artist Jan Luyken printed this scene for horrified European readers—capturing the decision that pushed fifty thousand Huguenots towards Britain."
+        }
+      ]
+    },
+    "kmb_l3_src_d": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "l3_kmb_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l08_b2_fournier_street_weavers_lofts.jpg"
+      ],
+      "title": "Fournier Street Weavers’ Lofts — Architecture Built for Silk",
+      "eyebrow": "STREET EVIDENCE • SPITALFIELDS",
+      "image": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg",
+      "audio": "/audio/source_tours/kmb_l3_src_d.mp3",
+      "audioHash": "e4dcf98cb87b534b",
+      "credit": "Fournier Street weavers’ lofts, Spitalfields (CC BY-SA 2.0)",
+      "durationSec": 30.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wide Attic Glass",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 22,
+          "originY": 16,
+          "subtitle": "Tilt your gaze straight to the roofline: continuous strips of horizontal glass replaced solid brick across every upper workshop floor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chasing Every Hour",
+          "startSec": 9.9,
+          "scale": 1.76,
+          "originX": 42,
+          "originY": 32,
+          "subtitle": "Huguenot silk weavers packed wooden looms beneath those wide windows, catching grey London daylight to tie fine coloured threads accurately."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built Into London",
+          "startSec": 19.8,
+          "scale": 1.12,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Even centuries later, those tall brick terraces prove refugees did not merely shelter here—they rebuilt whole trades right along London streets."
+        }
+      ]
+    },
+    "kmb_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:43)",
+      "watchQuestion": "Look at the grand marble columns above this street — whose work sailing ships and raising children kept this wealth flowing?",
+      "matchSourceIds": [
+        "ks3_migration_britain_l4_georgian_empire_ayahs_lascars_banner"
+      ],
+      "title": "East India House, Leadenhall Street — Engine of Global Shipping",
+      "eyebrow": "AQUATINT • GEORGIAN LONDON",
+      "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+      "audio": "/audio/source_tours/kmb_l4_banner.mp3",
+      "audioHash": "cc08b6f38d556032",
+      "credit": "East India House, Leadenhall Street, London (Public Domain)",
+      "durationSec": 42.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Pediment",
+          "startSec": 0,
+          "scale": 1.78,
+          "originX": 36,
+          "originY": 44,
+          "subtitle": "Six tall stone columns and a carved roof triangle crowned by Britannia announce a trading company commanding fleets across India and Asia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wagons & Carriages",
+          "startSec": 11.3,
+          "scale": 1.66,
+          "originX": 22,
+          "originY": 80,
+          "subtitle": "Down on the cobbles, covered cargo wagons and smart carriages roll past—carrying tea, cotton, spices, and company directors in comfort."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hidden Behind Wealth",
+          "startSec": 21.6,
+          "scale": 1.56,
+          "originX": 74,
+          "originY": 72,
+          "subtitle": "Far from these warm pillars lay dockside lodgings where South Asian sailors waited months without winter coats or return tickets."
+        },
+        {
+          "id": "b4",
+          "label": "4. Empire Comes Home",
+          "startSec": 31.8,
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Global shipping turned London into a crossroads of empire, freedom struggles, and voices demanding fairer treatment right on British soil."
+        }
+      ]
+    },
+    "kmb_l4_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "l4_kmb_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l09_b2_ignatius_sancho_letters_1784.jpg"
+      ],
+      "title": "Letters of the Late Ignatius Sancho — A Published Black Voice (1784)",
+      "eyebrow": "PRINTED EDITION • DUBLIN, 1784",
+      "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+      "audio": "/audio/source_tours/kmb_l4_src_b.mp3",
+      "audioHash": "2e1a8265d1278f35",
+      "credit": "Letters of the Late Ignatius Sancho, third edition, Dublin 1784 (CC BY-SA 4.0)",
+      "durationSec": 32.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oval Portrait Facing",
+          "startSec": 0,
+          "scale": 1.72,
+          "originX": 31,
+          "originY": 44,
+          "subtitle": "On the left page sits Ignatius Sancho in crisp coat and waistcoat—a Westminster grocer who voted in parliamentary elections during 1774."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ink & Title Words",
+          "startSec": 9.8,
+          "scale": 1.72,
+          "originX": 68,
+          "originY": 34,
+          "subtitle": "Read the right page carefully: it proudly names him “An African,” followed by a handwritten owner’s signature proving real readers treasured these volumes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Third Edition Demand",
+          "startSec": 20.6,
+          "scale": 1.56,
+          "originX": 66,
+          "originY": 72,
+          "subtitle": "Printed in Dublin just four years after Sancho’s death, a third edition reveals Britain’s hunger for witty Black criticism of slavery and politics."
+        }
+      ]
+    },
+    "kmb_l4_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:34)",
+      "matchSourceIds": [
+        "l4_kmb_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_c_ayahs_group_portrait_hackney.jpg"
+      ],
+      "title": "Ayahs at the Hackney Hostel — Reading Between Photo and Caption",
+      "eyebrow": "MISSIONARY BOOKLET • HACKNEY, LONDON",
+      "image": "/images/migrants_britain/l09_src_c_ayahs_group_portrait_hackney.jpg",
+      "audio": "/audio/source_tours/kmb_l4_src_d.mp3",
+      "audioHash": "7d9e114f60471894",
+      "credit": "Group of ayahs at the Society’s Hostel, Hackney (Public Domain)",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Women Front & Centre",
+          "startSec": 0,
+          "scale": 1.62,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Eight South Asian ayahs stand composed in patterned and plain pale saris, nurses and maids who crossed oceans caring for British children."
+        },
+        {
+          "id": "b2",
+          "label": "2. Staff in the Rear",
+          "startSec": 11.7,
+          "scale": 1.68,
+          "originX": 44,
+          "originY": 16,
+          "subtitle": "Behind their shoulders stand the British hostel superintendent, his wife, and daughter—framing the group inside a missionary rescue story."
+        },
+        {
+          "id": "b3",
+          "label": "3. Test the Caption",
+          "startSec": 21.8,
+          "scale": 1.62,
+          "originX": 50,
+          "originY": 92,
+          "subtitle": "Look at the printed caption calling them “daughters of India... provided for,” yet hiding why employers left them stranded without return passages."
+        }
+      ]
+    },
+    "kmb_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Look at the crammed coats and packed faces — how did East End markets welcome newcomers while sparking angry headlines?",
+      "matchSourceIds": [
+        "ks3_migration_britain_l5_irish_east_end_jewish_banner"
+      ],
+      "title": "Petticoat Lane Market — New Voices in London’s East End",
+      "eyebrow": "ARCHIVE PHOTOGRAPH • EARLY 20th CENTURY",
+      "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      "audio": "/audio/source_tours/kmb_l5_banner.mp3",
+      "audioHash": "e399daeb8422f523",
+      "credit": "Petticoat Lane Sunday Market, London (Public Domain)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Coats & Price Tags",
+          "startSec": 0,
+          "scale": 1.72,
+          "originX": 88,
+          "originY": 42,
+          "subtitle": "Row upon row of woollen coats hang right from brick window ledges, pinned with paper prices for bargain-hunting Sunday crowds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Perched Above Crowds",
+          "startSec": 9.1,
+          "scale": 1.74,
+          "originX": 62,
+          "originY": 54,
+          "subtitle": "A bowler-hatted stallholder climbs above the sea of caps right in the middle lane, shouting offers beside tilted wooden racks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sea of Flat Caps",
+          "startSec": 18.2,
+          "scale": 1.6,
+          "originX": 30,
+          "originY": 76,
+          "subtitle": "Boys, tailors, and shoppers squeeze shoulder to shoulder—turning a tight Whitechapel lane into the buzzing heart of refugee trade."
+        },
+        {
+          "id": "b4",
+          "label": "4. Pride & Backlash",
+          "startSec": 26.8,
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Photographs like this capture ordinary energy and mutual support, even as louder newspaper campaigns pressed Parliament towards 1905 border checks."
+        }
+      ]
+    },
+    "kmb_l5_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "l5_kmb_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l12_banner_albert_dock_liverpool.jpg"
+      ],
+      "title": "Ships Entering Albert Dock — Gateway of 1847 Liverpool",
+      "eyebrow": "HARBOUR PAINTING • c. 1846",
+      "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+      "audio": "/audio/source_tours/kmb_l5_src_a.mp3",
+      "audioHash": "209bdb125f153e90",
+      "credit": "Ships off Albert Dock, Liverpool (Public Domain)",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sails on the Mersey",
+          "startSec": 0,
+          "scale": 1.56,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Full cream sails catch stiff Mersey wind as a two-masted brigantine drives past green choppy waves carrying Atlantic cargo toward dock gates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brick Dock Horizon",
+          "startSec": 11.3,
+          "scale": 1.72,
+          "originX": 62,
+          "originY": 70,
+          "subtitle": "Along the grey horizon rise the brand-new brick walls of Albert Dock—opened in 1846, just as Irish potato blight peaked across the sea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Worlds Colliding",
+          "startSec": 23,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Steamers trail smoke at far right hinting at booming wealth, while nearly three hundred thousand hungry Irish arrivals landed nearby in six months."
+        }
+      ]
+    },
+    "kmb_l5_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "l5_kmb_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l12_b1_petticoat_lane_phil_may_1897.jpg"
+      ],
+      "title": "Phil May’s “Petticoat Lane” — Reading a Punch Caricature (1897)",
+      "eyebrow": "SATIRE CARTOON • PUNCH ALMANACK, 1898",
+      "image": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg",
+      "audio": "/audio/source_tours/kmb_l5_src_c.mp3",
+      "audioHash": "a89cefca4f2d1976",
+      "credit": "Phil May • From Petticoat Lane to the Lane of the Park, Punch Almanack 1898 (Public Domain)",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Perched on a Ladder",
+          "startSec": 0,
+          "scale": 1.72,
+          "originX": 78,
+          "originY": 38,
+          "subtitle": "Artist Phil May lifts cloth seller Ike Levi high on a wooden stepladder beneath a painted sign boasting “The Only Original Levi.”"
+        },
+        {
+          "id": "b2",
+          "label": "2. Punch’s Comic Caption",
+          "startSec": 11.3,
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 94,
+          "subtitle": "Bottom captions mock him as loud and clever, catching the eye of a wealthy top-hatted agent while crowds grin across the background."
+        },
+        {
+          "id": "b3",
+          "label": "3. Test Who Laughed",
+          "startSec": 22.6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Unlike the real street photograph, Punch exaggerated accents and faces for middle-class readers—mixing amused curiosity with uncomfortable Victorian stereotyping."
+        }
+      ]
+    },
+    "kmb_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:43)",
+      "watchQuestion": "Look down this packed bridge of shops and river boats — overall, was Britain more welcoming or hostile before 1905?",
+      "matchSourceIds": [
+        "ks3_migration_britain_l6_island_of_migrants_debate_banner"
+      ],
+      "title": "Visscher’s London Bridge — One Port, Many Nations (1616)",
+      "eyebrow": "PANORAMIC ETCHING • CLAES VAN VISSCHER, 1616",
+      "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+      "audio": "/audio/source_tours/kmb_l6_banner.mp3",
+      "audioHash": "bdb21c14859e26e6",
+      "credit": "Claes Van Visscher • Old London Bridge, 1616 (Public Domain)",
+      "durationSec": 43.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Houses Over Water",
+          "startSec": 0,
+          "scale": 1.66,
+          "originX": 54,
+          "originY": 54,
+          "subtitle": "Multi-storey timber houses and shops balance straight atop stone arches across the Thames, squeezing global merchants into one narrow crossing."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fortified Bridge Gate",
+          "startSec": 10.3,
+          "scale": 1.72,
+          "originX": 78,
+          "originY": 72,
+          "subtitle": "Near the south approach rises the stark Bridge Gate tower lined with pikes—a blunt reminder that Tudor and Stuart welcome carried strict power."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sails & Spires",
+          "startSec": 22.1,
+          "scale": 1.56,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "High-masted trading vessels drift east beneath dozens of London spires, linking English streets to Flemish looms, Spanish ports, and distant seas."
+        },
+        {
+          "id": "b4",
+          "label": "4. Hold Both Truths",
+          "startSec": 32.8,
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every century left pride and prejudice side by side—now weigh the whole sweep from Hadrian’s Wall to 1905 yourself."
+        }
+      ]
+    },
+    "kmb_l6_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "l6_kmb_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l08_s2_hogarth_noon_huguenots.jpg"
+      ],
+      "title": "William Hogarth’s “Noon” — Soho Streets Shared Across Cultures (1738)",
+      "eyebrow": "ENGRAVING • WILLIAM HOGARTH, 1738",
+      "image": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
+      "audio": "/audio/source_tours/kmb_l6_src_c.mp3",
+      "audioHash": "451481f790ba0fcf",
+      "credit": "William Hogarth • Noon, Four Times of the Day, 1738 (Public Domain)",
+      "durationSec": 30.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Exiting the Church",
+          "startSec": 0,
+          "scale": 1.66,
+          "originX": 74,
+          "originY": 62,
+          "subtitle": "Right side of the lane: richly dressed French Huguenots step out of their Soho chapel in stiff silks, wigs, and sweeping coats."
+        },
+        {
+          "id": "b2",
+          "label": "2. Beside the Tavern",
+          "startSec": 9.7,
+          "scale": 1.72,
+          "originX": 14,
+          "originY": 58,
+          "subtitle": "Cross the gutter left beneath the “Good Eating” sign, where a Black Londoner leans warmly beside a servant carrying a steaming pie dish."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mixed Everyday Life",
+          "startSec": 19.8,
+          "scale": 1.1,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Hogarth never painted a neat single-culture city—even in satire, his London street places French refugees, African neighbours, and hungry locals sharing one block."
+        }
+      ]
+    },
+    "kmb_l6_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "l6_kmb_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_b_pavilion_theatre_whitechapel.jpg"
+      ],
+      "title": "Pavilion Theatre Interior — Whitechapel’s Crowded Stage",
+      "eyebrow": "ARCHIVAL DRAWING • WHITECHAPEL ROAD",
+      "image": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
+      "audio": "/audio/source_tours/kmb_l6_src_d.mp3",
+      "audioHash": "3f0232834bb5af39",
+      "credit": "Interior of the Pavilion Theatre, Whitechapel Road (Public Domain)",
+      "durationSec": 32.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunburst & Chandelier",
+          "startSec": 0,
+          "scale": 1.56,
+          "originX": 54,
+          "originY": 16,
+          "subtitle": "Overhead, painted sunburst rays fan outward around a glowing hanging chandelier lighting up a packed East End playhouse."
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Actors, Candle Glow",
+          "startSec": 9.8,
+          "scale": 1.76,
+          "originX": 64,
+          "originY": 62,
+          "subtitle": "Along the wooden stage edge, bright footlights shine upward onto performers gesturing before a painted woodland backdrop."
+        },
+        {
+          "id": "b3",
+          "label": "3. Culture Made Home",
+          "startSec": 19.1,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Later filling these stacked boxes and rows, Jewish East Enders staged Yiddish dramas and Shakespeare—proving newcomers enriched British arts even during hard years."
+        }
+      ]
+    }
+  }
+}

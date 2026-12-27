@@ -1072,52 +1072,52 @@
             "explanation": "The Aurelian Moors were an auxiliary unit originally raised in North Africa."
           },
           {
-            "stage": 1,
+            "stage": 2,
             "question": "What was the job of Barates, the husband remembered on Regina’s tombstone?",
             "answer": "Banner seller",
             "explanation": "Barates came from Palmyra in Syria and sold flags and banners to the Roman army."
           },
           {
-            "stage": 1,
+            "stage": 2,
             "question": "At which Roman supply fort near the River Tyne was Regina’s stone found?",
             "answer": "Arbeia",
             "explanation": "Arbeia at South Shields guarded the sea mouth of the Tyne supplying Hadrian’s Wall."
           },
           {
-            "stage": 1,
-            "question": "What did bone tests on the young woman buried with ivory bangles near York show?",
-            "answer": "She had North African roots",
-            "explanation": "Archaeological study of the rich York burial indicated North African ancestry."
-          },
-          {
-            "stage": 1,
+            "stage": 3,
             "question": "Around which year did Roman rule in Britain come to an end?",
             "answer": "AD 410",
             "explanation": "Roman soldiers withdrew around AD 410 to defend other borders of the empire."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "Which site in Suffolk shows early Anglo-Saxon timber halls and loom weights?",
             "answer": "West Stow",
             "explanation": "West Stow preserves post-holes of fifth-century Anglo-Saxon halls and farm buildings."
           },
           {
-            "stage": 1,
+            "stage": 4,
             "question": "Which monastery suffered a major recorded Viking raid in 793?",
             "answer": "Lindisfarne",
             "explanation": "Scandinavian raiders struck the island monastery of Lindisfarne in 793."
           },
           {
-            "stage": 1,
+            "stage": 4,
             "question": "In what year did Danish forces capture York and turn it into Jorvik?",
             "answer": "866",
             "explanation": "Viking forces captured York in 866 and built Jorvik into a lively trading town."
           },
           {
-            "stage": 1,
-            "question": "Why did many Anglo-Saxon families cross the North Sea after Rome left?",
-            "answer": "To find dry farmland",
-            "explanation": "Along with fighting, many newcomers crossed seeking good land to farm and settle."
+            "stage": 5,
+            "question": "What did the Anglo-Saxon Chronicle entry for 876 record Vikings doing?",
+            "answer": "Ploughing northern land",
+            "explanation": "In 876 Halfdan shared out land so Viking settlers could plough fields and support themselves."
+          },
+          {
+            "stage": 5,
+            "question": "Why do historians treat monks’ accounts of 793 with extra care?",
+            "answer": "Monks were attacked",
+            "explanation": "Church writers suffered the raids directly, so they focused on terror and loss."
           }
         ]
       },
@@ -2026,46 +2026,34 @@
             "explanation": "The White Tower displayed Norman royal control above the River Thames."
           },
           {
-            "stage": 1,
-            "question": "What did the 1086 Domesday Book reveal about land in England?",
-            "answer": "Normans held most estates",
-            "explanation": "Within twenty years, almost every large English estate had passed to Norman lords."
-          },
-          {
-            "stage": 1,
+            "stage": 2,
             "question": "Who was the famous wealthy medieval Jewish financier named in this lesson?",
             "answer": "Aaron of Lincoln",
             "explanation": "Aaron of Lincoln lent silver that helped build royal castles and English abbeys."
           },
           {
-            "stage": 1,
-            "question": "What happened at York’s wooden castle mound in March 1190?",
-            "answer": "A deadly mob attack",
-            "explanation": "A violent mob attacked York’s Jewish community inside the castle keep and burned debt papers."
-          },
-          {
-            "stage": 1,
-            "question": "Who condemned the 1190 York attack in his English chronicle?",
-            "answer": "William of Newburgh",
-            "explanation": "English monk William of Newburgh wrote sharply against the York mob and debt-burning."
-          },
-          {
-            "stage": 1,
+            "stage": 3,
             "question": "What was tallage in medieval England?",
             "answer": "A heavy royal tax",
             "explanation": "Kings forced Jewish families to pay steep tallage taxes to fund medieval wars."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "In what year did King Edward I order the expulsion of all Jews from England?",
             "answer": "1290",
             "explanation": "In 1290 Edward I forced around three thousand Jewish people to leave England."
           },
           {
-            "stage": 1,
-            "question": "Roughly how long did England’s medieval Jewish expulsion last?",
-            "answer": "Over 360 years",
-            "explanation": "Jewish communities were not openly allowed to resettle in England until the 1650s."
+            "stage": 4,
+            "question": "Which country did John Kempe and many invited medieval weavers leave?",
+            "answer": "Flanders",
+            "explanation": "Flanders was Europe’s leading cloth-making region across the North Sea."
+          },
+          {
+            "stage": 5,
+            "question": "Which group kept living and trading in England all the way past 1400?",
+            "answer": "Flemish weavers",
+            "explanation": "Flemish weavers and German Hanseatic traders remained active long after 1290."
           },
           {
             "stage": 1,
@@ -2074,10 +2062,22 @@
             "explanation": "Normans came as armed rulers seizing land rather than workers or refugees seeking shelter."
           },
           {
-            "stage": 1,
+            "stage": 2,
             "question": "Why did medieval kings invite Jewish families from Normandy after 1066?",
             "answer": "To lend money legally",
             "explanation": "Church law barred Christians from charging loan interest, so Jewish lenders funded building."
+          },
+          {
+            "stage": 4,
+            "question": "Why did Edward III grant a royal charter to John Kempe in 1331?",
+            "answer": "To boost English cloth",
+            "explanation": "Kempe and his workers were invited from Flanders to teach fine wool weaving in England."
+          },
+          {
+            "stage": 5,
+            "question": "Why did local English guilds sometimes clash with foreign craftsmen?",
+            "answer": "Fear of losing trade",
+            "explanation": "Guilds tried to protect their members’ wages and resented skilled newcomers."
           }
         ]
       },
@@ -2984,52 +2984,52 @@
             "explanation": "Reasonable Blackman was a free silk weaver living and raising his family in Southwark."
           },
           {
-            "stage": 1,
-            "question": "Roughly how many African people lived in Tudor England according to historians?",
-            "answer": "Over three hundred",
-            "explanation": "Parish and court records trace more than three hundred Black Tudors across England."
+            "stage": 2,
+            "question": "Which word describes being pushed to flee home by danger or persecution?",
+            "answer": "Refugee",
+            "explanation": "Refugees leave home searching for safety from war, violence, or religious bans."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "What nickname did English towns give Dutch and Walloon Protestant refugees?",
             "answer": "The Strangers",
             "explanation": "Towns like Norwich, Sandwich, and Canterbury called these newcomers the Strangers."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "In what year did Queen Elizabeth I invite thirty Dutch master weavers to Norwich?",
             "answer": "1565",
             "explanation": "Letters Patent of 1565 invited master weavers to rescue Norwich’s cloth trade."
           },
           {
-            "stage": 1,
-            "question": "Which historic Norwich building recalls the Dutch and Walloon refugees?",
-            "answer": "Old Steelyard Dockyard",
-            "explanation": "Strangers’ Hall still stands in Norwich as a museum of local and newcomer history."
-          },
-          {
-            "stage": 1,
+            "stage": 4,
             "question": "What was a Huguenot in early modern Europe?",
             "answer": "A French Protestant",
             "explanation": "Huguenots were French Protestants persecuted inside Catholic France."
           },
           {
-            "stage": 1,
+            "stage": 4,
             "question": "Which French king ended Protestant safety in 1685?",
             "answer": "Louis XIV",
             "explanation": "Louis XIV revoked the Edict of Nantes in 1685, sparking Huguenot flight."
           },
           {
-            "stage": 1,
-            "question": "About how many French Huguenot refugees reached England after 1685?",
-            "answer": "Fifty thousand",
-            "explanation": "Close to fifty thousand skilled French Protestants settled across Britain."
+            "stage": 5,
+            "question": "What legal paper allowed a foreign-born settler to live and work in England?",
+            "answer": "A denizen grant",
+            "explanation": "Denizen papers granted key residency and trading rights to newcomers."
           },
           {
-            "stage": 1,
-            "question": "Which area east of London’s walls became famed for Huguenot silk weavers?",
-            "answer": "Spitalfields",
-            "explanation": "Huguenots turned Spitalfields into Britain’s busiest fine silk-weaving district."
+            "stage": 5,
+            "question": "What does a push factor mean in migration history?",
+            "answer": "Danger forcing people out",
+            "explanation": "Push factors like war or bans drive people away from their homeland."
+          },
+          {
+            "stage": 2,
+            "question": "Why were many English crowds warmer towards Huguenots than earlier groups?",
+            "answer": "Shared Protestant faith",
+            "explanation": "Many English Protestants sympathised deeply with fellow Protestants fleeing France."
           }
         ]
       },
@@ -4023,43 +4023,37 @@
             "explanation": "Historians estimate around ten thousand Black residents lived in Georgian port cities."
           },
           {
-            "stage": 1,
-            "question": "In what year did Equiano publish his bestselling London narrative?",
-            "answer": "1789",
-            "explanation": "Equiano’s book appeared in 1789 and won huge support for the abolition campaign."
-          },
-          {
-            "stage": 1,
-            "question": "Which law did Equiano’s campaigning help push Britain to pass in 1807?",
-            "answer": "Banning the slave trade",
-            "explanation": "Britain abolished the transatlantic slave trade in 1807, though colony slavery lasted longer."
-          },
-          {
-            "stage": 1,
+            "stage": 2,
             "question": "What shop did Ignatius Sancho run in Westminster?",
             "answer": "A grocery shop",
             "explanation": "Sancho ran a grocery shop in Westminster, selling tea, sugar, and tobacco."
           },
           {
-            "stage": 1,
-            "question": "Which famous British artist painted Ignatius Sancho’s portrait?",
-            "answer": "Sir Godfrey Kneller",
-            "explanation": "Thomas Gainsborough painted Sancho’s portrait in 1768, later engraved for his book."
-          },
-          {
-            "stage": 1,
+            "stage": 3,
             "question": "In what year did Lord Mansfield rule on the James Somerset case?",
             "answer": "1772",
             "explanation": "The famous Somerset v Stewart ruling took place in London in June 1772."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "What did the 1772 Somerset court ruling actually stop?",
             "answer": "Forced removal from England",
             "explanation": "Mansfield barred masters from dragging Somerset back to Jamaica by force."
           },
           {
-            "stage": 1,
+            "stage": 4,
+            "question": "Which giant firm ran merchant ships between Bengal and London Docks?",
+            "answer": "The East India Company",
+            "explanation": "The East India Company controlled British trade with India and hired Asian crews."
+          },
+          {
+            "stage": 4,
+            "question": "Who were the Lascars in Georgian and Victorian Britain?",
+            "answer": "Asian merchant sailors",
+            "explanation": "Lascar crews came from South Asia and East Africa to work British trading ships."
+          },
+          {
+            "stage": 5,
             "question": "In what year did Britain pass the Slavery Abolition Act ending colony slavery?",
             "answer": "1833",
             "explanation": "Parliament abolished slavery across most British colonies in 1833."
@@ -4071,10 +4065,16 @@
             "explanation": "Through careful trading at sea, Equiano saved enough money to buy his own freedom."
           },
           {
-            "stage": 1,
+            "stage": 2,
             "question": "Why was Ignatius Sancho able to vote in the 1774 general election?",
             "answer": "He rented his shop",
             "explanation": "Renting his own London property qualified him to cast a ballot in 1774."
+          },
+          {
+            "stage": 5,
+            "question": "Why must historians question the caption calling adult ayahs “daughters of India”?",
+            "answer": "Charity framing sounded childish",
+            "explanation": "Charity captions spoke in a patronising tone rather than letting adult workers speak."
           }
         ]
       },
@@ -4992,43 +4992,43 @@
             "explanation": "Ireland had been united legally with Great Britain since 1801."
           },
           {
-            "stage": 1,
+            "stage": 2,
             "question": "What tough job was an Irish navvy famous for in Victorian Britain?",
             "answer": "Digging railway tracks",
             "explanation": "Navvies dug canals, deep railway cuttings, tunnels, and city docks across Britain."
           },
           {
-            "stage": 1,
-            "question": "Who wrote to London in 1847 saying humanity forbade shutting Liverpool’s door?",
-            "answer": "Edward Rushton",
-            "explanation": "Liverpool magistrate Edward Rushton balanced worry about cost with human sympathy."
+            "stage": 2,
+            "question": "Which Victorian building opened in Liverpool in 1846 right during the famine?",
+            "answer": "Albert Dock",
+            "explanation": "Albert Dock opened in 1846 beside the Mersey, linking Ireland and Atlantic shipping."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "What pushed over 120,000 Jewish refugees westward from 1881?",
             "answer": "Violent Russian pogroms",
             "explanation": "Organised violent mob attacks called pogroms swept towns across the Russian Empire."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "Which East End London district became the main home for 1881+ Jewish arrivals?",
             "answer": "Whitechapel",
             "explanation": "Whitechapel and Spitalfields housed bustling Jewish tailors, schools, and markets."
           },
           {
-            "stage": 1,
-            "question": "What was a sweatshop in Victorian East End London?",
-            "answer": "A crowded clothing room",
-            "explanation": "Workers stitched garments in cramped rooms for long hours and very low pay."
-          },
-          {
-            "stage": 1,
+            "stage": 4,
             "question": "Which artist drew the exaggerated 1897 Petticoat Lane cartoon for Punch?",
             "answer": "Phil May",
             "explanation": "Phil May’s comic drawing reflects common Victorian stereotypes of Jewish market traders."
           },
           {
-            "stage": 1,
+            "stage": 5,
+            "question": "Which 1905 law introduced Britain’s first peacetime checks on poor immigrants?",
+            "answer": "The Aliens Act",
+            "explanation": "The 1905 Aliens Act allowed border officers to refuse entry to very poor passengers."
+          },
+          {
+            "stage": 4,
             "question": "Why did older British-Jewish families build the Brune Street soup kitchen?",
             "answer": "To feed poor arrivals",
             "explanation": "Built in 1902, it offered free warm meals to struggling immigrant families."

@@ -1,0 +1,287 @@
+{
+  "unitId": "ks3_migration_britain",
+  "id": "kmb_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ks3_migration_britain_unit_cover"
+  ],
+  "title": "Migration to Britain Through Time — The Big Story (c. AD 43–1905)",
+  "eyebrow": "KS3 BREADTH STUDY • c. AD 43–1905",
+  "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+  "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & archival plates: Hadrian’s Wall (CC BY-SA 2.0), Vindolanda (CC BY-SA 2.0), Gokstad Ship (CC BY-SA 2.0), Jews’ House Lincoln (CC BY-SA 4.0), White Tower (CC BY-SA 3.0), Strangers’ Hall Norwich, Spitalfields Silk (CC0), Jan Luyken 1685 (CC0), East India House, Ignatius Sancho 1784 (CC BY-SA 4.0), Albert Dock Liverpool, Brune Street Soup Kitchen (CC BY-SA 2.0), Petticoat Lane Market & Brick Lane Hall (CC BY 2.0)",
+  "coldOpenSec": 2.4,
+  "actSwellSec": 0.9,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • c. AD 43–1905",
+    "title": "Migration to Britain Through Time",
+    "subtitle": "Soldiers, weavers, refugees, sailors, and voters across nearly two thousand years before Windrush."
+  },
+  "closingTitle": {
+    "eyebrow": "MIGRATION TO BRITAIN • c. AD 43–1905",
+    "title": "Across nearly two thousand years, was Britain mostly welcoming or hostile to newcomers?",
+    "tagline": "Six Enquiries • AD 43–1905 • You Decide"
+  },
+  "scorePrompt": "Pure instrumental chamber orchestra and folk ensemble soundtrack piece, strictly music only with zero speech, zero spoken words, zero voice tags, zero narration, zero singing, zero humming, zero choir. 102-second historical documentary underscore in D minor spanning three acts: Act 1 (0:00-0:24) calm atmospheric solo tin whistle melody over soft warm low cello pedal and gentle plucked Celtic harp at 72 BPM; Act 2 (0:24-1:14) rhythmic baroque chamber strings, light wooden frame drum pulse, harpsichord ostinato, and warm fiddle counter-melody rising smoothly to 96 BPM; Act 3 (1:14-1:42) percussion fades out leaving quiet solo cello and sustained warm string chords resolving gently on an open fifth. Clean studio acoustic recording.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Across AD 43 to 1905, what shaped Britain’s welcome most—useful skills and trade, safety from danger, or fear in crowded times?",
+    "tip": "Pick one turning point you just glimpsed—Roman frontier forts, 1290, Spitalfields silk, Sancho’s letters, or 1905—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and see how your judgement shifted.",
+    "museumCta": {
+      "unitId": "ks3_migration_britain",
+      "label": "Bonus: Unit Museum"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Early Migrants to Britain (c. AD 43–1066)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Medieval Migrants in England (1066–1500)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Black Tudors, Strangers & Huguenots (1500–1700)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Black Georgians, Ayahs & Lascars (1700–1850)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Irish Famine, East End Jews & 1905 (1845–1905)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Welcoming or Hostile? The Big Debate (AD 43–1905)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Frontier of Many Tongues",
+      "eraBadge": "ROMAN BRITAIN • AD 43–250",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator opening with quiet wonder, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+      "objectPosition": "38% 42%",
+      "startScale": 1.48,
+      "scale": 1.24,
+      "originX": 38,
+      "originY": 42,
+      "pauseAfterSec": 0.12,
+      "text": "Long before modern headlines, wind roared over Hadrian’s Wall—guarded by soldiers raised in Syria, Spain, and North Africa.",
+      "ttsText": "Long before modern headlines, wind roared over Hadrian’s Wall—guarded by soldiers raised in Syria, Spain, and North Africa."
+    },
+    {
+      "id": "b2",
+      "label": "2. Forts & Longships",
+      "eraBadge": "AD 43–1066",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "bright, curious British female curator comparing clues across centuries, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+          "label": "Vindolanda Fort • c. AD 100",
+          "objectPosition": "50% 56%"
+        },
+        {
+          "image": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
+          "label": "Gokstad Ship • c. AD 890",
+          "objectPosition": "50% 56%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Wooden ink notes, farming villages, and oak longships reveal newcomers who raided at first—then farmed, traded, and built towns."
+    },
+    {
+      "id": "b3",
+      "label": "3. Across Two Millennia",
+      "eraBadge": "ROUTES INTO BRITAIN • AD 43–1905",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "sweeping, poised British documentary narrator widening the map clearly, steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_migration_britain/maps/kmb_era_atlas_migration_britain_43_1905.svg",
+      "objectPosition": "50% 50%",
+      "fit": "contain",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.65,
+      "text": "For nearly two thousand years, sea lanes connected Britain’s ports to Flanders, France, Ireland, Africa, India, and Eastern Europe."
+    },
+    {
+      "id": "b4",
+      "label": "4. Power vs Royal Need",
+      "eraBadge": "MEDIEVAL ENGLAND • 1066–1500",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, balanced British female curator highlighting stark medieval contrast, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+      "compareImages": [
+        {
+          "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+          "label": "Jews’ House, Lincoln • 12th C.",
+          "objectPosition": "50% 44%"
+        },
+        {
+          "image": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+          "label": "Norman White Tower • 1078+",
+          "objectPosition": "50% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "After 1066, Norman lords raised stone keeps while Jewish lenders lived by royal charter—until heavy taxes ended in 1290 expulsion."
+    },
+    {
+      "id": "b5",
+      "label": "5. Flight From War",
+      "eraBadge": "TUDOR & STUART REFUGE • 1500–1700",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, empathetic British documentary narrator marking persecution clearly, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
+      "objectPosition": "64% 52%",
+      "startScale": 1.08,
+      "scale": 1.24,
+      "originX": 64,
+      "originY": 52,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "When European rulers crushed Protestant worship in 1685, fifty thousand French Huguenots joined earlier Dutch Strangers sailing for safety."
+    },
+    {
+      "id": "b6",
+      "label": "6. Looms That Rebuilt Towns",
+      "eraBadge": "CRAFT & SKILL • 1565–1745",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, appreciative British female curator spotlighting craft and beauty, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+      "compareImages": [
+        {
+          "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+          "label": "Strangers’ Hall, Norwich",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+          "label": "Spitalfields Silk • c. 1745",
+          "objectPosition": "55% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Weavers revived fading Norwich workshops and filled bright Spitalfields attics with shimmering patterned silk—earning Britain’s welcome through skill."
+    },
+    {
+      "id": "b7",
+      "label": "7. Empire Comes Home",
+      "eraBadge": "GEORGIAN BRITAIN • 1700–1850",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, clear British documentary narrator linking empire wealth and human voices, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+      "objectPosition": "46% 48%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 46,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Overseas trade brought Black voters, writers against slavery, South Asian ayahs, and Lascar sailors working beneath London’s grand facades."
+    },
+    {
+      "id": "b8",
+      "label": "8. Books & Voices",
+      "eraBadge": "SANCHO & EQUIANO • 1772–1807",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "poised, resonant British female curator highlighting printed defiance, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.06,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Published letters, court rulings, and bestselling memoirs pushed British law and public conscience far beyond the slave trade."
+    },
+    {
+      "id": "b9",
+      "label": "9. Famine & Refuge",
+      "eraBadge": "VICTORIAN BRITAIN • 1845–1902",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dignified British documentary narrator balancing mass arrival and community aid, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+          "label": "Albert Dock • c. 1846",
+          "objectPosition": "50% 54%"
+        },
+        {
+          "image": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
+          "label": "Brune St Kitchen • 1902",
+          "objectPosition": "50% 34%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.7,
+      "text": "Irish famine ships packed Liverpool docks in 1847, then Russian pogroms drove Jewish families into Whitechapel kitchens, schools, and crowded markets."
+    },
+    {
+      "id": "b10",
+      "label": "10. 1905: Narrowing the Door",
+      "eraBadge": "ALIENS ACT • 1905",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "quietly reflective, unhurried British female curator marking the Act III turn clearly, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      "objectPosition": "52% 52%",
+      "scale": 1.14,
+      "originX": 52,
+      "originY": 52,
+      "scoreDrop": true,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.25,
+      "text": "Loud backlash triggered the 1905 Aliens Act—adding Britain’s first peacetime border checks while still keeping legal asylum alive for real refugees."
+    },
+    {
+      "id": "b11",
+      "label": "11. One Hall, Three Faiths",
+      "eraBadge": "AD 43–1905 → 1948",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, resonant British documentary narrator landing the final open debate question cleanly, steady warm broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+      "objectPosition": "48% 46%",
+      "scale": 1.04,
+      "originX": 48,
+      "originY": 46,
+      "isPullBack": true,
+      "pauseAfterSec": 0.22,
+      "text": "From Brick Lane’s chapel, synagogue, and mosque back to Roman stone forts, Britain never stood still. Was that long history mostly welcoming or hostile? You decide."
+    }
+  ]
+}

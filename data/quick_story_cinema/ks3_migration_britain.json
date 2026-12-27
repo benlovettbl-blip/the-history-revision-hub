@@ -1,0 +1,2527 @@
+{
+  "unitId": "ks3_migration_britain",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "l1_roman_anglo_saxon_viking",
+      "num": "01",
+      "shortTitle": "Early Migrants (AD 43–1066)",
+      "label": "Early Migrants to Britain (c. AD 43–1066)",
+      "takeaway": "Romans, North Africans, Syrians, Anglo-Saxons, and Vikings all shaped early Britain—and buried objects balance monks’ fearful accounts of sudden raids.",
+      "cover": {
+        "title": "What Do Forts, Graves, and Books Reveal About Early Migrants?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Who really guarded Roman Britain’s northern wall, farmed Saxon villages, and built Viking York before 1066?",
+        "hookSub": "Vindolanda ink notes, Regina’s gravestone, West Stow halls, Lindisfarne (793), and Jorvik craft.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Hadrian’s Wall running along the whinstone ridge at Steel Rigg, Northumberland",
+        "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Roman Frontier",
+          "date": "AD 43–250",
+          "top": {
+            "kicker": "A MIXED EMPIRE",
+            "title": "Soldiers From Three Continents",
+            "sub": "**Aurelian Moors** from North Africa stood guard at **Aballava** fort",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "VINDOLANDA LETTERS",
+            "title": "Everyday Frontier Life",
+            "sub": "Thin wooden notes preserved **many tongues, faiths, and foods**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Families & New Farms",
+          "date": "c. AD 150–650",
+          "top": {
+            "kicker": "ARBEIA & YORK GRAVES",
+            "num": "Mixed Homes",
+            "sub": "Syrian **Barates** buried **Regina**; York held the **Ivory Bangle Lady**",
+            "tone": "gold"
+          },
+          "pill": "THEN",
+          "bottom": {
+            "kicker": "AFTER AD 410",
+            "title": "Anglo-Saxons Built Farms",
+            "sub": "**West Stow** halls and looms show steady settlement across **Suffolk**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Raid vs Settlement",
+          "date": "793–876",
+          "kicker": "TWO VIKING STORIES",
+          "num": "793 → 866",
+          "sub": "Monks wrote in fear of **Lindisfarne**, yet settlers later farmed **Northumbria**",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · 793 RAID",
+              "title": "Shocked Monastic Chronicles",
+              "sub": "Stones and books painted **Norse crews** as violent enemies",
+              "tone": "red"
+            },
+            {
+              "label": "2 · 866–876",
+              "title": "Jorvik & Danelaw Farms",
+              "sub": "Settlers ploughed fields and carved **antler combs** in **York**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Clinker Oak Craft",
+          "date": "c. AD 890",
+          "kicker": "NORTH SEA LINKS",
+          "num": "23 Metres",
+          "sub": "Flexible oak hulls carried **warriors, traders, and families** alike",
+          "tone": "blue",
+          "bullets": [
+            "**Overlapping planks** bent safely over steep North Sea waves",
+            "**Coppergate Helmet** shows fine English metalwork endured in **York**",
+            "**Trade & craft** linked early Britain straight to **Scandinavia**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Balancing Evidence",
+          "date": "AD 43–1066",
+          "top": {
+            "kicker": "WRITTEN BOOKS",
+            "title": "Monks Recorded Crises",
+            "sub": "**Chronicles** focused sharply on raids against churches",
+            "tone": "red"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "BURIED OBJECTS",
+            "title": "Digs Reveal Daily Life",
+            "sub": "**Graves, halls, and combs** restore trade and family stories",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Waves Before 1066",
+          "date": "AD 43–1066",
+          "rows": [
+            {
+              "kicker": "1 · ROMAN BRITAIN",
+              "title": "Forts & Mixed Graves",
+              "sub": "**Aurelian Moors**, **Barates**, and **Ivory Bangle Lady** made Britain home",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · ANGLO-SAXONS",
+              "title": "Farming After AD 410",
+              "sub": "**West Stow** timber halls shaped Old English speech and villages",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · VIKING JORVIK",
+              "title": "Raiders Turned Builders",
+              "sub": "**793** shocked monks; **866–876** built workshops and farms",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "AD 43–1066",
+          "cards": [
+            {
+              "kicker": "FRONTIER DIVERSITY",
+              "title": "Empire Mixed Early Britain",
+              "sub": "Soldiers and merchants arrived from **Europe, Syria, and Africa**",
+              "stat": "AD 43+",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CHRONICLE LIMITS",
+              "title": "Books Highlighted Shock",
+              "sub": "Monks wrote loudest when **raiders** struck churches in **793**",
+              "stat": "793 RAID",
+              "tone": "red"
+            },
+            {
+              "kicker": "FULLER PICTURE",
+              "title": "Objects Restore Daily Life",
+              "sub": "**Graves, looms, and combs** prove newcomers settled and traded",
+              "stat": "PRE-1066",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Before 1066",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+          "caption": "Hadrian’s Wall running across the high stone ridge at Steel Rigg in northern England.",
+          "sourceTag": "EARLY BRITAIN · AD 43–1066",
+          "sourceMeta": "Steel Rigg, Northumberland",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 46,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain, AD 43 to 1066. Long before modern cities, newcomers guarded forts, farmed valleys, and built towns. What clues reveal their real lives?",
+          "ttsText": "Britain, A D forty-three to ten sixty-six. Long before modern cities, newcomers guarded forts, farmed valleys, and built towns. What clues reveal their real lives?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Mixed Empire Map",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/ks3_migration_britain/maps/kmb_map_l1_roman_saxon_viking_britain.svg",
+          "caption": "Reference map plotting Vindolanda, Arbeia, Lindisfarne, Jorvik, and West Stow across early Britain.",
+          "sourceTag": "EARLY ROUTES · AD 43–1066",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 0,
+          "scale": 1.46,
+          "originX": 50,
+          "originY": 38,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "After Rome conquered Britain in AD 43, troops arrived from Spain, Syria, Germany, and North Africa. <short pause> An auxiliary unit called the Aurelian Moors guarded the western end of Hadrian’s Wall. Many tongues, faiths, and foods met inside one cold stone garrison.",
+          "ttsText": "After Rome conquered Britain in A D forty-three, troops arrived from Spain, Syria, Germany, and North Africa. <short pause> An auxiliary unit called the Aurelian Moors guarded the western end of Hadrian’s Wall. Many tongues, faiths, and foods met inside one cold stone garrison."
+        },
+        {
+          "id": "b2",
+          "label": "3. Vindolanda & Arbeia",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
+          "caption": "Excavated stone walls and timber gate tower at Vindolanda fort near Hadrian’s Wall.",
+          "sourceTag": "VINDOLANDA · c. AD 100",
+          "sourceMeta": "Northumberland",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 54,
+          "originY": 54,
+          "driftScale": 1.13,
+          "midAtFrac": 0.54,
+          "midImage": "/images/upgraded/ks2-ancient/romans_l4_src3_arbeia_gatehouse.jpg",
+          "midSourceTag": "ARBEIA FORT · TYNE",
+          "midSourceMeta": "South Shields",
+          "midCaption": "Reconstructed twin-tower gateway at Arbeia supply fort on the River Tyne.",
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Damp soil at Vindolanda saved thin wooden letters about shoes and birthday parties. <short pause> Near Arbeia port, Syrian banner-maker Barates carved a gravestone for his British wife, Regina. In York, bone tests showed the wealthy Ivory Bangle Lady had North African roots.",
+          "ttsText": "Damp soil at Vindolanda saved thin wooden letters about shoes and birthday parties. <short pause> Near Arbeia port, Syrian banner-maker Barates carved a gravestone for his British wife, Regina. In York, bone tests showed the wealthy Ivory Bangle Lady had North African roots."
+        },
+        {
+          "id": "b3",
+          "label": "4. Anglo-Saxon Farms",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
+          "caption": "Reconstructed timber and thatch Anglo-Saxon halls at West Stow, Suffolk.",
+          "sourceTag": "WEST STOW · c. AD 450",
+          "sourceMeta": "Suffolk",
+          "graphicIdx": 1,
+          "scale": 1.18,
+          "originX": 52,
+          "originY": 54,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Around AD 410, Roman legions marched away to defend Italy. Within fifty years, Anglo-Saxon families crossed the grey North Sea seeking dry farmland. <short pause> Timber halls and loom weights at West Stow prove newcomers settled beside Britons and shaped Old English speech.",
+          "ttsText": "Around A D four ten, Roman legions marched away to defend Italy. Within fifty years, Anglo-Saxon families crossed the grey North Sea seeking dry farmland. <short pause> Timber halls and loom weights at West Stow prove newcomers settled beside Britons and shaped Old English speech."
+        },
+        {
+          "id": "b4",
+          "label": "5. 793 Lindisfarne Shock",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
+          "caption": "Ninth-century Lindisfarne carved sandstone stone showing seven armed figures.",
+          "sourceTag": "LINDISFARNE · 793",
+          "sourceMeta": "Northumbria",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Then in 793, Scandinavian raiders struck the island monastery of Lindisfarne. <short pause> Terrified monks wrote of plunder and slaughter. Because churchmen wrote most surviving books, early chronicles painted every Viking arrival as pure cruelty and violent ruin.",
+          "ttsText": "Then in seven ninety-three, Scandinavian raiders struck the island monastery of Lindisfarne. <short pause> Terrified monks wrote of plunder and slaughter. Because churchmen wrote most surviving books, early chronicles painted every Viking arrival as pure cruelty and violent ruin."
+        },
+        {
+          "id": "b5",
+          "label": "6. Ships for War & Trade",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
+          "caption": "Clinker-built oak hull of the Gokstad ship, designed for open seas and shallow rivers.",
+          "sourceTag": "LONGSHIP · c. AD 890",
+          "sourceMeta": "Oslo Ship Preservation",
+          "graphicIdx": 3,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 54,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Yet oak longships did far more than carry raiding crews. Flexible overlapping planks rode rough North Sea waves without snapping. <short pause> By 866, Danish forces captured York and renamed it Jorvik. Ten years later, chroniclers admitted settlers began ploughing fields peacefully.",
+          "ttsText": "Yet oak longships did far more than carry raiding crews. Flexible overlapping planks rode rough North Sea waves without snapping. <short pause> By eight sixty-six, Danish forces captured York and renamed it Jorvik. Ten years later, chroniclers admitted settlers began ploughing fields peacefully."
+        },
+        {
+          "id": "b6",
+          "label": "7. Jorvik & Coppergate Craft",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
+          "caption": "The eighth-century Anglo-Saxon iron helmet discovered at Coppergate, York.",
+          "sourceTag": "COPPERGATE · YORK",
+          "sourceMeta": "Eighth-Century Craft",
+          "graphicIdx": 4,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Inside the Danelaw, York’s soil saved antler combs, stitched leather shoes, and bustling river workshops. <short pause> Fine English metalwork endured nearby too, shown by the iron helmet found at Coppergate. Raiders had become neighbours, traders, and skilled town builders.",
+          "ttsText": "Inside the Danelaw, York’s soil saved antler combs, stitched leather shoes, and bustling river workshops. <short pause> Fine English metalwork endured nearby too, shown by the iron helmet found at Coppergate. Raiders had become neighbours, traders, and skilled town builders."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Waves Compared",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg",
+          "compareImages": [
+            {
+              "label": "Vindolanda Fort (c. AD 100)",
+              "src": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg"
+            },
+            {
+              "label": "West Stow Village (c. AD 450)",
+              "src": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg"
+            },
+            {
+              "label": "Coppergate Helmet (York)",
+              "src": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg"
+            }
+          ],
+          "caption": "Comparing Roman Vindolanda, Anglo-Saxon West Stow, and York’s Coppergate craft.",
+          "sourceTag": "THREE CLUES · AD 43–1066",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.18,
+          "text": "Place three worlds side by side. Roman forts mixed troops from three continents. Anglo-Saxon villages cleared farms after AD 410. <short pause> And Viking York turned early coastal shock into thriving workshops and trade.",
+          "ttsText": "Place three worlds side by side. Roman forts mixed troops from three continents. Anglo-Saxon villages cleared farms after A D four ten. <short pause> And Viking York turned early coastal shock into thriving workshops and trade."
+        },
+        {
+          "id": "b8",
+          "label": "9. Chronicle Limits",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+          "caption": "Hadrian’s Wall across Steel Rigg ridge, Northumberland.",
+          "sourceTag": "VERDICT · AD 43–1066",
+          "sourceMeta": "Steel Rigg, Northumberland",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 46,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 0.18,
+          "text": "Written books tell only half the story. Monks cared most about sudden attacks on churches, so written chronicles make early newcomers sound far more violent than daily life truly was.",
+          "ttsText": "Written books tell only half the story. Monks cared most about sudden attacks on churches, so written chronicles make early newcomers sound far more violent than daily life truly was."
+        },
+        {
+          "id": "b9",
+          "label": "10. Balanced Answer",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+          "caption": "Hadrian’s Wall across Steel Rigg ridge, Northumberland.",
+          "sourceTag": "FULL PICTURE · PRE-1066",
+          "sourceMeta": "Steel Rigg, Northumberland",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 46,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Pair buried graves, looms, and combs beside those chronicles, and early Britain comes alive. Soldiers, farmers, and traders kept arriving centuries before 1066. Next, Norman conquerors reshape medieval England.",
+          "ttsText": "Pair buried graves, looms, and combs beside those chronicles, and early Britain comes alive. Soldiers, farmers, and traders kept arriving centuries before ten sixty-six. Next, Norman conquerors reshape medieval England."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which Roman auxiliary unit from North Africa stood guard at Aballava on Hadrian’s Wall?",
+          "opts": [
+            "The Aurelian Moors",
+            "The Danish Great Army",
+            "The Flemish Weavers"
+          ],
+          "ans": 0,
+          "fb": "Roman army registers place the Aurelian Moors from North Africa guarding the western line at Aballava."
+        },
+        {
+          "q": "Why do written chronicles often make early Viking arrivals sound purely violent?",
+          "opts": [
+            "Vikings banned trade across York",
+            "Monks wrote mainly during raids on churches",
+            "No wooden letters survived in soil"
+          ],
+          "ans": 1,
+          "fb": "Most surviving early books were kept by monks who reacted strongly to sudden raids like 793 Lindisfarne."
+        },
+        {
+          "q": "What happened by 876 according to the Anglo-Saxon Chronicle?",
+          "opts": [
+            "Roman legions returned to York",
+            "Hadrian’s Wall fell to Normans",
+            "Viking settlers shared Northumbria and began ploughing"
+          ],
+          "ans": 2,
+          "fb": "Reading 793 beside 876 proves raiders settled down into farmers and town builders inside the Danelaw."
+        }
+      ]
+    },
+    {
+      "lessonId": "l2_normans_jewish_flemish",
+      "num": "02",
+      "shortTitle": "Medieval Migrants (1066–1500)",
+      "label": "Medieval Migrants in England (1066–1500)",
+      "takeaway": "Normans ruled by conquest, Jewish families depended on fragile royal charters until the 1290 expulsion, and Flemish weavers stayed welcome because kings prized cloth trade.",
+      "cover": {
+        "title": "How Similar Were Norman, Jewish, and Flemish Experiences?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Normans build castles, Jewish families face expulsion in 1290, and Flemish weavers win royal charters in 1331?",
+        "hookSub": "Domesday estates, Aaron of Lincoln, the 1190 York attack, Edward I, John Kempe, and the Steelyard.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Twelfth-century stone Jews’ House on Steep Hill, Lincoln",
+        "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Norman Takeover",
+          "date": "1066–1086",
+          "top": {
+            "kicker": "ARMED CONQUEST",
+            "title": "Stone Keeps & French Lords",
+            "sub": "Duke William won **Hastings** and raised the **White Tower**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "DOMESDAY SURVEY",
+            "title": "Land Logged in 1086",
+            "sub": "Clerks tracked estates held by **new Norman rulers**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Fragile Charters",
+          "date": "1070–1190",
+          "top": {
+            "kicker": "ROYAL INVITATION",
+            "num": "1070+",
+            "sub": "Kings invited **Jewish lenders** because Church rules barred interest",
+            "tone": "gold"
+          },
+          "pill": "ATTACKED",
+          "bottom": {
+            "kicker": "YORK, 1190",
+            "title": "Debtors Burned Bonds",
+            "sub": "Mob struck **Jewish families** inside the **royal tower**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Expulsion by Law",
+          "date": "1290",
+          "kicker": "BROKEN PROTECTION",
+          "num": "1290",
+          "sub": "Heavy **tallage taxes** drained Jewish wealth before **Edward I** acted",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · HEAVY TAXES",
+              "title": "Crown Drained Communities",
+              "sub": "Kings taxed **Jewish households** directly whenever wars hit",
+              "tone": "red"
+            },
+            {
+              "label": "2 · TOTAL EXPULSION",
+              "title": "Around 3,000 Forced Out",
+              "sub": "Ended open **Jewish life** in England for **360+ years**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Skills Kings Prized",
+          "date": "1331–1500",
+          "kicker": "CLOTH & SHIPPING",
+          "num": "1331 Charter",
+          "sub": "**Edward III** sheltered Flemish weaver **John Kempe** to teach cloth craft",
+          "tone": "blue",
+          "bullets": [
+            "**Raw English wool** turned into rich **woven cloth** at home",
+            "**Hanseatic traders** ran London’s walled **Steelyard** base",
+            "**Local guilds** resented rivals, yet royal trade won out"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Royal Need Decides",
+          "date": "1066–1500",
+          "top": {
+            "kicker": "NORMANDY & FLANDERS",
+            "title": "Power & Cloth Protected",
+            "sub": "**Armies and looms** stayed secure across England",
+            "tone": "blue"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "JEWISH CHARTERS",
+            "title": "Safety Ended With Taxes",
+            "sub": "Protection vanished once **Parliament** offered **1290** cash",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Medieval Groups",
+          "date": "1066–1500",
+          "rows": [
+            {
+              "kicker": "1 · NORMAN ELITE",
+              "title": "Conquerors Who Ruled",
+              "sub": "Castles and **1086 Domesday** locked French lords on top",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · JEWISH FAMILIES",
+              "title": "Invited Then Expelled",
+              "sub": "Faced **1190 York** violence and **Edward I’s 1290** ban",
+              "tone": "red"
+            },
+            {
+              "kicker": "3 · FLEMISH & GERMAN",
+              "title": "Protected For Trade",
+              "sub": "**John Kempe** and **Steelyard** traders stayed vital",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1066–1500",
+          "cards": [
+            {
+              "kicker": "POWER FIRST",
+              "title": "Normans Never Asked",
+              "sub": "Armed victory at **Hastings** made them the ruling class",
+              "stat": "1066",
+              "tone": "gold"
+            },
+            {
+              "kicker": "TAX & FEAR",
+              "title": "Charters Could Break",
+              "sub": "Royals traded **1290 expulsion** for new **Parliament taxes**",
+              "stat": "1290",
+              "tone": "red"
+            },
+            {
+              "kicker": "TRADE VALUE",
+              "title": "Skills Bought Safety",
+              "sub": "English kings kept **Flemish cloth** and **Steelyard** shipping",
+              "stat": "1331",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: 1066 to 1500",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+          "caption": "Twelfth-century stone Jews’ House standing on Steep Hill, Lincoln.",
+          "sourceTag": "MEDIEVAL ENGLAND · 1066–1500",
+          "sourceMeta": "Lincoln, Steep Hill",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 48,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "England, 1066 to 1500. Normans, Jewish families, and Flemish weavers all crossed the Channel. Why did some prosper while others were forced out?",
+          "ttsText": "England, ten sixty-six to fifteen hundred. Normans, Jewish families, and Flemish weavers all crossed the Channel. Why did some prosper while others were forced out?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Norman Conquest",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l01_b3_bayeux_norman_knights_hastings.jpg",
+          "caption": "Norman cavalry charging English defenders at Hastings on the Bayeux Tapestry.",
+          "sourceTag": "CONQUEST · 1066",
+          "sourceMeta": "Bayeux Tapestry",
+          "graphicIdx": 0,
+          "scale": 1.48,
+          "originX": 52,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Normans arrived by force, not invitation. After Duke William won Hastings in 1066, French-speaking nobles took over English manors and churches. <short pause> Nobody could expel them, because they controlled the army, the courts, and the Crown.",
+          "ttsText": "Normans arrived by force, not invitation. After Duke William won Hastings in ten sixty-six, French-speaking nobles took over English manors and churches. <short pause> Nobody could expel them, because they controlled the army, the courts, and the Crown."
+        },
+        {
+          "id": "b2",
+          "label": "3. Tower & Domesday",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
+          "caption": "The Norman White Tower rising beside the Thames in London.",
+          "sourceTag": "WHITE TOWER · 1078+",
+          "sourceMeta": "Tower of London",
+          "graphicIdx": 1,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 44,
+          "driftScale": 1.13,
+          "midAtFrac": 0.52,
+          "midImage": "/images/migrants_britain/l01_src_d_great_domesday_folio.jpg",
+          "midSourceTag": "DOMESDAY · 1086",
+          "midSourceMeta": "The National Archives",
+          "midCaption": "Great Domesday Book entry recording Archbishop Lanfranc’s estates in 1086.",
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Stone keeps like the White Tower dominated London’s skyline. In 1086, the Great Domesday Book tracked every mill, plough, and transferred estate. <short pause> Even Archbishop Lanfranc came from Italy and Normandy. Power turned invaders straight into the ruling class.",
+          "ttsText": "Stone keeps like the White Tower dominated London’s skyline. In ten eighty-six, the Great Domesday Book tracked every mill, plough, and transferred estate. <short pause> Even Archbishop Lanfranc came from Italy and Normandy. Power turned invaders straight into the ruling class."
+        },
+        {
+          "id": "b3",
+          "label": "4. Jewish Lenders & York 1190",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+          "caption": "Clifford’s Tower atop the royal castle mound in York.",
+          "sourceTag": "YORK · 1190",
+          "sourceMeta": "Clifford’s Tower Mound",
+          "graphicIdx": 1,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Jewish families arrived differently. William invited lenders from Rouen because Church rules barred Christians from charging interest. <short pause> Leaders like Aaron of Lincoln grew vital to royal cash. Yet in 1190, angry debtors attacked York’s Jews inside the royal tower and burned their bonds.",
+          "ttsText": "Jewish families arrived differently. William invited lenders from Rouen because Church rules barred Christians from charging interest. <short pause> Leaders like Aaron of Lincoln grew vital to royal cash. Yet in eleven ninety, angry debtors attacked York’s Jews inside the royal tower and burned their bonds."
+        },
+        {
+          "id": "b4",
+          "label": "5. Taxes & 1290 Expulsion",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg",
+          "caption": "Historic medieval stone townhouses rising along Steep Hill in Lincoln.",
+          "sourceTag": "EXPULSION · 1290",
+          "sourceMeta": "Lincoln Medieval Quarter",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Royal protection always had a sharp price. Heavy tallage taxes steadily drained Jewish households to pay for foreign wars. <short pause> By 1290, King Edward the First struck a deal with Parliament. He expelled roughly three thousand Jews in return for fresh royal taxes.",
+          "ttsText": "Royal protection always had a sharp price. Heavy tallage taxes steadily drained Jewish households to pay for foreign wars. <short pause> By twelve ninety, King Edward the First struck a deal with Parliament. He expelled roughly three thousand Jews in return for fresh royal taxes."
+        },
+        {
+          "id": "b5",
+          "label": "6. Flemish Wool Skills",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
+          "caption": "Flemish manuscript calendar scene showing workers shearing sheep for wool.",
+          "sourceTag": "WOOL TRADE · 1331",
+          "sourceMeta": "Simon Bening",
+          "graphicIdx": 3,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Forty years later, kings opened the door again for new skills. England exported raw wool cheaply to Flanders. <short pause> In 1331, Edward the Third handed Flemish weaver John Kempe a royal charter. He brought apprentices to teach fine cloth weaving inside English towns.",
+          "ttsText": "Forty years later, kings opened the door again for new skills. England exported raw wool cheaply to Flanders. <short pause> In thirteen thirty-one, Edward the Third handed Flemish weaver John Kempe a royal charter. He brought apprentices to teach fine cloth weaving inside English towns."
+        },
+        {
+          "id": "b6",
+          "label": "7. London’s Steelyard",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg",
+          "caption": "Thames-side warehouses of London’s German Hanseatic Steelyard enclave.",
+          "sourceTag": "STEELYARD · LONDON",
+          "sourceMeta": "After Matthäus Merian",
+          "graphicIdx": 4,
+          "scale": 1.22,
+          "originX": 48,
+          "originY": 52,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "German merchants from the Hanseatic League also ran London’s walled Steelyard beside the Thames. Local craft guilds sometimes protested foreign rivals fiercely. <short pause> Yet kings shielded both Flemish weavers and German ships because trade filled royal coffers steadily.",
+          "ttsText": "German merchants from the Hanseatic League also ran London’s walled Steelyard beside the Thames. Local craft guilds sometimes protested foreign rivals fiercely. <short pause> Yet kings shielded both Flemish weavers and German ships because trade filled royal coffers steadily."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Medieval Paths",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l02_src_d_westminster_abbey.jpg",
+          "compareImages": [
+            {
+              "label": "White Tower (London)",
+              "src": "/images/migrants_britain/l01_b4_white_tower_thames.jpg"
+            },
+            {
+              "label": "Clifford’s Tower (York)",
+              "src": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg"
+            },
+            {
+              "label": "Steelyard (Thames)",
+              "src": "/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg"
+            }
+          ],
+          "caption": "Comparing Norman rule, the 1190 York tower tragedy, and London’s Steelyard trade base.",
+          "sourceTag": "COMPARE · 1066–1500",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.18,
+          "text": "Three groups faced completely different fates. Normans commanded from stone keeps. Jewish families depended on charters until violence and expulsion struck. <short pause> Meanwhile, Flemish weavers and Steelyard traders stayed prized for profitable cloth and shipping.",
+          "ttsText": "Three groups faced completely different fates. Normans commanded from stone keeps. Jewish families depended on charters until violence and expulsion struck. <short pause> Meanwhile, Flemish weavers and Steelyard traders stayed prized for profitable cloth and shipping."
+        },
+        {
+          "id": "b8",
+          "label": "9. Royal Need Ruled Welcome",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+          "caption": "Twelfth-century stone Jews’ House standing on Steep Hill, Lincoln.",
+          "sourceTag": "VERDICT · 1066–1500",
+          "sourceMeta": "Lincoln, Steep Hill",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 48,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 0.18,
+          "text": "So medieval welcome was never guaranteed equally. What kept a community safe was power or royal self-interest, never modern human rights.",
+          "ttsText": "So medieval welcome was never guaranteed equally. What kept a community safe was power or royal self-interest, never modern human rights."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Tudors & Refuge",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
+          "caption": "Twelfth-century stone Jews’ House standing on Steep Hill, Lincoln.",
+          "sourceTag": "END OF MIDDLE AGES",
+          "sourceMeta": "Lincoln, Steep Hill",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 48,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Empty stone houses like Lincoln’s outlasted the 1290 expulsion while Flemish weavers transformed English cloth. Next, religious wars push thousands of Tudor and Stuart refugees across the sea.",
+          "ttsText": "Empty stone houses like Lincoln’s outlasted the twelve ninety expulsion while Flemish weavers transformed English cloth. Next, religious wars push thousands of Tudor and Stuart refugees across the sea."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did William I originally invite Jewish families from Normandy after 1066?",
+          "opts": [
+            "To weave silk in Spitalfields",
+            "To lend silver when Church law barred Christians from charging interest",
+            "To run London’s German Steelyard"
+          ],
+          "ans": 1,
+          "fb": "Church rules barred Christians from lending at interest, so kings relied on Jewish lenders until tax needs shifted."
+        },
+        {
+          "q": "Why did debtors attack York’s Jewish community inside the royal tower in 1190?",
+          "opts": [
+            "To build the White Tower",
+            "To invite John Kempe from Flanders",
+            "To destroy chests of written debt bonds"
+          ],
+          "ans": 2,
+          "fb": "William of Newburgh condemned debtors who attacked Jewish families inside the tower and burned their debt bonds."
+        },
+        {
+          "q": "What royal gain convinced Edward III to shelter Flemish weaver John Kempe in 1331?",
+          "opts": [
+            "Turning raw English wool into profitable woven cloth",
+            "Ending the Anglo-Saxon Chronicle",
+            "Replacing Norman nobles after Hastings"
+          ],
+          "ans": 0,
+          "fb": "Edward III wanted Flemish weavers to teach English apprentices how to weave fine woollen cloth at home."
+        }
+      ]
+    },
+    {
+      "lessonId": "l3_black_tudors_huguenots",
+      "num": "03",
+      "shortTitle": "Black Tudors & Huguenots (1500–1700)",
+      "label": "Black Tudors, Strangers & Huguenots (1500–1700)",
+      "takeaway": "Between 1500 and 1700, paid Tudor sea-trade opportunities joined European religious persecution—pulling free Black workers, Dutch Strangers, and 50,000 Huguenots to Britain.",
+      "cover": {
+        "title": "Why Did Black Tudors, Strangers, and Huguenots Settle Here?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did danger pushing families out of Europe meet royal pull reviving English cloth and silk towns?",
+        "hookSub": "John Blanke, Reasonable Blackman, Elizabeth I’s 1565 Norwich letter, and 1685 Huguenot refugees.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Wenceslaus Hollar’s engraving of London’s Royal Exchange courtyard",
+        "image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Free Black Tudors",
+          "date": "1507–1592",
+          "top": {
+            "kicker": "COURT & WORKSHOPS",
+            "title": "Paid Tudor Workers",
+            "sub": "**John Blanke** won **16d a day** from **Henry VIII** in **1509**",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "LONDON CRAFTS",
+            "title": "Silk, Trade & Rights",
+            "sub": "**Reasonable Blackman** ran a **silk-weaving** home in London",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Push From Europe",
+          "date": "1560–1580",
+          "top": {
+            "kicker": "RELIGIOUS WARS",
+            "num": "Persecution",
+            "sub": "Protestants faced **violence** in France and the **Spanish Netherlands**",
+            "tone": "red"
+          },
+          "pill": "FLED NORTH",
+          "bottom": {
+            "kicker": "CROSSING THE CHANNEL",
+            "title": "Seeking Safe Worship",
+            "sub": "Families packed tools and sailed to **Kent, Norfolk, and London**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Elizabeth’s Pull",
+          "date": "1565",
+          "kicker": "NORWICH REVIVAL",
+          "num": "30 Masters",
+          "sub": "**Elizabeth I** welcomed Dutch **Strangers** to revive a fading town",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · FADING TOWN",
+              "title": "Norwich Needed Revival",
+              "sub": "Letters patent noted the city had **fallen into decay**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · NEW DRAPERIES",
+              "title": "Lighter Cloths Boomed",
+              "sub": "**Bays and says** revived **Norwich** and **Sandwich**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Huguenot Refuge",
+          "date": "1685",
+          "kicker": "EDICT REVOKED",
+          "num": "50,000",
+          "sub": "**Louis XIV** ended legal safety for French Protestants in **1685**",
+          "tone": "red",
+          "bullets": [
+            "Wide **Fournier Street** attic windows lit wooden **silk looms**",
+            "Refugees boosted **clockmaking, printing, and silversmithing**",
+            "**Spitalfields** became famous across Europe for floral silk"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Push Meets Pull",
+          "date": "1500–1700",
+          "top": {
+            "kicker": "PUSH FACTORS",
+            "title": "Fear & Religious War",
+            "sub": "Ended safety across **France** and the **Low Countries**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "PULL FACTORS",
+            "title": "Work & Royal Charters",
+            "sub": "**Paid jobs, ports, and towns** welcomed skilled arrivals",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Three Early Modern Waves",
+          "date": "1500–1700",
+          "rows": [
+            {
+              "kicker": "1 · BLACK TUDORS",
+              "title": "Court & Trade Roles",
+              "sub": "**John Blanke** and **Reasonable Blackman** earned fair wages",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · DUTCH STRANGERS",
+              "title": "Reviving Norwich (1565)",
+              "sub": "Thirty masters brought lighter **New Draperies**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · FRENCH HUGUENOTS",
+              "title": "Spitalfields Silk (1685)",
+              "sub": "**50,000** fled **Louis XIV** and rebuilt London crafts",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1500–1700",
+          "cards": [
+            {
+              "kicker": "FREE AGENCY",
+              "title": "Black Tudors Won Rights",
+              "sub": "**Petitions and workshops** show lives beyond enslavement",
+              "stat": "1509+",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PUSH FACTOR",
+              "title": "War Forced Exile",
+              "sub": "**1560s wars** and **1685 revocation** drove urgent flight",
+              "stat": "1685",
+              "tone": "red"
+            },
+            {
+              "kicker": "PULL FACTOR",
+              "title": "Skills Revived Towns",
+              "sub": "**Norwich** and **Spitalfields** thrived on migrant looms",
+              "stat": "50,000",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: 1500 to 1700",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+          "caption": "Wenceslaus Hollar engraving of London’s busy Royal Exchange courtyard.",
+          "sourceTag": "EARLY MODERN · 1500–1700",
+          "sourceMeta": "Wenceslaus Hollar",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain, 1500 to 1700. Expanding trade and fierce religious wars reshaped towns from Norwich to London. Why did so many newcomers settle here?",
+          "ttsText": "Britain, fifteen hundred to seventeen hundred. Expanding trade and fierce religious wars reshaped towns from Norwich to London. Why did so many newcomers settle here?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Sea Trade & Black Tudors",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l05_b4_drake_ship_1588_woodcut.jpg",
+          "caption": "Tudor woodcut showing an ocean-going English ship under full sail.",
+          "sourceTag": "TUDOR SEA TRADE · 1500s",
+          "sourceMeta": "Tudor Woodcut",
+          "graphicIdx": 0,
+          "scale": 1.32,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Tudor ports linked England straight to Spain, Portugal, and West Africa. Over three hundred free Black Tudors worked across Britain. <short pause> Royal trumpeter John Blanke petitioned Henry the Eighth for sixteen pence a day in 1509 and won. Silk weaver Reasonable Blackman lived freely in London.",
+          "ttsText": "Tudor ports linked England straight to Spain, Portugal, and West Africa. Over three hundred free Black Tudors worked across Britain. <short pause> Royal trumpeter John Blanke petitioned Henry the Eighth for sixteen pence a day in fifteen oh nine and won. Silk weaver Reasonable Blackman lived freely in London."
+        },
+        {
+          "id": "b2",
+          "label": "3. Religious Wars Abroad",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg",
+          "caption": "Painting recalling the violent persecution of French Protestants during the wars of religion.",
+          "sourceTag": "RELIGIOUS WARS · 1560–80",
+          "sourceMeta": "François Dubois",
+          "graphicIdx": 1,
+          "scale": 1.24,
+          "originX": 52,
+          "originY": 52,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Across the Channel, bitter religious wars pushed Protestant families into exile. Soldiers broke up worship in France and the Spanish Netherlands. <short pause> Staying behind risked ruin or death. Thousands packed wooden tools and crossed towards safer Protestant English ports.",
+          "ttsText": "Across the Channel, bitter religious wars pushed Protestant families into exile. Soldiers broke up worship in France and the Spanish Netherlands. <short pause> Staying behind risked ruin or death. Thousands packed wooden tools and crossed towards safer Protestant English ports."
+        },
+        {
+          "id": "b3",
+          "label": "4. Elizabeth & Strangers",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
+          "caption": "Timber-framed courtyard of Strangers’ Hall in Norwich, linked to incoming Flemish and Dutch weavers.",
+          "sourceTag": "NORWICH · 1565",
+          "sourceMeta": "Strangers’ Hall",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "driftScale": 1.13,
+          "midAtFrac": 0.54,
+          "midImage": "/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg",
+          "midSourceTag": "SANDWICH · KENT",
+          "midSourceMeta": "Dutch House",
+          "midCaption": "Historic brick Stranger house surviving in Sandwich, Kent.",
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "English towns saw a huge chance in those arriving skills. In 1565, Elizabeth the First noted Norwich had fallen into decay. <short pause> She invited thirty Dutch master weavers to make lighter cloths called bays and says. Strangers revived both Norwich and Kent ports like Sandwich.",
+          "ttsText": "English towns saw a huge chance in those arriving skills. In fifteen sixty-five, Elizabeth the First noted Norwich had fallen into decay. <short pause> She invited thirty Dutch master weavers to make lighter cloths called bays and says. Strangers revived both Norwich and Kent ports like Sandwich."
+        },
+        {
+          "id": "b4",
+          "label": "5. 1685 Revocation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
+          "caption": "Jan Luyken etching showing Louis XIV revoking Protestant protection in October 1685.",
+          "sourceTag": "REVOCATION · 1685",
+          "sourceMeta": "Jan Luyken",
+          "graphicIdx": 3,
+          "scale": 1.24,
+          "originX": 62,
+          "originY": 54,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "An even bigger wave followed in 1685. French king Louis the Fourteenth tore up legal safety for Protestants by revoking the Edict of Nantes. <short pause> Roughly 50,000 Huguenots fled France in secret, turning the word refugee into everyday English speech.",
+          "ttsText": "An even bigger wave followed in sixteen eighty-five. French king Louis the Fourteenth tore up legal safety for Protestants by revoking the Edict of Nantes. <short pause> Roughly fifty thousand Huguenots fled France in secret, turning the word refugee into everyday English speech."
+        },
+        {
+          "id": "b5",
+          "label": "6. Fournier Street Attics",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with natural cadence and natural energy",
+          "image": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg",
+          "caption": "Georgian townhouses on Fournier Street built with wide top-floor windows for daylight silk looms.",
+          "sourceTag": "SPITALFIELDS · LOFTS",
+          "sourceMeta": "Fournier Street, London",
+          "graphicIdx": 3,
+          "scale": 1.24,
+          "originX": 36,
+          "originY": 28,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Many Huguenots settled right in London’s East End at Spitalfields. Tall brick terraces featured wide continuous attic windows along the rooflines. <short pause> Weavers packed wooden looms underneath that bright daylight, stretching every grey winter afternoon to guide fine threads.",
+          "ttsText": "Many Huguenots settled right in London’s East End at Spitalfields. Tall brick terraces featured wide continuous attic windows along the rooflines. <short pause> Weavers packed wooden looms underneath that bright daylight, stretching every grey winter afternoon to guide fine threads."
+        },
+        {
+          "id": "b6",
+          "label": "7. Silk & City Crafts",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
+          "caption": "Brocaded floral Spitalfields silk woven in London around 1745.",
+          "sourceTag": "SPITALFIELDS SILK · 1745",
+          "sourceMeta": "Museum Textile Archive",
+          "graphicIdx": 4,
+          "scale": 1.22,
+          "originX": 58,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Their patterned floral silks rivalled France itself across Europe’s finest shops. <short pause> Huguenots also strengthened English clockmaking, silver engraving, and banking. Even when local workers worried about competition, skilled refugees reshaped Britain’s wealth from within.",
+          "ttsText": "Their patterned floral silks rivalled France itself across Europe’s finest shops. <short pause> Huguenots also strengthened English clockmaking, silver engraving, and banking. Even when local workers worried about competition, skilled refugees reshaped Britain’s wealth from within."
+        },
+        {
+          "id": "b7",
+          "label": "8. Push Meets Pull",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l08_src_a_huguenot_persecution_print_1686.jpg",
+          "compareImages": [
+            {
+              "label": "Religious Wars (1560s)",
+              "src": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg"
+            },
+            {
+              "label": "Strangers’ Hall (Norwich)",
+              "src": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg"
+            },
+            {
+              "label": "Spitalfields Silk (1745)",
+              "src": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg"
+            }
+          ],
+          "caption": "Connecting religious persecution abroad, Norwich’s Strangers’ Hall, and Spitalfields silk.",
+          "sourceTag": "PUSH + PULL · 1500–1700",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.18,
+          "text": "Put all three pieces together. Fear pushed Protestants away from Europe. Royal invites pulled Dutch masters into Norwich. <short pause> And fine silk looms turned urgent exile into lasting British craft.",
+          "ttsText": "Put all three pieces together. Fear pushed Protestants away from Europe. Royal invites pulled Dutch masters into Norwich. <short pause> And fine silk looms turned urgent exile into lasting British craft."
+        },
+        {
+          "id": "b8",
+          "label": "9. Both Forces Needed",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+          "caption": "Wenceslaus Hollar engraving of London’s busy Royal Exchange courtyard.",
+          "sourceTag": "VERDICT · 1500–1700",
+          "sourceMeta": "Wenceslaus Hollar",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 0.18,
+          "text": "Neither danger abroad nor English ambition worked alone. Push factors forced families across the sea, while paid court roles and fading towns pulled their talents inside.",
+          "ttsText": "Neither danger abroad nor English ambition worked alone. Push factors forced families across the sea, while paid court roles and fading towns pulled their talents inside."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Empire Voices",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
+          "caption": "Wenceslaus Hollar engraving of London’s busy Royal Exchange courtyard.",
+          "sourceTag": "UP TO 1700",
+          "sourceMeta": "Wenceslaus Hollar",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Black Tudors, Dutch Strangers, and French Huguenots all proved newcomers shaped early modern Britain. Next, global empire brings African campaigners, South Asian ayahs, and Lascar sailors straight to London’s docks.",
+          "ttsText": "Black Tudors, Dutch Strangers, and French Huguenots all proved newcomers shaped early modern Britain. Next, global empire brings African campaigners, South Asian ayahs, and Lascar sailors straight to London’s docks."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What does John Blanke’s 1509 petition to Henry VIII prove about Tudor England?",
+          "opts": [
+            "All Africans in England were enslaved",
+            "Only French merchants could speak to the king",
+            "Free Black workers could hold court jobs and claim equal pay"
+          ],
+          "ans": 2,
+          "fb": "John Blanke was a free Black royal trumpeter who petitioned for sixteen pence a day and won royal approval."
+        },
+        {
+          "q": "Why did Elizabeth I welcome thirty Dutch master weavers to Norwich in 1565?",
+          "opts": [
+            "Norwich’s trade had fallen into decay and needed new cloths",
+            "England had banned sheep farming",
+            "Louis XIV ordered her to sign the grant"
+          ],
+          "ans": 0,
+          "fb": "Elizabeth’s letters patent explicitly noted Norwich had fallen into decay before welcoming the Strangers’ bays and says."
+        },
+        {
+          "q": "Why did around 50,000 French Huguenots flee to countries including Britain after 1685?",
+          "opts": [
+            "Potato blight ruined French harvests",
+            "Louis XIV revoked legal safety for French Protestants",
+            "Norwich closed its cloth guild"
+          ],
+          "ans": 1,
+          "fb": "Revoking the Edict of Nantes in October 1685 ended legal protection for French Protestants, triggering mass flight."
+        }
+      ]
+    },
+    {
+      "lessonId": "l4_georgian_empire_ayahs_lascars",
+      "num": "04",
+      "shortTitle": "Empire Voices (1700–1850)",
+      "label": "Black Georgians, Ayahs & Lascars (1700–1850)",
+      "takeaway": "Britain’s global empire linked London to plantations and Bengal—bringing Equiano’s book, Sancho’s vote, the 1772 Somerset ruling, and hard neglect of Lascar crews and Ayahs.",
+      "cover": {
+        "title": "How Did Empire Voices Shape British Ports and Freedom?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Black campaigners challenge slavery while South Asian sailors and nannies powered Britain’s ships and homes?",
+        "hookSub": "Olaudah Equiano (1789), Ignatius Sancho (1774), Somerset v Stewart (1772), Lascars, and the Hackney Ayahs’ Home.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "East India House on Leadenhall Street, Georgian London",
+        "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Global Shipping",
+          "date": "1700–1850",
+          "top": {
+            "kicker": "ATLANTIC TRADE",
+            "title": "Sugar, Wealth & Cruelty",
+            "sub": "**Liverpool and Bristol** enriched by **Caribbean plantations**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "EQUIANO (1789)",
+            "title": "Bestselling Abolition Voice",
+            "sub": "Exposed **enslavement** and helped push the **1807 ban**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Votes & Courts",
+          "date": "1772–1774",
+          "top": {
+            "kicker": "IGNATIUS SANCHO",
+            "num": "1774 Vote",
+            "sub": "Westminster **grocer and writer** voted in **Parliament elections**",
+            "tone": "blue"
+          },
+          "pill": "BESIDE",
+          "bottom": {
+            "kicker": "SOMERSET CASE (1772)",
+            "title": "Blocked Forced Removal",
+            "sub": "**Lord Mansfield** ruled **James Somerset** must be discharged",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Indian Ocean Workers",
+          "date": "1814+",
+          "kicker": "CAPE SEA ROUTE",
+          "num": "1814 Inquiry",
+          "sub": "**East India ships** brought **Lascar crews** and **Ayahs** to London",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · LASCAR SAILORS",
+              "title": "Stranded Without Coats",
+              "sub": "Paid **far less** than British crews on the **exact same decks**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · SOUTH ASIAN AYAHS",
+              "title": "Hackney Shelter Opened",
+              "sub": "Cared for children at sea, then waited for **return passages**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Reading Captions Critically",
+          "date": "1800s",
+          "kicker": "SOURCE CARE",
+          "num": "Two Sides",
+          "sub": "Compare **who wrote a booklet** with **who worked inside it**",
+          "tone": "blue",
+          "bullets": [
+            "**Missionary captions** praised rescue while hiding **low pay**",
+            "**1814 MPs** admitted crews lacked **winter clothes and lodging**",
+            "**Black writers** spoke directly in **print, letters, and courts**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Empire Double Edge",
+          "date": "1700–1850",
+          "top": {
+            "kicker": "RIGHTS & VOICE",
+            "title": "Books, Votes & Law",
+            "sub": "**Equiano, Sancho, and Somerset** shifted British conscience",
+            "tone": "gold"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "DOCK INEQUALITY",
+            "title": "Essential Yet Underpaid",
+            "sub": "**Lascars and Ayahs** carried trade without **fair shelter**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Empire Comes to London",
+          "date": "1700–1850",
+          "rows": [
+            {
+              "kicker": "1 · PRINT & VOTE",
+              "title": "Sancho & Equiano",
+              "sub": "**1774 ballot**, **1784 letters**, and **1789 memoir**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · COURT LAW",
+              "title": "Somerset Ruling (1772)",
+              "sub": "Blocked forced removal from **English soil**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · ASIAN WORKERS",
+              "title": "Lascars & Ayahs",
+              "sub": "Powered **Bengal** ships yet faced **dock neglect**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1700–1850",
+          "cards": [
+            {
+              "kicker": "SLAVE TRADE CHALLENGED",
+              "title": "Words Moved Parliament",
+              "sub": "**Equiano’s 1789 book** helped win the **1807 abolition ban**",
+              "stat": "1807",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PUBLIC PRESENCE",
+              "title": "Citizenship In Action",
+              "sub": "**Sancho’s vote** and **Somerset’s ruling** reshaped debate",
+              "stat": "1772–74",
+              "tone": "blue"
+            },
+            {
+              "kicker": "HIDDEN COST",
+              "title": "Inequality At the Docks",
+              "sub": "**Lascars and Ayahs** received **unequal pay and neglect**",
+              "stat": "1814",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: Empire at Home",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+          "caption": "Grand classical facade of East India House on Leadenhall Street, Georgian London.",
+          "sourceTag": "GEORGIAN EMPIRE · 1700–1850",
+          "sourceMeta": "Leadenhall Street, London",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain, 1700 to 1850. Overseas empire brought sugar wealth, spices, and new voices straight to British ports. How did they reshape freedom and law?",
+          "ttsText": "Britain, seventeen hundred to eighteen fifty. Overseas empire brought sugar wealth, spices, and new voices straight to British ports. How did they reshape freedom and law?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Oceans Connected",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/ks3_migration_britain/maps/kmb_map_l4_atlantic_indian_ocean_britain.svg",
+          "caption": "Reference map linking Britain to the Caribbean, West Africa, and Bengal around the Cape.",
+          "sourceTag": "SEA LANES · 1700–1850",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 0,
+          "scale": 1.44,
+          "originX": 48,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Two huge ocean routes fed Georgian Britain. Ships crossed the Atlantic linking West Africa, Caribbean sugar plantations, Liverpool, and Bristol. <short pause> Far to the east, East India Company fleets rounded South Africa carrying cotton, tea, Asian crews, and travelling nannies from Bengal.",
+          "ttsText": "Two huge ocean routes fed Georgian Britain. Ships crossed the Atlantic linking West Africa, Caribbean sugar plantations, Liverpool, and Bristol. <short pause> Far to the east, East India Company fleets rounded South Africa carrying cotton, tea, Asian crews, and travelling nannies from Bengal."
+        },
+        {
+          "id": "b2",
+          "label": "3. Equiano vs the Trade",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg",
+          "caption": "Liverpool docks where Atlantic trade brought immense wealth and fierce abolition debates.",
+          "sourceTag": "EQUIANO · 1789",
+          "sourceMeta": "Liverpool Docks",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "driftScale": 1.13,
+          "midAtFrac": 0.54,
+          "midImage": "/images/migrants_britain/l05_src_c_james_ii_elephant_guinea_1686.jpg",
+          "midSourceTag": "GUINEA COIN · 1686",
+          "midSourceMeta": "Royal African Company",
+          "midCaption": "Gold guinea bearing the elephant mark of the Royal African Company.",
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Atlantic trade brought immense profit, built on cruel enslavement. Olaudah Equiano survived capture and later published his bestselling memoir in 1789. <short pause> He asked British readers why parents should lose their children. His testimony helped drive the 1807 ban on the slave trade.",
+          "ttsText": "Atlantic trade brought immense profit, built on cruel enslavement. Olaudah Equiano survived capture and later published his bestselling memoir in seventeen eighty-nine. <short pause> He asked British readers why parents should lose their children. His testimony helped drive the eighteen oh seven ban on the slave trade."
+        },
+        {
+          "id": "b3",
+          "label": "4. Sancho’s Shop & Vote",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
+          "caption": "Open 1784 third edition of Ignatius Sancho’s published letters.",
+          "sourceTag": "SANCHO · 1774–1784",
+          "sourceMeta": "Dublin Third Edition",
+          "graphicIdx": 1,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Black Britons also shaped public life from inside London. Ignatius Sancho ran a Westminster grocery shop, wrote sharp essays, and debated politics. <short pause> In 1774, he became the first known Black Briton to cast a parliamentary vote. Readers snapped up editions of his letters.",
+          "ttsText": "Black Britons also shaped public life from inside London. Ignatius Sancho ran a Westminster grocery shop, wrote sharp essays, and debated politics. <short pause> In seventeen seventy-four, he became the first known Black Briton to cast a parliamentary vote. Readers snapped up editions of his letters."
+        },
+        {
+          "id": "b4",
+          "label": "5. 1772 Somerset Ruling",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg",
+          "caption": "Thames shipping panorama linking London’s courts and busy riverside trade.",
+          "sourceTag": "SOMERSET · 1772",
+          "sourceMeta": "Claes Van Visscher",
+          "graphicIdx": 1,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Two years earlier, a dramatic London court case tested English freedom. James Somerset refused to be forced back onto a Jamaica-bound ship. <short pause> Lord Mansfield ruled English law could not force him aboard and ordered him discharged. Abolitionists cheered that victory loudly.",
+          "ttsText": "Two years earlier, a dramatic London court case tested English freedom. James Somerset refused to be forced back onto a Jamaica-bound ship. <short pause> Lord Mansfield ruled English law could not force him aboard and ordered him discharged. Abolitionists cheered that victory loudly."
+        },
+        {
+          "id": "b5",
+          "label": "6. Lascar Crews From Bengal",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+          "caption": "Shipping gathered before Fort William, Calcutta—a major East India Company departure port.",
+          "sourceTag": "LASCARS · 1814",
+          "sourceMeta": "Calcutta & Bengal",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Meanwhile, Britain’s Asian trade relied on Lascar sailors hired in ports like Calcutta. They worked the exact same decks for far lower wages. <short pause> An 1814 inquiry admitted many Lascars waited months ashore in London without warm clothes, proper lodging, or clear sail dates.",
+          "ttsText": "Meanwhile, Britain’s Asian trade relied on Lascar sailors hired in ports like Calcutta. They worked the exact same decks for far lower wages. <short pause> An eighteen fourteen inquiry admitted many Lascars waited months ashore in London without warm clothes, proper lodging, or clear sail dates."
+        },
+        {
+          "id": "b6",
+          "label": "7. Hackney Ayahs’ Home",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg",
+          "caption": "Archival interior scene showing South Asian ayahs reading and sewing at the Hackney hostel.",
+          "sourceTag": "AYAHS’ HOME · HACKNEY",
+          "sourceMeta": "Archive Interior Scene",
+          "graphicIdx": 3,
+          "scale": 1.18,
+          "originX": 48,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "South Asian ayahs also crossed the ocean caring for British children. Some employers discharged them in London without paying return tickets home. <short pause> Later charity workers opened the Hackney Ayahs’ Home to give shelter while they awaited new sailing work.",
+          "ttsText": "South Asian ayahs also crossed the ocean caring for British children. Some employers discharged them in London without paying return tickets home. <short pause> Later charity workers opened the Hackney Ayahs’ Home to give shelter while they awaited new sailing work."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Empire Stories",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l09_b4_chartist_meeting_kennington_1848.jpg",
+          "compareImages": [
+            {
+              "label": "Sancho’s Letters (1784)",
+              "src": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg"
+            },
+            {
+              "label": "Calcutta Shipping",
+              "src": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg"
+            },
+            {
+              "label": "Ayahs’ Home (Hackney)",
+              "src": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg"
+            }
+          ],
+          "caption": "Sancho’s printed letters, Calcutta shipping, and the Ayahs’ Home in Hackney.",
+          "sourceTag": "COMPARE · 1700–1850",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.18,
+          "text": "Three empire stories unfolded together. Sancho won readers and cast ballots. Calcutta ships carried wealth back to London. <short pause> And Hackney’s shelter proved Asian women stayed vital—yet too often left unprotected without fair contracts.",
+          "ttsText": "Three empire stories unfolded together. Sancho won readers and cast ballots. Calcutta ships carried wealth back to London. <short pause> And Hackney’s shelter proved Asian women stayed vital—yet too often left unprotected without fair contracts."
+        },
+        {
+          "id": "b8",
+          "label": "9. Freedom Beside Inequality",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+          "caption": "Grand classical facade of East India House on Leadenhall Street, Georgian London.",
+          "sourceTag": "VERDICT · 1700–1850",
+          "sourceMeta": "Leadenhall Street, London",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 0.18,
+          "text": "Georgian Britain held sharp contradictions. Printed voices and court victories challenged slavery directly, yet docks still profited from underpaid crews and stranded servants.",
+          "ttsText": "Georgian Britain held sharp contradictions. Printed voices and court victories challenged slavery directly, yet docks still profited from underpaid crews and stranded servants."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: Famine & 1905",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
+          "caption": "Grand classical facade of East India House on Leadenhall Street, Georgian London.",
+          "sourceTag": "UP TO 1850",
+          "sourceMeta": "Leadenhall Street, London",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 48,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Equiano, Sancho, Somerset, Lascars, and Ayahs permanently changed British ports and rights. Next, famine strikes Ireland and Parliament debates border limits in 1905.",
+          "ttsText": "Equiano, Sancho, Somerset, Lascars, and Ayahs permanently changed British ports and rights. Next, famine strikes Ireland and Parliament debates border limits in nineteen oh five."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What historic milestone did Westminster shopkeeper Ignatius Sancho reach in 1774?",
+          "opts": [
+            "He wrote the 1905 Aliens Act",
+            "He became the first known Black Briton to vote in a parliamentary election",
+            "He built Albert Dock in Liverpool"
+          ],
+          "ans": 1,
+          "fb": "Ignatius Sancho met the property rule as a Westminster grocer and cast his ballot in 1774."
+        },
+        {
+          "q": "What did Lord Mansfield’s 1772 Somerset ruling decide?",
+          "opts": [
+            "James Somerset must be discharged instead of forced back onto a slave ship",
+            "Lascar sailors must receive equal British wages",
+            "East India House must close"
+          ],
+          "ans": 0,
+          "fb": "Mansfield ruled English law did not allow forcing James Somerset aboard a ship bound for Jamaica."
+        },
+        {
+          "q": "What harsh problem did Parliament’s 1814 inquiry expose about Lascar sailors in London?",
+          "opts": [
+            "They refused to sail around Africa",
+            "They were forced to live in Norwich",
+            "Many stayed ashore without warm clothing, proper lodging, or clear sail dates"
+          ],
+          "ans": 2,
+          "fb": "Despite powering East India shipping, Lascar crews received lower pay and lacked basic winter shelter in London."
+        }
+      ]
+    },
+    {
+      "lessonId": "l5_irish_east_end_jewish",
+      "num": "05",
+      "shortTitle": "Famine, East End & 1905",
+      "label": "Irish Famine, East End Jews & 1905 (1845–1905)",
+      "takeaway": "Between 1845 and 1905, Irish famine arrivals and Jewish pogrom refugees entered freely—building railways and East End culture before backlash narrowed entry with the 1905 Aliens Act.",
+      "cover": {
+        "title": "How Did Britain’s Welcome Change Between 1845 and 1905?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did open peacetime borders face rising backlash—yet keep asylum alive inside the 1905 Aliens Act?",
+        "hookSub": "300,000 arrivals at Liverpool, railway navvies, Whitechapel refuge, Punch satire, and 1905.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Crowds gathered along Petticoat Lane Market in London’s East End",
+        "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Great Famine",
+          "date": "1845–1852",
+          "top": {
+            "kicker": "POTATO BLIGHT",
+            "title": "Starvation Swept Ireland",
+            "sub": "Families fled **ruined crops** across the Irish Sea",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "LIVERPOOL, 1847",
+            "title": "Nearly 300,000 Arrived",
+            "sub": "**Edward Rushton** said **humanity** forbade shutting the door",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Navvies & Prejudice",
+          "date": "1850s",
+          "top": {
+            "kicker": "VITAL LABOUR",
+            "num": "Rail & Docks",
+            "sub": "**Irish navvies** dug Britain’s **railways, tunnels, and docks**",
+            "tone": "blue"
+          },
+          "pill": "DESPITE",
+          "bottom": {
+            "kicker": "HARSH RECEPTION",
+            "title": "Cellars & Stereotypes",
+            "sub": "Crowded housing and **press blame** stirred local resentment",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "East End Refuge",
+          "date": "1881–1902",
+          "kicker": "RUSSIAN POGROMS",
+          "num": "120,000+",
+          "sub": "**Jewish refugees** fled violent attacks into **Whitechapel**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · MUTUAL AID",
+              "title": "Brune Street Soup Kitchen",
+              "sub": "Older British Jews opened free meals in **1902**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · RISING BACKLASH",
+              "title": "Punch & Street Pressure",
+              "sub": "Caricatures blamed tailors for **low pay and tight homes**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Media Scrutiny",
+          "date": "1892–1897",
+          "kicker": "TWO EAST END VIEWS",
+          "num": "Inside vs Out",
+          "sub": "Compare **Israel Zangwill’s** stories with **Punch’s** mockery",
+          "tone": "blue",
+          "bullets": [
+            "**Zangwill (1892):** tailors hoped children would thrive in **schools**",
+            "**Phil May (1897):** exaggerated sellers for middle-class laughs",
+            "**Backlash campaigns** pushed Parliament towards **border rules**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "1905 Aliens Act",
+          "date": "1905",
+          "top": {
+            "kicker": "NEW LIMIT",
+            "title": "Peacetime Border Checks",
+            "sub": "Officers could refuse **poor passengers** without support",
+            "tone": "red"
+          },
+          "connector": "+",
+          "bottom": {
+            "kicker": "EXCEPT CLAUSE",
+            "title": "Asylum Stayed Protected",
+            "sub": "MPs kept shelter for **religious or political danger**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Sixty Years of Change",
+          "date": "1845–1905",
+          "rows": [
+            {
+              "kicker": "1 · 1847 LIVERPOOL",
+              "title": "Open Door in Crisis",
+              "sub": "**300,000** famine arrivals landed with **no border law**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · 1881 WHITECHAPEL",
+              "title": "Aid Beside Backlash",
+              "sub": "**Brune Street** helped while **Punch** mocked sellers",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · 1905 ACT",
+              "title": "Narrowed Not Closed",
+              "sub": "**First checks** began, yet **asylum survived**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1845–1905",
+          "cards": [
+            {
+              "kicker": "LEGAL SHIFT",
+              "title": "Entry Grew Tighter",
+              "sub": "**1905** launched Britain’s **first peacetime border checks**",
+              "stat": "1905 ACT",
+              "tone": "red"
+            },
+            {
+              "kicker": "REAL CONTINUITY",
+              "title": "Asylum Survived",
+              "sub": "Refugees fleeing **harm** stayed legally protected",
+              "stat": "EXCEPT",
+              "tone": "gold"
+            },
+            {
+              "kicker": "EVERYDAY IMPACT",
+              "title": "Cities Built Together",
+              "sub": "**Irish navvies** and **Jewish tailors** powered modern Britain",
+              "stat": "1845–1905",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: 1845 to 1905",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+          "caption": "Crowds gathered along Petticoat Lane Sunday Market in London’s East End.",
+          "sourceTag": "1845 TO 1905",
+          "sourceMeta": "Petticoat Lane, London",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 52,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain, 1845 to 1905. Famine ships and pogrom refugees tested open borders. How far did Britain’s welcome change by 1905?",
+          "ttsText": "Britain, eighteen forty-five to nineteen oh five. Famine ships and pogrom refugees tested open borders. How far did Britain’s welcome change by nineteen oh five?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Ireland’s Great Famine",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+          "caption": "1847 newspaper engraving depicting Great Famine suffering in Skibbereen, Ireland.",
+          "sourceTag": "GREAT FAMINE · 1845–52",
+          "sourceMeta": "Skibbereen, 1847",
+          "graphicIdx": 0,
+          "scale": 1.24,
+          "originX": 46,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "In 1845, potato blight ruined harvests across Ireland. Hunger pushed families onto crowded steamers crossing to Britain. <short pause> Between January and June 1847, Liverpool magistrate Edward Rushton counted nearly three hundred thousand starving arrivals. He wrote that humanity forbade shutting the door.",
+          "ttsText": "In eighteen forty-five, potato blight ruined harvests across Ireland. Hunger pushed families onto crowded steamers crossing to Britain. <short pause> Between January and June eighteen forty-seven, Liverpool magistrate Edward Rushton counted nearly three hundred thousand starving arrivals. He wrote that humanity forbade shutting the door."
+        },
+        {
+          "id": "b2",
+          "label": "3. Albert Dock Landings",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+          "caption": "Sailing ships riding Mersey waters past newly opened Albert Dock, Liverpool.",
+          "sourceTag": "ALBERT DOCK · 1846",
+          "sourceMeta": "Liverpool Harbour",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 52,
+          "originY": 54,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Brand-new brick warehouses at Albert Dock opened in 1846, just as famine peaked. Britain had no peacetime border law blocking Irish citizens. <short pause> Yet local cities carried the sudden cost alone, cramming exhausted families into damp cellar rooms without clean drains.",
+          "ttsText": "Brand-new brick warehouses at Albert Dock opened in eighteen forty-six, just as famine peaked. Britain had no peacetime border law blocking Irish citizens. <short pause> Yet local cities carried the sudden cost alone, cramming exhausted families into damp cellar rooms without clean drains."
+        },
+        {
+          "id": "b3",
+          "label": "4. Irish Railway Navvies",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
+          "caption": "Nineteenth-century lithograph of railway navvies excavating the Tring cutting.",
+          "sourceTag": "NAVVIES · 1850s",
+          "sourceMeta": "Tring Railway Cutting",
+          "graphicIdx": 1,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 56,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Hard labour powered industrial Britain. Irish workers called navvies carved deep railway cuttings, docks, and tunnels with picks and barrows. <short pause> Even while cities depended on their strength, cruel Victorian jokes and prejudice shadowed Irish neighbourhoods for decades.",
+          "ttsText": "Hard labour powered industrial Britain. Irish workers called navvies carved deep railway cuttings, docks, and tunnels with picks and barrows. <short pause> Even while cities depended on their strength, cruel Victorian jokes and prejudice shadowed Irish neighbourhoods for decades."
+        },
+        {
+          "id": "b4",
+          "label": "5. 1881 Pogroms & Whitechapel",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/aqa_migration_empires/l12_s2_whitechapel_tenements_1888.jpg",
+          "caption": "Tightly packed Victorian street dwellings in Whitechapel, London’s East End.",
+          "sourceTag": "WHITECHAPEL · 1881+",
+          "sourceMeta": "East End, 1888",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "From 1881, deadly violent pogroms tore through Jewish towns in the Russian Empire. Over 120,000 refugees sailed west to Britain. <short pause> Most settled in crowded Whitechapel workshops, stitching coats through long hours on humming sewing machines.",
+          "ttsText": "From eighteen eighty-one, deadly violent pogroms tore through Jewish towns in the Russian Empire. Over one hundred and twenty thousand refugees sailed west to Britain. <short pause> Most settled in crowded Whitechapel workshops, stitching coats through long hours on humming sewing machines."
+        },
+        {
+          "id": "b5",
+          "label": "6. Mutual Aid on Brune Street",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
+          "caption": "Carved facade of the Brune Street Jewish Soup Kitchen built in 1902 (Hebrew year 5662).",
+          "sourceTag": "BRUNE STREET · 1902",
+          "sourceMeta": "Spitalfields Soup Kitchen",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 38,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Newcomers rarely stood alone. Older, settled British Jews opened schools, charities, and the Brune Street soup kitchen in 1902. <short pause> Novelist Israel Zangwill recalled parents singing old songs above sewing machines, dreaming their children would thrive inside free English schools.",
+          "ttsText": "Newcomers rarely stood alone. Older, settled British Jews opened schools, charities, and the Brune Street soup kitchen in nineteen oh two. <short pause> Novelist Israel Zangwill recalled parents singing old songs above sewing machines, dreaming their children would thrive inside free English schools."
+        },
+        {
+          "id": "b6",
+          "label": "7. Punch Backlash & 1905",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg",
+          "caption": "Phil May’s Punch Almanack caricature of Petticoat Lane sellers (dated 1897).",
+          "sourceTag": "PUNCH · 1897",
+          "sourceMeta": "Phil May",
+          "graphicIdx": 3,
+          "scale": 1.24,
+          "originX": 56,
+          "originY": 44,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Yet resentment grew loud outside Whitechapel. Satirical magazines like Punch printed exaggerated caricatures, while newspapers blamed refugees for scarce rooms and low pay. <short pause> In 1905, Parliament passed the Aliens Act, introducing Britain’s first peacetime checks on poor ship passengers.",
+          "ttsText": "Yet resentment grew loud outside Whitechapel. Satirical magazines like Punch printed exaggerated caricatures, while newspapers blamed refugees for scarce rooms and low pay. <short pause> In nineteen oh five, Parliament passed the Aliens Act, introducing Britain’s first peacetime checks on poor ship passengers."
+        },
+        {
+          "id": "b7",
+          "label": "8. Welcome vs Backlash",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/aqa_migration_empires/l12_b3_petticoat_lane_whitechapel.jpg",
+          "compareImages": [
+            {
+              "label": "Albert Dock (1846)",
+              "src": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg"
+            },
+            {
+              "label": "Brune St Kitchen (1902)",
+              "src": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg"
+            },
+            {
+              "label": "Punch Satire (1897)",
+              "src": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg"
+            }
+          ],
+          "caption": "Albert Dock (1846), Brune Street Soup Kitchen (1902), and Punch’s Petticoat Lane satire (1897).",
+          "sourceTag": "SHIFT · 1845–1905",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.18,
+          "text": "Follow the swing across sixty years. Liverpool received famine arrivals freely. Brune Street offered quiet warmth. <short pause> And loud caricatures helped drive border checks by 1905—narrowing welcome sharply, yet never erasing refuge altogether.",
+          "ttsText": "Follow the swing across sixty years. Liverpool received famine arrivals freely. Brune Street offered quiet warmth. <short pause> And loud caricatures helped drive border checks by nineteen oh five—narrowing welcome sharply, yet never erasing refuge altogether."
+        },
+        {
+          "id": "b8",
+          "label": "9. The Asylum Clause",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+          "caption": "Crowds gathered along Petticoat Lane Sunday Market in London’s East End.",
+          "sourceTag": "VERDICT · 1905",
+          "sourceMeta": "Petticoat Lane, London",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 52,
+          "originY": 52,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 0.18,
+          "text": "Crucially, the 1905 door did not slam completely shut. Liberal MPs forced an exception keeping asylum open for refugees escaping religious or political harm.",
+          "ttsText": "Crucially, the nineteen oh five door did not slam completely shut. Liberal M Ps forced an exception keeping asylum open for refugees escaping religious or political harm."
+        },
+        {
+          "id": "b9",
+          "label": "10. Next: The Big Debate",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
+          "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+          "caption": "Crowds gathered along Petticoat Lane Sunday Market in London’s East End.",
+          "sourceTag": "UP TO 1905",
+          "sourceMeta": "Petticoat Lane, London",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 52,
+          "originY": 52,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Britain’s welcome clearly narrowed between 1845 and 1905, yet compassion survived inside communities and law. Next, two historians clash over the whole two-thousand-year story.",
+          "ttsText": "Britain’s welcome clearly narrowed between eighteen forty-five and nineteen oh five, yet compassion survived inside communities and law. Next, two historians clash over the whole two-thousand-year story."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did Liverpool magistrate Edward Rushton report during the first half of 1847?",
+          "opts": [
+            "Nearly 300,000 starving arrivals landed, yet humanity forbade shutting the door",
+            "Border officers turned every ship back",
+            "No Irish families sailed to Liverpool"
+          ],
+          "ans": 0,
+          "fb": "Rushton recorded nearly 300,000 arrivals between January and June 1847 and urged humanity despite stretched supplies."
+        },
+        {
+          "q": "What did the Brune Street Soup Kitchen opened in 1902 show about East End life?",
+          "opts": [
+            "Parliament had banned charity",
+            "Only Punch readers helped migrants",
+            "Older settled British Jews actively supported arriving refugees"
+          ],
+          "ans": 2,
+          "fb": "Settled Jewish communities built mutual aid—soup kitchens, charities, and schools—right inside Whitechapel."
+        },
+        {
+          "q": "Why did the 1905 Aliens Act NOT close Britain’s door completely?",
+          "opts": [
+            "It ended border checks entirely",
+            "It kept an asylum exception for refugees fleeing religious or political harm",
+            "It only applied to Scotland"
+          ],
+          "ans": 1,
+          "fb": "MPs kept the EXCEPT clause so genuine refugees fleeing persecution could still claim safe asylum in Britain."
+        }
+      ]
+    },
+    {
+      "lessonId": "l6_island_of_migrants_debate",
+      "num": "06",
+      "shortTitle": "Welcoming or Hostile?",
+      "label": "Welcoming or Hostile? The Big Debate (AD 43–1905)",
+      "takeaway": "Historians Robert Winder and Panikos Panayi read the same two millennia differently—balancing everyday mixing and refuge against recurring expulsions, neglect, and border limits.",
+      "cover": {
+        "title": "Why Do Historians Disagree About Britain’s Welcome?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How can two historians inspect the exact same buildings, laws, and streets—yet reach opposite verdicts on Britain before 1905?",
+        "hookSub": "Brick Lane (1743), Defoe (1701), Robert Winder vs Panikos Panayi, and the road to Windrush (1948).",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Claes Van Visscher’s 1616 etching of Old London Bridge and the Thames",
+        "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Brick Lane Story",
+          "date": "1743 → Modern",
+          "top": {
+            "kicker": "ONE CORNER HALL",
+            "title": "Chapel → Synagogue → Mosque",
+            "sub": "Built by **Huguenots** in **1743**, later used by **three faiths**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "LIVING HERITAGE",
+            "title": "Layers of Newcomers",
+            "sub": "Each arriving community reshaped **London’s East End**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Rival Historians",
+          "date": "AD 43–1905",
+          "top": {
+            "kicker": "ROBERT WINDER",
+            "num": "Tolerance",
+            "sub": "Focuses on **mixing, crafts, refuge, and shared heritage**",
+            "tone": "blue"
+          },
+          "pill": "VERSUS",
+          "bottom": {
+            "kicker": "PANIKOS PANAYI",
+            "title": "Hostility & Limits",
+            "sub": "Highlights **expulsion, riots, low pay, and 1905 checks**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Celebration Clues",
+          "date": "1565–1900",
+          "kicker": "WINDER’S EVIDENCE",
+          "num": "Mixing",
+          "sub": "Everyday towns, poems, and theatres show **deep integration**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · DEFOE & STREETS",
+              "title": "1701 Poem & Dutch Gables",
+              "sub": "Called a **true-born Englishman** a **mixed fiction**",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · SOHO & STAGE",
+              "title": "Hogarth & Pavilion Theatre",
+              "sub": "**Huguenots, African neighbours**, and **Yiddish drama** thrived",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Harder Clues",
+          "date": "1190–1905",
+          "kicker": "PANAYI’S EVIDENCE",
+          "num": "Hostility",
+          "sub": "Celebrating silk must never erase **violence and exclusion**",
+          "tone": "red",
+          "bullets": [
+            "**1190 York & 1290:** medieval violence and total **expulsion**",
+            "**1814 & 1897:** neglected **Lascars** and mocking **Punch cartoons**",
+            "**1905 Debate:** Balfour urged checks; **Dilke** defended **asylum**"
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Why Views Differ",
+          "date": "Historical Craft",
+          "top": {
+            "kicker": "QUESTION & FOCUS",
+            "title": "Different Evidence Chosen",
+            "sub": "**Heritage successes** vs **excluded lives and laws**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "FAIREST VERDICT",
+            "title": "Hold Both Sides Together",
+            "sub": "Britain offered **refuge and opportunity** beside **real bias**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "The Whole Arc",
+          "date": "AD 43 → 1948",
+          "rows": [
+            {
+              "kicker": "1 · BRICK LANE",
+              "title": "Shared Changing Streets",
+              "sub": "Successive waves kept **London** growing since **Roman times**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "2 · TWO VIEWS",
+              "title": "Winder vs Panayi",
+              "sub": "Both use **real evidence** from **AD 43 to 1905**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "3 · NEXT CHAPTER",
+              "title": "Windrush (1948)",
+              "sub": "Post-war arrivals joined a **2,000-year** story",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "AD 43–1905",
+          "cards": [
+            {
+              "kicker": "NOT PURE WELCOME",
+              "title": "Bias Kept Returning",
+              "sub": "**1290, 1814, Punch**, and **1905** show tough limits",
+              "stat": "HOSTILITY",
+              "tone": "red"
+            },
+            {
+              "kicker": "NOT PURE HOSTILITY",
+              "title": "Mixing Kept Thriving",
+              "sub": "**Skills, refuge, Brick Lane**, and **asylum** endured",
+              "stat": "REFUGE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BEST HISTORY",
+              "title": "Weigh Both Lenses",
+              "sub": "**Windrush (1948)** opened the next turn of an old story",
+              "stat": "1948 NEXT",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Orient: The Big Debate",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+          "caption": "Claes Van Visscher’s 1616 panoramic etching of Old London Bridge and Thames trade.",
+          "sourceTag": "BIG DEBATE · AD 43–1905",
+          "sourceMeta": "Claes Van Visscher, 1616",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.12,
+          "pauseAfterSec": 0.16,
+          "text": "Britain, AD 43 to 1905. Across nearly two thousand years, was Britain mostly welcoming or hostile? Why do historians disagree so sharply?",
+          "ttsText": "Britain, A D forty-three to nineteen oh five. Across nearly two thousand years, was Britain mostly welcoming or hostile? Why do historians disagree so sharply?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Two Millennia Map",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/ks3_migration_britain/maps/kmb_era_atlas_migration_britain_43_1905.svg",
+          "caption": "Migration to Britain Era Atlas tracing routes across Europe, Africa, and Asia before 1905.",
+          "sourceTag": "TWO MILLENNIA · AD 43–1905",
+          "sourceMeta": "HistoryStep Natural Earth Atlas",
+          "graphicIdx": 0,
+          "scale": 1.38,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Look across every wave from Roman garrisons to Victorian docks. Soldiers, weavers, enslaved survivors, sailors, and refugees crossed the sea for very different reasons. <short pause> Historians inspect that exact same record—yet highlight sharply different chapters when judging Britain.",
+          "ttsText": "Look across every wave from Roman garrisons to Victorian docks. Soldiers, weavers, enslaved survivors, sailors, and refugees crossed the sea for very different reasons. <short pause> Historians inspect that exact same record—yet highlight sharply different chapters when judging Britain."
+        },
+        {
+          "id": "b2",
+          "label": "3. Brick Lane’s Three Faiths",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
+          "caption": "Brick Lane’s 1743 brick hall paired with the steel minaret added for its later mosque.",
+          "sourceTag": "BRICK LANE · 1743+",
+          "sourceMeta": "Spitalfields, London",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 48,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "One Brick Lane corner captures the whole arc. Built by French Huguenots as a chapel in 1743, it later welcomed Jewish worshippers as a synagogue. <short pause> Decades later, it became a bustling mosque. One brick building holds three generations of refuge and reinvention.",
+          "ttsText": "One Brick Lane corner captures the whole arc. Built by French Huguenots as a chapel in seventeen forty-three, it later welcomed Jewish worshippers as a synagogue. <short pause> Decades later, it became a bustling mosque. One brick building holds three generations of refuge and reinvention."
+        },
+        {
+          "id": "b3",
+          "label": "4. The Celebration View",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l07_src_b_king_street_dutch_gables_sandwich.jpg",
+          "caption": "Dutch-style brick gable detailing preserved on King Street in Sandwich, Kent.",
+          "sourceTag": "WINDER’S VIEW · MIXING",
+          "sourceMeta": "Sandwich, Kent",
+          "graphicIdx": 2,
+          "scale": 1.24,
+          "originX": 46,
+          "originY": 50,
+          "driftScale": 1.13,
+          "midAtFrac": 0.54,
+          "midImage": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
+          "midSourceTag": "HOGARTH · 1738",
+          "midSourceMeta": "Soho, London",
+          "midCaption": "William Hogarth’s 1738 engraving “Noon” showing Huguenots beside a Black Londoner.",
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Writer Robert Winder celebrates how newcomers kept enriching Britain. He points to Sandwich’s Dutch-gabled houses and Daniel Defoe’s 1701 poem mocking a pure-bred Englishman. <short pause> Even William Hogarth’s 1738 Soho street pairs French Huguenots beside a smiling Black neighbour.",
+          "ttsText": "Writer Robert Winder celebrates how newcomers kept enriching Britain. He points to Sandwich’s Dutch-gabled houses and Daniel Defoe’s seventeen oh one poem mocking a pure-bred Englishman. <short pause> Even William Hogarth’s seventeen thirty-eight Soho street pairs French Huguenots beside a smiling Black neighbour."
+        },
+        {
+          "id": "b4",
+          "label": "5. Theatre & Everyday Joy",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l12_src_b_pavilion_theatre_whitechapel.jpg",
+          "caption": "Packed interior drawing of Whitechapel’s historic Pavilion Theatre.",
+          "sourceTag": "PAVILION THEATRE",
+          "sourceMeta": "Whitechapel Road",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Across the East End, over a thousand people packed the Pavilion Theatre for Yiddish plays and translated Shakespeare. <short pause> Supporters of the welcoming view argue integration, food, language, and shared craft shaped Britain far deeper than temporary arguments.",
+          "ttsText": "Across the East End, over a thousand people packed the Pavilion Theatre for Yiddish plays and translated Shakespeare. <short pause> Supporters of the welcoming view argue integration, food, language, and shared craft shaped Britain far deeper than temporary arguments."
+        },
+        {
+          "id": "b5",
+          "label": "6. The Harder Reality View",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l07_b3_old_weavers_house_canterbury.jpg",
+          "caption": "Timber-framed Old Weavers’ House along the Stour in Canterbury.",
+          "sourceTag": "PANAYI’S VIEW · LIMITS",
+          "sourceMeta": "Canterbury, Kent",
+          "graphicIdx": 3,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 50,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Historian Panikos Panayi warns against overly rosy stories. He highlights the 1190 York attack, the 1290 Jewish expulsion, and neglected Lascar sailors. <short pause> Even during 1905 debates, Prime Minister Balfour defended border checks while Sir Charles Dilke fought for Britain’s asylum tradition.",
+          "ttsText": "Historian Panikos Panayi warns against overly rosy stories. He highlights the eleven ninety York attack, the twelve ninety Jewish expulsion, and neglected Lascar sailors. <short pause> Even during nineteen oh five debates, Prime Minister Balfour defended border checks while Sir Charles Dilke fought for Britain’s asylum tradition."
+        },
+        {
+          "id": "b6",
+          "label": "7. Bridge to Windrush 1948",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with natural warmth",
+          "image": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+          "caption": "HMT Empire Windrush arriving at Tilbury Docks in June 1948.",
+          "sourceTag": "WINDRUSH · 1948",
+          "sourceMeta": "Tilbury Docks, Essex",
+          "graphicIdx": 4,
+          "scale": 1.2,
+          "originX": 52,
+          "originY": 48,
+          "driftScale": 1.13,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Migration did not suddenly start in 1948. When Empire Windrush docked at Tilbury, passengers stepped into a two-thousand-year history. <short pause> Every generation before them wrestled with the exact same balance between hospitality, skill, fear, and fair law.",
+          "ttsText": "Migration did not suddenly start in nineteen forty-eight. When Empire Windrush docked at Tilbury, passengers stepped into a two-thousand-year history. <short pause> Every generation before them wrestled with the exact same balance between hospitality, skill, fear, and fair law."
+        },
+        {
+          "id": "b7",
+          "label": "8. Three Lenses Together",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+          "compareImages": [
+            {
+              "label": "Brick Lane (1743+)",
+              "src": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg"
+            },
+            {
+              "label": "Hogarth’s Soho (1738)",
+              "src": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg"
+            },
+            {
+              "label": "Empire Windrush (1948)",
+              "src": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg"
+            }
+          ],
+          "caption": "Brick Lane’s three faiths, Hogarth’s Soho street, and Empire Windrush (1948).",
+          "sourceTag": "ARC · AD 43–1948",
+          "sourceMeta": "HistoryStep Archive",
+          "graphicIdx": 5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.18,
+          "text": "Hold the whole sweep in one frame. Brick Lane layers three faiths. Hogarth captures mixed Soho streets. <short pause> And Windrush opens the next modern turn of a story begun back on Hadrian’s Wall.",
+          "ttsText": "Hold the whole sweep in one frame. Brick Lane layers three faiths. Hogarth captures mixed Soho streets. <short pause> And Windrush opens the next modern turn of a story begun back on Hadrian’s Wall."
+        },
+        {
+          "id": "b8",
+          "label": "9. Why Views Clash",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "style": "clear, sharp, approachable early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with crisp articulation",
+          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+          "caption": "Claes Van Visscher’s 1616 panoramic etching of Old London Bridge and Thames trade.",
+          "sourceTag": "VERDICT · AD 43–1905",
+          "sourceMeta": "Claes Van Visscher, 1616",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 0.18,
+          "text": "Historians disagree because both patterns existed at once. Choosing only silk and theatres misses harsh exclusion—while listing only riots hides centuries of refuge and warmth.",
+          "ttsText": "Historians disagree because both patterns existed at once. Choosing only silk and theatres misses harsh exclusion—while listing only riots hides centuries of refuge and warmth."
+        },
+        {
+          "id": "b9",
+          "label": "10. Your Own Verdict",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "style": "warm, crisp, intelligent early-30s Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with natural cadence and poise",
+          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+          "caption": "Claes Van Visscher’s 1616 panoramic etching of Old London Bridge and Thames trade.",
+          "sourceTag": "FINAL TAKEAWAY",
+          "sourceMeta": "Claes Van Visscher, 1616",
+          "graphicIdx": 6,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.08,
+          "pauseAfterSec": 0.16,
+          "text": "Strong history holds both truths side by side. Across two thousand years, newcomers reshaped Britain through work and courage—facing both generosity and real prejudice along the way.",
+          "ttsText": "Strong history holds both truths side by side. Across two thousand years, newcomers reshaped Britain through work and courage—facing both generosity and real prejudice along the way."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What makes the 1743 Brick Lane building such strong evidence for migration history?",
+          "opts": [
+            "It served Huguenots, Jewish worshippers, and later Muslims in turn",
+            "It was built by Roman troops",
+            "It housed Parliament in 1905"
+          ],
+          "ans": 0,
+          "fb": "One building shifted from Huguenot chapel (1743) to synagogue to mosque across successive East End waves."
+        },
+        {
+          "q": "Which evidence best supports Panikos Panayi’s tougher view of hostility before 1905?",
+          "opts": [
+            "Daniel Defoe’s 1701 poem",
+            "Dutch gables in Sandwich",
+            "The 1190 York attack, 1290 expulsion, and 1897 Punch caricatures"
+          ],
+          "ans": 2,
+          "fb": "Panayi reminds readers not to ignore repeated violence, legal expulsions, neglect, and caricatures."
+        },
+        {
+          "q": "Why do historians Robert Winder and Panikos Panayi reach different verdicts using the same centuries?",
+          "opts": [
+            "One ignores written dates entirely",
+            "Each highlights different parts of a genuinely mixed record",
+            "Migration only began in 1948"
+          ],
+          "ans": 1,
+          "fb": "Both views rest on real evidence—mixing and refuge existed right alongside suspicion and border limits."
+        }
+      ]
+    }
+  ]
+}

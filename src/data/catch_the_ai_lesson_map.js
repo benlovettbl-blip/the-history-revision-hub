@@ -39,6 +39,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "igcse_edexcel_ww1",
   "industrialisation_and_empire",
   "interwar_ww2",
+  "ks3_migration_britain",
   "maos_china",
   "medieval_england",
   "medieval_world_connected",
@@ -1398,5 +1399,29 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "stuarts_civil_war::4": {
     "id": "scw_cromwell_and_1689_limits",
     "label": "Evidence Audit: Did Cromwell’s Rule and 1689 Settle Power Peacefully Across Britain and Ireland?"
+  },
+  "ks3_migration_britain::1": {
+    "id": "kmb_early_and_medieval_migrants",
+    "label": "Evidence Audit: Were Early and Medieval Migrants Always Violent Raiders or Securely Welcomed?"
+  },
+  "ks3_migration_britain::0": {
+    "id": "kmb_early_and_medieval_migrants",
+    "label": "Evidence Audit: Were Early and Medieval Migrants Always Violent Raiders or Securely Welcomed?"
+  },
+  "ks3_migration_britain::3": {
+    "id": "kmb_tudors_huguenots_georgian_empire",
+    "label": "Evidence Audit: Did Royal Invitations and Court Rulings Bring Equal Fairness to Every Newcomer?"
+  },
+  "ks3_migration_britain::2": {
+    "id": "kmb_tudors_huguenots_georgian_empire",
+    "label": "Evidence Audit: Did Royal Invitations and Court Rulings Bring Equal Fairness to Every Newcomer?"
+  },
+  "ks3_migration_britain::5": {
+    "id": "kmb_famine_1905_welcome_debate",
+    "label": "Evidence Audit: Did the 1905 Aliens Act Slam Britain’s Door Completely Shut?"
+  },
+  "ks3_migration_britain::4": {
+    "id": "kmb_famine_1905_welcome_debate",
+    "label": "Evidence Audit: Did the 1905 Aliens Act Slam Britain’s Door Completely Shut?"
   }
 };

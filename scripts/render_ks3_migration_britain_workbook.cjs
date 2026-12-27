@@ -133,7 +133,7 @@ function renderKmbCustomTaskBody(cfg, r, helpers) {
           ${esc(r.mapPrompt || 'Label London, Liverpool/Bristol, the Caribbean, West Africa, and Bengal, then sketch the pre-1869 Cape sea route.')}
         </div>
         <div style="width: 100%; max-height: 58mm; overflow: hidden; display: flex; justify-content: center;">
-          ${mapSvg.replace('<svg ', '<svg style="width: 100%; height: 57mm; display: block;" ')}
+          ${mapSvg.replace(/\s+width="[^"]*"/i, '').replace(/\s+height="[^"]*"/i, '').replace('<svg ', '<svg style="width: 100%; max-width: 100%; height: 57mm; display: block;" ')}
         </div>
       </div>
       <div style="margin-bottom: 5px;">
@@ -170,12 +170,21 @@ function renderKmbCustomTaskBody(cfg, r, helpers) {
   // Enq 5 (p. 11): Living Tension Graph (0–10 Openness & Welcome)
   if (arch === 'living_graph') {
     const events = r.events || [
-      { date: '1847', label: 'Liverpool Famine Arrivals' },
+      { date: '1847', label: 'Liverpool Famine' },
       { date: '1850s', label: 'Navvy & Dock Boom' },
       { date: '1881+', label: 'Jewish Refuge' },
       { date: '1897', label: 'Punch Cartoons' },
       { date: '1905', label: 'Aliens Act' },
     ];
+    const shortEventLabel = (s) => {
+      const txt = String(s || '');
+      if (/famine/i.test(txt)) return 'Liverpool Famine';
+      if (/navvy/i.test(txt)) return 'Navvy & Dock Boom';
+      if (/pogrom|refuge/i.test(txt)) return 'East End Refuge';
+      if (/punch/i.test(txt)) return 'Aid vs Punch';
+      if (/aliens/i.test(txt)) return 'Aliens Act & Asylum';
+      return txt.length <= 20 ? txt : txt.slice(0, 20).replace(/\s+\S*$/, '');
+    };
     return `
       <div style="margin-bottom: 6px; flex-shrink: 0;">
         <div class="core-step-head">${esc(r.pinStepLabel || 'Step 1 • Plot Five Dated Events & Join With a Line')}</div>
@@ -198,7 +207,7 @@ function renderKmbCustomTaskBody(cfg, r, helpers) {
                 return `
                   <line x1="${x}" y1="12" x2="${x}" y2="202" stroke="#000000" stroke-width="0.5" stroke-dasharray="2 4"/>
                   <text x="${x}" y="218" text-anchor="middle" font-size="10.5" font-weight="900" fill="#000000">${esc(ev.date)}</text>
-                  <text x="${x}" y="229" text-anchor="middle" font-size="8.6" font-weight="600" fill="#000000">${esc(ev.label.slice(0, 20))}</text>`;
+                  <text x="${x}" y="229" text-anchor="middle" font-size="8.4" font-weight="600" fill="#000000">${esc(shortEventLabel(ev.label))}</text>`;
               })
               .join('')}
           </svg>
@@ -207,7 +216,7 @@ function renderKmbCustomTaskBody(cfg, r, helpers) {
       <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div class="core-step-head">Step 2 &bull; Explain Your Biggest Shift</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
-          Name the event where you placed your biggest drop or rise, and explain why the 1905 Aliens Act did not close the door completely.
+          Name the event where you placed your biggest drop or rise. In one short paragraph, explain why the 1905 Aliens Act did not close the door completely.
         </div>
         ${renderRuledLines(10, false, true)}
       </div>`;

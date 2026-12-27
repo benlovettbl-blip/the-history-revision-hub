@@ -81,6 +81,14 @@
         {
           "term": "Garrison",
           "definition": "Soldiers stationed to guard a fort or border."
+        },
+        {
+          "term": "Auxiliary",
+          "definition": "A Roman soldier recruited from outside Italy who earned citizenship after service."
+        },
+        {
+          "term": "Hadrian’s Wall",
+          "definition": "The stone frontier built from AD 122 across northern Britain."
         }
       ],
       "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
@@ -110,6 +118,14 @@
         {
           "term": "Archaeology",
           "definition": "Studying past people through dug-up objects."
+        },
+        {
+          "term": "Arbeia",
+          "definition": "A Roman supply fort on the River Tyne linked to Hadrian’s Wall."
+        },
+        {
+          "term": "Ivory Bangle Lady",
+          "definition": "A wealthy woman with North African roots buried in Roman York."
         }
       ],
       "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
@@ -134,7 +150,16 @@
       "keyAgents": [
         "Anglo-Saxon settlers"
       ],
-      "keyTerms": [],
+      "keyTerms": [
+        {
+          "term": "Anglo-Saxons",
+          "definition": "Farmers and warriors from Denmark and northern Germany settling after AD 410."
+        },
+        {
+          "term": "West Stow",
+          "definition": "A dug-up Suffolk village of fifth-century timber halls and looms."
+        }
+      ],
       "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
     },
     {
@@ -161,6 +186,14 @@
         {
           "term": "Chronicle",
           "definition": "A year-by-year written record kept by monks."
+        },
+        {
+          "term": "Lindisfarne",
+          "definition": "An island monastery raided by Scandinavian warriors in 793."
+        },
+        {
+          "term": "Longship",
+          "definition": "A fast clinker-built oak vessel able to cross open seas and rivers."
         }
       ],
       "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
@@ -189,6 +222,14 @@
         {
           "term": "Danelaw",
           "definition": "Eastern England ruled under Danish law."
+        },
+        {
+          "term": "Jorvik",
+          "definition": "The Viking name for York, a busy northern craft and trading town."
+        },
+        {
+          "term": "Coppergate Helmet",
+          "definition": "An eighth-century Anglo-Saxon helmet showing thriving English craft."
         }
       ],
       "enquiryQuestion": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?"
@@ -213,7 +254,16 @@
       "keyAgents": [
         "William I"
       ],
-      "keyTerms": [],
+      "keyTerms": [
+        {
+          "term": "Domesday Book",
+          "definition": "William I’s 1086 survey recording land transfers after the Conquest."
+        },
+        {
+          "term": "White Tower",
+          "definition": "The Norman stone keep built to dominate medieval London."
+        }
+      ],
       "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
     },
     {
@@ -240,6 +290,14 @@
         {
           "term": "Tallage",
           "definition": "Heavy royal tax charged on Jewish communities."
+        },
+        {
+          "term": "Moneylender",
+          "definition": "A lender charging interest when Church rules barred Christians from doing so."
+        },
+        {
+          "term": "Debt Bond",
+          "definition": "A written promise recording money owed to a lender."
         }
       ],
       "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
@@ -268,6 +326,14 @@
         {
           "term": "Expulsion",
           "definition": "Forced removal from a country by law."
+        },
+        {
+          "term": "Royal Charter",
+          "definition": "A written royal grant offering rights or protection that kings could withdraw."
+        },
+        {
+          "term": "Edward I",
+          "definition": "King of England who ordered the 1290 expulsion of English Jews."
         }
       ],
       "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
@@ -296,6 +362,14 @@
         {
           "term": "Charter",
           "definition": "Written royal grant of rights or protection."
+        },
+        {
+          "term": "Guild",
+          "definition": "A local town association of craft workers setting rules and training."
+        },
+        {
+          "term": "Steelyard",
+          "definition": "The walled London riverside base used by German Hanseatic traders."
         }
       ],
       "enquiryQuestion": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?"
@@ -325,6 +399,14 @@
         {
           "term": "Petition",
           "definition": "Formal written request to a ruler."
+        },
+        {
+          "term": "Black Tudors",
+          "definition": "Free African workers, trumpeters, weavers, and divers in Tudor England."
+        },
+        {
+          "term": "Westminster Roll",
+          "definition": "The 1511 painted scroll depicting John Blanke at Henry VIII’s tournament."
         }
       ],
       "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?"
@@ -353,6 +435,14 @@
         {
           "term": "Strangers",
           "definition": "Tudor name for Dutch and Walloon refugees."
+        },
+        {
+          "term": "New Draperies",
+          "definition": "Lighter woollen cloths brought by Dutch and Walloon weavers to Norwich."
+        },
+        {
+          "term": "Letters Patent",
+          "definition": "A royal order granting trade permission and settlement rights."
         }
       ],
       "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?"
@@ -381,6 +471,14 @@
         {
           "term": "Huguenot",
           "definition": "French Protestant fleeing persecution."
+        },
+        {
+          "term": "Refugee",
+          "definition": "A person forced to flee home for safety from war or persecution."
+        },
+        {
+          "term": "Silk Loom",
+          "definition": "A wooden weaving frame used in Spitalfields attic workshops."
         }
       ],
       "enquiryQuestion": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?"
@@ -410,6 +508,14 @@
         {
           "term": "Voter",
           "definition": "Citizen allowed to cast an election ballot."
+        },
+        {
+          "term": "Somerset Ruling",
+          "definition": "Lord Mansfield’s 1772 court decision blocking forced removal from England."
+        },
+        {
+          "term": "Letters of Sancho",
+          "definition": "Published 1782/1784 essays and letters by shopkeeper and voter Ignatius Sancho."
         }
       ],
       "enquiryQuestion": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?"
@@ -438,6 +544,14 @@
         {
           "term": "Lascar",
           "definition": "Asian sailor working British merchant ships."
+        },
+        {
+          "term": "Abolitionist",
+          "definition": "A campaigner fighting to end the transatlantic slave trade."
+        },
+        {
+          "term": "Ayah",
+          "definition": "A South Asian nanny caring for British families sailing from India."
         }
       ],
       "enquiryQuestion": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?"
@@ -466,6 +580,14 @@
         {
           "term": "Navvy",
           "definition": "Labourer digging canals, tunnels, and railways."
+        },
+        {
+          "term": "Famine",
+          "definition": "A severe food shortage causing widespread hunger and mass emigration."
+        },
+        {
+          "term": "Albert Dock",
+          "definition": "Liverpool’s 1846 dockland facing incoming Irish Famine ships."
         }
       ],
       "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?"
@@ -494,6 +616,14 @@
         {
           "term": "Pogrom",
           "definition": "Organised violent mob attack against Jews."
+        },
+        {
+          "term": "Sweatshop",
+          "definition": "A crowded workshop where tailors worked long hours for very low pay."
+        },
+        {
+          "term": "Mutual Aid",
+          "definition": "Older settled communities opening soup kitchens and shelters for newcomers."
         }
       ],
       "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?"
@@ -523,6 +653,14 @@
         {
           "term": "Asylum",
           "definition": "Safe legal refuge from persecution."
+        },
+        {
+          "term": "Aliens Act",
+          "definition": "The 1905 law creating Britain’s first peacetime border checks on poor arrivals."
+        },
+        {
+          "term": "Peacetime Check",
+          "definition": "Border inspection of passengers carried out outside wartime."
         }
       ],
       "enquiryQuestion": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?"
@@ -552,6 +690,14 @@
         {
           "term": "Interpretation",
           "definition": "An argued historical viewpoint built from evidence."
+        },
+        {
+          "term": "Tolerance",
+          "definition": "Allowing people of different origins and faiths to live and worship freely."
+        },
+        {
+          "term": "Hostility",
+          "definition": "Unfriendly or unfair treatment directed against newcomers or minorities."
         }
       ],
       "enquiryQuestion": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?"
