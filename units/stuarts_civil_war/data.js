@@ -2539,7 +2539,7 @@ window.UNIT_DATA = {
             "The Rebuilding Act"
           ],
           "answer": "An Agreement of the People",
-          "explanation": "Proposed by army regiments in 1647, it called for a written constitution based on consent.",
+          "explanation": "An Agreement of the People, published in October 1647, was the Leveller manifesto calling for fairer parliaments, equal rights, and a written constitution.",
           "q": "What printed Leveller manifesto demanded equal rights and fairer parliaments?",
           "a": "An Agreement of the People"
         },
@@ -4335,8 +4335,8 @@ window.UNIT_DATA = {
             "lines": 3
           }
         ],
-        "verdictPrompt": "In two sentences, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland.",
-        "closingQuestion": "In two sentences, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland."
+        "verdictPrompt": "In one short paragraph, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland.",
+        "closingQuestion": "In one short paragraph, explain why judging Cromwell fairly requires looking at England, Scotland, AND Ireland."
       },
       "quiz": [
         {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-26T22:48:08.594Z",
+  "updatedAt": "2026-12-27T00:12:53.549Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -18036,18 +18036,18 @@
       "uploadedAt": "2026-12-26T21:41:06.257Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_lesson_01_workbook.pdf": {
-      "sha256": "b20874763cfa092486fb25f7148dcc1b47ca014c48124c31b4a0fa57d268e3c6",
-      "md5": "ef49ed1f704abf3d89a90651a7fc93c8",
-      "bytes": 546184,
-      "mtimeMs": 1798321136901,
-      "uploadedAt": "2026-12-26T21:41:06.395Z"
+      "sha256": "df0b6a2b074007ef8fbede10bf5732cb3e2601e370acb48f3f0458c72619ea4d",
+      "md5": "665b305928c4c8100f7235f464792d4b",
+      "bytes": 546185,
+      "mtimeMs": 1798330326505,
+      "uploadedAt": "2026-12-27T00:12:53.021Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_lesson_02_workbook.pdf": {
-      "sha256": "712d6cfa65c9a14d9c0d98ed50db40ebf8c43dab1ecb3adb666aa0fe3505455a",
-      "md5": "b0936419b90112650d36d2ccbddee751",
-      "bytes": 503380,
-      "mtimeMs": 1798321137302,
-      "uploadedAt": "2026-12-26T21:41:06.417Z"
+      "sha256": "cae7788f1f3a45ba6d5abcd2de307d0cadba33fa9ee14e9bc57608556d09b260",
+      "md5": "34c45e07670ee179985e6c065104252c",
+      "bytes": 503382,
+      "mtimeMs": 1798330326873,
+      "uploadedAt": "2026-12-27T00:12:53.052Z"
     },
     "pdfs/stuarts_civil_war_retrieval_companion.pdf": {
       "sha256": "84db5365eb4b432b5fa05a2488ee5ba42558b9ed5c358229d492ed9159aa0a7b",
@@ -18057,25 +18057,25 @@
       "uploadedAt": "2026-12-26T21:41:06.428Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_lesson_03_workbook.pdf": {
-      "sha256": "e44b6a04a81285d55993ab508146d2363b697c7352457dea2f54aecef4c448d6",
-      "md5": "96d7d61ad8fefc9bdb52a999be3c0797",
+      "sha256": "99e3b7e6ca19402c9eb6ec4e2570e735349574d4584488d9cbe80ea455e0a427",
+      "md5": "a89c25da297e5414276d1f0f362f008a",
       "bytes": 507572,
-      "mtimeMs": 1798321137580,
-      "uploadedAt": "2026-12-26T21:41:06.474Z"
+      "mtimeMs": 1798330327231,
+      "uploadedAt": "2026-12-27T00:12:53.051Z"
     },
     "pdfs/stuarts_civil_war_pupil_workbook.pdf": {
-      "sha256": "02208ede2e6a1d4659bc05c873a0fe97b8859e6534b5b042181c1f819da98389",
-      "md5": "909822582a3fc7ff484c0af46d9fd281",
-      "bytes": 3452932,
-      "mtimeMs": 1798321134687,
-      "uploadedAt": "2026-12-26T21:41:06.517Z"
+      "sha256": "ab1aee71e18b842186d56abd3335c390865b557bf23765f50d6a67ef1e775503",
+      "md5": "3b895d29385d7c8e55c76ddb0058aa17",
+      "bytes": 3452939,
+      "mtimeMs": 1798330325021,
+      "uploadedAt": "2026-12-27T00:12:53.549Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_lesson_05_workbook.pdf": {
-      "sha256": "1c7aa8b782bd1baf49977ce590f330ec67277265781995a92b8e2022f8a5456a",
-      "md5": "c253180eb4e15fc6778b580875035b33",
-      "bytes": 584769,
-      "mtimeMs": 1798321138429,
-      "uploadedAt": "2026-12-26T21:41:06.579Z"
+      "sha256": "6bed68eb5e91777eee073e7056530c554edd54038363c011be59b510add942d0",
+      "md5": "edb86163cf76033834c5d23f002047ac",
+      "bytes": 584775,
+      "mtimeMs": 1798330328283,
+      "uploadedAt": "2026-12-27T00:12:53.075Z"
     },
     "pdfs/stuarts_civil_war_textbook.pdf": {
       "sha256": "020a2c80beca089f1adce21c3e56f49fecea8c223be3f09d1ee2d71db0df48bc",
@@ -18085,11 +18085,11 @@
       "uploadedAt": "2026-12-26T21:41:06.579Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_lesson_06_workbook.pdf": {
-      "sha256": "79d71876cc892b25e0b5e9d49f88c8a030b96fccffd6eb2ead33cc364126fac9",
-      "md5": "9074edaf30955ef5a28b88249c764a5d",
-      "bytes": 510957,
-      "mtimeMs": 1798321138727,
-      "uploadedAt": "2026-12-26T21:41:06.590Z"
+      "sha256": "f08e6f11650edb944d5224fd2f51a1e7377bfa4c862123b1601001cc706966e8",
+      "md5": "c234906296ff910cf2739ecdbe62cb39",
+      "bytes": 510958,
+      "mtimeMs": 1798330328553,
+      "uploadedAt": "2026-12-27T00:12:53.091Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_source_bibliography.pdf": {
       "sha256": "5fadfa558acfcd3927c8e22b81dd080c2d73353a9f12a4459f4ffe258f1ac544",
@@ -18099,18 +18099,18 @@
       "uploadedAt": "2026-12-26T21:41:06.624Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_lesson_04_workbook.pdf": {
-      "sha256": "8b829c46a8f392efacec479ed24167481eb3e9eaa3ccf6803c1aeddae1728d93",
-      "md5": "b8d1bd1046d3c29a47a6751d7d2136ae",
-      "bytes": 998405,
-      "mtimeMs": 1798321138120,
-      "uploadedAt": "2026-12-26T21:41:06.662Z"
+      "sha256": "b5d025c34418926403d1470a6d72b3e29460c3ff8ff708cf30dd8d278bfed692",
+      "md5": "c59f980c94052941750710f5c807856c",
+      "bytes": 998415,
+      "mtimeMs": 1798330327695,
+      "uploadedAt": "2026-12-27T00:12:53.065Z"
     },
     "pdfs/stuarts_civil_war/stuarts_civil_war_pupil_workbook.pdf": {
-      "sha256": "02208ede2e6a1d4659bc05c873a0fe97b8859e6534b5b042181c1f819da98389",
-      "md5": "909822582a3fc7ff484c0af46d9fd281",
-      "bytes": 3452932,
-      "mtimeMs": 1798321134687,
-      "uploadedAt": "2026-12-26T21:41:06.827Z"
+      "sha256": "ab1aee71e18b842186d56abd3335c390865b557bf23765f50d6a67ef1e775503",
+      "md5": "3b895d29385d7c8e55c76ddb0058aa17",
+      "bytes": 3452939,
+      "mtimeMs": 1798330325021,
+      "uploadedAt": "2026-12-27T00:12:53.375Z"
     }
   }
 }

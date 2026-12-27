@@ -4,122 +4,146 @@
     {
       "term": "Union of the Crowns",
       "definition": "The 1603 joining of Scotland and England under one monarch, James VI and I, while keeping separate laws and parliaments.",
-      "lesson": 1
+      "lesson": 1,
+      "pronunciation": "YOO-nyun ov thuh KROWNZ"
     },
     {
       "term": "Divine Right",
       "definition": "The belief that a king was chosen directly by God and answered only to God, not to Parliament.",
-      "lesson": 1
+      "lesson": 1,
+      "pronunciation": "dih-VINE RITE"
     },
     {
       "term": "Recusant",
       "definition": "A person, usually Catholic, who refused to attend Church of England services and faced legal fines.",
-      "lesson": 1
+      "lesson": 1,
+      "pronunciation": "REK-yoo-zunt"
     },
     {
       "term": "Conspiracy",
       "definition": "A secret plan made by a small group to carry out an unlawful or violent act.",
-      "lesson": 1
+      "lesson": 1,
+      "pronunciation": "kun-SPIR-uh-see"
     },
     {
       "term": "Personal Rule",
       "definition": "The eleven years (1629–1640) when Charles I governed England without calling Parliament at all.",
-      "lesson": 2
+      "lesson": 2,
+      "pronunciation": "PUR-suh-nul ROOL"
     },
     {
       "term": "Ship Money",
       "definition": "An old coastal tax that Charles I stretched across inland towns every year without Parliament’s vote.",
-      "lesson": 2
+      "lesson": 2,
+      "pronunciation": "SHIP MUN-ee"
     },
     {
       "term": "National Covenant",
       "definition": "The 1638 Scottish oath promising to defend Scotland’s Presbyterian church against Charles I’s changes.",
-      "lesson": 2
+      "lesson": 2,
+      "pronunciation": "NASH-uh-nul KUV-uh-nunt"
     },
     {
       "term": "Presbyterian",
       "definition": "A Protestant church led by elected elders rather than bishops, dominant in Scotland.",
-      "lesson": 2
+      "lesson": 2,
+      "pronunciation": "prez-bih-TEER-ee-un"
     },
     {
       "term": "New Model Army",
       "definition": "Parliament’s full-time, paid, disciplined army formed in 1645 where officers won promotion on skill.",
-      "lesson": 3
+      "lesson": 3,
+      "pronunciation": "NYOO MOD-ul AR-mee"
     },
     {
       "term": "Levellers",
       "definition": "A radical 1640s group demanding votes for ordinary men, religious freedom, and fairer laws.",
-      "lesson": 3
+      "lesson": 3,
+      "pronunciation": "LEV-uh-lerz"
     },
     {
       "term": "Putney Debates",
       "definition": "October 1647 army talks inside Putney church debating who should vote in a new England.",
-      "lesson": 3
+      "lesson": 3,
+      "pronunciation": "PUT-nee dih-BAYTS"
     },
     {
       "term": "Diggers",
       "definition": "A 1649 radical group led by Gerrard Winstanley who dug common land to share food equally.",
-      "lesson": 3
+      "lesson": 3,
+      "pronunciation": "DIG-erz"
     },
     {
       "term": "Daemonologie",
       "definition": "King James VI’s 1597 book arguing witches made real pacts with the Devil and deserved harsh punishment.",
-      "lesson": 4
+      "lesson": 4,
+      "pronunciation": "dee-mon-OL-uh-jee"
     },
     {
       "term": "Familiar",
       "definition": "An animal or “imp” such as a cat, dog, or toad that accusers claimed helped a witch cast spells.",
-      "lesson": 4
+      "lesson": 4,
+      "pronunciation": "fuh-MIL-yer"
     },
     {
       "term": "Witchfinder",
       "definition": "A paid hunter, like Matthew Hopkins, who travelled towns questioning suspects for money.",
-      "lesson": 4
+      "lesson": 4,
+      "pronunciation": "WICH-fine-der"
     },
     {
       "term": "Watching",
       "definition": "Keeping an accused person awake for days without rest until exhausted confessions tumbled out.",
-      "lesson": 4
+      "lesson": 4,
+      "pronunciation": "WOCH-ing"
     },
     {
       "term": "Protectorate",
       "definition": "Oliver Cromwell’s rule from 1653 to 1658 as Lord Protector under a written constitution.",
-      "lesson": 5
+      "lesson": 5,
+      "pronunciation": "pruh-TEK-tuh-rut"
     },
     {
       "term": "Lord Protector",
       "definition": "The title Cromwell held from December 1653 after turning down the crown of England.",
-      "lesson": 5
+      "lesson": 5,
+      "pronunciation": "LORD pruh-TEK-ter"
     },
     {
       "term": "Garrison",
       "definition": "Soldiers stationed inside a walled town or fort to hold it against siege.",
-      "lesson": 5
+      "lesson": 5,
+      "pronunciation": "GAR-ih-sun"
     },
     {
       "term": "Resettlement",
       "definition": "The forced move of Catholic Irish landowners west across the River Shannon under the 1652 Act.",
-      "lesson": 5
+      "lesson": 5,
+      "pronunciation": "ree-SET-ul-munt"
     },
     {
       "term": "Restoration",
       "definition": "The return of King Charles II, the House of Lords, and the Church of England in May 1660.",
-      "lesson": 6
+      "lesson": 6,
+      "pronunciation": "res-tuh-RAY-shun"
     },
     {
       "term": "Bills of Mortality",
       "definition": "Weekly printed parish sheets listing births, burials, and causes of death inside London.",
-      "lesson": 6
+      "lesson": 6,
+      "pronunciation": "BILZ ov mor-TAL-ih-tee"
     },
     {
       "term": "Rebuilding Act",
       "definition": "The 1667 law requiring London’s new houses after the Great Fire to use brick and stone with wider streets.",
-      "lesson": 6
+      "lesson": 6,
+      "pronunciation": "ree-BIL-ding AKT"
     },
     {
       "term": "Seven Bishops",
       "definition": "Church leaders put on trial in June 1688 for refusing James II’s order to read his religious declaration.",
-      "lesson": 6
+      "lesson": 6,
+      "pronunciation": "SEV-un BISH-ups"
     }
   ]
 }

@@ -21,58 +21,366 @@
         "tier": 1,
         "side": "left",
         "color": "#991b1b",
-        "label": "Part 1: Two Crowns & Three Rebellions",
+        "label": "Part 1: Crowns & Rebellions",
         "dateChip": "1603–1642",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Gunpowder",
+        "gloss": "Union of the Crowns, Gunpowder Plot, Ship Money, Scottish Covenant, Ulster 1641, and Nottingham 1642.",
         "children": [
           {
-            "id": "kt1_l1",
+            "id": "scw_l1",
+            "code": "1",
             "tier": 2,
-            "label": "James VI & Gunpowder Plot",
+            "label": "1. Union & Gunpowder Plot",
             "dateChip": "1603–1625",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Gunpowder",
+            "gloss": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
             "children": [
               {
-                "id": "kt1_l1_a",
+                "id": "scw_l1_s1",
                 "tier": 3,
-                "label": "Union of Crowns (1603)",
-                "gloss": "Separate Scottish, English & Irish laws"
+                "label": "One King, Separate Kingdoms",
+                "dateChip": "1603–1625",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "King,",
+                "gloss": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+                "children": [
+                  {
+                    "id": "scw_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "No legal union passed in 1603",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "King,",
+                    "gloss": "James VI ruled England, Scotland, and Ireland with separate parliaments and laws.",
+                    "children": [
+                      {
+                        "id": "scw_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "James VI ruled England, Scotland, and Ireland with separate parliaments and laws.",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "King,",
+                        "gloss": "James VI ruled England, Scotland, and Ireland with separate parliaments and laws."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt1_l1_b",
+                "id": "scw_l1_s2",
                 "tier": 3,
-                "label": "1605 Plot & 1609 Ulster",
-                "gloss": "Monteagle letter, fines & land seizure"
+                "label": "Broken Hopes and Ulster Land",
+                "dateChip": "1603–1625",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Broken",
+                "gloss": "How did James disappoint English and Irish Catholics by 1609?",
+                "children": [
+                  {
+                    "id": "scw_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Recusancy fines returned; Ulster seized",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Broken",
+                    "gloss": "Catholic hopes faded in 1604, then six Ulster counties went to settlers in 1609.",
+                    "children": [
+                      {
+                        "id": "scw_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Catholic hopes faded in 1604, then six Ulster counties went to settlers in 1609.",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Broken",
+                        "gloss": "Catholic hopes faded in 1604, then six Ulster counties went to settlers in 1609."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt1_l1_c",
+                "id": "scw_l1_s3",
                 "tier": 3,
-                "label": "Divine Right vs 1621",
-                "gloss": "James tore Commons Protestation page"
+                "label": "Barrels Beneath the Lords",
+                "dateChip": "1603–1625",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Barrels",
+                "gloss": "What exposed the Gunpowder Plot before Parliament opened?",
+                "children": [
+                  {
+                    "id": "scw_l1_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Monteagle letter exposed 36 barrels",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Barrels",
+                    "gloss": "Guards seized Guy Fawkes on 5 November 1605; James signed a rare torture warrant.",
+                    "children": [
+                      {
+                        "id": "scw_l1_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Guards seized Guy Fawkes on 5 November 1605; James signed a rare torture warrant.",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Barrels",
+                        "gloss": "Guards seized Guy Fawkes on 5 November 1605; James signed a rare torture warrant."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l1_s4",
+                "tier": 3,
+                "label": "Divine Right Meets Angry MPs",
+                "dateChip": "1603–1625",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Divine",
+                "gloss": "Why did Divine Right cause fierce rows with MPs from 1610?",
+                "children": [
+                  {
+                    "id": "scw_l1_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Divine Right clashed with MPs",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Divine",
+                    "gloss": "In March 1610 James claimed kings answered only to God, sparking fierce tax rows.",
+                    "children": [
+                      {
+                        "id": "scw_l1_s4_c1_t1",
+                        "tier": 5,
+                        "label": "In March 1610 James claimed kings answered only to God, sparking fierce tax rows.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Divine",
+                        "gloss": "In March 1610 James claimed kings answered only to God, sparking fierce tax rows."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l1_s5",
+                "tier": 3,
+                "label": "Harsh Laws and the 1621 Protestation",
+                "dateChip": "1603–1625",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "Harsh",
+                "gloss": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?",
+                "children": [
+                  {
+                    "id": "scw_l1_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "5 Nov Act & 1621 Protestation",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Harsh",
+                    "gloss": "Annual anti-Catholic sermons kept fear alive; James tore Parliament’s speech claim out.",
+                    "children": [
+                      {
+                        "id": "scw_l1_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Annual anti-Catholic sermons kept fear alive; James tore Parliament’s speech claim out.",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Harsh",
+                        "gloss": "Annual anti-Catholic sermons kept fear alive; James tore Parliament’s speech claim out."
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "kt1_l2",
+            "id": "scw_l2",
+            "code": "2",
             "tier": 2,
-            "label": "Three Kingdoms in Revolt",
-            "dateChip": "1629–1642",
+            "label": "2. Three Kingdoms Revolt",
+            "dateChip": "1625–1642",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Covenant",
+            "gloss": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
             "children": [
               {
-                "id": "kt1_l2_a",
+                "id": "scw_l2_s1",
                 "tier": 3,
-                "label": "Ship Money & Laud",
-                "gloss": "Hampden 1637 trial; Personal Rule"
+                "label": "Personal Rule and Ship Money",
+                "dateChip": "1625–1642",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Personal",
+                "gloss": "Why did Ship Money and Laud’s church rules anger England?",
+                "children": [
+                  {
+                    "id": "scw_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "11 years without calling Parliament",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Personal",
+                    "gloss": "Charles stretched Ship Money inland; John Hampden’s 1637 trial turned taxpayers hostile.",
+                    "children": [
+                      {
+                        "id": "scw_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Charles stretched Ship Money inland; John Hampden’s 1637 trial turned taxpayers hostile.",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Personal",
+                        "gloss": "Charles stretched Ship Money inland; John Hampden’s 1637 trial turned taxpayers hostile."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt1_l2_b",
+                "id": "scw_l2_s2",
                 "tier": 3,
-                "label": "Scotland 1637–40",
-                "gloss": "St Giles’ riot & National Covenant"
+                "label": "Scotland: Prayer Books and Covenant",
+                "dateChip": "1625–1642",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Scotland:",
+                "gloss": "How did Scottish Covenanters force Charles back to Parliament?",
+                "children": [
+                  {
+                    "id": "scw_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "St Giles riot & 1638 Covenant",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Scotland:",
+                    "gloss": "Scots resisted Laud’s prayer book, signed the Covenant, and defeated royal armies.",
+                    "children": [
+                      {
+                        "id": "scw_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Scots resisted Laud’s prayer book, signed the Covenant, and defeated royal armies.",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Scotland:",
+                        "gloss": "Scots resisted Laud’s prayer book, signed the Covenant, and defeated royal armies."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt1_l2_c",
+                "id": "scw_l2_s3",
                 "tier": 3,
-                "label": "Ireland 1641 & Nottingham",
-                "gloss": "Ulster revolt panicked London MPs"
+                "label": "Ireland: Ulster Uprising and Panic",
+                "dateChip": "1625–1642",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Ireland:",
+                "gloss": "Why did the 1641 Ulster uprising panic English MPs in London?",
+                "children": [
+                  {
+                    "id": "scw_l2_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "October 1641 Ulster revolt",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Ireland:",
+                    "gloss": "Gaelic rebels struck plantation lands; exaggerated London pamphlets tripled fears.",
+                    "children": [
+                      {
+                        "id": "scw_l2_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Gaelic rebels struck plantation lands; exaggerated London pamphlets tripled fears.",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Ireland:",
+                        "gloss": "Gaelic rebels struck plantation lands; exaggerated London pamphlets tripled fears."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l2_s4",
+                "tier": 3,
+                "label": "England: Five Members and Crisis",
+                "dateChip": "1625–1642",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "England:",
+                "gloss": "What happened when Charles marched into the Commons in 1642?",
+                "children": [
+                  {
+                    "id": "scw_l2_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Failed arrest of Five Members",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "England:",
+                    "gloss": "Charles entered the Commons in Jan 1642; Speaker Lenthall served only the House.",
+                    "children": [
+                      {
+                        "id": "scw_l2_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Charles entered the Commons in Jan 1642; Speaker Lenthall served only the House.",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "England:",
+                        "gloss": "Charles entered the Commons in Jan 1642; Speaker Lenthall served only the House."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l2_s5",
+                "tier": 3,
+                "label": "Nottingham Standard and Three",
+                "dateChip": "1625–1642",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Nottingham",
+                "gloss": "How were the Scottish, Irish, and English rebellions alike or different?",
+                "children": [
+                  {
+                    "id": "scw_l2_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Royal Standard raised in August 1642",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Nottingham",
+                    "gloss": "Shared anger at Charles, yet Scotland fought worship, Ireland land, England law.",
+                    "children": [
+                      {
+                        "id": "scw_l2_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Shared anger at Charles, yet Scotland fought worship, Ireland land, England law.",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Nottingham",
+                        "gloss": "Shared anger at Charles, yet Scotland fought worship, Ireland land, England law."
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -84,84 +392,544 @@
         "tier": 1,
         "side": "right",
         "color": "#1e3a8a",
-        "label": "Part 2: Civil War, Witches & Cromwell",
-        "dateChip": "1645–1658",
+        "label": "Part 2: War, Witches & Republic",
+        "dateChip": "1642–1660",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Naseby",
+        "gloss": "New Model Army, Putney Levellers, Regicide, East Anglian witch trials, Ireland, and Cromwell’s Protectorate.",
         "children": [
           {
-            "id": "kt2_l3",
+            "id": "scw_l3",
+            "code": "3",
             "tier": 2,
-            "label": "Levellers, Diggers & Regicide",
-            "dateChip": "1645–1649",
+            "label": "3. Civil War & Regicide",
+            "dateChip": "1642–1649",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Naseby",
+            "gloss": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
             "children": [
               {
-                "id": "kt2_l3_a",
+                "id": "scw_l3_s1",
                 "tier": 3,
-                "label": "Naseby (14 June 1645)",
-                "gloss": "Paid New Model Army defeated Charles"
+                "label": "The New Model Army and Naseby",
+                "dateChip": "1642–1649",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Model",
+                "gloss": "Why did the New Model Army win decisively at Naseby in 1645?",
+                "children": [
+                  {
+                    "id": "scw_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Paid, skill-led New Model Army",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Model",
+                    "gloss": "Fairfax and Cromwell smashed Charles’s army at Naseby on 14 June 1645.",
+                    "children": [
+                      {
+                        "id": "scw_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Fairfax and Cromwell smashed Charles’s army at Naseby on 14 June 1645.",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Model",
+                        "gloss": "Fairfax and Cromwell smashed Charles’s army at Naseby on 14 June 1645."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt2_l3_b",
+                "id": "scw_l3_s2",
                 "tier": 3,
-                "label": "Putney & Women 1649",
-                "gloss": "Rainsborough, Diggers & Women’s Petition"
+                "label": "Putney Debates and Digger Fields",
+                "dateChip": "1642–1649",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Putney",
+                "gloss": "What bold ideas did Levellers and Diggers push after victory?",
+                "children": [
+                  {
+                    "id": "scw_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Putney church & Digger commons",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Putney",
+                    "gloss": "Levellers sought votes for ordinary men; Winstanley dug St George’s Hill in 1649.",
+                    "children": [
+                      {
+                        "id": "scw_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Levellers sought votes for ordinary men; Winstanley dug St George’s Hill in 1649.",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Putney",
+                        "gloss": "Levellers sought votes for ordinary men; Winstanley dug St George’s Hill in 1649."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt2_l3_c",
+                "id": "scw_l3_s3",
                 "tier": 3,
-                "label": "Whitehall (30 Jan 1649)",
-                "gloss": "59 signed warrant; Commonwealth formed"
+                "label": "Women Enter the Streets and Print",
+                "dateChip": "1642–1649",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Women",
+                "gloss": "How did London women claim a public voice in May 1649?",
+                "children": [
+                  {
+                    "id": "scw_l3_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "London women petitioned Westminster",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Women",
+                    "gloss": "In May 1649 women demanded release of Leveller prisoners and fairer bread prices.",
+                    "children": [
+                      {
+                        "id": "scw_l3_s3_c1_t1",
+                        "tier": 5,
+                        "label": "In May 1649 women demanded release of Leveller prisoners and fairer bread prices.",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Women",
+                        "gloss": "In May 1649 women demanded release of Leveller prisoners and fairer bread prices."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l3_s4",
+                "tier": 3,
+                "label": "Pride’s Purge and a King on Trial",
+                "dateChip": "1642–1649",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Pride’s",
+                "gloss": "Why did soldiers purge Parliament and put Charles I on trial?",
+                "children": [
+                  {
+                    "id": "scw_l3_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Pride’s Purge left Rump Parliament",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Pride’s",
+                    "gloss": "After a second war in 1648, 59 men signed Charles I’s death warrant (Jan 1649).",
+                    "children": [
+                      {
+                        "id": "scw_l3_s4_c1_t1",
+                        "tier": 5,
+                        "label": "After a second war in 1648, 59 men signed Charles I’s death warrant (Jan 1649).",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Pride’s",
+                        "gloss": "After a second war in 1648, 59 men signed Charles I’s death warrant (Jan 1649)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l3_s5",
+                "tier": 3,
+                "label": "Whitehall Execution and Republic",
+                "dateChip": "1642–1649",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Whitehall",
+                "gloss": "What immediate shockwaves followed Charles I’s death in 1649?",
+                "children": [
+                  {
+                    "id": "scw_l3_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Whitehall scaffold, 30 Jan 1649",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Whitehall",
+                    "gloss": "Monarchy and House of Lords ended; England became the Commonwealth republic.",
+                    "children": [
+                      {
+                        "id": "scw_l3_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Monarchy and House of Lords ended; England became the Commonwealth republic.",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Whitehall",
+                        "gloss": "Monarchy and House of Lords ended; England became the Commonwealth republic."
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "kt2_l4",
+            "id": "scw_l4",
+            "code": "4",
             "tier": 2,
-            "label": "East Anglian Witchcraft",
+            "label": "4. Witchcraft Trials 1645–47",
             "dateChip": "1645–1647",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Hopkins",
+            "gloss": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
             "children": [
               {
-                "id": "kt2_l4_a",
+                "id": "scw_l4_s1",
                 "tier": 3,
-                "label": "Daemonologie (1597/1603)",
-                "gloss": "James VI & 1604 Witchcraft Act"
+                "label": "Wartime Fear in Eastern Villages",
+                "dateChip": "1645–1647",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Wartime",
+                "gloss": "Why did civil war make East Anglian villages quick to blame witches?",
+                "children": [
+                  {
+                    "id": "scw_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "War broke local parish courts",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Wartime",
+                    "gloss": "Absent royal judges, troop taxes, and poor harvests fed village suspicion in 1645.",
+                    "children": [
+                      {
+                        "id": "scw_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Absent royal judges, troop taxes, and poor harvests fed village suspicion in 1645.",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Wartime",
+                        "gloss": "Absent royal judges, troop taxes, and poor harvests fed village suspicion in 1645."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt2_l4_b",
+                "id": "scw_l4_s2",
                 "tier": 3,
-                "label": "Hopkins & Clarke (1645)",
-                "gloss": "Watching, imps & 18 Bury executions"
+                "label": "A King’s Book Across Two Nations",
+                "dateChip": "1645–1647",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "King’s",
+                "gloss": "How did James VI’s book shape witchcraft laws in Scotland and England?",
+                "children": [
+                  {
+                    "id": "scw_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Daemonologie & 1604 Witchcraft Act",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "King’s",
+                    "gloss": "James VI’s 1597 book inspired laws making evil animal imps a hanging crime.",
+                    "children": [
+                      {
+                        "id": "scw_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "James VI’s 1597 book inspired laws making evil animal imps a hanging crime.",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "King’s",
+                        "gloss": "James VI’s 1597 book inspired laws making evil animal imps a hanging crime."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt2_l4_c",
+                "id": "scw_l4_s3",
                 "tier": 3,
-                "label": "Gaule & Newcastle (1650)",
-                "gloss": "Critics exposed fear & 20s fee motive"
+                "label": "Hopkins, Stearne, and Elizabeth",
+                "dateChip": "1645–1647",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Hopkins,",
+                "gloss": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
+                "children": [
+                  {
+                    "id": "scw_l4_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Hopkins & Stearne charged fees",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Hopkins,",
+                    "gloss": "Watching kept Elizabeth Clarke awake for days until exhausted confessions came.",
+                    "children": [
+                      {
+                        "id": "scw_l4_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Watching kept Elizabeth Clarke awake for days until exhausted confessions came.",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Hopkins,",
+                        "gloss": "Watching kept Elizabeth Clarke awake for days until exhausted confessions came."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l4_s4",
+                "tier": 3,
+                "label": "Woodcuts, Imps, and Newcastle",
+                "dateChip": "1645–1647",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "Woodcuts,",
+                "gloss": "How did cheap print and fees keep hunts going even after 1647?",
+                "children": [
+                  {
+                    "id": "scw_l4_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Woodcuts spread panic to Newcastle",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Woodcuts,",
+                    "gloss": "Hopkins’s May 1647 pamphlet defended fees; Newcastle hanged 15 suspects in 1650.",
+                    "children": [
+                      {
+                        "id": "scw_l4_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Hopkins’s May 1647 pamphlet defended fees; Newcastle hanged 15 suspects in 1650.",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Woodcuts,",
+                        "gloss": "Hopkins’s May 1647 pamphlet defended fees; Newcastle hanged 15 suspects in 1650."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l4_s5",
+                "tier": 3,
+                "label": "Bury St Edmunds and Gaule’s Protest",
+                "dateChip": "1645–1647",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "Bury",
+                "gloss": "What do pamphlets reveal—and hide—about the 1645–1647 trials?",
+                "children": [
+                  {
+                    "id": "scw_l4_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "18 hanged; John Gaule spoke out",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Bury",
+                    "gloss": "Bury St Edmunds executed 18 (Aug 1645); Gaule attacked cruel watching in 1646.",
+                    "children": [
+                      {
+                        "id": "scw_l4_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Bury St Edmunds executed 18 (Aug 1645); Gaule attacked cruel watching in 1646.",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Bury",
+                        "gloss": "Bury St Edmunds executed 18 (Aug 1645); Gaule attacked cruel watching in 1646."
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "kt2_l5",
+            "id": "scw_l5",
+            "code": "5",
             "tier": 2,
-            "label": "Cromwell Across 3 Realms",
-            "dateChip": "1649–1658",
+            "label": "5. Cromwell & The Republic",
+            "dateChip": "1649–1660",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Cromwell",
+            "gloss": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
             "children": [
               {
-                "id": "kt2_l5_a",
+                "id": "scw_l5_s1",
                 "tier": 3,
-                "label": "Drogheda & 1652 Act",
-                "gloss": "Brutal siege & Connaught resettlement"
+                "label": "Threat Across the Seas",
+                "dateChip": "1649–1660",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Threat",
+                "gloss": "Why did Parliament send Cromwell to Ireland in August 1649?",
+                "children": [
+                  {
+                    "id": "scw_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Republic ringed by hostile forces",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Threat",
+                    "gloss": "Royalist and Confederate allies backed Charles II, so Cromwell sailed in Aug 1649.",
+                    "children": [
+                      {
+                        "id": "scw_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Royalist and Confederate allies backed Charles II, so Cromwell sailed in Aug 1649.",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Threat",
+                        "gloss": "Royalist and Confederate allies backed Charles II, so Cromwell sailed in Aug 1649."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt2_l5_b",
+                "id": "scw_l5_s2",
                 "tier": 3,
-                "label": "Dunbar & Worcester",
-                "gloss": "Forced union of Scotland & Ireland"
+                "label": "Drogheda, Wexford, and Lost Irish",
+                "dateChip": "1649–1660",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Drogheda,",
+                "gloss": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
+                "children": [
+                  {
+                    "id": "scw_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Drogheda, Wexford & 1652 Act",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Drogheda,",
+                    "gloss": "Thousands died in 1649 sieges; Catholic estates passed west across the Shannon.",
+                    "children": [
+                      {
+                        "id": "scw_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Thousands died in 1649 sieges; Catholic estates passed west across the Shannon.",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Drogheda,",
+                        "gloss": "Thousands died in 1649 sieges; Catholic estates passed west across the Shannon."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt2_l5_c",
+                "id": "scw_l5_s3",
                 "tier": 3,
-                "label": "Lord Protector (1653–58)",
-                "gloss": "Refused crown; 1656 Jewish return"
+                "label": "Dunbar, Worcester, and Forced Union",
+                "dateChip": "1649–1660",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Dunbar,",
+                "gloss": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?",
+                "children": [
+                  {
+                    "id": "scw_l5_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Dunbar (1650) & Worcester (1651)",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Dunbar,",
+                    "gloss": "Surprise dawn victory beat Scots; Worcester ended major Civil War fighting.",
+                    "children": [
+                      {
+                        "id": "scw_l5_s3_c1_t1",
+                        "tier": 5,
+                        "label": "Surprise dawn victory beat Scots; Worcester ended major Civil War fighting.",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Dunbar,",
+                        "gloss": "Surprise dawn victory beat Scots; Worcester ended major Civil War fighting."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l5_s4",
+                "tier": 3,
+                "label": "Lord Protector and Religious Liberty",
+                "dateChip": "1649–1660",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Lord",
+                "gloss": "How did Cromwell govern England as Lord Protector after 1653?",
+                "children": [
+                  {
+                    "id": "scw_l5_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Lord Protector ruled by sword",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Lord",
+                    "gloss": "Cromwell refused the crown, led Major-Generals, and let Jews return in 1656.",
+                    "children": [
+                      {
+                        "id": "scw_l5_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Cromwell refused the crown, led Major-Generals, and let Jews return in 1656.",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Lord",
+                        "gloss": "Cromwell refused the crown, led Major-Generals, and let Jews return in 1656."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l5_s5",
+                "tier": 3,
+                "label": "Death in 1658 and Two Bitter",
+                "dateChip": "1649–1660",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Death",
+                "gloss": "Why do later accounts disagree so sharply about Cromwell’s rule?",
+                "children": [
+                  {
+                    "id": "scw_l5_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Storm death & divided memories",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Death",
+                    "gloss": "Cromwell died on 3 Sept 1658; London stability contrasted bitter Irish loss.",
+                    "children": [
+                      {
+                        "id": "scw_l5_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Cromwell died on 3 Sept 1658; London stability contrasted bitter Irish loss.",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Death",
+                        "gloss": "Cromwell died on 3 Sept 1658; London stability contrasted bitter Irish loss."
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -171,34 +939,190 @@
         "id": "kt3",
         "keyTopicNumber": 3,
         "tier": 1,
-        "side": "right",
+        "side": "left",
         "color": "#0f766e",
-        "label": "Part 3: Restoration, Disaster & 1689",
-        "dateChip": "1660–1690",
+        "label": "Part 3: Restoration & 1689",
+        "dateChip": "1660–1689",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "Bill of Rights",
+        "gloss": "Charles II’s Restoration, Great Plague, Great Fire rebuilding, Seven Bishops, and the 1689 Bill of Rights.",
         "children": [
           {
-            "id": "kt3_l6",
+            "id": "scw_l6",
+            "code": "6",
             "tier": 2,
-            "label": "Plague, Fire & Bill of Rights",
-            "dateChip": "1660–1690",
+            "label": "6. Plague, Fire & 1689",
+            "dateChip": "1660–1689",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Bill of Rights",
+            "gloss": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
             "children": [
               {
-                "id": "kt3_l6_a",
+                "id": "scw_l6_s1",
                 "tier": 3,
-                "label": "Restoration (May 1660)",
-                "gloss": "Charles II & theatres back; tax kept"
+                "label": "The Restoration of Charles II",
+                "dateChip": "1660–1689",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Restoration",
+                "gloss": "What returned in May 1660—and what power did Parliament keep?",
+                "children": [
+                  {
+                    "id": "scw_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "King, Lords & bishops returned",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Restoration",
+                    "gloss": "Charles II rode home in May 1660, yet MPs kept firm control of regular taxes.",
+                    "children": [
+                      {
+                        "id": "scw_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Charles II rode home in May 1660, yet MPs kept firm control of regular taxes.",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Restoration",
+                        "gloss": "Charles II rode home in May 1660, yet MPs kept firm control of regular taxes."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt3_l6_b",
+                "id": "scw_l6_s2",
                 "tier": 3,
-                "label": "Plague 1665 & Fire 1666",
-                "gloss": "68,596 deaths; 1667 brick Rebuilding Act"
+                "label": "The Great Plague of London",
+                "dateChip": "1660–1689",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Great",
+                "gloss": "How did wealth shape who suffered most during the 1665 plague?",
+                "children": [
+                  {
+                    "id": "scw_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "7,165 plague deaths in one week",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Great",
+                    "gloss": "Bills of Mortality counted 68,596 London deaths in 1665; rich fled while poor stayed.",
+                    "children": [
+                      {
+                        "id": "scw_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Bills of Mortality counted 68,596 London deaths in 1665; rich fled while poor stayed.",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Great",
+                        "gloss": "Bills of Mortality counted 68,596 London deaths in 1665; rich fled while poor stayed."
+                      }
+                    ]
+                  }
+                ]
               },
               {
-                "id": "kt3_l6_c",
+                "id": "scw_l6_s3",
                 "tier": 3,
-                "label": "1689 Rights & Boyne",
-                "gloss": "William III; Bill & Claim of Right"
+                "label": "The Great Fire and Brick Streets",
+                "dateChip": "1660–1689",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Great",
+                "gloss": "How did the 1667 Rebuilding Act change London after the Fire?",
+                "children": [
+                  {
+                    "id": "scw_l6_s3_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Pudding Lane fire & brick law",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Great",
+                    "gloss": "13,200 homes burned in Sept 1666; 1667 Rebuilding Act mandated brick and stone.",
+                    "children": [
+                      {
+                        "id": "scw_l6_s3_c1_t1",
+                        "tier": 5,
+                        "label": "13,200 homes burned in Sept 1666; 1667 Rebuilding Act mandated brick and stone.",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Great",
+                        "gloss": "13,200 homes burned in Sept 1666; 1667 Rebuilding Act mandated brick and stone."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l6_s4",
+                "tier": 3,
+                "label": "James II and the Dutch Fleet",
+                "dateChip": "1660–1689",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "James",
+                "gloss": "Why did English nobles invite William of Orange in 1688?",
+                "children": [
+                  {
+                    "id": "scw_l6_s4_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "Seven Bishops & Dutch invasion",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "James",
+                    "gloss": "Acquittal in June 1688 sparked nobles to invite William of Orange from Holland.",
+                    "children": [
+                      {
+                        "id": "scw_l6_s4_c1_t1",
+                        "tier": 5,
+                        "label": "Acquittal in June 1688 sparked nobles to invite William of Orange from Holland.",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "James",
+                        "gloss": "Acquittal in June 1688 sparked nobles to invite William of Orange from Holland."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "scw_l6_s5",
+                "tier": 3,
+                "label": "Bill of Rights, Three Kingdoms, and",
+                "dateChip": "1660–1689",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Bill",
+                "gloss": "How far did Britain change between 1660 and December 1689?",
+                "children": [
+                  {
+                    "id": "scw_l6_s5_c1",
+                    "tier": 4,
+                    "tag": "Clue",
+                    "label": "1689 law bound throne to MPs",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Bill",
+                    "gloss": "Bill of Rights (Eng) & Claim of Right (Scot) ended Divine Right; Boyne followed 1690.",
+                    "children": [
+                      {
+                        "id": "scw_l6_s5_c1_t1",
+                        "tier": 5,
+                        "label": "Bill of Rights (Eng) & Claim of Right (Scot) ended Divine Right; Boyne followed 1690.",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Bill",
+                        "gloss": "Bill of Rights (Eng) & Claim of Right (Scot) ended Divine Right; Boyne followed 1690."
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }

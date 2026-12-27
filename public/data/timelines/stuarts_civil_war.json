@@ -78,7 +78,14 @@
         "James VI & I"
       ],
       "keyTerms": [
-        "Union of the Crowns"
+        {
+          "term": "Union of the Crowns",
+          "definition": "The 1603 joining of Scotland and England under one monarch while keeping separate laws and parliaments."
+        },
+        {
+          "term": "James VI and I",
+          "definition": "King of Scotland from 1567 who inherited England and Ireland in 1603, becoming the first Stuart ruler of all three."
+        }
       ]
     },
     {
@@ -103,7 +110,18 @@
         "Robert Catesby"
       ],
       "keyTerms": [
-        "Conspiracy"
+        {
+          "term": "Recusant",
+          "definition": "A person, usually Catholic, who refused to attend Church of England services and faced legal fines."
+        },
+        {
+          "term": "Monteagle Letter",
+          "definition": "An anonymous warning sent on 26 October 1605 that alerted Robert Cecil to the cellar plot beneath Parliament."
+        },
+        {
+          "term": "Conspiracy",
+          "definition": "A secret plan formed by a small group to carry out an unlawful or violent act."
+        }
       ]
     },
     {
@@ -127,7 +145,14 @@
         "James VI & I"
       ],
       "keyTerms": [
-        "Plantation"
+        {
+          "term": "Plantation",
+          "definition": "Settling loyal Protestant farmers from Scotland and England onto land seized from Gaelic Catholic lords in Ulster."
+        },
+        {
+          "term": "Gaelic Earls",
+          "definition": "Irish noble leaders whose departure in 1607 opened six Ulster counties to confiscation in 1609."
+        }
       ]
     },
     {
@@ -152,7 +177,14 @@
         "MPs"
       ],
       "keyTerms": [
-        "Protestation"
+        {
+          "term": "Divine Right",
+          "definition": "The belief that God appointed kings directly, placing monarchs above challenge by Parliament."
+        },
+        {
+          "term": "Protestation",
+          "definition": "The December 1621 Commons statement defending free parliamentary speech, which James angrily tore from the journal."
+        }
       ]
     },
     {
@@ -178,7 +210,14 @@
         "William Laud"
       ],
       "keyTerms": [
-        "Ship Money"
+        {
+          "term": "Personal Rule",
+          "definition": "The eleven years (1629–1640) when Charles I governed England without summoning Parliament."
+        },
+        {
+          "term": "Ship Money",
+          "definition": "An old coastal defence tax stretched by Charles I to inland counties every year without MPs’ consent."
+        }
       ]
     },
     {
@@ -203,7 +242,14 @@
         "Scottish Covenanters"
       ],
       "keyTerms": [
-        "National Covenant"
+        {
+          "term": "National Covenant",
+          "definition": "The 1638 Scottish oath pledging to defend Scotland’s Presbyterian church against royal religious changes."
+        },
+        {
+          "term": "Presbyterian",
+          "definition": "A Protestant church governed by elected elders rather than bishops, dominant in Scotland."
+        }
       ]
     },
     {
@@ -227,7 +273,14 @@
         "Gaelic Irish Leaders"
       ],
       "keyTerms": [
-        "Three Kingdoms"
+        {
+          "term": "Three Kingdoms",
+          "definition": "England (with Wales), Scotland, and Ireland — linked realms ruled by one monarch but with different laws and faiths."
+        },
+        {
+          "term": "Ulster Uprising",
+          "definition": "The October 1641 Irish Catholic revolt sparked by lost plantation lands and fear of Protestant armies."
+        }
       ]
     },
     {
@@ -252,7 +305,14 @@
         "William Lenthall"
       ],
       "keyTerms": [
-        "Grand Remonstrance"
+        {
+          "term": "Grand Remonstrance",
+          "definition": "A December 1641 list of 204 parliamentary complaints against Charles I, passed narrowly by 11 votes."
+        },
+        {
+          "term": "Royal Standard",
+          "definition": "The King’s war banner raised at Nottingham on 22 August 1642, marking the start of open civil war."
+        }
       ]
     },
     {
@@ -277,7 +337,14 @@
         "Oliver Cromwell"
       ],
       "keyTerms": [
-        "New Model Army"
+        {
+          "term": "New Model Army",
+          "definition": "Parliament’s full-time, regularly paid army formed in 1645 where officers won promotion on skill."
+        },
+        {
+          "term": "Naseby",
+          "definition": "The decisive June 1645 battle where Fairfax and Cromwell shattered King Charles I’s main field army."
+        }
       ]
     },
     {
@@ -303,8 +370,18 @@
         "John Gaule"
       ],
       "keyTerms": [
-        "Witchfinder",
-        "Watching"
+        {
+          "term": "Witchfinder",
+          "definition": "A paid hunter, such as Matthew Hopkins, who toured towns interrogating suspects for parish fees."
+        },
+        {
+          "term": "Watching",
+          "definition": "Keeping accused suspects awake for days until exhaustion produced false confessions of witchcraft."
+        },
+        {
+          "term": "Familiar",
+          "definition": "An animal or “imp” that accusers claimed served a witch by carrying out dark spells."
+        }
       ]
     },
     {
@@ -328,8 +405,14 @@
         "Thomas Rainsborough"
       ],
       "keyTerms": [
-        "Levellers",
-        "Putney Debates"
+        {
+          "term": "Levellers",
+          "definition": "A radical 1640s movement demanding wider male voting rights, religious freedom, and fairer laws."
+        },
+        {
+          "term": "Putney Debates",
+          "definition": "October 1647 army talks inside Putney church debating who deserved a vote after civil war."
+        }
       ]
     },
     {
@@ -354,8 +437,18 @@
         "59 Commissioners"
       ],
       "keyTerms": [
-        "Regicide",
-        "Commonwealth"
+        {
+          "term": "Regicide",
+          "definition": "The act of putting a reigning monarch to death, carried out against Charles I on 30 January 1649."
+        },
+        {
+          "term": "Commonwealth",
+          "definition": "The English republic created in 1649 after Parliament abolished both the monarchy and the House of Lords."
+        },
+        {
+          "term": "Rump Parliament",
+          "definition": "The smaller group of MPs left after Colonel Pride barred moderate members in December 1648."
+        }
       ]
     },
     {
@@ -380,7 +473,14 @@
         "Elizabeth Lilburne"
       ],
       "keyTerms": [
-        "Diggers"
+        {
+          "term": "Diggers",
+          "definition": "A 1649 group led by Gerrard Winstanley who dug common waste land to grow and share food."
+        },
+        {
+          "term": "Common Land",
+          "definition": "Shared fields where poorer villagers had long grazed animals or gathered wood before enclosures."
+        }
       ]
     },
     {
@@ -404,8 +504,14 @@
         "Oliver Cromwell"
       ],
       "keyTerms": [
-        "Garrison",
-        "Resettlement"
+        {
+          "term": "Garrison",
+          "definition": "Troops stationed inside a fortified town or castle to hold it during a siege."
+        },
+        {
+          "term": "Resettlement",
+          "definition": "The forced transfer of Catholic Irish landowners west across the River Shannon under the 1652 Act."
+        }
       ]
     },
     {
@@ -430,8 +536,14 @@
         "Menasseh ben Israel"
       ],
       "keyTerms": [
-        "Protectorate",
-        "Toleration"
+        {
+          "term": "Protectorate",
+          "definition": "Oliver Cromwell’s rule (1653–1658) as Lord Protector under England’s written constitution."
+        },
+        {
+          "term": "Toleration",
+          "definition": "Allowing Protestant sects and, from 1656, returning Jewish families to worship without persecution."
+        }
       ]
     },
     {
@@ -456,7 +568,14 @@
         "George Monck"
       ],
       "keyTerms": [
-        "Restoration"
+        {
+          "term": "Restoration",
+          "definition": "The May 1660 return of King Charles II, the House of Lords, and the Church of England."
+        },
+        {
+          "term": "Regicide Trials",
+          "definition": "The 1660 prosecutions of surviving men who had signed Charles I’s 1649 death warrant."
+        }
       ]
     },
     {
@@ -481,8 +600,14 @@
         "Christopher Wren"
       ],
       "keyTerms": [
-        "Bills of Mortality",
-        "Rebuilding Act"
+        {
+          "term": "Bills of Mortality",
+          "definition": "Weekly printed parish sheets counting births, burials, and causes of death across London."
+        },
+        {
+          "term": "Rebuilding Act",
+          "definition": "The 1667 law requiring London’s new streets after the Great Fire to be built in brick and stone."
+        }
       ]
     },
     {
@@ -508,8 +633,18 @@
         "James II"
       ],
       "keyTerms": [
-        "Bill of Rights",
-        "Claim of Right"
+        {
+          "term": "Bill of Rights",
+          "definition": "The December 1689 English law barring monarchs from taxing, suspending laws, or raising peacetime armies without Parliament."
+        },
+        {
+          "term": "Claim of Right",
+          "definition": "Scotland’s April 1689 settlement setting parallel legal limits on royal power in Edinburgh."
+        },
+        {
+          "term": "Jacobite",
+          "definition": "Supporters of the deposed Catholic King James II and his Stuart heirs in Scotland and Ireland."
+        }
       ]
     }
   ]
