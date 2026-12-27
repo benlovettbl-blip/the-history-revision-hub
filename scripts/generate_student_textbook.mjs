@@ -113,11 +113,33 @@ function cleanTrim(s, max = 140) {
   const t = stripTags(s);
   if (t.length <= max) return t;
   const slice = t.slice(0, max);
-  const lastPeriod = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('; '));
-  if (lastPeriod >= max * 0.62) return slice.slice(0, lastPeriod + 1).trim();
+  // Only cut at a sentence boundary when parentheses are balanced and not an abbreviation like "(c."
+  const boundaryCandidates = [];
+  for (const sep of ['. ', '; ']) {
+    let idx = slice.lastIndexOf(sep);
+    while (idx >= max * 0.52) {
+      const cand = slice.slice(0, idx + 1).trim();
+      const opens = (cand.match(/\(/g) || []).length;
+      const closes = (cand.match(/\)/g) || []).length;
+      const isAbbr = /\b(?:c|ca|st|dr|mr|mrs|no|vol|fig|p|pp|vs|attr|e\.g|i\.e)\.$/i.test(cand);
+      if (opens === closes && !isAbbr) {
+        boundaryCandidates.push(cand);
+        break;
+      }
+      idx = slice.lastIndexOf(sep, idx - 1);
+    }
+  }
+  if (boundaryCandidates.length) {
+    return boundaryCandidates.sort((a, b) => b.length - a.length)[0];
+  }
   const lastSpace = slice.lastIndexOf(' ');
   const raw = slice.slice(0, lastSpace > 0 ? lastSpace : max);
-  return `${raw.replace(/(?:\s*\([^)]*|\s+(?:of|and|the|in|by|for|to|at|with|on|a|an))+$/gi, '').replace(/[,:;—–-]+$/, '').trim()}…`;
+  const cleaned = raw
+    .replace(/\s*\([^)]*$/, '') // drop dangling unclosed parenthesis
+    .replace(/(?:\s+(?:of|and|the|in|by|for|to|at|with|on|a|an))+$/gi, '')
+    .replace(/[,:;—–-]+$/, '')
+    .trim();
+  return `${cleaned}…`;
 }
 
 function shortenLabel(s, max = 66) {
@@ -625,7 +647,7 @@ async function renderFigureBox(fig, chNum, maxH = 160) {
     <div class="fig-img-wrap" style="height:${maxH}px;">
       <img src="${uri}" alt="${esc(fig.caption)}" style="object-fit:${fit};${fit === 'cover' ? ' object-position: center 22%;' : ''}" />
     </div>
-    <figcaption><strong>Figure ${fig.figNum}:</strong> ${esc(cleanTrim(fig.caption, 145))} <span class="fig-credit">(${esc(credit)})</span></figcaption>
+    <figcaption><strong>Figure ${fig.figNum}:</strong> ${esc(cleanTrim(fig.caption, 210))} <span class="fig-credit">(${esc(credit)})</span></figcaption>
   </figure>`;
 }
 
@@ -646,18 +668,9 @@ async function pickChapterFigures(lesson, curatedSources, chNum) {
       caption: b.image_caption || b.caption || `${b.title} (contemporary visual record)`,
     });
   });
-  // Prefer figures not on stage 1 (stage 1 holds Key Terms sidebar!), or allow up to 3 well-spaced PD figures
-  const nonS1 = candidates.filter((c) => c.stage !== 1);
-  const pool = nonS1.length >= 2 ? nonS1 : candidates;
-  const picked = [];
-  if (pool.length === 1) picked.push(pool[0]);
-  else if (pool.length === 2) picked.push(pool[0], pool[1]);
-  else if (pool.length >= 3) {
-    picked.push(pool[0], pool[Math.floor(pool.length / 2)], pool[pool.length - 1]);
-  }
-  // Check meta exists
+  // Return ALL cleared unused PD Layer 2 figures (sorted by stage) so per-page balancing can fill any open chapter page!
   const valid = [];
-  for (const c of picked) {
+  for (const c of candidates) {
     const m = await getImageMeta(c.image);
     if (m.exists) valid.push({ ...c, ratio: m.ratio });
   }
@@ -942,6 +955,9 @@ async function renderFrontMatter() {
       <div class="tl-ab-title">15-Date Exam Memory Strip (1569&ndash;1588)</div>
       <div class="tl-ab-chips">${EEE_ANCHOR_DATES.slice(4).map(([d, l]) => `<span><b>${esc(d)}</b> ${esc(l)}</span>`).join('')}</div>
     </div>
+    <div class="tl-seq-check">
+      <strong>Quick Sequence Check:</strong> Cover the cards above and put these in order &mdash; (a) <em>Ridolfi Plot</em> &bull; (b) <em>Treaty of Nonsuch</em> &bull; (c) <em>Papal Bull</em> &bull; (d) <em>Drake raids Cadiz</em> &bull; (e) <em>Vagabonds Act</em>. <span class="tl-seq-ans">Answer: c (1570) &rarr; a (1571) &rarr; e (1572) &rarr; b (1585) &rarr; d (1587).</span>
+    </div>
     ${c5.ftr}
   </section>`;
 
@@ -991,6 +1007,17 @@ async function renderFrontMatter() {
         </tbody>
       </table>
     </div>
+
+    <div class="eb-clock-wrap">
+      <div class="eb-clock-title">55-Minute Paper 2B Pacing Bar (Booklet B &middot; 32 Marks Total)</div>
+      <div class="eb-clock-bar">
+        <div class="ebc ebc-1" style="flex:6;"><strong>0&ndash;6m</strong><span>Q1(a)/(b)</span></div>
+        <div class="ebc ebc-2" style="flex:18;"><strong>6&ndash;24m</strong><span>Q2 Explain Why (12m)</span></div>
+        <div class="ebc ebc-3" style="flex:26;"><strong>24&ndash;50m</strong><span>Q3 OR Q4 Essay (16m)</span></div>
+        <div class="ebc ebc-4" style="flex:5;"><strong>50&ndash;55m</strong><span>Check</span></div>
+      </div>
+      <div class="eb-clock-note"><strong>Exam-Room Rule:</strong> Write the time you will stop beside each question. If a paragraph stalls past your mark, leave 4 spare lines and move straight to your 3rd aspect or conclusion so you never forfeit easy conclusion marks.</div>
+    </div>
     ${c6.ftr}
   </section>`;
 
@@ -1021,7 +1048,7 @@ async function renderFrontMatter() {
     </div>
 
     <div class="traps-box">
-      <h4>Top 5 Edexcel Early Elizabethan Exam Traps (Zero Marks Lost!)</h4>
+      <h4>Top 6 Edexcel Early Elizabethan Exam Traps (Zero Marks Lost!)</h4>
       <div class="trap-grid">
         <div class="trap-item"><strong>1. The 1588 Window Trap</strong><p>Never write about the <em>1601 Poor Law</em>, <em>1599 Globe Theatre</em>, or <em>1601 Essex Rebellion</em>. Use the <strong>1572 &amp; 1576 Poor Acts</strong> and <strong>1576 The Theatre</strong>.</p></div>
         <div class="trap-item"><strong>2. The Raleigh Myth</strong><p>Sir Walter Raleigh <strong>never sailed to Virginia</strong>. He won the 1584 patent and financed the voyages; Ralph Lane (1585) and John White (1587) led on the ground.</p></div>
@@ -1072,14 +1099,36 @@ function renderKtSpread(ktNum) {
   const cL = runningChrome(pLeft, `Key Topic ${ktNum}`, 'Overview & Chapters');
   const cR = runningChrome(pRight, `Key Topic ${ktNum} Atlas`, 'Cartographic Plate');
 
-  const extraLeftMap =
-    ktNum === 2
-      ? `<div class="kt-inline-map">
-          <div class="kt-im-cap"><strong>Atlas Plate 2a &middot; Revolt of the Northern Earls (Nov&ndash;Dec 1569)</strong> &mdash; Durham Cathedral, Hartlepool &amp; Mary&rsquo;s transfer south</div>
-          <img src="${ATLAS_URIS.p1569}" alt="Engraved map of the Revolt of the Northern Earls, 1569" />
-          <div class="kt-im-credit">HistoryStep Original Real-DEM Engraved Plate &middot; Natural Earth Public Domain</div>
-        </div>`
-      : '';
+  let extraLeftMap = '';
+  if (ktNum === 1) {
+    const pImg = '/images/eee/kt1/banner_l2_coronation_procession_1559.jpg';
+    registerUsedAsset(pImg, { title: 'Queen Elizabeth I’s Coronation Procession (Jan 1559)', where: 'KT 1 p.8' });
+    extraLeftMap = `
+      <div class="kt-inline-map kt-inline-pano">
+        <div class="kt-im-cap"><strong>Historical Panorama &middot; Elizabeth I&rsquo;s Coronation Procession (January 1559)</strong> &mdash; Projecting unity across London before Parliament debated the Religious Settlement</div>
+        <img src="${toDataUri(pImg)}" alt="Queen Elizabeth I’s Coronation Procession, January 1559" />
+        <div class="kt-im-credit">16th-century manuscript drawing &middot; Public Domain (Term Expired)</div>
+      </div>
+      <div class="kt-big-q"><span>Key Topic 1 Overarching Question</span><strong>How did Elizabeth survive her fragile 1558 accession and build a workable Religious Settlement by 1569?</strong></div>`;
+  } else if (ktNum === 2) {
+    extraLeftMap = `
+      <div class="kt-inline-map">
+        <div class="kt-im-cap"><strong>Atlas Plate 2a &middot; Revolt of the Northern Earls (Nov&ndash;Dec 1569)</strong> &mdash; Durham Cathedral, Hartlepool &amp; Mary&rsquo;s transfer south</div>
+        <img src="${ATLAS_URIS.p1569}" alt="Engraved map of the Revolt of the Northern Earls, 1569" />
+        <div class="kt-im-credit">HistoryStep Original Real-DEM Engraved Plate &middot; Natural Earth Public Domain</div>
+      </div>
+      <div class="kt-big-q"><span>Key Topic 2 Overarching Question</span><strong>How did Catholic plots at home and Spanish power abroad turn rivalry into open war and the 1588 Armada?</strong></div>`;
+  } else {
+    const pImg = '/images/eee/kt3/l11_banner_ortelius_world_map_1570.jpg';
+    registerUsedAsset(pImg, { title: 'Abraham Ortelius, Theatrum Orbis Terrarum World Map (1570)', where: 'KT 3 p.44' });
+    extraLeftMap = `
+      <div class="kt-inline-map kt-inline-pano">
+        <div class="kt-im-cap"><strong>Historical Panorama &middot; Ortelius&rsquo;s World Atlas (1570)</strong> &mdash; The global horizon opening to English navigators, traders, and colonists across 1558&ndash;1588</div>
+        <img src="${toDataUri(pImg)}" alt="Abraham Ortelius, Theatrum Orbis Terrarum World Map, 1570" />
+        <div class="kt-im-credit">Abraham Ortelius, Antwerp (1570) &middot; Public Domain (Author Life + 70 Years Expired)</div>
+      </div>
+      <div class="kt-big-q"><span>Key Topic 3 Overarching Question</span><strong>How far did education, leisure, poor relief, and overseas exploration transform Elizabethan society between 1558 and 1588?</strong></div>`;
+  }
 
   const pL = `
   <section class="page ${cL.sideCls} interior-page kt-divider-page" data-page="${pLeft}" data-kind="kt-divider-${ktNum}">
@@ -1169,6 +1218,17 @@ function renderKtSpread(ktNum) {
     <div class="atlas-skill-strip">
       <strong>Geographic Thinking Tip:</strong> Historians pair maps with chronology &mdash; notice how <em>distance, sea winds, harbours, and borders</em> directly shaped every Elizabethan decision in Key Topic ${ktNum}.
     </div>
+
+    <div class="atlas-exam-box">
+      <div class="aeb-head">Paper 2B Exam Application &middot; How to Deploy This Map</div>
+      <div class="aeb-grid">
+        ${ktNum === 1
+          ? `<div><strong>Q2 (12m) Accession Threats:</strong> Pair pins 1&ndash;2 (Auld Alliance French troops in Scotland) with pin 3 (loss of Calais) to prove foreign pressure matched £300,000 debt.</div><div><strong>Q2 (12m) 1559 Settlement:</strong> Cite pin 4 (Antwerp trade &amp; Philip II) to explain why Elizabeth avoided extreme Protestant reform in 1559.</div>`
+          : ktNum === 2
+            ? `<div><strong>Q2 (12m) Armada Victory:</strong> Connect pin 4 (Parma trapped with no deep-water port) directly to pin 5 (Gravelines broadsides) to link planning flaws with English tactics.</div><div><strong>Q3/Q4 (16m) Weather Verdict:</strong> Contrast pins 6&ndash;7 (25+ Atlantic wrecks) against pin 5 (5 ships sunk in combat) to build a sharp weighing conclusion.</div>`
+            : `<div><strong>Q2 (12m) Roanoke 1585 Failure:</strong> Anchor your opening aspect at pin 4 (<em>The Tiger</em> grounding at Wokokon) before linking to winter maize shortages.</div><div><strong>Q3/Q4 (16m) Lost Colony 1587:</strong> Pair pin 1 (missed Chesapeake harbour) with the Atlantic inset (1588 Armada delaying White until 1590).</div>`}
+      </div>
+    </div>
     ${cR.ftr}
   </section>`;
 
@@ -1227,128 +1287,145 @@ function buildStageHtml(lesson, sIdx, extra = {}) {
   return `<div class="stage-band">${stageBlock}</div>`;
 }
 
-async function renderChapterPages1to3(lesson, chNum, splitCfg, qrSvg, curatedSources, figures, widget) {
-  const startPg = chapterStartPage(chNum);
-  const [n1, n2] = splitCfg.split; // e.g. [2, 2, 1] -> p1 has stages [0,1], p2 has [2,3], p3 has [4]
-  const pageStages = [
-    [...Array(n1).keys()],
-    [...Array(n2).keys()].map((x) => x + n1),
-    [...Array(5 - n1 - n2).keys()].map((x) => x + n1 + n2),
-  ];
-
-  // Map curated sources to their canonical target_stage (1..5)
-  const srcByStage = new Map();
-  for (const s of curatedSources) {
-    const st = Math.max(1, Math.min(5, Number(s.target_stage) || 1));
-    if (!srcByStage.has(st)) srcByStage.set(st, []);
-    srcByStage.get(st).push(s);
-  }
-  for (const arr of srcByStage.values()) {
-    arr.sort((a, b) => a.letter.localeCompare(b.letter));
-  }
-
-  // Decide which figures to place (0, 1, 2, or 3)
-  const activeFigs = figures.slice(0, splitCfg.figCount);
-  const figByStage = new Map();
-  activeFigs.forEach((f, idx) => {
-    // Prefer placing figures on stages that do NOT own sources and are NOT stage 1
-    let targetSt = f.stage;
-    if (targetSt === 1 || srcByStage.has(targetSt) || figByStage.has(targetSt)) {
-      const freeStages = [2, 3, 4, 5].filter((s) => !srcByStage.has(s) && !figByStage.has(s));
-      if (freeStages.length) targetSt = idx === 0 ? freeStages[0] : freeStages[freeStages.length - 1];
-      else if (targetSt === 1) targetSt = 2;
-    }
-    if (!figByStage.has(targetSt)) figByStage.set(targetSt, f);
+async function renderPlateBand(fig, chNum, maxH = 165) {
+  registerUsedAsset(fig.image, {
+    title: `Figure ${fig.figNum}: ${fig.caption}`,
+    where: `Ch ${chNum}`,
   });
+  const uri = toDataUri(fig.image);
+  const meta = await getImageMeta(fig.image);
+  const fit = meta.ratio < 1.15 ? 'contain' : 'cover';
+  const r = getRights(fig.image);
+  const credit = shortCredit(r?.rights_status || 'Public Domain');
+  return `
+  <figure class="plate-band">
+    <div class="pb-img-wrap" style="height:${maxH}px;">
+      <img src="${uri}" alt="${esc(fig.caption)}" style="object-fit:${fit};${fit === 'cover' ? ' object-position: center 22%;' : ''}" />
+    </div>
+    <figcaption class="pb-cap">
+      <div class="pb-kicker">Figure ${fig.figNum} &middot; Archival Context Plate</div>
+      <div class="pb-text">${esc(stripTags(fig.caption))}</div>
+      <div class="pb-credit">${esc(credit)}</div>
+    </figcaption>
+  </figure>`;
+}
 
-  // Optionally shift the Visual Concept Breakdown cleanly to the start of the next page
-  // (never past Page 3, and keeping exact stage chronology!).
-  const widgetShiftPage = splitCfg.widgetShift === true;
-  const widgetOnPage = new Map();
-  if (widget) {
-    const anchorIdx = Math.max(0, widget.stage - 1);
-    const homeP = pageStages.findIndex((arr) => arr.includes(anchorIdx));
-    const targetP = widgetShiftPage && homeP >= 0 && homeP < 2 ? homeP + 1 : homeP;
-    widgetOnPage.set(targetP, widgetShiftPage && homeP !== targetP ? 'top' : 'anchor');
-  }
+function renderChronoStrip(lesson) {
+  const stages = (lesson.causal_domino_spine?.stages || []).slice(0, 5);
+  if (!stages.length) return '';
+  return `
+  <div class="chrono-strip">
+    <div class="cs-head"><span>Chapter Chronology &amp; Turning Points</span><span class="cs-sub">Stages 1&ndash;5 at a glance</span></div>
+    <div class="cs-grid" style="grid-template-columns: repeat(${stages.length}, 1fr);">
+      ${stages
+        .map(
+          (st) => {
+            const trig = stripTags(st.trigger || st.actor || '').replace(/,\s*leading to\s+/gi, ' → ');
+            return `
+        <div class="cs-cell">
+          <div class="cs-step-row"><span class="cs-num">${esc(st.step || '')}</span><span class="cs-date">${esc(cleanTrim(st.date || '', 22))}</span></div>
+          <div class="cs-title">${esc(stripTags(st.title || ''))}</div>
+          <div class="cs-trig">${esc(trig)}</div>
+        </div>`;
+          }
+        )
+        .join('')}
+    </div>
+  </div>`;
+}
 
-  const vocabTerms = (lesson.vocab || lesson.vocabulary || []).slice(0, splitCfg.vocabCount);
+async function renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcByStage, widget, widgetMode, qrSvg, opt, vocabTerms) {
+  const startPg = chapterStartPage(chNum);
+  const pgNo = startPg + pIdx;
   const ktNum = Math.ceil(chNum / 4);
   const cleanTitle = lesson.title.replace(/^KT\s+\d+\.\d+:\s*/, '');
-  const densityCls = splitCfg.compact ? 'ch-compact' : (splitCfg.airy ? 'ch-airy' : '');
+  const chPart = `Chapter ${chNum} · Page ${pIdx + 1} of 4`;
+  const c = runningChrome(pgNo, `Key Topic ${ktNum} · ${cleanTitle}`, chPart);
+  const densityCls = opt.density === 'plush' ? 'ch-plush' : (opt.density === 'compact' ? 'ch-compact' : '');
+  const items = [];
 
-  const pagesHtml = [];
-  for (let pIdx = 0; pIdx < 3; pIdx++) {
-    const pgNo = startPg + pIdx;
-    const chPart = `Chapter ${chNum} · Page ${pIdx + 1} of 4`;
-    const c = runningChrome(pgNo, `Key Topic ${ktNum} · ${cleanTitle}`, chPart);
-    const items = [];
-
-    if (pIdx === 0) {
+  if (pIdx === 0) {
+    items.push(`
+    <div class="chapter-hero">
+      <div>
+        <div class="ch-eyebrow">Key Topic ${ktNum} &middot; Chapter ${chNum} &middot; ${esc(lesson.title.match(/^KT\s+\d+\.\d+/)?.[0] || '')}</div>
+        <h2 class="ch-title">${esc(cleanTitle)}</h2>
+        <div class="ch-eq-box"><span>Key Enquiry Question</span>${esc(lesson.enquiry || '')}</div>
+      </div>
+      <div class="qr-card">
+        <div class="qr-svg-wrap">${qrSvg}</div>
+        <div class="qr-lbl">Free Chapter Audio<br>&amp; Sources D&ndash;E</div>
+      </div>
+    </div>`);
+    if (opt.showPrologue && lesson.prologue) {
       items.push(`
-      <div class="chapter-hero">
-        <div>
-          <div class="ch-eyebrow">Key Topic ${ktNum} &middot; Chapter ${chNum} &middot; ${esc(lesson.title.match(/^KT\s+\d+\.\d+/)?.[0] || '')}</div>
-          <h2 class="ch-title">${esc(cleanTitle)}</h2>
-          <div class="ch-eq-box"><span>Key Enquiry Question</span>${esc(lesson.enquiry || '')}</div>
-        </div>
-        <div class="qr-card">
-          <div class="qr-svg-wrap">${qrSvg}</div>
-          <div class="qr-lbl">Free Chapter Audio<br>&amp; Sources D&ndash;E</div>
-        </div>
+      <div class="ch-prologue">
+        <span class="cp-tag">Historical Scene</span>
+        <p>${esc(stripTags(lesson.prologue))}</p>
       </div>`);
     }
+  }
 
-    if (widget && widgetOnPage.get(pIdx) === 'top') {
+  if (widget && widgetMode === 'top') {
+    items.push(renderConceptWidget(widget));
+  }
+
+  const figMap = opt.figMap || new Map();
+  for (const sIdx of pageStages[pIdx]) {
+    const sNum = sIdx + 1;
+    const stageExtra = { chNum };
+    if (sNum === 1) {
+      stageExtra.vocabTerms = vocabTerms;
+    } else if (figMap.has(sNum) && !figMap.get(sNum).asBand) {
+      const f = figMap.get(sNum);
+      stageExtra.figHtml = await renderFigureBox(f.fig, chNum, opt.figMaxH);
+      stageExtra.figLeft = f.fig.figNum % 2 === 0;
+    }
+    items.push(buildStageHtml(lesson, sIdx, stageExtra));
+
+    // Attached primary sources strictly in ascending alphabetical order!
+    const attached = srcByStage.get(sNum) || [];
+    if (attached.length === 1) {
+      items.push(await renderSourceCard(attached[0], chNum, false, opt.srcMaxH));
+    } else if (attached.length >= 2) {
+      const pairCards = [];
+      for (const s of attached) {
+        pairCards.push(await renderSourceCard(s, chNum, true, Math.max(94, opt.srcMaxH - 16)));
+      }
+      items.push(`<div class="source-pair">${pairCards.join('')}</div>`);
+    }
+
+    if (figMap.has(sNum) && figMap.get(sNum).asBand) {
+      items.push(await renderPlateBand(figMap.get(sNum).fig, chNum, opt.bandH || 175));
+    }
+
+    if (widget && widget.stage === sNum && widgetMode === 'anchor') {
       items.push(renderConceptWidget(widget));
     }
-
-    for (const sIdx of pageStages[pIdx]) {
-      const sNum = sIdx + 1;
-      const stageExtra = { chNum };
-      if (sNum === 1) {
-        stageExtra.vocabTerms = vocabTerms;
-      } else if (figByStage.has(sNum)) {
-        const f = figByStage.get(sNum);
-        stageExtra.figHtml = await renderFigureBox(f, chNum, splitCfg.figMaxH);
-        stageExtra.figLeft = f.figNum % 2 === 0;
-      }
-      items.push(buildStageHtml(lesson, sIdx, stageExtra));
-
-      // Render attached primary sources strictly in ascending alphabetical order!
-      const attached = srcByStage.get(sNum) || [];
-      if (attached.length === 1) {
-        items.push(await renderSourceCard(attached[0], chNum, false, splitCfg.srcMaxH));
-      } else if (attached.length >= 2) {
-        const pairCards = [];
-        for (const s of attached) {
-          pairCards.push(await renderSourceCard(s, chNum, true, Math.max(120, splitCfg.srcMaxH - 18)));
-        }
-        items.push(`<div class="source-pair">${pairCards.join('')}</div>`);
-      }
-
-      // Render Visual Concept Breakdown right after its anchor stage!
-      if (widget && widget.stage === sNum && widgetOnPage.get(pIdx) === 'anchor') {
-        items.push(renderConceptWidget(widget));
-      }
-    }
-
-    if (pIdx === 2) {
-      items.push(`
-      <div class="digital-bridge">
-        <span class="db-pill">+ Digital Archive</span>
-        <span>${esc(getDigitalBridgeText(chNum))}</span>
-      </div>`);
-    }
-
-    pagesHtml.push(`
-    <section class="page ${c.sideCls} interior-page chapter-page ${densityCls}" data-page="${pgNo}" data-kind="chapter-${chNum}-p${pIdx + 1}" data-chapter="${chNum}">
-      ${c.hdr}
-      <div class="ch-flow">${items.join('')}</div>
-      ${c.ftr}
-    </section>`);
   }
-  return pagesHtml;
+
+  // Optional bottom Museum Plate Band on any page that still has open room
+  if (opt.extraBandFig) {
+    items.push(await renderPlateBand(opt.extraBandFig, chNum, opt.bandH || 175));
+  }
+
+  if (pIdx === 2) {
+    if (opt.showChrono) {
+      items.push(renderChronoStrip(lesson));
+    }
+    items.push(`
+    <div class="digital-bridge">
+      <span class="db-pill">+ Digital Archive</span>
+      <span>${esc(getDigitalBridgeText(chNum))}</span>
+    </div>`);
+  }
+
+  return `
+  <section class="page ${c.sideCls} interior-page chapter-page ${densityCls}" data-page="${pgNo}" data-kind="chapter-${chNum}-p${pIdx + 1}" data-chapter="${chNum}">
+    ${c.hdr}
+    <div class="ch-flow">${items.join('')}</div>
+    ${c.ftr}
+  </section>`;
 }
 
 function getTrimmedModelParas(html, count = 2, keepLast = false) {
@@ -1360,7 +1437,7 @@ function getTrimmedModelParas(html, count = 2, keepLast = false) {
   return matches.slice(0, count).map((p) => `<p>${p}</p>`).join('');
 }
 
-function renderChapterPage4(lesson, chNum, fastRecall) {
+function renderChapterPage4(lesson, chNum, fastRecall, wsMode = {}) {
   const pgNo = chapterStartPage(chNum) + 3;
   const ktNum = Math.ceil(chNum / 4);
   const cleanTitle = lesson.title.replace(/^KT\s+\d+\.\d+:\s*/, '');
@@ -1369,6 +1446,8 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
   const q1a = qs[0];
   const q1b = qs[1];
   const qEssay = qs[2];
+  const wsDensity = wsMode.plush ? 'ws-plush' : (wsMode.compact ? 'ws-compact' : '');
+  const essayParas = wsMode.essayParas || 2;
 
   const c = runningChrome(pgNo, `Chapter ${chNum} · ${cleanTitle}`, 'Fast Recall & Exam Workshop');
 
@@ -1398,6 +1477,8 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
     const fullA = stripTags(q1a?.model_tiers?.tier_2m?.text || q1a?.model || '');
     const devB = stripTags(q1b?.model_tiers?.tier_1m?.text || '');
     const fullB = stripTags(q1b?.model_tiers?.tier_2m?.text || q1b?.model || '');
+    const v1 = stripTags(q1a?.model_tiers?.tier_1m?.verdict || 'Names a valid feature, but lacks a specific supporting date, name, or statute.');
+    const v2 = stripTags(q1a?.model_tiers?.tier_2m?.verdict || 'Pairs one clear feature directly with exact Elizabethan supporting detail.');
     const stim = (qEssay?.stimulus || qEssay?.bullet_points || []).map((x) => `<li>${esc(x)}</li>`).join('');
     workshopHtml = `
       <div class="ew-head">
@@ -1421,6 +1502,11 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
           <p><strong>1(b):</strong> ${esc(fullB)}</p>
         </div>
       </div>
+
+      <div class="ew-verdict-row">
+        <div class="ew-v-bad"><strong>Why 1/2 caps:</strong> ${esc(cleanTrim(v1, 130))}</div>
+        <div class="ew-v-good"><strong>Why 2/2 wins:</strong> ${esc(cleanTrim(v2, 130))}</div>
+      </div>
       <div class="ew-tip"><strong>Examiner Tip:</strong> ${esc(stripTags(q1a.examiner_tip || 'Pair one clear feature with one exact date, name, or law — no long introduction needed.'))}</div>
 
       <div class="ew-your-turn">
@@ -1436,11 +1522,13 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
           <div><span>Aspect 1 Plan:</span><i class="ew-line"></i></div>
           <div><span>Aspect 2 Plan:</span><i class="ew-line"></i></div>
           <div><span>Aspect 3 Plan:</span><i class="ew-line"></i></div>
+          <div><span>Dates / Terms:</span><i class="ew-line"></i></div>
+          <div><span>Opening Verdict:</span><i class="ew-line"></i></div>
         </div>
       </div>`;
   } else if (mode === 'q2') {
     const devText = formatProseHtml(qEssay?.model_tiers?.tier_4m?.text || '');
-    const g9Html = getTrimmedModelParas(qEssay?.model_tiers?.tier_12m?.text || qEssay?.model || '', 2, false);
+    const g9Html = getTrimmedModelParas(qEssay?.model_tiers?.tier_12m?.text || qEssay?.model || '', essayParas, false);
     const stim = (qEssay?.stimulus || qEssay?.bullet_points || []).map((x) => `<li>${esc(x)}</li>`).join('');
     workshopHtml = `
       <div class="ew-head">
@@ -1455,7 +1543,7 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
           ${devText}
         </div>
         <div class="ew-model ew-grade9">
-          <div class="ew-mlbl">Grade 8&ndash;9 Model Extract &middot; First 2 of 3 PEEL Aspects (Full Essay via Chapter QR)</div>
+          <div class="ew-mlbl">Grade 8&ndash;9 Model Extract &middot; ${essayParas >= 3 ? 'All 3 PEEL Aspects (Full Model)' : 'First 2 of 3 PEEL Aspects (Full Essay via Chapter QR)'}</div>
           ${g9Html}
         </div>
       </div>
@@ -1471,11 +1559,21 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
         <div class="ew-plan-lines ew-plan-compact">
           <div><span>My 3rd Aspect:</span><i class="ew-line"></i></div>
           <div><span>Key Fact / Date:</span><i class="ew-line"></i></div>
+          <div><span>Causal Link:</span><i class="ew-line"></i></div>
         </div>
       </div>`;
   } else {
     const devText = formatProseHtml(qEssay?.model_tiers?.tier_5m?.text || '');
-    const g9Html = getTrimmedModelParas(qEssay?.model_tiers?.tier_16m?.text || qEssay?.model || '', 2, true);
+    const raw16 = qEssay?.model_tiers?.tier_16m?.text || qEssay?.model || '';
+    const paras16 = [...String(raw16).matchAll(/<p>([\s\S]*?)<\/p>/gi)].map((m) => m[1].trim()).filter(Boolean);
+    const g9Html =
+      essayParas >= 3 && paras16.length >= 3
+        ? `<p>${paras16[0]}</p><p>${paras16[1]}</p><p>${paras16[paras16.length - 1]}</p>`
+        : getTrimmedModelParas(raw16, 2, true);
+    const g9Label =
+      essayParas >= 3 && paras16.length >= 3
+        ? 'Grade 8–9 Model Extract · 3 of 4 Essay Paragraphs (Full Essay via QR)'
+        : 'Grade 8–9 Model Extract · Opening Factor + Final Verdict (Full 3-Aspect Essay via QR)';
     const stim = (qEssay?.stimulus || qEssay?.bullet_points || []).map((x) => `<li>${esc(x)}</li>`).join('');
     workshopHtml = `
       <div class="ew-head">
@@ -1490,7 +1588,7 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
           ${devText}
         </div>
         <div class="ew-model ew-grade9">
-          <div class="ew-mlbl">Grade 8&ndash;9 Model Extract &middot; Opening Factor + Final Verdict (Full 3-Aspect Essay via QR)</div>
+          <div class="ew-mlbl">${esc(g9Label)}</div>
           ${g9Html}
         </div>
       </div>
@@ -1505,13 +1603,14 @@ function renderChapterPage4(lesson, chNum, fastRecall) {
         </ol>
         <div class="ew-plan-lines ew-plan-compact">
           <div><span>Counter Factor:</span><i class="ew-line"></i></div>
+          <div><span>Key Fact / Date:</span><i class="ew-line"></i></div>
           <div><span>Verdict Criterion:</span><i class="ew-line"></i></div>
         </div>
       </div>`;
   }
 
   return `
-  <section class="page ${c.sideCls} interior-page workshop-page" data-page="${pgNo}" data-kind="chapter-${chNum}-p4" data-chapter="${chNum}">
+  <section class="page ${c.sideCls} interior-page workshop-page ${wsDensity}" data-page="${pgNo}" data-kind="chapter-${chNum}-p4" data-chapter="${chNum}">
     ${c.hdr}
     <div class="ws-flow">
       ${recallHtml}
@@ -1613,11 +1712,14 @@ function renderGlossaryPages() {
       if (aNum !== bNum) return aNum ? 1 : -1;
       return a.term.localeCompare(b.term, 'en');
     });
-  const perPage = Math.ceil(arr.length / 4);
+  // Distribute 70 terms as [18, 19, 19, 14] so pp.66-68 fill cleanly AND p.69 fits the Drill Box!
+  const chunks = arr.length === 70
+    ? [arr.slice(0, 19), arr.slice(19, 38), arr.slice(38, 58), arr.slice(58)]
+    : [0, 1, 2, 3].map((i) => arr.slice(i * Math.ceil(arr.length / 4), (i + 1) * Math.ceil(arr.length / 4)));
   const pages = [];
   for (let i = 0; i < 4; i++) {
     const pg = 66 + i;
-    const slice = arr.slice(i * perPage, (i + 1) * perPage);
+    const slice = chunks[i];
     const letterOf = (t) => (/^\d/.test(t) ? 'Statutes' : t[0].toUpperCase());
     const firstL = letterOf(slice[0]?.term || 'A');
     const lastL = letterOf(slice[slice.length - 1]?.term || 'Z');
@@ -1635,11 +1737,35 @@ function renderGlossaryPages() {
         return `${hdr}<div class="gl-entry"><strong>${esc(g.term)}</strong>${pron}<p>${esc(g.definition)}</p></div>`;
       })
       .join('');
+    const glDrill =
+      i === 3
+        ? `<div class="gl-drill-box">
+            <h4>Active-Recall Vocabulary Drill (2 Minutes Before Any Mock)</h4>
+            <div class="gl-drill-grid">
+              <div><strong>1. Cover &amp; Define:</strong> Pick 5 random terms across pp. 66&ndash;69. Speak a crisp 1-sentence definition aloud before uncovering.</div>
+              <div><strong>2. Say It Right:</strong> Use the italic pronunciation guides so you write and recall key terms accurately under exam pressure.</div>
+              <div><strong>3. Link to Paper 2B:</strong> Pair every term you test with <b>one exact date (1558&ndash;88)</b> and one Key Topic (KT 1, KT 2, or KT 3).</div>
+            </div>
+            <div class="gl-drill-tip"><strong>Quick Starter Trio:</strong> Explain the difference between a <em>Recusant</em>, a <em>Puritan</em>, and a <em>Church Papist</em> &mdash; then check pp. 66&ndash;69!</div>
+          </div>
+          <div class="gl-pairs-box">
+            <h4>Frequently Confused Term Pairs (Paper 2B Precision Check)</h4>
+            <div class="gl-pairs-grid">
+              <div><strong>Act of Supremacy (1559)</strong><span>Royal control &amp; &lsquo;Supreme Governor&rsquo; title</span></div>
+              <div><strong>Act of Uniformity (1559)</strong><span>English Prayer Book &amp; 1-shilling Sunday fine</span></div>
+              <div><strong>Vagabonds Act (1572)</strong><span>Parish poor register, poor rate &amp; ear-boring</span></div>
+              <div><strong>Poor Relief Act (1576)</strong><span>Wool/flax/hemp work &amp; Bridewell houses</span></div>
+              <div><strong>Supreme Governor (1559)</strong><span>Elizabeth&rsquo;s real compromise title</span></div>
+              <div><strong>Supreme Head (NOT 1559)</strong><span>Henry VIII&rsquo;s title &mdash; avoid calling Elizabeth this</span></div>
+            </div>
+          </div>`
+        : '';
     pages.push(`
     <section class="page ${c.sideCls} interior-page" data-page="${pg}" data-kind="glossary-${pg}">
       ${c.hdr}
       ${i === 0 ? `<div class="fm-eyebrow">Reference Dictionary &middot; ${arr.length} Essential Terms</div><h2 class="fm-title" style="margin-bottom:8px;">A&ndash;Z Elizabethan Glossary</h2>` : `<div class="gl-cont-title">A&ndash;Z Elizabethan Glossary &middot; <span>${esc(rangeLbl)}</span></div>`}
       <div class="gl-cols">${html}</div>
+      ${glDrill}
       ${c.ftr}
     </section>`);
   }
@@ -1758,7 +1884,7 @@ function renderAnswerKeyPages(fastRecallMap) {
     const chB = chA + 1;
     const c = runningChrome(pg, 'Complete Answer Key', `Chapters ${chA} & ${chB}`);
 
-    const renderCol = (chNum) => {
+    const renderCol = (chNum, bulletCount = 3) => {
       const l = unitData.lessons[chNum - 1];
       const saList = stageAnswersRaw.lessons?.[l.id] || [];
       const curSrc = getCuratedSources(l, chNum);
@@ -1768,7 +1894,7 @@ function renderAnswerKeyPages(fastRecallMap) {
       const stHtml = [1, 2, 3, 4, 5]
         .map((stNum) => {
           const entry = saList.find((x) => Number(x.stage) === stNum);
-          const bullets = (entry?.passage || []).slice(0, 2).map((b) => stripTags(b.bullet || b.text || b));
+          const bullets = (entry?.passage || []).slice(0, bulletCount).map((b) => stripTags(b.bullet || b.text || b));
           const txt = bullets.length ? bullets.join(' • ') : 'Refer to narrative stage.';
           return `<div class="ak-item"><strong>S${stNum}:</strong> ${esc(txt)}</div>`;
         })
@@ -1776,7 +1902,7 @@ function renderAnswerKeyPages(fastRecallMap) {
 
       const srcHtml = curSrc
         .map((s) => {
-          const ans = cleanTrim(s.model_answer || s.answer || '', 260);
+          const ans = stripTags(s.model_answer || s.answer || '');
           return `<div class="ak-item"><strong>Source ${esc(s.letter)}:</strong> ${esc(ans)}</div>`;
         })
         .join('');
@@ -1787,7 +1913,7 @@ function renderAnswerKeyPages(fastRecallMap) {
 
       return `
       <div class="ak-col">
-        <div class="ak-col-head"><span>Ch ${chNum}</span> ${esc(shortenLabel(cleanTitle, 44))}</div>
+        <div class="ak-col-head"><span>Ch ${chNum}</span> ${esc(cleanTrim(cleanTitle, 44))}</div>
         <div class="ak-sub">Stage 1&ndash;5 Checks</div>
         ${stHtml}
         <div class="ak-sub">Sources ${curSrc.length === 1 ? 'A' : `A&ndash;${curSrc[curSrc.length - 1].letter}`}</div>
@@ -1797,14 +1923,20 @@ function renderAnswerKeyPages(fastRecallMap) {
       </div>`;
     };
 
+    const tipHtml = `
+      <div class="ak-footer-tip">
+        <strong>How to Self-Mark Effectively:</strong> Tick every accurate fact, name, or date you recalled. Highlight any missing detail in yellow and revisit the matching <strong>Stage Check</strong> or <strong>Source Question</strong> before your next timed mock.
+      </div>`;
+
     pages.push(`
-    <section class="page ${c.sideCls} interior-page" data-page="${pg}" data-kind="answer-key-${pg}">
+    <section class="page ${c.sideCls} interior-page ak-page" data-page="${pg}" data-kind="answer-key-${pg}">
       ${c.hdr}
       ${pIdx === 0 ? `<div class="fm-eyebrow">Back-of-Book Answer Key &middot; All 12 Chapters</div><h2 class="fm-title" style="margin-bottom:8px;">Stage Checks, Sources &amp; Fast Recall Answers</h2>` : `<div class="gl-cont-title">Answer Key &middot; <span>Chapters ${chA} &amp; ${chB}</span></div>`}
       <div class="ak-two-col">
-        ${renderCol(chA)}
-        ${renderCol(chB)}
+        ${renderCol(chA, 3)}
+        ${renderCol(chB, 3)}
       </div>
+      ${tipHtml}
       ${c.ftr}
     </section>`);
   }
@@ -1882,6 +2014,15 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
         <div><strong>Superpower Relations &amp; Cold War, 1941&ndash;91</strong><span>Paper 2 &middot; Option P4</span></div>
         <div><strong>The American West, c1835&ndash;c1895</strong><span>Paper 2 &middot; Option P3</span></div>
         <div><strong>Weimar &amp; Nazi Germany, 1918&ndash;39</strong><span>Paper 3 &middot; Option 31</span></div>
+      </div>
+    </div>
+
+    <div class="hub-routine">
+      <h4>3-Step HistoryStep Study Routine (20 Minutes per Chapter)</h4>
+      <div class="hr-grid">
+        <div><span>1</span><strong>Scan the Chapter QR</strong><p>Open the matching lesson page on <em>historystep.co.uk</em> and press play on the Studio audio narration for Stages 1&ndash;5.</p></div>
+        <div><span>2</span><strong>Read, Check &amp; Compare</strong><p>Answer each printed Stage Check and Source Question in pencil, then check the complete Answer Key on pp. 72&ndash;77.</p></div>
+        <div><span>3</span><strong>Lock It In Digitally</strong><p>Inspect digital-only Sources D&ndash;E, run the 90-second Retrieval Arcade sprint, and attempt Page 4&rsquo;s timed Exam Workshop.</p></div>
       </div>
     </div>
 
@@ -2058,178 +2199,244 @@ body {
 /* ============ FRONT MATTER ============ */
 .fm-eyebrow { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase; color: var(--tudor); margin-bottom: 3px; }
 .fm-title { font-family: 'Cinzel', serif; font-size: 22.5px; font-weight: 800; color: var(--navy); line-height: 1.15; margin-bottom: 6px; }
-.fm-lead { font-family: 'Lora', serif; font-size: 12.8px; line-height: 1.44; color: #334155; }
-.fm-banner { background: var(--ivory); border: 1px solid #DFD7C8; border-left: 5px solid var(--tudor); padding: 12px 15px; margin-bottom: 14px; }
-.fm-stack { display: flex; flex-direction: column; gap: 13px; }
+.fm-lead { font-family: 'Lora', serif; font-size: 13px; line-height: 1.48; color: #334155; }
+.fm-banner { background: var(--ivory); border: 1px solid #DFD7C8; border-left: 5px solid var(--tudor); padding: 15px 17px; margin-bottom: 14px; }
+.fm-stack { display: flex; flex-direction: column; gap: 13.5px; }
 
-.htu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
-.htu-card { display: flex; gap: 11px; border: 1px solid var(--border); border-top: 3px solid var(--navy); padding: 11px 12px; background: #FFFFFF; }
-.htu-num { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 800; color: var(--gold); line-height: 1; }
-.htu-card h3 { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
-.htu-card p { font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.44; color: #334155; }
+.htu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.htu-card { display: flex; gap: 12px; border: 1px solid var(--border); border-top: 3.5px solid var(--navy); padding: 15px 15px; background: #FFFFFF; }
+.htu-num { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 800; color: var(--gold); line-height: 1; }
+.htu-card h3 { font-family: 'Inter', sans-serif; font-size: 12.6px; font-weight: 800; color: var(--navy); margin-bottom: 5px; }
+.htu-card p { font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.5; color: #334155; }
 
 .fm-audio-strip {
-  display: grid; grid-template-columns: 74px 1fr; gap: 14px; align-items: center;
-  background: var(--navy); color: #FFFFFF; padding: 12px 16px; border-left: 5px solid var(--gold);
+  display: grid; grid-template-columns: 82px 1fr; gap: 16px; align-items: center;
+  background: var(--navy); color: #FFFFFF; padding: 15px 18px; border-left: 5px solid var(--gold);
 }
-.fm-qr-mini { background: #FFFFFF; padding: 5px; width: 74px; height: 74px; }
+.fm-qr-mini { background: #FFFFFF; padding: 5px; width: 82px; height: 82px; }
 .fm-qr-mini svg { width: 100%; height: 100%; display: block; }
-.fm-audio-kicker { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 3px; }
-.fm-audio-strip p { font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.45; color: #E2E8F0; }
+.fm-audio-kicker { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 4px; }
+.fm-audio-strip p { font-family: 'Inter', sans-serif; font-size: 11.4px; line-height: 1.5; color: #E2E8F0; }
 
-.fm-visual-key { border: 1px solid var(--border); background: var(--ivory); padding: 10px 13px; }
-.fvk-title { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); margin-bottom: 7px; }
-.fvk-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; font-family: 'Inter', sans-serif; font-size: 10px; line-height: 1.38; color: #334155; }
-.fvk-pill { display: inline-block; font-size: 9.6px; font-weight: 800; text-transform: uppercase; padding: 2px 6px; border-radius: 2px; margin-bottom: 3px; margin-right: 4px; color: #FFFFFF; }
+.fm-visual-key { border: 1px solid var(--border); background: var(--ivory); padding: 13px 15px; }
+.fvk-title { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); margin-bottom: 9px; }
+.fvk-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.44; color: #334155; }
+.fvk-pill { display: inline-block; font-size: 9.6px; font-weight: 800; text-transform: uppercase; padding: 2px 6px; border-radius: 2px; margin-bottom: 4px; margin-right: 4px; color: #FFFFFF; }
 .fvk-fig { background: #4E5B6B; }
 .fvk-cw { background: var(--gold); }
 .fvk-src { background: var(--tudor); }
 
-.fm-imprint-box { border: 1px solid var(--border); border-top: 3px solid var(--tudor); padding: 13px 15px; background: #FDFCFA; }
-.fm-imprint-box h4 { font-family: 'Cinzel', serif; font-size: 13px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
-.fm-imprint-box p { font-family: 'Inter', sans-serif; font-size: 10.2px; line-height: 1.48; color: #334155; margin-bottom: 6px; }
-.fm-copy-line { margin-top: 8px; padding-top: 6px; border-top: 1px solid #E2DDD2; font-weight: 700; color: var(--navy) !important; margin-bottom: 0 !important; }
+.fm-imprint-box { border: 1px solid var(--border); border-top: 3.5px solid var(--tudor); padding: 14px 16px; background: #FDFCFA; }
+.fm-imprint-box h4 { font-family: 'Cinzel', serif; font-size: 13.5px; font-weight: 800; color: var(--navy); margin-bottom: 7px; }
+.fm-imprint-box p { font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.5; color: #334155; margin-bottom: 7px; }
+.fm-copy-line { margin-top: 10px; padding-top: 8px; border-top: 1px solid #E2DDD2; font-weight: 700; color: var(--navy) !important; margin-bottom: 0 !important; }
 
 /* Contents p.3 */
-.toc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; }
+.toc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
 .toc-meta-pill {
-  background: var(--navy); color: #F8E6BD; font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 700;
-  text-align: right; padding: 7px 11px; border-radius: 3px; line-height: 1.35; border-left: 3px solid var(--gold);
+  background: var(--navy); color: #F8E6BD; font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 700;
+  text-align: right; padding: 8px 13px; border-radius: 3px; line-height: 1.38; border-left: 3px solid var(--gold);
 }
 .toc-front-bar {
   display: flex; justify-content: space-between; align-items: center; background: var(--ivory); border: 1px solid var(--border);
-  padding: 6px 11px; margin-bottom: 10px; font-family: 'Inter', sans-serif; font-size: 10px; color: var(--navy);
+  padding: 8px 13px; margin-bottom: 13px; font-family: 'Inter', sans-serif; font-size: 10.4px; color: var(--navy);
 }
 .toc-front-bar span { font-weight: 800; color: var(--tudor); margin-left: 3px; }
 .toc-kt-block { margin-bottom: 10px; border: 1px solid var(--border); }
 .toc-kt-head {
-  background: var(--navy); color: #FFFFFF; padding: 5px 10px; display: flex; justify-content: space-between;
-  font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; letter-spacing: 0.04em;
+  background: var(--navy); color: #FFFFFF; padding: 6px 11px; display: flex; justify-content: space-between;
+  font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; letter-spacing: 0.04em;
 }
 .toc-kt-pg { color: #F8E6BD; font-weight: 700; }
 .toc-table { width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; }
 .toc-table tr { border-top: 1px solid #E8E3D9; }
-.toc-table td { padding: 5px 8px; vertical-align: top; }
-.toc-ch { width: 42px; font-weight: 800; color: var(--tudor); font-size: 10.2px; white-space: nowrap; }
-.toc-title strong { font-size: 10.8px; color: var(--navy); display: block; margin-bottom: 2px; }
-.toc-spec-pts { font-size: 9.6px; color: var(--muted); line-height: 1.3; }
-.toc-ws { width: 68px; font-size: 9.6px; font-weight: 700; color: var(--green); text-align: center; white-space: nowrap; }
-.toc-pg { width: 58px; font-size: 10.4px; font-weight: 800; color: var(--navy); text-align: right; white-space: nowrap; }
-.toc-back-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
-.toc-back-card { border: 1px solid var(--border); border-left: 3px solid var(--gold); padding: 7px 9px; background: var(--ivory); font-family: 'Inter', sans-serif; }
-.toc-back-card span { font-size: 9.6px; font-weight: 800; color: var(--tudor); display: block; }
-.toc-back-card strong { font-size: 10.6px; color: var(--navy); display: block; margin: 1px 0 2px; }
-.toc-back-card p { font-size: 9.6px; line-height: 1.3; color: var(--muted); }
+.toc-table td { padding: 5.5px 9px; vertical-align: middle; }
+.toc-ch { width: 44px; font-weight: 800; color: var(--tudor); font-size: 10.6px; white-space: nowrap; }
+.toc-title strong { font-size: 11.2px; color: var(--navy); display: block; margin-bottom: 2px; }
+.toc-spec-pts { font-size: 9.8px; color: var(--muted); line-height: 1.34; }
+.toc-ws { width: 72px; font-size: 9.8px; font-weight: 700; color: var(--green); text-align: center; white-space: nowrap; }
+.toc-pg { width: 60px; font-size: 10.6px; font-weight: 800; color: var(--navy); text-align: right; white-space: nowrap; }
+.toc-back-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 11px; }
+.toc-back-card { border: 1px solid var(--border); border-left: 3.5px solid var(--gold); padding: 10px 11px; background: var(--ivory); font-family: 'Inter', sans-serif; }
+.toc-back-card span { font-size: 9.8px; font-weight: 800; color: var(--tudor); display: block; }
+.toc-back-card strong { font-size: 11px; color: var(--navy); display: block; margin: 2px 0 3px; }
+.toc-back-card p { font-size: 9.8px; line-height: 1.36; color: var(--muted); }
 
 /* Timeline Highway pp.4–5 */
-.tl-header { border-left: 5px solid var(--gold); padding-left: 12px; margin-bottom: 12px; }
-.tl-track { position: relative; display: flex; flex-direction: column; gap: 11px; margin-bottom: 13px; }
+.tl-header { border-left: 5px solid var(--gold); padding-left: 13px; margin-bottom: 16px; }
+.tl-track { position: relative; display: flex; flex-direction: column; gap: 16px; margin-bottom: 18px; }
 .tl-track::before { content: ''; position: absolute; left: 97px; top: 8px; bottom: 8px; width: 3px; background: linear-gradient(180deg, var(--navy), var(--tudor)); }
-.tl-track-tight { gap: 8px; margin-bottom: 10px; }
+.tl-track-tight { gap: 11px; margin-bottom: 14px; }
 .tl-row { display: grid; grid-template-columns: 88px 20px 1fr; gap: 6px; align-items: center; }
 .tl-date-pill {
-  background: var(--navy); color: #F8E6BD; font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800;
-  text-align: center; padding: 5px 4px; border-radius: 3px;
+  background: var(--navy); color: #F8E6BD; font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800;
+  text-align: center; padding: 7px 4px; border-radius: 3px;
 }
 .tl-kt23 .tl-date-pill { background: var(--tudor); color: #FFFFFF; }
-.tl-node-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); border: 2px solid #FFFFFF; margin: 0 auto; z-index: 2; box-shadow: 0 0 0 1.5px var(--navy); }
-.tl-card { border: 1px solid var(--border); background: var(--ivory); padding: 7px 11px; border-radius: 2px; }
-.tl-track-tight .tl-card { padding: 5.5px 10px; }
-.tl-card-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
-.tl-card-top strong { font-family: 'Lora', serif; font-size: 12.6px; color: var(--navy); }
-.tl-kt { font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; color: var(--tudor); background: #FFFFFF; border: 1px solid #DFD7C8; padding: 1px 5px; border-radius: 2px; }
-.tl-card p { font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.35; color: #334155; }
-.tl-anchor-box { background: var(--navy); color: #FFFFFF; padding: 9px 12px; border-top: 3px solid var(--gold); margin-bottom: 10px; }
-.tl-ab-title { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 5px; }
-.tl-ab-chips { display: flex; flex-wrap: wrap; gap: 6px 10px; font-family: 'Inter', sans-serif; font-size: 9.8px; color: #E2E8F0; }
+.tl-node-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--gold); border: 2px solid #FFFFFF; margin: 0 auto; z-index: 2; box-shadow: 0 0 0 1.5px var(--navy); }
+.tl-card { border: 1px solid var(--border); background: var(--ivory); padding: 11px 14px; border-radius: 2px; }
+.tl-track-tight .tl-card { padding: 8px 12px; }
+.tl-card-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px; }
+.tl-card-top strong { font-family: 'Lora', serif; font-size: 13.4px; color: var(--navy); }
+.tl-kt { font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; color: var(--tudor); background: #FFFFFF; border: 1px solid #DFD7C8; padding: 1px 6px; border-radius: 2px; }
+.tl-card p { font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.4; color: #334155; }
+.tl-anchor-box { background: var(--navy); color: #FFFFFF; padding: 12px 14px; border-top: 3.5px solid var(--gold); margin-bottom: 13px; }
+.tl-ab-title { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 6px; }
+.tl-ab-chips { display: flex; flex-wrap: wrap; gap: 7px 12px; font-family: 'Inter', sans-serif; font-size: 10.2px; color: #E2E8F0; }
 .tl-ab-chips b { color: #F8E6BD; margin-right: 2px; }
-.tl-bridge-note { background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); padding: 9px 12px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.42; color: var(--navy); }
+.tl-bridge-note { background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); padding: 12px 14px; font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.46; color: var(--navy); }
+.tl-seq-check { background: var(--gold-soft); border: 1px solid #DFCEAD; border-left: 4px solid var(--gold); padding: 10px 13px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.44; color: var(--navy); }
+.tl-seq-ans { color: #4E5B6B; font-style: italic; }
 
 /* Exam Blueprint pp.6–7 */
-.eb-cards { display: flex; flex-direction: column; gap: 11px; margin-bottom: 14px; }
-.eb-card { border: 1px solid var(--border); padding: 12px 14px; background: #FFFFFF; border-left: 5px solid var(--navy); }
+.eb-cards { display: flex; flex-direction: column; gap: 10px; margin-bottom: 11px; }
+.eb-card { border: 1px solid var(--border); padding: 11px 14px; background: #FFFFFF; border-left: 5px solid var(--navy); }
 .eb-q1 { border-left-color: var(--gold); }
 .eb-q2 { border-left-color: var(--navy); }
 .eb-q3 { border-left-color: var(--tudor); }
 .eb-top { display: flex; justify-content: space-between; font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); margin-bottom: 3px; }
 .eb-marks { color: var(--navy); }
-.eb-card h3 { font-family: 'Cinzel', serif; font-size: 16px; color: var(--navy); margin-bottom: 5px; }
-.eb-card p { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.45; color: #334155; margin-bottom: 7px; }
-.eb-formula { background: var(--ivory); border: 1px solid #DFD7C8; padding: 7px 10px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.4; color: var(--navy); }
-.eb-decoder h4, .traps-box h4, .src-guide-box h4 { font-family: 'Cinzel', serif; font-size: 13.5px; color: var(--navy); margin-bottom: 7px; }
+.eb-card h3 { font-family: 'Cinzel', serif; font-size: 15.6px; color: var(--navy); margin-bottom: 4px; }
+.eb-card p { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.44; color: #334155; margin-bottom: 6px; }
+.eb-formula { background: var(--ivory); border: 1px solid #DFD7C8; padding: 6.5px 10px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.4; color: var(--navy); }
+.eb-decoder h4, .traps-box h4, .src-guide-box h4 { font-family: 'Cinzel', serif; font-size: 13.8px; color: var(--navy); margin-bottom: 7px; }
 .eb-tbl td, .eb-tbl th { font-size: 10.6px !important; padding: 7px 9px !important; }
+.eb-clock-wrap { margin-top: 11px; border: 1px solid var(--border); background: var(--ivory); padding: 10px 13px; }
+.eb-clock-title { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); margin-bottom: 7px; }
+.eb-clock-bar { display: flex; gap: 4px; margin-bottom: 7px; }
+.ebc { padding: 8px 7px; color: #FFFFFF; font-family: 'Inter', sans-serif; text-align: center; border-radius: 2px; line-height: 1.24; }
+.ebc strong { display: block; font-size: 10.8px; }
+.ebc span { font-size: 9.6px; opacity: 0.94; }
+.ebc-1 { background: var(--gold); color: var(--navy); }
+.ebc-2 { background: var(--navy); }
+.ebc-3 { background: var(--tudor); }
+.ebc-4 { background: var(--green); }
+.eb-clock-note { font-family: 'Inter', sans-serif; font-size: 10.3px; line-height: 1.4; color: #334155; }
 
-.ms-ladder { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
-.ms-band { display: grid; grid-template-columns: 118px 1fr; border: 1px solid var(--border); overflow: hidden; }
-.ms-tag { padding: 10px 10px; font-family: 'Inter', sans-serif; font-size: 11.2px; font-weight: 800; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center; text-align: center; line-height: 1.25; }
-.ms-tag span { font-size: 9.8px; font-weight: 600; opacity: 0.92; margin-top: 2px; }
+.ms-ladder { display: flex; flex-direction: column; gap: 13px; margin-bottom: 22px; }
+.ms-band { display: grid; grid-template-columns: 122px 1fr; border: 1px solid var(--border); overflow: hidden; }
+.ms-tag { padding: 13px 10px; font-family: 'Inter', sans-serif; font-size: 11.6px; font-weight: 800; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center; text-align: center; line-height: 1.28; }
+.ms-tag span { font-size: 10px; font-weight: 600; opacity: 0.92; margin-top: 2px; }
 .ms-l4 .ms-tag { background: var(--green); }
 .ms-l3 .ms-tag { background: var(--navy); }
 .ms-l2 .ms-tag { background: var(--gold); }
 .ms-l1 .ms-tag { background: var(--tudor); }
-.ms-body { padding: 9px 12px; font-family: 'Inter', sans-serif; font-size: 11px; line-height: 1.44; color: #1E293B; background: #FFFFFF; }
+.ms-body { padding: 13px 14px; font-family: 'Inter', sans-serif; font-size: 11.4px; line-height: 1.48; color: #1E293B; background: #FFFFFF; }
 
-.traps-box { border: 1px solid #DFC4CA; background: var(--rose-tint); padding: 12px 14px; margin-bottom: 14px; }
-.trap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
-.trap-item { background: #FFFFFF; border: 1px solid #E8D5DA; border-left: 3px solid var(--tudor); padding: 8px 10px; }
-.trap-item strong { font-family: 'Inter', sans-serif; font-size: 10.6px; color: var(--tudor); display: block; margin-bottom: 2px; }
-.trap-item p { font-family: 'Inter', sans-serif; font-size: 10.1px; line-height: 1.38; color: #334155; }
+.traps-box { border: 1px solid #DFC4CA; background: var(--rose-tint); padding: 16px 16px; margin-bottom: 22px; }
+.trap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
+.trap-item { background: #FFFFFF; border: 1px solid #E8D5DA; border-left: 3.5px solid var(--tudor); padding: 11px 12px; }
+.trap-item > strong { font-family: 'Inter', sans-serif; font-size: 11.2px; color: var(--tudor); display: block; margin-bottom: 4px; }
+.trap-item p { font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.44; color: #334155; }
+.trap-item p strong { color: var(--navy); font-weight: 700; display: inline; }
 
-.src-guide-box { border: 1px solid var(--border); background: var(--ivory); padding: 11px 14px; }
-.sg-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.sg-card { padding: 9px 11px; border: 1px solid #DCD4C5; background: #FFFFFF; }
+.src-guide-box { border: 1px solid var(--border); background: var(--ivory); padding: 14px 16px; }
+.sg-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sg-card { padding: 12px 13px; border: 1px solid #DCD4C5; background: #FFFFFF; }
 .sg-v { border-left: 4px solid var(--gold); background: #FBF8F1; }
 .sg-s { border-left: 4px solid var(--navy); background: var(--blue-tint); }
-.sg-pill { display: inline-block; font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: var(--gold); color: #FFFFFF; padding: 2px 7px; border-radius: 2px; margin-bottom: 5px; }
+.sg-pill { display: inline-block; font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: var(--gold); color: #FFFFFF; padding: 2px 7px; border-radius: 2px; margin-bottom: 6px; }
 .sg-pill-s { background: var(--navy); }
-.sg-card p { font-family: 'Inter', sans-serif; font-size: 10.5px; line-height: 1.42; color: #1E293B; }
+.sg-card p { font-family: 'Inter', sans-serif; font-size: 11px; line-height: 1.46; color: #1E293B; }
 
 /* ============ KEY TOPIC DIVIDERS & ATLAS ============ */
-.kt-hero-band { background: var(--navy); color: #FFFFFF; padding: 20px 22px; border-bottom: 5px solid var(--gold); margin-bottom: 14px; }
+.kt-hero-band { background: var(--navy); color: #FFFFFF; padding: 18px 22px; border-bottom: 5px solid var(--gold); margin-bottom: 12px; }
 .kt-band-2 { background: linear-gradient(135deg, #14233C 0%, #4E1624 100%); }
 .kt-band-3 { background: linear-gradient(135deg, #14233C 0%, #1F443A 100%); }
 .kt-hero-kicker { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #F8E6BD; margin-bottom: 5px; }
 .kt-hero-title { font-family: 'Cinzel', serif; font-size: 27px; font-weight: 800; line-height: 1.15; }
-.kt-tp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
-.kt-tp-card { border: 1px solid var(--border); padding: 12px 14px; background: var(--ivory); }
+.kt-tp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 15px; }
+.kt-tp-card { border: 1px solid var(--border); padding: 13px 15px; background: var(--ivory); }
 .kt-tp-change { border-top: 4px solid var(--tudor); }
 .kt-tp-cont { border-top: 4px solid var(--navy); }
 .kt-tp-label { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--tudor); margin-bottom: 5px; }
 .kt-tp-cont .kt-tp-label { color: var(--navy); }
-.kt-tp-card p { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.46; color: #1E293B; }
+.kt-tp-card p { font-family: 'Lora', serif; font-size: 12.8px; line-height: 1.48; color: #1E293B; }
 
-.kt-roadmap { border: 1px solid var(--border); padding: 11px 13px; background: #FFFFFF; margin-bottom: 12px; }
-.kt-rm-title { font-family: 'Cinzel', serif; font-size: 13.5px; font-weight: 800; color: var(--navy); border-bottom: 1.5px solid var(--gold); padding-bottom: 4px; margin-bottom: 8px; }
-.kt-ch-row { display: grid; grid-template-columns: 48px 1fr 70px; gap: 10px; align-items: start; padding: 7px 0; border-bottom: 1px solid #EAE4D8; }
+.kt-roadmap { border: 1px solid var(--border); padding: 12px 14px; background: #FFFFFF; margin-bottom: 14px; }
+.kt-rm-title { font-family: 'Cinzel', serif; font-size: 14px; font-weight: 800; color: var(--navy); border-bottom: 1.5px solid var(--gold); padding-bottom: 4px; margin-bottom: 8px; }
+.kt-ch-row { display: grid; grid-template-columns: 48px 1fr 70px; gap: 10px; align-items: start; padding: 8px 0; border-bottom: 1px solid #EAE4D8; }
 .kt-ch-row:last-child { border-bottom: none; padding-bottom: 2px; }
 .kt-ch-num { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; background: var(--navy); color: #F8E6BD; text-align: center; padding: 3px 4px; border-radius: 2px; }
-.kt-ch-row strong { font-family: 'Lora', serif; font-size: 12.8px; color: var(--navy); display: block; margin-bottom: 2px; }
-.kt-ch-eq { font-family: 'Inter', sans-serif; font-size: 10px; color: var(--muted); line-height: 1.32; }
-.kt-ch-pg { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; color: var(--tudor); text-align: right; white-space: nowrap; }
+.kt-ch-row strong { font-family: 'Lora', serif; font-size: 13px; color: var(--navy); display: block; margin-bottom: 2px; }
+.kt-ch-eq { font-family: 'Inter', sans-serif; font-size: 10.2px; color: var(--muted); line-height: 1.34; }
+.kt-ch-pg { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; color: var(--tudor); text-align: right; white-space: nowrap; }
 
-.kt-inline-map { border: 1px solid #CFC6B6; background: #FFFFFF; padding: 7px 8px; }
-.kt-im-cap { font-family: 'Inter', sans-serif; font-size: 10px; color: var(--navy); margin-bottom: 4px; }
-.kt-inline-map img { width: 100%; height: 295px; object-fit: contain; display: block; background: #FFFFFF; border: 1px solid #E5DFD3; }
-.kt-im-credit { font-family: 'Inter', sans-serif; font-size: 9.6px; color: var(--muted); margin-top: 3px; text-align: right; }
+.kt-inline-map { border: 1px solid #CFC6B6; background: #FFFFFF; padding: 7px 9px; margin-bottom: 10px; }
+.kt-im-cap { font-family: 'Inter', sans-serif; font-size: 10.2px; color: var(--navy); margin-bottom: 5px; line-height: 1.35; }
+.kt-inline-map img { width: 100%; height: 270px; object-fit: contain; display: block; background: #F4F1EA; border: 1px solid #E5DFD3; }
+.kt-inline-pano img { height: 242px; object-fit: contain; background: #F4F1EA; }
+.kt-im-credit { font-family: 'Inter', sans-serif; font-size: 9.6px; color: var(--muted); margin-top: 4px; text-align: right; }
+.kt-big-q { background: var(--navy); color: #FFFFFF; padding: 13px 16px; border-left: 5px solid var(--gold); }
+.kt-big-q span { display: block; font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #F8E6BD; margin-bottom: 3px; }
+.kt-big-q strong { font-family: 'Lora', serif; font-size: 14.4px; line-height: 1.38; color: #FFFFFF; }
 
-.atlas-header { border-left: 5px solid var(--navy); padding-left: 13px; margin-bottom: 12px; }
-.atlas-title { font-family: 'Cinzel', serif; font-size: 21px; font-weight: 800; color: var(--navy); line-height: 1.15; margin-bottom: 4px; }
-.atlas-sub { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.42; color: #334155; }
-.atlas-frame { border: 1.5px solid #BFC7D2; background: #FFFFFF; padding: 9px; margin-bottom: 14px; box-shadow: 0 6px 18px rgba(20,35,60,0.06); }
+.atlas-header { border-left: 5px solid var(--navy); padding-left: 13px; margin-bottom: 14px; }
+.atlas-title { font-family: 'Cinzel', serif; font-size: 21.5px; font-weight: 800; color: var(--navy); line-height: 1.15; margin-bottom: 5px; }
+.atlas-sub { font-family: 'Lora', serif; font-size: 13px; line-height: 1.46; color: #334155; }
+.atlas-frame { border: 1.5px solid #BFC7D2; background: #FFFFFF; padding: 11px; margin-bottom: 16px; box-shadow: 0 6px 18px rgba(20,35,60,0.06); }
 .atlas-frame img { width: 100%; height: auto; max-height: 560px; object-fit: contain; display: block; }
-.atlas-credit { font-family: 'Inter', sans-serif; font-size: 9.6px; color: var(--muted); margin-top: 6px; padding-top: 4px; border-top: 1px solid #E5E7EB; text-align: right; }
-.atlas-qs-box { border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); background: var(--blue-tint); padding: 12px 15px; margin-bottom: 12px; }
-.atlas-qs-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--navy); margin-bottom: 7px; }
+.atlas-credit { font-family: 'Inter', sans-serif; font-size: 9.6px; color: var(--muted); margin-top: 7px; padding-top: 5px; border-top: 1px solid #E5E7EB; text-align: right; }
+.atlas-qs-box { border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); background: var(--blue-tint); padding: 15px 17px; margin-bottom: 14px; }
+.atlas-qs-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Inter', sans-serif; font-size: 10.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--navy); margin-bottom: 8px; }
 .atlas-ans-ref { font-size: 9.8px; color: var(--tudor); font-weight: 700; text-transform: none; }
-.atlas-qs-box ol { padding-left: 18px; font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.48; color: #1E293B; }
-.atlas-qs-box li { margin-bottom: 6px; }
+.atlas-qs-box ol { padding-left: 19px; font-family: 'Lora', serif; font-size: 13.2px; line-height: 1.52; color: #1E293B; }
+.atlas-qs-box li { margin-bottom: 8px; }
 .atlas-qs-box li:last-child { margin-bottom: 0; }
-.atlas-skill-strip { background: var(--gold-soft); border: 1px solid #E2D2B1; border-left: 4px solid var(--gold); padding: 9px 13px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.4; color: var(--navy); }
+.atlas-skill-strip { background: var(--gold-soft); border: 1px solid #E2D2B1; border-left: 4px solid var(--gold); padding: 11px 14px; font-family: 'Inter', sans-serif; font-size: 10.9px; line-height: 1.44; color: var(--navy); margin-bottom: 14px; }
+.atlas-exam-box { border: 1px solid var(--border); border-top: 3.5px solid var(--tudor); background: #FFFFFF; padding: 13px 15px; }
+.aeb-head { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--tudor); margin-bottom: 8px; }
+.aeb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.46; color: #1E293B; }
+.aeb-grid strong { color: var(--navy); }
 
 /* ============ CHAPTER PAGES 1–3 ============ */
-.ch-flow { display: flex; flex-direction: column; gap: 12px; }
-.ch-compact .ch-flow { gap: 7.5px; }
-.ch-airy .ch-flow { gap: 17px; }
+.ch-flow { display: flex; flex-direction: column; gap: 14px; }
+.ch-compact .ch-flow { gap: 8px; }
+.ch-plush .ch-flow { gap: 18px; }
+.ch-plush .stage-prose p { font-size: 14.0px; line-height: 1.54; margin-bottom: 8px; }
+.ch-plush .stage-check { padding: 7.5px 11px; margin-top: 8px; }
+.ch-plush .source-card { padding: 11px 13px; gap: 7px; }
+.ch-plush .src-q { padding: 6.5px 10px; }
+.ch-plush .concept-widget { padding: 14px 15px; }
+.ch-plush .cw-head { padding-bottom: 6px; margin-bottom: 9px; }
+.ch-plush .cw-outcome { padding: 8px 11px; margin-top: 9px; }
+.ch-plush .cw-discuss { padding: 8px 11px; margin-top: 9px; }
+.ch-plush .digital-bridge { padding: 9.5px 13px; }
+.ch-plush .chrono-strip { padding: 15px 13px; }
+.ch-plush .cs-cell { padding: 10px 8px; }
+.ch-plush .cw-table td { padding: 9px 10px; line-height: 1.42; }
+
+.ch-prologue {
+  background: #FBF8F1; border: 1px solid #DFD3BA; border-left: 4px solid var(--gold);
+  padding: 9px 13px; display: flex; gap: 11px; align-items: baseline;
+}
+.cp-tag {
+  font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.07em; color: var(--gold); white-space: nowrap; flex: 0 0 auto;
+}
+.ch-prologue p { font-family: 'Lora', serif; font-style: italic; font-size: 13.0px; line-height: 1.45; color: #2B3647; }
+
+.plate-band {
+  display: grid; grid-template-columns: 265px 1fr; gap: 13px; align-items: center;
+  border: 1px solid #D5C8B0; background: #FDFBF7; padding: 8px 11px;
+}
+.pb-img-wrap { width: 100%; background: #F0ECE2; border: 1px solid #DDD5C4; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.pb-img-wrap img { width: 100%; height: 100%; display: block; }
+.pb-cap { display: flex; flex-direction: column; gap: 5px; }
+.pb-kicker { font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--tudor); }
+.pb-text { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.46; color: #1E293B; }
+.pb-credit { font-family: 'Inter', sans-serif; font-size: 9.8px; color: var(--muted); font-style: italic; }
+
+.chrono-strip { border: 1px solid #C8D7EA; background: var(--blue-tint); padding: 9px 11px; }
+.cs-head { display: flex; justify-content: space-between; font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); margin-bottom: 6px; }
+.cs-sub { color: var(--tudor); text-transform: none; }
+.cs-grid { display: grid; gap: 6px; }
+.cs-cell { background: #FFFFFF; border: 1px solid #D4DFEC; border-top: 3px solid var(--navy); padding: 6px 7px; }
+.cs-step-row { display: flex; align-items: center; gap: 4px; margin-bottom: 3px; }
+.cs-num { background: var(--tudor); color: #FFFFFF; font-family: 'Inter', sans-serif; font-size: 9.4px; font-weight: 800; padding: 1px 4px; border-radius: 2px; }
+.cs-date { font-family: 'Inter', sans-serif; font-size: 9.4px; font-weight: 800; color: var(--gold); line-height: 1.1; }
+.cs-title { font-family: 'Inter', sans-serif; font-size: 10.0px; font-weight: 800; color: var(--navy); line-height: 1.22; margin-bottom: 2px; }
+.cs-trig { font-family: 'Inter', sans-serif; font-size: 9.4px; line-height: 1.26; color: #475569; }
 
 .chapter-hero {
   display: grid; grid-template-columns: 1fr 108px; gap: 13px; align-items: stretch;
@@ -2382,7 +2589,20 @@ body {
 .cw-discuss { margin-top: 6px; background: #FFFFFF; border: 1px solid #E2DACB; border-left: 3px solid var(--tudor); padding: 4.5px 8px; font-family: 'Inter', sans-serif; font-size: 10.2px; line-height: 1.32; color: var(--navy); }
 
 /* ============ CHAPTER PAGE 4: FAST RECALL + STACKED EXAM WORKSHOP ============ */
-.ws-flow { display: flex; flex-direction: column; gap: 11px; }
+.ws-flow { display: flex; flex-direction: column; gap: 13px; }
+.ws-plush .ws-flow { gap: 17px; }
+.ws-plush .ew-model { padding: 13px 15px; }
+.ws-plush .ew-model p { font-size: 13.3px; line-height: 1.50; }
+.ws-plush .ew-your-turn { padding: 14px 16px; }
+.ws-plush .ew-plan-lines { gap: 15px; }
+.ws-compact .ws-flow { gap: 8.5px; }
+.ws-compact .ew-model { padding: 7.5px 11px; }
+.ws-compact .ew-model p { font-size: 12.2px; line-height: 1.38; margin-bottom: 4px; }
+.ws-compact .ew-your-turn { padding: 8.5px 11px; }
+.ws-compact .ew-plan-lines { gap: 8px; }
+.ew-verdict-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; font-family: 'Inter', sans-serif; font-size: 10.4px; line-height: 1.38; }
+.ew-v-bad { background: var(--rose-tint); border: 1px solid #E3C3CA; padding: 7px 10px; color: #4A1C26; }
+.ew-v-good { background: var(--green-tint); border: 1px solid #B7D7C2; padding: 7px 10px; color: #163E29; }
 .fr-box { border: 1px solid #C8D7EA; background: var(--blue-tint); padding: 9px 12px; }
 .fr-head { display: flex; justify-content: space-between; font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--navy); margin-bottom: 6px; }
 .fr-ans-ref { color: var(--tudor); text-transform: none; }
@@ -2425,92 +2645,114 @@ body {
 .ew-plan-compact { gap: 10px; }
 
 /* ============ WHO'S WHO (pp. 62–65) ============ */
-.ww-stack { display: flex; flex-direction: column; gap: 11px; }
-.ww-card { display: grid; grid-template-columns: 92px 1fr; gap: 13px; border: 1px solid var(--border); border-left: 4px solid var(--navy); padding: 11px 13px; background: #FFFFFF; align-items: start; }
-.ww-avatar { width: 92px; height: 112px; background: #F4F1EA; border: 1px solid #D5C8B0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.ww-stack { display: flex; flex-direction: column; gap: 17px; }
+.ww-card { display: grid; grid-template-columns: 102px 1fr; gap: 15px; border: 1px solid var(--border); border-left: 4.5px solid var(--navy); padding: 15px 16px; background: #FFFFFF; align-items: start; }
+.ww-avatar { width: 102px; height: 128px; background: #F4F1EA; border: 1px solid #D5C8B0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .ww-avatar img { width: 100%; height: 100%; object-fit: contain; display: block; }
-.ww-mono { background: linear-gradient(135deg, #14233C 0%, #2B3E5E 100%); color: #F8E6BD; font-family: 'Cinzel', serif; font-size: 30px; font-weight: 800; }
-.ww-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 2px; }
-.ww-top strong { font-family: 'Cinzel', serif; font-size: 15px; color: var(--navy); }
-.ww-era { font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; background: var(--tudor); color: #FFFFFF; padding: 1px 6px; border-radius: 2px; }
-.ww-dates { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 700; color: var(--gold); margin-left: auto; }
-.ww-role { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
-.ww-detail { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.42; color: #1E293B; margin-bottom: 6px; }
-.ww-link { background: var(--blue-tint); border-left: 3px solid var(--navy); padding: 4px 8px; font-family: 'Inter', sans-serif; font-size: 10.2px; color: var(--navy); }
+.ww-mono { background: linear-gradient(135deg, #14233C 0%, #2B3E5E 100%); color: #F8E6BD; font-family: 'Cinzel', serif; font-size: 32px; font-weight: 800; }
+.ww-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 3px; }
+.ww-top strong { font-family: 'Cinzel', serif; font-size: 15.6px; color: var(--navy); }
+.ww-era { font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; background: var(--tudor); color: #FFFFFF; padding: 1.5px 6px; border-radius: 2px; }
+.ww-dates { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 700; color: var(--gold); margin-left: auto; }
+.ww-role { font-family: 'Inter', sans-serif; font-size: 10.8px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+.ww-detail { font-family: 'Lora', serif; font-size: 13.1px; line-height: 1.48; color: #1E293B; margin-bottom: 8px; }
+.ww-link { background: var(--blue-tint); border-left: 3px solid var(--navy); padding: 5.5px 9px; font-family: 'Inter', sans-serif; font-size: 10.6px; color: var(--navy); }
 
 /* ============ GLOSSARY (pp. 66–69) ============ */
-.gl-cont-title { font-family: 'Cinzel', serif; font-size: 15px; font-weight: 800; color: var(--navy); border-bottom: 1.5px solid var(--gold); padding-bottom: 4px; margin-bottom: 9px; }
+.gl-cont-title { font-family: 'Cinzel', serif; font-size: 15.5px; font-weight: 800; color: var(--navy); border-bottom: 1.5px solid var(--gold); padding-bottom: 5px; margin-bottom: 12px; }
 .gl-cont-title span { color: var(--tudor); }
-.gl-cols { column-count: 2; column-gap: 18px; }
-.gl-letter { break-after: avoid; font-family: 'Cinzel', serif; font-size: 14px; font-weight: 800; color: var(--tudor); border-bottom: 1.5px solid var(--gold); margin: 7px 0 4px; padding-bottom: 1px; }
+.gl-cols { column-count: 2; column-gap: 20px; }
+.gl-letter { break-after: avoid; font-family: 'Cinzel', serif; font-size: 15px; font-weight: 800; color: var(--tudor); border-bottom: 1.5px solid var(--gold); margin: 10px 0 6px; padding-bottom: 2px; }
 .gl-letter:first-child { margin-top: 0; }
-.gl-entry { break-inside: avoid; margin-bottom: 7px; }
-.gl-entry strong { font-family: 'Inter', sans-serif; font-size: 10.8px; color: var(--navy); }
-.gl-pron { font-family: 'Inter', sans-serif; font-size: 9.6px; font-style: italic; color: var(--muted); }
-.gl-entry p { font-family: 'Inter', sans-serif; font-size: 10px; line-height: 1.36; color: #334155; margin-top: 1px; }
+.gl-entry { break-inside: avoid; margin-bottom: 13.5px; padding-bottom: 10px; border-bottom: 1px solid #ECE7DC; }
+.gl-entry strong { font-family: 'Inter', sans-serif; font-size: 12px; color: var(--navy); }
+.gl-pron { font-family: 'Inter', sans-serif; font-size: 9.9px; font-style: italic; color: var(--muted); }
+.gl-entry p { font-family: 'Inter', sans-serif; font-size: 11.5px; line-height: 1.5; color: #334155; margin-top: 2.5px; }
+.gl-drill-box { margin-top: 9px; border: 1px solid #C8D7EA; border-top: 4px solid var(--navy); background: var(--blue-tint); padding: 9px 12px; }
+.gl-drill-box h4 { font-family: 'Cinzel', serif; font-size: 13px; color: var(--navy); margin-bottom: 6px; }
+.gl-drill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; font-family: 'Inter', sans-serif; font-size: 10.2px; line-height: 1.38; color: #1E293B; margin-bottom: 7px; }
+.gl-drill-grid strong { color: var(--tudor); display: block; margin-bottom: 2px; }
+.gl-drill-tip { background: #FFFFFF; border-left: 3.5px solid var(--gold); padding: 5.5px 9px; font-family: 'Inter', sans-serif; font-size: 10.2px; color: var(--navy); }
+.gl-pairs-box { margin-top: 9px; border: 1px solid var(--border); border-top: 3.5px solid var(--tudor); background: var(--ivory); padding: 9px 12px; }
+.gl-pairs-box h4 { font-family: 'Cinzel', serif; font-size: 12.6px; color: var(--navy); margin-bottom: 6px; }
+.gl-pairs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 9px; font-family: 'Inter', sans-serif; }
+.gl-pairs-grid > div { background: #FFFFFF; border: 1px solid #E2DACB; border-left: 3px solid var(--gold); padding: 5px 7px; }
+.gl-pairs-grid strong { display: block; font-size: 9.8px; color: var(--tudor); }
+.gl-pairs-grid span { font-size: 9.5px; color: #334155; }
 
 /* ============ SYNOPTIC (pp. 70–71) ============ */
-.syn-table td, .syn-table th { font-size: 10.6px !important; padding: 9px 10px !important; line-height: 1.42 !important; }
-.syn-table .cw-crit span { font-size: 9.6px; color: var(--tudor); font-weight: 700; }
-.syn-thread-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin: 14px 0; }
-.syn-tcard { border: 1px solid var(--border); border-top: 3.5px solid var(--navy); background: var(--ivory); padding: 11px 13px; }
-.syn-tcard h4 { font-family: 'Inter', sans-serif; font-size: 11.4px; font-weight: 800; color: var(--tudor); margin-bottom: 4px; }
-.syn-tcard p { font-family: 'Lora', serif; font-size: 12.6px; line-height: 1.42; color: #1E293B; }
-.syn-plan-box { background: var(--navy); color: #FFFFFF; padding: 13px 15px; border-top: 4px solid var(--gold); }
-.syn-plan-box h4 { font-family: 'Cinzel', serif; font-size: 14px; color: #F8E6BD; margin-bottom: 8px; }
-.syn-weeks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; font-family: 'Inter', sans-serif; }
-.syn-weeks > div { background: rgba(255,255,255,0.09); border: 1px solid rgba(229,193,123,0.4); padding: 8px; }
-.syn-weeks strong { display: block; font-size: 10.6px; color: #F8E6BD; margin-bottom: 3px; }
-.syn-weeks span { font-size: 9.8px; line-height: 1.32; color: #E2E8F0; }
+.syn-table td, .syn-table th { font-size: 11.6px !important; padding: 17px 13px !important; line-height: 1.52 !important; }
+.syn-table .cw-crit span { font-size: 10px; color: var(--tudor); font-weight: 700; }
+.syn-thread-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+.syn-tcard { border: 1px solid var(--border); border-top: 4px solid var(--navy); background: var(--ivory); padding: 18px 18px; }
+.syn-tcard h4 { font-family: 'Inter', sans-serif; font-size: 12.2px; font-weight: 800; color: var(--tudor); margin-bottom: 7px; }
+.syn-tcard p { font-family: 'Lora', serif; font-size: 13.4px; line-height: 1.52; color: #1E293B; }
+.syn-plan-box { background: var(--navy); color: #FFFFFF; padding: 20px 20px; border-top: 4px solid var(--gold); }
+.syn-plan-box h4 { font-family: 'Cinzel', serif; font-size: 15px; color: #F8E6BD; margin-bottom: 10px; }
+.syn-weeks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; font-family: 'Inter', sans-serif; }
+.syn-weeks > div { background: rgba(255,255,255,0.09); border: 1px solid rgba(229,193,123,0.4); padding: 11px 10px; }
+.syn-weeks strong { display: block; font-size: 11px; color: #F8E6BD; margin-bottom: 4px; }
+.syn-weeks span { font-size: 10.2px; line-height: 1.38; color: #E2E8F0; }
 
-.sb-section { margin-bottom: 12px; }
-.sb-sh { font-family: 'Inter', sans-serif; font-size: 10.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #FFFFFF; background: var(--navy); padding: 5px 10px; margin-bottom: 7px; }
-.sb-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.sb-list { display: flex; flex-direction: column; gap: 6px; }
-.sb-card { border: 1px solid var(--border); border-left: 3.5px solid var(--gold); padding: 7px 10px; background: var(--ivory); }
-.sb-meta { display: flex; justify-content: space-between; font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; color: var(--tudor); margin-bottom: 2px; }
+.sb-section { margin-bottom: 16px; }
+.sb-sh { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #FFFFFF; background: var(--navy); padding: 6.5px 11px; margin-bottom: 9px; }
+.sb-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sb-list { display: flex; flex-direction: column; gap: 8px; }
+.sb-card { border: 1px solid var(--border); border-left: 4px solid var(--gold); padding: 10px 12px; background: var(--ivory); }
+.sb-meta { display: flex; justify-content: space-between; font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; color: var(--tudor); margin-bottom: 3px; }
 .sb-kt { color: var(--navy); }
-.sb-card p { font-family: 'Lora', serif; font-size: 12.2px; line-height: 1.38; color: #1E293B; }
-.sb-selfcheck { background: var(--green-tint); border: 1px solid #BCD9C7; border-left: 4px solid var(--green); padding: 8px 11px; font-family: 'Inter', sans-serif; font-size: 10.6px; line-height: 1.38; color: #1B4332; }
+.sb-card p { font-family: 'Lora', serif; font-size: 12.8px; line-height: 1.44; color: #1E293B; }
+.sb-selfcheck { background: var(--green-tint); border: 1px solid #BCD9C7; border-left: 4px solid var(--green); padding: 11px 13px; font-family: 'Inter', sans-serif; font-size: 11px; line-height: 1.44; color: #1B4332; }
 
 /* ============ ANSWER KEY (pp. 72–77) ============ */
-.ak-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.ak-col { border: 1px solid var(--border); padding: 10px 11px; background: #FDFCFA; }
-.ak-col-head { background: var(--navy); color: #FFFFFF; padding: 6px 9px; font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 800; margin-bottom: 8px; display: flex; gap: 7px; align-items: baseline; }
+.ak-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.ak-col { border: 1px solid var(--border); padding: 11px 12px; background: #FDFCFA; }
+.ak-col-head { background: var(--navy); color: #FFFFFF; padding: 6.5px 9px; font-family: 'Inter', sans-serif; font-size: 11.2px; font-weight: 800; margin-bottom: 8px; display: flex; gap: 7px; align-items: baseline; }
 .ak-col-head span { color: #F8E6BD; white-space: nowrap; }
-.ak-sub { font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); border-bottom: 1px solid #DFD7C8; margin: 7px 0 5px; padding-bottom: 2px; }
-.ak-item { font-family: 'Inter', sans-serif; font-size: 10px; line-height: 1.38; color: #1E293B; margin-bottom: 5.5px; }
+.ak-sub { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); border-bottom: 1px solid #DFD7C8; margin: 8px 0 5px; padding-bottom: 2px; }
+.ak-item { font-family: 'Inter', sans-serif; font-size: 10.4px; line-height: 1.42; color: #1E293B; margin-bottom: 6.5px; }
 .ak-item strong { color: var(--navy); }
 .ak-fr-grid { display: flex; flex-direction: column; gap: 3px; }
+.ak-mid .ak-item { font-size: 10.0px; line-height: 1.38; margin-bottom: 5.5px; }
+.ak-compact .ak-item { font-size: 9.7px; line-height: 1.32; margin-bottom: 4.5px; }
+.ak-compact .ak-col { padding: 8px 10px; }
+.ak-footer-tip { margin-top: 12px; background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); padding: 9px 12px; font-family: 'Inter', sans-serif; font-size: 10.4px; line-height: 1.4; color: var(--navy); }
 
 /* ============ PROVENANCE (p. 78), HUB (p. 79), BACK COVER (p. 80) ============ */
-.map-ans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 11px; }
+.map-ans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
 .ma-card { border: 1px solid #C8D7EA; border-top: 3px solid var(--navy); background: var(--blue-tint); padding: 8px 9px; }
-.ma-card h4 { font-family: 'Inter', sans-serif; font-size: 10.1px; font-weight: 800; color: var(--navy); margin-bottom: 3px; }
-.ma-card p { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.34; color: #1E293B; }
-.prov-title { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); margin-bottom: 4px; }
-.prov-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; margin-bottom: 7px; }
+.ma-card h4 { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; color: var(--navy); margin-bottom: 3px; }
+.ma-card p { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.33; color: #1E293B; }
+.prov-title { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); margin-bottom: 4px; }
+.prov-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; align-items: start; margin-bottom: 7px; }
 .prov-tbl { width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; }
-.prov-tbl th { background: var(--navy); color: #F8E6BD; font-size: 9.5px; padding: 3.5px 5px; text-align: left; }
-.prov-tbl td { border-bottom: 1px solid #E6E0D4; font-size: 9.5px; padding: 2.8px 5px; color: #334155; line-height: 1.24; vertical-align: top; }
+.prov-tbl th { background: var(--navy); color: #F8E6BD; font-size: 9.2px; padding: 3px 4px; text-align: left; }
+.prov-tbl td { border-bottom: 1px solid #E6E0D4; font-size: 8.9px; padding: 2.1px 4px; color: #334155; line-height: 1.22; vertical-align: top; }
 .prov-foot { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.36; color: var(--muted); }
 
-.hub-hero { display: grid; grid-template-columns: 146px 1fr; gap: 18px; align-items: center; background: var(--navy); color: #FFFFFF; padding: 20px 22px; border-bottom: 5px solid var(--gold); margin-bottom: 18px; }
-.hub-qr-big { background: #FFFFFF; padding: 9px; width: 146px; height: 146px; }
+.hub-hero { display: grid; grid-template-columns: 154px 1fr; gap: 20px; align-items: center; background: var(--navy); color: #FFFFFF; padding: 24px 24px; border-bottom: 5px solid var(--gold); margin-bottom: 20px; }
+.hub-qr-big { background: #FFFFFF; padding: 10px; width: 154px; height: 154px; }
 .hub-qr-big svg { width: 100%; height: 100%; display: block; }
-.hub-hero h2 { font-family: 'Cinzel', serif; font-size: 24px; margin-bottom: 7px; line-height: 1.16; }
-.hub-hero p { font-family: 'Lora', serif; font-size: 13px; line-height: 1.48; color: #E2E8F0; }
-.hub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin-bottom: 18px; }
-.hub-card { border: 1px solid var(--border); border-top: 4px solid var(--tudor); background: var(--ivory); padding: 14px 16px; }
-.hub-card h3 { font-family: 'Cinzel', serif; font-size: 15px; color: var(--navy); margin-bottom: 5px; }
-.hub-card p { font-family: 'Lora', serif; font-size: 12.8px; line-height: 1.46; color: #334155; }
-.hub-series { border: 1px solid var(--border); padding: 14px 16px; margin-bottom: 16px; }
-.hub-series h4 { font-family: 'Cinzel', serif; font-size: 14px; color: var(--navy); border-bottom: 1.5px solid var(--gold); padding-bottom: 5px; margin-bottom: 10px; }
-.hub-series-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; font-family: 'Inter', sans-serif; }
-.hub-series-grid > div { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #DFD6C5; padding-bottom: 5px; font-size: 10.6px; }
+.hub-hero h2 { font-family: 'Cinzel', serif; font-size: 25px; margin-bottom: 8px; line-height: 1.16; }
+.hub-hero p { font-family: 'Lora', serif; font-size: 13.4px; line-height: 1.5; color: #E2E8F0; }
+.hub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+.hub-card { border: 1px solid var(--border); border-top: 4px solid var(--tudor); background: var(--ivory); padding: 17px 18px; }
+.hub-card h3 { font-family: 'Cinzel', serif; font-size: 15.5px; color: var(--navy); margin-bottom: 6px; }
+.hub-card p { font-family: 'Lora', serif; font-size: 13.1px; line-height: 1.5; color: #334155; }
+.hub-series { border: 1px solid var(--border); padding: 16px 18px; margin-bottom: 18px; }
+.hub-series h4 { font-family: 'Cinzel', serif; font-size: 14.5px; color: var(--navy); border-bottom: 1.5px solid var(--gold); padding-bottom: 5px; margin-bottom: 11px; }
+.hub-series-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 16px; font-family: 'Inter', sans-serif; }
+.hub-series-grid > div { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #DFD6C5; padding-bottom: 6px; font-size: 11px; }
 .hub-series-grid strong { color: var(--navy); }
-.hub-series-grid span { color: var(--tudor); font-weight: 700; font-size: 9.8px; }
-.hub-note { background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); padding: 12px 15px; font-family: 'Inter', sans-serif; font-size: 11px; line-height: 1.46; color: var(--navy); }
+.hub-series-grid span { color: var(--tudor); font-weight: 700; font-size: 10px; }
+.hub-routine { border: 1px solid var(--border); border-top: 4px solid var(--gold); background: var(--ivory); padding: 15px 17px; margin-bottom: 18px; }
+.hub-routine h4 { font-family: 'Cinzel', serif; font-size: 14px; color: var(--navy); margin-bottom: 10px; }
+.hr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-family: 'Inter', sans-serif; }
+.hr-grid > div { background: #FFFFFF; border: 1px solid #DFD7C8; padding: 10px 11px; }
+.hr-grid span { display: inline-flex; width: 20px; height: 20px; border-radius: 50%; background: var(--navy); color: #F8E6BD; font-weight: 800; font-size: 10.5px; align-items: center; justify-content: center; margin-right: 6px; }
+.hr-grid strong { font-size: 11px; color: var(--navy); }
+.hr-grid p { font-size: 10.2px; line-height: 1.4; color: #334155; margin-top: 5px; }
+.hub-note { background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); padding: 14px 16px; font-family: 'Inter', sans-serif; font-size: 11.2px; line-height: 1.48; color: var(--navy); }
 
 .back-cover-page { background: var(--navy); color: #FFFFFF; justify-content: space-between; }
 .bc-top-rule { height: 10px; background: var(--gold); }
@@ -2539,40 +2781,47 @@ function wrapDocument(bodyHtml) {
 }
 
 // =========================================================================
-// MAIN COMPILE + DYNAMIC CHAPTER BALANCER + 7 HARD GATES
+// MAIN COMPILE + FAST 2-PHASE PER-PAGE BALANCER + 8 HARD GATES
 // =========================================================================
-async function measureChapterCandidate(browser, pagesHtml) {
-  const page = await browser.newPage();
-  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 1 });
-  await page.setContent(wrapDocument(pagesHtml.join('\n')), { waitUntil: 'load' });
-  await page.evaluate(() => document.fonts.ready);
-  const stats = await page.evaluate(() => {
+async function measureHtmlOnPage(mPage, pagesHtml) {
+  await mPage.setContent(wrapDocument(pagesHtml.join('\n')), { waitUntil: 'load' });
+  await mPage.evaluate(() => document.fonts.ready);
+  return mPage.evaluate(() => {
     const secs = [...document.querySelectorAll('.page')];
     return secs.map((s) => {
       const sRect = s.getBoundingClientRect();
       const footer = s.querySelector('.running-footer');
       const fRect = footer ? footer.getBoundingClientRect() : null;
-      // Measure TRUE lowest visible leaf inside .ch-flow
-      const flow = s.querySelector('.ch-flow');
       let maxBot = 0;
+      const flow = s.querySelector('.ch-flow, .ws-flow');
       if (flow) {
         for (const el of flow.children) {
+          const r = el.getBoundingClientRect();
+          if (r.height > 0 && r.bottom > maxBot) maxBot = r.bottom;
+        }
+      } else {
+        for (const el of s.children) {
+          if (el === footer || el.classList.contains('running-header')) continue;
           const r = el.getBoundingClientRect();
           if (r.height > 0 && r.bottom > maxBot) maxBot = r.bottom;
         }
       }
       const overflow = Math.max(0, Math.round(s.scrollHeight - s.clientHeight));
       const trueGap = fRect ? Math.round(fRect.top - maxBot) : Math.round(sRect.bottom - maxBot);
-      // Check source order
-      const srcs = [...s.querySelectorAll('[data-source-letter]')].map((el) => {
-        const r = el.getBoundingClientRect();
-        return { letter: el.getAttribute('data-source-letter'), top: Math.round(r.top), left: Math.round(r.left) };
-      });
-      return { overflow, trueGap, srcs };
+      return { overflow, trueGap };
     });
   });
-  await page.close();
-  return stats;
+}
+
+function buildSrcByStage(curatedSources) {
+  const srcByStage = new Map();
+  for (const s of curatedSources) {
+    const st = Math.max(1, Math.min(5, Number(s.target_stage) || 1));
+    if (!srcByStage.has(st)) srcByStage.set(st, []);
+    srcByStage.get(st).push(s);
+  }
+  for (const arr of srcByStage.values()) arr.sort((a, b) => a.letter.localeCompare(b.letter));
+  return srcByStage;
 }
 
 async function main() {
@@ -2583,100 +2832,295 @@ async function main() {
   const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] });
 
   try {
-    // 1. Front Matter (pp. 1–7)
+    const mPage = await browser.newPage();
+    await mPage.setViewport({ width: 794, height: 1123, deviceScaleFactor: 1 });
+
+    // 1. Front Matter (pp. 1–7) & KT Dividers (record exact assets cleanly)
+    TRACK_ASSETS = true;
     const frontPages = await renderFrontMatter();
-    // 2. Chapters 1–12 with Dynamic Balancing across pp.1–3
+    const ktSpread1 = renderKtSpread(1);
+    const ktSpread2 = renderKtSpread(2);
+    const ktSpread3 = renderKtSpread(3);
+
+    // 2. Chapters 1–12 with 2-Phase Independent Per-Page Balancing
     const chapterPagesByNum = new Map();
     const fastRecallMap = new Map();
-    const chapterAudit = [];
 
-    const CANDIDATE_SPLITS = [
-      // Prefer generous visual layouts with 2–3 PD Figures and zero overflow
-      { split: [2, 2], figCount: 2, figMaxH: 195, srcMaxH: 185, vocabCount: 6, compact: false, widgetShift: false },
-      { split: [2, 2], figCount: 2, figMaxH: 165, srcMaxH: 160, vocabCount: 6, compact: true, widgetShift: false },
-      { split: [2, 2], figCount: 2, figMaxH: 160, srcMaxH: 155, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [2, 1], figCount: 2, figMaxH: 195, srcMaxH: 185, vocabCount: 6, compact: false, widgetShift: false },
-      { split: [2, 1], figCount: 2, figMaxH: 165, srcMaxH: 160, vocabCount: 6, compact: true, widgetShift: false },
-      { split: [2, 1], figCount: 2, figMaxH: 165, srcMaxH: 155, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [2, 1], figCount: 1, figMaxH: 185, srcMaxH: 165, vocabCount: 6, compact: false, widgetShift: true },
-      { split: [1, 2], figCount: 2, figMaxH: 195, srcMaxH: 175, vocabCount: 6, compact: false, widgetShift: false },
-      { split: [1, 2], figCount: 2, figMaxH: 170, srcMaxH: 160, vocabCount: 6, compact: true, widgetShift: false },
-      { split: [1, 2], figCount: 2, figMaxH: 165, srcMaxH: 155, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [1, 3], figCount: 2, figMaxH: 175, srcMaxH: 155, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [1, 3], figCount: 1, figMaxH: 165, srcMaxH: 145, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [2, 1], figCount: 3, figMaxH: 160, srcMaxH: 155, vocabCount: 6, compact: true, widgetShift: false },
-      { split: [1, 2], figCount: 1, figMaxH: 165, srcMaxH: 145, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [2, 2], figCount: 1, figMaxH: 155, srcMaxH: 140, vocabCount: 6, compact: true, widgetShift: true },
-      { split: [1, 2], figCount: 2, figMaxH: 140, srcMaxH: 130, vocabCount: 5, compact: true, widgetShift: true },
-      { split: [2, 1], figCount: 1, figMaxH: 135, srcMaxH: 125, vocabCount: 5, compact: true, widgetShift: true },
-      { split: [1, 3], figCount: 0, figMaxH: 135, srcMaxH: 125, vocabCount: 5, compact: true, widgetShift: true },
-      { split: [2, 2], figCount: 0, figMaxH: 135, srcMaxH: 125, vocabCount: 5, compact: true, widgetShift: true },
-      { split: [2, 2], figCount: 0, figMaxH: 120, srcMaxH: 108, vocabCount: 5, compact: true, widgetShift: true },
-      { split: [2, 2], figCount: 0, figMaxH: 110, srcMaxH: 96, vocabCount: 5, compact: true, widgetShift: true },
-      { split: [2, 1], figCount: 0, figMaxH: 130, srcMaxH: 120, vocabCount: 5, compact: true, widgetShift: true },
+    const SPLIT_PLANS = [
+      { split: [1, 2], widgetShift: false },
+      { split: [1, 2], widgetShift: true },
+      { split: [2, 1], widgetShift: false },
+      { split: [2, 1], widgetShift: true },
+      { split: [2, 2], widgetShift: false },
+      { split: [2, 2], widgetShift: true },
+      { split: [1, 3], widgetShift: true },
     ];
 
     for (let chNum = 1; chNum <= 12; chNum++) {
       const lesson = unitData.lessons[chNum - 1];
       const qrSvg = await makeQr(`https://historystep.co.uk/#unit=eee&lesson=${lesson.id}`);
       const curatedSources = getCuratedSources(lesson, chNum);
+      const srcByStage = buildSrcByStage(curatedSources);
       const figures = await pickChapterFigures(lesson, curatedSources, chNum);
       const widget = getPrimaryWidget(lesson, chNum);
       const fastRecall = pickFastRecallQuestions(lesson);
       fastRecallMap.set(chNum, fastRecall);
+      const vocabTerms = (lesson.vocab || lesson.vocabulary || []).slice(0, 6);
 
-      let best = null;
+      // Phase A: Choose best stage split where EVERY page fits at 0px overflow (and balanced natural load)
       TRACK_ASSETS = false;
-      for (const cfg of CANDIDATE_SPLITS) {
-        const candidateHtml = await renderChapterPages1to3(lesson, chNum, cfg, qrSvg, curatedSources, figures, widget);
-        const stats = await measureChapterCandidate(browser, candidateHtml);
-        const maxOvf = Math.max(...stats.map((s) => s.overflow));
-        const minGap = Math.min(...stats.map((s) => s.trueGap));
-        const maxGap = Math.max(...stats.map((s) => s.trueGap));
-        const avgGap = stats.reduce((a, b) => a + b.trueGap, 0) / stats.length;
-        const score = maxOvf > 0 ? 100000 + maxOvf : (minGap < 6 ? 5000 + Math.abs(minGap) : 0) + maxGap * 0.6 + avgGap * 0.4 + (cfg.compact ? 25 : 0) - cfg.figCount * 22;
-
-        if (!best || score < best.score) {
-          best = { cfg, candidateHtml, stats, maxOvf, minGap, maxGap, score };
+      let chosenSplit = null;
+      for (const plan of SPLIT_PLANS) {
+        const [n1, n2] = plan.split;
+        const pageStages = [
+          [...Array(n1).keys()],
+          [...Array(n2).keys()].map((x) => x + n1),
+          [...Array(5 - n1 - n2).keys()].map((x) => x + n1 + n2),
+        ];
+        const homeP = widget ? pageStages.findIndex((arr) => arr.includes(Math.max(0, widget.stage - 1))) : -1;
+        const wTargetP = widget ? (plan.widgetShift && homeP >= 0 && homeP < 2 ? homeP + 1 : homeP) : -1;
+        const baseOpt = { density: 'compact', figMaxH: 130, srcMaxH: 108, showPrologue: false, showChrono: false, figMap: new Map() };
+        const htmls = [];
+        for (let pIdx = 0; pIdx < 3; pIdx++) {
+          const wMode = widget && pIdx === wTargetP ? (plan.widgetShift && homeP !== wTargetP ? 'top' : 'anchor') : null;
+          htmls.push(await renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcByStage, widget, wMode, qrSvg, baseOpt, vocabTerms));
         }
-        // Early stop on a super clean fit!
-        if (maxOvf === 0 && minGap >= 10 && maxGap <= 95 && cfg.figCount >= 2 && !cfg.compact) {
-          break;
+        const stats = await measureHtmlOnPage(mPage, htmls);
+        const maxOvf = Math.max(...stats.map((s) => s.overflow));
+        const maxGap = Math.max(...stats.map((s) => s.trueGap));
+        const spread = maxGap - Math.min(...stats.map((s) => s.trueGap));
+        const score = maxOvf > 0 ? 100000 + maxOvf : maxGap * 0.7 + spread * 0.3;
+        if (!chosenSplit || score < chosenSplit.score) {
+          chosenSplit = { plan, pageStages, homeP, wTargetP, baseStats: stats, maxOvf, score };
         }
       }
-      // Record ONLY winning chapter's assets into the Provenance Register!
-      TRACK_ASSETS = true;
-      await renderChapterPages1to3(lesson, chNum, best.cfg, qrSvg, curatedSources, figures, widget);
 
-      const p4Html = renderChapterPage4(lesson, chNum, fastRecall);
-      chapterPagesByNum.set(chNum, [...best.candidateHtml, p4Html]);
-      chapterAudit.push({
-        chNum,
-        split: `${best.cfg.split[0]}-${best.cfg.split[1]}-${5 - best.cfg.split[0] - best.cfg.split[1]}`,
-        figs: best.cfg.figCount,
-        compact: best.cfg.compact,
-        maxOvf: best.maxOvf,
-        gaps: best.stats.map((s) => s.trueGap),
-      });
+      const { pageStages, homeP, wTargetP, plan } = chosenSplit;
+
+      // Phase B: Independently polish EACH page (p1, p2, p3) to target trueGap 14–95px, 0px overflow!
+      const usedFigIdxs = new Set();
+      const takeUnusedFig = (preferredStages = []) => {
+        for (const st of preferredStages) {
+          const idx = figures.findIndex((f, i) => !usedFigIdxs.has(i) && f.stage === st);
+          if (idx >= 0) { usedFigIdxs.add(idx); return figures[idx]; }
+        }
+        const any = figures.findIndex((_, i) => !usedFigIdxs.has(i));
+        if (any >= 0) { usedFigIdxs.add(any); return figures[any]; }
+        return null;
+      };
+
+      const winningOpts = [];
+      const winningStats = [];
+      for (let pIdx = 0; pIdx < 3; pIdx++) {
+        const wMode = widget && pIdx === wTargetP ? (plan.widgetShift && homeP !== wTargetP ? 'top' : 'anchor') : null;
+        const pStages1 = pageStages[pIdx].map((s) => s + 1);
+        const freeSideStage = pStages1.find((s) => s !== 1 && !srcByStage.has(s)) || null;
+        const stageFig = freeSideStage ? takeUnusedFig([freeSideStage]) : null;
+        const bandFig = takeUnusedFig(pStages1);
+
+        // Candidate progressive fills from richest/calmest to leanest
+        const cands = [];
+        const addC = (o) => cands.push(o);
+        if (pIdx === 0) {
+          if (bandFig) {
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 315, figMaxH: 215, srcMaxH: 215 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 255, figMaxH: 210, srcMaxH: 210 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 210, figMaxH: 200, srcMaxH: 190 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 195, figMaxH: 185, srcMaxH: 175 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 165, figMaxH: 165, srcMaxH: 155 });
+            addC({ density: 'compact', showPrologue: true, extraBandFig: bandFig, bandH: 150, figMaxH: 150, srcMaxH: 145 });
+            addC({ density: 'normal', showPrologue: false, extraBandFig: bandFig, bandH: 190, figMaxH: 175, srcMaxH: 165 });
+            addC({ density: 'compact', showPrologue: false, extraBandFig: bandFig, bandH: 155, figMaxH: 150, srcMaxH: 140 });
+          }
+          addC({ density: 'plush', showPrologue: true, figMaxH: 195, srcMaxH: 195 });
+          addC({ density: 'normal', showPrologue: true, figMaxH: 175, srcMaxH: 175 });
+          addC({ density: 'normal', showPrologue: false, figMaxH: 175, srcMaxH: 165 });
+          addC({ density: 'compact', showPrologue: true, figMaxH: 145, srcMaxH: 135 });
+          addC({ density: 'compact', showPrologue: false, figMaxH: 135, srcMaxH: 112 });
+        } else if (pIdx === 1) {
+          const fm1 = new Map();
+          if (stageFig) fm1.set(freeSideStage, { fig: stageFig, asBand: false });
+          if (stageFig && bandFig) {
+            addC({ density: 'plush', figMap: fm1, extraBandFig: bandFig, bandH: 195, figMaxH: 195, srcMaxH: 180 });
+            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 180, srcMaxH: 165 });
+            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 155, figMaxH: 160, srcMaxH: 145 });
+            addC({ density: 'compact', figMap: fm1, extraBandFig: bandFig, bandH: 145, figMaxH: 150, srcMaxH: 135 });
+          }
+          if (bandFig) {
+            addC({ density: 'plush', extraBandFig: bandFig, bandH: 205, figMaxH: 185, srcMaxH: 175 });
+            addC({ density: 'normal', extraBandFig: bandFig, bandH: 185, figMaxH: 175, srcMaxH: 165 });
+            addC({ density: 'normal', extraBandFig: bandFig, bandH: 155, figMaxH: 155, srcMaxH: 145 });
+            addC({ density: 'compact', extraBandFig: bandFig, bandH: 145, figMaxH: 145, srcMaxH: 135 });
+          }
+          if (stageFig) {
+            addC({ density: 'plush', figMap: fm1, figMaxH: 205, srcMaxH: 190 });
+            addC({ density: 'normal', figMap: fm1, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'normal', figMap: fm1, figMaxH: 165, srcMaxH: 155 });
+            addC({ density: 'compact', figMap: fm1, figMaxH: 150, srcMaxH: 140 });
+          }
+          addC({ density: 'plush', figMaxH: 185, srcMaxH: 195 });
+          addC({ density: 'normal', figMaxH: 175, srcMaxH: 175 });
+          addC({ density: 'compact', figMaxH: 150, srcMaxH: 150 });
+          addC({ density: 'compact', figMaxH: 128, srcMaxH: 112 });
+          addC({ density: 'compact', figMaxH: 112, srcMaxH: 96 });
+        } else {
+          // pIdx === 2
+          const fm1 = new Map();
+          if (stageFig) fm1.set(freeSideStage, { fig: stageFig, asBand: false });
+          if (stageFig && bandFig) {
+            addC({ density: 'plush', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 225, figMaxH: 215, srcMaxH: 175 });
+            addC({ density: 'plush', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 185, srcMaxH: 165 });
+            addC({ density: 'normal', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 225, figMaxH: 205, srcMaxH: 170 });
+            addC({ density: 'normal', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 200, figMaxH: 190, srcMaxH: 165 });
+            addC({ density: 'normal', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 170, figMaxH: 175, srcMaxH: 155 });
+            addC({ density: 'normal', showChrono: false, figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 185, srcMaxH: 165 });
+            addC({ density: 'compact', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 145, figMaxH: 155, srcMaxH: 140 });
+          }
+          if (bandFig) {
+            addC({ density: 'plush', showChrono: true, extraBandFig: bandFig, bandH: 245, figMaxH: 195, srcMaxH: 185 });
+            addC({ density: 'plush', showChrono: true, extraBandFig: bandFig, bandH: 220, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'plush', showChrono: true, extraBandFig: bandFig, bandH: 190, figMaxH: 180, srcMaxH: 165 });
+            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 240, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 210, figMaxH: 180, srcMaxH: 165 });
+            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 180, figMaxH: 170, srcMaxH: 155 });
+            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 150, figMaxH: 155, srcMaxH: 140 });
+            addC({ density: 'compact', showChrono: true, extraBandFig: bandFig, bandH: 140, figMaxH: 145, srcMaxH: 135 });
+            addC({ density: 'normal', showChrono: false, extraBandFig: bandFig, bandH: 195, figMaxH: 180, srcMaxH: 165 });
+          }
+          if (stageFig) {
+            const fmBand = new Map();
+            fmBand.set(freeSideStage, { fig: stageFig, asBand: true });
+            addC({ density: 'plush', showChrono: true, figMap: fmBand, bandH: 205, figMaxH: 200, srcMaxH: 180 });
+            addC({ density: 'plush', showChrono: true, figMap: fm1, figMaxH: 255, srcMaxH: 185 });
+            addC({ density: 'plush', showChrono: true, figMap: fm1, figMaxH: 195, srcMaxH: 175 });
+            addC({ density: 'normal', showChrono: true, figMap: fm1, figMaxH: 185, srcMaxH: 165 });
+            addC({ density: 'compact', showChrono: true, figMap: fm1, figMaxH: 160, srcMaxH: 145 });
+            addC({ density: 'normal', showChrono: false, figMap: fm1, figMaxH: 190, srcMaxH: 165 });
+          }
+          addC({ density: 'plush', showChrono: true, figMaxH: 175, srcMaxH: 175 });
+          addC({ density: 'normal', showChrono: true, figMaxH: 165, srcMaxH: 165 });
+          addC({ density: 'compact', showChrono: true, figMaxH: 140, srcMaxH: 135 });
+          addC({ density: 'plush', showChrono: false, figMaxH: 175, srcMaxH: 175 });
+          addC({ density: 'normal', showChrono: false, figMaxH: 165, srcMaxH: 160 });
+          addC({ density: 'compact', showChrono: false, figMaxH: 130, srcMaxH: 112 });
+        }
+
+        let bestP = null;
+        for (const opt of cands) {
+          const h = await renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcByStage, widget, wMode, qrSvg, opt, vocabTerms);
+          const [st] = await measureHtmlOnPage(mPage, [h]);
+          const targetPenalty = st.overflow > 0 ? 100000 + st.overflow : (st.trueGap < 12 ? 3000 + (12 - st.trueGap) : (st.trueGap <= 95 ? Math.abs(st.trueGap - 45) : st.trueGap * 4));
+          if (!bestP || targetPenalty < bestP.score) {
+            bestP = { opt, st, score: targetPenalty };
+          }
+          if (st.overflow === 0 && st.trueGap >= 16 && st.trueGap <= 68) break;
+        }
+        // Return unused figures back to pool if bestP didn't use them!
+        if (stageFig && !(bestP.opt.figMap && [...bestP.opt.figMap.values()].some((x) => x.fig === stageFig))) {
+          usedFigIdxs.delete(figures.indexOf(stageFig));
+        }
+        if (bandFig && bestP.opt.extraBandFig !== bandFig) {
+          usedFigIdxs.delete(figures.indexOf(bandFig));
+        }
+        winningOpts.push(bestP.opt);
+        winningStats.push(bestP.st);
+      }
+
+      // Render final winning 3 pages with sequential Figure 1, Figure 2... numbering & exact asset tracking!
+      let figSeq = 1;
+      for (const opt of winningOpts) {
+        if (opt.figMap) {
+          for (const val of opt.figMap.values()) val.fig.figNum = figSeq++;
+        }
+        if (opt.extraBandFig) opt.extraBandFig.figNum = figSeq++;
+      }
+      TRACK_ASSETS = true;
+      const finalChPages = [];
+      for (let pIdx = 0; pIdx < 3; pIdx++) {
+        const wMode = widget && pIdx === wTargetP ? (plan.widgetShift && homeP !== wTargetP ? 'top' : 'anchor') : null;
+        finalChPages.push(await renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcByStage, widget, wMode, qrSvg, winningOpts[pIdx], vocabTerms));
+      }
+
+      // Pick best Workshop (Page 4) density automatically!
+      const wsCands = [
+        { plush: false, essayParas: 3 },
+        { plush: true, essayParas: 2 },
+        { plush: false, essayParas: 2 },
+        { compact: true, essayParas: 2 },
+      ];
+      let bestWs = null;
+      for (const wc of wsCands) {
+        const p4Html = renderChapterPage4(lesson, chNum, fastRecall, wc);
+        const [st] = await measureHtmlOnPage(mPage, [p4Html]);
+        const sc = st.overflow > 0 ? 100000 + st.overflow : (st.trueGap < 12 ? 3000 + (12 - st.trueGap) : (st.trueGap <= 95 ? Math.abs(st.trueGap - 45) : st.trueGap * 4));
+        if (!bestWs || sc < bestWs.sc) bestWs = { p4Html, st, sc, wc };
+        if (st.overflow === 0 && st.trueGap >= 16 && st.trueGap <= 72) break;
+      }
+
+      chapterPagesByNum.set(chNum, [...finalChPages, bestWs.p4Html]);
       console.log(
-        `  Ch ${String(chNum).padStart(2, '0')}: split=${best.cfg.split[0]}-${best.cfg.split[1]}-${5 - best.cfg.split[0] - best.cfg.split[1]} figs=${best.cfg.figCount} compact=${best.cfg.compact} | ovf=${best.maxOvf}px | gaps=[${best.stats.map((s) => s.trueGap).join(', ')}]px`
+        `  Ch ${String(chNum).padStart(2, '0')}: split=${plan.split[0]}-${plan.split[1]}-${5 - plan.split[0] - plan.split[1]} figs=${figSeq - 1} | ovf=[${[...winningStats, bestWs.st].map((s) => s.overflow).join(',')}] | gaps=[${[...winningStats, bestWs.st].map((s) => s.trueGap).join(', ')}]px`
       );
     }
+
+    // Check Answer Key pages (auto-tune bullets/compact per 2-chapter spread for 0px overflow & <=95px gap!)
+    const akPages = [];
+    for (let pIdx = 0; pIdx < 6; pIdx++) {
+      const pg = 72 + pIdx;
+      const chA = pIdx * 2 + 1;
+      const chB = chA + 1;
+      const c = runningChrome(pg, 'Complete Answer Key', `Chapters ${chA} & ${chB}`);
+      const renderAkVariant = (bullets, compactCls) => {
+        const renderCol = (chNum) => {
+          const l = unitData.lessons[chNum - 1];
+          const saList = stageAnswersRaw.lessons?.[l.id] || [];
+          const curSrc = getCuratedSources(l, chNum);
+          const fr = fastRecallMap.get(chNum) || [];
+          const cleanTitle = l.title.replace(/^KT\s+\d+\.\d+:\s*/, '');
+          const stHtml = [1, 2, 3, 4, 5]
+            .map((stNum) => {
+              const entry = saList.find((x) => Number(x.stage) === stNum);
+              const bl = (entry?.passage || []).slice(0, bullets).map((b) => stripTags(b.bullet || b.text || b));
+              return `<div class="ak-item"><strong>S${stNum}:</strong> ${esc(bl.length ? bl.join(' • ') : 'Refer to narrative stage.')}</div>`;
+            }).join('');
+          const srcHtml = curSrc.map((s) => `<div class="ak-item"><strong>Source ${esc(s.letter)}:</strong> ${esc(stripTags(s.model_answer || s.answer || ''))}</div>`).join('');
+          const frHtml = fr.map((q, i) => `<div class="ak-item"><strong>Q${i + 1}:</strong> ${esc(stripTags(q.answer || q.a))}</div>`).join('');
+          return `<div class="ak-col"><div class="ak-col-head"><span>Ch ${chNum}</span> ${esc(cleanTrim(cleanTitle, 44))}</div><div class="ak-sub">Stage 1&ndash;5 Checks</div>${stHtml}<div class="ak-sub">Sources ${curSrc.length === 1 ? 'A' : `A&ndash;${curSrc[curSrc.length - 1].letter}`}</div>${srcHtml}<div class="ak-sub">Fast Recall Sprint (Page ${chapterStartPage(chNum) + 3})</div><div class="ak-fr-grid">${frHtml}</div></div>`;
+        };
+        return `<section class="page ${c.sideCls} interior-page ak-page ${compactCls}" data-page="${pg}" data-kind="answer-key-${pg}">${c.hdr}${pIdx === 0 ? `<div class="fm-eyebrow">Back-of-Book Answer Key &middot; All 12 Chapters</div><h2 class="fm-title" style="margin-bottom:8px;">Stage Checks, Sources &amp; Fast Recall Answers</h2>` : `<div class="gl-cont-title">Answer Key &middot; <span>Chapters ${chA} &amp; ${chB}</span></div>`}<div class="ak-two-col">${renderCol(chA)}${renderCol(chB)}</div><div class="ak-footer-tip"><strong>How to Self-Mark Effectively:</strong> Tick every accurate fact, name, or date you recalled. Highlight any missing detail in yellow and revisit the matching <strong>Stage Check</strong> or <strong>Source Question</strong> before your next timed mock.</div>${c.ftr}</section>`;
+      };
+      const variants = [
+        renderAkVariant(3, ''),
+        renderAkVariant(3, 'ak-mid'),
+        renderAkVariant(2, ''),
+        renderAkVariant(3, 'ak-compact'),
+        renderAkVariant(2, 'ak-compact'),
+      ];
+      let bestAk = variants[0];
+      for (const vh of variants) {
+        const [st] = await measureHtmlOnPage(mPage, [vh]);
+        if (st.overflow === 0) { bestAk = vh; break; }
+        bestAk = vh;
+      }
+      akPages.push(bestAk);
+    }
+
+    await mPage.close();
 
     // 3. Assemble ALL 80 pages in exact facing-spread order
     const allPages = [
       ...frontPages, // pp. 1–7
-      ...renderKtSpread(1), // pp. 8–9
+      ...ktSpread1, // pp. 8–9
       ...chapterPagesByNum.get(1),
       ...chapterPagesByNum.get(2),
       ...chapterPagesByNum.get(3),
       ...chapterPagesByNum.get(4), // pp. 10–25
-      ...renderKtSpread(2), // pp. 26–27
+      ...ktSpread2, // pp. 26–27
       ...chapterPagesByNum.get(5),
       ...chapterPagesByNum.get(6),
       ...chapterPagesByNum.get(7),
       ...chapterPagesByNum.get(8), // pp. 28–43
-      ...renderKtSpread(3), // pp. 44–45
+      ...ktSpread3, // pp. 44–45
       ...chapterPagesByNum.get(9),
       ...chapterPagesByNum.get(10),
       ...chapterPagesByNum.get(11),
@@ -2684,7 +3128,7 @@ async function main() {
       ...renderWhosWhoPages(), // pp. 62–65
       ...renderGlossaryPages(), // pp. 66–69
       ...renderSynopticPages(), // pp. 70–71
-      ...renderAnswerKeyPages(fastRecallMap), // pp. 72–77
+      ...akPages, // pp. 72–77
       ...renderProvenanceAndHubAndBackCover(hubQr), // pp. 78–80
     ];
 
@@ -2698,7 +3142,7 @@ async function main() {
       fs.writeFileSync(ARGS.keepHtml, fullHtml, 'utf8');
     }
 
-    // 4. Full-Document Verification Pass (All 7 Automated Gates!)
+    // 4. Full-Document Verification Pass (All 8 Hard Automated Gates!)
     const page = await browser.newPage();
     await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
     await page.setContent(fullHtml, { waitUntil: 'load' });
@@ -2708,6 +3152,7 @@ async function main() {
       const secs = [...document.querySelectorAll('.page')];
       const overflows = [];
       const largeGaps = [];
+      const allGaps = [];
       const fontViolations = [];
       const srcByCh = {};
 
@@ -2717,23 +3162,28 @@ async function main() {
         const ovf = Math.round(s.scrollHeight - s.clientHeight);
         if (ovf > 1) overflows.push({ pg, kind, ovf });
 
-        // TRUE leaf gap check on content pages
+        // TRUE leaf gap check on ALL 78 interior pages (pp. 2–79)!
         if (s.classList.contains('interior-page')) {
           const footer = s.querySelector('.running-footer');
           const fRect = footer ? footer.getBoundingClientRect() : null;
           let maxBot = 0;
-          for (const el of s.children) {
-            if (el === footer || el.classList.contains('running-header')) continue;
-            const kids = el.classList.contains('ch-flow') || el.classList.contains('ws-flow') || el.classList.contains('fm-stack') ? [...el.children] : [el];
-            for (const k of kids) {
+          const flow = s.querySelector('.ch-flow, .ws-flow, .fm-stack');
+          if (flow) {
+            for (const k of flow.children) {
               const r = k.getBoundingClientRect();
+              if (r.height > 0 && r.bottom > maxBot) maxBot = r.bottom;
+            }
+          } else {
+            for (const el of s.children) {
+              if (el === footer || el.classList.contains('running-header')) continue;
+              const r = el.getBoundingClientRect();
               if (r.height > 0 && r.bottom > maxBot) maxBot = r.bottom;
             }
           }
           const gap = fRect ? Math.round(fRect.top - maxBot) : 0;
-          if (gap > 90 && (kind.startsWith('chapter-'))) {
-            largeGaps.push({ pg, kind, gap });
-          }
+          allGaps.push(gap);
+          const cap = pg === 69 ? 140 : 110;
+          if (gap > cap) largeGaps.push({ pg, kind, gap });
         }
 
         // Source reading order collection
@@ -2780,7 +3230,10 @@ async function main() {
         }
       }
 
-      return { pageCount: secs.length, overflows, largeGaps, fontViolations, orderIssues };
+      const minGap = Math.min(...allGaps);
+      const maxGap = Math.max(...allGaps);
+      const avgGap = Math.round(allGaps.reduce((a, b) => a + b, 0) / allGaps.length);
+      return { pageCount: secs.length, overflows, largeGaps, gapStats: { minGap, avgGap, maxGap }, fontViolations, orderIssues };
     });
 
     // Gate 7: Zero KDP Mock Stem Overlap
@@ -2791,7 +3244,7 @@ async function main() {
     console.log(`  1. Copyright Gate:        PASS (${USED_ASSETS.size} unique cleared assets; 0 CC BY-SA / NC / ND)`);
     console.log(`  2. HTML Page Count Gate:  ${audit.pageCount === 80 ? 'PASS' : 'FAIL'} (${audit.pageCount} pages)`);
     console.log(`  3. Zero Overflow Gate:    ${audit.overflows.length === 0 ? 'PASS' : 'FAIL'} (${audit.overflows.length} overflowing pages)`, audit.overflows);
-    console.log(`  4. Chapter Bottom Gaps:   ${audit.largeGaps.length === 0 ? 'PASS' : 'WARN'} (${audit.largeGaps.length} >90px)`, audit.largeGaps);
+    console.log(`  4. Hard Bottom-Gap Gate:  ${audit.largeGaps.length === 0 ? 'PASS' : 'FAIL'} (min=${audit.gapStats.minGap}px avg=${audit.gapStats.avgGap}px max=${audit.gapStats.maxGap}px | ${audit.largeGaps.length} over limit)`, audit.largeGaps);
     console.log(`  5. A→B→C Source Order:    ${audit.orderIssues.length === 0 ? 'PASS' : 'FAIL'} (${audit.orderIssues.length} issues)`, audit.orderIssues);
     console.log(`  6. Hard Font Floors:      ${audit.fontViolations.length === 0 ? 'PASS' : 'FAIL'} (${audit.fontViolations.length} violations)`, audit.fontViolations.slice(0, 10));
     console.log(`  7. Zero KDP Mock Overlap: ${stemOverlaps.length === 0 ? 'PASS' : 'FAIL'} (${stemOverlaps.length} overlaps)`, stemOverlaps);
@@ -2799,7 +3252,7 @@ async function main() {
     // Optional Preview PNG Screenshots BEFORE exiting
     if (ARGS.previewDir) {
       fs.mkdirSync(ARGS.previewDir, { recursive: true });
-      const previewPages = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 26, 27, 30, 37, 42, 44, 45, 52, 54, 55, 56, 57, 58, 60, 62, 66, 69, 70, 71, 72, 78, 79, 80];
+      const previewPages = [1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 17, 26, 27, 42, 44, 45, 52, 56, 57, 62, 66, 69, 70, 71, 72, 78, 79, 80];
       for (const pgNo of previewPages) {
         const el = await page.$(`.page[data-page="${pgNo}"]`);
         if (el) {
@@ -2809,7 +3262,7 @@ async function main() {
       console.log(`  Preview PNGs saved to: ${ARGS.previewDir} (${previewPages.length} pages)`);
     }
 
-    if (audit.pageCount !== 80 || audit.overflows.length > 0 || audit.orderIssues.length > 0 || audit.fontViolations.length > 0 || stemOverlaps.length > 0) {
+    if (audit.pageCount !== 80 || audit.overflows.length > 0 || audit.largeGaps.length > 0 || audit.orderIssues.length > 0 || audit.fontViolations.length > 0 || stemOverlaps.length > 0) {
       process.exitCode = 1;
       console.error('\n❌ ONE OR MORE HARD GATES FAILED — aborting final PDF write.');
       return;
