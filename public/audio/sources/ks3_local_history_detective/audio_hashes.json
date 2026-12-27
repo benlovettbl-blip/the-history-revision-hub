@@ -30,21 +30,21 @@
       "updatedAt": "2026-12-27T02:45:35.859Z"
     },
     "l2_dundee_adopt_a_house_sC": {
-      "hash": "c4e8cbdb60c8bfdc",
+      "hash": "401022d77d8fff2c",
       "bytes": 122445,
       "voiceKey": "male_historian",
       "badge": "Typical Lochee Tenement Househol…",
       "updatedAt": "2026-12-27T02:45:36.188Z"
     },
     "l2_dundee_adopt_a_house_sE": {
-      "hash": "fb4da65edc42f475",
+      "hash": "6aa969c972c96901",
       "bytes": 82317,
       "voiceKey": "male_historian",
       "badge": "Jute Mill Working Day Descriptio…",
       "updatedAt": "2026-12-27T02:45:36.460Z"
     },
     "l5_bristol_edinburgh_public_memory_sD": {
-      "hash": "641f347e14cb4899",
+      "hash": "9fcbaff0660b1ffc",
       "bytes": 157677,
       "voiceKey": "female_historian",
       "badge": "Historic England “Retain and Exp…",
@@ -72,7 +72,7 @@
       "updatedAt": "2026-12-27T02:45:39.078Z"
     },
     "l2_dundee_adopt_a_house_sD": {
-      "hash": "7e7d8c9bffb6c3c6",
+      "hash": "95a08b3b934239cf",
       "bytes": 79629,
       "voiceKey": "female_historian",
       "badge": "Summary of Dundee School Board H…",
@@ -86,21 +86,21 @@
       "updatedAt": "2026-12-27T02:45:39.627Z"
     },
     "l3_belfast_total_war_sD": {
-      "hash": "203975073a17619d",
-      "bytes": 85773,
+      "hash": "f3cad14dc51cf0a7",
+      "bytes": 82221,
       "voiceKey": "female_historian",
-      "badge": "Wartime Account of Belfast “Ditc…",
-      "updatedAt": "2026-12-27T02:45:39.908Z"
+      "badge": "Belfast “Ditchers” After Easter…",
+      "updatedAt": "2026-12-27T09:59:42.483Z"
     },
     "l4_cardiff_butetown_oral_history_sB": {
-      "hash": "d01a17dd45cfa531",
+      "hash": "3dc1c722091915cb",
       "bytes": 81933,
       "voiceKey": "female_historian",
       "badge": "Typical 1960s Official Slum-Clea…",
       "updatedAt": "2026-12-27T02:45:40.180Z"
     },
     "l4_cardiff_butetown_oral_history_sD": {
-      "hash": "ee0fe3ba09a6b569",
+      "hash": "7332771d4696b6cf",
       "bytes": 81357,
       "voiceKey": "female_historian",
       "badge": "Dr Glenn Jordan on Founding the…",
@@ -121,14 +121,14 @@
       "updatedAt": "2026-12-27T02:45:42.445Z"
     },
     "l5_bristol_edinburgh_public_memory_sC": {
-      "hash": "da437cc628b7d655",
+      "hash": "6465ac55a4ebad0c",
       "bytes": 84909,
       "voiceKey": "male_historian",
       "badge": "We Are Bristol History Commissio…",
       "updatedAt": "2026-12-27T02:45:42.869Z"
     },
     "l5_bristol_edinburgh_public_memory_sE": {
-      "hash": "3d1a00d0c98eddd7",
+      "hash": "c0fdbb28a8c36f20",
       "bytes": 80493,
       "voiceKey": "male_historian",
       "badge": "Historians’ Caution on Presentis…",
@@ -142,7 +142,7 @@
       "updatedAt": "2026-12-27T02:45:44.587Z"
     },
     "l3_belfast_total_war_sC": {
-      "hash": "fb892557c28a8e06",
+      "hash": "51de0a52281a597b",
       "bytes": 112077,
       "voiceKey": "male_historian",
       "badge": "Belfast Blitz Casualty & Housing…",
@@ -163,11 +163,11 @@
       "updatedAt": "2026-12-27T02:45:45.534Z"
     },
     "l4_cardiff_butetown_oral_history_sC": {
-      "hash": "99383e6c87ad1adc",
-      "bytes": 75693,
+      "hash": "77afdc7c2a240633",
+      "bytes": 102477,
       "voiceKey": "male_historian",
       "badge": "Butetown Resident Memories of Ol…",
-      "updatedAt": "2026-12-27T02:45:45.776Z"
+      "updatedAt": "2026-12-27T09:59:42.256Z"
     },
     "l4_cardiff_butetown_oral_history_sE": {
       "hash": "fdfe25953b2dcd6b",

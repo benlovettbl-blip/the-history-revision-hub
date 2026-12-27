@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T08:41:34.810Z",
+  "updatedAt": "2026-12-27T10:00:10.045Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -282027,11 +282027,11 @@
       "uploadedAt": "2026-12-27T02:51:32.795Z"
     },
     "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_prologue.mp3": {
-      "sha256": "540634a0d16436ad324a9aee2d1af7be903dcc4c1080d9737742f119d232d1c8",
-      "md5": "cc036eef8aca6b0a6a2ebab2ff527825",
-      "bytes": 74637,
-      "mtimeMs": 1798339534530,
-      "uploadedAt": "2026-12-27T02:51:32.798Z"
+      "sha256": "c0d9ced277ba37c1812fc979f30239d3cbb944288891911626f3d75e509a31a7",
+      "md5": "187db15d302d1756d861dc2f83af890f",
+      "bytes": 71565,
+      "mtimeMs": 1798365581995,
+      "uploadedAt": "2026-12-27T10:00:09.999Z"
     },
     "audio/lessons/ks3_local_history_detective/l1_milton_keynes_map_regression_b2.mp3": {
       "sha256": "cebde35afd80bc79dd2ea53584140389c5030c92c69b35dbaace7e10026a38c1",
@@ -282174,11 +282174,11 @@
       "uploadedAt": "2026-12-27T02:51:32.969Z"
     },
     "audio/lessons/ks3_local_history_detective/timings.json": {
-      "sha256": "d354a2da943958ebb56b3c226b308c89e21a04bfa39028faa93dd517cb4a1e2d",
-      "md5": "1bebee04d4274f51d294b61430a48295",
-      "bytes": 10056,
-      "mtimeMs": 1798339546486,
-      "uploadedAt": "2026-12-27T02:51:32.974Z"
+      "sha256": "c8b8a3c557900cda52cab632bda2271c2a0014a0cd6533bcae0b3a24bf7c4eac",
+      "md5": "f9903356cad907c27805279fc337e4b2",
+      "bytes": 10054,
+      "mtimeMs": 1798365582882,
+      "uploadedAt": "2026-12-27T10:00:10.045Z"
     },
     "audio/reading/ks3_local_history_detective/r1.mp3": {
       "sha256": "c5f84f39579a5cae352315469da139eb68ae4bffc041fa8db3fe75b3d27d5d12",
@@ -282398,11 +282398,11 @@
       "uploadedAt": "2026-12-27T02:51:33.317Z"
     },
     "audio/sources/ks3_local_history_detective/l3_belfast_total_war_sD.mp3": {
-      "sha256": "f97a0135f505735835304613630499c81e9e13126a24f71a535dfaee39e4b330",
-      "md5": "68074661490d97d3e74ee6527227d718",
-      "bytes": 85773,
-      "mtimeMs": 1798339539895,
-      "uploadedAt": "2026-12-27T02:51:33.336Z"
+      "sha256": "9a74ae5bb816139ce4ed6eb8c3b602c09521dc4b34355e063eca695527ec8215",
+      "md5": "bbe51e41c61167b1bab4fa364398b901",
+      "bytes": 82221,
+      "mtimeMs": 1798365582477,
+      "uploadedAt": "2026-12-27T10:00:09.973Z"
     },
     "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sD.mp3": {
       "sha256": "a8d4db14433e83dbcc6f2906a839aefb47ea51a907d49438893ef97e2d613c41",
@@ -282468,11 +282468,11 @@
       "uploadedAt": "2026-12-27T02:51:33.410Z"
     },
     "audio/sources/ks3_local_history_detective/timings.json": {
-      "sha256": "5b3813ac92005b51f880417651271432cdb025783654db5a46717da9b7e13bd4",
-      "md5": "b5447df9440fcd53b737fd9b91507c0e",
-      "bytes": 4305,
-      "mtimeMs": 1798339548834,
-      "uploadedAt": "2026-12-27T02:51:33.413Z"
+      "sha256": "88e69a4291feb3ed71fd6b5b7ab8571ed021bb84ba9c65fe3593fdc1ea44ba18",
+      "md5": "dd0be59c5117c8ee1b829efe117fc3a3",
+      "bytes": 4263,
+      "mtimeMs": 1798365584701,
+      "uploadedAt": "2026-12-27T10:00:10.016Z"
     },
     "audio/sources/ks3_local_history_detective/l5_bristol_edinburgh_public_memory_sC.mp3": {
       "sha256": "dfa7b71402b34b341b9cda3ba5519ed2b393c9d6ec4e4e7f3ac90fe8fbcb926d",
@@ -282489,11 +282489,11 @@
       "uploadedAt": "2026-12-27T02:51:33.465Z"
     },
     "audio/sources/ks3_local_history_detective/l4_cardiff_butetown_oral_history_sC.mp3": {
-      "sha256": "cb2aae8a47e3160a95946900af482be71626be8cf85a364dbc739fdf5d0b7f06",
-      "md5": "547b6350551fa84b12c101ed76503dcc",
-      "bytes": 75693,
-      "mtimeMs": 1798339545765,
-      "uploadedAt": "2026-12-27T02:51:33.486Z"
+      "sha256": "03514112e038d7ef92f0e0d3d89925957aca31496b42f1a3c554c5560beeb48d",
+      "md5": "d4d8711cf8d7ce9c6441679c2beaaf18",
+      "bytes": 102477,
+      "mtimeMs": 1798365582248,
+      "uploadedAt": "2026-12-27T10:00:10.015Z"
     },
     "audio/visual_sheets/ks3_local_history_detective/l02_cinema.mp3": {
       "sha256": "267bdc7edac622c96127ba1dae0ee4fcaed0c0bccdc910e0047008788b60d6de",

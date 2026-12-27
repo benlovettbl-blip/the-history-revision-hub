@@ -35,7 +35,7 @@
       "enquiry_question": "How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?",
       "enquiryQuestion": "How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?",
       "disciplinary_focus": "change_continuity",
-      "prologue": "People often joked that Milton Keynes arrived overnight from bare fields and concrete roundabouts. Yet beneath those straight grid roads waited Roman tarmac, medieval stone chapels, canal aqueducts, and Victorian railway terraces.",
+      "prologue": "People often joked that Milton Keynes arrived overnight from bare fields and concrete roundabouts. Yet beneath those straight grid roads waited Roman roads, medieval stone chapels, canal aqueducts, and Victorian railway terraces.",
       "oracy_prompt": "With a partner, test the claim “a 1960s new town has no history” using two pieces of evidence beneath Milton Keynes, then name one road, boundary, or field name in [Your Town] you would peel back first.",
       "pair_share": "Test the myth that modern suburbs or new towns lack history using Bradwell Abbey and Watling Street.",
       "do_now": {
@@ -455,7 +455,7 @@
             "label": "New Town\nGrid"
           }
         ],
-        "bottomSource": "Testing the Myth: Write one sentence explaining why a straight 1967 boulevard does not erase AD 43–1886 history."
+        "bottomSource": "Using your Living Graph and Lesson Notes, explain how far 1967 planning transformed Milton Keynes’s landscape — and give two specific examples of pre-1967 continuity (AD 43–1886) that survived beneath the new grid."
       },
       "tasks": [
         {
@@ -1219,8 +1219,8 @@
           "type": "document",
           "title": "Source C: Typical Lochee Tenement Household Structure (1901 Census Summary)",
           "citation": "Adapted teaching illustration grounded in Dundee Lochee 1901 census patterns (Dundee City Archives / Scotland’s People overview).",
-          "text": "“House: 2 rooms with windows. Head: Widow, 44, Jute Preparer (born Co. Donegal). Daughter, 19, Jute Spinner (born Dundee). Son, 14, Message Boy (born Dundee). Daughter, 12, Scholar / Half-timer (born Dundee). Boarder, 22, Mill Weaver (born Co. Monaghan).”",
-          "content": "“House: 2 rooms with windows. Head: Widow, 44, Jute Preparer (born Co. Donegal). Daughter, 19, Jute Spinner (born Dundee). Son, 14, Message Boy (born Dundee). Daughter, 12, Scholar / Half-timer (born Dundee). Boarder, 22, Mill Weaver (born Co. Monaghan).”",
+          "text": "House: 2 rooms with windows. Head: Widow, 44, Jute Preparer (born Co. Donegal). Daughter, 19, Jute Spinner (born Dundee). Son, 14, Message Boy (born Dundee). Daughter, 12, Scholar / Half-timer (born Dundee). Boarder, 22, Mill Weaver (born Co. Monaghan).",
+          "content": "House: 2 rooms with windows. Head: Widow, 44, Jute Preparer (born Co. Donegal). Daughter, 19, Jute Spinner (born Dundee). Son, 14, Message Boy (born Dundee). Daughter, 12, Scholar / Half-timer (born Dundee). Boarder, 22, Mill Weaver (born Co. Monaghan).",
           "question_badge": "Local-to-National Test",
           "question": "How does this Lochee household challenge the textbook claim that Victorian families relied on a single male breadwinner?",
           "model_answer": "Three women and girls — the widowed mother, her elder daughter, and a boarder — worked in the jute mills as the household’s main earners. It shows regional working-class reality varied sharply across Britain.",
@@ -1239,8 +1239,8 @@
           "type": "document",
           "title": "Source D: Summary of Dundee School Board Half-Timer Concerns (c. 1890s–1901)",
           "citation": "Grounded in historical records of the Dundee School Board and Scottish Education Act exemptions (Abertay Historical Society overview).",
-          "text": "“Many parents apply eagerly for age exemptions allowing children aged eleven or twelve to enter half-time mill work. Teachers report pupils arriving fatigued from morning shifts, struggling to stay awake during reading lessons, and slipping behind regular scholars.”",
-          "content": "“Many parents apply eagerly for age exemptions allowing children aged eleven or twelve to enter half-time mill work. Teachers report pupils arriving fatigued from morning shifts, struggling to stay awake during reading lessons, and slipping behind regular scholars.”",
+          "text": "Many parents apply eagerly for age exemptions allowing children aged eleven or twelve to enter half-time mill work. Teachers report pupils arriving fatigued from morning shifts, struggling to stay awake during reading lessons, and slipping behind regular scholars.",
+          "content": "Many parents apply eagerly for age exemptions allowing children aged eleven or twelve to enter half-time mill work. Teachers report pupils arriving fatigued from morning shifts, struggling to stay awake during reading lessons, and slipping behind regular scholars.",
           "question_badge": "Tone & Purpose",
           "question": "How might the viewpoint of a School Board inspector differ from that of a struggling Lochee mother?",
           "model_answer": "Inspectors judged success by steady attendance and exam reading passes, so they condemned exemptions as poor parenting. A mother often sought half-time wages simply to pay tenement rent and buy food.",
@@ -1259,8 +1259,8 @@
           "type": "document",
           "title": "Source E: Jute Mill Working Day Description (Late Victorian Dundee)",
           "citation": "Historical summary of late-nineteenth-century Dundee jute spinning shifts (History Workshop / Dundee archives).",
-          "text": "“Work began at six in the morning and lasted until six at night, leaving lungs choked with fine airborne jute dust called mill fever. Yet women stayed on the frames because Dundee offered few other steady wages, and mill-floor friendships stretched down whole tenement stairs.”",
-          "content": "“Work began at six in the morning and lasted until six at night, leaving lungs choked with fine airborne jute dust called mill fever. Yet women stayed on the frames because Dundee offered few other steady wages, and mill-floor friendships stretched down whole tenement stairs.”",
+          "text": "Work began at six in the morning and lasted until six at night, leaving lungs choked with fine airborne jute dust called mill fever. Yet women stayed on the frames because Dundee offered few other steady wages, and mill-floor friendships stretched down whole tenement stairs.",
+          "content": "Work began at six in the morning and lasted until six at night, leaving lungs choked with fine airborne jute dust called mill fever. Yet women stayed on the frames because Dundee offered few other steady wages, and mill-floor friendships stretched down whole tenement stairs.",
           "question_badge": "Cross-Checking",
           "question": "What does Source E add to the census facts in Source C and the logbook summary in Source D?",
           "model_answer": "It adds sensory health risks like airborne jute dust and twelve-hour shifts alongside social solidarity between women. Those human details never fit inside tidy census columns.",
@@ -1393,19 +1393,19 @@
             "label": "Extract 1 • 1901 Lochee Census Pattern",
             "attribution": "Grounded in Dundee Lochee 1901 returns",
             "lines": [
-              "“Head: Widow, 44, Jute Preparer (Co. Donegal).”",
-              "“Daughter, 12, Scholar / Half-timer (Dundee).”",
-              "“Boarder, 22, Mill Weaver (Co. Monaghan).”",
-              "Task: What is missing from those five words?"
+              "Head: Widow, 44, Jute Preparer (Co. Donegal).",
+              "Daughter, 12, Scholar / Half-timer (Dundee).",
+              "Boarder, 22, Mill Weaver (Co. Monaghan).",
+              "Task: What daily family realities are missing from these census lines?"
             ]
           },
           {
             "label": "Extract 2 • Dundee School Board Report",
             "attribution": "Grounded in Scottish Education Act half-timer records",
             "lines": [
-              "“Parents apply eagerly for exemptions at age 11–12.”",
-              "“Teachers report pupils fatigued from morning shifts”",
-              "“and slipping behind regular scholars in reading.”",
+              "Parents apply eagerly for exemptions at age 11–12.",
+              "Teachers report pupils fatigued from morning shifts",
+              "and slipping behind regular scholars in reading.",
               "Task: How does official tone judge poor families?"
             ]
           }
@@ -2151,8 +2151,8 @@
           "type": "document",
           "title": "Source C: Belfast Blitz Casualty & Housing Summary (April–May 1941)",
           "citation": "Compiled from Northern Ireland War Memorial and PRONI historical records on the 1941 Belfast Blitz.",
-          "text": "“Easter Tuesday (15–16 April 1941): roughly 200 bombers attacked Belfast. Over 700 civilians died that night — the highest single-night Blitz toll outside London. Roughly 100,000 residents were left temporarily homeless, and over half of all houses suffered damage before May’s fire raid struck Harland & Wolff.”",
-          "content": "“Easter Tuesday (15–16 April 1941): roughly 200 bombers attacked Belfast. Over 700 civilians died that night — the highest single-night Blitz toll outside London. Roughly 100,000 residents were left temporarily homeless, and over half of all houses suffered damage before May’s fire raid struck Harland & Wolff.”",
+          "text": "Easter Tuesday (15–16 April 1941): roughly 200 bombers attacked Belfast. Over 700 civilians died that night — the highest single-night Blitz toll outside London. Roughly 100,000 residents were left temporarily homeless, and over half of all houses suffered damage before May’s fire raid struck Harland & Wolff.",
+          "content": "Easter Tuesday (15–16 April 1941): roughly 200 bombers attacked Belfast. Over 700 civilians died that night — the highest single-night Blitz toll outside London. Roughly 100,000 residents were left temporarily homeless, and over half of all houses suffered damage before May’s fire raid struck Harland & Wolff.",
           "question_badge": "Measuring Consequence",
           "question": "Why did the Easter Tuesday raid hit Belfast’s civilian families so much harder than wartime planners expected?",
           "model_answer": "Planners assumed Belfast sat safely out of bomber range and provided too few shelters or guns. When bombers scattered explosives across tightly packed North and West Belfast streets, over 700 people died and half the city’s homes were damaged.",
@@ -2169,10 +2169,10 @@
           "id": "lhd_l3_src_d",
           "letter": "D",
           "type": "document",
-          "title": "Source D: Wartime Account of Belfast “Ditchers” (Spring 1941)",
+          "title": "Source D: Belfast “Ditchers” After Easter Tuesday (Summary of Wartime Accounts, Spring 1941)",
           "citation": "Adapted summary from Northern Ireland War Memorial / BBC WW2 People’s War eyewitness themes.",
-          "text": "“As evening fell after Easter Tuesday, families pushed prams and rolled-up blankets up the lanes toward Cavehill and the foothills. We slept beside hedges and in farm barns to stay clear of the terraces, then walked straight back at daylight to check if the street still stood.”",
-          "content": "“As evening fell after Easter Tuesday, families pushed prams and rolled-up blankets up the lanes toward Cavehill and the foothills. We slept beside hedges and in farm barns to stay clear of the terraces, then walked straight back at daylight to check if the street still stood.”",
+          "text": "After the Easter Tuesday raid, thousands of Belfast families pushed prams and rolled-up blankets up lanes toward Cavehill and the foothills each evening. Sleeping beside hedges and in farm barns to stay clear of bombed terraces, they walked back into the city at daylight to see whether their streets still stood.",
+          "content": "After the Easter Tuesday raid, thousands of Belfast families pushed prams and rolled-up blankets up lanes toward Cavehill and the foothills each evening. Sleeping beside hedges and in farm barns to stay clear of bombed terraces, they walked back into the city at daylight to see whether their streets still stood.",
           "question_badge": "Lived Consequence",
           "question": "How does this account reveal a consequence of air raids that casualty lists alone miss?",
           "model_answer": "It captures mass nightly displacement, broken sleep, and deep fear among survivors whose homes remained standing. Casualty figures count only deaths, missing how terror reshaped every ordinary evening.",
@@ -2183,7 +2183,7 @@
           "evidential_move": "Captures Civilian Displacement",
           "story_bridge": "Night after night, blankets, prams, and tired families climbed toward Cavehill away from the sirens.",
           "studio_audio": "/audio/sources/ks3_local_history_detective/l3_belfast_total_war_sD.mp3",
-          "studio_voice_label": "Wartime Account of Belfast “Ditc…"
+          "studio_voice_label": "Belfast “Ditchers” After Easter…"
         },
         {
           "id": "lhd_l3_src_e",
@@ -2336,7 +2336,7 @@
             "prompt": "How do local war memorials, bronze plaques, and CWGC records keep both wars visible?"
           }
         ],
-        "verdictPrompt": "Which ring reshaped Belfast families for longest — immediate destruction, displacement, or memory?"
+        "verdictPrompt": "Which ring reshaped Belfast families most deeply over time — immediate street loss, wartime displacement, or lasting commemoration? Explain your judgement with two facts from your Lesson Notes."
       },
       "tasks": [
         {
@@ -3064,8 +3064,8 @@
           "type": "document",
           "title": "Source B: Typical 1960s Official Slum-Clearance Justification (Summary)",
           "citation": "Summary grounded in post-war British municipal housing committee arguments on Cardiff dockland clearance.",
-          "text": "“Ageing nineteenth-century terraces around Loudoun Square suffer dampness, outside sanitation, and overcrowded rooms. Comprehensive redevelopment into modern flats will improve hygiene, road access, and living standards across the dockland ward.”",
-          "content": "“Ageing nineteenth-century terraces around Loudoun Square suffer dampness, outside sanitation, and overcrowded rooms. Comprehensive redevelopment into modern flats will improve hygiene, road access, and living standards across the dockland ward.”",
+          "text": "Ageing nineteenth-century terraces around Loudoun Square suffer dampness, outside sanitation, and overcrowded rooms. Comprehensive redevelopment into modern flats will improve hygiene, road access, and living standards across the dockland ward.",
+          "content": "Ageing nineteenth-century terraces around Loudoun Square suffer dampness, outside sanitation, and overcrowded rooms. Comprehensive redevelopment into modern flats will improve hygiene, road access, and living standards across the dockland ward.",
           "question_badge": "Comparing Viewpoints",
           "question": "What genuine practical facts support Source B — and what human reality does it ignore?",
           "model_answer": "Source B accurately highlights real physical problems like damp walls and outside toilets that modern flats fixed. Yet it ignores neighbourhood solidarity, independent shops, and the trauma of scattering longtime neighbours.",
@@ -3082,10 +3082,10 @@
           "id": "lhd_l4_src_c",
           "letter": "C",
           "type": "document",
-          "title": "Source C: Butetown Resident Memories of Old Loudoun Square (Summary)",
+          "title": "Source C: Butetown Resident Memories of Old Loudoun Square (BHAC Oral History Summary)",
           "citation": "Grounded in public oral history themes preserved via Butetown History and Arts Centre / People’s Collection Wales.",
-          "text": "“Everyone knew every doorstep along Loudoun Square. Doors stayed unlocked, neighbours watched out for each other’s children, and people from Somalia, Yemen, the Caribbean, and Wales shared one street. When they knocked it down, they scattered us like leaves.”",
-          "content": "“Everyone knew every doorstep along Loudoun Square. Doors stayed unlocked, neighbours watched out for each other’s children, and people from Somalia, Yemen, the Caribbean, and Wales shared one street. When they knocked it down, they scattered us like leaves.”",
+          "text": "Recorded Butetown residents remembered Loudoun Square as a street where doors stayed unlocked, neighbours watched out for one another’s children, and families from Somalia, Yemen, the Caribbean, and Wales lived side by side. Many recalled 1960s demolition as a painful dispersal that scattered lifelong neighbours across unfamiliar estates.",
+          "content": "Recorded Butetown residents remembered Loudoun Square as a street where doors stayed unlocked, neighbours watched out for one another’s children, and families from Somalia, Yemen, the Caribbean, and Wales lived side by side. Many recalled 1960s demolition as a painful dispersal that scattered lifelong neighbours across unfamiliar estates.",
           "question_badge": "Similarity & Difference",
           "question": "How sharply does Source C differ from the official council framing in Source B?",
           "model_answer": "Whereas Source B views Loudoun Square as damp housing needing clearance, Source C remembers it as a safe, diverse, deeply supportive home destroyed by demolition.",
@@ -3104,8 +3104,8 @@
           "type": "document",
           "title": "Source D: Dr Glenn Jordan on Founding the Butetown History & Arts Centre (1988)",
           "citation": "Summary of Glenn Jordan’s community oral history project in Cardiff (Heritage & Cultural Exchange / Tiger Bay archive).",
-          "text": "“Rather than writing a lone academic thesis from distant libraries, Jordan opened weekly community history classes at the Butetown Community Centre in 1988, helping local elders collect thousands of family photographs, documents, and taped life stories.”",
-          "content": "“Rather than writing a lone academic thesis from distant libraries, Jordan opened weekly community history classes at the Butetown Community Centre in 1988, helping local elders collect thousands of family photographs, documents, and taped life stories.”",
+          "text": "Rather than writing a lone academic thesis from distant libraries, Jordan opened weekly community history classes at the Butetown Community Centre in 1988, helping local elders collect thousands of family photographs, documents, and taped life stories.",
+          "content": "Rather than writing a lone academic thesis from distant libraries, Jordan opened weekly community history classes at the Butetown Community Centre in 1988, helping local elders collect thousands of family photographs, documents, and taped life stories.",
           "question_badge": "Archival Value",
           "question": "Why was involving local residents as co-researchers vital for preserving Butetown’s past?",
           "model_answer": "Families trusted local classes with treasured photographs and personal memories that official city archives had overlooked, preserving a multicultural British story that might otherwise have vanished.",
@@ -3279,11 +3279,11 @@
         "step2Heading": "Step 2 • Cross-Check Official Minutes Against Residents’ Memory",
         "debateSides": [
           {
-            "heading": "Keep Modern Facts",
+            "heading": "Official Facts (1960s Council Minutes)",
             "prompt": "Note one physical fact council minutes got right."
           },
           {
-            "heading": "Keep Lived Memory",
+            "heading": "Lived Memory (Butetown Oral History Tapes)",
             "prompt": "Note one human truth residents’ tapes preserved."
           }
         ],
@@ -3978,7 +3978,7 @@
                 "detail": "Commissions plaques, renaming, or Missing Pieces entries highlighting overlooked working-class and diverse lives."
               }
             ],
-            "discussion_prompt": "Which option best suits a contested street name or plaque in [Your Town] — and what evidence supports it?",
+            "discussion_prompt": "How should a town weigh historical evidence against public honour when deciding whether to explain, move, or add a new plaque?",
             "prose_hash": "e6483039a0ec"
           }
         }
@@ -4034,8 +4034,8 @@
           "type": "document",
           "title": "Source C: We Are Bristol History Commission Findings (February 2022)",
           "citation": "We Are Bristol History Commission, The Colston Statue: What Next? (Bristol City Council, February 2022).",
-          "text": "“Out of nearly 14,000 consultation responses, four out of five Bristol respondents (80 percent) said the statue should stay preserved and displayed inside a city museum, accompanied by new context explaining both transatlantic slavery and the 2020 protests.”",
-          "content": "“Out of nearly 14,000 consultation responses, four out of five Bristol respondents (80 percent) said the statue should stay preserved and displayed inside a city museum, accompanied by new context explaining both transatlantic slavery and the 2020 protests.”",
+          "text": "Out of nearly 14,000 consultation responses, four out of five Bristol respondents (80 percent) said the statue should stay preserved and displayed inside a city museum, accompanied by new context explaining both transatlantic slavery and the 2020 protests.",
+          "content": "Out of nearly 14,000 consultation responses, four out of five Bristol respondents (80 percent) said the statue should stay preserved and displayed inside a city museum, accompanied by new context explaining both transatlantic slavery and the 2020 protests.",
           "question_badge": "Interpretation A",
           "question": "Why do supporters of museum relocation point to the 2022 consultation as strong backing?",
           "model_answer": "It shows a clear local majority (80 percent of Bristol respondents) favoured preserving the statue as evidence indoors rather than restoring civic honour outdoors or destroying it altogether.",
@@ -4054,8 +4054,8 @@
           "type": "document",
           "title": "Source D: Historic England “Retain and Explain” Principle (Summary)",
           "citation": "Summary of Historic England heritage guidance on contested listed monuments and historic environments.",
-          "text": "“Rather than removing historic monuments from public streets, adding clear, accurate explanatory plaques lets citizens confront uncomfortable chapters openly, protects listed architecture for study, and records how society’s values changed over time.”",
-          "content": "“Rather than removing historic monuments from public streets, adding clear, accurate explanatory plaques lets citizens confront uncomfortable chapters openly, protects listed architecture for study, and records how society’s values changed over time.”",
+          "text": "Rather than removing historic monuments from public streets, adding clear, accurate explanatory plaques lets citizens confront uncomfortable chapters openly, protects listed architecture for study, and records how society’s values changed over time.",
+          "content": "Rather than removing historic monuments from public streets, adding clear, accurate explanatory plaques lets citizens confront uncomfortable chapters openly, protects listed architecture for study, and records how society’s values changed over time.",
           "question_badge": "Interpretation B",
           "question": "What is the strongest historical argument made in favour of “retain and explain”?",
           "model_answer": "Keeping monuments standing with clear explanatory plaques protects architectural history while letting future generations see directly how past values differed and changed over time.",
@@ -4074,8 +4074,8 @@
           "type": "document",
           "title": "Source E: Historians’ Caution on Presentism (Edinburgh Debate Summary)",
           "citation": "Summary of academic objections raised by historians including Tom Devine, Angela McCarthy, and Stephen Mullen (2020–2023).",
-          "text": "“Campaigners seek simple moral verdicts, yet historians must check primary evidence carefully before carving accusations into bronze. Oversimplifying past parliamentary motives risks turning complex historical debates into modern slogans.”",
-          "content": "“Campaigners seek simple moral verdicts, yet historians must check primary evidence carefully before carving accusations into bronze. Oversimplifying past parliamentary motives risks turning complex historical debates into modern slogans.”",
+          "text": "Campaigners seek simple moral verdicts, yet historians must check primary evidence carefully before carving accusations into bronze. Oversimplifying past parliamentary motives risks turning complex historical debates into modern slogans.",
+          "content": "Campaigners seek simple moral verdicts, yet historians must check primary evidence carefully before carving accusations into bronze. Oversimplifying past parliamentary motives risks turning complex historical debates into modern slogans.",
           "question_badge": "Disciplinary Rigour",
           "question": "How does Source E separate doing history from writing campaign slogans?",
           "model_answer": "Historians demand verified archival proof and fair context around complex parliamentary votes, warning against oversimplifying historical causes into neat one-line modern blame.",
@@ -4206,12 +4206,12 @@
           {
             "label": "View A • Museum Relocation (Bristol M Shed)",
             "author": "We Are Bristol History Commission, Feb 2022",
-            "text": "“80 percent of Bristol respondents wanted the statue preserved and displayed inside a city museum with full context on slavery and the 2020 protests.”"
+            "text": "80 percent of Bristol respondents wanted the statue preserved and displayed inside a city museum with full context on slavery and the 2020 protests."
           },
           {
             "label": "View B • Retain & Explain (Edinburgh / Historic England)",
             "author": "Heritage Guidance & Academic Critique, 2020–2023",
-            "text": "“Keeping listed monuments standing with carefully checked plaques protects heritage for study and avoids oversimplifying past politics into slogans.”"
+            "text": "Keeping listed monuments standing with carefully checked plaques protects heritage for study and avoids oversimplifying past politics into slogans."
           }
         ],
         "step1Heading": "Step 1 • Audit Both Views Against Evidence & Public Space",
@@ -4234,8 +4234,7 @@
             "prompt": "Sharpest criticism or risk it faces"
           }
         ],
-        "verdictPrompt": "Which option — or adding a new plaque — works best for your own town’s heritage?",
-        "closingQuestion": "Write one crisp difference between “history” and “public memory.”"
+        "verdictPrompt": "Using View A, View B, and the difference between “history” and “public memory”, explain which approach handles contested monuments better — and why communities still disagree so sharply."
       },
       "tasks": [
         {

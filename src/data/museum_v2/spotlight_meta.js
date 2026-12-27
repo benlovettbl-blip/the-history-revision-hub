@@ -421,9 +421,6 @@ export const MUSEUM_SPOTLIGHT_META = {
   "lhd_01": {
     "hook": "Why does Britain’s newest grid city look completely blank from a car window — until you read the ground?"
   },
-  "lhd_02": {
-    "hook": "Two hundred years before the new city, iron canals carried heavy cargo straight over this valley."
-  },
   "lhd_03": {
     "hook": "Why would a Dundee factory spend a fortune decorating a coal chimney like an Italian bell tower?"
   },
@@ -435,6 +432,9 @@ export const MUSEUM_SPOTLIGHT_META = {
   },
   "lhd_06": {
     "hook": "Why did Edinburgh keep this towering 1827 stone column standing outdoors when Bristol moved Colston inside?"
+  },
+  "lhd_02": {
+    "hook": "Two hundred years before the new city, iron canals carried heavy cargo straight over this valley."
   },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."

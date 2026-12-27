@@ -117,7 +117,7 @@ function renderLhdCustomTaskBody(cfg, r, helpers) {
       <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div class="core-step-head">Step 2 &bull; Cross-Check Both Records Against Your Lesson Notes</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
-          What do pairing a 1901 census schedule and a headteacher’s weekly logbook reveal together that neither shows alone?
+          What does pairing a 1901 census schedule with a headteacher’s weekly logbook reveal that neither record shows alone?
         </div>
         ${renderRuledLines(8, false, true)}
       </div>`;

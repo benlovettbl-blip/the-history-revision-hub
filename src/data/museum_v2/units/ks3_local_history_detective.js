@@ -233,7 +233,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
     id: 'lhd_06',
     wing: 'Conflict & Memory',
     era: 'modern',
-    eraLabel: '20th Century',
+    eraLabel: 'Industrial & Modern',
     sortYear: 1827,
     keyStage: 'KS3',
     lightBackdrop: false,
@@ -246,7 +246,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
     journeySummary: 'St Andrew Square · Edinburgh',
     location: { place: 'St Andrew Square, Edinburgh', coords: [-3.193, 55.954] },
     hideLabelPrompt:
-      'In 1792, Henry Dundas added the word “gradual” to an abolition motion, delaying the end of the British slave trade. Should cities keep tall monuments like this with updated plaques, or move them indoors?',
+      'In 1792, Henry Dundas added the word “gradual” to an abolition motion, sparking fierce debate over whether he delayed abolition or sought a passable compromise. Should cities keep tall monuments like this with updated plaques, or move them indoors?',
     wallLabel:
       'Completed in 1827 above St Andrew Square, the Melville Monument honours Scottish statesman Henry Dundas. Rather than relocating the massive column, Edinburgh followed a retain-and-explain approach—keeping the stone standing outdoors while adding a sharper explanatory plaque at eye level.',
     chapters: [
