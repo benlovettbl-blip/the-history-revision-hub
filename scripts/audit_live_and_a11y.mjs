@@ -224,12 +224,19 @@ async function main() {
     const url = `${R2_ORIGIN}/${item.key.replace(/^\/+/, '')}`;
     try {
       const res = await fetchWithTimeout(url, { method: 'HEAD' });
-      const len = Number(res.headers.get('content-length') || 0);
-      const ct = res.headers.get('content-type') || '';
+      let status = res.status;
+      let len = Number(res.headers.get('content-length') || 0);
+      let ct = res.headers.get('content-type') || '';
+      if (status === 200 && len === 0 && res.headers.get('content-encoding')) {
+        const getRes = await fetchWithTimeout(url, { method: 'GET' });
+        status = getRes.status;
+        if (getRes.headers.get('content-type')) ct = getRes.headers.get('content-type');
+        len = (await getRes.arrayBuffer()).byteLength;
+      }
       const badType =
         (item.key.endsWith('.pdf') && !ct.includes('pdf')) ||
         (item.key.endsWith('.mp3') && !ct.includes('audio') && !ct.includes('mpeg'));
-      return { ...item, url, status: res.status, len, ct, badType };
+      return { ...item, url, status, len, ct, badType };
     } catch (err) {
       return { ...item, url, status: 0, len: 0, ct: '', error: err.message };
     }
