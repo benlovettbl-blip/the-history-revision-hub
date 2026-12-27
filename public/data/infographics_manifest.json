@@ -22181,5 +22181,142 @@
         "⚡ Outcome (1660–1689): Plague, Fire & 1689 Settlement — Restoration (1660)"
       ]
     }
+  ],
+  "ks3_local_history_detective": [
+    {
+      "unit": "ks3_local_history_detective",
+      "lessonId": "l1_milton_keynes_map_regression",
+      "slug": "ks3_local_history_detective_l01_visual_story_sheet",
+      "title": "How Much History Survived Milton Keynes? (AD 43–1967)",
+      "topic": "Enquiry 1: Peeling Back the Map — Landscapes & the \"Anywhere\" Principle",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l01_cinema.mp3?v=913403bf",
+      "durationSec": 107.9,
+      "stepNum": 1,
+      "stepTotal": 5,
+      "lessonIndex": 0,
+      "ktBadge": "KS3 • Enquiry 1",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/ks3_local_history_detective/lhd_l1_bradwell_abbey.jpg",
+      "interactiveUrl": "/units/ks3_local_history_detective/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1967): 1967: The Grid-City Myth — 1967: The Grid-City Myth",
+        "Stage 2 (1811–1838): Iron Aqueduct & Rail Works — Iron Aqueduct & Rail Works",
+        "Stage 3 (1086–1840s): Tithe Maps & 13 Villages — Tithe Maps & 13 Villages",
+        "Stage 4 (AD 43–1955): Watling Street & Palimpsest — Watling Street & Palimpsest",
+        "Stage 5 (1967–Today): Bradwell Abbey Parkland — Bradwell Abbey Parkland",
+        "Outcome (1978): No Town Starts Blank — No Town Starts Blank"
+      ]
+    },
+    {
+      "unit": "ks3_local_history_detective",
+      "lessonId": "l2_dundee_adopt_a_house",
+      "slug": "ks3_local_history_detective_l02_visual_story_sheet",
+      "title": "What Do Dundee’s Archives Reveal & Hide? (1866–1901)",
+      "topic": "Enquiry 2: Behind the Front Door — \"Adopt a House\", Censuses & School Logbooks",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l02_cinema.mp3?v=58abcd13",
+      "durationSec": 105.2,
+      "stepNum": 2,
+      "stepTotal": 5,
+      "lessonIndex": 1,
+      "ktBadge": "KS3 • Enquiry 2",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/ks3_local_history_detective/lhd_l2_dundee_lochee.jpg",
+      "interactiveUrl": "/units/ks3_local_history_detective/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1851–1901): Juteopolis & Cox’s Stack — Juteopolis & Cox’s Stack",
+        "Stage 2 (1901): Little Tipperary in Lochee — Little Tipperary in Lochee",
+        "Stage 3 (1881–1901): What Census Columns Hide — What Census Columns Hide",
+        "Stage 4 (1872–1901): Scottish School Logbooks — Scottish School Logbooks",
+        "Stage 5 (1901): Mill Yard & Real Weeks — Mill Yard & Real Weeks",
+        "Outcome (Method): Link Two Archives Always — Link Two Archives Always"
+      ]
+    },
+    {
+      "unit": "ks3_local_history_detective",
+      "lessonId": "l3_belfast_total_war",
+      "slug": "ks3_local_history_detective_l03_visual_story_sheet",
+      "title": "How Did Two World Wars Scar Belfast? (1911–1945)",
+      "topic": "Enquiry 3: Names in Stone, Streets in Flames — Total War on Belfast’s Doorstep",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l03_cinema.mp3?v=8f58d0c6",
+      "durationSec": 108.9,
+      "stepNum": 3,
+      "stepTotal": 5,
+      "lessonIndex": 2,
+      "ktBadge": "KS3 • Enquiry 3",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/ks3_local_history_detective/lhd_l3_belfast_cavehill.jpg",
+      "interactiveUrl": "/units/ks3_local_history_detective/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1911): Shipyard Boom Pre-1914 — Shipyard Boom Pre-1914",
+        "Stage 2 (1914–1918): Empty Doors & Carved Stone — Empty Doors & Carved Stone",
+        "Stage 3 (Apr 1941): Easter Tuesday Air Raid — Easter Tuesday Air Raid",
+        "Stage 4 (Spring 1941): Ditchers & Irish Fire Aid — Ditchers & Irish Fire Aid",
+        "Stage 5 (1919–Today): Uniform Overseas Graves — Uniform Overseas Graves",
+        "Outcome (Post-1919): Equality in Bronze Plaques — Equality in Bronze Plaques"
+      ]
+    },
+    {
+      "unit": "ks3_local_history_detective",
+      "lessonId": "l4_cardiff_butetown_oral_history",
+      "slug": "ks3_local_history_detective_l04_visual_story_sheet",
+      "title": "Memory vs Minutes in Cardiff’s Tiger Bay (1880s–1988)",
+      "topic": "Enquiry 4: Memory Versus Minutes — Critical Oral History in Cardiff’s Tiger Bay",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l04_cinema.mp3?v=dcba1a13",
+      "durationSec": 105.7,
+      "stepNum": 4,
+      "stepTotal": 5,
+      "lessonIndex": 3,
+      "ktBadge": "KS3 • Enquiry 4",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/ks3_local_history_detective/lhd_l4_cardiff_pierhead_docks.jpg",
+      "interactiveUrl": "/units/ks3_local_history_detective/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1880s–1950s): Cardiff Coal Port World — Cardiff Coal Port World",
+        "Stage 2 (1960s): Official Slum Clearance — Official Slum Clearance",
+        "Stage 3 (1960s): Clearing Loudoun Square — Clearing Loudoun Square",
+        "Stage 4 (1988): 1988 Oral History Classes — 1988 Oral History Classes",
+        "Stage 5 (1960s–Today): Pierhead & Lost Streets — Pierhead & Lost Streets",
+        "Outcome (Portelli): Pair Tapes With Dates — Pair Tapes With Dates"
+      ]
+    },
+    {
+      "unit": "ks3_local_history_detective",
+      "lessonId": "l5_bristol_edinburgh_public_memory",
+      "slug": "ks3_local_history_detective_l05_visual_story_sheet",
+      "title": "Who Owns the Plinth? Two UK Cities (1895–2023)",
+      "topic": "Enquiry 5: Who Owns the Plinth? Statues, Street Names & Contested Public Memory",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "audio": "/audio/visual_sheets/ks3_local_history_detective/l05_cinema.mp3?v=552d7e6b",
+      "durationSec": 101.8,
+      "stepNum": 5,
+      "stepTotal": 5,
+      "lessonIndex": 4,
+      "ktBadge": "KS3 • Enquiry 5",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/ks3_local_history_detective/lhd_l5_colston_plinth_empty.jpg",
+      "interactiveUrl": "/units/ks3_local_history_detective/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1895): 1895 Bronze & Silence — 1895 Bronze & Silence",
+        "Stage 2 (2018–2020): Stalled Plaque & June 2020 — Stalled Plaque & June 2020",
+        "Stage 3 (2021–2022): Bristol’s M Shed Display — Bristol’s M Shed Display",
+        "Stage 4 (2020–2023): Edinburgh’s Plaque Debate — Edinburgh’s Plaque Debate",
+        "Stage 5 (Today): Adding Missing Blue Plaques — Adding Missing Blue Plaques",
+        "Outcome (Verdict): History vs Public Memory — History vs Public Memory"
+      ]
+    }
   ]
 }

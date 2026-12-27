@@ -419,7 +419,7 @@ export const MUSEUM_SPOTLIGHT_META = {
     "hook": "One fragile folded pass meant the difference between re-enslavement and freedom in 1783."
   },
   "lhd_01": {
-    "hook": "How a 14th-century pilgrimage chapel survived at the heart of a brand-new 1967 grid city."
+    "hook": "Why does Britain’s newest grid city look completely blank from a car window — until you read the ground?"
   },
   "lhd_02": {
     "hook": "Two hundred years before the new city, iron canals carried heavy cargo straight over this valley."
@@ -428,13 +428,13 @@ export const MUSEUM_SPOTLIGHT_META = {
     "hook": "Why would a Dundee factory spend a fortune decorating a coal chimney like an Italian bell tower?"
   },
   "lhd_04": {
-    "hook": "Every bronze circle arrived in a cardboard folder—quiet proof of how one war reached every street."
+    "hook": "After Easter Tuesday 1941, clearing rubble became a quiet daily act of survival along Belfast’s streets."
   },
   "lhd_05": {
-    "hook": "How a battery-powered box saved community voices missing from city council minutes."
+    "hook": "Behind these coal cranes lived one of Britain’s earliest global multicultural port neighbourhoods."
   },
   "lhd_06": {
-    "hook": "Why did Bristol display this statue lying flat inside a museum with its paint marks untouched?"
+    "hook": "Why did Edinburgh keep this towering 1827 stone column standing outdoors when Bristol moved Colston inside?"
   },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."

@@ -23,6 +23,7 @@ const CORE_V2_UNITS = [
   'industrialisation_and_empire',
   'interwar_ww2',
   'ks3_migration_britain',
+  'ks3_local_history_detective',
   'medieval_england',
   'medieval_world_connected',
   'monarchy_religion_power',

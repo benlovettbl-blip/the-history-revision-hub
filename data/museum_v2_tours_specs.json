@@ -16485,6 +16485,234 @@
           "text": "Grand peace treaties redrew maps to the Mississippi without asking Indigenous allies. Yet one stamped dockside certificate saved a real human life—even as cold winters and rocky unequal plots waited north in Birchtown."
         }
       ]
+    },
+    {
+      "id": "lhd_01",
+      "unitId": "ks3_local_history_detective",
+      "title": "Central Milton Keynes Grid Boulevard",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks3_local_history_detective/lhd_l1_mk_grid.jpg",
+      "styleSuffix": "speaking with warm investigative clarity and measured British documentary pace",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Modern Facade",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 46,
+          "text": "Wide glass roofs and straight boulevards fool visitors into calling Milton Keynes a city with zero past."
+        },
+        {
+          "id": "b2",
+          "label": "Green Margins",
+          "scale": 1.42,
+          "originX": 28,
+          "originY": 58,
+          "text": "Yet leafy trees frame older village tracks, Roman Watling Street, and medieval abbey stone right beyond the shops."
+        },
+        {
+          "id": "b3",
+          "label": "Peel Back the Map",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Map regression teaches detectives to strip away modern concrete first — and discover two thousand years waiting below."
+        }
+      ]
+    },
+    {
+      "id": "lhd_02",
+      "unitId": "ks3_local_history_detective",
+      "title": "Wolverton Iron Trunk Aqueduct",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks3_local_history_detective/lhd_l1_wolverton_aqueduct.jpg",
+      "styleSuffix": "speaking with crisp curiosity and lively museum-curator warmth",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Bolted Iron Trough",
+          "scale": 1.58,
+          "originX": 52,
+          "originY": 56,
+          "text": "Follow the dark cast-iron plates holding canal water straight over the River Great Ouse since eighteen eleven."
+        },
+        {
+          "id": "b2",
+          "label": "Towpath & Narrowboat",
+          "scale": 1.48,
+          "originX": 46,
+          "originY": 36,
+          "text": "Heavy cargo glided along this skyway more than a century and a half before Milton Keynes existed."
+        },
+        {
+          "id": "b3",
+          "label": "Layered Transport",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 50,
+          "text": "Soon railway workshops rose beside the water, turning rural meadows into a humming industrial valley."
+        }
+      ]
+    },
+    {
+      "id": "lhd_03",
+      "unitId": "ks3_local_history_detective",
+      "title": "Cox’s Stack, Camperdown Works (Lochee)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks3_local_history_detective/lhd_l2_coxs_stack.jpg",
+      "styleSuffix": "speaking with calm northern British authority and rich industrial storytelling",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Italianate Brick Crown",
+          "scale": 1.62,
+          "originX": 50,
+          "originY": 22,
+          "text": "Few coal chimneys ever looked like a Florentine bell tower. Cox Brothers paid dearly to make this brick stack unforgettable."
+        },
+        {
+          "id": "b2",
+          "label": "Towering Scale",
+          "scale": 1.46,
+          "originX": 50,
+          "originY": 54,
+          "text": "Rising eighty-six metres over Lochee, it vented twenty-nine steam boilers fuelled by raw jute shipped from Bengal."
+        },
+        {
+          "id": "b3",
+          "label": "Skyline vs Census",
+          "scale": 1.06,
+          "originX": 50,
+          "originY": 48,
+          "text": "Brickwork broadcasts owners’ pride; only pairing census sheets with school logbooks exposes tired half-timers below."
+        }
+      ]
+    },
+    {
+      "id": "lhd_04",
+      "unitId": "ks3_local_history_detective",
+      "title": "Belfast Blitz Street Rubble Clearance",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "backdropStyle": "dark",
+      "image": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg",
+      "styleSuffix": "speaking quietly, solemnly, and respectfully with measured documentary dignity",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Shattered Brick Terraces",
+          "scale": 1.52,
+          "originX": 50,
+          "originY": 52,
+          "text": "After Easter Tuesday, nineteen forty-one, shattered terraces lined streets where planners assumed bombers could never reach."
+        },
+        {
+          "id": "b2",
+          "label": "Civil Defence Crews",
+          "scale": 1.48,
+          "originX": 38,
+          "originY": 62,
+          "text": "Workers and neighbours cleared broken brick by hand, after over seven hundred civilians lost their lives overnight."
+        },
+        {
+          "id": "b3",
+          "label": "Shared Survival",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Families climbed Cavehill at dusk for safety, while thirteen fire appliances drove north through darkness from neutral Ireland."
+        }
+      ]
+    },
+    {
+      "id": "lhd_05",
+      "unitId": "ks3_local_history_detective",
+      "title": "Coal Ships & Merchant Crews at Cardiff Docks",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks3_local_history_detective/lhd_l4_cardiff_docks.jpg",
+      "styleSuffix": "speaking with warm curiosity and clear social-history rhythm",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Crowded Coal Quays",
+          "scale": 1.54,
+          "originX": 48,
+          "originY": 52,
+          "text": "Steam cranes loaded Welsh coal aboard merchant ships bound for harbours across every major ocean."
+        },
+        {
+          "id": "b2",
+          "label": "Global Crews",
+          "scale": 1.46,
+          "originX": 60,
+          "originY": 58,
+          "text": "Sailors from Yemen, Somalia, the Caribbean, and Greece settled directly behind these dock walls in Tiger Bay."
+        },
+        {
+          "id": "b3",
+          "label": "Beyond the Ledgers",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Official shipping files counted tonnage cleanly — it took nineteen eighty-eight tape recordings to save residents’ lived voices."
+        }
+      ]
+    },
+    {
+      "id": "lhd_06",
+      "unitId": "ks3_local_history_detective",
+      "title": "Melville Monument, St Andrew Square",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks3_local_history_detective/lhd_l5_melville_monument.jpg",
+      "styleSuffix": "speaking with poised, impartial British documentary balance",
+      "defaultPauseAfterSec": 0.55,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Rising Sandstone Pillar",
+          "scale": 1.56,
+          "originX": 50,
+          "originY": 32,
+          "text": "Built in eighteen twenty-seven, this towering column honours Scottish minister Henry Dundas high above Edinburgh’s New Town."
+        },
+        {
+          "id": "b2",
+          "label": "Eye-Level Context",
+          "scale": 1.46,
+          "originX": 50,
+          "originY": 74,
+          "text": "Instead of removing the stone, Edinburgh kept it outdoors and added an explanatory plaque outlining his role in delaying abolition."
+        },
+        {
+          "id": "b3",
+          "label": "Two Cities Compared",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 48,
+          "text": "Beside Bristol’s gallery display indoors, this square marks the debate between tested history and shared public memory."
+        }
+      ]
     }
   ]
 }

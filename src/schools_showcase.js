@@ -18,7 +18,7 @@ const VERIFIED_STATS = {
   pdfs: 2563,
   audioTracks: 40029,
   sourceTours: 2451,
-  museumCloseLooks: 324,
+  museumCloseLooks: 330,
   libraryStories: 190,
   plateTabs: 156,
   registeredSources: 9752,

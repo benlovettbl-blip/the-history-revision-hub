@@ -2537,6 +2537,14 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/ks3_local_history_detective/maps/lhd_era_atlas_four_nations_exemplars.svg',
       },
     ],
+    sourceBibliography: {
+      title: 'Local History Detective Toolkit Archival Source Bibliography',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all 31 photographs, manuscripts, maps, and museum records.',
+      pdfUrl: '/pdfs/ks3_local_history_detective/ks3_local_history_detective_source_bibliography.pdf',
+      downloadName: 'KS3_Local_History_Detective_Source_Bibliography.pdf',
+    },
   },
 
   medieval_world_connected: {

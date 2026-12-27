@@ -1,36 +1,39 @@
 /**
- * Museum V2 — Curated Unit Sidecar: `ks3_local_history_detective` (6 Exhibits)
+ * Museum V2 — Curated Unit Sidecar: `ks3_local_history_detective` (6 Exhibits, 100% Layer 2 Wired)
+ * Guardrails:
+ *  - All 6 exhibit images match Layer 2 `narrative_block.image` plates 1-to-1.
+ *  - `lhd_04` (Belfast Blitz, IWM H9464) is `tone: 'solemn'` -> zero connected, empty hideLabelPrompt, zero incoming links.
  */
 
 export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
   lhd_01: {
     id: 'lhd_01',
     wing: 'Everyday Life',
-    era: 'medieval',
-    eraLabel: 'Ancient & Medieval',
-    sortYear: 1350,
+    era: 'modern',
+    eraLabel: 'Industrial & Modern',
+    sortYear: 1967,
     keyStage: 'KS3',
     lightBackdrop: false,
     isDocumentaryPhoto: true,
     institutionType: 'heritage',
     tone: 'standard',
-    scale: 'Medieval stone chapel preserved inside modern parkland',
-    alt: 'Small medieval limestone chapel of St Mary at Bradwell Abbey framed by trees and lawn in Milton Keynes.',
-    hook: 'How a 14th-century pilgrimage chapel survived at the heart of a brand-new 1967 grid city.',
-    journeySummary: 'Bradwell Abbey · Milton Keynes',
-    location: { place: 'Bradwell Abbey, Milton Keynes', coords: [-0.795, 52.044] },
+    scale: 'Planned new-town commercial boulevard & grid',
+    alt: 'Central Milton Keynes modern steel-and-glass leisure hall framed by wide grid boulevards and young leafy trees.',
+    hook: 'Why does Britain’s newest grid city look completely blank from a car window — until you read the ground?',
+    journeySummary: 'Central Milton Keynes · Buckinghamshire',
+    location: { place: 'Central Milton Keynes', coords: [-0.759, 52.041] },
     hideLabelPrompt:
-      'Milton Keynes was designed in 1967 around wide dual carriageways and concrete grids. Why is this small stone chapel still standing right in the middle of the new town?',
+      'Outsiders joked this planned 1967 city had zero history. What older routes, villages, and monuments actually sit quietly beneath today’s wide grid boulevards?',
     wallLabel:
-      'St Mary’s Chapel is the surviving heart of Bradwell Abbey, a medieval priory founded in the twelfth century and rebuilt around 1350. Rather than clearing older landmarks for the 1967 grid, Milton Keynes planners preserved the chapel, fishponds, and farm tracks inside public parkland.',
+      'Designated in January 1967 across nearly 22,000 acres of north Buckinghamshire, Milton Keynes became famous for fast dual carriageways and sleek modern centres. Yet working backwards from this boulevard exposes Roman Watling Street (A5), medieval Bradwell Abbey, 1840s tithe hedges, and Wolverton’s 1838 railway town.',
     chapters: [
       {
-        heading: 'Peeling Back the Landscape',
-        body: 'Map regression works backwards from a modern street. Removing the 1967 grid exposes Victorian railway works, 1840s tithe-map hedges, medieval village parishes, and Roman Watling Street underneath.',
+        heading: 'Peeling Back the Grid',
+        body: 'Map regression works backwards from today’s tarmac. Removing the 1967 grid exposes Victorian railway terraces, an 1811 iron canal aqueduct, thirteen Domesday villages, and Roman Watling Street underneath.',
       },
       {
-        heading: 'The Palimpsest Principle',
-        body: 'Historians call a landscape with older layers showing through a palimpsest. Even brand-new towns and modern suburbs carry older field boundaries, tracks, and stone buildings beneath today’s pavement.',
+        heading: 'The Anywhere Principle',
+        body: 'W. G. Hoskins compared Britain’s landscape to a palimpsest. Even brand-new suburbs and housing estates retain older field boundaries, lanes, and boundary walls beneath modern concrete.',
       },
     ],
     journey: null,
@@ -44,7 +47,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
       },
     ],
     connected: [
-      { id: 'lhd_02', reason: 'Compare a medieval chapel with Victorian railway engineering nearby' },
+      { id: 'lhd_02', reason: 'Peel back 156 years before the 1967 grid to find the 1811 canal corridor' },
     ],
   },
 
@@ -89,7 +92,8 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
       },
     ],
     connected: [
-      { id: 'lhd_01', reason: 'See how medieval, canal, and railway layers sit side by side' },
+      { id: 'lhd_01', reason: 'Contrast 1811 canal iron with the 1967 planned city grid' },
+      { id: 'lhd_03', reason: 'Compare industrial transport pride with Dundee’s soaring jute chimney' },
     ],
   },
 
@@ -134,7 +138,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
       },
     ],
     connected: [
-      { id: 'lhd_04', reason: 'Compare industrial cities reshaped by global trade and total war' },
+      { id: 'lhd_02', reason: 'Compare global industrial landmarks across Scotland and Buckinghamshire' },
     ],
   },
 
@@ -143,29 +147,28 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
     wing: 'Conflict & Memory',
     era: 'modern',
     eraLabel: '20th Century',
-    sortYear: 1919,
+    sortYear: 1941,
     keyStage: 'KS3',
     lightBackdrop: false,
     isDocumentaryPhoto: true,
     institutionType: 'museum',
     tone: 'solemn',
-    scale: '12 cm diameter · cast bronze memorial medallion',
-    alt: 'Circular cast bronze First World War memorial plaque bearing Britannia, a lion, and the raised name of a fallen soldier.',
-    hook: 'Every bronze circle arrived in a cardboard folder—quiet proof of how one war reached every street.',
-    journeySummary: 'UK & Ireland · Family Keepsake',
+    scale: 'Archival black-and-white photograph · IWM H9464',
+    alt: 'Civil defence workers and residents clearing shattered brick rubble across a bombed Belfast street after the April 1941 Blitz.',
+    hook: 'After Easter Tuesday 1941, clearing rubble became a quiet daily act of survival along Belfast’s streets.',
+    journeySummary: 'Belfast · Imperial War Museums (H9464)',
     location: { place: 'Belfast, Northern Ireland', coords: [-5.93, 54.597] },
-    hideLabelPrompt:
-      'Over a million of these heavy bronze plaques were posted to next of kin after the First World War. What detail is deliberately left off the inscription, and why?',
+    hideLabelPrompt: '',
     wallLabel:
-      'Cast from gunmetal bronze and sent to bereaved families after 1918, each memorial plaque carried the deceased person’s full name with no rank or regiment. That choice treated a private riveter from Belfast’s shipyards and a senior officer alike on the face of the metal.',
+      'Recorded by official wartime photographers after the Easter Tuesday raid of 15–16 April 1941, this Imperial War Museums photograph shows workers clearing shattered brick terraces in Belfast. Planners had assumed Northern Ireland lay out of bomber range, leaving far too few shelters and guns when roughly 200 aircraft struck and killed over 700 civilians.',
     chapters: [
       {
-        heading: 'Reading Objects Alongside Streets',
-        body: 'Parish stone tablets, CWGC headstones, and bronze family plaques each capture a slightly different memory of 1914–1918: local street loss, overseas burial, and private household grief.',
+        heading: 'When Total War Reached Home Streets',
+        body: 'Unlike First World War trenches across the sea, the April 1941 air raids struck brick homes, shops, and water mains directly. In the nights that followed, thousands of families walked up Cavehill and Divis Mountain with blankets.',
       },
       {
-        heading: 'Two Wars in One City',
-        body: 'In Belfast, First World War loss travelled home across the sea by letter and bronze plaque. In April 1941, air raids brought total war straight onto shipyard streets and homes.',
+        heading: 'Solidarity Across a Wartime Border',
+        body: 'Even though independent Ireland stayed officially neutral, thirteen fire appliances drove north through blackout roads from Dublin, Dún Laoghaire, Dundalk, and Drogheda to help exhausted Belfast crews.',
       },
     ],
     journey: null,
@@ -178,9 +181,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
         title: 'Local History Detective · Total War in Belfast',
       },
     ],
-    connected: [
-      { id: 'lhd_06', reason: 'Compare how memorials and plaques shape public memory over time' },
-    ],
+    connected: [],
   },
 
   lhd_05: {
@@ -188,29 +189,29 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
     wing: 'Voices & Archive',
     era: 'modern',
     eraLabel: '20th Century',
-    sortYear: 1968,
+    sortYear: 1900,
     keyStage: 'KS3',
-    lightBackdrop: true,
+    lightBackdrop: false,
     isDocumentaryPhoto: true,
     institutionType: 'archive',
     tone: 'standard',
-    scale: 'Portable field recorder · reel-to-reel magnetic tape',
-    alt: 'Vintage silver Uher 4000 Report portable reel-to-reel audio tape recorder with mechanical dials and microphone socket.',
-    hook: 'How a battery-powered box saved community voices missing from city council minutes.',
-    journeySummary: 'Butetown · Cardiff Docks',
+    scale: 'Archival dockside photograph · Bute Docks, Cardiff',
+    alt: 'Steamships, dock cranes, and merchant crews crowded along Cardiff’s coal-export wharves in the late Victorian period.',
+    hook: 'Behind these coal cranes lived one of Britain’s earliest global multicultural port neighbourhoods.',
+    journeySummary: 'Bute Docks · Cardiff',
     location: { place: 'Butetown, Cardiff', coords: [-3.168, 51.464] },
     hideLabelPrompt:
-      'Official planning files recorded damp walls and street measurements in 1960s Cardiff. What kind of evidence could a portable tape recorder capture that paper minutes missed?',
+      'Official port photographs tracked coal cranes, hulls, and export tonnage at Cardiff Docks. What vital community story sat just out of frame behind the quay walls?',
     wallLabel:
-      'Portable reel-to-reel recorders allowed oral historians to sit inside living rooms instead of waiting behind archive desks. In Butetown, community projects from 1988 onwards recorded elders’ memories of dockland streets, cafés, languages, and the upheaval when Loudoun Square was cleared.',
+      'From the 1880s onward, Welsh steam coal sailed from Bute Docks to coaling stations across every ocean. Behind those cranes sat Butetown—known worldwide as Tiger Bay—where Yemeni, Somali, Caribbean, Greek, and Welsh families built lasting streets largely unrecorded in official files until community oral histories began in 1988.',
     chapters: [
       {
-        heading: 'Testing Memory Against Paper',
-        body: 'Oral history does not replace official documents. Placing recorded interviews alongside council maps and housing surveys lets historians test both physical conditions and lived belonging.',
+        heading: 'From Export Figures to Living Voices',
+        body: 'Dock ledgers and 1960s council housing surveys logged tons of coal and damp brickwork reliably. Only recorded kitchen-table interviews captured the warmth, languages, and neighbourhood ties lost when Loudoun Square was cleared.',
       },
       {
-        heading: 'Whose Voice Survives?',
-        body: 'Without deliberate recording projects, multilingual working-class port communities can leave far thinner paper trails than the officials who planned their demolition.',
+        heading: 'Testing Both Records Side by Side',
+        body: 'Oral history complements official paper rather than replacing it. Cross-checking resident memories against dated maps and council minutes exposes what each archive quietly omits.',
       },
     ],
     journey: null,
@@ -224,7 +225,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
       },
     ],
     connected: [
-      { id: 'lhd_06', reason: 'Ask whose perspective is centred in museums and public spaces' },
+      { id: 'lhd_06', reason: 'Ask whose history cities choose to display in public squares today' },
     ],
   },
 
@@ -233,29 +234,29 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
     wing: 'Conflict & Memory',
     era: 'modern',
     eraLabel: '20th Century',
-    sortYear: 2021,
+    sortYear: 1827,
     keyStage: 'KS3',
     lightBackdrop: false,
     isDocumentaryPhoto: true,
-    institutionType: 'museum',
+    institutionType: 'heritage',
     tone: 'standard',
-    scale: 'Full-size bronze figure displayed horizontally in a museum gallery',
-    alt: 'The weathered bronze statue of Edward Colston laid horizontally on wooden supports inside Bristol’s M Shed museum with paint marks still visible.',
-    hook: 'Why did Bristol display this statue lying flat inside a museum with its paint marks untouched?',
-    journeySummary: 'M Shed · Bristol Harbourside',
-    location: { place: 'M Shed, Bristol', coords: [-2.598, 51.447] },
+    scale: '45-metre sandstone column · St Andrew Square, Edinburgh',
+    alt: 'The tall sandstone Melville Monument rising above St Andrew Square gardens in Edinburgh’s New Town.',
+    hook: 'Why did Edinburgh keep this towering 1827 stone column standing outdoors when Bristol moved Colston inside?',
+    journeySummary: 'St Andrew Square · Edinburgh',
+    location: { place: 'St Andrew Square, Edinburgh', coords: [-3.193, 55.954] },
     hideLabelPrompt:
-      'After being pulled down in June 2020 and lifted from the harbour, this statue was neither repaired for the street nor melted away. What does placing it sideways in a museum tell visitors?',
+      'In 1792, Henry Dundas added the word “gradual” to an abolition motion, delaying the end of the British slave trade. Should cities keep tall monuments like this with updated plaques, or move them indoors?',
     wallLabel:
-      'Following a public consultation that drew nearly 14,000 responses, Bristol displayed the 1895 Edward Colston statue horizontally inside M Shed beside protest placards and historical context. Leaving it indoors preserved both the Victorian monument and the debate over its place in public memory.',
+      'Completed in 1827 above St Andrew Square, the Melville Monument honours Scottish statesman Henry Dundas. Rather than relocating the massive column, Edinburgh followed a retain-and-explain approach—keeping the stone standing outdoors while adding a sharper explanatory plaque at eye level.',
     chapters: [
       {
-        heading: 'Two Cities, Two Approaches',
-        body: 'While Bristol relocated its statue into a museum, Edinburgh chose to keep the tall Melville Monument standing in St Andrew Square and add a revised historical plaque explaining Henry Dundas’s role in delaying abolition.',
+        heading: 'Two Cities, Two Public Choices',
+        body: 'Bristol answered the debate over Edward Colston by moving his statue horizontally into M Shed museum with protest paint intact. Edinburgh left its stone pillar on the skyline with added historical context.',
       },
       {
         heading: 'History Versus Public Memory',
-        body: 'History examines primary evidence carefully to understand the past. Public memory decides what a city chooses to honour, explain, or relocate in its shared streets today.',
+        body: 'History examines primary evidence carefully to test what happened and why. Public memory decides what living citizens choose to honour, rename, or explain in shared streets.',
       },
     ],
     journey: null,
@@ -269,7 +270,7 @@ export const KS3_LOCAL_HISTORY_DETECTIVE_CURATED = {
       },
     ],
     connected: [
-      { id: 'lhd_04', reason: 'Contrast a wartime memorial plaque with a contested 1895 statue' },
+      { id: 'lhd_05', reason: 'Compare hidden port stories in Cardiff with visible monuments in Edinburgh' },
     ],
   },
 };

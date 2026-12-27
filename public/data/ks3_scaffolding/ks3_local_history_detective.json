@@ -9,31 +9,36 @@
           "index": 0,
           "stageRef": "[1.3]",
           "hint": "Check [1.3]: Were 1086 villages sudden rebuilding or older settled farmland?",
-          "check": "Low transformation (2–3/10): Domesday recorded existing ploughlands, mills, and thirteen older parish settlements."
+          "check": "Low transformation (2–3/10): Domesday recorded existing ploughlands, mills, and thirteen older parish settlements.",
+          "score": 2
         },
         {
           "index": 1,
           "stageRef": "[1.4]",
           "hint": "Check [1.4]: What local landmark arrived around 1155?",
-          "check": "Moderate local change (3–4/10): Bradwell Abbey added a Benedictine stone chapel and priory fishponds."
+          "check": "Moderate local change (3–4/10): Bradwell Abbey added a Benedictine stone chapel and priory fishponds.",
+          "score": 4
         },
         {
           "index": 2,
           "stageRef": "[1.2]",
           "hint": "Check [1.2]: How did the 1811 canal aqueduct alter freight across the valley?",
-          "check": "Clear upward jump (5–6/10): Iron Trunk Aqueduct pushed heavy Grand Union Canal freight over the River Great Ouse."
+          "check": "Clear upward jump (5–6/10): Iron Trunk Aqueduct pushed heavy Grand Union Canal freight over the River Great Ouse.",
+          "score": 6
         },
         {
           "index": 3,
           "stageRef": "[1.2]",
           "hint": "Check [1.2]: What happened beside the London to Birmingham line in 1838?",
-          "check": "Sharp industrial rise (7–8/10): Wolverton Railway Works drew Victorian red-brick terraces and hundreds of engineers."
+          "check": "Sharp industrial rise (7–8/10): Wolverton Railway Works drew Victorian red-brick terraces and hundreds of engineers.",
+          "score": 8
         },
         {
           "index": 4,
           "stageRef": "[1.1–1.5]",
           "hint": "Check [1.1–1.5]: Did the 1967 grid wipe out everything before it?",
-          "check": "Peak surface change (9–10/10) across 22,000 acres — yet Bradwell Abbey, Watling Street, and Wolverton survived."
+          "check": "Peak surface change (9–10/10) across 22,000 acres — yet Bradwell Abbey, Watling Street, and Wolverton survived.",
+          "score": 9
         }
       ],
       "prompts": [
