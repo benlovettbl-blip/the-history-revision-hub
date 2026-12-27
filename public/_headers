@@ -171,6 +171,9 @@
 /ks3-local-history-detective*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/ks3-pre-1066-britain*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
