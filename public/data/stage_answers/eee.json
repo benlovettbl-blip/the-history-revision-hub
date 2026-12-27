@@ -208,7 +208,7 @@
           },
           {
             "hint": "Rival royal arms",
-            "bullet": "Mary Stuart married Dauphin Francis and quartered English arms → asserted Catholic claim to Elizabeth’s crown"
+            "bullet": "Mary Stuart married Dauphin Francis and added England’s royal arms → asserted Catholic claim to Elizabeth’s crown"
           }
         ],
         "context": [
@@ -236,8 +236,8 @@
           }
         ],
         "watch_out": "Spain was not England’s main enemy in 1558—Philip II had been Mary I’s husband, whereas France and French-backed Scotland posed the immediate threat.",
-        "prose_hash": "e29f76074e",
-        "prose_fp": "ad42c8fc",
+        "prose_hash": "b57f79921f",
+        "prose_fp": "79b36833",
         "question_hash": "b1ce80950d"
       }
     ],
@@ -283,9 +283,9 @@
           }
         ],
         "watch_out": "Protestant exiles who fled Queen Mary I’s burnings returned as strict Calvinists—do not confuse them with English Catholics.",
-        "prose_hash": "df27e8b076",
+        "prose_hash": "031b955d49",
         "question_hash": "8c4e1b17e9",
-        "prose_fp": "277ae9dc"
+        "prose_fp": "46b9b30c"
       },
       {
         "stage": 2,
@@ -345,7 +345,7 @@
           },
           {
             "hint": "Visual appearance",
-            "bullet": "Ornaments Rubric kept clerical vestments and church decoration → reassured traditional rural parishes"
+            "bullet": "Church rules kept traditional robes and ornaments → reassured traditional rural parishes"
           }
         ],
         "context": [
@@ -369,13 +369,13 @@
           },
           {
             "badge": "CHURCH ROBES",
-            "stem": "Keeping familiar clerical robes and ornaments under the ____________ reassured rural parishes, though it later angered ____________."
+            "stem": "Keeping traditional church robes and ornaments under the 1559 ____________ reassured country parishes, though it later angered ____________."
           }
         ],
         "watch_out": "Recusants were Catholics who stayed away from Church of England services—not violent plotters.",
-        "prose_hash": "7c61400b51",
+        "prose_hash": "23a08d08c7",
         "question_hash": "ac96794431",
-        "prose_fp": "aa17a6c3"
+        "prose_fp": "b23cff4d"
       },
       {
         "stage": 4,
@@ -418,9 +418,9 @@
           }
         ],
         "watch_out": "The 57 Royal Injunctions were practical royal instructions issued by Cecil—not a third Act of Parliament.",
-        "prose_hash": "4c061778ff",
+        "prose_hash": "dce5d7b763",
         "question_hash": "d486d3d09e",
-        "prose_fp": "54fa1bc6"
+        "prose_fp": "1303573b"
       },
       {
         "stage": 5,
@@ -468,7 +468,7 @@
             "stem": "Reading set sermons from The Book of ____________ every Sunday preached loyalty to Elizabeth because England lacked a ____________."
           }
         ],
-        "watch_out": "Visitations were not friendly parish visits—they were official royal inspections that checked clerical oaths, church interiors, and collection of the one-shilling recusancy fine.",
+        "watch_out": "Visitations were not friendly parish visits—they were official royal inspections that checked parish oaths, church interiors, and collection of the one-shilling recusancy fine.",
         "prose_fp": "dd2580a1"
       }
     ],
@@ -527,7 +527,7 @@
           },
           {
             "hint": "Strict dress rulebook",
-            "bullet": "Archbishop Matthew Parker issued his 1566 Book of Advertisements → enforced strict clerical dress uniformity"
+            "bullet": "Archbishop Matthew Parker issued his 1566 Book of Advertisements → enforced strict church dress rules"
           },
           {
             "hint": "London clergy suspensions",
@@ -559,8 +559,8 @@
           }
         ],
         "watch_out": "Puritans opposed the settlement’s ceremony from within Protestantism, yet they never plotted to assassinate Elizabeth because her heir was Catholic Mary Stuart.",
-        "prose_hash": "c173267c43",
-        "prose_fp": "193e98de",
+        "prose_hash": "c8ecf54a76",
+        "prose_fp": "647c033c",
         "question_hash": "3b9e288836"
       },
       {
@@ -990,12 +990,12 @@
       },
       {
         "stage": 2,
-        "prose_hash": "83c0ebbd92",
+        "prose_hash": "ecb52ac355",
         "question_hash": "bf93a3d3b2",
         "passage": [
           {
             "hint": "1570 papal excommunication",
-            "bullet": "Pope Pius V’s Regnans in Excelsis excommunicated Elizabeth in February 1570 → ordered Catholics to abandon loyalty"
+            "bullet": "Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth in February 1570 → ordered Catholics to abandon loyalty"
           },
           {
             "hint": "Tougher treason law",
@@ -1035,7 +1035,7 @@
           }
         ],
         "watch_out": "The 1571 Ridolfi Plot failed before Spanish troops ever sailed, yet it proved Catholic plots now combined English nobles with foreign invasion plans.",
-        "prose_fp": "fdc66be5"
+        "prose_fp": "c9567d47"
       },
       {
         "stage": 3,
@@ -1133,7 +1133,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "99699bf50e",
+        "prose_hash": "bdae40766d",
         "question_hash": "e1814dd27c",
         "passage": [
           {
@@ -1178,7 +1178,7 @@
           }
         ],
         "watch_out": "Mary’s execution did not start war with Spain—both kingdoms were already fighting in the Netherlands from 1585, though her death sped up invasion.",
-        "prose_fp": "07ac7f26"
+        "prose_fp": "4e4f763b"
       }
     ],
     "lesson_2_2": [
@@ -1732,7 +1732,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "8892384f65",
+        "prose_hash": "e4399d5995",
         "question_hash": "4ef25caaaf",
         "passage": [
           {
@@ -1745,7 +1745,7 @@
           },
           {
             "hint": "Rapid four-wheeled cannons",
-            "bullet": "Bronze culverins on compact four-wheeled carriages recoiled smoothly for fast reloading → outgunned Spain’s clumsy two-wheeled carts"
+            "bullet": "Long-range bronze cannons on compact four-wheeled carriages recoiled smoothly for fast reloading → outgunned Spain’s clumsy two-wheeled carts"
           },
           {
             "hint": "Heavy Spanish losses",
@@ -1769,7 +1769,7 @@
           },
           {
             "badge": "FASTER RELOADING",
-            "stem": "Mounting bronze culverins on compact ____________ let English gunners reload fast, whereas clumsy Spanish ____________ slowed crews."
+            "stem": "Mounting long-range bronze cannons on compact ____________ let English gunners reload fast, whereas clumsy Spanish ____________ slowed crews."
           },
           {
             "badge": "GRAVELINES OUTCOME",
@@ -1777,7 +1777,7 @@
           }
         ],
         "watch_out": "Do not claim the English sank half the Armada at Gravelines—battle gunfire sank or wrecked five ships, while storms later destroyed far more.",
-        "prose_fp": "4401fb52"
+        "prose_fp": "e1e297d1"
       },
       {
         "stage": 4,
@@ -2416,7 +2416,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "b4e3442bbb",
+        "prose_hash": "703adae32a",
         "question_hash": "f8edd7daaa",
         "passage": [
           {
@@ -2429,7 +2429,7 @@
           },
           {
             "hint": "Long-range bronze guns",
-            "bullet": "Full-length gun decks mounted heavy bronze culverins → battered enemy hulls safely from long range"
+            "bullet": "Full-length gun decks mounted heavy, long-range bronze cannons → battered enemy hulls safely from long range"
           }
         ],
         "context": [
@@ -2457,7 +2457,7 @@
           }
         ],
         "watch_out": "Hawkins’s race-built galleons were not just faster warships—roomier lower holds also stored months of food and water for ocean voyages.",
-        "prose_fp": "1109254a"
+        "prose_fp": "b529f8d5"
       },
       {
         "stage": 3,

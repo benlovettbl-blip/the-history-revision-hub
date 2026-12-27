@@ -258,7 +258,8 @@ function extractCompactTitleFromPrefix(rawTitle) {
 
 function capFirst(s) {
   const t = String(s || '').trim();
-  return t ? t[0].toUpperCase() + t.slice(1) : '';
+  if (!t || /^c\.\s/i.test(t) || /^ca\.\s/i.test(t)) return t;
+  return t[0].toUpperCase() + t.slice(1);
 }
 
 function extractFigureTitleAndBody(caption, stageTitle = '') {
@@ -495,20 +496,19 @@ function chapterStartPage(chNum) {
 }
 
 function getCuratedSources(lesson, chNum) {
-  // Strictly contiguous alphabetical prefix, zero CC BY-SA!
+  // Calm textbook diet: strictly 2 Primary Sources (A -> B) per chapter (Ch 2 prints Source A only because Source B is CC BY-SA 4.0).
   const all = (lesson.sources || []).slice();
   if (chNum === 2) {
-    // Source B is CC BY-SA 4.0 — print Source A only to keep zero skipped letters and zero SA!
     return all.filter((s) => s.letter === 'A');
   }
-  return all.filter((s) => ['A', 'B', 'C'].includes(s.letter)).sort((a, b) => a.letter.localeCompare(b.letter));
+  return all.filter((s) => ['A', 'B'].includes(s.letter)).sort((a, b) => a.letter.localeCompare(b.letter));
 }
 
 function getDigitalBridgeText(chNum) {
   if (chNum === 2) {
     return 'Explore Sources B–E (Great Seal, 1559 Prayer Book, Act of Uniformity & 1570 Papal Bull), chapter audio & interactive quizzes via the Chapter QR.';
   }
-  return 'Explore Sources D–E, full chapter audio, flashcards & interactive recall quizzes via the Chapter QR.';
+  return 'Explore Sources C–E, full chapter audio, flashcards & interactive recall quizzes via the Chapter QR.';
 }
 
 function getPrimaryWidget(lesson, chNum) {
@@ -812,12 +812,30 @@ async function renderFigureBox(fig, chNum, maxH = 160) {
 // =========================================================================
 // PICK LAYER 2 FIGURES (PD ONLY, NEVER DUPLICATING A SOURCE IMAGE)
 // =========================================================================
+// Hand-picked teaching figures (strict calm diet: 1 per chapter, 2 for Ch 2 = 13 total!)
+const CURATED_CHAPTER_FIGURES = {
+  1: ['family_of_henry_viii_c1545.jpg'],
+  2: ['b0_l2_bishops_bible_elizabeth_frontispiece.jpg', 'c23_lambeth_palace_hollar.jpg'],
+  3: ['b1_l3_foxe_latimer_preaching_woodcut.jpg'],
+  4: ['kirk_o_field_darnley_1567.jpg'],
+  5: ['execution_fotheringhay_beale_1587.png'],
+  6: ['seville_spanish_treasure_fleet_16c.jpg'],
+  7: ['l12_siege_of_antwerp_1585.jpg'],
+  8: ['armada_fireships_calais_1588.jpg'],
+  9: ['l9_s1_tudor_schoolroom_woodcut.jpg'],
+  10: ['l10_s3_harman_caveat_vagabonds_1567.jpg'],
+  11: ['l08_banner_vroom_galleons.jpg'],
+  12: ['john_white_village_secotan.jpg'],
+};
+
 async function pickChapterFigures(lesson, curatedSources, chNum) {
+  const allowed = new Set((CURATED_CHAPTER_FIGURES[chNum] || []).map((f) => f.toLowerCase()));
   const srcImgs = new Set(curatedSources.map((s) => path.basename(s.image || '').toLowerCase()).filter(Boolean));
   const candidates = [];
   (lesson.narrative_blocks || []).forEach((b, bi) => {
     if (!b.image) return;
     const base = path.basename(b.image).toLowerCase();
+    if (!allowed.has(base)) return;
     if (srcImgs.has(base)) return;
     if (!isCommercialCleared(b.image)) return;
     candidates.push({
@@ -827,7 +845,6 @@ async function pickChapterFigures(lesson, curatedSources, chNum) {
       caption: b.image_caption || b.caption || `${b.title} (contemporary visual record)`,
     });
   });
-  // Return ALL cleared unused PD Layer 2 figures (sorted by stage) so per-page balancing can fill any open chapter page!
   const valid = [];
   for (const c of candidates) {
     const m = await getImageMeta(c.image);
@@ -932,8 +949,8 @@ async function renderFrontMatter() {
         <div class="htu-card">
           <div class="htu-num">03</div>
           <div>
-            <h3>Curated Sources A&ndash;C + QR Archive</h3>
-            <p>Printed extracts follow strict alphabetical order (A &rarr; B &rarr; C). Authentic 16th-century quotes appear in <em>italic serif</em> inside quotation marks; historical summaries are clearly labelled <strong>Summary of Primary Record</strong>. Scan the Chapter QR for Sources D&ndash;E.</p>
+            <h3>Curated Sources A&ndash;B + QR Archive</h3>
+            <p>Each chapter focuses on two core primary extracts in strict alphabetical order (A &rarr; B). Authentic 16th-century quotes appear in <em>italic serif</em> inside quotation marks; historical summaries are clearly labelled <strong>Summary of Primary Record</strong>. Scan the Chapter QR for Sources C&ndash;E.</p>
           </div>
         </div>
         <div class="htu-card">
@@ -949,7 +966,7 @@ async function renderFrontMatter() {
         <div class="fm-qr-mini">${hubQr}</div>
         <div>
           <div class="fm-audio-kicker">Free Digital Companion &amp; Studio Audio</div>
-          <p>Scan any Chapter QR code (or visit <strong>historystep.co.uk</strong>) to listen to narrated Studio audio for every stage, inspect digital-only Sources D&ndash;E, and test yourself with interactive retrieval quizzes and flashcards.</p>
+          <p>Scan any Chapter QR code (or visit <strong>historystep.co.uk</strong>) to listen to narrated Studio audio for every stage, inspect digital-only Sources C&ndash;E, and test yourself with interactive retrieval quizzes and flashcards.</p>
         </div>
       </div>
 
@@ -958,7 +975,7 @@ async function renderFrontMatter() {
         <div class="fvk-row">
           <div><span class="fvk-pill fvk-fig">Figure 1 / 2</span> Contextual Tudor painting or engraving illustrating the narrative.</div>
           <div><span class="fvk-pill fvk-cw">Visual Concept</span> HistoryStep editorial diagram breaking down cause, change, or hierarchy.</div>
-          <div><span class="fvk-pill fvk-src">Source A&ndash;C</span> Primary evidence matching the exact website source letter &amp; question.</div>
+          <div><span class="fvk-pill fvk-src">Source A&ndash;B</span> Primary evidence matching the exact website source letter &amp; question.</div>
         </div>
       </div>
 
@@ -1034,9 +1051,9 @@ async function renderFrontMatter() {
       <div class="toc-back-card"><span>pp. 62&ndash;65</span><strong>Who&rsquo;s Who Directory</strong><p>20 key Tudor, Spanish &amp; Indigenous figures with historical portraits.</p></div>
       <div class="toc-back-card"><span>pp. 66&ndash;69</span><strong>A&ndash;Z Historical Glossary</strong><p>All 70 essential Elizabethan terms with pronunciation guides.</p></div>
       <div class="toc-back-card"><span>pp. 70&ndash;71</span><strong>Synoptic Exam Bank</strong><p>3-KT matrix + 12 unseen practice questions &amp; revision tracker.</p></div>
-      <div class="toc-back-card"><span>pp. 72&ndash;77</span><strong>Complete Answer Key</strong><p>All Stage Checks, Sources A&ndash;C &amp; Fast Recall Sprints (Ch 1&ndash;12).</p></div>
+      <div class="toc-back-card"><span>pp. 72&ndash;77</span><strong>Complete Answer Key</strong><p>All Stage Checks, Sources A&ndash;B &amp; Fast Recall Sprints (Ch 1&ndash;12).</p></div>
       <div class="toc-back-card"><span>p. 78</span><strong>Map Answers &amp; Provenance</strong><p>9 Atlas answers + complete archival &amp; cartographic rights register.</p></div>
-      <div class="toc-back-card"><span>p. 79</span><strong>Digital Companion Hub</strong><p>Chapter audio QR, Sources D&ndash;E &amp; interactive recall tools.</p></div>
+      <div class="toc-back-card"><span>p. 79</span><strong>Digital Companion Hub</strong><p>Chapter audio QR, Sources C&ndash;E &amp; interactive recall tools.</p></div>
     </div>
     ${c3.ftr}
   </section>`;
@@ -1055,7 +1072,7 @@ async function renderFrontMatter() {
   ];
   const tlRight = [
     ['Nov 1569', 'Revolt of Northern Earls', '4,600 rebels restore Mass in Durham; ~450 executed after failure.', 'KT 2.1'],
-    ['Feb 1570', 'Papal Bull Issued', 'Pope Pius V excommunicates Elizabeth (Regnans in Excelsis).', 'KT 2.1'],
+    ['Feb 1570', 'Papal Bull Issued', 'Pope Pius V excommunicates Elizabeth as a heretic and urges disobedience.', 'KT 2.1'],
     ['1571', 'Ridolfi Plot', 'Banker Ridolfi, Duke of Norfolk & Spain plot invasion.', 'KT 2.1'],
     ['1572', 'Vagabonds Act', 'Compulsory parish poor rate paired with harsh ear-boring law.', 'KT 3.2'],
     ['1576', 'Poor Relief Act & Theatre', 'Work materials for able poor; Burbage opens The Theatre.', 'KT 3.1/2'],
@@ -1500,7 +1517,7 @@ async function renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcBySta
   const cleanTitle = lesson.title.replace(/^KT\s+\d+\.\d+:\s*/, '');
   const chPart = `Chapter ${chNum} · Page ${pIdx + 1} of 4`;
   const c = runningChrome(pgNo, `Key Topic ${ktNum} · ${cleanTitle}`, chPart);
-  const densityCls = opt.density === 'plush' ? 'ch-plush' : (opt.density === 'compact' ? 'ch-compact' : '');
+  const densityCls = opt.density === 'airy' ? 'ch-airy' : (opt.density === 'plush' ? 'ch-plush' : (opt.density === 'comfy' ? 'ch-comfy' : (opt.density === 'compact' ? 'ch-compact' : '')));
   const items = [];
 
   if (pIdx === 0) {
@@ -1513,7 +1530,7 @@ async function renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcBySta
       </div>
       <div class="qr-card">
         <div class="qr-svg-wrap">${qrSvg}</div>
-        <div class="qr-lbl">Free Chapter Audio<br>&amp; Sources D&ndash;E</div>
+        <div class="qr-lbl">Free Chapter Audio<br>&amp; Sources ${chNum === 2 ? 'B&ndash;E' : 'C&ndash;E'}</div>
       </div>
     </div>`);
     if (opt.showPrologue && lesson.prologue) {
@@ -1569,9 +1586,6 @@ async function renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcBySta
   }
 
   if (pIdx === 2) {
-    if (opt.showChrono) {
-      items.push(renderChronoStrip(lesson));
-    }
     items.push(`
     <div class="digital-bridge">
       <span class="db-pill">+ Digital Archive</span>
@@ -1984,14 +1998,14 @@ function renderSynopticPages() {
     <div class="syn-thread-grid">
       <div class="syn-tcard"><h4>Thread 1: How Religion Drove Foreign War</h4><p>1559 Settlement &rarr; 1567 Alba in Flanders &rarr; 1570 Papal Bull &rarr; 1585 Nonsuch &rarr; 1587 Mary&rsquo;s death &rarr; 1588 Armada.</p></div>
       <div class="syn-tcard"><h4>Thread 2: How Money Shaped Policy</h4><p>£300k debt (1558) &rarr; Antwerp loans &rarr; £85k Genoese seizure &rarr; £400k Drake silver &rarr; underfunded Dutch troops.</p></div>
-      <div class="syn-tcard"><h4>Thread 3: How Sea Tech Linked KT 2 &amp; KT 3</h4><p>Hawkins&rsquo;s race-built galleons &amp; culverins fuelled both Drake&rsquo;s circumnavigation and Gravelines broadsides (1588).</p></div>
+      <div class="syn-tcard"><h4>Thread 3: How Sea Tech Linked KT 2 &amp; KT 3</h4><p>Hawkins&rsquo;s race-built galleons &amp; long-range cannons fuelled both Drake&rsquo;s circumnavigation and Gravelines broadsides (1588).</p></div>
       <div class="syn-tcard"><h4>Thread 4: Social Change vs Hierarchy</h4><p>New schools, theatres &amp; parish poor rates expanded opportunity, yet class rank and gender limits stayed firm.</p></div>
     </div>
 
     <div class="syn-plan-box">
       <h4>4-Week Paper 2B Exam Revision Countdown</h4>
       <div class="syn-weeks">
-        <div><strong>Week 1: KT 1</strong><span>Ch 1&ndash;4 Stages &amp; Source A&ndash;C checks + Atlas Plate 1.</span></div>
+        <div><strong>Week 1: KT 1</strong><span>Ch 1&ndash;4 Stages &amp; Source A&ndash;B checks + Atlas Plate 1.</span></div>
         <div><strong>Week 2: KT 2</strong><span>Ch 5&ndash;8 Plots timeline + Armada Atlas Plate 2b.</span></div>
         <div><strong>Week 3: KT 3</strong><span>Ch 9&ndash;12 Schools, Poor Laws, Drake &amp; Virginia.</span></div>
         <div><strong>Week 4: Timed Drills</strong><span>2 Q1(a)/(b) + 2 Q2 + 2 Q3/Q4 from page 71.</span></div>
@@ -2139,7 +2153,14 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
       ${renderProvTable(allAssets.slice(0, half))}
       ${renderProvTable(allAssets.slice(half))}
     </div>
-    <p class="prov-foot">All 4 Engraved Atlas Plates (pp. 9, 26, 27, 45) and all Visual Concept Breakdown diagrams are original HistoryStep works using Natural Earth 1:50m public-domain coastlines and open Terrarium DEM elevation data. Every historical portrait, engraving, woodcut, and manuscript printed in this edition is strictly Public Domain, CC0, or Hub IP (${allAssets.length} unique cleared assets; zero ShareAlike, non-commercial, or AI-generated imagery).</p>
+    <div class="prov-standards-box">
+      <h4>Editorial Curation &amp; Commercial Licensing Standard</h4>
+      <div class="psb-grid">
+        <div><strong>Calm Pedagogical Visual Diet</strong><p>Every chapter prints one hand-picked teaching plate (two in Chapter 2), one Visual Concept Breakdown, and two core primary extracts (Sources A&ndash;B) so prose stays readable and uncrowded. Additional primary sources (Sources C&ndash;E) live behind each Chapter QR.</p></div>
+        <div><strong>Strict Commercial Rights Clearance</strong><p>All 4 Engraved Atlas Plates (pp. 9, 26, 27, 45) and every Visual Concept Breakdown are original HistoryStep works built from Natural Earth 1:50m public-domain coastlines and open Terrarium elevation data. Zero ShareAlike (CC BY-SA), non-commercial, or AI-generated images appear anywhere in this book.</p></div>
+      </div>
+    </div>
+    <p class="prov-foot">All ${allAssets.length} unique historical portraits, engravings, woodcuts, and manuscripts printed in this edition are verified Public Domain, CC0 1.0, US Federal Government Public Domain (17 U.S.C. &sect; 105), or original HistoryStep Hub IP. Edition ID: HS-TB-EEE-COLOUR-80P &middot; historystep.co.uk.</p>
     ${c78.ftr}
   </section>`;
 
@@ -2159,7 +2180,7 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
 
     <div class="hub-grid">
       <div class="hub-card"><h3>Studio Chapter Audio</h3><p>Listen to British-voiced narration for every narrative stage (Stages 1&ndash;5) plus primary source readings as you follow along in print.</p></div>
-      <div class="hub-card"><h3>Digital Sources D &amp; E</h3><p>Unlock the remaining curated primary sources beyond this textbook&rsquo;s A&ndash;C selection, complete with interactive inference checks.</p></div>
+      <div class="hub-card"><h3>Digital Sources C&ndash;E</h3><p>Unlock the remaining curated primary sources beyond this textbook&rsquo;s A&ndash;B selection, complete with interactive inference checks.</p></div>
       <div class="hub-card"><h3>Interactive Retrieval Arcade</h3><p>Turn chapter dates, statutes, and Tudor vocabulary into spaced quizzes, flashcards, gap-fills, and 90-second recall sprints.</p></div>
       <div class="hub-card"><h3>Full Grade 9 Essay Models</h3><p>Read complete 3-aspect 12-mark and 16-mark essays extending every workshop extract printed on Page 4 of Chapters 1&ndash;12.</p></div>
     </div>
@@ -2181,7 +2202,7 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
       <div class="hr-grid">
         <div><span>1</span><strong>Scan the Chapter QR</strong><p>Open the matching lesson page on <em>historystep.co.uk</em> and press play on the Studio audio narration for Stages 1&ndash;5.</p></div>
         <div><span>2</span><strong>Read, Check &amp; Compare</strong><p>Answer each printed Stage Check and Source Question in pencil, then check the complete Answer Key on pp. 72&ndash;77.</p></div>
-        <div><span>3</span><strong>Lock It In Digitally</strong><p>Inspect digital-only Sources D&ndash;E, run the 90-second Retrieval Arcade sprint, and attempt Page 4&rsquo;s timed Exam Workshop.</p></div>
+        <div><span>3</span><strong>Lock It In Digitally</strong><p>Inspect digital-only Sources C&ndash;E, run the 90-second Retrieval Arcade sprint, and attempt Page 4&rsquo;s timed Exam Workshop.</p></div>
       </div>
     </div>
 
@@ -2208,7 +2229,7 @@ function renderProvenanceAndHubAndBackCover(hubQr) {
       <div class="bc-bullets">
         <div>&#10003; 12 enquiry chapters synced 1-to-1 with HistoryStep Stage Checks &amp; Studio audio</div>
         <div>&#10003; Custom Visual Concept Breakdowns across 7 analytical diagrams</div>
-        <div>&#10003; Curated Primary Sources (A&ndash;C) in strict reading order + Sources D&ndash;E via QR</div>
+        <div>&#10003; Curated Primary Sources (A&ndash;B) in strict reading order + Sources C&ndash;E via QR</div>
         <div>&#10003; 3 engraved Real-DEM historical Atlas spreads &amp; 15-date Timeline Highway</div>
         <div>&#10003; Rotating Paper 2B Workshops (4&times;Q1, 4&times;Q2 12m, 4&times;Q3/Q4 16m, 0 SPaG)</div>
         <div>&#10003; 20-figure Who&rsquo;s Who, 70-term A&ndash;Z Glossary &amp; complete 6-page Answer Key</div>
@@ -2548,22 +2569,43 @@ body {
 .aeb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: 'Inter', sans-serif; font-size: 10.8px; line-height: 1.46; color: #1E293B; }
 .aeb-grid strong { color: var(--navy); }
 
-/* ============ CHAPTER PAGES 1–3 ============ */
-.ch-flow { display: flex; flex-direction: column; gap: 14px; }
-.ch-compact .ch-flow { gap: 8px; }
-.ch-plush .ch-flow { gap: 18px; }
-.ch-plush .stage-prose p { font-size: 14.0px; line-height: 1.54; margin-bottom: 8px; }
-.ch-plush .stage-check { padding: 7.5px 11px; margin-top: 8px; }
-.ch-plush .source-card { padding: 11px 13px; gap: 7px; }
-.ch-plush .src-q { padding: 6.5px 10px; }
-.ch-plush .concept-widget { padding: 14px 15px; }
-.ch-plush .cw-head { padding-bottom: 6px; margin-bottom: 9px; }
-.ch-plush .cw-outcome { padding: 8px 11px; margin-top: 9px; }
-.ch-plush .cw-discuss { padding: 8px 11px; margin-top: 9px; }
-.ch-plush .digital-bridge { padding: 9.5px 13px; }
-.ch-plush .chrono-strip { padding: 15px 13px; }
-.ch-plush .cs-cell { padding: 10px 8px; }
-.ch-plush .cw-table td { padding: 9px 10px; line-height: 1.42; }
+/* ============ CHAPTER PAGES 1–3 (CALM, SPACIOUS BOOK DIET) ============ */
+.ch-flow { display: flex; flex-direction: column; gap: 17px; }
+.ch-compact .ch-flow { gap: 11px; }
+.ch-comfy .ch-flow { gap: 25px; }
+.ch-plush .ch-flow { gap: 22px; }
+.ch-airy .ch-flow { gap: 26px; }
+.ch-comfy .stage-prose p { font-size: 14.45px; line-height: 1.57; margin-bottom: 9px; }
+.ch-plush .stage-prose p { font-size: 14.8px; line-height: 1.60; margin-bottom: 10px; }
+.ch-airy .stage-prose p { font-size: 15.2px; line-height: 1.64; margin-bottom: 11px; }
+.ch-comfy .stage-check { padding: 7.5px 11px; margin-top: 9px; }
+.ch-comfy .concept-widget { padding: 15px 16px; }
+.ch-comfy .cw-head { padding-bottom: 7px; margin-bottom: 10px; }
+.ch-comfy .cw-table td { padding: 10px 11px; line-height: 1.46; }
+.ch-comfy .cw-outcome { padding: 9px 12px; margin-top: 10px; }
+.ch-comfy .cw-discuss { padding: 9px 12px; margin-top: 10px; }
+.ch-comfy .digital-bridge { padding: 11px 14px; }
+.ch-plush .stage-check { padding: 8.5px 12px; margin-top: 10px; }
+.ch-airy .stage-check { padding: 9.5px 13px; margin-top: 11px; }
+.ch-plush .source-card { padding: 12px 14px; gap: 8px; }
+.ch-airy .source-card { padding: 14px 16px; gap: 9px; }
+.ch-plush .src-q { padding: 7.5px 11px; }
+.ch-airy .src-q { padding: 8.5px 12px; }
+.ch-plush .concept-widget { padding: 15px 16px; }
+.ch-airy .concept-widget { padding: 17px 18px; }
+.ch-plush .cw-head { padding-bottom: 7px; margin-bottom: 10px; }
+.ch-airy .cw-head { padding-bottom: 8px; margin-bottom: 11px; }
+.ch-plush .cw-outcome { padding: 9px 12px; margin-top: 10px; }
+.ch-airy .cw-outcome { padding: 10px 13px; margin-top: 11px; }
+.ch-plush .cw-discuss { padding: 9px 12px; margin-top: 10px; }
+.ch-airy .cw-discuss { padding: 10px 13px; margin-top: 11px; }
+.ch-plush .digital-bridge { padding: 10.5px 13px; }
+.ch-airy .digital-bridge { padding: 12px 14px; }
+.ch-plush .cw-table td { padding: 10px 11px; line-height: 1.46; }
+.ch-airy .cw-table td { padding: 11px 12px; line-height: 1.50; }
+.ch-airy .ch-prologue { padding: 12px 15px; }
+.ch-airy .ch-prologue p { font-size: 13.6px; line-height: 1.52; }
+.ch-airy .chapter-hero { padding: 13px 16px; }
 
 .ch-prologue {
   background: #FBF8F1; border: 1px solid #DFD3BA; border-left: 4px solid var(--gold);
@@ -2576,8 +2618,8 @@ body {
 .ch-prologue p { font-family: 'Lora', serif; font-style: italic; font-size: 13.0px; line-height: 1.45; color: #2B3647; }
 
 .plate-band {
-  display: grid; grid-template-columns: 265px 1fr; gap: 13px; align-items: center;
-  border: 1px solid #D5C8B0; background: #FDFBF7; padding: 8px 11px;
+  display: grid; grid-template-columns: 275px 1fr; gap: 15px; align-items: center;
+  border: 1px solid #D5C8B0; background: #FDFBF7; padding: 10px 13px;
 }
 .pb-img-wrap { width: 100%; background: #F0ECE2; border: 1px solid #DDD5C4; overflow: hidden; display: flex; align-items: center; justify-content: center; }
 .pb-img-wrap img { width: 100%; height: 100%; display: block; }
@@ -2614,8 +2656,9 @@ body {
 .qr-lbl { font-family: 'Inter', sans-serif; font-size: 9.5px; font-weight: 700; color: var(--navy); line-height: 1.18; margin-top: 3px; }
 
 .stage-band { display: block; }
-.stage-with-vocab-band { display: flex; flex-direction: column; gap: 8px; }
-.ch-plush .stage-with-vocab-band { gap: 11px; }
+.stage-with-vocab-band { display: flex; flex-direction: column; gap: 9px; }
+.ch-plush .stage-with-vocab-band { gap: 12px; }
+.ch-airy .stage-with-vocab-band { gap: 15px; }
 .ch-compact .stage-with-vocab-band { gap: 6px; }
 .stage-with-fig.fig-right { display: grid; grid-template-columns: 1fr 240px; gap: 13px; align-items: start; }
 .stage-with-fig.fig-left { display: grid; grid-template-columns: 240px 1fr; gap: 13px; align-items: start; }
@@ -2625,24 +2668,25 @@ body {
 .stage-title { font-family: 'Cinzel', serif; font-size: 13.8px; font-weight: 800; color: var(--navy); line-height: 1.16; }
 
 /* Hard body prose floor: >= 13.3px (10.0pt) */
-.stage-prose p { font-family: 'Lora', serif; font-size: 13.4px; line-height: 1.46; color: #1E293B; margin-bottom: 6px; }
+.stage-prose p { font-family: 'Lora', serif; font-size: 14.1px; line-height: 1.54; color: #1E293B; margin-bottom: 8px; }
 .stage-prose p:last-child { margin-bottom: 0; }
-.ch-compact .stage-prose p { font-size: 13.35px; line-height: 1.44; margin-bottom: 4px; }
+.ch-compact .stage-prose p { font-size: 13.5px; line-height: 1.46; margin-bottom: 5px; }
 
 /* Hard Stage Check floor: >= 12.0px (9.0pt) */
 .stage-check {
-  margin-top: 6px; background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 3.5px solid var(--navy);
-  padding: 5.5px 9px; font-family: 'Inter', sans-serif; font-size: 12.0px; line-height: 1.34; color: var(--navy);
+  margin-top: 8px; background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 3.5px solid var(--navy);
+  padding: 7px 11px; font-family: 'Inter', sans-serif; font-size: 12.1px; line-height: 1.36; color: var(--navy);
 }
-.ch-compact .stage-check { margin-top: 4px; padding: 4.5px 8px; }
+.ch-compact .stage-check { margin-top: 5px; padding: 5px 9px; }
 .stage-check strong { color: var(--tudor); }
 
-.vocab-band { background: var(--ivory); border: 1px solid #DCD4C5; border-top: 3px solid var(--gold); padding: 7.5px 10px; }
-.ch-plush .vocab-band { padding: 9.5px 12px; }
-.ch-compact .vocab-band { padding: 6px 9px; }
-.vb-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); border-bottom: 1px solid #DFD7C8; padding-bottom: 4px; margin-bottom: 6px; }
+.vocab-band { background: var(--ivory); border: 1px solid #DCD4C5; border-top: 3px solid var(--gold); padding: 9px 12px; }
+.ch-plush .vocab-band { padding: 11px 14px; }
+.ch-airy .vocab-band { padding: 13px 15px; }
+.ch-compact .vocab-band { padding: 6.5px 9.5px; }
+.vb-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Inter', sans-serif; font-size: 9.6px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); border-bottom: 1px solid #DFD7C8; padding-bottom: 4px; margin-bottom: 7px; }
 .vb-sub { color: var(--muted); font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 9.4px; }
-.vb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 12px; align-items: start; }
+.vb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 14px; align-items: start; }
 .kt-item { min-width: 0; }
 .kt-term { font-family: 'Inter', sans-serif; font-size: 10.4px; font-weight: 800; color: var(--tudor); line-height: 1.2; margin-bottom: 1px; }
 .kt-def { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.26; color: #334155; }
@@ -2877,22 +2921,36 @@ body {
 .ak-item { font-family: 'Inter', sans-serif; font-size: 10.4px; line-height: 1.42; color: #1E293B; margin-bottom: 6.5px; }
 .ak-item strong { color: var(--navy); }
 .ak-fr-grid { display: flex; flex-direction: column; gap: 3px; }
+.ak-plush .ak-col { padding: 14px 15px; }
+.ak-plush .ak-sub { margin: 11px 0 6px; }
+.ak-plush .ak-item { font-size: 11.1px; line-height: 1.50; margin-bottom: 8.5px; }
+.ak-plush .ak-fr-grid { gap: 5px; }
+.ak-plush .ak-footer-tip { margin-top: 16px; padding: 11px 14px; font-size: 10.8px; }
+.ak-airy .ak-col { padding: 16px 17px; }
+.ak-airy .ak-sub { margin: 13px 0 7px; }
+.ak-airy .ak-item { font-size: 11.5px; line-height: 1.56; margin-bottom: 10px; }
+.ak-airy .ak-fr-grid { gap: 6px; }
+.ak-airy .ak-footer-tip { margin-top: 18px; padding: 12px 15px; font-size: 11.0px; }
 .ak-mid .ak-item { font-size: 10.0px; line-height: 1.38; margin-bottom: 5.5px; }
 .ak-compact .ak-item { font-size: 9.7px; line-height: 1.32; margin-bottom: 4.5px; }
 .ak-compact .ak-col { padding: 8px 10px; }
 .ak-footer-tip { margin-top: 12px; background: var(--blue-tint); border: 1px solid #C8D7EA; border-left: 4px solid var(--navy); padding: 9px 12px; font-family: 'Inter', sans-serif; font-size: 10.4px; line-height: 1.4; color: var(--navy); }
 
 /* ============ PROVENANCE (p. 78), HUB (p. 79), BACK COVER (p. 80) ============ */
-.map-ans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
-.ma-card { border: 1px solid #C8D7EA; border-top: 3px solid var(--navy); background: var(--blue-tint); padding: 8px 9px; }
-.ma-card h4 { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 800; color: var(--navy); margin-bottom: 3px; }
-.ma-card p { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.33; color: #1E293B; }
-.prov-title { font-family: 'Inter', sans-serif; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); margin-bottom: 4px; }
-.prov-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; align-items: start; margin-bottom: 7px; }
+.map-ans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-bottom: 11px; }
+.ma-card { border: 1px solid #C8D7EA; border-top: 3px solid var(--navy); background: var(--blue-tint); padding: 9px 11px; }
+.ma-card h4 { font-family: 'Inter', sans-serif; font-size: 10.3px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+.ma-card p { font-family: 'Inter', sans-serif; font-size: 9.8px; line-height: 1.38; color: #1E293B; }
+.prov-title { font-family: 'Inter', sans-serif; font-size: 10.0px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tudor); margin-bottom: 5px; }
+.prov-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; align-items: start; margin-bottom: 11px; }
 .prov-tbl { width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; }
-.prov-tbl th { background: var(--navy); color: #F8E6BD; font-size: 9.2px; padding: 3px 4px; text-align: left; }
-.prov-tbl td { border-bottom: 1px solid #E6E0D4; font-size: 8.9px; padding: 2.1px 4px; color: #334155; line-height: 1.22; vertical-align: top; }
-.prov-foot { font-family: 'Inter', sans-serif; font-size: 9.6px; line-height: 1.36; color: var(--muted); }
+.prov-tbl th { background: var(--navy); color: #F8E6BD; font-size: 9.4px; padding: 4px 5px; text-align: left; }
+.prov-tbl td { border-bottom: 1px solid #E6E0D4; font-size: 9.2px; padding: 3.1px 5px; color: #334155; line-height: 1.24; vertical-align: top; }
+.prov-standards-box { border: 1px solid var(--border); border-top: 3.5px solid var(--gold); background: var(--ivory); padding: 10px 13px; margin-bottom: 9px; }
+.prov-standards-box h4 { font-family: 'Cinzel', serif; font-size: 12.2px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.psb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-family: 'Inter', sans-serif; font-size: 9.7px; line-height: 1.4; color: #334155; }
+.psb-grid strong { display: block; color: var(--tudor); font-size: 9.9px; margin-bottom: 2px; }
+.prov-foot { font-family: 'Inter', sans-serif; font-size: 9.5px; line-height: 1.38; color: var(--muted); border-top: 1px solid #DFD7C8; padding-top: 6px; }
 
 .hub-hero { display: grid; grid-template-columns: 154px 1fr; gap: 20px; align-items: center; background: var(--navy); color: #FFFFFF; padding: 24px 24px; border-bottom: 5px solid var(--gold); margin-bottom: 20px; }
 .hub-qr-big { background: #FFFFFF; padding: 10px; width: 154px; height: 154px; }
@@ -3017,7 +3075,6 @@ async function main() {
       { split: [2, 1], widgetShift: true },
       { split: [2, 2], widgetShift: false },
       { split: [2, 2], widgetShift: true },
-      { split: [1, 3], widgetShift: true },
     ];
 
     for (let chNum = 1; chNum <= 12; chNum++) {
@@ -3061,127 +3118,152 @@ async function main() {
 
       const { pageStages, homeP, wTargetP, plan } = chosenSplit;
 
-      // Phase B: Independently polish EACH page (p1, p2, p3) to target trueGap 14–95px, 0px overflow!
+      // Phase B: Measure unloaded gap per page first, then assign curated figure(s) to the LIGHTEST page(s)!
+      // Ensures Ch 4/5/7/9/10/11 place their single curated figure where the page actually needs balance (never stranding p2 empty!).
+      const baseNoFigOpt = { density: 'normal', showPrologue: true, figMaxH: 185, srcMaxH: 185, figMap: new Map() };
+      const unloadedGaps = [];
+      for (let pIdx = 0; pIdx < 3; pIdx++) {
+        const wMode = widget && pIdx === wTargetP ? (plan.widgetShift && homeP !== wTargetP ? 'top' : 'anchor') : null;
+        const h = await renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcByStage, widget, wMode, qrSvg, baseNoFigOpt, vocabTerms);
+        const [st] = await measureHtmlOnPage(mPage, [h]);
+        unloadedGaps.push({ pIdx, gap: st.overflow > 0 ? -st.overflow : st.trueGap });
+      }
+      const pagesByLightest = [...unloadedGaps].sort((a, b) => b.gap - a.gap).map((x) => x.pIdx);
+      const figAssignedByPage = new Map([[0, []], [1, []], [2, []]]);
       const usedFigIdxs = new Set();
-      const takeUnusedFig = (preferredStages = []) => {
-        for (const st of preferredStages) {
-          const idx = figures.findIndex((f, i) => !usedFigIdxs.has(i) && f.stage === st);
-          if (idx >= 0) { usedFigIdxs.add(idx); return figures[idx]; }
-        }
-        const any = figures.findIndex((_, i) => !usedFigIdxs.has(i));
-        if (any >= 0) { usedFigIdxs.add(any); return figures[any]; }
-        return null;
-      };
-
+      figures.forEach((fig, fIdx) => {
+        // Assign figure to lightest page that doesn't already hold a curated figure (or lightest overall if >3 figs)
+        const target = pagesByLightest.find((p) => figAssignedByPage.get(p).length === 0) ?? pagesByLightest[0];
+        figAssignedByPage.get(target).push(fig);
+        usedFigIdxs.add(fIdx);
+      });
+      // Re-run candidate search in lightest-first or 0..2 order using ONLY each page's assigned curated figure(s)
       const winningOpts = [];
       const winningStats = [];
       for (let pIdx = 0; pIdx < 3; pIdx++) {
         const wMode = widget && pIdx === wTargetP ? (plan.widgetShift && homeP !== wTargetP ? 'top' : 'anchor') : null;
         const pStages1 = pageStages[pIdx].map((s) => s + 1);
         const freeSideStage = pStages1.find((s) => s !== 1 && !srcByStage.has(s)) || null;
-        const stageFig = freeSideStage ? takeUnusedFig([freeSideStage]) : null;
-        const bandFig = takeUnusedFig(pStages1);
+        const assigned = figAssignedByPage.get(pIdx) || [];
+        const stageFig = freeSideStage && assigned.length ? assigned[0] : null;
+        const bandFig = assigned.length > 1 ? assigned[1] : (!stageFig && assigned.length ? assigned[0] : (assigned.length ? assigned[0] : null));
 
-        // Candidate progressive fills from richest/calmest to leanest
         const cands = [];
         const addC = (o) => cands.push(o);
         if (pIdx === 0) {
-          if (bandFig) {
-            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 330, figMaxH: 215, srcMaxH: 215 });
-            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 285, figMaxH: 210, srcMaxH: 205 });
-            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 245, figMaxH: 205, srcMaxH: 195 });
-            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 210, figMaxH: 200, srcMaxH: 190 });
-            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 250, figMaxH: 190, srcMaxH: 185 });
-            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 210, figMaxH: 185, srcMaxH: 175 });
-            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 180, figMaxH: 175, srcMaxH: 165 });
-            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 155, figMaxH: 160, srcMaxH: 150 });
-            addC({ density: 'compact', showPrologue: true, extraBandFig: bandFig, bandH: 145, figMaxH: 150, srcMaxH: 145 });
-            addC({ density: 'normal', showPrologue: false, extraBandFig: bandFig, bandH: 190, figMaxH: 175, srcMaxH: 165 });
-            addC({ density: 'compact', showPrologue: false, extraBandFig: bandFig, bandH: 155, figMaxH: 150, srcMaxH: 140 });
-            addC({ density: 'compact', showPrologue: false, extraBandFig: bandFig, bandH: 130, figMaxH: 140, srcMaxH: 130 });
+          if (bandFig && !assigned.includes(stageFig)) {
+            addC({ density: 'airy', showPrologue: true, extraBandFig: bandFig, bandH: 265, figMaxH: 215, srcMaxH: 205 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 270, figMaxH: 215, srcMaxH: 210 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 225, figMaxH: 205, srcMaxH: 195 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: bandFig, bandH: 185, figMaxH: 195, srcMaxH: 180 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 225, figMaxH: 195, srcMaxH: 185 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 185, figMaxH: 180, srcMaxH: 170 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: bandFig, bandH: 155, figMaxH: 165, srcMaxH: 150 });
+            addC({ density: 'compact', showPrologue: true, extraBandFig: bandFig, bandH: 145, figMaxH: 150, srcMaxH: 140 });
+            addC({ density: 'compact', showPrologue: false, extraBandFig: bandFig, bandH: 140, figMaxH: 145, srcMaxH: 130 });
+          } else if (stageFig) {
+            const fm1 = new Map(); fm1.set(freeSideStage, { fig: stageFig, asBand: false });
+            addC({ density: 'airy', showPrologue: true, figMap: fm1, figMaxH: 225, srcMaxH: 205 });
+            addC({ density: 'plush', showPrologue: true, figMap: fm1, figMaxH: 210, srcMaxH: 195 });
+            addC({ density: 'normal', showPrologue: true, figMap: fm1, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'compact', showPrologue: true, figMap: fm1, figMaxH: 160, srcMaxH: 145 });
+            addC({ density: 'airy', showPrologue: true, extraBandFig: stageFig, bandH: 255, figMaxH: 210, srcMaxH: 205 });
+            addC({ density: 'plush', showPrologue: true, extraBandFig: stageFig, bandH: 220, figMaxH: 200, srcMaxH: 190 });
+            addC({ density: 'normal', showPrologue: true, extraBandFig: stageFig, bandH: 180, figMaxH: 180, srcMaxH: 165 });
           }
-          addC({ density: 'plush', showPrologue: true, figMaxH: 195, srcMaxH: 195 });
-          addC({ density: 'normal', showPrologue: true, figMaxH: 175, srcMaxH: 175 });
-          addC({ density: 'normal', showPrologue: false, figMaxH: 175, srcMaxH: 165 });
-          addC({ density: 'compact', showPrologue: true, figMaxH: 145, srcMaxH: 135 });
-          addC({ density: 'compact', showPrologue: false, figMaxH: 135, srcMaxH: 112 });
+          if (!assigned.length) {
+            addC({ density: 'airy', showPrologue: true, figMaxH: 225, srcMaxH: 210 });
+            addC({ density: 'plush', showPrologue: true, figMaxH: 210, srcMaxH: 195 });
+            addC({ density: 'normal', showPrologue: true, figMaxH: 185, srcMaxH: 175 });
+            addC({ density: 'normal', showPrologue: false, figMaxH: 175, srcMaxH: 165 });
+            addC({ density: 'compact', showPrologue: true, figMaxH: 150, srcMaxH: 140 });
+            addC({ density: 'compact', showPrologue: false, figMaxH: 135, srcMaxH: 112 });
+          }
         } else if (pIdx === 1) {
           const fm1 = new Map();
           if (stageFig) fm1.set(freeSideStage, { fig: stageFig, asBand: false });
-          if (stageFig && bandFig) {
-            addC({ density: 'plush', figMap: fm1, extraBandFig: bandFig, bandH: 195, figMaxH: 225, srcMaxH: 180 });
+          if (stageFig && bandFig && stageFig !== bandFig) {
+            addC({ density: 'airy', figMap: fm1, extraBandFig: bandFig, bandH: 215, figMaxH: 235, srcMaxH: 195 });
+            addC({ density: 'plush', figMap: fm1, extraBandFig: bandFig, bandH: 205, figMaxH: 230, srcMaxH: 185 });
             addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 220, srcMaxH: 165 });
-            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 155, figMaxH: 205, srcMaxH: 145 });
             addC({ density: 'compact', figMap: fm1, extraBandFig: bandFig, bandH: 145, figMaxH: 195, srcMaxH: 135 });
           }
-          if (bandFig) {
-            addC({ density: 'plush', extraBandFig: bandFig, bandH: 205, figMaxH: 185, srcMaxH: 175 });
-            addC({ density: 'normal', extraBandFig: bandFig, bandH: 185, figMaxH: 175, srcMaxH: 165 });
-            addC({ density: 'normal', extraBandFig: bandFig, bandH: 155, figMaxH: 155, srcMaxH: 145 });
-            addC({ density: 'compact', extraBandFig: bandFig, bandH: 145, figMaxH: 145, srcMaxH: 135 });
-          }
-          if (stageFig) {
-            addC({ density: 'plush', figMap: fm1, figMaxH: 205, srcMaxH: 190 });
-            addC({ density: 'normal', figMap: fm1, figMaxH: 190, srcMaxH: 175 });
-            addC({ density: 'normal', figMap: fm1, figMaxH: 165, srcMaxH: 155 });
-            addC({ density: 'compact', figMap: fm1, figMaxH: 150, srcMaxH: 140 });
-          }
-          addC({ density: 'plush', figMaxH: 185, srcMaxH: 195 });
-          addC({ density: 'normal', figMaxH: 175, srcMaxH: 175 });
-          addC({ density: 'compact', figMaxH: 150, srcMaxH: 150 });
-          addC({ density: 'compact', figMaxH: 128, srcMaxH: 112 });
-          addC({ density: 'compact', figMaxH: 112, srcMaxH: 96 });
-        } else {
-          // pIdx === 2
-          const fm1 = new Map();
-          if (stageFig) fm1.set(freeSideStage, { fig: stageFig, asBand: false });
-          if (stageFig && bandFig) {
-            addC({ density: 'plush', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 225, figMaxH: 215, srcMaxH: 175 });
-            addC({ density: 'plush', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 185, srcMaxH: 165 });
-            addC({ density: 'normal', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 225, figMaxH: 205, srcMaxH: 170 });
-            addC({ density: 'normal', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 200, figMaxH: 190, srcMaxH: 165 });
-            addC({ density: 'normal', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 170, figMaxH: 175, srcMaxH: 155 });
-            addC({ density: 'normal', showChrono: false, figMap: fm1, extraBandFig: bandFig, bandH: 185, figMaxH: 185, srcMaxH: 165 });
-            addC({ density: 'compact', showChrono: true, figMap: fm1, extraBandFig: bandFig, bandH: 145, figMaxH: 155, srcMaxH: 140 });
-          }
-          if (bandFig) {
-            addC({ density: 'plush', showChrono: true, extraBandFig: bandFig, bandH: 245, figMaxH: 195, srcMaxH: 185 });
-            addC({ density: 'plush', showChrono: true, extraBandFig: bandFig, bandH: 220, figMaxH: 190, srcMaxH: 175 });
-            addC({ density: 'plush', showChrono: true, extraBandFig: bandFig, bandH: 190, figMaxH: 180, srcMaxH: 165 });
-            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 240, figMaxH: 190, srcMaxH: 175 });
-            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 210, figMaxH: 180, srcMaxH: 165 });
-            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 180, figMaxH: 170, srcMaxH: 155 });
-            addC({ density: 'normal', showChrono: true, extraBandFig: bandFig, bandH: 150, figMaxH: 155, srcMaxH: 140 });
-            addC({ density: 'compact', showChrono: true, extraBandFig: bandFig, bandH: 140, figMaxH: 145, srcMaxH: 135 });
-            addC({ density: 'normal', showChrono: false, extraBandFig: bandFig, bandH: 195, figMaxH: 180, srcMaxH: 165 });
+          if (bandFig && stageFig !== bandFig) {
+            addC({ density: 'airy', extraBandFig: bandFig, bandH: 245, figMaxH: 205, srcMaxH: 200 });
+            addC({ density: 'plush', extraBandFig: bandFig, bandH: 225, figMaxH: 195, srcMaxH: 185 });
+            addC({ density: 'normal', extraBandFig: bandFig, bandH: 190, figMaxH: 180, srcMaxH: 165 });
+            addC({ density: 'compact', extraBandFig: bandFig, bandH: 150, figMaxH: 145, srcMaxH: 135 });
           }
           if (stageFig) {
             const fmBand = new Map();
             fmBand.set(freeSideStage, { fig: stageFig, asBand: true });
-            addC({ density: 'plush', showChrono: true, figMap: fmBand, bandH: 205, figMaxH: 200, srcMaxH: 180 });
-            addC({ density: 'plush', showChrono: true, figMap: fm1, figMaxH: 255, srcMaxH: 185 });
-            addC({ density: 'plush', showChrono: true, figMap: fm1, figMaxH: 195, srcMaxH: 175 });
-            addC({ density: 'normal', showChrono: true, figMap: fm1, figMaxH: 185, srcMaxH: 165 });
-            addC({ density: 'compact', showChrono: true, figMap: fm1, figMaxH: 160, srcMaxH: 145 });
-            addC({ density: 'normal', showChrono: false, figMap: fm1, figMaxH: 190, srcMaxH: 165 });
+            addC({ density: 'airy', extraBandFig: stageFig, bandH: 265, figMaxH: 225, srcMaxH: 205 });
+            addC({ density: 'plush', extraBandFig: stageFig, bandH: 235, figMaxH: 215, srcMaxH: 195 });
+            addC({ density: 'normal', extraBandFig: stageFig, bandH: 195, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'airy', figMap: fmBand, bandH: 240, figMaxH: 225, srcMaxH: 205 });
+            addC({ density: 'plush', figMap: fmBand, bandH: 210, figMaxH: 215, srcMaxH: 195 });
+            addC({ density: 'airy', figMap: fm1, figMaxH: 240, srcMaxH: 210 });
+            addC({ density: 'plush', figMap: fm1, figMaxH: 225, srcMaxH: 195 });
+            addC({ density: 'normal', figMap: fm1, figMaxH: 205, srcMaxH: 175 });
+            addC({ density: 'compact', figMap: fm1, figMaxH: 165, srcMaxH: 145 });
           }
-          addC({ density: 'plush', showChrono: true, figMaxH: 175, srcMaxH: 175 });
-          addC({ density: 'normal', showChrono: true, figMaxH: 165, srcMaxH: 165 });
-          addC({ density: 'compact', showChrono: true, figMaxH: 140, srcMaxH: 135 });
-          addC({ density: 'plush', showChrono: false, figMaxH: 175, srcMaxH: 175 });
-          addC({ density: 'normal', showChrono: false, figMaxH: 165, srcMaxH: 160 });
-          addC({ density: 'compact', showChrono: false, figMaxH: 130, srcMaxH: 112 });
+          if (!assigned.length) {
+            addC({ density: 'airy', figMaxH: 225, srcMaxH: 225 });
+            addC({ density: 'plush', figMaxH: 205, srcMaxH: 205 });
+            addC({ density: 'normal', figMaxH: 185, srcMaxH: 175 });
+            addC({ density: 'compact', figMaxH: 150, srcMaxH: 145 });
+            addC({ density: 'compact', figMaxH: 120, srcMaxH: 105 });
+          }
+        } else {
+          // pIdx === 2 (NO redundant chronology strip!)
+          const fm1 = new Map();
+          if (stageFig) fm1.set(freeSideStage, { fig: stageFig, asBand: false });
+          if (stageFig && bandFig && stageFig !== bandFig) {
+            addC({ density: 'airy', figMap: fm1, extraBandFig: bandFig, bandH: 245, figMaxH: 230, srcMaxH: 195 });
+            addC({ density: 'plush', figMap: fm1, extraBandFig: bandFig, bandH: 225, figMaxH: 220, srcMaxH: 180 });
+            addC({ density: 'normal', figMap: fm1, extraBandFig: bandFig, bandH: 195, figMaxH: 200, srcMaxH: 165 });
+            addC({ density: 'compact', figMap: fm1, extraBandFig: bandFig, bandH: 150, figMaxH: 160, srcMaxH: 140 });
+          }
+          if (bandFig && stageFig !== bandFig) {
+            addC({ density: 'airy', extraBandFig: bandFig, bandH: 265, figMaxH: 215, srcMaxH: 205 });
+            addC({ density: 'plush', extraBandFig: bandFig, bandH: 245, figMaxH: 205, srcMaxH: 190 });
+            addC({ density: 'plush', extraBandFig: bandFig, bandH: 205, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'normal', extraBandFig: bandFig, bandH: 220, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'normal', extraBandFig: bandFig, bandH: 175, figMaxH: 170, srcMaxH: 155 });
+            addC({ density: 'compact', extraBandFig: bandFig, bandH: 145, figMaxH: 145, srcMaxH: 135 });
+          }
+          if (stageFig) {
+            const fmBand = new Map();
+            fmBand.set(freeSideStage, { fig: stageFig, asBand: true });
+            addC({ density: 'airy', extraBandFig: stageFig, bandH: 265, figMaxH: 220, srcMaxH: 205 });
+            addC({ density: 'plush', extraBandFig: stageFig, bandH: 235, figMaxH: 210, srcMaxH: 190 });
+            addC({ density: 'normal', extraBandFig: stageFig, bandH: 195, figMaxH: 190, srcMaxH: 175 });
+            addC({ density: 'airy', figMap: fmBand, bandH: 255, figMaxH: 220, srcMaxH: 205 });
+            addC({ density: 'plush', figMap: fmBand, bandH: 225, figMaxH: 210, srcMaxH: 190 });
+            addC({ density: 'airy', figMap: fm1, figMaxH: 255, srcMaxH: 210 });
+            addC({ density: 'plush', figMap: fm1, figMaxH: 235, srcMaxH: 195 });
+            addC({ density: 'normal', figMap: fm1, figMaxH: 205, srcMaxH: 175 });
+            addC({ density: 'compact', figMap: fm1, figMaxH: 165, srcMaxH: 145 });
+          }
+          if (!assigned.length) {
+            addC({ density: 'airy', figMaxH: 220, srcMaxH: 220 });
+            addC({ density: 'plush', figMaxH: 200, srcMaxH: 200 });
+            addC({ density: 'comfy', figMaxH: 190, srcMaxH: 190 });
+            addC({ density: 'normal', figMaxH: 180, srcMaxH: 175 });
+            addC({ density: 'compact', figMaxH: 145, srcMaxH: 135 });
+            addC({ density: 'compact', figMaxH: 120, srcMaxH: 105 });
+          }
         }
 
         let bestP = null;
         for (const opt of cands) {
           const h = await renderChapterSinglePage(lesson, chNum, pIdx, pageStages, srcByStage, widget, wMode, qrSvg, opt, vocabTerms);
           const [st] = await measureHtmlOnPage(mPage, [h]);
-          const targetPenalty = st.overflow > 0 ? 100000 + st.overflow : (st.trueGap < 12 ? 3000 + (12 - st.trueGap) : (st.trueGap <= 95 ? Math.abs(st.trueGap - 45) : st.trueGap * 4));
+          const targetPenalty = st.overflow > 0 ? 100000 + st.overflow : (st.trueGap < 16 ? 3000 + (16 - st.trueGap) : (st.trueGap <= 115 ? Math.abs(st.trueGap - 56) : st.trueGap * 4));
           if (!bestP || targetPenalty < bestP.score) {
             bestP = { opt, st, score: targetPenalty };
           }
-          if (st.overflow === 0 && st.trueGap >= 16 && st.trueGap <= 68) break;
+          if (st.overflow === 0 && st.trueGap >= 22 && st.trueGap <= 88) break;
         }
         // Return unused figures back to pool if bestP didn't use them!
         if (stageFig && !(bestP.opt.figMap && [...bestP.opt.figMap.values()].some((x) => x.fig === stageFig))) {
@@ -3258,17 +3340,21 @@ async function main() {
         return `<section class="page ${c.sideCls} interior-page ak-page ${compactCls}" data-page="${pg}" data-kind="answer-key-${pg}">${c.hdr}${pIdx === 0 ? `<div class="fm-eyebrow">Back-of-Book Answer Key &middot; All 12 Chapters</div><h2 class="fm-title" style="margin-bottom:8px;">Stage Checks, Sources &amp; Fast Recall Answers</h2>` : `<div class="gl-cont-title">Answer Key &middot; <span>Chapters ${chA} &amp; ${chB}</span></div>`}<div class="ak-two-col">${renderCol(chA)}${renderCol(chB)}</div><div class="ak-footer-tip"><strong>How to Self-Mark Effectively:</strong> Tick every accurate fact, name, or date you recalled. Highlight any missing detail in yellow and revisit the matching <strong>Stage Check</strong> or <strong>Source Question</strong> before your next timed mock.</div>${c.ftr}</section>`;
       };
       const variants = [
+        renderAkVariant(3, 'ak-airy'),
+        renderAkVariant(3, 'ak-plush'),
         renderAkVariant(3, ''),
         renderAkVariant(3, 'ak-mid'),
+        renderAkVariant(2, 'ak-plush'),
         renderAkVariant(2, ''),
         renderAkVariant(3, 'ak-compact'),
-        renderAkVariant(2, 'ak-compact'),
       ];
       let bestAk = variants[0];
+      let bestScore = Infinity;
       for (const vh of variants) {
         const [st] = await measureHtmlOnPage(mPage, [vh]);
-        if (st.overflow === 0) { bestAk = vh; break; }
-        bestAk = vh;
+        const sc = st.overflow > 0 ? 100000 + st.overflow : (st.trueGap < 16 ? 3000 + (16 - st.trueGap) : (st.trueGap <= 115 ? Math.abs(st.trueGap - 55) : st.trueGap * 4));
+        if (sc < bestScore) { bestScore = sc; bestAk = vh; }
+        if (st.overflow === 0 && st.trueGap >= 20 && st.trueGap <= 95) break;
       }
       akPages.push(bestAk);
     }
@@ -3377,7 +3463,7 @@ async function main() {
           }
           const gap = fRect ? Math.round(fRect.top - maxBot) : 0;
           allGaps.push(gap);
-          const cap = pg === 69 ? 140 : 110;
+          const cap = pg === 69 ? 140 : 125;
           if (gap > cap) largeGaps.push({ pg, kind, gap });
         }
 

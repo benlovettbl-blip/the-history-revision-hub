@@ -171,7 +171,7 @@ export default {
           {
             "question": "In which language did English Protestants insist the Bible and church services should be provided?",
             "answer": "English",
-            "explanation": "Protestants believed ordinary Christians should read and hear Scripture in their own vernacular language."
+            "explanation": "Protestants believed ordinary Christians should read and hear Scripture in their own everyday English language."
           },
           {
             "question": "Which English institution had to grant consent before a Tudor monarch could collect extraordinary taxes?",
@@ -810,7 +810,7 @@ export default {
           "type": "narrative",
           "title": "Foreign Threats: France & Scotland",
           "theme_heading": "Foreign Threats: France & Scotland",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Urgent problems at home were matched by a sharp **French threat** abroad in 1558. Fighting alongside Catholic Spain under Mary I, England had lost **Calais** in January 1558. Losing England’s last port in France bruised national pride and left southern harbours exposed across the narrow English Channel.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, France’s old **Auld Alliance** with Scotland placed French troops under Catholic Regent **Mary of Guise** on England’s northern border. Her daughter, **Mary, Queen of Scots**, was wed to the French Dauphin Francis and quartered England’s royal arms to claim Elizabeth’s throne. English aid to Scottish Protestants drove French troops out in 1560, easing encirclement as religious division loomed.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Urgent problems at home were matched by a sharp **French threat** abroad in 1558. Fighting alongside Catholic Spain under Mary I, England had lost **Calais** in January 1558. Losing England’s last port in France bruised national pride and left southern harbours exposed across the narrow English Channel.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, France’s old **Auld Alliance** with Scotland placed French troops under Catholic Regent **Mary of Guise** on England’s northern border. Her daughter, **Mary, Queen of Scots**, was wed to the French Dauphin Francis and added England’s royal coat of arms to her own to claim Elizabeth’s throne. English aid to Scottish Protestants drove French troops out in 1560, easing encirclement as religious division loomed.</p>",
           "level_4": "England faced severe foreign threats after losing Calais to France in January 1558. The Auld Alliance between France and Scotland threatened England's northern border, and Mary, Queen of Scots claimed the English throne.",
           "sources": [
             {
@@ -839,10 +839,10 @@ export default {
               "story_bridge": "Looking back to Mary I's rule explains why losing Calais and inheriting war debt made Elizabeth wary of France and Scotland."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Urgent problems at home were matched by a sharp **French threat** abroad in 1558. Fighting alongside Catholic Spain under Mary I, England had lost **Calais** in January 1558. Losing England’s last port in France bruised national pride and left southern harbours exposed across the narrow English Channel.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, France’s old **Auld Alliance** with Scotland placed French troops under Catholic Regent **Mary of Guise** on England’s northern border. Her daughter, **Mary, Queen of Scots**, was wed to the French Dauphin Francis and quartered England’s royal arms to claim Elizabeth’s throne. English aid to Scottish Protestants drove French troops out in 1560, easing encirclement as religious division loomed.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Urgent problems at home were matched by a sharp **French threat** abroad in 1558. Fighting alongside Catholic Spain under Mary I, England had lost **Calais** in January 1558. Losing England’s last port in France bruised national pride and left southern harbours exposed across the narrow English Channel.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, France’s old **Auld Alliance** with Scotland placed French troops under Catholic Regent **Mary of Guise** on England’s northern border. Her daughter, **Mary, Queen of Scots**, was wed to the French Dauphin Francis and added England’s royal coat of arms to her own to claim Elizabeth’s throne. English aid to Scottish Protestants drove French troops out in 1560, easing encirclement as religious division loomed.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Urgent challenges at home were matched by a dangerous **French threat** from abroad in 1558. Fighting alongside Catholic Spain during Mary I’s reign, England had surrendered **Calais** in January 1558. Losing England’s last foothold on the French coast humiliated Tudor pride and left southern harbours exposed across the narrow English Channel.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, France’s old **Auld Alliance** with Scotland stationed seasoned French garrisons under Catholic Regent **Mary of Guise** along England’s northern border. Her daughter, **Mary, Queen of Scots**, was married to the French Dauphin Francis and displayed the English royal arms to claim Elizabeth’s crown. Sending English aid to Scottish Protestants in 1560 drove French troops out, easing encirclement while religious divisions awaited settlement.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Urgent problems at home were matched by a sharp **French threat** abroad in 1558. Fighting alongside Catholic Spain under Mary I, England had lost **Calais** in January 1558. Losing England’s last port in France bruised national pride and left southern harbours exposed across the narrow English Channel.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, France’s old **Auld Alliance** with Scotland placed French troops under Catholic Regent **Mary of Guise** on England’s northern border. Her daughter, **Mary, Queen of Scots**, was wed to the French Dauphin Francis and added England’s royal coat of arms to her own to claim Elizabeth’s throne. English aid to Scottish Protestants drove French troops out in 1560, easing encirclement as religious division loomed.</p>"
           ],
           "act_title": "Stage 5: Foreign Threats: France & Scotland — Why did losing Calais and the Auld Alliance create encirclement?",
           "stage_hook_map": {
@@ -941,7 +941,7 @@ export default {
             "eyebrow": "Strategic Encirclement • 1558–60",
             "title": "Why France and Scotland Threatened Elizabeth in 1558",
             "placement": "stage",
-            "prose_hash": "a7d94baf4d14"
+            "prose_hash": "30deed5011b0"
           },
           "image": "/images/aqa_elizabethan_england/cinema/c09_valois_court_tournament.jpg",
           "image_alt": "Detail of the sixteenth-century Valois Tapestries showing armed French knights jousting before the royal court",
@@ -1697,7 +1697,7 @@ export default {
           ],
           "questionHeading": "Why did losing Calais and the Auld Alliance create encirclement?",
           "heading": "Why did losing Calais and the Auld Alliance create encirclement?",
-          "prose_hash": "4cd0b24352"
+          "prose_hash": "07be43c5c9"
         }
       ],
       "causal_domino_spine": {
@@ -1767,7 +1767,7 @@ export default {
             "desc": "Calais • Auld Alliance • Mary, Queen of Scots",
             "connective": "Left England encircled by French forces in Scotland and across the Channel following the loss of Calais.",
             "question": "Why did losing Calais and the Auld Alliance create encirclement?",
-            "prose_hash": "4cd0b24352"
+            "prose_hash": "07be43c5c9"
           }
         ]
       },
@@ -2513,17 +2513,17 @@ export default {
           "type": "narrative",
           "title": "Religious Divisions in 1558",
           "theme_heading": "Religious Divisions in 1558",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth took over a realm torn by twenty-five years of swings between Rome and Protestant reform. In northern and western shires, conservative earls and gentry clung to the Latin Mass, church statues, and papal rule. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports backed reform carried along European trade routes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, returning **Marian exiles** from Calvinist Geneva demanded plain worship and English Bibles. Yet twenty-six conservative **Marian bishops** still sat in the House of Lords ready to block Protestant bills. Facing both sides, Elizabeth sought a cautious middle-way **religious settlement**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth took over a realm torn by twenty-five years of swings between Rome and Protestant reform. In northern and western counties, conservative earls and gentry clung to the Latin Mass, church statues, and papal rule. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports backed reform carried along European trade routes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, **Geneva exiles** who had fled abroad returned demanding plain worship and English Bibles. Yet twenty-six **Catholic bishops appointed by Mary** still sat in the House of Lords ready to block Protestant bills. Facing both sides, Elizabeth sought a cautious middle-way **religious settlement**.</p>",
           "level_4": "England was deeply divided in 1558 between a Catholic north and a Protestant southeast. After Mary I's burnings of nearly 300 Protestants, Elizabeth aimed for a moderate religious compromise to avoid civil conflict.",
           "image": "/images/eee/kt1/b0_l2_bishops_bible_elizabeth_frontispiece.jpg",
           "image_alt": "Hand-coloured Tudor woodcut frontispiece of the Elizabethan Bishops’ Bible (1569 folio edition, British Library) depicting Queen Elizabeth I enthroned with orb and sceptre between Justice and Mercy above a Protestant minister preaching to a congregation",
-          "caption": "Hand-coloured frontispiece of the Elizabethan Bishops’ Bible (1569 folio edition, British Library): Depicting Queen Elizabeth I enthroned between Justice and Mercy above an English parish minister preaching the vernacular Scripture.",
+          "caption": "Hand-coloured frontispiece of the Elizabethan Bishops’ Bible (1569 folio edition, British Library): Depicting Queen Elizabeth I enthroned between Justice and Mercy above an English parish minister preaching from an English Bible.",
           "isReversed": false,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth took over a realm torn by twenty-five years of swings between Rome and Protestant reform. In northern and western shires, conservative earls and gentry clung to the Latin Mass, church statues, and papal rule. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports backed reform carried along European trade routes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, returning **Marian exiles** from Calvinist Geneva demanded plain worship and English Bibles. Yet twenty-six conservative **Marian bishops** still sat in the House of Lords ready to block Protestant bills. Facing both sides, Elizabeth sought a cautious middle-way **religious settlement**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth took over a realm torn by twenty-five years of swings between Rome and Protestant reform. In northern and western counties, conservative earls and gentry clung to the Latin Mass, church statues, and papal rule. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports backed reform carried along European trade routes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, **Geneva exiles** who had fled abroad returned demanding plain worship and English Bibles. Yet twenty-six **Catholic bishops appointed by Mary** still sat in the House of Lords ready to block Protestant bills. Facing both sides, Elizabeth sought a cautious middle-way **religious settlement**.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth inherited a kingdom divided by twenty-five years of religious swings between Rome and Protestantism. Across northern and western shires, conservative earls and northern gentry clung to the Latin Mass, saintly images, and papal authority. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports welcomed Protestant reform carried along European trade routes.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, zealous **Geneva exiles**—Marian exiles returning from Calvinist Switzerland—demanded vernacular scripture and plain parish worship. Yet twenty-six conservative **Marian bishops** still sat in the House of Lords ready to block Protestant bills, convincing Elizabeth to seek a cautious middle-way **religious settlement**.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth took over a realm torn by twenty-five years of swings between Rome and Protestant reform. In northern and western counties, conservative earls and gentry clung to the Latin Mass, church statues, and papal rule. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports backed reform carried along European trade routes.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, **Geneva exiles** who had fled abroad returned demanding plain worship and English Bibles. Yet twenty-six **Catholic bishops appointed by Mary** still sat in the House of Lords ready to block Protestant bills. Facing both sides, Elizabeth sought a cautious middle-way **religious settlement**.</p>"
           ],
           "act_title": "Stage 1: Religious Divisions in 1558 — Why did England’s religious divisions require a cautious compromise?"
         },
@@ -2543,24 +2543,24 @@ export default {
               "src": "/images/elizabeth_i_in_parliament_engraving.jpg",
               "image": "/images/elizabeth_i_in_parliament_engraving.jpg",
               "source": "/images/elizabeth_i_in_parliament_engraving.jpg",
-              "caption": "Copperplate line engraving ('Summi et Supremi Senaculi Parliamentaris in Anglia Typus', published 1608) showing Queen Elizabeth I enthroned in the House of Lords before spiritual and temporal peers, officers of state, and the Commons at the bar.",
+              "caption": "Copperplate line engraving (published 1608) showing Queen Elizabeth I enthroned in the House of Lords before bishops and noble lords, officers of state, and the Commons at the bar.",
               "desc": "Engraving of Parliament assembled before the Queen, 1559.",
               "provenance": "British Museum, Department of Prints and Drawings (1868,0808.3276), 1559.",
               "citation": "British Museum, London.",
-              "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
+              "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by bishops and noble lords. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
               "context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords.",
               "question_badge": "Propaganda & Symbolism",
               "question_type": "Propaganda & Symbolism",
               "model_answer": "The stately image shows an orderly, united Parliament beneath the Crown, hiding the fierce resistance of Mary I’s Catholic bishops and the razor-thin three-vote majority in the Lords.",
               "teacher_notes": {
-                "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy. **Class Discussion:** How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?",
+                "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by bishops and noble lords. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy. **Class Discussion:** How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?",
                 "hinge_question": "How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?"
               },
               "question": "Why does this formal engraving of Elizabeth enthroned in the House of Lords hide how narrowly the 1559 Settlement actually passed?",
               "image_alt": "Monochrome line engraving of Elizabeth I seated on a canopied throne beneath the royal arms in the House of Lords, surrounded by robed bishops and lords on woolpacks, clerks at a table, and members of the Commons standing at the bar.",
               "target_stage": 2,
               "evidential_move": "Masks Parliamentary Resistance With Order",
-              "story_bridge": "This formal parliamentary scene frames the Supremacy debate as smooth harmony, hiding how fiercely Marian bishops fought the bill."
+              "story_bridge": "This formal parliamentary scene frames the Supremacy debate as smooth harmony, hiding how fiercely Catholic bishops appointed by Mary fought the bill."
             },
             {
               "id": "eee_l2_source_b",
@@ -2569,7 +2569,7 @@ export default {
               "src": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
               "image": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
               "source": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
-              "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's ecclesiastical and legal supremacy established in 1559.",
+              "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's authority over the Church and law established in 1559.",
               "desc": "Parchment roll of the Elizabethan Act of Supremacy 1559.",
               "provenance": "Vellum royal deed bearing the brown wax Second Great Seal of Queen Elizabeth I (designed by Nicholas Hilliard, c. 1586–1603), illustrating royal legal supremacy.",
               "citation": "Parliamentary Archives, London.",
@@ -2583,7 +2583,7 @@ export default {
                 "hinge_question": "Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?"
               },
               "image_alt": "Original Elizabethan vellum royal instrument written in Tudor secretary hand bearing the attached brown wax Great Seal of Queen Elizabeth I designed by Nicholas Hilliard",
-              "question": "What can you infer from the equestrian Great Seal and Latin royal title ‘Dei Gracia... Fidei Defensor’ in Source B about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?",
+              "question": "What can you infer from the Great Seal showing Elizabeth on horseback with her royal title in Source B about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?",
               "target_stage": 2,
               "evidential_move": "Asserts Royal Authority Beneath Compromise",
               "story_bridge": "Even after choosing the softer title Supreme Governor, Elizabeth stamped unquestioned divine sovereignty across legal documents with her Great Seal."
@@ -2616,7 +2616,7 @@ export default {
           "type": "narrative",
           "title": "The Act of Uniformity",
           "theme_heading": "The Act of Uniformity",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal control, Parliament passed the **Act of Uniformity** in May 1559 to set one standard service in every parish. All churches had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone absent paid a **one shilling** (twelve pence) fine each week as a **recusant**, given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, the Ornaments Rubric kept traditional robes and plate, reassuring country parishes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal control, Parliament passed the **Act of Uniformity** in May 1559 to set one standard service in every parish. All churches had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone absent paid a **one shilling** (twelve pence) fine each week as a **recusant**, given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, church rules kept traditional robes and ornaments, reassuring country parishes.</p>",
           "level_4": "The 1559 Act of Uniformity introduced an English Book of Common Prayer and made Sunday church attendance compulsory, fining absent recusants one shilling. It kept traditional vestments to placate Catholics.",
           "sources": [
             {
@@ -2662,7 +2662,7 @@ export default {
                 "hinge_question": "How does Cecil's parliamentary strategy reveal the intense resistance the Elizabethan Settlement faced in the House of Lords?"
               },
               "type": "written",
-              "text": "In April 1559, the Bill of Uniformity faced intense opposition from Marian Catholic bishops and conservative peers in the House of Lords. Following the Westminster Disputation, Bishops White of Winchester and Watson of Lincoln were committed to the Tower of London for defiance; with them absent, the bill narrowly passed the Lords by 21 votes to 18.",
+              "text": "In April 1559, the Bill of Uniformity faced intense opposition from Catholic bishops appointed by Mary and conservative peers in the House of Lords. Following the Westminster Disputation, Bishops White of Winchester and Watson of Lincoln were committed to the Tower of London for defiance; with them absent, the bill narrowly passed the Lords by 21 votes to 18.",
               "question": "What does Source D reveal about the fragility of the 1559 Religious Settlement in Parliament?",
               "studio_audio": "/audio/sources/eee/lesson_1_2_sD.mp3",
               "studio_voice_label": "Passing the Act of Uniformity in…",
@@ -2672,10 +2672,10 @@ export default {
               "text_type": "summary"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal control, Parliament passed the **Act of Uniformity** in May 1559 to set one standard service in every parish. All churches had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone absent paid a **one shilling** (twelve pence) fine each week as a **recusant**, given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, the Ornaments Rubric kept traditional robes and plate, reassuring country parishes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal control, Parliament passed the **Act of Uniformity** in May 1559 to set one standard service in every parish. All churches had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone absent paid a **one shilling** (twelve pence) fine each week as a **recusant**, given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, church rules kept traditional robes and ornaments, reassuring country parishes.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal supremacy, Parliament passed the **Act of Uniformity** in May 1559 to establish one standard service across every parish. Every church had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic **recusant**, with fines given to the parish poor.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who had **accepted the Oath of Supremacy**, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the **Ornaments Rubric** kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal control, Parliament passed the **Act of Uniformity** in May 1559 to set one standard service in every parish. All churches had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone absent paid a **one shilling** (twelve pence) fine each week as a **recusant**, given to the parish poor.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, church rules kept traditional robes and ornaments, reassuring country parishes.</p>"
           ],
           "act_title": "Stage 3: The Act of Uniformity — How did the Act of Uniformity balance Protestant and Catholic worship?",
           "concept_widget": {
@@ -2706,7 +2706,7 @@ export default {
             "outcome": "Elizabeth became Supreme Governor, blended both communion views in an English Prayer Book, and kept robes.",
             "title": "Balancing Catholic Tradition and Protestant Reform in 1559",
             "placement": "stage",
-            "prose_hash": "f13683ff855b"
+            "prose_hash": "4d783ad4106c"
           },
           "pair_bridge": "Ambiguous Prayer Book vs Cecil's backroom whip notes"
         },
@@ -2716,17 +2716,17 @@ export default {
           "type": "narrative",
           "title": "The Royal Injunctions",
           "theme_heading": "The Royal Injunctions",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions banned **pilgrimages**, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen **surplice** worn by priests. Nationwide **Royal Visitations** soon inspected dioceses to check clerical conduct.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions banned **pilgrimages**, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen **surplice** worn by priests. Nationwide **Royal Visitations** soon inspected church districts to check how priests ran services.</p>",
           "level_4": "The 57 Royal Injunctions issued in Queen Elizabeth's name detailed how churches must operate, requiring an English Bible in every parish and banning pilgrimages and image worship. Clergy had to preach royal supremacy quarterly.",
           "image": "/images/eee/kt1/b3_l2_elizabeth_ermine_portrait_1585.jpg",
           "image_alt": "The Ermine Portrait of Queen Elizabeth I (1585, Hatfield House), showing the Queen in a jewel-studded black gown holding an olive branch of peace with a crowned white ermine resting on her sleeve beside the sword of state",
           "caption": "The Ermine Portrait of Queen Elizabeth I (1585, attributed to William Segar, Hatfield House): Depicting Elizabeth holding an olive branch of peace beside the sword of state and a crowned white ermine symbolising spotless royal purity.",
           "isReversed": true,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions banned **pilgrimages**, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen **surplice** worn by priests. Nationwide **Royal Visitations** soon inspected dioceses to check clerical conduct.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions banned **pilgrimages**, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen **surplice** worn by priests. Nationwide **Royal Visitations** soon inspected church districts to check how priests ran services.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to enforce Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy at least four times a year and condemn papal authority. Parishes also had to place an **English Bible** in every church alongside plain scripture commentaries.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions outlawed **pilgrimages** to shrines, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept traditional hymns, kneeling for prayer, and the white linen **surplice** worn by parish priests. Nationwide **Royal Visitations** soon inspected dioceses to enforce clerical conduct.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions banned **pilgrimages**, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen **surplice** worn by priests. Nationwide **Royal Visitations** soon inspected church districts to check how priests ran services.</p>"
           ],
           "act_title": "Stage 4: The Royal Injunctions — How did the 57 Royal Injunctions regulate local parish worship?"
         },
@@ -2823,14 +2823,14 @@ export default {
           "question": "How did Cecil's 1559 parish directives and the new prayer book balance reform with reassurance?",
           "q": "How did Cecil's 1559 parish directives and the new prayer book balance reform with reassurance?",
           "options": [
-            "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
+            "Blending communion sentences and keeping church robes eased change while outlawing Catholic pilgrimages",
             "Banning English Bibles in parishes placated northern earls while closing London port markets",
             "Requiring weekly Latin Mass satisfied Geneva exiles while taxing bishops every single Sunday",
             "Destroying every parish altar pleased Queen Mary I's bishops while ending all royal church visitations"
           ],
-          "answer": "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
-          "a": "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
-          "explanation": "Flexible wording and traditional surplices reconciled many conservatives, while vernacular Bibles and bans on shrines satisfied moderate reformers."
+          "answer": "Blending communion sentences and keeping church robes eased change while outlawing Catholic pilgrimages",
+          "a": "Blending communion sentences and keeping church robes eased change while outlawing Catholic pilgrimages",
+          "explanation": "Flexible wording and traditional surplices reconciled many conservatives, while English Bibles and bans on shrines satisfied moderate reformers."
         },
         {
           "stage": 1,
@@ -2940,7 +2940,7 @@ export default {
           "question": "What service book was made mandatory for all church services under the 1559 Act of Uniformity?",
           "q": "What service book was made mandatory for all church services under the 1559 Act of Uniformity?",
           "options": [
-            "The Authorized Latin Missal",
+            "The Authorised Latin Missal",
             "The First Prayer Book",
             "The Geneva English Bible",
             "The Book of Common Prayer"
@@ -2965,17 +2965,17 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which clause in the 1559 Settlement retained traditional clerical vestments and church decoration to reassure conservatives?",
-          "q": "Which clause in the 1559 Settlement retained traditional clerical vestments and church decoration to reassure conservatives?",
+          "question": "How did the 1559 Book of Common Prayer try to win over moderate Catholics and Protestants together?",
+          "q": "How did the 1559 Book of Common Prayer try to win over moderate Catholics and Protestants together?",
           "options": [
-            "The Black Rubric",
-            "The Ornaments Rubric",
-            "The Papal Concordat",
-            "The Geneva Catechism"
+            "By blending Catholic and Protestant communion words while keeping traditional church robes",
+            "By requiring parishes to hold weekly Latin Mass alongside silent English Bible readings",
+            "By letting every county sheriff pick either a Catholic or Puritan service each Sunday",
+            "By abolishing all parish bishops while keeping gilded statues and candles on every altar"
           ],
-          "answer": "The Ornaments Rubric",
-          "a": "The Ornaments Rubric",
-          "explanation": "The Ornaments Rubric preserved familiar vestments and outward church dignity to win conservative acceptance."
+          "answer": "By blending Catholic and Protestant communion words while keeping traditional church robes",
+          "a": "By blending Catholic and Protestant communion words while keeping traditional church robes",
+          "explanation": "The 1559 Book of Common Prayer combined flexible communion wording with familiar church robes and ornaments to win moderate support."
         },
         {
           "stage": 4,
@@ -3007,8 +3007,8 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What official church visits were conducted across dioceses to inspect parish conduct and enforce the 1559 Settlement?",
-          "q": "What official church visits were conducted across dioceses to inspect parish conduct and enforce the 1559 Settlement?",
+          "question": "What official church visits were conducted across church districts to inspect parish conduct and enforce the 1559 Settlement?",
+          "q": "What official church visits were conducted across church districts to inspect parish conduct and enforce the 1559 Settlement?",
           "options": [
             "The Spanish Inquisition",
             "Quarter Sessions",
@@ -3103,24 +3103,24 @@ export default {
           "src": "/images/elizabeth_i_in_parliament_engraving.jpg",
           "image": "/images/elizabeth_i_in_parliament_engraving.jpg",
           "source": "/images/elizabeth_i_in_parliament_engraving.jpg",
-          "caption": "Copperplate line engraving ('Summi et Supremi Senaculi Parliamentaris in Anglia Typus', published 1608) showing Queen Elizabeth I enthroned in the House of Lords before spiritual and temporal peers, officers of state, and the Commons at the bar.",
+          "caption": "Copperplate line engraving (published 1608) showing Queen Elizabeth I enthroned in the House of Lords before bishops and noble lords, officers of state, and the Commons at the bar.",
           "desc": "Engraving of Parliament assembled before the Queen, 1559.",
           "provenance": "British Museum, Department of Prints and Drawings (1868,0808.3276), 1559.",
           "citation": "British Museum, London.",
-          "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
+          "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by bishops and noble lords. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
           "context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords.",
           "question_badge": "Propaganda & Symbolism",
           "question_type": "Propaganda & Symbolism",
           "model_answer": "The stately image shows an orderly, united Parliament beneath the Crown, hiding the fierce resistance of Mary I’s Catholic bishops and the razor-thin three-vote majority in the Lords.",
           "teacher_notes": {
-            "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy. **Class Discussion:** How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?",
+            "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by bishops and noble lords. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy. **Class Discussion:** How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?",
             "hinge_question": "How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?"
           },
           "question": "Why does this formal engraving of Elizabeth enthroned in the House of Lords hide how narrowly the 1559 Settlement actually passed?",
           "image_alt": "Monochrome line engraving of Elizabeth I seated on a canopied throne beneath the royal arms in the House of Lords, surrounded by robed bishops and lords on woolpacks, clerks at a table, and members of the Commons standing at the bar.",
           "target_stage": 2,
           "evidential_move": "Masks Parliamentary Resistance With Order",
-          "story_bridge": "This formal parliamentary scene frames the Supremacy debate as smooth harmony, hiding how fiercely Marian bishops fought the bill."
+          "story_bridge": "This formal parliamentary scene frames the Supremacy debate as smooth harmony, hiding how fiercely Catholic bishops appointed by Mary fought the bill."
         },
         {
           "id": "eee_l2_source_b",
@@ -3129,7 +3129,7 @@ export default {
           "src": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
           "image": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
           "source": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
-          "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's ecclesiastical and legal supremacy established in 1559.",
+          "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's authority over the Church and law established in 1559.",
           "desc": "Parchment roll of the Elizabethan Act of Supremacy 1559.",
           "provenance": "Vellum royal deed bearing the brown wax Second Great Seal of Queen Elizabeth I (designed by Nicholas Hilliard, c. 1586–1603), illustrating royal legal supremacy.",
           "citation": "Parliamentary Archives, London.",
@@ -3143,7 +3143,7 @@ export default {
             "hinge_question": "Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?"
           },
           "image_alt": "Original Elizabethan vellum royal instrument written in Tudor secretary hand bearing the attached brown wax Great Seal of Queen Elizabeth I designed by Nicholas Hilliard",
-          "question": "What can you infer from the equestrian Great Seal and Latin royal title ‘Dei Gracia... Fidei Defensor’ in Source B about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?",
+          "question": "What can you infer from the Great Seal showing Elizabeth on horseback with her royal title in Source B about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?",
           "target_stage": 2,
           "evidential_move": "Asserts Royal Authority Beneath Compromise",
           "story_bridge": "Even after choosing the softer title Supreme Governor, Elizabeth stamped unquestioned divine sovereignty across legal documents with her Great Seal."
@@ -3191,7 +3191,7 @@ export default {
             "hinge_question": "How does Cecil's parliamentary strategy reveal the intense resistance the Elizabethan Settlement faced in the House of Lords?"
           },
           "type": "written",
-          "text": "In April 1559, the Bill of Uniformity faced intense opposition from Marian Catholic bishops and conservative peers in the House of Lords. Following the Westminster Disputation, Bishops White of Winchester and Watson of Lincoln were committed to the Tower of London for defiance; with them absent, the bill narrowly passed the Lords by 21 votes to 18.",
+          "text": "In April 1559, the Bill of Uniformity faced intense opposition from Catholic bishops appointed by Mary and conservative peers in the House of Lords. Following the Westminster Disputation, Bishops White of Winchester and Watson of Lincoln were committed to the Tower of London for defiance; with them absent, the bill narrowly passed the Lords by 21 votes to 18.",
           "question": "What does Source D reveal about the fragility of the 1559 Religious Settlement in Parliament?",
           "studio_audio": "/audio/sources/eee/lesson_1_2_sD.mp3",
           "studio_voice_label": "Passing the Act of Uniformity in…",
@@ -3337,7 +3337,7 @@ export default {
           ],
           "questionHeading": "Why did England’s religious divisions require a cautious compromise?",
           "heading": "Why did England’s religious divisions require a cautious compromise?",
-          "prose_hash": "90c996dcad"
+          "prose_hash": "b5392f516c"
         },
         {
           "stage": 2,
@@ -3439,7 +3439,7 @@ export default {
           ],
           "questionHeading": "How did the Act of Uniformity balance Protestant and Catholic worship?",
           "heading": "How did the Act of Uniformity balance Protestant and Catholic worship?",
-          "prose_hash": "ce69344601"
+          "prose_hash": "5bc9c8c33b"
         },
         {
           "stage": 4,
@@ -3490,7 +3490,7 @@ export default {
           ],
           "questionHeading": "How did the 57 Royal Injunctions regulate local parish worship?",
           "heading": "How did the 57 Royal Injunctions regulate local parish worship?",
-          "prose_hash": "69506b4cfa"
+          "prose_hash": "2bb5cf5dd1"
         },
         {
           "stage": 5,
@@ -3559,7 +3559,7 @@ export default {
             "desc": "northern gentry • Protestant exiles from Mary I's reign • Mary I's bishops",
             "connective": "Split England between a conservative Catholic north and a reforming Protestant southeast after Mary I’s burnings.",
             "question": "Why did England’s religious divisions require a cautious compromise?",
-            "prose_hash": "90c996dcad"
+            "prose_hash": "b5392f516c"
           },
           {
             "step": 2,
@@ -3585,7 +3585,7 @@ export default {
             "desc": "Act of Uniformity • Book of Common Prayer • recusants",
             "connective": "Enforced the English Book of Common Prayer and fine of 12d per missed Sunday service for recusants.",
             "question": "How did the Act of Uniformity balance Protestant and Catholic worship?",
-            "prose_hash": "ce69344601"
+            "prose_hash": "5bc9c8c33b"
           },
           {
             "step": 4,
@@ -3598,7 +3598,7 @@ export default {
             "desc": "Royal Injunctions • English Bible • pilgrimages",
             "connective": "Established moderate parish instructions, retaining clerical vestments and requiring an English Bible in every church.",
             "question": "How did the 57 Royal Injunctions regulate local parish worship?",
-            "prose_hash": "69506b4cfa"
+            "prose_hash": "2bb5cf5dd1"
           },
           {
             "step": 5,
@@ -3940,8 +3940,8 @@ export default {
             "stage": 4,
             "tier": "schema",
             "question": "How did Cecil's 1559 parish directives and the new prayer book balance reform with reassurance?",
-            "answer": "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
-            "explanation": "Flexible wording and traditional surplices reconciled many conservatives, while vernacular Bibles and bans on shrines satisfied moderate reformers."
+            "answer": "Blending communion sentences and keeping church robes eased change while outlawing Catholic pilgrimages",
+            "explanation": "Flexible wording and traditional surplices reconciled many conservatives, while English Bibles and bans on shrines satisfied moderate reformers."
           },
           {
             "stage": 5,
@@ -4410,7 +4410,7 @@ export default {
               },
               "type": "written",
               "text": "That little silver cross of ill-omened origin still maintains its place in the Queen's chapel. Wretched me! This thing will soon be taken for an example and set up in parish churches everywhere. I have already spoken freely against it; would that it were dashed to pieces and reduced to powder, for the people will think it an idol!",
-              "question": "What can you infer from Source A about the core theological concerns dividing radical Puritans from Elizabeth's religious settlement?",
+              "question": "What can you infer from Source A about the main religious concerns dividing radical Puritans from Elizabeth's religious settlement?",
               "studio_audio": "/audio/sources/eee/lesson_1_3_sA.mp3",
               "studio_voice_label": "Bishop John Jewel on the Crucifi…",
               "discussion_question": "Why did Elizabeth view keeping a crucifix in her chapel as vital diplomacy rather than a minor point of church decoration?",
@@ -4428,7 +4428,7 @@ export default {
           "act_title": "Stage 1: The Nature of the Puritan Challenge — Why did Puritan demands over crucifixes challenge royal authority?",
           "image": "/images/aqa_elizabethan_england/cinema/c22_geneva_bible_1560.jpg",
           "image_alt": "Printed 1560 title page of the English Geneva Bible showing an engraving of the Israelites crossing the Red Sea.",
-          "caption": "Title Page of the Geneva Bible (1560): Printed by Marian exiles in Calvinist Geneva with marginal study notes, this English translation fuelled Puritan demands for plainer worship."
+          "caption": "Title Page of the Geneva Bible (1560): Printed by English Protestants living in exile in Geneva, with study notes in the margins, this English translation fuelled Puritan demands for plainer worship."
         },
         {
           "stage": 2,
@@ -4436,18 +4436,18 @@ export default {
           "type": "narrative",
           "title": "The Crucifix & Vestments Controversy",
           "theme_heading": "The Crucifix & Vestments Controversy",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over church **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
           "level_4": "Puritans protested Elizabeth's retention of church crucifixes and ornate vestments. In 1566, Archbishop Parker insisted all clergy wear the white surplice, resulting in 37 London ministers being stripped of their livings.",
           "image": "/images/eee/kt1/b1_l3_foxe_latimer_preaching_woodcut.jpg",
           "image_alt": "Sixteenth-century Tudor woodcut from John Foxe’s Actes and Monuments (1563) depicting Protestant reformer Hugh Latimer preaching in a plain clerical gown and cap from an outdoor wooden pulpit before King Edward VI while a woman reads an English Bible below",
-          "caption": "Reformation Preaching in Plain Clerical Dress (woodcut from John Foxe’s Actes and Monuments, 1563): Depicting Hugh Latimer preaching in a plain gown without crucifixes or ornate vestments—the scriptural simplicity demanded by Puritans during the 1566 Vestments Controversy.",
+          "caption": "Reformation Preaching in Plain Clerical Dress (woodcut from John Foxe’s Actes and Monuments, 1563): Depicting Hugh Latimer preaching in a plain gown without crucifixes or ornate vestments—the plain Bible-based worship demanded by Puritans during the 1566 Vestments Controversy.",
           "isReversed": false,
           "sources": [
             {
               "id": "eee_l3_source_b",
               "letter": "B",
               "title": "Source B: Archbishop Parker and the Lambeth Vestments Confrontation (26 March 1566)",
-              "caption": "Chronicle account of Archbishop Parker summoning London clergy to Lambeth Palace in March 1566, demanding strict obedience to the vestments rubric or immediate dismissal.",
+              "caption": "Chronicle account of Archbishop Parker summoning London clergy to Lambeth Palace in March 1566, demanding strict obedience to the church dress rules or immediate dismissal.",
               "desc": "Chronicle account of the Vestments Controversy at Lambeth Palace.",
               "provenance": "Summary of contemporary accounts of the Lambeth Palace summons (26 March 1566; recorded in John Strype, Life of Matthew Parker).",
               "citation": "Accounts of the Lambeth Palace summons, 26 March 1566.",
@@ -4462,7 +4462,7 @@ export default {
               },
               "type": "written",
               "text": "On 26 March 1566, Archbishop Matthew Parker and Bishop Edmund Grindal summoned London’s parish clergy to Lambeth Palace to enforce Parker’s Advertisements on clerical dress. Displaying a conforming minister wearing the square cap, gown, and linen surplice, Parker demanded each clergyman answer simply \"volo\" (I will conform) or \"nolo\" (I will not). Sixty-one subscribed, while thirty-seven Puritan ministers refused and were immediately suspended from their livings.",
-              "question": "Why did 37 London clergymen risk their careers and livings over clerical vestments in 1566?",
+              "question": "Why did 37 London clergymen risk their careers and livings over church vestments in 1566?",
               "studio_audio": "/audio/sources/eee/lesson_1_3_sB.mp3",
               "studio_voice_label": "Archbishop Parker and the Lambet…",
               "discussion_question": "Why did Elizabeth demand strict outward uniformity in clerical dress even when it silenced educated Puritan preachers?",
@@ -4472,10 +4472,10 @@ export default {
               "text_type": "summary"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over church **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.",
-            "<span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over church **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>"
           ],
           "act_title": "Stage 2: The Crucifix & Vestments Controversy — How did Archbishop Parker defeat Puritan defiance over vestments?"
         },
@@ -4680,7 +4680,7 @@ export default {
         {
           "q": "Why did Elizabeth quietly give way over the silver crucifix in her Royal Chapel?",
           "options": [
-            "She feared violent London riots provoked by returning Marian exiles",
+            "She feared violent London riots provoked by returning Protestant exiles",
             "She lacked enough Protestant clergy to replace resigning bishops",
             "Archbishop Parker refused to crown her without removing royal altars",
             "Spanish ambassador de Quadra advised her to placate Geneva preachers"
@@ -4964,7 +4964,7 @@ export default {
           },
           "type": "written",
           "text": "That little silver cross of ill-omened origin still maintains its place in the Queen's chapel. Wretched me! This thing will soon be taken for an example and set up in parish churches everywhere. I have already spoken freely against it; would that it were dashed to pieces and reduced to powder, for the people will think it an idol!",
-          "question": "What can you infer from Source A about the core theological concerns dividing radical Puritans from Elizabeth's religious settlement?",
+          "question": "What can you infer from Source A about the main religious concerns dividing radical Puritans from Elizabeth's religious settlement?",
           "studio_audio": "/audio/sources/eee/lesson_1_3_sA.mp3",
           "studio_voice_label": "Bishop John Jewel on the Crucifi…",
           "discussion_question": "Why did Elizabeth view keeping a crucifix in her chapel as vital diplomacy rather than a minor point of church decoration?",
@@ -4977,7 +4977,7 @@ export default {
           "id": "eee_l3_source_b",
           "letter": "B",
           "title": "Source B: Archbishop Parker and the Lambeth Vestments Confrontation (26 March 1566)",
-          "caption": "Chronicle account of Archbishop Parker summoning London clergy to Lambeth Palace in March 1566, demanding strict obedience to the vestments rubric or immediate dismissal.",
+          "caption": "Chronicle account of Archbishop Parker summoning London clergy to Lambeth Palace in March 1566, demanding strict obedience to the church dress rules or immediate dismissal.",
           "desc": "Chronicle account of the Vestments Controversy at Lambeth Palace.",
           "provenance": "Summary of contemporary accounts of the Lambeth Palace summons (26 March 1566; recorded in John Strype, Life of Matthew Parker).",
           "citation": "Accounts of the Lambeth Palace summons, 26 March 1566.",
@@ -4992,7 +4992,7 @@ export default {
           },
           "type": "written",
           "text": "On 26 March 1566, Archbishop Matthew Parker and Bishop Edmund Grindal summoned London’s parish clergy to Lambeth Palace to enforce Parker’s Advertisements on clerical dress. Displaying a conforming minister wearing the square cap, gown, and linen surplice, Parker demanded each clergyman answer simply \"volo\" (I will conform) or \"nolo\" (I will not). Sixty-one subscribed, while thirty-seven Puritan ministers refused and were immediately suspended from their livings.",
-          "question": "Why did 37 London clergymen risk their careers and livings over clerical vestments in 1566?",
+          "question": "Why did 37 London clergymen risk their careers and livings over church vestments in 1566?",
           "studio_audio": "/audio/sources/eee/lesson_1_3_sB.mp3",
           "studio_voice_label": "Archbishop Parker and the Lambet…",
           "discussion_question": "Why did Elizabeth demand strict outward uniformity in clerical dress even when it silenced educated Puritan preachers?",
@@ -5243,7 +5243,7 @@ export default {
           ],
           "questionHeading": "How did Archbishop Parker defeat Puritan defiance over vestments?",
           "heading": "How did Archbishop Parker defeat Puritan defiance over vestments?",
-          "prose_hash": "d9e7d57a49",
+          "prose_hash": "951dfb1516",
           "theme": "Vestments Crisis"
         },
         {
@@ -5432,7 +5432,7 @@ export default {
             "desc": "surplice • Matthew Parker • Book of Advertisements",
             "connective": "Archbishop Compulsory Clergy Surplices enforced surplices, leading thirty-seven London ministers to resign.",
             "question": "How did Archbishop Parker defeat Puritan defiance over vestments?",
-            "prose_hash": "d9e7d57a49",
+            "prose_hash": "951dfb1516",
             "theme": "Vestments Crisis"
           },
           {
@@ -8321,8 +8321,8 @@ export default {
             "question": "Why did the Revolt of the Northern Earls fail to depose Elizabeth?"
           },
           {
-            "objective": "Explain and evaluate Papal Bull & The Ridolfi Plot (1570–1572): Regnans in Excelsis, Ridolfi Plot, Duke of Norfolk.",
-            "primer": "Direct students to paragraphs [2.1]–[2.2]. Focus on Regnans in Excelsis, Ridolfi Plot, and Duke of Norfolk.",
+            "objective": "Explain and evaluate Papal Bull & The Ridolfi Plot (1570–1572): 1570 Papal Bull, Ridolfi Plot, Duke of Norfolk.",
+            "primer": "Direct students to paragraphs [2.1]–[2.2]. Focus on 1570 Papal Bull, Ridolfi Plot, and Duke of Norfolk.",
             "question": "How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?"
           },
           {
@@ -8359,8 +8359,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Context (15 mins)",
                 "time": "15m",
                 "label": "Teacher Exposition",
-                "activity": "Chart how domestic Catholic resistance escalated from feudal northern rebellion to foreign-backed assassination plots: the November 1569 Revolt of the Northern Earls (Northumberland and Westmorland), Pope Pius V’s February 1570 bull Regnans in Excelsis, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot.",
-                "instruction": "Chart how domestic Catholic resistance escalated from feudal northern rebellion to foreign-backed assassination plots: the November 1569 Revolt of the Northern Earls (Northumberland and Westmorland), Pope Pius V’s February 1570 bull Regnans in Excelsis, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot."
+                "activity": "Chart how domestic Catholic resistance escalated from feudal northern rebellion to foreign-backed assassination plots: the November 1569 Revolt of the Northern Earls (Northumberland and Westmorland), Pope Pius V’s February 1570 bull 1570 Papal Bull, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot.",
+                "instruction": "Chart how domestic Catholic resistance escalated from feudal northern rebellion to foreign-backed assassination plots: the November 1569 Revolt of the Northern Earls (Northumberland and Westmorland), Pope Pius V’s February 1570 bull 1570 Papal Bull, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -8419,7 +8419,7 @@ export default {
         "misconceptions": [
           {
             "misconception": "Claiming Pope Pius V's 1570 Papal Bull caused the November 1569 Revolt of the Northern Earls.",
-            "correction": "Chronology is crucial in Paper 2: Northumberland and Westmorland rose in November 1569 and were defeated by January 1570 BEFORE news of Regnans in Excelsis (issued February 1570) reached England. That uncertainty helps explain why most Lancashire and southern Catholics refused to join the earls."
+            "correction": "Chronology is crucial in Paper 2: Northumberland and Westmorland rose in November 1569 and were defeated by January 1570 BEFORE news of 1570 Papal Bull (issued February 1570) reached England. That uncertainty helps explain why most Lancashire and southern Catholics refused to join the earls."
           },
           {
             "misconception": "Confusing the Ridolfi Plot (1571), Throckmorton Plot (1583), and Babington Plot (1586) into a single generic Catholic conspiracy.",
@@ -8864,7 +8864,7 @@ export default {
           "type": "narrative",
           "title": "Papal Bull & The Ridolfi Plot",
           "theme_heading": "Papal Bull & The Ridolfi Plot",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Slow to arrive from Rome, Pope Pius V’s bull *Regnans in Excelsis* landed in February 1570 after the northern rising had collapsed. It excommunicated Elizabeth as a heretic and told English Catholics to disobey her. Loyalty suddenly looked suspect, so Parliament passed the **1571 Treasons Act**, making papal bulls and attacks on Elizabeth’s title high treason.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Months later, Florentine banker **Roberto Ridolfi**, a papal agent in London, hatched the **Ridolfi Plot** of 1571. Ridolfi carried coded plans between Mary, the **Duke of Norfolk**, Alba, and Philip II for 10,000 Spanish troops to invade and kill Elizabeth. Cecil’s men caught his courier at Dover, and Norfolk was executed in June 1572.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Slow to arrive from Rome, Pope Pius V’s **1570 Papal Bull** landed in February 1570 after the northern rising had collapsed. It excommunicated Elizabeth as a heretic and told English Catholics to disobey her. Loyalty suddenly looked suspect, so Parliament passed the **1571 Treasons Act**, making papal bulls and attacks on Elizabeth’s title high treason.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Months later, Florentine banker **Roberto Ridolfi**, a papal agent in London, hatched the **Ridolfi Plot** of 1571. Ridolfi carried coded plans between Mary, the **Duke of Norfolk**, Alba, and Philip II for 10,000 Spanish troops to invade and kill Elizabeth. Cecil’s men caught his courier at Dover, and Norfolk was executed in June 1572.</p>",
           "level_4": "In 1570, the Pope excommunicated Elizabeth, encouraging Catholic rebellion. The 1571 Ridolfi Plot aimed to invade with Spanish troops and crown Mary; Cecil uncovered the plot and executed the Duke of Norfolk.",
           "sources": [
             {
@@ -8900,10 +8900,10 @@ export default {
               "text_type": "summary"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Slow to arrive from Rome, Pope Pius V’s bull *Regnans in Excelsis* landed in February 1570 after the northern rising had collapsed. It excommunicated Elizabeth as a heretic and told English Catholics to disobey her. Loyalty suddenly looked suspect, so Parliament passed the **1571 Treasons Act**, making papal bulls and attacks on Elizabeth’s title high treason.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Months later, Florentine banker **Roberto Ridolfi**, a papal agent in London, hatched the **Ridolfi Plot** of 1571. Ridolfi carried coded plans between Mary, the **Duke of Norfolk**, Alba, and Philip II for 10,000 Spanish troops to invade and kill Elizabeth. Cecil’s men caught his courier at Dover, and Norfolk was executed in June 1572.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Slow to arrive from Rome, Pope Pius V’s **1570 Papal Bull** landed in February 1570 after the northern rising had collapsed. It excommunicated Elizabeth as a heretic and told English Catholics to disobey her. Loyalty suddenly looked suspect, so Parliament passed the **1571 Treasons Act**, making papal bulls and attacks on Elizabeth’s title high treason.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Months later, Florentine banker **Roberto Ridolfi**, a papal agent in London, hatched the **Ridolfi Plot** of 1571. Ridolfi carried coded plans between Mary, the **Duke of Norfolk**, Alba, and Philip II for 10,000 Spanish troops to invade and kill Elizabeth. Cecil’s men caught his courier at Dover, and Norfolk was executed in June 1572.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Travelling slowly from Rome, Pope Pius V’s papal bull **<em>Regnans in Excelsis</em>** arrived in February 1570 after the northern rising had already collapsed. It excommunicated Elizabeth as a heretic and ordered English Catholics to withdraw allegiance from her. Overnight, loyal Catholics looked suspect, and Parliament passed the **1571 Treasons Act**, making papal bulls and challenges to Elizabeth’s title high treason.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Months later, Florentine banker **Roberto Ridolfi**—a papal agent working in London—hatched the **Ridolfi Plot** of 1571. Ridolfi carried secret plans between Mary Stuart, the **Duke of Norfolk**, Alba, and Philip II for 10,000 Spanish troops to land and murder Elizabeth. Cecil’s men caught Ridolfi’s courier at Dover with coded letters, and Norfolk was executed for treason in June 1572.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Slow to arrive from Rome, Pope Pius V’s **1570 Papal Bull** landed in February 1570 after the northern rising had collapsed. It excommunicated Elizabeth as a heretic and told English Catholics to disobey her. Loyalty suddenly looked suspect, so Parliament passed the **1571 Treasons Act**, making papal bulls and attacks on Elizabeth’s title high treason.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Months later, Florentine banker **Roberto Ridolfi**, a papal agent in London, hatched the **Ridolfi Plot** of 1571. Ridolfi carried coded plans between Mary, the **Duke of Norfolk**, Alba, and Philip II for 10,000 Spanish troops to invade and kill Elizabeth. Cecil’s men caught his courier at Dover, and Norfolk was executed in June 1572.</p>"
           ],
           "act_title": "Stage 2: Papal Bull & The Ridolfi Plot — How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?",
           "image": "/images/aqa_elizabethan_england/cinema/c03_westminster_hall_hollar.jpg",
@@ -9092,17 +9092,17 @@ export default {
           "type": "narrative",
           "title": "The Execution of Mary, Queen of Scots",
           "theme_heading": "The Execution of Mary, Queen of Scots",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly dispatched the signed warrant in February 1587.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly sent the signed warrant.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
           "level_4": "Mary was found guilty of treason at Fotheringhay Castle. After agonising hesitation, Elizabeth signed the warrant, and Mary was beheaded on 8 February 1587, driving Philip II to launch the Armada.",
           "image": "/images/eee/kt2/execution_fotheringhay_beale_1587.png",
           "image_alt": "Contemporary 1587 ink drawing by Robert Beale showing the execution scaffold inside the Great Hall at Fotheringhay Castle.",
           "caption": "Contemporary Eyewitness Drawing of the Execution of Mary, Queen of Scots at Fotheringhay (8 February 1587, by Clerk of the Privy Council Robert Beale): Numbered plan showing the Great Hall scaffold, Earls of Shrewsbury and Kent, and Beale reading the death warrant.",
           "isReversed": true,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly dispatched the signed warrant in February 1587.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly sent the signed warrant.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly dispatched the signed warrant in February 1587.",
-            "<span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly sent the signed warrant.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>"
           ],
           "act_title": "Stage 5: The Execution of Mary, Queen of Scots — Why was Mary Stuart’s execution at Fotheringhay so significant?"
         }
@@ -9166,17 +9166,17 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
-          "q": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
+          "question": "Which law did Parliament pass in 1571 making papal bulls and attacks on Elizabeth's title high treason?",
+          "q": "Which law did Parliament pass in 1571 making papal bulls and attacks on Elizabeth's title high treason?",
           "options": [
-            "Exsurge Domine bull",
-            "Regnans in Excelsis",
-            "Inter Caetera edict",
-            "Unam Sanctam decree"
+            "The 1571 Treasons Act",
+            "The 1571 Uniformity Act",
+            "The 1571 Supremacy Act",
+            "The 1571 Poor Relief Act"
           ],
-          "answer": "Regnans in Excelsis",
-          "a": "Regnans in Excelsis",
-          "explanation": "Regnans in Excelsis declared Elizabeth a heretic and released her subjects from all oaths of allegiance."
+          "answer": "The 1571 Treasons Act",
+          "a": "The 1571 Treasons Act",
+          "explanation": "After Pope Pius V's 1570 Papal Bull excommunicated Elizabeth, Parliament passed the 1571 Treasons Act making papal bulls high treason."
         },
         {
           "stage": 2,
@@ -9209,7 +9209,7 @@ export default {
           ],
           "answer": "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
           "a": "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
-          "explanation": "Arriving too late to aid the Northern Earls, Regnans in Excelsis made loyal Catholics look suspect and triggered the harsh 1571 Treasons Act."
+          "explanation": "Arriving too late to aid the Northern Earls, Pope Pius V's 1570 Papal Bull made loyal Catholics look suspect and triggered the harsh 1571 Treasons Act."
         },
         {
           "stage": 2,
@@ -9714,7 +9714,7 @@ export default {
           ],
           "questionHeading": "How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?",
           "heading": "How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?",
-          "prose_hash": "32ffe8fea6"
+          "prose_hash": "a4b0fafb13"
         },
         {
           "stage": 3,
@@ -9867,7 +9867,7 @@ export default {
           ],
           "questionHeading": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
           "heading": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
-          "prose_hash": "f25850894c"
+          "prose_hash": "892affc17e"
         }
       ],
       "causal_domino_spine": {
@@ -9894,11 +9894,11 @@ export default {
             "title": "Papal Bull & The Ridolfi Plot",
             "actor": "Pope Pius V & Roberto Ridolfi",
             "tag": "📜 PAPAL BULL & RIDOLFI PLOT (1571)",
-            "trigger": "Regnans in Excelsis Excommunication, leading to italian banker conspiracy courier.",
-            "desc": "Regnans in Excelsis • Ridolfi Plot • Duke of Norfolk",
-            "connective": "Pope Pius V excommunicated Elizabeth (Regnans in Excelsis), inciting Ridolfi’s plot with Norfolk and Spain.",
+            "trigger": "1570 Papal Bull Excommunication, leading to italian banker conspiracy courier.",
+            "desc": "1570 Papal Bull • Ridolfi Plot • Duke of Norfolk",
+            "connective": "Pope Pius V excommunicated Elizabeth (1570 Papal Bull), inciting Ridolfi’s plot with Norfolk and Spain.",
             "question": "How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?",
-            "prose_hash": "32ffe8fea6"
+            "prose_hash": "a4b0fafb13"
           },
           {
             "step": 3,
@@ -9937,7 +9937,7 @@ export default {
             "desc": "Fotheringhay Castle • 8 February 1587 • crimson martyrdom",
             "connective": "Executed Mary under the Act for the Queen’s Safety, removing the Catholic claimant but enraging Philip II.",
             "question": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
-            "prose_hash": "f25850894c"
+            "prose_hash": "892affc17e"
           }
         ]
       },
@@ -10093,8 +10093,8 @@ export default {
             "img": "/images/eee/kt2/durham_cathedral_1896_engraving.jpg",
             "mode": "caviglioli_svg",
             "stat": "1570 Bull Freed Catholics From Obeying Elizabeth",
-            "html": "Pope Pius V’s 1570 bull Regnans in Excelsis <strong>excommunicated Elizabeth</strong> and urged rebellion. After spies exposed the <strong>1571 Ridolfi Plot</strong> for a Spanish invasion, the <strong>Duke of Norfolk</strong> was executed.",
-            "spoken": "Days later, the Pope turned English Catholic loyalty into treason. <short pause> Pope Pius V’s 1570 bull Regnans in Excelsis excommunicated Elizabeth and urged rebellion. After spies exposed the 1571 Ridolfi Plot for a Spanish invasion, the Duke of Norfolk was executed.",
+            "html": "Pope Pius V’s 1570 bull 1570 Papal Bull <strong>excommunicated Elizabeth</strong> and urged rebellion. After spies exposed the <strong>1571 Ridolfi Plot</strong> for a Spanish invasion, the <strong>Duke of Norfolk</strong> was executed.",
+            "spoken": "Days later, the Pope turned English Catholic loyalty into treason. <short pause> Pope Pius V’s 1570 bull 1570 Papal Bull excommunicated Elizabeth and urged rebellion. After spies exposed the 1571 Ridolfi Plot for a Spanish invasion, the Duke of Norfolk was executed.",
             "paired_prose_hash": "e4cee907fa",
             "connective": "Days later, the Pope turned English Catholic loyalty into treason.",
             "svgConfig": {
@@ -10263,9 +10263,9 @@ export default {
           },
           {
             "stage": 2,
-            "question": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
-            "answer": "Regnans in Excelsis",
-            "explanation": "Regnans in Excelsis declared Elizabeth a heretic and released her subjects from all oaths of allegiance."
+            "question": "Which law did Parliament pass in 1571 making papal bulls and attacks on Elizabeth's title high treason?",
+            "answer": "The 1571 Treasons Act",
+            "explanation": "After Pope Pius V's 1570 Papal Bull excommunicated Elizabeth, Parliament passed the 1571 Treasons Act making papal bulls high treason."
           },
           {
             "stage": 2,
@@ -10296,7 +10296,7 @@ export default {
             "tier": "schema",
             "question": "Why did Pope Pius V's 1570 excommunication fail to save the northern rising yet harden English law?",
             "answer": "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
-            "explanation": "Arriving too late to aid the Northern Earls, Regnans in Excelsis made loyal Catholics look suspect and triggered the harsh 1571 Treasons Act."
+            "explanation": "Arriving too late to aid the Northern Earls, Pope Pius V's 1570 Papal Bull made loyal Catholics look suspect and triggered the harsh 1571 Treasons Act."
           },
           {
             "stage": 3,
@@ -11139,7 +11139,7 @@ export default {
             "She apologised publicly to Madrid while taking secret Crown shares",
             "She rewarded him openly in Parliament while refusing any Crown profit",
             "She imprisoned him at Plymouth until Spain lifted the Antwerp embargo",
-            "She returned the bullion to Genoa while funding Dutch Sea Beggars openly"
+            "She returned the silver and gold to Genoa while funding Dutch Sea Beggars openly"
           ],
           "answer": "She apologised publicly to Madrid while taking secret Crown shares",
           "a": "She apologised publicly to Madrid while taking secret Crown shares",
@@ -14994,7 +14994,7 @@ export default {
           "act_title": "Stage 1: Channel Battles: Plymouth to Isle of Wight — Why did the Spanish crescent hold firm during Channel skirmishes?",
           "image": "/images/eee/kt2/pine_armada_plymouth_crescent_met.jpg",
           "image_alt": "Copperplate engraving by John Pine after Hendrick Cornelisz Vroom's House of Lords Armada Tapestry (Plate II) showing the Spanish Armada in tight crescent formation off Plymouth pursued by English warships",
-          "caption": "The Crescent Formation off Plymouth (29–31 July 1588, John Pine after Vroom & Robert Adams, Plate II, Met Museum 60.576.2): Lord Howard of Effingham, Drake, and Hawkins seizing the windward gauge behind Medina Sidonia’s seven-mile crescent."
+          "caption": "The Crescent Formation off Plymouth (29–31 July 1588, John Pine after Vroom & Robert Adams, Plate II, Met Museum 60.576.2): Lord Howard of Effingham, Drake, and Hawkins gaining the wind advantage behind Medina Sidonia’s seven-mile crescent."
         },
         {
           "stage": 2,
@@ -15022,7 +15022,7 @@ export default {
           "type": "narrative",
           "title": "The Battle of Gravelines",
           "theme_heading": "The Battle of Gravelines",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons struck the scattered Spaniards at the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and fired close broadsides into tall Spanish hulls. Crowded on high decks to board enemy ships, Spanish soldiers could neither grapple nor reply swiftly.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English decks mounted bronze culverins on compact four-wheeled carriages that recoiled neatly for fast reloading. By contrast, clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly. Eight hours of fire sank or wrecked five Spanish ships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons struck the scattered Spaniards at the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and fired close broadsides into tall Spanish hulls. Crowded on high decks to board enemy ships, Spanish soldiers could neither grapple nor reply swiftly.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English decks mounted long-range bronze cannons on compact four-wheeled carriages that recoiled neatly for fast reloading. By contrast, clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly. Eight hours of fire sank or wrecked five Spanish ships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>",
           "level_4": "At Gravelines on 8 August, faster English galleons closed in with rapid broadside fire. English gunnery sank three galleons and shattered Spanish resistance without losing a single ship.",
           "sources": [
             {
@@ -15052,15 +15052,15 @@ export default {
               "story_bridge": "Painted long after the fireship scatter at Calais, de Loutherbourg's canvas captures the close-range broadsides that broke Spain's fleet at Gravelines."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons struck the scattered Spaniards at the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and fired close broadsides into tall Spanish hulls. Crowded on high decks to board enemy ships, Spanish soldiers could neither grapple nor reply swiftly.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English decks mounted bronze culverins on compact four-wheeled carriages that recoiled neatly for fast reloading. By contrast, clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly. Eight hours of fire sank or wrecked five Spanish ships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons struck the scattered Spaniards at the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and fired close broadsides into tall Spanish hulls. Crowded on high decks to board enemy ships, Spanish soldiers could neither grapple nor reply swiftly.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English decks mounted long-range bronze cannons on compact four-wheeled carriages that recoiled neatly for fast reloading. By contrast, clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly. Eight hours of fire sank or wrecked five Spanish ships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons attacked the scattered Spaniards in the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and poured close broadsides into tall Spanish hulls. Packed on high decks for boarding, Spanish soldiers could neither grapple English ships nor reply quickly.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English gun decks mounted long-range **bronze culverins** on compact **four-wheeled gun carriages** that recoiled smoothly for rapid reloading. By contrast, awkward two-wheeled carts and mismatched shot slowed Spanish gun crews badly. Eight hours of gunfire sank or wrecked five Spanish warships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons struck the scattered Spaniards at the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and fired close broadsides into tall Spanish hulls. Crowded on high decks to board enemy ships, Spanish soldiers could neither grapple nor reply swiftly.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English decks mounted long-range bronze cannons on compact four-wheeled carriages that recoiled neatly for fast reloading. By contrast, clumsy two-wheeled carts and mismatched shot slowed Spanish gunners badly. Eight hours of fire sank or wrecked five Spanish ships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>"
           ],
           "act_title": "Stage 3: The Battle of Gravelines — How did race-built galleons and broadsides win at Gravelines?",
           "image": "/images/eee/kt2/gravelines_broadsides_rmg_bhc0262.jpg",
           "image_alt": "Contemporary late-sixteenth-century English School oil painting showing race-built Elizabethan galleons firing close-range cannon broadsides into tall Spanish warships during the August 1588 Armada battles",
-          "caption": "English Broadsides at Close Range (August 1588, English School, Royal Museums Greenwich BHC0262): Fast, low race-built English galleons firing rapid bronze culverin salvos to shatter Spain’s formation off Gravelines."
+          "caption": "English Broadsides at Close Range (August 1588, English School, Royal Museums Greenwich BHC0262): Fast, low race-built English galleons firing rapid long-range bronze cannon fire to shatter Spain’s formation off Gravelines."
         },
         {
           "stage": 4,
@@ -15159,9 +15159,9 @@ export default {
                 "label": "2. Lizard & Plymouth",
                 "badge": "Crescent Formation",
                 "date": "29–31 July 1588",
-                "title": "Lizard Point & Plymouth: Seizing the Windward Gauge Behind the Crescent",
+                "title": "Lizard Point & Plymouth: Seizing the Wind Advantage Behind the Crescent",
                 "details": "Sighted off the Lizard in Cornwall on 29 July, Spain’s fleet advanced in a disciplined seven-mile crescent protecting supply ships in the centre. Warping out of Plymouth against the breeze, Lord Howard of Effingham, Francis Drake, and John Hawkins seized the windward weather gauge behind Medina Sidonia.",
-                "hinge": "Why did seizing the windward gauge west of the Armada give smaller English squadrons the tactical initiative up the Channel?"
+                "hinge": "Why did seizing the wind advantage west of the Armada give smaller English squadrons the tactical initiative up the Channel?"
               },
               {
                 "id": "spot-3",
@@ -15243,7 +15243,7 @@ export default {
               },
               {
                 "color": "#dc2626",
-                "detail": "Eight hours of rapid English culverin gunfire sank or wrecked five warships, killing over 1,000.",
+                "detail": "Eight hours of rapid English cannon gunfire sank or wrecked five warships, killing over 1,000.",
                 "label": "Lost at Gravelines (8 Aug)",
                 "percent": 4,
                 "value_label": "5 warships"
@@ -15254,7 +15254,7 @@ export default {
           "pair_bridge": "Medina Sidonia's dispatch vs modern Atlantic wreck map",
           "image": "/images/aqa_elizabethan_england/cinema/c25_armada_medal_1588.jpg",
           "image_alt": "Obverse and reverse of the 1588 copper Armada medal showing praying Protestants and a sinking Spanish galleon",
-          "caption": "1588 Copper Armada Medal ('Homo Proponit, Deus Disponit' / 'Hispani Fugiunt et Pereunt Nemine Sequente', Rijksmuseum): Struck to celebrate the 'Protestant Wind' that drove Spain’s battered galleons to wreck along the rocky coasts of Scotland and Ireland."
+          "caption": "1588 Copper Armada Medal (Rijksmuseum): Struck to celebrate the 'Protestant Wind' that drove Spain’s battered galleons to wreck along the rocky coasts of Scotland and Ireland."
         },
         {
           "stage": 5,
@@ -15325,7 +15325,7 @@ export default {
           "act_title": "Stage 5: Consequences of the English Victory — How did Tilbury and the Armada victory secure Elizabeth’s prestige?",
           "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
           "image_alt": "Cast bronze 1588 Elizabethan Armada Naval Reward Medal ('Saevas Tranquilla Per Undas') depicting the Ark riding safely on storm-tossed waves beneath divine rays breaking through storm clouds",
-          "caption": "Elizabeth I’s Armada Victory & Naval Reward Medal (1588, Nicholas Hilliard, Met Museum 65.256): Royal commemorative medal depicting the Reformed Ark riding safely through storm-lashed seas beneath divine providence, struck alongside the famous 'Flavit Jehovah' medals.",
+          "caption": "Elizabeth I’s Armada Victory & Naval Reward Medal (1588, Nicholas Hilliard, Met Museum 65.256): Royal commemorative medal showing the English Church as a ship riding safely through storm-lashed seas, struck alongside medals reading 'God blew, and they were scattered'.",
           "pair_bridge": "Contemporary royal portrait vs later thanksgiving engraving",
           "plate_tabs": [
             {
@@ -15996,7 +15996,7 @@ export default {
           ],
           "questionHeading": "How did race-built galleons and broadsides win at Gravelines?",
           "heading": "How did race-built galleons and broadsides win at Gravelines?",
-          "prose_hash": "5c4eb9c62d"
+          "prose_hash": "4711a96f4a"
         },
         {
           "stage": 4,
@@ -16142,7 +16142,7 @@ export default {
             "desc": "Gravelines • race-built galleons • culverins",
             "connective": "Hawkins’ manoeuvrable race-built galleons pounded disordered Spanish ships at close range, sinking three vessels.",
             "question": "How did race-built galleons and broadsides win at Gravelines?",
-            "prose_hash": "5c4eb9c62d"
+            "prose_hash": "4711a96f4a"
           },
           {
             "step": 4,
@@ -16390,9 +16390,9 @@ export default {
             "img": "/images/monarchy_religion_power/armada_fireships_calais_1588.jpg",
             "mode": "landscape",
             "pos": "center 35%",
-            "stat": "English Bronze Culverins Fired 3x Faster",
-            "html": "Off <strong>Gravelines</strong>, agile English <strong>race-built galleons</strong> out-turned scattered Spanish warships. Compact four-wheeled bronze culverins fired <strong>three times faster</strong>, wrecking five ships and ending invasion hopes.",
-            "spoken": "At dawn, fast English broadsides hammered the scattered Spanish galleons. <short pause> Off Gravelines , agile English race-built galleons out-turned scattered Spanish warships. Compact four-wheeled bronze culverins fired three times faster, wrecking five ships and ending invasion hopes.",
+            "stat": "English long-range bronze cannons Fired 3x Faster",
+            "html": "Off <strong>Gravelines</strong>, agile English <strong>race-built galleons</strong> out-turned scattered Spanish warships. Compact four-wheeled long-range bronze cannons fired <strong>three times faster</strong>, wrecking five ships and ending invasion hopes.",
+            "spoken": "At dawn, fast English broadsides hammered the scattered Spanish galleons. <short pause> Off Gravelines , agile English race-built galleons out-turned scattered Spanish warships. Compact four-wheeled long-range bronze cannons fired three times faster, wrecking five ships and ending invasion hopes.",
             "paired_prose_hash": "e7c46616c6",
             "connective": "At dawn, fast English broadsides hammered the scattered Spanish galleons."
           },
@@ -16921,7 +16921,7 @@ export default {
           "theme_heading": "Attitudes to Education & Literacy",
           "image": "/images/renaissance_printing_house_stradanus.jpg",
           "image_alt": "Johannes Stradanus engraving Impressio Librorum showing a Renaissance printing workshop",
-          "caption": "Johannes Stradanus, Impressio Librorum (c. 1580). Renaissance engraving depicting moveable-type compositors, inkers, and screw presses that drove the Tudor literacy revolution.",
+          "caption": "Elizabethan Printing Workshop (Johannes Stradanus, c. 1580): Renaissance engraving showing type-setters, inkers, and screw presses that drove the growth of Tudor printing and literacy.",
           "isReversed": false,
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> At daybreak in Tudor towns, six-year-old boys and girls clutched a wooden **hornbook** (a paddle covered in clear horn) to trace the alphabet and Lord’s Prayer. Protestant Bible reading and new learning boosted education in the home and **schools**, yet **widespread illiteracy** endured. By the 1580s, barely 30% of men and 10% of women could read or write.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Tradesmen’s and yeomen’s sons learned basic reading at **petty schools**, while girls often attended local **dame schools** for reading and needlework. Labourers’ children still worked the fields from age six. Above all, Tudor schools taught obedience to God, the Queen, and social betters.</p>",
           "level_4": "Influenced by Humanism, Elizabethan education expanded, raising male literacy to about 30%. However, schooling was restricted by social class, preparing pupils only for their assigned social station.",
@@ -17005,7 +17005,7 @@ export default {
           "act_title": "Stage 2: Grammar Schools — How did endowed grammar schools educate gentry and merchant sons?",
           "image": "/images/eee/kt3/l9_s1_tudor_schoolroom_woodcut.jpg",
           "image_alt": "Early modern English woodcut from the Roxburghe Ballads showing a bearded grammar schoolmaster in academic gown with a long birch rod across a table while boys in ruffs write with quills on wooden benches",
-          "caption": "Early Modern English Grammar Schoolroom Woodcut (Roxburghe Ballads, British Library). Fee-paying town grammar schools enforced long days of Latin, classical rhetoric, and strict corporal discipline with the birch rod."
+          "caption": "Early Modern English Grammar Schoolroom Woodcut (Roxburghe Ballads, British Library). Fee-paying town grammar schools enforced long days of Latin, public speaking, and strict physical punishment with the birch rod."
         },
         {
           "stage": 3,
@@ -17052,7 +17052,7 @@ export default {
           "act_title": "Stage 3: Universities & Noble Education — How did noble home tutors differ from Oxford, Cambridge, and Law Inns?",
           "image": "/images/eee/kt3/l9_s2_jesus_college_oxford_loggan_1675.jpg",
           "image_alt": "David Loggan bird's-eye copperplate engraving inscribed Collegium Jesu from Oxonia Illustrata (1675), showing the quadrangle, chapel, library, and walled gardens of Jesus College, Oxford",
-          "caption": "David Loggan, Collegium Jesu (Jesus College, Oxford), from Oxonia Illustrata (1675). Founded by royal charter of Queen Elizabeth I in 1571 to educate loyal Protestant clergy and royal administrators."
+          "caption": "Jesus College, Oxford (engraving by David Loggan, 1675): Founded by royal charter of Queen Elizabeth I in 1571 to educate loyal Protestant clergy and royal administrators."
         },
         {
           "stage": 4,
@@ -17159,7 +17159,7 @@ export default {
               "model_answer": "Source E is the only surviving contemporary drawing of an Elizabethan theatre interior, providing verified primary details of the open thrust stage, the groundling yard, and the covered galleries where 3,000 Londoners gathered.",
               "teacher_notes": {
                 "source_context": "Johannes de Witt sketched the Swan Theatre in c. 1596; it illustrates the same open-air Bankside/Shoreditch thrust-stage design as The Theatre (1576), The Curtain (1577), and The Rose (1587). Exam Rule: Edexcel Option B4 ends in 1588—cite pre-1588 playhouses, NOT the 1596 Swan or 1599 Globe. Class Discussion: Why did open-air playhouses attract both poor groundlings and wealthy gallery spectators?",
-                "hinge_question": "How does the publication of vernacular botanical and herbal treatises demonstrate the broadening intellectual curiosity of Elizabethan gentry?"
+                "hinge_question": "How does the publication of English-language botanical and herbal treatises demonstrate the broadening intellectual curiosity of Elizabethan gentry?"
               },
               "question": "What key architectural features of an Elizabethan public playhouse can historians identify from Johannes de Witt’s sketch in Source E?",
               "target_stage": 5,
@@ -17419,8 +17419,8 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which genteel equestrian sport was exclusively practised by the Elizabethan nobility using trained birds of prey?",
-          "q": "Which genteel equestrian sport was exclusively practised by the Elizabethan nobility using trained birds of prey?",
+          "question": "Which elite noble sport was exclusively practised by the Elizabethan nobility using trained birds of prey?",
+          "q": "Which elite noble sport was exclusively practised by the Elizabethan nobility using trained birds of prey?",
           "options": [
             "Polo",
             "Archery",
@@ -17617,7 +17617,7 @@ export default {
           "model_answer": "Source E is the only surviving contemporary drawing of an Elizabethan theatre interior, providing verified primary details of the open thrust stage, the groundling yard, and the covered galleries where 3,000 Londoners gathered.",
           "teacher_notes": {
             "source_context": "Johannes de Witt sketched the Swan Theatre in c. 1596; it illustrates the same open-air Bankside/Shoreditch thrust-stage design as The Theatre (1576), The Curtain (1577), and The Rose (1587). Exam Rule: Edexcel Option B4 ends in 1588—cite pre-1588 playhouses, NOT the 1596 Swan or 1599 Globe. Class Discussion: Why did open-air playhouses attract both poor groundlings and wealthy gallery spectators?",
-            "hinge_question": "How does the publication of vernacular botanical and herbal treatises demonstrate the broadening intellectual curiosity of Elizabethan gentry?"
+            "hinge_question": "How does the publication of English-language botanical and herbal treatises demonstrate the broadening intellectual curiosity of Elizabethan gentry?"
           },
           "question": "What key architectural features of an Elizabethan public playhouse can historians identify from Johannes de Witt’s sketch in Source E?",
           "target_stage": 5,
@@ -17721,7 +17721,7 @@ export default {
           ],
           "evaluative_criteria": [
             "Analyse the influence of Renaissance humanist philosophy on the ruling class.",
-            "Explain Protestant religious imperatives regarding personal vernacular Bible reading.",
+            "Explain Protestant religious imperatives regarding personal English Bible reading.",
             "Evaluate the economic demand for literate merchants, lawyers, clerks, and stewards."
           ]
         },
@@ -18075,7 +18075,7 @@ export default {
         {
           "date": "1558–1580s",
           "title": "Grammar Schools",
-          "desc": "Over Seventy New Endowed Schools Founded, leading to latin grammar & classical rhetoric curriculum.",
+          "desc": "Over Seventy New Endowed Schools Founded, leading to latin grammar & public speaking curriculum.",
           "para_ref": "[2.1–2.2]"
         },
         {
@@ -18855,8 +18855,8 @@ export default {
               "title": "Source B: Tudor Complaints Against Sheep Enclosure (1560s)",
               "type": "written",
               "text": "Elizabethan critics of enclosure protested that wealthy landlords were fencing off open fields and common land with hedges and ditches to raise profitable sheep instead of growing corn. Because sheep farming needed far fewer workers than ploughing crops, critics warned that whole villages lost employment and displaced labourers were forced onto the roads to beg.",
-              "caption": "Extract from a contemporary Tudor tract on the decay of tillage, denouncing greedy landlords for enclosing arable cropland to graze sheep and evicting peasant families.",
-              "desc": "Tudor tract on the decay of tillage and peasant evictions.",
+              "caption": "Extract from a contemporary Tudor tract on the loss of farmland, denouncing greedy landlords for enclosing crop fields to graze sheep and evicting peasant families.",
+              "desc": "Tudor tract on the loss of farmland and peasant evictions.",
               "provenance": "Summary of contemporary Elizabethan tracts and petitions protesting the enclosure of arable land for sheep pasture, 1560s.",
               "citation": "Tudor anti-enclosure tracts & petitions, 1560s.",
               "question_badge": "Author’s Purpose",
@@ -18884,7 +18884,7 @@ export default {
           "act_title": "Stage 2: Changes in Farming: Enclosure & Sheep — Why did enclosure and profitable sheep farming cause rural eviction?",
           "image": "/images/eee/kt3/l10_s1_spenser_shepherds_1579.jpg",
           "image_alt": "Elizabethan woodcut from Edmund Spenser's The Shepheardes Calender (1579) depicting two shepherds holding crooks beside a fenced rural cottage, woven wattle hedge enclosure, and grazing sheep",
-          "caption": "Woodcut from Edmund Spenser, The Shepheardes Calender (printed by Hugh Singleton, London, 1579). Illustrating pastoral sheep grazing and hedged rural boundaries as commercial wool exports drove Tudor land enclosure."
+          "caption": "Woodcut from Edmund Spenser, The Shepheardes Calender (printed by Hugh Singleton, London, 1579). Illustrating open sheep grazing and hedged rural boundaries as commercial wool exports drove Tudor land enclosure."
         },
         {
           "stage": 3,
@@ -18901,8 +18901,8 @@ export default {
               "title": "Source C: William Harrison on the Three Categories of the Elizabethan Poor (1577)",
               "type": "written",
               "text": "With us the poor is commonly divided into three sorts, so that some are poor by the impotency of nature or accident (the fatherless child, the aged, blind, or lame); some by casualty (the wounded soldier, the decayed householder); and the third sort are the thriftless poor (the rioter, the vagabond, and the sturdy rogue who will rather beg and steal than work). For the first two sorts, merciful provision is made in their parishes; but for the third sort, they are whipped and stocked, and if they do not amend, sent to the house of correction to be kept at hard labour.",
-              "caption": "Extract from William Harrison's Description of England (1577), defining the tripartite Elizabethan classification of the poor into the impotent, the casual, and the thriftless vagabonds.",
-              "desc": "Harrison's Description of England establishing the canonical tripartite division of Elizabethan paupers.",
+              "caption": "Extract from William Harrison's Description of England (1577), defining the three Elizabethan groups of the poor into the impotent, the casual, and the thriftless vagabonds.",
+              "desc": "Harrison's Description of England establishing the three-part Elizabethan division of Elizabethan paupers.",
               "provenance": "William Harrison, The Description of England, in Holinshed’s Chronicles (London, 1577; spelling modernised).",
               "citation": "William Harrison, The Description of England (1577).",
               "question_badge": "Source Inference",
@@ -19013,7 +19013,7 @@ export default {
           "theme_heading": "The 1576 Act for Relief of the Poor",
           "image": "/images/edward_vi_bridewell_hospital_charter.jpg",
           "image_alt": "George Vertue engraving showing King Edward VI granting the charter of Bridewell Palace to the City of London",
-          "caption": "George Vertue after Hans Holbein, The Charter of Bridewell Hospital (1750). The institutional prototype adopted nationwide under the 1576 Poor Act to put the able-bodied poor to work in county Houses of Correction.",
+          "caption": "George Vertue after Hans Holbein, The Charter of Bridewell Hospital (1750). The model workhouse-prison adopted nationwide under the 1576 Poor Relief Act to put the able-bodied poor to work in county Houses of Correction.",
           "isReversed": true,
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Four years later, **changing attitudes and policies** shifted when cloth slumps threw willing weavers out of work. Passing the **1576 Poor Relief Act**, Parliament recognised real unemployment and told parishes to supply raw wool, hemp, flax, and iron. Able-bodied poor people could now spin or work for fair parish wages.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stubborn vagrants who refused work were sent to a county **House of Correction** (Bridewell) for hard labour rather than the gallows. Although hardship lasted past 1588, the 1563, 1572, and 1576 laws built a lasting national system of parish poor relief.</p>",
           "level_4": "The 1576 Act ordered JPs to provide raw wool and hemp so the able-bodied poor could earn wages. It established Houses of Correction (Bridewells) to force persistent vagrants into hard labour.",
@@ -19059,7 +19059,7 @@ export default {
               "label": "Bridewell 1553",
               "image": "/images/edward_vi_bridewell_hospital_charter.jpg",
               "image_alt": "George Vertue engraving showing King Edward VI granting the charter of Bridewell Palace to the City of London",
-              "caption": "George Vertue after Hans Holbein, The Charter of Bridewell Hospital (1750). The institutional prototype adopted nationwide under the 1576 Poor Act to put the able-bodied poor to work in county Houses of Correction."
+              "caption": "George Vertue after Hans Holbein, The Charter of Bridewell Hospital (1750). The model workhouse-prison adopted nationwide under the 1576 Poor Relief Act to put the able-bodied poor to work in county Houses of Correction."
             },
             {
               "label": "Courtyard View",
@@ -19407,8 +19407,8 @@ export default {
           "title": "Source B: Tudor Complaints Against Sheep Enclosure (1560s)",
           "type": "written",
           "text": "Elizabethan critics of enclosure protested that wealthy landlords were fencing off open fields and common land with hedges and ditches to raise profitable sheep instead of growing corn. Because sheep farming needed far fewer workers than ploughing crops, critics warned that whole villages lost employment and displaced labourers were forced onto the roads to beg.",
-          "caption": "Extract from a contemporary Tudor tract on the decay of tillage, denouncing greedy landlords for enclosing arable cropland to graze sheep and evicting peasant families.",
-          "desc": "Tudor tract on the decay of tillage and peasant evictions.",
+          "caption": "Extract from a contemporary Tudor tract on the loss of farmland, denouncing greedy landlords for enclosing crop fields to graze sheep and evicting peasant families.",
+          "desc": "Tudor tract on the loss of farmland and peasant evictions.",
           "provenance": "Summary of contemporary Elizabethan tracts and petitions protesting the enclosure of arable land for sheep pasture, 1560s.",
           "citation": "Tudor anti-enclosure tracts & petitions, 1560s.",
           "question_badge": "Author’s Purpose",
@@ -19433,8 +19433,8 @@ export default {
           "title": "Source C: William Harrison on the Three Categories of the Elizabethan Poor (1577)",
           "type": "written",
           "text": "With us the poor is commonly divided into three sorts, so that some are poor by the impotency of nature or accident (the fatherless child, the aged, blind, or lame); some by casualty (the wounded soldier, the decayed householder); and the third sort are the thriftless poor (the rioter, the vagabond, and the sturdy rogue who will rather beg and steal than work). For the first two sorts, merciful provision is made in their parishes; but for the third sort, they are whipped and stocked, and if they do not amend, sent to the house of correction to be kept at hard labour.",
-          "caption": "Extract from William Harrison's Description of England (1577), defining the tripartite Elizabethan classification of the poor into the impotent, the casual, and the thriftless vagabonds.",
-          "desc": "Harrison's Description of England establishing the canonical tripartite division of Elizabethan paupers.",
+          "caption": "Extract from William Harrison's Description of England (1577), defining the three Elizabethan groups of the poor into the impotent, the casual, and the thriftless vagabonds.",
+          "desc": "Harrison's Description of England establishing the three-part Elizabethan division of Elizabethan paupers.",
           "provenance": "William Harrison, The Description of England, in Holinshed’s Chronicles (London, 1577; spelling modernised).",
           "citation": "William Harrison, The Description of England (1577).",
           "question_badge": "Source Inference",
@@ -20738,7 +20738,7 @@ export default {
           "act_title": "Stage 1: New Navigational Technology — How did astrolabes, quadrants, and Mercator maps transform navigation?",
           "image": "/images/eee/kt3/l11_s0_mercator_world_map_1569.jpg",
           "image_alt": "Composite of Gerardus Mercator's 18-sheet 1569 world map Nova et Aucta Orbis Terrae Descriptio ad Usum Navigantium showing compass rhumb lines and cylindrical latitude-longitude grid",
-          "caption": "Gerardus Mercator, Nova et Aucta Orbis Terrae Descriptio ad Usum Navigantium (Duisburg, 1569). Mercator’s revolutionary cylindrical projection allowed ocean captains to plot constant compass bearings as straight lines across the Atlantic.",
+          "caption": "Gerardus Mercator’s World Map (Duisburg, 1569): Mercator’s new flat grid projection allowed ocean captains to plot constant compass bearings as straight lines across the Atlantic.",
           "pair_bridge": "Brass latitude instrument vs engraved Atlantic sea chart"
         },
         {
@@ -20750,7 +20750,7 @@ export default {
           "image": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
           "image_alt": "Oil painting by Hendrick Cornelisz Vroom showing full-rigged galleons sailing out of a harbour.",
           "caption": "Ocean-Going Galleons Under Full Sail (Hendrick Cornelisz Vroom, c. 1600): Combining square mainsails with triangular stern lateen sails, sleeker warships and merchantmen transformed long-range Atlantic sailing.",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer **Sir John Hawkins** replaced tall, clumsy medieval carracks with lower, sleeker **race-built galleons**. Longer hulls and cut-down forecastles sliced wind drag, rode heavy Atlantic swells, and left roomier holds for months of food and fresh water.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Improved rigging paired broad square mainsails for downwind speed with **triangular lateen sails** on the stern mast for sharp tacking against the wind. Long gun decks carried heavy bronze culverins to smash enemy hulls from afar, making English ships deadly for trade, exploration, and war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer **Sir John Hawkins** replaced tall, clumsy medieval carracks with lower, sleeker **race-built galleons**. Longer hulls and cut-down forecastles sliced wind drag, rode heavy Atlantic swells, and left roomier holds for months of food and fresh water.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Improved rigging paired broad square mainsails for downwind speed with **triangular lateen sails** on the stern mast for sharp tacking against the wind. Long gun decks carried heavy, long-range bronze cannons to smash enemy hulls from afar, making English ships deadly for trade, exploration, and war.</p>",
           "level_4": "Hawkins designed streamlined 'race-built galleons' with lower forecastles and lateen sails for superior handling. English ships carried heavy culverin cannons on four-wheel carriages for rapid broadside firing.",
           "isReversed": false,
           "sources": [
@@ -20761,7 +20761,7 @@ export default {
               "src": "/images/ark_royal.jpg",
               "image": "/images/ark_royal.jpg",
               "source": "/images/ark_royal.jpg",
-              "caption": "The English race-built flagship Ark Royal: designed by Sir John Hawkins with reduced castles, a sleek hydrodynamic hull, lateen sails, and heavy culverins mounted low along broadsides.",
+              "caption": "The English race-built flagship Ark Royal: designed by Sir John Hawkins with reduced castles, a sleek, fast-sailing hull, lateen sails, and heavy long-range cannons mounted low along broadsides.",
               "desc": "A contemporary engraving of the English flagship Ark Royal, exemplifying John Hawkins' race-built naval design.",
               "provenance": "British Museum (Department of Prints and Drawings), contemporary 16th-century naval engraving.",
               "citation": "British Museum, London.",
@@ -20780,10 +20780,10 @@ export default {
               "story_bridge": "Hawkins's low-waisted galleon design cut wind drag and mounted broadside cannon, turning English ships into fast oceanic raiders."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer **Sir John Hawkins** replaced tall, clumsy medieval carracks with lower, sleeker **race-built galleons**. Longer hulls and cut-down forecastles sliced wind drag, rode heavy Atlantic swells, and left roomier holds for months of food and fresh water.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Improved rigging paired broad square mainsails for downwind speed with **triangular lateen sails** on the stern mast for sharp tacking against the wind. Long gun decks carried heavy bronze culverins to smash enemy hulls from afar, making English ships deadly for trade, exploration, and war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer **Sir John Hawkins** replaced tall, clumsy medieval carracks with lower, sleeker **race-built galleons**. Longer hulls and cut-down forecastles sliced wind drag, rode heavy Atlantic swells, and left roomier holds for months of food and fresh water.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Improved rigging paired broad square mainsails for downwind speed with **triangular lateen sails** on the stern mast for sharp tacking against the wind. Long gun decks carried heavy, long-range bronze cannons to smash enemy hulls from afar, making English ships deadly for trade, exploration, and war.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer **Sir John Hawkins** replaced high-sided medieval carracks with lower, sleeker **race-built galleons**. Longer hulls and lowered forecastles reduced wind drag, rode Atlantic storms more steadily, and left roomier holds below deck to carry months of food and fresh water.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Improved rigging combined broad square mainsails for downwind speed with **triangular lateen sails** on the stern mizzenmast for agile windward tacking. Full-length gun decks mounted heavy **bronze culverins** and demi-culverins to batter enemy hulls from long range, making English galleons formidable tools for trade, exploration, and naval war.</p>"
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer **Sir John Hawkins** replaced tall, clumsy medieval carracks with lower, sleeker **race-built galleons**. Longer hulls and cut-down forecastles sliced wind drag, rode heavy Atlantic swells, and left roomier holds for months of food and fresh water.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Improved rigging paired broad square mainsails for downwind speed with **triangular lateen sails** on the stern mast for sharp tacking against the wind. Long gun decks carried heavy, long-range bronze cannons to smash enemy hulls from afar, making English ships deadly for trade, exploration, and war.</p>"
           ],
           "act_title": "Stage 2: Improvements in Ship Design — How did race-built galleons, lateen sails, and culverins improve ships?"
         },
@@ -20804,7 +20804,7 @@ export default {
           "act_title": "Stage 3: The Search for New Trade Routes — Why did Antwerp’s collapse spur new trade companies and Arctic voyages?",
           "image": "/images/eee/kt3/l11_s2_jenkinson_muscovy_map_1562.jpg",
           "image_alt": "Hand-coloured engraved map Russiae, Moscoviae et Tartariae Descriptio after Anthony Jenkinson (1562), showing Tsar Ivan IV enthroned top left, the Caspian Sea, and Central Asian camel trade caravans",
-          "caption": "After Anthony Jenkinson, Russiae, Moscoviae et Tartariae Descriptio (1562, engraved in Ortelius’s Theatrum Orbis Terrarum). Charted during Jenkinson’s voyages for England’s Muscovy Company seeking overland trade routes to Persia and Asia."
+          "caption": "Anthony Jenkinson’s Map of Russia (1562, published in Ortelius’s World Atlas): Charted during Jenkinson’s voyages for England’s Muscovy Company seeking overland trade routes to Persia and Asia."
         },
         {
           "stage": 4,
@@ -21133,7 +21133,7 @@ export default {
             "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
             "High-sided medieval carracks avoided Atlantic winds by staying inside fortified European river harbours",
             "Translated Spanish manuals banned square mainsails so English explorers used only wooden oars",
-            "Bronze culverins replaced compasses so merchant ships could locate eastern spice markets quickly"
+            "Long-range bronze cannons replaced compasses so merchant ships could locate eastern spice markets quickly"
           ],
           "answer": "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
           "a": "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
@@ -21159,7 +21159,7 @@ export default {
             "They needed new overseas markets for woollen cloth and direct spice routes",
             "Parliament banned all English wool exports across the North Sea in 1563",
             "French pirates seized every merchant ship leaving Southampton for Flanders",
-            "Dutch weavers undercut English broadcloth by importing silk from Moscow"
+            "Dutch weavers undercut English woollen cloth by importing silk from Moscow"
           ],
           "answer": "They needed new overseas markets for woollen cloth and direct spice routes",
           "explanation": "Spanish embargoes at Antwerp forced English merchants to look beyond traditional European wool ports.",
@@ -21376,7 +21376,7 @@ export default {
           "src": "/images/ark_royal.jpg",
           "image": "/images/ark_royal.jpg",
           "source": "/images/ark_royal.jpg",
-          "caption": "The English race-built flagship Ark Royal: designed by Sir John Hawkins with reduced castles, a sleek hydrodynamic hull, lateen sails, and heavy culverins mounted low along broadsides.",
+          "caption": "The English race-built flagship Ark Royal: designed by Sir John Hawkins with reduced castles, a sleek, fast-sailing hull, lateen sails, and heavy long-range cannons mounted low along broadsides.",
           "desc": "A contemporary engraving of the English flagship Ark Royal, exemplifying John Hawkins' race-built naval design.",
           "provenance": "British Museum (Department of Prints and Drawings), contemporary 16th-century naval engraving.",
           "citation": "British Museum, London.",
@@ -21657,7 +21657,7 @@ export default {
           ],
           "questionHeading": "How did race-built galleons and lateen sails improve ocean ships?",
           "heading": "How did race-built galleons and lateen sails improve ocean ships?",
-          "prose_hash": "e9866f61a1"
+          "prose_hash": "8aa3d58ba6"
         },
         {
           "stage": 3,
@@ -21842,7 +21842,7 @@ export default {
             "desc": "race-built galleons • lateen sails • culverins",
             "connective": "Lower forecastles, lateen sails, and culverins on four-wheel carriages created faster, more manoeuvrable warships.",
             "question": "How did race-built galleons and lateen sails improve ocean ships?",
-            "prose_hash": "e9866f61a1"
+            "prose_hash": "8aa3d58ba6"
           },
           {
             "step": 3,
@@ -22020,8 +22020,8 @@ export default {
             "img": "/images/eee/kt3/l11_banner_ortelius_world_map_1570.jpg",
             "mode": "contain-light",
             "stat": "Lower Hulls, Lateen Sails & Long-Range Culverins",
-            "html": "Naval Treasurer Sir John Hawkins replaced top-heavy carracks with sleek <strong>race-built galleons</strong>. Triangular <strong>lateen sails</strong> and full decks of bronze culverins gave speed and <strong>heavy firepower</strong>.",
-            "spoken": "English shipyards paired those new charts with faster, tougher warships. <short pause> Naval Treasurer Sir John Hawkins replaced top-heavy carracks with sleek race-built galleons . Triangular lateen sails and full decks of bronze culverins gave speed and heavy firepower.",
+            "html": "Naval Treasurer Sir John Hawkins replaced top-heavy carracks with sleek <strong>race-built galleons</strong>. Triangular <strong>lateen sails</strong> and full decks of long-range bronze cannons gave speed and <strong>heavy firepower</strong>.",
+            "spoken": "English shipyards paired those new charts with faster, tougher warships. <short pause> Naval Treasurer Sir John Hawkins replaced top-heavy carracks with sleek race-built galleons . Triangular lateen sails and full decks of long-range bronze cannons gave speed and heavy firepower.",
             "paired_prose_hash": "3ec45a8c1c",
             "connective": "English shipyards paired those new charts with faster, tougher warships."
           },
@@ -23227,7 +23227,7 @@ export default {
                 "source_context": "During the 1585 Roanoke expedition, artist John White painted Algonquin figures seated around a sacred fire holding red gourd rattles in prayer. Theodor de Bry later published engraved copies of White's drawings across Europe in Thomas Harriot's 'A Briefe and True Report'. **Class Discussion:** How reliable is John White's eyewitness watercolour as historical evidence of pre-colonial Algonquin spiritual life?",
                 "hinge_question": "How reliable is John White's artwork as primary ethnographical evidence of pre-colonial Native American culture?"
               },
-              "question": "What details in John White’s 1585 watercolour of seated Algonquin figures praying with gourd rattles around a sacred fire (Source B) reveal the spiritual and communal organisation of Algonquin society?",
+              "question": "What details in John White’s 1585 watercolour of seated Algonquin figures praying with gourd rattles around a sacred fire (Source B) reveal the beliefs and community life of Algonquin society?",
               "target_stage": 2,
               "evidential_move": "Records Algonquin Ceremony From Life",
               "story_bridge": "Painted during the 1585 expedition, White's field study shows the structured Algonquin spiritual life that Harriot and White documented closely."
@@ -23283,7 +23283,7 @@ export default {
                 "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies. **Class Discussion:** How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?",
                 "hinge_question": "How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?"
               },
-              "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source C, why did local geography make the 1585 Roanoke settlement so precarious?",
+              "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source C, why did local geography make the 1585 Roanoke settlement so risky?",
               "image_alt": "Watercolour manuscript map by John White showing the eastern coast from Florida and the Bahamas to Chesapeake Bay, with Sir Walter Raleigh's coat of arms at top centre, red-dotted shoals along the Carolina Outer Banks, sailing ships, sea creatures, and two compass roses.",
               "target_stage": 3,
               "evidential_move": "Exposes Treacherous Barrier Island Shoals",
@@ -23835,7 +23835,7 @@ export default {
             "source_context": "During the 1585 Roanoke expedition, artist John White painted Algonquin figures seated around a sacred fire holding red gourd rattles in prayer. Theodor de Bry later published engraved copies of White's drawings across Europe in Thomas Harriot's 'A Briefe and True Report'. **Class Discussion:** How reliable is John White's eyewitness watercolour as historical evidence of pre-colonial Algonquin spiritual life?",
             "hinge_question": "How reliable is John White's artwork as primary ethnographical evidence of pre-colonial Native American culture?"
           },
-          "question": "What details in John White’s 1585 watercolour of seated Algonquin figures praying with gourd rattles around a sacred fire (Source B) reveal the spiritual and communal organisation of Algonquin society?",
+          "question": "What details in John White’s 1585 watercolour of seated Algonquin figures praying with gourd rattles around a sacred fire (Source B) reveal the beliefs and community life of Algonquin society?",
           "target_stage": 2,
           "evidential_move": "Records Algonquin Ceremony From Life",
           "story_bridge": "Painted during the 1585 expedition, White's field study shows the structured Algonquin spiritual life that Harriot and White documented closely."
@@ -23860,7 +23860,7 @@ export default {
             "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies. **Class Discussion:** How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?",
             "hinge_question": "How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?"
           },
-          "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source C, why did local geography make the 1585 Roanoke settlement so precarious?",
+          "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source C, why did local geography make the 1585 Roanoke settlement so risky?",
           "image_alt": "Watercolour manuscript map by John White showing the eastern coast from Florida and the Bahamas to Chesapeake Bay, with Sir Walter Raleigh's coat of arms at top centre, red-dotted shoals along the Carolina Outer Banks, sailing ships, sea creatures, and two compass roses.",
           "target_stage": 3,
           "evidential_move": "Exposes Treacherous Barrier Island Shoals",
