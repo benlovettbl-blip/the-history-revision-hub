@@ -502,13 +502,19 @@ function ensureTourStyles() {
   const style = document.createElement('style');
   style.id = 'hrh-source-tour-styles';
   style.textContent = `
+    html.hrh-tour-scroll-lock,
+    body.hrh-tour-scroll-lock {
+      overflow: hidden !important;
+      overscroll-behavior: none !important;
+    }
     .hrh-tour-modal {
       position: fixed;
       inset: 0;
-      width: 100vw;
-      height: 100vh;
+      width: 100%;
+      height: 100%;
       height: 100dvh;
-      max-width: 100vw;
+      max-width: 100%;
+      max-height: 100%;
       max-height: 100dvh;
       margin: 0;
       padding: 0;
@@ -613,9 +619,9 @@ function ensureTourStyles() {
       top: 0;
       left: 0;
       right: 0;
-      background: linear-gradient(180deg, rgba(2, 6, 23, 0.86) 0%, rgba(2, 6, 23, 0.45) 68%, rgba(2, 6, 23, 0) 100%);
+      background: linear-gradient(180deg, rgba(2, 6, 23, 0.84) 0%, rgba(2, 6, 23, 0.36) 66%, rgba(2, 6, 23, 0) 100%);
       border-bottom-color: transparent;
-      padding: 14px 20px 26px;
+      padding: 10px 18px 18px;
     }
     .hrh-tour-dialog.is-visual-only .hrh-tour-btn.hrh-tour-header-play {
       display: inline-flex;
@@ -717,6 +723,9 @@ function ensureTourStyles() {
       opacity: 0;
       transition: opacity 0.72s ease;
     }
+    .hrh-tour-dialog.is-overture .hrh-tour-stage {
+      background: radial-gradient(circle at center, #141923 0%, #020617 85%);
+    }
     .hrh-tour-dialog.is-overture .hrh-tour-img-layer {
       inset: 0;
       width: 100%;
@@ -728,9 +737,18 @@ function ensureTourStyles() {
     }
     .hrh-tour-dialog.is-overture .hrh-tour-img-layer.is-contain {
       object-fit: contain;
-      padding: 28px 44px;
+      padding: 0;
       box-sizing: border-box;
-      background: radial-gradient(circle at center, #262c38 0%, #090c12 84%);
+      background: transparent;
+    }
+    .hrh-tour-dialog.is-overture .hrh-tour-img-layer.is-contain-framed {
+      object-fit: contain;
+      inset: 22px 36px;
+      width: calc(100% - 72px);
+      height: calc(100% - 44px);
+      padding: 0;
+      background: transparent;
+      filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.65));
     }
     .hrh-tour-img-layer.is-active {
       opacity: 1;
@@ -2209,6 +2227,8 @@ export function openSourceTour(tourId) {
     </div>
   `;
 
+  document.documentElement.classList.add('hrh-tour-scroll-lock');
+  document.body.classList.add('hrh-tour-scroll-lock');
   document.body.appendChild(modal);
   if (typeof modal.showModal === 'function') {
     modal.showModal();
@@ -2332,6 +2352,7 @@ export function openSourceTour(tourId) {
   };
 
   let duckRafId = null;
+  let lastSyncBeatCheck = -1;
   const hasDynamicDrop = (tour.beats || []).some((b) => b.scoreDrop === true);
   const computeScoreTargetVol = (t) => {
     if (!musicEnabled || !scoreAudio) return 0;
@@ -2382,36 +2403,48 @@ export function openSourceTour(tourId) {
     return 0.1;
   };
 
-  const stopDuckLoop = () => {
+  const stopPlaybackSyncLoop = () => {
     if (duckRafId) {
       cancelAnimationFrame(duckRafId);
       duckRafId = null;
     }
   };
 
-  const startDuckLoop = () => {
-    if (!scoreAudio || duckRafId) return;
+  const startPlaybackSyncLoop = () => {
+    if ((!scoreAudio && !isOverture) || duckRafId) return;
     const step = () => {
-      if (!scoreAudio || audio.paused || isCleanedUp) {
+      if (audio.paused || isCleanedUp) {
         duckRafId = null;
         return;
       }
-      const target = computeScoreTargetVol(audio.currentTime);
-      stepScoreGain(target);
-      syncOvertureTitleCards(audio.currentTime);
-      if (musicEnabled && !scoreAudio.paused && !audio.ended && Math.abs(scoreAudio.currentTime - audio.currentTime) > 0.35) {
-        scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
-      }
-      if (musicEnabled && scoreAudio.paused && !audio.ended) {
-        if (Math.abs(scoreAudio.currentTime - audio.currentTime) > 0.25) {
-          scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
+      const t = audio.currentTime;
+      if (scoreAudio && musicEnabled) {
+        const target = computeScoreTargetVol(t);
+        stepScoreGain(target);
+        if (!scoreAudio.paused && !audio.ended && Math.abs(scoreAudio.currentTime - t) > 0.35) {
+          scoreAudio.currentTime = Math.min(scoreAudio.duration || t, t);
         }
-        scoreAudio.play().catch(() => {});
+        if (scoreAudio.paused && !audio.ended) {
+          if (Math.abs(scoreAudio.currentTime - t) > 0.25) {
+            scoreAudio.currentTime = Math.min(scoreAudio.duration || t, t);
+          }
+          scoreAudio.play().catch(() => {});
+        }
+      }
+      if (isOverture) {
+        syncOvertureTitleCards(t);
+        if (Math.abs(t - lastSyncBeatCheck) >= 0.04) {
+          lastSyncBeatCheck = t;
+          syncBeatToTime(t);
+        }
       }
       duckRafId = requestAnimationFrame(step);
     };
     duckRafId = requestAnimationFrame(step);
   };
+
+  const stopDuckLoop = stopPlaybackSyncLoop;
+  const startDuckLoop = startPlaybackSyncLoop;
 
   if (musicToggleBtn && scoreAudio) {
     musicToggleBtn.addEventListener('click', (e) => {
@@ -2739,7 +2772,7 @@ export function openSourceTour(tourId) {
         if (viewMode === 'visual' && !audio.paused && !pointerInHeader && dialogEl) {
           dialogEl.classList.add('is-chrome-idle');
         }
-      }, 2400);
+      }, 1600);
     }
   };
 
@@ -2848,8 +2881,145 @@ export function openSourceTour(tourId) {
 
   let currentCam = { dx: 0, dy: 0, scale: 1 };
   let activeCamAnim = null;
+  let activeImgLockedObjPos = tour.beats?.[0]?.objectPosition || '50% 50%';
   const layerAnims = new WeakMap();
   const layerCams = new WeakMap();
+
+  const isWideMapImage = (beat, targetImg) => {
+    if (!beat || (beat.fit !== 'contain' && beat.fit !== 'map')) return false;
+    if (beat.fit === 'map') return true;
+    const natW = targetImg?.naturalWidth || 0;
+    const natH = targetImg?.naturalHeight || 0;
+    if (natW > 0 && natH > 0) return natW / natH >= 1.65;
+    return /map|atlas/i.test(String(beat.image || ''));
+  };
+
+  const applyContainClasses = (imgEl, beat) => {
+    if (!imgEl || !isOverture) return;
+    const isContain = beat?.fit === 'contain' || beat?.fit === 'map';
+    const isWide = isContain && isWideMapImage(beat, imgEl);
+    imgEl.classList.toggle('is-contain', isContain);
+    imgEl.classList.toggle('is-contain-framed', isContain && !isWide);
+  };
+
+  const getMaxSharpScale = (targetImg, { isContain = false, isWideMap = false } = {}) => {
+    if (!isOverture) return 2.4;
+    if (isWideMap) return 1.04;
+    if (isContain) return 1.06;
+    const natW = targetImg?.naturalWidth || 0;
+    const stageW = stageEl?.clientWidth || window.innerWidth || 0;
+    if (natW <= 0 || stageW <= 0) return 1.38;
+    // Cap effective linear upscale to <= 1.75x native pixels so low/medium-res photos stay crisp!
+    const resBound = (natW * 1.75) / stageW;
+    return Math.max(1.06, Math.min(2.1, resBound));
+  };
+
+  const capScaleForImageResolution = (requestedScale, targetImg, beat) => {
+    const isContain = beat?.fit === 'contain' || beat?.fit === 'map';
+    const isWideMap = isContain && isWideMapImage(beat, targetImg);
+    const maxS = getMaxSharpScale(targetImg, { isContain, isWideMap });
+    const minS = isContain ? 1.0 : 1.0;
+    return Math.max(minS, Math.min(maxS, Number(requestedScale) || 1));
+  };
+
+  const computeBeatStartEndScales = (beat, targetImg) => {
+    const isContain = beat?.fit === 'contain' || beat?.fit === 'map';
+    const isWideMap = isContain && isWideMapImage(beat, targetImg);
+    const maxS = getMaxSharpScale(targetImg, { isContain, isWideMap });
+    const rawStart =
+      typeof beat?.startScale === 'number'
+        ? beat.startScale
+        : isWideMap
+          ? 1.03
+          : isContain
+            ? 1.0
+            : beat?.isPullBack
+              ? 1.16
+              : 1.04;
+    const rawEnd =
+      typeof beat?.scale === 'number'
+        ? beat.scale
+        : isWideMap
+          ? 1.0
+          : isContain
+            ? 1.03
+            : 1.14;
+    if (isWideMap) {
+      // Keep borderless 16:9 maps razor-sharp & edge-safe: subtle gentle drift between 1.0 and <= 1.035
+      return rawStart >= rawEnd
+        ? { startScale: Math.min(1.035, Math.max(1.0, rawStart)), endScale: 1.0 }
+        : { startScale: 1.0, endScale: Math.min(1.035, Math.max(1.0, rawEnd)) };
+    }
+    let startScale = capScaleForImageResolution(rawStart, targetImg, beat);
+    let endScale = capScaleForImageResolution(rawEnd, targetImg, beat);
+    if (Math.abs(startScale - endScale) < 0.03) {
+      const span = Math.min(0.06, Math.max(0.02, maxS - 1.0));
+      if (rawStart >= rawEnd) {
+        startScale = Math.min(maxS, Math.max(1.0, endScale + span));
+        endScale = Math.max(1.0, startScale - span);
+      } else {
+        startScale = Math.max(1.0, Math.min(maxS - span, startScale));
+        endScale = Math.min(maxS, startScale + span);
+      }
+    }
+    return { startScale, endScale };
+  };
+
+  const pauseVisualAnims = () => {
+    [primaryImgEl, secondaryImgEl].forEach((el) => {
+      if (!el) return;
+      const a = layerAnims.get(el);
+      if (a && typeof a.pause === 'function') {
+        try {
+          a.pause();
+        } catch (_) {}
+      }
+    });
+    diptychAnims.forEach((a) => {
+      if (a && typeof a.pause === 'function') {
+        try {
+          a.pause();
+        } catch (_) {}
+      }
+    });
+  };
+
+  const resumeVisualAnims = () => {
+    if (audio.paused || isCleanedUp) return;
+    [primaryImgEl, secondaryImgEl].forEach((el) => {
+      if (!el) return;
+      const a = layerAnims.get(el);
+      if (a && a.playState === 'paused' && typeof a.play === 'function') {
+        try {
+          a.play();
+        } catch (_) {}
+      }
+    });
+    diptychAnims.forEach((a) => {
+      if (a && a.playState === 'paused' && typeof a.play === 'function') {
+        try {
+          a.play();
+        } catch (_) {}
+      }
+    });
+  };
+
+  const seekActiveBeatAnimsToTime = (t) => {
+    if (!isOverture) return;
+    const beat = tour.beats[currentBeatIdx];
+    if (!beat) return;
+    const durSec = Math.max(0.5, Number(beat.durSec) || 7);
+    const frac = Math.max(0, Math.min(1, (t - (Number(beat.startSec) || 0)) / durSec));
+    const applySeek = (anim) => {
+      if (!anim) return;
+      try {
+        const totalMs = Number(anim.effect?.getTiming?.().duration) || durSec * 1000;
+        anim.currentTime = Math.round(frac * totalMs);
+      } catch (_) {}
+    };
+    applySeek(activeImgEl ? layerAnims.get(activeImgEl) : null);
+    diptychAnims.forEach(applySeek);
+  };
 
   const fmtCamTransform = (cam) =>
     `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
@@ -2896,8 +3066,9 @@ export function openSourceTour(tourId) {
   };
 
   const computeCameraState = (beat, targetImg = activeImgEl) => {
-    const scale = Math.max(1, Number(beat?.scale) || (isOverture ? 1.18 : 1.85));
-    if (scale <= 1.02) return { dx: 0, dy: 0, scale: 1 };
+    const rawScale = Math.max(1, Number(beat?.scale) || (isOverture ? 1.18 : 1.85));
+    const scale = isOverture ? capScaleForImageResolution(rawScale, targetImg, beat) : rawScale;
+    if (scale <= 1.005) return { dx: 0, dy: 0, scale: 1 };
     const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
     const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
 
@@ -2984,6 +3155,11 @@ export function openSourceTour(tourId) {
       easing: isOverture ? 'cubic-bezier(0.25, 0.1, 0.25, 1)' : 'cubic-bezier(0.45, 0.05, 0.25, 1)',
       fill: 'forwards',
     });
+    if (isOverture && audio.paused && typeof anim.pause === 'function') {
+      try {
+        anim.pause();
+      } catch (_) {}
+    }
     layerAnims.set(targetImg, anim);
     if (targetImg === activeImgEl) activeCamAnim = anim;
     anim.onfinish = () => {
@@ -3038,28 +3214,48 @@ export function openSourceTour(tourId) {
   };
 
   const computeBeatStartCam = (beat, targetImg) => {
-    const startScale =
-      typeof beat.startScale === 'number'
-        ? beat.startScale
-        : beat.fit === 'contain'
-          ? 0.95
-          : beat.isPullBack
-            ? 1.16
-            : 1.04;
-    if (beat.fit === 'contain') {
+    const { startScale } = computeBeatStartEndScales(beat, targetImg);
+    if (beat.fit === 'contain' || beat.fit === 'map') {
       return { dx: 0, dy: 0, scale: startScale };
     }
     return computeCameraState({ ...beat, scale: startScale }, targetImg);
   };
 
   const computeBeatEndCam = (beat, targetImg) => {
-    if (beat.fit === 'contain') {
-      return { dx: 0, dy: 0, scale: Number(beat.scale) || 1.03 };
+    const { endScale } = computeBeatStartEndScales(beat, targetImg);
+    if (beat.fit === 'contain' || beat.fit === 'map') {
+      return { dx: 0, dy: 0, scale: endScale };
     }
-    return computeCameraState(beat, targetImg);
+    return computeCameraState({ ...beat, scale: endScale }, targetImg);
   };
 
-  const swapCanvasIfNeeded = (nextRelSrc, beat, { instant = false, snapOpacity = false } = {}) => {
+  const awaitImgDecoded = (imgEl, timeoutMs = 180) =>
+    new Promise((resolve) => {
+      if (!imgEl) {
+        resolve();
+        return;
+      }
+      if (imgEl.complete && imgEl.naturalWidth > 0 && typeof imgEl.decode !== 'function') {
+        resolve();
+        return;
+      }
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        resolve();
+      };
+      const timer = setTimeout(finish, timeoutMs);
+      if (typeof imgEl.decode === 'function') {
+        imgEl.decode().then(finish, finish);
+      } else {
+        imgEl.addEventListener('load', finish, { once: true });
+        imgEl.addEventListener('error', finish, { once: true });
+      }
+    });
+
+  const swapCanvasIfNeeded = (nextRelSrc, beat, { instant = false, snapOpacity = false, onReady = null } = {}) => {
     if (!isOverture || !nextRelSrc || !standbyImgEl || nextRelSrc === activeImgRelSrc) {
       return false;
     }
@@ -3074,13 +3270,14 @@ export function openSourceTour(tourId) {
       newImg.src = resolvedNext;
     }
 
-    // Keep oldImg's drift running smoothly while newImg decodes and crossfades in
+    // ALWAYS wait for decode behind the outgoing layer (even when snapOpacity=true) so zero black/stale flashes occur
     let revealed = false;
     const revealNewLayer = () => {
       if (revealed || isCleanedUp || activeImgEl !== newImg) return;
       revealed = true;
-      newImg.style.objectPosition = beat.objectPosition || '50% 50%';
-      newImg.classList.toggle('is-contain', beat.fit === 'contain');
+      activeImgLockedObjPos = beat.objectPosition || '50% 50%';
+      newImg.style.objectPosition = activeImgLockedObjPos;
+      applyContainClasses(newImg, beat);
       const startCam = computeBeatStartCam(beat, newImg);
       glideCameraTo(startCam, { instant: true, targetImg: newImg });
 
@@ -3098,6 +3295,10 @@ export function openSourceTour(tourId) {
         oldImg.style.transition = '';
       }
 
+      if (typeof onReady === 'function') {
+        onReady();
+      }
+
       requestAnimationFrame(() => {
         if (isCleanedUp || activeImgEl !== newImg) return;
         glideCameraTo(computeBeatEndCam(beat, newImg), {
@@ -3109,16 +3310,10 @@ export function openSourceTour(tourId) {
       });
     };
 
-    if (instant || snapOpacity) {
-      revealNewLayer();
-    } else if (typeof newImg.decode === 'function') {
-      newImg.decode().then(revealNewLayer, revealNewLayer);
-      setTimeout(revealNewLayer, 140);
-    } else if (newImg.complete && newImg.naturalWidth > 0) {
+    if (instant) {
       revealNewLayer();
     } else {
-      newImg.addEventListener('load', revealNewLayer, { once: true });
-      setTimeout(revealNewLayer, 140);
+      awaitImgDecoded(newImg, 220).then(revealNewLayer);
     }
     return true;
   };
@@ -3164,13 +3359,17 @@ export function openSourceTour(tourId) {
     if (dipVeilEl) dipVeilEl.classList.remove('is-active');
   };
 
-  const renderDiptychForBeat = (beat, { instant = false } = {}) => {
+  const renderDiptychForBeat = (
+    beat,
+    { instant = false, instantOpacity = instant, animateMotion = !instant, onReady = null } = {},
+  ) => {
     if (!activeDiptychEl || !standbyDiptychEl) return false;
     if (!isOverture || !Array.isArray(beat?.compareImages) || beat.compareImages.length !== 2) {
       return false;
     }
     const key = JSON.stringify(beat.compareImages);
     if (activeDiptychEl.classList.contains('is-active') && activeDiptychEl.dataset.key === key) {
+      if (typeof onReady === 'function') onReady();
       return true;
     }
     const outLayer = activeDiptychEl;
@@ -3198,33 +3397,41 @@ export function openSourceTour(tourId) {
 
     const revealInLayer = () => {
       if (isCleanedUp || activeDiptychEl !== inLayer) return;
-      if (instant) inLayer.classList.add('is-instant');
+      if (instantOpacity) inLayer.classList.add('is-instant');
       inLayer.classList.remove('is-standby');
       inLayer.classList.add('is-active');
       outLayer.classList.remove('is-active');
       outLayer.classList.add('is-standby');
-      if (instant) {
+      if (instantOpacity) {
         void inLayer.offsetWidth;
         inLayer.classList.remove('is-instant');
       }
       const prefersReduced =
         typeof window.matchMedia === 'function' &&
         window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!instant && !prefersReduced) {
+      if (animateMotion && !prefersReduced) {
         const dur = getBeatMotionDurationMs(beat) || 7000;
         inLayer.querySelectorAll('.hrh-overture-diptych-pane').forEach((paneEl, i) => {
           const imgEl = paneEl.querySelector('.hrh-overture-diptych-img');
           if (!imgEl || typeof imgEl.animate !== 'function') return;
           const isContain = paneEl.dataset.fit === 'contain';
-          const startScale = isContain ? 0.94 : i === 0 ? 1.03 : 1.05;
-          const endScale = isContain ? 1.02 : i === 0 ? 1.11 : 1.13;
+          const paneW = paneEl.clientWidth || (stageEl?.clientWidth || window.innerWidth || 960) / 2;
+          const maxPaneS = imgEl.naturalWidth > 0 ? Math.max(1.03, Math.min(1.13, (imgEl.naturalWidth * 1.65) / paneW)) : 1.11;
+          const startScale = isContain ? 1.0 : Math.min(maxPaneS - 0.03, i === 0 ? 1.02 : 1.04);
+          const endScale = isContain ? 1.03 : maxPaneS;
           const anim = imgEl.animate(
-            [{ transform: `scale(${startScale})` }, { transform: `scale(${endScale})` }],
+            [{ transform: `scale(${startScale.toFixed(3)})` }, { transform: `scale(${endScale.toFixed(3)})` }],
             { duration: dur, easing: 'cubic-bezier(0.25, 0.1, 0.25, 1)', fill: 'forwards' },
           );
+          if (audio.paused && typeof anim.pause === 'function') {
+            try {
+              anim.pause();
+            } catch (_) {}
+          }
           diptychAnims.push(anim);
         });
       }
+      if (typeof onReady === 'function') onReady();
     };
 
     const paneImgs = Array.from(inLayer.querySelectorAll('.hrh-overture-diptych-img'));
@@ -3232,31 +3439,22 @@ export function openSourceTour(tourId) {
     if (allDecoded || instant) {
       revealInLayer();
     } else {
-      let settled = false;
-      const done = () => {
-        if (settled) return;
-        settled = true;
-        revealInLayer();
-      };
-      Promise.all(
-        paneImgs.map((im) =>
-          typeof im.decode === 'function'
-            ? im.decode().catch(() => {})
-            : new Promise((r) => im.addEventListener('load', r, { once: true })),
-        ),
-      ).then(done);
-      setTimeout(done, 120);
+      Promise.all(paneImgs.map((im) => awaitImgDecoded(im, 200))).then(revealInLayer);
     }
     return true;
   };
 
-  const applySingleImageBeat = (beat, { instant = false, snapOpacity = false } = {}) => {
+  const applySingleImageBeat = (beat, { instant = false, snapOpacity = false, onReady = null } = {}) => {
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
-    const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant, snapOpacity });
+    const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant, snapOpacity, onReady });
     if (!didSwap) {
+      // E1 Fix: Keep objectPosition LOCKED on consecutive same-image beats to prevent 1-frame teleport jumps!
       if (isOverture && activeImgEl) {
-        if (beat.objectPosition) activeImgEl.style.objectPosition = beat.objectPosition;
-        activeImgEl.classList.toggle('is-contain', beat.fit === 'contain');
+        if (!activeImgLockedObjPos && beat.objectPosition) {
+          activeImgLockedObjPos = beat.objectPosition;
+          activeImgEl.style.objectPosition = activeImgLockedObjPos;
+        }
+        applyContainClasses(activeImgEl, beat);
       }
       glideCameraTo(computeBeatEndCam(beat, activeImgEl), {
         instant,
@@ -3264,6 +3462,9 @@ export function openSourceTour(tourId) {
         targetImg: activeImgEl,
         durationMs: getBeatMotionDurationMs(beat),
       });
+      if (typeof onReady === 'function') {
+        requestAnimationFrame(() => onReady());
+      }
     }
   };
 
@@ -3283,24 +3484,32 @@ export function openSourceTour(tourId) {
     clearDipVeil();
     currentBeatIdx = idx;
 
-    // True 2-phase dip-black: fade black veil to 1.0 over outgoing frame, swap behind black, then reveal
+    // True 2-phase dip-black: fade black veil to 1.0, decode+swap behind black with LIVE Ken Burns motion, then reveal
     if (isOverture && beat.cutMode === 'dip-black' && !instant && dipVeilEl) {
       const token = ++dipSwapToken;
       dipVeilEl.classList.add('is-active');
       dipPhase2Timer = setTimeout(() => {
         dipPhase2Timer = null;
         if (isCleanedUp || token !== dipSwapToken) return;
-        const isDiptych = renderDiptychForBeat(beat, { instant: true });
+        const liftVeil = () => {
+          if (isCleanedUp || token !== dipSwapToken) return;
+          dipVeilTimer = setTimeout(() => {
+            dipVeilTimer = null;
+            if (!isCleanedUp && token === dipSwapToken && dipVeilEl) {
+              dipVeilEl.classList.remove('is-active');
+            }
+          }, 50);
+        };
+        const isDiptych = renderDiptychForBeat(beat, {
+          instant: false,
+          instantOpacity: true,
+          animateMotion: true,
+          onReady: liftVeil,
+        });
         if (!isDiptych) {
           clearDiptych({ immediate: true });
-          applySingleImageBeat(beat, { instant: false, snapOpacity: true });
+          applySingleImageBeat(beat, { instant: false, snapOpacity: true, onReady: liftVeil });
         }
-        dipVeilTimer = setTimeout(() => {
-          dipVeilTimer = null;
-          if (!isCleanedUp && token === dipSwapToken && dipVeilEl) {
-            dipVeilEl.classList.remove('is-active');
-          }
-        }, 70);
       }, 190);
       renderBeatSubtitle(beat);
       chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
@@ -3311,12 +3520,15 @@ export function openSourceTour(tourId) {
     const isDiptych = renderDiptychForBeat(beat, { instant });
     if (!isDiptych) {
       if (comingFromDiptych && isOverture) {
-        // Swap the new single-image canvas underneath the still-visible diptych, then fade diptych off
-        applySingleImageBeat(beat, { instant: false, snapOpacity: true });
-        requestAnimationFrame(() => {
-          if (!isCleanedUp && currentBeatIdx === idx) {
-            clearDiptych({ immediate: instant });
-          }
+        // Wait for incoming single image to decode & paint underneath before clearing outgoing diptych (zero flash!)
+        applySingleImageBeat(beat, {
+          instant,
+          snapOpacity: true,
+          onReady: () => {
+            if (!isCleanedUp && currentBeatIdx === idx) {
+              clearDiptych({ immediate: instant });
+            }
+          },
         });
       } else {
         clearDiptych({ immediate: instant });
@@ -3346,8 +3558,9 @@ export function openSourceTour(tourId) {
       swapCanvasIfNeeded(beat0.image, beat0, { instant: true, snapOpacity: true });
     }
     if (isOverture && activeImgEl) {
-      if (beat0.objectPosition) activeImgEl.style.objectPosition = beat0.objectPosition;
-      activeImgEl.classList.toggle('is-contain', beat0.fit === 'contain');
+      activeImgLockedObjPos = beat0.objectPosition || '50% 50%';
+      activeImgEl.style.objectPosition = activeImgLockedObjPos;
+      applyContainClasses(activeImgEl, beat0);
     }
     if (hasStartedPlayback) {
       if (isOverture && tour.openingTitle && typeof beat0.speechStartSec === 'number' && beat0.speechStartSec >= 1.5) {
@@ -3506,11 +3719,14 @@ export function openSourceTour(tourId) {
     const launchNow = () => {
       if (isCleanedUp || myToken !== playAttemptToken) return;
       audio.play().catch(() => {});
+      resumeVisualAnims();
       if (scoreAudio && musicEnabled) {
         applyScoreGain(computeScoreTargetVol(audio.currentTime));
         scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
         scoreAudio.play().catch(() => {});
-        startDuckLoop();
+      }
+      if (isOverture || (scoreAudio && musicEnabled)) {
+        startPlaybackSyncLoop();
       }
     };
     // On iOS/Safari WebKit, always call .play() synchronously inside the tap gesture
@@ -3532,7 +3748,8 @@ export function openSourceTour(tourId) {
     playAttemptToken++;
     cancelIntroHold();
     audio.pause();
-    stopDuckLoop();
+    pauseVisualAnims();
+    stopPlaybackSyncLoop();
     if (scoreAudio && !scoreAudio.paused) {
       try {
         scoreAudio.pause();
@@ -3603,11 +3820,13 @@ export function openSourceTour(tourId) {
 
   audio.addEventListener('play', () => {
     updatePlayButton();
-    if (scoreAudio && musicEnabled) startDuckLoop();
+    resumeVisualAnims();
+    if (isOverture || (scoreAudio && musicEnabled)) startPlaybackSyncLoop();
   });
   audio.addEventListener('pause', () => {
     updatePlayButton();
-    stopDuckLoop();
+    pauseVisualAnims();
+    stopPlaybackSyncLoop();
     if (scoreAudio && !scoreAudio.paused) {
       try {
         scoreAudio.pause();
@@ -3707,6 +3926,7 @@ export function openSourceTour(tourId) {
     }
     if (t > 0) revealTourNarration();
     syncBeatToTime(t);
+    seekActiveBeatAnimsToTime(t);
     syncOvertureTitleCards(t);
   });
 
@@ -3818,6 +4038,8 @@ export function openSourceTour(tourId) {
         modal.close();
       } catch (_) {}
     }
+    document.documentElement.classList.remove('hrh-tour-scroll-lock');
+    document.body.classList.remove('hrh-tour-scroll-lock');
     modal.remove();
   };
 

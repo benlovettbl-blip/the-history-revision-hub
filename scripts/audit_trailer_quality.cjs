@@ -193,6 +193,24 @@ async function main() {
         advisories.push(`[${unitId}] (frozen Wave 1–3 advisory) ${unitVarietyIssues.join('; ')}`);
       }
     }
+
+    // 5. Wave 1+ Visual/Motion Hygiene Advisories (non-breaking until Waves 3–5 image sweep finishes)
+    for (let i = 0; i < beats.length; i++) {
+      const b = beats[i];
+      const prev = i > 0 ? beats[i - 1] : null;
+      const isDip = Array.isArray(b.compareImages) && b.compareImages.length === 2;
+      const prevDip = prev && Array.isArray(prev.compareImages) && prev.compareImages.length === 2;
+      if (prev && !isDip && !prevDip && prev.image === b.image) {
+        const p1 = prev.objectPosition || '50% 50%';
+        const p2 = b.objectPosition || '50% 50%';
+        if (p1 !== p2) {
+          advisories.push(`[${unitId}] (${prev.id}->${b.id}) same-image objectPosition differs (${p1} vs ${p2}; guarded by engine E1 lock)`);
+        }
+      }
+      if (isDip && b.cutMode === 'dip-black') {
+        advisories.push(`[${unitId}] (${b.id}) dip-black diptych (motion kept live by engine E4 fix)`);
+      }
+    }
   }
 
   console.log(`🎬 Audited ${gen2Count} Gen-2 unit trailer spec(s).`);
