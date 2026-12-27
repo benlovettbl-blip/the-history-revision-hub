@@ -208,12 +208,37 @@ function smoothOpenLine(coords, iterations = 1) {
   return pts;
 }
 
-function filterGeoInBbox(fc, bbox) {
+function boundsIntersectsBbox(b, bbox, pad = 2) {
   const [west, south, east, north] = bbox;
+  const [[bMinLon, bMinLat], [bMaxLon, bMaxLat]] = b;
+  if (bMaxLat < south - pad || bMinLat > north + pad) return false;
+  const fIntervals = bMinLon <= bMaxLon
+    ? [[bMinLon, bMaxLon]]
+    : [[bMinLon, 180], [-180, bMaxLon]];
+  const w = west - pad;
+  const e = east + pad;
+  let bIntervals;
+  if (e - w >= 360) {
+    bIntervals = [[-180, 180]];
+  } else if (e > 180) {
+    bIntervals = [[Math.max(-180, w), 180], [-180, e - 360]];
+  } else if (w < -180) {
+    bIntervals = [[-180, Math.min(180, e)], [w + 360, 180]];
+  } else {
+    bIntervals = [[w, e]];
+  }
+  for (const [a0, a1] of fIntervals) {
+    for (const [c0, c1] of bIntervals) {
+      if (a1 >= c0 && a0 <= c1) return true;
+    }
+  }
+  return false;
+}
+
+function filterGeoInBbox(fc, bbox) {
   return fc.features.filter((f) => {
     if (!f || !f.geometry) return false;
-    const b = d3Geo.geoBounds(f);
-    return b[1][0] >= west - 2 && b[0][0] <= east + 2 && b[1][1] >= south - 2 && b[0][1] <= north + 2;
+    return boundsIntersectsBbox(d3Geo.geoBounds(f), bbox, 2);
   });
 }
 

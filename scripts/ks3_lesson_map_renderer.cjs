@@ -13,6 +13,33 @@ const { ROOT, d3Geo, topojson, rewindForD3, cleanPath, verifyAndScreenshotSvg } 
 let _topo10m = null;
 let _topo50m = null;
 let _land50m = null;
+let _neRivers10m = null;
+const _histBordersCache = {};
+
+function loadHistBordersGeo(year) {
+  const key = String(year);
+  if (!_histBordersCache[key]) {
+    const fp = path.join(ROOT, 'temp_backups/gis_cache', `world_${key}.geojson`);
+    if (fs.existsSync(fp)) {
+      const raw = JSON.parse(fs.readFileSync(fp, 'utf8'));
+      _histBordersCache[key] = rewindForD3({
+        type: 'FeatureCollection',
+        features: (raw.features || []).filter((f) => f && f.geometry && d3Geo.geoArea(f) < 6),
+      });
+    } else {
+      _histBordersCache[key] = null;
+    }
+  }
+  return _histBordersCache[key];
+}
+
+function getNeRivers10m() {
+  if (!_neRivers10m) {
+    const fp = path.join(ROOT, 'temp_backups/gis_cache/ne_10m_rivers.geojson');
+    _neRivers10m = fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, 'utf8')) : null;
+  }
+  return _neRivers10m;
+}
 
 function getTopo10m() {
   if (!_topo10m) {
@@ -65,40 +92,48 @@ function geoBoxFeature(minLon, minLat, maxLon, maxLat, wrap360 = false) {
   return { type: 'MultiPoint', coordinates: pts };
 }
 
+function boundsIntersectsBbox(b, bbox, pad = 2) {
+  const [west, south, east, north] = bbox;
+  const [[bMinLon, bMinLat], [bMaxLon, bMaxLat]] = b;
+  if (bMaxLat < south - pad || bMinLat > north + pad) return false;
+  const fIntervals = bMinLon <= bMaxLon
+    ? [[bMinLon, bMaxLon]]
+    : [[bMinLon, 180], [-180, bMaxLon]];
+  const w = west - pad;
+  const e = east + pad;
+  let bIntervals;
+  if (e - w >= 360) {
+    bIntervals = [[-180, 180]];
+  } else if (e > 180) {
+    bIntervals = [[Math.max(-180, w), 180], [-180, e - 360]];
+  } else if (w < -180) {
+    bIntervals = [[-180, Math.min(180, e)], [w + 360, 180]];
+  } else {
+    bIntervals = [[w, e]];
+  }
+  for (const [a0, a1] of fIntervals) {
+    for (const [c0, c1] of bIntervals) {
+      if (a1 >= c0 && a0 <= c1) return true;
+    }
+  }
+  return false;
+}
+
 function getSeamlessRegionLand(detail, bounds, pad = 12) {
   const topo = detail === '50m' ? getTopo50m() : getTopo10m();
-  const [minLon, minLat, maxLon, maxLat] = bounds;
   const geoms = topo.objects.countries.geometries.filter((g) => {
     const feat = topojson.feature(topo, g);
-    const [[bMinLon, bMinLat], [bMaxLon, bMaxLat]] = d3Geo.geoBounds(feat);
-    if (bMinLon < -170 && bMaxLon > 170) {
-      return maxLat + pad > 41;
-    }
-    return (
-      bMaxLon >= minLon - pad &&
-      bMinLon <= maxLon + pad &&
-      bMaxLat >= minLat - pad &&
-      bMinLat <= maxLat + pad
-    );
+    return boundsIntersectsBbox(d3Geo.geoBounds(feat), bounds, pad);
   });
   return rewindForD3(topojson.merge(topo, geoms));
 }
 
 function getCountryBordersSubset(detail, bounds, pad = 12) {
   const topo = detail === '50m' ? getTopo50m() : getTopo10m();
-  const [minLon, minLat, maxLon, maxLat] = bounds;
   const keepSet = new Set();
   for (const g of topo.objects.countries.geometries) {
     const feat = topojson.feature(topo, g);
-    const [[bMinLon, bMinLat], [bMaxLon, bMaxLat]] = d3Geo.geoBounds(feat);
-    if (bMinLon < -170 && bMaxLon > 170) {
-      if (maxLat + pad > 41) keepSet.add(g);
-    } else if (
-      bMaxLon >= minLon - pad &&
-      bMinLon <= maxLon + pad &&
-      bMaxLat >= minLat - pad &&
-      bMinLat <= maxLat + pad
-    ) {
+    if (boundsIntersectsBbox(d3Geo.geoBounds(feat), bounds, pad)) {
       keepSet.add(g);
     }
   }
@@ -147,13 +182,46 @@ function renderStyledLessonMap(cfg, outDir) {
   }
 
   let bordersSvg = '';
-  if (cfg.showBorders) {
+  if (cfg.historicalBordersYear) {
+    const histFc = loadHistBordersGeo(cfg.historicalBordersYear);
+    if (histFc) {
+      const feats = cfg.bounds
+        ? histFc.features.filter((f) => boundsIntersectsBbox(d3Geo.geoBounds(f), cfg.bounds, 8))
+        : histFc.features;
+      const paths = feats
+        .map((f) => cleanPath(pathGen(f), cfg.minStep || 0.65))
+        .filter(Boolean)
+        .map((d) => `<path d="${d}" fill="none" stroke="#7c6e58" stroke-width="0.8" opacity="0.72"/>`)
+        .join('');
+      bordersSvg = paths;
+    }
+  } else if (cfg.showBorders) {
     const mesh = cfg.useGlobalLand50m
       ? topojson.mesh(getTopo50m(), getTopo50m().objects.countries, (a, b) => a !== b)
       : getCountryBordersSubset(cfg.detail || '10m', cfg.bounds, cfg.pad || 12);
     const bD = cleanPath(pathGen(mesh), cfg.minStep || 0.65);
     if (bD) {
       bordersSvg = `<path d="${bD}" fill="none" stroke="#94a3b8" stroke-width="0.7" opacity="0.8"/>`;
+    }
+  }
+
+  let neRiversSvg = '';
+  if (cfg.showNeRivers) {
+    const rFc = getNeRivers10m();
+    if (rFc) {
+      const maxRank = cfg.neRiverMaxRank || 5;
+      const feats = rFc.features.filter((f) => {
+        const sr = Number(f.properties?.scalerank ?? f.properties?.SCALERANK ?? 99);
+        if (sr > maxRank) return false;
+        if (!cfg.bounds) return true;
+        return boundsIntersectsBbox(d3Geo.geoBounds(f), cfg.bounds, 3);
+      });
+      neRiversSvg = feats
+        .map((f) => {
+          const d = cleanPath(pathGen(f), 0.6);
+          return d ? `<path d="${d}" fill="none" stroke="#60a5fa" stroke-width="1.05" opacity="0.72"/>` : '';
+        })
+        .join('');
     }
   }
 
@@ -321,6 +389,7 @@ function renderStyledLessonMap(cfg, outDir) {
     ${usStatesSvg}
     ${stateLabelsSvg}
     ${regionZonesSvg}
+    ${neRiversSvg}
     ${riversSvg}
     ${seaLabelsSvg}
     ${routesSvg}

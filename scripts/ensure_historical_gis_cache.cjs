@@ -82,6 +82,10 @@ const DATASETS = [
     url: 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_lakes.geojson',
   },
   {
+    file: 'ne_50m_admin_1_states_provinces_lakes.geojson',
+    url: 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces_lakes.geojson',
+  },
+  {
     file: 'de_bundeslaender.geo.json',
     url: 'https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/2_hoch.geo.json',
     normalize: normalizeBundeslaender,

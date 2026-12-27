@@ -101765,34 +101765,6 @@
           "asset_path": "/images/interwar_ww2/l06_src_e_potsdam_truman_stalin_1945.jpg"
         },
         {
-          "lesson_num": 5,
-          "lesson_title": "Enquiry 5: Interwar & WWII Map",
-          "source_id": "iww2_enq5_commonwealth_theatres_mono",
-          "artifact_title": "Commonwealth Theatres Monochrome Study Map (1939–1945, Natural Earth GIS)",
-          "date": "2026 (Cartographic Vector Map)",
-          "creator": "HistoryStep Cartography (built on Natural Earth 50m Public Domain geometry)",
-          "repository": "HistoryStep Original Digital Cartography",
-          "accession_id": "iww2_enq5_commonwealth_theatres_mono.svg",
-          "rights_status": "HistoryStep IP + Natural Earth Public Domain Coastlines",
-          "commercial_use_permitted": true,
-          "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/interwar_ww2/maps/iww2_enq5_commonwealth_theatres_mono.svg"
-        },
-        {
-          "lesson_num": 0,
-          "lesson_title": "Interwar Dictatorships & The Second World War (1919–1945)",
-          "source_id": "iww2_era_atlas_global_ww2_1939_1945",
-          "artifact_title": "Global WWII Theatre Era Atlas (1939–1945, Natural Earth GIS)",
-          "date": "2026 (Cartographic Vector Map)",
-          "creator": "HistoryStep Cartography (built on Natural Earth 50m Public Domain geometry)",
-          "repository": "HistoryStep Original Digital Cartography",
-          "accession_id": "iww2_era_atlas_global_ww2_1939_1945.svg",
-          "rights_status": "HistoryStep IP + Natural Earth Public Domain Coastlines",
-          "commercial_use_permitted": true,
-          "source_url": "https://www.naturalearthdata.com/",
-          "asset_path": "/images/interwar_ww2/maps/iww2_era_atlas_global_ww2_1939_1945.svg"
-        },
-        {
           "lesson_num": 1,
           "lesson_title": "Enquiry 1: Interwar & WWII Map",
           "source_id": "iww2_map_l1_interwar_dictatorships_1919_1933",
@@ -101973,6 +101945,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Setsuko_Thurlow_on_27_October_2017.jpg",
           "asset_path": "/images/interwar_ww2/ki_setsuko_thurlow.jpg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Enquiry 5: Global Empire & Commonwealth Forces in WWII (1939–1945)",
+          "source_id": "iww2_enq5_commonwealth_theatres_mono",
+          "artifact_title": "Reference Map: Global Commonwealth War Contribution (1939–1945) — Monochrome Print Edition",
+          "date": "1939–1945",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth 1:50m / d3-geo)",
+          "repository": "HistoryStep Cartographic Archive (Natural Earth Public Domain Vectors)",
+          "accession_id": "IWW2-MAP-ENQ5-MONO",
+          "rights_status": "Public Domain / Hub Cartographic IP (Natural Earth Vectors)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com",
+          "asset_path": "/images/interwar_ww2/maps/iww2_enq5_commonwealth_theatres_mono.svg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Unit Reference Atlas: Global WWII Theatres (1939–1945)",
+          "source_id": "iww2_era_atlas_global_ww2_1939_1945",
+          "artifact_title": "Reference Map: Global WWII Interlocking Theatres & Commonwealth Fronts (1939–1945)",
+          "date": "1939–1945",
+          "creator": "HistoryStep Cartographic Engine (Natural Earth 1:50m / d3-geo)",
+          "repository": "HistoryStep Cartographic Archive (Natural Earth Public Domain Vectors)",
+          "accession_id": "IWW2-ATLAS-GLOBAL-1945",
+          "rights_status": "Public Domain / Hub Cartographic IP (Natural Earth Vectors)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com",
+          "asset_path": "/images/interwar_ww2/maps/iww2_era_atlas_global_ww2_1939_1945.svg"
         }
       ]
     },

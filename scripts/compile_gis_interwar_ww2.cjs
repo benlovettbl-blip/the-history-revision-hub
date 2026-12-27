@@ -66,7 +66,11 @@ function buildColourDigitalAtlas() {
   const H = 740;
   const world = loadWorld50mWith1991Crimea();
   const landFeat = rewindForD3(topojson.feature(world.worldTopo, world.worldTopo.objects.land));
-  const bordersMesh = topojson.mesh(world.worldTopo, world.worldTopo.objects.countries, (a, b) => a !== b);
+  const w1938Raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'temp_backups/gis_cache/world_1938.geojson'), 'utf8'));
+  const w1938 = rewindForD3({
+    type: 'FeatureCollection',
+    features: (w1938Raw.features || []).filter((f) => f && f.geometry && d3Geo.geoArea(f) < 6),
+  });
 
   const proj = d3Geo
     .geoNaturalEarth1()
@@ -79,7 +83,11 @@ function buildColourDigitalAtlas() {
     );
   const pathGen = d3Geo.geoPath(proj);
   const landD = cleanPath(pathGen(landFeat));
-  const bordersD = cleanPath(pathGen(bordersMesh));
+  const borders1938Svg = w1938.features
+    .map((f) => cleanPath(pathGen(f), 0.8))
+    .filter(Boolean)
+    .map((d) => `<path d="${d}" fill="none" stroke="#857864" stroke-width="0.6" opacity="0.78"/>`)
+    .join('');
   const gratD = cleanPath(pathGen(d3Geo.geoGraticule10()));
 
   const pins = [
@@ -117,8 +125,8 @@ function buildColourDigitalAtlas() {
   <text x="24" y="24" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="800" fill="#fbbf24" letter-spacing="1.2">KEY STAGE 3 · GLOBAL WWII THEATRE ATLAS (1939–1945)</text>
   <text x="24" y="44" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="900" fill="#ffffff">How Interlocking Global Fronts &amp; Commonwealth Armies Won the Second World War</text>
   <path d="${gratD}" fill="none" stroke="#bae6fd" stroke-width="0.8"/>
-  <path d="${landD}" fill="#f8fafc" stroke="#475569" stroke-width="1.1"/>
-  <path d="${bordersD}" fill="none" stroke="#94a3b8" stroke-width="0.6"/>
+  <path d="${landD}" fill="#f2ead9" stroke="#5f5340" stroke-width="1.05"/>
+  ${borders1938Svg}
   ${pinMarkup}
   <rect x="0" y="${H - 52}" width="${W}" height="52" fill="#0f2440"/>
   <text x="24" y="${H - 21}" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">KS3 BIG PICTURE: Atlantic convoys, Soviet Stalingrad attrition, Commonwealth North Africa &amp; Burma victories, D-Day, and the Pacific closed the global war by 1945.</text>
@@ -144,9 +152,11 @@ const IWW2_LESSON_CONFIGS = [
     id: 'iww2-l1',
     lessonKey: 'lesson_1',
     filename: 'iww2_map_l1_interwar_dictatorships_1919_1933.svg',
-    detail: '50m',
+    detail: '10m',
     bounds: [-9, 36, 44, 59],
-    showBorders: true,
+    historicalBordersYear: '1920',
+    showNeRivers: true,
+    landFill: '#f2ead9',
     eyebrow: 'KS3 HISTORY • ENQUIRY 1: DEMOCRACY VS DICTATORSHIP IN INTERWAR EUROPE (1919–1933)',
     title: 'Fragile Democracies & The Rise of Totalitarian Dictatorships Across Europe',
     footer: 'KS3 BIG PICTURE: Post-war debt, the 1929 Wall Street Crash, and street terror toppled fragile democracies in Italy, the USSR, and Germany.',
@@ -165,9 +175,11 @@ const IWW2_LESSON_CONFIGS = [
     id: 'iww2-l2',
     lessonKey: 'lesson_2',
     filename: 'iww2_map_l2_appeasement_road_to_war_1935_1939.svg',
-    detail: '50m',
+    detail: '10m',
     bounds: [-8, 35, 32, 56],
-    showBorders: true,
+    historicalBordersYear: '1938',
+    showNeRivers: true,
+    landFill: '#f2ead9',
     eyebrow: 'KS3 HISTORY • ENQUIRY 2: APPEASEMENT & THE ROAD TO WAR (1933–1939)',
     title: 'From Guernica and the Rhineland to Munich, Prague & Poland (1935–1939)',
     footer: 'KS3 BIG PICTURE: Failure to stop Abyssinia (1935), the Rhineland (1936), and Munich (1938) convinced Hitler that Britain and France would not fight.',
@@ -200,6 +212,8 @@ const IWW2_LESSON_CONFIGS = [
     filename: 'iww2_map_l3_1940_survival_blitz.svg',
     detail: '10m',
     bounds: [-8.5, 48.2, 6.0, 56.5],
+    showNeRivers: true,
+    landFill: '#f2ead9',
     eyebrow: 'KS3 HISTORY • ENQUIRY 3: 1940 SURVIVAL, BATTLE OF BRITAIN & THE BLITZ',
     title: 'Dunkirk, Fighter Airfields, The Blitz & Codebreaking at Bletchley Park',
     footer: 'KS3 BIG PICTURE: Dunkirk saved 338,000 troops, radar & Fighter Command won the skies, and Bletchley Park cracked Enigma signals.',
@@ -228,9 +242,11 @@ const IWW2_LESSON_CONFIGS = [
     id: 'iww2-l4',
     lessonKey: 'lesson_4',
     filename: 'iww2_map_l4_global_turning_points_1941_1944.svg',
-    detail: '50m',
+    detail: '10m',
     bounds: [-24, 27, 48, 60],
-    showBorders: true,
+    historicalBordersYear: '1938',
+    showNeRivers: true,
+    landFill: '#f2ead9',
     eyebrow: 'KS3 HISTORY • ENQUIRY 4: GLOBAL TURNING POINTS (1941–1944)',
     title: 'Atlantic Convoys, Barbarossa, El Alamein, Stalingrad & D-Day',
     footer: 'KS3 BIG PICTURE: Over 80% of German combat losses occurred on the Eastern Front, while Allied convoys, El Alamein, and D-Day closed the ring.',
@@ -262,7 +278,8 @@ const IWW2_LESSON_CONFIGS = [
     lessonKey: 'lesson_5',
     filename: 'iww2_map_l5_empire_commonwealth_1939_1945.svg',
     useGlobalLand50m: true,
-    showBorders: true,
+    historicalBordersYear: '1938',
+    landFill: '#f2ead9',
     bounds: [-74, -12, 108, 58],
     eyebrow: 'KS3 HISTORY • ENQUIRY 5: GLOBAL EMPIRE & COMMONWEALTH FORCES (1939–1945)',
     title: '2.5 Million Indian, 500,000+ African & 10,000 Caribbean Volunteers',
