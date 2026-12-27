@@ -959,8 +959,8 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
   return `
     <div id="unit-sticky-bar-wrapper" data-unit-id="${unitId}" class="no-print" style="position: sticky; top: 0; z-index: 45;">
       ${mobilePupilStripHtml}
-      <div id="unit-sticky-classroom-bar" style="background: #0f172a; border-bottom: 1px solid #334155; padding: 9px 20px;">
-        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+      <div id="unit-sticky-classroom-bar" style="background: #0f172a; border-bottom: 1px solid #334155; padding: 9px 26px;">
+        <div style="max-width: 100%; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
           <!-- Left: Daily Lesson Speed Launch -->
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
             ${hasStartHereStrip ? '' : resumePillHtml}
@@ -1073,8 +1073,8 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       </div>
 
       <!-- Collapsible On-Demand Drawer Shell (Pinned beneath sticky bar even when scrolled mid-page) -->
-      <div id="unit-sticky-drawer-shell" data-open-panel="" style="display: none; background: #f8fafc; border-bottom: 1.5px solid #cbd5e1; padding: 18px 24px; max-height: calc(100vh - 56px); overflow-y: auto; box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16);">
-      <div style="max-width: 1160px; margin: 0 auto;">
+      <div id="unit-sticky-drawer-shell" data-open-panel="" style="display: none; background: #f8fafc; border-bottom: 1.5px solid #cbd5e1; padding: 18px 26px; max-height: calc(100vh - 56px); overflow-y: auto; box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16);">
+      <div style="max-width: 100%; margin: 0 auto;">
         <!-- Panel 1: PDFs & Booklets -->
         <div id="unit-drawer-panel-booklets" style="display: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">

@@ -221,9 +221,9 @@ function renderLessonCardMediaHTML(lesson, unitId, overlayBadge, fallbackBorder 
   const fitRule = isContain ? 'object-fit: contain; object-position: center;' : `object-fit: cover; object-position: ${cardPos}${hasExplicitCardPos ? ' !important' : ''};`;
 
   return `
-    <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: ${isContain ? '#0f172a' : '#e2e8f0'}; flex-shrink: 0;">
+    <div class="lesson-card-media-wrap" style="background: ${isContain ? '#0f172a' : '#e2e8f0'};">
       ${backdropHtml}
-      <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" loading="lazy" decoding="async" style="position: relative; z-index: 2; width: 100%; height: 100%; ${fitRule} display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
+      <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" loading="lazy" decoding="async" style="${fitRule}" />
     </div>
   `;
 }
@@ -310,9 +310,115 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         }
         .compact-lessons-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
-          gap: 16px;
+          grid-template-columns: minmax(0, 1fr);
+          gap: 14px;
           text-align: left;
+        }
+        @container lesson-grid-shell (inline-size >= 560px) {
+          .compact-lessons-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+          }
+          .compact-lessons-grid[data-count="1"] {
+            grid-template-columns: minmax(0, 1fr);
+          }
+        }
+        @container lesson-grid-shell (inline-size >= 820px) {
+          .compact-lessons-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+          }
+          .compact-lessons-grid[data-count="1"] {
+            grid-template-columns: minmax(0, 1fr);
+          }
+          .compact-lessons-grid[data-count="2"],
+          .compact-lessons-grid[data-count="4"] {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+        @container lesson-grid-shell (inline-size >= 1040px) {
+          .compact-lessons-grid[data-count="4"],
+          .compact-lessons-grid[data-layout="flat"]:not([data-count="1"]):not([data-count="2"]):not([data-count="3"]):not([data-count="5"]):not([data-count="6"]):not([data-count="9"]) {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+          }
+        }
+        .homepage-lesson-card {
+          container: lesson-card / inline-size;
+          background: #ffffff;
+          border: 1.5px solid #e2e8f0;
+          border-top: 3.5px solid var(--card-accent, #2563eb);
+          border-radius: 10px;
+          overflow: clip;
+          box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+          cursor: pointer;
+          transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
+          display: flex;
+          flex-direction: column;
+          min-inline-size: 0;
+        }
+        .homepage-lesson-card:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 10px 22px -6px rgba(15, 23, 42, 0.12);
+          border-color: #cbd5e1;
+        }
+        .homepage-lesson-card:hover .lesson-card-banner-img {
+          transform: scale(1.04);
+        }
+        .homepage-lesson-card-layout {
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          min-inline-size: 0;
+        }
+        .lesson-card-media-wrap {
+          position: relative;
+          inline-size: 100%;
+          aspect-ratio: 16 / 9;
+          min-block-size: 136px;
+          max-block-size: 174px;
+          overflow: hidden;
+          flex-shrink: 0;
+        }
+        .lesson-card-banner-img {
+          position: relative;
+          z-index: 2;
+          inline-size: 100%;
+          block-size: 100%;
+          display: block;
+          transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .homepage-lesson-card-body {
+          padding: 13px 15px 15px 15px;
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          justify-content: space-between;
+          gap: 6px;
+          min-inline-size: 0;
+        }
+        @container lesson-card (inline-size >= 520px) {
+          .homepage-lesson-card-layout:has(> .lesson-card-media-wrap) {
+            display: grid;
+            grid-template-columns: clamp(210px, 40%, 380px) minmax(0, 1fr);
+            align-items: stretch;
+          }
+          .homepage-lesson-card-layout:has(> .lesson-card-media-wrap) > .lesson-card-media-wrap {
+            aspect-ratio: auto;
+            min-block-size: 168px;
+            max-block-size: none;
+            block-size: 100%;
+          }
+          .homepage-lesson-card-layout:has(> .lesson-card-media-wrap) > .lesson-card-media-wrap > .lesson-card-banner-img {
+            position: absolute;
+            inset: 0;
+            inline-size: 100%;
+            block-size: 100%;
+          }
+          .homepage-lesson-card-layout:has(> .lesson-card-media-wrap) > .homepage-lesson-card-body {
+            padding: 16px 20px;
+            justify-content: center;
+          }
         }
         .lesson-enquiry-clamp {
           display: block;
@@ -1983,9 +2089,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         </div>
       `;
 
-      lessonsHTML += '<div class="compact-lessons-grid">';
-
-      let foundAny = false;
+      const matchedLessons = [];
       unitData.lessons.forEach((lesson, index) => {
         const ktNormalized = lesson.key_topic
           ? String(lesson.key_topic).toUpperCase().replace(/\s+/g, '')
@@ -2032,8 +2136,14 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         }
 
         if (isMatch) {
-          foundAny = true;
+          matchedLessons.push({ lesson, index });
+        }
+      });
 
+      lessonsHTML += `<div class="compact-lessons-grid" data-count="${matchedLessons.length}">`;
+
+      const foundAny = matchedLessons.length > 0;
+      matchedLessons.forEach(({ lesson, index }) => {
           let displayTitle = (lesson.title || '')
             .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')
             .trim();
@@ -2066,9 +2176,10 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           const displayEnquiry = getLessonEnquiryQuestion(lesson);
 
           lessonsHTML += `
-            <div class="homepage-lesson-card" data-action="view-lesson-detail" data-index="${index}" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-top: 3.5px solid ${p.border || '#2563eb'}; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.05); cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s; display: flex; flex-direction: column;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 18px rgba(15,23,42,0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 6px rgba(15,23,42,0.05)';">
+            <div class="homepage-lesson-card" data-action="view-lesson-detail" data-index="${index}" style="--card-accent: ${p.border || '#2563eb'};">
+              <div class="homepage-lesson-card-layout">
               ${topMediaHTML}
-              <div style="padding: 11px 13px 13px 13px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 6px;">
+              <div class="homepage-lesson-card-body">
                 <div>
                   <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 5px; gap: 4px 6px;">
                     <span style="font-size: 0.68rem; font-weight: 700; color: ${p.border === '#3b82f6' ? '#1d4ed8' : p.border === '#65a30d' ? '#3f6212' : p.border || '#1d4ed8'}; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; flex-shrink: 0;">
@@ -2102,13 +2213,13 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                       : ''}
                     </span>
                   </div>
-                  <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.94rem; font-weight: 700; line-height: 1.3; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
+                  <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.96rem; font-weight: 700; line-height: 1.3; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                     ${displayTitle}
                   </h3>
                   ${
                     displayEnquiry
                       ? `
-                    <p class="lesson-enquiry-clamp" style="margin: 0; color: #475569; font-weight: 400; font-size: 0.79rem; line-height: 1.38; font-style: italic;">
+                    <p class="lesson-enquiry-clamp" style="margin: 0; color: #475569; font-weight: 400; font-size: 0.81rem; line-height: 1.42; font-style: italic;">
                       ${displayEnquiry}
                     </p>
                   `
@@ -2116,9 +2227,9 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                   }
                 </div>
               </div>
+              </div>
             </div>
           `;
-        }
       });
 
       if (!foundAny) {
@@ -2134,7 +2245,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       Boolean(currentUnitData && currentUnitData.id === 'ks2_ww2');
     const totalLessonsCount = Array.isArray(unitData.lessons) ? unitData.lessons.length : 0;
     lessonsHTML +=
-      `<h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 22px; margin-bottom: 16px;">${isKs2UnitCards ? `Enquiry Lessons (1–${totalLessonsCount || 11})` : `Enquiry Lessons (${totalLessonsCount})`}</h2><div class="compact-lessons-grid">`;
+      `<h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 22px; margin-bottom: 16px;">${isKs2UnitCards ? `Enquiry Lessons (1–${totalLessonsCount || 11})` : `Enquiry Lessons (${totalLessonsCount})`}</h2><div class="compact-lessons-grid" data-count="${totalLessonsCount}" data-layout="flat">`;
     if (unitData.lessons) {
       unitData.lessons.forEach((lesson, index) => {
         const cardBadge = `Lesson ${index + 1}`;
@@ -2148,9 +2259,10 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         const displayEnquiry = getLessonEnquiryQuestion(lesson);
 
         lessonsHTML += `
-          <div class="homepage-lesson-card" data-action="view-lesson-detail" data-index="${index}" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-top: 3.5px solid #2563eb; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 6px rgba(15,23,42,0.05); cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s; display: flex; flex-direction: column;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 18px rgba(15,23,42,0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 6px rgba(15,23,42,0.05)';">
+          <div class="homepage-lesson-card" data-action="view-lesson-detail" data-index="${index}" style="--card-accent: #2563eb;">
+            <div class="homepage-lesson-card-layout">
             ${topMediaHTML}
-            <div style="padding: 11px 13px 13px 13px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 6px;">
+            <div class="homepage-lesson-card-body">
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 5px; gap: 4px 6px;">
                   <span style="font-size: 0.68rem; font-weight: 700; color: #2563eb; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; flex-shrink: 0;">
@@ -2183,19 +2295,20 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                     : ''}
                   </span>
                 </div>
-                <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.94rem; font-weight: 700; line-height: 1.3; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
+                <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.96rem; font-weight: 700; line-height: 1.3; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                   ${displayTitle}
                 </h3>
                 ${
                   displayEnquiry
                     ? `
-                  <p class="${isKs2UnitCards ? '' : 'lesson-enquiry-clamp'}" style="margin: 0; color: #475569; font-weight: 400; font-size: 0.79rem; line-height: 1.38; font-style: italic;">
+                  <p class="${isKs2UnitCards ? '' : 'lesson-enquiry-clamp'}" style="margin: 0; color: #475569; font-weight: 400; font-size: 0.81rem; line-height: 1.42; font-style: italic;">
                     ${displayEnquiry}
                   </p>
                 `
                     : ''
                 }
               </div>
+            </div>
             </div>
           </div>
         `;

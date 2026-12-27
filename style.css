@@ -21159,6 +21159,19 @@ blockquote {
 }
 
 /* =========================================================================
+   Centered Editorial Unit Shell (Prevents widescreen right-hand void)
+   ========================================================================= */
+.unit-home-unified-shell {
+  inline-size: 100%;
+  max-inline-size: 1320px;
+  margin-inline: auto;
+}
+
+.unit-home-unified-shell .lessons-view-body {
+  container: lesson-grid-shell / inline-size;
+}
+
+/* =========================================================================
    Split-Hero Unit Home Banner (Editorial Left Panel + Faded-In Right Artwork)
    ========================================================================= */
 .unit-home-hero.unit-home-hero-split {
