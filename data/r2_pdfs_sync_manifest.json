@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T10:21:23.954Z",
+  "updatedAt": "2026-12-27T14:18:14.970Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -2545,46 +2545,46 @@
       "uploadedAt": "2026-12-09T23:54:42.007Z"
     },
     "pdfs/cme_new_pupil_workbook_KT1_markscheme.pdf": {
-      "sha256": "8ecacf5d30b0cd6ee1c7fd9c96c8c13b5503b3c94553c706261a53fff33d5238",
-      "md5": "c9f2aa9285716e06c644fcb8fa110124",
-      "bytes": 338760,
-      "mtimeMs": 1798366477974,
-      "uploadedAt": "2026-12-27T10:15:01.117Z"
+      "sha256": "88d055f7114c7e91f41fd9608c452a536c139234b5724fa8910b0b2b18cd12f6",
+      "md5": "ea5064ccb180a5d3f7d14bbaddee2ad1",
+      "bytes": 338761,
+      "mtimeMs": 1798381063242,
+      "uploadedAt": "2026-12-27T14:18:14.870Z"
     },
     "pdfs/cme_new_pupil_workbook_KT3_markscheme.pdf": {
-      "sha256": "9ebaac59a181b3485fc82ff61a09145fe989aac2b9d72bd99c124dee2db9cdea",
-      "md5": "44d6b3241e422e3238927456f3f10a55",
-      "bytes": 410928,
-      "mtimeMs": 1798366480160,
-      "uploadedAt": "2026-12-27T10:15:01.221Z"
+      "sha256": "dfc55db96cc72ce9f9cfbb7a09f89a63878817ef437c8e6e042f47393400e581",
+      "md5": "37ec75481ba178089440f7a3dd771379",
+      "bytes": 410964,
+      "mtimeMs": 1798381065494,
+      "uploadedAt": "2026-12-27T14:18:14.829Z"
     },
     "pdfs/cme_new_pupil_workbook_KT2.pdf": {
-      "sha256": "4cf0fa3ff515d38e8da15baeae60c93d183668323a871fb79f3d0770e4fe1e38",
-      "md5": "775097365209da52b2828625ee2e6e0f",
+      "sha256": "7cbe93e62895e8fa651b10eeb62ec492b75f0b501ef6d4ac211b00817f002cf0",
+      "md5": "1ec6c72301370a91500d70164597a609",
       "bytes": 2439919,
-      "mtimeMs": 1798366470109,
-      "uploadedAt": "2026-12-27T10:15:01.341Z"
+      "mtimeMs": 1798380344883,
+      "uploadedAt": "2026-12-27T14:15:03.214Z"
     },
     "pdfs/cme_new_pupil_workbook_KT1.pdf": {
-      "sha256": "35c1375e8e5642827183cf164bdb06b54951cadf31e80d083222c0372d47f9ee",
-      "md5": "794c3fbac48c482d7477ac16e5953b0e",
+      "sha256": "1486a946f8692cf55b62f42e10d82f09e758c0969919a4e83e6ba3dcb40423cf",
+      "md5": "dede907828289e21f4d63ff678a9dcfc",
       "bytes": 2047435,
-      "mtimeMs": 1798366463910,
-      "uploadedAt": "2026-12-27T10:15:01.392Z"
+      "mtimeMs": 1798380338204,
+      "uploadedAt": "2026-12-27T14:15:03.238Z"
     },
     "pdfs/cme_new_pupil_workbook_KT2_markscheme.pdf": {
-      "sha256": "51d4bc8f08059755cfcd655d8269b9b1a6049e41f11caf91b2e840d10ba4728b",
-      "md5": "1b06cc07b8b3527c0f7d13692a818d1c",
+      "sha256": "add27d7524cc2dcf08b8179ae2b96855850bfc71545a8ab9907f85729b08986c",
+      "md5": "fd7b658dc083b628ba33f1737cc26065",
       "bytes": 426592,
-      "mtimeMs": 1798366478934,
-      "uploadedAt": "2026-12-27T10:15:01.124Z"
+      "mtimeMs": 1798381064273,
+      "uploadedAt": "2026-12-27T14:18:14.970Z"
     },
     "pdfs/cme_new_pupil_workbook_KT3.pdf": {
-      "sha256": "a5abbf6f256adf0460f799a2b2552a7f469fd3583d071f773f0466b56a91b446",
-      "md5": "1064ab3e79bd89cedbf7f1ae2060e967",
-      "bytes": 1967859,
-      "mtimeMs": 1798366475206,
-      "uploadedAt": "2026-12-27T10:15:01.209Z"
+      "sha256": "eab41bc8201f4f2b4c4602240e955f68119fca1e3df9406273f3a390d2f935cf",
+      "md5": "132e869ea5aae48af267cfd3eee30b11",
+      "bytes": 1967860,
+      "mtimeMs": 1798381060454,
+      "uploadedAt": "2026-12-27T14:18:14.880Z"
     },
     "pdfs/cme_new_retrieval_answer_key.pdf": {
       "sha256": "40ad1f0a12a3415d5d149168b85b4f8ef7eb45ba16ae3b3d0df76a767454d199",
@@ -2615,32 +2615,32 @@
       "uploadedAt": "2026-12-09T23:54:43.024Z"
     },
     "pdfs/cme_new_textbook_KT2.pdf": {
-      "sha256": "66b9965c2603ee47b9eeec255c495345b108c385f046db0efcf57435e0069a1b",
-      "md5": "bebdd68c7d12e2e94b1a41130e69651d",
+      "sha256": "31352643d264184c705a9a3080b46b7284cd89c93590d223392659071ba52a63",
+      "md5": "bc9a16c4971a57ff1bef5f99484b97ca",
       "bytes": 2827143,
-      "mtimeMs": 1798366499935,
-      "uploadedAt": "2026-12-27T10:15:01.306Z"
+      "mtimeMs": 1798380377076,
+      "uploadedAt": "2026-12-27T14:15:03.663Z"
     },
     "pdfs/cme_new_textbook_KT1.pdf": {
-      "sha256": "32324e7f887dbbe561ac993c23eae3dd65d7f3c2b32b5b53484b948e4725bac5",
-      "md5": "abdac9e91da764b8b9eacf7468d236cd",
-      "bytes": 2750595,
-      "mtimeMs": 1798366489650,
-      "uploadedAt": "2026-12-27T10:15:01.297Z"
+      "sha256": "385b5d73b2d20ad47d22fbd31a4ecad018537d529fcedf90c35cf15ee79be9ba",
+      "md5": "85a2ee6e2d10d36d488509eb82e854f2",
+      "bytes": 2750615,
+      "mtimeMs": 1798380365364,
+      "uploadedAt": "2026-12-27T14:15:03.616Z"
     },
     "pdfs/cme_new_textbook_KT3.pdf": {
-      "sha256": "d63173b343576d939a4d20a6c3d0f9bc7797ff8ce88a6be37d3723366fa92dc0",
-      "md5": "205324b38589ca23229281b796348983",
-      "bytes": 2298169,
-      "mtimeMs": 1798366509068,
-      "uploadedAt": "2026-12-27T10:21:23.638Z"
+      "sha256": "4a39fe3ad4d9b7043646d2181fb9c65c1a011fc9b6569aba829ea5d711334376",
+      "md5": "cfe5cc521e3b54ae138211b4c94a2c8c",
+      "bytes": 2298145,
+      "mtimeMs": 1798380386414,
+      "uploadedAt": "2026-12-27T14:15:03.525Z"
     },
     "pdfs/cme_new_textbook.pdf": {
-      "sha256": "221f457508c68ed54fdff26a99e1859e173af9088dc50ce0ee75d3dbb0661f16",
-      "md5": "0053cd3ab2bf864688790cc68f3a3402",
-      "bytes": 2390103,
-      "mtimeMs": 1798366515718,
-      "uploadedAt": "2026-12-27T10:21:23.616Z"
+      "sha256": "56a68719627b67e697c86f958b30bec45f8965f103c0589458c6642ea9d2c282",
+      "md5": "a8a4b1472553c3c0db57d75316af6b34",
+      "bytes": 2390226,
+      "mtimeMs": 1798381055177,
+      "uploadedAt": "2026-12-27T14:18:14.929Z"
     },
     "pdfs/cme_new/cme_mastery_pack_KT1.pdf": {
       "sha256": "e9d697dfe5484c2143e0c86ab551c0f44a4a7efbc70c55ea55ac30708f6b2d42",
@@ -2671,74 +2671,74 @@
       "uploadedAt": "2026-12-09T23:54:43.539Z"
     },
     "pdfs/cme_new/cme_new_lesson_01_workbook.pdf": {
-      "sha256": "051e10dc05e77f3ae10d4f7f0d441be8bd4e636a0c25cfeead9b6faaafa2b60b",
-      "md5": "894873ecd10f86c3848344ccbf21350b",
-      "bytes": 501909,
-      "mtimeMs": 1798366517133,
-      "uploadedAt": "2026-12-27T10:21:23.463Z"
+      "sha256": "e0063d10db33000ef98d1222ddc69073cbff884d0247170a01759bfb9c499e1b",
+      "md5": "d9c779757c249a275cae372d563e0e2c",
+      "bytes": 501908,
+      "mtimeMs": 1798380396287,
+      "uploadedAt": "2026-12-27T14:15:03.438Z"
     },
     "pdfs/cme_new/cme_new_lesson_02_workbook.pdf": {
-      "sha256": "3778c7283b7769475384910601b24b31a82d5e00b7820ab75c1581a5a1831363",
-      "md5": "31ba4d6c68ef65ecaa44364550488e75",
-      "bytes": 501895,
-      "mtimeMs": 1798366517480,
-      "uploadedAt": "2026-12-27T10:21:23.500Z"
+      "sha256": "638a38b913d51f542d7d83a49a3eea06e3e8bfcccf8a3b5187c943b265305f17",
+      "md5": "fbdd3883e13d99c390671dbbf62e37e9",
+      "bytes": 501893,
+      "mtimeMs": 1798380396669,
+      "uploadedAt": "2026-12-27T14:15:03.539Z"
     },
     "pdfs/cme_new/cme_new_lesson_04_workbook.pdf": {
-      "sha256": "fc4cdef6c7a2f6fa51742ff15ec3322b2aef84e9118f3db1c8d913a383d4f744",
-      "md5": "4b9f19001e02db27c0a001915aa0eb9d",
-      "bytes": 502863,
-      "mtimeMs": 1798366518202,
-      "uploadedAt": "2026-12-27T10:21:23.484Z"
+      "sha256": "4824abb4a55bf58f4280724a12643ea4b7c897714ea6528f0a5e915c7d9156eb",
+      "md5": "dc55617764ec2ab19549ccf92f618e7d",
+      "bytes": 502862,
+      "mtimeMs": 1798380397384,
+      "uploadedAt": "2026-12-27T14:15:03.759Z"
     },
     "pdfs/cme_new/cme_new_lesson_03_workbook.pdf": {
-      "sha256": "df7a477990ebd2653e66892d715899139f326918ee9ed0e5d62b99569def1cb2",
-      "md5": "6f1be772bcf44ce1a9c4b53206ce3d0f",
+      "sha256": "55c2529bf46306e1e0a7177160e946bb5d3bf626bf7d0ee59d87364eb8f550a9",
+      "md5": "be5717f74f3dff2dc6ec6e9506cc546d",
       "bytes": 502621,
-      "mtimeMs": 1798366517858,
-      "uploadedAt": "2026-12-27T10:21:23.478Z"
+      "mtimeMs": 1798380397051,
+      "uploadedAt": "2026-12-27T14:15:03.535Z"
     },
     "pdfs/cme_new/cme_new_lesson_06_workbook.pdf": {
-      "sha256": "eb77de9d79b9a70c1a9dd090cd4e54ce176ad35a18afcfea35e25794dd6b2ae2",
-      "md5": "5d6bbdd5b03aff83eeaa3bc9e8ec55b3",
+      "sha256": "af6aa5a9b5a05867097f7a84326aaf32040cd2c2cdd503487622b4dd84542926",
+      "md5": "771e763d99b8031a5a4f15df551fbd23",
       "bytes": 527081,
-      "mtimeMs": 1798366519333,
-      "uploadedAt": "2026-12-27T10:21:23.761Z"
+      "mtimeMs": 1798380398237,
+      "uploadedAt": "2026-12-27T14:15:03.732Z"
     },
     "pdfs/cme_new/cme_new_lesson_05_workbook.pdf": {
-      "sha256": "8265b6b6436600637a2879631a08c0de1efd58d88ea05feeb0ec6aa685cf423e",
-      "md5": "b502f2cf6fa60c423893f814fbe92b71",
-      "bytes": 524894,
-      "mtimeMs": 1798366518967,
-      "uploadedAt": "2026-12-27T10:21:23.661Z"
+      "sha256": "81b9bd04525d0b7482ef91fab9621cbfea89558fb303c80c16c7875b50c15e11",
+      "md5": "50b2977aaa323d036f65b2fee0cf6d6f",
+      "bytes": 524898,
+      "mtimeMs": 1798380397960,
+      "uploadedAt": "2026-12-27T14:15:03.696Z"
     },
     "pdfs/cme_new/cme_new_lesson_07_workbook.pdf": {
-      "sha256": "9d7d51c65eb6f7b77c334c418801f17fbf92c0057bb6fe7b94d174df49538255",
-      "md5": "795ed027e8759d9203539a35db7ddf13",
-      "bytes": 488631,
-      "mtimeMs": 1798366519681,
-      "uploadedAt": "2026-12-27T10:21:23.765Z"
+      "sha256": "06e14fed30471004bec3ad31f1cef2746266a846acc5c6de79a62cb0dabbc55c",
+      "md5": "256f1702f9f08a8521e7869a236b9df7",
+      "bytes": 488630,
+      "mtimeMs": 1798380398488,
+      "uploadedAt": "2026-12-27T14:15:03.765Z"
     },
     "pdfs/cme_new/cme_new_lesson_08_workbook.pdf": {
-      "sha256": "6a4935fa8339d4d994bab0450a5e9a2b977fe7ce60fd7b953eb02e49372e4d56",
-      "md5": "000f283b670dcd71aa9ab65349471561",
+      "sha256": "e30aec94e375be9691da797f35870d582265b6797c0f1440e407cc5535d224f4",
+      "md5": "31a3a552c97ecc727e14f06238064111",
       "bytes": 488458,
-      "mtimeMs": 1798366519986,
-      "uploadedAt": "2026-12-27T10:21:23.671Z"
+      "mtimeMs": 1798380398744,
+      "uploadedAt": "2026-12-27T14:15:04.109Z"
     },
     "pdfs/cme_new/cme_new_lesson_09_workbook.pdf": {
-      "sha256": "2381a7003cc08ad6852297a1273ad7122679fc51a8cea57835e87be09d911007",
-      "md5": "d5ec9ed7aa0b09bd36a9c108e12469f7",
-      "bytes": 527069,
-      "mtimeMs": 1798366520306,
-      "uploadedAt": "2026-12-27T10:21:23.732Z"
+      "sha256": "bf52e6cbc395932ed20f641b48c9c6f19fffff6e072b792ba6aeba57397de813",
+      "md5": "41f3ff7949366a3c4918f9ae73b43d3e",
+      "bytes": 527068,
+      "mtimeMs": 1798380399016,
+      "uploadedAt": "2026-12-27T14:15:03.813Z"
     },
     "pdfs/cme_new/cme_new_lesson_10_workbook.pdf": {
-      "sha256": "b3eb549331b3f7e59a5b06cf98fd668599ef81f055625a0467b9521e7633802f",
-      "md5": "68de3aad12bc4c722575bee7b6bf3a2e",
+      "sha256": "04bb690b5c079355032079c1179b6285faba2df2d41905110f6210abb372445a",
+      "md5": "d42bc51c9d71e3d8131133a789f192e3",
       "bytes": 529498,
-      "mtimeMs": 1798366521049,
-      "uploadedAt": "2026-12-27T10:21:23.810Z"
+      "mtimeMs": 1798380399654,
+      "uploadedAt": "2026-12-27T14:15:03.800Z"
     },
     "pdfs/cme_new/cme_new_Guided_Quick_Story_Pack.pdf": {
       "sha256": "49b6b1c354ed6770ab718c895b6cc8dfe7c913626ac0d5867a1c6851086282e4",
@@ -2748,25 +2748,25 @@
       "uploadedAt": "2026-12-09T23:54:44.056Z"
     },
     "pdfs/cme_new/cme_new_lesson_11_workbook.pdf": {
-      "sha256": "865f37a3f9ef1318b1c550f004229635e6ab7a450c46cad5cc06b0a13461e715",
-      "md5": "a5fc6d78d43af5de2c1d2bf24b2f6ef7",
+      "sha256": "6b9ddcbb0c5b93092ed72365107b68615e7bcc96f11d295085720ac7b63b8640",
+      "md5": "bd3f044ed900ca036f05a9528aceae72",
       "bytes": 491974,
-      "mtimeMs": 1798366521320,
-      "uploadedAt": "2026-12-27T10:21:23.776Z"
+      "mtimeMs": 1798380400002,
+      "uploadedAt": "2026-12-27T14:15:03.822Z"
     },
     "pdfs/cme_new/cme_new_lesson_13_workbook.pdf": {
-      "sha256": "713279a9e0024df1b801df9d6b390a0d6c5148a3d45d9dfa8a89a2c5a3fc5811",
-      "md5": "55c2d40ebc24ff25845773c311492f69",
+      "sha256": "024015b0dbae8ee4f0297e80b0d72f632a1d7a422a48b9558d41f8fec4354d41",
+      "md5": "0259bfb9a5b3321d5f5c65c1570fea78",
       "bytes": 518677,
-      "mtimeMs": 1798366521958,
-      "uploadedAt": "2026-12-27T10:21:23.863Z"
+      "mtimeMs": 1798380400633,
+      "uploadedAt": "2026-12-27T14:15:03.880Z"
     },
     "pdfs/cme_new/cme_new_lesson_12_workbook.pdf": {
-      "sha256": "89cc61486221ee41e0050ec8ebf776e9f7e085ad3d272fd6216e10e132ca6492",
-      "md5": "dfc245007bd79386b23d9c14d746d9d3",
-      "bytes": 491937,
-      "mtimeMs": 1798366521597,
-      "uploadedAt": "2026-12-27T10:21:23.816Z"
+      "sha256": "89b2b165d61d6bbc42634fae01ca8ff4a0bd2a31b115a8a0045024db58b349e4",
+      "md5": "8c4ff0165b09a0f22361c7e7620719fb",
+      "bytes": 491936,
+      "mtimeMs": 1798380400349,
+      "uploadedAt": "2026-12-27T14:15:04.002Z"
     },
     "pdfs/cme_new/cme_new_source_bibliography.pdf": {
       "sha256": "432e791b22a43caec14634b4c6508f1f542c900db738e02dd99775652abfa666",
@@ -11904,11 +11904,11 @@
       "uploadedAt": "2026-12-26T19:24:31.882Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "364c6ac5eecfab2cfe5642881877b23b6e2d1a5c3467c9741d5655b94b856e77",
-      "md5": "2c04249d1f4ec2950a05563f736830a5",
+      "sha256": "d84bc2398e7e76ae0f62d5ba0177ce51243966146a5cb8c703de2630e49106d2",
+      "md5": "0d752f5a4bfeeb6109960ff73e9f584a",
       "bytes": 1470019,
-      "mtimeMs": 1798366543173,
-      "uploadedAt": "2026-12-27T10:21:23.954Z"
+      "mtimeMs": 1798380417224,
+      "uploadedAt": "2026-12-27T14:15:04.065Z"
     },
     "pdfs/year_11_sow.pdf": {
       "sha256": "f8a2dee4ee3558afbbfe0f335f449b2c502e669808076f993672f627e81baad0",
@@ -17049,11 +17049,11 @@
       "uploadedAt": "2026-12-23T15:14:51.503Z"
     },
     "pdfs/cme_new_1min_revision_pack.pdf": {
-      "sha256": "fb8183788164ade8b4fff44f3cfd001ff2a851d3856b465a1dd0d16d2d681b72",
-      "md5": "7ad2ba9f0e450b3906b74340b13733da",
+      "sha256": "c0e3a60e80a2f91438b3622910a0bdb1144d3fe094eeac7645da79ef48fbac9b",
+      "md5": "bb7bc1345955975a136864a769747532",
       "bytes": 1649790,
-      "mtimeMs": 1798366600911,
-      "uploadedAt": "2026-12-27T10:21:23.557Z"
+      "mtimeMs": 1798380452456,
+      "uploadedAt": "2026-12-27T14:15:03.267Z"
     },
     "pdfs/weimar_nazi_germany_1min_revision_cards.pdf": {
       "sha256": "a73fe2a295e504d1f109931e1e93d613cd811f4cd1b2f214307cc475166c60b2",
@@ -17063,11 +17063,11 @@
       "uploadedAt": "2026-12-23T15:14:51.783Z"
     },
     "pdfs/cme_new_1min_revision_cards.pdf": {
-      "sha256": "85f5591391116daba0a0cc9a07b2bb78078c5d419433eeed950c185f668b2196",
-      "md5": "4ddc98b7d471c3592ed977ff1aafaab8",
-      "bytes": 2335082,
-      "mtimeMs": 1798366605632,
-      "uploadedAt": "2026-12-27T10:21:23.714Z"
+      "sha256": "c664b9917893219c3ac963db696e4688b78b3ab33c92ded18316230eedaa7163",
+      "md5": "4a0d6adbeee1806178dfde281228f8f5",
+      "bytes": 2335123,
+      "mtimeMs": 1798380456235,
+      "uploadedAt": "2026-12-27T14:15:03.337Z"
     },
     "pdfs/edexcel_medicine_1min_revision_cards.pdf": {
       "sha256": "d033642c84565433c52a1953f64fc9a5ea45ddd14d6cc34b1ddc952ac10c0ed2",

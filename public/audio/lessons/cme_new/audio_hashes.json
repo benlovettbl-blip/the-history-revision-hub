@@ -105,10 +105,10 @@
       "updatedAt": "2026-11-29T23:01:28.316Z"
     },
     "lesson_2_b3": {
-      "hash": "ebebc036e505f5a7",
-      "bytes": 271341,
-      "words": 135,
-      "updatedAt": "2026-12-27T10:18:36.605Z"
+      "hash": "ef9c444e6c9bc60a",
+      "bytes": 272013,
+      "words": 138,
+      "updatedAt": "2026-12-27T14:09:40.145Z"
     },
     "lesson_4_b4": {
       "hash": "8cd1be2fe4746e41",
@@ -387,10 +387,10 @@
       "updatedAt": "2026-12-27T10:18:40.165Z"
     },
     "lesson_12_b5": {
-      "hash": "ca7be0871dd5641b",
-      "bytes": 231020,
+      "hash": "ebcff82e78bc8358",
+      "bytes": 228717,
       "words": 112,
-      "updatedAt": "2026-11-30T18:42:03.950Z"
+      "updatedAt": "2026-12-27T14:09:40.750Z"
     }
   }
 }

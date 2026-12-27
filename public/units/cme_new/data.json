@@ -4196,7 +4196,7 @@
             "connective": "Active battlefield combat was formally concluded by separate bilateral armistice agreements signed on the island of Rhodes...",
             "exam_link": "Q1 Consequence: Created the enduring refugee dilemma (Al-Nakba) that remains central to Arab-Israeli conflict.",
             "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
-            "prose_hash": "72a3713b26"
+            "prose_hash": "e4f4c43599"
           },
           {
             "step": 4,
@@ -4391,7 +4391,7 @@
           "image_alt": "Displaced Palestinian refugees evacuating with belongings during the 1948 Nakba",
           "caption": "A column of displaced Palestinian refugees evacuating their ancestral village along a rural highway during the 1948 war, an event commemorated in Arabic as Al-Nakba ('The Catastrophe').",
           "isReversed": true,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet fear drove whole families from their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers in the **Deir Yassin Massacre** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet exaggerated reports drove whole families from their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
           "sources": [
             {
               "id": "cme_l3_source_c",
@@ -4439,9 +4439,9 @@
               "story_bridge": "Look at this family outside their UNRWA tent in Gaza to connect the military fighting with the permanent exile of the Nakba."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet fear drove whole families from their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers in the **Deir Yassin Massacre** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet exaggerated reports drove whole families from their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet fear drove whole families from their homes.",
+            "<span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when breakaway Irgun and Lehi fighters killed over 100 villagers in the **Deir Yassin Massacre** west of Jerusalem. Mainstream Haganah and Jewish Agency leaders condemned the attack, yet exaggerated reports drove whole families from their homes.",
             "<span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority."
           ]
         },
@@ -4567,7 +4567,7 @@
               }
             ],
             "discussion_prompt": "Why did the 1949 Rhodes armistices end open fighting without bringing lasting peace to the region?",
-            "prose_hash": "b2fd7c269069"
+            "prose_hash": "a05c85c17c4d"
           }
         }
       ],
@@ -4743,7 +4743,7 @@
           ],
           "answer": "Deir Yassin",
           "a": "Deir Yassin",
-          "explanation": "News of the 9 April 1948 Deir Yassin killings spread terror among Palestinian communities, accelerating mass civilian flight."
+          "explanation": "News of the 9 April 1948 Deir Yassin Massacre spread panic among Palestinian communities, accelerating mass civilian flight."
         },
         {
           "stage": 4,
@@ -5791,7 +5791,7 @@
           "dates": "1948–1949",
           "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
           "questionHeading": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
-          "prose_hash": "72a3713b26"
+          "prose_hash": "e4f4c43599"
         },
         {
           "step": 4,
@@ -5960,9 +5960,9 @@
             "img": "/images/cme_palestinian_refugees_1948.jpg",
             "mode": "contain",
             "stat": "Over 700,000 Palestinian Arabs Displaced",
-            "html": "Panic after the <strong>Deir Yassin killings</strong> (over 100 villagers killed) and IDF clearances forced <strong>700,000 Palestinians</strong> from 400+ villages. Palestinians call this catastrophe the <strong>Nakba</strong>.",
-            "spoken": "Fighting caused a massive refugee crisis. <short pause> Panic after the Deir Yassin killings (over 100 villagers killed) and IDF clearances forced 700,000 Palestinians from 400+ villages. Palestinians call this catastrophe the Nakba .",
-            "paired_prose_hash": "72a3713b26",
+            "html": "Panic after the <strong>Deir Yassin Massacre</strong> (over 100 villagers killed) and IDF clearances forced <strong>700,000 Palestinians</strong> from 400+ villages. Palestinians call this catastrophe the <strong>Nakba</strong>.",
+            "spoken": "Fighting caused a massive refugee crisis. <short pause> Panic after the Deir Yassin Massacre (over 100 villagers killed) and IDF clearances forced 700,000 Palestinians from 400+ villages. Palestinians call this catastrophe the Nakba .",
+            "paired_prose_hash": "e4f4c43599",
             "connective": "Fighting caused a massive refugee crisis."
           },
           {
@@ -13097,7 +13097,7 @@
             "step": 4,
             "date": "1967–1970",
             "title": "The Beginning of Israeli Settlements",
-            "actor": "Israeli Government & Jewish Settlers",
+            "actor": "Israeli Government & Settlers",
             "tag": "Settlements in Occupied Land",
             "trigger": "Israel begins building permanent civilian settlements in the newly captured territories: the West Bank, Golan Heights, and Gaza Strip.",
             "because": "The Israeli government sought security buffer zones, while religious settlers believed the land belonged to the historic Jewish homeland.",
@@ -15100,13 +15100,13 @@
           "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international attacks in Europe?",
           "q": "How did the 1970 civil war in Jordan drive Palestinian militants toward international attacks in Europe?",
           "options": [
-            "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
+            "Expulsion from Amman shattered guerrilla bases, prompting Black September’s deadly attack on Israeli Olympic athletes",
             "King Hussein funded covert European cells to strike Syrian tank columns in Germany",
             "PFLP airliner hijackings persuaded West German police to release jailed guerrillas peacefully",
             "Lebanese militias barred armed PLO fighters from entering Beirut after September 1970"
           ],
-          "answer": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
-          "a": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
+          "answer": "Expulsion from Amman shattered guerrilla bases, prompting Black September’s deadly attack on Israeli Olympic athletes",
+          "a": "Expulsion from Amman shattered guerrilla bases, prompting Black September’s deadly attack on Israeli Olympic athletes",
           "explanation": "Crushed in Jordan and forced into Lebanon, Fatah intelligence chiefs launched Black September to retaliate globally."
         },
         {
@@ -15901,7 +15901,7 @@
             "stage": 4,
             "tier": "schema",
             "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international attacks in Europe?",
-            "answer": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
+            "answer": "Expulsion from Amman shattered guerrilla bases, prompting Black September’s deadly attack on Israeli Olympic athletes",
             "explanation": "Crushed in Jordan and forced into Lebanon, Fatah intelligence chiefs launched Black September to retaliate globally."
           },
           {
@@ -23200,7 +23200,7 @@
         },
         {
           "term": "Yigal Amir",
-          "definition": "The radical right-wing Jewish extremist who assassinated Israeli Prime Minister Yitzhak Rabin on 4 November 1995 in Tel Aviv to halt the peace process.",
+          "definition": "The far-right Israeli extremist who assassinated Israeli Prime Minister Yitzhak Rabin on 4 November 1995 in Tel Aviv to halt the peace process.",
           "phonetic": "yih-GAHL ah-MEER",
           "pronunciation": "yih-GAHL ah-MEER"
         }
@@ -23273,13 +23273,13 @@
             "title": "Extremist Violence & The Assassination of Rabin",
             "actor": "Extremists vs. Prime Minister Yitzhak Rabin",
             "tag": "The Peace Process Shattered",
-            "trigger": "Following deadly suicide bombings by Hamas and violent protests by right-wing Israelis, Prime Minister Yitzhak Rabin is assassinated by a Jewish extremist in Tel Aviv.",
+            "trigger": "Following deadly suicide bombings by Hamas and violent protests by right-wing Israelis, Prime Minister Yitzhak Rabin is assassinated by an Israeli extremist in Tel Aviv.",
             "because": "Extremists on both sides rejected any compromise, viewing the peace process as a betrayal of their national and religious land.",
             "therefore": "Dealt a devastating psychological blow to the peace process, shattering Israeli confidence and slowing down the implementation of future peace agreements.",
             "connective": "Rabin’s murder on 4 November 1995 and extremist bus bombings fractured public trust and deeply polarised Israeli society, stalling Oslo II momentum.",
             "exam_link": "Q1 Consequence: Shattered the momentum of the Oslo peace process and deepened division within Israeli society.",
             "question": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
-            "prose_hash": "515cef3047"
+            "prose_hash": "17a0d56932"
           }
         ]
       },
@@ -23306,7 +23306,7 @@
         },
         {
           "term": "Yigal Amir",
-          "definition": "The radical right-wing Jewish extremist who assassinated Israeli Prime Minister Yitzhak Rabin on 4 November 1995 in Tel Aviv to halt the peace process."
+          "definition": "The far-right Israeli extremist who assassinated Israeli Prime Minister Yitzhak Rabin on 4 November 1995 in Tel Aviv to halt the peace process."
         }
       ],
       "narrative_blocks": [
@@ -23651,13 +23651,13 @@
         {
           "title": "Extremist Violence & The Assassination of Rabin",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.",
+            "<span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, extremist Israeli settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.",
             "<span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions."
           ],
           "act": 5,
           "act_title": "Stage 5: Extremist Violence & The Assassination of Rabin — How did Hamas bombings, settler violence, and Rabin’s murder threaten Oslo?",
           "theme_heading": "Extremist Violence & The Assassination of Rabin",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, extremist Israeli settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions.</p>",
           "sources": [
             {
               "id": "cme_l13_source_e",
@@ -23690,7 +23690,7 @@
           "image_alt": "Israeli teenagers lighting memorial candles in Tel Aviv after the assassination of Prime Minister Yitzhak Rabin in November 1995",
           "caption": "Shocked Israeli teenagers gather around hundreds of memorial candles at Kings of Israel Square (now Rabin Square) in Tel Aviv after right-wing extremist Yigal Amir assassinated Prime Minister Yitzhak Rabin on 4 November 1995, dealing a devastating blow to the Oslo peace process.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, extremist Israeli settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions.</p>"
         }
       ],
       "quiz": [
@@ -23935,8 +23935,8 @@
         },
         {
           "stage": 5,
-          "question": "Which radical Jewish settler murdered 29 Palestinian worshippers in Hebron in February 1994?",
-          "q": "Which radical Jewish settler murdered 29 Palestinian worshippers in Hebron in February 1994?",
+          "question": "Which extremist Israeli settler murdered 29 Palestinian worshippers in Hebron in February 1994?",
+          "q": "Which extremist Israeli settler murdered 29 Palestinian worshippers in Hebron in February 1994?",
           "options": [
             "Yigal Amir",
             "Menachem Begin",
@@ -24065,7 +24065,7 @@
             "question": "1. Explain one consequence of the assassination of Rabin (1995). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "examiner_tip": "Remember that Prime Minister Yitzhak Rabin was assassinated by an Israeli extremist (Yigal Amir), not a Palestinian militant; keep your consequence strictly within 1995 by explaining how Rabin's murder polarised Israeli society and stalled Oslo II momentum. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
-            "model": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Jewish extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments.",
+            "model": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Israeli extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments.",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Assertion",
@@ -24086,12 +24086,12 @@
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Jewish extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments.",
+                "text": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Israeli extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments.",
                 "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m (Option A: 52w • Option B: 52w). Each exemplar earns full 4/4 marks in two crisp sentences by developing ONE focused 1995 consequence with precise factual detail—either losing the war-hero Prime Minister trusted to implement Oslo II West Bank redeployments (Option A) or deepening Israeli domestic polarisation after Yigal Amir’s attack (Option B)—rather than listing multiple consequences.",
                 "options": [
                   {
                     "label": "Option A (4/4): Slowdown of Oslo Peace Process",
-                    "text": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Jewish extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments."
+                    "text": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Israeli extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments."
                   },
                   {
                     "label": "Option B (4/4): Deepened Polarisation in Israel",
@@ -24123,7 +24123,7 @@
             ],
             "prompt": "Use the structure strip and causal connectives below to structure your response.",
             "examiner_tip": "Narrative accounts must link phases causally: show how the 1993 Oslo I breakthrough triggered extremist violence on both sides (Hebron massacre, Hamas bus bombings) alongside Oslo II and Rabin's assassination. Note: Paper 2 awards 0 SPaG marks.",
-            "model": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord, the Declaration of Principles, postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.<br><br>Implementing Oslo I led directly to the setting up of the Palestinian National Authority in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A under full Palestinian control, Area B under Palestinian civil and joint security control, and Area C—60% of the land, including settlements and roads—under full Israeli control.<br><br>However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.",
+            "model": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord, the Declaration of Principles, postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.<br><br>Implementing Oslo I led directly to the setting up of the Palestinian National Authority in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A under full Palestinian control, Area B under Palestinian civil and joint security control, and Area C—60% of the land, including settlements and roads—under full Israeli control.<br><br>However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After extremist Israeli settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Israeli extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.",
             "model_tiers": {
               "tier_2m": {
                 "title": "2/8 Simple Narrative",
@@ -24136,7 +24136,7 @@
                 "title": "5/8 Sequenced Account",
                 "score": "5 / 8 Marks",
                 "level": "Level 2 Top (Sequenced Narrative)",
-                "text": "<p>Attempts at a solution gained momentum after Israel elected Labour Prime Minister Yitzhak Rabin in June 1992. With public talks deadlocked, Foreign Minister Shimon Peres backed secret negotiations in Oslo, Norway in 1993, leading Rabin and Yasser Arafat to sign the Oslo I Accord on the White House lawn on 13 September 1993.</p><p>Following this, Israeli troops withdrew from Gaza and Jericho in May 1994 and the Palestinian National Authority was set up under Arafat. In October 1994, Israel and Jordan signed a peace treaty, and in September 1995 Oslo II divided the West Bank into Areas A, B, and C.</p><p>However, extremists attacked the agreements: Jewish settler Baruch Goldstein murdered 29 worshippers in Hebron in February 1994, Hamas launched suicide bus bombings, and Israeli extremist Yigal Amir assassinated Rabin on 4 November 1995, stalling peace.</p>",
+                "text": "<p>Attempts at a solution gained momentum after Israel elected Labour Prime Minister Yitzhak Rabin in June 1992. With public talks deadlocked, Foreign Minister Shimon Peres backed secret negotiations in Oslo, Norway in 1993, leading Rabin and Yasser Arafat to sign the Oslo I Accord on the White House lawn on 13 September 1993.</p><p>Following this, Israeli troops withdrew from Gaza and Jericho in May 1994 and the Palestinian National Authority was set up under Arafat. In October 1994, Israel and Jordan signed a peace treaty, and in September 1995 Oslo II divided the West Bank into Areas A, B, and C.</p><p>However, extremists attacked the agreements: Israeli settler Baruch Goldstein murdered 29 worshippers in Hebron in February 1994, Hamas launched suicide bus bombings, and Israeli extremist Yigal Amir assassinated Rabin on 4 November 1995, stalling peace.</p>",
                 "verdict": "AO2 Level 2 (2–3 marks) • AO1 Level 2 (2–3 marks). Accurately details the 3 phases with factual dates and agreements, but lacks explicit causal linking words explaining the interaction between extremist resistance and the political collapse of the peace momentum."
               },
               "tier_8m": {
@@ -24144,7 +24144,7 @@
                 "score": "8 / 8 Marks",
                 "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord, the Declaration of Principles, postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.<br><br>Implementing Oslo I led directly to the setting up of the Palestinian National Authority in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A under full Palestinian control, Area B under Palestinian civil and joint security control, and Area C—60% of the land, including settlements and roads—under full Israeli control.<br><br>However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.",
+                "text": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord, the Declaration of Principles, postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.<br><br>Implementing Oslo I led directly to the setting up of the Palestinian National Authority in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel-Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A under full Palestinian control, Area B under Palestinian civil and joint security control, and Area C—60% of the land, including settlements and roads—under full Israeli control.<br><br>However, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After extremist Israeli settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Tel Aviv and Jerusalem, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Israeli extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, dealing a severe blow to the peace process.",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Organised beginning–developments–outcome narrative with explicit causal links and own knowledge beyond the stimulus."
               }
             },
@@ -24945,11 +24945,11 @@
           "options": [
             "The United Nations expelled all Jewish residents from the West Bank and deployed 50,000 peacekeepers.",
             "The Palestinian Authority declared war on Israel and launched an armored invasion of Jerusalem.",
-            "A Jewish extremist opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
+            "An extremist Israeli settler opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
             "The Israeli government voted to immediately dismantle all Israeli settlements across the West Bank and Gaza."
           ],
-          "answer": "A Jewish extremist opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
-          "a": "A Jewish extremist opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
+          "answer": "An extremist Israeli settler opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
+          "a": "An extremist Israeli settler opened fire on praying Muslim worshippers, killing 29 civilians, prompting Hamas to initiate its deadly campaign of suicide bus bombings in Israeli cities to derail the peace process.",
           "explanation": "Goldstein, an American-born settler and follower of extremist Meir Kahane, fired automatic weapons into Muslims praying during Ramadan in Hebron. In retaliation, Hamas’s armed wing (the Izz ad-Din al-Qassam Brigades) unleashed devastating suicide bombings on civilian buses in Afula, Hadera, and Tel Aviv."
         },
         {
@@ -24971,7 +24971,7 @@
           "options": [
             "Explosive disputes over permanent borders, Israeli settlements, the status of Jerusalem, and the right of return for Palestinian refugees were postponed to final-status talks, allowing tensions to fester.",
             "The United Nations General Assembly dissolved the Palestinian Authority and re-established the British Mandate.",
-            "All Jewish settlers in the West Bank voluntarily dismantled their houses and returned inside the Green Line.",
+            "All Israeli settlers in the West Bank voluntarily dismantled their houses and returned inside the Green Line.",
             "Israel and the Palestinian Authority agreed to merge their police forces into a single federal security service."
           ],
           "answer": "Explosive disputes over permanent borders, Israeli settlements, the status of Jerusalem, and the right of return for Palestinian refugees were postponed to final-status talks, allowing tensions to fester.",
@@ -24983,12 +24983,12 @@
           "q": "Explain one consequence of the assassination of Prime Minister Yitzhak Rabin in Tel Aviv on 4 November 1995.",
           "options": [
             "The Israeli parliament voted to dissolve the state and join the European Economic Community.",
-            "Rabin was murdered by right-wing Jewish extremist Yigal Amir after a Tel Aviv peace rally on 4 November 1995, devastating the Israeli peace camp and stalling Oslo II momentum.",
+            "Rabin was murdered by right-wing Israeli extremist Yigal Amir after a Tel Aviv peace rally on 4 November 1995, devastating the Israeli peace camp and stalling Oslo II momentum.",
             "The United States dispatched 50,000 troops to establish martial law across all major Israeli cities.",
             "Yasser Arafat immediately broke all peace agreements and launched a conventional war against Israel."
           ],
-          "answer": "Rabin was murdered by right-wing Jewish extremist Yigal Amir after a Tel Aviv peace rally on 4 November 1995, devastating the Israeli peace camp and stalling Oslo II momentum.",
-          "a": "Rabin was murdered by right-wing Jewish extremist Yigal Amir after a Tel Aviv peace rally on 4 November 1995, devastating the Israeli peace camp and stalling Oslo II momentum.",
+          "answer": "Rabin was murdered by right-wing Israeli extremist Yigal Amir after a Tel Aviv peace rally on 4 November 1995, devastating the Israeli peace camp and stalling Oslo II momentum.",
+          "a": "Rabin was murdered by right-wing Israeli extremist Yigal Amir after a Tel Aviv peace rally on 4 November 1995, devastating the Israeli peace camp and stalling Oslo II momentum.",
           "explanation": "Following a massive peace rally in the Kings of Israel Square, 25-year-old religious law student Yigal Amir shot Rabin at point-blank range, declaring he acted on God’s orders to stop the handover of land. The assassination traumatised Israeli democracy and critically weakened the peace momentum."
         },
         {
@@ -25085,7 +25085,7 @@
           "duration": "4 mins 42 secs",
           "pathway": "Palestinian Perspective",
           "teacher_guidance": "Examines the deadly actions of extremists on both sides: Baruch Goldstein's Hebron massacre, Hamas bus bombings against civilians, right-wing rallies in Israel, and the assassination of Yitzhak Rabin on 4 November 1995. Recommended Watch Window: 00:00–04:15 • Lesson Phase: Extremist Derailment & Tragedy. Tone Alert: Sombre retrospective detailing the violent backlashes from extremists on both sides.",
-          "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> What extremist Jewish settler gunned down 29 Muslim worshippers at the Ibrahimi Mosque / Cave of the Patriarchs in Hebron in February 1994?</li><li><strong>[02:30] Explain:</strong> How did a wave of horrific suicide bus bombings carried out by Hamas and Palestinian Islamic Jihad inside Israeli cities in 1994–1995 destroy Israeli public faith in the peace process?</li><li><strong>[03:45] Challenge:</strong> On 4 November 1995, Prime Minister Yitzhak Rabin was assassinated at a peace rally in Tel Aviv by Yigal Amir. How did toxic domestic political rhetoric pave the way for his assassination, and why was this the fatal blow to Oslo?</li></ol>",
+          "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> Which extremist Israeli settler gunned down 29 Muslim worshippers at the Ibrahimi Mosque / Cave of the Patriarchs in Hebron in February 1994?</li><li><strong>[02:30] Explain:</strong> How did a wave of horrific suicide bus bombings carried out by Hamas and Palestinian Islamic Jihad inside Israeli cities in 1994–1995 destroy Israeli public faith in the peace process?</li><li><strong>[03:45] Challenge:</strong> On 4 November 1995, Prime Minister Yitzhak Rabin was assassinated at a peace rally in Tel Aviv by Yigal Amir. How did toxic domestic political rhetoric pave the way for his assassination, and why was this the fatal blow to Oslo?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Baruch Goldstein.</li><li><strong>Explain:</strong> Goldstein's massacre triggered vows of revenge from Hamas. Suicide bombers detonated explosives on civilian commuter buses in Tel Aviv, Jerusalem, and Afula, killing dozens of innocent Israeli civilians. The attacks convinced ordinary Israelis that making territorial concessions to the Palestinians brought death rather than peace, eroding Rabin's political majority.</li><li><strong>Challenge:</strong> Right-wing Israeli opposition rallies featured placards portraying Rabin in Nazi SS uniform and chants of 'traitor' and 'murderer'. Yigal Amir, an ultranationalist law student, believed that relinquishing biblical land violated Jewish religious law (*din rodef*). Rabin's assassination removed the only Israeli leader with the military prestige and political courage to implement peace, halting the peace momentum permanently.</li></ol>",
           "channel": "TRT World"
         },
@@ -25265,7 +25265,7 @@
           "dates": "1994–Nov 1995",
           "question": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
           "questionHeading": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
-          "prose_hash": "515cef3047"
+          "prose_hash": "17a0d56932"
         }
       ],
       "slug": "kt3.3-oslo-accords",
@@ -25436,9 +25436,9 @@
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Hebron Massacre, Hamas Bombs & Yigal Amir’s Shots",
-            "html": "Extremists on both sides attacked peace: a Jewish settler killed 29 in Hebron and <strong>Hamas</strong> bombed Israeli buses. On <strong>4 November 1995</strong>, Israeli extremist <strong>Yigal Amir</strong> shot Rabin dead.",
-            "spoken": "Violent spoilers immediately tried to derail the peace accords. <short pause> Extremists on both sides attacked peace: a Jewish settler killed 29 in Hebron and Hamas bombed Israeli buses. On the fourth of November 1995 , Israeli extremist Yigal Amir shot Rabin dead.",
-            "paired_prose_hash": "515cef3047",
+            "html": "Extremists on both sides attacked peace: an extremist Israeli settler killed 29 in Hebron and <strong>Hamas</strong> bombed Israeli buses. On <strong>4 November 1995</strong>, Israeli extremist <strong>Yigal Amir</strong> shot Rabin dead.",
+            "spoken": "Violent spoilers immediately tried to derail the peace accords. <short pause> Extremists on both sides attacked peace: an extremist Israeli settler killed 29 in Hebron and Hamas bombed Israeli buses. On the fourth of November 1995 , Israeli extremist Yigal Amir shot Rabin dead.",
+            "paired_prose_hash": "17a0d56932",
             "connective": "Violent spoilers immediately tried to derail the peace accords.",
             "svgConfig": {
               "type": "balance",
@@ -26503,7 +26503,7 @@
           "type": "importance_8",
           "marks": 8,
           "text": "Explain the importance of the Oslo Accords (1993) for attempts to find a solution to the Palestinian issue. (8 marks)",
-          "wagoll": "The Oslo Accords of 1993 were of historic importance for attempts to find a solution because **they shattered forty-five years of mutual denial by establishing formal, bilateral recognition between the State of Israel and the Palestine Liberation Organisation (PLO)**. Through the secret exchange of letters brokered in Norway, Yasser Arafat officially renounced the use of terrorism, rejected violence, and recognised Israel's right to exist in peace. In return, Yitzhak Rabin signed a document formally recognising the PLO as the sole legitimate representative of the Palestinian people. **This mutual recognition was highly important because it paved the way** for the establishment of the Palestinian National Authority (PNA), an interim self-governing body granted administrative control over the Gaza Strip and the West Bank town of Jericho. For the first time in history, Palestinians exercised direct, internationally recognised civil authority over their own territory.\n\n**However, the Oslo Accords were also highly important because their failure to address the core \"final status\" issues ultimately derailed the peace process and deepened internal divisions on both sides**. To secure a breakthrough, contentious issues—such as the final borders, the right of return for 1948 refugees, the dismantling of Israeli settlements, and the status of Jerusalem—were deferred to future permanent negotiations. **This postponement directly resulted in massive domestic backlashes**: many Palestinians grew frustrated as the West Bank was fragmented into Areas A, B, and C while settlement construction continued. Consequently, radical Islamist groups like Hamas rejected the accords and launched a campaign of devastating suicide bus bombings inside Israel to destroy the peace process. This escalating violence provoked a fierce right-wing Israeli backlash that culminated in the assassination of Prime Minister Yitzhak Rabin by a Jewish extremist on 4 November 1995, permanently crippling hopes for a negotiated two-state solution.",
+          "wagoll": "The Oslo Accords of 1993 were of historic importance for attempts to find a solution because **they shattered forty-five years of mutual denial by establishing formal, bilateral recognition between the State of Israel and the Palestine Liberation Organisation (PLO)**. Through the secret exchange of letters brokered in Norway, Yasser Arafat officially renounced the use of terrorism, rejected violence, and recognised Israel's right to exist in peace. In return, Yitzhak Rabin signed a document formally recognising the PLO as the sole legitimate representative of the Palestinian people. **This mutual recognition was highly important because it paved the way** for the establishment of the Palestinian National Authority (PNA), an interim self-governing body granted administrative control over the Gaza Strip and the West Bank town of Jericho. For the first time in history, Palestinians exercised direct, internationally recognised civil authority over their own territory.\n\n**However, the Oslo Accords were also highly important because their failure to address the core \"final status\" issues ultimately derailed the peace process and deepened internal divisions on both sides**. To secure a breakthrough, contentious issues—such as the final borders, the right of return for 1948 refugees, the dismantling of Israeli settlements, and the status of Jerusalem—were deferred to future permanent negotiations. **This postponement directly resulted in massive domestic backlashes**: many Palestinians grew frustrated as the West Bank was fragmented into Areas A, B, and C while settlement construction continued. Consequently, radical Islamist groups like Hamas rejected the accords and launched a campaign of devastating suicide bus bombings inside Israel to destroy the peace process. This escalating violence provoked a fierce right-wing Israeli backlash that culminated in the assassination of Prime Minister Yitzhak Rabin by an Israeli extremist on 4 November 1995, permanently crippling hopes for a negotiated two-state solution.",
           "structure_strip": {
             "starters": [
               "The Oslo Accords of 1993 were of historic importance for attempts to find a solution because ...",
@@ -26559,7 +26559,7 @@
           "marks": 8,
           "text": "Write a narrative account analysing the key developments in negotiations between Israel and the Palestinians in the years 1987–95. (8 marks)",
           "hint": "The First Palestinian Intifada (1987–93) \\n The Oslo I Accords (1993)",
-          "wagoll": "The peace process began in early 1993 when the newly elected Israeli Prime Minister, Yitzhak Rabin, demonstrated a willingness to hold negotiations with PLO leader Yasser Arafat, provided these talks were kept strictly secret. **This shift in policy was heavily prompted by the ongoing First Intifada**, which had convinced Israeli military planners that direct military administration was unsustainable, alongside the rising threat of Hamas as a radical alternative to the PLO. **As a direct result of this mutual urgency**, secret back-channel meetings were facilitated in Oslo, Norway, in late 1992 and early 1993. During these negotiations, Arafat officially signed a letter rejecting the use of terrorism and recognising Israel's right to exist, while Rabin reciprocated by formally recognising the PLO as the sole legitimate representative of the Palestinian people. \n\n**This historic breakthrough in mutual recognition directly enabled the signing of the Oslo I Accords** on the White House lawn on 13 September 1993. Under this agreement, both sides established the Palestinian National Authority (PNA), an interim self-governing body granted civil administration over the Gaza Strip and the West Bank town of Jericho as the IDF began a phased military withdrawal. \n\n**With the PNA established, the momentum of the peace process led directly to further negotiations to expand Palestinian self-rule across the rest of the West Bank**, culminating in the signing of the Oslo II Accords in September 1995. **Consequently, this agreement divided the West Bank into a fragmented patchwork of three zones**: Area A (full PNA control over major cities), Area B (PNA civil control with joint Israeli security), and Area C (complete Israeli civil and military control over settlements and bypass roads). Although celebrated internationally, this complex territorial division triggered intense domestic opposition on both sides, **which ultimately culminated** in a campaign of Hamas suicide bombings and the tragic assassination of Yitzhak Rabin by a right-wing Jewish extremist on 4 November 1995, abruptly halting the peace process.",
+          "wagoll": "The peace process began in early 1993 when the newly elected Israeli Prime Minister, Yitzhak Rabin, demonstrated a willingness to hold negotiations with PLO leader Yasser Arafat, provided these talks were kept strictly secret. **This shift in policy was heavily prompted by the ongoing First Intifada**, which had convinced Israeli military planners that direct military administration was unsustainable, alongside the rising threat of Hamas as a radical alternative to the PLO. **As a direct result of this mutual urgency**, secret back-channel meetings were facilitated in Oslo, Norway, in late 1992 and early 1993. During these negotiations, Arafat officially signed a letter rejecting the use of terrorism and recognising Israel's right to exist, while Rabin reciprocated by formally recognising the PLO as the sole legitimate representative of the Palestinian people. \n\n**This historic breakthrough in mutual recognition directly enabled the signing of the Oslo I Accords** on the White House lawn on 13 September 1993. Under this agreement, both sides established the Palestinian National Authority (PNA), an interim self-governing body granted civil administration over the Gaza Strip and the West Bank town of Jericho as the IDF began a phased military withdrawal. \n\n**With the PNA established, the momentum of the peace process led directly to further negotiations to expand Palestinian self-rule across the rest of the West Bank**, culminating in the signing of the Oslo II Accords in September 1995. **Consequently, this agreement divided the West Bank into a fragmented patchwork of three zones**: Area A (full PNA control over major cities), Area B (PNA civil control with joint Israeli security), and Area C (complete Israeli civil and military control over settlements and bypass roads). Although celebrated internationally, this complex territorial division triggered intense domestic opposition on both sides, **which ultimately culminated** in a campaign of Hamas suicide bombings and the tragic assassination of Yitzhak Rabin by a right-wing Israeli extremist on 4 November 1995, abruptly halting the peace process.",
           "structure_strip": {
             "starters": [
               "The peace process began in early 1993 when the newly elected Israeli...",
@@ -27433,7 +27433,7 @@
         },
         {
           "id": 7,
-          "text": "Tragically, Israeli Prime Minister Yitzhak Rabin is assassinated by a Jewish extremist, derailing the peace process.",
+          "text": "Tragically, Israeli Prime Minister Yitzhak Rabin is assassinated by an Israeli extremist, derailing the peace process.",
           "date": "1995",
           "image": "/units/cme_new/assets/yitzhak_rabin.jpg",
           "image_caption": "Yitzhak Rabin",

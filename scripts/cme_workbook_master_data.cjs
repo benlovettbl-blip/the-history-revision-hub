@@ -1192,7 +1192,7 @@ const CME_BOOKLETS = {
           "kt": "KT 3.3",
           "leftCue": "Settlements & Gaza Spark",
           "rightCue": "UNLU Boycotts, TV & Hamas",
-          "teacherLeft": "Twenty years of checkpoints and subsidised Jewish settlements boiled over in Dec 1987 after a Gaza IDF lorry crash killed four Palestinians, sparking the First Intifada.",
+          "teacherLeft": "Twenty years of checkpoints and subsidised Israeli settlements boiled over in Dec 1987 after a Gaza IDF lorry crash killed four Palestinians, sparking the First Intifada.",
           "teacherRight": "Local UNLU leaflets coordinated strikes and boycotts; Rabin’s harsh crackdown backfired on US television screens while militant Hamas formed in Gaza.",
           "teacherKey": [
             "Dec 1987: Gaza IDF lorry crash sparked the grassroots First Intifada across Gaza and the West Bank.",
@@ -1242,7 +1242,7 @@ const CME_BOOKLETS = {
           "teacherKey": [
             "Oct 1994: King Hussein and Rabin signed the Israel–Jordan Peace Treaty.",
             "Sept 1995: Oslo II divided the West Bank into Areas A, B, and C while deferring Jerusalem and refugees.",
-            "4 Nov 1995: Jewish extremist Yigal Amir assassinated Rabin in Tel Aviv amid Hamas bus bombings."
+            "4 Nov 1995: Israeli extremist Yigal Amir assassinated Rabin in Tel Aviv amid Hamas bus bombings."
           ]
         }
       ]
@@ -1413,7 +1413,7 @@ const CME_BOOKLETS = {
         ],
         "vocabBank": [
           "Occupied Territories",
-          "Jewish Settlements",
+          "Israeli Settlements",
           "First Intifada",
           "UNLU",
           "Boycotts & Strikes",
@@ -1499,8 +1499,8 @@ const CME_BOOKLETS = {
             "The Oslo Accords (1993)",
             "Oslo II (1995)"
           ],
-          "modelAnswer": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process.",
-          "wagoll": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After radical settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Jewish extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process."
+          "modelAnswer": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After extremist Israeli settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Israeli extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process.",
+          "wagoll": "With public post-Madrid talks stalled in Washington, newly elected Israeli Prime Minister Yitzhak Rabin backed secret negotiations with PLO representatives in Oslo, Norway in early 1993, agreeing mutual diplomatic recognition and a five-year interim peace framework. On 13 September 1993, President Bill Clinton hosted Rabin and Yasser Arafat on the White House lawn to sign the Oslo I Accord (Declaration of Principles), postponing Jerusalem, refugees, settlements, and final borders while launching phased self-rule.\n\nImplementing Oslo I led directly to the setting up of the Palestinian National Authority (PNA) in 1994 as Arafat returned from Tunis to govern Gaza and Jericho, creating momentum that helped King Hussein and Rabin sign the October 1994 Israel–Jordan Peace Treaty. Building on this progress, Rabin and Arafat signed Oslo II in September 1995, expanding Palestinian self-rule across West Bank towns by dividing the territory into Area A (full Palestinian control), Area B (Palestinian civil and joint security control), and Area C (full Israeli control over settlements and roads).\n\nHowever, leaving territory divided and core issues unresolved triggered deadly extremist violence on both sides aimed at wrecking the accords. After extremist Israeli settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron in February 1994, Hamas and Islamic Jihad launched suicide bus bombings in Israeli cities, while right-wing Israeli fury at land concessions culminated on 4 November 1995 when Israeli extremist Yigal Amir assassinated Rabin after a Tel Aviv peace rally, stalling the peace process."
         },
         "spineMode": "chronological"
       }
@@ -1535,7 +1535,7 @@ const CME_BOOKLETS = {
         },
         {
           "letter": "E",
-          "event": "Jewish extremist Yigal Amir assassinates Prime Minister Yitzhak Rabin after a Tel Aviv rally",
+          "event": "Israeli extremist Yigal Amir assassinates Prime Minister Yitzhak Rabin after a Tel Aviv rally",
           "answerOrder": 8,
           "answerDate": "Nov 1995"
         },

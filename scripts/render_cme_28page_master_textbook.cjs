@@ -216,7 +216,7 @@ const MILESTONE_SPINE = [
   {
     date: '1993–1995',
     title: 'The Secret Oslo Accords, Oslo II & Rabin Assassinated',
-    desc: 'Secret backchannel in Norway leads to historic Rabin-Arafat White House handshake; Oslo II divides West Bank; PM Rabin is assassinated by a Jewish extremist in Tel Aviv.',
+    desc: 'Secret backchannel in Norway leads to historic Rabin-Arafat White House handshake; Oslo II divides West Bank; PM Rabin is assassinated by an Israeli extremist in Tel Aviv.',
     ref: '12.2–12.4',
   },
 ];

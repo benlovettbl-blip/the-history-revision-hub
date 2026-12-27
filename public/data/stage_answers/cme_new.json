@@ -560,7 +560,7 @@
           },
           {
             "hint": "Deir Yassin panic",
-            "bullet": "Irgun and Lehi’s April 1948 Deir Yassin killings killed over 100 villagers → sparked mass flight"
+            "bullet": "Irgun and Lehi’s April 1948 Deir Yassin Massacre killed over 100 villagers → sparked mass flight"
           },
           {
             "hint": "Scale of Nakba",
@@ -596,8 +596,8 @@
           }
         ],
         "watch_out": "UNRWA was created specifically for Palestinian refugee relief in 1949—do not confuse it with UNSCOP or UNEF peacekeepers.",
-        "prose_hash": "474215bcf9",
-        "prose_fp": "258480c0",
+        "prose_hash": "a342ff7de2",
+        "prose_fp": "e37ad3e4",
         "question_hash": "b1654c7ab0"
       },
       {
@@ -2992,7 +2992,7 @@
           },
           {
             "hint": "Tel Aviv rally murder",
-            "bullet": "Orthodox Jewish extremist Yigal Amir assassinated Rabin on 4 November 1995 → dealt peace momentum a devastating blow"
+            "bullet": "Right-wing Israeli extremist Yigal Amir assassinated Rabin on 4 November 1995 → dealt peace momentum a devastating blow"
           }
         ],
         "context": [
@@ -3012,7 +3012,7 @@
         "stems": [
           {
             "badge": "CYCLE OF EXTREMISM",
-            "stem": "After extremist Jewish settler ____________ killed 29 worshippers in Hebron, suicide bombings by ____________ damaged Israeli trust."
+            "stem": "After extremist Israeli settler ____________ killed 29 worshippers in Hebron, suicide bombings by ____________ damaged Israeli trust."
           },
           {
             "badge": "NOVEMBER 1995 ASSASSINATION",
@@ -3024,8 +3024,8 @@
           }
         ],
         "watch_out": "Yitzhak Rabin was murdered in November 1995 by Yigal Amir, an Israeli extremist against land concessions — not by Hamas.",
-        "prose_hash": "9cf2724c69",
-        "prose_fp": "6855c480",
+        "prose_hash": "821e78cf62",
+        "prose_fp": "27116954",
         "question_hash": "ef9e28f005"
       }
     ]

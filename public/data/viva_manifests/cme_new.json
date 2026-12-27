@@ -126,7 +126,7 @@
         {
           "id": "ep_2",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of UN Resolution 181 (November 1947). [4 marks]",
+          "prompt": "1. Explain one consequence of UN Resolution 181 (1947). [4 marks]",
           "stimulus": []
         },
         {
@@ -196,8 +196,8 @@
         {
           "letter": "E",
           "title": "Source E: The SS Exodus 1947 at Haifa and Two Responses to UN Partition (July–November 1947)",
-          "provenance": "Photograph, Haifa harbour, July 1947 (United States Holocaust Memorial Museum collection). Extracts: summaries of each…",
-          "summary": "The damaged ship Exodus 1947, carrying about 4,500 Holocaust survivors, in Haifa harbour after being stopped by the Royal Navy in July 1947. The passengers were sent back to Europe and eventually to camps in Germany — a public-relations disaster for Britain."
+          "provenance": "Photograph by Fritz Cohen, Israel Government Press Office (D392-106; catalogued 1952 before the vessel burned in Haifa…",
+          "summary": "The damaged refugee ship SS Exodus 1947 moored in Haifa harbour (Fritz Cohen / Israel Government Press Office, D392-106). In July 1947 the Royal Navy intercepted the vessel carrying roughly 4,500 Holocaust survivors and sent them back to Europe and camps in…"
         }
       ],
       "vocab": [
@@ -286,7 +286,7 @@
           "step": 5,
           "title": "The Israeli Law of Return & Demographic Surge",
           "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "digest": "To strengthen the fragile state, Israel’s Knesset passed the landmark Law of Return on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired…"
+          "digest": "To strengthen the fragile state, Israel’s Knesset passed the landmark Law of Return on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open…"
         }
       ],
       "sources": [
@@ -359,13 +359,13 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of the Israeli attack on Gaza in February 1955. [4 marks]",
+          "prompt": "1. Explain one consequence of the Israeli attack on Gaza in 1955. [4 marks]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of the 1956 Suez Crisis for Britain and France as global powers. [4 marks]",
+          "prompt": "1. Explain one consequence of the Suez Crisis (1956) for Britain as a global power. [4 marks]",
           "stimulus": []
         },
         {
@@ -383,7 +383,7 @@
           "step": 1,
           "title": "The Gaza Raid",
           "question": "How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
-          "digest": "In 1954, ambitious colonel Gamal Abdel Nasser took power in Cairo and asserted Egypt’s leadership of the Arab world through bold Pan-Arabism. He championed Arab political, cultural, and economic unity free from Western…"
+          "digest": "Resentment against British influence and defeat in 1948 ignited Egypt’s Free Officers Revolution in July 1952, forcing the abdication of King Farouk. General Muhammad Naguib led briefly before ambitious colonel Gamal…"
         },
         {
           "step": 2,
@@ -407,7 +407,7 @@
           "step": 5,
           "title": "US Ultimatum & British Retreat",
           "question": "How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
-          "digest": "Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President Dwight D. Eisenhower was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington…"
+          "digest": "Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President Dwight D. Eisenhower was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened…"
         }
       ],
       "sources": [
@@ -480,13 +480,19 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of Israel’s raid on Samu in November 1966. [4 marks]",
+          "prompt": "1. Explain one consequence of Israel’s raid on Samu (1966). [4 marks]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
           "prompt": "3. Explain the importance of the Cairo Conference (1964) and the growth of Fatah for escalating tension in the Middle East in the years 1964–67. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Explain one consequence of Israel passing the Law of Return (1950). [4 marks]",
           "stimulus": []
         }
       ],
@@ -598,13 +604,13 @@
         {
           "id": "ep_2",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of the outbreak of the Six-Day War (1967). [4 marks]",
+          "prompt": "1. Explain one consequence of the outbreak of the Six Day War (1967). [4 marks]",
           "stimulus": []
         },
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "2. Write a narrative account analysing the key events leading up to and during the Six Day War in May–June 1967. [8 marks]",
+          "prompt": "2. Write a narrative account analysing the key events leading up to and during the Six Day War (1967). [8 marks]",
           "stimulus": [
             "The closure of the Straits of Tiran (22 May 1967)",
             "Israel’s pre-emptive air strike (5 June 1967)"
@@ -713,13 +719,13 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of the continued dispute over the Suez Canal after June 1967. [4 marks]",
+          "prompt": "1. Explain one consequence of the continued dispute over the Suez Canal after the 1967 war. [4 marks]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "3. Explain the importance of UN Resolution 242 (November 1967) for Arab-Israeli relations after the Six Day War. [8 marks]",
+          "prompt": "3. Explain the importance of UN Resolution 242 (1967) for Arab-Israeli relations after the Six Day War. [8 marks]",
           "stimulus": []
         }
       ],
@@ -758,9 +764,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: CIA Map of the Territories Held by Israel After June 1967",
-          "provenance": "US Central Intelligence Agency map, 1967 (public domain US government work).",
-          "summary": "A US intelligence map of the ceasefire lines after June 1967, showing the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem and Golan Heights under Israeli control."
+          "title": "Source A: CIA Reference Map of Israel and the Occupied Territories (Post-1978)",
+          "provenance": "US Central Intelligence Agency reference map (post-1978 edition showing UNDOF and UNIFIL zones; public domain US…",
+          "summary": "US Central Intelligence Agency reference map of the West Bank, Gaza Strip, and Golan Heights (reflecting later post-1974/1978 UNDOF/UNIFIL disengagement lines, after Sinai’s return to Egypt was arranged—compare the June 1967 ceasefire record for the June 1967…"
         },
         {
           "letter": "B",
@@ -846,7 +852,7 @@
           "step": 2,
           "title": "The PFLP Airplane Hijacks at Dawson’s Field",
           "question": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
-          "digest": "Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by Dr George Habash, the PFLP (Popular Front for the Liberation of Palestine) pioneered…"
+          "digest": "Rival Marxist factions soon turned to international hijackings, condemned worldwide as terrorism, to force the Palestine question onto world television screens. Led by Dr George Habash, the PFLP (Popular Front for the…"
         },
         {
           "step": 3,
@@ -870,15 +876,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Yasser Arafat in Battle Fatigues (1969)",
-          "provenance": "Press photograph, c. 1969 (Gamma-Rapho agency).",
-          "summary": "Yasser Arafat, leader of Fatah, in military fatigues around 1969, the year he became Chairman of the PLO after the Battle of Karameh."
+          "title": "Source A: Yasser Arafat in Battle Fatigues at the Cairo Summit (27 September 1970)",
+          "provenance": "Modern Egypt Archive, Bibliotheca Alexandrina (27 September 1970, Public Domain under Egyptian copyright law).",
+          "summary": "PLO Chairman Yasser Arafat (left) in military fatigues and keffiyeh alongside Egyptian President Gamal Abdel Nasser (centre) and King Hussein of Jordan (right) during emergency ceasefire talks in Cairo, 27 September 1970."
         },
         {
           "letter": "B",
-          "title": "Source B: Airliners Blown Up at Dawson's Field, Jordan (12 September 1970)",
-          "provenance": "Associated Press news photograph, 12 September 1970.",
-          "summary": "PFLP members blow up one of the hijacked airliners at Dawson's Field in the Jordanian desert, 12 September 1970, after the passengers had been taken off."
+          "title": "Source B: King Hussein of Jordan Meets US President Nixon After Black September (8 December 1970)",
+          "provenance": "Photograph by Robert LeRoy Knudsen, White House Photo Office, 8 December 1970 (U.S. National Archives, NARA 194338,…",
+          "summary": "King Hussein of Jordan (left) meets US President Richard Nixon in the White House Oval Office on 8 December 1970, three months after the PFLP's Dawson's Field hijackings and the Black September conflict in Jordan."
         },
         {
           "letter": "C",
@@ -888,15 +894,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Golda Meir and Palestinian and Arab Responses to the Munich Massacre",
-          "provenance": "Side A: summary of Golda Meir's statement to the Knesset, 12 September 1972. Side B: summary of Black September's…",
-          "summary": "Prime Minister Golda Meir addressing the Knesset on 16 October 1972, five weeks after the Munich Olympics massacre."
+          "title": "Source D: Palestinian Refugee Children Amid Camp Ruins in Amman After Black September (1970)",
+          "provenance": "UNRWA Photo Archive, Amman, Jordan, autumn 1970 (CC BY-SA 3.0 IGO).",
+          "summary": "A Palestinian girl carries her younger brother past shelled concrete homes in an Amman refugee camp after the Black September civil war of September 1970 (UNRWA Archive, CC BY-SA 3.0 IGO)."
         },
         {
           "letter": "E",
-          "title": "Source E: Palestinian Refugee Children Amid Camp Ruins in Amman After Black September (1970)",
-          "provenance": "UNRWA Photo Archive, Amman, Jordan, autumn 1970 (CC BY-SA 3.0 IGO).",
-          "summary": "A Palestinian girl carries her younger brother past shelled concrete homes in an Amman refugee camp after the Black September civil war of September 1970 (UNRWA Archive, CC BY-SA 3.0 IGO)."
+          "title": "Source E: Golda Meir and Palestinian and Arab Responses to the Munich Massacre",
+          "provenance": "Side A: summary of Golda Meir's statement to the Knesset, 12 September 1972. Side B: summary of Black September's…",
+          "summary": "Prime Minister Golda Meir addressing the Knesset on 16 October 1972, five weeks after the Munich Olympics massacre."
         }
       ],
       "vocab": [
@@ -948,6 +954,12 @@
             "The War of Attrition (1969–70)",
             "The Yom Kippur War (October 1973)"
           ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Explain one consequence of the PFLP airplane hijacks of 1970. [4 marks]",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -978,8 +990,8 @@
         {
           "step": 5,
           "title": "The Arab Oil Embargo & Ceasefire",
-          "question": "How did the OPEC oil embargo and Resolution 338 push rivals toward talks?",
-          "digest": "Meanwhile, on 17 October 1973, Arab oil ministers inside OPEC unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long…"
+          "question": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
+          "digest": "Meanwhile, on 17 October 1973, Arab oil ministers inside OAPEC unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long…"
         }
       ],
       "sources": [
@@ -1191,7 +1203,7 @@
           "step": 3,
           "title": "Operation Peace for Galilee & Siege of Beirut",
           "question": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
-          "digest": "Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June 1982, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the…"
+          "digest": "Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June 1982, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Using the…"
         },
         {
           "step": 4,
@@ -1223,7 +1235,7 @@
           "letter": "C",
           "title": "Source C: Defence Minister Ariel Sharon Overlooking Besieged West Beirut (Summer 1982)",
           "provenance": "National Photo Collection of Israel, Government Press Office, Jerusalem, summer 1982.",
-          "summary": "Israeli Defence Minister Ariel Sharon studies tactical maps overlooking besieged West Beirut during Operation Peace for Galilee, summer 1982 (Government Press Office, Israel)."
+          "summary": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir in Lebanon during the 1982 invasion (IDF Spokesperson's Unit, CC BY-SA 3.0)."
         },
         {
           "letter": "D",
@@ -1323,7 +1335,7 @@
           "letter": "A",
           "title": "Source A: Reference Map: Israel and the Occupied Territories (West Bank & Gaza Strip)",
           "provenance": "United States Central Intelligence Agency Cartographic Division (Public Domain, 17 U.S.C. § 105).",
-          "summary": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Jewish settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain)."
+          "summary": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Israeli settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain)."
         },
         {
           "letter": "B",
@@ -1333,26 +1345,26 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Defence Minister Yitzhak Rabin Inspecting Gaza During the Intifada (1987–88)",
-          "provenance": "Israel Press / Archival Collection, Gaza Strip, winter 1987–88.",
-          "summary": "Israeli Defence Minister Yitzhak Rabin in Gaza during the opening phase of the First Intifada, winter 1987–88."
+          "title": "Source C: Israeli Troops and Palestinian Demonstrators in the Gaza Strip (21 December 1987)",
+          "provenance": "Photograph by Efi Sharir, 21 December 1987, Dan Hadani Collection, National Library of Israel (CC BY 4.0).",
+          "summary": "Israeli soldiers in helmets and riot gear facing Palestinian demonstrators raising V-signs and a Palestinian flag behind barbed wire in the Gaza Strip, 21 December 1987 (Efi Sharir, Dan Hadani Collection, National Library of Israel, CC BY 4.0)."
         },
         {
           "letter": "D",
-          "title": "Source D: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
-          "provenance": "IDF Spokesperson’s Unit Archive via Wikimedia Commons, 1990 (CC BY-SA 3.0).",
-          "summary": "A senior Hamas figure flanked by Israeli Military Police guards in Gaza, 1990. Founded at the start of the Intifada in December 1987, Hamas rejected any two-state compromise with Israel (IDF Spokesperson’s Unit, CC BY-SA 3.0)."
+          "title": "Source D: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
+          "provenance": "United Nations General Assembly Session in Geneva & Official Press Statement, 13–14 December 1988.",
+          "summary": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism,…"
         },
         {
           "letter": "E",
-          "title": "Source E: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
-          "provenance": "United Nations General Assembly Session in Geneva & Official Press Statement, 13–14 December 1988.",
-          "summary": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism,…"
+          "title": "Source E: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
+          "provenance": "IDF Spokesperson’s Unit Archive via Wikimedia Commons, 1990 (CC BY-SA 3.0).",
+          "summary": "A senior Hamas figure flanked by Israeli Military Police guards in Gaza, 1990. Founded at the start of the Intifada in December 1987, Hamas rejected any two-state compromise with Israel (IDF Spokesperson’s Unit, CC BY-SA 3.0)."
         }
       ],
       "vocab": [
         "Occupied Territories",
-        "Jewish Settlements",
+        "Israeli Settlements",
         "First Palestinian Intifada",
         "UNLU",
         "Hamas",
@@ -1394,13 +1406,13 @@
         {
           "id": "ep_2",
           "tariff": "4 marks",
-          "prompt": "1. Explain one consequence of the assassination of Yitzhak Rabin on 4 November 1995. [4 marks]",
+          "prompt": "1. Explain one consequence of the assassination of Rabin (1995). [4 marks]",
           "stimulus": []
         },
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "2. Write a narrative account analysing attempts at a solution between Israel and the Palestinians in the years 1993–95. [8 marks]",
+          "prompt": "2. Write a narrative account analysing attempts at a solution between Israel and the PLO in the years 1993–95. [8 marks]",
           "stimulus": [
             "The Oslo Accords (1993)",
             "Oslo II (1995)"
@@ -1430,13 +1442,13 @@
           "step": 4,
           "title": "Israel-Jordan Peace Treaty & Oslo II",
           "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-          "digest": "Once the Palestinian National Authority (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed…"
+          "digest": "Once the Palestinian National Authority (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the…"
         },
         {
           "step": 5,
           "title": "Extremist Violence & The Assassination of Rabin",
           "question": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
-          "digest": "Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers…"
+          "digest": "Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, extremist Israeli settler Baruch Goldstein murdered 29 Palestinian…"
         }
       ],
       "sources": [

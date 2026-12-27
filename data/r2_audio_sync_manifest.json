@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-27T10:21:22.159Z",
+  "updatedAt": "2026-12-27T14:15:01.866Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -4659,11 +4659,11 @@
       "uploadedAt": "2026-12-23T14:54:49.574Z"
     },
     "audio/lessons/cme_new/lesson_2_b3.mp3": {
-      "sha256": "00d27ef240d58b4bcfb50da349c0997060abdaba25dfc6c039390b0cba87ba76",
-      "md5": "52d1d41f95520d07e91d63a3d365a9a2",
-      "bytes": 271341,
-      "mtimeMs": 1798366716596,
-      "uploadedAt": "2026-12-27T10:21:21.966Z"
+      "sha256": "132c35c44d62adaa24c9a812c1ce01df1cdaf5f323d53d85b1e474f1269aed8d",
+      "md5": "2f4e6a26131c71ef02582372bd109c0d",
+      "bytes": 272013,
+      "mtimeMs": 1798380580128,
+      "uploadedAt": "2026-12-27T14:15:01.671Z"
     },
     "audio/lessons/cme_new/lesson_2_b1.mp3": {
       "sha256": "f8f8047710f377d3c977a6b8d348550b9e256cdcd8927426946aafef8ace7a7b",
@@ -4953,11 +4953,11 @@
       "uploadedAt": "2026-12-27T10:21:21.985Z"
     },
     "audio/lessons/cme_new/timings.json": {
-      "sha256": "31c4b49eaf5ace83fae9b81b08c452bbe4a323011cc42d757f481818201799f4",
-      "md5": "c0201642c082febd28bda37fbb0fe460",
+      "sha256": "6b49f59b996f86daf59a172405fc32a89bd96161a9045ed8165ccfc5b309a6b3",
+      "md5": "052238fead24c117885f9ee38a2e4af8",
       "bytes": 25596,
-      "mtimeMs": 1798366861843,
-      "uploadedAt": "2026-12-27T10:21:22.029Z"
+      "mtimeMs": 1798380583266,
+      "uploadedAt": "2026-12-27T14:15:01.647Z"
     },
     "audio/lessons/cme_new/lesson_9_b5.mp3": {
       "sha256": "c62dffb99df6df7b7dcf49cc161f5cfb9a0022bf1e63ac57dc4a619d03700410",
@@ -36775,11 +36775,11 @@
       "uploadedAt": "2026-12-22T13:38:35.432Z"
     },
     "audio/visual_sheets/cme_new/l02_s3.mp3": {
-      "sha256": "d09d2583f286cd4471bd70ba5c02fe79735cf98234ef8fa61e04594396e00c7c",
-      "md5": "7ec0c6d783999ad199841922e39ba4b0",
-      "bytes": 78765,
-      "mtimeMs": 1798366715691,
-      "uploadedAt": "2026-12-27T10:21:22.159Z"
+      "sha256": "f9ef3a62bbec5074e7261fd2b3ad57e60470a77d181b884a39510810b79df3a2",
+      "md5": "0e409c9af53c492cc475e10c51a27c52",
+      "bytes": 80205,
+      "mtimeMs": 1798380579121,
+      "uploadedAt": "2026-12-27T14:15:01.653Z"
     },
     "audio/visual_sheets/cme_new/l04_s2.mp3": {
       "sha256": "abe0b39a807f1bc2e30f155d70bcb22850b1c6f99799f0335b88d8abfa101ef0",
@@ -51230,11 +51230,11 @@
       "uploadedAt": "2026-11-30T18:49:50.943Z"
     },
     "audio/lessons/cme_new/lesson_12_b5.mp3": {
-      "sha256": "b0d307f81dc7c676de86b735fb7ff76df6d1d06a0240c95379ae131da9d37702",
-      "md5": "7126abf1749f5c05fc0fbef36750f48d",
-      "bytes": 231020,
-      "mtimeMs": 1796064123928,
-      "uploadedAt": "2026-11-30T18:49:50.967Z"
+      "sha256": "a061f8d7a0b9c5d9f61746c9c9dca7cd3a4f22c4f0fe8dc7c154cdfa5f808e43",
+      "md5": "378b9ae149e22faab82bc3120c8120ce",
+      "bytes": 228717,
+      "mtimeMs": 1798380580739,
+      "uploadedAt": "2026-12-27T14:15:01.681Z"
     },
     "audio/source_tours/aqaci_l08_cameo.mp3": {
       "sha256": "b4b3eac58d294bdd4a5b4b2e7d15b5fc727a1d3b196a5f75d67612bfc3650a04",
@@ -52560,11 +52560,11 @@
       "uploadedAt": "2026-12-22T13:38:36.333Z"
     },
     "audio/visual_sheets/cme_new/l12_s5.mp3": {
-      "sha256": "86d59959a24b462bef88d6da3f4eb5e53e451d55ca13b54d194c99a3db735e51",
-      "md5": "67b92cf9e046cf6e236ee5d6758d50b0",
-      "bytes": 84044,
-      "mtimeMs": 1796064085081,
-      "uploadedAt": "2026-12-22T13:38:36.358Z"
+      "sha256": "127e5ad6974ce6206697c703cbfbb521829130832ff6705a5e52adb2f597a7a9",
+      "md5": "6e411d531e810f20508ed60accd251f4",
+      "bytes": 87789,
+      "mtimeMs": 1798380579377,
+      "uploadedAt": "2026-12-27T14:15:01.654Z"
     },
     "audio/visual_sheets/cme_new/l12_s6.mp3": {
       "sha256": "1b946820c87daac5772d8757bd24b4c55d7dad2c277832e76a671a1572245859",
@@ -66441,11 +66441,11 @@
       "uploadedAt": "2026-12-22T13:38:35.589Z"
     },
     "audio/visual_sheets/cme_new/l02_cinema.mp3": {
-      "sha256": "482bbb1673e70665b872bf4e2b64f6c277af53dc80c11f1b598f805860e1717c",
-      "md5": "9d5623550b873683176763715d7f570f",
-      "bytes": 1710189,
-      "mtimeMs": 1797943156971,
-      "uploadedAt": "2026-12-22T13:38:35.428Z"
+      "sha256": "a7757ba3716eac46896a96b65fecc09714a3027bfb06c627f3ef196c988a827b",
+      "md5": "9a714fae613c17789e8c81dd215374f2",
+      "bytes": 1784493,
+      "mtimeMs": 1798380873672,
+      "uploadedAt": "2026-12-27T14:15:01.866Z"
     },
     "audio/visual_sheets/cme_new/l05_cinema.mp3": {
       "sha256": "41d23f6ec66ce47549c56b1ed3980b1a5c797b545c0843c444459db1338878c9",
